@@ -1,0 +1,18 @@
+<!-- @dsCard group="Product detail" height=1980 width=1200 subtitle="Key facts as a definition list; dense performance data as a scrollable table with norms" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>SpecTable</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, pv = D.collections[0], hl = D.models[0], k = D.kitchen;
+  document.getElementById("root").innerHTML =
+    '<div class="ad-cols"><div class="ad-span-6"><p class="ad-demo-title">Key facts · model (Dave Cabinet Highline)</p>' + T.specs(hl.keyFacts, { lang: "el" }) + '</div>' +
+    '<div class="ad-span-6"><p class="ad-demo-title">Compact variant · composition (Kover Kitchen Outdoor)</p>' + T.specs(k.facts, { lang: "el", compact: true }) + '</div></div>' +
+    '<p class="ad-demo-title" style="margin-top:48px">Performance table · Pierre Vive (values exactly as the supplier table; equal values merge across columns)</p>' + T.techTable(pv.technical, { lang: "el" }) +
+    '<div class="ad-cols" style="margin-top:48px"><div class="ad-span-5"><p class="ad-demo-title">390px: same table, horizontal scroll, pinned labels</p><div class="ad-page" style="width:358px;border:1px solid var(--color-border-subtle);padding:12px">' + T.techTable(pv.technical, { lang: "el" }) + '</div></div>' +
+    '<div class="ad-span-7"><p class="ad-demo-title">English</p>' + T.specs(hl.keyFacts, { lang: "en", compact: true }) + '</div></div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

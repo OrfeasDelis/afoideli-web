@@ -1,0 +1,22 @@
+<!-- @dsCard group="Actions" height=500 width=1200 subtitle="Notices: error summary, confirmation, demo status, unknown availability, empty result" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>Feedback</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, I = A.icon;
+  function st(label, html) { return '<div class="ad-state"><span class="ad-state__label">' + label + '</span>' + html + '</div>'; }
+  document.getElementById("root").innerHTML =
+    '<div class="ad-grid" style="--ad-cols:2;gap:32px 32px">' +
+      st("Error summary · red border, icon and words (never colour alone)", '<div class="ad-notice ad-notice--error">' + I("alert") + '<div><p class="ad-notice__title">Ελέγξτε τα παρακάτω:</p><ul><li><a class="ad-link" href="#">Συμπληρώστε email της μορφής name@example.com.</a></li><li><a class="ad-link" href="#">Επιλέξτε το πλαίσιο ώστε να μπορούμε να σας απαντήσουμε.</a></li></ul></div></div>') +
+      st("Confirmation · blue-teal, check icon", '<div class="ad-notice ad-notice--success">' + I("check") + '<div><p class="ad-notice__title">Το αίτημά σας καταχωρίστηκε.</p><p>Θα σας απαντήσουμε στο email που δηλώσατε.</p></div></div>') +
+      st("Demo status · used in this draft wherever an action would send data", '<div class="ad-notice">' + I("info") + '<div><p class="ad-notice__title">Δοκιμαστική λειτουργία: το αίτημα ΔΕΝ στάλθηκε.</p><p>Σε κανονική λειτουργία θα λαμβάνατε επιβεβαίωση στο email σας.</p></div></div>') +
+      st("Unknown availability · neutral, not an error", '<div class="ad-notice">' + I("info") + '<p>Η διαθεσιμότητα και ο χρόνος παράδοσης επιβεβαιώνονται με το αίτημά σας.</p></div>') +
+      st("Inline field error", '<div class="ad-field"><label class="ad-field__label" for="fx">Email</label><input class="ad-input" id="fx" type="email" value="orfeas@" aria-invalid="true" aria-describedby="fx-e"><p class="ad-field__error" id="fx-e">' + I("alert") + '<span>Συμπληρώστε email της μορφής name@example.com.</span></p></div>') +
+      st("Toast · added to list (polite live region, 2.6s)", '<div class="ad-toast ad-toast--inline">' + I("check") + '<span>Προστέθηκε στη λίστα επιλογών: Pierre Vive</span></div>') +
+    '</div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

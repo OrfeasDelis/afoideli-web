@@ -1,0 +1,13 @@
+<!-- @dsCard group="Product detail" height=1620 width=1440 subtitle="Kitchens and other programmes: a composition, its units and dimensions, materials shown, project enquiry" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>CompositionModule</title></head>
+<body>
+<div id="root" class="ad-page" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo;
+  document.getElementById("root").innerHTML = '<div class="ad-wrap" style="padding-block:32px 64px">' + T.composition(D.kitchen, { lang: "el" }) + '</div>' + T.toast();
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

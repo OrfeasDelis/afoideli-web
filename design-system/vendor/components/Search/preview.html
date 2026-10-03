@@ -1,0 +1,24 @@
+<!-- @dsCard group="Navigation" height=820 width=1200 subtitle="Accent-insensitive suggestions grouped by type; empty, loading and no-result states" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>Search</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl;
+  function col(label, inner) { return '<div class="ad-state" style="min-width:0"><span class="ad-state__label">' + label + '</span>' + inner + '</div>'; }
+  var loading = '<div class="ad-search"><div class="ad-search__field">' + A.icon("search") + '<input class="ad-search__input" type="search" value="Kron" aria-label="Αναζήτηση" readonly></div><div class="ad-search__results" aria-busy="true"><p class="ad-search__status">Αναζήτηση…</p>' +
+    [1,2,3].map(function () { return '<div class="ad-search__option" style="cursor:default"><span class="ad-search__thumb"></span><span style="display:grid;gap:6px"><span class="ad-skeleton" style="width:70%"></span><span class="ad-skeleton" style="width:45%;height:10px"></span></span><span></span></div>'; }).join("") + '</div></div>';
+  document.getElementById("root").innerHTML =
+    '<div class="ad-grid" style="--ad-cols:4;gap:32px">' +
+      col("Typing «πετρα» (no accent) finds «πέτρα»", T.searchPanel({ lang: "el", query: "πετρα" })) +
+      col("Brand query: collections, models, brand", T.searchPanel({ lang: "el", query: "kronos" })) +
+      col("Loading (remote search only)", loading) +
+      col("No results: say so, suggest a next step", T.searchPanel({ lang: "el", query: "Calacatta" })) +
+    '</div>' +
+    '<p class="ad-demo-title" style="margin-top:40px">Empty query: a hint, not a wall of “popular” items we cannot rank</p>' +
+    '<div style="max-width:420px">' + T.searchPanel({ lang: "el" }) + '</div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

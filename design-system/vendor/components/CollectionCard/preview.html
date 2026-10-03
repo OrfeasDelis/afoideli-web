@@ -1,0 +1,30 @@
+<!-- @dsCard group="Catalogue" height=2020 width=1200 subtitle="4:5 image, brand, name, one line, two or three facts, colour strip, save toggle" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>CollectionCard</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, D = A.demo, C = D.collections;
+  function card(c, o) { return A.tpl.collectionCard(c, o || {}); }
+  var pv = C[0], st = C[1], ko = C[2], gi = C[3];
+  var longName = Object.assign({}, st, { id: "long-demo", name: "Συλλογή με πολύ μεγάλο όνομα για έλεγχο αναδίπλωσης", summary: { el: "Δοκιμή μεγάλων ελληνικών τίτλων: η κάρτα αναδιπλώνει χωρίς να κόβει λέξεις.", en: "" } });
+  document.getElementById("root").innerHTML =
+    '<p class="ad-demo-title">Grid of three, real content (Kronos, Florim)</p>' +
+    '<div class="ad-grid ad-grid--collections">' + card(pv, { eager: true }) + card(st, { eager: true }) + card(ko, { eager: true }) + '</div>' +
+    '<p class="ad-demo-title" style="margin-top:56px">States and stress tests</p>' +
+    '<div class="ad-grid ad-grid--collections" style="--ad-cols:4">' +
+      '<div class="ad-state"><span class="ad-state__label">Hover: name underlined, image 1.5% zoom</span>' + card(gi, { state: "is-hover", eager: true }) + '</div>' +
+      '<div class="ad-state"><span class="ad-state__label">Keyboard focus: ring around the card</span>' + card(pv, { state: "is-focus", eager: true, swatches: false }) + '</div>' +
+      '<div class="ad-state"><span class="ad-state__label">Missing image: sketch-block dot grid</span>' + card(st, { noImage: true }) + '</div>' +
+      '<div class="ad-state"><span class="ad-state__label">Long Greek name, 8 swatches (+2)</span>' + card(Object.assign({}, longName, { colours: gi.colours, media: gi.media }), { eager: true }) + '</div>' +
+    '</div>' +
+    '<p class="ad-demo-title" style="margin-top:56px">English</p>' +
+    '<div class="ad-grid ad-grid--collections" style="--ad-cols:4">' + card(pv, { lang: "en", eager: true }) + card(ko, { lang: "en", eager: true }) + '</div>' +
+    A.tpl.toast();
+  A.init(document.getElementById("root"));
+  var saved = document.querySelectorAll("[data-ad-save]")[1];
+  A.store.add(JSON.parse(saved.getAttribute("data-ad-save")));
+</script>
+</body>
+</html>

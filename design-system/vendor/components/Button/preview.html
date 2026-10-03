@@ -1,0 +1,36 @@
+<!-- @dsCard group="Actions" height=740 width=1200 subtitle="Primary (one per view), secondary, ghost, links, icon buttons; every state" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>Button</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, I = A.icon;
+  function row(title, cells) { return '<p class="ad-demo-title" style="margin-top:32px">' + title + '</p><div class="ad-demo-row" style="align-items:flex-end">' + cells.map(function (c) { return '<div class="ad-state"><span class="ad-state__label">' + c[0] + '</span>' + c[1] + '</div>'; }).join("") + '</div>'; }
+  var p = 'class="ad-btn ad-btn--primary', s = 'class="ad-btn ad-btn--secondary', g = 'class="ad-btn ad-btn--ghost';
+  document.getElementById("root").innerHTML =
+    row("Primary · the one thing the view is for (enquire, request samples, send)", [
+      ["Default", '<button type="button" ' + p + '">Ζητήστε δείγματα</button>'],
+      ["Hover", '<button type="button" ' + p + ' is-hover">Ζητήστε δείγματα</button>'],
+      ["Focus", '<button type="button" ' + p + ' is-focus">Ζητήστε δείγματα</button>'],
+      ["Disabled", '<button type="button" ' + p + '" disabled>Ζητήστε δείγματα</button>'],
+      ["Loading", '<button type="button" ' + p + '" aria-busy="true"><span class="ad-spinner" aria-hidden="true"></span>Αποστολή…</button>'],
+      ["Large (52px) · contextual", '<button type="button" ' + p + ' ad-btn--lg">Ζητήστε πληροφορίες για Highline</button>']]) +
+    row("Secondary · alternatives beside a primary", [
+      ["Default", '<button type="button" ' + s + '">' + I("save") + '<span>Προσθήκη στη λίστα επιλογών</span></button>'],
+      ["Hover", '<button type="button" ' + s + ' is-hover">' + I("save") + '<span>Προσθήκη στη λίστα</span></button>'],
+      ["Pressed (saved)", '<button type="button" ' + s + '" aria-pressed="true">' + I("save-filled") + '<span>Στη λίστα επιλογών</span></button>'],
+      ["Disabled", '<button type="button" ' + s + '" disabled>Καθαρισμός φίλτρων</button>']]) +
+    row("Ghost, links and icon buttons", [
+      ["Ghost", '<button type="button" ' + g + '">' + I("download") + '<span>Λήψη</span></button>'],
+      ["Arrow link", '<a class="ad-arrowlink" href="#"><span>Όλα τα προϊόντα</span>' + I("arrow-right") + '</a>'],
+      ["Inline link", '<p class="ad-body">Διαβάστε την <a class="ad-link" href="#">πολιτική απορρήτου</a>.</p>'],
+      ["Icon 44×44", '<button type="button" class="ad-iconbtn" aria-label="Αναζήτηση">' + I("search") + '</button>'],
+      ["Icon hover", '<button type="button" class="ad-iconbtn is-hover" aria-label="Μενού">' + I("menu") + '</button>'],
+      ["Icon with count", '<button type="button" class="ad-iconbtn" aria-label="Λίστα επιλογών, 3">' + I("save") + '<span class="ad-count" data-count="3">3</span></button>']]) +
+    '<p class="ad-demo-title" style="margin-top:32px">On ink (footer, inverse bands)</p><div class="ad-inverse" style="background:var(--color-surface-inverse);color:var(--color-text-inverse);padding:24px;display:flex;gap:16px;align-items:center">' +
+      '<a class="ad-btn" href="#" style="background:var(--color-surface-page);color:var(--color-text-primary)">Κλείστε ραντεβού</a><a class="ad-btn is-focus" href="#" style="border-color:var(--color-text-inverse);color:var(--color-text-inverse)">Focus on ink</a><a class="ad-arrowlink" href="#"><span>www.afoideli.gr</span>' + I("arrow-right") + '</a></div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

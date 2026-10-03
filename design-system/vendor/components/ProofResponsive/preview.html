@@ -1,0 +1,21 @@
+<!-- @dsCard group="Proof layouts" height=1780 width=2100 page subtitle="Same markup at 390 and 768: the dashed line marks the first phone viewport (844px)" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>Proof · Responsive</title></head>
+<body>
+<div id="root" class="ad-preview" style="display:flex;gap:32px;align-items:flex-start;font-family:var(--font-sans)"></div>
+<script>
+  var A = window.AfoiDeli; A.config.preventScroll = true;
+  function frame(label, w, h, html, fold) {
+    return '<div class="ad-frame" style="width:' + w + 'px;flex:none"><span class="ad-frame__label">' + label + '</span><div style="position:relative;height:' + h + 'px;overflow:hidden"><div class="ad-page" style="position:relative;width:' + w + 'px">' + html + '</div>' + (fold ? '<div class="ad-fold" style="top:' + fold + 'px"><span>' + fold + 'px</span></div>' : '') + '</div></div>';
+  }
+  var root = document.getElementById("root");
+  root.innerHTML =
+    frame("390 · Category: tabs, Φίλτρα button, one column", 390, 1680, A.pages.category({ lang: "el", inline: true }), 844) +
+    frame("390 · Collection: range begins after the intro", 390, 1680, A.pages.collection({ lang: "el", inline: true }), 844) +
+    frame("390 · Model: gallery first, then the panel", 390, 1680, A.pages.model({ lang: "el", inline: true }), 844) +
+    frame("768 · Category: two columns", 768, 1680, A.pages.category({ lang: "el", inline: true }), 1024);
+  A.init(root);
+</script>
+</body>
+</html>

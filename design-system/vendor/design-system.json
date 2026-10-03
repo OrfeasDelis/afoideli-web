@@ -1,0 +1,856 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Docs": {
+      "files": {
+        "kronos-kore-and-more-journal-2026.pdf": {
+          "blob": "9d85f0cbc0efc3983a88e507b27b29d2",
+          "name": "kronos-kore-and-more-journal-2026.pdf",
+          "size": 9894907,
+          "type": "application/pdf"
+        }
+      },
+      "name": "Docs",
+      "order": [
+        "kronos-kore-and-more-journal-2026.pdf"
+      ],
+      "tile": "m"
+    },
+    "Icons": {
+      "files": {
+        "alert.svg": {
+          "blob": "daaf55b5dbcdd174b495b2e41ee9a83e",
+          "name": "alert.svg",
+          "size": 249,
+          "type": "image/svg+xml"
+        },
+        "arrow-left.svg": {
+          "blob": "405209ab89d0d375a9cecfab98e1015e",
+          "name": "arrow-left.svg",
+          "size": 223,
+          "type": "image/svg+xml"
+        },
+        "arrow-right.svg": {
+          "blob": "83b4845d6b1a942c2bb83d4f2f9da5af",
+          "name": "arrow-right.svg",
+          "size": 223,
+          "type": "image/svg+xml"
+        },
+        "calendar.svg": {
+          "blob": "fd91a9b4904e10f069cc3e6ea6ae725b",
+          "name": "calendar.svg",
+          "size": 249,
+          "type": "image/svg+xml"
+        },
+        "check.svg": {
+          "blob": "f9c93a676ccfdf07354dadd4d3c6af96",
+          "name": "check.svg",
+          "size": 226,
+          "type": "image/svg+xml"
+        },
+        "chevron-down.svg": {
+          "blob": "7cb0be25ffb19538d5d49dfe3511d8af",
+          "name": "chevron-down.svg",
+          "size": 222,
+          "type": "image/svg+xml"
+        },
+        "chevron-left.svg": {
+          "blob": "1d553e1a5040754d7aab09c838348b30",
+          "name": "chevron-left.svg",
+          "size": 223,
+          "type": "image/svg+xml"
+        },
+        "chevron-right.svg": {
+          "blob": "26e24dd93c387e069b5524120ddfb224",
+          "name": "chevron-right.svg",
+          "size": 222,
+          "type": "image/svg+xml"
+        },
+        "chevron-up.svg": {
+          "blob": "0ba16e0619f490bcc2c537c888b4ea9a",
+          "name": "chevron-up.svg",
+          "size": 223,
+          "type": "image/svg+xml"
+        },
+        "clock.svg": {
+          "blob": "8dd8244038864b94dae2b315da819c09",
+          "name": "clock.svg",
+          "size": 247,
+          "type": "image/svg+xml"
+        },
+        "close.svg": {
+          "blob": "5fa7c9dc503540afdacd3c9d837e3db0",
+          "name": "close.svg",
+          "size": 228,
+          "type": "image/svg+xml"
+        },
+        "download.svg": {
+          "blob": "e49dad8e374ed74791f4cd4ba8af9974",
+          "name": "download.svg",
+          "size": 245,
+          "type": "image/svg+xml"
+        },
+        "external.svg": {
+          "blob": "73bd51601d003ec29c816a6d3242bc92",
+          "name": "external.svg",
+          "size": 247,
+          "type": "image/svg+xml"
+        },
+        "filter.svg": {
+          "blob": "5b5c9e8663dc607002a206994870a53b",
+          "name": "filter.svg",
+          "size": 291,
+          "type": "image/svg+xml"
+        },
+        "globe.svg": {
+          "blob": "ba23b66fe347d8fe56d7c300afba6ee4",
+          "name": "globe.svg",
+          "size": 318,
+          "type": "image/svg+xml"
+        },
+        "grid.svg": {
+          "blob": "9005ecff59d9e6e979df7cd633343bd3",
+          "name": "grid.svg",
+          "size": 272,
+          "type": "image/svg+xml"
+        },
+        "image.svg": {
+          "blob": "3c79777fc55524838757ec179ae39a8e",
+          "name": "image.svg",
+          "size": 315,
+          "type": "image/svg+xml"
+        },
+        "info.svg": {
+          "blob": "8e1cc7d637ee335689fe91805a196401",
+          "name": "info.svg",
+          "size": 250,
+          "type": "image/svg+xml"
+        },
+        "mail.svg": {
+          "blob": "ba723601229fe75f8f750ceb431a98a0",
+          "name": "mail.svg",
+          "size": 264,
+          "type": "image/svg+xml"
+        },
+        "menu.svg": {
+          "blob": "09ada71d80e5dd2d8a0bb7a021fb149d",
+          "name": "menu.svg",
+          "size": 231,
+          "type": "image/svg+xml"
+        },
+        "minus.svg": {
+          "blob": "e1ea4ea86ff9fcf6b3329d615a6bedd5",
+          "name": "minus.svg",
+          "size": 208,
+          "type": "image/svg+xml"
+        },
+        "phone.svg": {
+          "blob": "20b77c7a92e7a31bedb2a485c36dcd20",
+          "name": "phone.svg",
+          "size": 288,
+          "type": "image/svg+xml"
+        },
+        "pin.svg": {
+          "blob": "4692f19cb46373de12f29c2af2bf799c",
+          "name": "pin.svg",
+          "size": 311,
+          "type": "image/svg+xml"
+        },
+        "plus.svg": {
+          "blob": "f593fbaa7f154bb38d237f54891edcc7",
+          "name": "plus.svg",
+          "size": 218,
+          "type": "image/svg+xml"
+        },
+        "save-filled.svg": {
+          "blob": "dc39ff12f68fd3b565f999b8038ab13f",
+          "name": "save-filled.svg",
+          "size": 252,
+          "type": "image/svg+xml"
+        },
+        "save.svg": {
+          "blob": "1db1e8a778cc5d022012fb907d9c2975",
+          "name": "save.svg",
+          "size": 237,
+          "type": "image/svg+xml"
+        },
+        "search.svg": {
+          "blob": "891d64cd4d34921b09a30847f24278a3",
+          "name": "search.svg",
+          "size": 254,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Icons",
+      "order": [
+        "menu.svg",
+        "close.svg",
+        "search.svg",
+        "filter.svg",
+        "chevron-down.svg",
+        "chevron-up.svg",
+        "chevron-left.svg",
+        "chevron-right.svg",
+        "arrow-left.svg",
+        "arrow-right.svg",
+        "plus.svg",
+        "minus.svg",
+        "download.svg",
+        "external.svg",
+        "grid.svg",
+        "globe.svg",
+        "save.svg",
+        "save-filled.svg",
+        "check.svg",
+        "info.svg",
+        "alert.svg",
+        "image.svg",
+        "phone.svg",
+        "mail.svg",
+        "pin.svg",
+        "clock.svg",
+        "calendar.svg"
+      ],
+      "tile": "xs"
+    },
+    "Logos": {
+      "files": {
+        "afoideli-logo-en-ink.svg": {
+          "blob": "3e90d2a3b0348b58412b0b31e1710583",
+          "name": "afoideli-logo-en-ink.svg",
+          "size": 19817,
+          "type": "image/svg+xml"
+        },
+        "afoideli-logo-en-paper.svg": {
+          "blob": "50b9be99406bdbd334acb2b342e18252",
+          "name": "afoideli-logo-en-paper.svg",
+          "size": 19823,
+          "type": "image/svg+xml"
+        },
+        "afoideli-logo-gr-ink.svg": {
+          "blob": "6abc51c0e925b93bc4beede62c5788cd",
+          "name": "afoideli-logo-gr-ink.svg",
+          "size": 20923,
+          "type": "image/svg+xml"
+        },
+        "afoideli-logo-gr-paper.svg": {
+          "blob": "187c8e96ee05463dc40a3299f52e0713",
+          "name": "afoideli-logo-gr-paper.svg",
+          "size": 20934,
+          "type": "image/svg+xml"
+        },
+        "afoideli-logo-master.pdf": {
+          "blob": "0dd7611a426ead6120190187be5c25ba",
+          "name": "afoideli-logo-master.pdf",
+          "size": 1289769,
+          "type": "application/pdf"
+        }
+      },
+      "name": "Logos",
+      "order": [
+        "afoideli-logo-gr-ink.svg",
+        "afoideli-logo-en-ink.svg",
+        "afoideli-logo-gr-paper.svg",
+        "afoideli-logo-en-paper.svg",
+        "afoideli-logo-master.pdf"
+      ],
+      "tile": "l"
+    },
+    "Proof": {
+      "files": {
+        "backwall-1.webp": {
+          "blob": "a4633c7abd333864369c18a0bd6ac45d",
+          "name": "backwall-1.webp",
+          "size": 176626,
+          "type": "image/webp"
+        },
+        "crush-detail.webp": {
+          "blob": "480e6d348aa20470d98e40fc5d292a26",
+          "name": "crush-detail.webp",
+          "size": 114956,
+          "type": "image/webp"
+        },
+        "crush-living.webp": {
+          "blob": "9eb1fb0d8a1d6d998389c5f70c8c3866",
+          "name": "crush-living.webp",
+          "size": 169884,
+          "type": "image/webp"
+        },
+        "flow-basins.webp": {
+          "blob": "542062939c1bbeafabd62ba5de7d4969",
+          "name": "flow-basins.webp",
+          "size": 49948,
+          "type": "image/webp"
+        },
+        "flow-bathroom.webp": {
+          "blob": "3b4f8a6f2a5d3da10d36c5129c016517",
+          "name": "flow-bathroom.webp",
+          "size": 42552,
+          "type": "image/webp"
+        },
+        "giant-essence-ambre-swatch.webp": {
+          "blob": "eaaf7f8983728cec880aa58908fcbe43",
+          "name": "giant-essence-ambre-swatch.webp",
+          "size": 6796,
+          "type": "image/webp"
+        },
+        "giant-materia-seta-swatch.webp": {
+          "blob": "428e0b646d41a1cf02c4ba2c02c9656b",
+          "name": "giant-materia-seta-swatch.webp",
+          "size": 3562,
+          "type": "image/webp"
+        },
+        "giant-nativa-aurum-falda-swatch.webp": {
+          "blob": "08459528c7650cc587c248d5abfbcb76",
+          "name": "giant-nativa-aurum-falda-swatch.webp",
+          "size": 5410,
+          "type": "image/webp"
+        },
+        "giant-nativa-aurum-vena-swatch.webp": {
+          "blob": "40b443f9bdae4ec09aa4caa37f673b4c",
+          "name": "giant-nativa-aurum-vena-swatch.webp",
+          "size": 8602,
+          "type": "image/webp"
+        },
+        "giant-nativa-lapillo-vena-swatch.webp": {
+          "blob": "1da0775bfab1768976661bc7ed6d5f7a",
+          "name": "giant-nativa-lapillo-vena-swatch.webp",
+          "size": 10552,
+          "type": "image/webp"
+        },
+        "giant-piasentina-stone-flamed-swatch.webp": {
+          "blob": "e70a6029b6cbb7e5cd36b87479f253d0",
+          "name": "giant-piasentina-stone-flamed-swatch.webp",
+          "size": 19114,
+          "type": "image/webp"
+        },
+        "giant-pierre-vive-loire-noble-swatch.webp": {
+          "blob": "0d7a9b22c43b6700d27ec6e0136bb497",
+          "name": "giant-pierre-vive-loire-noble-swatch.webp",
+          "size": 5502,
+          "type": "image/webp"
+        },
+        "giant-rocks-porfido-swatch.webp": {
+          "blob": "d9776a051f1976f4d503cdc961b4dcb8",
+          "name": "giant-rocks-porfido-swatch.webp",
+          "size": 16018,
+          "type": "image/webp"
+        },
+        "giant-slab.webp": {
+          "blob": "637f361261bc7e074ccf55daf8af5350",
+          "name": "giant-slab.webp",
+          "size": 58366,
+          "type": "image/webp"
+        },
+        "highline-1.webp": {
+          "blob": "6e9139be2550bf0a332ffb3c9003e702",
+          "name": "highline-1.webp",
+          "size": 75778,
+          "type": "image/webp"
+        },
+        "highline-2.webp": {
+          "blob": "523d5fa88784a91b0a645b019dc51330",
+          "name": "highline-2.webp",
+          "size": 23794,
+          "type": "image/webp"
+        },
+        "highline-3.webp": {
+          "blob": "16cb2208b10b1a498f6cc2213f13218d",
+          "name": "highline-3.webp",
+          "size": 36768,
+          "type": "image/webp"
+        },
+        "highline-4.webp": {
+          "blob": "52309d5e9484a07e11cbbe6e31160427",
+          "name": "highline-4.webp",
+          "size": 197686,
+          "type": "image/webp"
+        },
+        "highline-5.webp": {
+          "blob": "fe1ef251b929c543203746c58cbdedd0",
+          "name": "highline-5.webp",
+          "size": 64306,
+          "type": "image/webp"
+        },
+        "kore-canyon-swatch.webp": {
+          "blob": "cc9b74cef6039c57a266d3d1fd55ec6b",
+          "name": "kore-canyon-swatch.webp",
+          "size": 2508,
+          "type": "image/webp"
+        },
+        "kore-colours.webp": {
+          "blob": "9373fbd3f981f141cb2bef843c2b1007",
+          "name": "kore-colours.webp",
+          "size": 197452,
+          "type": "image/webp"
+        },
+        "kore-desert-swatch.webp": {
+          "blob": "6525614e6df72787fdb068da0ff3d2cb",
+          "name": "kore-desert-swatch.webp",
+          "size": 6628,
+          "type": "image/webp"
+        },
+        "kore-forest-pool.webp": {
+          "blob": "bbe738977d852927f9d44fc977a20c34",
+          "name": "kore-forest-pool.webp",
+          "size": 246352,
+          "type": "image/webp"
+        },
+        "kore-forest-swatch.webp": {
+          "blob": "3bfee351039916b3f9f91808eec0241d",
+          "name": "kore-forest-swatch.webp",
+          "size": 4722,
+          "type": "image/webp"
+        },
+        "kore-kaolin-swatch.webp": {
+          "blob": "0fea623bbc7de3deec3de94ed8ce32ba",
+          "name": "kore-kaolin-swatch.webp",
+          "size": 6918,
+          "type": "image/webp"
+        },
+        "kore-shell-swatch.webp": {
+          "blob": "dc9b0890e548c7e3d002f72a18ee4921",
+          "name": "kore-shell-swatch.webp",
+          "size": 1896,
+          "type": "image/webp"
+        },
+        "kore-umber-living.webp": {
+          "blob": "b7b4ac9b13ac55ec98d645039b7fd7b6",
+          "name": "kore-umber-living.webp",
+          "size": 80212,
+          "type": "image/webp"
+        },
+        "kore-umber-swatch.webp": {
+          "blob": "32a404c7f5679588ccf039a942671309",
+          "name": "kore-umber-swatch.webp",
+          "size": 3666,
+          "type": "image/webp"
+        },
+        "kover-kitchen-detail.webp": {
+          "blob": "047805b3f42cdac160109e0225e12153",
+          "name": "kover-kitchen-detail.webp",
+          "size": 282574,
+          "type": "image/webp"
+        },
+        "kover-kitchen-dining.webp": {
+          "blob": "d1338e98d5b62825b354a4a0245abfef",
+          "name": "kover-kitchen-dining.webp",
+          "size": 130500,
+          "type": "image/webp"
+        },
+        "kover-kitchen-drawing.webp": {
+          "blob": "41a67d3022bf59355eaacc05fc4ca1f0",
+          "name": "kover-kitchen-drawing.webp",
+          "size": 30190,
+          "type": "image/webp"
+        },
+        "kover-kitchen-hero.webp": {
+          "blob": "96300f19ff380606c4c84622d3c5388b",
+          "name": "kover-kitchen-hero.webp",
+          "size": 498790,
+          "type": "image/webp"
+        },
+        "pv-brionne-ancienne-swatch.webp": {
+          "blob": "ef50d2700f3ec66d10b52802689c97ad",
+          "name": "pv-brionne-ancienne-swatch.webp",
+          "size": 9916,
+          "type": "image/webp"
+        },
+        "pv-brionne-ancienne.webp": {
+          "blob": "5d59545566856ed2e4dc784ebf14539c",
+          "name": "pv-brionne-ancienne.webp",
+          "size": 290380,
+          "type": "image/webp"
+        },
+        "pv-brionne-bath.webp": {
+          "blob": "3da855bf9e7b77dc36a5fd5d03966f38",
+          "name": "pv-brionne-bath.webp",
+          "size": 64734,
+          "type": "image/webp"
+        },
+        "pv-brionne-noble-swatch.webp": {
+          "blob": "70fc009d2b8145fb00728eb112e3d8e9",
+          "name": "pv-brionne-noble-swatch.webp",
+          "size": 9250,
+          "type": "image/webp"
+        },
+        "pv-brionne-noble.webp": {
+          "blob": "d92a16429cc0e2735a07ab794bb92631",
+          "name": "pv-brionne-noble.webp",
+          "size": 295640,
+          "type": "image/webp"
+        },
+        "pv-brionne-trace-swatch.webp": {
+          "blob": "cd5602579f11400ede43bde7916c21d8",
+          "name": "pv-brionne-trace-swatch.webp",
+          "size": 7786,
+          "type": "image/webp"
+        },
+        "pv-brionne-trace.webp": {
+          "blob": "29eccefcb0c4a7a9c0ecd66d3d076f65",
+          "name": "pv-brionne-trace.webp",
+          "size": 144704,
+          "type": "image/webp"
+        },
+        "pv-decor-collage.webp": {
+          "blob": "1556f7793ec3478f71d7a7abcfc9ef89",
+          "name": "pv-decor-collage.webp",
+          "size": 70670,
+          "type": "image/webp"
+        },
+        "pv-decor-mosaico-3-5x15.webp": {
+          "blob": "45bdf669f77a5c24cb6e0ff8e6900324",
+          "name": "pv-decor-mosaico-3-5x15.webp",
+          "size": 117406,
+          "type": "image/webp"
+        },
+        "pv-decor-mosaico-3x3.webp": {
+          "blob": "f62312642b893dea55c02f2666f833d2",
+          "name": "pv-decor-mosaico-3x3.webp",
+          "size": 76212,
+          "type": "image/webp"
+        },
+        "pv-decor-papillon.webp": {
+          "blob": "8c5e9fd8ca1e874dfb9fdf606fa8ba80",
+          "name": "pv-decor-papillon.webp",
+          "size": 87552,
+          "type": "image/webp"
+        },
+        "pv-decor-trace-mix.webp": {
+          "blob": "b7f1d70ebef17fa1cb48ffa79397ce30",
+          "name": "pv-decor-trace-mix.webp",
+          "size": 67120,
+          "type": "image/webp"
+        },
+        "pv-decor-vestige.webp": {
+          "blob": "3759bb8909a99f415dbd0d40933dbd95",
+          "name": "pv-decor-vestige.webp",
+          "size": 170618,
+          "type": "image/webp"
+        },
+        "pv-loire-ancienne-swatch.webp": {
+          "blob": "fbbff3ef6f18fe203fd3cd5c0982cbb2",
+          "name": "pv-loire-ancienne-swatch.webp",
+          "size": 9402,
+          "type": "image/webp"
+        },
+        "pv-loire-ancienne.webp": {
+          "blob": "6bf0aea2e4ceb5b7fa4f6bd03a965768",
+          "name": "pv-loire-ancienne.webp",
+          "size": 302238,
+          "type": "image/webp"
+        },
+        "pv-loire-aparthotel-floor.webp": {
+          "blob": "dcbd476825415c95972279d691dce34c",
+          "name": "pv-loire-aparthotel-floor.webp",
+          "size": 145496,
+          "type": "image/webp"
+        },
+        "pv-loire-aparthotel.webp": {
+          "blob": "f7ee6c1391cd8a21ceda90f4640f29e4",
+          "name": "pv-loire-aparthotel.webp",
+          "size": 138182,
+          "type": "image/webp"
+        },
+        "pv-loire-noble-swatch.webp": {
+          "blob": "b7ca8552a74c04afdfaa149f936b4428",
+          "name": "pv-loire-noble-swatch.webp",
+          "size": 1312,
+          "type": "image/webp"
+        },
+        "pv-loire-noble.webp": {
+          "blob": "eb9fba7cb7c6a233b3f771021c223234",
+          "name": "pv-loire-noble.webp",
+          "size": 74632,
+          "type": "image/webp"
+        },
+        "pv-loire-trace-swatch.webp": {
+          "blob": "5cb03661727fc350cb680cc44df40b97",
+          "name": "pv-loire-trace-swatch.webp",
+          "size": 2720,
+          "type": "image/webp"
+        },
+        "pv-loire-trace.webp": {
+          "blob": "c7b5b8d346b3d76fe237869d7da47de1",
+          "name": "pv-loire-trace.webp",
+          "size": 44816,
+          "type": "image/webp"
+        },
+        "pv-morvan-ancienne-swatch.webp": {
+          "blob": "ad15db239923325c0ea88bfcdc124306",
+          "name": "pv-morvan-ancienne-swatch.webp",
+          "size": 14408,
+          "type": "image/webp"
+        },
+        "pv-morvan-ancienne.webp": {
+          "blob": "b6677db27e49376c2dbd9092e18f9b67",
+          "name": "pv-morvan-ancienne.webp",
+          "size": 313568,
+          "type": "image/webp"
+        },
+        "pv-morvan-living.webp": {
+          "blob": "71a48f30b30396abe9c9bceb6eb22976",
+          "name": "pv-morvan-living.webp",
+          "size": 125472,
+          "type": "image/webp"
+        },
+        "pv-morvan-noble-swatch.webp": {
+          "blob": "bee582c7f0305fede97c76fcf3d84bf6",
+          "name": "pv-morvan-noble-swatch.webp",
+          "size": 8122,
+          "type": "image/webp"
+        },
+        "pv-morvan-noble.webp": {
+          "blob": "a52e02f90622b40568a349632f95ef18",
+          "name": "pv-morvan-noble.webp",
+          "size": 317248,
+          "type": "image/webp"
+        },
+        "pv-morvan-trace-swatch.webp": {
+          "blob": "c2684249cf05c032b83b5d9cf5d06807",
+          "name": "pv-morvan-trace-swatch.webp",
+          "size": 8728,
+          "type": "image/webp"
+        },
+        "pv-morvan-trace.webp": {
+          "blob": "e5ab8bdfee1eeed2d3451516c50eb36c",
+          "name": "pv-morvan-trace.webp",
+          "size": 164336,
+          "type": "image/webp"
+        },
+        "pv-orval-ancienne-swatch.webp": {
+          "blob": "ea40a7b8bdbf49168d747f4595f8573b",
+          "name": "pv-orval-ancienne-swatch.webp",
+          "size": 6108,
+          "type": "image/webp"
+        },
+        "pv-orval-ancienne.webp": {
+          "blob": "01690e2df5b1d77fe345fc2ca5e3a76f",
+          "name": "pv-orval-ancienne.webp",
+          "size": 89820,
+          "type": "image/webp"
+        },
+        "pv-orval-living.webp": {
+          "blob": "ff5c5683319ba9c82d5ee6a9c9fe0736",
+          "name": "pv-orval-living.webp",
+          "size": 172958,
+          "type": "image/webp"
+        },
+        "pv-orval-noble-swatch.webp": {
+          "blob": "3299325d02e5fe6ad966a1703710e5ef",
+          "name": "pv-orval-noble-swatch.webp",
+          "size": 3576,
+          "type": "image/webp"
+        },
+        "pv-orval-noble.webp": {
+          "blob": "b6e8dfd9447f4f2b18d192d177ecfb92",
+          "name": "pv-orval-noble.webp",
+          "size": 172852,
+          "type": "image/webp"
+        },
+        "pv-orval-trace-swatch.webp": {
+          "blob": "a7fcb54ed7a16c3325f6fe1abada3273",
+          "name": "pv-orval-trace-swatch.webp",
+          "size": 4120,
+          "type": "image/webp"
+        },
+        "pv-orval-trace.webp": {
+          "blob": "77945c3feaf2afc03727b7512437f94d",
+          "name": "pv-orval-trace.webp",
+          "size": 65928,
+          "type": "image/webp"
+        },
+        "st-amaranto-swatch.webp": {
+          "blob": "1dcba1158488f030c45522565e3ae8d9",
+          "name": "st-amaranto-swatch.webp",
+          "size": 9954,
+          "type": "image/webp"
+        },
+        "st-carbone-swatch.webp": {
+          "blob": "767bfeeb23cc478323c342337c81c558",
+          "name": "st-carbone-swatch.webp",
+          "size": 9536,
+          "type": "image/webp"
+        },
+        "st-configurations.webp": {
+          "blob": "05ad0a6bb6e2887be0d4d0c75b8b63ed",
+          "name": "st-configurations.webp",
+          "size": 58788,
+          "type": "image/webp"
+        },
+        "st-cotone-swatch.webp": {
+          "blob": "c71954c09101ed082d5bf004e7300dbe",
+          "name": "st-cotone-swatch.webp",
+          "size": 4742,
+          "type": "image/webp"
+        },
+        "st-exterior.webp": {
+          "blob": "af4bd241a679b1c3a6fa4a189de28235",
+          "name": "st-exterior.webp",
+          "size": 190606,
+          "type": "image/webp"
+        },
+        "st-interior.webp": {
+          "blob": "e81b7cc88d5b8333fa9a523fbad66e69",
+          "name": "st-interior.webp",
+          "size": 57394,
+          "type": "image/webp"
+        },
+        "st-mattone-swatch.webp": {
+          "blob": "34471f92966a6fa7ea2a72e6717b8f68",
+          "name": "st-mattone-swatch.webp",
+          "size": 11964,
+          "type": "image/webp"
+        },
+        "st-rosato-swatch.webp": {
+          "blob": "c11f622de750fc546660674e7361a11e",
+          "name": "st-rosato-swatch.webp",
+          "size": 10660,
+          "type": "image/webp"
+        },
+        "st-sabbia-swatch.webp": {
+          "blob": "74ff3ac687ba1453d65b76c629f54e5f",
+          "name": "st-sabbia-swatch.webp",
+          "size": 6592,
+          "type": "image/webp"
+        }
+      },
+      "name": "Proof",
+      "order": [
+        "pv-brionne-ancienne-swatch.webp",
+        "pv-brionne-ancienne.webp",
+        "pv-brionne-bath.webp",
+        "pv-brionne-noble-swatch.webp",
+        "pv-brionne-noble.webp",
+        "pv-brionne-trace-swatch.webp",
+        "pv-brionne-trace.webp",
+        "pv-decor-collage.webp",
+        "pv-decor-mosaico-3-5x15.webp",
+        "pv-decor-mosaico-3x3.webp",
+        "pv-decor-papillon.webp",
+        "pv-decor-trace-mix.webp",
+        "pv-decor-vestige.webp",
+        "pv-loire-ancienne-swatch.webp",
+        "pv-loire-ancienne.webp",
+        "pv-loire-aparthotel-floor.webp",
+        "pv-loire-aparthotel.webp",
+        "pv-loire-noble-swatch.webp",
+        "pv-loire-noble.webp",
+        "pv-loire-trace-swatch.webp",
+        "pv-loire-trace.webp",
+        "pv-morvan-ancienne-swatch.webp",
+        "pv-morvan-ancienne.webp",
+        "pv-morvan-living.webp",
+        "pv-morvan-noble-swatch.webp",
+        "pv-morvan-noble.webp",
+        "pv-morvan-trace-swatch.webp",
+        "pv-morvan-trace.webp",
+        "pv-orval-ancienne-swatch.webp",
+        "pv-orval-ancienne.webp",
+        "pv-orval-living.webp",
+        "pv-orval-noble-swatch.webp",
+        "pv-orval-noble.webp",
+        "pv-orval-trace-swatch.webp",
+        "pv-orval-trace.webp",
+        "st-amaranto-swatch.webp",
+        "st-carbone-swatch.webp",
+        "st-configurations.webp",
+        "st-cotone-swatch.webp",
+        "st-exterior.webp",
+        "st-interior.webp",
+        "st-mattone-swatch.webp",
+        "st-rosato-swatch.webp",
+        "st-sabbia-swatch.webp",
+        "kore-canyon-swatch.webp",
+        "kore-colours.webp",
+        "kore-desert-swatch.webp",
+        "kore-forest-pool.webp",
+        "kore-forest-swatch.webp",
+        "kore-kaolin-swatch.webp",
+        "kore-shell-swatch.webp",
+        "kore-umber-living.webp",
+        "kore-umber-swatch.webp",
+        "giant-essence-ambre-swatch.webp",
+        "giant-materia-seta-swatch.webp",
+        "giant-nativa-aurum-falda-swatch.webp",
+        "giant-nativa-aurum-vena-swatch.webp",
+        "giant-nativa-lapillo-vena-swatch.webp",
+        "giant-piasentina-stone-flamed-swatch.webp",
+        "giant-pierre-vive-loire-noble-swatch.webp",
+        "giant-rocks-porfido-swatch.webp",
+        "giant-slab.webp",
+        "crush-detail.webp",
+        "crush-living.webp",
+        "highline-1.webp",
+        "highline-2.webp",
+        "highline-3.webp",
+        "highline-4.webp",
+        "highline-5.webp",
+        "backwall-1.webp",
+        "flow-basins.webp",
+        "flow-bathroom.webp",
+        "kover-kitchen-detail.webp",
+        "kover-kitchen-dining.webp",
+        "kover-kitchen-drawing.webp",
+        "kover-kitchen-hero.webp"
+      ],
+      "tile": "s"
+    },
+    "Stationery": {
+      "files": {
+        "business-card-en.png": {
+          "blob": "5620a6169911932a8c40760a86ce6703",
+          "name": "business-card-en.png",
+          "size": 24234,
+          "type": "image/png"
+        },
+        "business-card-gr.png": {
+          "blob": "46e4db8e394429d59795cc6b87d24e5b",
+          "name": "business-card-gr.png",
+          "size": 24432,
+          "type": "image/png"
+        },
+        "sketch-block-a4.png": {
+          "blob": "b5e6dfc198f86ddd618cc37578991306",
+          "name": "sketch-block-a4.png",
+          "size": 56524,
+          "type": "image/png"
+        }
+      },
+      "name": "Stationery",
+      "order": [
+        "business-card-gr.png",
+        "business-card-en.png",
+        "sketch-block-a4.png"
+      ],
+      "tile": "m"
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-10-03T11:52:55Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "groups": [
+    "Logos",
+    "Icons",
+    "Stationery",
+    "Proof",
+    "Docs"
+  ],
+  "lastChange": {
+    "at": "2026-10-03T11:52:55Z",
+    "by": "Orfeas",
+    "note": "First system draft: tokens, 24 components, 5 proof layouts, audit, reference study, token package and decision register.",
+    "via": "Claude (Cowork)"
+  },
+  "layout": "files",
+  "libraries": [],
+  "namespace": "AfoiDeli",
+  "sections": {},
+  "title": "AFOI DELI Floor + Bath"
+}

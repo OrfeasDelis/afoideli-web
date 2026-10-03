@@ -1,0 +1,39 @@
+<!-- @dsCard group="Catalogue" height=760 width=1200 subtitle="Material swatches with readable names; selected, unavailable and unknown are told apart without colour" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>Swatch</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, C = D.collections;
+  var pv = C[0], st = C[1], ko = C[2], gi = C[3];
+  var loire = { id: "loire", name: "Loire", swatch: pv.material.loire.noble.swatch };
+  function st1(label, html) { return '<div class="ad-state"><span class="ad-state__label">' + label + '</span><div role="radiogroup" aria-label="' + label + '" style="display:flex;gap:16px;align-items:flex-end">' + html + '</div></div>'; }
+  var nostromo = ["Black matt", "Brushed Stainless Steel", "Chrome", "Deep Black PVD", "Matt British Gold PVD", "Matt Copper PVD", "Matt Gun Metal PVD", "Pure Brass PVD", "Raw Metal PVD", "White Matt"];
+  document.getElementById("root").innerHTML =
+    '<p class="ad-demo-title">States</p><div class="ad-demo-row">' +
+      st1("Default", T.swatch(loire, {})) +
+      st1("Hover", T.swatch(loire, { state: "is-hover" })) +
+      st1("Focus", T.swatch(loire, { state: "is-focus" })) +
+      st1("Selected", T.swatch(loire, { checked: true })) +
+      st1("Confirmed unavailable", T.swatch({ id: "trace", name: "Trace", swatch: pv.material.loire.trace.swatch, status: "unavailable", note: "Όχι σε 120×120" }, {})) +
+      st1("Unknown: ask, don’t guess", T.swatch({ id: "other", name: "Άλλη επιφάνεια", status: "unknown", note: "Κατόπιν ερωτήματος" }, {})) +
+      st1("Sizes: sm 32 · md 48 · lg 64", T.swatch(loire, { size: "sm" }) + T.swatch(loire, {}) + T.swatch(loire, { size: "lg" })) +
+    '</div>' +
+    '<div class="ad-cols" style="margin-top:48px">' +
+      '<div class="ad-span-6" style="display:grid;gap:40px">' +
+        T.swatchGroup(pv.colours.map(function (c) { return { id: c.id, name: c.name, swatch: pv.material[c.id].noble.swatch }; }), { legend: "Pierre Vive · χρώμα", size: "lg", checked: "orval" }) +
+        T.swatchGroup(st.colours, { legend: "SensiTerre · χρώμα", checked: "mattone" }) +
+        T.swatchGroup(ko.colours, { legend: "Kore · χρώμα", checked: "forest" }) +
+      '</div>' +
+      '<div class="ad-span-6" style="display:grid;gap:40px">' +
+        T.swatchGroup(gi.colours, { legend: "Giant · υφή (8, οι 6 πρώτες ορατές)", max: 6, checked: "nativa-aurum-vena" }) +
+        '<fieldset class="ad-optiongroup"><legend>Fantini Nostromo · φινίρισμα <output>(10, μόνο ονόματα)</output></legend><div class="ad-segmented" role="radiogroup" aria-label="Φινίρισμα" data-ad-segmented="finish" style="border:0;padding:0;gap:8px">' +
+          nostromo.map(function (n, i) { return '<button type="button" role="radio" aria-checked="' + (i === 2 ? "true" : "false") + '" tabindex="' + (i === 2 ? "0" : "-1") + '" data-value="' + i + '" data-label="' + n + '" style="border:1px solid var(--color-border-control)">' + n + '</button>'; }).join("") +
+        '</div><p class="ad-caption" style="margin-top:8px">Finish names from afoideli.gr. No manufacturer images supplied, so no colour chips are drawn: a tinted square would be an invented colour.</p></fieldset>' +
+      '</div>' +
+    '</div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

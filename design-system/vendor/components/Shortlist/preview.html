@@ -1,0 +1,29 @@
+<!-- @dsCard group="Actions" height=740 width=1200 subtitle="Enhancement: save collections, exact selections and models, then send them in one enquiry. Not a cart." -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>Shortlist</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, pv = D.collections[0], hl = D.models[0], k = D.kitchen;
+  var items = [
+    { id: "pierre-vive-loire-noble", kind: "selection", name: "Pierre Vive Loire Noble", brand: "Kronos", image: pv.material.loire.noble.swatch, sel: "Loire · Noble · 120×280 cm · 6 mm" },
+    { id: "highline", kind: "model", name: "Dave Cabinet Highline", brand: "Kronos", image: hl.gallery[0].src, sel: "Επένδυση: Pierre Vive Morvan Noble" },
+    { id: k.id, kind: "programme", name: k.name, brand: "Kronos", image: k.media.hero.src, sel: "Σύνθεση 3 μονάδων" }];
+  document.getElementById("root").innerHTML =
+    '<div class="ad-cols"><div class="ad-span-5">' +
+      '<p class="ad-demo-title">Save toggle on cards (44px, always visible, aria-pressed)</p><div class="ad-demo-row">' +
+        '<div class="ad-state"><span class="ad-state__label">Not saved</span><div style="position:relative;width:120px;height:72px;background:var(--color-surface-sunken)">' + T.saveButton({ id: "demo1", name: "Pierre Vive", brand: "Kronos" }, "el") + '</div></div>' +
+        '<div class="ad-state"><span class="ad-state__label">Saved</span><div style="position:relative;width:120px;height:72px;background:var(--color-surface-sunken)">' + T.saveButton(items[1], "el") + '</div></div>' +
+        '<div class="ad-state"><span class="ad-state__label">Focus</span><div style="position:relative;width:120px;height:72px;background:var(--color-surface-sunken)">' + T.saveButton({ id: "demo3", name: "Kore", brand: "Kronos" }, "el").replace('class="ad-savebtn"', 'class="ad-savebtn is-focus"') + '</div></div>' +
+      '</div>' +
+      '<p class="ad-demo-title" style="margin-top:32px">Confirmation (live region)</p><div class="ad-toast ad-toast--inline">' + A.icon("check") + '<span>Προστέθηκε στη λίστα επιλογών: Dave Cabinet Highline</span></div>' +
+      '<p class="ad-demo-title" style="margin-top:32px">Empty</p><div style="max-width:380px"><p class="ad-shortlist__empty" style="padding:0">' + A.i18n.el.listEmpty + '</p></div>' +
+      '<p class="ad-body-sm ad-measure" style="margin-top:32px">Each entry keeps identity and selections (colour, surface, size). The drawer ends in one primary action, «Αίτημα για τις επιλογές», which prefills the enquiry. No quantities, prices or checkout.</p>' +
+    '</div>' +
+    '<div class="ad-span-6 ad-start-7"><p class="ad-demo-title">Drawer with three saved items (open)</p><div class="ad-frame" style="height:640px"><div class="ad-page" style="position:relative;height:100%;overflow:hidden">' + T.shortlistDrawer({ lang: "el", inline: true, open: true }) + '</div></div></div></div>' + T.toast();
+  A.init(document.getElementById("root"));
+  items.forEach(function (it) { A.store.add(it); });
+</script>
+</body>
+</html>

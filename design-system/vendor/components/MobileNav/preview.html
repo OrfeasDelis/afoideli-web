@@ -1,0 +1,20 @@
+<!-- @dsCard group="Navigation" height=840 width=1320 subtitle="390px: bar, drawer with categories, showroom phones, language" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>MobileNav</title></head>
+<body>
+<div id="root" class="ad-preview" style="display:flex;gap:32px;flex-wrap:wrap;align-items:flex-start;font-family:var(--font-sans)"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo;
+  function phone(label, inner, h) { return '<div class="ad-frame" style="width:390px;height:' + (h || 780) + 'px"><span class="ad-frame__label">' + label + '</span><div class="ad-page" style="position:relative;height:calc(100% - 29px);overflow:hidden">' + inner + '</div></div>'; }
+  var page = T.header({ lang: "el", active: "products", count: 1, drawerId: "nav-live" }) +
+    '<div class="ad-wrap" style="padding-top:16px">' + T.backlink("Πλακάκια") + '<h1 class="ad-h1" style="margin-top:8px">Pierre Vive</h1><p class="ad-body-sm ad-muted">Kronos · Όψη φυσικής πέτρας</p></div>' +
+    '<img src="' + D.collections[0].media.hero.src + '" alt="" style="width:100%;margin-top:16px;aspect-ratio:4/5;object-fit:cover">';
+  document.getElementById("root").innerHTML =
+    phone("Closed: menu button top right, 44px targets", page) +
+    phone("Open: Products expanded, focus moves into the panel", T.header({ lang: "el", count: 1 }) + T.mobileNav({ lang: "el", inline: true, open: true, productsOpen: true, id: "nav-open" })) +
+    phone("Live: press the menu button (Esc or scrim closes)", page.replace("nav-live", "nav-live2") + T.mobileNav({ lang: "el", inline: true, id: "nav-live2" }));
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

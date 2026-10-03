@@ -1,0 +1,16 @@
+<!-- @dsCard group="Product detail" height=1160 width=1200 subtitle="Large 4:5 stage, thumbnails, counter, captions that name what is shown" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>Gallery</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, hl = D.models[0];
+  document.getElementById("root").innerHTML =
+    '<div class="ad-cols"><div class="ad-span-7"><p class="ad-demo-title">Live · Dave Cabinet Highline (5 images; ← → keys, thumbnails, buttons)</p>' + T.gallery(hl.gallery, { lang: "el" }) + '</div>' +
+    '<div class="ad-span-5"><p class="ad-demo-title">390px · same component</p><div class="ad-page" style="width:358px">' + T.gallery(hl.gallery, { lang: "el" }) + '</div>' +
+    '<p class="ad-body-sm ad-measure" style="margin-top:24px">The first image is the model in context; the second shows the detail that differentiates it (here the top-edge grip). Captions list only what the supplier names in the photograph; images without a supplier caption get none.</p></div></div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

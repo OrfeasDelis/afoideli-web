@@ -871,6 +871,32 @@ These could not be verified from documentation alone: the React version Next.js 
 
 Before the first commit: `git status` currently prints warnings for 23 links under `.claude/skills` that do not resolve. Removing them is your call; `CLAUDE.md` already ranks those generic skills below the design system.
 
+### 4.6 Progress
+
+One box per checklist item, ticked in the commit that completes it. The decisions taken along the way are in `DECISIONS.md`.
+
+- [x] 1.1 Fetch the artifact
+- [ ] 1.2 Minimum scaffold
+- [ ] 1.3 Tokens
+- [ ] 1.4 Fonts
+- [ ] 1.5 Global styles
+- [ ] 1.6 Parity harness and dictionary
+- [ ] 1.7 Static components
+- [ ] 1.8 Behaviour hooks
+- [ ] 1.9 Interactive components
+- [ ] 1.10 Preview route
+- [ ] 2. Build the approved missing pieces.
+- [ ] 3. Content schema and data layer.
+- [ ] 4. Seed content.
+- [ ] 5. Languages and app shell.
+- [ ] 6. Catalogue templates.
+- [ ] 7. Editorial pages.
+- [ ] 8. Enquiry flows.
+- [ ] 9. Metadata.
+- [ ] 10. Accessibility and responsive checks.
+- [ ] 11. Tests and review gates.
+- [ ] 12. Review build.
+
 ## 5. Open questions
 
 Each row gives the default that applies if you approve without comment.

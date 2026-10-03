@@ -1,0 +1,15 @@
+<!-- @dsCard group="Product detail" height=900 width=1200 subtitle="Tile range: colour × surface → material image, sizes, thickness, codes; save the exact selection" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>RangeExplorer</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, pv = D.collections[0];
+  document.getElementById("root").innerHTML =
+    '<p class="ad-demo-title">Live with Pierre Vive data: pick a colour (arrow keys work), then a surface; sizes and codes follow the supplier tables</p>' +
+    T.explorer(pv, { lang: "el", colour: "loire", surface: "noble" }) + T.toast();
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!-- @dsCard group="Actions" height=2260 width=1320 subtitle="Contextual enquiry: request type, products attached, showroom, validation with an error summary, honest demo feedback" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>EnquiryForm</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, pv = D.collections[0], hl = D.models[0]; A.config.preventScroll = true;
+  var ctx = '<div class="ad-context"><p class="ad-label">Επιλογές που επισυνάπτονται</p>' +
+    [[pv.material.loire.noble.swatch, "Pierre Vive Loire Noble", "Kronos · 120×280 cm · 6 mm"], [hl.gallery[0].src, "Dave Cabinet Highline", "Kronos · Pierre Vive Morvan Noble"]].map(function (x) {
+      return '<div class="ad-context__item"><img src="' + x[0] + '" alt=""><div><p class="ad-context__name">' + x[1] + '</p><p class="ad-context__sel">' + x[2] + '</p></div><span></span></div>'; }).join("") +
+    '<div class="ad-notice" style="margin-top:16px">' + A.icon("info") + '<p>Οι επιλογές της λίστας σας επισυνάπτονται στο αίτημα, με χρώμα, επιφάνεια και μέγεθος.</p></div></div>';
+  document.getElementById("root").innerHTML =
+    '<p class="ad-demo-title">Live · opened from «Αίτημα για τις επιλογές» (context prefilled; submit empty to see validation)</p>' +
+    '<div class="ad-enquiry">' + ctx + T.enquiryForm({ lang: "el", type: "samples", context: ["Pierre Vive Loire Noble 120×280", "Dave Cabinet Highline"], showroom: "kolonaki", title: "Αίτημα για δείγματα και πληροφορίες" }) + '</div>' +
+    '<div class="ad-cols" style="margin-top:80px"><div class="ad-span-6"><p class="ad-demo-title">Error state · summary first, links to each field, messages say how to fix</p><div id="err">' + T.enquiryForm({ lang: "el", type: "info", title: "Αίτημα" }) + '</div></div>' +
+    '<div class="ad-span-6"><p class="ad-demo-title">Demo submission · says plainly that nothing was sent</p><div id="ok">' + T.enquiryForm({ lang: "en", type: "showroom", showroom: "peristeri", context: ["Kover Kitchen Outdoor"], title: "Enquiry" }) + '</div></div></div>';
+  A.init(document.getElementById("root"));
+  var e = document.querySelector("#err form"); e.querySelector('input[name="email"]').value = "orfeas@"; e.requestSubmit();
+  var o = document.querySelector("#ok form"); o.querySelector('input[name="name"]').value = "Maria Papadopoulou"; o.querySelector('input[name="email"]').value = "maria@example.com"; o.querySelector('input[name="consent"]').checked = true; o.requestSubmit();
+  window.scrollTo(0, 0);
+</script>
+</body>
+</html>

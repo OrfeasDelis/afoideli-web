@@ -1,0 +1,36 @@
+<!-- @dsCard group="Catalogue" height=2360 width=1320 subtitle="Facet popovers, active chips, live result count, reset, empty result, phone sheet, listing footer" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>FilterBar</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, C = D.collections;
+  function listing(id, cols, extra) {
+    return '<div data-ad-filters data-lang="el" id="' + id + '">' + T.filterBar({ lang: "el", facets: A.facetConfig("el"), inlineSheet: extra && extra.inline, sheetOpen: extra && extra.open }) +
+      '<div class="ad-grid ad-grid--collections" style="--ad-cols:' + cols + ';margin-top:24px" data-ad-items>' +
+      C.map(function (c, i) { return T.collectionCard(c, { facets: A.facetsFor(c), rank: i, eager: true, swatches: false }); }).join("") + '</div>' +
+      '<div class="ad-empty" data-ad-empty hidden style="margin-top:24px"><h3 class="ad-h3">' + A.i18n.el.emptyTitle + '</h3><p class="ad-body-sm ad-measure">' + A.i18n.el.emptyBody + '</p><div class="ad-btnrow"><button type="button" class="ad-btn ad-btn--secondary" data-ad-clear>' + A.i18n.el.clearAll + '</button><a class="ad-btn ad-btn--ghost" href="#">' + A.icon("calendar") + '<span>' + A.i18n.el.visit + '</span></a></div></div></div>';
+  }
+  document.getElementById("root").innerHTML =
+    '<p class="ad-demo-title">Live: open a facet, tick options; counts per option update, zero-count options disable, chips remove one filter each</p>' + listing("f1", 5) +
+    '<p class="ad-demo-title" style="margin-top:64px">Applied: Kronos + Εξωτερικοί χώροι, popover open on «Χρήση»</p>' + listing("f2", 5) +
+    '<div class="ad-cols" style="margin-top:64px">' +
+      '<div class="ad-span-7"><p class="ad-demo-title">Empty result: say why, offer reset and a human route</p>' + listing("f3", 3) + '</div>' +
+      '<div class="ad-span-5"><p class="ad-demo-title">Listing footer for long lists: count stays visible (no infinite scroll)</p>' +
+        '<div class="ad-listfoot" style="padding-top:0"><p class="ad-resultcount">Εμφανίζονται <strong>24</strong> από <strong>116</strong> συλλογές</p><div class="ad-progress" aria-hidden="true"><span style="width:21%"></span></div><button type="button" class="ad-btn ad-btn--secondary">Εμφάνιση 24 ακόμη</button></div>' +
+        '<p class="ad-caption" style="margin-top:16px;text-align:center">116 = live count of «Όψη πέτρας» on afoideli.gr, shown today on one page.</p>' +
+        '<p class="ad-demo-title" style="margin-top:40px">Phone: one «Φίλτρα» button opens a bottom sheet</p>' +
+        '<div class="ad-frame" style="width:390px;height:720px"><span class="ad-frame__label">390px, sheet open</span><div class="ad-page" style="position:relative;height:calc(100% - 29px);overflow:hidden;padding:16px">' + listing("f4", 1, { inline: true, open: true }) + '</div></div>' +
+      '</div>' +
+    '</div>' + T.toast();
+  var root = document.getElementById("root");
+  A.init(root);
+  function tick(box, facet, val) { var i = document.querySelector("#" + box + ' .ad-filterbar__facets input[data-facet="' + facet + '"][value="' + val + '"]'); i.checked = true; i.dispatchEvent(new Event("change", { bubbles: true })); }
+  tick("f2", "brand", "kronos"); tick("f2", "app", "outdoor");
+  tick("f3", "brand", "florim"); tick("f3", "thk", "12");
+  tick("f4", "app", "floor");
+  setTimeout(function () { var b = document.querySelectorAll('#f2 [data-ad-facetbtn="app"]')[0]; b.click(); }, 50);
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!-- @dsCard group="Product detail" height=1640 width=1200 subtitle="Which sizes exist in which surface and thickness — one table instead of a card per format" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>FormatMatrix</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, pv = D.collections[0];
+  var trims = '<div class="ad-tablewrap" tabindex="0" role="region" aria-label="Τεμάχια και διακοσμητικά"><table class="ad-table"><thead><tr><th scope="col">Τεμάχιο</th><th scope="col">Μέγεθος (cm)</th><th scope="col">Πάχος</th><th scope="col">Κωδικοί (Loire → Brionne)</th></tr></thead><tbody>' +
+    pv.trims.map(function (t) { return '<tr><th scope="row">' + t.el + '</th><td>' + t.format + '</td><td>' + t.thickness + ' mm</td><td class="ad-tech">' + t.codes + '</td></tr>'; }).join("") +
+    pv.decors.map(function (d) { return '<tr><th scope="row">' + d.name + (d.flag ? ' <span class="ad-badge" title="Βλ. μητρώο περιεχομένου">έλεγχος</span>' : '') + '</th><td>' + d.format + '</td><td>' + d.thickness + ' mm</td><td class="ad-tech">' + d.codes + '</td></tr>'; }).join("") +
+    '</tbody></table></div>';
+  document.getElementById("root").innerHTML =
+    '<p class="ad-demo-title">Pierre Vive: sizes × surfaces (thickness and Grip as badges)</p>' + T.formatMatrix(pv, { lang: "el" }) +
+    '<div class="ad-cols" style="margin-top:48px"><div class="ad-span-7"><p class="ad-demo-title">Decors and trims: a compact list, codes as a range</p>' + trims + '</div>' +
+    '<div class="ad-span-5"><p class="ad-demo-title">390px: the table scrolls inside its frame; the size column stays pinned</p><div class="ad-page" style="width:358px;border:1px solid var(--color-border-subtle);padding:12px">' + T.formatMatrix(pv, { lang: "el" }) + '</div></div></div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

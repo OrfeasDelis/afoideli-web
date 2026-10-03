@@ -1,0 +1,23 @@
+<!-- @dsCard group="Navigation" height=1100 width=1440 subtitle="Desktop header, products menu, English, tablet bar" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>SiteHeader</title></head>
+<body>
+<div id="root" class="ad-page" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl;
+  document.getElementById("root").innerHTML =
+    '<div class="ad-wrap" style="padding-top:24px"><p class="ad-demo-title">Default · Greek · Products is the current section (2px rule, the logo device)</p></div>' +
+    T.header({ lang: "el", active: "products", count: 2 }) +
+    '<div class="ad-wrap" style="padding-top:40px"><p class="ad-demo-title">Products expanded: every category one click away, no images, no counts</p></div>' +
+    '<div style="position:relative;min-height:560px">' + T.header({ lang: "el", active: "products", expanded: true, count: 2 }) + '</div>' +
+    '<div class="ad-wrap" style="padding-top:24px"><p class="ad-demo-title">English (Latin lockup, same structure)</p></div>' +
+    T.header({ lang: "en", active: "company" }) +
+    '<div class="ad-wrap" style="padding-top:40px"><p class="ad-demo-title">Below 1024px container width: logo, search, shortlist, menu</p></div>' +
+    '<div class="ad-wrap"><div class="ad-page" style="width:768px;border:1px solid var(--color-border-subtle)">' + T.header({ lang: "el", count: 2 }) + '</div></div><div style="height:40px"></div>';
+  var megas = document.querySelectorAll(".ad-mega"); if (megas[1]) megas[1].hidden = false;
+  A.init(document.getElementById("root"));
+  A.store.items = [{ id: "a", name: "x" }, { id: "b", name: "y" }]; document.querySelectorAll("[data-ad-count]").forEach(function (b) { b.textContent = "2"; b.setAttribute("data-count", "2"); });
+</script>
+</body>
+</html>

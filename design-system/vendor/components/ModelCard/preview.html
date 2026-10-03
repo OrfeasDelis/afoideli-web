@@ -1,0 +1,32 @@
+<!-- @dsCard group="Catalogue" height=1600 width=1200 subtitle="1:1 frame, brand · programme, model name, function line, distinguishing facts" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>ModelCard</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, M = D.models, pv = D.collections[0];
+  var hl = Object.assign({}, M[0], { image: M[0].gallery[0].src, media: "context", alt: M[0].gallery[0].alt });
+  var dec = pv.decors;
+  function decor(d, o) { return T.modelCard(d, Object.assign({ facts: [d.format + " cm", d.thickness + " mm", "4 χρώματα"] }, o || {})); }
+  var drawing = { id: "kover-drawing", kind: "model", name: "Kover Kitchen Outdoor", brand: "kronos", programme: null, type: { el: "Σχέδιο σύνθεσης: contain, χωρίς περικοπή", en: "" }, image: D.kitchen.media.drawing.src, media: "isolated", alt: D.kitchen.media.drawing.alt };
+  document.getElementById("root").innerHTML =
+    '<p class="ad-demo-title">Bathroom models (Kronos Kover Bathroom, Flow): function line instead of a description</p>' +
+    '<div class="ad-grid ad-grid--models">' +
+      T.modelCard(hl, { facts: ["Επένδυση: πορσελανάτο", "Λαβή στο άνω προφίλ"] }) +
+      T.modelCard(M[1], { facts: ["Στη φωτογραφία: Brionne Noble"] }) +
+      T.modelCard(M[2], { facts: ["Στα γραφικά των συλλογών"] }) +
+    '</div>' +
+    '<p class="ad-demo-title" style="margin-top:56px">Decors inside a collection: one card per design, colours grouped (not 4 near-identical cards)</p>' +
+    '<div class="ad-grid ad-grid--models" style="--ad-cols:4">' + decor(dec[0]) + decor(dec[1]) + decor(dec[3]) + decor(dec[4]) + '</div>' +
+    '<p class="ad-demo-title" style="margin-top:56px">States and media rules</p>' +
+    '<div class="ad-grid ad-grid--models" style="--ad-cols:4">' +
+      '<div class="ad-state"><span class="ad-state__label">Drawing or isolated product: contain on stone</span>' + T.modelCard(drawing, { facts: ["1227 · 1200 · 1227 mm"] }) + '</div>' +
+      '<div class="ad-state"><span class="ad-state__label">Hover</span>' + decor(dec[2], { state: "is-hover" }) + '</div>' +
+      '<div class="ad-state"><span class="ad-state__label">Availability unknown: neutral, never «εξαντλημένο»</span>' + T.modelCard(M[1], { status: "Διαθεσιμότητα: επιβεβαίωση κατόπιν ερωτήματος" }) + '</div>' +
+      '<div class="ad-state"><span class="ad-state__label">Missing image, long Greek name</span>' + T.modelCard({ id: "x", kind: "model", name: "Επιτοίχιος νιπτήρας με ενσωματωμένη ποδιά", brand: "kronos", programme: "Δοκιμαστικό", type: { el: "Δοκιμή χωρίς εικόνα: η διάταξη δεν σπάει", en: "" }, image: "" }) + '</div>' +
+    '</div>' + T.toast();
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

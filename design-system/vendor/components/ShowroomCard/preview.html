@@ -1,0 +1,15 @@
+<!-- @dsCard group="Actions" height=500 width=1200 subtitle="Address, hours, phones, directions and a booking route for each showroom" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>ShowroomCard</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo;
+  document.getElementById("root").innerHTML =
+    '<p class="ad-demo-title">Both showrooms (details as published on afoideli.gr; Kolonaki is listed there as «Αθήνα»)</p>' +
+    '<div class="ad-showrooms">' + D.showrooms.map(function (r) { return T.showroomCard(r, { lang: "el" }); }).join("") + '</div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

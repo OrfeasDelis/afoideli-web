@@ -1,0 +1,15 @@
+<!-- @dsCard group="Product detail" height=800 width=1200 subtitle="Model identity, one-line summary, documented options, contextual enquiry, honest availability" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>InfoPanel</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, hl = D.models[0];
+  document.getElementById("root").innerHTML =
+    '<div class="ad-cols"><div class="ad-span-5"><p class="ad-demo-title">Greek · as on the model page (sticky beside the gallery on desktop)</p>' + T.infoPanel(hl, { lang: "el" }) + '</div>' +
+    '<div class="ad-span-5 ad-start-7"><p class="ad-demo-title">English</p>' + T.infoPanel(hl, { lang: "en" }) + '</div></div>' + T.toast();
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

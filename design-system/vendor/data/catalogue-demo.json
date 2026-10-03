@@ -1,0 +1,2168 @@
+{
+ "note": "Demo content for design-system proofs. Facts from supplied catalogues and afoideli.gr; supplier imagery for review only (publication rights to confirm).",
+ "logo": {
+  "grInk": "/_blob/6abc51c0e925b93bc4beede62c5788cd",
+  "enInk": "/_blob/3e90d2a3b0348b58412b0b31e1710583",
+  "grPaper": "/_blob/187c8e96ee05463dc40a3299f52e0713",
+  "enPaper": "/_blob/50b9be99406bdbd334acb2b342e18252"
+ },
+ "brands": {
+  "kronos": {
+   "id": "kronos",
+   "name": "Kronos",
+   "legal": "Kronos 2 Ceramiche S.p.A., Fiorano Modenese (IT)"
+  },
+  "florim": {
+   "id": "florim",
+   "name": "Florim",
+   "legal": "Florim Ceramiche S.p.A. SB, Fiorano Modenese (IT)"
+  }
+ },
+ "categories": [
+  {
+   "id": "tiles",
+   "el": "Πλακάκια",
+   "en": "Tiles",
+   "subs": [
+    {
+     "id": "concrete",
+     "el": "Όψη τσιμέντου*",
+     "en": "Concrete look"
+    },
+    {
+     "id": "wood",
+     "el": "Όψη ξύλου*",
+     "en": "Wood look"
+    },
+    {
+     "id": "stone",
+     "el": "Όψη πέτρας*",
+     "en": "Stone look"
+    },
+    {
+     "id": "marble",
+     "el": "Όψη μαρμάρου*",
+     "en": "Marble look"
+    },
+    {
+     "id": "metal",
+     "el": "Όψη μετάλλου*",
+     "en": "Metal look"
+    },
+    {
+     "id": "terracotta",
+     "el": "Όψη terracotta*",
+     "en": "Terracotta look"
+    },
+    {
+     "id": "terrazzo",
+     "el": "Όψη terrazzo*",
+     "en": "Terrazzo look"
+    },
+    {
+     "id": "wallpaper",
+     "el": "Όψη ταπετσαρίας*",
+     "en": "Wallpaper look"
+    },
+    {
+     "id": "artistic",
+     "el": "Καλλιτεχνικές επιφάνειες*",
+     "en": "Artistic surfaces"
+    },
+    {
+     "id": "bricklane",
+     "el": "Bricklane",
+     "en": "Bricklane"
+    },
+    {
+     "id": "decorative",
+     "el": "Διακοσμητικά*",
+     "en": "Decorative"
+    },
+    {
+     "id": "patterned",
+     "el": "Μοτίβα*",
+     "en": "Patterned"
+    }
+   ]
+  },
+  {
+   "id": "sanitary",
+   "el": "Είδη υγιεινής",
+   "en": "Sanitary ware",
+   "subs": [
+    {
+     "id": "wc",
+     "el": "Λεκάνες – Μπιντέ",
+     "en": "Toilets and bidets"
+    },
+    {
+     "id": "washbasins",
+     "el": "Νιπτήρες",
+     "en": "Washbasins"
+    },
+    {
+     "id": "baths",
+     "el": "Μπανιέρες",
+     "en": "Bathtubs"
+    }
+   ]
+  },
+  {
+   "id": "taps",
+   "el": "Μπαταρίες",
+   "en": "Taps",
+   "subs": [
+    {
+     "id": "antonio-lupi",
+     "el": "Antonio Lupi",
+     "en": "Antonio Lupi"
+    },
+    {
+     "id": "fantini",
+     "el": "Fantini",
+     "en": "Fantini"
+    },
+    {
+     "id": "fima",
+     "el": "Fima",
+     "en": "Fima"
+    },
+    {
+     "id": "quadro",
+     "el": "Quadro",
+     "en": "Quadro"
+    },
+    {
+     "id": "treemme",
+     "el": "Treemme",
+     "en": "Treemme"
+    },
+    {
+     "id": "zucchetti",
+     "el": "Zucchetti",
+     "en": "Zucchetti"
+    },
+    {
+     "id": "nicolazzi",
+     "el": "Nicolazzi",
+     "en": "Nicolazzi"
+    },
+    {
+     "id": "kitchen-taps",
+     "el": "Κουζίνα",
+     "en": "Kitchen"
+    },
+    {
+     "id": "showers",
+     "el": "Ντους*",
+     "en": "Showers"
+    },
+    {
+     "id": "outdoor-showers",
+     "el": "Εξωτερικές ντουζιέρες",
+     "en": "Outdoor showers"
+    }
+   ]
+  },
+  {
+   "id": "furniture",
+   "el": "Έπιπλα μπάνιου",
+   "en": "Bathroom furniture",
+   "subs": []
+  },
+  {
+   "id": "mirrors",
+   "el": "Καθρέπτες",
+   "en": "Mirrors",
+   "subs": []
+  },
+  {
+   "id": "enclosures",
+   "el": "Καμπίνες",
+   "en": "Shower enclosures",
+   "subs": []
+  },
+  {
+   "id": "wellness",
+   "el": "Wellness",
+   "en": "Wellness",
+   "subs": []
+  },
+  {
+   "id": "radiators",
+   "el": "Καλοριφέρ",
+   "en": "Radiators",
+   "subs": []
+  },
+  {
+   "id": "shading",
+   "el": "Σκίαστρα",
+   "en": "Celosias",
+   "subs": []
+  },
+  {
+   "id": "kitchens",
+   "el": "Κουζίνες",
+   "en": "Kitchens",
+   "subs": []
+  },
+  {
+   "id": "parquet",
+   "el": "Παρκέ",
+   "en": "Parquet",
+   "subs": []
+  }
+ ],
+ "collections": [
+  {
+   "id": "pierre-vive",
+   "kind": "collection",
+   "name": "Pierre Vive",
+   "brand": "kronos",
+   "category": "tiles",
+   "sub": "stone",
+   "summary": {
+    "el": "Όψη φυσικής πέτρας σε τρεις επιφάνειες.",
+    "en": "A natural-stone look in three surfaces."
+   },
+   "intro": {
+    "el": "Φόρος τιμής στη φυσική πέτρα. Δύο γραφικές εκδοχές, η λιτή Noble και η παλαιωμένη Ancienne, και η ανάγλυφη Trace, σε τέσσερα θερμά χρώματα για εσωτερικούς και εξωτερικούς χώρους.",
+    "en": "A homage to natural stone: minimalist Noble, weathered Ancienne and the structured Trace, in four warm colours for indoor and outdoor spaces."
+   },
+   "facts": {
+    "el": [
+     "4 χρώματα",
+     "3 επιφάνειες",
+     "6 / 9 / 20 mm"
+    ],
+    "en": [
+     "4 colours",
+     "3 surfaces",
+     "6 / 9 / 20 mm"
+    ]
+   },
+   "colours": [
+    {
+     "id": "loire",
+     "name": "Loire",
+     "swatch": "/_blob/b7ca8552a74c04afdfaa149f936b4428"
+    },
+    {
+     "id": "orval",
+     "name": "Orval",
+     "swatch": "/_blob/3299325d02e5fe6ad966a1703710e5ef"
+    },
+    {
+     "id": "morvan",
+     "name": "Morvan",
+     "swatch": "/_blob/bee582c7f0305fede97c76fcf3d84bf6"
+    },
+    {
+     "id": "brionne",
+     "name": "Brionne",
+     "swatch": "/_blob/70fc009d2b8145fb00728eb112e3d8e9"
+    }
+   ],
+   "surfaces": [
+    {
+     "id": "noble",
+     "name": "Noble",
+     "desc": {
+      "el": "Λιτή, σύγχρονη όψη",
+      "en": "Minimalist, contemporary"
+     },
+     "thickness": [
+      6,
+      9,
+      20
+     ],
+     "image": "noble"
+    },
+    {
+     "id": "ancienne",
+     "name": "Ancienne",
+     "desc": {
+      "el": "Παλαιωμένη, φθαρμένη όψη",
+      "en": "Antique, weathered"
+     },
+     "thickness": [
+      9,
+      20
+     ],
+     "image": "ancienne"
+    },
+    {
+     "id": "ancienne-vintage",
+     "name": "Ancienne Vintage",
+     "desc": {
+      "el": "Ancienne με παλαιωμένη ακμή, και σε σύνθετες διατάξεις Modulo",
+      "en": "Ancienne with a vintage edge, also in Modulo layouts"
+     },
+     "thickness": [
+      9,
+      20
+     ],
+     "image": "ancienne"
+    },
+    {
+     "id": "trace",
+     "name": "Trace",
+     "desc": {
+      "el": "Ανάγλυφη, δομημένη επιφάνεια",
+      "en": "Structured, tactile surface"
+     },
+     "thickness": [
+      9
+     ],
+     "image": "trace"
+    }
+   ],
+   "material": {
+    "loire": {
+     "noble": {
+      "src": "/_blob/eb9fba7cb7c6a233b3f771021c223234",
+      "swatch": "/_blob/b7ca8552a74c04afdfaa149f936b4428"
+     },
+     "ancienne": {
+      "src": "/_blob/6bf0aea2e4ceb5b7fa4f6bd03a965768",
+      "swatch": "/_blob/fbbff3ef6f18fe203fd3cd5c0982cbb2"
+     },
+     "trace": {
+      "src": "/_blob/c7b5b8d346b3d76fe237869d7da47de1",
+      "swatch": "/_blob/5cb03661727fc350cb680cc44df40b97"
+     }
+    },
+    "orval": {
+     "noble": {
+      "src": "/_blob/b6e8dfd9447f4f2b18d192d177ecfb92",
+      "swatch": "/_blob/3299325d02e5fe6ad966a1703710e5ef"
+     },
+     "ancienne": {
+      "src": "/_blob/01690e2df5b1d77fe345fc2ca5e3a76f",
+      "swatch": "/_blob/ea40a7b8bdbf49168d747f4595f8573b"
+     },
+     "trace": {
+      "src": "/_blob/77945c3feaf2afc03727b7512437f94d",
+      "swatch": "/_blob/a7fcb54ed7a16c3325f6fe1abada3273"
+     }
+    },
+    "morvan": {
+     "noble": {
+      "src": "/_blob/a52e02f90622b40568a349632f95ef18",
+      "swatch": "/_blob/bee582c7f0305fede97c76fcf3d84bf6"
+     },
+     "ancienne": {
+      "src": "/_blob/b6677db27e49376c2dbd9092e18f9b67",
+      "swatch": "/_blob/ad15db239923325c0ea88bfcdc124306"
+     },
+     "trace": {
+      "src": "/_blob/e5ab8bdfee1eeed2d3451516c50eb36c",
+      "swatch": "/_blob/c2684249cf05c032b83b5d9cf5d06807"
+     }
+    },
+    "brionne": {
+     "noble": {
+      "src": "/_blob/d92a16429cc0e2735a07ab794bb92631",
+      "swatch": "/_blob/70fc009d2b8145fb00728eb112e3d8e9"
+     },
+     "ancienne": {
+      "src": "/_blob/5d59545566856ed2e4dc784ebf14539c",
+      "swatch": "/_blob/ef50d2700f3ec66d10b52802689c97ad"
+     },
+     "trace": {
+      "src": "/_blob/29eccefcb0c4a7a9c0ecd66d3d076f65",
+      "swatch": "/_blob/cd5602579f11400ede43bde7916c21d8"
+     }
+    }
+   },
+   "formats": {
+    "noble": [
+     {
+      "format": "120×280",
+      "thickness": 6,
+      "codes": {
+       "loire": "PV001",
+       "orval": "PV002",
+       "morvan": "PV003",
+       "brionne": "PV004"
+      },
+      "grip": false
+     },
+     {
+      "format": "120×120",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV006",
+       "orval": "PV007",
+       "morvan": "PV008",
+       "brionne": "PV009"
+      },
+      "grip": false
+     },
+     {
+      "format": "120×120",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV206",
+       "orval": "PV207",
+       "morvan": "PV208",
+       "brionne": "PV209"
+      },
+      "grip": true
+     },
+     {
+      "format": "60×120",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV011",
+       "orval": "PV012",
+       "morvan": "PV013",
+       "brionne": "PV014"
+      },
+      "grip": false
+     },
+     {
+      "format": "60×120",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV176",
+       "orval": "PV177",
+       "morvan": "PV178",
+       "brionne": "PV179"
+      },
+      "grip": true
+     },
+     {
+      "format": "60×60",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV211",
+       "orval": "PV212",
+       "morvan": "PV213",
+       "brionne": "PV214"
+      },
+      "grip": false
+     },
+     {
+      "format": "60×120",
+      "thickness": 20,
+      "codes": {
+       "loire": "PV121",
+       "orval": "PV122",
+       "morvan": "PV123",
+       "brionne": "PV124"
+      },
+      "grip": false,
+      "label": "2.0"
+     }
+    ],
+    "ancienne": [
+     {
+      "format": "60×120",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV021",
+       "orval": "PV022",
+       "morvan": "PV023",
+       "brionne": "PV024"
+      },
+      "grip": false
+     },
+     {
+      "format": "60×120",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV026",
+       "orval": "PV027",
+       "morvan": "PV028",
+       "brionne": "PV029"
+      },
+      "grip": true
+     },
+     {
+      "format": "80×80",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV031",
+       "orval": "PV032",
+       "morvan": "PV033",
+       "brionne": "PV034"
+      },
+      "grip": false
+     },
+     {
+      "format": "80×80",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV036",
+       "orval": "PV037",
+       "morvan": "PV038",
+       "brionne": "PV039"
+      },
+      "grip": true
+     },
+     {
+      "format": "40×80",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV041",
+       "orval": "PV042",
+       "morvan": "PV043",
+       "brionne": "PV044"
+      },
+      "grip": false
+     },
+     {
+      "format": "40×80",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV046",
+       "orval": "PV047",
+       "morvan": "PV048",
+       "brionne": "PV049"
+      },
+      "grip": true
+     },
+     {
+      "format": "60×60",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV051",
+       "orval": "PV052",
+       "morvan": "PV053",
+       "brionne": "PV054"
+      },
+      "grip": false
+     },
+     {
+      "format": "60×60",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV056",
+       "orval": "PV057",
+       "morvan": "PV058",
+       "brionne": "PV059"
+      },
+      "grip": true
+     },
+     {
+      "format": "60×120",
+      "thickness": 20,
+      "codes": {
+       "loire": "PV101",
+       "orval": "PV102",
+       "morvan": "PV103",
+       "brionne": "PV104"
+      },
+      "grip": false,
+      "label": "2.0"
+     },
+     {
+      "format": "60×60",
+      "thickness": 20,
+      "codes": {
+       "loire": "PV106",
+       "orval": "PV107",
+       "morvan": "PV108",
+       "brionne": "PV109"
+      },
+      "grip": false,
+      "label": "2.0"
+     }
+    ],
+    "ancienne-vintage": [
+     {
+      "format": "80×80",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV061",
+       "orval": "PV062",
+       "morvan": "PV063",
+       "brionne": "PV064"
+      },
+      "grip": false
+     },
+     {
+      "format": "80×80",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV066",
+       "orval": "PV067",
+       "morvan": "PV068",
+       "brionne": "PV069"
+      },
+      "grip": true
+     },
+     {
+      "format": "40×80",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV081",
+       "orval": "PV082",
+       "morvan": "PV083",
+       "brionne": "PV084"
+      },
+      "grip": false
+     },
+     {
+      "format": "40×80",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV086",
+       "orval": "PV087",
+       "morvan": "PV088",
+       "brionne": "PV089"
+      },
+      "grip": true
+     },
+     {
+      "format": "40×40",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV166",
+       "orval": "PV167",
+       "morvan": "PV168",
+       "brionne": "PV169"
+      },
+      "grip": false
+     },
+     {
+      "format": "40×40",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV171",
+       "orval": "PV172",
+       "morvan": "PV173",
+       "brionne": "PV174"
+      },
+      "grip": true
+     },
+     {
+      "format": "60×60",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV091",
+       "orval": "PV092",
+       "morvan": "PV093",
+       "brionne": "PV094"
+      },
+      "grip": false
+     },
+     {
+      "format": "60×60",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV096",
+       "orval": "PV097",
+       "morvan": "PV098",
+       "brionne": "PV099"
+      },
+      "grip": true
+     },
+     {
+      "format": "20×20",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV156",
+       "orval": "PV157",
+       "morvan": "PV158",
+       "brionne": "PV159"
+      },
+      "grip": false
+     },
+     {
+      "format": "20×20",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV161",
+       "orval": "PV162",
+       "morvan": "PV163",
+       "brionne": "PV164"
+      },
+      "grip": true
+     },
+     {
+      "format": "60×120",
+      "thickness": 20,
+      "codes": {
+       "loire": "PV201",
+       "orval": "PV202",
+       "morvan": "PV203",
+       "brionne": "PV204"
+      },
+      "grip": false,
+      "label": "2.0"
+     },
+     {
+      "format": "60×60",
+      "thickness": 20,
+      "codes": {
+       "loire": "PV111",
+       "orval": "PV112",
+       "morvan": "PV113",
+       "brionne": "PV114"
+      },
+      "grip": false,
+      "label": "2.0"
+     },
+     {
+      "format": "Modulo 80 (50×80 + 30×80)",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV071",
+       "orval": "PV072",
+       "morvan": "PV073",
+       "brionne": "PV074"
+      },
+      "grip": false
+     },
+     {
+      "format": "Modulo 80 (50×80 + 30×80)",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV076",
+       "orval": "PV077",
+       "morvan": "PV078",
+       "brionne": "PV079"
+      },
+      "grip": true
+     },
+     {
+      "format": "Modulo 120 (60×90 + 60×30)",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV191",
+       "orval": "PV192",
+       "morvan": "PV193",
+       "brionne": "PV194"
+      },
+      "grip": false
+     },
+     {
+      "format": "Modulo 120 (60×90 + 60×30)",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV196",
+       "orval": "PV197",
+       "morvan": "PV198",
+       "brionne": "PV199"
+      },
+      "grip": true
+     },
+     {
+      "format": "Modulo 120 (60×90 + 60×30)",
+      "thickness": 20,
+      "codes": {
+       "loire": "PV116",
+       "orval": "PV117",
+       "morvan": "PV118",
+       "brionne": "PV119"
+      },
+      "grip": false,
+      "label": "2.0"
+     }
+    ],
+    "trace": [
+     {
+      "format": "60×120",
+      "thickness": 9,
+      "codes": {
+       "loire": "PV016",
+       "orval": "PV017",
+       "morvan": "PV018",
+       "brionne": "PV019"
+      },
+      "grip": false
+     }
+    ]
+   },
+   "applications": [
+    "floor",
+    "wall",
+    "outdoor"
+   ],
+   "thickness": [
+    6,
+    9,
+    20
+   ],
+   "formatGroups": [
+    "slab",
+    "tile",
+    "small"
+   ],
+   "look": "stone",
+   "decors": [
+    {
+     "id": "pv-vestige",
+     "kind": "model",
+     "name": "Vestige",
+     "collection": "pierre-vive",
+     "brand": "kronos",
+     "type": {
+      "el": "Διακοσμητικό πλακίδιο",
+      "en": "Decorative tile"
+     },
+     "format": "60×120",
+     "thickness": 9,
+     "codes": "PV136–PV139",
+     "image": "/_blob/3759bb8909a99f415dbd0d40933dbd95",
+     "media": "context"
+    },
+    {
+     "id": "pv-collage",
+     "kind": "model",
+     "name": "Collage A/B",
+     "collection": "pierre-vive",
+     "brand": "kronos",
+     "type": {
+      "el": "Διακοσμητικό, δύο εναλλασσόμενα σχέδια",
+      "en": "Decorative, two alternating designs"
+     },
+     "format": "60×120",
+     "thickness": 9,
+     "codes": "PV131–PV134",
+     "image": "/_blob/1556f7793ec3478f71d7a7abcfc9ef89",
+     "media": "context"
+    },
+    {
+     "id": "pv-trace-mix",
+     "kind": "model",
+     "name": "Trace Mix",
+     "collection": "pierre-vive",
+     "brand": "kronos",
+     "type": {
+      "el": "Ψηφιδωτό σε φύλλο",
+      "en": "Mosaic sheet"
+     },
+     "format": "40×30",
+     "thickness": 9,
+     "codes": "PV146–PV149",
+     "image": "/_blob/b7f1d70ebef17fa1cb48ffa79397ce30",
+     "media": "context"
+    },
+    {
+     "id": "pv-papillon",
+     "kind": "model",
+     "name": "Papillon",
+     "collection": "pierre-vive",
+     "brand": "kronos",
+     "type": {
+      "el": "Ψηφιδωτό σε φύλλο",
+      "en": "Mosaic sheet"
+     },
+     "format": "30×30",
+     "thickness": 9,
+     "codes": "PV151–PV154",
+     "image": "/_blob/8c5e9fd8ca1e874dfb9fdf606fa8ba80",
+     "media": "context"
+    },
+    {
+     "id": "pv-mosaico-35x15",
+     "kind": "model",
+     "name": "Mosaico 3,5×15",
+     "collection": "pierre-vive",
+     "brand": "kronos",
+     "type": {
+      "el": "Ψηφιδωτό Ancienne, ψηφίδες 3,5×15",
+      "en": "Ancienne mosaic, 3.5×15 tesserae"
+     },
+     "format": "30×30",
+     "thickness": 9,
+     "codes": "PV141–PV144",
+     "image": "/_blob/45bdf669f77a5c24cb6e0ff8e6900324",
+     "media": "context"
+    },
+    {
+     "id": "pv-mosaico-3x3",
+     "kind": "model",
+     "name": "Mosaico 3×3",
+     "collection": "pierre-vive",
+     "brand": "kronos",
+     "type": {
+      "el": "Ψηφιδωτό Ancienne, ψηφίδες 3×3",
+      "en": "Ancienne mosaic, 3×3 tesserae"
+     },
+     "format": "30×30",
+     "thickness": 9,
+     "codes": "PV186–PV189",
+     "image": "/_blob/f62312642b893dea55c02f2666f833d2",
+     "media": "context",
+     "flag": true
+    }
+   ],
+   "trims": [
+    {
+     "name": "Battiscopa Noble",
+     "el": "Σοβατεπί Noble",
+     "en": "Noble skirting",
+     "format": "4,6×60",
+     "thickness": 9,
+     "codes": "PV181–PV184"
+    },
+    {
+     "name": "Battiscopa Ancienne",
+     "el": "Σοβατεπί Ancienne",
+     "en": "Ancienne skirting",
+     "format": "4,6×60",
+     "thickness": 9,
+     "codes": "PV126–PV129"
+    },
+    {
+     "name": "Close",
+     "el": "Close",
+     "en": "Close",
+     "format": "6×60",
+     "thickness": 9,
+     "codes": "PV226–PV229"
+    }
+   ],
+   "technical": {
+    "columns": [
+     "6 mm",
+     "9 mm",
+     "9 mm Grip",
+     "20 mm (2.0)"
+    ],
+    "rows": [
+     {
+      "label": {
+       "el": "Πρότυπο",
+       "en": "Standard"
+      },
+      "norm": "UNI EN 14411",
+      "values": [
+       "Ομάδα BIa",
+       "Ομάδα BIa",
+       "Ομάδα BIa",
+       "Ομάδα BIa"
+      ],
+      "span": true
+     },
+     {
+      "label": {
+       "el": "Απορρόφηση νερού",
+       "en": "Water absorption"
+      },
+      "norm": "ISO 10545-3",
+      "values": [
+       "0,08 %",
+       "0,08 %",
+       "0,08 %",
+       "0,08 %"
+      ],
+      "span": true
+     },
+     {
+      "label": {
+       "el": "Αντιολισθηρότητα",
+       "en": "Slip resistance"
+      },
+      "norm": "DIN EN 16165 Annex B",
+      "values": [
+       "R10",
+       "R10",
+       "R11",
+       "R11"
+      ]
+     },
+     {
+      "label": {
+       "el": "Αντιολισθηρότητα (ξυπόλητοι)",
+       "en": "Slip resistance (barefoot)"
+      },
+      "norm": "DIN EN 16165 Annex A",
+      "values": [
+       "—",
+       "B",
+       "C",
+       "C"
+      ]
+     },
+     {
+      "label": {
+       "el": "DCOF (υγρό)",
+       "en": "DCOF (wet)"
+      },
+      "norm": "ANSI A326.3",
+      "values": [
+       "≥ 0,42",
+       "≥ 0,42",
+       "≥ 0,42",
+       "≥ 0,42"
+      ],
+      "span": true
+     },
+     {
+      "label": {
+       "el": "Φορτίο θραύσης",
+       "en": "Breaking strength"
+      },
+      "norm": "ISO 10545-4",
+      "values": [
+       "1350 N",
+       "2200 N",
+       "2200 N",
+       "12000 N"
+      ]
+     },
+     {
+      "label": {
+       "el": "Αντοχή σε κάμψη",
+       "en": "Bending strength"
+      },
+      "norm": "ISO 10545-4",
+      "values": [
+       "52 N/mm²",
+       "50 N/mm²",
+       "50 N/mm²",
+       "52 N/mm²"
+      ]
+     },
+     {
+      "label": {
+       "el": "Αντοχή σε βαθιά τριβή",
+       "en": "Deep abrasion"
+      },
+      "norm": "ISO 10545-6",
+      "values": [
+       "139 mm³",
+       "140 mm³",
+       "140 mm³",
+       "140 mm³"
+      ]
+     },
+     {
+      "label": {
+       "el": "Αντοχή σε λεκέδες",
+       "en": "Stain resistance"
+      },
+      "norm": "ISO 10545-14",
+      "values": [
+       "Κλάση 5",
+       "Κλάση 5",
+       "Κλάση 5",
+       "Κλάση 5"
+      ],
+      "span": true
+     },
+     {
+      "label": {
+       "el": "Χημική αντοχή",
+       "en": "Chemical resistance"
+      },
+      "norm": "ISO 10545-13",
+      "values": [
+       "UA ULA",
+       "UA ULA UHA",
+       "UA ULA UHA",
+       "UA ULA UHA"
+      ]
+     },
+     {
+      "label": {
+       "el": "Αντοχή σε παγετό",
+       "en": "Frost resistance"
+      },
+      "norm": "ISO 10545-12",
+      "values": [
+       "Επιτυχής",
+       "Επιτυχής",
+       "Επιτυχής",
+       "Επιτυχής"
+      ],
+      "span": true
+     }
+    ],
+    "source": "Κατάλογος Pierre Vive, σ.134–135"
+   },
+   "media": {
+    "hero": {
+     "src": "/_blob/ff5c5683319ba9c82d5ee6a9c9fe0736",
+     "alt": {
+      "el": "Σαλόνι με τζάκι και δάπεδο Pierre Vive Orval Noble που συνεχίζει στη βεράντα",
+      "en": "Living room with fireplace; Pierre Vive Orval Noble floor continuing to the terrace"
+     },
+     "shown": [
+      [
+       "wall",
+       "Pierre Vive Orval Noble",
+       "120×280"
+      ],
+      [
+       "floorIn",
+       "Pierre Vive Orval Noble",
+       "120×120"
+      ],
+      [
+       "floorOut",
+       "Pierre Vive Orval Noble 2.0",
+       "60×120"
+      ]
+     ]
+    },
+    "editorial": {
+     "src": "/_blob/f7ee6c1391cd8a21ceda90f4640f29e4",
+     "alt": {
+      "el": "Κοινόχρηστος χώρος aparthotel με τοίχους Loire Noble και δάπεδο Loire Ancienne",
+      "en": "Aparthotel common area with Loire Noble walls and a Loire Ancienne floor"
+     },
+     "shown": [
+      [
+       "wall",
+       "Pierre Vive Loire Noble",
+       "120×280"
+      ],
+      [
+       "floor",
+       "Pierre Vive Loire Ancienne",
+       "60×60 · 40×80 · 80×80"
+      ]
+     ]
+    },
+    "editorial2": {
+     "src": "/_blob/dcbd476825415c95972279d691dce34c",
+     "alt": {
+      "el": "Τραπεζαρία aparthotel: δάπεδο Loire Ancienne σε τρία μεγέθη",
+      "en": "Aparthotel dining room: Loire Ancienne floor in three sizes"
+     }
+    },
+    "bath": {
+     "src": "/_blob/3da855bf9e7b77dc36a5fd5d03966f38",
+     "alt": {
+      "el": "Σκούρο μπάνιο σε Brionne Noble: τοίχοι, δάπεδο και νιπτήρας",
+      "en": "Dark bathroom in Brionne Noble: walls, floor and washbasin"
+     },
+     "shown": [
+      [
+       "wall",
+       "Pierre Vive Brionne Noble",
+       "120×280"
+      ],
+      [
+       "floor",
+       "Pierre Vive Brionne Noble",
+       "120×120"
+      ],
+      [
+       "washbasin",
+       "Pierre Vive Brionne Noble",
+       ""
+      ]
+     ]
+    },
+    "morvan": {
+     "src": "/_blob/71a48f30b30396abe9c9bceb6eb22976",
+     "alt": {
+      "el": "Καθιστικό με τοίχο Morvan Noble και δάπεδο Morvan Ancienne",
+      "en": "Sitting room with Morvan Noble wall and Morvan Ancienne floor"
+     },
+     "shown": [
+      [
+       "wall",
+       "Pierre Vive Morvan Noble",
+       "120×280"
+      ],
+      [
+       "floor",
+       "Pierre Vive Morvan Ancienne",
+       "60×60 · 40×80 · 80×80"
+      ],
+      [
+       "bench",
+       "Pierre Vive Morvan Trace",
+       "60×120"
+      ]
+     ]
+    }
+   },
+   "editorial": {
+    "eyebrow": {
+     "el": "Pierre Vive σε aparthotel",
+     "en": "Pierre Vive in an aparthotel"
+    },
+    "title": {
+     "el": "Loire Noble στους τοίχους, Ancienne στο δάπεδο",
+     "en": "Loire Noble on the walls, Ancienne on the floor"
+    },
+    "body": {
+     "el": "Ένα φωτεινό aparthotel με λιτό χαρακτήρα: τοίχοι σε Loire Noble μεγάλου μεγέθους και δάπεδο σε Loire Ancienne, τοποθετημένο σε τρία μεγέθη. Καθαρές γραμμές, ουδέτερα χρώματα και αυθεντικά υλικά για χώρους που ηρεμούν.",
+     "en": "A light-filled aparthotel with a simple character: large Loire Noble walls and a Loire Ancienne floor laid in three sizes. Clean contours, neutral colours and authentic materials make calm, welcoming spaces."
+    }
+   },
+   "downloads": [
+    {
+     "label": {
+      "el": "Pierre Vive — κατάλογος",
+      "en": "Pierre Vive — catalogue"
+     },
+     "type": "PDF",
+     "size": "23,2 MB",
+     "lang": "IT · EN · FR · DE",
+     "source": "Kronos",
+     "status": "request",
+     "url": ""
+    },
+    {
+     "label": {
+      "el": "Kore & More — The Art of Making",
+      "en": "Kore & More — The Art of Making"
+     },
+     "type": "PDF",
+     "size": "9,4 MB",
+     "lang": "IT · EN",
+     "source": "Kronos",
+     "status": "available",
+     "url": "/_blob/9d85f0cbc0efc3983a88e507b27b29d2"
+    },
+    {
+     "label": {
+      "el": "Οδηγίες τοποθέτησης Collage και Trace",
+      "en": "Collage and Trace installation advice"
+     },
+     "type": "PDF",
+     "size": "—",
+     "lang": "IT · EN · FR · DE",
+     "source": "Kronos",
+     "status": "request",
+     "url": ""
+    }
+   ],
+   "sources": [
+    {
+     "label": "Kronos — Pierre Vive, κατάλογος",
+     "file": "pierre-vive 2.pdf"
+    }
+   ],
+   "flags": [
+    "Κατάλογος σ.126: ο κωδικός PV042 τυπώνεται «LOIRE» στη στήλη ORVAL (40×80 Ancienne). Επιβεβαίωση με Kronos.",
+    "Κατάλογος σ.126: ο κωδικός PV057 τυπώνεται «LOIRE GRIP» στη στήλη ORVAL (60×60 Ancienne Grip). Επιβεβαίωση.",
+    "Mosaico 3×3: 9 mm στους πίνακες κωδικών και συσκευασίας, «3 mm» στη λεζάντα σ.120. Εμφανίζεται 9 mm, σημαίνεται για επιβεβαίωση."
+   ]
+  },
+  {
+   "id": "sensiterre",
+   "kind": "collection",
+   "name": "SensiTerre",
+   "brand": "florim",
+   "category": "tiles",
+   "sub": "terracotta",
+   "summary": {
+    "el": "Εμπνευσμένη από χειροποίητα αγγεία terracotta.",
+    "en": "Inspired by hand-made terracotta vases."
+   },
+   "facts": {
+    "el": [
+     "6 χρώματα",
+     "4 επιφάνειες",
+     "6 / 9 / 20 mm"
+    ],
+    "en": [
+     "6 colours",
+     "4 surfaces",
+     "6 / 9 / 20 mm"
+    ]
+   },
+   "colours": [
+    {
+     "id": "cotone",
+     "name": "Cotone",
+     "swatch": "/_blob/c71954c09101ed082d5bf004e7300dbe"
+    },
+    {
+     "id": "sabbia",
+     "name": "Sabbia",
+     "swatch": "/_blob/74ff3ac687ba1453d65b76c629f54e5f"
+    },
+    {
+     "id": "rosato",
+     "name": "Rosato",
+     "swatch": "/_blob/c11f622de750fc546660674e7361a11e"
+    },
+    {
+     "id": "mattone",
+     "name": "Mattone",
+     "swatch": "/_blob/34471f92966a6fa7ea2a72e6717b8f68"
+    },
+    {
+     "id": "amaranto",
+     "name": "Amaranto",
+     "swatch": "/_blob/1dcba1158488f030c45522565e3ae8d9"
+    },
+    {
+     "id": "carbone",
+     "name": "Carbone",
+     "swatch": "/_blob/767bfeeb23cc478323c342337c81c558"
+    }
+   ],
+   "surfaces": [
+    {
+     "id": "naturale",
+     "name": "Naturale"
+    },
+    {
+     "id": "grana",
+     "name": "Grana"
+    },
+    {
+     "id": "rigatino",
+     "name": "Rigatino"
+    },
+    {
+     "id": "cannettato",
+     "name": "Cannettato"
+    }
+   ],
+   "applications": [
+    "floor",
+    "wall",
+    "outdoor"
+   ],
+   "thickness": [
+    6,
+    8.5,
+    9,
+    20
+   ],
+   "formatGroups": [
+    "slab",
+    "tile",
+    "small",
+    "brick"
+   ],
+   "look": "terracotta",
+   "media": {
+    "card": {
+     "src": "/_blob/e81b7cc88d5b8333fa9a523fbad66e69",
+     "alt": {
+      "el": "Καθιστικό με ξύλινη οροφή και δάπεδο SensiTerre σε ζεστό χρώμα γης",
+      "en": "Living room with timber ceiling and a SensiTerre floor in a warm earth colour"
+     }
+    },
+    "exterior": {
+     "src": "/_blob/af4bd241a679b1c3a6fa4a189de28235",
+     "alt": {
+      "el": "Μεσογειακή κατοικία με τοίχους σε απόχρωση terracotta",
+      "en": "Mediterranean house in terracotta tones"
+     }
+    },
+    "configurations": {
+     "src": "/_blob/05ad0a6bb6e2887be0d4d0c75b8b63ed",
+     "alt": {
+      "el": "Συνθέσεις SensiTerre: τετράγωνα, εξάγωνα και λωρίδες σε έξι χρώματα",
+      "en": "SensiTerre configurations: squares, hexagons and strips in six colours"
+     }
+    }
+   },
+   "formatsText": "120×240 · 120×120 · 60×120 · 80×80 · 60×60 · 30×60 · 15×30 · 20×20 · εξάγωνο 22×20 cm",
+   "sources": [
+    {
+     "label": "Florim — SensiTerre, ενημέρωση 06/2026",
+     "file": "Aggiornamento_06_2026_CATALOGO SENSI TERRE 2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kore",
+   "kind": "collection",
+   "name": "Kore",
+   "brand": "kronos",
+   "category": "tiles",
+   "sub": "bricklane",
+   "summary": {
+    "el": "Ολόσωμο πορσελανάτο σε brick 5×30, για μέσα και έξω.",
+    "en": "Full-body porcelain stoneware brick, 5×30, indoors and out."
+   },
+   "facts": {
+    "el": [
+     "6 χρώματα",
+     "2 επιφάνειες",
+     "8 mm"
+    ],
+    "en": [
+     "6 colours",
+     "2 surfaces",
+     "8 mm"
+    ]
+   },
+   "colours": [
+    {
+     "id": "kaolin",
+     "name": "Kaolin",
+     "swatch": "/_blob/0fea623bbc7de3deec3de94ed8ce32ba"
+    },
+    {
+     "id": "shell",
+     "name": "Shell",
+     "swatch": "/_blob/dc9b0890e548c7e3d002f72a18ee4921"
+    },
+    {
+     "id": "desert",
+     "name": "Desert",
+     "swatch": "/_blob/6525614e6df72787fdb068da0ff3d2cb"
+    },
+    {
+     "id": "canyon",
+     "name": "Canyon",
+     "swatch": "/_blob/cc9b74cef6039c57a266d3d1fd55ec6b"
+    },
+    {
+     "id": "umber",
+     "name": "Umber",
+     "swatch": "/_blob/32a404c7f5679588ccf039a942671309"
+    },
+    {
+     "id": "forest",
+     "name": "Forest",
+     "swatch": "/_blob/3bfee351039916b3f9f91808eec0241d"
+    }
+   ],
+   "surfaces": [
+    {
+     "id": "natural",
+     "name": "Natural"
+    },
+    {
+     "id": "groove",
+     "name": "Groove"
+    }
+   ],
+   "codes": "KO001–KO006 (Natural) · KO007–KO012 (Groove)",
+   "decoratives": "Kurinuki, Rake · 2,5×30 και 5×15 cm · 9 χρώματα, γυαλιστερό σμάλτο",
+   "applications": [
+    "floor",
+    "wall",
+    "outdoor",
+    "pool"
+   ],
+   "thickness": [
+    8
+   ],
+   "formatGroups": [
+    "brick"
+   ],
+   "look": null,
+   "media": {
+    "card": {
+     "src": "/_blob/9373fbd3f981f141cb2bef843c2b1007",
+     "alt": {
+      "el": "Έξι πλακίδια Kore 5×30 στοιβαγμένα: Kaolin, Shell, Desert, Canyon, Umber, Forest",
+      "en": "Six Kore 5×30 bricks stacked: Kaolin, Shell, Desert, Canyon, Umber, Forest"
+     }
+    },
+    "living": {
+     "src": "/_blob/b7b4ac9b13ac55ec98d645039b7fd7b6",
+     "alt": {
+      "el": "Καθιστικό με δάπεδο Kore Umber και Umber Groove",
+      "en": "Sitting room with a Kore Umber and Umber Groove floor"
+     },
+     "shown": [
+      [
+       "floor",
+       "Kore Umber · Umber Groove",
+       "5×30"
+      ]
+     ]
+    },
+    "pool": {
+     "src": "/_blob/bbe738977d852927f9d44fc977a20c34",
+     "alt": {
+      "el": "Πισίνα με τοίχο και χείλος σε Kore Forest",
+      "en": "Pool with Kore Forest wall and pool edge"
+     },
+     "shown": [
+      [
+       "wall",
+       "Kore Forest · Forest Groove",
+       "5×30"
+      ],
+      [
+       "poolEdge",
+       "Kore Forest · Forest Groove",
+       "5×30"
+      ],
+      [
+       "floor",
+       "Pierre Vive Morvan Noble",
+       "60×120"
+      ]
+     ]
+    }
+   },
+   "sources": [
+    {
+     "label": "Kronos — Kore & More, The Art of Making (2026)",
+     "file": "KoreMore.pdf"
+    }
+   ]
+  },
+  {
+   "id": "giant",
+   "kind": "collection",
+   "name": "Giant",
+   "brand": "kronos",
+   "category": "tiles",
+   "sub": null,
+   "summary": {
+    "el": "Πλάκες 160×320 cm για πάγκους, τραπέζια και έπιπλα κατά παραγγελία.",
+    "en": "160×320 cm slabs for worktops, tables and bespoke furniture."
+   },
+   "facts": {
+    "el": [
+     "8 υφές",
+     "160×320 cm",
+     "12 mm"
+    ],
+    "en": [
+     "8 textures",
+     "160×320 cm",
+     "12 mm"
+    ]
+   },
+   "colours": [
+    {
+     "id": "nativa-aurum-vena",
+     "name": "Nativa Aurum Vena",
+     "swatch": "/_blob/40b443f9bdae4ec09aa4caa37f673b4c"
+    },
+    {
+     "id": "nativa-aurum-falda",
+     "name": "Nativa Aurum Falda",
+     "swatch": "/_blob/08459528c7650cc587c248d5abfbcb76"
+    },
+    {
+     "id": "nativa-lapillo-vena",
+     "name": "Nativa Lapillo Vena",
+     "swatch": "/_blob/1da0775bfab1768976661bc7ed6d5f7a"
+    },
+    {
+     "id": "piasentina-stone-flamed",
+     "name": "Piasentina Stone Flamed",
+     "swatch": "/_blob/e70a6029b6cbb7e5cd36b87479f253d0"
+    },
+    {
+     "id": "pierre-vive-loire-noble",
+     "name": "Pierre Vive Loire Noble",
+     "swatch": "/_blob/0d7a9b22c43b6700d27ec6e0136bb497"
+    },
+    {
+     "id": "essence-ambre",
+     "name": "Essence Ambre",
+     "swatch": "/_blob/eaaf7f8983728cec880aa58908fcbe43"
+    },
+    {
+     "id": "materia-seta",
+     "name": "Materia Seta",
+     "swatch": "/_blob/428e0b646d41a1cf02c4ba2c02c9656b"
+    },
+    {
+     "id": "rocks-porfido",
+     "name": "Rocks Porfido",
+     "swatch": "/_blob/d9776a051f1976f4d503cdc961b4dcb8"
+    }
+   ],
+   "applications": [
+    "worktop"
+   ],
+   "thickness": [
+    12
+   ],
+   "formatGroups": [
+    "slab"
+   ],
+   "look": null,
+   "media": {
+    "card": {
+     "src": "/_blob/637f361261bc7e074ccf55daf8af5350",
+     "alt": {
+      "el": "Κοντινό σε επιφάνεια πλάκας Giant",
+      "en": "Close-up of a Giant slab surface"
+     }
+    }
+   },
+   "sources": [
+    {
+     "label": "Kronos — Kore & More, The Art of Making (2026)",
+     "file": "KoreMore.pdf"
+    }
+   ]
+  },
+  {
+   "id": "crush",
+   "kind": "collection",
+   "name": "Crush",
+   "brand": "kronos",
+   "category": "tiles",
+   "sub": null,
+   "summary": {
+    "el": "Χειροποίητη επεξεργασία ακμών με χαρακτήρα παλλαδιανού δαπέδου.",
+    "en": "Hand-worked edges with the character of Palladiana."
+   },
+   "facts": {
+    "el": [
+     "Χειροποίητες ακμές",
+     "Δάπεδα"
+    ],
+    "en": [
+     "Hand-worked edges",
+     "Floors"
+    ]
+   },
+   "colours": [],
+   "applications": [
+    "floor"
+   ],
+   "thickness": [],
+   "formatGroups": [],
+   "look": null,
+   "media": {
+    "card": {
+     "src": "/_blob/9eb1fb0d8a1d6d998389c5f70c8c3866",
+     "alt": {
+      "el": "Σαλόνι με θέα στη θάλασσα και δάπεδο Crush σε Nativa Aurum",
+      "en": "Sea-view living room with a Crush floor in Nativa Aurum"
+     },
+     "shown": [
+      [
+       "floor",
+       "Crush · Nativa Aurum",
+       ""
+      ]
+     ]
+    },
+    "detail": {
+     "src": "/_blob/480e6d348aa20470d98e40fc5d292a26",
+     "alt": {
+      "el": "Κοντινό στις ακανόνιστες ακμές του Crush",
+      "en": "Close-up of Crush's irregular edges"
+     }
+    }
+   },
+   "sources": [
+    {
+     "label": "Kronos — Kore & More, The Art of Making (2026)",
+     "file": "KoreMore.pdf"
+    }
+   ]
+  }
+ ],
+ "models": [
+  {
+   "id": "highline",
+   "kind": "model",
+   "name": "Dave Cabinet Highline",
+   "programme": "Kover Bathroom",
+   "brand": "kronos",
+   "category": "furniture",
+   "type": {
+    "el": "Νιπτήρας με έπιπλο σε ενιαίο όγκο",
+    "en": "Washbasin and vanity unit as one volume"
+   },
+   "summary": {
+    "el": "Νιπτήρας και έπιπλο σε έναν μονολιθικό όγκο, ντυμένο εξ ολοκλήρου με πορσελανάτο.",
+    "en": "Washbasin and vanity unit merged into one monolithic volume, fully clad in porcelain stoneware."
+   },
+   "features": [
+    {
+     "el": "Άνοιγμα με ενσωματωμένη λαβή στο άνω προφίλ: χωρίς εμφανή χερούλια ή εγκοπές.",
+     "en": "Top-opening system: an integrated grip along the top edge, no visible handles or grooves."
+    }
+   ],
+   "keyFacts": [
+    {
+     "label": {
+      "el": "Τύπος",
+      "en": "Type"
+     },
+     "value": {
+      "el": "Νιπτήρας με έπιπλο",
+      "en": "Washbasin with vanity unit"
+     }
+    },
+    {
+     "label": {
+      "el": "Επένδυση",
+      "en": "Cladding"
+     },
+     "value": {
+      "el": "Πορσελανάτο Kronos",
+      "en": "Kronos porcelain stoneware"
+     }
+    },
+    {
+     "label": {
+      "el": "Άνοιγμα",
+      "en": "Opening"
+     },
+     "value": {
+      "el": "Λαβή στο άνω προφίλ",
+      "en": "Grip along the top edge"
+     }
+    },
+    {
+     "label": {
+      "el": "Πρόγραμμα",
+      "en": "Programme"
+     },
+     "value": {
+      "el": "Kover Bathroom",
+      "en": "Kover Bathroom"
+     }
+    }
+   ],
+   "finishes": [
+    {
+     "id": "morvan-noble",
+     "name": "Pierre Vive Morvan Noble",
+     "swatch": "/_blob/bee582c7f0305fede97c76fcf3d84bf6",
+     "status": "documented",
+     "note": {
+      "el": "Όπως στη φωτογραφία",
+      "en": "As photographed"
+     }
+    },
+    {
+     "id": "other",
+     "name": {
+      "el": "Άλλη επιφάνεια Kronos",
+      "en": "Another Kronos surface"
+     },
+     "swatch": null,
+     "status": "unknown",
+     "note": {
+      "el": "Κατόπιν ερωτήματος",
+      "en": "On request"
+     }
+    }
+   ],
+   "gallery": [
+    {
+     "src": "/_blob/6e9139be2550bf0a332ffb3c9003e702",
+     "alt": {
+      "el": "Highline σε Morvan Noble: μακρύς νιπτήρας με έπιπλο, καθρέπτης και κόγχες",
+      "en": "Highline in Morvan Noble: long washbasin and vanity, mirror and niches"
+     },
+     "shown": [
+      [
+       "wall",
+       "Pierre Vive Morvan Noble",
+       "120×280"
+      ],
+      [
+       "floor",
+       "Pierre Vive Morvan Noble",
+       "60×120"
+      ],
+      [
+       "niche",
+       "Pierre Vive Morvan Noble 2.0",
+       ""
+      ],
+      [
+       "washbasin",
+       "Pierre Vive Morvan Noble",
+       ""
+      ]
+     ]
+    },
+    {
+     "src": "/_blob/52309d5e9484a07e11cbbe6e31160427",
+     "alt": {
+      "el": "Η πόρτα του Highline ανοίγει από τη λαβή στο άνω προφίλ",
+      "en": "A Highline door opening from the grip on the top edge"
+     }
+    },
+    {
+     "src": "/_blob/16cb2208b10b1a498f6cc2213f13218d",
+     "alt": {
+      "el": "Λεπτομέρεια της λεκάνης του νιπτήρα με μπαταρία τοίχου",
+      "en": "Detail of the basin with a wall-mounted tap"
+     }
+    },
+    {
+     "src": "/_blob/fe1ef251b929c543203746c58cbdedd0",
+     "alt": {
+      "el": "Μετωπική όψη με ανοιχτά ράφια",
+      "en": "Front view with open shelving"
+     }
+    },
+    {
+     "src": "/_blob/523d5fa88784a91b0a645b019dc51330",
+     "alt": {
+      "el": "Διάδρομος μπάνιου με Highline σε Morvan Noble",
+      "en": "Bathroom corridor with Highline in Morvan Noble"
+     }
+    }
+   ],
+   "scope": {
+    "included": [
+     {
+      "el": "Νιπτήρας και έπιπλο σε ενιαίο όγκο",
+      "en": "Washbasin and vanity unit as one volume"
+     },
+     {
+      "el": "Επένδυση από πορσελανάτο",
+      "en": "Porcelain stoneware cladding"
+     },
+     {
+      "el": "Σύστημα ανοίγματος με λαβή στο άνω προφίλ",
+      "en": "Top-edge grip opening system"
+     }
+    ],
+    "shown": [
+     {
+      "el": "Μπαταρία τοίχου",
+      "en": "Wall-mounted tap"
+     },
+     {
+      "el": "Καθρέπτης",
+      "en": "Mirror"
+     },
+     {
+      "el": "Κόγχες τοίχου (Pierre Vive Morvan Noble 2.0)",
+      "en": "Wall niches (Pierre Vive Morvan Noble 2.0)"
+     }
+    ],
+    "separate": []
+   },
+   "downloads": [
+    {
+     "label": {
+      "el": "Kore & More — The Art of Making",
+      "en": "Kore & More — The Art of Making"
+     },
+     "type": "PDF",
+     "size": "9,4 MB",
+     "lang": "IT · EN",
+     "source": "Kronos",
+     "status": "available",
+     "url": "/_blob/9d85f0cbc0efc3983a88e507b27b29d2"
+    },
+    {
+     "label": {
+      "el": "Τεχνικό φύλλο και διαστάσεις",
+      "en": "Technical sheet and dimensions"
+     },
+     "type": "PDF",
+     "size": "—",
+     "lang": "—",
+     "source": "Kronos",
+     "status": "request",
+     "url": ""
+    }
+   ],
+   "unknown": [
+    "Διαστάσεις και διαθέσιμα μήκη",
+    "Συμβατές επιφάνειες πέρα από Morvan Noble",
+    "Χρόνος παράδοσης",
+    "Κωδικοί"
+   ],
+   "sources": [
+    {
+     "label": "Kronos — Kore & More, The Art of Making (2026)",
+     "file": "KoreMore.pdf"
+    }
+   ]
+  },
+  {
+   "id": "backwall",
+   "kind": "model",
+   "name": "Dave Cabinet Backwall",
+   "programme": "Kover Bathroom",
+   "brand": "kronos",
+   "category": "furniture",
+   "type": {
+    "el": "Νιπτήρας με ενσωματωμένη πλάτη",
+    "en": "Washbasin with built-in splashback"
+   },
+   "summary": {
+    "el": "Η πλάτη συνεχίζει από τη λεκάνη στον τοίχο, σε ενιαία επιφάνεια.",
+    "en": "The splashback rises from the basin onto the wall as one continuous surface."
+   },
+   "finishNote": {
+    "el": "Στη φωτογραφία: Pierre Vive Brionne Noble",
+    "en": "Shown in Pierre Vive Brionne Noble"
+   },
+   "image": "/_blob/a4633c7abd333864369c18a0bd6ac45d",
+   "media": "context",
+   "alt": {
+    "el": "Backwall σε Brionne Noble με μπαταρίες τοίχου και φωτιστικό",
+    "en": "Backwall in Brionne Noble with wall taps and a lamp"
+   },
+   "sources": [
+    {
+     "label": "Kronos — Kore & More, The Art of Making (2026)",
+     "file": "KoreMore.pdf"
+    }
+   ]
+  },
+  {
+   "id": "flow",
+   "kind": "model",
+   "name": "Flow",
+   "programme": null,
+   "brand": "kronos",
+   "category": "sanitary",
+   "type": {
+    "el": "Νιπτήρες και ντουζιέρες",
+    "en": "Washbasins and shower trays"
+   },
+   "summary": {
+    "el": "Καμπύλοι όγκοι με τα γραφικά και το χρώμα των συλλογών Kronos.",
+    "en": "Curved volumes carrying the graphics and colour of the Kronos collections."
+   },
+   "finishNote": {
+    "el": "Στα γραφικά των συλλογών Kronos",
+    "en": "In the graphics of Kronos collections"
+   },
+   "image": "/_blob/542062939c1bbeafabd62ba5de7d4969",
+   "media": "context",
+   "alt": {
+    "el": "Στρογγυλοί νιπτήρες Flow με νερά πέτρας",
+    "en": "Round Flow basins with stone veining"
+   },
+   "sources": [
+    {
+     "label": "Kronos — Kore & More, The Art of Making (2026)",
+     "file": "KoreMore.pdf"
+    }
+   ]
+  }
+ ],
+ "kitchen": {
+  "id": "kover-kitchen-outdoor",
+  "kind": "programme",
+  "name": "Kover Kitchen Outdoor",
+  "brand": "kronos",
+  "category": "kitchens",
+  "summary": {
+   "el": "Αρθρωτό σύστημα κουζίνας εξωτερικού χώρου: μονάδες με σκελετό αλουμινίου, εξ ολοκλήρου επενδυμένες με πορσελανάτο.",
+   "en": "A modular outdoor kitchen: aluminium-framed units fully clad in porcelain stoneware."
+  },
+  "integrates": {
+   "el": [
+    "Ψησταριά",
+    "Νεροχύτης",
+    "Πλάκες ψησίματος",
+    "Εστίες",
+    "Αποθηκευτικές μονάδες"
+   ],
+   "en": [
+    "Barbecue",
+    "Sink",
+    "Griddles",
+    "Cooktops",
+    "Storage units"
+   ]
+  },
+  "composition": [
+   {
+    "id": "corner-a",
+    "label": {
+     "el": "Γωνιακή μονάδα",
+     "en": "Corner module"
+    },
+    "width": 1227,
+    "fit": null
+   },
+   {
+    "id": "central",
+    "label": {
+     "el": "Κεντρική μονάδα",
+     "en": "Central module"
+    },
+    "width": 1200,
+    "fit": {
+     "el": "με ψησταριά",
+     "en": "with barbecue"
+    }
+   },
+   {
+    "id": "corner-b",
+    "label": {
+     "el": "Γωνιακή μονάδα",
+     "en": "Corner module"
+    },
+    "width": 1227,
+    "fit": {
+     "el": "με νεροχύτη",
+     "en": "with sink"
+    }
+   }
+  ],
+  "dims": {
+   "height": 880,
+   "depth": 600,
+   "moduleNominal": "120 cm"
+  },
+  "facts": [
+   {
+    "label": {
+     "el": "Μονάδες",
+     "en": "Units"
+    },
+    "value": {
+     "el": "Ονομαστικό πλάτος 120 cm (γωνιακή 1227 mm, κεντρική 1200 mm)",
+     "en": "Nominal width 120 cm (corner 1227 mm, central 1200 mm)"
+    }
+   },
+   {
+    "label": {
+     "el": "Ύψος · βάθος",
+     "en": "Height · depth"
+    },
+    "value": {
+     "el": "880 mm · 600 mm",
+     "en": "880 mm · 600 mm"
+    }
+   },
+   {
+    "label": {
+     "el": "Σκελετός",
+     "en": "Structure"
+    },
+    "value": {
+     "el": "Αλουμίνιο",
+     "en": "Aluminium"
+    }
+   },
+   {
+    "label": {
+     "el": "Επένδυση",
+     "en": "Cladding"
+    },
+    "value": {
+     "el": "Πορσελανάτο Kronos",
+     "en": "Kronos porcelain stoneware"
+    }
+   }
+  ],
+  "shown": [
+   [
+    "kitchenModule",
+    "Pierre Vive Morvan Noble",
+    ""
+   ],
+   [
+    "kitchenWall",
+    "Pierre Vive Morvan Noble",
+    "120×280"
+   ],
+   [
+    "floor",
+    "Pierre Vive Morvan Noble 2.0",
+    "60×120"
+   ]
+  ],
+  "media": {
+   "hero": {
+    "src": "/_blob/96300f19ff380606c4c84622d3c5388b",
+    "alt": {
+     "el": "Κουζίνα εξωτερικού χώρου Kover μπροστά σε φράχτη από θάμνους, με ψησταριά και νεροχύτη",
+     "en": "Kover outdoor kitchen against a hedge, with barbecue and sink"
+    }
+   },
+   "detail": {
+    "src": "/_blob/047805b3f42cdac160109e0225e12153",
+    "alt": {
+     "el": "Λεπτομέρεια: ψησταριά και ανοιχτή αποθηκευτική μονάδα",
+     "en": "Detail: barbecue and an open storage unit"
+    }
+   },
+   "drawing": {
+    "src": "/_blob/41a67d3022bf59355eaacc05fc4ca1f0",
+    "alt": {
+     "el": "Σχέδιο κατασκευαστή: γωνιακή μονάδα 1227 mm, κεντρική μονάδα 1200 mm με ψησταριά, γωνιακή μονάδα 1227 mm με νεροχύτη· ύψος 880 mm, βάθος 600 mm",
+     "en": "Manufacturer drawing: corner module 1227 mm, central module 1200 mm with barbecue, corner module 1227 mm with sink; height 880 mm, depth 600 mm"
+    }
+   }
+  },
+  "sources": [
+   {
+    "label": "Kronos — Kore & More, The Art of Making (2026)",
+    "file": "KoreMore.pdf"
+   }
+  ]
+ },
+ "showrooms": [
+  {
+   "id": "peristeri",
+   "name": {
+    "el": "Περιστέρι",
+    "en": "Peristeri"
+   },
+   "address": {
+    "el": [
+     "Θηβών 196 & Αγ. Βασιλείου",
+     "121 34 Περιστέρι"
+    ],
+    "en": [
+     "196 Thivon Ave & Ag. Vasiliou",
+     "Peristeri, Athens 121 34"
+    ]
+   },
+   "phones": [
+    "210 5772304",
+    "210 5766509"
+   ],
+   "email": "info@afoideli.gr",
+   "hours": [
+    {
+     "el": "Δευτέρα – Παρασκευή",
+     "en": "Monday – Friday",
+     "t": "09:00 – 18:00"
+    },
+    {
+     "el": "Σάββατο",
+     "en": "Saturday",
+     "t": "09:00 – 15:00"
+    }
+   ],
+   "maps": "https://maps.google.com/?q=Thivon+196+Peristeri+12134"
+  },
+  {
+   "id": "kolonaki",
+   "name": {
+    "el": "Κολωνάκι",
+    "en": "Kolonaki"
+   },
+   "address": {
+    "el": [
+     "Κριεζώτου 7",
+     "106 71 Αθήνα"
+    ],
+    "en": [
+     "7 Kriezotou St",
+     "Athens 106 71"
+    ]
+   },
+   "phones": [
+    "210 3627691",
+    "210 3627736"
+   ],
+   "email": "info@afoideli.gr",
+   "hours": [
+    {
+     "el": "Δευτέρα – Παρασκευή",
+     "en": "Monday – Friday",
+     "t": "10:00 – 18:00"
+    },
+    {
+     "el": "Σάββατο",
+     "en": "Saturday",
+     "t": "Κλειστά",
+     "tEn": "Closed"
+    }
+   ],
+   "maps": "https://maps.google.com/?q=Kriezotou+7+Athens+10671"
+  }
+ ],
+ "company": {
+  "el": "Αφοί Δελή Ε.Ε.",
+  "en": "Afoi Deli Co.",
+  "since": 1986,
+  "email": "info@afoideli.gr",
+  "web": "www.afoideli.gr"
+ }
+}

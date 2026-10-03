@@ -1,0 +1,18 @@
+<!-- @dsCard group="Editorial" height=1300 width=1440 subtitle="Image and short text that explain material or application, ending in the products shown" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>EditorialSplit</title></head>
+<body>
+<div id="root" class="ad-page" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo, pv = D.collections[0], ko = D.collections[2];
+  document.getElementById("root").innerHTML =
+    '<div class="ad-wrap" style="padding-top:32px"><p class="ad-demo-title">Default · image left (7 columns), text right (4 columns), bottom-aligned</p>' +
+    T.editorial({ lang: "el", image: pv.media.editorial, eyebrow: pv.editorial.eyebrow, title: pv.editorial.title, body: pv.editorial.body, ratio: "ad-media--3x2", pos: "50% 60%", link: { el: "Δείτε το Loire στη συλλογή", en: "See Loire in the collection" } }) +
+    '<p class="ad-demo-title" style="margin-top:80px">Reverse · English · material in use outdoors</p>' +
+    T.editorial({ lang: "en", reverse: true, image: ko.media.pool, eyebrow: { en: "Kore outdoors" }, title: { en: "Full-body brick at the water’s edge" }, body: { en: "Kore is ideal for outdoor use, pools and wet areas. Its full-body structure makes corners, edges and bespoke pieces simple to make." }, ratio: "ad-media--3x2", pos: "50% 55%" }) +
+    '<div style="height:48px"></div></div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

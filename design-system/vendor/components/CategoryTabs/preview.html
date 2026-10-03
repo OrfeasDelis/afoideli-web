@@ -1,0 +1,20 @@
+<!-- @dsCard group="Navigation" height=460 width=1200 subtitle="Sub-category links in the live catalogue order, Greek labels, scrollable on phones" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>CategoryTabs</title></head>
+<body>
+<div id="root" class="ad-page ad-preview" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl, D = A.demo;
+  var tiles = D.categories[0], san = D.categories[1];
+  var tileItems = [{ id: "all", label: "Όλα" }].concat(tiles.subs.map(function (s) { return { id: s.id, label: s.el }; }));
+  var basins = [{ id: "all", label: "Όλοι οι νιπτήρες" }, { id: "a", label: "Επιτραπέζιοι" }, { id: "b", label: "Κρεμαστοί" }, { id: "c", label: "Ημιένθετοι" }, { id: "d", label: "Υποκαθήμενοι" }, { id: "e", label: "Δαπέδου" }, { id: "f", label: "Διάφοροι" }];
+  document.getElementById("root").innerHTML =
+    '<p class="ad-demo-title">Πλακάκια · desktop: wraps to two lines, current item carries the 2px rule</p>' + T.tabs(tileItems, "all", { label: "Υποκατηγορίες πλακιδίων" }) +
+    '<p class="ad-demo-title" style="margin-top:40px">Νιπτήρες · installation types from the live catalogue (Cielo-style type-first browsing)</p>' + T.tabs(basins, "b", { label: "Τύποι νιπτήρα" }) +
+    '<p class="ad-demo-title" style="margin-top:40px">390px container: one line, horizontal scroll, edge fade signals more</p>' +
+    '<div class="ad-page" style="width:390px;border:1px solid var(--color-border-subtle);padding:0 16px">' + T.tabs(tileItems, "stone", { label: "Υποκατηγορίες πλακιδίων" }) + '</div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

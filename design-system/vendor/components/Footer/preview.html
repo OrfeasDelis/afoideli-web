@@ -1,0 +1,15 @@
+<!-- @dsCard group="Layout" height=1820 width=1440 subtitle="Ink footer: paper logo, products, company, both showrooms, the letterhead's short rule above the URL" -->
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><title>Footer</title></head>
+<body>
+<div id="root" class="ad-page" data-lang="el"></div>
+<script>
+  var A = window.AfoiDeli, T = A.tpl;
+  document.getElementById("root").innerHTML =
+    '<div class="ad-wrap" style="padding-block:24px"><p class="ad-demo-title">Desktop · Greek</p></div>' + T.footer({ lang: "el" }) +
+    '<div class="ad-wrap" style="padding-block:24px"><p class="ad-demo-title">390px · English</p><div class="ad-page" style="width:390px">' + T.footer({ lang: "en" }) + '</div></div>';
+  A.init(document.getElementById("root"));
+</script>
+</body>
+</html>

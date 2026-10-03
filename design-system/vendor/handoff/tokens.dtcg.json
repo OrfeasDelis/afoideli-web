@@ -1,0 +1,876 @@
+{
+  "$description": "AFOI DELI Floor + Bath tokens, DTCG snapshot of tokens.json (2026-10-03). Regenerate when tokens.json changes; tokens.json wins on any difference.",
+  "color": {
+    "base-ink": {
+      "$type": "color",
+      "$value": "#231f20",
+      "$description": "[retained] The brand black. Exact ink of the logo, business card and sketch block (Illustrator K100 = #231F20). Never use pure #000. Base value: reference it through the color-* roles, not directly."
+    },
+    "base-ink-hover": {
+      "$type": "color",
+      "$value": "#3d3839",
+      "$description": "[proposed] Ink lifted one step for hover on ink fills. paper on it = 11.5:1."
+    },
+    "base-paper": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "[retained] Paper white of the stationery. Base value for page and overlay surfaces."
+    },
+    "base-stone-50": {
+      "$type": "color",
+      "$value": "#f7f5f2",
+      "$description": "[proposed] Warm off-white. Base for subtle bands (assist blocks, editorial pauses)."
+    },
+    "base-stone-100": {
+      "$type": "color",
+      "$value": "#efece7",
+      "$description": "[proposed] Warm light stone. Base for sunken frames behind isolated products, swatch grounds, notices."
+    },
+    "base-stone-200": {
+      "$type": "color",
+      "$value": "#e3ded6",
+      "$description": "[proposed] Hairline stone. Base for decorative dividers only (1.3:1, never a control boundary)."
+    },
+    "base-stone-300": {
+      "$type": "color",
+      "$value": "#cfc8bd",
+      "$description": "[proposed] Mid stone. Dot-grid placeholder dots; secondary text on ink (9.8:1)."
+    },
+    "base-stone-400": {
+      "$type": "color",
+      "$value": "#a39b90",
+      "$description": "[proposed] Muted stone. Icons on ink (5.9:1); never text on light grounds (2.75:1)."
+    },
+    "base-stone-500": {
+      "$type": "color",
+      "$value": "#857d72",
+      "$description": "[proposed] Control stone. Input, chip and checkbox borders (4.1:1 on paper, 3.4:1 on stone-100); disabled text."
+    },
+    "base-stone-600": {
+      "$type": "color",
+      "$value": "#6a635a",
+      "$description": "[proposed] Secondary text stone: 5.9:1 on paper, 5.4:1 on stone-50, 5.0:1 on stone-100. Not on stone-200."
+    },
+    "base-stone-700": {
+      "$type": "color",
+      "$value": "#4e4842",
+      "$description": "[proposed] Deep stone for dense technical labels where ink is too heavy (9.0:1 on paper)."
+    },
+    "base-red-700": {
+      "$type": "color",
+      "$value": "#a3301e",
+      "$description": "[proposed] Error red (7.0:1 on paper). Always paired with an icon and words."
+    },
+    "base-red-50": {
+      "$type": "color",
+      "$value": "#fbefec",
+      "$description": "[proposed] Error tint behind error summaries."
+    },
+    "base-teal-700": {
+      "$type": "color",
+      "$value": "#235c78",
+      "$description": "[proposed] Confirmation blue-teal (7.3:1 on paper). Kept off the red-green axis so it never relies on hue against red."
+    },
+    "base-teal-50": {
+      "$type": "color",
+      "$value": "#edf4f5",
+      "$description": "[proposed] Confirmation tint."
+    },
+    "base-scrim": {
+      "$type": "color",
+      "$value": "rgba(35, 31, 32, 0.48)",
+      "$description": "[proposed] Ink at 48% for drawer and dialog scrims."
+    },
+    "color-surface-page": {
+      "$type": "color",
+      "$value": "{color.base-paper}",
+      "$description": "Page background. Default ground for every layout."
+    },
+    "color-surface-subtle": {
+      "$type": "color",
+      "$value": "{color.base-stone-50}",
+      "$description": "Quiet bands: the assist block under listings, editorial pauses, footer of forms."
+    },
+    "color-surface-sunken": {
+      "$type": "color",
+      "$value": "{color.base-stone-100}",
+      "$description": "Frames behind isolated product shots (with multiply blend), swatch grounds, the missing-image placeholder."
+    },
+    "color-surface-inverse": {
+      "$type": "color",
+      "$value": "{color.base-ink}",
+      "$description": "Footer and the rare inverse band. Text on it: color-text-inverse, color-text-inverse-secondary."
+    },
+    "color-surface-overlay": {
+      "$type": "color",
+      "$value": "{color.base-paper}",
+      "$description": "Menus, filter popovers, drawers, the search panel (with shadow-overlay)."
+    },
+    "color-text-primary": {
+      "$type": "color",
+      "$value": "{color.base-ink}",
+      "$description": "Body copy, headings, product names. On surface-page (16.3:1), surface-subtle (15.0:1), surface-sunken (13.8:1)."
+    },
+    "color-text-secondary": {
+      "$type": "color",
+      "$value": "{color.base-stone-600}",
+      "$description": "Brand labels, meta, captions, technical labels. On surface-page (5.9:1), surface-subtle (5.4:1), surface-sunken (5.0:1)."
+    },
+    "color-text-disabled": {
+      "$type": "color",
+      "$value": "{color.base-stone-500}",
+      "$description": "Disabled control labels only (4.1:1 on page). Never for information a visitor needs."
+    },
+    "color-text-inverse": {
+      "$type": "color",
+      "$value": "{color.base-paper}",
+      "$description": "Text on surface-inverse and on action-primary fills (16.3:1)."
+    },
+    "color-text-inverse-secondary": {
+      "$type": "color",
+      "$value": "{color.base-stone-300}",
+      "$description": "Secondary text on surface-inverse (9.8:1)."
+    },
+    "color-text-link": {
+      "$type": "color",
+      "$value": "{color.base-ink}",
+      "$description": "Links are ink and underlined; colour alone never marks a link."
+    },
+    "color-border-subtle": {
+      "$type": "color",
+      "$value": "{color.base-stone-200}",
+      "$description": "Dividers between list rows and sections. Decorative: never the only boundary of a control."
+    },
+    "color-border-control": {
+      "$type": "color",
+      "$value": "{color.base-stone-500}",
+      "$description": "Boundaries of inputs, selects, chips, checkboxes and secondary controls (>= 3:1 on page, subtle and sunken)."
+    },
+    "color-border-strong": {
+      "$type": "color",
+      "$value": "{color.base-ink}",
+      "$description": "Hover and selected outlines, secondary button border, the lead rule."
+    },
+    "color-action-primary": {
+      "$type": "color",
+      "$value": "{color.base-ink}",
+      "$description": "Fill of the primary action (one per view)."
+    },
+    "color-action-primary-hover": {
+      "$type": "color",
+      "$value": "{color.base-ink-hover}",
+      "$description": "Hover fill of the primary action."
+    },
+    "color-on-action-primary": {
+      "$type": "color",
+      "$value": "{color.base-paper}",
+      "$description": "Label and icon on action-primary and its hover (>= 11.5:1)."
+    },
+    "color-selected": {
+      "$type": "color",
+      "$value": "{color.base-ink}",
+      "$description": "Selected chips, active tabs, checked controls."
+    },
+    "color-on-selected": {
+      "$type": "color",
+      "$value": "{color.base-paper}",
+      "$description": "Text and icons on color-selected."
+    },
+    "color-focus-ring": {
+      "$type": "color",
+      "$value": "{color.base-ink}",
+      "$description": "Keyboard focus: 2px solid ring, 2px offset, on every light surface (16:1 against paper)."
+    },
+    "color-focus-ring-inverse": {
+      "$type": "color",
+      "$value": "{color.base-paper}",
+      "$description": "Keyboard focus on surface-inverse and over photography."
+    },
+    "color-feedback-error": {
+      "$type": "color",
+      "$value": "{color.base-red-700}",
+      "$description": "Error text, icons and invalid field borders, on surface-page and feedback-error-subtle (6.2:1)."
+    },
+    "color-feedback-error-subtle": {
+      "$type": "color",
+      "$value": "{color.base-red-50}",
+      "$description": "Background of the error summary."
+    },
+    "color-feedback-success": {
+      "$type": "color",
+      "$value": "{color.base-teal-700}",
+      "$description": "Confirmations (added to list, demo submission received), with a check icon and words. On page (7.3:1) and success-subtle (6.6:1)."
+    },
+    "color-feedback-success-subtle": {
+      "$type": "color",
+      "$value": "{color.base-teal-50}",
+      "$description": "Background of confirmation notices."
+    },
+    "color-feedback-notice-subtle": {
+      "$type": "color",
+      "$value": "{color.base-stone-100}",
+      "$description": "Neutral notices: demo status, unknown availability, documented limitations. Text stays color-text-primary."
+    },
+    "color-scrim": {
+      "$type": "color",
+      "$value": "{color.base-scrim}",
+      "$description": "Behind the mobile navigation drawer and filter sheet."
+    },
+    "color-placeholder-dot": {
+      "$type": "color",
+      "$value": "{color.base-stone-300}",
+      "$description": "Dots of the sketch-block grid used for the missing-image placeholder."
+    },
+    "button-primary-bg": {
+      "$type": "color",
+      "$value": "{color.color-action-primary}",
+      "$description": "Component token: primary button fill."
+    },
+    "button-primary-bg-hover": {
+      "$type": "color",
+      "$value": "{color.color-action-primary-hover}",
+      "$description": "Component token: primary button hover fill."
+    },
+    "button-secondary-border": {
+      "$type": "color",
+      "$value": "{color.color-border-strong}",
+      "$description": "Component token: 1px border of the secondary button."
+    },
+    "input-border": {
+      "$type": "color",
+      "$value": "{color.color-border-control}",
+      "$description": "Component token: text field, select and textarea border."
+    },
+    "input-border-hover": {
+      "$type": "color",
+      "$value": "{color.color-border-strong}",
+      "$description": "Component token: field border on hover."
+    },
+    "input-border-invalid": {
+      "$type": "color",
+      "$value": "{color.color-feedback-error}",
+      "$description": "Component token: field border when aria-invalid is true (plus icon and message)."
+    },
+    "card-media-bg": {
+      "$type": "color",
+      "$value": "{color.color-surface-sunken}",
+      "$description": "Component token: image frame of model cards and galleries while loading or around contained products."
+    },
+    "chip-selected-bg": {
+      "$type": "color",
+      "$value": "{color.color-selected}",
+      "$description": "Component token: active filter chips and selected segmented options."
+    },
+    "header-bg": {
+      "$type": "color",
+      "$value": "{color.color-surface-page}",
+      "$description": "Component token: header bar background."
+    },
+    "footer-bg": {
+      "$type": "color",
+      "$value": "{color.color-surface-inverse}",
+      "$description": "Component token: footer background."
+    }
+  },
+  "fontFamily": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "Manrope",
+        "Helvetica Neue",
+        "Arial",
+        "Noto Sans",
+        "sans-serif"
+      ]
+    }
+  },
+  "typography": {
+    "type-display": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "56px",
+        "lineHeight": "60px",
+        "fontWeight": 300,
+        "letterSpacing": "-0.03em"
+      },
+      "$description": "[proposed] Rare page-level statements (home, editorial openers). Manrope Light echoes the light top line of the logo. Mobile: type-display-sm."
+    },
+    "type-display-sm": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "36px",
+        "lineHeight": "40px",
+        "fontWeight": 300,
+        "letterSpacing": "-0.025em"
+      },
+      "$description": "[proposed] type-display below 600px container width."
+    },
+    "type-h1": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "40px",
+        "lineHeight": "46px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.025em"
+      },
+      "$description": "[proposed] One per page: category, collection or model name. Mobile: type-h1-sm."
+    },
+    "type-h1-sm": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "30px",
+        "lineHeight": "36px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "[proposed] type-h1 below 600px."
+    },
+    "type-h2": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "28px",
+        "lineHeight": "34px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.02em"
+      },
+      "$description": "[proposed] Section headings inside a page. Mobile: type-h2-sm."
+    },
+    "type-h2-sm": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "24px",
+        "lineHeight": "30px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.015em"
+      },
+      "$description": "[proposed] type-h2 below 600px."
+    },
+    "type-h3": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "20px",
+        "lineHeight": "26px",
+        "fontWeight": 500,
+        "letterSpacing": "-0.01em"
+      },
+      "$description": "[proposed] Sub-sections, panel titles, footer column titles."
+    },
+    "type-body-lg": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$description": "[proposed] Collection and model introductions (two sentences at most)."
+    },
+    "type-body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "16px",
+        "lineHeight": "26px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$description": "[proposed] Default running text. Greek needs the 26px line for tonos and descenders."
+    },
+    "type-body-sm": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "14px",
+        "lineHeight": "22px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$description": "[proposed] Dense supporting copy, filter options, legal lines."
+    },
+    "type-collection-name": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "22px",
+        "lineHeight": "28px",
+        "fontWeight": 400,
+        "letterSpacing": "-0.015em"
+      },
+      "$description": "[proposed] Collection card titles. Names are written exactly as the manufacturer writes them."
+    },
+    "type-product-name": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "18px",
+        "lineHeight": "24px",
+        "fontWeight": 500,
+        "letterSpacing": "-0.01em"
+      },
+      "$description": "[proposed] Model card titles and variant names in lists (type.productName)."
+    },
+    "type-brand-label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "13px",
+        "lineHeight": "16px",
+        "fontWeight": 600,
+        "letterSpacing": "0.02em"
+      },
+      "$description": "[proposed] Manufacturer line above a name. Secondary colour; never uppercase-transformed."
+    },
+    "type-fact": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$description": "[proposed] Two or three distinguishing facts on cards, separated by middle dots."
+    },
+    "type-tech-data": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$description": "[proposed] Values in specification tables and format lists. Set font-variant-numeric: tabular-nums (bundle.css .ad-tech)."
+    },
+    "type-tech-label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "13px",
+        "lineHeight": "18px",
+        "fontWeight": 500,
+        "letterSpacing": "0.01em"
+      },
+      "$description": "[proposed] Row labels in specification tables, in color-text-secondary."
+    },
+    "type-nav": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "15px",
+        "lineHeight": "20px",
+        "fontWeight": 500,
+        "letterSpacing": "0"
+      },
+      "$description": "[proposed] Header navigation and mega-menu column titles."
+    },
+    "type-label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "fontWeight": 500,
+        "letterSpacing": "0"
+      },
+      "$description": "[proposed] Field labels, filter buttons, chips, tabs."
+    },
+    "type-button": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "15px",
+        "lineHeight": "20px",
+        "fontWeight": 600,
+        "letterSpacing": "0.005em"
+      },
+      "$description": "[proposed] Button labels. Sentence case, verb first."
+    },
+    "type-caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "13px",
+        "lineHeight": "18px",
+        "fontWeight": 400,
+        "letterSpacing": "0"
+      },
+      "$description": "[proposed] Image captions, helper text, counts."
+    },
+    "type-eyebrow": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamily.sans}",
+        "fontSize": "13px",
+        "lineHeight": "18px",
+        "fontWeight": 500,
+        "letterSpacing": "0.01em"
+      },
+      "$description": "[proposed] Short section tag after the 32px lead rule. Sentence case: never text-transform uppercase (Greek loses its tonos rules)."
+    }
+  },
+  "spacing": {
+    "space-0": {
+      "$value": "0px",
+      "$description": "Reset.",
+      "$type": "dimension"
+    },
+    "space-1": {
+      "$value": "4px",
+      "$description": "Icon-to-label gaps, swatch gaps in cards.",
+      "$type": "dimension"
+    },
+    "space-2": {
+      "$value": "8px",
+      "$description": "Name to facts on cards; chip internal gap.",
+      "$type": "dimension"
+    },
+    "space-3": {
+      "$value": "12px",
+      "$description": "Image to text on cards; label to field.",
+      "$type": "dimension"
+    },
+    "space-4": {
+      "$value": "16px",
+      "$description": "Mobile page margin and gutter; control horizontal padding.",
+      "$type": "dimension"
+    },
+    "space-5": {
+      "$value": "20px",
+      "$description": "Primary button horizontal padding.",
+      "$type": "dimension"
+    },
+    "space-6": {
+      "$value": "24px",
+      "$description": "Desktop gutter; panel padding.",
+      "$type": "dimension"
+    },
+    "space-8": {
+      "$value": "32px",
+      "$description": "Space between filter bar and grid; between grouped specs. Lead rule length.",
+      "$type": "dimension"
+    },
+    "space-10": {
+      "$value": "40px",
+      "$description": "Row gap of catalogue grids on desktop; desktop page margin.",
+      "$type": "dimension"
+    },
+    "space-12": {
+      "$value": "48px",
+      "$description": "Section rhythm on mobile (tight).",
+      "$type": "dimension"
+    },
+    "space-16": {
+      "$value": "64px",
+      "$description": "Section rhythm on mobile; tight sections on desktop.",
+      "$type": "dimension"
+    },
+    "space-20": {
+      "$value": "80px",
+      "$description": "Footer top padding on desktop.",
+      "$type": "dimension"
+    },
+    "space-24": {
+      "$value": "96px",
+      "$description": "Section rhythm on desktop (space.section).",
+      "$type": "dimension"
+    },
+    "space-32": {
+      "$value": "128px",
+      "$description": "Editorial openers only.",
+      "$type": "dimension"
+    },
+    "space-section": {
+      "$value": "96px",
+      "$description": "Semantic: vertical space between page sections on desktop (64px below 600px: space-section-sm).",
+      "$type": "dimension"
+    },
+    "space-section-sm": {
+      "$value": "64px",
+      "$description": "Semantic: section rhythm below 600px container width.",
+      "$type": "dimension"
+    },
+    "space-card-row": {
+      "$value": "40px",
+      "$description": "Semantic: row gap between cards in catalogue grids (32px on mobile).",
+      "$type": "dimension"
+    },
+    "space-card-text": {
+      "$value": "12px",
+      "$description": "Semantic: image to first text line inside a card.",
+      "$type": "dimension"
+    }
+  },
+  "radius": {
+    "radius-none": {
+      "$value": "0px",
+      "$description": "[proposed] Images, cards, swatches, panels, the header: the architecture is square, like the logo's cut terminals.",
+      "$type": "dimension"
+    },
+    "radius-xs": {
+      "$value": "2px",
+      "$description": "[proposed] Buttons, inputs, chips and the focus ring. Softens touch targets without rounding the system.",
+      "$type": "dimension"
+    }
+  },
+  "size": {
+    "size-touch": {
+      "$value": "44px",
+      "$description": "Minimum touch target for every interactive element (WCAG 2.5.8 asks 24px; we keep 44px).",
+      "$type": "dimension"
+    },
+    "size-control": {
+      "$value": "44px",
+      "$description": "Height of buttons, inputs, selects and filter buttons.",
+      "$type": "dimension"
+    },
+    "size-control-lg": {
+      "$value": "52px",
+      "$description": "Height of the large primary action on model and collection pages.",
+      "$type": "dimension"
+    },
+    "size-icon": {
+      "$value": "20px",
+      "$description": "Default icon size, 1.5px stroke.",
+      "$type": "dimension"
+    },
+    "size-icon-sm": {
+      "$value": "16px",
+      "$description": "Icons inside chips and captions.",
+      "$type": "dimension"
+    },
+    "size-swatch-sm": {
+      "$value": "20px",
+      "$description": "Swatch strip on cards (non-interactive).",
+      "$type": "dimension"
+    },
+    "size-swatch": {
+      "$value": "48px",
+      "$description": "Interactive swatches in option groups.",
+      "$type": "dimension"
+    },
+    "size-swatch-lg": {
+      "$value": "64px",
+      "$description": "Colour pickers in the range explorer.",
+      "$type": "dimension"
+    },
+    "size-logo-header": {
+      "$value": "168px",
+      "$description": "Logo width in the desktop header (about 41px tall).",
+      "$type": "dimension"
+    },
+    "size-logo-header-sm": {
+      "$value": "136px",
+      "$description": "Logo width in the mobile header.",
+      "$type": "dimension"
+    },
+    "size-logo-min": {
+      "$value": "128px",
+      "$description": "Smallest digital logo width. Print minimum: 30 mm.",
+      "$type": "dimension"
+    },
+    "size-rule-lead": {
+      "$value": "32px",
+      "$description": "Length of the lead rule before eyebrows.",
+      "$type": "dimension"
+    }
+  },
+  "border": {
+    "border-hairline": {
+      "$value": "1px",
+      "$description": "Dividers, card and table rules.",
+      "$type": "dimension"
+    },
+    "border-control": {
+      "$value": "1px",
+      "$description": "Input, select, chip and secondary-button borders.",
+      "$type": "dimension"
+    },
+    "border-strong": {
+      "$value": "2px",
+      "$description": "Selected outlines, active tab underline, focus ring width.",
+      "$type": "dimension"
+    },
+    "border-rule": {
+      "$value": "2px",
+      "$description": "The lead rule (eyebrows, footer, active navigation). Same proportion as the logo rule at header size.",
+      "$type": "dimension"
+    }
+  },
+  "layout": {
+    "layout-max-width": {
+      "$value": "1440px",
+      "$description": "Outer width of the page container, margins included.",
+      "$type": "dimension"
+    },
+    "layout-margin-lg": {
+      "$value": "40px",
+      "$description": "Page side margin at container width 1024px and above.",
+      "$type": "dimension"
+    },
+    "layout-margin-md": {
+      "$value": "32px",
+      "$description": "Page side margin from 600px to 1023px.",
+      "$type": "dimension"
+    },
+    "layout-margin-sm": {
+      "$value": "16px",
+      "$description": "Page side margin below 600px (the 16px phone gutter).",
+      "$type": "dimension"
+    },
+    "layout-gutter-lg": {
+      "$value": "24px",
+      "$description": "Column gutter at 600px and above.",
+      "$type": "dimension"
+    },
+    "layout-gutter-sm": {
+      "$value": "16px",
+      "$description": "Column gutter below 600px.",
+      "$type": "dimension"
+    },
+    "layout-columns-lg": {
+      "$value": 12,
+      "$description": "Columns at 1024px and above.",
+      "$type": "number"
+    },
+    "layout-columns-md": {
+      "$value": 8,
+      "$description": "Columns from 600px to 1023px.",
+      "$type": "number"
+    },
+    "layout-columns-sm": {
+      "$value": 4,
+      "$description": "Columns below 600px.",
+      "$type": "number"
+    },
+    "layout-bp-md": {
+      "$value": "600px",
+      "$description": "Container breakpoint: tablet layout starts.",
+      "$type": "dimension"
+    },
+    "layout-bp-lg": {
+      "$value": "1024px",
+      "$description": "Container breakpoint: desktop layout starts (three-column catalogue grid).",
+      "$type": "dimension"
+    },
+    "layout-measure": {
+      "$value": "68ch",
+      "$description": "Maximum line length of running text."
+    },
+    "layout-header-height": {
+      "$value": "72px",
+      "$description": "Header bar height at 1024px and above (56px below: layout-header-height-sm).",
+      "$type": "dimension"
+    },
+    "layout-header-height-sm": {
+      "$value": "56px",
+      "$description": "Header bar height below 1024px.",
+      "$type": "dimension"
+    }
+  },
+  "aspect": {
+    "aspect-collection-card": {
+      "$value": "4 / 5",
+      "$description": "Collection cards (contextual or material photography, cover)."
+    },
+    "aspect-model-card": {
+      "$value": "1 / 1",
+      "$description": "Model cards (isolated products contain; context crops cover)."
+    },
+    "aspect-gallery": {
+      "$value": "4 / 5",
+      "$description": "Main image of model galleries."
+    },
+    "aspect-editorial": {
+      "$value": "3 / 2",
+      "$description": "Editorial image and text modules."
+    },
+    "aspect-wide": {
+      "$value": "21 / 9",
+      "$description": "Full-width editorial and composition images at 1024px and above."
+    },
+    "aspect-swatch": {
+      "$value": "1 / 1",
+      "$description": "Material swatches."
+    }
+  },
+  "duration": {
+    "duration-fast": {
+      "$value": "120ms",
+      "$description": "Hover and focus colour changes, chip toggles.",
+      "$type": "duration"
+    },
+    "duration-base": {
+      "$value": "200ms",
+      "$description": "Popovers, accordions, the mega menu.",
+      "$type": "duration"
+    },
+    "duration-slow": {
+      "$value": "320ms",
+      "$description": "Drawers and the filter sheet.",
+      "$type": "duration"
+    }
+  },
+  "easing": {
+    "easing-standard": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.2,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "$description": "Entering and changing (menus open, drawers slide in)."
+    },
+    "easing-exit": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.4,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "$description": "Leaving (menus close, drawers slide out)."
+    }
+  },
+  "zIndex": {
+    "z-header": {
+      "$type": "number",
+      "$value": 100,
+      "$description": "Header bar and its products panel. The header scrolls with the page (not sticky), so it never covers focused content."
+    },
+    "z-popover": {
+      "$type": "number",
+      "$value": 200,
+      "$description": "Filter popovers, mega menu, search panel."
+    },
+    "z-drawer": {
+      "$type": "number",
+      "$value": 300,
+      "$description": "Mobile navigation, filter sheet, shortlist drawer and their scrim."
+    },
+    "z-toast": {
+      "$type": "number",
+      "$value": 400,
+      "$description": "Live confirmations."
+    }
+  },
+  "shadow": {
+    "shadow-none": {
+      "$value": "none",
+      "$description": "Default for cards, images and panels."
+    },
+    "shadow-overlay": {
+      "$value": "0 12px 32px rgba(35, 31, 32, 0.14)",
+      "$description": "[proposed] Menus, filter popovers, the search panel, drawers."
+    }
+  }
+}
