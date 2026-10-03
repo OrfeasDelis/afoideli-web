@@ -1,0 +1,1626 @@
+{
+  "lang": {
+    "class": "interface",
+    "where": "Not shown: the dictionary's own language code",
+    "action": "messages",
+    "note": "Kept as one of the system's keys."
+  },
+  "home": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours: the system's word for the home page",
+    "action": "messages",
+    "note": "The logo carries the home link (SITE_PLAN.md 1.2, section 5)."
+  },
+  "company": {
+    "class": "interface",
+    "where": "header, mobileNav and footer: the company item, and the title of the footer's company column",
+    "action": "messages",
+    "note": "The site's navigation labels are content (Site.navigation, SITE_PLAN.md 1.2 and 2.6); the word stays available to the ported components."
+  },
+  "products": {
+    "class": "interface",
+    "where": "header (the products button), mobileNav, and the footer's products column, title and name",
+    "action": "messages",
+    "note": "The site's navigation labels are content (Site.navigation, SITE_PLAN.md 1.2 and 2.6); the word stays available to the ported components."
+  },
+  "brands": {
+    "class": "interface",
+    "where": "header, mobileNav and footer: a navigation item",
+    "action": "messages",
+    "note": "The site's navigation labels are content (Site.navigation, SITE_PLAN.md 1.2 and 2.6); the word stays available to the ported components."
+  },
+  "moodboard": {
+    "class": "interface",
+    "where": "header, mobileNav and footer: a navigation item",
+    "action": "messages",
+    "note": "The site's navigation labels are content (Site.navigation, SITE_PLAN.md 1.2 and 2.6); the word stays available to the ported components."
+  },
+  "contact": {
+    "class": "interface",
+    "where": "header, mobileNav and footer: a navigation item",
+    "action": "messages",
+    "note": "The site's navigation labels are content (Site.navigation, SITE_PLAN.md 1.2 and 2.6); the word stays available to the ported components."
+  },
+  "search": {
+    "class": "interface",
+    "where": "header search button, searchPanel result list and searchDrawer: name and heading",
+    "action": "messages",
+    "note": ""
+  },
+  "searchLabel": {
+    "class": "interface",
+    "where": "searchPanel: the search field's visually hidden label",
+    "action": "messages",
+    "note": ""
+  },
+  "searchPh": {
+    "class": "fact",
+    "where": "searchPanel: the search field's placeholder",
+    "action": "confirm",
+    "note": "Names demo products and a supplier (Pierre Vive, Kronos) as examples of what the catalogue holds. Kept out of messages until you confirm which names it may show; searchLabel already says what can be searched."
+  },
+  "menu": {
+    "class": "interface",
+    "where": "header: the menu button; mobileNav: the dialog's name",
+    "action": "messages",
+    "note": ""
+  },
+  "close": {
+    "class": "interface",
+    "where": "every drawer: the close button and the scrim",
+    "action": "messages",
+    "note": ""
+  },
+  "mainNav": {
+    "class": "interface",
+    "where": "header: the main navigation's name",
+    "action": "messages",
+    "note": ""
+  },
+  "shortlist": {
+    "class": "interface",
+    "where": "header: the shortlist button; shortlistDrawer: its title and the dialog's name",
+    "action": "messages",
+    "note": ""
+  },
+  "allProducts": {
+    "class": "interface",
+    "where": "megaMenu, mobileNav and footer: the link to every product",
+    "action": "messages",
+    "note": ""
+  },
+  "allBrands": {
+    "class": "interface",
+    "where": "megaMenu: the link to every brand",
+    "action": "messages",
+    "note": ""
+  },
+  "save": {
+    "class": "interface",
+    "where": "saveButton, explorer, infoPanel and composition: the save action",
+    "action": "messages",
+    "note": ""
+  },
+  "saved": {
+    "class": "interface",
+    "where": "save buttons with text: the pressed label",
+    "action": "messages",
+    "note": ""
+  },
+  "removeFrom": {
+    "class": "interface",
+    "where": "saveButton: the pressed label; the shortlist's remove buttons",
+    "action": "messages",
+    "note": ""
+  },
+  "filters": {
+    "class": "interface",
+    "where": "filterBar: the sheet button; filterSheet: its title and the dialog's name",
+    "action": "messages",
+    "note": ""
+  },
+  "clearAll": {
+    "class": "interface",
+    "where": "filterBar, filterSheet and the empty state: clears every filter",
+    "action": "messages",
+    "note": ""
+  },
+  "sort": {
+    "class": "interface",
+    "where": "filterBar: the sort control's label and options",
+    "action": "messages",
+    "note": ""
+  },
+  "sortRec": {
+    "class": "interface",
+    "where": "filterBar: a sort option",
+    "action": "messages",
+    "note": "Recommended is the content's own order (ListQuery sort \"recommended\", SITE_PLAN.md 2.11), never popularity."
+  },
+  "sortAZ": {
+    "class": "interface",
+    "where": "filterBar: a sort option",
+    "action": "messages",
+    "note": ""
+  },
+  "show": {
+    "class": "interface",
+    "where": "filter popover and sheet: the button that shows the results",
+    "action": "messages",
+    "note": ""
+  },
+  "apply": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours",
+    "action": "messages",
+    "note": ""
+  },
+  "reset": {
+    "class": "interface",
+    "where": "filter popover: clears one facet",
+    "action": "messages",
+    "note": ""
+  },
+  "removeFilter": {
+    "class": "interface",
+    "where": "filter chips (filter behaviour): the remove button's name",
+    "action": "messages",
+    "note": ""
+  },
+  "collections": {
+    "class": "interface",
+    "where": "result count (filter behaviour): the plural unit",
+    "action": "messages",
+    "note": ""
+  },
+  "collection1": {
+    "class": "interface",
+    "where": "result count (filter behaviour): the singular unit",
+    "action": "messages",
+    "note": ""
+  },
+  "models": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours: the unit of a model count",
+    "action": "messages",
+    "note": ""
+  },
+  "emptyTitle": {
+    "class": "interface",
+    "where": "the empty state of a filtered listing: its title",
+    "action": "messages",
+    "note": ""
+  },
+  "emptyBody": {
+    "class": "fact",
+    "where": "the empty state of a filtered listing: its text",
+    "action": "confirm",
+    "note": "«οι σύμβουλοί μας μπορούν να προτείνουν εναλλακτικές από όλη τη γκάμα» / \"our advisers can suggest alternatives from the whole range\" claims a service and the breadth of the range. Kept out of messages until you confirm it; the empty state keeps its title and the clear-filters button."
+  },
+  "colours": {
+    "class": "interface",
+    "where": "swatchStrip: the strip's name",
+    "action": "messages",
+    "note": ""
+  },
+  "colour": {
+    "class": "interface",
+    "where": "swatchGroup: the default legend; explorer: the colour legend",
+    "action": "messages",
+    "note": ""
+  },
+  "surface": {
+    "class": "interface",
+    "where": "explorer: the surface legend and control",
+    "action": "messages",
+    "note": ""
+  },
+  "format": {
+    "class": "interface",
+    "where": "formatMatrix: the size column's heading",
+    "action": "messages",
+    "note": ""
+  },
+  "thickness": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours",
+    "action": "messages",
+    "note": ""
+  },
+  "code": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours",
+    "action": "messages",
+    "note": ""
+  },
+  "requestSamples": {
+    "class": "interface",
+    "where": "explorer and the proof pages: the samples action",
+    "action": "messages",
+    "note": "The sample action's wording (SITE_PLAN.md section 5)."
+  },
+  "askAbout": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours; infoPanel writes its own action with the model's name (template:infoPanel:askAbout)",
+    "action": "messages",
+    "note": ""
+  },
+  "visit": {
+    "class": "interface",
+    "where": "infoPanel and assist: the showroom-visit action",
+    "action": "messages",
+    "note": ""
+  },
+  "discussProject": {
+    "class": "interface",
+    "where": "composition: the project action",
+    "action": "messages",
+    "note": ""
+  },
+  "download": {
+    "class": "interface",
+    "where": "downloads: the action for a hosted file",
+    "action": "messages",
+    "note": ""
+  },
+  "request": {
+    "class": "interface",
+    "where": "downloads: the action for a file sent on request",
+    "action": "messages",
+    "note": ""
+  },
+  "onRequest": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours: the label of an option the source is silent about",
+    "action": "messages",
+    "note": "CLAUDE.md content rules: an unknown option reads «Κατόπιν ερωτήματος»."
+  },
+  "shownIn": {
+    "class": "interface",
+    "where": "shown: the title of the «Στη φωτογραφία» list",
+    "action": "messages",
+    "note": ""
+  },
+  "back": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours",
+    "action": "messages",
+    "note": ""
+  },
+  "prev": {
+    "class": "interface",
+    "where": "gallery: the previous-image button",
+    "action": "messages",
+    "note": ""
+  },
+  "next": {
+    "class": "interface",
+    "where": "gallery: the next-image button",
+    "action": "messages",
+    "note": ""
+  },
+  "of": {
+    "class": "interface",
+    "where": "gallery: the «από» of «Εικόνα 1 από 5», on the thumbnails and in announcements",
+    "action": "messages",
+    "note": "template:gallery:imageLabel holds the whole phrase for the port."
+  },
+  "imagePending": {
+    "class": "interface",
+    "where": "media, collectionCard and modelCard: the label of a missing image",
+    "action": "messages",
+    "note": "The system's label (CLAUDE.md, Imagery). tpl.media falls back to the Greek label when it is given none; the port passes the page language's."
+  },
+  "included": {
+    "class": "interface",
+    "where": "scope: a group's title",
+    "action": "messages",
+    "note": ""
+  },
+  "shownNot": {
+    "class": "interface",
+    "where": "scope: a group's title",
+    "action": "messages",
+    "note": ""
+  },
+  "separate": {
+    "class": "interface",
+    "where": "scope: a group's title",
+    "action": "messages",
+    "note": ""
+  },
+  "availability": {
+    "class": "fact",
+    "where": "infoPanel: the availability notice",
+    "action": "confirm",
+    "note": "The system's value, «Η διαθεσιμότητα και ο χρόνος παράδοσης επιβεβαιώνονται με το αίτημά σας.» / \"Availability and lead time are confirmed with your enquiry.\", also promises the lead time, which the brand book's wording does not (design-system README, Voice and content; CLAUDE.md content rules). It is not shown until you confirm it. Messages hold the brand book's wording under the same key, ending with a full stop as the system's sentence does; the system has no English for that sentence, so the English translates it.",
+    "replacement": {
+      "el": "Η διαθεσιμότητα επιβεβαιώνεται με το αίτημά σας.",
+      "en": "Availability is confirmed with your request."
+    }
+  },
+  "addedToast": {
+    "class": "interface",
+    "where": "the toast after saving (save behaviour)",
+    "action": "messages",
+    "note": ""
+  },
+  "removedToast": {
+    "class": "interface",
+    "where": "the toast after removing (save behaviour)",
+    "action": "messages",
+    "note": ""
+  },
+  "viewList": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours",
+    "action": "messages",
+    "note": ""
+  },
+  "listEmpty": {
+    "class": "interface",
+    "where": "the empty shortlist (shortlist behaviour)",
+    "action": "messages",
+    "note": ""
+  },
+  "sendList": {
+    "class": "interface",
+    "where": "shortlistDrawer: the primary action",
+    "action": "messages",
+    "note": ""
+  },
+  "grip": {
+    "class": "fact",
+    "where": "formatRows and formatMatrix: the badge on a supplier's anti-slip rows",
+    "action": "content",
+    "note": "«Grip» is one supplier's name for its anti-slip version; a badge and its meaning come from the record's formatLegend (SITE_PLAN.md 2.2, M-6, M-12)."
+  },
+  "outdoor2": {
+    "class": "fact",
+    "where": "Not read by the bundle's templates or behaviours: what the «2.0» badge means",
+    "action": "content",
+    "note": "Says that «2.0» means 20 mm for outdoor use, one supplier's product line. The record's formatLegend holds a badge's meaning (SITE_PLAN.md 2.2)."
+  },
+  "roles.wall": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.floor": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.floorIn": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.floorOut": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.washbasin": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.niche": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.bench": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.poolEdge": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.kitchenModule": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.kitchenWall": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.table": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "roles.unit": {
+    "class": "interface",
+    "where": "shown: the role of a product in a photograph",
+    "action": "messages",
+    "note": ""
+  },
+  "apps.floor": {
+    "class": "interface",
+    "where": "facetConfig: the use facet's options (filterBar)",
+    "action": "messages",
+    "note": "The vocabulary of Collection.applications (SITE_PLAN.md 2.4)."
+  },
+  "apps.wall": {
+    "class": "interface",
+    "where": "facetConfig: the use facet's options (filterBar)",
+    "action": "messages",
+    "note": "The vocabulary of Collection.applications (SITE_PLAN.md 2.4)."
+  },
+  "apps.outdoor": {
+    "class": "interface",
+    "where": "facetConfig: the use facet's options (filterBar)",
+    "action": "messages",
+    "note": "The vocabulary of Collection.applications (SITE_PLAN.md 2.4)."
+  },
+  "apps.pool": {
+    "class": "interface",
+    "where": "facetConfig: the use facet's options (filterBar)",
+    "action": "messages",
+    "note": "The vocabulary of Collection.applications (SITE_PLAN.md 2.4)."
+  },
+  "apps.worktop": {
+    "class": "interface",
+    "where": "facetConfig: the use facet's options (filterBar)",
+    "action": "messages",
+    "note": "The vocabulary of Collection.applications (SITE_PLAN.md 2.4)."
+  },
+  "looks.stone": {
+    "class": "interface",
+    "where": "facetConfig: the look facet's options; searchIndex",
+    "action": "messages",
+    "note": "The site's schema has no look field (SITE_PLAN.md 2.4); nothing renders these in this iteration."
+  },
+  "looks.terracotta": {
+    "class": "interface",
+    "where": "facetConfig: the look facet's options; searchIndex",
+    "action": "messages",
+    "note": "The site's schema has no look field (SITE_PLAN.md 2.4); nothing renders these in this iteration."
+  },
+  "groups.slab": {
+    "class": "interface",
+    "where": "facetConfig: the format facet's options",
+    "action": "messages",
+    "note": "The vocabulary of Collection.formatGroups (SITE_PLAN.md 2.4)."
+  },
+  "groups.tile": {
+    "class": "interface",
+    "where": "facetConfig: the format facet's options",
+    "action": "messages",
+    "note": "The vocabulary of Collection.formatGroups (SITE_PLAN.md 2.4)."
+  },
+  "groups.small": {
+    "class": "interface",
+    "where": "facetConfig: the format facet's options",
+    "action": "messages",
+    "note": "The vocabulary of Collection.formatGroups (SITE_PLAN.md 2.4)."
+  },
+  "groups.brick": {
+    "class": "interface",
+    "where": "facetConfig: the format facet's options",
+    "action": "messages",
+    "note": "The vocabulary of Collection.formatGroups (SITE_PLAN.md 2.4)."
+  },
+  "facets.brand": {
+    "class": "interface",
+    "where": "facetConfig: the facets' names (filterBar)",
+    "action": "messages",
+    "note": ""
+  },
+  "facets.look": {
+    "class": "interface",
+    "where": "facetConfig: the facets' names (filterBar)",
+    "action": "messages",
+    "note": ""
+  },
+  "facets.app": {
+    "class": "interface",
+    "where": "facetConfig: the facets' names (filterBar)",
+    "action": "messages",
+    "note": ""
+  },
+  "facets.thk": {
+    "class": "interface",
+    "where": "facetConfig: the facets' names (filterBar)",
+    "action": "messages",
+    "note": ""
+  },
+  "facets.group": {
+    "class": "interface",
+    "where": "facetConfig: the facets' names (filterBar)",
+    "action": "messages",
+    "note": ""
+  },
+  "privacy": {
+    "class": "interface",
+    "where": "footer: the bottom line; enquiryForm: the consent line's link",
+    "action": "messages",
+    "note": "No privacy page exists in this iteration, so its links are left out (SITE_PLAN.md 3.6 item 4)."
+  },
+  "cookies": {
+    "class": "interface",
+    "where": "footer: the bottom line",
+    "action": "messages",
+    "note": "No cookies page exists in this iteration, so its link is left out (SITE_PLAN.md 3.6 item 4)."
+  },
+  "rights": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours",
+    "action": "messages",
+    "note": ""
+  },
+  "showrooms": {
+    "class": "interface",
+    "where": "footer: the showrooms column's title",
+    "action": "messages",
+    "note": ""
+  },
+  "directions": {
+    "class": "interface",
+    "where": "showroomCard: the map link",
+    "action": "messages",
+    "note": ""
+  },
+  "hours": {
+    "class": "interface",
+    "where": "showroomCard: the opening hours' name",
+    "action": "messages",
+    "note": ""
+  },
+  "book": {
+    "class": "interface",
+    "where": "showroomCard: the booking action",
+    "action": "messages",
+    "note": ""
+  },
+  "social": {
+    "class": "interface",
+    "where": "Not read by the bundle's templates or behaviours",
+    "action": "messages",
+    "note": "No social links in this iteration (SITE_PLAN.md 1.2)."
+  },
+  "assistTitle": {
+    "class": "interface",
+    "where": "assist: the block's heading",
+    "action": "content",
+    "note": "SITE_PLAN.md moves the assist block, heading and text, into content (Site.assist, 2.6 and 3.3), so the heading is not in messages either."
+  },
+  "assistBody": {
+    "class": "fact",
+    "where": "assist: the block's text",
+    "action": "content",
+    "note": "Claims «περισσότερους από 70 Ευρωπαίους κατασκευαστές» / \"more than 70 European manufacturers\", which no source supports, and what the showrooms show. Moved to content: Site.assist.body (SITE_PLAN.md 3.3); the seed holds [PLACEHOLDER] (2.10)."
+  },
+  "template:swatch:unavailable": {
+    "class": "interface",
+    "where": "swatch: the note under an option the source marks unavailable, when it has no note of its own",
+    "action": "messages",
+    "note": "The label of the unavailable state (CLAUDE.md content rules: three option states).",
+    "text": {
+      "el": "Μη διαθέσιμο",
+      "en": "Not available"
+    }
+  },
+  "template:swatchGroup:showAll": {
+    "class": "interface",
+    "where": "swatchGroup: the button that shows the options beyond the first few",
+    "action": "messages",
+    "note": "The system writes «Εμφάνιση όλων » and the number of options in brackets.",
+    "text": {
+      "el": "Εμφάνιση όλων ({count})",
+      "en": "Show all ({count})"
+    }
+  },
+  "template:pageNav:label": {
+    "class": "interface",
+    "where": "pageNav: the index's name and its visible label",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Σε αυτή τη σελίδα",
+      "en": "On this page"
+    }
+  },
+  "template:tabs:defaultLabel": {
+    "class": "interface",
+    "where": "tabs: the tab list's name when it is given none",
+    "action": "messages",
+    "note": "The system writes the Greek default on English pages too; messages add the English.",
+    "text": {
+      "el": "Υποκατηγορίες",
+      "en": "Υποκατηγορίες"
+    },
+    "replacement": {
+      "el": "Υποκατηγορίες",
+      "en": "Subcategories"
+    }
+  },
+  "template:header:skipLink": {
+    "class": "interface",
+    "where": "header: the skip link",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Μετάβαση στο περιεχόμενο",
+      "en": "Skip to content"
+    }
+  },
+  "template:header:logoLabel": {
+    "class": "interface",
+    "where": "header: the name of the logo link",
+    "action": "messages",
+    "note": "The text of the supplied lockup, then the home page. It names the artwork, not the company record (Site.company).",
+    "text": {
+      "el": "αφοι Δελη floor+bath, αρχική",
+      "en": "afoi Deli floor+bath, home"
+    }
+  },
+  "template:header:langNameEl": {
+    "class": "interface",
+    "where": "header, mobileNav and footer: the name of the EL link",
+    "action": "messages",
+    "note": "Each language is named in itself, on both pages (CLAUDE.md, Accessibility).",
+    "text": {
+      "el": "Ελληνικά",
+      "en": "Ελληνικά"
+    }
+  },
+  "template:header:langNameEn": {
+    "class": "interface",
+    "where": "header, mobileNav and footer: the name of the EN link",
+    "action": "messages",
+    "note": "Each language is named in itself, on both pages.",
+    "text": {
+      "el": "English",
+      "en": "English"
+    }
+  },
+  "template:header:langCodeEl": {
+    "class": "interface",
+    "where": "header, mobileNav and footer: the EL link's text",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "EL",
+      "en": "EL"
+    }
+  },
+  "template:header:langCodeEn": {
+    "class": "interface",
+    "where": "header, mobileNav and footer: the EN link's text",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "EN",
+      "en": "EN"
+    }
+  },
+  "template:searchPanel:clear": {
+    "class": "interface",
+    "where": "searchPanel: the clear button's name",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Καθαρισμός αναζήτησης",
+      "en": "Clear search"
+    }
+  },
+  "template:searchPanel:hint": {
+    "class": "fact",
+    "where": "searchPanel behaviour (bindSearch): the hint while the query is empty",
+    "action": "confirm",
+    "note": "Names demo products and a supplier as examples, as searchPh does. Kept out of messages until you confirm which names it may show.",
+    "text": {
+      "el": "Δοκιμάστε συλλογή, brand ή είδος: Pierre Vive, Kronos, νιπτήρας.",
+      "en": "Try a collection, a brand or a product type: Pierre Vive, Kronos, washbasin."
+    }
+  },
+  "template:searchPanel:noResults": {
+    "class": "interface",
+    "where": "searchPanel behaviour: the first line when nothing matches, in bold",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Κανένα αποτέλεσμα για «{query}».",
+      "en": "No results for «{query}»."
+    }
+  },
+  "template:searchPanel:noResultsHelp": {
+    "class": "interface",
+    "where": "searchPanel behaviour: the second line when nothing matches",
+    "action": "messages",
+    "note": "<link> marks the link to the enquiry. The site's search covers brands, collections and products, not categories (SITE_PLAN.md 2.11, getSearchIndex), so «ή κατηγορία» names a result the site does not offer: for step 1.9.",
+    "text": {
+      "el": "Ελέγξτε την ορθογραφία ή αναζητήστε brand ή κατηγορία. Ή <link>ρωτήστε έναν σύμβουλο</link>.",
+      "en": "Check the spelling or search by brand or category. Or <link>ask an adviser</link>."
+    }
+  },
+  "template:searchPanel:statusNone": {
+    "class": "interface",
+    "where": "searchPanel behaviour: the announcement when nothing matches",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Κανένα αποτέλεσμα",
+      "en": "No results"
+    }
+  },
+  "template:searchPanel:statusCount": {
+    "class": "interface",
+    "where": "searchPanel behaviour: the announcement of the result count",
+    "action": "messages",
+    "note": "The system has no singular, so one result reads «1 αποτελέσματα»: for step 1.9.",
+    "text": {
+      "el": "{count} αποτελέσματα",
+      "en": "{count} results"
+    }
+  },
+  "template:searchPanel:groupCollections": {
+    "class": "interface",
+    "where": "searchIndex: a result group's title",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Συλλογές",
+      "en": "Collections"
+    }
+  },
+  "template:searchPanel:groupModels": {
+    "class": "interface",
+    "where": "searchIndex: a result group's title",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Μοντέλα και διακοσμητικά",
+      "en": "Models and decors"
+    }
+  },
+  "template:searchPanel:groupKitchens": {
+    "class": "interface",
+    "where": "searchIndex: a result group's title",
+    "action": "messages",
+    "note": "Kitchen pages are deferred (SITE_PLAN.md section 6).",
+    "text": {
+      "el": "Κουζίνες",
+      "en": "Kitchens"
+    }
+  },
+  "template:searchPanel:groupCategories": {
+    "class": "interface",
+    "where": "searchIndex: a result group's title",
+    "action": "messages",
+    "note": "No category pages in this iteration (SITE_PLAN.md section 6).",
+    "text": {
+      "el": "Κατηγορίες",
+      "en": "Categories"
+    }
+  },
+  "template:searchPanel:metaCategory": {
+    "class": "interface",
+    "where": "searchIndex: the line under a category result",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Κατηγορία",
+      "en": "Category"
+    }
+  },
+  "template:searchPanel:groupBrands": {
+    "class": "interface",
+    "where": "searchIndex: a result group's title",
+    "action": "messages",
+    "note": "The system writes it in English in both languages, as the navigation item.",
+    "text": {
+      "el": "Brands",
+      "en": "Brands"
+    }
+  },
+  "template:searchPanel:metaBrand": {
+    "class": "interface",
+    "where": "searchIndex: the line under a brand result",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Brand",
+      "en": "Brand"
+    }
+  },
+  "template:searchPanel:kitchenBrand": {
+    "class": "fact",
+    "where": "searchIndex: the brand on the kitchen result's line",
+    "action": "content",
+    "note": "Names the kitchen programme's supplier in code; the site's search index takes each record's brand (getSearchIndex, SITE_PLAN.md 2.11).",
+    "text": {
+      "el": "Kronos",
+      "en": "Kronos"
+    }
+  },
+  "template:filterBar:brandKronos": {
+    "class": "fact",
+    "where": "facetConfig: an option of the brand facet",
+    "action": "content",
+    "note": "facetConfig lists the demo listing's brands, and its thicknesses from 6 to 20 mm, in code; the site builds facet options from the records in the listing (CLAUDE.md content rules, filters).",
+    "text": {
+      "el": "Kronos",
+      "en": "Kronos"
+    }
+  },
+  "template:filterBar:brandFlorim": {
+    "class": "fact",
+    "where": "facetConfig: an option of the brand facet",
+    "action": "content",
+    "note": "As template:filterBar:brandKronos.",
+    "text": {
+      "el": "Florim",
+      "en": "Florim"
+    }
+  },
+  "template:explorer:closeUpAlt": {
+    "class": "interface",
+    "where": "explorer and its behaviour: the alternative text of the material close-up",
+    "action": "messages",
+    "note": "{name} is the collection, colour and surface, as the system writes them.",
+    "text": {
+      "el": "{name}, κοντινό υλικού",
+      "en": "{name}, material close-up"
+    }
+  },
+  "template:explorer:availableSizes": {
+    "class": "interface",
+    "where": "explorer: the size list's label",
+    "action": "messages",
+    "note": "The sizes the supplier's code tables list for the chosen colour and surface.",
+    "text": {
+      "el": "Διαθέσιμα μεγέθη",
+      "en": "Available sizes"
+    }
+  },
+  "template:explorer:legend": {
+    "class": "fact",
+    "where": "explorer: the legend under the size list",
+    "action": "content",
+    "note": "What one supplier's badges mean, and where its codes come from. The record's formatLegend holds the meanings and its sources the catalogue (SITE_PLAN.md M-6, 2.2).",
+    "text": {
+      "el": "Grip: αντιολισθηρή εκδοχή. 2.0: 20 mm για εξωτερικούς χώρους. Κωδικοί: κατάλογος κατασκευαστή.",
+      "en": "Grip: textured anti-slip version. 2.0: 20 mm for outdoor use. Codes: supplier catalogue."
+    }
+  },
+  "template:formatMatrix:regionLabel": {
+    "class": "interface",
+    "where": "formatMatrix: the scrolling region's name",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Μεγέθη ανά επιφάνεια",
+      "en": "Sizes by surface"
+    }
+  },
+  "template:formatMatrix:caption": {
+    "class": "interface",
+    "where": "formatMatrix: the table's caption, for assistive technology",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Μεγέθη και πάχη ανά επιφάνεια",
+      "en": "Sizes and thicknesses by surface"
+    }
+  },
+  "template:formatMatrix:notOffered": {
+    "class": "interface",
+    "where": "formatMatrix: an empty cell, for assistive technology, and its legend item",
+    "action": "messages",
+    "note": "The label of the unavailable state, for a combination the source says does not exist; where the source is silent the site shows «Κατόπιν ερωτήματος» (CLAUDE.md content rules).",
+    "text": {
+      "el": "δεν διατίθεται",
+      "en": "not offered"
+    }
+  },
+  "template:formatMatrix:legendThickness": {
+    "class": "fact",
+    "where": "formatMatrix: the legend item of a thickness badge",
+    "action": "content",
+    "note": "A badge's meaning, with Pierre Vive's 9 mm as the example. The record's formatLegend holds it (SITE_PLAN.md 2.7 item 17).",
+    "text": {
+      "el": "9 mm διαθέσιμο πάχος",
+      "en": "9 mm thickness offered"
+    }
+  },
+  "template:formatMatrix:legendGrip": {
+    "class": "fact",
+    "where": "formatMatrix: the legend item of the Grip badge",
+    "action": "content",
+    "note": "What the supplier's «Grip» means. The record's formatLegend holds it.",
+    "text": {
+      "el": "αντιολισθηρή εκδοχή",
+      "en": "anti-slip version"
+    }
+  },
+  "template:formatMatrix:legendAllColours": {
+    "class": "fact",
+    "where": "formatMatrix: the legend's last item",
+    "action": "content",
+    "note": "A claim about one collection's combinations: content, with its source (the record's formatLegend).",
+    "text": {
+      "el": "Κάθε μέγεθος διατίθεται και στα τέσσερα χρώματα (πίνακες κωδικών κατασκευαστή).",
+      "en": "Every size is offered in all four colours (supplier code tables)."
+    }
+  },
+  "template:techTable:regionLabel": {
+    "class": "interface",
+    "where": "techTable: the scrolling region's name",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Τεχνικά χαρακτηριστικά",
+      "en": "Technical data"
+    }
+  },
+  "template:techTable:property": {
+    "class": "interface",
+    "where": "techTable: the first column's heading",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Ιδιότητα",
+      "en": "Property"
+    }
+  },
+  "template:techTable:source": {
+    "class": "interface",
+    "where": "techTable: the source line under the table",
+    "action": "messages",
+    "note": "The label only: the source itself is content (TechTable.source, SITE_PLAN.md 2.2).",
+    "text": {
+      "el": "Πηγή: {source}",
+      "en": "Source: {source}"
+    }
+  },
+  "template:downloads:sentOnRequest": {
+    "class": "fact",
+    "where": "downloads: the line under a file sent on request",
+    "action": "confirm",
+    "note": "Promises that the business sends the document. Kept out of messages until you confirm it; the «Αίτημα» button already offers the request.",
+    "text": {
+      "el": "αποστέλλεται κατόπιν αιτήματος",
+      "en": "sent on request"
+    }
+  },
+  "template:gallery:roleDescription": {
+    "class": "interface",
+    "where": "gallery: its role description",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "συλλογή εικόνων",
+      "en": "gallery"
+    }
+  },
+  "template:gallery:imageLabel": {
+    "class": "interface",
+    "where": "gallery: each thumbnail's name; the gallery behaviour announces the same",
+    "action": "messages",
+    "note": "The system builds it from «Εικόνα », the dictionary's «από» and the image's alternative text.",
+    "text": {
+      "el": "Εικόνα {index} από {total}: {alt}",
+      "en": "Image {index} of {total}: {alt}"
+    }
+  },
+  "template:infoPanel:finishLegend": {
+    "class": "fact",
+    "where": "infoPanel: the legend of the model's finish group",
+    "action": "content",
+    "note": "Says what one model's options are (Highline's porcelain claddings), written into the template for every model. What a product's options are is its record's content; the finish group's own interface word is one the system's dictionary lacks (SITE_PLAN.md 3.6 item 8).",
+    "text": {
+      "el": "Επένδυση",
+      "en": "Cladding"
+    }
+  },
+  "template:infoPanel:askAbout": {
+    "class": "interface",
+    "where": "infoPanel: the primary action, with the model's name",
+    "action": "messages",
+    "note": "The system writes the model's name without «Dave Cabinet », a shortening for its demo model. The action section 5 gives a product without samples.",
+    "text": {
+      "el": "Ζητήστε πληροφορίες για {name}",
+      "en": "Ask about {name}"
+    }
+  },
+  "template:modulesSvg:label": {
+    "class": "interface",
+    "where": "modulesSvg: the drawing's name",
+    "action": "messages",
+    "note": "{modules} lists each unit's label, fitting and width in mm, as the system writes them.",
+    "text": {
+      "el": "Σύνθεση: {modules}; ύψος {height} mm",
+      "en": "Composition shown: {modules}; height {height} mm"
+    }
+  },
+  "template:composition:selection": {
+    "class": "interface",
+    "where": "composition: the line of the saved selection (data-ad-save), shown in the shortlist",
+    "action": "messages",
+    "note": "The system writes the number 3; the port counts the composition's units.",
+    "text": {
+      "el": "Σύνθεση {count} μονάδων",
+      "en": "Composition: {count} units"
+    }
+  },
+  "template:composition:eyebrow": {
+    "class": "interface",
+    "where": "composition: the section tag",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Πρόγραμμα κουζίνας · σύνθεση",
+      "en": "Kitchen programme · composition"
+    }
+  },
+  "template:composition:integrates": {
+    "class": "interface",
+    "where": "composition: the label of the appliance list",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Ενσωματώνει",
+      "en": "Can integrate"
+    }
+  },
+  "template:composition:inPhotograph": {
+    "class": "interface",
+    "where": "composition: the label above the drawing",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Η σύνθεση της φωτογραφίας",
+      "en": "Composition in the photograph"
+    }
+  },
+  "template:composition:frontView": {
+    "class": "interface",
+    "where": "composition: the drawing region's name",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Πρόσοψη της σύνθεσης",
+      "en": "Front view of the composition"
+    }
+  },
+  "template:composition:drawingNote": {
+    "class": "fact",
+    "where": "composition: the caption under the drawing",
+    "action": "content",
+    "note": "States where the drawing comes from and the units' depth, 600 mm, written into the template: content, from the record's dimensions and the image's caption. Kitchen pages are deferred (SITE_PLAN.md section 6).",
+    "text": {
+      "el": "Σχηματική πρόσοψη από το σχέδιο του κατασκευαστή. Άθροισμα πλατών {total} mm (υπολογισμός). Βάθος 600 mm.",
+      "en": "Schematic front view after the manufacturer's drawing. Sum of unit widths {total} mm (calculated). Depth 600 mm."
+    }
+  },
+  "template:composition:drawingCredit": {
+    "class": "fact",
+    "where": "composition: the caption of the manufacturer's drawing",
+    "action": "content",
+    "note": "Credits a supplier for an image: an image's caption is content (ImageRef.caption, SITE_PLAN.md 2.2).",
+    "text": {
+      "el": "Σχέδιο κατασκευαστή (Kronos).",
+      "en": "Manufacturer drawing (Kronos)."
+    }
+  },
+  "template:enquiryForm:typeInfo": {
+    "class": "interface",
+    "where": "enquiryForm: a request type",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Πληροφορίες",
+      "en": "Information"
+    }
+  },
+  "template:enquiryForm:typeInfoDesc": {
+    "class": "interface",
+    "where": "enquiryForm: a request type's description",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Για προϊόντα και διαθεσιμότητα",
+      "en": "About products and availability"
+    }
+  },
+  "template:enquiryForm:typeSamples": {
+    "class": "interface",
+    "where": "enquiryForm: a request type",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Δείγματα",
+      "en": "Samples"
+    }
+  },
+  "template:enquiryForm:typeSamplesDesc": {
+    "class": "interface",
+    "where": "enquiryForm: a request type's description",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Δείγματα πλακιδίων και υλικών",
+      "en": "Tile and material samples"
+    }
+  },
+  "template:enquiryForm:typeProject": {
+    "class": "interface",
+    "where": "enquiryForm: a request type",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Μελέτη έργου",
+      "en": "Project"
+    }
+  },
+  "template:enquiryForm:typeProjectDesc": {
+    "class": "interface",
+    "where": "enquiryForm: a request type's description",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Επιλογές για ολόκληρο έργο",
+      "en": "Selections for a whole project"
+    }
+  },
+  "template:enquiryForm:typeShowroom": {
+    "class": "interface",
+    "where": "enquiryForm: a request type",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Ραντεβού showroom",
+      "en": "Showroom visit"
+    }
+  },
+  "template:enquiryForm:typeShowroomDesc": {
+    "class": "interface",
+    "where": "enquiryForm: a request type's description",
+    "action": "messages",
+    "note": "Names what the visitor asks for; the business describes its work as advising clients (design-system 40-live-site-audit.md).",
+    "text": {
+      "el": "Συνάντηση με σύμβουλο",
+      "en": "A time with an adviser"
+    }
+  },
+  "template:enquiryForm:roleHomeowner": {
+    "class": "interface",
+    "where": "enquiryForm: an option of «Είστε»",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Ιδιώτης",
+      "en": "Homeowner"
+    }
+  },
+  "template:enquiryForm:roleDesigner": {
+    "class": "interface",
+    "where": "enquiryForm: an option of «Είστε»",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Αρχιτέκτονας ή διακοσμητής",
+      "en": "Architect or interior designer"
+    }
+  },
+  "template:enquiryForm:roleEngineer": {
+    "class": "interface",
+    "where": "enquiryForm: an option of «Είστε»",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Μηχανικός ή κατασκευαστής",
+      "en": "Engineer or contractor"
+    }
+  },
+  "template:enquiryForm:roleHotel": {
+    "class": "interface",
+    "where": "enquiryForm: an option of «Είστε»",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Ξενοδοχείο ή developer",
+      "en": "Hotel or developer"
+    }
+  },
+  "template:enquiryForm:roleOther": {
+    "class": "interface",
+    "where": "enquiryForm: an option of «Είστε»",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Άλλο",
+      "en": "Other"
+    }
+  },
+  "template:enquiryForm:optional": {
+    "class": "interface",
+    "where": "enquiryForm: after the label of an optional field",
+    "action": "messages",
+    "note": "CLAUDE.md, Accessibility: optional fields say «(προαιρετικό)».",
+    "text": {
+      "el": "(προαιρετικό)",
+      "en": "(optional)"
+    }
+  },
+  "template:enquiryForm:errorSummaryTitle": {
+    "class": "interface",
+    "where": "enquiryForm: the error summary's title",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Ελέγξτε τα παρακάτω:",
+      "en": "Please check the following:"
+    }
+  },
+  "template:enquiryForm:defaultTitle": {
+    "class": "interface",
+    "where": "enquiryForm: the form's heading when it is given none",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Αίτημα",
+      "en": "Enquiry"
+    }
+  },
+  "template:enquiryForm:typeLegend": {
+    "class": "interface",
+    "where": "enquiryForm: the request types' legend",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Τι χρειάζεστε;",
+      "en": "What do you need?"
+    }
+  },
+  "template:enquiryForm:about": {
+    "class": "interface",
+    "where": "enquiryForm: the label of the attached products",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Σχετικά με",
+      "en": "About"
+    }
+  },
+  "template:enquiryForm:removeItem": {
+    "class": "interface",
+    "where": "enquiryForm and its behaviour: the name of an attached product's remove button",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Αφαίρεση {item}",
+      "en": "Remove {item}"
+    }
+  },
+  "template:enquiryForm:noContext": {
+    "class": "interface",
+    "where": "enquiryForm: the hint when nothing is attached",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Δεν έχουν επισυναφθεί προϊόντα. Περιγράψτε τι χρειάζεστε παρακάτω.",
+      "en": "No products attached. Describe what you need below."
+    }
+  },
+  "template:enquiryForm:showroom": {
+    "class": "interface",
+    "where": "enquiryForm: the showroom field's label",
+    "action": "messages",
+    "note": "The system writes it in English in both languages.",
+    "text": {
+      "el": "Showroom",
+      "en": "Showroom"
+    }
+  },
+  "template:enquiryForm:showroomAny": {
+    "class": "interface",
+    "where": "enquiryForm: the showroom field's last option",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Όποιο εξυπηρετεί",
+      "en": "Either"
+    }
+  },
+  "template:enquiryForm:role": {
+    "class": "interface",
+    "where": "enquiryForm: the label of the visitor's role",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Είστε",
+      "en": "You are"
+    }
+  },
+  "template:enquiryForm:name": {
+    "class": "interface",
+    "where": "enquiryForm: a field's label",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Ονοματεπώνυμο",
+      "en": "Full name"
+    }
+  },
+  "template:enquiryForm:email": {
+    "class": "interface",
+    "where": "enquiryForm: a field's label",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Email",
+      "en": "Email"
+    }
+  },
+  "template:enquiryForm:emailHint": {
+    "class": "interface",
+    "where": "enquiryForm: the email field's hint",
+    "action": "messages",
+    "note": "Says where the reply goes, not when: no response time is promised.",
+    "text": {
+      "el": "Θα σας απαντήσουμε σε αυτή τη διεύθυνση.",
+      "en": "We reply to this address."
+    }
+  },
+  "template:enquiryForm:phone": {
+    "class": "interface",
+    "where": "enquiryForm: a field's label",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Τηλέφωνο",
+      "en": "Phone"
+    }
+  },
+  "template:enquiryForm:area": {
+    "class": "interface",
+    "where": "enquiryForm: a field's label",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Περιοχή έργου",
+      "en": "Project area"
+    }
+  },
+  "template:enquiryForm:message": {
+    "class": "interface",
+    "where": "enquiryForm: a field's label",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Μήνυμα",
+      "en": "Message"
+    }
+  },
+  "template:enquiryForm:consent": {
+    "class": "fact",
+    "where": "enquiryForm: the consent line, with the privacy link",
+    "action": "confirm",
+    "note": "States how the business uses a visitor's details, and the English names the company. No consent wording has been supplied (SITE_PLAN.md 3.6 item 3, section 6) and no privacy page exists (3.6 item 4). Kept out of messages until you confirm it.",
+    "text": {
+      "el": "Συμφωνώ να χρησιμοποιηθούν τα στοιχεία μου για την απάντηση στο αίτημα (<link>{privacy}</link>).",
+      "en": "I agree that AFOI DELI may use these details to answer my enquiry (<link>{privacy}</link>)."
+    }
+  },
+  "template:enquiryForm:submit": {
+    "class": "interface",
+    "where": "enquiryForm: the submit button",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Αποστολή αιτήματος",
+      "en": "Send enquiry"
+    }
+  },
+  "template:enquiryForm:demoNote": {
+    "class": "interface",
+    "where": "enquiryForm: the caption beside the submit button",
+    "action": "messages",
+    "note": "The demonstration form says that nothing is sent (CLAUDE.md content rules).",
+    "text": {
+      "el": "Δοκιμαστική φόρμα: δεν αποστέλλεται τίποτα.",
+      "en": "Demo form: nothing is sent."
+    }
+  },
+  "template:enquiryForm:demoResult": {
+    "class": "interface",
+    "where": "enquiryForm: the demo result's title",
+    "action": "messages",
+    "note": "The capitals are the system's text, not a text transform; step 8 checks this notice.",
+    "text": {
+      "el": "Δοκιμαστική λειτουργία: το αίτημα ΔΕΝ στάλθηκε.",
+      "en": "Demo only: your enquiry was NOT sent."
+    }
+  },
+  "template:enquiryForm:errorRequired": {
+    "class": "interface",
+    "where": "enquiryForm behaviour (bindForms): an empty required field",
+    "action": "messages",
+    "note": "{field} is the field's label in lower case, without «(προαιρετικό)».",
+    "text": {
+      "el": "Συμπληρώστε: {field}.",
+      "en": "Enter your {field}."
+    }
+  },
+  "template:enquiryForm:errorEmail": {
+    "class": "interface",
+    "where": "enquiryForm behaviour: a malformed email address",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Συμπληρώστε email της μορφής name@example.com.",
+      "en": "Enter an email address like name@example.com."
+    }
+  },
+  "template:enquiryForm:errorConsent": {
+    "class": "interface",
+    "where": "enquiryForm behaviour: the consent box left unticked",
+    "action": "messages",
+    "note": "It belongs to the consent box, whose wording awaits your confirmation (template:enquiryForm:consent).",
+    "text": {
+      "el": "Επιλέξτε το πλαίσιο ώστε να μπορούμε να σας απαντήσουμε.",
+      "en": "Tick the box so we can reply to you."
+    }
+  },
+  "template:enquiryForm:sending": {
+    "class": "interface",
+    "where": "enquiryForm behaviour: the submit button while the demo waits",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Αποστολή…",
+      "en": "Sending…"
+    }
+  },
+  "template:enquiryForm:demoSummary": {
+    "class": "interface",
+    "where": "enquiryForm behaviour: what would have been sent, with nothing attached",
+    "action": "messages",
+    "note": "{type} is the chosen request type's title.",
+    "text": {
+      "el": "Σε κανονική λειτουργία θα στελνόταν αίτημα «{type}».",
+      "en": "In live use this would send a {type} request."
+    }
+  },
+  "template:enquiryForm:demoSummaryAbout": {
+    "class": "interface",
+    "where": "enquiryForm behaviour: what would have been sent, with the attached products",
+    "action": "messages",
+    "note": "{items} are the attached products, separated by commas.",
+    "text": {
+      "el": "Σε κανονική λειτουργία θα στελνόταν αίτημα «{type}» για {items}.",
+      "en": "In live use this would send a {type} request about {items}."
+    }
+  },
+  "template:enquiryForm:noContextShort": {
+    "class": "interface",
+    "where": "enquiryForm behaviour: after the last attached product is removed",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Δεν έχουν επισυναφθεί προϊόντα.",
+      "en": "No products attached."
+    }
+  },
+  "template:showroomCard:newTab": {
+    "class": "interface",
+    "where": "showroomCard: after the map link, for assistive technology",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "(ανοίγει σε νέα καρτέλα)",
+      "en": "(opens in a new tab)"
+    }
+  },
+  "template:footer:logoAlt": {
+    "class": "interface",
+    "where": "footer: the logo's alternative text",
+    "action": "messages",
+    "note": "The text of the supplied lockup.",
+    "text": {
+      "el": "αφοι Δελη floor+bath",
+      "en": "afoi Deli floor+bath"
+    }
+  },
+  "template:footer:line": {
+    "class": "fact",
+    "where": "footer: the line under the logo",
+    "action": "content",
+    "note": "States what the business sells and, from the company record, since when. Content: Site.footer.line, [PLACEHOLDER] until you supply it (SITE_PLAN.md 1.2, section 5).",
+    "text": {
+      "el": "Δάπεδα, μπάνια και κουζίνες από το {since}.",
+      "en": "Floors, baths and kitchens since {since}."
+    }
+  },
+  "template:footer:facebook": {
+    "class": "fact",
+    "where": "footer: a social link",
+    "action": "content",
+    "note": "Says the business has a Facebook page. Social links are content (Site.footer.social); none in this iteration, since no address is verified (SITE_PLAN.md 1.2).",
+    "text": {
+      "el": "Facebook",
+      "en": "Facebook"
+    }
+  },
+  "template:footer:instagram": {
+    "class": "fact",
+    "where": "footer: a social link",
+    "action": "content",
+    "note": "As template:footer:facebook.",
+    "text": {
+      "el": "Instagram",
+      "en": "Instagram"
+    }
+  },
+  "template:footer:weekdaysShort": {
+    "class": "interface",
+    "where": "footer: the short form of the showrooms' weekdays",
+    "action": "content",
+    "note": "The system shortens a showroom's day names in code; the site stores the short form with each showroom (Showroom.hours[].daysShort, SITE_PLAN.md 2.6).",
+    "text": {
+      "el": "Δευ–Παρ",
+      "en": "Mon–Fri"
+    }
+  },
+  "template:footer:saturdayShort": {
+    "class": "interface",
+    "where": "footer: the short form of Saturday",
+    "action": "content",
+    "note": "As template:footer:weekdaysShort.",
+    "text": {
+      "el": "Σάβ",
+      "en": "Sat"
+    }
+  },
+  "template:assist:phone": {
+    "class": "fact",
+    "where": "assist: the phone button",
+    "action": "content",
+    "note": "The Peristeri showroom's first phone, written into the template. The site reads phones from the showroom records (Showroom.phones, SITE_PLAN.md 2.6).",
+    "text": {
+      "el": "210 5772304",
+      "en": "210 5772304"
+    }
+  },
+  "template:shortlistDrawer:notAnOrder": {
+    "class": "interface",
+    "where": "shortlistDrawer: the caption under the primary action",
+    "action": "messages",
+    "note": "",
+    "text": {
+      "el": "Η λίστα δεν είναι παραγγελία: χωρίς τιμές και πληρωμή.",
+      "en": "A shortlist is not an order: no prices, no checkout."
+    }
+  },
+  "template:toast:enquiryDemo": {
+    "class": "interface",
+    "where": "toast, from the enquiry behaviour on a page without a form",
+    "action": "messages",
+    "note": "The site's enquiry actions are links to the page's own form (SITE_PLAN.md 3.9), so the port may never need it.",
+    "text": {
+      "el": "Δοκιμαστικό: εδώ ανοίγει η φόρμα αιτήματος με το προϊόν ήδη συμπληρωμένο.",
+      "en": "Demo: this opens the enquiry form with the product attached."
+    }
+  }
+}

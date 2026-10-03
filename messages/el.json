@@ -1,1 +1,229 @@
-{}
+{
+  "ds": {
+    "lang": "el",
+    "home": "Αρχική",
+    "company": "Εταιρεία",
+    "products": "Προϊόντα",
+    "brands": "Brands",
+    "moodboard": "Moodboard",
+    "contact": "Επικοινωνία",
+    "search": "Αναζήτηση",
+    "searchLabel": "Αναζήτηση προϊόντων, συλλογών και brands",
+    "menu": "Μενού",
+    "close": "Κλείσιμο",
+    "mainNav": "Κύρια πλοήγηση",
+    "shortlist": "Λίστα επιλογών",
+    "allProducts": "Όλα τα προϊόντα",
+    "allBrands": "Όλα τα brands",
+    "save": "Προσθήκη στη λίστα επιλογών",
+    "saved": "Στη λίστα επιλογών",
+    "removeFrom": "Αφαίρεση από τη λίστα επιλογών",
+    "filters": "Φίλτρα",
+    "clearAll": "Καθαρισμός φίλτρων",
+    "sort": "Ταξινόμηση",
+    "sortRec": "Προτεινόμενα",
+    "sortAZ": "Αλφαβητικά (Α–Ω)",
+    "show": "Εμφάνιση",
+    "apply": "Εφαρμογή",
+    "reset": "Επαναφορά",
+    "removeFilter": "Αφαίρεση φίλτρου",
+    "collections": "συλλογές",
+    "collection1": "συλλογή",
+    "models": "μοντέλα",
+    "emptyTitle": "Καμία συλλογή δεν ταιριάζει με αυτά τα φίλτρα.",
+    "colours": "Χρώματα",
+    "colour": "Χρώμα",
+    "surface": "Επιφάνεια",
+    "format": "Μέγεθος",
+    "thickness": "Πάχος",
+    "code": "Κωδικός",
+    "requestSamples": "Ζητήστε δείγματα",
+    "askAbout": "Ζητήστε πληροφορίες",
+    "visit": "Ραντεβού σε showroom",
+    "discussProject": "Συζητήστε το έργο σας",
+    "download": "Λήψη",
+    "request": "Αίτημα",
+    "onRequest": "Κατόπιν ερωτήματος",
+    "shownIn": "Στη φωτογραφία",
+    "back": "Πίσω",
+    "prev": "Προηγούμενη εικόνα",
+    "next": "Επόμενη εικόνα",
+    "of": "από",
+    "imagePending": "Εικόνα σε αναμονή",
+    "included": "Περιλαμβάνει",
+    "shownNot": "Στη φωτογραφία, εκτός περιγραφής μοντέλου",
+    "separate": "Πωλείται χωριστά ή απαιτείται",
+    "availability": "Η διαθεσιμότητα επιβεβαιώνεται με το αίτημά σας.",
+    "addedToast": "Προστέθηκε στη λίστα επιλογών",
+    "removedToast": "Αφαιρέθηκε από τη λίστα επιλογών",
+    "viewList": "Προβολή λίστας",
+    "listEmpty": "Η λίστα σας είναι άδεια. Προσθέστε συλλογές ή μοντέλα με το εικονίδιο σελιδοδείκτη και στείλτε τα μαζί σε ένα αίτημα.",
+    "sendList": "Αίτημα για τις επιλογές",
+    "roles": {
+      "wall": "Τοίχος",
+      "floor": "Δάπεδο",
+      "floorIn": "Δάπεδο εσωτ.",
+      "floorOut": "Δάπεδο εξωτ.",
+      "washbasin": "Νιπτήρας",
+      "niche": "Κόγχη",
+      "bench": "Πάγκος",
+      "poolEdge": "Χείλος πισίνας",
+      "kitchenModule": "Μονάδες",
+      "kitchenWall": "Τοίχος",
+      "table": "Τραπέζι",
+      "unit": "Έπιπλο"
+    },
+    "apps": {
+      "floor": "Δάπεδα",
+      "wall": "Τοίχοι",
+      "outdoor": "Εξωτερικοί χώροι",
+      "pool": "Πισίνες",
+      "worktop": "Πάγκοι και έπιπλα"
+    },
+    "looks": {
+      "stone": "Όψη πέτρας",
+      "terracotta": "Όψη terracotta"
+    },
+    "groups": {
+      "slab": "Πλάκες μεγάλου μεγέθους",
+      "tile": "Πλακάκια",
+      "small": "Μικρά μεγέθη και ψηφιδωτά",
+      "brick": "Brick και λωρίδες"
+    },
+    "facets": {
+      "brand": "Brand",
+      "look": "Όψη",
+      "app": "Χρήση",
+      "thk": "Πάχος",
+      "group": "Μορφή"
+    },
+    "privacy": "Πολιτική απορρήτου",
+    "cookies": "Cookies",
+    "rights": "Με την επιφύλαξη παντός δικαιώματος.",
+    "showrooms": "Showrooms",
+    "directions": "Οδηγίες",
+    "hours": "Ωράριο",
+    "book": "Κλείστε ραντεβού",
+    "social": "Ακολουθήστε μας"
+  },
+  "tpl": {
+    "swatch": {
+      "unavailable": "Μη διαθέσιμο"
+    },
+    "swatchGroup": {
+      "showAll": "Εμφάνιση όλων ({count})"
+    },
+    "pageNav": {
+      "label": "Σε αυτή τη σελίδα"
+    },
+    "tabs": {
+      "defaultLabel": "Υποκατηγορίες"
+    },
+    "header": {
+      "skipLink": "Μετάβαση στο περιεχόμενο",
+      "logoLabel": "αφοι Δελη floor+bath, αρχική",
+      "langNameEl": "Ελληνικά",
+      "langNameEn": "English",
+      "langCodeEl": "EL",
+      "langCodeEn": "EN"
+    },
+    "searchPanel": {
+      "clear": "Καθαρισμός αναζήτησης",
+      "noResults": "Κανένα αποτέλεσμα για «{query}».",
+      "noResultsHelp": "Ελέγξτε την ορθογραφία ή αναζητήστε brand ή κατηγορία. Ή <link>ρωτήστε έναν σύμβουλο</link>.",
+      "statusNone": "Κανένα αποτέλεσμα",
+      "statusCount": "{count} αποτελέσματα",
+      "groupCollections": "Συλλογές",
+      "groupModels": "Μοντέλα και διακοσμητικά",
+      "groupKitchens": "Κουζίνες",
+      "groupCategories": "Κατηγορίες",
+      "metaCategory": "Κατηγορία",
+      "groupBrands": "Brands",
+      "metaBrand": "Brand"
+    },
+    "explorer": {
+      "closeUpAlt": "{name}, κοντινό υλικού",
+      "availableSizes": "Διαθέσιμα μεγέθη"
+    },
+    "formatMatrix": {
+      "regionLabel": "Μεγέθη ανά επιφάνεια",
+      "caption": "Μεγέθη και πάχη ανά επιφάνεια",
+      "notOffered": "δεν διατίθεται"
+    },
+    "techTable": {
+      "regionLabel": "Τεχνικά χαρακτηριστικά",
+      "property": "Ιδιότητα",
+      "source": "Πηγή: {source}"
+    },
+    "gallery": {
+      "roleDescription": "συλλογή εικόνων",
+      "imageLabel": "Εικόνα {index} από {total}: {alt}"
+    },
+    "infoPanel": {
+      "askAbout": "Ζητήστε πληροφορίες για {name}"
+    },
+    "modulesSvg": {
+      "label": "Σύνθεση: {modules}; ύψος {height} mm"
+    },
+    "composition": {
+      "selection": "Σύνθεση {count} μονάδων",
+      "eyebrow": "Πρόγραμμα κουζίνας · σύνθεση",
+      "integrates": "Ενσωματώνει",
+      "inPhotograph": "Η σύνθεση της φωτογραφίας",
+      "frontView": "Πρόσοψη της σύνθεσης"
+    },
+    "enquiryForm": {
+      "typeInfo": "Πληροφορίες",
+      "typeInfoDesc": "Για προϊόντα και διαθεσιμότητα",
+      "typeSamples": "Δείγματα",
+      "typeSamplesDesc": "Δείγματα πλακιδίων και υλικών",
+      "typeProject": "Μελέτη έργου",
+      "typeProjectDesc": "Επιλογές για ολόκληρο έργο",
+      "typeShowroom": "Ραντεβού showroom",
+      "typeShowroomDesc": "Συνάντηση με σύμβουλο",
+      "roleHomeowner": "Ιδιώτης",
+      "roleDesigner": "Αρχιτέκτονας ή διακοσμητής",
+      "roleEngineer": "Μηχανικός ή κατασκευαστής",
+      "roleHotel": "Ξενοδοχείο ή developer",
+      "roleOther": "Άλλο",
+      "optional": "(προαιρετικό)",
+      "errorSummaryTitle": "Ελέγξτε τα παρακάτω:",
+      "defaultTitle": "Αίτημα",
+      "typeLegend": "Τι χρειάζεστε;",
+      "about": "Σχετικά με",
+      "removeItem": "Αφαίρεση {item}",
+      "noContext": "Δεν έχουν επισυναφθεί προϊόντα. Περιγράψτε τι χρειάζεστε παρακάτω.",
+      "showroom": "Showroom",
+      "showroomAny": "Όποιο εξυπηρετεί",
+      "role": "Είστε",
+      "name": "Ονοματεπώνυμο",
+      "email": "Email",
+      "emailHint": "Θα σας απαντήσουμε σε αυτή τη διεύθυνση.",
+      "phone": "Τηλέφωνο",
+      "area": "Περιοχή έργου",
+      "message": "Μήνυμα",
+      "submit": "Αποστολή αιτήματος",
+      "demoNote": "Δοκιμαστική φόρμα: δεν αποστέλλεται τίποτα.",
+      "demoResult": "Δοκιμαστική λειτουργία: το αίτημα ΔΕΝ στάλθηκε.",
+      "errorRequired": "Συμπληρώστε: {field}.",
+      "errorEmail": "Συμπληρώστε email της μορφής name@example.com.",
+      "errorConsent": "Επιλέξτε το πλαίσιο ώστε να μπορούμε να σας απαντήσουμε.",
+      "sending": "Αποστολή…",
+      "demoSummary": "Σε κανονική λειτουργία θα στελνόταν αίτημα «{type}».",
+      "demoSummaryAbout": "Σε κανονική λειτουργία θα στελνόταν αίτημα «{type}» για {items}.",
+      "noContextShort": "Δεν έχουν επισυναφθεί προϊόντα."
+    },
+    "showroomCard": {
+      "newTab": "(ανοίγει σε νέα καρτέλα)"
+    },
+    "footer": {
+      "logoAlt": "αφοι Δελη floor+bath"
+    },
+    "shortlistDrawer": {
+      "notAnOrder": "Η λίστα δεν είναι παραγγελία: χωρίς τιμές και πληρωμή."
+    },
+    "toast": {
+      "enquiryDemo": "Δοκιμαστικό: εδώ ανοίγει η φόρμα αιτήματος με το προϊόν ήδη συμπληρωμένο."
+    }
+  }
+}

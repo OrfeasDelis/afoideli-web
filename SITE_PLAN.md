@@ -880,7 +880,7 @@ One box per checklist item, ticked in the commit that completes it. The decision
 - [x] 1.3 Tokens
 - [x] 1.4 Fonts
 - [x] 1.5 Global styles
-- [ ] 1.6 Parity harness and dictionary
+- [x] 1.6 Parity harness and dictionary
 - [ ] 1.7 Static components
 - [ ] 1.8 Behaviour hooks
 - [ ] 1.9 Interactive components

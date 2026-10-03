@@ -1,1 +1,229 @@
-{}
+{
+  "ds": {
+    "lang": "en",
+    "home": "Home",
+    "company": "Company",
+    "products": "Products",
+    "brands": "Brands",
+    "moodboard": "Moodboard",
+    "contact": "Contact",
+    "search": "Search",
+    "searchLabel": "Search products, collections and brands",
+    "menu": "Menu",
+    "close": "Close",
+    "mainNav": "Main navigation",
+    "shortlist": "Shortlist",
+    "allProducts": "All products",
+    "allBrands": "All brands",
+    "save": "Add to shortlist",
+    "saved": "In your shortlist",
+    "removeFrom": "Remove from shortlist",
+    "filters": "Filters",
+    "clearAll": "Clear filters",
+    "sort": "Sort",
+    "sortRec": "Recommended",
+    "sortAZ": "A–Z",
+    "show": "Show",
+    "apply": "Apply",
+    "reset": "Reset",
+    "removeFilter": "Remove filter",
+    "collections": "collections",
+    "collection1": "collection",
+    "models": "models",
+    "emptyTitle": "No collections match these filters.",
+    "colours": "Colours",
+    "colour": "Colour",
+    "surface": "Surface",
+    "format": "Size",
+    "thickness": "Thickness",
+    "code": "Code",
+    "requestSamples": "Request samples",
+    "askAbout": "Ask about this",
+    "visit": "Book a showroom visit",
+    "discussProject": "Discuss your project",
+    "download": "Download",
+    "request": "Request",
+    "onRequest": "On request",
+    "shownIn": "In this image",
+    "back": "Back",
+    "prev": "Previous image",
+    "next": "Next image",
+    "of": "of",
+    "imagePending": "Image pending",
+    "included": "Included",
+    "shownNot": "Shown, not part of this model",
+    "separate": "Sold separately or required",
+    "availability": "Availability is confirmed with your request.",
+    "addedToast": "Added to your shortlist",
+    "removedToast": "Removed from your shortlist",
+    "viewList": "View shortlist",
+    "listEmpty": "Your shortlist is empty. Save collections or models with the bookmark icon and send them together in one enquiry.",
+    "sendList": "Enquire about these",
+    "roles": {
+      "wall": "Wall",
+      "floor": "Floor",
+      "floorIn": "Indoor floor",
+      "floorOut": "Outdoor floor",
+      "washbasin": "Washbasin",
+      "niche": "Niche",
+      "bench": "Bench",
+      "poolEdge": "Pool edge",
+      "kitchenModule": "Units",
+      "kitchenWall": "Wall",
+      "table": "Table",
+      "unit": "Unit"
+    },
+    "apps": {
+      "floor": "Floors",
+      "wall": "Walls",
+      "outdoor": "Outdoors",
+      "pool": "Pools",
+      "worktop": "Worktops and furniture"
+    },
+    "looks": {
+      "stone": "Stone look",
+      "terracotta": "Terracotta look"
+    },
+    "groups": {
+      "slab": "Large slabs",
+      "tile": "Tiles",
+      "small": "Small sizes and mosaics",
+      "brick": "Bricks and strips"
+    },
+    "facets": {
+      "brand": "Brand",
+      "look": "Look",
+      "app": "Use",
+      "thk": "Thickness",
+      "group": "Format"
+    },
+    "privacy": "Privacy policy",
+    "cookies": "Cookies",
+    "rights": "All rights reserved.",
+    "showrooms": "Showrooms",
+    "directions": "Directions",
+    "hours": "Opening hours",
+    "book": "Book a visit",
+    "social": "Follow us"
+  },
+  "tpl": {
+    "swatch": {
+      "unavailable": "Not available"
+    },
+    "swatchGroup": {
+      "showAll": "Show all ({count})"
+    },
+    "pageNav": {
+      "label": "On this page"
+    },
+    "tabs": {
+      "defaultLabel": "Subcategories"
+    },
+    "header": {
+      "skipLink": "Skip to content",
+      "logoLabel": "afoi Deli floor+bath, home",
+      "langNameEl": "Ελληνικά",
+      "langNameEn": "English",
+      "langCodeEl": "EL",
+      "langCodeEn": "EN"
+    },
+    "searchPanel": {
+      "clear": "Clear search",
+      "noResults": "No results for «{query}».",
+      "noResultsHelp": "Check the spelling or search by brand or category. Or <link>ask an adviser</link>.",
+      "statusNone": "No results",
+      "statusCount": "{count} results",
+      "groupCollections": "Collections",
+      "groupModels": "Models and decors",
+      "groupKitchens": "Kitchens",
+      "groupCategories": "Categories",
+      "metaCategory": "Category",
+      "groupBrands": "Brands",
+      "metaBrand": "Brand"
+    },
+    "explorer": {
+      "closeUpAlt": "{name}, material close-up",
+      "availableSizes": "Available sizes"
+    },
+    "formatMatrix": {
+      "regionLabel": "Sizes by surface",
+      "caption": "Sizes and thicknesses by surface",
+      "notOffered": "not offered"
+    },
+    "techTable": {
+      "regionLabel": "Technical data",
+      "property": "Property",
+      "source": "Source: {source}"
+    },
+    "gallery": {
+      "roleDescription": "gallery",
+      "imageLabel": "Image {index} of {total}: {alt}"
+    },
+    "infoPanel": {
+      "askAbout": "Ask about {name}"
+    },
+    "modulesSvg": {
+      "label": "Composition shown: {modules}; height {height} mm"
+    },
+    "composition": {
+      "selection": "Composition: {count} units",
+      "eyebrow": "Kitchen programme · composition",
+      "integrates": "Can integrate",
+      "inPhotograph": "Composition in the photograph",
+      "frontView": "Front view of the composition"
+    },
+    "enquiryForm": {
+      "typeInfo": "Information",
+      "typeInfoDesc": "About products and availability",
+      "typeSamples": "Samples",
+      "typeSamplesDesc": "Tile and material samples",
+      "typeProject": "Project",
+      "typeProjectDesc": "Selections for a whole project",
+      "typeShowroom": "Showroom visit",
+      "typeShowroomDesc": "A time with an adviser",
+      "roleHomeowner": "Homeowner",
+      "roleDesigner": "Architect or interior designer",
+      "roleEngineer": "Engineer or contractor",
+      "roleHotel": "Hotel or developer",
+      "roleOther": "Other",
+      "optional": "(optional)",
+      "errorSummaryTitle": "Please check the following:",
+      "defaultTitle": "Enquiry",
+      "typeLegend": "What do you need?",
+      "about": "About",
+      "removeItem": "Remove {item}",
+      "noContext": "No products attached. Describe what you need below.",
+      "showroom": "Showroom",
+      "showroomAny": "Either",
+      "role": "You are",
+      "name": "Full name",
+      "email": "Email",
+      "emailHint": "We reply to this address.",
+      "phone": "Phone",
+      "area": "Project area",
+      "message": "Message",
+      "submit": "Send enquiry",
+      "demoNote": "Demo form: nothing is sent.",
+      "demoResult": "Demo only: your enquiry was NOT sent.",
+      "errorRequired": "Enter your {field}.",
+      "errorEmail": "Enter an email address like name@example.com.",
+      "errorConsent": "Tick the box so we can reply to you.",
+      "sending": "Sending…",
+      "demoSummary": "In live use this would send a {type} request.",
+      "demoSummaryAbout": "In live use this would send a {type} request about {items}.",
+      "noContextShort": "No products attached."
+    },
+    "showroomCard": {
+      "newTab": "(opens in a new tab)"
+    },
+    "footer": {
+      "logoAlt": "afoi Deli floor+bath"
+    },
+    "shortlistDrawer": {
+      "notAnOrder": "A shortlist is not an order: no prices, no checkout."
+    },
+    "toast": {
+      "enquiryDemo": "Demo: this opens the enquiry form with the product attached."
+    }
+  }
+}
