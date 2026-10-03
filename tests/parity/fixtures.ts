@@ -4,6 +4,7 @@
 // render their React ports with the same data and compare the markup.
 import { brandName, categoryLabel, localize } from "./demo-props.ts";
 import { afoiDeli, demo, type Lang, type TemplateName } from "./harness.ts";
+import { systemWord } from "./register.ts";
 
 export interface TemplateCall {
   /** What the call shows, in the words of the preview it comes from. */
@@ -19,23 +20,18 @@ interface MaterialImages {
   readonly swatch: string;
 }
 
-function required<T>(value: T | null | undefined, what: string): T {
-  if (value == null) throw new Error(`The demo dataset has no ${what}, which the parity fixtures use`);
+/** A value of the demo dataset that a fixture or a test needs; throws, naming it, when the dataset lacks it. */
+export function required<T>(value: T | null | undefined, what: string): T {
+  if (value == null) throw new Error(`The demo dataset has no ${what}, which the parity tests use`);
   return value;
 }
 
-function byId<T extends { readonly id: string }>(list: readonly T[], id: string, what: string): T {
+/** The record of a demo list with this id; throws when the list has none. */
+export function byId<T extends { readonly id: string }>(list: readonly T[], id: string, what: string): T {
   return required(
     list.find((item) => item.id === id),
     `${what} ${id}`,
   );
-}
-
-/** A string of the system's own dictionary, as the templates read it. */
-function systemString(lang: Lang, key: string): string {
-  const value = afoiDeli.i18n[lang][key];
-  if (typeof value !== "string") throw new Error(`AfoiDeli.i18n.${lang}.${key} is not a string`);
-  return value;
 }
 
 const pierreVive = byId(demo.collections, "pierre-vive", "collection");
@@ -135,9 +131,10 @@ const tileTabs = (lang: Lang): readonly { readonly id: string; readonly label: s
   ...tiles.subs.map((sub) => ({ id: sub.id, label: sub[lang] || sub.el })),
 ];
 
+/** A decor's facts as the proof collection page writes them: a non-breaking space before each unit (CLAUDE.md). */
 const decorFacts = (decor: (typeof pvDecors)[number], lang: Lang): readonly string[] => [
-  `${decor.format} cm`,
-  `${decor.thickness} mm`,
+  `${decor.format} cm`,
+  `${decor.thickness} mm`,
   lang === "en" ? "4 colours" : "4 χρώματα",
 ];
 
@@ -168,13 +165,13 @@ export const TEMPLATE_FIXTURES: Readonly<Record<TemplateName, TemplateFixture>> 
       args: [
         pvHero.src,
         localize(pvHero.alt, lang),
-        { ratio: "ad-media--3x2", eager: true, pos: "50% 62%", emptyLabel: systemString(lang, "imagePending") },
+        { ratio: "ad-media--3x2", eager: true, pos: "50% 62%", emptyLabel: systemWord(lang, "imagePending") },
       ],
     },
-    { label: "missing image", args: ["", "", { ratio: "ad-media--4x5", emptyLabel: systemString(lang, "imagePending") }] },
+    { label: "missing image", args: ["", "", { ratio: "ad-media--4x5", emptyLabel: systemWord(lang, "imagePending") }] },
     {
       label: "isolated drawing, contained",
-      args: [drawing.src, localize(drawing.alt, lang), { ratio: "ad-media--1x1", contain: true, emptyLabel: systemString(lang, "imagePending") }],
+      args: [drawing.src, localize(drawing.alt, lang), { ratio: "ad-media--1x1", contain: true, emptyLabel: systemWord(lang, "imagePending") }],
     },
   ],
 
@@ -207,7 +204,7 @@ export const TEMPLATE_FIXTURES: Readonly<Record<TemplateName, TemplateFixture>> 
     { label: "a decor inside its collection", args: [pvDecors[0], { lang, facts: decorFacts(pvDecors[0], lang) }] },
     { label: "drawing or isolated product: contained on stone", args: [drawingCard, { lang, facts: ["1227 · 1200 · 1227 mm"] }] },
     { label: "hover", args: [pvDecors[2], { lang, state: "is-hover", facts: decorFacts(pvDecors[2], lang) }] },
-    { label: "availability unknown: a neutral status line", args: [backwall, { lang, status: systemString(lang, "onRequest") }] },
+    { label: "availability unknown: a neutral status line", args: [backwall, { lang, status: systemWord(lang, "onRequest") }] },
     { label: "missing image, long Greek name", args: [missingImageCard, { lang }] },
   ],
 
@@ -390,3 +387,10 @@ export const TEMPLATE_FIXTURES: Readonly<Record<TemplateName, TemplateFixture>> 
 
   toast: () => [{ label: "empty and hidden until a message arrives", args: [] }],
 };
+
+/** The arguments of the template's fixture with this label, in lang; throws unless exactly one fixture has it. */
+export function fixtureArgs(template: TemplateName, lang: Lang, label: string): readonly unknown[] {
+  const calls = TEMPLATE_FIXTURES[template](lang).filter((call) => call.label === label);
+  if (calls.length !== 1) throw new Error(`${calls.length} ${template} fixtures are labelled "${label}", not one`);
+  return calls[0].args;
+}

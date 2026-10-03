@@ -3,7 +3,8 @@
 // as a line diff. What does not count: comments, attribute order, class order and repeats, runs of whitespace,
 // whitespace around the whole fragment, the spelling of boolean attributes and of character references.
 // Everything a visitor or a browser would notice counts, including one space between inline elements and a
-// non-breaking space.
+// non-breaking space. Options set aside more, each named by its caller: generated ids, attributes by name, and an
+// <img>'s attributes in a canonical form (component-parity.ts uses all three for the ported components).
 import { JSDOM } from "jsdom";
 
 /** HTML's whitespace. U+00A0 is not in it: units keep their non-breaking space (CLAUDE.md, content rules). */
@@ -41,15 +42,33 @@ const ID_REFERENCES: ReadonlySet<string> = new Set([
  */
 export const GENERATED_IDS = /^(?:[a-z]+-\d+|_r_[0-9a-z]+_|«r[0-9a-z]+»|:r[0-9a-z]+:)(?:-[a-z0-9]+)*$/i;
 
+/** One attribute of an element, as the normaliser reads it. */
+export interface AttributeEntry {
+  readonly name: string;
+  readonly value: string;
+}
+
 export interface NormalizeOptions {
   /**
    * Ids that match this pattern, and every reference to them, are renamed id-1, id-2… in order of first appearance,
    * so that generated ids compare by what they link, not by their values. An id that does not match is never renamed.
    */
   readonly generatedIds?: RegExp;
+  /** Attributes that do not count, on every element; component-parity.ts passes the system's behaviour hooks. */
+  readonly ignoreAttribute?: (name: string) => boolean;
+  /**
+   * Puts the attributes of each HTML <img> in one canonical form before they are printed; images.ts compares the
+   * <img> that next/image renders with the system's.
+   */
+  readonly image?: (attributes: readonly AttributeEntry[]) => readonly AttributeEntry[];
 }
 
 type Rename = (token: string) => string;
+/** The state of one normalisation: the id renamer and the options. */
+interface Printer {
+  readonly rename: Rename;
+  readonly options: NormalizeOptions;
+}
 type Item = { readonly text: string } | { readonly element: Element };
 interface DiffLine {
   readonly mark: " " | "-" | "+";
@@ -101,12 +120,19 @@ function normalizeAttribute(name: string, value: string, rename: Rename): string
   return ` ${name}=${quote(value)}`;
 }
 
+/** The attributes that count: without the ignored ones, and, on an HTML <img>, in the image option's canonical form. */
+function countedAttributes(element: Element, { ignoreAttribute, image }: NormalizeOptions): readonly AttributeEntry[] {
+  const all = [...element.attributes].map((attribute) => ({ name: attribute.name, value: attribute.value }));
+  const counted = ignoreAttribute ? all.filter(({ name }) => !ignoreAttribute(name)) : all;
+  const isImg = element.namespaceURI === HTML_NAMESPACE && element.localName === "img";
+  return image && isImg ? image(counted) : counted;
+}
+
 /** An element's attributes sorted by name, so that ids are renamed in the same order on both sides. */
-function printAttributes(element: Element, rename: Rename): string {
-  return [...element.attributes]
-    .map((attribute) => ({ name: attribute.name, value: attribute.value }))
+function printAttributes(element: Element, printer: Printer): string {
+  return [...countedAttributes(element, printer.options)]
     .sort((a, b) => compare(a.name, b.name))
-    .map(({ name, value }) => normalizeAttribute(name, value, rename))
+    .map(({ name, value }) => normalizeAttribute(name, value, printer.rename))
     .filter((text): text is string => text !== null)
     .join("");
 }
@@ -128,25 +154,38 @@ function printText(text: string, depth: number, topLevel: boolean): string[] {
   return kept === "" ? [] : [`${INDENT.repeat(depth)}${quote(kept)}`];
 }
 
-function printElement(element: Element, depth: number, rename: Rename): string[] {
+function printElement(element: Element, depth: number, printer: Printer): string[] {
   const indent = INDENT.repeat(depth);
   const name = element.localName;
-  const open = `${indent}<${name}${printAttributes(element, rename)}>`;
+  const open = `${indent}<${name}${printAttributes(element, printer)}>`;
   if (element.namespaceURI === HTML_NAMESPACE && VOID_ELEMENTS.has(name)) return [open];
-  const children = printChildren(element, depth + 1, rename);
+  const children = printChildren(element, depth + 1, printer);
   return children.length ? [open, ...children, `${indent}</${name}>`] : [`${open}</${name}>`];
 }
 
-function printChildren(parent: Node, depth: number, rename: Rename): string[] {
+function printChildren(parent: Node, depth: number, printer: Printer): string[] {
   const topLevel = parent.nodeType === DOCUMENT_FRAGMENT_NODE;
   return childItems(parent).flatMap((item) =>
-    "text" in item ? printText(item.text, depth, topLevel) : printElement(item.element, depth, rename),
+    "text" in item ? printText(item.text, depth, topLevel) : printElement(item.element, depth, printer),
   );
 }
 
 /** Markup in one canonical form, one node per line: elements as tags with sorted attributes, text as quoted strings. */
 export function normalizeHtml(html: string, options: NormalizeOptions = {}): string {
-  return printChildren(JSDOM.fragment(html), 0, idRenamer(options.generatedIds)).join("\n");
+  return printChildren(JSDOM.fragment(html), 0, { rename: idRenamer(options.generatedIds), options }).join("\n");
+}
+
+/**
+ * The markup with `edit` applied to a parsed copy of it, printed back; the string passed in is left as it is. This is
+ * how the system's markup is read in the site's wording (wording.ts) or changed in a documented way (site-markup.ts)
+ * before it is compared.
+ */
+export function editMarkup(html: string, edit: (fragment: DocumentFragment) => void): string {
+  const fragment = JSDOM.fragment(html);
+  edit(fragment);
+  const template = fragment.ownerDocument.createElement("template");
+  template.content.append(fragment);
+  return template.innerHTML;
 }
 
 function commonPrefixLength(a: readonly string[], b: readonly string[]): number {

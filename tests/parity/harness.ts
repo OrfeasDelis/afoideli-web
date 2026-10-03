@@ -5,8 +5,8 @@
 import demoData from "../../design-system/vendor/data/catalogue-demo.json";
 import { BUNDLE_JS, loadSystemBundle, type Lang } from "../fixtures/system-bundle.ts";
 
-export { expectParity, GENERATED_IDS, normalizeHtml, type NormalizeOptions } from "./markup.ts";
-export { renderReact } from "./render-react.tsx";
+export { expectParity, GENERATED_IDS, normalizeHtml, type AttributeEntry, type NormalizeOptions } from "./markup.ts";
+export { MESSAGES, renderReact, renderReactPage, type ReactPage } from "./render-react.tsx";
 export type { Lang } from "../fixtures/system-bundle.ts";
 
 /** The two languages every template renders in. */

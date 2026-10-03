@@ -7,31 +7,24 @@ import { describe, expect, it } from "vitest";
 import * as z from "zod";
 import elMessages from "../../messages/el.json";
 import enMessages from "../../messages/en.json";
-import registerJson from "../../messages/register.json";
 import { afoiDeli, LANGS, TEMPLATE_NAMES, type Lang } from "./harness.ts";
+import {
+  expectedMessage,
+  leaves,
+  messagePath,
+  parsedRegister as parsed,
+  registerEntries as entries,
+  SYSTEM_DICTIONARY,
+  systemValue,
+  TEMPLATE_KEY,
+  type RegisterEntry,
+} from "./register.ts";
 import { greekStringsInTemplates, systemText } from "./system-text.ts";
 
-const BothLanguages = z.strictObject({ el: z.string().min(1), en: z.string().min(1) });
-const RegisterEntry = z.strictObject({
-  class: z.enum(["interface", "fact"]),
-  where: z.string().min(1),
-  action: z.enum(["messages", "content", "confirm"]),
-  note: z.string(),
-  // A template string's text as the system shows it: {name} marks a value the template inserts, <link> a link.
-  text: BothLanguages.optional(),
-  // The interface string messages hold in place of the system's, when the system's is a fact or lacks a language.
-  replacement: BothLanguages.optional(),
-});
-type RegisterEntry = z.infer<typeof RegisterEntry>;
-
-const parsed = z.record(z.string(), RegisterEntry).safeParse(registerJson);
-const register: Readonly<Record<string, RegisterEntry>> = parsed.success ? parsed.data : {};
-const entries = Object.entries(register);
 const templateEntries = entries.filter(([key]) => key.startsWith("template:"));
 const dictionaryEntries = entries.filter(([key]) => !key.startsWith("template:"));
 const MESSAGES: Readonly<Record<Lang, unknown>> = { el: elMessages, en: enMessages };
 
-const TEMPLATE_KEY = /^template:([a-zA-Z]+):([a-zA-Z][a-zA-Z0-9]*)$/;
 const DICTIONARY_KEY = /^[a-zA-Z][a-zA-Z0-9]*(?:\.[a-zA-Z][a-zA-Z0-9]*)?$/;
 const SYSTEM_DICTIONARY_KEYS = 78;
 
@@ -42,42 +35,6 @@ const NOT_SHOWN: ReadonlyMap<string, string> = new Map([
   ["νιπτηρασ νιπτηρεσ washbasin", "searchIndex: search keywords added to the models, never displayed"],
   ["κουζινα outdoor εξωτερικη", "searchIndex: search keywords of the kitchen, never displayed"],
 ]);
-
-function isRecord(value: unknown): value is Record<string, unknown> {
-  return typeof value === "object" && value !== null && !Array.isArray(value);
-}
-
-/** Every leaf of nested objects, by dotted path: "search", "roles.wall", "tpl.swatch.unavailable". */
-function leafEntries(value: unknown, prefix = ""): [string, unknown][] {
-  if (!isRecord(value)) return [];
-  return Object.entries(value).flatMap(([key, item]): [string, unknown][] => {
-    const path = prefix ? `${prefix}.${key}` : key;
-    return isRecord(item) ? leafEntries(item, path) : [[path, item]];
-  });
-}
-
-const leaves = (value: unknown): ReadonlyMap<string, unknown> => new Map(leafEntries(value));
-const SYSTEM_DICTIONARY: Readonly<Record<Lang, ReadonlyMap<string, unknown>>> = {
-  el: leaves(afoiDeli.i18n.el),
-  en: leaves(afoiDeli.i18n.en),
-};
-
-/** Where an entry's string lives in messages/<locale>.json. */
-function messagePath(key: string): string {
-  const template = TEMPLATE_KEY.exec(key);
-  return template ? `tpl.${template[1]}.${template[2]}` : `ds.${key}`;
-}
-
-/** The system's own text for an entry: the dictionary's value, or the template string as the register records it. */
-function systemValue(key: string, entry: RegisterEntry, lang: Lang): unknown {
-  return entry.text ? entry.text[lang] : SYSTEM_DICTIONARY[lang].get(key);
-}
-
-/** What messages must hold for an entry in one language, or undefined when its string stays out of them. */
-function expectedMessage(key: string, entry: RegisterEntry, lang: Lang): unknown {
-  if (entry.replacement) return entry.replacement[lang];
-  return entry.action === "messages" ? systemValue(key, entry, lang) : undefined;
-}
 
 /** The literal parts of a recorded text: what lies between its {values} and <link> tags. */
 function literalParts(text: string): string[] {

@@ -1,9 +1,11 @@
 import { fileURLToPath } from "node:url";
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vitest/config";
+import { staticImages } from "./tests/vitest/static-images.ts";
 
 export default defineConfig({
-  plugins: [react()],
+  // staticImages: an image import gives next/image's StaticImageData, as in Next.js (tests/vitest/static-images.ts).
+  plugins: [react(), staticImages()],
   resolve: {
     alias: { "@": fileURLToPath(new URL("./", import.meta.url)) },
   },
