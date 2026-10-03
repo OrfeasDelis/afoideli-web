@@ -1,0 +1,96 @@
+// Every address of the site is built here and nowhere else (SITE_PLAN.md 1.3 and 2.11). Pure, with no Node built-ins
+// and no Zod, so client components may import it: Greek unprefixed, English under /en, lowercase, no trailing slash.
+// Views carry the final hrefs this module builds; components pass them to next/link.
+import { DEFAULT_LOCALE, ENQUIRY_TYPES, LOCALES, SLUG_MAX_LENGTH, SLUG_PATTERN } from "./constants.ts";
+import type { EnquiryType, Locale, PageKey, RoutedType } from "./constants.ts";
+
+/** A record page's own enquiry form (SITE_PLAN.md 1.3, Enquiry links). */
+export const ENQUIRY_ANCHOR = "#enquiry";
+
+/** The addresses of one page in each language; x-default is the Greek one (SITE_PLAN.md 1.3). */
+export interface Alternates {
+  readonly el: string;
+  readonly en: string;
+  readonly "x-default": string;
+}
+
+const SEGMENTS: Readonly<Record<RoutedType, string>> = {
+  brand: "brands",
+  collection: "collections",
+  product: "products",
+  showroom: "showrooms",
+};
+
+const PAGE_PATHS: Readonly<Record<PageKey, string>> = {
+  home: "/",
+  brands: "/brands",
+  collections: "/collections",
+  products: "/products",
+  moodboard: "/moodboard",
+  showrooms: "/showrooms",
+  about: "/about",
+  contact: "/contact",
+};
+
+function assertSlug(value: string, what: string): string {
+  if (!SLUG_PATTERN.test(value) || value.length > SLUG_MAX_LENGTH) throw new RangeError(`routes: ${what} "${value}" is not a slug`);
+  return value;
+}
+
+/** The path part only: one leading slash, no repeated or trailing slash, no query or hash. */
+function normalize(pathname: string): string {
+  const path = (pathname.split(/[?#]/, 1)[0] ?? "").replace(/\/{2,}/g, "/").replace(/\/+$/, "");
+  if (path === "") return "/";
+  return path.startsWith("/") ? path : `/${path}`;
+}
+
+/** The path with any language prefix removed; /el/… is read as the unprefixed Greek path it redirects to. */
+function stripLocale(path: string): string {
+  for (const locale of LOCALES) {
+    if (path === `/${locale}`) return "/";
+    if (path.startsWith(`/${locale}/`)) return path.slice(locale.length + 1);
+  }
+  return path;
+}
+
+/** A path without language prefix, served in `locale`. */
+export function localizePath(path: string, locale: Locale): string {
+  const clean = normalize(path);
+  if (locale === DEFAULT_LOCALE) return clean;
+  return clean === "/" ? `/${locale}` : `/${locale}${clean}`;
+}
+
+export function pagePath(key: PageKey, locale: Locale): string {
+  return localizePath(PAGE_PATHS[key], locale);
+}
+
+export function pathFor(type: RoutedType, slug: string, locale: Locale): string {
+  return localizePath(`/${SEGMENTS[type]}/${assertSlug(slug, `${type} slug`)}`, locale);
+}
+
+/** Stories have no route in this iteration (SITE_PLAN.md 1.3, Reserved): a story is its block on the Moodboard page. */
+export function storyPath(id: string, locale: Locale): string {
+  return `${pagePath("moodboard", locale)}#${assertSlug(id, "story id")}`;
+}
+
+/** Contact with the request type and showroom preset (SITE_PLAN.md 1.3): /contact?type=…&showroom=…#enquiry. */
+export function contactPath(locale: Locale, preset: { readonly type?: EnquiryType; readonly showroom?: string } = {}): string {
+  if (preset.type !== undefined && !(ENQUIRY_TYPES as readonly string[]).includes(preset.type)) {
+    throw new RangeError(`routes: "${preset.type}" is not a request type (${ENQUIRY_TYPES.join(", ")})`);
+  }
+  const query = [
+    ...(preset.type === undefined ? [] : [`type=${preset.type}`]),
+    ...(preset.showroom === undefined ? [] : [`showroom=${assertSlug(preset.showroom, "showroom id")}`]),
+  ].join("&");
+  return `${pagePath("contact", locale)}${query ? `?${query}` : ""}${ENQUIRY_ANCHOR}`;
+}
+
+/** The same page in another language: serves the header switch, canonical and hreflang. Query and hash are dropped. */
+export function switchLocalePath(pathname: string, locale: Locale): string {
+  return localizePath(stripLocale(normalize(pathname)), locale);
+}
+
+/** The el, en and x-default addresses of a path without language prefix. */
+export function alternatesFor(path: string): Alternates {
+  return { el: localizePath(path, "el"), en: localizePath(path, "en"), "x-default": localizePath(path, DEFAULT_LOCALE) };
+}

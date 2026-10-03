@@ -1,0 +1,62 @@
+// The cards: a record one level deep, as listings and other records' pages show it (SITE_PLAN.md 2.11). A card is
+// a name, one specific line and two or three facts, with its own href.
+import { pathFor } from "../routes.ts";
+import type { Brand, Collection, Product } from "../schemas/index.ts";
+import type { BrandCard, CollectionCard, List, ProductCard } from "../views.ts";
+import { imageView, optionView, texts } from "./common.ts";
+import { recommended, refView } from "./context.ts";
+import type { Context } from "./context.ts";
+
+export function brandCard(ctx: Context, brand: Brand): BrandCard {
+  return {
+    id: brand.id,
+    slug: brand.slug,
+    name: brand.name,
+    summary: brand.summary[ctx.locale],
+    href: pathFor("brand", brand.slug, ctx.locale),
+    image: brand.media?.card ? imageView(ctx, brand.media.card) : null,
+  };
+}
+
+export function collectionCard(ctx: Context, collection: Collection): CollectionCard {
+  return {
+    id: collection.id,
+    slug: collection.slug,
+    name: collection.name,
+    brand: refView(ctx, "brand", collection.brand),
+    summary: collection.summary[ctx.locale],
+    facts: texts(ctx, collection.facts),
+    colours: collection.colours.map((colour) => optionView(ctx, colour)),
+    applications: [...collection.applications],
+    image: imageView(ctx, collection.media.card),
+    href: pathFor("collection", collection.slug, ctx.locale),
+  };
+}
+
+export function productCard(ctx: Context, product: Product): ProductCard {
+  return {
+    id: product.id,
+    slug: product.slug,
+    name: product.name,
+    brand: refView(ctx, "brand", product.brand),
+    collection: product.collection === null ? null : refView(ctx, "collection", product.collection),
+    type: product.type[ctx.locale],
+    image: imageView(ctx, product.media.card),
+    imageMode: product.imageMode,
+    href: pathFor("product", product.slug, ctx.locale),
+  };
+}
+
+export function listOf<T>(items: readonly T[]): List<T> {
+  return { items, total: items.length };
+}
+
+/** The served collections of a brand, as cards in recommended order. */
+export function collectionsOf(ctx: Context, keep: (collection: Collection) => boolean): Collection[] {
+  return [...ctx.catalog.collection.values()].filter(keep).sort(recommended(ctx, (item) => item.name));
+}
+
+/** The served products matching `keep`, in recommended order. */
+export function productsOf(ctx: Context, keep: (product: Product) => boolean): Product[] {
+  return [...ctx.catalog.product.values()].filter(keep).sort(recommended(ctx, (item) => item.name));
+}

@@ -20,6 +20,8 @@
     "lint": "eslint --config eslint.site.config.mjs . && stylelint \"styles/**/*.css\" --allow-empty-input",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "content:check": "node scripts/content-check.ts",
     "ds:sync": "node scripts/ds-sync.ts",
     "ds:verify": "node scripts/ds-verify.ts",
     "tokens:build": "node scripts/build-tokens.ts",

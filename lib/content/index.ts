@@ -1,0 +1,110 @@
+// The data layer templates import (SITE_PLAN.md 2.11): `import { getProduct } from "@/lib/content"`, and nothing else
+// for content. The one module of lib/content marked server-only, so the schemas, the checks and the adapters also
+// run from the command line and in tests. The adapter is the one CONTENT_SOURCE names, at the stage SITE_STAGE names;
+// it is created on first use and reads content/ once per server process: caching stays inside the layer.
+import "server-only";
+import { join } from "node:path";
+import { getEnv } from "../env.ts";
+import type { Env } from "../env.ts";
+import { createContentApi } from "./api.ts";
+import type { ContentApi } from "./api.ts";
+import type { Locale, PageKey, RoutedType } from "./constants.ts";
+import type { ContentSource } from "./source.ts";
+import { createJsonSource } from "./sources/json.ts";
+import type {
+  BrandCard,
+  BrandView,
+  CollectionCard,
+  CollectionView,
+  List,
+  ListQuery,
+  PageView,
+  ProductCard,
+  ProductView,
+  RouteEntry,
+  SearchEntry,
+  ShowroomView,
+  SiteView,
+  StoryView,
+} from "./views.ts";
+
+export type * from "./views.ts";
+export type { Application, EnquiryType, EntityType, ImageMode, Locale, OptionStatus, PageKey, RoutedType } from "./constants.ts";
+
+let api: ContentApi | null = null;
+
+function createSource(env: Env): ContentSource {
+  const root = process.cwd();
+  switch (env.CONTENT_SOURCE) {
+    case "json":
+      return createJsonSource({ contentDir: join(root, "content"), publicDir: join(root, "public"), stage: env.SITE_STAGE });
+  }
+}
+
+function content(): ContentApi {
+  if (api === null) {
+    const env = getEnv();
+    api = createContentApi(createSource(env), { stage: env.SITE_STAGE });
+  }
+  return api;
+}
+
+export async function getSite(locale: Locale): Promise<SiteView> {
+  return content().getSite(locale);
+}
+
+/** The page record's view, or null when content/ has none or the stage hides it. */
+export async function getPage<K extends PageKey>(locale: Locale, key: K): Promise<PageView<K> | null> {
+  return content().getPage(locale, key);
+}
+
+export async function listBrands(locale: Locale, query?: ListQuery): Promise<List<BrandCard>> {
+  return content().listBrands(locale, query);
+}
+
+export async function getBrand(locale: Locale, slug: string): Promise<BrandView | null> {
+  return content().getBrand(locale, slug);
+}
+
+export async function listCollections(locale: Locale, query?: ListQuery): Promise<List<CollectionCard>> {
+  return content().listCollections(locale, query);
+}
+
+export async function getCollection(locale: Locale, slug: string): Promise<CollectionView | null> {
+  return content().getCollection(locale, slug);
+}
+
+export async function listProducts(locale: Locale, query?: ListQuery): Promise<List<ProductCard>> {
+  return content().listProducts(locale, query);
+}
+
+export async function getProduct(locale: Locale, slug: string): Promise<ProductView | null> {
+  return content().getProduct(locale, slug);
+}
+
+export async function listShowrooms(locale: Locale): Promise<List<ShowroomView>> {
+  return content().listShowrooms(locale);
+}
+
+export async function getShowroom(locale: Locale, slug: string): Promise<ShowroomView | null> {
+  return content().getShowroom(locale, slug);
+}
+
+export async function listStories(locale: Locale): Promise<List<StoryView>> {
+  return content().listStories(locale);
+}
+
+/** Brands, collections and products: name, meta line, href, thumbnail. */
+export async function getSearchIndex(locale: Locale): Promise<readonly SearchEntry[]> {
+  return content().getSearchIndex(locale);
+}
+
+/** The slugs of the served records of a type, for generateStaticParams. */
+export async function listSlugs(type: RoutedType): Promise<readonly string[]> {
+  return content().listSlugs(type);
+}
+
+/** Every content route with its el, en and x-default addresses, for the sitemap; never the preview route. */
+export async function listRoutes(): Promise<readonly RouteEntry[]> {
+  return content().listRoutes();
+}

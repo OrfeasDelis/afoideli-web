@@ -1,0 +1,437 @@
+// The view models of SITE_PLAN.md 2.11: what templates receive from @/lib/content. Every Localized is a string in the
+// page's language, numbers are formatted for it, references are resolved one level deep to cards and every address
+// is a final href: a template never sees a stored record, another record's id, a file path or a language branch.
+// Field names follow the design system's components/index.d.ts where the system has a type (Collection, Model as the
+// product, Option, FormatRow, TechTable, Download in its {size, lang, url} shape, SetScope, Showroom). A record's
+// sources are in no view: 2.3 to 2.5 give them to addresses, references and the stage gate, and no template renders
+// them, so a source document's file name never reaches a page.
+//
+// Conventions:
+//   - An image is an ImageView, or null when its record declares it without a file (the template shows the system's
+//     placeholder and its label). An optional image the record does not declare is undefined: the section is absent.
+//   - In the review stage a null inside a declared row (format rows, technical rows, key facts) reads "[PLACEHOLDER]";
+//     the production gates keep such nulls out of published records (2.8, Rendering).
+//   - Optional copy the record leaves out is undefined; optional lists are empty.
+import type {
+  Application,
+  DownloadStatus,
+  DownloadType,
+  EnquiryType,
+  FormatGroup,
+  ImageMode,
+  OptionStatus,
+  PageKey,
+  RoutedType,
+} from "./constants.ts";
+import type { Alternates } from "./routes.ts";
+
+export type { Alternates } from "./routes.ts";
+
+export interface List<T> {
+  readonly items: readonly T[];
+  readonly total: number;
+}
+
+/** Filters and order for the listings; `brand` and `collection` are record ids (SITE_PLAN.md 2.11). */
+export interface ListQuery {
+  readonly brand?: string;
+  readonly collection?: string;
+  readonly category?: string;
+  readonly sort?: "recommended" | "az";
+}
+
+// ---------------------------------------------------------------- parts
+
+export interface SeoView {
+  /** The page's own title; the site's titleTemplate is applied by the metadata step. */
+  readonly title: string;
+  readonly description: string;
+}
+
+/** A resolved link: an internal href built by routes.ts, or an external address. */
+export interface LinkView {
+  readonly label: string;
+  readonly href: string;
+  readonly external: boolean;
+}
+
+export interface NavItemView extends LinkView {
+  readonly id: string;
+}
+
+/** Another record, one level deep: enough to name it and link to it. */
+export interface RefView {
+  readonly slug: string;
+  readonly name: string;
+  readonly href: string;
+}
+
+/** A «Στη φωτογραφία» row: `role` is the dictionary key (ds.roles), `size` as printed or null when none applies. */
+export interface ShownView {
+  readonly role: string;
+  readonly product: string;
+  readonly size: string | null;
+  readonly href?: string;
+}
+
+export interface ImageView {
+  readonly src: string;
+  readonly width: number;
+  readonly height: number;
+  readonly alt: string;
+  readonly caption?: string;
+  /** CSS object-position for cover crops. */
+  readonly position?: string;
+  readonly shown?: readonly ShownView[];
+}
+
+/** The system's Option: a colour or a finish. `swatch` is the manufacturer's material image, never a colour. */
+export interface OptionView {
+  readonly id: string;
+  readonly name: string;
+  readonly swatch: string | null;
+  readonly status: OptionStatus;
+  readonly note?: string;
+}
+
+export interface SurfaceView {
+  readonly id: string;
+  readonly name: string;
+  readonly desc?: string;
+  /** Each thickness with its unit, e.g. "6 mm" (non-breaking space). */
+  readonly thickness: readonly string[];
+}
+
+export interface MaterialView {
+  readonly src: string | null;
+  readonly swatch: string | null;
+}
+
+/** The system's FormatRow: `format` as the supplier prints it (no unit), `thickness` with its unit, codes by option id. */
+export interface FormatRowView {
+  readonly format: string;
+  readonly thickness: string;
+  readonly codes: Readonly<Record<string, string>>;
+  readonly grip?: boolean;
+  readonly label?: string;
+  readonly note?: string;
+}
+
+export interface FormatLegendView {
+  readonly badge: string;
+  readonly meaning: string;
+}
+
+/** A key fact (the system's specs row). */
+export interface SpecRowView {
+  readonly label: string;
+  readonly value: string;
+}
+
+export interface TechRowView {
+  readonly label: string;
+  readonly norm: string;
+  readonly values: readonly string[];
+  readonly span?: boolean;
+}
+
+export interface TechTableView {
+  readonly columns: readonly string[];
+  readonly rows: readonly TechRowView[];
+  readonly source: string;
+}
+
+/** The system's Download: `size` "9,4 MB" or "—", `lang` "IT · EN" or "—", `url` empty when sent on request. */
+export interface DownloadView {
+  readonly label: string;
+  readonly type: DownloadType;
+  readonly size: string;
+  readonly lang: string;
+  readonly source: string;
+  readonly status: DownloadStatus;
+  readonly url: string;
+}
+
+export interface SetScopeView {
+  readonly included: readonly string[];
+  readonly separate: readonly string[];
+  readonly shown: readonly string[];
+}
+
+export interface EditorialView {
+  readonly eyebrow?: string;
+  readonly title: string;
+  readonly body: string;
+  readonly image: ImageView | null;
+  readonly link?: LinkView;
+}
+
+/** A record page's own form: the request types it offers and its anchor, "#enquiry". */
+export interface EnquiryView {
+  readonly types: readonly EnquiryType[];
+  readonly href: string;
+}
+
+/** What every routed page view carries: its own href, its addresses in both languages and its metadata. */
+export interface PageCommon {
+  readonly href: string;
+  readonly alternates: Alternates;
+  readonly seo: SeoView;
+}
+
+// ---------------------------------------------------------------- cards
+
+export interface BrandCard {
+  readonly id: string;
+  readonly slug: string;
+  readonly name: string;
+  readonly summary: string;
+  readonly href: string;
+  readonly image: ImageView | null;
+}
+
+export interface CollectionCard {
+  readonly id: string;
+  readonly slug: string;
+  readonly name: string;
+  readonly brand: RefView;
+  readonly summary: string;
+  readonly facts: readonly string[];
+  readonly colours: readonly OptionView[];
+  readonly applications: readonly Application[];
+  readonly image: ImageView | null;
+  readonly href: string;
+}
+
+/** The system's ModelCard data. `imageMode` is the system's Model.media: isolated images are contained, never cropped. */
+export interface ProductCard {
+  readonly id: string;
+  readonly slug: string;
+  readonly name: string;
+  readonly brand: RefView;
+  readonly collection: RefView | null;
+  readonly type: string;
+  readonly image: ImageView | null;
+  readonly imageMode: ImageMode;
+  readonly href: string;
+}
+
+// ---------------------------------------------------------------- record pages
+
+export interface BrandView extends PageCommon {
+  readonly id: string;
+  readonly slug: string;
+  readonly name: string;
+  readonly legal?: string;
+  readonly website?: string;
+  readonly summary: string;
+  readonly body: readonly string[];
+  readonly editorial?: EditorialView;
+  readonly media: { readonly card?: ImageView | null; readonly hero?: ImageView | null };
+  readonly back: LinkView;
+  readonly collections: List<CollectionCard>;
+  readonly products: List<ProductCard>;
+  readonly enquiry: EnquiryView;
+}
+
+export interface CollectionView extends PageCommon {
+  readonly id: string;
+  readonly slug: string;
+  readonly name: string;
+  readonly brand: RefView;
+  readonly back: LinkView;
+  readonly summary: string;
+  readonly intro: string;
+  readonly facts: readonly string[];
+  readonly keyFacts: readonly SpecRowView[];
+  readonly colours: readonly OptionView[];
+  readonly surfaces: readonly SurfaceView[];
+  /** Keyed by surface id, or "_" when the collection has no surfaces. */
+  readonly formats: Readonly<Record<string, readonly FormatRowView[]>>;
+  readonly formatLegend: readonly FormatLegendView[];
+  /** Colour id, then surface id (or "_"). */
+  readonly material: Readonly<Record<string, Readonly<Record<string, MaterialView>>>>;
+  readonly applications: readonly Application[];
+  readonly thickness: readonly string[];
+  readonly formatGroups: readonly FormatGroup[];
+  readonly media: {
+    readonly card: ImageView | null;
+    readonly hero: ImageView | null;
+    readonly portraits?: readonly [ImageView | null, ImageView | null];
+    readonly wide?: ImageView | null;
+  };
+  readonly editorial?: EditorialView;
+  readonly technical?: TechTableView;
+  readonly downloads: readonly DownloadView[];
+  readonly enquiry: EnquiryView;
+  readonly products: List<ProductCard>;
+}
+
+export interface ProductView extends PageCommon {
+  readonly id: string;
+  readonly slug: string;
+  readonly name: string;
+  readonly brand: RefView;
+  readonly collection: RefView | null;
+  /** To the collection, or to the brand when the product has none. */
+  readonly back: LinkView;
+  readonly type: string;
+  readonly summary: string;
+  readonly features: readonly string[];
+  readonly formats: readonly FormatRowView[];
+  readonly formatLegend: readonly FormatLegendView[];
+  readonly finishes: readonly OptionView[];
+  readonly keyFacts: readonly SpecRowView[];
+  readonly technical?: TechTableView;
+  readonly scope?: SetScopeView;
+  readonly downloads: readonly DownloadView[];
+  readonly enquiry: EnquiryView;
+  readonly gallery: readonly (ImageView | null)[];
+  readonly media: {
+    readonly card: ImageView | null;
+    readonly pair?: readonly [ImageView | null, ImageView | null];
+    readonly wide?: ImageView | null;
+  };
+  readonly detail?: { readonly statement: string; readonly body: string; readonly image: ImageView | null };
+  readonly statement?: string;
+  readonly imageMode: ImageMode;
+  readonly related: readonly ProductCard[];
+}
+
+export interface HoursView {
+  readonly days: string;
+  readonly daysShort?: string;
+  readonly time: string;
+}
+
+/** The system's Showroom, resolved: `address` is the lines of the page's language; `bookHref` presets Contact. */
+export interface ShowroomView extends PageCommon {
+  readonly id: string;
+  readonly slug: string;
+  readonly name: string;
+  readonly address: readonly string[];
+  readonly phones: readonly string[];
+  readonly email: string;
+  readonly hours: readonly HoursView[];
+  readonly maps: string;
+  readonly intro?: string;
+  readonly description: readonly string[];
+  readonly media: {
+    readonly card?: ImageView | null;
+    readonly hero?: ImageView | null;
+    readonly portraits?: readonly [ImageView | null, ImageView | null];
+    readonly wide?: ImageView | null;
+  };
+  readonly back: LinkView;
+  readonly enquiry: EnquiryView;
+  readonly bookHref: string;
+}
+
+/** A Moodboard story. `anchor` is the id its block takes on the Moodboard page, where links to the story lead. */
+export interface StoryView {
+  readonly id: string;
+  readonly anchor: string;
+  readonly eyebrow?: string;
+  readonly title: string;
+  readonly body: string;
+  readonly image: ImageView | null;
+  readonly wide?: ImageView | null;
+  /** The «Στη φωτογραφία» list when the image has no shown rows. */
+  readonly related: readonly RefView[];
+  readonly credits: readonly { readonly role: string; readonly name: string }[];
+}
+
+// ---------------------------------------------------------------- site and pages
+
+export interface SiteView {
+  readonly company: {
+    readonly name: string;
+    readonly since: number | null;
+    readonly email: string;
+    readonly web: string;
+    readonly vat: string | null;
+    readonly gemi: string | null;
+  };
+  readonly navigation: {
+    readonly header: readonly NavItemView[];
+    readonly footer: readonly { readonly title: string; readonly items: readonly NavItemView[] }[];
+  };
+  readonly footer: { readonly line: string; readonly social: readonly { readonly label: string; readonly url: string }[] };
+  readonly assist: { readonly title: string; readonly body: string };
+  readonly seo: { readonly titleTemplate: string; readonly description: string; readonly image: ImageView | null };
+}
+
+export interface PageViewBase<K extends PageKey> extends PageCommon {
+  readonly key: K;
+  /** On Home, the centred statement. */
+  readonly title: string;
+  readonly intro?: string;
+}
+
+export interface TileView {
+  readonly label: string;
+  readonly caption: string;
+  readonly image: ImageView | null;
+  readonly href: string;
+}
+
+/** Home's wide feature: lead and facts are read from the subject record, so nothing is written twice. */
+export interface FeatureView {
+  readonly title: string;
+  readonly image: ImageView | null;
+  readonly caption: string;
+  readonly subject: { readonly name: string; readonly href: string; readonly lead: string; readonly facts: readonly SpecRowView[] };
+}
+
+export interface HomePageView extends PageViewBase<"home"> {
+  readonly opener: { readonly image: ImageView | null; readonly caption: string; readonly link?: LinkView };
+  readonly lead?: string;
+  readonly actions: { readonly primary: LinkView; readonly secondary: LinkView };
+  readonly tiles: { readonly title: string; readonly link?: LinkView; readonly items: readonly TileView[] };
+  /** The chosen collections as cards; `total` counts every collection served, for the header's count. */
+  readonly collections: { readonly title: string; readonly items: readonly CollectionCard[]; readonly total: number };
+  readonly feature: FeatureView;
+  readonly showrooms: { readonly title: string };
+}
+
+export interface AboutPageView extends PageViewBase<"about"> {
+  readonly opener?: ImageView | null;
+  readonly blocks: readonly EditorialView[];
+  readonly facts: readonly SpecRowView[];
+}
+
+export interface ContactPageView extends PageViewBase<"contact"> {
+  readonly enquiry: { readonly defaultType: EnquiryType };
+}
+
+export interface PageViews {
+  readonly home: HomePageView;
+  readonly brands: PageViewBase<"brands">;
+  readonly collections: PageViewBase<"collections">;
+  readonly products: PageViewBase<"products">;
+  readonly moodboard: PageViewBase<"moodboard">;
+  readonly showrooms: PageViewBase<"showrooms">;
+  readonly about: AboutPageView;
+  readonly contact: ContactPageView;
+}
+
+export type PageView<K extends PageKey> = PageViews[K];
+
+// ---------------------------------------------------------------- search and routes
+
+/** One search result: name, meta line, address and thumbnail (SITE_PLAN.md 2.11); `extra` is more text to match. */
+export interface SearchEntry {
+  readonly kind: "brand" | "collection" | "product";
+  readonly name: string;
+  readonly meta: string;
+  readonly href: string;
+  readonly image: string | null;
+  readonly extra: string;
+}
+
+/** A route of the site for the sitemap: a page by key, or a record page by slug, with its addresses. */
+export interface RouteEntry {
+  readonly type: "page" | RoutedType;
+  readonly key: string;
+  readonly alternates: Alternates;
+}
