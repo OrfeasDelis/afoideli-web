@@ -876,7 +876,7 @@ Before the first commit: `git status` currently prints warnings for 23 links und
 One box per checklist item, ticked in the commit that completes it. The decisions taken along the way are in `DECISIONS.md`.
 
 - [x] 1.1 Fetch the artifact
-- [ ] 1.2 Minimum scaffold
+- [x] 1.2 Minimum scaffold
 - [ ] 1.3 Tokens
 - [ ] 1.4 Fonts
 - [ ] 1.5 Global styles

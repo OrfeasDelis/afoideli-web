@@ -1,3 +1,12 @@
+# Text is stored and checked out with LF on every platform.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.webp binary
+*.woff2 binary
+*.pdf binary
+
 # The vendored design system is an unmodified copy whose bytes are hashed in MANIFEST.json:
 # no line-ending conversion, ever.
 design-system/vendor/** -text

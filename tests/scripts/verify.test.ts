@@ -1,0 +1,182 @@
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { afterEach, describe, expect, it } from "vitest";
+import {
+  checkLinks,
+  checkRecordPages,
+  checkSpecValues,
+  classifyHref,
+  extractHrefs,
+  hasSource,
+  isPlaceholderValue,
+  publicPath,
+  scanText,
+  specValues,
+  toInternalRoute,
+} from "../../scripts/verify.ts";
+import type { BuildOutput, JsonObject } from "../../scripts/verify.ts";
+
+// Colour and font samples are assembled from fragments so that this file holds no literal itself.
+const HASH = "#";
+const FN = (name: string, args: string): string => `${name}(${args})`;
+const FONT_FAMILY_CSS = "font-" + "family";
+const FONT_FAMILY_JS = "font" + "Family";
+
+const made: string[] = [];
+function tempDir(): string {
+  const dir = mkdtempSync(join(tmpdir(), "verify-"));
+  made.push(dir);
+  return dir;
+}
+function writeRecord(contentDir: string, folder: string, record: JsonObject): void {
+  mkdirSync(join(contentDir, folder), { recursive: true });
+  writeFileSync(join(contentDir, folder, `${String(record.id)}.json`), JSON.stringify(record));
+}
+afterEach(() => {
+  while (made.length) rmSync(made.pop() as string, { recursive: true, force: true });
+});
+
+describe("addresses", () => {
+  it("maps visitor paths to prerendered routes and back", () => {
+    expect(toInternalRoute("/")).toBe("/el");
+    expect(toInternalRoute("/brands/brand-a/")).toBe("/el/brands/brand-a");
+    expect(toInternalRoute("/en")).toBe("/en");
+    expect(toInternalRoute("/en/products")).toBe("/en/products");
+    expect(publicPath("/el")).toBe("/");
+    expect(publicPath("/el/collections")).toBe("/collections");
+    expect(publicPath("/en/collections")).toBe("/en/collections");
+  });
+
+  it("classifies hrefs", () => {
+    const origins = ["https://www.example.test"];
+    expect(classifyHref("#enquiry", origins)).toEqual({ kind: "fragment", id: "enquiry" });
+    expect(classifyHref("/contact?type=info#enquiry", origins)).toEqual({ kind: "internal", pathname: "/contact", id: "enquiry" });
+    expect(classifyHref("https://www.example.test/en", origins)).toEqual({ kind: "internal", pathname: "/en", id: "" });
+    expect(classifyHref("https://maps.example.org/x", origins)).toEqual({ kind: "external" });
+    expect(classifyHref("tel:2105772304", origins)).toEqual({ kind: "external" });
+    expect(classifyHref("", origins).kind).toBe("invalid");
+    expect(classifyHref("brands", origins).kind).toBe("invalid");
+  });
+
+  it("extracts anchors and canonical or alternate links, decoding entities", () => {
+    const html =
+      '<link rel="stylesheet" href="/x.css"><link rel="canonical" href="https://www.example.test/">' +
+      '<a class="ad-link" href="/contact?type=info&amp;showroom=kolonaki#enquiry">x</a><a href=\'#main\'>y</a>';
+    expect(extractHrefs(html)).toEqual(["/contact?type=info&showroom=kolonaki#enquiry", "#main", "https://www.example.test/"]);
+  });
+});
+
+describe("check 1: record pages", () => {
+  it("passes when each record has a page in both languages and names the ones missing", () => {
+    const content = tempDir();
+    writeRecord(content, "brands", { id: "brand-a", slug: "brand-a" });
+    writeRecord(content, "products", { id: "brand-a-product-1", slug: "brand-a-product-1" });
+    const all = new Set(["/el/brands/brand-a", "/en/brands/brand-a", "/el/products/brand-a-product-1", "/en/products/brand-a-product-1"]);
+    expect(checkRecordPages(content, all).problems).toEqual([]);
+    all.delete("/en/products/brand-a-product-1");
+    expect(checkRecordPages(content, all).problems).toEqual([
+      expect.stringContaining("no prerendered page at /en/products/brand-a-product-1"),
+    ]);
+  });
+});
+
+describe("check 2: internal links", () => {
+  const page = (body: string): string => `<html><body>${body}</body></html>`;
+  const build = (pages: Record<string, string>): BuildOutput => ({
+    prerendered: new Set([...Object.keys(pages), "/sitemap.xml"]),
+    html: new Map(Object.entries(pages)),
+    builtAt: 0,
+  });
+
+  it("accepts links to prerendered routes, public files and ids on the page", () => {
+    const pub = tempDir();
+    writeFileSync(join(pub, "file.pdf"), "");
+    const result = checkLinks(
+      build({
+        "/el": page('<a href="/brands">b</a><a href="/en">en</a><a href="#main">skip</a><main id="main"></main><a href="/file.pdf">f</a>'),
+        "/el/brands": page('<a href="/#main">home</a><a href="/sitemap.xml">s</a>'),
+        "/en": page('<a href="/">el</a><main id="main"></main>'),
+      }),
+      pub,
+      [],
+    );
+    expect(result.problems).toEqual([]);
+  });
+
+  it("reports missing routes, missing ids and /el-prefixed links", () => {
+    const result = checkLinks(
+      build({ "/el": page('<a href="/nowhere">x</a><a href="#enquiry">y</a><a href="/el/brands">z</a>') }),
+      tempDir(),
+      [],
+    );
+    expect(result.problems).toEqual([
+      "/: /nowhere points to no route",
+      "/: #enquiry names no element on the page",
+      expect.stringContaining("uses the /el prefix"),
+    ]);
+  });
+});
+
+describe("check 3: hardcoded colours and fonts", () => {
+  it("finds colour literals, colour functions, named colours and font families", () => {
+    const css = [
+      `.a { color: ${HASH}fff; }`,
+      `.b { background: ${FN("rg" + "ba", "0, 0, 0, 0.5")}; }`,
+      `.c { border: 1px solid ${"bl" + "ack"}; }`,
+      `.d { ${FONT_FAMILY_CSS}: ${"Ari" + "al"}, sans-serif; }`,
+    ].join("\n");
+    expect(scanText(css).map((h) => h.line)).toEqual([1, 2, 3, 4]);
+  });
+
+  it("finds colours in style objects and attributes", () => {
+    const tsx = `const s = { color: "${"whi" + "te"}" };\nconst i = <path fill="${HASH}abcdef" />;\nconst f = { ${FONT_FAMILY_JS}: "${"Geor" + "gia"}" };`;
+    expect(scanText(tsx).map((h) => h.line)).toEqual([1, 2, 3]);
+  });
+
+  it("allows tokens, keywords and anchors", () => {
+    const ok = [
+      ".a { color: var(--color-text-primary); border-color: var(--color-feedback-error); }",
+      ".b { background: transparent; fill: currentColor; font-family: var(--font-sans); }",
+      'const link = <a href="#main">skip</a>; const ref = "PV#001";',
+    ].join("\n");
+    expect(scanText(ok)).toEqual([]);
+  });
+});
+
+describe("check 4: spec values", () => {
+  it("collects key facts, technical values, format rows, thicknesses and file sizes", () => {
+    const record: JsonObject = {
+      keyFacts: [{ label: { el: "a", en: "a" }, value: null }],
+      technical: { rows: [{ norm: null, values: [null, "[PLACEHOLDER] value"] }] },
+      formats: { noble: [{ format: "[PLACEHOLDER] Format", thickness: null, codes: { loire: null } }] },
+      surfaces: [{ id: "noble", thickness: [] }],
+      thickness: [],
+      downloads: [{ sizeBytes: null }],
+    };
+    expect(specValues(record).map((v) => v.path)).toEqual([
+      "keyFacts[0].value",
+      "technical.rows[0].norm",
+      "technical.rows[0].values[0]",
+      "technical.rows[0].values[1]",
+      "formats.noble[0].format",
+      "formats.noble[0].thickness",
+      "formats.noble[0].codes.loire",
+      "downloads[0].sizeBytes",
+    ]);
+  });
+
+  it("accepts placeholders and sourced records, and reports an unsourced value", () => {
+    expect(isPlaceholderValue(null)).toBe(true);
+    expect(isPlaceholderValue({ el: "[PLACEHOLDER] α", en: "[PLACEHOLDER] a" })).toBe(true);
+    expect(isPlaceholderValue(6)).toBe(false);
+    expect(hasSource({ sources: [{ label: "Catalogue 2026", file: null }] })).toBe(true);
+    expect(hasSource({ sources: [] })).toBe(false);
+
+    const content = tempDir();
+    writeRecord(content, "products", { id: "p1", slug: "p1", sources: [], formats: [{ format: "[PLACEHOLDER] F", thickness: 6, codes: {} }] });
+    writeRecord(content, "products", { id: "p2", slug: "p2", sources: [{ label: "Catalogue", file: null }], formats: [{ format: "60×120", thickness: 9, codes: {} }] });
+    const result = checkSpecValues(content);
+    expect(result.problems).toEqual([expect.stringContaining("formats[0].thickness = 6 is neither [PLACEHOLDER] nor sourced")]);
+  });
+});

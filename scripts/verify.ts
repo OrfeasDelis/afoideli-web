@@ -1,0 +1,459 @@
+// npm run verify: the site's four guarantees, checked against content/ and the production build in .next/.
+//   1. Every brand, collection and product in content/ has a prerendered page, in Greek and in English.
+//   2. Every internal link in the prerendered pages points to an existing route, and every same-page
+//      anchor points to an id on that page.
+//   3. No colour value or font family is hardcoded outside the design-system token files (design-system/).
+//   4. Every spec value in content/ is "[PLACEHOLDER]" (a null value renders as [PLACEHOLDER]) or belongs
+//      to a record that names a source.
+// Run it after `npm run build`. It exits 1 when a check fails or when the build is older than the source.
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { extname, join, relative, sep } from "node:path";
+import { pathToFileURL } from "node:url";
+
+export const ROOT = join(import.meta.dirname, "..");
+const DEFAULT_LOCALE = "el";
+const LOCALES = [DEFAULT_LOCALE, "en"] as const;
+const PLACEHOLDER = "[PLACEHOLDER]";
+const MAX_LISTED = 40;
+
+/** Content folders whose records each own a page, and that page's path segment (SITE_PLAN.md 1.1). */
+export const RECORD_PAGES = [
+  { folder: "brands", segment: "brands" },
+  { folder: "collections", segment: "collections" },
+  { folder: "products", segment: "products" },
+] as const;
+
+/** Sources the build is made from; a file here newer than the build makes the check meaningless. */
+const SOURCE_PATHS = ["app", "components", "lib", "i18n", "messages", "styles", "content", "public", "proxy.ts", "next.config.ts"];
+
+export interface CheckResult {
+  readonly title: string;
+  readonly summary: string;
+  readonly problems: readonly string[];
+}
+
+export type Json = null | boolean | number | string | Json[] | { [key: string]: Json };
+export type JsonObject = { [key: string]: Json };
+
+export function isObject(value: Json | undefined): value is JsonObject {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function toPosix(path: string): string {
+  return path.split(sep).join("/");
+}
+
+function walk(dir: string, skipDirs: ReadonlySet<string> = new Set()): string[] {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    const full = join(dir, entry.name);
+    if (entry.isDirectory()) return skipDirs.has(entry.name) ? [] : walk(full, skipDirs);
+    return entry.isFile() ? [full] : [];
+  });
+}
+
+export function readRecords(contentDir: string, folder: string): { file: string; record: JsonObject }[] {
+  return walk(join(contentDir, folder))
+    .filter((file) => file.endsWith(".json"))
+    .sort()
+    .map((file) => {
+      const parsed = JSON.parse(readFileSync(file, "utf8")) as Json;
+      if (!isObject(parsed)) throw new Error(`${file}: a record must be a JSON object`);
+      return { file: toPosix(relative(ROOT, file)), record: parsed };
+    });
+}
+
+// ---------------------------------------------------------------- build output
+
+export interface BuildOutput {
+  readonly prerendered: ReadonlySet<string>;
+  readonly html: ReadonlyMap<string, string>;
+  readonly builtAt: number;
+}
+
+export function readBuild(nextDir: string): BuildOutput {
+  const manifest = JSON.parse(readFileSync(join(nextDir, "prerender-manifest.json"), "utf8")) as { routes?: Record<string, unknown> };
+  const prerendered = new Set(Object.keys(manifest.routes ?? {}));
+  const html = new Map<string, string>();
+  for (const route of prerendered) {
+    const file = join(nextDir, "server", "app", `${route === "/" ? "/index" : route}.html`);
+    if (existsSync(file)) html.set(route, readFileSync(file, "utf8"));
+  }
+  return { prerendered, html, builtAt: statSync(join(nextDir, "BUILD_ID")).mtimeMs };
+}
+
+/** "/el/x" -> "/x", "/el" -> "/", anything else unchanged: the address a visitor sees. */
+export function publicPath(route: string): string {
+  if (route === `/${DEFAULT_LOCALE}`) return "/";
+  return route.startsWith(`/${DEFAULT_LOCALE}/`) ? route.slice(DEFAULT_LOCALE.length + 1) : route;
+}
+
+/** The address a visitor sees -> the route the build prerendered (Greek is served unprefixed). */
+export function toInternalRoute(pathname: string): string {
+  const path = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
+  if (LOCALES.some((locale) => path === `/${locale}` || path.startsWith(`/${locale}/`))) return path;
+  return path === "/" ? `/${DEFAULT_LOCALE}` : `/${DEFAULT_LOCALE}${path}`;
+}
+
+// ---------------------------------------------------------------- 1. record pages
+
+export function checkRecordPages(contentDir: string, prerendered: ReadonlySet<string>): CheckResult {
+  const problems: string[] = [];
+  let records = 0;
+  for (const { folder, segment } of RECORD_PAGES) {
+    for (const { file, record } of readRecords(contentDir, folder)) {
+      records += 1;
+      const slug = record.slug;
+      if (typeof slug !== "string" || slug === "") {
+        problems.push(`${file}: the record has no slug`);
+        continue;
+      }
+      for (const locale of LOCALES) {
+        const route = `/${locale}/${segment}/${slug}`;
+        if (!prerendered.has(route)) problems.push(`${file}: no prerendered page at ${publicPath(route)}`);
+      }
+    }
+  }
+  return {
+    title: "Every brand, collection and product in content/ has a prerendered page",
+    summary: `${records} records × ${LOCALES.length} languages = ${records * LOCALES.length} pages`,
+    problems,
+  };
+}
+
+// ---------------------------------------------------------------- 2. internal links
+
+const ANCHOR_HREF = /<a\b[^>]*?\shref\s*=\s*(?:"([^"]*)"|'([^']*)')/gi;
+const LINK_TAG = /<link\b[^>]*>/gi;
+const ATTR = (name: string): RegExp => new RegExp(`\\s${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, "i");
+
+export function decodeEntities(value: string): string {
+  return value
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">");
+}
+
+/** Every href of an anchor, plus canonical and alternate link tags. */
+export function extractHrefs(html: string): string[] {
+  const anchors = [...html.matchAll(ANCHOR_HREF)].map((m) => m[1] ?? m[2] ?? "");
+  const links = [...html.matchAll(LINK_TAG)].flatMap((m) => {
+    const tag = m[0];
+    const rel = ATTR("rel").exec(tag);
+    const relValue = (rel?.[1] ?? rel?.[2] ?? "").toLowerCase();
+    if (relValue !== "canonical" && relValue !== "alternate") return [];
+    const href = ATTR("href").exec(tag);
+    return href ? [href[1] ?? href[2] ?? ""] : [];
+  });
+  return [...anchors, ...links].map(decodeEntities);
+}
+
+export type HrefKind =
+  | { kind: "fragment"; id: string }
+  | { kind: "internal"; pathname: string; id: string }
+  | { kind: "external" }
+  | { kind: "invalid"; reason: string };
+
+export function classifyHref(href: string, origins: readonly string[]): HrefKind {
+  const value = href.trim();
+  if (value === "") return { kind: "invalid", reason: "empty href" };
+  if (value.startsWith("#")) return { kind: "fragment", id: decodeURIComponent(value.slice(1)) };
+  if (/^(mailto|tel|sms):/i.test(value)) return { kind: "external" };
+  if (/^javascript:/i.test(value)) return { kind: "invalid", reason: "javascript: link" };
+  if (value.startsWith("//")) return { kind: "external" };
+  if (/^[a-z][a-z0-9+.-]*:/i.test(value)) {
+    const url = new URL(value);
+    if (!origins.includes(url.origin)) return { kind: "external" };
+    return { kind: "internal", pathname: url.pathname, id: decodeURIComponent(url.hash.slice(1)) };
+  }
+  if (!value.startsWith("/")) return { kind: "invalid", reason: "relative link" };
+  const url = new URL(value, "http://site.invalid");
+  return { kind: "internal", pathname: url.pathname, id: decodeURIComponent(url.hash.slice(1)) };
+}
+
+export function hasId(html: string, id: string): boolean {
+  const escaped = id.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`\\sid\\s*=\\s*("|')${escaped}\\1`).test(html);
+}
+
+function publicFileExists(publicDir: string, pathname: string): boolean {
+  const file = join(publicDir, decodeURIComponent(pathname));
+  return existsSync(file) && statSync(file).isFile();
+}
+
+export function checkLinks(build: BuildOutput, publicDir: string, origins: readonly string[]): CheckResult {
+  const problems: string[] = [];
+  let links = 0;
+  for (const [route, html] of build.html) {
+    const page = publicPath(route);
+    for (const href of extractHrefs(html)) {
+      links += 1;
+      const target = classifyHref(href, origins);
+      if (target.kind === "external") continue;
+      if (target.kind === "invalid") {
+        problems.push(`${page}: ${target.reason} (${JSON.stringify(href)})`);
+      } else if (target.kind === "fragment") {
+        if (target.id && !hasId(html, target.id)) problems.push(`${page}: #${target.id} names no element on the page`);
+      } else {
+        problems.push(...checkInternal(page, href, target, build, publicDir));
+      }
+    }
+  }
+  return {
+    title: "Every internal link points to an existing route",
+    summary: `${links} links on ${build.html.size} prerendered pages`,
+    problems,
+  };
+}
+
+function checkInternal(
+  page: string,
+  href: string,
+  target: { pathname: string; id: string },
+  build: BuildOutput,
+  publicDir: string,
+): string[] {
+  const { pathname, id } = target;
+  if (pathname === `/${DEFAULT_LOCALE}` || pathname.startsWith(`/${DEFAULT_LOCALE}/`)) {
+    return [`${page}: ${href} uses the /${DEFAULT_LOCALE} prefix, which only redirects; link the unprefixed path`];
+  }
+  if (pathname.startsWith("/_next/") || publicFileExists(publicDir, pathname)) return [];
+  const route = build.prerendered.has(pathname) ? pathname : toInternalRoute(pathname);
+  if (!build.prerendered.has(route)) return [`${page}: ${href} points to no route`];
+  const targetHtml = build.html.get(route);
+  if (id && targetHtml !== undefined && !hasId(targetHtml, id)) return [`${page}: ${href} names no element on ${pathname}`];
+  return [];
+}
+
+// ---------------------------------------------------------------- 3. hardcoded colours and fonts
+
+const SCAN_EXTENSIONS = new Set([".ts", ".tsx", ".js", ".mjs", ".cjs", ".css", ".json", ".svg", ".html"]);
+const SKIP_DIRS = new Set([
+  "node_modules", ".next", ".git", "design-system", "coverage", "test-results", "playwright-report",
+  "blob-report", "screenshots", "reference", ".agents", ".claude", "out",
+]);
+const SKIP_FILES = new Set(["package-lock.json"]);
+
+const NAMED_COLOURS = new Set(
+  ("aliceblue antiquewhite aqua aquamarine azure beige bisque black blanchedalmond blue blueviolet brown burlywood " +
+    "cadetblue chartreuse chocolate coral cornflowerblue cornsilk crimson cyan darkblue darkcyan darkgoldenrod darkgray " +
+    "darkgreen darkgrey darkkhaki darkmagenta darkolivegreen darkorange darkorchid darkred darksalmon darkseagreen " +
+    "darkslateblue darkslategray darkslategrey darkturquoise darkviolet deeppink deepskyblue dimgray dimgrey dodgerblue " +
+    "firebrick floralwhite forestgreen fuchsia gainsboro ghostwhite gold goldenrod gray green greenyellow grey honeydew " +
+    "hotpink indianred indigo ivory khaki lavender lavenderblush lawngreen lemonchiffon lightblue lightcoral lightcyan " +
+    "lightgoldenrodyellow lightgray lightgreen lightgrey lightpink lightsalmon lightseagreen lightskyblue lightslategray " +
+    "lightslategrey lightsteelblue lightyellow lime limegreen linen magenta maroon mediumaquamarine mediumblue " +
+    "mediumorchid mediumpurple mediumseagreen mediumslateblue mediumspringgreen mediumturquoise mediumvioletred " +
+    "midnightblue mintcream mistyrose moccasin navajowhite navy oldlace olive olivedrab orange orangered orchid " +
+    "palegoldenrod palegreen paleturquoise palevioletred papayawhip peachpuff peru pink plum powderblue purple " +
+    "rebeccapurple red rosybrown royalblue saddlebrown salmon sandybrown seagreen seashell sienna silver skyblue " +
+    "slateblue slategray slategrey snow springgreen steelblue tan teal thistle tomato turquoise violet wheat white " +
+    "whitesmoke yellow yellowgreen").split(" "),
+);
+
+const HEX_COLOUR = /(^|[^&\w])#(?:[0-9a-f]{8}|[0-9a-f]{6}|[0-9a-f]{3,4})(?![\w-])/gi;
+const COLOUR_FUNCTION = /\b(?:rgba?|hsla?|hwb|lab|lch|oklab|oklch|color-mix)\s*\(/gi;
+const CSS_COLOUR_DECLARATION =
+  /(?:^|[\s;{])(?:-[a-z]+-)?(?:color|background(?:-color)?|border(?:-(?:top|right|bottom|left|block|inline)(?:-(?:start|end))?)?(?:-color)?|outline(?:-color)?|fill|stroke|text-decoration(?:-color)?|caret-color|accent-color|column-rule(?:-color)?|box-shadow|text-shadow|stop-color|flood-color|lighting-color|scrollbar-color)\s*:\s*([^;}\n]+)/gi;
+const JS_COLOUR_PROPERTY =
+  /\b(?:color|background(?:Color)?|border(?:Top|Right|Bottom|Left|Block|Inline)?(?:Start|End)?(?:Color)?|outline(?:Color)?|fill|stroke|textDecoration(?:Color)?|caretColor|accentColor|columnRule(?:Color)?|boxShadow|textShadow|stopColor|floodColor)\s*:\s*(["'`])([^"'`]*)\1/g;
+const JSX_COLOUR_ATTRIBUTE = /\s(?:fill|stroke|color|stop-color|stopColor|flood-color|floodColor)\s*=\s*\{?\s*(["'])([^"']*)\1/g;
+const CSS_FONT_FAMILY = /font-family\s*:\s*([^;}\n]+)/gi;
+const CSS_FONT_SHORTHAND = /(?:^|[\s;{])font\s*:\s*([^;}\n]+)/gi;
+const FONT_FACE_RULE = new RegExp(`@font-${"face"}\\b`, "gi");
+const JS_FONT_FAMILY = /\bfontFamily\s*:\s*(["'`])([^"'`]*)\1/g;
+const NEXT_FONT_FALLBACK = /\bfallback\s*:\s*\[\s*["'`]/g;
+const ALLOWED_FONT_VALUES = new Set(["var(--font-sans)", "inherit"]);
+
+function namedColourIn(value: string): string | undefined {
+  const words = value.replace(/var\([^)]*\)/gi, " ").toLowerCase().split(/[^a-z]+/);
+  return words.find((word) => NAMED_COLOURS.has(word));
+}
+
+function lineOf(text: string, index: number): number {
+  return text.slice(0, index).split("\n").length;
+}
+
+/** Hardcoded colour values and font families in one file's text. */
+export function scanText(text: string): { line: number; found: string }[] {
+  const hits: { line: number; found: string }[] = [];
+  const hit = (index: number, found: string): void => {
+    hits.push({ line: lineOf(text, index), found: found.trim().slice(0, 80) });
+  };
+  for (const m of text.matchAll(HEX_COLOUR)) hit(m.index + (m[1]?.length ?? 0), m[0].slice(m[1]?.length ?? 0));
+  for (const m of text.matchAll(COLOUR_FUNCTION)) hit(m.index, m[0]);
+  for (const m of text.matchAll(CSS_COLOUR_DECLARATION)) {
+    const colour = namedColourIn(m[1] ?? "");
+    if (colour) hit(m.index, `${m[0]} (${colour})`);
+  }
+  for (const regex of [JS_COLOUR_PROPERTY, JSX_COLOUR_ATTRIBUTE]) {
+    for (const m of text.matchAll(regex)) {
+      const colour = namedColourIn(m[2] ?? "");
+      if (colour) hit(m.index, `${m[0]} (${colour})`);
+    }
+  }
+  for (const m of text.matchAll(CSS_FONT_FAMILY)) {
+    if (!ALLOWED_FONT_VALUES.has((m[1] ?? "").trim())) hit(m.index, m[0]);
+  }
+  for (const m of text.matchAll(CSS_FONT_SHORTHAND)) {
+    if ((m[1] ?? "").trim() !== "inherit") hit(m.index, m[0]);
+  }
+  for (const m of text.matchAll(FONT_FACE_RULE)) hit(m.index, m[0]);
+  for (const m of text.matchAll(JS_FONT_FAMILY)) {
+    if (!ALLOWED_FONT_VALUES.has((m[2] ?? "").trim())) hit(m.index, m[0]);
+  }
+  for (const m of text.matchAll(NEXT_FONT_FALLBACK)) hit(m.index, m[0]);
+  // One entry per line: a style object can match both the CSS and the JS pattern.
+  const byLine = new Map<number, string[]>();
+  for (const { line, found } of hits) byLine.set(line, [...(byLine.get(line) ?? []), found]);
+  return [...byLine.entries()].sort(([a], [b]) => a - b).map(([line, found]) => ({ line, found: found.join("; ") }));
+}
+
+export function checkHardcodedStyles(root: string): CheckResult {
+  const files = walk(root, SKIP_DIRS).filter(
+    (file) => SCAN_EXTENSIONS.has(extname(file)) && !SKIP_FILES.has(file.split(sep).pop() ?? ""),
+  );
+  const problems = files.flatMap((file) =>
+    scanText(readFileSync(file, "utf8")).map(({ line, found }) => `${toPosix(relative(root, file))}:${line} ${found}`),
+  );
+  return {
+    title: "No colour value or font family is hardcoded outside the design-system token files",
+    summary: `${files.length} source files scanned outside design-system/`,
+    problems,
+  };
+}
+
+// ---------------------------------------------------------------- 4. spec values
+
+export function isPlaceholderValue(value: Json): boolean {
+  if (value === null) return true;
+  if (typeof value === "string") return value.startsWith(PLACEHOLDER);
+  if (isObject(value)) {
+    const parts = Object.values(value);
+    return parts.length > 0 && parts.every((part) => typeof part === "string" && part.startsWith(PLACEHOLDER));
+  }
+  return false;
+}
+
+export function hasSource(record: JsonObject): boolean {
+  const sources = record.sources;
+  return Array.isArray(sources) && sources.some((s) => isObject(s) && typeof s.label === "string" && s.label.trim() !== "");
+}
+
+function formatRows(formats: Json | undefined): { path: string; row: JsonObject }[] {
+  if (Array.isArray(formats)) return formats.flatMap((row, i) => (isObject(row) ? [{ path: `formats[${i}]`, row }] : []));
+  if (!isObject(formats)) return [];
+  return Object.entries(formats).flatMap(([surface, rows]) =>
+    Array.isArray(rows) ? rows.flatMap((row, i) => (isObject(row) ? [{ path: `formats.${surface}[${i}]`, row }] : [])) : [],
+  );
+}
+
+/** Every value a supplier document would have to state: key facts, technical values, formats, thicknesses, file sizes. */
+export function specValues(record: JsonObject): { path: string; value: Json }[] {
+  const out: { path: string; value: Json }[] = [];
+  const keyFacts = record.keyFacts;
+  if (Array.isArray(keyFacts)) {
+    keyFacts.forEach((fact, i) => isObject(fact) && out.push({ path: `keyFacts[${i}].value`, value: fact.value ?? null }));
+  }
+  const technical = record.technical;
+  if (isObject(technical) && Array.isArray(technical.rows)) {
+    technical.rows.forEach((row, i) => {
+      if (!isObject(row)) return;
+      out.push({ path: `technical.rows[${i}].norm`, value: row.norm ?? null });
+      if (Array.isArray(row.values)) row.values.forEach((v, j) => out.push({ path: `technical.rows[${i}].values[${j}]`, value: v }));
+    });
+  }
+  for (const { path, row } of formatRows(record.formats)) {
+    out.push({ path: `${path}.format`, value: row.format ?? null }, { path: `${path}.thickness`, value: row.thickness ?? null });
+    if (isObject(row.codes)) Object.entries(row.codes).forEach(([k, v]) => out.push({ path: `${path}.codes.${k}`, value: v }));
+  }
+  const surfaces = record.surfaces;
+  if (Array.isArray(surfaces)) {
+    surfaces.forEach((s, i) => {
+      if (isObject(s) && Array.isArray(s.thickness)) s.thickness.forEach((v, j) => out.push({ path: `surfaces[${i}].thickness[${j}]`, value: v }));
+    });
+  }
+  if (Array.isArray(record.thickness)) record.thickness.forEach((v, i) => out.push({ path: `thickness[${i}]`, value: v }));
+  const downloads = record.downloads;
+  if (Array.isArray(downloads)) {
+    downloads.forEach((d, i) => isObject(d) && out.push({ path: `downloads[${i}].sizeBytes`, value: d.sizeBytes ?? null }));
+  }
+  return out;
+}
+
+export function checkSpecValues(contentDir: string): CheckResult {
+  const problems: string[] = [];
+  let total = 0;
+  let sourced = 0;
+  let placeholders = 0;
+  for (const { folder } of RECORD_PAGES) {
+    for (const { file, record } of readRecords(contentDir, folder)) {
+      const values = specValues(record);
+      total += values.length;
+      if (hasSource(record)) {
+        sourced += values.length;
+        continue;
+      }
+      for (const { path, value } of values) {
+        if (isPlaceholderValue(value)) placeholders += 1;
+        else problems.push(`${file}: ${path} = ${JSON.stringify(value)} is neither [PLACEHOLDER] nor sourced`);
+      }
+    }
+  }
+  return {
+    title: "Every spec value in content/ is [PLACEHOLDER] or has a source",
+    summary: `${total} spec values: ${placeholders} [PLACEHOLDER] (null renders as [PLACEHOLDER]), ${sourced} in sourced records`,
+    problems,
+  };
+}
+
+// ---------------------------------------------------------------- staleness and main
+
+export function newerThan(root: string, builtAt: number): string[] {
+  return SOURCE_PATHS.flatMap((path) => {
+    const full = join(root, path);
+    if (!existsSync(full)) return [];
+    const files = statSync(full).isDirectory() ? walk(full) : [full];
+    return files.filter((file) => statSync(file).mtimeMs > builtAt).map((file) => toPosix(relative(root, file)));
+  });
+}
+
+function report(index: number, result: CheckResult): void {
+  const status = result.problems.length ? "FAIL" : "ok  ";
+  console.log(`${status} ${index}. ${result.title}: ${result.summary}`);
+  for (const problem of result.problems.slice(0, MAX_LISTED)) console.log(`       - ${problem}`);
+  if (result.problems.length > MAX_LISTED) console.log(`       … and ${result.problems.length - MAX_LISTED} more`);
+}
+
+export function main(root: string = ROOT): number {
+  const nextDir = join(root, ".next");
+  if (!existsSync(join(nextDir, "BUILD_ID")) || !existsSync(join(nextDir, "prerender-manifest.json"))) {
+    console.error("verify: no production build in .next; run `npm run build` first.");
+    return 1;
+  }
+  const build = readBuild(nextDir);
+  const stale = newerThan(root, build.builtAt);
+  if (stale.length) {
+    console.error(`verify: the build is older than ${stale.length} source file(s), e.g. ${stale.slice(0, 5).join(", ")}; run \`npm run build\` first.`);
+    return 1;
+  }
+  const contentDir = join(root, "content");
+  const origins = process.env.SITE_URL ? [new URL(process.env.SITE_URL).origin] : [];
+  const results = [
+    checkRecordPages(contentDir, build.prerendered),
+    checkLinks(build, join(root, "public"), origins),
+    checkHardcodedStyles(root),
+    checkSpecValues(contentDir),
+  ];
+  console.log(`verify: build of ${new Date(build.builtAt).toISOString()}, ${build.prerendered.size} prerendered routes`);
+  results.forEach((result, i) => report(i + 1, result));
+  const failed = results.filter((r) => r.problems.length).length;
+  console.log(failed ? `verify: ${failed} of ${results.length} checks failed` : `verify: all ${results.length} checks passed`);
+  return failed ? 1 : 0;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  process.exitCode = main();
+}

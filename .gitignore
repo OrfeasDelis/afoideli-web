@@ -1,0 +1,25 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Test and review output
+coverage/
+test-results/
+playwright-report/
+blob-report/
+screenshots/
+
+# Local settings
+.env*.local
+.DS_Store
+
+# Reference images: evidence of patterns only, publication rights unknown (CLAUDE.md, section 1)
+reference/
+
+# Installed agent skills: skills-lock.json pins them; .claude/skills holds links into .agents
+.agents/
+.claude/skills/
+.claude/settings.local.json
