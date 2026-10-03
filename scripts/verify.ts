@@ -23,8 +23,13 @@ export const RECORD_PAGES = [
   { folder: "products", segment: "products" },
 ] as const;
 
-/** Sources the build is made from; a file here newer than the build makes the check meaningless. */
-const SOURCE_PATHS = ["app", "components", "lib", "i18n", "messages", "styles", "content", "public", "proxy.ts", "next.config.ts"];
+/**
+ * Sources the build is made from; a file here newer than the build makes the check meaningless. design-system/
+ * holds the fonts (step 1.4) and the generated tokens.css and vendored bundle.css the layout imports (step 1.5).
+ */
+const SOURCE_PATHS = [
+  "app", "components", "lib", "i18n", "messages", "styles", "content", "public", "design-system", "proxy.ts", "next.config.ts",
+];
 
 export interface CheckResult {
   readonly title: string;

@@ -1,0 +1,5 @@
+/* Afoi Deli: the site's own stylesheet, the only hand-written one (SITE_PLAN.md 4.1 and 4.2).
+   app/[locale]/layout.tsx imports it third, after design-system/generated/tokens.css and the system's
+   components/bundle.css, which stays unchanged. It will hold only the site- classes of the approved missing
+   pieces (SITE_PLAN.md 3.5), with every value a var(--token) or a calc() of tokens, under the Stylelint
+   guard of SITE_PLAN.md 4.1. Those rules arrive in step 2; until then it holds none. */

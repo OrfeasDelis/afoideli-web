@@ -1,0 +1,253 @@
+// Step 1.5, Global styles (SITE_PLAN.md 4.4), in Chromium, Firefox and WebKit against the production build: the
+// .ad-page shell, the container rules, the next/font Manrope face at every weight, and the system's fixed drawers
+// and toast on a scrolled page (3.9). Expected values are read at run time from the page itself (custom
+// properties, the next/font variable, document.fonts), and the drawer and toast markup comes from the system's own
+// templates (tests/fixtures/overlay-fixture.ts), so nothing the design system defines is repeated here.
+// No colour or font literal appears in this file: npm run verify scans it.
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import { expect, test } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import { FONT_VARIABLE } from "../../scripts/build-tokens.ts";
+
+/** Prints the overlay markup. It runs as a separate Node process: jsdom cannot load in a Playwright worker (see there). */
+const OVERLAY_FIXTURE = fileURLToPath(new URL("../fixtures/overlay-fixture.ts", import.meta.url));
+
+const PAGES = [
+  { lang: "el", path: "/" },
+  { lang: "en", path: "/en" },
+] as const;
+
+/**
+ * Next.js places its own elements in <body> beside the layout's .ad-page: scripts and an empty <div hidden> (its
+ * metadata boundary), neither displayed, and this route announcer, a visually hidden live region that it mounts
+ * once hydration has committed. Nothing else may be displayed outside .ad-page.
+ */
+const ROUTE_ANNOUNCER = "next-route-announcer";
+
+// The system's two container breakpoints; tokens.json names them --layout-bp-md and --layout-bp-lg.
+const MD = 600;
+const LG = 1024;
+/** .ad-wrap's side padding in each band of the page container's width (bundle.css, section 1, Layout). */
+const BANDS = [
+  { token: "--layout-margin-sm", widths: [390, MD - 1] },
+  { token: "--layout-margin-md", widths: [MD, 768, LG - 1] },
+  { token: "--layout-margin-lg", widths: [LG, 1440] },
+] as const;
+
+const WEIGHTS = [300, 400, 500, 600, 700] as const;
+const SAMPLES = [
+  { lang: "el", text: "Ξεσκεπάζω την ψυχοφθόρα βδελυγμία" },
+  { lang: "en", text: "The quick brown fox jumps over the lazy dog" },
+] as const;
+
+const SPACER_HEIGHT = 4000;
+const SCROLL_TO = 2000;
+/** The fixture's fixed overlays and their panels, found by the hooks the system's own markup carries. */
+const OVERLAYS = {
+  "mobile navigation": "[data-ad-drawer]:has(.ad-navlist)",
+  "mobile navigation panel": "[data-ad-drawer]:has(.ad-navlist) > .ad-drawer__panel",
+  "saved list": "[data-ad-drawer]:has([data-ad-shortlist-list])",
+  "saved list panel": "[data-ad-drawer]:has([data-ad-shortlist-list]) > .ad-drawer__panel",
+  toast: "[data-ad-toast]",
+} as const;
+
+interface Box {
+  readonly x: number;
+  readonly y: number;
+  readonly width: number;
+  readonly height: number;
+}
+
+interface OverlayLayout {
+  readonly window: { readonly width: number; readonly height: number };
+  readonly boxes: Readonly<Record<string, Box | null>>;
+}
+
+/** Whether a unicode-range value ("U+0-10FFFF", "U+370-3FF, U+1F00-1FFF", "U+4??") includes every character of text. */
+function covers(unicodeRange: string, text: string): boolean {
+  const ranges = unicodeRange.split(",").map((part) => {
+    const [start = "", end = start] = part.trim().replace(/^u\+/i, "").split("-");
+    return [parseInt(start.replace(/\?/g, "0"), 16), parseInt(end.replace(/\?/g, "f"), 16)] as const;
+  });
+  return Array.from(text).every((char) => {
+    const code = char.codePointAt(0) ?? -1;
+    return ranges.some(([from, to]) => code >= from && code <= to);
+  });
+}
+
+/** The system's open mobile navigation and saved list, and its toast as shown, rendered by bundle.js in jsdom. */
+function overlayFixture(): string {
+  return execFileSync(process.execPath, [OVERLAY_FIXTURE], { encoding: "utf8" });
+}
+
+/**
+ * Opens a page and waits until React has hydrated it. Hydration deletes the nodes React did not render from the
+ * elements it hydrates, so a fixture injected earlier can vanish. Next.js mounts its route announcer in an effect,
+ * which runs only once hydration has committed.
+ */
+async function openHydrated(page: Page, path: string): Promise<void> {
+  await page.goto(path);
+  await page.locator(ROUTE_ANNOUNCER).waitFor({ state: "attached" });
+}
+
+async function measureOverlays(page: Page): Promise<OverlayLayout> {
+  return page.evaluate((selectors) => {
+    const boxes = Object.fromEntries(
+      Object.entries(selectors).map(([name, selector]) => {
+        const box = document.querySelector(selector)?.getBoundingClientRect();
+        return [name, box ? { x: box.x, y: box.y, width: box.width, height: box.height } : null];
+      }),
+    );
+    const root = document.documentElement;
+    return { window: { width: root.clientWidth, height: root.clientHeight }, boxes };
+  }, OVERLAYS);
+}
+
+for (const { lang, path } of PAGES) {
+  test(`${lang}: body has no margin, and div.ad-page is its direct child and holds the page`, async ({ page }) => {
+    await openHydrated(page, path);
+    const shell = await page.evaluate(() => {
+      const body = getComputedStyle(document.body);
+      const root = document.querySelector("body > div.ad-page");
+      return {
+        margin: [body.marginTop, body.marginRight, body.marginBottom, body.marginLeft],
+        roots: document.querySelectorAll(".ad-page").length,
+        isChildOfBody: root !== null,
+        holdsMain: Boolean(root?.querySelector("#main")),
+        displayedOutside: Array.from(document.body.children)
+          .filter((child) => child !== root && getComputedStyle(child).display !== "none")
+          .map((child) => child.localName),
+      };
+    });
+    expect(shell.margin, "body margin").toEqual(["0px", "0px", "0px", "0px"]);
+    expect(shell.roots, "one .ad-page").toBe(1);
+    expect(shell.isChildOfBody, "div.ad-page is a direct child of body").toBe(true);
+    expect(shell.holdsMain, "#main is inside .ad-page").toBe(true);
+    expect(
+      shell.displayedOutside.filter((name) => name !== ROUTE_ANNOUNCER),
+      "nothing but Next's route announcer is displayed outside .ad-page",
+    ).toEqual([]);
+  });
+}
+
+test("container rules switch at 600 and 1024px: .ad-wrap takes the layout margin tokens", async ({ page }) => {
+  await openHydrated(page, "/");
+  const breakpoints = await page.evaluate(() => {
+    const root = getComputedStyle(document.documentElement);
+    return [root.getPropertyValue("--layout-bp-md").trim(), root.getPropertyValue("--layout-bp-lg").trim()];
+  });
+  expect(breakpoints, "the switch widths are the system's breakpoint tokens").toEqual([`${MD}px`, `${LG}px`]);
+  await page.evaluate(() => {
+    const wrap = document.createElement("div");
+    wrap.className = "ad-wrap";
+    wrap.id = "fixture-wrap";
+    document.querySelector("body > div.ad-page")?.append(wrap);
+  });
+  for (const { token, widths } of BANDS) {
+    for (const width of widths) {
+      await page.setViewportSize({ width, height: 800 });
+      const measured = await page.evaluate((name) => {
+        const host = document.querySelector("body > div.ad-page");
+        const wrap = document.getElementById("fixture-wrap");
+        if (!host || !wrap) throw new Error("the .ad-wrap fixture is missing");
+        const style = getComputedStyle(wrap);
+        return {
+          container: host.getBoundingClientRect().width,
+          token: getComputedStyle(document.documentElement).getPropertyValue(name).trim(),
+          padding: [style.paddingLeft, style.paddingRight],
+        };
+      }, token);
+      expect(measured.container, `.ad-page fills a ${width}px window`).toBe(width);
+      expect(measured.token, `${token} is defined`).not.toBe("");
+      expect(measured.padding, `.ad-wrap side padding at ${width}px is ${token}`).toEqual([measured.token, measured.token]);
+    }
+  }
+});
+
+test("Greek and Latin text in .ad-page renders in the next/font Manrope face at weights 300 to 700", async ({ page }) => {
+  await openHydrated(page, "/");
+  const result = await page.evaluate(
+    async ({ weights, samples, variable }) => {
+      const host = document.querySelector("body > div.ad-page");
+      if (!host) throw new Error("no body > div.ad-page");
+      const unquote = (name: string): string => name.trim().replace(/^(["'])(.*)\1$/, "$2");
+      const firstFamily = (list: string): string => unquote(list.split(",")[0] ?? "");
+      const blocks = weights.flatMap((weight) =>
+        samples.map(({ lang, text }) => {
+          const block = document.createElement("p");
+          block.lang = lang;
+          block.textContent = text;
+          block.style.fontWeight = String(weight);
+          host.append(block);
+          return { weight, lang, text, block };
+        }),
+      );
+      host.getBoundingClientRect(); // lays the text out, which starts loading the faces it needs
+      await document.fonts.ready;
+      const faces = Array.from(document.fonts);
+      return {
+        nextFontFace: firstFamily(getComputedStyle(document.documentElement).getPropertyValue(variable)),
+        blocks: blocks.map(({ weight, lang, text, block }) => {
+          const style = getComputedStyle(block);
+          const family = firstFamily(style.fontFamily);
+          return {
+            weight,
+            lang,
+            text,
+            family,
+            computedWeight: style.fontWeight,
+            faces: faces
+              .filter((face) => unquote(face.family) === family)
+              .map((face) => ({ weight: face.weight, status: face.status, unicodeRange: face.unicodeRange })),
+          };
+        }),
+      };
+    },
+    { weights: [...WEIGHTS], samples: [...SAMPLES], variable: FONT_VARIABLE },
+  );
+
+  expect(result.nextFontFace, `${FONT_VARIABLE} on <html> names the next/font face`).not.toBe("");
+  for (const block of result.blocks) {
+    const label = `${block.lang} text at weight ${block.weight}`;
+    expect(block.computedWeight, label).toBe(String(block.weight));
+    expect(block.family, `${label}: its first family is the next/font face, not a fallback`).toBe(result.nextFontFace);
+    const face = block.faces.find((candidate) => candidate.weight === String(block.weight) && candidate.status === "loaded");
+    expect(face, `${label}: a loaded ${block.family} face of this weight`).toBeDefined();
+    expect(covers(face?.unicodeRange ?? "", block.text), `${label}: the face's unicode-range covers the text`).toBe(true);
+  }
+});
+
+test("the system's drawers and toast stay fixed to the window when the page scrolls", async ({ page }) => {
+  await openHydrated(page, "/");
+  await page.evaluate(
+    ({ html, spacerHeight }) => {
+      const host = document.querySelector("body > div.ad-page");
+      if (!host) throw new Error("no body > div.ad-page");
+      const spacer = document.createElement("div");
+      spacer.style.height = `${spacerHeight}px`;
+      host.append(spacer);
+      host.insertAdjacentHTML("beforeend", html);
+    },
+    { html: overlayFixture(), spacerHeight: SPACER_HEIGHT },
+  );
+  // The system's slide-in and rise animations move the panels while they run: measure once they have ended.
+  await page.evaluate(async () => {
+    await Promise.all(document.getAnimations().map((animation) => animation.finished));
+  });
+
+  const before = await measureOverlays(page);
+  const scrolled = await page.evaluate((top) => {
+    window.scrollTo(0, top);
+    return window.scrollY;
+  }, SCROLL_TO);
+  const after = await measureOverlays(page);
+
+  for (const name of Object.keys(OVERLAYS)) expect(before.boxes[name], `${name} is in the fixture`).not.toBeNull();
+  for (const name of ["mobile navigation", "saved list"]) {
+    expect(before.boxes[name], `${name} covers the window`).toEqual({ x: 0, y: 0, ...before.window });
+  }
+  expect(before.boxes.toast?.height ?? 0, "the toast is shown").toBeGreaterThan(0);
+  expect(scrolled, "the page scrolls").toBe(SCROLL_TO);
+  expect(after.boxes, "every drawer, panel and the toast keep their place in the window").toEqual(before.boxes);
+});

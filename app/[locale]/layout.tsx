@@ -4,6 +4,11 @@ import { hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { manrope } from "@/app/fonts";
 import { routing } from "@/i18n/routing";
+// The three global stylesheets, imported once and in this order (SITE_PLAN.md 4.1): the tokens generated from
+// tokens.json, the design system's bundle.css unchanged, then the site's own rules.
+import "@/design-system/generated/tokens.css";
+import "@/design-system/vendor/components/bundle.css";
+import "@/styles/site.css";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -21,6 +26,8 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   // The font variable belongs on <html>: --font-sans is declared on :root and reads it there (step 1.4).
+  // div.ad-page is the only child of <body> and everything renders inside it: bundle.css removes the body margin
+  // only around it and makes it the `page` container that every component's container rules query.
   return (
     <html lang={locale} className={manrope.variable}>
       <body>

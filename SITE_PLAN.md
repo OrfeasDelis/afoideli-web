@@ -879,7 +879,7 @@ One box per checklist item, ticked in the commit that completes it. The decision
 - [x] 1.2 Minimum scaffold
 - [x] 1.3 Tokens
 - [x] 1.4 Fonts
-- [ ] 1.5 Global styles
+- [x] 1.5 Global styles
 - [ ] 1.6 Parity harness and dictionary
 - [ ] 1.7 Static components
 - [ ] 1.8 Behaviour hooks

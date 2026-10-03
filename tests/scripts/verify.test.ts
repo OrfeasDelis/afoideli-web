@@ -1,6 +1,6 @@
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import {
   checkLinks,
@@ -10,6 +10,7 @@ import {
   extractHrefs,
   hasSource,
   isPlaceholderValue,
+  newerThan,
   publicPath,
   scanText,
   specValues,
@@ -141,6 +142,32 @@ describe("check 3: hardcoded colours and fonts", () => {
       'const link = <a href="#main">skip</a>; const ref = "PV#001";',
     ].join("\n");
     expect(scanText(ok)).toEqual([]);
+  });
+});
+
+describe("build staleness", () => {
+  // Since step 1.5 the layout imports tokens.css and bundle.css from design-system/, beside the fonts of step 1.4.
+  it("names the build inputs newer than the build, design-system/ included, and nothing else", () => {
+    const root = tempDir();
+    const builtAt = Date.now();
+    const files: Record<string, number> = {
+      "app/[locale]/layout.tsx": builtAt - 60_000,
+      "styles/site.css": builtAt + 60_000,
+      "design-system/generated/tokens.css": builtAt + 60_000,
+      "design-system/vendor/components/bundle.css": builtAt + 60_000,
+      "notes/readme.md": builtAt + 60_000,
+    };
+    for (const [path, mtime] of Object.entries(files)) {
+      const file = join(root, path);
+      mkdirSync(dirname(file), { recursive: true });
+      writeFileSync(file, "");
+      utimesSync(file, new Date(mtime), new Date(mtime));
+    }
+    expect(newerThan(root, builtAt).sort()).toEqual([
+      "design-system/generated/tokens.css",
+      "design-system/vendor/components/bundle.css",
+      "styles/site.css",
+    ]);
   });
 });
 
