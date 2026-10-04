@@ -283,3 +283,11 @@ The user replaced the checklist run with a basic clickable prototype for local r
 - **Addresses** are built in `components/prototype/nav.ts`, not `lib/content/routes.ts`; copy lives inline in the views, not in `messages/`. Both are shortcuts for the prototype.
 - **Known limits:** the kitchen module's save button is static (a caption says so); the editorial «Στη φωτογραφία» lists are not links; the enquiry form never sends (it says so); `npm run verify` check 1 (a page per seed record) does not pass, as the catalogue templates (step 6) are not built.
 - **Later work:** the Stylelint guard and the other site pieces (step 2, `wip/step-2`), English, steps 5 to 12, the other pages and categories, cross-browser runs, review agents, and replacing the demo dataset with real content records.
+
+### Prototype, round 2 (interconnecting pages)
+
+- **Added:** pages for SensiTerre, Kore, Giant and Crush (thin records: summary, facts, swatches, surfaces, use, photographs, plus a "not stated in the source" notice); Dave Cabinet Backwall (as thin as Flow); `/brands` and `/brands/kronos|florim`; tile sub-category tabs and pages for all twelve looks (only Pierre Vive, SensiTerre and Kore have a look in the data, the rest say so); a landing page with the opening photograph, all five collections, the bathroom products, the outdoor kitchen, the brands and the eleven categories.
+- **Reach:** a crawl from `/` finds 33 pages, all 200, each one click from Home. Header, footer, mobile menu, search results and the products panel all lead to these pages; the categories without data still lead to `/soon`.
+- **`styles/site.css`** gains the plan's `.site-sechead` (M-11, tokens only), used by the section heads. The rest of step 2 stays on `wip/step-2`.
+- **Highline's card** uses its first gallery photograph (`components/prototype/cards.ts`), as the system's ModelCard preview does.
+- **Still not built:** the decor pages (their cards lead to `/soon`), the other eight categories, the Moodboard, Εταιρεία and Showrooms pages, English.
