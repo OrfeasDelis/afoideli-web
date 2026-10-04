@@ -8,20 +8,16 @@ import { SystemImage } from "@/components/ds-preview/demo/schemas";
 import { swatchGroupProps } from "@/components/ds-preview/demo/props/swatch";
 import { interfaceWord } from "@/components/ds-preview/demo/words";
 import { BackLink } from "@/components/ds/BackLink";
-import { EnquiryAction } from "@/components/ds/Button";
 import { Facts } from "@/components/ds/Facts";
 import { Notice } from "@/components/ds/Feedback";
-import { Media } from "@/components/ds/Media";
-import { SaveToggle } from "@/components/ds/SaveButton";
-import { SectionHead } from "@/components/ds/SectionHead";
+import { Figure } from "@/components/site/Figure";
+import { SiteMain, SitePageNav, SiteSectionHead } from "@/components/site/Rhythm";
+import { TitleRow } from "@/components/site/TitleRow";
 import { SwatchGroup } from "@/components/ds/Swatch";
 import { EnquirySection } from "./EnquirySection";
 import { categoryLabel, cleanLabel, collectionHref, HREF } from "./nav";
 
 const LANG = "el";
-/** The photographs that are drawings or layouts, not scenes: contained, never cropped. */
-const CONTAINED = new Set(["configurations"]);
-
 export function ThinCollectionView({ id }: { readonly id: string }): ReactElement {
   const collection = byId(demo.collections, id, "collection");
   const photographs = Object.entries(collection.media).map(([key, value]) => ({ key, image: SystemImage.parse(value) }));
@@ -32,43 +28,42 @@ export function ThinCollectionView({ id }: { readonly id: string }): ReactElemen
   const surfaces = (collection.surfaces ?? []).map((surface) => surface.name);
   const applications = (collection.applications ?? []).map((application) => interfaceWord(LANG, `apps.${application}`));
   const colours = collection.colours ?? [];
+  const mainAlt = main ? localize(main.image.alt, LANG) : "";
+  const anchors = [
+    ...(colours.length > 0 ? [{ href: "#colours" as const, label: "Χρώματα" }] : []),
+    ...(surfaces.length > 0 || applications.length > 0 ? [{ href: "#surfaces" as const, label: "Επιφάνειες και χρήση" }] : []),
+    ...(others.length > 0 ? [{ href: "#photographs" as const, label: "Φωτογραφίες" }] : []),
+  ];
   return (
-    <main id="main">
-      <div className="ad-wrap" style={{ paddingTop: "var(--space-2)" }}>
+    <SiteMain>
+      <div className="ad-wrap">
         <BackLink href={HREF.tiles} caption={look === undefined ? undefined : cleanLabel(look)}>
           {categoryLabel("tiles")}
         </BackLink>
-        <div className="ad-cols" style={{ marginTop: "var(--space-2)", alignItems: "center" }}>
-          <div className="ad-span-6 ad-stack">
-            <p className="ad-brand-label">{brandName(collection.brand)}</p>
-            <h1 className="ad-h1">{collection.name}</h1>
-            <p className="ad-body-lg">{localize(collection.summary, LANG)}</p>
-            <Facts facts={collection.facts.el} />
-            <div className="ad-btnrow">
-              <EnquiryAction variant="primary" enquiryHref="#enquiry">
-                Ζητήστε δείγματα
-              </EnquiryAction>
-              <SaveToggle
-                variant="secondary"
-                item={{ id: collection.id, kind: "collection", name: collection.name, brand: brandName(collection.brand), href: collectionHref(collection.id), ...(mainView ? { image: mainView.src } : {}) }}
-              />
-            </div>
-          </div>
-          <figure className="ad-span-5 ad-start-8">
-            <Media image={mainView} ratio="4x5" eager />
-          </figure>
-        </div>
+        <TitleRow
+          page="collection"
+          label={brandName(collection.brand)}
+          name={collection.name}
+          intro={localize(collection.summary, LANG)}
+          facts={collection.facts.el}
+          primary={{ href: "#enquiry", label: "Ζητήστε δείγματα" }}
+          save={{ id: collection.id, kind: "collection", name: collection.name, brand: brandName(collection.brand), href: collectionHref(collection.id), ...(mainView ? { image: mainView.src } : {}) }}
+        />
+        {anchors.length > 0 && <SitePageNav items={anchors} />}
+      </div>
+      <div className="ad-wrap">
+        <Figure image={mainView} caption={mainAlt} ratio="wide" eager />
       </div>
 
       {colours.length > 0 && (
-        <section className="ad-wrap ad-section" id="colours">
-          <SectionHead className="site-sechead" eyebrow="Γκάμα" title="Χρώματα" />
+        <section className="ad-wrap" id="colours">
+          <SiteSectionHead eyebrow="Γκάμα" title="Χρώματα" />
           <SwatchGroup {...swatchGroupProps([colours, { lang: LANG, size: "lg", legend: "Χρώμα" }])} />
         </section>
       )}
 
       {(surfaces.length > 0 || applications.length > 0) && (
-        <section className="ad-wrap" style={{ paddingBottom: "var(--space-section)" }}>
+        <section className="ad-wrap" id="surfaces">
           <div className="ad-cols">
             {surfaces.length > 0 && (
               <div className="ad-span-4">
@@ -91,24 +86,27 @@ export function ThinCollectionView({ id }: { readonly id: string }): ReactElemen
       )}
 
       {others.length > 0 && (
-        <section className="ad-wrap" style={{ paddingBottom: "var(--space-section)" }}>
+        <section className="ad-wrap" id="photographs" aria-label="Φωτογραφίες">
           <div className="ad-cols">
             {others.map((photo) => (
-              <figure key={photo.key} className="ad-span-6">
-                <Media image={demoImage(photo.image.src, localize(photo.image.alt, LANG))} ratio="3x2" contain={CONTAINED.has(photo.key)} />
-                <figcaption className="ad-figcaption">{localize(photo.image.alt, LANG)}</figcaption>
-              </figure>
+              <Figure
+                key={photo.key}
+                className="ad-span-6"
+                image={demoImage(photo.image.src, localize(photo.image.alt, LANG))}
+                caption={localize(photo.image.alt, LANG)}
+                ratio="3x2"
+              />
             ))}
           </div>
         </section>
       )}
 
-      <div className="ad-wrap" style={{ paddingBottom: "var(--space-section)" }}>
+      <div className="ad-wrap">
         <Notice title="Δεν αναφέρονται στην πηγή">
           Μεγέθη και πάχη ανά επιφάνεια, κωδικοί, τεχνικά στοιχεία και αρχεία δεν δίνονται για αυτή τη συλλογή και δεν εμφανίζονται.
         </Notice>
       </div>
       <EnquirySection name={collection.name} type="samples" />
-    </main>
+    </SiteMain>
   );
 }
