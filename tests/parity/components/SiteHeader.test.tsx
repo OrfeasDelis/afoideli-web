@@ -22,7 +22,7 @@ import {
   withPlainProductsLink,
   withUnreadCount,
 } from "../component-parity.ts";
-import { headerState, megaMenuArgs, productsPanel, siteHeaderProps, systemSections } from "../props/site-header.ts";
+import { headerState, megaMenuArgs, productsPanel, siteHeaderProps, systemSections } from "@/components/ds-preview/demo/props/site-header";
 
 describe.each(LANGS)("SiteHeader in %s", (lang) => {
   const closed = TEMPLATE_FIXTURES.header(lang).filter(({ args }) => !headerState(args).expanded);

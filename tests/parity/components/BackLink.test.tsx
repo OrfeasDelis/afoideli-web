@@ -5,7 +5,7 @@
 import { describe, it } from "vitest";
 import { BackLink } from "@/components/ds/BackLink";
 import { expectTemplateParity, LANGS, TEMPLATE_FIXTURES, type TemplateCall } from "../component-parity.ts";
-import { backLinkProps } from "../props/back-link.ts";
+import { backLinkProps } from "@/components/ds-preview/demo/props/back-link";
 
 const STRESS: readonly TemplateCall[] = [
   { label: "a long Greek name that wraps", args: ["Συλλογή με πολύ μεγάλο όνομα για έλεγχο αναδίπλωσης"] },

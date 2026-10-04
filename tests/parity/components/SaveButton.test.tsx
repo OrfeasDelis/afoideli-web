@@ -20,7 +20,8 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { saveButtonProps, systemSaved } from "../props/save-button.ts";
+import { saveButtonProps } from "@/components/ds-preview/demo/props/save-button";
+import { systemSaved } from "../props/save-button.ts";
 
 function stress(lang: Lang): readonly TemplateCall[] {
   return [

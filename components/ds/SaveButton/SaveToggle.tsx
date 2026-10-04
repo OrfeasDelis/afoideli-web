@@ -11,7 +11,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { showToast, useSavedList, type SavedItem } from "@/components/ds/behaviour";
 import { Button } from "@/components/ds/Button";
-import type { ButtonBehaviour } from "@/components/ds/types";
+import type { ButtonBehaviour, PreviewState } from "@/components/ds/types";
 import { SaveButton } from "./SaveButton";
 
 interface SaveToggleItem {
@@ -22,6 +22,8 @@ interface SaveToggleItem {
 /** The card's toggle over its image (tpl.saveButton), the default. */
 export interface CardSaveToggleProps extends SaveToggleItem {
   readonly variant?: "card";
+  /** A preview's state class, as SaveButton takes it (the Shortlist preview's «Focus» cell); pages never set it. */
+  readonly state?: PreviewState;
 }
 
 /** The text button: secondary in the range explorer, the info panel and the title row; ghost in the range selector. */
@@ -32,6 +34,11 @@ export interface TextSaveToggleProps extends SaveToggleItem {
 }
 
 export type SaveToggleProps = CardSaveToggleProps | TextSaveToggleProps;
+
+/** Whether the props ask for the text button rather than the card's toggle. */
+function isTextToggle(props: SaveToggleProps): props is TextSaveToggleProps {
+  return props.variant === "secondary" || props.variant === "ghost";
+}
 
 export function SaveToggle(props: SaveToggleProps): ReactElement {
   const t = useTranslations("ds");
@@ -44,12 +51,12 @@ export function SaveToggle(props: SaveToggleProps): ReactElement {
       showToast(`${t(nowSaved ? "addedToast" : "removedToast")}: ${item.name}`);
     },
   };
-  if (props.variant === "secondary" || props.variant === "ghost") {
+  if (isTextToggle(props)) {
     return (
       <Button variant={props.variant} block={props.block} icon="save" pressed={saved} behaviour={behaviour}>
         {t(saved ? "saved" : "save")}
       </Button>
     );
   }
-  return <SaveButton name={item.name} saved={saved} behaviour={behaviour} />;
+  return <SaveButton name={item.name} saved={saved} behaviour={behaviour} state={props.state} />;
 }

@@ -3,7 +3,7 @@
 // (tpl.pageNav.label) in the page's language, so the argument is checked and not passed on.
 import * as z from "zod";
 import type { PageNavProps } from "@/components/ds/PageNav";
-import { Lang } from "./schemas.ts";
+import { Lang } from "@/components/ds-preview/demo/schemas";
 
 const PageNavArgs = z.tuple([z.array(z.tuple([z.templateLiteral(["#", z.string()]), z.string()])), Lang]);
 

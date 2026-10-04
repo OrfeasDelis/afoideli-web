@@ -20,7 +20,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { enquiryFormProps } from "../props/enquiry-form.ts";
+import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
 
 function stress(lang: Lang): readonly TemplateCall[] {
   return [

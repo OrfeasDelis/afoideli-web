@@ -1,17 +1,19 @@
 // @vitest-environment jsdom
 // Step 1.9: InfoPanel with its client parts, the finish group and the save toggle. Choosing the other finish leaves
 // the panel as the system's click leaves it (systemAfter): the choice moves, with its tab stop, and the legend repeats
-// it; nothing else changes. Saving saves the item the system's button carries in data-ad-save, plus the model's page,
-// and turns the button's words to «Στη λίστα επιλογών». No colour or font literal appears here: npm run verify scans
-// tests too.
+// it; nothing else changes. Saving saves the item the system's button carries in data-ad-save, in the preview route's
+// form (SITE_PLAN.md 4.7): it links to "#", and its image is the address its vendored file is served at, where the
+// system's names the asset store's /_blob/<id>, so the two compare by the file they show (canonicalImage). The button's
+// words turn to «Στη λίστα επιλογών». No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it } from "vitest";
-import { savedList, toastStore } from "@/components/ds/behaviour";
+import { savedList, toastStore, type SavedItem } from "@/components/ds/behaviour";
 import { InfoPanel } from "@/components/ds/InfoPanel";
 import {
   byId,
+  canonicalImage,
   demo,
   expectComponentParity,
   fixtureArgs,
@@ -24,7 +26,7 @@ import {
   templateWording,
   type Lang,
 } from "../parity/component-parity.ts";
-import { infoPanelProps, modelPage } from "../parity/props/info-panel.ts";
+import { infoPanelProps } from "@/components/ds-preview/demo/props/info-panel";
 import { savedItemOf } from "../parity/props/save-button.ts";
 import { renderClient } from "./render-client.tsx";
 import { watchAttributes } from "./state-changes.ts";
@@ -33,6 +35,16 @@ const highline = byId(demo.models, "highline", "model");
 const [documented, other] = required(highline.finishes, "highline finishes");
 
 const args = (lang: Lang): readonly unknown[] => fixtureArgs("infoPanel", lang, "Dave Cabinet Highline");
+
+/** Where a static import serves a vendored image. */
+const SERVED_IMAGE = /^\/_next\/static\/media\//;
+
+/** A saved item with its image read as the file it shows, whichever address names it. */
+function byFile(item: SavedItem | undefined): unknown {
+  if (item?.image === undefined) return item;
+  const [src] = canonicalImage([{ name: "src", value: item.image }]);
+  return { ...item, image: src?.value };
+}
 
 afterEach(() => {
   cleanup();
@@ -57,11 +69,14 @@ describe.each(LANGS)("InfoPanel in %s", (lang) => {
     expect(watch.changed()).toEqual(["aria-checked", "tabindex"]);
   });
 
-  it("saves the model the system's button carries, with its page, and says it is saved", async () => {
+  it("saves the model the system's button carries, in the preview route's form, and says it is saved", async () => {
     renderClient(<InfoPanel {...infoPanelProps(args(lang))} />, { locale: lang });
     await userEvent.click(screen.getByRole("button", { name: ds.save }));
     const system = savedItemOf(renderTemplate("infoPanel", ...args(lang)));
-    expect(savedList.getSnapshot()).toEqual([{ ...system, href: modelPage(highline.id) }]);
+    const saved = savedList.getSnapshot();
+    expect(saved).toHaveLength(1);
+    expect(byFile(saved[0])).toEqual(byFile({ ...system, href: "#" }));
+    expect(saved[0]?.image).toMatch(SERVED_IMAGE);
     expect(system.sel).toBe(localize(documented.name, lang));
     expect(screen.getByRole("button", { name: ds.saved })).toHaveAttribute("aria-pressed", "true");
   });

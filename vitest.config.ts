@@ -11,6 +11,10 @@ export default defineConfig({
   },
   test: {
     environment: "node",
+    // Half the machine's threads. With Vitest's default, all but one, the main thread that serves every worker its
+    // modules chokes while the workers start together, and the heaviest files' first tests ran past the 5 s timeout
+    // (FilterBar's first behaviour test took 5.7 s, against 0.5 s alone). Vitest caps its browser pool at 12 for this.
+    maxWorkers: "50%",
     include: ["**/*.test.{ts,tsx}"],
     exclude: ["node_modules/**", ".next/**", "tests/e2e/**", "design-system/vendor/**", ".agents/**"],
     coverage: {

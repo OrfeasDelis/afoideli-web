@@ -42,14 +42,17 @@ export function expectTemplateParity(template: TemplateName, args: readonly unkn
 export { CSS_SELECTED_ATTRIBUTES, isBehaviourHook } from "./attributes.ts";
 export {
   brandName,
+  byId,
   categoryLabel,
   localize,
   localizeList,
+  required,
   resolveShowroom,
   type DemoLocalized,
   type DemoShowroom,
-} from "./demo-props.ts";
-export { byId, fixtureArgs, required, TEMPLATE_FIXTURES, type TemplateCall } from "./fixtures.ts";
+} from "@/components/ds-preview/demo/data";
+export { registeredText } from "@/components/ds-preview/demo/words";
+export { fixtureArgs, TEMPLATE_FIXTURES, type TemplateCall } from "./fixtures.ts";
 export {
   afoiDeli,
   demo,
@@ -68,7 +71,7 @@ export {
 export { canonicalImage } from "./images.ts";
 export { editMarkup } from "./markup.ts";
 export { previewCell, previewCells, renderPreview, type PreviewCell } from "./previews.ts";
-export { registeredText, systemWord } from "./register.ts";
+export { systemWord } from "./register.ts";
 export {
   declarations,
   PAGE_NAV_SPACING,

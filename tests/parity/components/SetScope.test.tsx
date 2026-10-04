@@ -17,7 +17,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { scopeProps } from "../props/scope.ts";
+import { scopeProps } from "@/components/ds-preview/demo/props/scope";
 
 const stressCalls = (lang: Lang): readonly TemplateCall[] => [
   { label: "every group empty: the frame alone", args: [{ included: [], separate: [], shown: [] }, { lang }] },

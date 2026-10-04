@@ -25,18 +25,8 @@ import {
   withoutUnconfirmedEmptyBody,
   type Lang,
 } from "../component-parity.ts";
-import {
-  demoFacets,
-  facetsOf,
-  filterBarConfig,
-  filterBarProps,
-  listingProps,
-  mountedListing,
-  tick,
-  withoutPreviewColumns,
-  type ListingOptions,
-  type SystemAction,
-} from "../props/filter-bar.ts";
+import { demoFacets, facetsOf, filterBarConfig, filterBarProps, listingProps } from "@/components/ds-preview/demo/props/filter-bar";
+import { mountedListing, tick, withoutPreviewColumns, type ListingOptions, type SystemAction } from "../props/filter-bar.ts";
 
 /** FilterBar's markup in lang, as the server renders it. */
 function render(props: FilterBarProps, lang: Lang): string {

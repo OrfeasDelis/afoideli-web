@@ -25,7 +25,7 @@ import {
   type Lang,
   type SystemPage,
 } from "../parity/component-parity.ts";
-import { galleryProps } from "../parity/props/gallery.ts";
+import { galleryProps } from "@/components/ds-preview/demo/props/gallery";
 import { renderClient } from "./render-client.tsx";
 
 const FIXTURE = "Dave Cabinet Highline, five images";

@@ -23,7 +23,7 @@ import {
   type SystemSearchPage,
 } from "../components/search/system-search.ts";
 import { expectComponentParity, LANGS, MESSAGES, siteSearchMarkup, templateWording, type Lang } from "../parity/component-parity.ts";
-import { ADVISER_HREF } from "../parity/props/search.ts";
+import { ADVISER_HREF } from "@/components/ds-preview/demo/props/search";
 import { renderClient } from "./render-client.tsx";
 import { isStateAttribute, watchAttributes } from "./state-changes.ts";
 

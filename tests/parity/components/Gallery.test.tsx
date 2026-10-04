@@ -23,7 +23,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { galleryProps } from "../props/gallery.ts";
+import { galleryProps } from "@/components/ds-preview/demo/props/gallery";
 
 const gallery = required(byId(demo.models, "highline", "model").gallery, "highline gallery");
 const [first, second] = gallery;

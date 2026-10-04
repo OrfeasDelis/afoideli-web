@@ -21,7 +21,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { ShownRows, shownProps } from "../props/shown.ts";
+import { ShownRows, shownProps } from "@/components/ds-preview/demo/props/shown";
 
 /** A «Στη φωτογραφία» list as the system stores it: [role, product, size] rows, at least one. */
 const Rows = ShownRows.min(1);

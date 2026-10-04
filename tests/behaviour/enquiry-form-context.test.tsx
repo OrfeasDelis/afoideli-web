@@ -14,7 +14,8 @@ import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it } from "vitest";
 import { EnquiryForm, isEnquiryType, prefillEnquiry } from "@/components/ds/EnquiryForm";
 import { expectComponentParity, fixtureArgs, LANGS, MESSAGES, templateWording } from "../parity/component-parity.ts";
-import { enquiryFormProps, systemEnquiry, type SystemStep } from "../parity/props/enquiry-form.ts";
+import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
+import { systemEnquiry, type SystemStep } from "../parity/props/enquiry-form.ts";
 import {
   applyToPort,
   ATTACHED,

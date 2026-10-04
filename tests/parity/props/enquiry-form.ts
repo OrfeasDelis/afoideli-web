@@ -1,64 +1,10 @@
-// tpl.enquiryForm's arguments as EnquiryForm's props (step 1.9), and the system's form after a visitor's actions. The
-// template takes its options: the language, the request type, the attached products as labels (context), the chosen
-// showroom, a title and a first message. The port takes them as view data: each attached product with the id that keeps
-// it once (here its label, which is unique in every fixture), the showrooms to choose from in the page's language (the
-// demo's two, as the template reads them), and the consent line, which is content: the client has supplied no wording
-// (SITE_PLAN.md 3.6 item 3), so the tests pass the system's own, read from the register, with its privacy link to "#".
-//
-// systemEnquiry runs the system's form with its own behaviour (bundle.js: bindForms, and the enquiry actions of
-// bindGlobal) in a page of its own (mountSystemPage), applies the steps a test applies to the port, waits as the test
-// says, and returns the form and the element that has focus, before the page is closed with its timers.
-import * as z from "zod";
-import type { ConsentPart, EnquiryFormProps } from "@/components/ds/EnquiryForm";
-import {
-  demo,
-  localize,
-  mountSystemPage,
-  registeredText,
-  systemWord,
-  type BundleWindow,
-  type Lang,
-  type SystemPrepare,
-} from "../component-parity.ts";
-import { Lang as LangOption } from "./schemas.ts";
-
-const EnquiryFormOptions = z.strictObject({
-  lang: LangOption,
-  type: z.enum(["info", "samples", "project", "showroom"]).optional(),
-  context: z.array(z.string()).optional(),
-  showroom: z.string().optional(),
-  title: z.string().optional(),
-  message: z.string().optional(),
-});
-
-const EnquiryFormArgs = z.tuple([EnquiryFormOptions]);
-
-/** The register's key of the consent line, which awaits the client's wording. */
-const CONSENT_KEY = "template:enquiryForm:consent";
-/** How the register marks the privacy link inside the consent line. */
-const PRIVACY_LINK = "<link>{privacy}</link>";
-
-/** The system's consent line as the port takes it: the words around the privacy link, which leads to "#". */
-export function systemConsent(lang: Lang): readonly [ConsentPart, ...ConsentPart[]] {
-  const pieces = registeredText(CONSENT_KEY, lang).split(PRIVACY_LINK);
-  if (pieces.length !== 2) throw new Error(`${CONSENT_KEY} holds ${pieces.length - 1} privacy links in ${lang}, not one`);
-  const [before, after] = pieces;
-  return [before, { href: "#", label: systemWord(lang, "privacy") }, after];
-}
-
-/** EnquiryForm's props for one call of tpl.enquiryForm(options). */
-export function enquiryFormProps(args: readonly unknown[]): EnquiryFormProps {
-  const [{ lang, type, context, showroom, title, message }] = EnquiryFormArgs.parse(args);
-  return {
-    title,
-    type,
-    context: context?.map((label) => ({ id: label, label })),
-    showroom,
-    showrooms: demo.showrooms.map((room) => ({ id: room.id, name: localize(room.name, lang) })),
-    message,
-    consent: systemConsent(lang),
-  };
-}
+// The system's side of the enquiry form (step 1.9): its form after a visitor's actions. systemEnquiry runs the system's
+// form with its own behaviour (bundle.js: bindForms, and the enquiry actions of bindGlobal) in a page of its own
+// (mountSystemPage), applies the steps a test applies to the port, waits as the test says, and returns the form and the
+// element that has focus, before the page is closed with its timers. The props adapter is
+// components/ds-preview/demo/props/enquiry-form.ts.
+import { EnquiryFormArgs } from "@/components/ds-preview/demo/props/enquiry-form";
+import { mountSystemPage, type BundleWindow, type SystemPrepare } from "../component-parity.ts";
 
 /** An enquiry action as the system's templates write it: its request type, the product it attaches, its showroom. */
 export interface SystemEnquiryAction {

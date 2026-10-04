@@ -27,7 +27,8 @@ import {
   templateWording,
   withWaitMarkedAria,
 } from "../parity/component-parity.ts";
-import { enquiryFormProps, systemEnquiry, type SystemStep } from "../parity/props/enquiry-form.ts";
+import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
+import { systemEnquiry, type SystemStep } from "../parity/props/enquiry-form.ts";
 import { TestIntlProvider } from "../parity/render-react.tsx";
 import {
   applyToPort,

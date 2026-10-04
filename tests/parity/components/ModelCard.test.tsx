@@ -26,7 +26,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { modelCardProps } from "../props/model-card.ts";
+import { modelCardProps } from "@/components/ds-preview/demo/props/model-card";
 
 function model(id: string): (typeof demo.models)[number] {
   return byId(demo.models, id, "model");

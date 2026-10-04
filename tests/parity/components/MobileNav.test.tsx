@@ -23,7 +23,7 @@ import {
   withLogoAtMinimumWidth,
   withoutProductsAccordion,
 } from "../component-parity.ts";
-import { mobileNavProps } from "../props/mobile-nav.ts";
+import { mobileNavProps } from "@/components/ds-preview/demo/props/mobile-nav";
 
 describe.each(LANGS)("MobileNav in %s", (lang) => {
   it.each(TEMPLATE_FIXTURES.mobileNav(lang))("has tpl.mobileNav's markup, its logo at the brand's smallest width: $label", ({ args }) => {

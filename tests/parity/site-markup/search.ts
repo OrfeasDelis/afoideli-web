@@ -11,7 +11,8 @@ import { createTranslator } from "next-intl";
 import { SEARCH_THUMBNAIL_SIZE } from "@/components/ds/Search";
 import type { Lang } from "../harness.ts";
 import { editMarkup } from "../markup.ts";
-import { registeredText, systemWord } from "../register.ts";
+import { registeredText } from "@/components/ds-preview/demo/words";
+import { systemWord } from "../register.ts";
 import { MESSAGES } from "../render-react.tsx";
 import { withSizedThumbnails } from "./chrome.ts";
 

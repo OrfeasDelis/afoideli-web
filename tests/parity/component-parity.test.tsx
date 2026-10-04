@@ -30,7 +30,7 @@ import {
   withEnquiryLinks,
   withoutPageSpacing,
 } from "./component-parity.ts";
-import { demoImage } from "./props/image.ts";
+import { demoImage } from "@/components/ds-preview/demo/assets";
 
 /** Pierre Vive's living room, a context photograph: /_blob/<id> in the demo, pv-orval-living.webp in the vendor. */
 const hero = required(demo.collections[0].media.hero, "pierre-vive media.hero");

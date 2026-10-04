@@ -12,7 +12,6 @@
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen, within } from "@testing-library/react";
 import userEvent, { type UserEvent } from "@testing-library/user-event";
-import { Component, type ReactNode } from "react";
 import { hydrateRoot, type Root } from "react-dom/client";
 import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -29,16 +28,9 @@ import {
   withTickedBoxes,
   type Lang,
 } from "../parity/component-parity.ts";
-import {
-  click,
-  demoFacets,
-  listingProps,
-  mountedListing,
-  sortBy,
-  tick,
-  type ListingOptions,
-  type SystemAction,
-} from "../parity/props/filter-bar.ts";
+import { demoFacets, listingProps } from "@/components/ds-preview/demo/props/filter-bar";
+import { click, mountedListing, sortBy, tick, type ListingOptions, type SystemAction } from "../parity/props/filter-bar.ts";
+import { Boundary } from "./error-boundary.tsx";
 import { renderClient } from "./render-client.tsx";
 import { isStateAttribute, watchAttributes } from "./state-changes.ts";
 
@@ -370,19 +362,6 @@ describe("what filtering changes", () => {
     expect(page.querySelectorAll("input[name]")).toHaveLength(0);
   });
 });
-
-/** Shows the message of an error its children throw, as an error boundary of a page would catch it. */
-class Boundary extends Component<{ readonly children: ReactNode }, { readonly message: string | null }> {
-  state = { message: null };
-
-  static getDerivedStateFromError(error: unknown): { readonly message: string } {
-    return { message: error instanceof Error ? error.message : String(error) };
-  }
-
-  render(): ReactNode {
-    return this.state.message === null ? this.props.children : <p role="alert">{this.state.message}</p>;
-  }
-}
 
 describe("FilterBar's cards", () => {
   it("are the items' own elements, hidden by the hidden attribute, so the grid keeps the system's markup", async () => {

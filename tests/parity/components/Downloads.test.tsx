@@ -24,7 +24,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { downloadsProps } from "../props/downloads.ts";
+import { downloadsProps } from "@/components/ds-preview/demo/props/downloads";
 
 const SENT_ON_REQUEST = register["template:downloads:sentOnRequest"];
 

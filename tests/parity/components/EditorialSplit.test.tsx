@@ -24,7 +24,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { editorialProps } from "../props/editorial.ts";
+import { editorialProps } from "@/components/ds-preview/demo/props/editorial";
 
 function stressCalls(lang: Lang): readonly TemplateCall[] {
   const bath = required(demo.collections[0].media.bath, "pierre-vive media.bath");

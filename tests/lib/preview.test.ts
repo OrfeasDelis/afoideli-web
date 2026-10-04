@@ -1,8 +1,36 @@
 // Step 1.9: the preview route's switch (SITE_PLAN.md 4.3: DS_PREVIEW is on in development and review builds). The
 // route renders unless SITE_STAGE is production or DS_PREVIEW is "false"; an empty variable counts as unset, and any
-// other value stops with the variable's name, so a mistyped switch never silently turns the route on or off.
+// other value stops with the variable's name, so a mistyped switch never silently turns the route on or off. The
+// switch is the build's (step 1.10, DECISIONS.md 1.10): next.config.ts hands both variables to the build through `env`,
+// and Next.js writes their values in place of each literal process.env.NAME read, so lib/preview.ts reads them in no
+// other form.
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import ts from "typescript";
 import { describe, expect, it } from "vitest";
 import { isPreviewEnabled } from "@/lib/preview";
+
+const PREVIEW_FILE = join(import.meta.dirname, "..", "..", "lib", "preview.ts");
+
+/** Whether a node is the expression process.env. */
+function isProcessEnv(node: ts.Node): node is ts.PropertyAccessExpression {
+  return ts.isPropertyAccessExpression(node) && ts.isIdentifier(node.expression) && node.expression.text === "process" && node.name.text === "env";
+}
+
+/** Each read of process.env in a source: the variable's name where it is read as process.env.NAME, else "process.env". */
+function processEnvReads(text: string): string[] {
+  const source = ts.createSourceFile("preview.ts", text, ts.ScriptTarget.Latest, true);
+  const reads: string[] = [];
+  const visit = (node: ts.Node): void => {
+    if (isProcessEnv(node)) {
+      const { parent } = node;
+      reads.push(ts.isPropertyAccessExpression(parent) && parent.expression === node ? parent.name.text : "process.env");
+    }
+    ts.forEachChild(node, visit);
+  };
+  visit(source);
+  return reads;
+}
 
 describe("isPreviewEnabled", () => {
   it.each([
@@ -33,5 +61,14 @@ describe("isPreviewEnabled", () => {
 
   it("reads the process environment by default", () => {
     expect(isPreviewEnabled()).toBe(isPreviewEnabled({ SITE_STAGE: process.env.SITE_STAGE, DS_PREVIEW: process.env.DS_PREVIEW }));
+  });
+
+  it("reads each variable as a literal process.env.NAME, the form the build replaces with the value it was built with", () => {
+    expect(processEnvReads(readFileSync(PREVIEW_FILE, "utf8")).sort()).toEqual(["DS_PREVIEW", "SITE_STAGE"]);
+    expect(processEnvReads("const a = process.env.X; const b = process.env; const c = process.env['Y'];")).toEqual([
+      "X",
+      "process.env",
+      "process.env",
+    ]);
   });
 });

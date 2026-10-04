@@ -1,21 +1,16 @@
-// tpl.saveButton's arguments as SaveButton's props (step 1.7), and the system's markup of the saved state. The
-// template takes the item to save (components/index.d.ts, SavedItem) and the language; the button shows only the item's
-// name, in its label. The rest of the item travels in data-ad-save, a behaviour hook that the saved list reads: step
-// 1.9's SaveToggle takes that item, plus the item's page (savedItemOf). The language is the page's: the test renders
-// React in it.
+// The system's side of the save button (steps 1.7 and 1.9): the item its markup saves, and its markup in the saved
+// state. The template writes the item to save into data-ad-save, a behaviour hook that the saved list reads; step 1.9's
+// SaveToggle takes that item, plus the item's page (savedItemOf), a page of the site (itemPage), so that the tests can
+// prove what outlives a reload. The preview route's own items lead to "#" instead (SITE_PLAN.md 4.7). The props adapter
+// is components/ds-preview/demo/props/save-button.ts.
 import { JSDOM } from "jsdom";
 import * as z from "zod";
 import type { SavedItem as SiteSavedItem } from "@/components/ds/behaviour";
-import type { SaveButtonProps } from "@/components/ds/SaveButton";
 import { afoiDeli } from "../component-parity.ts";
-import { Lang } from "./schemas.ts";
 
-const SaveButtonArgs = z.tuple([z.object({ name: z.string() }), Lang]);
-
-/** SaveButton's props for one call of tpl.saveButton(item, lang). */
-export function saveButtonProps(args: readonly unknown[]): SaveButtonProps {
-  const [item] = SaveButtonArgs.parse(args);
-  return { name: item.name };
+/** The page a test gives a system item: a path on this site, as the saved list keeps across loads (SITE_PLAN.md 3.9). */
+export function itemPage(id: string): string {
+  return `/collections/${encodeURIComponent(id)}`;
 }
 
 /** What syncSave reads of a button's data-ad-save: the item's id. */
@@ -30,11 +25,6 @@ const SystemSavedItem = z.object({
   image: z.string().optional(),
   sel: z.string().optional(),
 });
-
-/** The page a test gives an item: a path on this site, as the saved list requires (SITE_PLAN.md 3.9). */
-export function itemPage(id: string): string {
-  return `/collections/${encodeURIComponent(id)}`;
-}
 
 /**
  * The item the first save button of the markup saves, as SaveToggle takes it: the system's SavedItem from its

@@ -35,7 +35,8 @@ import {
   type Lang,
   type SystemSavedItem,
 } from "../parity/component-parity.ts";
-import { ENQUIRY_HREF, SAVED_THUMBNAIL, shortlistProps, siteItem, systemShortlist } from "../parity/props/shortlist.ts";
+import { ENQUIRY_HREF, shortlistProps } from "@/components/ds-preview/demo/props/shortlist";
+import { SAVED_THUMBNAIL, siteItem, systemShortlist } from "../parity/props/shortlist.ts";
 import { renderClient } from "./render-client.tsx";
 import { isStateAttribute, watchAttributes } from "./state-changes.ts";
 

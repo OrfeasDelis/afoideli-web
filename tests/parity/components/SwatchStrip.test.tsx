@@ -17,7 +17,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { swatchColours, swatchStripProps } from "../props/swatch-strip.ts";
+import { swatchColours, swatchStripProps } from "@/components/ds-preview/demo/props/swatch-strip";
 
 function colours(id: string): (typeof demo.collections)[number]["colours"] {
   return byId(demo.collections, id, "collection").colours;

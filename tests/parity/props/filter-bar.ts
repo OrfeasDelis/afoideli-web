@@ -1,102 +1,20 @@
-// tpl.filterBar's arguments as FilterBar's props, and the system's filtered listing to compare it with (step 1.9). The
-// template takes the facets (AfoiDeli.facetConfig: the demo listing's five) and two preview options for the sheet;
-// FilterBar also takes the listing it filters, already rendered: each item's card, the values it holds for each facet
-// and its name for A–Z, with the words of its count and of its empty state. The system has no template for a listing:
-// its FilterBar preview builds one (listing() in preview.html), a box holding tpl.filterBar, a grid of the demo
-// collections with their facets and rank, and the empty state; bindFilters then writes the counts as the page loads.
-// systemListing builds that box in either language (the preview writes Greek only, and widens its grid to fit its
-// frame, which withoutPreviewColumns undoes); FilterBar.test.tsx proves the two equal in Greek. The site's documented
-// differences from the listing are in site-markup.ts. No colour or font literal appears here: npm run verify scans tests
-// too.
-import { createElement } from "react";
-import * as z from "zod";
-import { CollectionCard } from "@/components/ds/CollectionCard";
-import type { FilterBarProps, FilterFacet, FilterItem } from "@/components/ds/FilterBar";
+// The system's filtered listing, to compare FilterBar with (step 1.9). The system has no template for a listing: its
+// FilterBar preview builds one (listing() in preview.html), a box holding tpl.filterBar, a grid of the demo collections
+// with their facets and rank, and the empty state; bindFilters then writes the counts as the page loads. systemListing
+// builds that box in either language (the preview writes Greek only, and widens its grid to fit its frame, which
+// withoutPreviewColumns undoes); FilterBar.test.tsx proves the two equal in Greek. The props adapter, with the demo
+// listing's facets, is components/ds-preview/demo/props/filter-bar.ts; the site's documented differences from the
+// listing are in site-markup.ts. No colour or font literal appears here: npm run verify scans tests too.
+import type { DemoCollection } from "@/components/ds-preview/demo/facets";
+import type { SheetOptions } from "@/components/ds-preview/demo/props/filter-bar";
 import {
-  afoiDeli,
   demo,
   editMarkup,
-  MESSAGES,
   mountSystemPage,
   systemWord,
   type AfoiDeliApi as SystemApi,
+  type Lang,
 } from "../component-parity.ts";
-import { collectionCardProps } from "./collection-card.ts";
-import { Lang } from "./schemas.ts";
-
-type DemoCollection = (typeof demo.collections)[number];
-
-/** The system's Facet (components/index.d.ts), as facetConfig gives it and FilterBar takes it. */
-const Facets = z.array(
-  z.object({ id: z.string(), label: z.string(), options: z.array(z.object({ id: z.string(), label: z.string() })) }),
-);
-
-/** What facetsFor gives for a collection: the option ids it holds, by facet. */
-const FacetValues = z.record(z.string(), z.array(z.string()));
-
-const FilterBarArgs = z.tuple([
-  z.strictObject({ lang: Lang, facets: z.unknown(), inlineSheet: z.boolean().optional(), sheetOpen: z.boolean().optional() }),
-]);
-
-/** The demo listing's facets in lang, as FilterBar takes them. */
-export function demoFacets(lang: Lang): readonly FilterFacet[] {
-  return Facets.parse(afoiDeli.facetConfig(lang));
-}
-
-/** The facets given as the template would take them, checked as FilterBar takes them. */
-export function facetsOf(facets: unknown): readonly FilterFacet[] {
-  return Facets.parse(facets);
-}
-
-/** The options the FilterBar preview gives each card (listing() in preview.html); facets and rank feed bindFilters. */
-function cardOptions(lang: Lang, collection: DemoCollection, rank: number): Record<string, unknown> {
-  return { lang, facets: afoiDeli.facetsFor(collection), rank, eager: true, swatches: false };
-}
-
-/** The listing's items as FilterBar takes them: each collection's card, the values it holds and its name, in order. */
-export function listingItems(lang: Lang, collections: readonly DemoCollection[] = demo.collections): readonly FilterItem[] {
-  return collections.map((collection, rank) => ({
-    id: collection.id,
-    name: collection.name,
-    values: FacetValues.parse(afoiDeli.facetsFor(collection)),
-    card: createElement(CollectionCard, collectionCardProps([collection, cardOptions(lang, collection, rank)])),
-  }));
-}
-
-/** FilterBar's props over a listing of demo collections, with the words the collections index would give it. */
-export function listingProps(
-  lang: Lang,
-  facets: readonly FilterFacet[],
-  collections: readonly DemoCollection[] = demo.collections,
-): FilterBarProps {
-  const { ds } = MESSAGES[lang];
-  return {
-    facets,
-    items: listingItems(lang, collections),
-    grid: "collections",
-    countUnit: { one: ds.collection1, other: ds.collections },
-    emptyTitle: ds.emptyTitle,
-    visitHref: "#",
-  };
-}
-
-/** The sheet's preview options of tpl.filterBar's arguments: the system's inlineSheet and sheetOpen. */
-export interface SheetOptions {
-  readonly inlineSheet?: boolean;
-  readonly sheetOpen?: boolean;
-}
-
-/** The language, the facets and the sheet's options of one call of tpl.filterBar(cfg) or tpl.filterSheet(cfg, id). */
-export function filterBarConfig(args: readonly unknown[]): { readonly lang: Lang; readonly facets: unknown } & SheetOptions {
-  const [config] = FilterBarArgs.parse(args.slice(0, 1));
-  return config;
-}
-
-/** FilterBar's props for one call of tpl.filterBar({ lang, facets, inlineSheet, sheetOpen }), over the demo listing. */
-export function filterBarProps(args: readonly unknown[]): FilterBarProps {
-  const { lang, facets, inlineSheet, sheetOpen } = filterBarConfig(args);
-  return { ...listingProps(lang, facetsOf(facets)), inlineSheet, sheetOpen };
-}
 
 /** What a listing is built from: the facets as the template takes them, the collections, and the sheet's options. */
 export interface ListingOptions extends SheetOptions {

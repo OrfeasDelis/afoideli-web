@@ -74,13 +74,3 @@ export function systemWord(lang: Lang, key: string): string {
   if (typeof value !== "string") throw new Error(`AfoiDeli.i18n.${lang}.${key} is not a string`);
   return value;
 }
-
-/**
- * A template string as the register records the system's text in one language, its {placeholders} filled in: text a
- * template writes that the site keeps as content (the footer line, the composition's captions).
- */
-export function registeredText(key: string, lang: Lang, values: Readonly<Record<string, string>> = {}): string {
-  const text = register[key]?.text?.[lang];
-  if (text === undefined) throw new Error(`messages/register.json records no text for ${key}`);
-  return Object.entries(values).reduce((result, [name, value]) => result.replace(`{${name}}`, value), text);
-}

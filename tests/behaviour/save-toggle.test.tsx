@@ -170,6 +170,18 @@ describe("the save toggle", () => {
     expect(toggle).toHaveAttribute("aria-pressed", "false");
   });
 
+  it("keeps a preview's state class on the card's toggle while it saves, as the Shortlist preview's «Focus» cell shows it", async () => {
+    const { ds } = MESSAGES.el;
+    const item = pierreVive("el");
+    renderClient(<SaveToggle item={item} state="is-focus" />);
+    const toggle = screen.getByRole("button", { name: `${ds.save}: ${item.name}` });
+    expect(toggle).toHaveClass("ad-savebtn", "is-focus");
+    await userEvent.click(toggle);
+    expect(toggle).toHaveAttribute("aria-pressed", "true");
+    expect(toggle).toHaveClass("ad-savebtn", "is-focus");
+    expect(savedList.getSnapshot()).toEqual([item]);
+  });
+
   it("keeps two toggles of one item in step, as a card and a title row would be", async () => {
     const { ds } = MESSAGES.el;
     const item = highline("el");

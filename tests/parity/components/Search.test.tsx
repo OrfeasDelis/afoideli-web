@@ -33,7 +33,7 @@ import {
   type Lang,
   type SystemRender,
 } from "../component-parity.ts";
-import { ADVISER_HREF, searchDrawerProps, searchPanelProps } from "../props/search.ts";
+import { ADVISER_HREF, searchDrawerProps, searchPanelProps } from "@/components/ds-preview/demo/props/search";
 
 const QueryOption = z.tuple([z.object({ query: z.string().optional() })]);
 

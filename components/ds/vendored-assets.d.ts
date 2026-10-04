@@ -8,3 +8,10 @@ declare module "@/design-system/vendor/assets/*.svg" {
   const image: import("next/image").StaticImageData;
   export default image;
 }
+
+// The vendored documents (step 1.10): next.config.ts emits every imported *.pdf as an asset, under /_next/static/media/
+// with a content hash, and the import gives the address it is served at; under Vitest, Vite gives the file's path.
+declare module "@/design-system/vendor/assets/*.pdf" {
+  const address: string;
+  export default address;
+}

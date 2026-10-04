@@ -31,7 +31,7 @@ import {
   type Lang,
   type SystemPage,
 } from "../parity/component-parity.ts";
-import { swatchGroupProps } from "../parity/props/swatch.ts";
+import { swatchGroupProps } from "@/components/ds-preview/demo/props/swatch";
 import { renderClient } from "./render-client.tsx";
 import { watchAttributes } from "./state-changes.ts";
 

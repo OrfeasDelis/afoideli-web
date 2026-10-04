@@ -2,7 +2,7 @@
 // (design-system/vendor/components/*/preview.html) and the proof pages call the templates, with their stress cases:
 // long Greek names, missing images, isolated and context images, unknown and unavailable options. Steps 1.7 and 1.9
 // render their React ports with the same data and compare the markup.
-import { brandName, categoryLabel, localize } from "./demo-props.ts";
+import { brandName, byId, categoryLabel, localize, required } from "@/components/ds-preview/demo/data";
 import { afoiDeli, demo, type Lang, type TemplateName } from "./harness.ts";
 import { systemWord } from "./register.ts";
 
@@ -18,20 +18,6 @@ export type TemplateFixture = (lang: Lang) => readonly TemplateCall[];
 interface MaterialImages {
   readonly src: string;
   readonly swatch: string;
-}
-
-/** A value of the demo dataset that a fixture or a test needs; throws, naming it, when the dataset lacks it. */
-export function required<T>(value: T | null | undefined, what: string): T {
-  if (value == null) throw new Error(`The demo dataset has no ${what}, which the parity tests use`);
-  return value;
-}
-
-/** The record of a demo list with this id; throws when the list has none. */
-export function byId<T extends { readonly id: string }>(list: readonly T[], id: string, what: string): T {
-  return required(
-    list.find((item) => item.id === id),
-    `${what} ${id}`,
-  );
 }
 
 const pierreVive = byId(demo.collections, "pierre-vive", "collection");

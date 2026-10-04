@@ -27,7 +27,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { infoPanelProps } from "../props/info-panel.ts";
+import { infoPanelProps } from "@/components/ds-preview/demo/props/info-panel";
 
 const highline = byId(demo.models, "highline", "model");
 const finishes = required(highline.finishes, "highline finishes");
@@ -80,6 +80,18 @@ describe.each(LANGS)("InfoPanel in %s", (lang) => {
     const html = renderReact(<InfoPanel {...infoPanelProps(args)} actionName={undefined} />, { locale: lang });
     const primary = JSDOM.fragment(html).querySelector(".ad-btn--primary");
     expect(primary?.textContent).toMatch(new RegExp(`${highline.name}$`));
+  });
+
+  // A preview's option (SITE_PLAN.md 4.7): on a page whose h1 is its own, the name is a paragraph styled as the h1, so
+  // that the page keeps one h1 (CLAUDE.md, section 3), as the MobileNav preview's phones write their page title.
+  it("names the model in a paragraph styled as the h1 when a preview asks, and changes nothing else", () => {
+    const props = infoPanelProps(fixtureArgs("infoPanel", lang, "Dave Cabinet Highline"));
+    const asHeading = renderReact(<InfoPanel {...props} />, { locale: lang });
+    const asParagraph = renderReact(<InfoPanel {...props} heading="p" />, { locale: lang });
+    const name = `class="ad-h1">${highline.name}</`;
+    expect(asHeading).toContain(`<h1 ${name}h1>`);
+    expect(JSDOM.fragment(asParagraph).querySelector("h1")).toBeNull();
+    expect(asParagraph).toBe(asHeading.replace(`<h1 ${name}h1>`, `<p ${name}p>`));
   });
 });
 

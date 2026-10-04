@@ -23,6 +23,7 @@
     "ds:sync": "node scripts/ds-sync.ts",
     "ds:verify": "node scripts/ds-verify.ts",
     "tokens:build": "node scripts/build-tokens.ts",
+    "demo-assets:build": "node scripts/build-demo-assets.ts",
     "verify": "node scripts/verify.ts",
     "e2e": "playwright test",
     "check": "npm run lint && npm run typecheck && npm run test && npm run ds:verify && npm run build && npm run e2e"

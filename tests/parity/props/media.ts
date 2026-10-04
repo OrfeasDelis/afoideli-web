@@ -3,7 +3,7 @@
 // (ds.imagePending), and the comparison shows it is the system's.
 import * as z from "zod";
 import type { MediaProps, MediaRatio } from "@/components/ds/Media";
-import { demoImage } from "./image.ts";
+import { demoImage } from "@/components/ds-preview/demo/assets";
 
 const RATIOS = {
   "ad-media--4x5": "4x5",

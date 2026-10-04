@@ -2,7 +2,6 @@
 // jsdom window, loaded once per test file; React output renders inside next-intl with the site's own messages
 // (render-react.tsx); and the two compare as normalised markup (markup.ts). The site itself never loads bundle.js
 // (SITE_PLAN.md 4.1).
-import demoData from "../../design-system/vendor/data/catalogue-demo.json";
 import { BUNDLE_JS, loadSystemBundle, type Lang } from "../fixtures/system-bundle.ts";
 
 export { expectParity, GENERATED_IDS, normalizeHtml, type AttributeEntry, type NormalizeOptions } from "./markup.ts";
@@ -103,18 +102,9 @@ export function renderTemplate(name: TemplateName, ...args: readonly unknown[]):
   return html;
 }
 
-function deepFreeze<T>(value: T): T {
-  if (typeof value === "object" && value !== null && !Object.isFrozen(value)) {
-    Object.values(value).forEach((item: unknown) => deepFreeze(item));
-    Object.freeze(value);
-  }
-  return value;
-}
-
 /**
- * The demo dataset, typed from design-system/vendor/data/catalogue-demo.json and frozen. It is the same data as
- * AfoiDeli.demo, which the templates read for brand names, categories, showrooms and logos (demo-props.test.ts
- * checks that the two are equal).
+ * The demo dataset, typed from design-system/vendor/data/catalogue-demo.json and frozen, as the preview route reads it
+ * (components/ds-preview/demo/data.ts). It is the same data as AfoiDeli.demo, which the templates read for brand names,
+ * categories, showrooms and logos (demo-props.test.ts checks that the two are equal).
  */
-export const demo = deepFreeze(demoData);
-export type DemoData = typeof demo;
+export { demo, type DemoData } from "@/components/ds-preview/demo/data";

@@ -8,8 +8,10 @@ import { routing } from "@/i18n/routing";
 import { isPreviewEnabled } from "@/lib/preview";
 
 // The preview route (SITE_PLAN.md 4.2 and 4.3), for development and review only: /ds-preview/<name> renders a page of
-// components/ds-preview. While DS_PREVIEW is off (lib/preview.ts) it lists no page and answers Not found; it answers
-// Not found for a name it has no page of too. It is never indexed. Step 1.10 completes it with the system's previews.
+// components/ds-preview, one of the system's 24 component previews (step 1.10) or the overlays fixture (step 1.9);
+// ../page.tsx is the index. In a build made with DS_PREVIEW off (lib/preview.ts: the switch is the build's, whatever the
+// server's environment) it lists no page and answers Not found, also for a page rendered on demand; it answers Not
+// found for a name it has no page of too. It is never indexed.
 
 interface PreviewRouteProps {
   readonly params: Promise<{ readonly locale: string; readonly component: string }>;

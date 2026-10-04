@@ -14,7 +14,8 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { savedList, toastStore } from "@/components/ds/behaviour";
 import { RangeExplorer, type RangeExplorerProps } from "@/components/ds/RangeExplorer";
 import { expectComponentParity, fixtureArgs, LANGS, MESSAGES, templateWording, type Lang } from "../parity/component-parity.ts";
-import { choose, explorerProps, mountedExplorer, save, type ExplorerAction } from "../parity/props/range-explorer.ts";
+import { explorerProps } from "@/components/ds-preview/demo/props/range-explorer";
+import { choose, mountedExplorer, save, type ExplorerAction } from "../parity/props/range-explorer.ts";
 import { renderClient } from "./render-client.tsx";
 import { isStateAttribute, watchAttributes } from "./state-changes.ts";
 

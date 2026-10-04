@@ -20,7 +20,7 @@ import {
   templateWording,
   type Lang,
 } from "../component-parity.ts";
-import { footerProps } from "../props/footer.ts";
+import { footerProps } from "@/components/ds-preview/demo/props/footer";
 
 /** The seed's footer line (SITE_PLAN.md 2.10): a labelled placeholder in both languages. */
 const PLACEHOLDER_LINE = { el: "[PLACEHOLDER] Γραμμή υποσέλιδου, μία πρόταση", en: "[PLACEHOLDER] Footer line, one sentence" };

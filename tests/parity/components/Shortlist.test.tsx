@@ -18,7 +18,8 @@ import {
   templateWording,
   withEnquiryLinks,
 } from "../component-parity.ts";
-import { ENQUIRY_HREF, shortlistProps, systemShortlist } from "../props/shortlist.ts";
+import { ENQUIRY_HREF, shortlistProps } from "@/components/ds-preview/demo/props/shortlist";
+import { systemShortlist } from "../props/shortlist.ts";
 
 /** The system's button that sends the saved list to the enquiry form. */
 const SEND_LIST = '[data-ad-enquire="list"]';

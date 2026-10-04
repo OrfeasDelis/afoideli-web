@@ -22,8 +22,8 @@ import {
   type Lang,
   type SystemPage,
 } from "../parity/component-parity.ts";
-import { mobileNavProps } from "../parity/props/mobile-nav.ts";
-import { siteHeaderProps } from "../parity/props/site-header.ts";
+import { mobileNavProps } from "@/components/ds-preview/demo/props/mobile-nav";
+import { siteHeaderProps } from "@/components/ds-preview/demo/props/site-header";
 import { renderClient } from "./render-client.tsx";
 import { isStateAttribute, watchAttributes } from "./state-changes.ts";
 

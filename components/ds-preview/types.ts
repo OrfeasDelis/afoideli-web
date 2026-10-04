@@ -3,16 +3,15 @@
 // toast come from there).
 import type { ComponentType } from "react";
 import type { Locale } from "@/i18n/routing";
+import type { PreviewInfo, PreviewName } from "./catalogue";
 
 /** What the route gives a preview page: the page's language, to read the demo data's Localized values in. */
 export interface PreviewPageProps {
   readonly locale: Locale;
 }
 
-export interface PreviewEntry {
-  /** The address segment, /ds-preview/<name>: lowercase words joined by hyphens. */
-  readonly name: string;
-  /** The page's title, which names it in the browser and in the hand-over. */
-  readonly title: string;
+/** A preview of the catalogue (catalogue.ts) with the page that shows it. */
+export interface PreviewEntry extends PreviewInfo {
+  readonly name: PreviewName;
   readonly Page: ComponentType<PreviewPageProps>;
 }

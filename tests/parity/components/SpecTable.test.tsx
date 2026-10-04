@@ -20,7 +20,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { keyFactsProps, techTableProps } from "../props/spec-table.ts";
+import { keyFactsProps, techTableProps } from "@/components/ds-preview/demo/props/spec-table";
 
 /** The model's key facts, as the fixtures and the preview pass them. */
 const modelFacts = (lang: Lang): unknown => fixtureArgs("specs", lang, "a model's key facts")[0];

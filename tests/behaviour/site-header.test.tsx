@@ -32,9 +32,9 @@ import {
   type SystemMarkup,
   type SystemPage,
 } from "../parity/component-parity.ts";
-import { mobileNavProps } from "../parity/props/mobile-nav.ts";
-import { ADVISER_HREF } from "../parity/props/search.ts";
-import { siteHeaderProps, systemSections } from "../parity/props/site-header.ts";
+import { mobileNavProps } from "@/components/ds-preview/demo/props/mobile-nav";
+import { ADVISER_HREF } from "@/components/ds-preview/demo/props/search";
+import { siteHeaderProps, systemSections } from "@/components/ds-preview/demo/props/site-header";
 import { renderClient } from "./render-client.tsx";
 import { isStateAttribute, watchAttributes } from "./state-changes.ts";
 

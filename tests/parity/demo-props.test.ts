@@ -12,7 +12,7 @@ import {
   resolveLocalized,
   resolveShowroom,
   type DemoLocalized,
-} from "./demo-props.ts";
+} from "@/components/ds-preview/demo/data";
 import { afoiDeli, demo, LANGS, renderTemplate } from "./harness.ts";
 
 /** The category ids the system's footer links to, in its order (components/bundle.js, tpl.footer). */

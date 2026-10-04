@@ -25,8 +25,8 @@ import {
   TEMPLATE_FIXTURES,
   templateWording,
 } from "../parity/component-parity.ts";
-import { collectionCardProps } from "../parity/props/collection-card.ts";
-import { modelCardProps } from "../parity/props/model-card.ts";
+import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
+import { modelCardProps } from "@/components/ds-preview/demo/props/model-card";
 import { systemSaved } from "../parity/props/save-button.ts";
 import { renderClient } from "./render-client.tsx";
 import { watchAttributes } from "./state-changes.ts";

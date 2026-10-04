@@ -21,7 +21,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { formatMatrixProps } from "../props/format-matrix.ts";
+import { formatMatrixProps } from "@/components/ds-preview/demo/props/format-matrix";
 
 /** A collection as tpl.formatMatrix reads it, surfaces and size rows only, with the cases the demo lacks. */
 const STRESSED_COLLECTION = {

@@ -18,9 +18,9 @@ import { Shortlist } from "@/components/ds/Shortlist";
 import { SiteHeader } from "@/components/ds/SiteHeader";
 import { siteSearchIndex } from "../components/search/system-search.ts";
 import { MESSAGES, TestIntlProvider } from "../parity/render-react.tsx";
-import { mobileNavProps } from "../parity/props/mobile-nav.ts";
-import { ADVISER_HREF } from "../parity/props/search.ts";
-import { siteHeaderProps } from "../parity/props/site-header.ts";
+import { mobileNavProps } from "@/components/ds-preview/demo/props/mobile-nav";
+import { ADVISER_HREF } from "@/components/ds-preview/demo/props/search";
+import { siteHeaderProps } from "@/components/ds-preview/demo/props/site-header";
 
 const STORED: readonly SavedItem[] = [
   { id: "kore", kind: "collection", name: "Kore", brand: "Kronos", href: "/collections/kore" },

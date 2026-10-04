@@ -24,7 +24,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { collectionCardProps } from "../props/collection-card.ts";
+import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
 
 function collection(id: string): (typeof demo.collections)[number] {
   return byId(demo.collections, id, "collection");

@@ -7,8 +7,8 @@ import * as z from "zod";
 import type { AssistProps } from "@/components/ds/Assist";
 import type { LinkView } from "@/components/ds/types";
 import { byId, demo, systemWord } from "../component-parity.ts";
-import { LangOption } from "./schemas.ts";
-import { phoneLink } from "./showroom-card.ts";
+import { phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
+import { LangOption } from "@/components/ds-preview/demo/schemas";
 
 const AssistArgs = z.tuple([LangOption]);
 

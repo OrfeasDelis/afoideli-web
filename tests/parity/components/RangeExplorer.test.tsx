@@ -29,7 +29,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { explorerProps } from "../props/range-explorer.ts";
+import { explorerProps } from "@/components/ds-preview/demo/props/range-explorer";
 
 const material = required(byId(demo.collections, "pierre-vive", "collection").material, "pierre-vive material");
 

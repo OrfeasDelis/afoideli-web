@@ -35,7 +35,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { swatchGroupProps, swatchProps } from "../props/swatch.ts";
+import { swatchGroupProps, swatchProps } from "@/components/ds-preview/demo/props/swatch";
 
 const pierreVive = byId(demo.collections, "pierre-vive", "collection");
 const kore = byId(demo.collections, "kore", "collection");

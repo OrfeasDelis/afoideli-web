@@ -20,7 +20,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { showroomCardProps } from "../props/showroom-card.ts";
+import { showroomCardProps } from "@/components/ds-preview/demo/props/showroom-card";
 
 const [peristeri, kolonaki] = demo.showrooms;
 

@@ -7,7 +7,7 @@
 import { describe, it } from "vitest";
 import { FormatRows } from "@/components/ds/RangeExplorer";
 import { expectTemplateParity, LANGS, TEMPLATE_FIXTURES, type Lang, type TemplateCall } from "../component-parity.ts";
-import { formatRowsProps } from "../props/range-explorer.ts";
+import { formatRowsProps } from "@/components/ds-preview/demo/props/range-explorer";
 
 const STRESSED = {
   formats: {

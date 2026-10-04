@@ -23,7 +23,7 @@ import {
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
-import { compositionProps, modulesDrawingProps } from "../props/composition.ts";
+import { compositionProps, modulesDrawingProps } from "@/components/ds-preview/demo/props/composition";
 
 const { kitchen } = demo;
 const [corner, central, cornerB] = kitchen.composition;

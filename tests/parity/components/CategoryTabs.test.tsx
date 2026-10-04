@@ -19,7 +19,7 @@ import {
   templateWording,
   type TemplateCall,
 } from "../component-parity.ts";
-import { categoryTabsProps } from "../props/category-tabs.ts";
+import { categoryTabsProps } from "@/components/ds-preview/demo/props/category-tabs";
 
 const [tiles] = demo.categories;
 
