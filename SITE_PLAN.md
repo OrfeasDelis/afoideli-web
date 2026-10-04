@@ -882,7 +882,7 @@ One box per checklist item, ticked in the commit that completes it. The decision
 - [x] 1.5 Global styles
 - [x] 1.6 Parity harness and dictionary
 - [x] 1.7 Static components
-- [ ] 1.8 Behaviour hooks
+- [x] 1.8 Behaviour hooks
 - [ ] 1.9 Interactive components
 - [ ] 1.10 Preview route
 - [ ] 2. Build the approved missing pieces.

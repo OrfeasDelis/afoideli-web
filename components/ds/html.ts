@@ -9,6 +9,8 @@ export function cx(...parts: readonly (string | false | null | undefined)[]): st
  * An ARIA state's value as the templates write it, "true" or "false", or no attribute when the state does not apply
  * (aria-pressed on a button that is not a toggle).
  */
+export function ariaFlag(value: boolean): "true" | "false";
+export function ariaFlag(value: boolean | undefined): "true" | "false" | undefined;
 export function ariaFlag(value: boolean | undefined): "true" | "false" | undefined {
   if (value === undefined) return undefined;
   return value ? "true" : "false";
