@@ -1,147 +1,168 @@
-// Home, the landing page: the seed's statement (a labelled placeholder: the client has supplied no copy), a photograph
-// that leads into Pierre Vive, every tile collection, the bathroom products, the outdoor kitchen, the brands and the
-// eleven categories. Everything links to a prototype page, so each collection is one or two clicks from here. Images
-// and facts are the demo dataset's (review material); the seed provides only the statement.
-import { createElement, type ReactElement, type ReactNode } from "react";
+// Home, built on the artboard the client picked (layout reference, Home B) and SITE_PLAN.md 3.3: a full-bleed opener
+// photograph with its caption row, the centred statement with two actions, five entry tiles across, an editorial split,
+// the bathroom products, the wide kitchen feature, the categories and both showrooms. The statement is the seed's
+// labelled placeholder (no copy supplied); images and facts are the demo dataset's (review material).
+import { createElement, type ReactElement } from "react";
 import { demoImage } from "@/components/ds-preview/demo/assets";
 import { byId, demo, localize, required } from "@/components/ds-preview/demo/data";
-import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
+import { editorialProps } from "@/components/ds-preview/demo/props/editorial";
+import { keyFactsProps } from "@/components/ds-preview/demo/props/spec-table";
+import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { ArrowLink } from "@/components/ds/Button";
-import { CollectionCard } from "@/components/ds/CollectionCard";
+import { EditorialSplit } from "@/components/ds/EditorialSplit";
 import { Media } from "@/components/ds/Media";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { SectionHead } from "@/components/ds/SectionHead";
+import { ShowroomCard } from "@/components/ds/ShowroomCard";
+import { KeyFacts } from "@/components/ds/SpecTable";
+import { EntryTile } from "@/components/site/EntryTile";
+import { HeadRow } from "@/components/site/HeadRow";
+import { OpenerFigure } from "@/components/site/OpenerFigure";
+import { SiteMain } from "@/components/site/Rhythm";
+import { Statement } from "@/components/site/Statement";
+import type { ShowroomView } from "@/lib/content";
 import { modelCardFor } from "./cards";
-import { BRAND_IDS, brandHref, categoryLinks, collectionHref, HREF, modelHref } from "./nav";
+import { categoryLinks, cleanLabel, collectionHref, HREF, modelHref } from "./nav";
 
 const LANG = "el";
-const SECTION_GAP = "var(--space-section-sm)";
-
-/** A section head with an arrow link at its right, as the plan's M-3 header (a link or count on the right). */
-function HeadRow({ eyebrow, title, href, label }: { readonly eyebrow: string; readonly title: string; readonly href: string; readonly label: string }): ReactElement {
-  return (
-    <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: "var(--space-2) var(--space-6)" }}>
-      <SectionHead className="site-sechead" eyebrow={eyebrow} title={title} />
-      <div style={{ marginBottom: "var(--space-8)" }}>
-        <ArrowLink href={href}>{label}</ArrowLink>
-      </div>
-    </div>
-  );
-}
-
-function Section({ children }: { readonly children: ReactNode }): ReactElement {
-  return <section style={{ marginTop: SECTION_GAP }}>{children}</section>;
-}
+const ENQUIRY_SHOWROOM = `${HREF.contact}#enquiry`;
 
 function Opener(): ReactElement {
   const collection = byId(demo.collections, "pierre-vive", "collection");
   const hero = required(collection.media.hero, "pierre-vive hero photograph");
-  const image = demoImage(hero.src, localize(hero.alt, LANG), "50% 62%");
+  const alt = localize(hero.alt, LANG);
+  return <OpenerFigure image={demoImage(hero.src, alt, "50% 62%")} caption={alt} link={{ href: HREF.pierreVive, label: "Δείτε το Pierre Vive" }} />;
+}
+
+/** The look of a collection when the data gives one; otherwise its first documented fact. */
+function tileLine(collection: (typeof demo.collections)[number]): string {
+  const look = demo.categories.find((category) => category.id === "tiles")?.subs.find((sub) => sub.id === collection.sub)?.el;
+  return look === undefined ? (collection.facts.el[0] ?? "") : cleanLabel(look);
+}
+
+function Tiles(): ReactElement {
   return (
-    <figure style={{ marginTop: SECTION_GAP }}>
-      <Media image={image} ratio="wide" eager />
-      <figcaption style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "var(--space-2) var(--space-6)", paddingTop: "var(--space-3)" }}>
-        <span className="ad-caption">{localize(hero.alt, LANG)}</span>
-        <ArrowLink href={HREF.pierreVive}>Δείτε το Pierre Vive</ArrowLink>
-      </figcaption>
-    </figure>
+    <section className="ad-wrap" aria-labelledby="home-tiles">
+      <HeadRow id="home-tiles" title="Πλακάκια ανά συλλογή" link={{ href: HREF.tiles, label: "Όλα τα πλακάκια" }} />
+      <div className="ad-grid ad-grid--models site-grid--five">
+        {demo.collections.map((collection, index) => {
+          const card = collection.media.card ?? collection.media.hero;
+          return (
+            <EntryTile
+              key={collection.id}
+              href={collectionHref(collection.id)}
+              name={collection.name}
+              line={tileLine(collection)}
+              image={card ? demoImage(card.src, localize(card.alt, LANG)) : null}
+              eager={index < 2}
+            />
+          );
+        })}
+      </div>
+    </section>
   );
 }
 
-function Collections(): ReactElement {
+function Editorial(): ReactElement {
+  const collection = byId(demo.collections, "pierre-vive", "collection");
+  const editorial = required(collection.editorial, "pierre-vive editorial block");
+  const props = editorialProps([
+    { lang: LANG, image: required(collection.media.editorial, "pierre-vive editorial photograph"), eyebrow: editorial.eyebrow, title: editorial.title, body: editorial.body, ratio: "ad-media--3x2", pos: "50% 55%" },
+  ]);
   return (
-    <Section>
-      <HeadRow eyebrow="Πλακάκια" title="Συλλογές" href={HREF.tiles} label="Όλα τα πλακάκια" />
-      <div className="ad-grid ad-grid--collections">
-        {demo.collections.map((collection, index) =>
-          createElement(CollectionCard, { key: collection.id, ...collectionCardProps([collection, { lang: LANG, href: collectionHref(collection.id), eager: index < 3 }]) }),
-        )}
-      </div>
-    </Section>
+    <section className="ad-wrap" aria-label={localize(editorial.title, LANG)}>
+      <EditorialSplit {...props} link={{ href: HREF.pierreVive, label: "Δείτε το Pierre Vive" }} />
+    </section>
   );
 }
 
 function Bathroom(): ReactElement {
   return (
-    <Section>
-      <HeadRow eyebrow="Μπάνιο" title="Προϊόντα για το μπάνιο" href={HREF.sanitary} label="Είδη υγιεινής" />
+    <section className="ad-wrap" aria-labelledby="home-bathroom">
+      <HeadRow id="home-bathroom" title="Μπάνιο" link={{ href: HREF.sanitary, label: "Είδη υγιεινής" }} />
       <div className="ad-grid ad-grid--models">
         {demo.models.map((model) => createElement(ModelCard, { key: model.id, ...modelCardFor(model, modelHref(model.id)) }))}
       </div>
-    </Section>
+    </section>
   );
 }
 
+/** The wide feature (M-9): the kitchen's photograph with its caption, then its lead and facts, read from the record. */
 function Kitchen(): ReactElement {
   const kitchen = demo.kitchen;
   const image = demoImage(kitchen.media.hero.src, localize(kitchen.media.hero.alt, LANG), "50% 62%");
   return (
-    <Section>
-      <HeadRow eyebrow="Κουζίνες" title={kitchen.name} href={HREF.kitchen} label="Δείτε τη σύνθεση" />
+    <section className="ad-wrap" aria-labelledby="home-kitchen">
+      <HeadRow id="home-kitchen" title={kitchen.name} />
       <figure>
         <Media image={image} ratio="wide" />
-        <figcaption className="ad-caption" style={{ paddingTop: "var(--space-3)" }}>
-          {localize(kitchen.summary, LANG)}
+        <figcaption className="ad-figcaption">
+          <p className="ad-caption">{localize(kitchen.media.hero.alt, LANG)}</p>
         </figcaption>
       </figure>
-    </Section>
-  );
-}
-
-function Brands(): ReactElement {
-  return (
-    <Section>
-      <HeadRow eyebrow="Κατασκευαστές" title="Brands" href={HREF.brands} label="Όλα τα brands" />
-      <ul className="ad-btnrow" style={{ listStyle: "none", padding: 0, margin: 0 }}>
-        {BRAND_IDS.map((id) => (
-          <li key={id}>
-            <ArrowLink href={brandHref(id)}>{demo.brands[id].name}</ArrowLink>
-          </li>
-        ))}
-      </ul>
-    </Section>
+      <div className="ad-cols" style={{ marginTop: "var(--space-8)" }}>
+        <p className="ad-body-lg ad-span-6">{localize(kitchen.summary, LANG)}</p>
+        <div className="ad-span-5 ad-start-8 ad-stack">
+          <KeyFacts {...keyFactsProps([kitchen.facts, { lang: LANG, compact: true }])} />
+          <ArrowLink href={HREF.kitchen}>Δείτε τη σύνθεση</ArrowLink>
+        </div>
+      </div>
+    </section>
   );
 }
 
 function Categories(): ReactElement {
   return (
-    <Section>
-      <SectionHead className="site-sechead" eyebrow="Προϊόντα" title="Όλες οι κατηγορίες" />
-      <ul className="ad-stack" style={{ listStyle: "none", padding: 0, margin: 0 }}>
+    <section className="ad-wrap" aria-labelledby="home-categories">
+      <HeadRow id="home-categories" title="Όλες οι κατηγορίες" link={{ href: HREF.brands, label: "Brands" }} />
+      <ul className="ad-cols" style={{ listStyle: "none", padding: 0, margin: 0 }}>
         {categoryLinks().map((category) => (
-          <li
-            key={category.id}
-            style={{
-              display: "flex",
-              flexWrap: "wrap",
-              justifyContent: "space-between",
-              alignItems: "center",
-              gap: "var(--space-2) var(--space-6)",
-              paddingBottom: "var(--space-4)",
-              borderBottom: "var(--border-hairline) solid var(--color-border-subtle)",
-            }}
-          >
+          <li key={category.id} className="ad-span-4">
             <ArrowLink href={category.href}>{category.label}</ArrowLink>
-            {!category.inPrototype && <span className="ad-caption">Not in the prototype yet</span>}
           </li>
         ))}
       </ul>
-    </Section>
+    </section>
   );
 }
 
-export function HomeView({ statement }: { readonly statement: string }): ReactElement {
+function Showrooms({ showrooms }: { readonly showrooms: readonly ShowroomView[] }): ReactElement {
   return (
-    <main id="main">
-      <div className="ad-wrap" style={{ paddingBlock: "var(--space-12) var(--space-section)" }}>
-        <h1 className="ad-display">{statement}</h1>
-        <Opener />
-        <Collections />
-        <Bathroom />
-        <Kitchen />
-        <Brands />
-        <Categories />
+    <section className="ad-wrap" aria-labelledby="home-showrooms">
+      <HeadRow id="home-showrooms" title="Showrooms" link={{ href: HREF.contact, label: "Επικοινωνία" }} />
+      <div className="ad-showrooms">
+        {showrooms.map((room) => (
+          <ShowroomCard
+            key={room.id}
+            name={room.name}
+            address={room.address}
+            hours={room.hours.map((line) => ({ days: line.days, time: line.time }))}
+            phones={room.phones.map(phoneLink)}
+            email={emailLink(room.email)}
+            maps={room.maps}
+            enquiryHref={ENQUIRY_SHOWROOM}
+          />
+        ))}
       </div>
-    </main>
+    </section>
+  );
+}
+
+export function HomeView({ statement, showrooms }: { readonly statement: string; readonly showrooms: readonly ShowroomView[] }): ReactElement {
+  return (
+    <SiteMain>
+      <Opener />
+      <Statement
+        page="home"
+        eyebrow="Αρχική"
+        statement={statement}
+        actions={{ primary: { href: ENQUIRY_SHOWROOM, label: "Κλείστε ραντεβού" }, secondary: { href: HREF.tiles, label: "Δείτε τα προϊόντα" } }}
+      />
+      <Tiles />
+      <Editorial />
+      <Bathroom />
+      <Kitchen />
+      <Categories />
+      <Showrooms showrooms={showrooms} />
+    </SiteMain>
   );
 }

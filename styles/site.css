@@ -1,11 +1,124 @@
 /* Afoi Deli: the site's own stylesheet, the only hand-written one (SITE_PLAN.md 4.1 and 4.2).
    app/[locale]/layout.tsx imports it third, after design-system/generated/tokens.css and the system's
-   components/bundle.css, which stays unchanged. It will hold only the site- classes of the approved missing
-   pieces (SITE_PLAN.md 3.5), with every value a var(--token) or a calc() of tokens, under the Stylelint
-   guard of SITE_PLAN.md 4.1. Those rules arrive in step 2; until then it holds none. */
+   components/bundle.css, which stays unchanged. It holds only the site- classes of the approved missing pieces
+   (SITE_PLAN.md 3.5, M-1 to M-13; components/site), every value a var(--token) or a calc() of tokens, under the
+   Stylelint guard of SITE_PLAN.md 4.1 (stylelint/site-guard.ts): no type declarations, since text styles come from
+   the .ad-* and .type-* classes in the markup, and only the container queries of the system's two widths.
+   tests/site/site-css.test.ts pins each value to its piece. */
 
-/* M-11 (SITE_PLAN.md 3.5): the section head, the stack of an eyebrow and an h2, spaced from what follows it. */
-.site-sechead {
-  --ad-stack: var(--space-3);
+/* ---------- M-11 Section rhythm: main's children are the page's sections ---------- */
+.site-main { padding-top: var(--space-8); }
+.site-main > * + * { margin-top: var(--space-section-sm); }
+
+/* A child whose own padding stands in for the section gap, above and below it: the Home statement (M-2). */
+.site-main > .site-flush,
+.site-main > .site-flush + * { margin-top: var(--space-0); }
+
+/* The proof pages' inline spacing, as tokens: the section head, the page intro and the page index. */
+.site-sechead { --ad-stack: var(--space-3); margin-bottom: var(--space-8); }
+.site-pageintro { --ad-stack: var(--space-2); margin-bottom: var(--space-6); }
+.site-pagenav { margin-top: var(--space-6); }
+
+/* Three system helpers whose targets bundle.css draws below size-touch (SITE_PLAN.md 3.9; DECISIONS.md 1.9). */
+.site-pagenav a,
+.site-contactlist a,
+.site-segmented button { min-height: var(--size-touch); }
+
+/* A column of .ad-cols that narrows below its content, so that a wide table inside scrolls in its own region. */
+.site-col { min-width: var(--space-0); }
+
+/* ---------- M-1 Opener figure: to the window's edge, its caption row inside the page width ---------- */
+.site-main > .site-bleed:first-child { margin-top: calc(var(--space-0) - var(--space-8)); }
+.site-bleed__caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2) var(--space-6);
+  padding-top: var(--space-3);
+}
+
+/* ---------- M-2 Statement: one centred block ---------- */
+.site-statement {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-6);
+  text-align: center;
+}
+.site-statement__actions { justify-content: center; }
+.site-statement--home { padding-block: var(--space-section-sm); }
+
+/* ---------- M-3 Section header with a link or a count ---------- */
+.site-headrow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+  border-bottom: var(--border-hairline) solid var(--color-border-subtle);
   margin-bottom: var(--space-8);
 }
+
+/* ---------- M-4 Title row ---------- */
+.site-titlerow {
+  align-items: end;
+  row-gap: var(--space-4);
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-10);
+}
+.site-titlerow__name { overflow-wrap: anywhere; hyphens: auto; }
+
+/* ---------- M-6 Range selector: the surface list ---------- */
+.site-surfaces { display: grid; }
+.site-surface {
+  display: grid;
+  padding-block: var(--space-4);
+  padding-inline: var(--space-0);
+  border: none;
+  border-top: var(--border-hairline) solid var(--color-border-subtle);
+  background: none;
+  text-align: start;
+  cursor: pointer;
+}
+.site-surface[aria-checked="true"] {
+  border-top: var(--border-strong) solid var(--color-border-strong);
+  padding-top: calc(var(--space-4) - (var(--border-strong) - var(--border-hairline)));
+}
+.site-surface[aria-disabled="true"] { color: var(--color-text-disabled); cursor: not-allowed; }
+
+/* ---------- M-7 Asymmetric image pair ---------- */
+.site-imagepair { align-items: end; }
+
+/* ---------- M-10 Photograph set ---------- */
+.site-photoset { display: grid; gap: var(--space-6); }
+
+/* ---------- M-13 Wide image stage: an isolated product contained on card-media-bg, never cropped ---------- */
+.site-gallery--contain .ad-gallery__stage img { object-fit: contain; padding: var(--space-8); }
+.site-gallery--contain .ad-gallery__thumb img { object-fit: contain; }
+
+/* ---------- From 600px ---------- */
+@container page (min-width: 600px) {
+  .site-main > * + * { margin-top: var(--space-section); }
+  .site-statement--home { padding-block: var(--space-section); }
+}
+
+/* ---------- From 1024px ---------- */
+@container page (min-width: 1024px) {
+  .site-statement { grid-column: 4 / span 6; }
+  .site-statement--home { padding-block: var(--space-32); }
+  .site-grid--five { --ad-cols: 5; }
+  .site-gallery--wide .ad-gallery__stage { aspect-ratio: var(--aspect-wide); }
+}
+
+/* ---------- M-2 Statement, placed: columns 4 to 9 from 1024px; the Home statement's padding stands in for the section gap ---------- */
+@container page (min-width: 1024px) { .site-statement { grid-column: 4 / span 6; } }
+@container page (min-width: 600px) { .site-statement--home { padding-block: var(--space-section); } }
+@container page (min-width: 1024px) { .site-statement--home { padding-block: var(--space-32); } }
+
+/* ---------- M-5 Five entry tiles across from 1024px (deviation 2): the system grid's own column count ---------- */
+@container page (min-width: 1024px) { .site-grid--five { --ad-cols: 5; } }
+
+/* The page's last section keeps the section gap above the footer. */
+.site-main { padding-bottom: var(--space-section-sm); }
