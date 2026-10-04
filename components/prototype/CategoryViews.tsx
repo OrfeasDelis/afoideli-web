@@ -9,12 +9,15 @@ import { collectionCardProps } from "@/components/ds-preview/demo/props/collecti
 import { demoImage } from "@/components/ds-preview/demo/assets";
 import { demo, localize } from "@/components/ds-preview/demo/data";
 import { demoFacetValues } from "@/components/ds-preview/demo/facets";
+import { Assist } from "@/components/ds/Assist";
 import { ArrowLink, Button } from "@/components/ds/Button";
 import { CategoryTabs } from "@/components/ds/CategoryTabs";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
+import { PageIntro, SiteMain } from "@/components/site/Rhythm";
+import { getSite } from "@/lib/content";
 import { modelCardFor } from "./cards";
 import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
 
@@ -22,16 +25,19 @@ const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } a
 const COUNT_MODELS = { one: "προϊόν", other: "προϊόντα" } as const;
 const EMPTY_TITLE = "Καμία εγγραφή δεν ταιριάζει με αυτά τα φίλτρα.";
 
-function Page({ title, children }: { readonly title: string; readonly children: ReactElement | readonly ReactElement[] }): ReactElement {
+/** The listing page's frame (SITE_PLAN.md 3.3): the page intro, the listing, then the assist block, in the page rhythm. */
+async function Page({ title, children }: { readonly title: string; readonly children: ReactElement | readonly ReactElement[] }): Promise<ReactElement> {
+  const site = await getSite("el");
   return (
-    <main id="main">
-      <div className="ad-wrap" style={{ paddingBlock: "var(--space-8) var(--space-section-sm)" }}>
-        <div className="ad-stack" style={{ marginBottom: "var(--space-6)" }}>
-          <h1 className="ad-h1">{title}</h1>
-        </div>
+    <SiteMain>
+      <div className="ad-wrap">
+        <PageIntro title={title} />
         {children}
       </div>
-    </main>
+      <div className="ad-wrap">
+        <Assist title={site.assist.title} body={site.assist.body} visitHref={HREF.contact} />
+      </div>
+    </SiteMain>
   );
 }
 
