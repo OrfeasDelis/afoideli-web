@@ -1,0 +1,5306 @@
+{
+  "collection": {
+    "id": "ceramica-cielo-itaca",
+    "name": "Itaca",
+    "designer": "Luca Cimarra",
+    "sourceUrl": "https://www.ceramicacielo.it/en/collections/itaca/42",
+    "configuratorNotFetched": "https://configuratore.ceramicacielo.it/en/prodotto/configuratore/853"
+  },
+  "products": {
+    "343": {
+      "id": "343",
+      "slug": "ceramica-cielo-itaca-oval-washbasin",
+      "name": {
+        "el": "Επικαθήμενος νιπτήρας",
+        "en": "Itaca oval washbasin"
+      },
+      "type": {
+        "el": "Επικαθήμενος νιπτήρας",
+        "en": "On-top washbasin"
+      },
+      "dimensions": "cm 65.5 x 45 x 18 h",
+      "articleCodes": [
+        "ITLAO",
+        "ITLAOTR (with overflow)"
+      ],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/on-top+washbasins/itaca+oval+washbasin/343",
+      "finishGroups": [
+        {
+          "id": "ceramic",
+          "label": {
+            "el": "Χρώματα κεραμικού",
+            "en": "Ceramic colours"
+          },
+          "finishes": [
+            {
+              "id": "ceramic-bl",
+              "code": "BL",
+              "name": {
+                "el": "Λευκό γυαλιστερό",
+                "en": "Gloss white"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+              "image": {
+                "src": "/media/ceramica-cielo/ceramica-cielo-itaca-oval-washbasin/20240930-7573-img-3.webp",
+                "width": 1080,
+                "height": 1560,
+                "alt": {
+                  "el": "Itaca, επικαθήμενος νιπτήρας, φινίρισμα Λευκό γυαλιστερό",
+                  "en": "Itaca, on-top washbasin, Gloss white finish"
+                }
+              }
+            },
+            {
+              "id": "ceramic-n",
+              "code": "N",
+              "name": {
+                "el": "Μαύρο γυαλιστερό",
+                "en": "Gloss black"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cl",
+              "code": "CL",
+              "name": {
+                "el": "Cioccolato",
+                "en": "Cioccolato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+              "image": null
+            },
+            {
+              "id": "ceramic-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-lv",
+              "code": "LV",
+              "name": {
+                "el": "Lavagna",
+                "en": "Lavagna"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fn",
+              "code": "FN",
+              "name": {
+                "el": "Fango",
+                "en": "Fango"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ca",
+              "code": "CA",
+              "name": {
+                "el": "Cacao",
+                "en": "Cacao"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ln",
+              "code": "LN",
+              "name": {
+                "el": "Lino",
+                "en": "Lino"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cn",
+              "code": "CN",
+              "name": {
+                "el": "Canapa",
+                "en": "Canapa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cp",
+              "code": "CP",
+              "name": {
+                "el": "Cipria",
+                "en": "Cipria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pl",
+              "code": "PL",
+              "name": {
+                "el": "Polvere",
+                "en": "Polvere"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-oval-washbasin/20240930-7568-itaca4.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "el": "Itaca, επικαθήμενος νιπτήρας",
+            "en": "Itaca, on-top washbasin"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-oval-washbasin/20240930-7573-img-3.webp",
+          "width": 1080,
+          "height": 1560,
+          "alt": {
+            "el": "Itaca, επικαθήμενος νιπτήρας, φινίρισμα Λευκό γυαλιστερό",
+            "en": "Itaca, on-top washbasin, Gloss white finish"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-oval-washbasin/20240930-7568-itaca4.webp",
+        "width": 2000,
+        "height": 1125,
+        "alt": {
+          "el": "Itaca, επικαθήμενος νιπτήρας",
+          "en": "Itaca, on-top washbasin"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Σχέδια 2D / 3D",
+            "en": "2D / 3D drawings"
+          },
+          "type": "ZIP",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Καθαρισμός και συντήρηση",
+            "en": "Cleaning and maintenance"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    },
+    "344": {
+      "id": "344",
+      "slug": "ceramica-cielo-itaca-pedestal-washbasin",
+      "name": {
+        "el": "Νιπτήρας με κολώνα",
+        "en": "Itaca pedestal washbasin"
+      },
+      "type": {
+        "el": "Νιπτήρας με κολώνα",
+        "en": "Pedestal washbasin"
+      },
+      "dimensions": "cm 66 x 46 x 85 h",
+      "articleCodes": [],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/freestanding+washbasins/itaca+pedestal+washbasin/344",
+      "finishGroups": [
+        {
+          "id": "ceramic",
+          "label": {
+            "el": "Χρώματα κεραμικού",
+            "en": "Ceramic colours"
+          },
+          "finishes": [
+            {
+              "id": "ceramic-bl",
+              "code": "BL",
+              "name": {
+                "el": "Λευκό γυαλιστερό",
+                "en": "Gloss white"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+              "image": {
+                "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20240930-7575-img-2.webp",
+                "width": 1080,
+                "height": 1560,
+                "alt": {
+                  "el": "Itaca, νιπτήρας με κολώνα, φινίρισμα Λευκό γυαλιστερό",
+                  "en": "Itaca, pedestal washbasin, Gloss white finish"
+                }
+              }
+            },
+            {
+              "id": "ceramic-n",
+              "code": "N",
+              "name": {
+                "el": "Μαύρο γυαλιστερό",
+                "en": "Gloss black"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cl",
+              "code": "CL",
+              "name": {
+                "el": "Cioccolato",
+                "en": "Cioccolato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+              "image": null
+            },
+            {
+              "id": "ceramic-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-lv",
+              "code": "LV",
+              "name": {
+                "el": "Lavagna",
+                "en": "Lavagna"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fn",
+              "code": "FN",
+              "name": {
+                "el": "Fango",
+                "en": "Fango"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ca",
+              "code": "CA",
+              "name": {
+                "el": "Cacao",
+                "en": "Cacao"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ln",
+              "code": "LN",
+              "name": {
+                "el": "Lino",
+                "en": "Lino"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cn",
+              "code": "CN",
+              "name": {
+                "el": "Canapa",
+                "en": "Canapa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cp",
+              "code": "CP",
+              "name": {
+                "el": "Cipria",
+                "en": "Cipria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pl",
+              "code": "PL",
+              "name": {
+                "el": "Polvere",
+                "en": "Polvere"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+              "image": {
+                "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20260925-9399-260420_OMAR-CIELO-106_A.webp",
+                "width": 1467,
+                "height": 2000,
+                "alt": {
+                  "el": "Itaca, νιπτήρας με κολώνα, φινίρισμα Polvere",
+                  "en": "Itaca, pedestal washbasin, Polvere finish"
+                }
+              }
+            },
+            {
+              "id": "ceramic-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20240930-7571-itaca1.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "el": "Itaca, νιπτήρας με κολώνα",
+            "en": "Itaca, pedestal washbasin"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20240930-7575-img-2.webp",
+          "width": 1080,
+          "height": 1560,
+          "alt": {
+            "el": "Itaca, νιπτήρας με κολώνα, φινίρισμα Λευκό γυαλιστερό",
+            "en": "Itaca, pedestal washbasin, Gloss white finish"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20260925-9399-260420_OMAR-CIELO-106_A.webp",
+          "width": 1467,
+          "height": 2000,
+          "alt": {
+            "el": "Itaca, νιπτήρας με κολώνα, φινίρισμα Polvere",
+            "en": "Itaca, pedestal washbasin, Polvere finish"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20260925-9400-260420_OMAR-CIELO-116_B.webp",
+          "width": 1542,
+          "height": 2000,
+          "alt": {
+            "el": "Itaca, νιπτήρας με κολώνα, φινίρισμα Polvere",
+            "en": "Itaca, pedestal washbasin, Polvere finish"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20240930-7571-itaca1.webp",
+        "width": 2000,
+        "height": 1125,
+        "alt": {
+          "el": "Itaca, νιπτήρας με κολώνα",
+          "en": "Itaca, pedestal washbasin"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Σχέδια 2D / 3D",
+            "en": "2D / 3D drawings"
+          },
+          "type": "ZIP",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Καθαρισμός και συντήρηση",
+            "en": "Cleaning and maintenance"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    },
+    "345": {
+      "id": "345",
+      "slug": "ceramica-cielo-itaca-round-freestanding-washbasin",
+      "name": {
+        "el": "Στρογγυλός ελεύθερος νιπτήρας",
+        "en": "Itaca round freestanding washbasin"
+      },
+      "type": {
+        "el": "Στρογγυλός ελεύθερος νιπτήρας",
+        "en": "Round freestanding washbasin"
+      },
+      "dimensions": "cm 53 x 53 x 85 h",
+      "articleCodes": [],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/freestanding+washbasins/itaca+round+freestanding+washbasin/345",
+      "finishGroups": [
+        {
+          "id": "ceramic",
+          "label": {
+            "el": "Χρώματα κεραμικού",
+            "en": "Ceramic colours"
+          },
+          "finishes": [
+            {
+              "id": "ceramic-bl",
+              "code": "BL",
+              "name": {
+                "el": "Λευκό γυαλιστερό",
+                "en": "Gloss white"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-n",
+              "code": "N",
+              "name": {
+                "el": "Μαύρο γυαλιστερό",
+                "en": "Gloss black"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cl",
+              "code": "CL",
+              "name": {
+                "el": "Cioccolato",
+                "en": "Cioccolato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+              "image": null
+            },
+            {
+              "id": "ceramic-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-lv",
+              "code": "LV",
+              "name": {
+                "el": "Lavagna",
+                "en": "Lavagna"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fn",
+              "code": "FN",
+              "name": {
+                "el": "Fango",
+                "en": "Fango"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ca",
+              "code": "CA",
+              "name": {
+                "el": "Cacao",
+                "en": "Cacao"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": {
+                "src": "/media/ceramica-cielo/ceramica-cielo-itaca-round-freestanding-washbasin/20240930-7582-img-1.webp",
+                "width": 1080,
+                "height": 1560,
+                "alt": {
+                  "el": "Itaca, στρογγυλός ελεύθερος νιπτήρας, φινίρισμα Arenaria",
+                  "en": "Itaca, round freestanding washbasin, Arenaria finish"
+                }
+              }
+            },
+            {
+              "id": "ceramic-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": {
+                "src": "/media/ceramica-cielo/ceramica-cielo-itaca-round-freestanding-washbasin/20260925-9401-260420_OMAR-CIELO-148_A.webp",
+                "width": 1467,
+                "height": 2000,
+                "alt": {
+                  "el": "Itaca, στρογγυλός ελεύθερος νιπτήρας, φινίρισμα Avena",
+                  "en": "Itaca, round freestanding washbasin, Avena finish"
+                }
+              }
+            },
+            {
+              "id": "ceramic-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ln",
+              "code": "LN",
+              "name": {
+                "el": "Lino",
+                "en": "Lino"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cn",
+              "code": "CN",
+              "name": {
+                "el": "Canapa",
+                "en": "Canapa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cp",
+              "code": "CP",
+              "name": {
+                "el": "Cipria",
+                "en": "Cipria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pl",
+              "code": "PL",
+              "name": {
+                "el": "Polvere",
+                "en": "Polvere"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-round-freestanding-washbasin/20240930-7579-itaca9.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "el": "Itaca, στρογγυλός ελεύθερος νιπτήρας",
+            "en": "Itaca, round freestanding washbasin"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-round-freestanding-washbasin/20240930-7582-img-1.webp",
+          "width": 1080,
+          "height": 1560,
+          "alt": {
+            "el": "Itaca, στρογγυλός ελεύθερος νιπτήρας, φινίρισμα Arenaria",
+            "en": "Itaca, round freestanding washbasin, Arenaria finish"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-round-freestanding-washbasin/20260925-9401-260420_OMAR-CIELO-148_A.webp",
+          "width": 1467,
+          "height": 2000,
+          "alt": {
+            "el": "Itaca, στρογγυλός ελεύθερος νιπτήρας, φινίρισμα Avena",
+            "en": "Itaca, round freestanding washbasin, Avena finish"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-round-freestanding-washbasin/20240930-7579-itaca9.webp",
+        "width": 2000,
+        "height": 1125,
+        "alt": {
+          "el": "Itaca, στρογγυλός ελεύθερος νιπτήρας",
+          "en": "Itaca, round freestanding washbasin"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Σχέδια 2D / 3D",
+            "en": "2D / 3D drawings"
+          },
+          "type": "ZIP",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Καθαρισμός και συντήρηση",
+            "en": "Cleaning and maintenance"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    },
+    "350": {
+      "id": "350",
+      "slug": "ceramica-cielo-itaca-washbasin-floor-cabinet-90",
+      "name": {
+        "el": "Ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 90",
+        "en": "Itaca freestanding washbasin with floor-standing cabinet 90"
+      },
+      "type": {
+        "el": "Ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 90",
+        "en": "Freestanding washbasin with floor-standing cabinet 90"
+      },
+      "dimensions": "mobile cm 87 x 33,5 x 85 h",
+      "articleCodes": [],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/itaca+freestanding+washbasin+with+floor-standing+cabinet+90/350",
+      "finishGroups": [
+        {
+          "id": "ceramic",
+          "label": {
+            "el": "Χρώματα κεραμικού",
+            "en": "Ceramic colours"
+          },
+          "finishes": [
+            {
+              "id": "ceramic-bl",
+              "code": "BL",
+              "name": {
+                "el": "Λευκό γυαλιστερό",
+                "en": "Gloss white"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-n",
+              "code": "N",
+              "name": {
+                "el": "Μαύρο γυαλιστερό",
+                "en": "Gloss black"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cl",
+              "code": "CL",
+              "name": {
+                "el": "Cioccolato",
+                "en": "Cioccolato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+              "image": null
+            },
+            {
+              "id": "ceramic-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-lv",
+              "code": "LV",
+              "name": {
+                "el": "Lavagna",
+                "en": "Lavagna"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fn",
+              "code": "FN",
+              "name": {
+                "el": "Fango",
+                "en": "Fango"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ca",
+              "code": "CA",
+              "name": {
+                "el": "Cacao",
+                "en": "Cacao"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": {
+                "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-90/20260925-9404-260420_OMAR-CIELO-148_A.webp",
+                "width": 1467,
+                "height": 2000,
+                "alt": {
+                  "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 90, φινίρισμα Avena",
+                  "en": "Itaca, freestanding washbasin with floor-standing cabinet 90, Avena finish"
+                }
+              }
+            },
+            {
+              "id": "ceramic-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": {
+                "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-90/20250924-8032-itaca-1.webp",
+                "width": 1080,
+                "height": 1560,
+                "alt": {
+                  "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 90, φινίρισμα Agave",
+                  "en": "Itaca, freestanding washbasin with floor-standing cabinet 90, Agave finish"
+                }
+              }
+            },
+            {
+              "id": "ceramic-ln",
+              "code": "LN",
+              "name": {
+                "el": "Lino",
+                "en": "Lino"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cn",
+              "code": "CN",
+              "name": {
+                "el": "Canapa",
+                "en": "Canapa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cp",
+              "code": "CP",
+              "name": {
+                "el": "Cipria",
+                "en": "Cipria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pl",
+              "code": "PL",
+              "name": {
+                "el": "Polvere",
+                "en": "Polvere"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "lacquer",
+          "label": {
+            "el": "Λακαρισμένο έπιπλο",
+            "en": "Lacquered cabinet"
+          },
+          "finishes": [
+            {
+              "id": "lacquer-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "wood",
+          "label": {
+            "el": "Ξύλινο έπιπλο",
+            "en": "Wooden cabinet"
+          },
+          "finishes": [
+            {
+              "id": "wood-ro",
+              "code": "RO",
+              "name": {
+                "el": "Rovere nero",
+                "en": "Rovere nero"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7328-RO.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rs",
+              "code": "RS",
+              "name": {
+                "el": "Rovere sbiancato",
+                "en": "Rovere sbiancato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7324-RS.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rn",
+              "code": "RN",
+              "name": {
+                "el": "Rovere naturale",
+                "en": "Rovere naturale"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7325-RN.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rt",
+              "code": "RT",
+              "name": {
+                "el": "Rovere tinto noce",
+                "en": "Rovere tinto noce"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7502-RT.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-eu",
+              "code": "EU",
+              "name": {
+                "el": "Eucalipto",
+                "en": "Eucalipto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7329-EU.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-90/20241001-7609-itaca2.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 90",
+            "en": "Itaca, freestanding washbasin with floor-standing cabinet 90"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-90/20250924-8032-itaca-1.webp",
+          "width": 1080,
+          "height": 1560,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 90, φινίρισμα Agave",
+            "en": "Itaca, freestanding washbasin with floor-standing cabinet 90, Agave finish"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-90/20260925-9404-260420_OMAR-CIELO-148_A.webp",
+          "width": 1467,
+          "height": 2000,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 90, φινίρισμα Avena",
+            "en": "Itaca, freestanding washbasin with floor-standing cabinet 90, Avena finish"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-90/20241001-7609-itaca2.webp",
+        "width": 2000,
+        "height": 1125,
+        "alt": {
+          "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 90",
+          "en": "Itaca, freestanding washbasin with floor-standing cabinet 90"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Σχέδια 2D / 3D",
+            "en": "2D / 3D drawings"
+          },
+          "type": "ZIP",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    },
+    "351": {
+      "id": "351",
+      "slug": "ceramica-cielo-itaca-washbasin-suspended-cabinet-90",
+      "name": {
+        "el": "Ελεύθερος νιπτήρας με κρεμαστό έπιπλο 90",
+        "en": "Itaca freestanding washbasin with suspended cabinet 90"
+      },
+      "type": {
+        "el": "Ελεύθερος νιπτήρας με κρεμαστό έπιπλο 90",
+        "en": "Freestanding washbasin with suspended cabinet 90"
+      },
+      "dimensions": "mobile cm 87 x 33,5 x 42,5 h",
+      "articleCodes": [],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/itaca+freestanding+washbasin+with+suspended+cabinet+90/351",
+      "finishGroups": [
+        {
+          "id": "ceramic",
+          "label": {
+            "el": "Χρώματα κεραμικού",
+            "en": "Ceramic colours"
+          },
+          "finishes": [
+            {
+              "id": "ceramic-bl",
+              "code": "BL",
+              "name": {
+                "el": "Λευκό γυαλιστερό",
+                "en": "Gloss white"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-n",
+              "code": "N",
+              "name": {
+                "el": "Μαύρο γυαλιστερό",
+                "en": "Gloss black"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cl",
+              "code": "CL",
+              "name": {
+                "el": "Cioccolato",
+                "en": "Cioccolato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+              "image": null
+            },
+            {
+              "id": "ceramic-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-lv",
+              "code": "LV",
+              "name": {
+                "el": "Lavagna",
+                "en": "Lavagna"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fn",
+              "code": "FN",
+              "name": {
+                "el": "Fango",
+                "en": "Fango"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ca",
+              "code": "CA",
+              "name": {
+                "el": "Cacao",
+                "en": "Cacao"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ln",
+              "code": "LN",
+              "name": {
+                "el": "Lino",
+                "en": "Lino"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cn",
+              "code": "CN",
+              "name": {
+                "el": "Canapa",
+                "en": "Canapa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cp",
+              "code": "CP",
+              "name": {
+                "el": "Cipria",
+                "en": "Cipria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pl",
+              "code": "PL",
+              "name": {
+                "el": "Polvere",
+                "en": "Polvere"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "lacquer",
+          "label": {
+            "el": "Λακαρισμένο έπιπλο",
+            "en": "Lacquered cabinet"
+          },
+          "finishes": [
+            {
+              "id": "lacquer-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "wood",
+          "label": {
+            "el": "Ξύλινο έπιπλο",
+            "en": "Wooden cabinet"
+          },
+          "finishes": [
+            {
+              "id": "wood-ro",
+              "code": "RO",
+              "name": {
+                "el": "Rovere nero",
+                "en": "Rovere nero"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7328-RO.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rs",
+              "code": "RS",
+              "name": {
+                "el": "Rovere sbiancato",
+                "en": "Rovere sbiancato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7324-RS.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rn",
+              "code": "RN",
+              "name": {
+                "el": "Rovere naturale",
+                "en": "Rovere naturale"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7325-RN.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rt",
+              "code": "RT",
+              "name": {
+                "el": "Rovere tinto noce",
+                "en": "Rovere tinto noce"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7502-RT.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-eu",
+              "code": "EU",
+              "name": {
+                "el": "Eucalipto",
+                "en": "Eucalipto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7329-EU.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-suspended-cabinet-90/20241001-7626-itaca2.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με κρεμαστό έπιπλο 90",
+            "en": "Itaca, freestanding washbasin with suspended cabinet 90"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-suspended-cabinet-90/20241001-7626-itaca2.webp",
+        "width": 2000,
+        "height": 1125,
+        "alt": {
+          "el": "Itaca, ελεύθερος νιπτήρας με κρεμαστό έπιπλο 90",
+          "en": "Itaca, freestanding washbasin with suspended cabinet 90"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Σχέδια 2D / 3D",
+            "en": "2D / 3D drawings"
+          },
+          "type": "ZIP",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    },
+    "352": {
+      "id": "352",
+      "slug": "ceramica-cielo-itaca-washbasin-floor-cabinet-128",
+      "name": {
+        "el": "Ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128",
+        "en": "Itaca freestanding washbasin with floor-standing cabinet 128"
+      },
+      "type": {
+        "el": "Ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128",
+        "en": "Freestanding washbasin with floor-standing cabinet 128"
+      },
+      "dimensions": "mobile cm 128 x 33,5 x 85 h",
+      "articleCodes": [],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/itaca+freestanding+washbasin+with+floor-standing+cabinet+128/352",
+      "finishGroups": [
+        {
+          "id": "ceramic",
+          "label": {
+            "el": "Χρώματα κεραμικού",
+            "en": "Ceramic colours"
+          },
+          "finishes": [
+            {
+              "id": "ceramic-bl",
+              "code": "BL",
+              "name": {
+                "el": "Λευκό γυαλιστερό",
+                "en": "Gloss white"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-n",
+              "code": "N",
+              "name": {
+                "el": "Μαύρο γυαλιστερό",
+                "en": "Gloss black"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cl",
+              "code": "CL",
+              "name": {
+                "el": "Cioccolato",
+                "en": "Cioccolato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+              "image": null
+            },
+            {
+              "id": "ceramic-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-lv",
+              "code": "LV",
+              "name": {
+                "el": "Lavagna",
+                "en": "Lavagna"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fn",
+              "code": "FN",
+              "name": {
+                "el": "Fango",
+                "en": "Fango"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ca",
+              "code": "CA",
+              "name": {
+                "el": "Cacao",
+                "en": "Cacao"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": {
+                "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20241001-7637-itaca-10.webp",
+                "width": 1080,
+                "height": 1560,
+                "alt": {
+                  "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, φινίρισμα Arenaria",
+                  "en": "Itaca, freestanding washbasin with floor-standing cabinet 128, Arenaria finish"
+                }
+              }
+            },
+            {
+              "id": "ceramic-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": {
+                "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20260925-9403-260420_OMAR-CIELO-148_A.webp",
+                "width": 1467,
+                "height": 2000,
+                "alt": {
+                  "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, φινίρισμα Avena",
+                  "en": "Itaca, freestanding washbasin with floor-standing cabinet 128, Avena finish"
+                }
+              }
+            },
+            {
+              "id": "ceramic-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ln",
+              "code": "LN",
+              "name": {
+                "el": "Lino",
+                "en": "Lino"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cn",
+              "code": "CN",
+              "name": {
+                "el": "Canapa",
+                "en": "Canapa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cp",
+              "code": "CP",
+              "name": {
+                "el": "Cipria",
+                "en": "Cipria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pl",
+              "code": "PL",
+              "name": {
+                "el": "Polvere",
+                "en": "Polvere"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "lacquer",
+          "label": {
+            "el": "Λακαρισμένο έπιπλο",
+            "en": "Lacquered cabinet"
+          },
+          "finishes": [
+            {
+              "id": "lacquer-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "wood",
+          "label": {
+            "el": "Ξύλινο έπιπλο",
+            "en": "Wooden cabinet"
+          },
+          "finishes": [
+            {
+              "id": "wood-ro",
+              "code": "RO",
+              "name": {
+                "el": "Rovere nero",
+                "en": "Rovere nero"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7328-RO.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rs",
+              "code": "RS",
+              "name": {
+                "el": "Rovere sbiancato",
+                "en": "Rovere sbiancato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7324-RS.jpg",
+              "image": {
+                "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20260925-9406-260420_OMAR-CIELO-122_A.webp",
+                "width": 2000,
+                "height": 1494,
+                "alt": {
+                  "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, φινίρισμα Avena / Rovere sbiancato",
+                  "en": "Itaca, freestanding washbasin with floor-standing cabinet 128, Avena / Rovere sbiancato finish"
+                }
+              }
+            },
+            {
+              "id": "wood-rn",
+              "code": "RN",
+              "name": {
+                "el": "Rovere naturale",
+                "en": "Rovere naturale"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7325-RN.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rt",
+              "code": "RT",
+              "name": {
+                "el": "Rovere tinto noce",
+                "en": "Rovere tinto noce"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7502-RT.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-eu",
+              "code": "EU",
+              "name": {
+                "el": "Eucalipto",
+                "en": "Eucalipto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7329-EU.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20241001-7635-itac10.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128",
+            "en": "Itaca, freestanding washbasin with floor-standing cabinet 128"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20241001-7637-itaca-10.webp",
+          "width": 1080,
+          "height": 1560,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, φινίρισμα Arenaria",
+            "en": "Itaca, freestanding washbasin with floor-standing cabinet 128, Arenaria finish"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20260925-9403-260420_OMAR-CIELO-148_A.webp",
+          "width": 1467,
+          "height": 2000,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, φινίρισμα Avena",
+            "en": "Itaca, freestanding washbasin with floor-standing cabinet 128, Avena finish"
+          }
+        },
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20260925-9406-260420_OMAR-CIELO-122_A.webp",
+          "width": 2000,
+          "height": 1494,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, φινίρισμα Avena / Rovere sbiancato",
+            "en": "Itaca, freestanding washbasin with floor-standing cabinet 128, Avena / Rovere sbiancato finish"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20241001-7635-itac10.webp",
+        "width": 2000,
+        "height": 1125,
+        "alt": {
+          "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128",
+          "en": "Itaca, freestanding washbasin with floor-standing cabinet 128"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Σχέδια 2D / 3D",
+            "en": "2D / 3D drawings"
+          },
+          "type": "ZIP",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    },
+    "353": {
+      "id": "353",
+      "slug": "ceramica-cielo-itaca-washbasin-suspended-cabinet-128",
+      "name": {
+        "el": "Ελεύθερος νιπτήρας με κρεμαστό έπιπλο 128",
+        "en": "Itaca freestanding washbasin with suspended cabinet 128"
+      },
+      "type": {
+        "el": "Ελεύθερος νιπτήρας με κρεμαστό έπιπλο 128",
+        "en": "Freestanding washbasin with suspended cabinet 128"
+      },
+      "dimensions": "mobile cm 128 x 33,5 x 42,5 h",
+      "articleCodes": [],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/itaca+freestanding+washbasin+with+suspended+cabinet+128/353",
+      "finishGroups": [
+        {
+          "id": "ceramic",
+          "label": {
+            "el": "Χρώματα κεραμικού",
+            "en": "Ceramic colours"
+          },
+          "finishes": [
+            {
+              "id": "ceramic-bl",
+              "code": "BL",
+              "name": {
+                "el": "Λευκό γυαλιστερό",
+                "en": "Gloss white"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-n",
+              "code": "N",
+              "name": {
+                "el": "Μαύρο γυαλιστερό",
+                "en": "Gloss black"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cl",
+              "code": "CL",
+              "name": {
+                "el": "Cioccolato",
+                "en": "Cioccolato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+              "image": null
+            },
+            {
+              "id": "ceramic-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-lv",
+              "code": "LV",
+              "name": {
+                "el": "Lavagna",
+                "en": "Lavagna"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fn",
+              "code": "FN",
+              "name": {
+                "el": "Fango",
+                "en": "Fango"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ca",
+              "code": "CA",
+              "name": {
+                "el": "Cacao",
+                "en": "Cacao"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ln",
+              "code": "LN",
+              "name": {
+                "el": "Lino",
+                "en": "Lino"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cn",
+              "code": "CN",
+              "name": {
+                "el": "Canapa",
+                "en": "Canapa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cp",
+              "code": "CP",
+              "name": {
+                "el": "Cipria",
+                "en": "Cipria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pl",
+              "code": "PL",
+              "name": {
+                "el": "Polvere",
+                "en": "Polvere"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "lacquer",
+          "label": {
+            "el": "Λακαρισμένο έπιπλο",
+            "en": "Lacquered cabinet"
+          },
+          "finishes": [
+            {
+              "id": "lacquer-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "wood",
+          "label": {
+            "el": "Ξύλινο έπιπλο",
+            "en": "Wooden cabinet"
+          },
+          "finishes": [
+            {
+              "id": "wood-ro",
+              "code": "RO",
+              "name": {
+                "el": "Rovere nero",
+                "en": "Rovere nero"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7328-RO.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rs",
+              "code": "RS",
+              "name": {
+                "el": "Rovere sbiancato",
+                "en": "Rovere sbiancato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7324-RS.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rn",
+              "code": "RN",
+              "name": {
+                "el": "Rovere naturale",
+                "en": "Rovere naturale"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7325-RN.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rt",
+              "code": "RT",
+              "name": {
+                "el": "Rovere tinto noce",
+                "en": "Rovere tinto noce"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7502-RT.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-eu",
+              "code": "EU",
+              "name": {
+                "el": "Eucalipto",
+                "en": "Eucalipto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7329-EU.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-suspended-cabinet-128/20241001-7642-itac10.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με κρεμαστό έπιπλο 128",
+            "en": "Itaca, freestanding washbasin with suspended cabinet 128"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-suspended-cabinet-128/20241001-7642-itac10.webp",
+        "width": 2000,
+        "height": 1125,
+        "alt": {
+          "el": "Itaca, ελεύθερος νιπτήρας με κρεμαστό έπιπλο 128",
+          "en": "Itaca, freestanding washbasin with suspended cabinet 128"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Σχέδια 2D / 3D",
+            "en": "2D / 3D drawings"
+          },
+          "type": "ZIP",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    },
+    "354": {
+      "id": "354",
+      "slug": "ceramica-cielo-itaca-washbasin-central-floor-cabinet",
+      "name": {
+        "el": "Ελεύθερος νιπτήρας με κεντρικό επιδαπέδιο έπιπλο",
+        "en": "Itaca freestanding washbasin with central floor-standing cabinet"
+      },
+      "type": {
+        "el": "Ελεύθερος νιπτήρας με κεντρικό επιδαπέδιο έπιπλο",
+        "en": "Freestanding washbasin with central floor-standing cabinet"
+      },
+      "dimensions": "mobile cm 135 x 33,5 x 85 h",
+      "articleCodes": [],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/itaca+freestanding+washbasin+with+central+floor-standing+cabinet/354",
+      "finishGroups": [
+        {
+          "id": "ceramic",
+          "label": {
+            "el": "Χρώματα κεραμικού",
+            "en": "Ceramic colours"
+          },
+          "finishes": [
+            {
+              "id": "ceramic-bl",
+              "code": "BL",
+              "name": {
+                "el": "Λευκό γυαλιστερό",
+                "en": "Gloss white"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-n",
+              "code": "N",
+              "name": {
+                "el": "Μαύρο γυαλιστερό",
+                "en": "Gloss black"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cl",
+              "code": "CL",
+              "name": {
+                "el": "Cioccolato",
+                "en": "Cioccolato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+              "image": null
+            },
+            {
+              "id": "ceramic-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-lv",
+              "code": "LV",
+              "name": {
+                "el": "Lavagna",
+                "en": "Lavagna"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fn",
+              "code": "FN",
+              "name": {
+                "el": "Fango",
+                "en": "Fango"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ca",
+              "code": "CA",
+              "name": {
+                "el": "Cacao",
+                "en": "Cacao"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ln",
+              "code": "LN",
+              "name": {
+                "el": "Lino",
+                "en": "Lino"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cn",
+              "code": "CN",
+              "name": {
+                "el": "Canapa",
+                "en": "Canapa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cp",
+              "code": "CP",
+              "name": {
+                "el": "Cipria",
+                "en": "Cipria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pl",
+              "code": "PL",
+              "name": {
+                "el": "Polvere",
+                "en": "Polvere"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "lacquer",
+          "label": {
+            "el": "Λακαρισμένο έπιπλο",
+            "en": "Lacquered cabinet"
+          },
+          "finishes": [
+            {
+              "id": "lacquer-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "wood",
+          "label": {
+            "el": "Ξύλινο έπιπλο",
+            "en": "Wooden cabinet"
+          },
+          "finishes": [
+            {
+              "id": "wood-ro",
+              "code": "RO",
+              "name": {
+                "el": "Rovere nero",
+                "en": "Rovere nero"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7328-RO.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rs",
+              "code": "RS",
+              "name": {
+                "el": "Rovere sbiancato",
+                "en": "Rovere sbiancato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7324-RS.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rn",
+              "code": "RN",
+              "name": {
+                "el": "Rovere naturale",
+                "en": "Rovere naturale"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7325-RN.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rt",
+              "code": "RT",
+              "name": {
+                "el": "Rovere tinto noce",
+                "en": "Rovere tinto noce"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7502-RT.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-eu",
+              "code": "EU",
+              "name": {
+                "el": "Eucalipto",
+                "en": "Eucalipto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7329-EU.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-central-floor-cabinet/20241001-7647-itac10.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με κεντρικό επιδαπέδιο έπιπλο",
+            "en": "Itaca, freestanding washbasin with central floor-standing cabinet"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-central-floor-cabinet/20241001-7647-itac10.webp",
+        "width": 2000,
+        "height": 1125,
+        "alt": {
+          "el": "Itaca, ελεύθερος νιπτήρας με κεντρικό επιδαπέδιο έπιπλο",
+          "en": "Itaca, freestanding washbasin with central floor-standing cabinet"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Σχέδια 2D / 3D",
+            "en": "2D / 3D drawings"
+          },
+          "type": "ZIP",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    },
+    "355": {
+      "id": "355",
+      "slug": "ceramica-cielo-itaca-fitting-oval-washbasin",
+      "name": {
+        "el": "Αξεσουάρ για οβάλ νιπτήρα",
+        "en": "Fitting for Itaca oval washbasin"
+      },
+      "type": {
+        "el": "Αξεσουάρ για οβάλ νιπτήρα",
+        "en": "Fitting for oval washbasin"
+      },
+      "dimensions": "cm 42 x 8 x 16 h",
+      "articleCodes": [],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/furnishings/towel+rails+and+accessories/fitting+for+itaca+oval+washbasin/355",
+      "finishGroups": [
+        {
+          "id": "fitting",
+          "label": {
+            "el": "Λακαρισμένο εξάρτημα",
+            "en": "Lacquered fitting"
+          },
+          "finishes": [
+            {
+              "id": "fitting-nm",
+              "code": "NM",
+              "name": {
+                "el": "Μαύρο ματ",
+                "en": "Matt black"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231127-7336-NM.jpg",
+              "image": null
+            },
+            {
+              "id": "fitting-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "fitting-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "fitting-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "fitting-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            },
+            {
+              "id": "fitting-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "fitting-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "fitting-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "fitting-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "fitting-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-fitting-oval-washbasin/20241001-7653-itaca4.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "el": "Itaca, αξεσουάρ για οβάλ νιπτήρα",
+            "en": "Itaca, fitting for oval washbasin"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-fitting-oval-washbasin/20241001-7653-itaca4.webp",
+        "width": 2000,
+        "height": 1125,
+        "alt": {
+          "el": "Itaca, αξεσουάρ για οβάλ νιπτήρα",
+          "en": "Itaca, fitting for oval washbasin"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Σχέδια 2D / 3D",
+            "en": "2D / 3D drawings"
+          },
+          "type": "ZIP",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    },
+    "382": {
+      "id": "382",
+      "slug": "ceramica-cielo-itaca-washbasin-symmetrical-cabinet",
+      "name": {
+        "el": "Ελεύθερος νιπτήρας με συμμετρικό έπιπλο",
+        "en": "Itaca freestanding washbasin with symmetrical cabinet"
+      },
+      "type": {
+        "el": "Ελεύθερος νιπτήρας με συμμετρικό έπιπλο",
+        "en": "Freestanding washbasin with symmetrical cabinet"
+      },
+      "dimensions": "cabinet cm 135,5 x 31 x 85 h",
+      "articleCodes": [
+        "ITMTSSXL",
+        "ITMTSSXE",
+        "ITMTSDXL",
+        "ITMTSDXE",
+        "ITMTSLSF",
+        "ITMTSESF"
+      ],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/itaca+freestanding+washbasin+with+symmetrical+cabinet/382",
+      "finishGroups": [
+        {
+          "id": "ceramic",
+          "label": {
+            "el": "Χρώματα κεραμικού",
+            "en": "Ceramic colours"
+          },
+          "finishes": [
+            {
+              "id": "ceramic-bl",
+              "code": "BL",
+              "name": {
+                "el": "Λευκό γυαλιστερό",
+                "en": "Gloss white"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-n",
+              "code": "N",
+              "name": {
+                "el": "Μαύρο γυαλιστερό",
+                "en": "Gloss black"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cl",
+              "code": "CL",
+              "name": {
+                "el": "Cioccolato",
+                "en": "Cioccolato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+              "image": null
+            },
+            {
+              "id": "ceramic-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-lv",
+              "code": "LV",
+              "name": {
+                "el": "Lavagna",
+                "en": "Lavagna"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-fn",
+              "code": "FN",
+              "name": {
+                "el": "Fango",
+                "en": "Fango"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ca",
+              "code": "CA",
+              "name": {
+                "el": "Cacao",
+                "en": "Cacao"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ln",
+              "code": "LN",
+              "name": {
+                "el": "Lino",
+                "en": "Lino"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cn",
+              "code": "CN",
+              "name": {
+                "el": "Canapa",
+                "en": "Canapa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-cp",
+              "code": "CP",
+              "name": {
+                "el": "Cipria",
+                "en": "Cipria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-pl",
+              "code": "PL",
+              "name": {
+                "el": "Polvere",
+                "en": "Polvere"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "ceramic-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "lacquer",
+          "label": {
+            "el": "Λακαρισμένο έπιπλο",
+            "en": "Lacquered cabinet"
+          },
+          "finishes": [
+            {
+              "id": "lacquer-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "wood",
+          "label": {
+            "el": "Ξύλινο έπιπλο",
+            "en": "Wooden cabinet"
+          },
+          "finishes": [
+            {
+              "id": "wood-ro",
+              "code": "RO",
+              "name": {
+                "el": "Rovere nero",
+                "en": "Rovere nero"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7328-RO.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rt",
+              "code": "RT",
+              "name": {
+                "el": "Rovere tinto noce",
+                "en": "Rovere tinto noce"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7502-RT.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rn",
+              "code": "RN",
+              "name": {
+                "el": "Rovere naturale",
+                "en": "Rovere naturale"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7325-RN.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rs",
+              "code": "RS",
+              "name": {
+                "el": "Rovere sbiancato",
+                "en": "Rovere sbiancato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7324-RS.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-eu",
+              "code": "EU",
+              "name": {
+                "el": "Eucalipto",
+                "en": "Eucalipto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7329-EU.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-symmetrical-cabinet/20250626-7893-mobile-simmetrico-sx.webp",
+          "width": 1333,
+          "height": 1000,
+          "alt": {
+            "el": "Itaca, ελεύθερος νιπτήρας με συμμετρικό έπιπλο",
+            "en": "Itaca, freestanding washbasin with symmetrical cabinet"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-symmetrical-cabinet/20250626-7893-mobile-simmetrico-sx.webp",
+        "width": 1333,
+        "height": 1000,
+        "alt": {
+          "el": "Itaca, ελεύθερος νιπτήρας με συμμετρικό έπιπλο",
+          "en": "Itaca, freestanding washbasin with symmetrical cabinet"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    },
+    "383": {
+      "id": "383",
+      "slug": "ceramica-cielo-itaca-floor-module-40",
+      "name": {
+        "el": "Επιδαπέδια μονάδα 40 για τοποθέτηση νιπτήρα",
+        "en": "Floor module 40 for washbasin housing - left / tight"
+      },
+      "type": {
+        "el": "Επιδαπέδια μονάδα 40 για τοποθέτηση νιπτήρα",
+        "en": "Floor module 40 for washbasin housing"
+      },
+      "dimensions": "cm 67,5 x 31 x 85 h",
+      "articleCodes": [
+        "ITMTML40SXL / ITMTML40SXE",
+        "ITMTML40SXLSF / ITMTML40SXESF (no tap hole)",
+        "ITMTML40DXL / ITMTML40DXE",
+        "ITMTML40DXLSF / ITMTML40DXESF (no tap hole)"
+      ],
+      "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/floor+module+40+for+washbasin+housing+-+left+%7C%7C+tight/383",
+      "finishGroups": [
+        {
+          "id": "lacquer",
+          "label": {
+            "el": "Λακαρισμένο έπιπλο",
+            "en": "Lacquered cabinet"
+          },
+          "finishes": [
+            {
+              "id": "lacquer-fu",
+              "code": "FU",
+              "name": {
+                "el": "Fumo",
+                "en": "Fumo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-tp",
+              "code": "TP",
+              "name": {
+                "el": "Talpa",
+                "en": "Talpa"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ol",
+              "code": "OL",
+              "name": {
+                "el": "Oltremare",
+                "en": "Oltremare"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-sm",
+              "code": "SM",
+              "name": {
+                "el": "Smeraldo",
+                "en": "Smeraldo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-al",
+              "code": "AL",
+              "name": {
+                "el": "Alga",
+                "en": "Alga"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ni",
+              "code": "NI",
+              "name": {
+                "el": "Ninfea",
+                "en": "Ninfea"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-co",
+              "code": "CO",
+              "name": {
+                "el": "Corallo",
+                "en": "Corallo"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-am",
+              "code": "AM",
+              "name": {
+                "el": "Anemone",
+                "en": "Anemone"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-tl",
+              "code": "TL",
+              "name": {
+                "el": "Talco",
+                "en": "Talco"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-pm",
+              "code": "PM",
+              "name": {
+                "el": "Pomice",
+                "en": "Pomice"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-br",
+              "code": "BR",
+              "name": {
+                "el": "Brina",
+                "en": "Brina"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ba",
+              "code": "BA",
+              "name": {
+                "el": "Basalto",
+                "en": "Basalto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-cm",
+              "code": "CM",
+              "name": {
+                "el": "Cemento",
+                "en": "Cemento"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-an",
+              "code": "AN",
+              "name": {
+                "el": "Arenaria",
+                "en": "Arenaria"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-mu",
+              "code": "MU",
+              "name": {
+                "el": "Muschio",
+                "en": "Muschio"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-ag",
+              "code": "AG",
+              "name": {
+                "el": "Agave",
+                "en": "Agave"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+              "image": null
+            },
+            {
+              "id": "lacquer-av",
+              "code": "AV",
+              "name": {
+                "el": "Avena",
+                "en": "Avena"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+              "image": null
+            }
+          ]
+        },
+        {
+          "id": "wood",
+          "label": {
+            "el": "Ξύλινο έπιπλο",
+            "en": "Wooden cabinet"
+          },
+          "finishes": [
+            {
+              "id": "wood-ro",
+              "code": "RO",
+              "name": {
+                "el": "Rovere nero",
+                "en": "Rovere nero"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7328-RO.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rt",
+              "code": "RT",
+              "name": {
+                "el": "Rovere tinto noce",
+                "en": "Rovere tinto noce"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20240930-7502-RT.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rn",
+              "code": "RN",
+              "name": {
+                "el": "Rovere naturale",
+                "en": "Rovere naturale"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7325-RN.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-rs",
+              "code": "RS",
+              "name": {
+                "el": "Rovere sbiancato",
+                "en": "Rovere sbiancato"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7324-RS.jpg",
+              "image": null
+            },
+            {
+              "id": "wood-eu",
+              "code": "EU",
+              "name": {
+                "el": "Eucalipto",
+                "en": "Eucalipto"
+              },
+              "swatch": "/media/ceramica-cielo/finishes/20231124-7329-EU.jpg",
+              "image": null
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/media/ceramica-cielo/ceramica-cielo-itaca-floor-module-40/20250626-7898-mobile-modulo40-scasso-sx.webp",
+          "width": 1333,
+          "height": 1000,
+          "alt": {
+            "el": "Itaca, επιδαπέδια μονάδα 40 για τοποθέτηση νιπτήρα",
+            "en": "Itaca, floor module 40 for washbasin housing"
+          }
+        }
+      ],
+      "image": {
+        "src": "/media/ceramica-cielo/ceramica-cielo-itaca-floor-module-40/20250626-7898-mobile-modulo40-scasso-sx.webp",
+        "width": 1333,
+        "height": 1000,
+        "alt": {
+          "el": "Itaca, επιδαπέδια μονάδα 40 για τοποθέτηση νιπτήρα",
+          "en": "Itaca, floor module 40 for washbasin housing"
+        }
+      },
+      "downloads": [
+        {
+          "label": {
+            "el": "Τεχνικό φύλλο",
+            "en": "Technical sheet"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        },
+        {
+          "label": {
+            "el": "Οδηγίες συναρμολόγησης",
+            "en": "Assembly instructions"
+          },
+          "type": "PDF",
+          "sizeBytes": null,
+          "languages": [],
+          "source": "Ceramica Cielo S.p.A.",
+          "status": "request",
+          "file": null
+        }
+      ]
+    }
+  },
+  "variants": {
+    "343": {
+      "overflow": {
+        "without": [
+          "ITLAO"
+        ],
+        "with": [
+          "ITLAOTR"
+        ]
+      }
+    },
+    "383": {
+      "left|with": [
+        "ITMTML40SXL",
+        "ITMTML40SXE"
+      ],
+      "left|without": [
+        "ITMTML40SXLSF",
+        "ITMTML40SXESF"
+      ],
+      "right|with": [
+        "ITMTML40DXL",
+        "ITMTML40DXE"
+      ],
+      "right|without": [
+        "ITMTML40DXLSF",
+        "ITMTML40DXESF"
+      ]
+    }
+  },
+  "symmetricalCodes": [
+    "ITMTSSXL",
+    "ITMTSSXE",
+    "ITMTSDXL",
+    "ITMTSDXE",
+    "ITMTSLSF",
+    "ITMTSESF"
+  ]
+}

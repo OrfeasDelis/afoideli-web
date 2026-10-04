@@ -26,6 +26,7 @@
     "ds:sync": "node scripts/ds-sync.ts",
     "ds:verify": "node scripts/ds-verify.ts",
     "tokens:build": "node scripts/build-tokens.ts",
+    "import:configurators": "node scripts/import-configurators.ts",
     "demo-assets:build": "node scripts/build-demo-assets.ts",
     "verify": "node scripts/verify.ts",
     "e2e": "playwright test",
