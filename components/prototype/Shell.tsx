@@ -13,6 +13,7 @@ import { Shortlist } from "@/components/ds/Shortlist";
 import { SiteHeader, type HeaderSection } from "@/components/ds/SiteHeader";
 import type { LinkView } from "@/components/ds/types";
 import { getSite, listShowrooms } from "@/lib/content";
+import { categoryEntries } from "./categories";
 import { categoryLabel, categoryLinks, HREF, productsPanelColumns, searchHref } from "./nav";
 
 const IDS = { drawerId: "nav-drawer", searchId: "search-drawer", listId: "list-drawer" } as const;
@@ -23,7 +24,7 @@ const FOOTER_CATEGORIES = ["tiles", "sanitary", "taps", "furniture", "parquet", 
 
 export async function Shell({ children }: { readonly children: ReactNode }): Promise<ReactElement> {
   const ds = await getTranslations("ds");
-  const [site, showrooms] = await Promise.all([getSite("el"), listShowrooms("el")]);
+  const [site, showrooms, categories] = await Promise.all([getSite("el"), listShowrooms("el"), categoryEntries()]);
   const link = (href: string, label: string): LinkView => ({ href, label });
   const companyLinks: readonly LinkView[] = [
     link(HREF.soon, ds("company")),
@@ -38,6 +39,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
       label: ds("products"),
       panel: {
         columns: productsPanelColumns(),
+        previews: categories.map(({ id, label, line, href, image }) => ({ id, label, line, href, image })),
         links: [link(HREF.soon, ds("allProducts")), link(HREF.brands, ds("allBrands"))],
       },
     },

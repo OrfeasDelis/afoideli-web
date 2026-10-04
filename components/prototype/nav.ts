@@ -1,6 +1,7 @@
 // The clickable prototype's addresses and category navigation (the user's change of plan, DECISIONS.md "Prototype").
 // Only the nine requested pages exist; every other link leads to one shared page. lib/content/routes.ts keeps the real
 // site's addresses: the prototype's are built here, in Greek only, and are not part of the site's sitemap.
+import type { ProductsPanelGroup } from "@/components/ds/SiteHeader";
 import { demo } from "@/components/ds-preview/demo/data";
 import type { LinkView } from "@/components/ds/types";
 
@@ -108,13 +109,21 @@ const PANEL_COLUMNS: readonly (readonly string[])[] = [
   ["parquet", "kitchens", "wellness", "radiators", "shading"],
 ];
 
-export function productsPanelColumns(): readonly (readonly { readonly title: LinkView; readonly links: readonly LinkView[] }[])[] {
+/** The sub-category whose photograph the panel shows while its link is hovered, as the preview of its own id (Terrazzo). */
+const SUB_PREVIEWS: ReadonlySet<string> = new Set(["terrazzo"]);
+
+export function productsPanelColumns(): readonly (readonly ProductsPanelGroup[])[] {
   return PANEL_COLUMNS.map((ids) =>
     ids.map((id) => {
       const entry = category(id);
       return {
+        id,
         title: { href: categoryHref(id), label: entry.el },
-        links: entry.subs.map((sub) => ({ href: subCategoryHref(id, sub.id), label: cleanLabel(sub.el) })),
+        links: entry.subs.map((sub) => ({
+          href: subCategoryHref(id, sub.id),
+          label: cleanLabel(sub.el),
+          ...(SUB_PREVIEWS.has(sub.id) ? { previewId: sub.id } : {}),
+        })),
       };
     }),
   );
