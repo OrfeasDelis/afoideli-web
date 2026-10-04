@@ -1,22 +1,24 @@
-// The one page every link the prototype does not build leads to.
+// The one page every link the prototype does not build leads to, composed like the plan's Not found page: a page intro
+// and a button row with a primary button to Home and a secondary one to the products.
 import type { ReactElement } from "react";
 import { Button } from "@/components/ds/Button";
+import { PageIntro, SiteMain } from "@/components/site/Rhythm";
 import { HREF } from "./nav";
 
 export function NotYetView(): ReactElement {
   return (
-    <main id="main">
-      <div className="ad-wrap" style={{ paddingBlock: "var(--space-section-sm)" }}>
-        <div className="ad-stack">
-          <h1 className="ad-h1">Not in the prototype yet</h1>
-          <p className="ad-body ad-muted ad-measure">Αυτή η σελίδα δεν είναι ακόμη στο πρωτότυπο.</p>
-          <div className="ad-btnrow">
-            <Button href={HREF.home} variant="primary">
-              Αρχική
-            </Button>
-          </div>
+    <SiteMain>
+      <div className="ad-wrap">
+        <PageIntro title="Not in the prototype yet" intro="Αυτή η σελίδα δεν είναι ακόμη στο πρωτότυπο." />
+        <div className="ad-btnrow">
+          <Button href={HREF.home} variant="primary">
+            Αρχική
+          </Button>
+          <Button href={HREF.tiles} variant="secondary">
+            Προϊόντα
+          </Button>
         </div>
       </div>
-    </main>
+    </SiteMain>
   );
 }

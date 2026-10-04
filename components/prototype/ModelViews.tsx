@@ -3,49 +3,31 @@
 // one photograph), so its page shows exactly that and says what the source does not give. Where a record lists facts
 // its source does not state (`unknown`), the page says so in a labelled notice instead of filling them in.
 import type { ReactElement } from "react";
-import { demoFile, demoImage } from "@/components/ds-preview/demo/assets";
-import { brandName, byId, demo, localize, required } from "@/components/ds-preview/demo/data";
+import { demoFile } from "@/components/ds-preview/demo/assets";
+import { byId, demo, localize, required } from "@/components/ds-preview/demo/data";
 import { downloadsProps } from "@/components/ds-preview/demo/props/downloads";
-import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
 import { galleryProps } from "@/components/ds-preview/demo/props/gallery";
 import { infoPanelProps } from "@/components/ds-preview/demo/props/info-panel";
 import { modelCardProps } from "@/components/ds-preview/demo/props/model-card";
 import { scopeProps } from "@/components/ds-preview/demo/props/scope";
 import { keyFactsProps } from "@/components/ds-preview/demo/props/spec-table";
 import { BackLink } from "@/components/ds/BackLink";
-import { EnquiryAction } from "@/components/ds/Button";
 import { Downloads } from "@/components/ds/Downloads";
-import { EnquiryForm } from "@/components/ds/EnquiryForm";
 import { Notice } from "@/components/ds/Feedback";
 import { Gallery } from "@/components/ds/Gallery";
 import { InfoPanel } from "@/components/ds/InfoPanel";
-import { Media } from "@/components/ds/Media";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { SaveToggle } from "@/components/ds/SaveButton";
 import { SectionHead } from "@/components/ds/SectionHead";
 import { SetScope } from "@/components/ds/SetScope";
 import { KeyFacts } from "@/components/ds/SpecTable";
+import { SiteMain } from "@/components/site/Rhythm";
+import { EnquirySection } from "./EnquirySection";
 import { categoryHref, categoryLabel, HREF } from "./nav";
 
 const LANG = "el";
 const highline = byId(demo.models, "highline", "model");
 const backwall = byId(demo.models, "backwall", "model");
 const flow = byId(demo.models, "flow", "model");
-
-function Enquiry({ name }: { readonly name: string }): ReactElement {
-  return (
-    <section className="ad-section ad-section--subtle" id="enquiry">
-      <div className="ad-wrap">
-        <div className="ad-enquiry">
-          <div className="ad-stack">
-            <SectionHead className="site-sechead" eyebrow="Αίτημα" title={`Ρωτήστε για το ${name}`} />
-          </div>
-          <EnquiryForm {...enquiryFormProps([{ lang: LANG, type: "info", context: [name], title: "Το αίτημά σας" }])} />
-        </div>
-      </div>
-    </section>
-  );
-}
 
 /** What the source does not state, as the record lists it: said plainly, never filled in. */
 function MissingFacts({ facts }: { readonly facts: readonly string[] }): ReactElement | null {
@@ -72,8 +54,8 @@ export function HighlineView(): ReactElement {
   const info = infoPanelProps([highline, { lang: LANG }]);
   const files = downloadsProps([required(highline.downloads, "highline downloads"), { lang: LANG }], demoFile);
   return (
-    <main id="main">
-      <div className="ad-wrap" style={{ paddingTop: "var(--space-2)" }}>
+    <SiteMain>
+      <div className="ad-wrap">
         <BackLink href={categoryHref("furniture")}>{categoryLabel("furniture")}</BackLink>
         <div className="ad-product" style={{ marginTop: "var(--space-2)" }}>
           <div className="ad-product__media">
@@ -84,7 +66,7 @@ export function HighlineView(): ReactElement {
           </div>
         </div>
       </div>
-      <section className="ad-wrap ad-section">
+      <section className="ad-wrap">
         <div className="ad-cols">
           <div className="ad-span-6">
             <SectionHead className="site-sechead" eyebrow="Περιεχόμενο" title="Τι περιλαμβάνει" />
@@ -103,54 +85,14 @@ export function HighlineView(): ReactElement {
           </div>
         </div>
       </section>
-      <Enquiry name={highline.name} />
-      <section className="ad-wrap ad-section">
+      <EnquirySection name={highline.name} />
+      <section className="ad-wrap">
         <SectionHead className="site-sechead" eyebrow="Από το ίδιο πρόγραμμα" title="Σχετικά μοντέλα" />
         <div className="ad-grid ad-grid--models">
           {relatedCard(backwall, HREF.backwall)}
           {relatedCard(flow, HREF.flow)}
         </div>
       </section>
-    </main>
-  );
-}
-
-export function FlowView(): ReactElement {
-  const image = demoImage(required(flow.image, "flow photograph"), localize(flow.alt, LANG));
-  return (
-    <main id="main">
-      <div className="ad-wrap" style={{ paddingTop: "var(--space-2)" }}>
-        <BackLink href={HREF.sanitary}>{categoryLabel("sanitary")}</BackLink>
-        <div className="ad-cols" style={{ marginTop: "var(--space-2)", alignItems: "end" }}>
-          <div className="ad-span-5 ad-stack">
-            <p className="ad-brand-label">{brandName(flow.brand)}</p>
-            <h1 className="ad-h1">{flow.name}</h1>
-            <p className="ad-body-lg">{localize(flow.type, LANG)}</p>
-            <p className="ad-body">{localize(flow.summary, LANG)}</p>
-            {"finishNote" in flow && flow.finishNote && <p className="ad-caption">{localize(flow.finishNote, LANG)}</p>}
-            <div className="ad-btnrow">
-              <EnquiryAction variant="primary" enquiryHref="#enquiry">
-                {`Ζητήστε πληροφορίες για ${flow.name}`}
-              </EnquiryAction>
-              <SaveToggle
-                variant="secondary"
-                item={{ id: flow.id, kind: "model", name: flow.name, brand: brandName(flow.brand), href: HREF.flow, ...(image ? { image: image.src } : {}) }}
-              />
-            </div>
-          </div>
-          <figure className="ad-span-6 ad-start-7">
-            <Media image={image} ratio="3x2" eager />
-          </figure>
-        </div>
-        <div style={{ marginTop: "var(--space-12)" }}>
-          <Notice title="Δεν αναφέρονται στην πηγή">
-            Η πηγή δίνει για το Flow μόνο το όνομα, τον τύπο, μία περιγραφή και μία φωτογραφία. Φινιρίσματα, διαστάσεις, κωδικοί και διαθεσιμότητα δεν εμφανίζονται.
-          </Notice>
-        </div>
-      </div>
-      <div style={{ marginTop: "var(--space-section-sm)" }}>
-        <Enquiry name={flow.name} />
-      </div>
-    </main>
+    </SiteMain>
   );
 }

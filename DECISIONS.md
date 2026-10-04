@@ -297,3 +297,12 @@ The user replaced the checklist run with a basic clickable prototype for local r
 - **All eleven categories now have a page** (`/categories/<id>`). Έπιπλα μπάνιου lists Highline and Backwall (the data files both under it); Κουζίνες shows the one programme, Kover Kitchen Outdoor, as a single card (kitchens are compositions, never a product grid). Καθρέπτες, Καμπίνες, Wellness, Καλοριφέρ, Σκίαστρα and Παρκέ have no record in the dataset, so each says so, with a route to Contact and back to the categories. Nothing is invented for them.
 - **Filters:** furniture shows none (two records, one brand: FilterBar's two-values rule), and a notice says so.
 - Back links on Highline, Backwall and the kitchen page now lead to their category; Home no longer shows "Not in the prototype yet" for any category. A crawl from `/` reaches 41 pages, all 200.
+
+### Prototype, round 4 (consistency with the design system's compositions)
+
+- **Home** follows the artboard the client picked (Home B) and SITE_PLAN.md 3.3: full-bleed opener with its caption row, centred statement with two actions (the statement is the seed's labelled placeholder), five entry tiles across (the five collections, each named with its look or first fact), the editorial split, the bathroom products, the wide kitchen feature, the categories and both showrooms.
+- **Contact** follows 3.3: page intro, the enquiry block (the company's contact list on the left, the demo form on the right), then both showroom cards.
+- **Every page** now sits in the page rhythm (`SiteMain`), with the system's section heads (`.site-sechead`) and, where the plan has them, the section header row with a count or link. Category listings end with the assist block (the seed's labelled placeholder text); the collection pages use the title row, the page index and the wide photograph; every detail page ends with one shared enquiry band.
+- **Pieces brought from `wip/step-2`:** the opener, statement, section-head row, title row, figure and rhythm components and their token-only CSS, plus the entry tile (M-5) and the statement's desktop placement, written here. The rest of step 2 stays on that branch.
+- **Flow and Backwall** share one thin model view (title row, a 3:2 photograph in two thirds of the page, the "not stated in the source" notice).
+- **Not done:** the artboards' wide product gallery (M-13) and the range selector (M-6); Highline keeps the system's own model composition (gallery beside the information panel).
