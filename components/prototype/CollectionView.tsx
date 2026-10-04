@@ -95,7 +95,7 @@ function Range(): ReactElement {
   const props = explorerProps([collection, { lang: LANG, colour: "loire", surface: "noble" }]);
   return (
     <section className="ad-wrap ad-section" id="range">
-      <SectionHead eyebrow="Γκάμα" title="Χρώματα και επιφάνειες" />
+      <SectionHead className="site-sechead" eyebrow="Γκάμα" title="Χρώματα και επιφάνειες" />
       <RangeExplorer {...props} href={HREF.pierreVive} enquiryHref="#enquiry" />
     </section>
   );
@@ -104,7 +104,7 @@ function Range(): ReactElement {
 function Sizes(): ReactElement {
   return (
     <section className="ad-wrap" id="sizes" style={{ paddingBottom: "var(--space-section)" }}>
-      <SectionHead eyebrow="Μεγέθη" title="Μεγέθη ανά επιφάνεια και πάχος" />
+      <SectionHead className="site-sechead" eyebrow="Μεγέθη" title="Μεγέθη ανά επιφάνεια και πάχος" />
       <FormatMatrix {...formatMatrixProps([collection, { lang: LANG }])} />
     </section>
   );
@@ -113,7 +113,7 @@ function Sizes(): ReactElement {
 function Decors(): ReactElement {
   return (
     <section className="ad-wrap" id="decors" style={{ paddingBottom: "var(--space-section)" }}>
-      <SectionHead eyebrow="Διακοσμητικά" title="Διακοσμητικά και ψηφιδωτά" />
+      <SectionHead className="site-sechead" eyebrow="Διακοσμητικά" title="Διακοσμητικά και ψηφιδωτά" />
       <div className="ad-grid ad-grid--models">
         {(collection.decors ?? []).map((decor) => {
           // A decor whose thickness the supplier prints two ways shows its size only.
@@ -144,7 +144,7 @@ function TechnicalAndFiles(): ReactElement {
   return (
     <section className="ad-section ad-section--subtle" id="technical">
       <div className="ad-wrap">
-        <SectionHead eyebrow="Τεχνικά" title="Τεχνικά χαρακτηριστικά" />
+        <SectionHead className="site-sechead" eyebrow="Τεχνικά" title="Τεχνικά χαρακτηριστικά" />
         <TechTable {...techTableProps([collection.technical, { lang: LANG }])} />
         <div className="ad-cols" id="files" style={{ marginTop: "var(--space-16)" }}>
           <div className="ad-span-7">
@@ -164,7 +164,7 @@ function Enquiry(): ReactElement {
     <section className="ad-wrap ad-section" id="enquiry">
       <div className="ad-enquiry">
         <div className="ad-stack">
-          <SectionHead eyebrow="Δείγματα και πληροφορίες" title="Ρωτήστε για το Pierre Vive" />
+          <SectionHead className="site-sechead" eyebrow="Δείγματα και πληροφορίες" title="Ρωτήστε για το Pierre Vive" />
         </div>
         <EnquiryForm {...enquiryFormProps([{ lang: LANG, type: "samples", context: [collection.name], title: "Το αίτημά σας" }])} />
       </div>

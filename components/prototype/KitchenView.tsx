@@ -31,7 +31,7 @@ export function KitchenView(): ReactElement {
         <div className="ad-wrap">
           <div className="ad-enquiry">
             <div className="ad-stack">
-              <SectionHead eyebrow="Αίτημα έργου" title="Ρωτήστε για το Kover Kitchen Outdoor" />
+              <SectionHead className="site-sechead" eyebrow="Αίτημα έργου" title="Ρωτήστε για το Kover Kitchen Outdoor" />
             </div>
             <EnquiryForm {...enquiryFormProps([{ lang: LANG, type: "project", context: [kitchen.name], title: "Στοιχεία έργου" }])} />
           </div>

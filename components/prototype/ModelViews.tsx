@@ -38,7 +38,7 @@ function Enquiry({ name }: { readonly name: string }): ReactElement {
       <div className="ad-wrap">
         <div className="ad-enquiry">
           <div className="ad-stack">
-            <SectionHead eyebrow="Αίτημα" title={`Ρωτήστε για το ${name}`} />
+            <SectionHead className="site-sechead" eyebrow="Αίτημα" title={`Ρωτήστε για το ${name}`} />
           </div>
           <EnquiryForm {...enquiryFormProps([{ lang: LANG, type: "info", context: [name], title: "Το αίτημά σας" }])} />
         </div>
@@ -87,11 +87,11 @@ export function HighlineView(): ReactElement {
       <section className="ad-wrap ad-section">
         <div className="ad-cols">
           <div className="ad-span-6">
-            <SectionHead eyebrow="Περιεχόμενο" title="Τι περιλαμβάνει" />
+            <SectionHead className="site-sechead" eyebrow="Περιεχόμενο" title="Τι περιλαμβάνει" />
             <SetScope {...scopeProps([required(highline.scope, "highline scope"), { lang: LANG }])} />
           </div>
           <div className="ad-span-5 ad-start-8">
-            <SectionHead eyebrow="Στοιχεία" title="Βασικά στοιχεία" />
+            <SectionHead className="site-sechead" eyebrow="Στοιχεία" title="Βασικά στοιχεία" />
             <KeyFacts {...keyFactsProps([required(highline.keyFacts, "highline key facts"), { lang: LANG }])} />
             <h3 className="ad-h3" style={{ margin: "var(--space-10) 0 var(--space-4)" }}>
               Αρχεία
@@ -105,9 +105,9 @@ export function HighlineView(): ReactElement {
       </section>
       <Enquiry name={highline.name} />
       <section className="ad-wrap ad-section">
-        <SectionHead eyebrow="Από το ίδιο πρόγραμμα" title="Σχετικά μοντέλα" />
+        <SectionHead className="site-sechead" eyebrow="Από το ίδιο πρόγραμμα" title="Σχετικά μοντέλα" />
         <div className="ad-grid ad-grid--models">
-          {relatedCard(backwall, HREF.soon)}
+          {relatedCard(backwall, HREF.backwall)}
           {relatedCard(flow, HREF.flow)}
         </div>
       </section>

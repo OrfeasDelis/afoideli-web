@@ -17,7 +17,7 @@ export function EnquirySection({ name, type = "info" }: EnquirySectionProps): Re
       <div className="ad-wrap">
         <div className="ad-enquiry">
           <div className="ad-stack">
-            <SectionHead eyebrow="Αίτημα" title={`Ρωτήστε για το ${name}`} />
+            <SectionHead className="site-sechead" eyebrow="Αίτημα" title={`Ρωτήστε για το ${name}`} />
           </div>
           <EnquiryForm {...enquiryFormProps([{ lang: "el", type, context: [name], title: "Το αίτημά σας" }])} />
         </div>

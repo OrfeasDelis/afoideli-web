@@ -40,7 +40,7 @@ export function ContactView({ showrooms }: { readonly showrooms: readonly Showro
         <div className="ad-wrap">
           <div className="ad-enquiry">
             <div className="ad-stack">
-              <SectionHead eyebrow="Αίτημα" title="Στείλτε μας το αίτημά σας" />
+              <SectionHead className="site-sechead" eyebrow="Αίτημα" title="Στείλτε μας το αίτημά σας" />
             </div>
             <EnquiryForm {...form} showrooms={showrooms.map((room) => ({ id: room.id, name: room.name }))} />
           </div>

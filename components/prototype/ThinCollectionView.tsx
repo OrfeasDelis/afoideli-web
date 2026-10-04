@@ -62,7 +62,7 @@ export function ThinCollectionView({ id }: { readonly id: string }): ReactElemen
 
       {colours.length > 0 && (
         <section className="ad-wrap ad-section" id="colours">
-          <SectionHead eyebrow="Γκάμα" title="Χρώματα" />
+          <SectionHead className="site-sechead" eyebrow="Γκάμα" title="Χρώματα" />
           <SwatchGroup {...swatchGroupProps([colours, { lang: LANG, size: "lg", legend: "Χρώμα" }])} />
         </section>
       )}

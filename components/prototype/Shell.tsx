@@ -27,7 +27,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
   const link = (href: string, label: string): LinkView => ({ href, label });
   const companyLinks: readonly LinkView[] = [
     link(HREF.soon, ds("company")),
-    link(HREF.soon, ds("brands")),
+    link(HREF.brands, ds("brands")),
     link(HREF.soon, ds("moodboard")),
     link(HREF.contact, ds("contact")),
   ];
@@ -38,10 +38,10 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
       label: ds("products"),
       panel: {
         columns: productsPanelColumns(),
-        links: [link(HREF.soon, ds("allProducts")), link(HREF.soon, ds("allBrands"))],
+        links: [link(HREF.soon, ds("allProducts")), link(HREF.brands, ds("allBrands"))],
       },
     },
-    { id: "brands", label: ds("brands"), href: HREF.soon },
+    { id: "brands", label: ds("brands"), href: HREF.brands },
     { id: "moodboard", label: ds("moodboard"), href: HREF.soon },
     { id: "contact", label: ds("contact"), href: HREF.contact },
   ];
@@ -81,7 +81,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
           links: categoryLinks().map(({ href, label }) => link(href, label)),
           all: link(HREF.soon, ds("allProducts")),
         }}
-        links={[link(HREF.soon, ds("company")), link(HREF.soon, ds("brands")), link(HREF.soon, ds("moodboard")), link(HREF.contact, ds("contact"))]}
+        links={[link(HREF.soon, ds("company")), link(HREF.brands, ds("brands")), link(HREF.soon, ds("moodboard")), link(HREF.contact, ds("contact"))]}
         languages={LANGUAGES}
         showrooms={showrooms.items.map((room) => ({ name: room.name, phone: phoneLink(room.phones[0] ?? "") }))}
       />

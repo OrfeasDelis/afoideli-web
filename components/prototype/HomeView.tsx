@@ -13,7 +13,7 @@ export function HomeView({ statement }: { readonly statement: string }): ReactEl
           <h1 className="ad-display">{statement}</h1>
         </div>
         <div style={{ marginTop: "var(--space-section-sm)" }}>
-          <SectionHead eyebrow="Προϊόντα" title="Κατηγορίες" />
+          <SectionHead className="site-sechead" eyebrow="Προϊόντα" title="Κατηγορίες" />
           <ul className="ad-stack" style={{ listStyle: "none", padding: 0, margin: 0 }}>
             {categoryLinks().map((category) => (
               <li
