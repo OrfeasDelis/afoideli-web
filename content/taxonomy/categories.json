@@ -1,0 +1,280 @@
+[
+  {
+    "id": "tiles",
+    "label": {
+      "el": "Πλακάκια",
+      "en": "Tiles"
+    },
+    "subs": [
+      {
+        "id": "concrete",
+        "label": {
+          "el": "Όψη τσιμέντου",
+          "en": "Concrete look"
+        },
+        "proposed": true
+      },
+      {
+        "id": "wood",
+        "label": {
+          "el": "Όψη ξύλου",
+          "en": "Wood look"
+        },
+        "proposed": true
+      },
+      {
+        "id": "stone",
+        "label": {
+          "el": "Όψη πέτρας",
+          "en": "Stone look"
+        },
+        "proposed": true
+      },
+      {
+        "id": "marble",
+        "label": {
+          "el": "Όψη μαρμάρου",
+          "en": "Marble look"
+        },
+        "proposed": true
+      },
+      {
+        "id": "metal",
+        "label": {
+          "el": "Όψη μετάλλου",
+          "en": "Metal look"
+        },
+        "proposed": true
+      },
+      {
+        "id": "terracotta",
+        "label": {
+          "el": "Όψη terracotta",
+          "en": "Terracotta look"
+        },
+        "proposed": true
+      },
+      {
+        "id": "terrazzo",
+        "label": {
+          "el": "Όψη terrazzo",
+          "en": "Terrazzo look"
+        },
+        "proposed": true
+      },
+      {
+        "id": "wallpaper",
+        "label": {
+          "el": "Όψη ταπετσαρίας",
+          "en": "Wallpaper look"
+        },
+        "proposed": true
+      },
+      {
+        "id": "artistic",
+        "label": {
+          "el": "Καλλιτεχνικές επιφάνειες",
+          "en": "Artistic surfaces"
+        },
+        "proposed": true
+      },
+      {
+        "id": "bricklane",
+        "label": {
+          "el": "Bricklane",
+          "en": "Bricklane"
+        }
+      },
+      {
+        "id": "decorative",
+        "label": {
+          "el": "Διακοσμητικά",
+          "en": "Decorative"
+        },
+        "proposed": true
+      },
+      {
+        "id": "patterned",
+        "label": {
+          "el": "Μοτίβα",
+          "en": "Patterned"
+        },
+        "proposed": true
+      }
+    ]
+  },
+  {
+    "id": "sanitary",
+    "label": {
+      "el": "Είδη υγιεινής",
+      "en": "Sanitary ware"
+    },
+    "subs": [
+      {
+        "id": "wc",
+        "label": {
+          "el": "Λεκάνες – Μπιντέ",
+          "en": "Toilets and bidets"
+        }
+      },
+      {
+        "id": "washbasins",
+        "label": {
+          "el": "Νιπτήρες",
+          "en": "Washbasins"
+        }
+      },
+      {
+        "id": "baths",
+        "label": {
+          "el": "Μπανιέρες",
+          "en": "Bathtubs"
+        }
+      }
+    ]
+  },
+  {
+    "id": "taps",
+    "label": {
+      "el": "Μπαταρίες",
+      "en": "Taps"
+    },
+    "subs": [
+      {
+        "id": "antonio-lupi",
+        "label": {
+          "el": "Antonio Lupi",
+          "en": "Antonio Lupi"
+        }
+      },
+      {
+        "id": "fantini",
+        "label": {
+          "el": "Fantini",
+          "en": "Fantini"
+        }
+      },
+      {
+        "id": "fima",
+        "label": {
+          "el": "Fima",
+          "en": "Fima"
+        }
+      },
+      {
+        "id": "quadro",
+        "label": {
+          "el": "Quadro",
+          "en": "Quadro"
+        }
+      },
+      {
+        "id": "treemme",
+        "label": {
+          "el": "Treemme",
+          "en": "Treemme"
+        }
+      },
+      {
+        "id": "zucchetti",
+        "label": {
+          "el": "Zucchetti",
+          "en": "Zucchetti"
+        }
+      },
+      {
+        "id": "nicolazzi",
+        "label": {
+          "el": "Nicolazzi",
+          "en": "Nicolazzi"
+        }
+      },
+      {
+        "id": "kitchen-taps",
+        "label": {
+          "el": "Κουζίνα",
+          "en": "Kitchen"
+        }
+      },
+      {
+        "id": "showers",
+        "label": {
+          "el": "Ντους",
+          "en": "Showers"
+        },
+        "proposed": true
+      },
+      {
+        "id": "outdoor-showers",
+        "label": {
+          "el": "Εξωτερικές ντουζιέρες",
+          "en": "Outdoor showers"
+        }
+      }
+    ]
+  },
+  {
+    "id": "furniture",
+    "label": {
+      "el": "Έπιπλα μπάνιου",
+      "en": "Bathroom furniture"
+    },
+    "subs": []
+  },
+  {
+    "id": "mirrors",
+    "label": {
+      "el": "Καθρέπτες",
+      "en": "Mirrors"
+    },
+    "subs": []
+  },
+  {
+    "id": "enclosures",
+    "label": {
+      "el": "Καμπίνες",
+      "en": "Shower enclosures"
+    },
+    "subs": []
+  },
+  {
+    "id": "wellness",
+    "label": {
+      "el": "Wellness",
+      "en": "Wellness"
+    },
+    "subs": []
+  },
+  {
+    "id": "radiators",
+    "label": {
+      "el": "Καλοριφέρ",
+      "en": "Radiators"
+    },
+    "subs": []
+  },
+  {
+    "id": "shading",
+    "label": {
+      "el": "Σκίαστρα",
+      "en": "Celosias"
+    },
+    "subs": []
+  },
+  {
+    "id": "kitchens",
+    "label": {
+      "el": "Κουζίνες",
+      "en": "Kitchens"
+    },
+    "subs": []
+  },
+  {
+    "id": "parquet",
+    "label": {
+      "el": "Παρκέ",
+      "en": "Parquet"
+    },
+    "subs": []
+  }
+]

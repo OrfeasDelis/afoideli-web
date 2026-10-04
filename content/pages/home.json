@@ -1,0 +1,243 @@
+{
+  "key": "home",
+  "status": "placeholder",
+  "sources": [],
+  "title": {
+    "el": "[PLACEHOLDER] Κεντρική δήλωση της αρχικής σελίδας, μία πρόταση",
+    "en": "[PLACEHOLDER] Home statement, one sentence"
+  },
+  "seo": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της σελίδας «Αρχική» στις μηχανές αναζήτησης, λίγες λέξεις",
+      "en": "[PLACEHOLDER] Home page title for search results, a few words"
+    },
+    "description": {
+      "el": "[PLACEHOLDER] Περιγραφή της σελίδας «Αρχική» στις μηχανές αναζήτησης, μία πρόταση",
+      "en": "[PLACEHOLDER] Home page description for search results, one sentence"
+    }
+  },
+  "opener": {
+    "image": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για την εναρκτήρια φωτογραφία: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the opening photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "caption": {
+      "el": "[PLACEHOLDER] Λεζάντα της εναρκτήριας φωτογραφίας: τα προϊόντα που φαίνονται, ανά χρήση",
+      "en": "[PLACEHOLDER] Opening photograph caption: the products shown, by role"
+    },
+    "link": {
+      "label": {
+        "el": "[PLACEHOLDER] Σύνδεσμος προς τη συλλογή της φωτογραφίας, που αρχίζει με ρήμα",
+        "en": "[PLACEHOLDER] Link to the collection in the photograph, starting with a verb"
+      },
+      "target": {
+        "type": "collection",
+        "id": "brand-c-collection-2"
+      }
+    }
+  },
+  "lead": {
+    "el": "[PLACEHOLDER] Γραμμή κάτω από τη δήλωση, μία πρόταση",
+    "en": "[PLACEHOLDER] Line under the statement, one sentence"
+  },
+  "actions": {
+    "primary": {
+      "label": {
+        "el": "[PLACEHOLDER] Κύρια ενέργεια, ραντεβού σε showroom, που αρχίζει με ρήμα",
+        "en": "[PLACEHOLDER] Primary action, a showroom visit, starting with a verb"
+      },
+      "target": {
+        "page": "contact"
+      },
+      "enquiry": "showroom"
+    },
+    "secondary": {
+      "label": {
+        "el": "[PLACEHOLDER] Δευτερεύουσα ενέργεια, τα προϊόντα, που αρχίζει με ρήμα",
+        "en": "[PLACEHOLDER] Secondary action, the products, starting with a verb"
+      },
+      "target": {
+        "page": "products"
+      }
+    }
+  },
+  "tiles": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος των καρτών εισόδου, λίγες λέξεις",
+      "en": "[PLACEHOLDER] Entry tiles heading, a few words"
+    },
+    "link": {
+      "label": {
+        "el": "[PLACEHOLDER] Σύνδεσμος δίπλα στον τίτλο των καρτών, που αρχίζει με ρήμα",
+        "en": "[PLACEHOLDER] Link beside the tiles heading, starting with a verb"
+      },
+      "target": {
+        "page": "products"
+      }
+    },
+    "items": [
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Τίτλος της κάρτας «Brands», μία ή δύο λέξεις",
+          "en": "[PLACEHOLDER] Brands tile title, one or two words"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Γραμμή της κάρτας «Brands», μία γραμμή",
+          "en": "[PLACEHOLDER] Brands tile line, one line"
+        },
+        "image": {
+          "src": null,
+          "width": null,
+          "height": null,
+          "alt": {
+            "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας «Brands»: περιγραφή της σκηνής και των προϊόντων",
+            "en": "[PLACEHOLDER] Alt text for the Brands tile photograph: describe the scene and name the products"
+          },
+          "rights": "none"
+        },
+        "target": {
+          "page": "brands"
+        }
+      },
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Τίτλος της κάρτας «Συλλογές», μία ή δύο λέξεις",
+          "en": "[PLACEHOLDER] Collections tile title, one or two words"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Γραμμή της κάρτας «Συλλογές», μία γραμμή",
+          "en": "[PLACEHOLDER] Collections tile line, one line"
+        },
+        "image": {
+          "src": null,
+          "width": null,
+          "height": null,
+          "alt": {
+            "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας «Συλλογές»: περιγραφή της σκηνής και των προϊόντων",
+            "en": "[PLACEHOLDER] Alt text for the Collections tile photograph: describe the scene and name the products"
+          },
+          "rights": "none"
+        },
+        "target": {
+          "page": "collections"
+        }
+      },
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Τίτλος της κάρτας «Προϊόντα», μία ή δύο λέξεις",
+          "en": "[PLACEHOLDER] Products tile title, one or two words"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Γραμμή της κάρτας «Προϊόντα», μία γραμμή",
+          "en": "[PLACEHOLDER] Products tile line, one line"
+        },
+        "image": {
+          "src": null,
+          "width": null,
+          "height": null,
+          "alt": {
+            "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας «Προϊόντα»: περιγραφή της σκηνής και των προϊόντων",
+            "en": "[PLACEHOLDER] Alt text for the Products tile photograph: describe the scene and name the products"
+          },
+          "rights": "none"
+        },
+        "target": {
+          "page": "products"
+        }
+      },
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Τίτλος της κάρτας «Moodboard», μία ή δύο λέξεις",
+          "en": "[PLACEHOLDER] Moodboard tile title, one or two words"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Γραμμή της κάρτας «Moodboard», μία γραμμή",
+          "en": "[PLACEHOLDER] Moodboard tile line, one line"
+        },
+        "image": {
+          "src": null,
+          "width": null,
+          "height": null,
+          "alt": {
+            "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας «Moodboard»: περιγραφή της σκηνής και των προϊόντων",
+            "en": "[PLACEHOLDER] Alt text for the Moodboard tile photograph: describe the scene and name the products"
+          },
+          "rights": "none"
+        },
+        "target": {
+          "page": "moodboard"
+        }
+      },
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Τίτλος της κάρτας «Showrooms», μία ή δύο λέξεις",
+          "en": "[PLACEHOLDER] Showrooms tile title, one or two words"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Γραμμή της κάρτας «Showrooms», μία γραμμή",
+          "en": "[PLACEHOLDER] Showrooms tile line, one line"
+        },
+        "image": {
+          "src": null,
+          "width": null,
+          "height": null,
+          "alt": {
+            "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας «Showrooms»: περιγραφή της σκηνής και των προϊόντων",
+            "en": "[PLACEHOLDER] Alt text for the Showrooms tile photograph: describe the scene and name the products"
+          },
+          "rights": "none"
+        },
+        "target": {
+          "page": "showrooms"
+        }
+      }
+    ]
+  },
+  "collections": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της ενότητας συλλογών, λίγες λέξεις",
+      "en": "[PLACEHOLDER] Collections heading, a few words"
+    },
+    "items": [
+      "brand-a-collection-2",
+      "brand-b-collection-1",
+      "brand-c-collection-1"
+    ]
+  },
+  "feature": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος του αφιερώματος, από το περιεχόμενό του, λίγες λέξεις",
+      "en": "[PLACEHOLDER] Feature heading, named after its content, a few words"
+    },
+    "subject": {
+      "type": "collection",
+      "id": "brand-a-collection-1"
+    },
+    "image": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία του αφιερώματος: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the feature photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "caption": {
+      "el": "[PLACEHOLDER] Λεζάντα της φωτογραφίας του αφιερώματος: τα προϊόντα που φαίνονται, ανά χρήση",
+      "en": "[PLACEHOLDER] Feature photograph caption: the products shown, by role"
+    }
+  },
+  "showrooms": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της ενότητας showrooms, λίγες λέξεις",
+      "en": "[PLACEHOLDER] Showrooms heading, a few words"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "brand-b",
+  "slug": "brand-b",
+  "status": "placeholder",
+  "sources": [],
+  "name": "[PLACEHOLDER] Brand B",
+  "legal": "[PLACEHOLDER] Brand B legal name, as registered",
+  "summary": {
+    "el": "[PLACEHOLDER] Σύνοψη του brand για την κάρτα του στη σελίδα «Brands», μία πρόταση",
+    "en": "[PLACEHOLDER] Brand summary for its tile on the Brands page, one sentence"
+  },
+  "body": [
+    {
+      "el": "[PLACEHOLDER] Εισαγωγή του brand, πρώτη παράγραφος, έως δύο προτάσεις",
+      "en": "[PLACEHOLDER] Brand introduction, first paragraph, two sentences at most"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας του brand: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the brand card photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "hero": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία κάτω από τον τίτλο του brand: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the photograph under the brand's title row: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για τη φωτογραφία κάτω από τον τίτλο του brand: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the photograph under the brand's title row: the products shown, by role"
+      },
+      "rights": "none"
+    }
+  }
+}

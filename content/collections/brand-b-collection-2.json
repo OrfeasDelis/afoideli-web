@@ -1,0 +1,122 @@
+{
+  "id": "brand-b-collection-2",
+  "slug": "brand-b-collection-2",
+  "status": "placeholder",
+  "sources": [],
+  "name": "[PLACEHOLDER] Brand B Collection 2",
+  "brand": "brand-b",
+  "summary": {
+    "el": "[PLACEHOLDER] Γραμμή της κάρτας: τι ξεχωρίζει τη συλλογή, μία πρόταση",
+    "en": "[PLACEHOLDER] Card line: what sets the collection apart, one sentence"
+  },
+  "intro": {
+    "el": "[PLACEHOLDER] Εισαγωγή της συλλογής, έως δύο προτάσεις",
+    "en": "[PLACEHOLDER] Collection introduction, two sentences at most"
+  },
+  "facts": [],
+  "keyFacts": [],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας της συλλογής: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the collection card photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "hero": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία κάτω από τον τίτλο της συλλογής: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the photograph under the collection's title row: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για τη φωτογραφία κάτω από τον τίτλο της συλλογής: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the photograph under the collection's title row: the products shown, by role"
+      },
+      "rights": "none"
+    }
+  },
+  "technical": {
+    "columns": [
+      "[PLACEHOLDER] Column 1, as the source heads it",
+      "[PLACEHOLDER] Column 2, as the source heads it"
+    ],
+    "source": {
+      "el": "[PLACEHOLDER] Γραμμή πηγής: το έγγραφο από το οποίο προέρχονται οι τιμές",
+      "en": "[PLACEHOLDER] Source line: the document the values come from"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Ιδιότητα 1, όπως τη γράφει η πηγή",
+          "en": "[PLACEHOLDER] Property 1, as the source names it"
+        },
+        "norm": null,
+        "values": [
+          null,
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Ιδιότητα 2, όπως τη γράφει η πηγή",
+          "en": "[PLACEHOLDER] Property 2, as the source names it"
+        },
+        "norm": null,
+        "values": [
+          null,
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Ιδιότητα 3, όπως τη γράφει η πηγή",
+          "en": "[PLACEHOLDER] Property 3, as the source names it"
+        },
+        "norm": null,
+        "values": [
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": "[PLACEHOLDER] Document 1 title, as the manufacturer names it",
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "[PLACEHOLDER] Publisher of the document, as the manufacturer writes its name",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": "[PLACEHOLDER] Document 2 title, as the manufacturer names it",
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "[PLACEHOLDER] Publisher of the document, as the manufacturer writes its name",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples"
+    ]
+  }
+}

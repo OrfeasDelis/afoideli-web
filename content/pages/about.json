@@ -1,0 +1,121 @@
+{
+  "key": "about",
+  "status": "placeholder",
+  "sources": [],
+  "title": {
+    "el": "[PLACEHOLDER] Τίτλος της σελίδας «Εταιρεία», λίγες λέξεις",
+    "en": "[PLACEHOLDER] About page title, a few words"
+  },
+  "intro": {
+    "el": "[PLACEHOLDER] Εισαγωγή της σελίδας «Εταιρεία», μία πρόταση",
+    "en": "[PLACEHOLDER] About page introduction, one sentence"
+  },
+  "seo": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της σελίδας «Εταιρεία» στις μηχανές αναζήτησης, λίγες λέξεις",
+      "en": "[PLACEHOLDER] About page title for search results, a few words"
+    },
+    "description": {
+      "el": "[PLACEHOLDER] Περιγραφή της σελίδας «Εταιρεία» στις μηχανές αναζήτησης, μία πρόταση",
+      "en": "[PLACEHOLDER] About page description for search results, one sentence"
+    }
+  },
+  "opener": {
+    "src": null,
+    "width": null,
+    "height": null,
+    "alt": {
+      "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της σελίδας «Εταιρεία»: περιγραφή της σκηνής και των προϊόντων",
+      "en": "[PLACEHOLDER] Alt text for the About page photograph: describe the scene and name the products"
+    },
+    "caption": {
+      "el": "[PLACEHOLDER] Λεζάντα για τη φωτογραφία της σελίδας «Εταιρεία»: τα προϊόντα που φαίνονται, ανά χρήση",
+      "en": "[PLACEHOLDER] Caption for the About page photograph: the products shown, by role"
+    },
+    "rights": "none"
+  },
+  "blocks": [
+    {
+      "eyebrow": {
+        "el": "[PLACEHOLDER] Υπέρτιτλος της ενότητας 1, μία ή δύο λέξεις",
+        "en": "[PLACEHOLDER] Editorial 1 eyebrow, one or two words"
+      },
+      "title": {
+        "el": "[PLACEHOLDER] Τίτλος της ενότητας 1, μία γραμμή",
+        "en": "[PLACEHOLDER] Editorial 1 title, one line"
+      },
+      "body": {
+        "el": "[PLACEHOLDER] Κείμενο της ενότητας 1, έως τρεις προτάσεις, που κλείνει με τα προϊόντα της φωτογραφίας",
+        "en": "[PLACEHOLDER] Editorial 1 text, three sentences at most, ending with the products in its photograph"
+      },
+      "image": {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της ενότητας: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the editorial photograph: describe the scene and name the products"
+        },
+        "rights": "none"
+      }
+    },
+    {
+      "eyebrow": {
+        "el": "[PLACEHOLDER] Υπέρτιτλος της ενότητας 2, μία ή δύο λέξεις",
+        "en": "[PLACEHOLDER] Editorial 2 eyebrow, one or two words"
+      },
+      "title": {
+        "el": "[PLACEHOLDER] Τίτλος της ενότητας 2, μία γραμμή",
+        "en": "[PLACEHOLDER] Editorial 2 title, one line"
+      },
+      "body": {
+        "el": "[PLACEHOLDER] Κείμενο της ενότητας 2, έως τρεις προτάσεις, που κλείνει με τα προϊόντα της φωτογραφίας",
+        "en": "[PLACEHOLDER] Editorial 2 text, three sentences at most, ending with the products in its photograph"
+      },
+      "image": {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της ενότητας: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the editorial photograph: describe the scene and name the products"
+        },
+        "rights": "none"
+      }
+    },
+    {
+      "eyebrow": {
+        "el": "[PLACEHOLDER] Υπέρτιτλος της ενότητας 3, μία ή δύο λέξεις",
+        "en": "[PLACEHOLDER] Editorial 3 eyebrow, one or two words"
+      },
+      "title": {
+        "el": "[PLACEHOLDER] Τίτλος της ενότητας 3, μία γραμμή",
+        "en": "[PLACEHOLDER] Editorial 3 title, one line"
+      },
+      "body": {
+        "el": "[PLACEHOLDER] Κείμενο της ενότητας 3, έως τρεις προτάσεις, που κλείνει με τα προϊόντα της φωτογραφίας",
+        "en": "[PLACEHOLDER] Editorial 3 text, three sentences at most, ending with the products in its photograph"
+      },
+      "image": {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της ενότητας: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the editorial photograph: describe the scene and name the products"
+        },
+        "rights": "none"
+      },
+      "link": {
+        "label": {
+          "el": "[PLACEHOLDER] Σύνδεσμος της ενότητας, που αρχίζει με ρήμα",
+          "en": "[PLACEHOLDER] Editorial link, starting with a verb"
+        },
+        "target": {
+          "page": "showrooms"
+        }
+      }
+    }
+  ],
+  "facts": []
+}

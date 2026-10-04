@@ -1,0 +1,49 @@
+{
+  "status": "review",
+  "sources": [
+    {
+      "label": "Afoi Deli design system: demo data, as recorded from afoideli.gr",
+      "file": "design-system/vendor/data/catalogue-demo.json",
+      "retrieved": "2026-10-03"
+    }
+  ],
+  "company": {
+    "name": {
+      "el": "Αφοί Δελή Ε.Ε.",
+      "en": "Afoi Deli Co."
+    },
+    "since": null,
+    "email": "info@afoideli.gr",
+    "web": "www.afoideli.gr",
+    "vat": null,
+    "gemi": null
+  },
+  "footer": {
+    "line": {
+      "el": "[PLACEHOLDER] Γραμμή του footer κάτω από το λογότυπο, μία πρόταση",
+      "en": "[PLACEHOLDER] Footer line under the logo, one sentence"
+    },
+    "social": []
+  },
+  "assist": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος του πλαισίου βοήθειας κάτω από τις λίστες, λίγες λέξεις",
+      "en": "[PLACEHOLDER] Help block heading under the listings, a few words"
+    },
+    "body": {
+      "el": "[PLACEHOLDER] Κείμενο του πλαισίου βοήθειας, έως δύο προτάσεις",
+      "en": "[PLACEHOLDER] Help block text, two sentences at most"
+    }
+  },
+  "seo": {
+    "titleTemplate": {
+      "el": "[PLACEHOLDER] %s · Όνομα του site μετά τον τίτλο της σελίδας",
+      "en": "[PLACEHOLDER] %s · Site name after the page title"
+    },
+    "description": {
+      "el": "[PLACEHOLDER] Περιγραφή του site για τις μηχανές αναζήτησης, μία πρόταση",
+      "en": "[PLACEHOLDER] Site description for search results, one sentence"
+    },
+    "image": null
+  }
+}

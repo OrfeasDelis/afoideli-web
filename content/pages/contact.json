@@ -1,0 +1,26 @@
+{
+  "key": "contact",
+  "status": "placeholder",
+  "sources": [],
+  "title": {
+    "el": "[PLACEHOLDER] Τίτλος της σελίδας «Επικοινωνία», λίγες λέξεις",
+    "en": "[PLACEHOLDER] Contact page title, a few words"
+  },
+  "intro": {
+    "el": "[PLACEHOLDER] Εισαγωγή της σελίδας «Επικοινωνία», μία πρόταση",
+    "en": "[PLACEHOLDER] Contact page introduction, one sentence"
+  },
+  "seo": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της σελίδας «Επικοινωνία» στις μηχανές αναζήτησης, λίγες λέξεις",
+      "en": "[PLACEHOLDER] Contact page title for search results, a few words"
+    },
+    "description": {
+      "el": "[PLACEHOLDER] Περιγραφή της σελίδας «Επικοινωνία» στις μηχανές αναζήτησης, μία πρόταση",
+      "en": "[PLACEHOLDER] Contact page description for search results, one sentence"
+    }
+  },
+  "enquiry": {
+    "defaultType": "info"
+  }
+}

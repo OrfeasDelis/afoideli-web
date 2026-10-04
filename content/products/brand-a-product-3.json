@@ -1,0 +1,42 @@
+{
+  "id": "brand-a-product-3",
+  "slug": "brand-a-product-3",
+  "status": "placeholder",
+  "sources": [],
+  "name": "[PLACEHOLDER] Brand A Product 3",
+  "brand": "brand-a",
+  "collection": "brand-a-collection-1",
+  "type": {
+    "el": "[PLACEHOLDER] Γραμμή λειτουργίας του προϊόντος, λίγες λέξεις",
+    "en": "[PLACEHOLDER] Product function line, a few words"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Σύνοψη του προϊόντος, μία πρόταση",
+    "en": "[PLACEHOLDER] Product summary, one sentence"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας του προϊόντος: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the product card photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    }
+  },
+  "imageMode": "context"
+}

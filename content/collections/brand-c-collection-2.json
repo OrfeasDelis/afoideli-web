@@ -1,0 +1,126 @@
+{
+  "id": "brand-c-collection-2",
+  "slug": "brand-c-collection-2",
+  "status": "placeholder",
+  "sources": [],
+  "name": "[PLACEHOLDER] Brand C Collection 2",
+  "brand": "brand-c",
+  "summary": {
+    "el": "[PLACEHOLDER] Γραμμή της κάρτας: τι ξεχωρίζει τη συλλογή, μία πρόταση",
+    "en": "[PLACEHOLDER] Card line: what sets the collection apart, one sentence"
+  },
+  "intro": {
+    "el": "[PLACEHOLDER] Εισαγωγή της συλλογής, έως δύο προτάσεις",
+    "en": "[PLACEHOLDER] Collection introduction, two sentences at most"
+  },
+  "facts": [],
+  "keyFacts": [],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας της συλλογής: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the collection card photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "hero": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία κάτω από τον τίτλο της συλλογής: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the photograph under the collection's title row: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για τη φωτογραφία κάτω από τον τίτλο της συλλογής: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the photograph under the collection's title row: the products shown, by role"
+      },
+      "rights": "none"
+    },
+    "portraits": [
+      {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για την πρώτη φωτογραφία εφαρμογής: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the first application photograph: describe the scene and name the products"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Λεζάντα για την πρώτη φωτογραφία εφαρμογής: τα προϊόντα που φαίνονται, ανά χρήση",
+          "en": "[PLACEHOLDER] Caption for the first application photograph: the products shown, by role"
+        },
+        "rights": "none"
+      },
+      {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη δεύτερη φωτογραφία εφαρμογής: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the second application photograph: describe the scene and name the products"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Λεζάντα για τη δεύτερη φωτογραφία εφαρμογής: τα προϊόντα που φαίνονται, ανά χρήση",
+          "en": "[PLACEHOLDER] Caption for the second application photograph: the products shown, by role"
+        },
+        "rights": "none"
+      }
+    ],
+    "wide": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για την πανοραμική φωτογραφία εφαρμογής: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the wide application photograph: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για την πανοραμική φωτογραφία εφαρμογής: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the wide application photograph: the products shown, by role"
+      },
+      "rights": "none"
+    }
+  },
+  "editorial": {
+    "eyebrow": {
+      "el": "[PLACEHOLDER] Υπέρτιτλος της ενότητας, μία ή δύο λέξεις",
+      "en": "[PLACEHOLDER] Editorial eyebrow, one or two words"
+    },
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της ενότητας, μία γραμμή",
+      "en": "[PLACEHOLDER] Editorial title, one line"
+    },
+    "body": {
+      "el": "[PLACEHOLDER] Κείμενο της ενότητας, έως τρεις προτάσεις, που κλείνει με τα προϊόντα της φωτογραφίας",
+      "en": "[PLACEHOLDER] Editorial text, three sentences at most, ending with the products in its photograph"
+    },
+    "image": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της ενότητας: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the editorial photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "key": "products",
+  "status": "placeholder",
+  "sources": [],
+  "title": {
+    "el": "[PLACEHOLDER] Τίτλος της σελίδας «Προϊόντα», λίγες λέξεις",
+    "en": "[PLACEHOLDER] Products page title, a few words"
+  },
+  "intro": {
+    "el": "[PLACEHOLDER] Εισαγωγή της σελίδας «Προϊόντα», μία πρόταση",
+    "en": "[PLACEHOLDER] Products page introduction, one sentence"
+  },
+  "seo": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της σελίδας «Προϊόντα» στις μηχανές αναζήτησης, λίγες λέξεις",
+      "en": "[PLACEHOLDER] Products page title for search results, a few words"
+    },
+    "description": {
+      "el": "[PLACEHOLDER] Περιγραφή της σελίδας «Προϊόντα» στις μηχανές αναζήτησης, μία πρόταση",
+      "en": "[PLACEHOLDER] Products page description for search results, one sentence"
+    }
+  }
+}
