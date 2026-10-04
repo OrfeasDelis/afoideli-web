@@ -200,3 +200,10 @@
 .site-selectionbar__thumb img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .site-selectionbar__text { min-width: var(--space-0); }
 @container page (min-width: 1024px) { .site-selectionbar { display: none; } }
+
+/* ---------- Compact product introduction (DECISIONS.md, round 7): text beside the photograph, the variations right below ---------- */
+.site-intro { align-items: start; row-gap: var(--space-6); }
+.site-intro__text { display: grid; gap: var(--space-6); align-content: start; }
+.site-intro__figure { min-width: var(--space-0); }
+.site-main > .site-tight { margin-top: var(--space-8); }
+.site-config__title { margin-bottom: var(--space-6); }

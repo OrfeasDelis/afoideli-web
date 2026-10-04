@@ -3,12 +3,9 @@
 // (prototype-data/octo-x.json): every choice is one of its products; the page's copy and photograph are the
 // collection record's drafts, under review.
 import type { ReactElement } from "react";
-import { BackLink } from "@/components/ds/BackLink";
-import { SectionHead } from "@/components/ds/SectionHead";
 import type { ShownItem } from "@/components/ds/Shown";
-import { Figure } from "@/components/site/Figure";
+import { ProductIntro } from "@/components/site/ProductIntro";
 import { SiteMain } from "@/components/site/Rhythm";
-import { TitleRow } from "@/components/site/TitleRow";
 import { getCollection } from "@/lib/content";
 import { octoHref, resolveOcto, type OctoData } from "./configurator/octo-x";
 import { octoXData } from "./configurator/octo-x-data";
@@ -44,23 +41,22 @@ export async function OctoXView(): Promise<ReactElement> {
   return (
     <SiteMain>
       <div className="ad-wrap">
-        <BackLink href={categoryHref("taps")}>Μπαταρίες</BackLink>
-        <TitleRow
-          page="collection"
-          label="Zucchetti"
+        <ProductIntro
+          backHref={categoryHref("taps")}
+          backLabel="Μπαταρίες"
+          brand="Zucchetti"
           name={data.name}
           intro={record?.summary ?? ""}
           facts={[`${models} μοντέλα`, `${data.finishes.length} φινιρίσματα`]}
           primary={{ href: "#configurator", label: "Διαμορφώστε το προϊόν σας" }}
+          image={hero}
+          shown={heroShown(data)}
         />
       </div>
-      {hero === null ? null : (
-        <div className="ad-wrap">
-          <Figure image={hero} shown={heroShown(data)} ratio="wide" eager />
-        </div>
-      )}
-      <section className="ad-wrap" id="configurator">
-        <SectionHead className="site-sechead" eyebrow="Διαμόρφωση" title="Επιλέξτε μοντέλο και φινίρισμα" />
+      <section className="ad-wrap site-tight" id="configurator" aria-labelledby="configurator-title">
+        <h2 className="ad-h2 site-config__title" id="configurator-title">
+          Επιλέξτε μοντέλο και φινίρισμα
+        </h2>
         <OctoXConfigurator data={data} enquiryHref="#enquiry" />
       </section>
       <EnquirySection name={data.name} />
