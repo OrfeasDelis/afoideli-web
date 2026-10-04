@@ -132,7 +132,7 @@
       "noResults": "Κανένα αποτέλεσμα για «{query}».",
       "noResultsHelp": "Ελέγξτε την ορθογραφία ή αναζητήστε brand ή κατηγορία. Ή <link>ρωτήστε έναν σύμβουλο</link>.",
       "statusNone": "Κανένα αποτέλεσμα",
-      "statusCount": "{count} αποτελέσματα",
+      "statusCount": "{count, plural, one {# αποτέλεσμα} other {# αποτελέσματα}}",
       "groupCollections": "Συλλογές",
       "groupModels": "Μοντέλα και διακοσμητικά",
       "groupKitchens": "Κουζίνες",

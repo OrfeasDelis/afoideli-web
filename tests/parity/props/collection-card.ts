@@ -1,8 +1,9 @@
 // tpl.collectionCard's arguments as CollectionCard's props (step 1.7). The template takes the system's Collection and
-// its options; the card takes resolved view data: the brand's name, the copy in the page's language, the card image as
-// a view (the template's card image, else the hero), the colours for the strip and a final address. Two options only
-// feed behaviour hooks, which the filters of step 1.9 read: facets (data-facets) and rank (data-sort-rec). The
-// template's swatches: false is a card without the strip, and noImage a missing image.
+// its options; the card takes resolved view data: the collection's id (the saved list's key, step 1.9), the brand's
+// name, the copy in the page's language, the card image as a view (the template's card image, else the hero), the
+// colours for the strip and a final address. Two options only feed behaviour hooks, which the filters of step 1.9
+// read: facets (data-facets) and rank (data-sort-rec). The template's swatches: false is a card without the strip, and
+// noImage a missing image.
 import * as z from "zod";
 import type { CollectionCardProps } from "@/components/ds/CollectionCard";
 import { brandName, localize, localizeList } from "../component-parity.ts";
@@ -12,6 +13,7 @@ import { DemoColour, swatchColours } from "./swatch-strip.ts";
 
 /** The fields of the system's Collection that tpl.collectionCard reads. */
 const DemoCollection = z.object({
+  id: z.string(),
   name: z.string(),
   brand: z.string(),
   summary: Localized,
@@ -40,6 +42,7 @@ export function collectionCardProps(args: readonly unknown[]): CollectionCardPro
   const lang = options.lang ?? "el";
   const image = collection.media.card ?? collection.media.hero;
   return {
+    id: collection.id,
     brand: brandName(collection.brand),
     name: collection.name,
     href: options.href ?? "#",

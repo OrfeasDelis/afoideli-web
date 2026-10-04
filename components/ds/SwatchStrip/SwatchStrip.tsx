@@ -2,7 +2,8 @@
 // collection card's colours as up to six chips of the manufacturer's own material images at size-swatch-sm, then «+n»
 // for the rest. It is not interactive. The list is named by every colour, each chip carries its colour's name as a
 // tooltip, and so the images are decorative. A colour without a material image keeps an empty chip: never a painted
-// one. The images are next/image, which bundle.css sizes to fill their chip.
+// one. The images are next/image, which bundle.css sizes to fill their chip. It is server markup with no behaviour; the
+// «+n» counts the colours past the maximum, which must be a positive whole number (step 1.9).
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -27,6 +28,7 @@ export interface SwatchStripProps {
 
 export function SwatchStrip({ colours, max = MAX_SWATCHES }: SwatchStripProps): ReactElement | null {
   const t = useTranslations("ds");
+  if (!Number.isInteger(max) || max < 1) throw new RangeError(`SwatchStrip shows a positive whole number of chips, not ${max}`);
   if (colours.length === 0) return null;
   const shown = colours.slice(0, max);
   const rest = colours.length - shown.length;

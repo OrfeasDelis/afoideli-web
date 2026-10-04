@@ -1,10 +1,12 @@
 // Step 1.7: CollectionCard against tpl.collectionCard, in both languages: the cards the preview and the proof category
 // page write (Pierre Vive, SensiTerre and Kore; hover; keyboard focus without the strip; a missing image; a long Greek
 // name with eight swatches; a filtered listing's card with its address), then a collection without colours, one
-// without facts, a positioned image loaded lazily and characters the template escapes; each again once saved. Then the
-// preview's own cells, which are Greek only: in English the preview's composed labels (the save label, «Χρώματα: …»)
-// cannot be read through the register, and the fixtures above make the same calls in both languages. No colour or font
-// literal appears here: npm run verify scans this file too.
+// without facts, a positioned image loaded lazily and characters the template escapes. Then the preview's own cells,
+// which are Greek only: in English the preview's composed labels (the save label, «Χρώματα: …») cannot be read through
+// the register, and the fixtures above make the same calls in both languages. This is the card's first markup, as the
+// server renders it: since step 1.9 its save toggle reads the saved list after the page loads, so the saved card, and
+// the preview's saved cell, are compared after a click in tests/behaviour/card-save.test.tsx. No colour or font literal
+// appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import {
@@ -18,14 +20,11 @@ import {
   previewCells,
   previewWording,
   renderReact,
-  renderTemplate,
   TEMPLATE_FIXTURES,
-  templateWording,
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
 import { collectionCardProps } from "../props/collection-card.ts";
-import { systemSaved } from "../props/save-button.ts";
 
 function collection(id: string): (typeof demo.collections)[number] {
   return byId(demo.collections, id, "collection");
@@ -56,7 +55,10 @@ interface PreviewCase {
   readonly label: string;
   /** The template fixture that makes the cell's call. */
   readonly fixture: string;
-  /** After init the preview saves SensiTerre, so its card with the missing image shows the saved state. */
+  /**
+   * After init the preview saves SensiTerre, so its card with the missing image shows the saved state: compared after a
+   * click in tests/behaviour/card-save.test.tsx.
+   */
   readonly saved?: boolean;
 }
 
@@ -73,13 +75,6 @@ describe.each(LANGS)("CollectionCard in %s", (lang) => {
   it.each(calls)("has tpl.collectionCard's markup: $label", ({ args }) => {
     expectTemplateParity("collectionCard", args, <CollectionCard {...collectionCardProps(args)} />, lang);
   });
-
-  it.each(calls)("has the system's markup once the collection is saved: $label", ({ args }) => {
-    const system = systemSaved(renderTemplate("collectionCard", ...args));
-    expect(system).toContain('aria-pressed="true"');
-    const react = renderReact(<CollectionCard {...collectionCardProps(args)} saved />, { locale: lang });
-    expectComponentParity(system, react, templateWording(lang));
-  });
 });
 
 describe("the CollectionCard preview", () => {
@@ -87,8 +82,8 @@ describe("the CollectionCard preview", () => {
     expect(previewCells("CollectionCard").map((cell) => cell.label)).toEqual(PREVIEW_CASES.map((item) => item.label));
   });
 
-  it.each(PREVIEW_CASES)("$label has the preview's markup", ({ label, fixture, saved }) => {
-    const element = <CollectionCard {...collectionCardProps(fixtureArgs("collectionCard", "el", fixture))} saved={saved} />;
+  it.each(PREVIEW_CASES.filter((item) => !item.saved))("$label has the preview's markup", ({ label, fixture }) => {
+    const element = <CollectionCard {...collectionCardProps(fixtureArgs("collectionCard", "el", fixture))} />;
     const cell = previewCell(previewCells("CollectionCard"), label);
     expectComponentParity(cell.html, renderReact(element, { locale: "el" }), previewWording("el"));
   });

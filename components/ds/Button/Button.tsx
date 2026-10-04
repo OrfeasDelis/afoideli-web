@@ -2,12 +2,12 @@
 // action in its weights and sizes, as a <button> or, given an href, a link through next/link. The system has no
 // template for it: the markup follows the preview and the templates that write buttons (assist, downloads, showroom
 // card, enquiry form, swatch group, range explorer). One primary per view; labels start with a verb and arrive in the
-// page's language.
+// page's language. A client component gives a <button> its behaviour through `behaviour` (step 1.9).
 import Link from "next/link";
 import type { ReactElement, ReactNode } from "react";
 import { ariaFlag, cx } from "@/components/ds/html";
 import { Icon, type IconName } from "@/components/ds/Icon";
-import type { PreviewState } from "@/components/ds/types";
+import type { ButtonBehaviour, PreviewState } from "@/components/ds/types";
 
 /** What every button writes, whether it is a <button> or a link (EnquiryAction takes these too). */
 export interface ButtonBaseProps {
@@ -41,6 +41,10 @@ export interface ButtonAsButtonProps extends ButtonBaseProps {
   readonly pressed?: boolean;
   /** Whether what the button discloses is shown (aria-expanded). */
   readonly expanded?: boolean;
+  /** Hidden while it has nothing to do, as the empty state hides «Καθαρισμός φίλτρων» with nothing ticked. */
+  readonly hidden?: boolean;
+  /** What a client component's hook gives the button (step 1.9): spread last, so the hook's state wins. */
+  readonly behaviour?: ButtonBehaviour;
 }
 
 export interface ButtonAsLinkProps extends ButtonBaseProps {
@@ -73,15 +77,17 @@ export function Button(props: ButtonProps): ReactElement {
       </Link>
     );
   }
-  const { type = "button", disabled, busy, pressed, expanded } = props;
+  const { type = "button", disabled, busy, pressed, expanded, hidden, behaviour } = props;
   return (
     <button
       type={type}
       className={classes}
       disabled={disabled}
+      hidden={hidden}
       aria-busy={busy ? "true" : undefined}
       aria-pressed={ariaFlag(pressed)}
       aria-expanded={ariaFlag(expanded)}
+      {...behaviour}
     >
       {busy !== undefined && <span className="ad-spinner" aria-hidden="true" />}
       {label}

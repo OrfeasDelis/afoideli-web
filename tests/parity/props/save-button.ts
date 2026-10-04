@@ -1,9 +1,11 @@
 // tpl.saveButton's arguments as SaveButton's props (step 1.7), and the system's markup of the saved state. The
 // template takes the item to save (components/index.d.ts, SavedItem) and the language; the button shows only the item's
-// name, in its label. The rest of the item travels in data-ad-save, a behaviour hook that the saved list of step 1.9
-// reads. The language is the page's: the test renders React in it.
+// name, in its label. The rest of the item travels in data-ad-save, a behaviour hook that the saved list reads: step
+// 1.9's SaveToggle takes that item, plus the item's page (savedItemOf). The language is the page's: the test renders
+// React in it.
 import { JSDOM } from "jsdom";
 import * as z from "zod";
+import type { SavedItem as SiteSavedItem } from "@/components/ds/behaviour";
 import type { SaveButtonProps } from "@/components/ds/SaveButton";
 import { afoiDeli } from "../component-parity.ts";
 import { Lang } from "./schemas.ts";
@@ -18,6 +20,41 @@ export function saveButtonProps(args: readonly unknown[]): SaveButtonProps {
 
 /** What syncSave reads of a button's data-ad-save: the item's id. */
 const SavedItem = z.object({ id: z.string() });
+
+/** The system's SavedItem as its templates write it into data-ad-save; an empty image or selection means none. */
+const SystemSavedItem = z.object({
+  id: z.string().min(1),
+  kind: z.enum(["collection", "selection", "model", "programme"]).optional(),
+  name: z.string().min(1),
+  brand: z.string(),
+  image: z.string().optional(),
+  sel: z.string().optional(),
+});
+
+/** The page a test gives an item: a path on this site, as the saved list requires (SITE_PLAN.md 3.9). */
+export function itemPage(id: string): string {
+  return `/collections/${encodeURIComponent(id)}`;
+}
+
+/**
+ * The item the first save button of the markup saves, as SaveToggle takes it: the system's SavedItem from its
+ * data-ad-save hook, with the template's default kind (a card without one saves a collection), an empty image or
+ * selection left out, as a view gives none, and the item's page added (itemPage), which the system does not keep.
+ */
+export function savedItemOf(html: string): SiteSavedItem {
+  const button = JSDOM.fragment(html).querySelector("[data-ad-save]");
+  if (!button) throw new Error(`No save button in: ${html.slice(0, 120)}`);
+  const item = SystemSavedItem.parse(JSON.parse(button.getAttribute("data-ad-save") ?? "null"));
+  return {
+    id: item.id,
+    kind: item.kind ?? "collection",
+    name: item.name,
+    brand: item.brand,
+    href: itemPage(item.id),
+    ...(item.image ? { image: item.image } : {}),
+    ...(item.sel ? { sel: item.sel } : {}),
+  };
+}
 
 /** The part of the system's saved list, AfoiDeli.store, that the saved state needs. */
 interface SystemStore {

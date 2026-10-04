@@ -132,7 +132,7 @@
       "noResults": "No results for «{query}».",
       "noResultsHelp": "Check the spelling or search by brand or category. Or <link>ask an adviser</link>.",
       "statusNone": "No results",
-      "statusCount": "{count} results",
+      "statusCount": "{count, plural, one {# result} other {# results}}",
       "groupCollections": "Collections",
       "groupModels": "Models and decors",
       "groupKitchens": "Kitchens",

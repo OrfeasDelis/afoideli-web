@@ -1,6 +1,7 @@
 // View types the ported components share (SITE_PLAN.md 2.11, step 1.7). A component takes resolved view data: every
 // string already in the page's language, every href final, every number formatted. It never sees a stored record, a
 // Localized value, a file path or a language branch.
+import type { MouseEvent, Ref } from "react";
 
 /**
  * An image as a view gives it, or null when the image is missing: the frame then shows the system's dot grid and its
@@ -36,3 +37,18 @@ export interface LinkView {
  * preview route of step 1.10 sets them to reproduce the system's previews; a page never does.
  */
 export type PreviewState = "is-hover" | "is-focus";
+
+/**
+ * The behaviour a client component attaches to a ported view's <button> (step 1.9): what a hook of
+ * components/ds/behaviour returns for that button (its ref, its click handler, the aria-* state it manages), spread
+ * after the view's own attributes, so the hook's state wins. Never a class, a style or a data-* attribute: state is
+ * carried by hidden, aria-* and data-count only. Button (as a button), IconButton and SaveButton take it.
+ */
+export interface ButtonBehaviour {
+  readonly ref?: Ref<HTMLButtonElement>;
+  readonly onClick?: (event: MouseEvent<HTMLButtonElement>) => void;
+  readonly "aria-expanded"?: "true" | "false";
+  readonly "aria-controls"?: string;
+  /** An action that cannot run yet but keeps focus, as the enquiry form's submit while the demonstration waits. */
+  readonly "aria-disabled"?: "true";
+}

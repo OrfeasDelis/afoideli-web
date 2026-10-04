@@ -6,8 +6,7 @@
 // font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { Logo, LOGO_DISPLAY_SIZE, LOGO_MIN_WIDTH, LogoZone, type LogoGround } from "@/components/ds/Logo";
-import { lockupFor } from "@/components/ds/Logo/lockups";
+import { lockupFor, Logo, LOGO_DISPLAY_SIZE, LOGO_MIN_WIDTH, LogoZone, type LogoGround } from "@/components/ds/Logo";
 import {
   expectComponentParity,
   LANGS,

@@ -1,9 +1,10 @@
 // The system's icon button (Button README and preview; bundle.css .ad-iconbtn): 44 × 44 (size-touch), an icon and no
-// visible label, so it always carries an aria-label. It may show a count on its icon, as the saved-list button does.
+// visible label, so it always carries an aria-label. It may show a count on its icon, as the saved-list button does. A
+// client component gives it its behaviour through `behaviour` (step 1.9): a drawer's opener or close button.
 import type { ReactElement } from "react";
 import { ariaFlag, cx } from "@/components/ds/html";
 import { Icon, type IconName } from "@/components/ds/Icon";
-import type { PreviewState } from "@/components/ds/types";
+import type { ButtonBehaviour, PreviewState } from "@/components/ds/types";
 
 export interface IconButtonProps {
   readonly icon: IconName;
@@ -18,6 +19,8 @@ export interface IconButtonProps {
   readonly disabled?: boolean;
   /** Whether what the button discloses is shown (aria-expanded), as on the menu button. */
   readonly expanded?: boolean;
+  /** What a client component's hook gives the button (step 1.9): spread last, so the hook's state wins. */
+  readonly behaviour?: ButtonBehaviour;
 }
 
 export function IconButton({
@@ -29,6 +32,7 @@ export function IconButton({
   type = "button",
   disabled,
   expanded,
+  behaviour,
 }: IconButtonProps): ReactElement {
   return (
     <button
@@ -37,6 +41,7 @@ export function IconButton({
       aria-label={label}
       disabled={disabled}
       aria-expanded={ariaFlag(expanded)}
+      {...behaviour}
     >
       <Icon name={icon} />
       {count !== undefined && (

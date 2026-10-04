@@ -188,3 +188,25 @@ describe.each(LANGS)("the Button family in %s", (lang) => {
     });
   });
 });
+
+describe("a <button>'s state, which a client component gives it (step 1.9)", () => {
+  const { ds, tpl } = MESSAGES.el;
+  const button = (element: ReactElement): HTMLButtonElement | null =>
+    JSDOM.fragment(renderReact(element, { locale: "el" })).querySelector("button");
+
+  it("is hidden while the view hides it, as the empty state hides «Καθαρισμός φίλτρων» with nothing ticked", () => {
+    expect(button(<Button variant="secondary" hidden>{ds.clearAll}</Button>)?.hasAttribute("hidden")).toBe(true);
+    expect(button(<Button variant="secondary" hidden={false}>{ds.clearAll}</Button>)?.hasAttribute("hidden")).toBe(false);
+  });
+
+  it("takes aria-disabled from its behaviour, as the enquiry form's submit while the demonstration waits", () => {
+    const submit = button(
+      <Button type="submit" variant="primary" size="lg" busy behaviour={{ "aria-disabled": "true" }}>
+        <span>{tpl.enquiryForm.sending}</span>
+      </Button>,
+    );
+    expect(submit?.getAttribute("aria-disabled")).toBe("true");
+    expect(submit?.getAttribute("aria-busy")).toBe("true");
+    expect(submit?.hasAttribute("disabled")).toBe(false);
+  });
+});

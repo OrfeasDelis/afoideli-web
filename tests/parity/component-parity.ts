@@ -9,7 +9,9 @@
 //   language, a preview's, which is Greek only, through the register; the Greek label of an image that tpl.editorial
 //   and tpl.composition leave unlabelled reads in the page's language (unlabelledMediaWording).
 // Where SITE_PLAN.md documents a difference from the system's markup, the test changes the system's markup in exactly
-// that way first (site-markup.ts): the spacing M-11 moves to site classes, and enquiry actions written as links.
+// that way first, with a named helper of site-markup.ts. Behaviour is compared after the same action on both sides: the
+// system's markup is mounted with its own behaviour in a page of its own (system-page.ts; system-save.ts for the save
+// toggle and its toast).
 import type { ReactElement } from "react";
 import { isBehaviourHook } from "./attributes.ts";
 import { renderReact, renderTemplate, type Lang, type TemplateName } from "./harness.ts";
@@ -52,10 +54,13 @@ export {
   afoiDeli,
   demo,
   LANGS,
+  loadAfoiDeli,
   MESSAGES,
   renderReact,
   renderReactPage,
   renderTemplate,
+  TestIntlProvider,
+  type AfoiDeliApi,
   type Lang,
   type ReactPage,
   type TemplateName,
@@ -68,9 +73,38 @@ export {
   declarations,
   PAGE_NAV_SPACING,
   SECTION_HEAD_SPACING,
+  SITE_LOGO_STYLE,
+  siteSearchMarkup,
+  SYSTEM_LOGO_STYLE,
+  withCountFocusTarget,
   withEnquiryLinks,
+  withLogoAtMinimumWidth,
+  withoutHint,
   withoutPageSpacing,
+  withoutPlaceholder,
+  withoutProductsAccordion,
+  withoutUnconfirmedEmptyBody,
+  withPlainProductsLink,
+  withRestAsContents,
+  withSingularCount,
+  withSizedThumbnails,
+  withTabStopOnFirstAvailable,
+  withTickedBoxes,
+  withToastRegion,
+  withUnreadCount,
+  withWaitMarkedAria,
+  type Declaration,
   type PageSpacing,
 } from "./site-markup.ts";
+export {
+  mountSystemPage,
+  systemAfter,
+  type BundleWindow,
+  type SystemMarkup,
+  type SystemPage,
+  type SystemPrepare,
+  type SystemRender,
+} from "./system-page.ts";
+export { systemSaveClick, type SystemSaveClick, type SystemSavedItem } from "./system-save.ts";
 export { tokenValue } from "./tokens.ts";
 export { previewWording, reword, templateWording, unlabelledMediaWording, type Wording } from "./wording.ts";

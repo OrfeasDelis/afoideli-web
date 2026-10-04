@@ -1,0 +1,52 @@
+// Step 1.9: the saved-list drawer's first markup, as the server renders it and hydration finds it, against
+// tpl.shortlistDrawer as AfoiDeli.init leaves it with nothing saved, in both languages: open in its preview form and
+// closed. The server never knows the saved list, which is read after the page loads, so the first list is the empty
+// state and the title's count is 0. The site's difference is named where it is made: «Αίτημα για τις επιλογές» is a
+// link to the Contact page's form where the system writes a button for its behaviour (withEnquiryLinks; SITE_PLAN.md
+// 3.9). The list once items are saved, removing them and the drawer's keyboard are compared in
+// tests/behaviour/shortlist.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { SHORTLIST_THUMBNAIL_SIZE, Shortlist } from "@/components/ds/Shortlist";
+import { BUNDLE_CSS } from "../attributes.ts";
+import {
+  expectComponentParity,
+  LANGS,
+  MESSAGES,
+  renderReact,
+  TEMPLATE_FIXTURES,
+  templateWording,
+  withEnquiryLinks,
+} from "../component-parity.ts";
+import { ENQUIRY_HREF, shortlistProps, systemShortlist } from "../props/shortlist.ts";
+
+/** The system's button that sends the saved list to the enquiry form. */
+const SEND_LIST = '[data-ad-enquire="list"]';
+
+/** The declarations bundle.css gives a saved item's image, as one rule's text. */
+function thumbnailRule(): string {
+  const rule = readFileSync(BUNDLE_CSS, "utf8")
+    .split("\n")
+    .find((line) => line.startsWith(".ad-shortlist__item img"));
+  if (rule === undefined) throw new Error("bundle.css has no rule for a saved item's image");
+  return rule;
+}
+
+describe.each(LANGS)("Shortlist in %s", (lang) => {
+  const { ds } = MESSAGES[lang];
+
+  it.each(TEMPLATE_FIXTURES.shortlistDrawer(lang))("has the system's drawer first, with nothing saved: $label", ({ args }) => {
+    const system = withEnquiryLinks(systemShortlist(args), SEND_LIST, ENQUIRY_HREF);
+    const html = renderReact(<Shortlist {...shortlistProps(args)} />, { locale: lang });
+    expectComponentParity(system, html, templateWording(lang));
+    expect(html).toContain(ds.listEmpty);
+  });
+});
+
+describe("a saved item's thumbnail", () => {
+  it("is requested at the size bundle.css draws it", () => {
+    const rule = thumbnailRule();
+    expect(rule).toContain(`width: ${SHORTLIST_THUMBNAIL_SIZE}px;`);
+    expect(rule).toContain(`height: ${SHORTLIST_THUMBNAIL_SIZE}px;`);
+  });
+});

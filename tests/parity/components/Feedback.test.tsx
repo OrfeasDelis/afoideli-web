@@ -1,20 +1,24 @@
 // Step 1.7: the static part of Feedback against the markup the Feedback preview writes: the error summary, a
 // confirmation, the demo status, the unknown-availability notice and an inline field error. The preview's sixth
-// state, the toast, is a live region that step 1.9 wires. The preview is written in Greek; in English it reads through
-// the register (wording.ts), and the strings a page passes come from messages, as on the site. No colour or font
-// literal appears here: npm run verify scans this file too.
+// state, the toast, is ported with its behaviour in step 1.9 and compared in Toast.test.tsx. The preview is written in
+// Greek; in English it reads through the register (wording.ts), and the strings a page passes come from messages, as
+// on the site. No colour or font literal appears here: npm run verify scans this file too.
+import { JSDOM } from "jsdom";
 import type { ReactElement } from "react";
 import { describe, expect, it } from "vitest";
 import { AvailabilityNotice, ErrorSummary, FieldError, Notice } from "@/components/ds/Feedback";
 import {
   expectComponentParity,
+  fixtureArgs,
   LANGS,
   MESSAGES,
   previewCell,
   previewCells,
   previewWording,
   renderReact,
+  renderTemplate,
   systemWord,
+  templateWording,
   type Lang,
 } from "../component-parity.ts";
 
@@ -25,8 +29,8 @@ const PREVIEW_COPY = {
   demo: "Σε κανονική λειτουργία θα λαμβάνατε επιβεβαίωση στο email σας.",
 } as const;
 
-/** The toast: a live region, ported with its behaviour in step 1.9. */
-const LATER = ["Toast · added to list (polite live region, 2.6s)"];
+/** The toast: a live region, ported with its behaviour in step 1.9; Toast.test.tsx compares this cell. */
+const TOAST_CELL = ["Toast · added to list (polite live region, 2.6s)"];
 
 interface Case {
   readonly label: string;
@@ -63,8 +67,8 @@ function cases(lang: Lang): readonly Case[] {
 }
 
 describe("the Feedback preview", () => {
-  it("is covered state by state, the toast of step 1.9 apart", () => {
-    expect(previewCells("Feedback").map((cell) => cell.label)).toEqual([...cases("el").map((item) => item.label), ...LATER]);
+  it("is covered state by state, the toast in Toast.test.tsx", () => {
+    expect(previewCells("Feedback").map((cell) => cell.label)).toEqual([...cases("el").map((item) => item.label), ...TOAST_CELL]);
   });
 });
 
@@ -77,5 +81,42 @@ describe.each(LANGS)("Feedback in %s", (lang) => {
     const notice = renderReact(<AvailabilityNotice />, { locale: lang });
     expect(notice).toContain(MESSAGES[lang].ds.availability);
     expect(notice).not.toContain(systemWord(lang, "availability"));
+  });
+});
+
+/** The parts of tpl.enquiryForm's first markup that the selector finds. */
+function formParts(lang: Lang, selector: string): readonly Element[] {
+  const form = renderTemplate("enquiryForm", ...fixtureArgs("enquiryForm", lang, "information, nothing attached, the default title"));
+  return [...JSDOM.fragment(form).querySelectorAll(selector)];
+}
+
+describe.each(LANGS)("Feedback in the enquiry form's first state, in %s (step 1.9)", (lang) => {
+  const form = MESSAGES[lang].tpl.enquiryForm;
+
+  it("is the error summary, hidden and focusable from script, before a failed submit lists its problems", () => {
+    const [summary] = formParts(lang, ".ad-notice--error");
+    const react = renderReact(<ErrorSummary errors={[]} hidden tabIndex={-1} />, { locale: lang });
+    expectComponentParity(summary?.outerHTML ?? "", react, templateWording(lang));
+  });
+
+  it("is the demo result, a hidden status region, before a valid submit has waited", () => {
+    const [result] = formParts(lang, ".ad-notice--success");
+    const react = renderReact(
+      <Notice tone="success" title={form.demoResult} role="status" hidden>
+        <p />
+      </Notice>,
+      { locale: lang },
+    );
+    expectComponentParity(result?.outerHTML ?? "", react, templateWording(lang));
+  });
+
+  it("is each field's error line, hidden and empty until the field is checked", () => {
+    // Name, email, phone, project area, message and the consent box: tpl.enquiryForm writes a line under each.
+    const errors = formParts(lang, ".ad-field__error");
+    expect(errors.length).toBe(6);
+    for (const error of errors) {
+      const react = renderReact(<FieldError id={error.id} message="" hidden />, { locale: lang });
+      expectComponentParity(error.outerHTML, react, templateWording(lang));
+    }
   });
 });

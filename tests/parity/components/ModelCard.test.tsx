@@ -2,9 +2,11 @@
 // bathroom model in context, models with a finish note, a decor inside its collection, a drawing contained on stone,
 // hover, an availability status line, a missing image with a long Greek name), then a model with a programme and a
 // collection, an isolated product without alt text, the site's availability sentence as the status line, facts with a
-// status, and characters the template escapes; each again once saved. Then the preview's own cells, which are Greek
-// only: in English its composed save label cannot be read through the register, and the fixtures above make the same
-// calls in both languages. No colour or font literal appears here: npm run verify scans this file too.
+// status, and characters the template escapes. Then the preview's own cells, which are Greek only: in English its
+// composed save label cannot be read through the register, and the fixtures above make the same calls in both
+// languages. This is the card's first markup, as the server renders it: since step 1.9 its save toggle reads the saved
+// list after the page loads, so the saved card is compared after a click in tests/behaviour/card-save.test.tsx. No
+// colour or font literal appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
 import * as z from "zod";
 import { ModelCard } from "@/components/ds/ModelCard";
@@ -20,14 +22,11 @@ import {
   previewCells,
   previewWording,
   renderReact,
-  renderTemplate,
   TEMPLATE_FIXTURES,
-  templateWording,
   type Lang,
   type TemplateCall,
 } from "../component-parity.ts";
 import { modelCardProps } from "../props/model-card.ts";
-import { systemSaved } from "../props/save-button.ts";
 
 function model(id: string): (typeof demo.models)[number] {
   return byId(demo.models, id, "model");
@@ -106,13 +105,6 @@ describe.each(LANGS)("ModelCard in %s", (lang) => {
 
   it.each(calls)("has tpl.modelCard's markup: $label", ({ args }) => {
     expectTemplateParity("modelCard", args, <ModelCard {...modelCardProps(args)} />, lang);
-  });
-
-  it.each(calls)("has the system's markup once the model is saved: $label", ({ args }) => {
-    const system = systemSaved(renderTemplate("modelCard", ...args));
-    expect(system).toContain('aria-pressed="true"');
-    const react = renderReact(<ModelCard {...modelCardProps(args)} saved />, { locale: lang });
-    expectComponentParity(system, react, templateWording(lang));
   });
 });
 

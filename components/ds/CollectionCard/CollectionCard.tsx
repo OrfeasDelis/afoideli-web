@@ -2,17 +2,20 @@
 // collection in a listing. A 4:5 image covers its frame, with the save toggle over its corner. Below it come the
 // manufacturer, the collection's name, one specific line, two or three facts and the colour strip. The name is the
 // card's one link, and bundle.css stretches it over the card. Colours and sizes stay grouped in the card: never one card
-// per colour or size. The toggle is server markup until step 1.9 wires it to the saved list.
+// per colour or size. The card is a server component; its save toggle is the client SaveToggle (step 1.9), which saves
+// the collection with its page and image and renders unsaved until the saved list is read after the page loads.
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { Facts } from "@/components/ds/Facts";
 import { cx } from "@/components/ds/html";
 import { Media } from "@/components/ds/Media";
-import { SaveButton } from "@/components/ds/SaveButton";
+import { cardItem, SaveToggle } from "@/components/ds/SaveButton";
 import { SwatchStrip, type SwatchStripColour } from "@/components/ds/SwatchStrip";
 import type { ImageView, PreviewState } from "@/components/ds/types";
 
 export interface CollectionCardProps {
+  /** The collection's id: the saved list's key (SITE_PLAN.md 1.3, Ids). */
+  readonly id: string;
   /** The manufacturer's name, as it writes it. */
   readonly brand: string;
   /** The collection's name, exactly as the manufacturer writes it: the card's one link, and the save label's item. */
@@ -29,12 +32,11 @@ export interface CollectionCardProps {
   readonly image: ImageView;
   /** Loads the image at once: the cards in the first view. */
   readonly eager?: boolean;
-  /** Whether the saved list holds the collection. */
-  readonly saved?: boolean;
   readonly state?: PreviewState;
 }
 
 export function CollectionCard({
+  id,
   brand,
   name,
   href,
@@ -43,14 +45,13 @@ export function CollectionCard({
   colours,
   image,
   eager,
-  saved,
   state,
 }: CollectionCardProps): ReactElement {
   return (
     <article className={cx("ad-card", "ad-card--collection", state)}>
       <div className="ad-card__media">
         <Media image={image} ratio="4x5" eager={eager} />
-        <SaveButton name={name} saved={saved} />
+        <SaveToggle item={cardItem("collection", { id, name, brand, href, image })} />
       </div>
       <div className="ad-card__body">
         <p className="ad-card__brand">{brand}</p>

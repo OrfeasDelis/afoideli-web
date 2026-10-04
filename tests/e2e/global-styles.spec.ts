@@ -9,6 +9,7 @@ import { fileURLToPath } from "node:url";
 import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 import { FONT_VARIABLE } from "../../scripts/build-tokens.ts";
+import { openHydrated, ROUTE_ANNOUNCER } from "./hydration.ts";
 
 /** Prints the overlay markup. It runs as a separate Node process: jsdom cannot load in a Playwright worker (see there). */
 const OVERLAY_FIXTURE = fileURLToPath(new URL("../fixtures/overlay-fixture.ts", import.meta.url));
@@ -18,12 +19,9 @@ const PAGES = [
   { lang: "en", path: "/en" },
 ] as const;
 
-/**
- * Next.js places its own elements in <body> beside the layout's .ad-page: scripts and an empty <div hidden> (its
- * metadata boundary), neither displayed, and this route announcer, a visually hidden live region that it mounts
- * once hydration has committed. Nothing else may be displayed outside .ad-page.
- */
-const ROUTE_ANNOUNCER = "next-route-announcer";
+// Next.js places its own elements in <body> beside the layout's .ad-page: scripts and an empty <div hidden> (its
+// metadata boundary), neither displayed, and its route announcer (ROUTE_ANNOUNCER, hydration.ts). Nothing else may be
+// displayed outside .ad-page.
 
 // The system's two container breakpoints; tokens.json names them --layout-bp-md and --layout-bp-lg.
 const MD = 600;
@@ -79,16 +77,6 @@ function covers(unicodeRange: string, text: string): boolean {
 /** The system's open mobile navigation and saved list, and its toast as shown, rendered by bundle.js in jsdom. */
 function overlayFixture(): string {
   return execFileSync(process.execPath, [OVERLAY_FIXTURE], { encoding: "utf8" });
-}
-
-/**
- * Opens a page and waits until React has hydrated it. Hydration deletes the nodes React did not render from the
- * elements it hydrates, so a fixture injected earlier can vanish. Next.js mounts its route announcer in an effect,
- * which runs only once hydration has committed.
- */
-async function openHydrated(page: Page, path: string): Promise<void> {
-  await page.goto(path);
-  await page.locator(ROUTE_ANNOUNCER).waitFor({ state: "attached" });
 }
 
 async function measureOverlays(page: Page): Promise<OverlayLayout> {

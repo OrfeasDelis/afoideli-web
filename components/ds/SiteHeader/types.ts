@@ -1,0 +1,39 @@
+// The header's view types (SITE_PLAN.md 1.2 and 2.11): the sections of the main navigation as Site.navigation.header
+// gives them, every label in the page's language and every href final, and the system's products panel, which the site
+// does not render but the port keeps (SiteHeader README, Anatomy 4).
+import type { LinkView } from "@/components/ds/types";
+
+/** A section of the main navigation that links to its page. */
+export interface HeaderLink {
+  /** The section's key, which SiteHeader's `current` names (Site.navigation.header[].id). */
+  readonly id: string;
+  readonly label: string;
+  readonly href: string;
+}
+
+/** A category of the products panel: its title, which links to its page, and its sub-categories. */
+export interface ProductsPanelGroup {
+  readonly title: LinkView;
+  readonly links: readonly LinkView[];
+}
+
+/** The products panel (tpl.megaMenu): columns of category groups, then the arrow links under them. */
+export interface ProductsPanelView {
+  readonly columns: readonly (readonly ProductsPanelGroup[])[];
+  /** «Όλα τα προϊόντα» and «Όλα τα brands» in the system. */
+  readonly links: readonly LinkView[];
+}
+
+/** The system's «Προϊόντα»: a section that opens the products panel instead of linking. The site has none (1.2). */
+export interface HeaderPanelSection {
+  /** The section's key, which `current` names; also the panel's key in its popover group: letters, digits and hyphens. */
+  readonly id: string;
+  readonly label: string;
+  readonly panel: ProductsPanelView;
+}
+
+export type HeaderSection = HeaderLink | HeaderPanelSection;
+
+export function isPanelSection(section: HeaderSection): section is HeaderPanelSection {
+  return "panel" in section;
+}

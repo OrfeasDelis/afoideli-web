@@ -5,7 +5,7 @@
 // adds for an image that loads eagerly, into <head>. Rendered alone, that <link> would land in front of the
 // component's markup, where no page has it.
 import { IntlErrorCode, NextIntlClientProvider, type IntlError } from "next-intl";
-import type { ReactElement } from "react";
+import type { ReactElement, ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import elMessages from "../../messages/el.json";
 import enMessages from "../../messages/en.json";
@@ -31,6 +31,24 @@ function failOnIntlError(error: IntlError): void {
   throw error;
 }
 
+export interface TestIntlProviderProps {
+  readonly locale: Lang;
+  readonly children?: ReactNode;
+}
+
+/**
+ * next-intl's provider as the site's layout gives it to the components (app/[locale]/layout.tsx): the language and
+ * messages/<locale>.json. A missing or malformed message throws instead of rendering its key. The behaviour tests of
+ * step 1.9 render client components inside it too (tests/behaviour/render-client.tsx).
+ */
+export function TestIntlProvider({ locale, children }: TestIntlProviderProps): ReactElement {
+  return (
+    <NextIntlClientProvider locale={locale} messages={MESSAGES[locale]} onError={failOnIntlError}>
+      {children}
+    </NextIntlClientProvider>
+  );
+}
+
 /**
  * Renders a React element as the body of a page, to static markup inside NextIntlClientProvider, with the language and
  * the messages/<locale>.json the site uses, so that ported components read their strings with useTranslations as they
@@ -40,9 +58,7 @@ export function renderReactPage(element: ReactElement, { locale }: { readonly lo
   const html = renderToStaticMarkup(
     <html lang={locale}>
       <body>
-        <NextIntlClientProvider locale={locale} messages={MESSAGES[locale]} onError={failOnIntlError}>
-          {element}
-        </NextIntlClientProvider>
+        <TestIntlProvider locale={locale}>{element}</TestIntlProvider>
       </body>
     </html>,
   );

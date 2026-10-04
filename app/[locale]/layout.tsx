@@ -1,8 +1,9 @@
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
-import { hasLocale } from "next-intl";
+import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { manrope } from "@/app/fonts";
+import { Toast } from "@/components/ds/Toast";
 import { routing } from "@/i18n/routing";
 // The three global stylesheets, imported once and in this order (SITE_PLAN.md 4.1): the tokens generated from
 // tokens.json, the design system's bundle.css unchanged, then the site's own rules.
@@ -28,10 +29,18 @@ export default async function LocaleLayout({
   // The font variable belongs on <html>: --font-sans is declared on :root and reads it there (step 1.4).
   // div.ad-page is the only child of <body> and everything renders inside it: bundle.css removes the body margin
   // only around it and makes it the `page` container that every component's container rules query.
+  // NextIntlClientProvider renders no element; it gives client components the page's language and messages (step 1.9).
+  // The page's one toast closes .ad-page, as the system's pages end with tpl.toast; any client component raises it with
+  // showToast (components/ds/behaviour).
   return (
     <html lang={locale} className={manrope.variable}>
       <body>
-        <div className="ad-page">{children}</div>
+        <NextIntlClientProvider>
+          <div className="ad-page">
+            {children}
+            <Toast />
+          </div>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

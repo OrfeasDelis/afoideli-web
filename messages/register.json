@@ -767,10 +767,14 @@
     "class": "interface",
     "where": "searchPanel behaviour: the announcement of the result count",
     "action": "messages",
-    "note": "The system has no singular, so one result reads «1 αποτελέσματα»: for step 1.9.",
+    "note": "The system has no singular, so one result reads «1 αποτελέσματα» / \"1 results\". Messages hold an ICU plural in its place (step 1.9): one result reads «1 αποτέλεσμα» / \"1 result\", any other number as the system writes it.",
     "text": {
       "el": "{count} αποτελέσματα",
       "en": "{count} results"
+    },
+    "replacement": {
+      "el": "{count, plural, one {# αποτέλεσμα} other {# αποτελέσματα}}",
+      "en": "{count, plural, one {# result} other {# results}}"
     }
   },
   "template:searchPanel:groupCollections": {

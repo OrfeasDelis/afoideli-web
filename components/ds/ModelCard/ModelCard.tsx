@@ -3,17 +3,20 @@
 // contained on stone and never cropped; a context photograph covers the frame. Below it come the brand and what the
 // model belongs to («Kronos · Kover Bathroom»), the model's name as the card's one link, its function line, the
 // distinguishing facts and, when the source does not give availability, a neutral status line with the info icon. The
-// toggle is server markup until step 1.9 wires it to the saved list.
+// card is a server component; its save toggle is the client SaveToggle (step 1.9), which saves the model with its page
+// and image and renders unsaved until the saved list is read after the page loads.
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { Facts } from "@/components/ds/Facts";
 import { cx } from "@/components/ds/html";
 import { Icon } from "@/components/ds/Icon";
 import { Media } from "@/components/ds/Media";
-import { SaveButton } from "@/components/ds/SaveButton";
+import { cardItem, SaveToggle } from "@/components/ds/SaveButton";
 import type { ImageMode, ImageView, PreviewState } from "@/components/ds/types";
 
 export interface ModelCardProps {
+  /** The model's id: the saved list's key (SITE_PLAN.md 1.3, Ids). */
+  readonly id: string;
   /** The manufacturer's name, as it writes it. */
   readonly brand: string;
   /** What the model belongs to, by name: its collection, or the system's programme. It follows the brand. */
@@ -31,8 +34,6 @@ export interface ModelCardProps {
   /** The square card image, or null when it is missing. Without alt text, the model's name names it. */
   readonly image: ImageView;
   readonly imageMode: ImageMode;
-  /** Whether the saved list holds the model. */
-  readonly saved?: boolean;
   readonly state?: PreviewState;
 }
 
@@ -42,6 +43,7 @@ function namedImage(image: ImageView, name: string): ImageView {
 }
 
 export function ModelCard({
+  id,
   brand,
   collection,
   name,
@@ -51,14 +53,13 @@ export function ModelCard({
   status,
   image,
   imageMode,
-  saved,
   state,
 }: ModelCardProps): ReactElement {
   return (
     <article className={cx("ad-card", "ad-card--model", state)}>
       <div className="ad-card__media">
         <Media image={namedImage(image, name)} ratio="1x1" contain={imageMode === "isolated"} />
-        <SaveButton name={name} saved={saved} />
+        <SaveToggle item={cardItem("model", { id, name, brand, href, image })} />
       </div>
       <div className="ad-card__body">
         <p className="ad-card__brand">{collection ? `${brand} · ${collection}` : brand}</p>

@@ -1,13 +1,18 @@
-// Step 1.7: SaveButton against tpl.saveButton, in both languages: the label naming the item, not saved and saved. The
-// saved state is the system's own markup: the template's output after AfoiDeli.init syncs it with a saved list that
-// holds the item, as the CollectionCard preview shows a saved card. Toggling it is step 1.9's. No colour or font
-// literal appears here: npm run verify scans this file too.
+// Step 1.7: SaveButton, the view of the save toggle, against tpl.saveButton, in both languages: the label naming the
+// item, not saved and saved. The saved state is the system's own markup: the template's output after AfoiDeli.init
+// syncs it with a saved list that holds the item, as the CollectionCard preview shows a saved card. Step 1.9 adds the
+// Shortlist preview's three toggles; SaveToggle (SaveToggle.test.tsx, tests/behaviour/save-toggle.test.tsx) renders
+// this view and toggles it. No colour or font literal appears here: npm run verify scans this file too.
+import { JSDOM } from "jsdom";
+import type { ReactElement } from "react";
 import { describe, expect, it } from "vitest";
 import { SaveButton } from "@/components/ds/SaveButton";
 import {
   expectComponentParity,
   expectTemplateParity,
   LANGS,
+  previewCell,
+  previewCells,
   renderReact,
   renderTemplate,
   TEMPLATE_FIXTURES,
@@ -42,5 +47,29 @@ describe.each(LANGS)("SaveButton in %s", (lang) => {
     expect(system).toContain('aria-pressed="true"');
     const react = renderReact(<SaveButton {...saveButtonProps(args)} saved />, { locale: lang });
     expectComponentParity(system, react, templateWording(lang));
+  });
+});
+
+interface PreviewCase {
+  readonly label: string;
+  readonly element: ReactElement;
+}
+
+/** The Shortlist preview's toggles: Pierre Vive, Dave Cabinet Highline (which the preview saves after init) and Kore. */
+const SHORTLIST_CELLS: readonly PreviewCase[] = [
+  { label: "Not saved", element: <SaveButton name="Pierre Vive" /> },
+  { label: "Saved", element: <SaveButton name="Dave Cabinet Highline" saved /> },
+  { label: "Focus", element: <SaveButton name="Kore" state="is-focus" /> },
+];
+
+describe("the Shortlist preview's save toggles (Greek, as the preview is written)", () => {
+  it("are covered cell by cell", () => {
+    expect(previewCells("Shortlist").map((cell) => cell.label)).toEqual(SHORTLIST_CELLS.map((cell) => cell.label));
+  });
+
+  it.each(SHORTLIST_CELLS)("$label has the preview's toggle", ({ label, element }) => {
+    // The cell holds the toggle in a sized, positioned box that only the preview draws.
+    const toggle = JSDOM.fragment(previewCell(previewCells("Shortlist"), label).html).querySelector(".ad-savebtn");
+    expectComponentParity(toggle?.outerHTML ?? "", renderReact(element, { locale: "el" }));
   });
 });
