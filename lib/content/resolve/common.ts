@@ -1,0 +1,197 @@
+// The resolvers of the shared stored types (SITE_PLAN.md 2.2) into their views: copy into the page's language, numbers
+// formatted by lib/format.ts, links into final hrefs, and a null inside a declared row into "[PLACEHOLDER]".
+import { PLACEHOLDER } from "../constants.ts";
+import { formatFileSize, formatMeasure } from "../../format.ts";
+import { contactPath, pagePath } from "../routes.ts";
+import type {
+  Action,
+  Download,
+  EditorialBlock,
+  FormatLegend,
+  FormatRow,
+  ImageRef,
+  LinkTarget,
+  Localized,
+  MaterialImage,
+  NavItem,
+  Option,
+  SetScope,
+  ShownRow,
+  SpecRow,
+  Surface,
+  TechTable,
+  Text,
+} from "../schemas/index.ts";
+import type {
+  DownloadView,
+  EditorialView,
+  FormatLegendView,
+  FormatRowView,
+  ImageView,
+  LinkView,
+  MaterialView,
+  NavItemView,
+  OptionView,
+  SetScopeView,
+  ShownView,
+  SpecRowView,
+  SurfaceView,
+  TechTableView,
+} from "../views.ts";
+import { hrefOf } from "./context.ts";
+import type { Context } from "./context.ts";
+
+/** What the system's downloads show for a size or languages a source does not give. */
+const NONE = "—";
+/** The system's separator in meta lines: "IT · EN", "Kronos · Washbasin". */
+export const LIST_SEPARATOR = " · ";
+
+export function localized(ctx: Context, value: Localized): string {
+  return value[ctx.locale];
+}
+
+export function optionalLocalized(ctx: Context, value: Localized | undefined): string | undefined {
+  return value === undefined ? undefined : value[ctx.locale];
+}
+
+export function text(ctx: Context, value: Text): string {
+  return typeof value === "string" ? value : value[ctx.locale];
+}
+
+/** A value in a declared row: null is unknown and reads [PLACEHOLDER]; published records hold none (2.8). */
+export function rowValue(ctx: Context, value: Text | null): string {
+  return value === null ? PLACEHOLDER : text(ctx, value);
+}
+
+export function texts(ctx: Context, values: readonly Localized[] | undefined): string[] {
+  return (values ?? []).map((value) => value[ctx.locale]);
+}
+
+function shownView(ctx: Context, row: ShownRow): ShownView {
+  return { role: row.role, product: row.product, size: row.size, href: row.ref ? hrefOf(ctx, row.ref.type, row.ref.id) : undefined };
+}
+
+/** An image with its file, or null: the template shows the system's placeholder in its place. */
+export function imageView(ctx: Context, image: ImageRef): ImageView | null {
+  if (image.src === null || image.width === null || image.height === null) return null;
+  return {
+    src: image.src,
+    width: image.width,
+    height: image.height,
+    alt: image.alt[ctx.locale],
+    caption: optionalLocalized(ctx, image.caption),
+    position: image.position,
+    shown: image.shown?.map((row) => shownView(ctx, row)),
+  };
+}
+
+/** An optional image: undefined when the record does not declare it, so its section does not render. */
+export function optionalImage(ctx: Context, image: ImageRef | undefined): ImageView | null | undefined {
+  return image === undefined ? undefined : imageView(ctx, image);
+}
+
+export function imagePair(ctx: Context, pair: readonly [ImageRef, ImageRef] | undefined): readonly [ImageView | null, ImageView | null] | undefined {
+  return pair === undefined ? undefined : [imageView(ctx, pair[0]), imageView(ctx, pair[1])];
+}
+
+export function targetHref(ctx: Context, target: LinkTarget): string {
+  if ("page" in target) return pagePath(target.page, ctx.locale);
+  if ("external" in target) return target.external;
+  return hrefOf(ctx, target.type, target.id);
+}
+
+/** An authored action. Contact with a request type or showroom carries them as its query (SITE_PLAN.md 1.3). */
+export function actionView(ctx: Context, action: Action): LinkView {
+  const toContact = "page" in action.target && action.target.page === "contact" && (action.enquiry !== undefined || action.showroom !== undefined);
+  return {
+    label: action.label[ctx.locale],
+    href: toContact ? contactPath(ctx.locale, { type: action.enquiry, showroom: action.showroom }) : targetHref(ctx, action.target),
+    external: "external" in action.target,
+  };
+}
+
+export function navItemView(ctx: Context, item: NavItem): NavItemView {
+  return { id: item.id, label: item.label[ctx.locale], href: targetHref(ctx, item.target), external: "external" in item.target };
+}
+
+export function optionView(ctx: Context, option: Option): OptionView {
+  return { id: option.id, name: text(ctx, option.name), swatch: option.swatch, status: option.status, note: optionalLocalized(ctx, option.note) };
+}
+
+export function thicknessList(ctx: Context, values: readonly number[]): string[] {
+  return values.map((value) => formatMeasure(value, "mm", ctx.locale));
+}
+
+export function surfaceView(ctx: Context, surface: Surface): SurfaceView {
+  return { id: surface.id, name: surface.name, desc: optionalLocalized(ctx, surface.desc), thickness: thicknessList(ctx, surface.thickness) };
+}
+
+export function formatRowView(ctx: Context, row: FormatRow): FormatRowView {
+  return {
+    format: row.format,
+    thickness: row.thickness === null ? PLACEHOLDER : formatMeasure(row.thickness, "mm", ctx.locale),
+    codes: Object.fromEntries(Object.entries(row.codes).map(([option, code]) => [option, code ?? PLACEHOLDER])),
+    grip: row.grip,
+    label: row.label,
+    note: optionalLocalized(ctx, row.note),
+  };
+}
+
+export function legendView(ctx: Context, legend: readonly FormatLegend[]): FormatLegendView[] {
+  return legend.map((entry) => ({ badge: entry.badge, meaning: entry.meaning[ctx.locale] }));
+}
+
+export function materialView(material: Readonly<Record<string, Readonly<Record<string, MaterialImage>>>>): Record<string, Record<string, MaterialView>> {
+  return Object.fromEntries(
+    Object.entries(material).map(([colour, bySurface]) => [
+      colour,
+      Object.fromEntries(Object.entries(bySurface).map(([surface, image]) => [surface, { src: image.src, swatch: image.swatch }])),
+    ]),
+  );
+}
+
+export function specRows(ctx: Context, rows: readonly SpecRow[]): SpecRowView[] {
+  return rows.map((row) => ({ label: row.label[ctx.locale], value: rowValue(ctx, row.value) }));
+}
+
+export function techTableView(ctx: Context, table: TechTable | undefined): TechTableView | undefined {
+  if (table === undefined) return undefined;
+  return {
+    columns: [...table.columns],
+    rows: table.rows.map((row) => ({
+      label: row.label[ctx.locale],
+      norm: row.norm ?? PLACEHOLDER,
+      values: row.values.map((value) => rowValue(ctx, value)),
+      span: row.span,
+    })),
+    source: table.source[ctx.locale],
+  };
+}
+
+/** The system's Download shape: the size written for the language, the languages joined, the file as its address. */
+export function downloadView(ctx: Context, download: Download): DownloadView {
+  return {
+    label: text(ctx, download.label),
+    type: download.type,
+    size: download.sizeBytes === null ? NONE : formatFileSize(download.sizeBytes, ctx.locale),
+    lang: download.languages.length ? download.languages.join(LIST_SEPARATOR) : NONE,
+    source: download.source,
+    status: download.status,
+    url: download.file ?? "",
+  };
+}
+
+export function scopeView(ctx: Context, scope: SetScope | undefined): SetScopeView | undefined {
+  if (scope === undefined) return undefined;
+  return { included: texts(ctx, scope.included), separate: texts(ctx, scope.separate), shown: texts(ctx, scope.shown) };
+}
+
+export function editorialView(ctx: Context, block: EditorialBlock): EditorialView {
+  return {
+    eyebrow: optionalLocalized(ctx, block.eyebrow),
+    title: block.title[ctx.locale],
+    body: block.body[ctx.locale],
+    image: imageView(ctx, block.image),
+    link: block.link ? actionView(ctx, block.link) : undefined,
+  };
+}

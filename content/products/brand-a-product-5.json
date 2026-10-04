@@ -1,0 +1,125 @@
+{
+  "id": "brand-a-product-5",
+  "slug": "brand-a-product-5",
+  "status": "placeholder",
+  "sources": [],
+  "name": "[PLACEHOLDER] Brand A Product 5",
+  "brand": "brand-a",
+  "collection": "brand-a-collection-2",
+  "type": {
+    "el": "[PLACEHOLDER] Γραμμή λειτουργίας του προϊόντος, λίγες λέξεις",
+    "en": "[PLACEHOLDER] Product function line, a few words"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Σύνοψη του προϊόντος, μία πρόταση",
+    "en": "[PLACEHOLDER] Product summary, one sentence"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "finish-1",
+      "name": "[PLACEHOLDER] Finish 1 name",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "finish-2",
+      "name": "[PLACEHOLDER] Finish 2 name",
+      "swatch": null,
+      "status": "unknown"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "[PLACEHOLDER] Ετικέτα του βασικού χαρακτηριστικού 1, λίγες λέξεις",
+        "en": "[PLACEHOLDER] Key fact 1 label, a few words"
+      },
+      "value": null
+    },
+    {
+      "label": {
+        "el": "[PLACEHOLDER] Ετικέτα του βασικού χαρακτηριστικού 2, λίγες λέξεις",
+        "en": "[PLACEHOLDER] Key fact 2 label, a few words"
+      },
+      "value": null
+    }
+  ],
+  "downloads": [
+    {
+      "label": "[PLACEHOLDER] Document 1 title, as the manufacturer names it",
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "[PLACEHOLDER] Publisher of the document, as the manufacturer writes its name",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία 1 της γκαλερί: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the gallery photograph 1: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για τη φωτογραφία 1 της γκαλερί: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the gallery photograph 1: the products shown, by role"
+      },
+      "rights": "none"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας του προϊόντος: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the product card photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "pair": [
+      {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για την πρώτη φωτογραφία του ζεύγους: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the first photograph of the image pair: describe the scene and name the products"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Λεζάντα για την πρώτη φωτογραφία του ζεύγους: τα προϊόντα που φαίνονται, ανά χρήση",
+          "en": "[PLACEHOLDER] Caption for the first photograph of the image pair: the products shown, by role"
+        },
+        "rights": "none"
+      },
+      {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη δεύτερη φωτογραφία του ζεύγους: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the second photograph of the image pair: describe the scene and name the products"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Λεζάντα για τη δεύτερη φωτογραφία του ζεύγους: τα προϊόντα που φαίνονται, ανά χρήση",
+          "en": "[PLACEHOLDER] Caption for the second photograph of the image pair: the products shown, by role"
+        },
+        "rights": "none"
+      }
+    ]
+  },
+  "imageMode": "isolated"
+}

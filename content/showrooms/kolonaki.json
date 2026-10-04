@@ -1,0 +1,149 @@
+{
+  "id": "kolonaki",
+  "slug": "kolonaki",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Afoi Deli design system: demo data, as recorded from afoideli.gr",
+      "file": "design-system/vendor/data/catalogue-demo.json",
+      "retrieved": "2026-10-03"
+    },
+    {
+      "label": "Afoi Deli design system: the footer template's short day names",
+      "file": "design-system/vendor/components/bundle.js",
+      "retrieved": "2026-10-03"
+    }
+  ],
+  "order": 2,
+  "name": {
+    "el": "Κολωνάκι",
+    "en": "Kolonaki"
+  },
+  "address": {
+    "el": [
+      "Κριεζώτου 7",
+      "106 71 Αθήνα"
+    ],
+    "en": [
+      "7 Kriezotou St",
+      "Athens 106 71"
+    ]
+  },
+  "phones": [
+    "210 3627691",
+    "210 3627736"
+  ],
+  "email": "info@afoideli.gr",
+  "hours": [
+    {
+      "days": {
+        "el": "Δευτέρα – Παρασκευή",
+        "en": "Monday – Friday"
+      },
+      "daysShort": {
+        "el": "Δευ–Παρ",
+        "en": "Mon–Fri"
+      },
+      "time": {
+        "el": "10:00 – 18:00",
+        "en": "10:00 – 18:00"
+      }
+    },
+    {
+      "days": {
+        "el": "Σάββατο",
+        "en": "Saturday"
+      },
+      "daysShort": {
+        "el": "Σάβ",
+        "en": "Sat"
+      },
+      "time": {
+        "el": "Κλειστά",
+        "en": "Closed"
+      }
+    }
+  ],
+  "maps": "https://maps.google.com/?q=Kriezotou+7+Athens+10671",
+  "geo": null,
+  "intro": {
+    "el": "[PLACEHOLDER] Εισαγωγή του showroom, έως δύο προτάσεις",
+    "en": "[PLACEHOLDER] Showroom introduction, two sentences at most"
+  },
+  "description": [
+    {
+      "el": "[PLACEHOLDER] Περιγραφή του showroom, έως τρεις προτάσεις",
+      "en": "[PLACEHOLDER] Showroom description, three sentences at most"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία του showroom στη σελίδα «Showrooms»: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the showroom photograph on the Showrooms page: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "hero": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία κάτω από τον τίτλο του showroom: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the photograph under the showroom's title row: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για τη φωτογραφία κάτω από τον τίτλο του showroom: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the photograph under the showroom's title row: the products shown, by role"
+      },
+      "rights": "none"
+    },
+    "portraits": [
+      {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για την πρώτη φωτογραφία του showroom: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the first photograph of the showroom set: describe the scene and name the products"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Λεζάντα για την πρώτη φωτογραφία του showroom: τα προϊόντα που φαίνονται, ανά χρήση",
+          "en": "[PLACEHOLDER] Caption for the first photograph of the showroom set: the products shown, by role"
+        },
+        "rights": "none"
+      },
+      {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη δεύτερη φωτογραφία του showroom: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the second photograph of the showroom set: describe the scene and name the products"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Λεζάντα για τη δεύτερη φωτογραφία του showroom: τα προϊόντα που φαίνονται, ανά χρήση",
+          "en": "[PLACEHOLDER] Caption for the second photograph of the showroom set: the products shown, by role"
+        },
+        "rights": "none"
+      }
+    ],
+    "wide": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για την πανοραμική φωτογραφία του showroom: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the wide photograph of the showroom set: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για την πανοραμική φωτογραφία του showroom: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the wide photograph of the showroom set: the products shown, by role"
+      },
+      "rights": "none"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "key": "brands",
+  "status": "placeholder",
+  "sources": [],
+  "title": {
+    "el": "[PLACEHOLDER] Τίτλος της σελίδας «Brands», λίγες λέξεις",
+    "en": "[PLACEHOLDER] Brands page title, a few words"
+  },
+  "intro": {
+    "el": "[PLACEHOLDER] Εισαγωγή της σελίδας «Brands», μία πρόταση",
+    "en": "[PLACEHOLDER] Brands page introduction, one sentence"
+  },
+  "seo": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της σελίδας «Brands» στις μηχανές αναζήτησης, λίγες λέξεις",
+      "en": "[PLACEHOLDER] Brands page title for search results, a few words"
+    },
+    "description": {
+      "el": "[PLACEHOLDER] Περιγραφή της σελίδας «Brands» στις μηχανές αναζήτησης, μία πρόταση",
+      "en": "[PLACEHOLDER] Brands page description for search results, one sentence"
+    }
+  }
+}

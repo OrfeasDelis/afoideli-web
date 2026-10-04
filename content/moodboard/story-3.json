@@ -1,0 +1,48 @@
+{
+  "id": "story-3",
+  "slug": "story-3",
+  "status": "placeholder",
+  "sources": [],
+  "title": {
+    "el": "[PLACEHOLDER] Τίτλος της ιστορίας 3, μία γραμμή",
+    "en": "[PLACEHOLDER] Story 3 title, one line"
+  },
+  "body": {
+    "el": "[PLACEHOLDER] Κείμενο της ιστορίας 3, έως τρεις προτάσεις",
+    "en": "[PLACEHOLDER] Story 3 text, three sentences at most"
+  },
+  "image": {
+    "src": null,
+    "width": null,
+    "height": null,
+    "alt": {
+      "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της ιστορίας 3: περιγραφή της σκηνής και των προϊόντων",
+      "en": "[PLACEHOLDER] Alt text for the story 3 photograph: describe the scene and name the products"
+    },
+    "rights": "none"
+  },
+  "wide": {
+    "src": null,
+    "width": null,
+    "height": null,
+    "alt": {
+      "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για την πανοραμική φωτογραφία μετά την ιστορία 3: περιγραφή της σκηνής και των προϊόντων",
+      "en": "[PLACEHOLDER] Alt text for the wide photograph after story 3: describe the scene and name the products"
+    },
+    "caption": {
+      "el": "[PLACEHOLDER] Λεζάντα για την πανοραμική φωτογραφία μετά την ιστορία 3: τα προϊόντα που φαίνονται, ανά χρήση",
+      "en": "[PLACEHOLDER] Caption for the wide photograph after story 3: the products shown, by role"
+    },
+    "rights": "none"
+  },
+  "related": [
+    {
+      "type": "collection",
+      "id": "brand-c-collection-2"
+    },
+    {
+      "type": "product",
+      "id": "brand-c-product-4"
+    }
+  ]
+}

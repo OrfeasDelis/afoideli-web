@@ -1,0 +1,349 @@
+{
+  "id": "brand-a-collection-1",
+  "slug": "brand-a-collection-1",
+  "status": "placeholder",
+  "sources": [],
+  "name": "[PLACEHOLDER] Brand A Collection 1",
+  "brand": "brand-a",
+  "summary": {
+    "el": "[PLACEHOLDER] Γραμμή της κάρτας: τι ξεχωρίζει τη συλλογή, μία πρόταση",
+    "en": "[PLACEHOLDER] Card line: what sets the collection apart, one sentence"
+  },
+  "intro": {
+    "el": "[PLACEHOLDER] Εισαγωγή της συλλογής, έως δύο προτάσεις",
+    "en": "[PLACEHOLDER] Collection introduction, two sentences at most"
+  },
+  "facts": [
+    {
+      "el": "[PLACEHOLDER] Στοιχείο 1 της συλλογής: αριθμός ή εύρος από την πηγή",
+      "en": "[PLACEHOLDER] Collection fact 1: a count or a range from the source"
+    },
+    {
+      "el": "[PLACEHOLDER] Στοιχείο 2 της συλλογής: αριθμός ή εύρος από την πηγή",
+      "en": "[PLACEHOLDER] Collection fact 2: a count or a range from the source"
+    },
+    {
+      "el": "[PLACEHOLDER] Στοιχείο 3 της συλλογής: αριθμός ή εύρος από την πηγή",
+      "en": "[PLACEHOLDER] Collection fact 3: a count or a range from the source"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "[PLACEHOLDER] Ετικέτα του βασικού χαρακτηριστικού 1, λίγες λέξεις",
+        "en": "[PLACEHOLDER] Key fact 1 label, a few words"
+      },
+      "value": null
+    },
+    {
+      "label": {
+        "el": "[PLACEHOLDER] Ετικέτα του βασικού χαρακτηριστικού 2, λίγες λέξεις",
+        "en": "[PLACEHOLDER] Key fact 2 label, a few words"
+      },
+      "value": null
+    },
+    {
+      "label": {
+        "el": "[PLACEHOLDER] Ετικέτα του βασικού χαρακτηριστικού 3, λίγες λέξεις",
+        "en": "[PLACEHOLDER] Key fact 3 label, a few words"
+      },
+      "value": null
+    }
+  ],
+  "colours": [
+    {
+      "id": "colour-1",
+      "name": "[PLACEHOLDER] Colour 1 name",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "colour-2",
+      "name": "[PLACEHOLDER] Colour 2 name",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "colour-3",
+      "name": "[PLACEHOLDER] Colour 3 name",
+      "swatch": null,
+      "status": "unknown"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "surface-1",
+      "name": "[PLACEHOLDER] Surface 1 name",
+      "desc": {
+        "el": "[PLACEHOLDER] Περιγραφή της επιφάνειας 1, μία γραμμή",
+        "en": "[PLACEHOLDER] Surface 1 description, one line"
+      },
+      "thickness": []
+    },
+    {
+      "id": "surface-2",
+      "name": "[PLACEHOLDER] Surface 2 name",
+      "desc": {
+        "el": "[PLACEHOLDER] Περιγραφή της επιφάνειας 2, μία γραμμή",
+        "en": "[PLACEHOLDER] Surface 2 description, one line"
+      },
+      "thickness": []
+    }
+  ],
+  "formats": {
+    "surface-1": [
+      {
+        "format": "[PLACEHOLDER] Size 1, as the supplier prints it",
+        "thickness": null,
+        "codes": {
+          "colour-1": null,
+          "colour-2": null,
+          "colour-3": null
+        },
+        "note": {
+          "el": "[PLACEHOLDER] Σημείωση του μεγέθους, μία γραμμή",
+          "en": "[PLACEHOLDER] Size note, one line"
+        }
+      },
+      {
+        "format": "[PLACEHOLDER] Size 2, as the supplier prints it",
+        "thickness": null,
+        "codes": {
+          "colour-1": null,
+          "colour-2": null,
+          "colour-3": null
+        },
+        "label": "[PLACEHOLDER] Badge 1"
+      }
+    ],
+    "surface-2": [
+      {
+        "format": "[PLACEHOLDER] Size 1, as the supplier prints it",
+        "thickness": null,
+        "codes": {
+          "colour-1": null,
+          "colour-2": null,
+          "colour-3": null
+        }
+      },
+      {
+        "format": "[PLACEHOLDER] Size 2, as the supplier prints it",
+        "thickness": null,
+        "codes": {
+          "colour-1": null,
+          "colour-2": null,
+          "colour-3": null
+        },
+        "label": "[PLACEHOLDER] Badge 1"
+      }
+    ]
+  },
+  "formatLegend": [
+    {
+      "badge": "[PLACEHOLDER] Badge 1",
+      "meaning": {
+        "el": "[PLACEHOLDER] Τι σημαίνει το σήμα 1, όπως το γράφει η πηγή",
+        "en": "[PLACEHOLDER] What badge 1 means, as the source states it"
+      }
+    }
+  ],
+  "material": {
+    "colour-1": {
+      "surface-1": {
+        "src": null,
+        "swatch": null
+      },
+      "surface-2": {
+        "src": null,
+        "swatch": null
+      }
+    },
+    "colour-2": {
+      "surface-1": {
+        "src": null,
+        "swatch": null
+      },
+      "surface-2": {
+        "src": null,
+        "swatch": null
+      }
+    },
+    "colour-3": {
+      "surface-1": {
+        "src": null,
+        "swatch": null
+      },
+      "surface-2": {
+        "src": null,
+        "swatch": null
+      }
+    }
+  },
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας της συλλογής: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the collection card photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "hero": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία κάτω από τον τίτλο της συλλογής: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the photograph under the collection's title row: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για τη φωτογραφία κάτω από τον τίτλο της συλλογής: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the photograph under the collection's title row: the products shown, by role"
+      },
+      "rights": "none"
+    },
+    "portraits": [
+      {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για την πρώτη φωτογραφία εφαρμογής: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the first application photograph: describe the scene and name the products"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Λεζάντα για την πρώτη φωτογραφία εφαρμογής: τα προϊόντα που φαίνονται, ανά χρήση",
+          "en": "[PLACEHOLDER] Caption for the first application photograph: the products shown, by role"
+        },
+        "rights": "none"
+      },
+      {
+        "src": null,
+        "width": null,
+        "height": null,
+        "alt": {
+          "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη δεύτερη φωτογραφία εφαρμογής: περιγραφή της σκηνής και των προϊόντων",
+          "en": "[PLACEHOLDER] Alt text for the second application photograph: describe the scene and name the products"
+        },
+        "caption": {
+          "el": "[PLACEHOLDER] Λεζάντα για τη δεύτερη φωτογραφία εφαρμογής: τα προϊόντα που φαίνονται, ανά χρήση",
+          "en": "[PLACEHOLDER] Caption for the second application photograph: the products shown, by role"
+        },
+        "rights": "none"
+      }
+    ],
+    "wide": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για την πανοραμική φωτογραφία εφαρμογής: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the wide application photograph: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για την πανοραμική φωτογραφία εφαρμογής: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the wide application photograph: the products shown, by role"
+      },
+      "rights": "none"
+    }
+  },
+  "editorial": {
+    "eyebrow": {
+      "el": "[PLACEHOLDER] Υπέρτιτλος της ενότητας, μία ή δύο λέξεις",
+      "en": "[PLACEHOLDER] Editorial eyebrow, one or two words"
+    },
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της ενότητας, μία γραμμή",
+      "en": "[PLACEHOLDER] Editorial title, one line"
+    },
+    "body": {
+      "el": "[PLACEHOLDER] Κείμενο της ενότητας, έως τρεις προτάσεις, που κλείνει με τα προϊόντα της φωτογραφίας",
+      "en": "[PLACEHOLDER] Editorial text, three sentences at most, ending with the products in its photograph"
+    },
+    "image": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της ενότητας: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the editorial photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    }
+  },
+  "technical": {
+    "columns": [
+      "[PLACEHOLDER] Column 1, as the source heads it",
+      "[PLACEHOLDER] Column 2, as the source heads it"
+    ],
+    "source": {
+      "el": "[PLACEHOLDER] Γραμμή πηγής: το έγγραφο από το οποίο προέρχονται οι τιμές",
+      "en": "[PLACEHOLDER] Source line: the document the values come from"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Ιδιότητα 1, όπως τη γράφει η πηγή",
+          "en": "[PLACEHOLDER] Property 1, as the source names it"
+        },
+        "norm": null,
+        "values": [
+          null,
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Ιδιότητα 2, όπως τη γράφει η πηγή",
+          "en": "[PLACEHOLDER] Property 2, as the source names it"
+        },
+        "norm": null,
+        "values": [
+          null,
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "[PLACEHOLDER] Ιδιότητα 3, όπως τη γράφει η πηγή",
+          "en": "[PLACEHOLDER] Property 3, as the source names it"
+        },
+        "norm": null,
+        "values": [
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": "[PLACEHOLDER] Document 1 title, as the manufacturer names it",
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "[PLACEHOLDER] Publisher of the document, as the manufacturer writes its name",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": "[PLACEHOLDER] Document 2 title, as the manufacturer names it",
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "[PLACEHOLDER] Publisher of the document, as the manufacturer writes its name",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples"
+    ]
+  }
+}

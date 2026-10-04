@@ -1,0 +1,184 @@
+// The shared stored types of SITE_PLAN.md 2.2 as strict Zod schemas: an unknown key fails, an unknown value is null and
+// never omitted. Formats that can be checked on one value alone (slugs of options, URLs, dates, paths under public/)
+// are checked here; everything that needs another field or another file is the integrity pass's (2.8).
+import { z } from "zod";
+import {
+  DOWNLOAD_STATUSES,
+  DOWNLOAD_TYPES,
+  ENQUIRY_TYPES,
+  ENTITY_TYPES,
+  IMAGE_RIGHTS,
+  OPTION_STATUSES,
+  PAGE_KEYS,
+  SLUG_PATTERN,
+  STATUSES,
+} from "../constants.ts";
+
+// ---------------------------------------------------------------- primitives
+
+/** A string with at least one visible character. */
+export const NonEmpty = z.string().regex(/\S/, { error: "must not be empty" });
+
+/** Copy in both languages. Emptiness and [PLACEHOLDER] parity are integrity rule 5. */
+export const Localized = z.strictObject({ el: z.string(), en: z.string() });
+
+/** A plain string only for what is written one way in both languages: names, codes and values as printed. */
+export const Text = z.union([NonEmpty, Localized], { error: "must be a string, or an object with el and en strings" });
+
+/** An id inside one record (an option, a surface): slug form, so "_" stays free for "no surfaces". */
+export const LocalId = z.string().regex(SLUG_PATTERN, { error: "must be lowercase letters and digits in hyphen-separated groups" });
+
+/** A file served from public/: begins with one slash, no query, hash, backslash, whitespace or ".." segment. */
+export const PublicPath = z
+  .string()
+  .regex(/^\/(?!\/)[^\s?#\\]*$/, { error: "must be a path under public/, beginning with /" })
+  .refine((path) => !path.split("/").includes(".."), { error: "must not contain a .. segment" });
+
+/** A link that leaves the site: http or https only. */
+export const HttpUrl = z.url({ protocol: /^https?$/, error: "must be an http or https address" });
+
+/** A measurement as the supplier prints it, in millimetres: positive, never rounded. */
+export const Measure = z.number().positive();
+
+// ---------------------------------------------------------------- records and references
+
+export const Source = z.strictObject({
+  label: NonEmpty,
+  file: z.string().nullable(),
+  url: HttpUrl.optional(),
+  page: z.string().optional(),
+  retrieved: z.iso.date({ error: "must be a date written YYYY-MM-DD" }).optional(),
+});
+
+/** SITE_PLAN.md 2.2, Meta: spread into every record type. Slug and id format are integrity rule 1. */
+export const metaShape = {
+  id: z.string(),
+  slug: z.string(),
+  status: z.enum(STATUSES),
+  sources: z.array(Source),
+  order: z.number().optional(),
+  unknown: z.array(z.string()).optional(),
+  flags: z.array(z.string()).optional(),
+  seo: z.strictObject({ title: Localized.optional(), description: Localized.optional() }).optional(),
+};
+
+export const EntityRef = z.strictObject({ type: z.enum(ENTITY_TYPES), id: z.string() });
+
+export const LinkTarget = z.union(
+  [z.strictObject({ page: z.enum(PAGE_KEYS) }), EntityRef, z.strictObject({ external: HttpUrl })],
+  {
+    error:
+      `must be { page: ${PAGE_KEYS.join(" | ")} }, { type: ${ENTITY_TYPES.join(" | ")}, id } ` +
+      "or { external: an http or https address }",
+  },
+);
+
+export const EnquiryType = z.enum(ENQUIRY_TYPES);
+
+export const Action = z.strictObject({
+  label: Localized,
+  target: LinkTarget,
+  enquiry: EnquiryType.optional(),
+  showroom: z.string().optional(),
+});
+
+export const NavItem = z.strictObject({ id: NonEmpty, label: Localized, target: LinkTarget });
+
+// ---------------------------------------------------------------- images and options
+
+const PixelSize = z.number().int().positive().nullable();
+
+export const ShownRow = z.strictObject({
+  role: NonEmpty,
+  product: NonEmpty,
+  size: z.string().nullable(),
+  ref: EntityRef.optional(),
+});
+
+export const ImageRef = z
+  .strictObject({
+    src: PublicPath.nullable(),
+    width: PixelSize,
+    height: PixelSize,
+    alt: Localized,
+    caption: Localized.optional(),
+    position: z.string().regex(/^[a-z0-9.%\s-]+$/i, { error: "must be a CSS object-position such as 50% 40%" }).optional(),
+    rights: z.enum(IMAGE_RIGHTS),
+    shown: z.array(ShownRow).optional(),
+  })
+  .superRefine((image, ctx) => {
+    // Zod runs this even when src itself failed; an invalid src is reported once, by its own check.
+    if (image.src === null || !PublicPath.safeParse(image.src).success) return;
+    for (const key of ["width", "height"] as const) {
+      if (image[key] === null) ctx.addIssue({ code: "custom", path: [key], message: "is required when src is set" });
+    }
+  });
+
+export const Option = z.strictObject({
+  id: LocalId,
+  name: Text,
+  swatch: z.string().nullable(),
+  status: z.enum(OPTION_STATUSES),
+  note: Localized.optional(),
+});
+
+export const Surface = z.strictObject({
+  id: LocalId,
+  name: NonEmpty,
+  desc: Localized.optional(),
+  thickness: z.array(Measure),
+});
+
+export const MaterialImage = z.strictObject({ src: PublicPath.nullable(), swatch: z.string().nullable() });
+
+// ---------------------------------------------------------------- specifications and files
+
+export const FormatRow = z.strictObject({
+  format: NonEmpty,
+  thickness: Measure.nullable(),
+  codes: z.record(z.string(), z.string().nullable()),
+  grip: z.boolean().optional(),
+  label: NonEmpty.optional(),
+  note: Localized.optional(),
+});
+
+export const FormatLegend = z.strictObject({ badge: NonEmpty, meaning: Localized });
+
+export const SpecRow = z.strictObject({ label: Localized, value: Text.nullable() });
+
+export const TechTable = z.strictObject({
+  columns: z.array(NonEmpty),
+  source: Localized,
+  rows: z.array(
+    z.strictObject({
+      label: Localized,
+      norm: z.string().nullable(),
+      values: z.array(Text.nullable()),
+      span: z.boolean().optional(),
+    }),
+  ),
+});
+
+export const Download = z.strictObject({
+  label: Text,
+  type: z.enum(DOWNLOAD_TYPES),
+  sizeBytes: z.number().int().positive().nullable(),
+  languages: z.array(NonEmpty),
+  source: NonEmpty,
+  status: z.enum(DOWNLOAD_STATUSES),
+  file: PublicPath.nullable(),
+});
+
+export const SetScope = z.strictObject({
+  included: z.array(Localized),
+  separate: z.array(Localized),
+  shown: z.array(Localized),
+});
+
+export const EditorialBlock = z.strictObject({
+  eyebrow: Localized.optional(),
+  title: Localized,
+  body: Localized,
+  image: ImageRef,
+  link: Action.optional(),
+});

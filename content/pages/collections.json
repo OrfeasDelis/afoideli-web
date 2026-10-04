@@ -1,0 +1,23 @@
+{
+  "key": "collections",
+  "status": "placeholder",
+  "sources": [],
+  "title": {
+    "el": "[PLACEHOLDER] Τίτλος της σελίδας «Συλλογές», λίγες λέξεις",
+    "en": "[PLACEHOLDER] Collections page title, a few words"
+  },
+  "intro": {
+    "el": "[PLACEHOLDER] Εισαγωγή της σελίδας «Συλλογές», μία πρόταση",
+    "en": "[PLACEHOLDER] Collections page introduction, one sentence"
+  },
+  "seo": {
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της σελίδας «Συλλογές» στις μηχανές αναζήτησης, λίγες λέξεις",
+      "en": "[PLACEHOLDER] Collections page title for search results, a few words"
+    },
+    "description": {
+      "el": "[PLACEHOLDER] Περιγραφή της σελίδας «Συλλογές» στις μηχανές αναζήτησης, μία πρόταση",
+      "en": "[PLACEHOLDER] Collections page description for search results, one sentence"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+// The data layer's functions (SITE_PLAN.md 2.11) over any ContentSource: async, language first, null for a record that
+// does not exist or that the stage hides. The catalogue is read from the source once and kept: caching stays inside
+// the layer. lib/content/index.ts binds these functions to the configured source for the app.
+import { LOCALES, PAGE_KEYS, ROUTED_TYPES, isLocale } from "./constants.ts";
+import type { Locale, PageKey, RoutedType, Stage } from "./constants.ts";
+import { brandCard, collectionCard, collectionsOf, listOf, productCard, productsOf } from "./resolve/cards.ts";
+import { alphabetical, isServed, loadCatalog, recommended } from "./resolve/context.ts";
+import type { Catalog, Context } from "./resolve/context.ts";
+import { routeList, searchIndex, slugsOf } from "./resolve/indexes.ts";
+import { pageView, siteView } from "./resolve/pages.ts";
+import { brandView, collectionView, productView, showroomView, storyView } from "./resolve/records.ts";
+import type { PageRecords } from "./schemas/index.ts";
+import type { ContentSource } from "./source.ts";
+import type {
+  BrandCard,
+  BrandView,
+  CollectionCard,
+  CollectionView,
+  List,
+  ListQuery,
+  PageView,
+  ProductCard,
+  ProductView,
+  RouteEntry,
+  SearchEntry,
+  ShowroomView,
+  SiteView,
+  StoryView,
+} from "./views.ts";
+
+export interface ContentApi {
+  getSite(locale: Locale): Promise<SiteView>;
+  getPage<K extends PageKey>(locale: Locale, key: K): Promise<PageView<K> | null>;
+  listBrands(locale: Locale, query?: ListQuery): Promise<List<BrandCard>>;
+  getBrand(locale: Locale, slug: string): Promise<BrandView | null>;
+  listCollections(locale: Locale, query?: ListQuery): Promise<List<CollectionCard>>;
+  getCollection(locale: Locale, slug: string): Promise<CollectionView | null>;
+  listProducts(locale: Locale, query?: ListQuery): Promise<List<ProductCard>>;
+  getProduct(locale: Locale, slug: string): Promise<ProductView | null>;
+  listShowrooms(locale: Locale): Promise<List<ShowroomView>>;
+  getShowroom(locale: Locale, slug: string): Promise<ShowroomView | null>;
+  listStories(locale: Locale): Promise<List<StoryView>>;
+  getSearchIndex(locale: Locale): Promise<readonly SearchEntry[]>;
+  listSlugs(type: RoutedType): Promise<readonly string[]>;
+  listRoutes(): Promise<readonly RouteEntry[]>;
+}
+
+export interface ContentApiOptions {
+  readonly stage: Stage;
+}
+
+function checkLocale(locale: Locale): Locale {
+  if (!isLocale(locale)) throw new RangeError(`content: "${String(locale)}" is not a language of the site (${LOCALES.join(", ")})`);
+  return locale;
+}
+
+function sorter<T extends { readonly id: string; readonly order?: number; readonly name: string }>(ctx: Context, query: ListQuery | undefined) {
+  return query?.sort === "az" ? alphabetical<T>(ctx, (item) => item.name) : recommended<T>(ctx, (item) => item.name);
+}
+
+export function createContentApi(source: ContentSource, options: ContentApiOptions): ContentApi {
+  let catalog: Promise<Catalog> | null = null;
+  const context = async (locale: Locale): Promise<Context> => {
+    const checked = checkLocale(locale);
+    catalog ??= loadCatalog(source, options.stage);
+    return { locale: checked, catalog: await catalog };
+  };
+  const servedBySlug = async <T extends RoutedType>(type: T, slug: string) => {
+    const found = await source.bySlug(type, slug);
+    return found && isServed(found.status, options.stage) ? found : null;
+  };
+
+  return {
+    async getSite(locale) {
+      return siteView(await context(locale));
+    },
+    async getPage(locale, key) {
+      if (!(PAGE_KEYS as readonly string[]).includes(key)) throw new RangeError(`content: "${String(key)}" is not a page key`);
+      const ctx = await context(locale);
+      // The catalogue keys each page record by its own key, so the record under `key` is that key's type.
+      const page = ctx.catalog.pages.get(key) as PageRecords[typeof key] | undefined;
+      return page ? pageView(ctx, key, page) : null;
+    },
+    async listBrands(locale, query) {
+      const ctx = await context(locale);
+      return listOf([...ctx.catalog.brand.values()].sort(sorter(ctx, query)).map((brand) => brandCard(ctx, brand)));
+    },
+    async getBrand(locale, slug) {
+      const ctx = await context(locale);
+      const brand = await servedBySlug("brand", slug);
+      return brand ? brandView(ctx, brand) : null;
+    },
+    async listCollections(locale, query) {
+      const ctx = await context(locale);
+      const items = collectionsOf(
+        ctx,
+        (item) => (query?.brand === undefined || item.brand === query.brand) && (query?.category === undefined || item.category === query.category),
+      );
+      return listOf([...items].sort(sorter(ctx, query)).map((item) => collectionCard(ctx, item)));
+    },
+    async getCollection(locale, slug) {
+      const ctx = await context(locale);
+      const collection = await servedBySlug("collection", slug);
+      return collection ? collectionView(ctx, collection) : null;
+    },
+    async listProducts(locale, query) {
+      const ctx = await context(locale);
+      const items = productsOf(
+        ctx,
+        (item) =>
+          (query?.brand === undefined || item.brand === query.brand) &&
+          (query?.collection === undefined || item.collection === query.collection) &&
+          (query?.category === undefined || item.category === query.category),
+      );
+      return listOf([...items].sort(sorter(ctx, query)).map((item) => productCard(ctx, item)));
+    },
+    async getProduct(locale, slug) {
+      const ctx = await context(locale);
+      const product = await servedBySlug("product", slug);
+      return product ? productView(ctx, product) : null;
+    },
+    async listShowrooms(locale) {
+      const ctx = await context(locale);
+      const rooms = [...ctx.catalog.showroom.values()].sort(recommended(ctx, (room) => room.name[ctx.locale]));
+      return listOf(rooms.map((room) => showroomView(ctx, room)));
+    },
+    async getShowroom(locale, slug) {
+      const ctx = await context(locale);
+      const showroom = await servedBySlug("showroom", slug);
+      return showroom ? showroomView(ctx, showroom) : null;
+    },
+    async listStories(locale) {
+      const ctx = await context(locale);
+      const stories = [...ctx.catalog.story.values()].sort(recommended(ctx, (story) => story.id));
+      return listOf(stories.map((story) => storyView(ctx, story)));
+    },
+    async getSearchIndex(locale) {
+      return searchIndex(await context(locale));
+    },
+    async listSlugs(type) {
+      if (!(ROUTED_TYPES as readonly string[]).includes(type)) {
+        throw new RangeError(`content: "${String(type)}" has no pages (${ROUTED_TYPES.join(", ")})`);
+      }
+      return slugsOf((await context("el")).catalog, type);
+    },
+    async listRoutes() {
+      return routeList((await context("el")).catalog);
+    },
+  };
+}

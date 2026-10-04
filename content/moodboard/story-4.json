@@ -1,0 +1,42 @@
+{
+  "id": "story-4",
+  "slug": "story-4",
+  "status": "placeholder",
+  "sources": [],
+  "eyebrow": {
+    "el": "[PLACEHOLDER] Υπέρτιτλος της ιστορίας 4, μία ή δύο λέξεις",
+    "en": "[PLACEHOLDER] Story 4 eyebrow, one or two words"
+  },
+  "title": {
+    "el": "[PLACEHOLDER] Τίτλος της ιστορίας 4, μία γραμμή",
+    "en": "[PLACEHOLDER] Story 4 title, one line"
+  },
+  "body": {
+    "el": "[PLACEHOLDER] Κείμενο της ιστορίας 4, έως τρεις προτάσεις",
+    "en": "[PLACEHOLDER] Story 4 text, three sentences at most"
+  },
+  "image": {
+    "src": null,
+    "width": null,
+    "height": null,
+    "alt": {
+      "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της ιστορίας 4: περιγραφή της σκηνής και των προϊόντων",
+      "en": "[PLACEHOLDER] Alt text for the story 4 photograph: describe the scene and name the products"
+    },
+    "rights": "none"
+  },
+  "related": [
+    {
+      "type": "product",
+      "id": "brand-a-product-4"
+    },
+    {
+      "type": "product",
+      "id": "brand-b-product-5"
+    },
+    {
+      "type": "product",
+      "id": "brand-c-product-1"
+    }
+  ]
+}

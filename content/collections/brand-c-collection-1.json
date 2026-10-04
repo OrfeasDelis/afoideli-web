@@ -1,0 +1,177 @@
+{
+  "id": "brand-c-collection-1",
+  "slug": "brand-c-collection-1",
+  "status": "placeholder",
+  "sources": [],
+  "name": "[PLACEHOLDER] Brand C Collection 1",
+  "brand": "brand-c",
+  "summary": {
+    "el": "[PLACEHOLDER] Γραμμή της κάρτας: τι ξεχωρίζει τη συλλογή, μία πρόταση",
+    "en": "[PLACEHOLDER] Card line: what sets the collection apart, one sentence"
+  },
+  "intro": {
+    "el": "[PLACEHOLDER] Εισαγωγή της συλλογής, έως δύο προτάσεις",
+    "en": "[PLACEHOLDER] Collection introduction, two sentences at most"
+  },
+  "facts": [
+    {
+      "el": "[PLACEHOLDER] Στοιχείο 1 της συλλογής: αριθμός ή εύρος από την πηγή",
+      "en": "[PLACEHOLDER] Collection fact 1: a count or a range from the source"
+    },
+    {
+      "el": "[PLACEHOLDER] Στοιχείο 2 της συλλογής: αριθμός ή εύρος από την πηγή",
+      "en": "[PLACEHOLDER] Collection fact 2: a count or a range from the source"
+    }
+  ],
+  "keyFacts": [],
+  "colours": [
+    {
+      "id": "colour-1",
+      "name": "[PLACEHOLDER] Colour 1 name, long, written in full as the manufacturer prints it",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "colour-2",
+      "name": "[PLACEHOLDER] Colour 2 name, long, written in full as the manufacturer prints it",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "colour-3",
+      "name": "[PLACEHOLDER] Colour 3 name, long, written in full as the manufacturer prints it",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "colour-4",
+      "name": "[PLACEHOLDER] Colour 4 name, long, written in full as the manufacturer prints it",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "colour-5",
+      "name": "[PLACEHOLDER] Colour 5 name, long, written in full as the manufacturer prints it",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "colour-6",
+      "name": "[PLACEHOLDER] Colour 6 name, long, written in full as the manufacturer prints it",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "colour-7",
+      "name": "[PLACEHOLDER] Colour 7 name, long, written in full as the manufacturer prints it",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "colour-8",
+      "name": "[PLACEHOLDER] Colour 8 name, long, written in full as the manufacturer prints it",
+      "swatch": null,
+      "status": "unknown"
+    },
+    {
+      "id": "colour-9",
+      "name": "[PLACEHOLDER] Colour 9 name, long, written in full as the manufacturer prints it",
+      "swatch": null,
+      "status": "unknown"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {
+    "colour-1": {
+      "_": {
+        "src": null,
+        "swatch": null
+      }
+    },
+    "colour-2": {
+      "_": {
+        "src": null,
+        "swatch": null
+      }
+    },
+    "colour-3": {
+      "_": {
+        "src": null,
+        "swatch": null
+      }
+    },
+    "colour-4": {
+      "_": {
+        "src": null,
+        "swatch": null
+      }
+    },
+    "colour-5": {
+      "_": {
+        "src": null,
+        "swatch": null
+      }
+    },
+    "colour-6": {
+      "_": {
+        "src": null,
+        "swatch": null
+      }
+    },
+    "colour-7": {
+      "_": {
+        "src": null,
+        "swatch": null
+      }
+    },
+    "colour-8": {
+      "_": {
+        "src": null,
+        "swatch": null
+      }
+    },
+    "colour-9": {
+      "_": {
+        "src": null,
+        "swatch": null
+      }
+    }
+  },
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας της συλλογής: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the collection card photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "hero": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία κάτω από τον τίτλο της συλλογής: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the photograph under the collection's title row: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για τη φωτογραφία κάτω από τον τίτλο της συλλογής: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the photograph under the collection's title row: the products shown, by role"
+      },
+      "rights": "none"
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples"
+    ]
+  }
+}

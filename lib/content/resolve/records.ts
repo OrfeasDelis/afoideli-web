@@ -1,0 +1,178 @@
+// The record pages' views: brand, collection, product, showroom, and the Moodboard stories (SITE_PLAN.md 2.3 to 2.6,
+// 2.11). Each routed view carries its own href, its alternates and its metadata; references become cards or RefViews.
+import type { EnquiryType, RoutedType } from "../constants.ts";
+import { ENQUIRY_ANCHOR, alternatesFor, contactPath, pagePath, pathFor } from "../routes.ts";
+import type { Brand, Collection, Localized, MoodboardStory, Product, Showroom } from "../schemas/index.ts";
+import type { BrandView, CollectionView, EnquiryView, PageCommon, ProductView, ShowroomView, StoryView } from "../views.ts";
+import { brandCard, collectionCard, collectionsOf, listOf, productCard, productsOf } from "./cards.ts";
+import {
+  downloadView,
+  editorialView,
+  formatRowView,
+  imagePair,
+  imageView,
+  legendView,
+  materialView,
+  optionView,
+  optionalImage,
+  optionalLocalized,
+  scopeView,
+  specRows,
+  surfaceView,
+  techTableView,
+  texts,
+  thicknessList,
+} from "./common.ts";
+import { pageLabel, record, refView } from "./context.ts";
+import type { Context } from "./context.ts";
+
+interface SeoFields {
+  readonly seo?: { readonly title?: Localized; readonly description?: Localized };
+}
+
+/** href, alternates and metadata of a record page; the record's own seo fields win over the fallbacks. */
+function pageCommon(ctx: Context, type: RoutedType, slug: string, fields: SeoFields, title: string, description: string): PageCommon {
+  return {
+    href: pathFor(type, slug, ctx.locale),
+    alternates: alternatesFor(pathFor(type, slug, "el")),
+    seo: {
+      title: optionalLocalized(ctx, fields.seo?.title) ?? title,
+      description: optionalLocalized(ctx, fields.seo?.description) ?? description,
+    },
+  };
+}
+
+/** A record page's own form, at #enquiry (SITE_PLAN.md 1.3), offering these request types. */
+function enquiry(types: readonly EnquiryType[]): EnquiryView {
+  return { types: [...types], href: ENQUIRY_ANCHOR };
+}
+
+export function brandView(ctx: Context, brand: Brand): BrandView {
+  const card = brandCard(ctx, brand);
+  return {
+    ...pageCommon(ctx, "brand", brand.slug, brand, brand.name, card.summary),
+    id: brand.id,
+    slug: brand.slug,
+    name: brand.name,
+    legal: brand.legal,
+    website: brand.website,
+    summary: card.summary,
+    body: texts(ctx, brand.body),
+    editorial: brand.editorial ? editorialView(ctx, brand.editorial) : undefined,
+    media: { card: optionalImage(ctx, brand.media?.card), hero: optionalImage(ctx, brand.media?.hero) },
+    back: { label: pageLabel(ctx, "brands"), href: pagePath("brands", ctx.locale), external: false },
+    collections: listOf(collectionsOf(ctx, (item) => item.brand === brand.id).map((item) => collectionCard(ctx, item))),
+    products: listOf(productsOf(ctx, (item) => item.brand === brand.id).map((item) => productCard(ctx, item))),
+    enquiry: enquiry(["info"]),
+  };
+}
+
+export function collectionView(ctx: Context, collection: Collection): CollectionView {
+  const card = collectionCard(ctx, collection);
+  const formats = Object.fromEntries(Object.entries(collection.formats).map(([key, rows]) => [key, rows.map((row) => formatRowView(ctx, row))]));
+  return {
+    ...pageCommon(ctx, "collection", collection.slug, collection, collection.name, card.summary),
+    id: collection.id,
+    slug: collection.slug,
+    name: collection.name,
+    brand: card.brand,
+    back: { label: card.brand.name, href: card.brand.href, external: false },
+    summary: card.summary,
+    intro: collection.intro[ctx.locale],
+    facts: card.facts,
+    keyFacts: specRows(ctx, collection.keyFacts),
+    colours: card.colours,
+    surfaces: collection.surfaces.map((surface) => surfaceView(ctx, surface)),
+    formats,
+    formatLegend: legendView(ctx, collection.formatLegend),
+    material: materialView(collection.material),
+    applications: card.applications,
+    thickness: thicknessList(ctx, collection.thickness),
+    formatGroups: [...collection.formatGroups],
+    media: {
+      card: card.image,
+      hero: imageView(ctx, collection.media.hero),
+      portraits: imagePair(ctx, collection.media.portraits),
+      wide: optionalImage(ctx, collection.media.wide),
+    },
+    editorial: collection.editorial ? editorialView(ctx, collection.editorial) : undefined,
+    technical: techTableView(ctx, collection.technical),
+    downloads: collection.downloads.map((download) => downloadView(ctx, download)),
+    enquiry: enquiry(collection.enquiry.types),
+    products: listOf(productsOf(ctx, (item) => item.collection === collection.id).map((item) => productCard(ctx, item))),
+  };
+}
+
+export function productView(ctx: Context, product: Product): ProductView {
+  const card = productCard(ctx, product);
+  const parent = card.collection ?? card.brand;
+  return {
+    ...pageCommon(ctx, "product", product.slug, product, product.name, product.summary[ctx.locale]),
+    id: product.id,
+    slug: product.slug,
+    name: product.name,
+    brand: card.brand,
+    collection: card.collection,
+    back: { label: parent.name, href: parent.href, external: false },
+    type: card.type,
+    summary: product.summary[ctx.locale],
+    features: texts(ctx, product.features),
+    formats: product.formats.map((row) => formatRowView(ctx, row)),
+    formatLegend: legendView(ctx, product.formatLegend),
+    finishes: product.finishes.map((finish) => optionView(ctx, finish)),
+    keyFacts: specRows(ctx, product.keyFacts),
+    technical: techTableView(ctx, product.technical),
+    scope: scopeView(ctx, product.scope),
+    downloads: product.downloads.map((download) => downloadView(ctx, download)),
+    enquiry: enquiry(product.enquiry.types),
+    gallery: product.gallery.map((image) => imageView(ctx, image)),
+    media: { card: card.image, pair: imagePair(ctx, product.media.pair), wide: optionalImage(ctx, product.media.wide) },
+    detail: product.detail
+      ? { statement: product.detail.statement[ctx.locale], body: product.detail.body[ctx.locale], image: imageView(ctx, product.detail.image) }
+      : undefined,
+    statement: optionalLocalized(ctx, product.statement),
+    imageMode: product.imageMode,
+    related: (product.related ?? []).map((ref) => productCard(ctx, record(ctx, "product", ref.id))),
+  };
+}
+
+export function showroomView(ctx: Context, showroom: Showroom): ShowroomView {
+  const name = showroom.name[ctx.locale];
+  const intro = optionalLocalized(ctx, showroom.intro);
+  return {
+    ...pageCommon(ctx, "showroom", showroom.slug, showroom, name, intro ?? ctx.catalog.site.seo.description[ctx.locale]),
+    id: showroom.id,
+    slug: showroom.slug,
+    name,
+    address: [...showroom.address[ctx.locale]],
+    phones: [...showroom.phones],
+    email: showroom.email,
+    hours: showroom.hours.map((row) => ({ days: row.days[ctx.locale], daysShort: optionalLocalized(ctx, row.daysShort), time: row.time[ctx.locale] })),
+    maps: showroom.maps,
+    intro,
+    description: texts(ctx, showroom.description),
+    media: {
+      card: optionalImage(ctx, showroom.media.card),
+      hero: optionalImage(ctx, showroom.media.hero),
+      portraits: imagePair(ctx, showroom.media.portraits),
+      wide: optionalImage(ctx, showroom.media.wide),
+    },
+    back: { label: pageLabel(ctx, "showrooms"), href: pagePath("showrooms", ctx.locale), external: false },
+    enquiry: enquiry(["showroom"]),
+    bookHref: contactPath(ctx.locale, { type: "showroom", showroom: showroom.id }),
+  };
+}
+
+export function storyView(ctx: Context, story: MoodboardStory): StoryView {
+  return {
+    id: story.id,
+    anchor: story.id,
+    eyebrow: optionalLocalized(ctx, story.eyebrow),
+    title: story.title[ctx.locale],
+    body: story.body[ctx.locale],
+    image: imageView(ctx, story.image),
+    wide: optionalImage(ctx, story.wide),
+    related: story.related.map((ref) => refView(ctx, ref.type, ref.id)),
+    credits: (story.credits ?? []).map((credit) => ({ role: credit.role[ctx.locale], name: credit.name })),
+  };
+}

@@ -1,0 +1,82 @@
+{
+  "id": "brand-a",
+  "slug": "brand-a",
+  "status": "placeholder",
+  "sources": [],
+  "name": "[PLACEHOLDER] Brand A",
+  "legal": "[PLACEHOLDER] Brand A legal name, as registered",
+  "summary": {
+    "el": "[PLACEHOLDER] Σύνοψη του brand για την κάρτα του στη σελίδα «Brands», μία πρόταση",
+    "en": "[PLACEHOLDER] Brand summary for its tile on the Brands page, one sentence"
+  },
+  "body": [
+    {
+      "el": "[PLACEHOLDER] Εισαγωγή του brand, πρώτη παράγραφος, έως δύο προτάσεις",
+      "en": "[PLACEHOLDER] Brand introduction, first paragraph, two sentences at most"
+    },
+    {
+      "el": "[PLACEHOLDER] Εισαγωγή του brand, δεύτερη παράγραφος, έως δύο προτάσεις",
+      "en": "[PLACEHOLDER] Brand introduction, second paragraph, two sentences at most"
+    }
+  ],
+  "editorial": {
+    "eyebrow": {
+      "el": "[PLACEHOLDER] Υπέρτιτλος της ενότητας, μία ή δύο λέξεις",
+      "en": "[PLACEHOLDER] Editorial eyebrow, one or two words"
+    },
+    "title": {
+      "el": "[PLACEHOLDER] Τίτλος της ενότητας, μία γραμμή",
+      "en": "[PLACEHOLDER] Editorial title, one line"
+    },
+    "body": {
+      "el": "[PLACEHOLDER] Κείμενο της ενότητας, έως τρεις προτάσεις, που κλείνει με τα προϊόντα της φωτογραφίας",
+      "en": "[PLACEHOLDER] Editorial text, three sentences at most, ending with the products in its photograph"
+    },
+    "image": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της ενότητας: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the editorial photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "link": {
+      "label": {
+        "el": "[PLACEHOLDER] Σύνδεσμος της ενότητας, που αρχίζει με ρήμα",
+        "en": "[PLACEHOLDER] Editorial link, starting with a verb"
+      },
+      "target": {
+        "type": "collection",
+        "id": "brand-a-collection-1"
+      }
+    }
+  },
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία της κάρτας του brand: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the brand card photograph: describe the scene and name the products"
+      },
+      "rights": "none"
+    },
+    "hero": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "[PLACEHOLDER] Εναλλακτικό κείμενο για τη φωτογραφία κάτω από τον τίτλο του brand: περιγραφή της σκηνής και των προϊόντων",
+        "en": "[PLACEHOLDER] Alt text for the photograph under the brand's title row: describe the scene and name the products"
+      },
+      "caption": {
+        "el": "[PLACEHOLDER] Λεζάντα για τη φωτογραφία κάτω από τον τίτλο του brand: τα προϊόντα που φαίνονται, ανά χρήση",
+        "en": "[PLACEHOLDER] Caption for the photograph under the brand's title row: the products shown, by role"
+      },
+      "rights": "none"
+    }
+  }
+}
