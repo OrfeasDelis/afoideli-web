@@ -1,0 +1,87 @@
+"use client";
+// The summary of a configuration: the image of what is chosen, the model's name, the supplier's code with its finish
+// code, the choices, what is included and what is sold separately, the documents, and the two actions: save the
+// selection to the list with every choice, and ask about it with every choice attached to the enquiry form. A polite
+// status line announces the configuration after each change. No price and no availability appear: the system's
+// availability line is the enquiry's.
+import type { ReactElement } from "react";
+import { Button } from "@/components/ds/Button";
+import { Downloads } from "@/components/ds/Downloads";
+import { prefillEnquiry } from "@/components/ds/EnquiryForm";
+import { Notice } from "@/components/ds/Feedback";
+import { Media } from "@/components/ds/Media";
+import { SaveToggle } from "@/components/ds/SaveButton";
+import type { SummaryView } from "./types";
+
+export interface SummaryProps {
+  readonly summary: SummaryView;
+  /** The address of the enquiry form on the page. */
+  readonly enquiryHref: string;
+}
+
+export function Summary({ summary, enquiryHref }: SummaryProps): ReactElement {
+  const { title, code } = summary;
+  const ask = (): void => {
+    prefillEnquiry({ type: "info", context: [summary.enquiry], focus: true });
+  };
+  return (
+    <div className="site-config__summary">
+      <p className="ad-sr" role="status">
+        {code === null ? title : `${title}, ${code}`}
+      </p>
+      <figure>
+        <Media image={summary.image} ratio="4x5" contain eager />
+        <figcaption className="ad-figcaption">
+          <p className="ad-caption">{summary.caption}</p>
+        </figcaption>
+      </figure>
+      <div className="site-config__id">
+        <p className="type-brand-label">{summary.brand}</p>
+        <h2 className="type-h2">{title}</h2>
+        <p className="type-body">{summary.kind}</p>
+        {code === null ? null : (
+          <p className="site-config__code type-body">
+            Κωδικός <span className="ad-tech">{code}</span>
+          </p>
+        )}
+      </div>
+      <dl className="ad-specs ad-specs--compact">
+        {summary.rows.map((row) => (
+          <div key={row.label} className="ad-specs__row">
+            <dt>{row.label}</dt>
+            <dd>{row.value}</dd>
+          </div>
+        ))}
+      </dl>
+      {summary.lists.map((list) => (
+        <section key={list.id} aria-labelledby={`site-config-${list.id}`}>
+          <h3 id={`site-config-${list.id}`} className="type-h3">
+            {list.title}
+          </h3>
+          <ul className="site-config__list type-body">
+            {list.items.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </section>
+      ))}
+      {summary.notes.map((note) => (
+        <Notice key={note} title="Δεν αναφέρεται στην πηγή">
+          {note}
+        </Notice>
+      ))}
+      <div className="site-config__actions">
+        <SaveToggle variant="secondary" block item={summary.save} />
+        <Button variant="primary" size="lg" block behaviour={{ onClick: ask }}>
+          Ρωτήστε για αυτή τη διαμόρφωση
+        </Button>
+      </div>
+      <section aria-labelledby="site-config-documents">
+        <h3 id="site-config-documents" className="type-h3">
+          Έγγραφα
+        </h3>
+        <Downloads items={summary.downloads} enquiryHref={enquiryHref} />
+      </section>
+    </div>
+  );
+}

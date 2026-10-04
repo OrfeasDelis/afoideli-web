@@ -1,0 +1,55 @@
+// What a configurator hands its two shared pieces, the steps and the summary: view data only, in the page's language,
+// built by each configurator's own logic (octo-x.ts, itaca.ts) from the supplier data, so that nothing shown here is
+// made up in the component.
+import type { SavedItem } from "@/components/ds/behaviour";
+import type { DownloadView } from "@/components/ds/Downloads";
+import type { EnquiryContextItem } from "@/components/ds/EnquiryForm";
+import type { SwatchOption } from "@/components/ds/Swatch";
+import type { ImageView } from "@/components/ds/types";
+
+/** One question of a configurator: its options, in the data's order, and the one chosen. */
+export interface StepView {
+  readonly id: string;
+  /** The question, as the group's legend. */
+  readonly legend: string;
+  /**
+   * The options. One the choices so far rule out stays in the list as unavailable, with its reason as its note
+   * («Δεν διατίθεται με …»); one the data does not document is unknown («Κατόπιν ερωτήματος»).
+   */
+  readonly options: readonly SwatchOption[];
+  /** The chosen option's value, or null when none is. */
+  readonly value: string | null;
+  readonly size?: "sm" | "lg";
+}
+
+/** A list in the summary: what is included, what is sold separately, what to combine it with. */
+export interface SummaryList {
+  readonly id: string;
+  readonly title: string;
+  readonly items: readonly string[];
+}
+
+/** The summary of the configuration as chosen so far. */
+export interface SummaryView {
+  /** The brand and the collection: «Zucchetti · Octo X». */
+  readonly brand: string;
+  /** The model's name. */
+  readonly title: string;
+  /** What kind of product it is, in the data's words, under the name. */
+  readonly kind: string;
+  /** The supplier's printed code with its finish code, or null while the choices do not make one. */
+  readonly code: string | null;
+  readonly image: ImageView;
+  readonly caption: string;
+  /** The choices, one row each: «Λειτουργία · Νιπτήρας». */
+  readonly rows: readonly { readonly label: string; readonly value: string }[];
+  readonly lists: readonly SummaryList[];
+  /** What the source does not state, said once (never a guess). */
+  readonly notes: readonly string[];
+  readonly downloads: readonly DownloadView[];
+  /** The line the saved list and the announcement carry: every choice, as the summary writes it. */
+  readonly selection: string;
+  readonly save: SavedItem;
+  readonly enquiry: EnquiryContextItem;
+  readonly sourceUrl: string;
+}

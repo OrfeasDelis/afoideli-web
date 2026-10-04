@@ -19,6 +19,7 @@ import { ModelCard } from "@/components/ds/ModelCard";
 import { PageIntro, SiteMain } from "@/components/site/Rhythm";
 import { getSite } from "@/lib/content";
 import { modelCardFor } from "./cards";
+import { TapsListing } from "./TapsListing";
 import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
 
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
@@ -138,9 +139,7 @@ export function SanitaryView({ sub }: { readonly sub?: SanitarySub }): ReactElem
 export function TapsView(): ReactElement {
   return (
     <Page title={categoryLabel("taps")}>
-      <NoRecords>
-        Το σύνολο δεδομένων του πρωτοτύπου δεν περιέχει μπαταρίες. Οι κάρτες ξεκινούν με τη λειτουργία και την τοποθέτηση, και τα φίλτρα (brand, λειτουργία, τοποθέτηση, φινίρισμα) θα εμφανιστούν όταν υπάρξουν εγγραφές με αυτά τα πεδία.
-      </NoRecords>
+      <TapsListing />
     </Page>
   );
 }

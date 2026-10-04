@@ -1,0 +1,136 @@
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { describe, expect, test } from "vitest";
+import { octoXData } from "@/components/prototype/configurator/octo-x-data";
+import { chooseOcto, octoHref, octoSteps, octoSummary, resolveOcto } from "@/components/prototype/configurator/octo-x";
+
+const data = octoXData();
+const RAW = join(process.cwd(), "product configurators", "data", "zucchetti-variants.json");
+
+interface RawProduct {
+  readonly slug: string;
+  readonly variants: readonly { readonly sku: string; readonly variantStatus: boolean }[];
+}
+
+/** The supplier's own offered skus of a model, from the raw scrape (which is not in the repository). */
+function rawSkus(code: string): readonly string[] {
+  const raw = JSON.parse(readFileSync(RAW, "utf8")) as { readonly products: readonly RawProduct[] };
+  const product = raw.products.find((entry) => entry.slug === code.toLowerCase());
+  return (product?.variants ?? []).filter((variant) => variant.variantStatus).map((variant) => variant.sku);
+}
+
+const THREE = [
+  { name: "a basin mixer in brushed stainless steel", query: { fn: "basin", g: "single-lever-basin-mixer", m: "ZOX564", f: "x" }, sku: "ZOX564.X" },
+  { name: "a built-in shower mixer in PVD Brushed Gold", query: { fn: "shower-bath", g: "built-in-shower-mixer", m: "ZOX5738", f: "xp41" }, sku: "ZOX5738.XP41" },
+  { name: "a 3 hole basin mixer with a high spout in PVD Brushed Total Black", query: { fn: "basin", g: "3-hole-basin-mixer", m: "ZOX5516", f: "xp81" }, sku: "ZOX5516.XP81" },
+] as const;
+
+describe("Octo X data", () => {
+  test("holds 31 models in 23 groups, each in six finishes", () => {
+    const models = data.groups.flatMap((group) => group.models);
+    expect(data.groups).toHaveLength(23);
+    expect(models).toHaveLength(31);
+    expect(models.every((model) => model.variants.length === 6)).toBe(true);
+  });
+});
+
+describe("Octo X configurations", () => {
+  test.each(THREE)("$name resolves to the supplier's code", ({ query, sku }) => {
+    const resolved = resolveOcto(data, query);
+    expect(resolved.variant.sku).toBe(sku);
+    expect(octoSummary(data, resolved).code).toBe(sku);
+  });
+
+  test.skipIf(!existsSync(RAW)).each(THREE)("$name is an offered variant in the raw supplier data", ({ query, sku }) => {
+    const resolved = resolveOcto(data, query);
+    expect(rawSkus(resolved.model.code)).toContain(sku);
+  });
+
+  test.skipIf(!existsSync(RAW))("every combination the steps can reach is an offered variant of the raw supplier data", () => {
+    for (const group of data.groups) {
+      for (const model of group.models) {
+        for (const variant of model.variants) {
+          const resolved = resolveOcto(data, { fn: group.fn, g: group.id, m: model.code, f: variant.finish });
+          expect(resolved.variant.sku).toBe(variant.sku);
+          expect(rawSkus(model.code)).toContain(variant.sku);
+        }
+      }
+    }
+  });
+
+  test("a stale or invented value is replaced by the first real option", () => {
+    const resolved = resolveOcto(data, { fn: "nonsense", g: "x", m: "ZZZ", f: "pink" });
+    expect(resolved.fn).toBe("basin");
+    expect(resolved.model.code).toBe("ZOX564");
+    expect(resolved.variant.sku).toBe("ZOX564.X");
+  });
+
+  test("a model that is not in the chosen group is replaced by the group's first", () => {
+    const resolved = resolveOcto(data, { fn: "basin", g: "3-hole-basin-mixer", m: "ZOX564" });
+    expect(resolved.model.code).toBe("ZOX5515");
+  });
+
+  test("changing the function re-resolves the group and the model but keeps the finish", () => {
+    const next = chooseOcto(data, { fn: "basin", g: "single-lever-basin-mixer", m: "ZOX564", f: "xp21" }, "fn", "bidet");
+    expect(next).toEqual({ fn: "bidet", g: "single-lever-bidet-mixer", m: "ZOX379", f: "xp21" });
+  });
+
+  test("changing only the finish keeps the model", () => {
+    const next = chooseOcto(data, { fn: "basin", g: "3-hole-basin-mixer", m: "ZOX5516", f: "x" }, "f", "xp91");
+    expect(next).toEqual({ fn: "basin", g: "3-hole-basin-mixer", m: "ZOX5516", f: "xp91" });
+  });
+
+  test("the address carries all four choices and resolves back to the same product", () => {
+    const resolved = resolveOcto(data, THREE[1].query);
+    const url = new URL(octoHref(resolved), "http://localhost");
+    expect(resolveOcto(data, Object.fromEntries(url.searchParams)).variant.sku).toBe("ZOX5738.XP41");
+  });
+});
+
+describe("Octo X steps and summary", () => {
+  test("the steps list only options of the choices before them", () => {
+    const steps = octoSteps(data, resolveOcto(data, { fn: "bidet" }));
+    expect(steps.map((step) => step.id)).toEqual(["fn", "g", "m", "f"]);
+    expect(steps[1]?.options.map((option) => option.value)).toEqual([
+      "single-lever-bidet-mixer",
+      "built-in-bidet-mixer-with-deck-mounted-spout",
+      "wc-bidet-hydrobrush-with-built-in-mixer",
+    ]);
+  });
+
+  test("a finish option carries its swatch with a size and the supplier's finish code", () => {
+    const finishes = octoSteps(data, resolveOcto(data, {}))[3]?.options ?? [];
+    expect(finishes).toHaveLength(6);
+    for (const option of finishes) {
+      expect(option.swatch?.width).toBeGreaterThan(0);
+      expect(option.note).toMatch(/^X/);
+    }
+  });
+
+  test("the summary names what is included and what is sold separately, as the source states", () => {
+    const summary = octoSummary(data, resolveOcto(data, { fn: "basin", g: "single-lever-basin-mixer", m: "ZOX564" }));
+    expect(summary.lists.find((list) => list.id === "included")?.items).toEqual(["Αερατέρ", "Εύκαμπτες συνδέσεις"]);
+    expect(summary.lists.find((list) => list.id === "separate")?.items).toEqual(["Βαλβίδα εκκένωσης (pop-up)"]);
+    expect(summary.notes).toEqual([]);
+  });
+
+  test("a built-in model whose source names nothing separate says so, and does not invent a body", () => {
+    const summary = octoSummary(data, resolveOcto(data, { fn: "basin", g: "2-hole-built-in-single-lever-basin-mixer", m: "ZOX744" }));
+    expect(summary.lists.find((list) => list.id === "separate")).toBeUndefined();
+    expect(summary.notes).toEqual(["Χωνευτό σώμα ή άλλο εξάρτημα εντοιχισμού: Κατόπιν ερωτήματος."]);
+  });
+
+  test("the saved selection and the enquiry carry every choice", () => {
+    const summary = octoSummary(data, resolveOcto(data, THREE[0].query));
+    expect(summary.save.kind).toBe("selection");
+    expect(summary.save.sel).toContain("ZOX564.X");
+    expect(summary.save.sel).toContain("Ανοξείδωτο ατσάλι βουρτσισμένο");
+    expect(summary.save.href).toBe(octoHref({ fn: "basin", g: "single-lever-basin-mixer", m: "ZOX564", f: "x" }));
+    expect(summary.enquiry.label).toContain("ZOX564.X");
+  });
+
+  test("no price or availability word reaches the summary", () => {
+    const text = JSON.stringify(octoSummary(data, resolveOcto(data, THREE[0].query)));
+    expect(text).not.toMatch(/τιμή|€|διαθέσιμο|απόθεμα|παράδοση/i);
+  });
+});

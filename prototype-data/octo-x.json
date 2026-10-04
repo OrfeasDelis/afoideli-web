@@ -13,7 +13,11 @@
         "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
         "en": "Brushed stainless steel"
       },
-      "swatch": "/media/zucchetti/finishes/49474-x.webp"
+      "swatch": {
+        "src": "/media/zucchetti/finishes/49474-x.webp",
+        "width": 300,
+        "height": 300
+      }
     },
     {
       "id": "xp21",
@@ -22,7 +26,11 @@
         "el": "PVD Brushed Chocolate",
         "en": "PVD Brushed Chocolate"
       },
-      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp"
+      "swatch": {
+        "src": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+        "width": 300,
+        "height": 300
+      }
     },
     {
       "id": "xp31",
@@ -31,7 +39,11 @@
         "el": "PVD Brushed British Gold",
         "en": "PVD Brushed British Gold"
       },
-      "swatch": "/media/zucchetti/finishes/49477-xp31.webp"
+      "swatch": {
+        "src": "/media/zucchetti/finishes/49477-xp31.webp",
+        "width": 300,
+        "height": 300
+      }
     },
     {
       "id": "xp41",
@@ -40,7 +52,11 @@
         "el": "PVD Brushed Gold",
         "en": "PVD Brushed Gold"
       },
-      "swatch": "/media/zucchetti/finishes/49480-xp41.webp"
+      "swatch": {
+        "src": "/media/zucchetti/finishes/49480-xp41.webp",
+        "width": 300,
+        "height": 300
+      }
     },
     {
       "id": "xp81",
@@ -49,7 +65,11 @@
         "el": "PVD Brushed Total Black",
         "en": "PVD Brushed Total Black"
       },
-      "swatch": "/media/zucchetti/finishes/49483-xp81.webp"
+      "swatch": {
+        "src": "/media/zucchetti/finishes/49483-xp81.webp",
+        "width": 300,
+        "height": 300
+      }
     },
     {
       "id": "xp91",
@@ -58,7 +78,11 @@
         "el": "PVD Brushed Copper",
         "en": "PVD Brushed Copper"
       },
-      "swatch": "/media/zucchetti/finishes/49486-xp91.webp"
+      "swatch": {
+        "src": "/media/zucchetti/finishes/49486-xp91.webp",
+        "width": 300,
+        "height": 300
+      }
     }
   ],
   "groups": [

@@ -14,6 +14,8 @@ export const HREF = {
   highline: "/products/dave-cabinet-highline",
   backwall: "/products/dave-cabinet-backwall",
   brands: "/brands",
+  octoX: "/products/zucchetti-octo-x",
+  itaca: "/collections/ceramica-cielo-itaca",
   kitchen: "/kitchens/kover-kitchen-outdoor",
   contact: "/contact",
   enquiry: "/contact#enquiry",

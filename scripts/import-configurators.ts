@@ -8,6 +8,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+import { imageSize } from "../lib/content/sources/image-size.ts";
 
 const ROOT = join(import.meta.dirname, "..");
 const SRC = join(ROOT, "product configurators");
@@ -57,6 +58,15 @@ function loadRecords(): ReadonlyMap<string, DraftRecord> {
 function image(record: DraftImage | undefined): ImageOut | null {
   if (record === undefined || !existsSync(join(ROOT, "public", record.src))) return null;
   return { src: record.src, width: record.width, height: record.height, alt: record.alt };
+}
+
+export interface SwatchOut { readonly src: string; readonly width: number; readonly height: number }
+
+/** A swatch with its pixel size read from the local file, or null when the file or its size is missing. */
+function swatch(src: string | null): SwatchOut | null {
+  if (src === null || !existsSync(join(ROOT, "public", src))) return null;
+  const size = imageSize(readFileSync(join(ROOT, "public", src)));
+  return size === null ? null : { src, width: size.width, height: size.height };
 }
 
 function need<T>(value: T | undefined, what: string): T {
@@ -128,7 +138,7 @@ interface OctoGroup { id: string; function: { id: string; label: L }; label: L; 
 
 function buildOctoX(records: ReadonlyMap<string, DraftRecord>, items: readonly RawZucchettiItem[], variantsBySlug: ReadonlyMap<string, readonly RawVariant[]>) {
   const groups = new Map<string, OctoGroup>();
-  let finishes: { id: string; code: string; name: L; swatch: string | null }[] = [];
+  let finishes: { id: string; code: string; name: L; swatch: SwatchOut | null }[] = [];
   for (const item of items.filter((i) => i.series === "Octo X")) {
     const record = need(records.get(recordKey(item)), `record for ${item.slug}`);
     const raw = need(variantsBySlug.get(item.slug), `variants for ${item.slug}`);
@@ -140,7 +150,7 @@ function buildOctoX(records: ReadonlyMap<string, DraftRecord>, items: readonly R
     if (finishes.length === 0) {
       finishes = item.finishCodes.map((code) => {
         const finish = need(record.finishes.find((f) => f.id === code.toLowerCase()), `finish ${code}`);
-        return { id: finish.id, code, name: text(finish.name), swatch: finish.swatch };
+        return { id: finish.id, code, name: text(finish.name), swatch: swatch(finish.swatch) };
       });
     }
     const id = slugify(item.listingName);
@@ -208,7 +218,7 @@ const FINISH_GROUPS: Readonly<Record<string, { id: string; label: L }>> = {
   "Wooden cabinet finishes": { id: "wood", label: { el: "Ξύλινο έπιπλο", en: "Wooden cabinet" } },
 };
 
-interface ItacaFinish { id: string; code: string; name: L; swatch: string | null; image: ImageOut | null }
+interface ItacaFinish { id: string; code: string; name: L; swatch: SwatchOut | null; image: ImageOut | null }
 interface ItacaProduct {
   id: string; slug: string; name: L; type: L; dimensions: string; articleCodes: string[]; sourceUrl: string;
   finishGroups: { id: string; label: L; finishes: ItacaFinish[] }[];
@@ -226,7 +236,7 @@ function itacaProduct(raw: RawCieloProduct, record: DraftRecord): ItacaProduct {
     for (const finish of rawGroup.finishes) {
       const draft = need(bySwatch.get(`${meta.id === "fitting" ? "lacquer" : meta.id}|${basename(finish.swatch)}`), `draft finish for ${meta.id} ${finish.swatch}`);
       group.finishes.push({
-        id: `${meta.id}-${finish.code.toLowerCase()}`, code: finish.code, name: text(draft.name), swatch: draft.swatch,
+        id: `${meta.id}-${finish.code.toLowerCase()}`, code: finish.code, name: text(draft.name), swatch: swatch(draft.swatch),
         image: image(draft.image === undefined ? undefined : record.gallery[draft.image]),
       });
     }

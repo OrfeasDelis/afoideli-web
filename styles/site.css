@@ -122,3 +122,24 @@
 
 /* The page's last section keeps the section gap above the footer. */
 .site-main { padding-bottom: var(--space-section-sm); }
+
+/* ---------- Prototype configurators: the steps beside the summary (DECISIONS.md, Prototype: configurators) ----------
+   A configurator is a page-level section on the system's twelve columns: the summary comes first in the reading order,
+   so that on a phone the image and the code stay above the choices; from 1024px the steps take columns 1 to 7 and the
+   summary columns 8 to 12. Options whose names are long (a type of mixer) list one under another in the segmented control. */
+.site-config__steps,
+.site-config__summary { display: grid; gap: var(--space-6); align-content: start; min-width: var(--space-0); }
+.site-config__id { display: grid; gap: var(--space-2); }
+.site-config__list { display: grid; gap: var(--space-2); padding-inline-start: var(--space-5); list-style: disc; }
+.site-config__actions { display: grid; gap: var(--space-3); }
+.site-config__steps .ad-segmented { display: flex; flex-direction: column; align-items: stretch; }
+.site-config__steps .ad-segmented button { text-align: start; padding-block: var(--space-2); }
+
+@container page (min-width: 600px) {
+  .site-config__steps .ad-segmented { flex-direction: row; }
+}
+
+@container page (min-width: 1024px) {
+  .site-config__steps { grid-column: 1 / span 7; grid-row: 1; }
+  .site-config__summary { grid-column: 8 / span 5; grid-row: 1; }
+}
