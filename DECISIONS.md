@@ -291,3 +291,9 @@ The user replaced the checklist run with a basic clickable prototype for local r
 - **`styles/site.css`** gains the plan's `.site-sechead` (M-11, tokens only), used by the section heads. The rest of step 2 stays on `wip/step-2`.
 - **Highline's card** uses its first gallery photograph (`components/prototype/cards.ts`), as the system's ModelCard preview does.
 - **Still not built:** the decor pages (their cards lead to `/soon`), the other eight categories, the Moodboard, Εταιρεία and Showrooms pages, English.
+
+### Prototype, round 3 (the other eight categories)
+
+- **All eleven categories now have a page** (`/categories/<id>`). Έπιπλα μπάνιου lists Highline and Backwall (the data files both under it); Κουζίνες shows the one programme, Kover Kitchen Outdoor, as a single card (kitchens are compositions, never a product grid). Καθρέπτες, Καμπίνες, Wellness, Καλοριφέρ, Σκίαστρα and Παρκέ have no record in the dataset, so each says so, with a route to Contact and back to the categories. Nothing is invented for them.
+- **Filters:** furniture shows none (two records, one brand: FilterBar's two-values rule), and a notice says so.
+- Back links on Highline, Backwall and the kitchen page now lead to their category; Home no longer shows "Not in the prototype yet" for any category. A crawl from `/` reaches 41 pages, all 200.

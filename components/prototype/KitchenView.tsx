@@ -9,8 +9,7 @@ import { BackLink } from "@/components/ds/BackLink";
 import { CompositionModule } from "@/components/ds/CompositionModule";
 import { EnquiryForm } from "@/components/ds/EnquiryForm";
 import { SectionHead } from "@/components/ds/SectionHead";
-import { categoryLabel } from "./nav";
-import { HREF } from "./nav";
+import { categoryHref, categoryLabel } from "./nav";
 
 const LANG = "el";
 const kitchen = byId([demo.kitchen], "kover-kitchen-outdoor", "kitchen programme");
@@ -19,7 +18,7 @@ export function KitchenView(): ReactElement {
   return (
     <main id="main">
       <div className="ad-wrap" style={{ paddingTop: "var(--space-2)" }}>
-        <BackLink href={HREF.soon}>{categoryLabel("kitchens")}</BackLink>
+        <BackLink href={categoryHref("kitchens")}>{categoryLabel("kitchens")}</BackLink>
         <div style={{ marginTop: "var(--space-4)" }}>
           <CompositionModule {...compositionProps([kitchen, { lang: LANG }])} enquiryHref="#enquiry" />
         </div>

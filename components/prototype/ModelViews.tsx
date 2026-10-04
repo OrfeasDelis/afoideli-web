@@ -25,7 +25,7 @@ import { SaveToggle } from "@/components/ds/SaveButton";
 import { SectionHead } from "@/components/ds/SectionHead";
 import { SetScope } from "@/components/ds/SetScope";
 import { KeyFacts } from "@/components/ds/SpecTable";
-import { categoryLabel, HREF } from "./nav";
+import { categoryHref, categoryLabel, HREF } from "./nav";
 
 const LANG = "el";
 const highline = byId(demo.models, "highline", "model");
@@ -74,7 +74,7 @@ export function HighlineView(): ReactElement {
   return (
     <main id="main">
       <div className="ad-wrap" style={{ paddingTop: "var(--space-2)" }}>
-        <BackLink href={HREF.soon}>{categoryLabel("furniture")}</BackLink>
+        <BackLink href={categoryHref("furniture")}>{categoryLabel("furniture")}</BackLink>
         <div className="ad-product" style={{ marginTop: "var(--space-2)" }}>
           <div className="ad-product__media">
             <Gallery {...galleryProps([gallery, { lang: LANG }])} />

@@ -41,12 +41,11 @@ export function brandHref(id: string): string {
   return (BRAND_IDS as readonly string[]).includes(id) ? `${HREF.brands}/${id}` : HREF.soon;
 }
 
-/** The categories that have a page in the prototype, by their id in the demo's category list. */
-const CATEGORY_PAGES: Readonly<Record<string, string>> = {
-  tiles: HREF.tiles,
-  sanitary: HREF.sanitary,
-  taps: HREF.taps,
-};
+/** The eleven categories, in the system's order; each has a page in the prototype (an empty one where the data has no record). */
+export const CATEGORY_IDS = ["tiles", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "shading", "kitchens", "parquet"] as const;
+export type CategoryId = (typeof CATEGORY_IDS)[number];
+
+const CATEGORY_PAGES: Readonly<Record<string, string>> = Object.fromEntries(CATEGORY_IDS.map((id) => [id, `/categories/${id}`]));
 
 /** The sanitary ware sub-categories that have a page (Λεκάνες – Μπιντέ, Νιπτήρες, Μπανιέρες). */
 export const SANITARY_SUBS = ["wc", "washbasins", "baths"] as const;

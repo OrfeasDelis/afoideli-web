@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { FlowView, HighlineView } from "@/components/prototype/ModelViews";
-import { HREF } from "@/components/prototype/nav";
+import { categoryHref } from "@/components/prototype/nav";
 import { ThinModelView } from "@/components/prototype/ThinModelView";
 
 const PRODUCTS = ["dave-cabinet-highline", "dave-cabinet-backwall", "flow"] as const;
@@ -17,6 +17,6 @@ export default async function ProductPage({ params }: { params: Promise<{ locale
   setRequestLocale(locale);
   if (product === "dave-cabinet-highline") return <HighlineView />;
   if (product === "flow") return <FlowView />;
-  if (product === "dave-cabinet-backwall") return <ThinModelView id="backwall" backHref={HREF.soon} backLabel="Έπιπλα μπάνιου" />;
+  if (product === "dave-cabinet-backwall") return <ThinModelView id="backwall" backHref={categoryHref("furniture")} backLabel="Έπιπλα μπάνιου" />;
   notFound();
 }

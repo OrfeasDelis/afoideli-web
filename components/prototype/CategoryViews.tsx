@@ -6,14 +6,16 @@
 import { createElement, type ReactElement } from "react";
 import { demoFacets } from "@/components/ds-preview/demo/props/filter-bar";
 import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
-import { modelCardProps } from "@/components/ds-preview/demo/props/model-card";
-import { demo } from "@/components/ds-preview/demo/data";
+import { demoImage } from "@/components/ds-preview/demo/assets";
+import { demo, localize } from "@/components/ds-preview/demo/data";
 import { demoFacetValues } from "@/components/ds-preview/demo/facets";
+import { ArrowLink, Button } from "@/components/ds/Button";
 import { CategoryTabs } from "@/components/ds/CategoryTabs";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
+import { modelCardFor } from "./cards";
 import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
 
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
@@ -87,23 +89,20 @@ function SanitaryTabs({ current }: { readonly current: string }): ReactElement {
   );
 }
 
-/** The models the dataset files under sanitary ware (the data gives none a sub-category). */
-function sanitaryModels(): readonly FilterItem[] {
+/** The models the dataset files under a category (the data gives none a sub-category). */
+function modelItems(categoryId: string): readonly FilterItem[] {
   return demo.models
-    .filter((model) => model.category === "sanitary")
+    .filter((model) => model.category === categoryId)
     .map((model) => ({
       id: model.id,
       name: model.name,
       values: { brand: [model.brand] },
-      card: createElement(
-        ModelCard,
-        modelCardProps([model, { lang: "el", href: modelHref(model.id), facts: "finishNote" in model && model.finishNote ? [model.finishNote.el] : undefined }]),
-      ),
+      card: createElement(ModelCard, modelCardFor(model, modelHref(model.id))),
     }));
 }
 
 export function SanitaryView({ sub }: { readonly sub?: SanitarySub }): ReactElement {
-  const items = sub === undefined ? sanitaryModels() : [];
+  const items = sub === undefined ? modelItems("sanitary") : [];
   return (
     <Page title={categoryLabel("sanitary")}>
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
@@ -136,6 +135,49 @@ export function TapsView(): ReactElement {
       <NoRecords>
         Το σύνολο δεδομένων του πρωτοτύπου δεν περιέχει μπαταρίες. Οι κάρτες ξεκινούν με τη λειτουργία και την τοποθέτηση, και τα φίλτρα (brand, λειτουργία, τοποθέτηση, φινίρισμα) θα εμφανιστούν όταν υπάρξουν εγγραφές με αυτά τα πεδία.
       </NoRecords>
+    </Page>
+  );
+}
+
+export function FurnitureView(): ReactElement {
+  const items = modelItems("furniture");
+  return (
+    <Page title={categoryLabel("furniture")}>
+      <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
+        <FilterBar facets={[]} items={items} grid="models" countUnit={COUNT_MODELS} emptyTitle={EMPTY_TITLE} visitHref={HREF.contact} />
+        <Notice>Το σύνολο δεδομένων έχει δύο εγγραφές στην κατηγορία, και οι δύο του ίδιου brand· τα φίλτρα εμφανίζονται όταν υπάρχουν τουλάχιστον δύο τιμές.</Notice>
+      </div>
+    </Page>
+  );
+}
+
+/** The kitchens are programmes sold as compositions, so the listing is one card per programme, never a product grid. */
+export function KitchensView(): ReactElement {
+  const kitchen = demo.kitchen;
+  const image = demoImage(kitchen.media.hero.src, localize(kitchen.media.hero.alt, "el"), "50% 62%");
+  const facts = kitchen.facts.slice(1).map((fact) => localize(fact.value, "el"));
+  return (
+    <Page title={categoryLabel("kitchens")}>
+      <div className="ad-grid ad-grid--collections">
+        <CollectionCard id={kitchen.id} brand={demo.brands.kronos.name} name={kitchen.name} href={HREF.kitchen} summary={localize(kitchen.summary, "el")} facts={facts} colours={[]} image={image} eager />
+      </div>
+    </Page>
+  );
+}
+
+/** A category the dataset holds no record for: said plainly, with a human route, never filled in. */
+export function EmptyCategoryView({ id }: { readonly id: string }): ReactElement {
+  return (
+    <Page title={categoryLabel(id)}>
+      <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
+        <NoRecords>Το σύνολο δεδομένων του πρωτοτύπου δεν περιέχει προϊόντα σε αυτή την κατηγορία. Δεν εμφανίζουμε προϊόντα με εικασία.</NoRecords>
+        <div className="ad-btnrow">
+          <Button href={HREF.contact} variant="secondary">
+            Ρωτήστε μας για αυτή την κατηγορία
+          </Button>
+          <ArrowLink href={HREF.home}>Όλες οι κατηγορίες</ArrowLink>
+        </div>
+      </div>
     </Page>
   );
 }
