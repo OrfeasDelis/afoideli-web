@@ -19,6 +19,12 @@ screenshots/
 # Reference images: evidence of patterns only, publication rights unknown (CLAUDE.md, section 1)
 reference/
 
+# Supplier scrape staging: downloaded images are review material, publication rights unknown (CLAUDE.md, section 3)
+product configurators/images/
+product configurators/drafts/public/
+product configurators/data/.*.log
+.playwright-mcp/
+
 # Installed agent skills: skills-lock.json pins them; .claude/skills holds links into .agents
 .agents/
 .claude/skills/

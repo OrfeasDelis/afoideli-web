@@ -156,6 +156,9 @@ interface Option {                              // a colour or a finish
   status: "documented" | "unavailable" | "unknown";
   note?: Localized;
 }
+interface ProductOption extends Option {        // a product's finish (3.6, item 13)
+  image?: number;                               // the position of its photograph in the product's gallery; none shows no photograph
+}
 interface Surface { id: string; name: string; desc?: Localized; thickness: number[] }
 interface MaterialImage { src: string | null; swatch: string | null }
 interface FormatRow {
@@ -244,7 +247,7 @@ interface EditorialBlock { eyebrow?: Localized; title: Localized; body: Localize
 | `features` | `Localized[]` | no | yes | finishes section, feature list |
 | **`formats`** | `FormatRow[]` | yes, may be empty | notes | **Formats**: the product formats list |
 | `formatLegend` | `FormatLegend[]` | yes, may be empty | meanings | **Formats**: the legend under the formats list |
-| **`finishes`** | `Option[]` | yes, may be empty | names, notes | **Finishes**: the swatch group, or the system's segmented control when the supplier gives no material images |
+| **`finishes`** | `ProductOption[]` | yes, may be empty | names, notes | **Finishes**: the swatch group, or the system's segmented control when the supplier gives no material images |
 | **`keyFacts`** | `SpecRow[]` | yes, may be empty | labels | **Specs**: key facts |
 | `technical` | `TechTable` | no | labels | **Specs**: technical disclosure |
 | `scope` | `SetScope` | no | yes | what is included, sold separately, shown in the photograph |
@@ -687,6 +690,7 @@ All of them live in `components/site`, with one stylesheet, `styles/site.css`, l
 10. **Long-form text.** The system has no prose styles. Copy is plain paragraphs, and About is built from editorial splits.
 11. **Brand logos.** None supplied and no usage rules. Brands appear in type.
 12. **Behaviour the bundle leaves undefined**, and two helpers below the system's own target size: see 3.9.
+13. **A finish that changes the product image.** Approved on 2026-10-04 and built as described here (`components/site`: `FinishLink`, `LinkedGallery`, `LinkedFinishes`; the rule in `finish-link.ts`; the `Gallery` takes an optional `current` and `onCurrentChange`, and left alone behaves as the system's does). On a Product, choosing a finish should show that finish's photograph on the gallery stage, and choosing a thumbnail should select the finish it shows. The system's `Swatch` group and `Gallery` keep separate state, and the stored `Option` had no link to an image, so neither existed. Now: an optional `image` on a product's finish (`ProductOption`), the position of its photograph in that product's `gallery` (integrity rule 3 checks that it is in range, and the placeholder gate lets it through, since it is a position and not a measurement); a client provider that owns the one selection and hands it to the system's two components, whose markup is unchanged; a finish without a photograph leaves the stage as it is and says so in a `role="status"` line that is on the page from the start, so the state has a cue that is not colour. A photograph the record declares without a file has no frame in the gallery, and the positions are moved up to match. The Product page (`components/site/ProductPage.tsx`) is the first template built from a record. Cielo's per-colour renders are in its configurator, which forbids crawlers, so a Cielo finish has a photograph only where the main site's caption names it.
 
 ### 3.7 Normalisation rules
 
