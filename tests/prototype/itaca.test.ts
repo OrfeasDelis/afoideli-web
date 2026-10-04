@@ -65,6 +65,12 @@ describe("Itaca configurations", () => {
     expect(resolved.o).toBe("without");
   });
 
+  test("the address carries the choices the product has and nothing else", () => {
+    const keys = (query: Record<string, string>) => [...new URL(itacaHref(resolveItaca(data, query)), "http://localhost").searchParams.keys()];
+    expect(keys({ t: "pedestal" })).toEqual(["t", "cc", "a"]);
+    expect(keys(THREE[1].query)).toEqual(["t", "c", "w", "cc", "cf", "a"]);
+  });
+
   test("the address carries the choices and resolves back to the same product", () => {
     const resolved = resolveItaca(data, THREE[1].query);
     const url = new URL(itacaHref(resolved), "http://localhost");

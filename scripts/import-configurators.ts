@@ -7,7 +7,6 @@
 // Usage: node scripts/import-configurators.ts   (writes prototype-data/*.json; exits 1 when a check fails)
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { pathToFileURL } from "node:url";
 import { imageSize } from "../lib/content/sources/image-size.ts";
 
 const ROOT = join(import.meta.dirname, "..");

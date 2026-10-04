@@ -7,8 +7,34 @@ import { useCallback, useMemo, useSyncExternalStore } from "react";
 import { parseQuery, withQuery, type Query } from "./query";
 
 const listeners = new Set<() => void>();
+let historyWatched = false;
+
+/**
+ * Next's client navigation (a link to the same page with another query) changes the address with pushState, which
+ * raises no event, so the two history methods tell the listeners themselves; popstate covers the back and forward buttons.
+ */
+function watchHistory(): void {
+  if (historyWatched) return;
+  historyWatched = true;
+  const { pushState, replaceState } = window.history;
+  // Next calls these from an insertion effect, where React forbids an update: the listeners hear of the change a tick later.
+  const notify = (): void => {
+    queueMicrotask(() => {
+      for (const listener of listeners) listener();
+    });
+  };
+  window.history.pushState = (data: unknown, unused: string, url?: string | URL | null): void => {
+    pushState.call(window.history, data, unused, url);
+    notify();
+  };
+  window.history.replaceState = (data: unknown, unused: string, url?: string | URL | null): void => {
+    replaceState.call(window.history, data, unused, url);
+    notify();
+  };
+}
 
 function subscribe(listener: () => void): () => void {
+  watchHistory();
   listeners.add(listener);
   window.addEventListener("popstate", listener);
   return () => {
@@ -28,7 +54,6 @@ export function useQuery(): readonly [Query, (patch: QueryPatch) => void] {
   const update = useCallback((patch: QueryPatch) => {
     const next = withQuery(window.location.search, patch);
     window.history.replaceState(window.history.state, "", `${window.location.pathname}${next}${window.location.hash}`);
-    for (const listener of listeners) listener();
   }, []);
   return [query, update];
 }

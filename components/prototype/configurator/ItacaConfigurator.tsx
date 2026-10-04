@@ -4,8 +4,10 @@
 // (resolveItaca), so what the summary shows is always a product the data lists, in finishes it lists.
 import { useMemo, type ReactElement } from "react";
 import { ITACA_KEYS, chooseItaca, itacaSteps, itacaSummary, resolveItaca, type ItacaData, type ItacaKey } from "./itaca";
+import { SelectionBar } from "./SelectionBar";
 import { Steps } from "./Steps";
 import { Summary } from "./Summary";
+import { CONFIG_ID } from "./types";
 import { useQuery } from "./use-query";
 
 export interface ItacaConfiguratorProps {
@@ -25,9 +27,10 @@ export function ItacaConfigurator({ data, enquiryHref }: ItacaConfiguratorProps)
     if (key !== undefined) update({ ...chooseItaca(data, query, key, value) });
   };
   return (
-    <div className="ad-cols site-config">
+    <div className="ad-cols site-config" id={CONFIG_ID}>
       <Summary summary={summary} enquiryHref={enquiryHref} />
       <Steps steps={steps} onChoose={choose} />
+      <SelectionBar summary={summary} containerId={CONFIG_ID} />
     </div>
   );
 }

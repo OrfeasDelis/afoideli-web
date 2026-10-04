@@ -5,6 +5,7 @@
 // so far rule out). The choice is held by the parent, which keeps it in the address.
 import type { ReactElement } from "react";
 import { SwatchGroup } from "@/components/ds/Swatch";
+import { OptionList } from "./OptionList";
 import type { StepView } from "./types";
 
 export interface StepsProps {
@@ -16,7 +17,10 @@ export interface StepsProps {
 export function Steps({ steps, onChoose }: StepsProps): ReactElement {
   return (
     <div className="site-config__steps">
-      {steps.map((step) => (
+      {steps.map((step) =>
+        step.display === "list" ? (
+          <OptionList key={step.id} legend={step.legend} options={step.options} value={step.value} onValueChange={(value) => onChoose(step.id, value)} />
+        ) : (
         <SwatchGroup
           key={step.id}
           legend={step.legend}
@@ -25,7 +29,8 @@ export function Steps({ steps, onChoose }: StepsProps): ReactElement {
           size={step.size}
           onValueChange={(value) => onChoose(step.id, value)}
         />
-      ))}
+        ),
+      )}
     </div>
   );
 }

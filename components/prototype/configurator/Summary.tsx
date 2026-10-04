@@ -8,10 +8,10 @@ import type { ReactElement } from "react";
 import { Button } from "@/components/ds/Button";
 import { Downloads } from "@/components/ds/Downloads";
 import { prefillEnquiry } from "@/components/ds/EnquiryForm";
-import { Notice } from "@/components/ds/Feedback";
+import { Icon } from "@/components/ds/Icon";
 import { Media } from "@/components/ds/Media";
 import { SaveToggle } from "@/components/ds/SaveButton";
-import type { SummaryView } from "./types";
+import { SUMMARY_ID, type SummaryView } from "./types";
 
 export interface SummaryProps {
   readonly summary: SummaryView;
@@ -30,11 +30,11 @@ export function Summary({ summary, enquiryHref }: SummaryProps): ReactElement {
     prefillEnquiry({ type: "info", context: [summary.enquiry], focus: true });
   };
   return (
-    <div className="site-config__summary">
+    <div className="site-config__summary" id={SUMMARY_ID}>
       <p className="ad-sr" role="status">
         {code === null ? title : `${title}, ${code}`}
       </p>
-      <figure>
+      <figure key={summary.image?.src ?? "none"} className="site-config__stage">
         <Media image={summary.image} ratio={frameOf(summary)} contain={summary.imageMode === "isolated"} eager />
         <figcaption className="ad-figcaption">
           <p className="ad-caption">{summary.caption}</p>
@@ -71,9 +71,10 @@ export function Summary({ summary, enquiryHref }: SummaryProps): ReactElement {
         </section>
       ))}
       {summary.notes.map((note) => (
-        <Notice key={note} title="Δεν αναφέρεται στην πηγή">
-          {note}
-        </Notice>
+        <p key={note} className="site-config__note ad-caption">
+          <Icon name="info" className="ad-icon--sm" />
+          <span>{`Δεν αναφέρεται στην πηγή. ${note}`}</span>
+        </p>
       ))}
       <div className="site-config__actions">
         <SaveToggle variant="secondary" block item={summary.save} />

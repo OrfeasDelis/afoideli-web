@@ -25,6 +25,7 @@ import {
   type SortOrder,
 } from "./filtering";
 import { FilterSheet, SheetButton } from "./FilterSheet";
+import { GroupedGrids, type FilterGroup } from "./GroupedGrids";
 import { ListHead, type CountUnit } from "./ListHead";
 import { SortSelect } from "./SortSelect";
 import { useFilterState } from "./useFilterState";
@@ -34,6 +35,11 @@ import { useHiddenCards } from "./useHiddenCards";
 export interface FilterItem extends FilterEntry {
   /** The item's card as the page renders it, such as a CollectionCard: exactly one element. */
   readonly card: ReactNode;
+  /**
+   * The group the item sits in, when the listing shows its cards in titled sections (GroupedGrids): either every item has one
+   * or none does. A prototype extension of the system's FilterBar; without groups the listing is the system's single grid.
+   */
+  readonly group?: FilterGroup;
 }
 
 export interface FilterBarProps {
@@ -83,7 +89,8 @@ export function FilterBar({
   const [order, setOrder] = useState<SortOrder>("recommended");
   const collator = useMemo(() => new Intl.Collator(locale, { sensitivity: "base" }), [locale]);
   const sorted = useMemo(() => sortEntries(items, order, collator), [items, order, collator]);
-  const gridRef = useHiddenCards(sorted, state.visible);
+  const grouped = items.some((item) => item.group !== undefined);
+  const gridRef = useHiddenCards(grouped ? [] : sorted, state.visible);
   const filtered = state.facets.length > 0;
   return (
     <>
@@ -100,11 +107,17 @@ export function FilterBar({
       </div>
       <ListHead state={state} countUnit={countUnit} countRef={countRef} />
       {filtered && <FilterSheet state={state} drawer={sheet} inline={inlineSheet} />}
-      <div ref={gridRef} className={`ad-grid ad-grid--${grid}`} style={{ marginTop: "24px" }}>
-        {sorted.map((item) => (
-          <Fragment key={item.id}>{item.card}</Fragment>
-        ))}
-      </div>
+      {grouped ? (
+        <div style={{ marginTop: "24px" }}>
+          <GroupedGrids items={sorted} visible={state.visible} grid={grid} countUnit={countUnit} />
+        </div>
+      ) : (
+        <div ref={gridRef} className={`ad-grid ad-grid--${grid}`} style={{ marginTop: "24px" }}>
+          {sorted.map((item) => (
+            <Fragment key={item.id}>{item.card}</Fragment>
+          ))}
+        </div>
+      )}
       <EmptyState state={state} title={emptyTitle} visitHref={visitHref} />
     </>
   );

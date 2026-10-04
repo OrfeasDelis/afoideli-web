@@ -7,6 +7,10 @@ import type { EnquiryContextItem } from "@/components/ds/EnquiryForm";
 import type { SwatchOption } from "@/components/ds/Swatch";
 import type { ImageView } from "@/components/ds/types";
 
+/** The summary's id: the selection bar on a phone leads back to it. */
+export const SUMMARY_ID = "site-config-summary";
+export const CONFIG_ID = "site-config";
+
 /** One question of a configurator: its options, in the data's order, and the one chosen. */
 export interface StepView {
   readonly id: string;
@@ -20,6 +24,8 @@ export interface StepView {
   /** The chosen option's value, or null when none is. */
   readonly value: string | null;
   readonly size?: "sm" | "lg";
+  /** list: hairline-ruled rows, for long names (OptionList); left out, the system's group (swatches, or the segmented control for names). */
+  readonly display?: "list";
 }
 
 /** A list in the summary: what is included, what is sold separately, what to combine it with. */

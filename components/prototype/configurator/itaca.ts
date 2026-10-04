@@ -160,7 +160,10 @@ export function selectionOf(resolved: ItacaResolved): ItacaSelection {
 
 /** A selection as a query: the keys it has no value for (a step the product does not have) are left out. */
 export function selectionQuery(selection: ItacaSelection): Query {
-  const entries = Object.entries(selection).filter((entry): entry is [string, string] => entry[1] !== null);
+  const entries = ITACA_KEYS.flatMap((key) => {
+    const value = selection[key];
+    return value === null ? [] : [[key, value] as const];
+  });
   return Object.fromEntries(entries);
 }
 
@@ -201,6 +204,7 @@ function ceramicStep(data: ItacaData, resolved: ItacaResolved): StepView {
   return {
     id: "cc",
     legend: "Χρώμα κεραμικού",
+    size: "lg",
     value: resolved.cc,
     options: everyId.map((id) => (listed.has(id) ? finishOption(data, id) : { ...finishOption(data, id), ...reason })),
   };
@@ -211,6 +215,7 @@ function cabinetFinishStep(data: ItacaData, resolved: ItacaResolved): StepView {
   return {
     id: "cf",
     legend: "Φινίρισμα επίπλου",
+    size: "lg",
     value: resolved.cf,
     options: finishIds(data, resolved.product, CABINET_GROUPS).map((id) => finishOption(data, id, note(id))),
   };
@@ -265,6 +270,7 @@ export function itacaSteps(data: ItacaData, resolved: ItacaResolved): readonly S
     steps.push({
       id: "af",
       legend: "Φινίρισμα αξεσουάρ",
+      size: "lg",
       value: resolved.af,
       options: finishIds(data, resolved.fitting, [GROUP_FITTING]).map((id) => finishOption(data, id)),
     });

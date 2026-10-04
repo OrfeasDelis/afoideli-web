@@ -8,13 +8,31 @@ import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { HeadRow } from "@/components/site/HeadRow";
+import { SitePageNav } from "@/components/site/Rhythm";
 import { getCollection } from "@/lib/content";
 import { BRAND_NAMES, CIELO_ITEMS, facetsFor, imageView, productHref, valuesOf, type CatalogueItem } from "./catalogue";
 import { HREF, type SanitarySub } from "./nav";
 
 const COUNT = { one: "προϊόν", other: "προϊόντα" } as const;
 const COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
-const SERIES = "Itaca";
+/** The product listing's groups, in this order, with the plural the group is titled by. */
+const GROUPS = [
+  { function: "washbasin", title: "Νιπτήρες" },
+  { function: "wc", title: "Λεκάνες" },
+  { function: "bidet", title: "Μπιντέ" },
+] as const;
+const OTHER_GROUP = { id: "sanitary-group-other", title: "Kronos" } as const;
+const groupId = (functionId: string): string => `sanitary-group-${functionId}`;
+const jumpTo = (id: string): `#${string}` => `#${id}`;
+
+/**
+ * The two photographs that show the product on its own, on a plain ground (judged by looking at the supplier's images, as
+ * the data has no field for it): they are contained on stone and never cropped. The others are scenes, which cover the frame.
+ */
+const ISOLATED_SLUGS: ReadonlySet<string> = new Set([
+  "ceramica-cielo-itaca-washbasin-symmetrical-cabinet",
+  "ceramica-cielo-itaca-floor-module-40",
+]);
 
 /** Where a washbasin's card leads: the configurator with that washbasin chosen (its type, cabinet and width). */
 const CONFIGURATOR_QUERY: Readonly<Record<string, string>> = {
@@ -40,13 +58,12 @@ function sanitaryCard(item: CatalogueItem): ReactElement {
     key: item.id,
     id: item.id,
     brand: BRAND_NAMES[item.brand],
-    collection: SERIES,
     name: item.code,
     href: cardHref(item),
     type: installation === "" ? item.type.el : `${item.type.el} · ${installation}`,
     status: item.flagged ? "Σε έλεγχο με τον κατασκευαστή" : undefined,
     image: imageView(item.image),
-    imageMode: "isolated",
+    imageMode: ISOLATED_SLUGS.has(item.slug) ? "isolated" : "context",
   });
 }
 
@@ -88,10 +105,20 @@ function brandFacet(items: readonly CatalogueItem[], extra: readonly FilterItem[
 export async function SanitaryListing({ sub, extra }: SanitaryListingProps): Promise<ReactElement> {
   const shown = CIELO_ITEMS.filter((item) => sub === undefined || item.sub === sub);
   const others = sub === undefined ? extra : [];
+  const ordered = GROUPS.flatMap((group) => shown.filter((item) => item.function.id === group.function));
   const items: readonly FilterItem[] = [
-    ...shown.map((item) => ({ id: item.id, name: item.code, values: valuesOf(item), card: sanitaryCard(item) })),
-    ...others,
+    ...ordered.map((item) => ({
+      id: item.id,
+      name: item.code,
+      values: valuesOf(item),
+      card: sanitaryCard(item),
+      group: { id: groupId(item.function.id), title: GROUPS.find((group) => group.function === item.function.id)?.title ?? item.function.label.el },
+    })),
+    ...others.map((item) => ({ ...item, group: OTHER_GROUP })),
   ];
+  const jumps = [...new Map(items.flatMap((item) => (item.group === undefined ? [] : [[item.group.id, item.group.title] as const]))).entries()].map(
+    ([id, title]) => ({ href: jumpTo(id), label: title }),
+  );
   if (items.length === 0) {
     return (
       <Notice title="Δεν υπάρχουν ακόμη εγγραφές">
@@ -105,6 +132,7 @@ export async function SanitaryListing({ sub, extra }: SanitaryListingProps): Pro
       {await ItacaCard()}
       <section aria-labelledby="sanitary-products">
         <HeadRow id="sanitary-products" title="Προϊόντα" count={{ value: items.length, unit: COUNT }} />
+        {jumps.length > 1 ? <SitePageNav items={jumps} /> : null}
         <FilterBar facets={facets} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν δεν ταιριάζει με αυτά τα φίλτρα." visitHref={HREF.contact} />
       </section>
     </div>

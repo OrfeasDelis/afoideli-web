@@ -110,7 +110,8 @@ export function chooseOcto(data: OctoData, query: Query, key: OctoKey, value: st
 
 /** The address of a selection: the page's path with all four choices. */
 export function octoHref(selection: OctoSelection): string {
-  return `${OCTO_PATH}?${new URLSearchParams({ ...selection }).toString()}`;
+  const { fn, g, m, f } = selection;
+  return `${OCTO_PATH}?${new URLSearchParams({ fn, g, m, f }).toString()}`;
 }
 
 export function octoSteps(data: OctoData, resolved: OctoResolved): readonly StepView[] {
@@ -124,6 +125,7 @@ export function octoSteps(data: OctoData, resolved: OctoResolved): readonly Step
     {
       id: "g",
       legend: "Τοποθέτηση και τύπος",
+      display: "list",
       value: resolved.g,
       options: resolved.groups.map((group) => ({ value: group.id, name: group.label, swatch: null })),
     },
@@ -136,6 +138,7 @@ export function octoSteps(data: OctoData, resolved: OctoResolved): readonly Step
     {
       id: "f",
       legend: "Φινίρισμα",
+      size: "lg",
       value: resolved.f,
       options: resolved.model.variants.flatMap((variant) => {
         const finish = pick(data.finishes, variant.finish, (entry) => entry.id);

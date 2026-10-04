@@ -80,6 +80,11 @@ describe("Octo X configurations", () => {
     expect(next).toEqual({ fn: "basin", g: "3-hole-basin-mixer", m: "ZOX5516", f: "xp91" });
   });
 
+  test("the address carries the four choices and nothing else", () => {
+    const url = new URL(octoHref(resolveOcto(data, THREE[1].query)), "http://localhost");
+    expect([...url.searchParams.keys()]).toEqual(["fn", "g", "m", "f"]);
+  });
+
   test("the address carries all four choices and resolves back to the same product", () => {
     const resolved = resolveOcto(data, THREE[1].query);
     const url = new URL(octoHref(resolved), "http://localhost");

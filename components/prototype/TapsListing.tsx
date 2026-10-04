@@ -6,6 +6,7 @@ import { CollectionCard } from "@/components/ds/CollectionCard";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { HeadRow } from "@/components/site/HeadRow";
+import { SitePageNav } from "@/components/site/Rhythm";
 import { getCollection } from "@/lib/content";
 import { BRAND_NAMES, facetsFor, imageView, productHref, valuesOf, ZUCCHETTI_ITEMS, type CatalogueItem } from "./catalogue";
 import { HREF } from "./nav";
@@ -16,6 +17,11 @@ const COUNT = { one: "προϊόν", other: "προϊόντα" } as const;
  * and spare parts, which this listing leaves out. Zucchetti's other groupings in the data (Shower, Miscellaneous) are not collections.
  */
 const COMPANION_SERIES = ["Helm", "Sablier"].filter((series) => ZUCCHETTI_ITEMS.some((item) => item.series === series));
+
+/** The groups of the product listing, in this order: what the faucet is for. */
+const FUNCTION_ORDER = ["basin", "bidet", "shower-bath"] as const;
+const groupId = (functionId: string): string => `taps-group-${functionId}`;
+const jumpTo = (id: string): `#${string}` => `#${id}`;
 
 const finishCount = (count: number): string => `${count} ${count === 1 ? "φινίρισμα" : "φινιρίσματα"}`;
 
@@ -74,12 +80,18 @@ function SeriesCards({ octo }: { readonly octo: Awaited<ReturnType<typeof getCol
 
 export async function TapsListing(): Promise<ReactElement> {
   const octo = await getCollection("el", "zucchetti-octo-x");
-  const items: readonly FilterItem[] = ZUCCHETTI_ITEMS.map((item) => ({
+  const ordered = FUNCTION_ORDER.flatMap((id) => ZUCCHETTI_ITEMS.filter((item) => item.function.id === id));
+  const items: readonly FilterItem[] = ordered.map((item) => ({
     id: item.id,
     name: item.type.el,
     values: valuesOf(item),
     card: faucetCard(item),
+    group: { id: groupId(item.function.id), title: item.function.label.el },
   }));
+  const jumps = FUNCTION_ORDER.flatMap((id) => {
+    const first = ordered.find((item) => item.function.id === id);
+    return first === undefined ? [] : [{ href: jumpTo(groupId(id)), label: first.function.label.el }];
+  });
   return (
     <div className="ad-stack" style={{ gap: "var(--space-section-sm)" }}>
       <section aria-labelledby="taps-collections">
@@ -88,6 +100,7 @@ export async function TapsListing(): Promise<ReactElement> {
       </section>
       <section aria-labelledby="taps-products">
         <HeadRow id="taps-products" title="Προϊόντα" count={{ value: items.length, unit: COUNT }} />
+        <SitePageNav items={jumps} />
         <FilterBar facets={facetsFor(ZUCCHETTI_ITEMS, true)} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν δεν ταιριάζει με αυτά τα φίλτρα." visitHref={HREF.contact} />
       </section>
     </div>

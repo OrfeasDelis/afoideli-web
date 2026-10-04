@@ -4,8 +4,10 @@
 // first real option (resolveOcto), so what the summary shows is always one product in the data.
 import { useMemo, type ReactElement } from "react";
 import { OCTO_KEYS, chooseOcto, octoSteps, octoSummary, resolveOcto, type OctoData, type OctoKey } from "./octo-x";
+import { SelectionBar } from "./SelectionBar";
 import { Steps } from "./Steps";
 import { Summary } from "./Summary";
+import { CONFIG_ID } from "./types";
 import { useQuery } from "./use-query";
 
 export interface OctoXConfiguratorProps {
@@ -25,9 +27,10 @@ export function OctoXConfigurator({ data, enquiryHref }: OctoXConfiguratorProps)
     if (key !== undefined) update({ ...chooseOcto(data, query, key, value) });
   };
   return (
-    <div className="ad-cols site-config">
+    <div className="ad-cols site-config" id={CONFIG_ID}>
       <Summary summary={summary} enquiryHref={enquiryHref} />
       <Steps steps={steps} onChoose={choose} />
+      <SelectionBar summary={summary} containerId={CONFIG_ID} />
     </div>
   );
 }
