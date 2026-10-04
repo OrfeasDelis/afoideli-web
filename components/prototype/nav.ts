@@ -62,7 +62,12 @@ export function categoryHref(id: string): string {
 }
 
 /** A sub-category's page, or the shared page when the prototype has none. */
+export function tileSubHref(subId: string): string {
+  return `${HREF.tiles}/${subId}`;
+}
+
 export function subCategoryHref(categoryId: string, subId: string): string {
+  if (categoryId === "tiles") return tileSubHref(subId);
   return categoryId === "sanitary" && (SANITARY_SUBS as readonly string[]).includes(subId)
     ? sanitarySubHref(subId as SanitarySub)
     : HREF.soon;

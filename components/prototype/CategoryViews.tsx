@@ -14,7 +14,7 @@ import { CollectionCard } from "@/components/ds/CollectionCard";
 import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { categoryLabel, collectionHref, HREF, modelHref, SANITARY_SUBS, sanitarySubHref, type SanitarySub } from "./nav";
+import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
 
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 const COUNT_MODELS = { one: "προϊόν", other: "προϊόντα" } as const;
@@ -38,19 +38,36 @@ function NoRecords({ children }: { readonly children: string }): ReactElement {
   return <Notice title="Δεν υπάρχουν ακόμη εγγραφές">{children}</Notice>;
 }
 
-export function TilesView(): ReactElement {
-  const items: readonly FilterItem[] = demo.collections.map((collection, index) => ({
+/** The tile looks (sub-categories) in the system's order, with their Greek labels. */
+export function tileSubs(): readonly { readonly id: string; readonly label: string }[] {
+  const tiles = demo.categories.find((category) => category.id === "tiles");
+  if (tiles === undefined) throw new Error("The demo dataset has no category tiles");
+  return tiles.subs.map((sub) => ({ id: sub.id, label: cleanLabel(sub.el) }));
+}
+
+export function TilesView({ sub }: { readonly sub?: string }): ReactElement {
+  const subs = tileSubs();
+  const shown = demo.collections.filter((collection) => sub === undefined || collection.sub === sub);
+  const items: readonly FilterItem[] = shown.map((collection, index) => ({
     id: collection.id,
     name: collection.name,
     values: demoFacetValues(collection),
-    card: createElement(
-      CollectionCard,
-      collectionCardProps([collection, { lang: "el", href: collectionHref(collection.id), eager: index < 3 }]),
-    ),
+    card: createElement(CollectionCard, collectionCardProps([collection, { lang: "el", href: collectionHref(collection.id), eager: index < 3 }])),
   }));
   return (
     <Page title={categoryLabel("tiles")}>
-      <FilterBar facets={demoFacets("el")} items={items} grid="collections" countUnit={COUNT_COLLECTIONS} emptyTitle={EMPTY_TITLE} visitHref={HREF.contact} />
+      <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
+        <CategoryTabs
+          items={[{ id: "all", label: "Όλα", href: HREF.tiles }, ...subs.map((entry) => ({ ...entry, href: tileSubHref(entry.id) }))]}
+          current={sub ?? "all"}
+          label="Είδη πλακιδίων"
+        />
+        {items.length === 0 ? (
+          <NoRecords>Το σύνολο δεδομένων του πρωτοτύπου δεν περιέχει συλλογή σε αυτή την όψη. Δεν τοποθετούμε συλλογές με εικασία.</NoRecords>
+        ) : (
+          <FilterBar facets={demoFacets("el")} items={items} grid="collections" countUnit={COUNT_COLLECTIONS} emptyTitle={EMPTY_TITLE} visitHref={HREF.contact} />
+        )}
+      </div>
     </Page>
   );
 }
