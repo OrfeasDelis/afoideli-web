@@ -12,11 +12,34 @@ export const HREF = {
   pierreVive: "/collections/pierre-vive",
   flow: "/products/flow",
   highline: "/products/dave-cabinet-highline",
+  backwall: "/products/dave-cabinet-backwall",
+  brands: "/brands",
   kitchen: "/kitchens/kover-kitchen-outdoor",
   contact: "/contact",
   enquiry: "/contact#enquiry",
   soon: "/soon",
 } as const;
+
+/** The collections that have a page, by their id in the demo dataset (the address is /collections/<id>). */
+export const COLLECTION_IDS = ["pierre-vive", "sensiterre", "kore", "giant", "crush"] as const;
+
+export function collectionHref(id: string): string {
+  return (COLLECTION_IDS as readonly string[]).includes(id) ? `/collections/${id}` : HREF.soon;
+}
+
+/** The models that have a page, by their id in the demo dataset (the address names the product in full). */
+const MODEL_PAGES: Readonly<Record<string, string>> = { highline: HREF.highline, backwall: HREF.backwall, flow: HREF.flow };
+
+export function modelHref(id: string): string {
+  return MODEL_PAGES[id] ?? HREF.soon;
+}
+
+/** The brands that have a page (the address is /brands/<id>). */
+export const BRAND_IDS = ["kronos", "florim"] as const;
+
+export function brandHref(id: string): string {
+  return (BRAND_IDS as readonly string[]).includes(id) ? `${HREF.brands}/${id}` : HREF.soon;
+}
 
 /** The categories that have a page in the prototype, by their id in the demo's category list. */
 const CATEGORY_PAGES: Readonly<Record<string, string>> = {
@@ -94,9 +117,16 @@ export function productsPanelColumns(): readonly (readonly { readonly title: Lin
 /** The prototype page a search result leads to, by the record's name; the shared page for the rest. */
 const SEARCH_TARGETS: Readonly<Record<string, string>> = {
   "Pierre Vive": HREF.pierreVive,
+  SensiTerre: collectionHref("sensiterre"),
+  Kore: collectionHref("kore"),
+  Giant: collectionHref("giant"),
+  Crush: collectionHref("crush"),
   "Dave Cabinet Highline": HREF.highline,
+  "Dave Cabinet Backwall": HREF.backwall,
   Flow: HREF.flow,
   "Kover Kitchen Outdoor": HREF.kitchen,
+  Kronos: brandHref("kronos"),
+  Florim: brandHref("florim"),
 };
 
 export function searchHref(name: string): string {

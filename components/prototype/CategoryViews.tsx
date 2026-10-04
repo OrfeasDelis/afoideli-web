@@ -14,10 +14,8 @@ import { CollectionCard } from "@/components/ds/CollectionCard";
 import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { categoryLabel, HREF, SANITARY_SUBS, sanitarySubHref, type SanitarySub } from "./nav";
+import { categoryLabel, collectionHref, HREF, modelHref, SANITARY_SUBS, sanitarySubHref, type SanitarySub } from "./nav";
 
-const COLLECTION_PAGES: Readonly<Record<string, string>> = { "pierre-vive": HREF.pierreVive };
-const MODEL_PAGES: Readonly<Record<string, string>> = { flow: HREF.flow, highline: HREF.highline };
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 const COUNT_MODELS = { one: "προϊόν", other: "προϊόντα" } as const;
 const EMPTY_TITLE = "Καμία εγγραφή δεν ταιριάζει με αυτά τα φίλτρα.";
@@ -47,7 +45,7 @@ export function TilesView(): ReactElement {
     values: demoFacetValues(collection),
     card: createElement(
       CollectionCard,
-      collectionCardProps([collection, { lang: "el", href: COLLECTION_PAGES[collection.id] ?? HREF.soon, eager: index < 3 }]),
+      collectionCardProps([collection, { lang: "el", href: collectionHref(collection.id), eager: index < 3 }]),
     ),
   }));
   return (
@@ -82,7 +80,7 @@ function sanitaryModels(): readonly FilterItem[] {
       values: { brand: [model.brand] },
       card: createElement(
         ModelCard,
-        modelCardProps([model, { lang: "el", href: MODEL_PAGES[model.id] ?? HREF.soon, facts: "finishNote" in model && model.finishNote ? [model.finishNote.el] : undefined }]),
+        modelCardProps([model, { lang: "el", href: modelHref(model.id), facts: "finishNote" in model && model.finishNote ? [model.finishNote.el] : undefined }]),
       ),
     }));
 }
