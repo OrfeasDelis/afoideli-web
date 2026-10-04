@@ -1,0 +1,276 @@
+{
+  "id": "zucchetti-z93818",
+  "slug": "zucchetti-z93818",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z93818",
+      "page": "Octo X catalogue: Shower and Bath-tub, series Shower",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Z93818",
+  "brand": "zucchetti",
+  "collection": null,
+  "category": "taps",
+  "type": {
+    "el": "Βάση ντουζιού",
+    "en": "Handshower support"
+  },
+  "summary": {
+    "el": "Βάση ντουζιού από ανοξείδωτο ατσάλι AISI 316L, για εξωτερική μπαταρία.",
+    "en": "AISI 316L stainless steel handshower support for exposed mixer."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93818.X",
+        "en": "Z93818.X"
+      },
+      "image": 0
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93818.XP21",
+        "en": "Z93818.XP21"
+      },
+      "image": 1
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93818.XP31",
+        "en": "Z93818.XP31"
+      },
+      "image": 2
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93818.XP41",
+        "en": "Z93818.XP41"
+      },
+      "image": 3
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93818.XP81",
+        "en": "Z93818.XP81"
+      },
+      "image": 4
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93818.XP91",
+        "en": "Z93818.XP91"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι AISI 316L",
+        "en": "AISI 316L stainless steel"
+      }
+    },
+    {
+      "label": {
+        "el": "Ροζέτα",
+        "en": "Flange"
+      },
+      "value": "Ø 80 mm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-z93818/z93818-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93818, βάση ντουζιού, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z93818, handshower support, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "Z93818.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z93818.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93818/z93818-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93818, βάση ντουζιού, φινίρισμα PVD Brushed Chocolate",
+        "en": "Z93818, handshower support, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "Z93818.XP21: PVD Brushed Chocolate",
+        "en": "Z93818.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93818/z93818-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93818, βάση ντουζιού, φινίρισμα PVD Brushed British Gold",
+        "en": "Z93818, handshower support, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "Z93818.XP31: PVD Brushed British Gold",
+        "en": "Z93818.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93818/z93818-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93818, βάση ντουζιού, φινίρισμα PVD Brushed Gold",
+        "en": "Z93818, handshower support, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "Z93818.XP41: PVD Brushed Gold",
+        "en": "Z93818.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93818/z93818-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93818, βάση ντουζιού, φινίρισμα PVD Brushed Total Black",
+        "en": "Z93818, handshower support, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "Z93818.XP81: PVD Brushed Total Black",
+        "en": "Z93818.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93818/z93818-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93818, βάση ντουζιού, φινίρισμα PVD Brushed Copper",
+        "en": "Z93818, handshower support, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "Z93818.XP91: PVD Brushed Copper",
+        "en": "Z93818.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-z93818/z93818-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93818, βάση ντουζιού, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z93818, handshower support, Brushed stainless steel finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "zucchetti-z93235"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": "ceramica-cielo-itaca-fitting-oval-washbasin",
+  "slug": "ceramica-cielo-itaca-fitting-oval-washbasin",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo S.p.A., product page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/furnishings/towel+rails+and+accessories/fitting+for+itaca+oval+washbasin/355",
+      "page": "Itaca collection: furnishings, towel rails and accessories",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Ceramica Cielo S.p.A., Itaca collection page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/collections/itaca/42",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Article codes: the page prints none for this product (codes appear only in the technical-sheet file name)",
+    "A product image for each colour: Cielo's per-colour renders are in its configurator, which forbids crawlers (robots.txt), so only the photographs the main site captions with a colour are used",
+    "The finish shown in the uncaptioned photographs is not stated",
+    "Technical data beyond the printed dimensions is in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Fitting for Itaca oval washbasin",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-itaca",
+  "category": null,
+  "type": {
+    "el": "Αξεσουάρ για οβάλ νιπτήρα",
+    "en": "Fitting for oval washbasin"
+  },
+  "summary": {
+    "el": "Αξεσουάρ για οβάλ νιπτήρα της συλλογής Itaca του Luca Cimarra.",
+    "en": "Fitting for oval washbasin from the Itaca collection by Luca Cimarra."
+  },
+  "features": [
+    {
+      "el": "Με οπή βρύσης, θέση για διανομέα και ποτήρι· δεξιά ή αριστερή έκδοση",
+      "en": "With tap hole, housing for dispenser and tumbler; right or left version"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lacquered-nm",
+      "name": {
+        "el": "Μαύρο ματ",
+        "en": "Matt black"
+      },
+      "swatch": "/media/ceramica-cielo/finishes/20231127-7336-NM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-cm",
+      "name": "Cemento",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-fu",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-tp",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-ol",
+      "name": "Oltremare",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-sm",
+      "name": "Smeraldo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-al",
+      "name": "Alga",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-am",
+      "name": "Anemone",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-ni",
+      "name": "Ninfea",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-co",
+      "name": "Corallo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "cm 42 x 8 x 16 h"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Σχέδια 2D / 3D",
+        "en": "2D / 3D drawings"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης",
+        "en": "Assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-fitting-oval-washbasin/20241001-7653-itaca4.webp",
+      "width": 2000,
+      "height": 1125,
+      "alt": {
+        "el": "Itaca, αξεσουάρ για οβάλ νιπτήρα",
+        "en": "Itaca, fitting for oval washbasin"
+      },
+      "caption": {
+        "el": "Αξεσουάρ για οβάλ νιπτήρα",
+        "en": "Fitting for oval washbasin"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-fitting-oval-washbasin/20241001-7653-itaca4.webp",
+      "width": 2000,
+      "height": 1125,
+      "alt": {
+        "el": "Itaca, αξεσουάρ για οβάλ νιπτήρα",
+        "en": "Itaca, fitting for oval washbasin"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context",
+  "related": [
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-integrated-fitting-wc-bidet"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-fitting-wc-roll-holder"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-fitting-bidet-dispenser"
+    }
+  ]
+}

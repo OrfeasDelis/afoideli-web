@@ -1,0 +1,400 @@
+{
+  "id": "zucchetti-z93235",
+  "slug": "zucchetti-z93235",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z93235",
+      "page": "Octo X catalogue: Shower and Bath-tub, series Shower",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "The supplier's English page prints this item in Italian ('Braccio doccia'); the English summary is translated from that Italian text",
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Z93235",
+  "brand": "zucchetti",
+  "collection": null,
+  "category": "taps",
+  "type": {
+    "el": "Βραχίονας ντους",
+    "en": "Shower arm"
+  },
+  "summary": {
+    "el": "Επίτοιχος βραχίονας ντους από ανοξείδωτο ατσάλι AISI 316L.",
+    "en": "Wall mounted shower arm in AISI 316L stainless steel."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.X",
+        "en": "Z93235.X"
+      },
+      "image": 0
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XP21",
+        "en": "Z93235.XP21"
+      },
+      "image": 1
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XP31",
+        "en": "Z93235.XP31"
+      },
+      "image": 2
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XP41",
+        "en": "Z93235.XP41"
+      },
+      "image": 3
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XP81",
+        "en": "Z93235.XP81"
+      },
+      "image": 4
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XP91",
+        "en": "Z93235.XP91"
+      },
+      "image": 5
+    },
+    {
+      "id": "xs",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι ματ",
+        "en": "Matt Stainless Steel"
+      },
+      "swatch": "/media/zucchetti/finishes/3257689-xs_2024-07-11-112813_etjq.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XS",
+        "en": "Z93235.XS"
+      },
+      "image": 6
+    },
+    {
+      "id": "xsp21",
+      "name": "Matt Chocolate PVD",
+      "swatch": "/media/zucchetti/finishes/3257669-swatch_xsp21_2024-07-11-112558_eppj.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XSP21",
+        "en": "Z93235.XSP21"
+      },
+      "image": 7
+    },
+    {
+      "id": "xsp31",
+      "name": "Matt British Gold PVD",
+      "swatch": "/media/zucchetti/finishes/3257672-swatch_xsp31_2024-07-11-112613_tmmr.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XSP31",
+        "en": "Z93235.XSP31"
+      },
+      "image": 8
+    },
+    {
+      "id": "xsp41",
+      "name": "Matt Gold PVD",
+      "swatch": "/media/zucchetti/finishes/3257675-swatch_xsp41_2024-07-11-112628_yojc.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XSP41",
+        "en": "Z93235.XSP41"
+      },
+      "image": 9
+    },
+    {
+      "id": "xsp81",
+      "name": "Matt Total Black PVD",
+      "swatch": "/media/zucchetti/finishes/3113601-swatch_xsp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XSP81",
+        "en": "Z93235.XSP81"
+      },
+      "image": 10
+    },
+    {
+      "id": "xsp91",
+      "name": "Matt Copper PVD",
+      "swatch": "/media/zucchetti/finishes/3257686-swatch_xsp91_2024-07-11-112801_xrys.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z93235.XSP91",
+        "en": "Z93235.XSP91"
+      },
+      "image": 11
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι AISI 316L",
+        "en": "AISI 316L stainless steel"
+      }
+    },
+    {
+      "label": {
+        "el": "Μήκος",
+        "en": "Length"
+      },
+      "value": "450 mm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z93235, shower arm, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "Z93235.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z93235.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα PVD Brushed Chocolate",
+        "en": "Z93235, shower arm, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "Z93235.XP21: PVD Brushed Chocolate",
+        "en": "Z93235.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα PVD Brushed British Gold",
+        "en": "Z93235, shower arm, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "Z93235.XP31: PVD Brushed British Gold",
+        "en": "Z93235.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα PVD Brushed Gold",
+        "en": "Z93235, shower arm, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "Z93235.XP41: PVD Brushed Gold",
+        "en": "Z93235.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα PVD Brushed Total Black",
+        "en": "Z93235, shower arm, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "Z93235.XP81: PVD Brushed Total Black",
+        "en": "Z93235.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα PVD Brushed Copper",
+        "en": "Z93235, shower arm, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "Z93235.XP91: PVD Brushed Copper",
+        "en": "Z93235.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xs.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα Ανοξείδωτο ατσάλι ματ",
+        "en": "Z93235, shower arm, Matt Stainless Steel finish"
+      },
+      "caption": {
+        "el": "Z93235.XS: Ανοξείδωτο ατσάλι ματ",
+        "en": "Z93235.XS: Matt Stainless Steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xsp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα Matt Chocolate PVD",
+        "en": "Z93235, shower arm, Matt Chocolate PVD finish"
+      },
+      "caption": {
+        "el": "Z93235.XSP21: Matt Chocolate PVD",
+        "en": "Z93235.XSP21: Matt Chocolate PVD"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xsp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα Matt British Gold PVD",
+        "en": "Z93235, shower arm, Matt British Gold PVD finish"
+      },
+      "caption": {
+        "el": "Z93235.XSP31: Matt British Gold PVD",
+        "en": "Z93235.XSP31: Matt British Gold PVD"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xsp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα Matt Gold PVD",
+        "en": "Z93235, shower arm, Matt Gold PVD finish"
+      },
+      "caption": {
+        "el": "Z93235.XSP41: Matt Gold PVD",
+        "en": "Z93235.XSP41: Matt Gold PVD"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xsp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα Matt Total Black PVD",
+        "en": "Z93235, shower arm, Matt Total Black PVD finish"
+      },
+      "caption": {
+        "el": "Z93235.XSP81: Matt Total Black PVD",
+        "en": "Z93235.XSP81: Matt Total Black PVD"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-xsp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα Matt Copper PVD",
+        "en": "Z93235, shower arm, Matt Copper PVD finish"
+      },
+      "caption": {
+        "el": "Z93235.XSP91: Matt Copper PVD",
+        "en": "Z93235.XSP91: Matt Copper PVD"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-z93235/z93235-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z93235, βραχίονας ντους, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z93235, shower arm, Brushed stainless steel finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

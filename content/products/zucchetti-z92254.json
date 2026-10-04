@@ -1,0 +1,270 @@
+{
+  "id": "zucchetti-z92254",
+  "slug": "zucchetti-z92254",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z92254",
+      "page": "Octo X catalogue: Shower and Bath-tub, series Helm",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Z92254",
+  "brand": "zucchetti",
+  "collection": null,
+  "category": "taps",
+  "type": {
+    "el": "Στόμιο τοίχου",
+    "en": "Wall spout"
+  },
+  "summary": {
+    "el": "Στόμιο τοίχου από ανοξείδωτο ατσάλι AISI 316L.",
+    "en": "Wall spout in AISI 316L stainless steel."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92254.X",
+        "en": "Z92254.X"
+      },
+      "image": 0
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92254.XP21",
+        "en": "Z92254.XP21"
+      },
+      "image": 1
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92254.XP31",
+        "en": "Z92254.XP31"
+      },
+      "image": 2
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92254.XP41",
+        "en": "Z92254.XP41"
+      },
+      "image": 3
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92254.XP81",
+        "en": "Z92254.XP81"
+      },
+      "image": 4
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92254.XP91",
+        "en": "Z92254.XP91"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι AISI 316L",
+        "en": "AISI 316L stainless steel"
+      }
+    },
+    {
+      "label": {
+        "el": "Μήκος στομίου",
+        "en": "Spout length"
+      },
+      "value": "175 mm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-z92254/z92254-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z92254, στόμιο τοίχου, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z92254, wall spout, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "Z92254.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z92254.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z92254/z92254-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z92254, στόμιο τοίχου, φινίρισμα PVD Brushed Chocolate",
+        "en": "Z92254, wall spout, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "Z92254.XP21: PVD Brushed Chocolate",
+        "en": "Z92254.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z92254/z92254-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z92254, στόμιο τοίχου, φινίρισμα PVD Brushed British Gold",
+        "en": "Z92254, wall spout, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "Z92254.XP31: PVD Brushed British Gold",
+        "en": "Z92254.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z92254/z92254-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z92254, στόμιο τοίχου, φινίρισμα PVD Brushed Gold",
+        "en": "Z92254, wall spout, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "Z92254.XP41: PVD Brushed Gold",
+        "en": "Z92254.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z92254/z92254-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z92254, στόμιο τοίχου, φινίρισμα PVD Brushed Total Black",
+        "en": "Z92254, wall spout, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "Z92254.XP81: PVD Brushed Total Black",
+        "en": "Z92254.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z92254/z92254-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z92254, στόμιο τοίχου, φινίρισμα PVD Brushed Copper",
+        "en": "Z92254, wall spout, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "Z92254.XP91: PVD Brushed Copper",
+        "en": "Z92254.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-z92254/z92254-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z92254, στόμιο τοίχου, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z92254, wall spout, Brushed stainless steel finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

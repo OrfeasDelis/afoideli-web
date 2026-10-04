@@ -1,0 +1,146 @@
+{
+  "id": "zucchetti-octo-x",
+  "slug": "zucchetti-octo-x",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "name": "Octo X",
+  "brand": "zucchetti",
+  "category": "taps",
+  "sub": "zucchetti",
+  "summary": {
+    "el": "Μπαταρίες και εξαρτήματα ντους από ανοξείδωτο ατσάλι, σε σχεδιασμό David Lopez Quincoces.",
+    "en": "Stainless steel taps and shower fittings by David Lopez Quincoces."
+  },
+  "intro": {
+    "el": "Το Octo X είναι μια συλλογή του David Lopez Quincoces που απλοποιεί για να ορίσει, με καθαρές επιφάνειες και οριζόντιες γραμμές. Κατασκευάζεται από ανοξείδωτο ατσάλι AISI 316L.",
+    "en": "Octo X is a collection by David Lopez Quincoces that simplifies in order to define, with pure surfaces and horizontal lines. It is crafted from AISI 316L stainless steel."
+  },
+  "facts": [
+    {
+      "el": "Καθαρές επιφάνειες και οριζόντιες γραμμές",
+      "en": "Pure surfaces and horizontal lines"
+    },
+    {
+      "el": "Έξι φινιρίσματα: βουρτσισμένο ανοξείδωτο ατσάλι και πέντε βουρτσισμένα φινιρίσματα PVD",
+      "en": "Six finishes: brushed stainless steel and five PVD brushed finishes"
+    },
+    {
+      "el": "Ο κατάλογος Octo X περιλαμβάνει και είδη από τις σειρές Helm, Sablier και Shower",
+      "en": "The Octo X catalogue also lists items from the Helm, Sablier and Shower lines"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "David Lopez Quincoces"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι AISI 316L",
+        "en": "AISI 316L stainless steel"
+      }
+    },
+    {
+      "label": {
+        "el": "Φινιρίσματα",
+        "en": "Finishes"
+      },
+      "value": "6"
+    }
+  ],
+  "colours": [
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/collection-x.webp",
+      "status": "documented"
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/collection-xp21.webp",
+      "status": "documented"
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/collection-xp31.webp",
+      "status": "documented"
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/collection-xp41.webp",
+      "status": "documented"
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/collection-xp81.webp",
+      "status": "documented"
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/collection-xp91.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/octo-x/card.webp",
+      "width": 1200,
+      "height": 1000,
+      "alt": {
+        "el": "Χειρολαβές Octo X, επίτοιχες και πάγκου, σε φινιρίσματα χρυσό, καφέ, χαλκό, ατσάλι και σκούρο, πάνω σε κρεμ και λαδί μπλοκ",
+        "en": "Octo X handles, wall-mounted and deck-mounted, in gold, brown, copper, steel and dark finishes on cream and olive blocks"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/zucchetti/octo-x/hero.webp",
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "el": "Μπαταρίες νιπτήρα τριών οπών Octo X, ZOX5515 σε PVD Brushed British Gold και ZOX5516 σε PVD Brushed Gold, σε επιφάνεια από γυαλί και σε κρεμ επιφάνεια",
+        "en": "Octo X 3 hole basin mixers ZOX5515 in PVD Brushed British Gold and ZOX5516 in PVD Brushed Gold, on a glass surface and a cream surface"
+      },
+      "caption": {
+        "el": "ZOX5515 σε PVD Brushed British Gold και ZOX5516 σε PVD Brushed Gold",
+        "en": "ZOX5515 in PVD Brushed British Gold and ZOX5516 in PVD Brushed Gold"
+      },
+      "rights": "review"
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "id": "zucchetti-z94254",
+  "slug": "zucchetti-z94254",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z94254",
+      "page": "Octo X catalogue: Shower and Bath-tub, series Shower",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Z94254",
+  "brand": "zucchetti",
+  "collection": null,
+  "category": "taps",
+  "type": {
+    "el": "Κεφαλή ντους Ø 300 mm",
+    "en": "Ø 300 mm shower head"
+  },
+  "summary": {
+    "el": "Κεφαλή ντους Ø 300 mm από ανοξείδωτο ατσάλι AISI 316L, με σύστημα κατά των αλάτων. Επιθεωρήσιμη.",
+    "en": "Ø 300 mm AISI 316L stainless steel shower head, with anti-limescale system. Inspectable."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.X",
+        "en": "Z94254.X"
+      },
+      "image": 0
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XP21",
+        "en": "Z94254.XP21"
+      },
+      "image": 1
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XP31",
+        "en": "Z94254.XP31"
+      },
+      "image": 2
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XP41",
+        "en": "Z94254.XP41"
+      },
+      "image": 3
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XP81",
+        "en": "Z94254.XP81"
+      },
+      "image": 4
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XP91",
+        "en": "Z94254.XP91"
+      },
+      "image": 5
+    },
+    {
+      "id": "xs",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι ματ",
+        "en": "Matt Stainless Steel"
+      },
+      "swatch": "/media/zucchetti/finishes/3257689-xs_2024-07-11-112813_etjq.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XS",
+        "en": "Z94254.XS"
+      },
+      "image": 6
+    },
+    {
+      "id": "xsp21",
+      "name": "Matt Chocolate PVD",
+      "swatch": "/media/zucchetti/finishes/3257669-swatch_xsp21_2024-07-11-112558_eppj.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XSP21",
+        "en": "Z94254.XSP21"
+      },
+      "image": 7
+    },
+    {
+      "id": "xsp31",
+      "name": "Matt British Gold PVD",
+      "swatch": "/media/zucchetti/finishes/3257672-swatch_xsp31_2024-07-11-112613_tmmr.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XSP31",
+        "en": "Z94254.XSP31"
+      },
+      "image": 8
+    },
+    {
+      "id": "xsp41",
+      "name": "Matt Gold PVD",
+      "swatch": "/media/zucchetti/finishes/3257675-swatch_xsp41_2024-07-11-112628_yojc.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XSP41",
+        "en": "Z94254.XSP41"
+      },
+      "image": 9
+    },
+    {
+      "id": "xsp81",
+      "name": "Matt Total Black PVD",
+      "swatch": "/media/zucchetti/finishes/3113601-swatch_xsp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XSP81",
+        "en": "Z94254.XSP81"
+      },
+      "image": 10
+    },
+    {
+      "id": "xsp91",
+      "name": "Matt Copper PVD",
+      "swatch": "/media/zucchetti/finishes/3257686-swatch_xsp91_2024-07-11-112801_xrys.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94254.XSP91",
+        "en": "Z94254.XSP91"
+      },
+      "image": 11
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι AISI 316L",
+        "en": "AISI 316L stainless steel"
+      }
+    },
+    {
+      "label": {
+        "el": "Παροχή νερού",
+        "en": "Water flow rate"
+      },
+      "value": {
+        "el": "έως 9 l/min",
+        "en": "9 l/min or less"
+      }
+    },
+    {
+      "label": {
+        "el": "Πάχος",
+        "en": "Thickness"
+      },
+      "value": "14 mm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94254, Ø 300 mm shower head, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "Z94254.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94254.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα PVD Brushed Chocolate",
+        "en": "Z94254, Ø 300 mm shower head, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "Z94254.XP21: PVD Brushed Chocolate",
+        "en": "Z94254.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα PVD Brushed British Gold",
+        "en": "Z94254, Ø 300 mm shower head, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "Z94254.XP31: PVD Brushed British Gold",
+        "en": "Z94254.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα PVD Brushed Gold",
+        "en": "Z94254, Ø 300 mm shower head, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "Z94254.XP41: PVD Brushed Gold",
+        "en": "Z94254.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα PVD Brushed Total Black",
+        "en": "Z94254, Ø 300 mm shower head, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "Z94254.XP81: PVD Brushed Total Black",
+        "en": "Z94254.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα PVD Brushed Copper",
+        "en": "Z94254, Ø 300 mm shower head, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "Z94254.XP91: PVD Brushed Copper",
+        "en": "Z94254.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xs.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα Ανοξείδωτο ατσάλι ματ",
+        "en": "Z94254, Ø 300 mm shower head, Matt Stainless Steel finish"
+      },
+      "caption": {
+        "el": "Z94254.XS: Ανοξείδωτο ατσάλι ματ",
+        "en": "Z94254.XS: Matt Stainless Steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xsp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα Matt Chocolate PVD",
+        "en": "Z94254, Ø 300 mm shower head, Matt Chocolate PVD finish"
+      },
+      "caption": {
+        "el": "Z94254.XSP21: Matt Chocolate PVD",
+        "en": "Z94254.XSP21: Matt Chocolate PVD"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xsp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα Matt British Gold PVD",
+        "en": "Z94254, Ø 300 mm shower head, Matt British Gold PVD finish"
+      },
+      "caption": {
+        "el": "Z94254.XSP31: Matt British Gold PVD",
+        "en": "Z94254.XSP31: Matt British Gold PVD"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xsp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα Matt Gold PVD",
+        "en": "Z94254, Ø 300 mm shower head, Matt Gold PVD finish"
+      },
+      "caption": {
+        "el": "Z94254.XSP41: Matt Gold PVD",
+        "en": "Z94254.XSP41: Matt Gold PVD"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xsp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα Matt Total Black PVD",
+        "en": "Z94254, Ø 300 mm shower head, Matt Total Black PVD finish"
+      },
+      "caption": {
+        "el": "Z94254.XSP81: Matt Total Black PVD",
+        "en": "Z94254.XSP81: Matt Total Black PVD"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-xsp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα Matt Copper PVD",
+        "en": "Z94254, Ø 300 mm shower head, Matt Copper PVD finish"
+      },
+      "caption": {
+        "el": "Z94254.XSP91: Matt Copper PVD",
+        "en": "Z94254.XSP91: Matt Copper PVD"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-z94254/z94254-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94254, κεφαλή ντους Ø 300 mm, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94254, Ø 300 mm shower head, Brushed stainless steel finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "zucchetti-z93235"
+    }
+  ]
+}

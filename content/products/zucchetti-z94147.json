@@ -1,0 +1,406 @@
+{
+  "id": "zucchetti-z94147",
+  "slug": "zucchetti-z94147",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z94147",
+      "page": "Octo X catalogue: Shower and Bath-tub, series Shower",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Z94147",
+  "brand": "zucchetti",
+  "collection": null,
+  "category": "taps",
+  "type": {
+    "el": "Χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led",
+    "en": "370x240 mm built-in shower head, 2 led lights"
+  },
+  "summary": {
+    "el": "Χωνευτή κεφαλή ντους 370x240 mm από ανοξείδωτο ατσάλι, πολλαπλών λειτουργιών, με 2 φώτα led και μετασχηματιστή.",
+    "en": "370x240 mm stainless steel built-in multifunction shower head with 2 led lights and transformer."
+  },
+  "features": [
+    {
+      "el": "Συνδυάζεται με διακόπτη",
+      "en": "To be combined with a switch"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "c",
+      "name": {
+        "el": "Χρώμιο",
+        "en": "Chrome"
+      },
+      "swatch": "/media/zucchetti/finishes/48395-finiture-cromo.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94147",
+        "en": "Z94147"
+      },
+      "image": 0
+    },
+    {
+      "id": "c50",
+      "name": {
+        "el": "Μαύρο μέταλλο",
+        "en": "Metal Black"
+      },
+      "swatch": "/media/zucchetti/finishes/48412-finiture-c50.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94147.C50",
+        "en": "Z94147.C50"
+      },
+      "image": 1
+    },
+    {
+      "id": "c51",
+      "name": {
+        "el": "Μαύρο μέταλλο βουρτσισμένο",
+        "en": "Brushed Metal Black"
+      },
+      "swatch": "/media/zucchetti/finishes/48415-finiture-c51.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94147.C51",
+        "en": "Z94147.C51"
+      },
+      "image": 2
+    },
+    {
+      "id": "n6",
+      "name": {
+        "el": "Μαύρο ματ",
+        "en": "Matt Black"
+      },
+      "swatch": "/media/zucchetti/finishes/48424-finiture-n6.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94147.N6",
+        "en": "Z94147.N6"
+      },
+      "image": 3
+    },
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94147.X",
+        "en": "Z94147.X"
+      },
+      "image": 4
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94147.XP21",
+        "en": "Z94147.XP21"
+      },
+      "image": 5
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94147.XP31",
+        "en": "Z94147.XP31"
+      },
+      "image": 6
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94147.XP91",
+        "en": "Z94147.XP91"
+      },
+      "image": 7
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94147.XP41",
+        "en": "Z94147.XP41"
+      },
+      "image": 8
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94147.XP81",
+        "en": "Z94147.XP81"
+      },
+      "image": 9
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι",
+        "en": "Stainless steel"
+      }
+    },
+    {
+      "label": {
+        "el": "Ελάχιστη παροχή",
+        "en": "Minimum flow rate"
+      },
+      "value": "10 lt / min"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Εγχειρίδιο εγκατάστασης / Προειδοποιήσεις",
+        "en": "Installation manual / Warnings"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα Χρώμιο",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, Chrome finish"
+      },
+      "caption": {
+        "el": "Z94147: Χρώμιο",
+        "en": "Z94147: Chrome"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147-c50.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα Μαύρο μέταλλο",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, Metal Black finish"
+      },
+      "caption": {
+        "el": "Z94147.C50: Μαύρο μέταλλο",
+        "en": "Z94147.C50: Metal Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147-c51.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα Μαύρο μέταλλο βουρτσισμένο",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, Brushed Metal Black finish"
+      },
+      "caption": {
+        "el": "Z94147.C51: Μαύρο μέταλλο βουρτσισμένο",
+        "en": "Z94147.C51: Brushed Metal Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147-n6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα Μαύρο ματ",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, Matt Black finish"
+      },
+      "caption": {
+        "el": "Z94147.N6: Μαύρο ματ",
+        "en": "Z94147.N6: Matt Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "Z94147.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94147.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα PVD Brushed Chocolate",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "Z94147.XP21: PVD Brushed Chocolate",
+        "en": "Z94147.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα PVD Brushed British Gold",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "Z94147.XP31: PVD Brushed British Gold",
+        "en": "Z94147.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα PVD Brushed Copper",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "Z94147.XP91: PVD Brushed Copper",
+        "en": "Z94147.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα PVD Brushed Gold",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "Z94147.XP41: PVD Brushed Gold",
+        "en": "Z94147.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα PVD Brushed Total Black",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "Z94147.XP81: PVD Brushed Total Black",
+        "en": "Z94147.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-z94147/z94147.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94147, χωνευτή κεφαλή ντους 370x240 mm, 2 φώτα led, φινίρισμα Χρώμιο",
+        "en": "Z94147, 370x240 mm built-in shower head, 2 led lights, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "zucchetti-z93235"
+    }
+  ]
+}

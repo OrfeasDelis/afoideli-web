@@ -1,0 +1,293 @@
+{
+  "id": "zucchetti-zox5738",
+  "slug": "zucchetti-zox5738",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/zox5738",
+      "page": "Octo X catalogue: Shower and Bath-tub, series Octo X",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "ZOX5738",
+  "brand": "zucchetti",
+  "collection": "zucchetti-octo-x",
+  "category": "taps",
+  "type": {
+    "el": "Χωνευτή μπαταρία ντους",
+    "en": "Built-in shower mixer"
+  },
+  "summary": {
+    "el": "Χωνευτή μπαταρία ντους από ανοξείδωτο ατσάλι AISI 316L, με στρόφιγγες ζεστού και κρύου νερού.",
+    "en": "Built-in shower mixer in AISI 316L stainless steel, with hot and cold taps."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX5738.X",
+        "en": "ZOX5738.X"
+      },
+      "image": 0
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX5738.XP21",
+        "en": "ZOX5738.XP21"
+      },
+      "image": 1
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX5738.XP31",
+        "en": "ZOX5738.XP31"
+      },
+      "image": 2
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX5738.XP41",
+        "en": "ZOX5738.XP41"
+      },
+      "image": 3
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX5738.XP81",
+        "en": "ZOX5738.XP81"
+      },
+      "image": 4
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX5738.XP91",
+        "en": "ZOX5738.XP91"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι AISI 316L",
+        "en": "AISI 316L stainless steel"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Εγχειρίδιο εγκατάστασης / Προειδοποιήσεις",
+        "en": "Installation manual / Warnings"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-zox5738/zox5738-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX5738, χωνευτή μπαταρία ντους, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "ZOX5738, built-in shower mixer, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "ZOX5738.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "ZOX5738.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-zox5738/zox5738-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX5738, χωνευτή μπαταρία ντους, φινίρισμα PVD Brushed Chocolate",
+        "en": "ZOX5738, built-in shower mixer, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "ZOX5738.XP21: PVD Brushed Chocolate",
+        "en": "ZOX5738.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-zox5738/zox5738-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX5738, χωνευτή μπαταρία ντους, φινίρισμα PVD Brushed British Gold",
+        "en": "ZOX5738, built-in shower mixer, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "ZOX5738.XP31: PVD Brushed British Gold",
+        "en": "ZOX5738.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-zox5738/zox5738-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX5738, χωνευτή μπαταρία ντους, φινίρισμα PVD Brushed Gold",
+        "en": "ZOX5738, built-in shower mixer, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "ZOX5738.XP41: PVD Brushed Gold",
+        "en": "ZOX5738.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-zox5738/zox5738-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX5738, χωνευτή μπαταρία ντους, φινίρισμα PVD Brushed Total Black",
+        "en": "ZOX5738, built-in shower mixer, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "ZOX5738.XP81: PVD Brushed Total Black",
+        "en": "ZOX5738.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-zox5738/zox5738-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX5738, χωνευτή μπαταρία ντους, φινίρισμα PVD Brushed Copper",
+        "en": "ZOX5738, built-in shower mixer, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "ZOX5738.XP91: PVD Brushed Copper",
+        "en": "ZOX5738.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-zox5738/zox5738-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX5738, χωνευτή μπαταρία ντους, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "ZOX5738, built-in shower mixer, Brushed stainless steel finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "zucchetti-zox775"
+    },
+    {
+      "type": "product",
+      "id": "zucchetti-zox776"
+    },
+    {
+      "type": "product",
+      "id": "zucchetti-zox5695"
+    },
+    {
+      "type": "product",
+      "id": "zucchetti-zox5729"
+    }
+  ]
+}

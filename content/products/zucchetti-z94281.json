@@ -1,0 +1,361 @@
+{
+  "id": "zucchetti-z94281",
+  "slug": "zucchetti-z94281",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z94281",
+      "page": "Octo X catalogue: Shower and Bath-tub, series Shower",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Z94281",
+  "brand": "zucchetti",
+  "collection": null,
+  "category": "taps",
+  "type": {
+    "el": "Κεφαλή ντους οροφής Ø 600 mm πολλαπλών λειτουργιών",
+    "en": "Ø 600 mm ceiling mounted multifunction shower head"
+  },
+  "summary": {
+    "el": "Κεφαλή ντους οροφής Ø 600 mm από ανοξείδωτο ατσάλι, πολλαπλών λειτουργιών, με δέσμες βροχής και εκνέφωσης (spray).",
+    "en": "Ø 600 mm ceiling mounted stainless steel multifunction shower head with rain and atomising (spray) jets."
+  },
+  "features": [
+    {
+      "el": "Συνδυάζεται με 2 χωνευτούς διακόπτες ροής για την επιλογή της δέσμης",
+      "en": "To be combined with 2 built-in stop valves to select the jets"
+    },
+    {
+      "el": "Στις βαμμένες εκδόσεις, οι ψεκαστήρες και οι βίδες παραμένουν σε φινίρισμα χρωμίου/ατσαλιού",
+      "en": "In the painted versions, sprayers and screws remain in chrome/steel finish"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "c",
+      "name": {
+        "el": "Χρώμιο",
+        "en": "Chrome"
+      },
+      "swatch": "/media/zucchetti/finishes/48395-finiture-cromo.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94281",
+        "en": "Z94281"
+      },
+      "image": 0
+    },
+    {
+      "id": "n6",
+      "name": {
+        "el": "Μαύρο ματ",
+        "en": "Matt Black"
+      },
+      "swatch": "/media/zucchetti/finishes/48424-finiture-n6.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94281.N6",
+        "en": "Z94281.N6"
+      },
+      "image": 1
+    },
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94281.X",
+        "en": "Z94281.X"
+      },
+      "image": 2
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94281.XP31",
+        "en": "Z94281.XP31"
+      },
+      "image": 3
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94281.XP41",
+        "en": "Z94281.XP41"
+      },
+      "image": 4
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94281.XP81",
+        "en": "Z94281.XP81"
+      },
+      "image": 5
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94281.XP91",
+        "en": "Z94281.XP91"
+      },
+      "image": 6
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94281.XP21",
+        "en": "Z94281.XP21"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι",
+        "en": "Stainless steel"
+      }
+    },
+    {
+      "label": {
+        "el": "Ελάχιστη παροχή, δέσμη βροχής",
+        "en": "Minimum flow rate, rain jet"
+      },
+      "value": "12 lt / min"
+    },
+    {
+      "label": {
+        "el": "Ελάχιστη παροχή, δέσμη εκνέφωσης",
+        "en": "Minimum flow rate, atomising jet"
+      },
+      "value": "5 lt / min"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Εγχειρίδιο εγκατάστασης / Προειδοποιήσεις",
+        "en": "Installation manual / Warnings"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-z94281/z94281.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94281, κεφαλή ντους οροφής Ø 600 mm πολλαπλών λειτουργιών, φινίρισμα Χρώμιο",
+        "en": "Z94281, Ø 600 mm ceiling mounted multifunction shower head, Chrome finish"
+      },
+      "caption": {
+        "el": "Z94281: Χρώμιο",
+        "en": "Z94281: Chrome"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94281/z94281-n6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94281, κεφαλή ντους οροφής Ø 600 mm πολλαπλών λειτουργιών, φινίρισμα Μαύρο ματ",
+        "en": "Z94281, Ø 600 mm ceiling mounted multifunction shower head, Matt Black finish"
+      },
+      "caption": {
+        "el": "Z94281.N6: Μαύρο ματ",
+        "en": "Z94281.N6: Matt Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94281/z94281-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94281, κεφαλή ντους οροφής Ø 600 mm πολλαπλών λειτουργιών, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94281, Ø 600 mm ceiling mounted multifunction shower head, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "Z94281.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94281.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94281/z94281-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94281, κεφαλή ντους οροφής Ø 600 mm πολλαπλών λειτουργιών, φινίρισμα PVD Brushed British Gold",
+        "en": "Z94281, Ø 600 mm ceiling mounted multifunction shower head, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "Z94281.XP31: PVD Brushed British Gold",
+        "en": "Z94281.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94281/z94281-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94281, κεφαλή ντους οροφής Ø 600 mm πολλαπλών λειτουργιών, φινίρισμα PVD Brushed Gold",
+        "en": "Z94281, Ø 600 mm ceiling mounted multifunction shower head, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "Z94281.XP41: PVD Brushed Gold",
+        "en": "Z94281.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94281/z94281-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94281, κεφαλή ντους οροφής Ø 600 mm πολλαπλών λειτουργιών, φινίρισμα PVD Brushed Total Black",
+        "en": "Z94281, Ø 600 mm ceiling mounted multifunction shower head, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "Z94281.XP81: PVD Brushed Total Black",
+        "en": "Z94281.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94281/z94281-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94281, κεφαλή ντους οροφής Ø 600 mm πολλαπλών λειτουργιών, φινίρισμα PVD Brushed Copper",
+        "en": "Z94281, Ø 600 mm ceiling mounted multifunction shower head, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "Z94281.XP91: PVD Brushed Copper",
+        "en": "Z94281.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94281/z94281-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94281, κεφαλή ντους οροφής Ø 600 mm πολλαπλών λειτουργιών, φινίρισμα PVD Brushed Chocolate",
+        "en": "Z94281, Ø 600 mm ceiling mounted multifunction shower head, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "Z94281.XP21: PVD Brushed Chocolate",
+        "en": "Z94281.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-z94281/z94281.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94281, κεφαλή ντους οροφής Ø 600 mm πολλαπλών λειτουργιών, φινίρισμα Χρώμιο",
+        "en": "Z94281, Ø 600 mm ceiling mounted multifunction shower head, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "zucchetti-z93235"
+    }
+  ]
+}

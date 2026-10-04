@@ -1,0 +1,402 @@
+{
+  "id": "ceramica-cielo-itaca-wall-hung-rimless",
+  "slug": "ceramica-cielo-itaca-wall-hung-rimless",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo S.p.A., product page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/toilets+and+bidets/wall+hung+wc+%26+bidet/itaca+wall-hung+-+rimless/349",
+      "page": "Itaca collection: toilets and bidets, wall hung wc & bidet",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Ceramica Cielo S.p.A., Itaca collection page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/collections/itaca/42",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "A product image for each colour: Cielo's per-colour renders are in its configurator, which forbids crawlers (robots.txt), so only the photographs the main site captions with a colour are used",
+    "The finish shown in the uncaptioned photographs is not stated",
+    "Technical data beyond the printed dimensions is in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Itaca wall-hung - rimless",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-itaca",
+  "category": "sanitary",
+  "type": {
+    "el": "Κρεμαστή λεκάνη, rimless",
+    "en": "Wall-hung WC, rimless"
+  },
+  "summary": {
+    "el": "Κρεμαστή λεκάνη rimless με κιτ στερέωσης της συλλογής Itaca του Luca Cimarra.",
+    "en": "Wall-hung rimless WC with fixing kit from the Itaca collection by Luca Cimarra."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "essential-bl",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "Gloss white"
+      },
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colours"
+      }
+    },
+    {
+      "id": "essential-n",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "Gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colours"
+      }
+    },
+    {
+      "id": "essential-fu",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colours"
+      }
+    },
+    {
+      "id": "essential-tp",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colours"
+      }
+    },
+    {
+      "id": "essential-cl",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+      "status": "documented",
+      "note": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colours"
+      }
+    },
+    {
+      "id": "acque-ol",
+      "name": "Oltremare",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "acque-sm",
+      "name": "Smeraldo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "acque-al",
+      "name": "Alga",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "acque-am",
+      "name": "Anemone",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "acque-ni",
+      "name": "Ninfea",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "acque-co",
+      "name": "Corallo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "terre-tl",
+      "name": "Talco",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-pm",
+      "name": "Pomice",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-br",
+      "name": "Brina",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-cm",
+      "name": "Cemento",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-ba",
+      "name": "Basalto",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-lv",
+      "name": "Lavagna",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-an",
+      "name": "Arenaria",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-av",
+      "name": "Avena",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-ln",
+      "name": "Lino",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      },
+      "image": 1
+    },
+    {
+      "id": "terre-ag",
+      "name": "Agave",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "cm 53 x 37 x 26 h"
+    },
+    {
+      "label": {
+        "el": "Κωδικοί άρθρων",
+        "en": "Article codes"
+      },
+      "value": "ITVSK"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Σχέδια 2D / 3D",
+        "en": "2D / 3D drawings"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συντήρηση καθίσματος λεκάνης",
+        "en": "Toilet seat maintenance"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης",
+        "en": "Assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-wall-hung-rimless/20241001-7604-itaca5.webp",
+      "width": 2000,
+      "height": 1125,
+      "alt": {
+        "el": "Itaca, κρεμαστή λεκάνη, rimless",
+        "en": "Itaca, wall-hung WC, rimless"
+      },
+      "caption": {
+        "el": "Κρεμαστή λεκάνη, rimless",
+        "en": "Wall-hung WC, rimless"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-wall-hung-rimless/20241001-7607-img-6.webp",
+      "width": 1080,
+      "height": 1560,
+      "alt": {
+        "el": "Itaca, κρεμαστή λεκάνη, rimless, φινίρισμα Lino",
+        "en": "Itaca, wall-hung WC, rimless, Lino finish"
+      },
+      "caption": {
+        "el": "Κρεμαστή λεκάνη, rimless, Lino",
+        "en": "Wall-hung WC, rimless, Lino"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-wall-hung-rimless/20250924-8034-itaca-2.webp",
+      "width": 1080,
+      "height": 1560,
+      "alt": {
+        "el": "Itaca, κρεμαστή λεκάνη, rimless, φινίρισμα Agave",
+        "en": "Itaca, wall-hung WC, rimless, Agave finish"
+      },
+      "caption": {
+        "el": "Κρεμαστή λεκάνη, rimless, Agave",
+        "en": "Wall-hung WC, rimless, Agave"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-wall-hung-rimless/20241001-7604-itaca5.webp",
+      "width": 2000,
+      "height": 1125,
+      "alt": {
+        "el": "Itaca, κρεμαστή λεκάνη, rimless",
+        "en": "Itaca, wall-hung WC, rimless"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context",
+  "related": [
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-wall-hung-bidet"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-oval-washbasin"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-pedestal-washbasin"
+    }
+  ]
+}

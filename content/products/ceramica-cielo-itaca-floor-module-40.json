@@ -1,0 +1,366 @@
+{
+  "id": "ceramica-cielo-itaca-floor-module-40",
+  "slug": "ceramica-cielo-itaca-floor-module-40",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo S.p.A., product page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/floor+module+40+for+washbasin+housing+-+left+%7C%7C+tight/383",
+      "page": "Itaca collection: washbasins, washbasins with cabinets||frameworks",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Ceramica Cielo S.p.A., Itaca collection page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/collections/itaca/42",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "The supplier's page title reads 'left / tight'; 'tight' is read as a typo for 'right'",
+    "A product image for each colour: Cielo's per-colour renders are in its configurator, which forbids crawlers (robots.txt), so only the photographs the main site captions with a colour are used",
+    "The finish shown in the uncaptioned photographs is not stated",
+    "Technical data beyond the printed dimensions is in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Floor module 40 for washbasin housing - left / tight",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-itaca",
+  "category": "sanitary",
+  "type": {
+    "el": "Επιδαπέδια μονάδα 40 για τοποθέτηση νιπτήρα",
+    "en": "Floor module 40 for washbasin housing"
+  },
+  "summary": {
+    "el": "Επιδαπέδια μονάδα 40 για τοποθέτηση νιπτήρα, αριστερή ή δεξιά της συλλογής Itaca του Luca Cimarra.",
+    "en": "Floor module 40 for washbasin housing, left or right from the Itaca collection by Luca Cimarra."
+  },
+  "features": [
+    {
+      "el": "Έκδοση αριστερή ή δεξιά",
+      "en": "Left or right version"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lacquered-cabinet-fu",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-tp",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-ol",
+      "name": "Oltremare",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-sm",
+      "name": "Smeraldo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-al",
+      "name": "Alga",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-ni",
+      "name": "Ninfea",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-co",
+      "name": "Corallo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-am",
+      "name": "Anemone",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-tl",
+      "name": "Talco",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-pm",
+      "name": "Pomice",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-br",
+      "name": "Brina",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-ba",
+      "name": "Basalto",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-cm",
+      "name": "Cemento",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-an",
+      "name": "Arenaria",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-mu",
+      "name": "Muschio",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-ag",
+      "name": "Agave",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-av",
+      "name": "Avena",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "wooden-cabinet-ro",
+      "name": "Rovere nero",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7328-RO.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wooden-cabinet-rt",
+      "name": "Rovere tinto noce",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7502-RT.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wooden-cabinet-rn",
+      "name": "Rovere naturale",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7325-RN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wooden-cabinet-rs",
+      "name": "Rovere sbiancato",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7324-RS.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wooden-cabinet-eu",
+      "name": "Eucalipto",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7329-EU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "cm 67,5 x 31 x 85 h"
+    },
+    {
+      "label": {
+        "el": "Αριστερή, κωδικοί άρθρων",
+        "en": "Left, article codes"
+      },
+      "value": "ITMTML40SXL / ITMTML40SXE; ITMTML40SXLSF / ITMTML40SXESF (no tap hole)"
+    },
+    {
+      "label": {
+        "el": "Δεξιά, κωδικοί άρθρων",
+        "en": "Right, article codes"
+      },
+      "value": "ITMTML40DXL / ITMTML40DXE; ITMTML40DXLSF / ITMTML40DXESF (no tap hole)"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης",
+        "en": "Assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-floor-module-40/20250626-7898-mobile-modulo40-scasso-sx.webp",
+      "width": 1333,
+      "height": 1000,
+      "alt": {
+        "el": "Itaca, επιδαπέδια μονάδα 40 για τοποθέτηση νιπτήρα",
+        "en": "Itaca, floor module 40 for washbasin housing"
+      },
+      "caption": {
+        "el": "Επιδαπέδια μονάδα 40 για τοποθέτηση νιπτήρα",
+        "en": "Floor module 40 for washbasin housing"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-floor-module-40/20250626-7898-mobile-modulo40-scasso-sx.webp",
+      "width": 1333,
+      "height": 1000,
+      "alt": {
+        "el": "Itaca, επιδαπέδια μονάδα 40 για τοποθέτηση νιπτήρα",
+        "en": "Itaca, floor module 40 for washbasin housing"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context",
+  "related": [
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-washbasin-floor-cabinet-90"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-washbasin-floor-cabinet-128"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-washbasin-suspended-cabinet-90"
+    }
+  ]
+}

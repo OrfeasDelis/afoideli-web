@@ -1,0 +1,685 @@
+{
+  "id": "ceramica-cielo-itaca-washbasin-floor-cabinet-128",
+  "slug": "ceramica-cielo-itaca-washbasin-floor-cabinet-128",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo S.p.A., product page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/itaca+freestanding+washbasin+with+floor-standing+cabinet+128/352",
+      "page": "Itaca collection: washbasins, washbasins with cabinets||frameworks",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Ceramica Cielo S.p.A., Itaca collection page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/collections/itaca/42",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Article codes: the page prints none for this product (codes appear only in the technical-sheet file name)",
+    "A product image for each colour: Cielo's per-colour renders are in its configurator, which forbids crawlers (robots.txt), so only the photographs the main site captions with a colour are used",
+    "The finish shown in the uncaptioned photographs is not stated",
+    "Technical data beyond the printed dimensions is in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Itaca freestanding washbasin with floor-standing cabinet 128",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-itaca",
+  "category": "sanitary",
+  "type": {
+    "el": "Ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128",
+    "en": "Freestanding washbasin with floor-standing cabinet 128"
+  },
+  "summary": {
+    "el": "Ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128 της συλλογής Itaca του Luca Cimarra.",
+    "en": "Freestanding washbasin with floor-standing cabinet 128 from the Itaca collection by Luca Cimarra."
+  },
+  "features": [
+    {
+      "el": "Δεξιά ή αριστερή πλευρά",
+      "en": "Right or left side"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ceramic-bl",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "Gloss white"
+      },
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-n",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "Gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-fu",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-tp",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cl",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-tl",
+      "name": "Talco",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-pm",
+      "name": "Pomice",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-br",
+      "name": "Brina",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cm",
+      "name": "Cemento",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-ba",
+      "name": "Basalto",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-lv",
+      "name": "Lavagna",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-fn",
+      "name": "Fango",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-ca",
+      "name": "Cacao",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-an",
+      "name": "Arenaria",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      },
+      "image": 1
+    },
+    {
+      "id": "ceramic-av",
+      "name": "Avena",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      },
+      "image": 2
+    },
+    {
+      "id": "ceramic-mu",
+      "name": "Muschio",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-ag",
+      "name": "Agave",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-ln",
+      "name": "Lino",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cn",
+      "name": "Canapa",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cp",
+      "name": "Cipria",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-pl",
+      "name": "Polvere",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-al",
+      "name": "Alga",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-am",
+      "name": "Anemone",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-ni",
+      "name": "Ninfea",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-co",
+      "name": "Corallo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-sm",
+      "name": "Smeraldo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-ol",
+      "name": "Oltremare",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-tl",
+      "name": "Talco",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-pm",
+      "name": "Pomice",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-br",
+      "name": "Brina",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-cm",
+      "name": "Cemento",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-ba",
+      "name": "Basalto",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-an",
+      "name": "Arenaria",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-av",
+      "name": "Avena",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-mu",
+      "name": "Muschio",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-ag",
+      "name": "Agave",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-al",
+      "name": "Alga",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-am",
+      "name": "Anemone",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-ni",
+      "name": "Ninfea",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-co",
+      "name": "Corallo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-sm",
+      "name": "Smeraldo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-ol",
+      "name": "Oltremare",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-fu",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cabinet-tp",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα λακαρισμένου επίπλου",
+        "en": "Lacquered cabinet finishes"
+      }
+    },
+    {
+      "id": "wooden-cabinet-ro",
+      "name": "Rovere nero",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7328-RO.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wooden-cabinet-rs",
+      "name": "Rovere sbiancato",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7324-RS.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      },
+      "image": 3
+    },
+    {
+      "id": "wooden-cabinet-rn",
+      "name": "Rovere naturale",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7325-RN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wooden-cabinet-rt",
+      "name": "Rovere tinto noce",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7502-RT.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wooden-cabinet-eu",
+      "name": "Eucalipto",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7329-EU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις επίπλου",
+        "en": "Cabinet dimensions"
+      },
+      "value": "cm 128 x 33,5 x 85 h"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Σχέδια 2D / 3D",
+        "en": "2D / 3D drawings"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης",
+        "en": "Assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20241001-7635-itac10.webp",
+      "width": 2000,
+      "height": 1125,
+      "alt": {
+        "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128",
+        "en": "Itaca, freestanding washbasin with floor-standing cabinet 128"
+      },
+      "caption": {
+        "el": "Ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128",
+        "en": "Freestanding washbasin with floor-standing cabinet 128"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20241001-7637-itaca-10.webp",
+      "width": 1080,
+      "height": 1560,
+      "alt": {
+        "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, φινίρισμα Arenaria",
+        "en": "Itaca, freestanding washbasin with floor-standing cabinet 128, Arenaria finish"
+      },
+      "caption": {
+        "el": "Ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, Arenaria",
+        "en": "Freestanding washbasin with floor-standing cabinet 128, Arenaria"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20260925-9403-260420_OMAR-CIELO-148_A.webp",
+      "width": 1467,
+      "height": 2000,
+      "alt": {
+        "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, φινίρισμα Avena",
+        "en": "Itaca, freestanding washbasin with floor-standing cabinet 128, Avena finish"
+      },
+      "caption": {
+        "el": "Ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, Avena",
+        "en": "Freestanding washbasin with floor-standing cabinet 128, Avena"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20260925-9406-260420_OMAR-CIELO-122_A.webp",
+      "width": 2000,
+      "height": 1494,
+      "alt": {
+        "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128, φινίρισμα Avena / Rovere sbiancato",
+        "en": "Itaca, freestanding washbasin with floor-standing cabinet 128, Avena / Rovere sbiancato finish"
+      },
+      "caption": {
+        "el": "Ελεύθερος νιπτήρας σε Avena, έπιπλο σε Rovere sbiancato",
+        "en": "Freestanding washbasin in Avena, cabinet in Rovere sbiancato"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-floor-cabinet-128/20241001-7635-itac10.webp",
+      "width": 2000,
+      "height": 1125,
+      "alt": {
+        "el": "Itaca, ελεύθερος νιπτήρας με επιδαπέδιο έπιπλο 128",
+        "en": "Itaca, freestanding washbasin with floor-standing cabinet 128"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context",
+  "related": [
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-washbasin-floor-cabinet-90"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-washbasin-suspended-cabinet-90"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-washbasin-suspended-cabinet-128"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "id": "zucchetti-zox417",
+  "slug": "zucchetti-zox417",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/zox417",
+      "page": "Octo X catalogue: Bidet, series Octo X",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "ZOX417",
+  "brand": "zucchetti",
+  "collection": "zucchetti-octo-x",
+  "category": "taps",
+  "type": {
+    "el": "Ντουζ υγιεινής WC/μπιντέ (hydrobrush) με χωνευτή μπαταρία",
+    "en": "WC/bidet hydrobrush with built-in mixer"
+  },
+  "summary": {
+    "el": "Ντουζ υγιεινής WC/μπιντέ (hydrobrush) από ανοξείδωτο ατσάλι AISI 316L, με χωνευτή μπαταρία μίας λαβής, ντουζάκι από ανοξείδωτο ατσάλι με διακόπτη, βάση ντουζιού και εύκαμπτο σωλήνα 1200 mm.",
+    "en": "WC/bidet hydrobrush in AISI 316L stainless steel with built-in single lever mixer, stainless steel shut-off handshower, handshower support and 1200 mm flexible hose."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX417.X",
+        "en": "ZOX417.X"
+      },
+      "image": 0
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX417.XP21",
+        "en": "ZOX417.XP21"
+      },
+      "image": 1
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX417.XP31",
+        "en": "ZOX417.XP31"
+      },
+      "image": 2
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX417.XP41",
+        "en": "ZOX417.XP41"
+      },
+      "image": 3
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX417.XP81",
+        "en": "ZOX417.XP81"
+      },
+      "image": 4
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZOX417.XP91",
+        "en": "ZOX417.XP91"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι AISI 316L",
+        "en": "AISI 316L stainless steel"
+      }
+    },
+    {
+      "label": {
+        "el": "Μήκος εύκαμπτου σωλήνα",
+        "en": "Flexible hose length"
+      },
+      "value": "1200 mm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Εγχειρίδιο εγκατάστασης / Προειδοποιήσεις",
+        "en": "Installation manual / Warnings"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-zox417/zox417-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX417, ντουζ υγιεινής WC/μπιντέ (hydrobrush) με χωνευτή μπαταρία, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "ZOX417, WC/bidet hydrobrush with built-in mixer, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "ZOX417.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "ZOX417.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-zox417/zox417-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX417, ντουζ υγιεινής WC/μπιντέ (hydrobrush) με χωνευτή μπαταρία, φινίρισμα PVD Brushed Chocolate",
+        "en": "ZOX417, WC/bidet hydrobrush with built-in mixer, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "ZOX417.XP21: PVD Brushed Chocolate",
+        "en": "ZOX417.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-zox417/zox417-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX417, ντουζ υγιεινής WC/μπιντέ (hydrobrush) με χωνευτή μπαταρία, φινίρισμα PVD Brushed British Gold",
+        "en": "ZOX417, WC/bidet hydrobrush with built-in mixer, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "ZOX417.XP31: PVD Brushed British Gold",
+        "en": "ZOX417.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-zox417/zox417-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX417, ντουζ υγιεινής WC/μπιντέ (hydrobrush) με χωνευτή μπαταρία, φινίρισμα PVD Brushed Gold",
+        "en": "ZOX417, WC/bidet hydrobrush with built-in mixer, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "ZOX417.XP41: PVD Brushed Gold",
+        "en": "ZOX417.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-zox417/zox417-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX417, ντουζ υγιεινής WC/μπιντέ (hydrobrush) με χωνευτή μπαταρία, φινίρισμα PVD Brushed Total Black",
+        "en": "ZOX417, WC/bidet hydrobrush with built-in mixer, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "ZOX417.XP81: PVD Brushed Total Black",
+        "en": "ZOX417.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-zox417/zox417-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX417, ντουζ υγιεινής WC/μπιντέ (hydrobrush) με χωνευτή μπαταρία, φινίρισμα PVD Brushed Copper",
+        "en": "ZOX417, WC/bidet hydrobrush with built-in mixer, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "ZOX417.XP91: PVD Brushed Copper",
+        "en": "ZOX417.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-zox417/zox417-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "ZOX417, ντουζ υγιεινής WC/μπιντέ (hydrobrush) με χωνευτή μπαταρία, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "ZOX417, WC/bidet hydrobrush with built-in mixer, Brushed stainless steel finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "zucchetti-zox379"
+    },
+    {
+      "type": "product",
+      "id": "zucchetti-zox5737"
+    },
+    {
+      "type": "product",
+      "id": "zucchetti-z94005"
+    },
+    {
+      "type": "product",
+      "id": "zucchetti-z94251"
+    }
+  ]
+}

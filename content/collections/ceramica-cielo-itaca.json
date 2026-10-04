@@ -1,0 +1,385 @@
+{
+  "id": "ceramica-cielo-itaca",
+  "slug": "ceramica-cielo-itaca",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo S.p.A., Itaca collection page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/collections/itaca/42",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Which items in the collection photographs belong to Itaca: the supplier does not caption them, so only the setting is described"
+  ],
+  "name": "Itaca",
+  "brand": "ceramica-cielo",
+  "category": "sanitary",
+  "sub": null,
+  "summary": {
+    "el": "Νιπτήρες και είδη υγιεινής σε στοιχειώδη γεωμετρικά σχήματα με στρογγυλεμένες άκρες, σχεδιασμένα από τον Luca Cimarra.",
+    "en": "Washbasins and sanitary ware in elementary geometric shapes with rounded edges, designed by Luca Cimarra."
+  },
+  "intro": {
+    "el": "Κεραμικοί νιπτήρες και είδη υγιεινής που διαβάζονται ως μονόλιθοι αποσπασμένοι από τους τοίχους αλλά ενταγμένοι στην αρχιτεκτονική. Ο ελεύθερος νιπτήρας συνδυάζεται με έπιπλα αποθήκευσης ουσιαστικού, λειτουργικού σχεδιασμού.",
+    "en": "Ceramic washbasins and sanitary ware that read as monoliths detached from the walls yet integrated into the architecture. The freestanding washbasin can be paired with storage units of essential, functional design."
+  },
+  "facts": [
+    {
+      "el": "Λεκάνη και μπιντέ σε κρεμαστές και επιδαπέδιες εκδόσεις",
+      "en": "WC and bidet in wall-hung and floor-standing versions"
+    },
+    {
+      "el": "Το επιδαπέδιο μπιντέ έχει σχεδιασμό πλήρους λεκάνης και χρησιμοποιείται με επίτοιχες ή επιτραπέζιες βρύσες",
+      "en": "The floor-standing bidet has a full-basin design and works with wall-mounted or deck-mounted taps"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Luca Cimarra"
+    },
+    {
+      "label": {
+        "el": "Κεραμικά φινιρίσματα",
+        "en": "Ceramic finishes"
+      },
+      "value": "27"
+    }
+  ],
+  "colours": [
+    {
+      "id": "bl",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "Gloss white"
+      },
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "n",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "Gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "fu",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "tp",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "cl",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "tl",
+      "name": "Talco",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "pm",
+      "name": "Pomice",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "br",
+      "name": "Brina",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "cm",
+      "name": "Cemento",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ba",
+      "name": "Basalto",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "lv",
+      "name": "Lavagna",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "fn",
+      "name": "Fango",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ca",
+      "name": "Cacao",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "an",
+      "name": "Arenaria",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "av",
+      "name": "Avena",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "mu",
+      "name": "Muschio",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ag",
+      "name": "Agave",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ln",
+      "name": "Lino",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "cn",
+      "name": "Canapa",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "cp",
+      "name": "Cipria",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "pl",
+      "name": "Polvere",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "al",
+      "name": "Alga",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "am",
+      "name": "Anemone",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ni",
+      "name": "Ninfea",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "co",
+      "name": "Corallo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "sm",
+      "name": "Smeraldo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ol",
+      "name": "Oltremare",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/itaca/card.webp",
+      "width": 1900,
+      "height": 2800,
+      "alt": {
+        "el": "Κοντινή λήψη του χείλους νιπτήρα Itaca σε γκρι-μπεζ φινίρισμα, δίπλα σε ματ μαύρη βρύση πάνω σε ξύλινη επιφάνεια",
+        "en": "Close-up of an Itaca washbasin rim in a grey-beige finish, beside a matt black tap on a wooden top"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/ceramica-cielo/itaca/hero.webp",
+      "width": 2000,
+      "height": 1357,
+      "alt": {
+        "el": "Μπάνιο με στρογγυλό ελεύθερο νιπτήρα δίπλα σε ξύλινο έπιπλο, κρεμαστή λεκάνη και μπιντέ, στρογγυλό καθρέπτη και μπανιέρα",
+        "en": "Bathroom with a round freestanding washbasin beside a wooden cabinet, a wall-hung WC and bidet, a round mirror and a bathtub"
+      },
+      "caption": {
+        "el": "Η συλλογή Itaca σε περιβάλλον μπάνιου",
+        "en": "The Itaca collection in a bathroom setting"
+      },
+      "rights": "review"
+    }
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος News 2024",
+        "en": "Catalogue News 2024"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  }
+}

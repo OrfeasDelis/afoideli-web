@@ -1,0 +1,247 @@
+{
+  "id": "ceramica-cielo-itaca-fitting-bidet-dispenser",
+  "slug": "ceramica-cielo-itaca-fitting-bidet-dispenser",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo S.p.A., product page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/furnishings/towel+rails+and+accessories/fitting+for+itaca+floor-standing+bidet%2C+with+tap+hole+and+housing+for+dispenser/358",
+      "page": "Itaca collection: furnishings, towel rails and accessories",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Ceramica Cielo S.p.A., Itaca collection page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/collections/itaca/42",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Article codes: the page prints none for this product (codes appear only in the technical-sheet file name)",
+    "A product image for each colour: Cielo's per-colour renders are in its configurator, which forbids crawlers (robots.txt), so only the photographs the main site captions with a colour are used",
+    "The finish shown in the uncaptioned photographs is not stated",
+    "Technical data beyond the printed dimensions is in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Fitting for Itaca floor-standing bidet, with tap hole and housing for dispenser",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-itaca",
+  "category": null,
+  "type": {
+    "el": "Αξεσουάρ για επιδαπέδιο μπιντέ, με οπή βρύσης και θέση για διανομέα",
+    "en": "Fitting for floor-standing bidet, with tap hole and housing for dispenser"
+  },
+  "summary": {
+    "el": "Αξεσουάρ για επιδαπέδιο μπιντέ, με οπή βρύσης και θέση για διανομέα της συλλογής Itaca του Luca Cimarra.",
+    "en": "Fitting for floor-standing bidet, with tap hole and housing for dispenser from the Itaca collection by Luca Cimarra."
+  },
+  "features": [
+    {
+      "el": "Δεξιά ή αριστερή πλευρά",
+      "en": "Right or left side"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lacquered-nm",
+      "name": {
+        "el": "Μαύρο ματ",
+        "en": "Matt black"
+      },
+      "swatch": "/media/ceramica-cielo/finishes/20231127-7336-NM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-cm",
+      "name": "Cemento",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-fu",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-tp",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-ol",
+      "name": "Oltremare",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-sm",
+      "name": "Smeraldo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-al",
+      "name": "Alga",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-am",
+      "name": "Anemone",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-ni",
+      "name": "Ninfea",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    },
+    {
+      "id": "lacquered-co",
+      "name": "Corallo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Λακαρισμένα φινιρίσματα",
+        "en": "Lacquered finishes"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "cm 38 x 12 x 13 h"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Σχέδια 2D / 3D",
+        "en": "2D / 3D drawings"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης",
+        "en": "Assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-fitting-bidet-dispenser/20241001-7667-itaca6.webp",
+      "width": 2000,
+      "height": 1125,
+      "alt": {
+        "el": "Itaca, αξεσουάρ για επιδαπέδιο μπιντέ, με οπή βρύσης και θέση για διανομέα",
+        "en": "Itaca, fitting for floor-standing bidet, with tap hole and housing for dispenser"
+      },
+      "caption": {
+        "el": "Αξεσουάρ για επιδαπέδιο μπιντέ, με οπή βρύσης και θέση για διανομέα",
+        "en": "Fitting for floor-standing bidet, with tap hole and housing for dispenser"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-fitting-bidet-dispenser/20241001-7667-itaca6.webp",
+      "width": 2000,
+      "height": 1125,
+      "alt": {
+        "el": "Itaca, αξεσουάρ για επιδαπέδιο μπιντέ, με οπή βρύσης και θέση για διανομέα",
+        "en": "Itaca, fitting for floor-standing bidet, with tap hole and housing for dispenser"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context",
+  "related": [
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-fitting-oval-washbasin"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-integrated-fitting-wc-bidet"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-fitting-wc-roll-holder"
+    }
+  ]
+}

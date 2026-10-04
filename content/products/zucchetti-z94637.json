@@ -1,0 +1,299 @@
+{
+  "id": "zucchetti-z94637",
+  "slug": "zucchetti-z94637",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z94637",
+      "page": "Octo X catalogue: Shower and Bath-tub, series Octo X",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Z94637",
+  "brand": "zucchetti",
+  "collection": "zucchetti-octo-x",
+  "category": "taps",
+  "type": {
+    "el": "Διακόπτης εκτροπής 2 / 3 οδών",
+    "en": "2 / 3 way diverter"
+  },
+  "summary": {
+    "el": "Διακόπτης εκτροπής 2 ή 3 οδών από ανοξείδωτο ατσάλι AISI 316L, χωρίς λειτουργία ανοίγματος/κλεισίματος νερού, με εξόδους 1/2''.",
+    "en": "2 or 3 way diverter in AISI 316L stainless steel, without water on/off function, with 1/2'' outlets."
+  },
+  "features": [
+    {
+      "el": "Συνδυάζεται με χωνευτή μπαταρία ντους μίας λαβής",
+      "en": "To be combined with a built-in single lever shower mixer"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94637.X",
+        "en": "Z94637.X"
+      },
+      "image": 0
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94637.XP21",
+        "en": "Z94637.XP21"
+      },
+      "image": 1
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94637.XP31",
+        "en": "Z94637.XP31"
+      },
+      "image": 2
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94637.XP41",
+        "en": "Z94637.XP41"
+      },
+      "image": 3
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94637.XP81",
+        "en": "Z94637.XP81"
+      },
+      "image": 4
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94637.XP91",
+        "en": "Z94637.XP91"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι AISI 316L",
+        "en": "AISI 316L stainless steel"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Εγχειρίδιο εγκατάστασης / Προειδοποιήσεις",
+        "en": "Installation manual / Warnings"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-z94637/z94637-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94637, διακόπτης εκτροπής 2 / 3 οδών, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94637, 2 / 3 way diverter, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "Z94637.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94637.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94637/z94637-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94637, διακόπτης εκτροπής 2 / 3 οδών, φινίρισμα PVD Brushed Chocolate",
+        "en": "Z94637, 2 / 3 way diverter, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "Z94637.XP21: PVD Brushed Chocolate",
+        "en": "Z94637.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94637/z94637-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94637, διακόπτης εκτροπής 2 / 3 οδών, φινίρισμα PVD Brushed British Gold",
+        "en": "Z94637, 2 / 3 way diverter, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "Z94637.XP31: PVD Brushed British Gold",
+        "en": "Z94637.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94637/z94637-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94637, διακόπτης εκτροπής 2 / 3 οδών, φινίρισμα PVD Brushed Gold",
+        "en": "Z94637, 2 / 3 way diverter, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "Z94637.XP41: PVD Brushed Gold",
+        "en": "Z94637.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94637/z94637-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94637, διακόπτης εκτροπής 2 / 3 οδών, φινίρισμα PVD Brushed Total Black",
+        "en": "Z94637, 2 / 3 way diverter, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "Z94637.XP81: PVD Brushed Total Black",
+        "en": "Z94637.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94637/z94637-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94637, διακόπτης εκτροπής 2 / 3 οδών, φινίρισμα PVD Brushed Copper",
+        "en": "Z94637, 2 / 3 way diverter, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "Z94637.XP91: PVD Brushed Copper",
+        "en": "Z94637.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-z94637/z94637-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94637, διακόπτης εκτροπής 2 / 3 οδών, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94637, 2 / 3 way diverter, Brushed stainless steel finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "zucchetti-zox775"
+    },
+    {
+      "type": "product",
+      "id": "zucchetti-zox776"
+    },
+    {
+      "type": "product",
+      "id": "zucchetti-zox5738"
+    },
+    {
+      "type": "product",
+      "id": "zucchetti-zox5729"
+    }
+  ]
+}

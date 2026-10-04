@@ -1,0 +1,690 @@
+{
+  "id": "zucchetti-z95345",
+  "slug": "zucchetti-z95345",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z95345",
+      "page": "Octo X catalogue: Accessories, series Miscellaneous",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Z95345",
+  "brand": "zucchetti",
+  "collection": null,
+  "category": null,
+  "type": {
+    "el": "Πλακέτα καζανακίου",
+    "en": "Toilet flush plate"
+  },
+  "summary": {
+    "el": "Πλακέτα καζανακίου με πλάκα από ανοξείδωτο ατσάλι, χωρίς ορατή στερέωση.",
+    "en": "Toilet flush plate with stainless steel plate, without visible fixing."
+  },
+  "features": [
+    {
+      "el": "Συμβατή με τα συστήματα Geberit (Sigma 8 και 12 cm), Tece (2003-2020 και από το 2021 έως σήμερα), Viega (Prevista 3H - 3L - 3F) και Oli (74 plus, 120 Plus, Experta plus, Quadra Plus)",
+      "en": "Compatible with Geberit (Sigma 8 and 12 cm), Tece (2003-2020 and from 2021 till today), Viega (Prevista 3H - 3L - 3F) and Oli (74 plus, 120 Plus, Experta plus, Quadra Plus) systems"
+    },
+    {
+      "el": "Παρέχεται με όλους τους προσαρμογείς για τοποθέτηση με τα παραπάνω συστήματα",
+      "en": "Supplied with all adapters for mounting with these systems"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "c",
+      "name": {
+        "el": "Χρώμιο",
+        "en": "Chrome"
+      },
+      "swatch": "/media/zucchetti/finishes/48395-finiture-cromo.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345",
+        "en": "Z95345"
+      },
+      "image": 0
+    },
+    {
+      "id": "c3",
+      "name": {
+        "el": "Νικέλιο βουρτσισμένο",
+        "en": "Brushed Nickel"
+      },
+      "swatch": "/media/zucchetti/finishes/48398-finiture-c3.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.C3",
+        "en": "Z95345.C3"
+      },
+      "image": 1
+    },
+    {
+      "id": "c50",
+      "name": {
+        "el": "Μαύρο μέταλλο",
+        "en": "Metal Black"
+      },
+      "swatch": "/media/zucchetti/finishes/48412-finiture-c50.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.C50",
+        "en": "Z95345.C50"
+      },
+      "image": 2
+    },
+    {
+      "id": "c51",
+      "name": {
+        "el": "Μαύρο μέταλλο βουρτσισμένο",
+        "en": "Brushed Metal Black"
+      },
+      "swatch": "/media/zucchetti/finishes/48415-finiture-c51.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.C51",
+        "en": "Z95345.C51"
+      },
+      "image": 3
+    },
+    {
+      "id": "c8",
+      "name": {
+        "el": "Νικέλιο",
+        "en": "Nickel"
+      },
+      "swatch": "/media/zucchetti/finishes/48402-finiture-c8.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.C8",
+        "en": "Z95345.C8"
+      },
+      "image": 4
+    },
+    {
+      "id": "j3",
+      "name": {
+        "el": "Gesso γυαλιστερό",
+        "en": "Glossy Gesso"
+      },
+      "swatch": "/media/zucchetti/finishes/3257657-swatch_j3_2024-07-11-112447_vvot.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.J3",
+        "en": "Z95345.J3"
+      },
+      "image": 5
+    },
+    {
+      "id": "k7",
+      "name": "Pearl Cipria",
+      "swatch": "/media/zucchetti/finishes/3257654-swatch_k7_2024-07-11-112418_uizy.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.K7",
+        "en": "Z95345.K7"
+      },
+      "image": 6
+    },
+    {
+      "id": "n6",
+      "name": {
+        "el": "Μαύρο ματ",
+        "en": "Matt Black"
+      },
+      "swatch": "/media/zucchetti/finishes/48424-finiture-n6.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.N6",
+        "en": "Z95345.N6"
+      },
+      "image": 7
+    },
+    {
+      "id": "r6",
+      "name": "Pearl Chili",
+      "swatch": "/media/zucchetti/finishes/3257660-swatch_r6_2024-07-11-112507_bxwe.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.R6",
+        "en": "Z95345.R6"
+      },
+      "image": 8
+    },
+    {
+      "id": "v7",
+      "name": "Pearl Salvia",
+      "swatch": "/media/zucchetti/finishes/3257663-swatch_v7_2024-07-11-112521_qjnn.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.V7",
+        "en": "Z95345.V7"
+      },
+      "image": 9
+    },
+    {
+      "id": "v8",
+      "name": {
+        "el": "Mirto ματ",
+        "en": "Matt Mirto"
+      },
+      "swatch": "/media/zucchetti/finishes/3257666-swatch_v8_2024-07-11-112536_kzch.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.V8",
+        "en": "Z95345.V8"
+      },
+      "image": 10
+    },
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.X",
+        "en": "Z95345.X"
+      },
+      "image": 11
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.XP21",
+        "en": "Z95345.XP21"
+      },
+      "image": 12
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.XP31",
+        "en": "Z95345.XP31"
+      },
+      "image": 13
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.XP41",
+        "en": "Z95345.XP41"
+      },
+      "image": 14
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.XP81",
+        "en": "Z95345.XP81"
+      },
+      "image": 15
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.XP91",
+        "en": "Z95345.XP91"
+      },
+      "image": 16
+    },
+    {
+      "id": "p30",
+      "name": "PVD British Gold",
+      "swatch": "/media/zucchetti/finishes/3831298-p30_2025-12-15-140944_wwzc.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.P30",
+        "en": "Z95345.P30"
+      },
+      "image": 17
+    },
+    {
+      "id": "p60",
+      "name": "Platinum PVD",
+      "swatch": "/media/zucchetti/finishes/96132-p60.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.P60",
+        "en": "Z95345.P60"
+      },
+      "image": 18
+    },
+    {
+      "id": "p80",
+      "name": "PVD Total black",
+      "swatch": "/media/zucchetti/finishes/3672734-p80.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.P80",
+        "en": "Z95345.P80"
+      },
+      "image": 19
+    },
+    {
+      "id": "p90",
+      "name": "PVD Copper",
+      "swatch": "/media/zucchetti/finishes/2062090-p70.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z95345.P90",
+        "en": "Z95345.P90"
+      },
+      "image": 20
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι",
+        "en": "Stainless steel"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Εγχειρίδιο εγκατάστασης / Προειδοποιήσεις",
+        "en": "Installation manual / Warnings"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Χρώμιο",
+        "en": "Z95345, toilet flush plate, Chrome finish"
+      },
+      "caption": {
+        "el": "Z95345: Χρώμιο",
+        "en": "Z95345: Chrome"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-c3.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Νικέλιο βουρτσισμένο",
+        "en": "Z95345, toilet flush plate, Brushed Nickel finish"
+      },
+      "caption": {
+        "el": "Z95345.C3: Νικέλιο βουρτσισμένο",
+        "en": "Z95345.C3: Brushed Nickel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-c50.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Μαύρο μέταλλο",
+        "en": "Z95345, toilet flush plate, Metal Black finish"
+      },
+      "caption": {
+        "el": "Z95345.C50: Μαύρο μέταλλο",
+        "en": "Z95345.C50: Metal Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-c51.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Μαύρο μέταλλο βουρτσισμένο",
+        "en": "Z95345, toilet flush plate, Brushed Metal Black finish"
+      },
+      "caption": {
+        "el": "Z95345.C51: Μαύρο μέταλλο βουρτσισμένο",
+        "en": "Z95345.C51: Brushed Metal Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-c8.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Νικέλιο",
+        "en": "Z95345, toilet flush plate, Nickel finish"
+      },
+      "caption": {
+        "el": "Z95345.C8: Νικέλιο",
+        "en": "Z95345.C8: Nickel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-j3.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Gesso γυαλιστερό",
+        "en": "Z95345, toilet flush plate, Glossy Gesso finish"
+      },
+      "caption": {
+        "el": "Z95345.J3: Gesso γυαλιστερό",
+        "en": "Z95345.J3: Glossy Gesso"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-k7.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Pearl Cipria",
+        "en": "Z95345, toilet flush plate, Pearl Cipria finish"
+      },
+      "caption": {
+        "el": "Z95345.K7: Pearl Cipria",
+        "en": "Z95345.K7: Pearl Cipria"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-n6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Μαύρο ματ",
+        "en": "Z95345, toilet flush plate, Matt Black finish"
+      },
+      "caption": {
+        "el": "Z95345.N6: Μαύρο ματ",
+        "en": "Z95345.N6: Matt Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-r6.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Pearl Chili",
+        "en": "Z95345, toilet flush plate, Pearl Chili finish"
+      },
+      "caption": {
+        "el": "Z95345.R6: Pearl Chili",
+        "en": "Z95345.R6: Pearl Chili"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-v7.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Pearl Salvia",
+        "en": "Z95345, toilet flush plate, Pearl Salvia finish"
+      },
+      "caption": {
+        "el": "Z95345.V7: Pearl Salvia",
+        "en": "Z95345.V7: Pearl Salvia"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-v8.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Mirto ματ",
+        "en": "Z95345, toilet flush plate, Matt Mirto finish"
+      },
+      "caption": {
+        "el": "Z95345.V8: Mirto ματ",
+        "en": "Z95345.V8: Matt Mirto"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z95345, toilet flush plate, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "Z95345.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z95345.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα PVD Brushed Chocolate",
+        "en": "Z95345, toilet flush plate, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "Z95345.XP21: PVD Brushed Chocolate",
+        "en": "Z95345.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα PVD Brushed British Gold",
+        "en": "Z95345, toilet flush plate, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "Z95345.XP31: PVD Brushed British Gold",
+        "en": "Z95345.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα PVD Brushed Gold",
+        "en": "Z95345, toilet flush plate, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "Z95345.XP41: PVD Brushed Gold",
+        "en": "Z95345.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα PVD Brushed Total Black",
+        "en": "Z95345, toilet flush plate, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "Z95345.XP81: PVD Brushed Total Black",
+        "en": "Z95345.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα PVD Brushed Copper",
+        "en": "Z95345, toilet flush plate, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "Z95345.XP91: PVD Brushed Copper",
+        "en": "Z95345.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-p30.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα PVD British Gold",
+        "en": "Z95345, toilet flush plate, PVD British Gold finish"
+      },
+      "caption": {
+        "el": "Z95345.P30: PVD British Gold",
+        "en": "Z95345.P30: PVD British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-p60.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Platinum PVD",
+        "en": "Z95345, toilet flush plate, Platinum PVD finish"
+      },
+      "caption": {
+        "el": "Z95345.P60: Platinum PVD",
+        "en": "Z95345.P60: Platinum PVD"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-p80.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα PVD Total black",
+        "en": "Z95345, toilet flush plate, PVD Total black finish"
+      },
+      "caption": {
+        "el": "Z95345.P80: PVD Total black",
+        "en": "Z95345.P80: PVD Total black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345-p90.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα PVD Copper",
+        "en": "Z95345, toilet flush plate, PVD Copper finish"
+      },
+      "caption": {
+        "el": "Z95345.P90: PVD Copper",
+        "en": "Z95345.P90: PVD Copper"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-z95345/z95345.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z95345, πλακέτα καζανακίου, φινίρισμα Χρώμιο",
+        "en": "Z95345, toilet flush plate, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "zucchetti-z95340"
+    }
+  ]
+}

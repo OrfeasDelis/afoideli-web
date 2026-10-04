@@ -1,0 +1,462 @@
+{
+  "id": "ceramica-cielo-itaca-round-freestanding-washbasin",
+  "slug": "ceramica-cielo-itaca-round-freestanding-washbasin",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo S.p.A., product page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/washbasins/freestanding+washbasins/itaca+round+freestanding+washbasin/345",
+      "page": "Itaca collection: washbasins, freestanding washbasins",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Ceramica Cielo S.p.A., Itaca collection page",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/collections/itaca/42",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Article codes: the page prints none for this product (codes appear only in the technical-sheet file name)",
+    "A product image for each colour: Cielo's per-colour renders are in its configurator, which forbids crawlers (robots.txt), so only the photographs the main site captions with a colour are used",
+    "The finish shown in the uncaptioned photographs is not stated",
+    "Technical data beyond the printed dimensions is in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Itaca round freestanding washbasin",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-itaca",
+  "category": "sanitary",
+  "type": {
+    "el": "Στρογγυλός ελεύθερος νιπτήρας",
+    "en": "Round freestanding washbasin"
+  },
+  "summary": {
+    "el": "Στρογγυλός ελεύθερος νιπτήρας της συλλογής Itaca του Luca Cimarra.",
+    "en": "Round freestanding washbasin from the Itaca collection by Luca Cimarra."
+  },
+  "features": [
+    {
+      "el": "Αποχέτευση τοίχου ή δαπέδου",
+      "en": "Wall trap or floor trap"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "essential-bl",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "Gloss white"
+      },
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7293-BL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colours"
+      }
+    },
+    {
+      "id": "essential-n",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "Gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7316-N.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colours"
+      }
+    },
+    {
+      "id": "essential-fu",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7498-FU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colours"
+      }
+    },
+    {
+      "id": "essential-tp",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/finishes/20240930-7500-TP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colours"
+      }
+    },
+    {
+      "id": "essential-cl",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/finishes/20260604-9132-CL.webp",
+      "status": "documented",
+      "note": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colours"
+      }
+    },
+    {
+      "id": "terre-tl",
+      "name": "Talco",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7294-TL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-pm",
+      "name": "Pomice",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7295-PM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-br",
+      "name": "Brina",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7296-BR.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-cm",
+      "name": "Cemento",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7297-CM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-ba",
+      "name": "Basalto",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7298-BA.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-lv",
+      "name": "Lavagna",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7299-LV.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-fn",
+      "name": "Fango",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7300-FN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-ca",
+      "name": "Cacao",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7301-CA.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-an",
+      "name": "Arenaria",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7302-AN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      },
+      "image": 1
+    },
+    {
+      "id": "terre-av",
+      "name": "Avena",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7303-AV.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      },
+      "image": 2
+    },
+    {
+      "id": "terre-mu",
+      "name": "Muschio",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7304-MU.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-ag",
+      "name": "Agave",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7305-AG.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-ln",
+      "name": "Lino",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7306-LN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-cn",
+      "name": "Canapa",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7307-CN.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-cp",
+      "name": "Cipria",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7308-CP.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "terre-pl",
+      "name": "Polvere",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7309-PL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Terre di Cielo",
+        "en": "Le Terre di Cielo"
+      }
+    },
+    {
+      "id": "acque-ol",
+      "name": "Oltremare",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7315-OL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "acque-sm",
+      "name": "Smeraldo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7314-SM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "acque-al",
+      "name": "Alga",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7310-AL.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "acque-am",
+      "name": "Anemone",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7311-AM.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "acque-ni",
+      "name": "Ninfea",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7312-NI.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    },
+    {
+      "id": "acque-co",
+      "name": "Corallo",
+      "swatch": "/media/ceramica-cielo/finishes/20231124-7313-CO.jpg",
+      "status": "documented",
+      "note": {
+        "el": "Le Acque di Cielo",
+        "en": "Le Acque di Cielo"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "cm 53 x 53 x 85 h"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Σχέδια 2D / 3D",
+        "en": "2D / 3D drawings"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Καθαρισμός και συντήρηση",
+        "en": "Cleaning and maintenance"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης",
+        "en": "Assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-round-freestanding-washbasin/20240930-7579-itaca9.webp",
+      "width": 2000,
+      "height": 1125,
+      "alt": {
+        "el": "Itaca, στρογγυλός ελεύθερος νιπτήρας",
+        "en": "Itaca, round freestanding washbasin"
+      },
+      "caption": {
+        "el": "Στρογγυλός ελεύθερος νιπτήρας",
+        "en": "Round freestanding washbasin"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-round-freestanding-washbasin/20240930-7582-img-1.webp",
+      "width": 1080,
+      "height": 1560,
+      "alt": {
+        "el": "Itaca, στρογγυλός ελεύθερος νιπτήρας, φινίρισμα Arenaria",
+        "en": "Itaca, round freestanding washbasin, Arenaria finish"
+      },
+      "caption": {
+        "el": "Στρογγυλός ελεύθερος νιπτήρας, Arenaria",
+        "en": "Round freestanding washbasin, Arenaria"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-round-freestanding-washbasin/20260925-9401-260420_OMAR-CIELO-148_A.webp",
+      "width": 1467,
+      "height": 2000,
+      "alt": {
+        "el": "Itaca, στρογγυλός ελεύθερος νιπτήρας, φινίρισμα Avena",
+        "en": "Itaca, round freestanding washbasin, Avena finish"
+      },
+      "caption": {
+        "el": "Στρογγυλός ελεύθερος νιπτήρας, Avena",
+        "en": "Round freestanding washbasin, Avena"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-round-freestanding-washbasin/20240930-7579-itaca9.webp",
+      "width": 2000,
+      "height": 1125,
+      "alt": {
+        "el": "Itaca, στρογγυλός ελεύθερος νιπτήρας",
+        "en": "Itaca, round freestanding washbasin"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context",
+  "related": [
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-pedestal-washbasin"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-oval-washbasin"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-cielo-itaca-washbasin-floor-cabinet-90"
+    }
+  ]
+}

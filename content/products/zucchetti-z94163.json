@@ -1,0 +1,432 @@
+{
+  "id": "zucchetti-z94163",
+  "slug": "zucchetti-z94163",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., product page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z94163",
+      "page": "Octo X catalogue: Shower and Bath-tub, series Shower",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "label": "Zucchetti Rubinetteria S.p.A., Octo X collection page",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/zucchetti/octo-x",
+      "retrieved": "2026-10-04"
+    }
+  ],
+  "unknown": [
+    "Dimensions, weight and technical data are in the supplier's technical sheet (PDF), which has not been read"
+  ],
+  "name": "Z94163",
+  "brand": "zucchetti",
+  "collection": null,
+  "category": "taps",
+  "type": {
+    "el": "Κεφαλή ντους βροχής οροφής 350x350 mm",
+    "en": "350x350 mm ceiling mounted rain showerhead"
+  },
+  "summary": {
+    "el": "Κεφαλή ντους βροχής οροφής 350x350 mm από ανοξείδωτο ατσάλι.",
+    "en": "350x350 mm ceiling mounted stainless steel rain shower head."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "c",
+      "name": {
+        "el": "Χρώμιο",
+        "en": "Chrome"
+      },
+      "swatch": "/media/zucchetti/finishes/48395-finiture-cromo.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163",
+        "en": "Z94163"
+      },
+      "image": 0
+    },
+    {
+      "id": "c50",
+      "name": {
+        "el": "Μαύρο μέταλλο",
+        "en": "Metal Black"
+      },
+      "swatch": "/media/zucchetti/finishes/48412-finiture-c50.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163.C50",
+        "en": "Z94163.C50"
+      },
+      "image": 1
+    },
+    {
+      "id": "c51",
+      "name": {
+        "el": "Μαύρο μέταλλο βουρτσισμένο",
+        "en": "Brushed Metal Black"
+      },
+      "swatch": "/media/zucchetti/finishes/48415-finiture-c51.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163.C51",
+        "en": "Z94163.C51"
+      },
+      "image": 2
+    },
+    {
+      "id": "c8",
+      "name": {
+        "el": "Νικέλιο",
+        "en": "Nickel"
+      },
+      "swatch": "/media/zucchetti/finishes/48402-finiture-c8.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163.C8",
+        "en": "Z94163.C8"
+      },
+      "image": 3
+    },
+    {
+      "id": "x",
+      "name": {
+        "el": "Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Brushed stainless steel"
+      },
+      "swatch": "/media/zucchetti/finishes/49474-x.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163.X",
+        "en": "Z94163.X"
+      },
+      "image": 4
+    },
+    {
+      "id": "xp31",
+      "name": "PVD Brushed British Gold",
+      "swatch": "/media/zucchetti/finishes/49477-xp31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163.XP31",
+        "en": "Z94163.XP31"
+      },
+      "image": 5
+    },
+    {
+      "id": "xp41",
+      "name": "PVD Brushed Gold",
+      "swatch": "/media/zucchetti/finishes/49480-xp41.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163.XP41",
+        "en": "Z94163.XP41"
+      },
+      "image": 6
+    },
+    {
+      "id": "xp81",
+      "name": "PVD Brushed Total Black",
+      "swatch": "/media/zucchetti/finishes/49483-xp81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163.XP81",
+        "en": "Z94163.XP81"
+      },
+      "image": 7
+    },
+    {
+      "id": "xp91",
+      "name": "PVD Brushed Copper",
+      "swatch": "/media/zucchetti/finishes/49486-xp91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163.XP91",
+        "en": "Z94163.XP91"
+      },
+      "image": 8
+    },
+    {
+      "id": "xp21",
+      "name": "PVD Brushed Chocolate",
+      "swatch": "/media/zucchetti/finishes/2116880-xp21-swatch.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163.XP21",
+        "en": "Z94163.XP21"
+      },
+      "image": 9
+    },
+    {
+      "id": "p30",
+      "name": "PVD British Gold",
+      "swatch": "/media/zucchetti/finishes/3831298-p30_2025-12-15-140944_wwzc.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94163.P30",
+        "en": "Z94163.P30"
+      },
+      "image": 10
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ανοξείδωτο ατσάλι",
+        "en": "Stainless steel"
+      }
+    },
+    {
+      "label": {
+        "el": "Ελάχιστη παροχή",
+        "en": "Minimum flow rate"
+      },
+      "value": "10 lt/min"
+    },
+    {
+      "label": {
+        "el": "Μέγιστη παροχή (περιορισμένη)",
+        "en": "Maximum flow rate (limited)"
+      },
+      "value": "12 lt/min"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Εγχειρίδιο εγκατάστασης / Προειδοποιήσεις",
+        "en": "Installation manual / Warnings"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα Χρώμιο",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, Chrome finish"
+      },
+      "caption": {
+        "el": "Z94163: Χρώμιο",
+        "en": "Z94163: Chrome"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163-c50.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα Μαύρο μέταλλο",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, Metal Black finish"
+      },
+      "caption": {
+        "el": "Z94163.C50: Μαύρο μέταλλο",
+        "en": "Z94163.C50: Metal Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163-c51.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα Μαύρο μέταλλο βουρτσισμένο",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, Brushed Metal Black finish"
+      },
+      "caption": {
+        "el": "Z94163.C51: Μαύρο μέταλλο βουρτσισμένο",
+        "en": "Z94163.C51: Brushed Metal Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163-c8.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα Νικέλιο",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, Nickel finish"
+      },
+      "caption": {
+        "el": "Z94163.C8: Νικέλιο",
+        "en": "Z94163.C8: Nickel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163-x.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, Brushed stainless steel finish"
+      },
+      "caption": {
+        "el": "Z94163.X: Ανοξείδωτο ατσάλι βουρτσισμένο",
+        "en": "Z94163.X: Brushed stainless steel"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163-xp31.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα PVD Brushed British Gold",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, PVD Brushed British Gold finish"
+      },
+      "caption": {
+        "el": "Z94163.XP31: PVD Brushed British Gold",
+        "en": "Z94163.XP31: PVD Brushed British Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163-xp41.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα PVD Brushed Gold",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, PVD Brushed Gold finish"
+      },
+      "caption": {
+        "el": "Z94163.XP41: PVD Brushed Gold",
+        "en": "Z94163.XP41: PVD Brushed Gold"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163-xp81.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα PVD Brushed Total Black",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, PVD Brushed Total Black finish"
+      },
+      "caption": {
+        "el": "Z94163.XP81: PVD Brushed Total Black",
+        "en": "Z94163.XP81: PVD Brushed Total Black"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163-xp91.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα PVD Brushed Copper",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, PVD Brushed Copper finish"
+      },
+      "caption": {
+        "el": "Z94163.XP91: PVD Brushed Copper",
+        "en": "Z94163.XP91: PVD Brushed Copper"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163-xp21.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα PVD Brushed Chocolate",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, PVD Brushed Chocolate finish"
+      },
+      "caption": {
+        "el": "Z94163.XP21: PVD Brushed Chocolate",
+        "en": "Z94163.XP21: PVD Brushed Chocolate"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163-p30.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα PVD British Gold",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, PVD British Gold finish"
+      },
+      "caption": {
+        "el": "Z94163.P30: PVD British Gold",
+        "en": "Z94163.P30: PVD British Gold"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-z94163/z94163.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Z94163, κεφαλή ντους βροχής οροφής 350x350 mm, φινίρισμα Χρώμιο",
+        "en": "Z94163, 350x350 mm ceiling mounted rain showerhead, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "zucchetti-z93235"
+    }
+  ]
+}
