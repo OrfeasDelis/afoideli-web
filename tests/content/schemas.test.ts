@@ -118,6 +118,23 @@ describe("schemas", () => {
     ]);
   });
 
+  it("take a product finish's image as a whole, non-negative position, and refuse it on a collection colour", () => {
+    // SITE_PLAN.md 3.6, item 13: a finish names its photograph by its position in the product's gallery.
+    let files = setIn(contentFiles(), PRODUCT, ["finishes", 0, "image"], 0);
+    files = setIn(files, PRODUCT, ["finishes", 1, "image"], -1);
+    expect(problemsOf(files)).toEqual([{ file: PRODUCT, path: "finishes[1].image", rule: "schema" }]);
+
+    files = setIn(contentFiles(), PRODUCT, ["finishes", 0, "image"], 1.5);
+    files = setIn(files, PRODUCT, ["finishes", 1, "image"], "1");
+    expect(problemsOf(files)).toEqual([
+      { file: PRODUCT, path: "finishes[0].image", rule: "schema" },
+      { file: PRODUCT, path: "finishes[1].image", rule: "schema" },
+    ]);
+
+    files = setIn(contentFiles(), COLLECTION, ["colours", 0, "image"], 0);
+    expect(problemsOf(files)).toEqual([{ file: COLLECTION, path: "colours[0].image", rule: "schema" }]);
+  });
+
   it("hold exactly five home tiles", () => {
     const files = removeIn(contentFiles(), "pages/home.json", ["tiles", "items", 4]);
     expect(problemsOf(files)).toEqual([{ file: "pages/home.json", path: "tiles.items", rule: "schema" }]);

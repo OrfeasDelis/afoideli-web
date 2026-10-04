@@ -21,9 +21,22 @@ export interface Seed {
   readonly content: ContentSet;
 }
 
-/** Reads content/; throws when the folder is missing, or with every problem when a file fails its schema. */
+/** The folders whose seed records are all placeholders (SITE_PLAN.md 2.10). */
+const PLACEHOLDER_FOLDERS = /^(?:brands|collections|products|moodboard|pages)\//;
+
+/**
+ * A record in those folders with any status but placeholder is real content (a reviewed record with a named source). It
+ * is checked by `npm run content:check` on the whole folder, and it is not seed: the seed tests describe the seed alone.
+ */
+function isSeedFile(file: string, data: unknown): boolean {
+  if (!PLACEHOLDER_FOLDERS.test(file)) return true;
+  return typeof data === "object" && data !== null && "status" in data && data.status === "placeholder";
+}
+
+/** Reads the seed from content/; throws when the folder is missing, or with every problem when a file fails its schema. */
 export async function readSeed(): Promise<Seed> {
-  const files = await readContentDir(CONTENT_DIR);
+  const everything = await readContentDir(CONTENT_DIR);
+  const files = Object.fromEntries(Object.entries(everything).filter(([file, data]) => isSeedFile(file, data)));
   const { content, problems } = checkContent(files, { publicFiles: diskPublicFiles(PUBLIC_DIR) });
   if (content === null) throw new ContentError(problems);
   return { files, problems, content };

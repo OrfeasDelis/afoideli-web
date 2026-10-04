@@ -15,9 +15,11 @@ import type { Node } from "./walk.ts";
 const IMAGE_PATH = /^\/(?!\/)[^\s?#\\]*\.(?:png|jpe?g|webp|gif|avif)$/i;
 const COLOUR_LIKE = /^#|^[a-z-]+\(|^[a-z]+$/i;
 
+/** The numbers a placeholder may hold: the listing order, an image's pixel size, and a finish's gallery position (3.6, item 13), none of them a measurement. */
 function isPixelSizeOrOrder({ path, parent }: Node): boolean {
   const key = path[path.length - 1];
   if (path.length === 1 && key === "order") return true;
+  if (key === "image" && isOption(parent)) return true;
   return (key === "width" || key === "height") && isImageRef(parent);
 }
 

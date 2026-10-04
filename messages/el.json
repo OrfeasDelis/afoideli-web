@@ -225,5 +225,26 @@
     "toast": {
       "enquiryDemo": "Δοκιμαστικό: εδώ ανοίγει η φόρμα αιτήματος με το προϊόν ήδη συμπληρωμένο."
     }
+  },
+  "site": {
+    "finishLink": {
+      "shown": "Εμφανίζεται η φωτογραφία του φινιρίσματος «{finish}».",
+      "none": "Δεν υπάρχει φωτογραφία για το φινίρισμα «{finish}»: η εικόνα παραμένει ως έχει."
+    },
+    "product": {
+      "gallery": "Φωτογραφίες",
+      "finishesEyebrow": "Επιλογές",
+      "finishesTitle": "Φινιρίσματα",
+      "features": "Χαρακτηριστικά",
+      "specsEyebrow": "Στοιχεία",
+      "specsTitle": "Βασικά στοιχεία",
+      "filesEyebrow": "Έγγραφα",
+      "filesTitle": "Αρχεία",
+      "relatedEyebrow": "Δείτε επίσης",
+      "relatedTitle": "Σχετικά προϊόντα",
+      "enquiryEyebrow": "Αίτημα",
+      "enquiryTitle": "Ρωτήστε για το {name}",
+      "enquiryForm": "Το αίτημά σας"
+    }
   }
 }

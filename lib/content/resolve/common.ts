@@ -15,6 +15,7 @@ import type {
   MaterialImage,
   NavItem,
   Option,
+  ProductOption,
   SetScope,
   ShownRow,
   SpecRow,
@@ -114,8 +115,9 @@ export function navItemView(ctx: Context, item: NavItem): NavItemView {
   return { id: item.id, label: item.label[ctx.locale], href: targetHref(ctx, item.target), external: "external" in item.target };
 }
 
-export function optionView(ctx: Context, option: Option): OptionView {
-  return { id: option.id, name: text(ctx, option.name), swatch: option.swatch, status: option.status, note: optionalLocalized(ctx, option.note) };
+export function optionView(ctx: Context, option: Option | ProductOption): OptionView {
+  const view = { id: option.id, name: text(ctx, option.name), swatch: option.swatch, status: option.status, note: optionalLocalized(ctx, option.note) };
+  return "image" in option && option.image !== undefined ? { ...view, image: option.image } : view;
 }
 
 export function thicknessList(ctx: Context, values: readonly number[]): string[] {

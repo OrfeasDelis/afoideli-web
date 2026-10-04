@@ -3,11 +3,19 @@ import { setRequestLocale } from "next-intl/server";
 import { HighlineView } from "@/components/prototype/ModelViews";
 import { categoryHref } from "@/components/prototype/nav";
 import { ThinModelView } from "@/components/prototype/ThinModelView";
+import { recordBack } from "@/components/prototype/record-back";
+import { ProductPage as RecordPage } from "@/components/site/ProductPage";
+import { getProduct, listSlugs } from "@/lib/content";
 
+/** The prototype's own models, built from the demo dataset; every other product is a record of content/. */
 const PRODUCTS = ["dave-cabinet-highline", "dave-cabinet-backwall", "flow"] as const;
+/** The prototype is Greek only (the site layout answers Not found for any other language). */
+const LANG = "el";
 
-export function generateStaticParams() {
-  return PRODUCTS.map((product) => ({ product }));
+export async function generateStaticParams() {
+  const records = await listSlugs("product");
+  // A record that shares a slug with a prototype model is shadowed by it, never built twice.
+  return [...new Set([...PRODUCTS, ...records])].map((product) => ({ product }));
 }
 
 export const dynamicParams = false;
@@ -18,5 +26,8 @@ export default async function ProductPage({ params }: { params: Promise<{ locale
   if (product === "dave-cabinet-highline") return <HighlineView />;
   if (product === "flow") return <ThinModelView id="flow" backHref={categoryHref("sanitary")} backLabel="Είδη υγιεινής" />;
   if (product === "dave-cabinet-backwall") return <ThinModelView id="backwall" backHref={categoryHref("furniture")} backLabel="Έπιπλα μπάνιου" />;
-  notFound();
+  const record = await getProduct(LANG, product);
+  if (record === null) notFound();
+  // The brand and collection pages are not built yet, so the back link goes to the prototype's category page.
+  return <RecordPage product={record} locale={LANG} back={recordBack(record.brand.slug)} />;
 }

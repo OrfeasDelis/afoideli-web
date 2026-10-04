@@ -286,6 +286,13 @@ describe("products", () => {
     expect(await api.getProduct("el", "brand-a-product-9")).toBeNull();
   });
 
+  it("carries a finish's image position into the product page, and leaves a finish without one bare", async () => {
+    const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["finishes", 1, "image"], 1);
+    const product = await review(files).getProduct("el", "brand-a-product-1");
+    expect(product?.finishes[1]).toMatchObject({ id: "finish-2", image: 1 });
+    expect(product?.finishes[0]).not.toHaveProperty("image");
+  });
+
   it("restores the system's download shape: size and languages written out, the file as its address", async () => {
     const sheet = "/downloads/brand-a/sheet.pdf";
     let files = setIn(contentFiles(), "products/brand-a-product-1.json", ["status"], "review");

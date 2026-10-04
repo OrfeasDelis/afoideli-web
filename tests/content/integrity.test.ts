@@ -166,6 +166,26 @@ describe("rule 3: keys inside a record", () => {
     ]);
   });
 
+  it("requires a finish's image to be a position in the product's gallery", () => {
+    // Product A1's gallery holds two photographs (positions 0 and 1); B1's holds one; A2's none.
+    let files = setIn(contentFiles(), PRODUCT, ["finishes", 0, "image"], 1);
+    files = setIn(files, PRODUCT, ["finishes", 1, "image"], 2);
+    files = setIn(files, PRODUCT_B, ["finishes", 0, "image"], 0);
+    expect(found(files)).toEqual([{ file: PRODUCT, path: "finishes[1].image", rule: "rule-3" }]);
+
+    files = setIn(contentFiles(), PRODUCT_B, ["finishes", 0, "image"], 1);
+    expect(messages(files)).toEqual(['"1" is not a photograph of this product: its gallery holds 1 (positions 0 to 0)']);
+
+    files = setIn(contentFiles(), PRODUCT_A2, ["finishes"], [{ id: "finish-1", name: "[PLACEHOLDER] Finish 1", swatch: null, status: "unknown", image: 0 }]);
+    expect(messages(files)).toEqual(['"0" is not a photograph of this product: its gallery is empty']);
+  });
+
+  it("lets two finishes show the same photograph, and a finish show none", () => {
+    let files = setIn(contentFiles(), PRODUCT, ["finishes", 0, "image"], 1);
+    files = setIn(files, PRODUCT, ["finishes", 1, "image"], 1);
+    expect(found(files)).toEqual([]);
+  });
+
   it("requires option and surface ids to be unique within the record", () => {
     let files = setIn(contentFiles(), PRODUCT, ["finishes", 1, "id"], "finish-1");
     files = setIn(files, COLLECTION, ["surfaces", 1, "id"], "surface-1");

@@ -20,6 +20,14 @@ export interface GalleryProps {
   readonly images: readonly GalleryImage[];
   /** A site modifier of the stage (SITE_PLAN.md M-13: site-gallery--wide, site-gallery--contain). */
   readonly className?: string;
+  /**
+   * The shown image's position when a client parent holds the choice, as a finish group linked to the gallery does
+   * (SITE_PLAN.md 3.6, item 13). Left out, the gallery holds it, exactly as the system's does. When the parent moves
+   * it, the gallery follows without announcing: the parent announces its own choice.
+   */
+  readonly current?: number;
+  /** Told the position a visitor chooses inside the gallery (thumbnail, previous, next, arrow keys), wrapped into range. */
+  readonly onCurrentChange?: (index: number) => void;
 }
 
 const STEPS: Readonly<Partial<Record<string, number>>> = { ArrowRight: 1, ArrowLeft: -1 };
@@ -29,16 +37,21 @@ function stepOf(event: KeyboardEvent<HTMLElement>): number | undefined {
   return event.altKey || event.ctrlKey || event.metaKey ? undefined : STEPS[event.key];
 }
 
-export function Gallery({ images, className }: GalleryProps): ReactElement {
+export function Gallery({ images, className, current: held, onCurrentChange }: GalleryProps): ReactElement {
   const t = useTranslations("tpl.gallery");
-  const [current, setCurrent] = useState(0);
+  const [own, setOwn] = useState(0);
   const [announcement, setAnnouncement] = useState("");
   const total = images.length;
   if (total === 0) throw new RangeError("A gallery shows at least one image");
+  const current = held ?? own;
+  if (!Number.isInteger(current) || current < 0 || current >= total) {
+    throw new RangeError(`A gallery of ${total} images has no image at position ${current}`);
+  }
 
   const show = (index: number): void => {
     const next = ((index % total) + total) % total;
-    setCurrent(next);
+    if (held === undefined) setOwn(next);
+    onCurrentChange?.(next);
     setAnnouncement(t("imageLabel", { index: String(next + 1), total: String(total), alt: images[next].image.alt }));
   };
   const onKeyDown = (event: KeyboardEvent<HTMLDivElement>): void => {

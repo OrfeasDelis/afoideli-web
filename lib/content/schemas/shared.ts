@@ -122,6 +122,12 @@ export const Option = z.strictObject({
   note: Localized.optional(),
 });
 
+/**
+ * A product's finish: an Option that may name the photograph that shows it, by its position in the product's gallery
+ * (SITE_PLAN.md 3.6, item 13). Whether the position exists is integrity rule 3's; a finish without one shows no photograph.
+ */
+export const ProductOption = Option.extend({ image: z.number().int().nonnegative().optional() });
+
 export const Surface = z.strictObject({
   id: LocalId,
   name: NonEmpty,

@@ -31,6 +31,7 @@ export type ShownRow = Stored<typeof shared.ShownRow>;
 export type ImageRef = Stored<typeof shared.ImageRef>;
 export type Option = Stored<typeof shared.Option>;
 export type Surface = Stored<typeof shared.Surface>;
+export type ProductOption = Stored<typeof shared.ProductOption>;
 export type MaterialImage = Stored<typeof shared.MaterialImage>;
 export type FormatRow = Stored<typeof shared.FormatRow>;
 export type FormatLegend = Stored<typeof shared.FormatLegend>;

@@ -225,5 +225,26 @@
     "toast": {
       "enquiryDemo": "Demo: this opens the enquiry form with the product attached."
     }
+  },
+  "site": {
+    "finishLink": {
+      "shown": "Showing the photograph of the finish “{finish}”.",
+      "none": "There is no photograph for the finish “{finish}”: the image stays as it is."
+    },
+    "product": {
+      "gallery": "Photographs",
+      "finishesEyebrow": "Options",
+      "finishesTitle": "Finishes",
+      "features": "Features",
+      "specsEyebrow": "Facts",
+      "specsTitle": "Key facts",
+      "filesEyebrow": "Documents",
+      "filesTitle": "Files",
+      "relatedEyebrow": "See also",
+      "relatedTitle": "Related products",
+      "enquiryEyebrow": "Enquiry",
+      "enquiryTitle": "Ask about {name}",
+      "enquiryForm": "Your enquiry"
+    }
   }
 }

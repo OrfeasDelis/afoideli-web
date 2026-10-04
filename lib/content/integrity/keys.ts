@@ -84,11 +84,23 @@ function checkCollection(file: string, data: Collection): Problem[] {
   ];
 }
 
+/** A finish's `image` is a position in the product's gallery (SITE_PLAN.md 3.6, item 13). */
+function checkFinishImages(file: string, data: Product): Problem[] {
+  const count = data.gallery.length;
+  const where = count === 0 ? "its gallery is empty" : `its gallery holds ${count} (positions 0 to ${count - 1})`;
+  return data.finishes.flatMap((finish, i) =>
+    finish.image === undefined || finish.image < count
+      ? []
+      : [problem(file, ["finishes", i, "image"], "rule-3", `"${finish.image}" is not a photograph of this product: ${where}`)],
+  );
+}
+
 function checkProduct(file: string, data: Product): Problem[] {
   const finishes = new Set(data.finishes.map((finish) => finish.id));
   return [
     ...duplicates(file, data.finishes, "finishes"),
     ...checkRows(file, ["formats"], data.formats, finishes, data.formatLegend, "finish"),
+    ...checkFinishImages(file, data),
     ...checkTechnical(file, data.technical),
   ];
 }
