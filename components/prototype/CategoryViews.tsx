@@ -19,6 +19,7 @@ import { ModelCard } from "@/components/ds/ModelCard";
 import { PageIntro, SiteMain } from "@/components/site/Rhythm";
 import { getSite } from "@/lib/content";
 import { modelCardFor } from "./cards";
+import { SanitaryListing } from "./SanitaryListing";
 import { TapsListing } from "./TapsListing";
 import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
 
@@ -109,28 +110,11 @@ function modelItems(categoryId: string): readonly FilterItem[] {
 }
 
 export function SanitaryView({ sub }: { readonly sub?: SanitarySub }): ReactElement {
-  const items = sub === undefined ? modelItems("sanitary") : [];
   return (
     <Page title={categoryLabel("sanitary")}>
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
         <SanitaryTabs current={sub ?? "all"} />
-        {items.length === 0 ? (
-          <NoRecords>
-            Το σύνολο δεδομένων του πρωτοτύπου δεν δίνει υποκατηγορία σε κανένα προϊόν, γι’ αυτό αυτή η καρτέλα είναι κενή. Δεν τοποθετούμε προϊόντα με εικασία.
-          </NoRecords>
-        ) : (
-          <>
-            <FilterBar
-              facets={[{ id: "brand", label: "Brand", options: [{ id: "kronos", label: "Kronos" }] }]}
-              items={items}
-              grid="models"
-              countUnit={COUNT_MODELS}
-              emptyTitle={EMPTY_TITLE}
-              visitHref={HREF.contact}
-            />
-            <Notice>Το σύνολο δεδομένων έχει μία μόνο εγγραφή στην κατηγορία· τα φίλτρα εμφανίζονται όταν υπάρχουν τουλάχιστον δύο τιμές.</Notice>
-          </>
-        )}
+        <SanitaryListing sub={sub} extra={modelItems("sanitary")} />
       </div>
     </Page>
   );

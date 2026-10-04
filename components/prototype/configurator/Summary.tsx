@@ -19,6 +19,11 @@ export interface SummaryProps {
   readonly enquiryHref: string;
 }
 
+/** An isolated product sits in the gallery frame, 4:5; a scene takes the frame of its own orientation. */
+function frameOf({ image, imageMode }: SummaryView): "4x5" | "3x2" {
+  return imageMode === "context" && image !== null && image.width >= image.height ? "3x2" : "4x5";
+}
+
 export function Summary({ summary, enquiryHref }: SummaryProps): ReactElement {
   const { title, code } = summary;
   const ask = (): void => {
@@ -30,7 +35,7 @@ export function Summary({ summary, enquiryHref }: SummaryProps): ReactElement {
         {code === null ? title : `${title}, ${code}`}
       </p>
       <figure>
-        <Media image={summary.image} ratio="4x5" contain eager />
+        <Media image={summary.image} ratio={frameOf(summary)} contain={summary.imageMode === "isolated"} eager />
         <figcaption className="ad-figcaption">
           <p className="ad-caption">{summary.caption}</p>
         </figcaption>

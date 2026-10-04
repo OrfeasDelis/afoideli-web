@@ -181,6 +181,7 @@ export function octoSummary(data: OctoData, resolved: OctoResolved): SummaryView
     kind: group.label,
     code: variant.sku,
     image,
+    imageMode: "isolated",
     caption: variant.image?.alt ?? "",
     rows: [
       { label: "Λειτουργία", value: fnLabel },

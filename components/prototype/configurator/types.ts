@@ -40,6 +40,8 @@ export interface SummaryView {
   /** The supplier's printed code with its finish code, or null while the choices do not make one. */
   readonly code: string | null;
   readonly image: ImageView;
+  /** isolated: a product on its own, contained on stone and never cropped; context: a scene, covering its frame. */
+  readonly imageMode: "isolated" | "context";
   readonly caption: string;
   /** The choices, one row each: «Λειτουργία · Νιπτήρας». */
   readonly rows: readonly { readonly label: string; readonly value: string }[];
