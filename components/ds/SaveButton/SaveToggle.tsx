@@ -13,6 +13,7 @@ import { showToast, useSavedList, type SavedItem } from "@/components/ds/behavio
 import { Button } from "@/components/ds/Button";
 import type { ButtonBehaviour, PreviewState } from "@/components/ds/types";
 import { SaveButton } from "./SaveButton";
+import { useSaveMark } from "./SaveMark";
 
 interface SaveToggleItem {
   /** What the toggle saves: the system's SavedItem plus the item's page. The page and the image are paths on this site. */
@@ -43,6 +44,7 @@ function isTextToggle(props: SaveToggleProps): props is TextSaveToggleProps {
 export function SaveToggle(props: SaveToggleProps): ReactElement {
   const t = useTranslations("ds");
   const list = useSavedList();
+  const mark = useSaveMark();
   const { item } = props;
   const saved = list.has(item.id);
   const behaviour: ButtonBehaviour = {
@@ -58,5 +60,5 @@ export function SaveToggle(props: SaveToggleProps): ReactElement {
       </Button>
     );
   }
-  return <SaveButton name={item.name} saved={saved} behaviour={behaviour} state={props.state} />;
+  return <SaveButton name={item.name} saved={saved} behaviour={behaviour} state={props.state} mark={mark} />;
 }

@@ -314,3 +314,7 @@
 }
 .site-showroom:hover .site-showroom__tag,
 .site-showroom:focus-within .site-showroom__tag { background: var(--color-surface-inverse); color: var(--color-text-inverse); }
+
+/* ---------- Card save toggle (DECISIONS.md, round 8): one plus that turns into a cross once the item is saved ---------- */
+.site-savebtn .ad-icon { transition: transform var(--duration-base) var(--easing-standard); }
+.site-savebtn[aria-pressed="true"] .ad-icon { transform: rotate(45deg); }

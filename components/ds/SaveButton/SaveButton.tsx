@@ -8,6 +8,7 @@ import type { ReactElement } from "react";
 import { ariaFlag, cx } from "@/components/ds/html";
 import { Icon } from "@/components/ds/Icon";
 import type { ButtonBehaviour, PreviewState } from "@/components/ds/types";
+import type { SaveMark } from "./SaveMark";
 
 export interface SaveButtonProps {
   /** The item's name, exactly as the manufacturer writes it: it completes the label. */
@@ -17,20 +18,29 @@ export interface SaveButtonProps {
   /** The click SaveToggle gives it (step 1.9). */
   readonly behaviour?: ButtonBehaviour;
   readonly state?: PreviewState;
+  /** The prototype's plus, which turns into a cross when saved (SaveMark.tsx); the system's two icons by default. */
+  readonly mark?: SaveMark;
 }
 
-export function SaveButton({ name, saved = false, behaviour, state }: SaveButtonProps): ReactElement {
+export function SaveButton({ name, saved = false, behaviour, state, mark = "system" }: SaveButtonProps): ReactElement {
   const t = useTranslations("ds");
+  const plus = mark === "plus";
   return (
     <button
       type="button"
-      className={cx("ad-savebtn", state)}
+      className={cx("ad-savebtn", plus && "site-savebtn", state)}
       aria-pressed={ariaFlag(saved)}
       aria-label={`${t(saved ? "removeFrom" : "save")}: ${name}`}
       {...behaviour}
     >
-      <Icon name="save" className="ad-i-off" />
-      <Icon name="save-filled" className="ad-i-on" />
+      {plus ? (
+        <Icon name="plus" />
+      ) : (
+        <>
+          <Icon name="save" className="ad-i-off" />
+          <Icon name="save-filled" className="ad-i-on" />
+        </>
+      )}
     </button>
   );
 }

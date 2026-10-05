@@ -8,6 +8,7 @@ import { demoSearchIndex } from "@/components/ds-preview/demo/search";
 import { phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { Footer } from "@/components/ds/Footer";
 import { MobileNav } from "@/components/ds/MobileNav";
+import { SaveMarkProvider } from "@/components/ds/SaveButton";
 import { SearchDrawer } from "@/components/ds/Search";
 import { Shortlist } from "@/components/ds/Shortlist";
 import { SiteHeader, type HeaderSection } from "@/components/ds/SiteHeader";
@@ -50,7 +51,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
   const index = demoSearchIndex("el").map((entry) => ({ ...entry, href: searchHref(entry.name) }));
 
   return (
-    <>
+    <SaveMarkProvider mark="plus">
       <SiteHeader homeHref={HREF.home} sections={sections} languages={LANGUAGES} {...IDS} />
       {children}
       <Footer
@@ -89,6 +90,6 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
       />
       <SearchDrawer id={IDS.searchId} index={index} adviserHref={HREF.contact} />
       <Shortlist id={IDS.listId} enquiryHref={HREF.enquiry} />
-    </>
+    </SaveMarkProvider>
   );
 }
