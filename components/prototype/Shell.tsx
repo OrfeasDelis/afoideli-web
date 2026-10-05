@@ -52,44 +52,47 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
 
   return (
     <SaveMarkProvider mark="plus">
-      <SiteHeader homeHref={HREF.home} sections={sections} languages={LANGUAGES} {...IDS} />
-      {children}
-      <Footer
-        line={site.footer.line}
-        columns={[
-          {
-            title: ds("products"),
-            links: [
-              ...FOOTER_CATEGORIES.map((id) => link(categoryLinks().find((entry) => entry.id === id)?.href ?? HREF.soon, categoryLabel(id))),
-              link(HREF.soon, ds("allProducts")),
-            ],
-          },
-          { title: ds("company"), links: companyLinks },
-        ]}
-        showrooms={showrooms.items.map((room) => ({
-          name: room.name,
-          address: room.address,
-          phones: room.phones.map(phoneLink),
-          hours: room.hours.map((line) => ({ days: line.daysShort ?? line.days, time: line.time })),
-        }))}
-        year={new Date().getFullYear()}
-        company={site.company.name}
-        languages={LANGUAGES}
-        web={link(`https://${site.company.web}`, site.company.web)}
-      />
-      <MobileNav
-        id={IDS.drawerId}
-        products={{
-          label: ds("products"),
-          links: categoryLinks().map(({ href, label }) => link(href, label)),
-          all: link(HREF.soon, ds("allProducts")),
-        }}
-        links={[link(HREF.soon, ds("company")), link(HREF.brands, ds("brands")), link(HREF.soon, ds("moodboard")), link(HREF.contact, ds("contact"))]}
-        languages={LANGUAGES}
-        showrooms={showrooms.items.map((room) => ({ name: room.name, phone: phoneLink(room.phones[0] ?? "") }))}
-      />
-      <SearchDrawer id={IDS.searchId} index={index} adviserHref={HREF.contact} />
-      <Shortlist id={IDS.listId} enquiryHref={HREF.enquiry} />
+      {/* site-frame scopes the prototype's own styles of the system's controls (styles/site.css); it draws no box. */}
+      <div className="site-frame">
+        <SiteHeader homeHref={HREF.home} sections={sections} languages={LANGUAGES} {...IDS} />
+        {children}
+        <Footer
+          line={site.footer.line}
+          columns={[
+            {
+              title: ds("products"),
+              links: [
+                ...FOOTER_CATEGORIES.map((id) => link(categoryLinks().find((entry) => entry.id === id)?.href ?? HREF.soon, categoryLabel(id))),
+                link(HREF.soon, ds("allProducts")),
+              ],
+            },
+            { title: ds("company"), links: companyLinks },
+          ]}
+          showrooms={showrooms.items.map((room) => ({
+            name: room.name,
+            address: room.address,
+            phones: room.phones.map(phoneLink),
+            hours: room.hours.map((line) => ({ days: line.daysShort ?? line.days, time: line.time })),
+          }))}
+          year={new Date().getFullYear()}
+          company={site.company.name}
+          languages={LANGUAGES}
+          web={link(`https://${site.company.web}`, site.company.web)}
+        />
+        <MobileNav
+          id={IDS.drawerId}
+          products={{
+            label: ds("products"),
+            links: categoryLinks().map(({ href, label }) => link(href, label)),
+            all: link(HREF.soon, ds("allProducts")),
+          }}
+          links={[link(HREF.soon, ds("company")), link(HREF.brands, ds("brands")), link(HREF.soon, ds("moodboard")), link(HREF.contact, ds("contact"))]}
+          languages={LANGUAGES}
+          showrooms={showrooms.items.map((room) => ({ name: room.name, phone: phoneLink(room.phones[0] ?? "") }))}
+        />
+        <SearchDrawer id={IDS.searchId} index={index} adviserHref={HREF.contact} />
+        <Shortlist id={IDS.listId} enquiryHref={HREF.enquiry} />
+      </div>
     </SaveMarkProvider>
   );
 }
