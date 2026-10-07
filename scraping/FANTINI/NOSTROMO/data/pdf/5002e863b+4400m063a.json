@@ -1,0 +1,625 @@
+{
+  "art": "5002e863b+4400m063a",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/5002e863b+4400m063a/ENG_NOSTROMO_E863BM063A_1775899499.pdf",
+    "pages": 2,
+    "art": "E863B+M063A",
+    "title": "65",
+    "bullets": [
+      "CYLINDRICAL handle with LEVER",
+      "no. 1 1/2'' outlet",
+      "1/2'' inlets",
+      "soundproof"
+    ],
+    "flowNote": null,
+    "finishes": [
+      {
+        "part": "E863B",
+        "articleCode": "50 02 E863B",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "E863B",
+        "articleCode": "50 13 E863B",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "E863B",
+        "articleCode": "50 29 E863B",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "E863B",
+        "articleCode": "50 P5 E863B",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "E863B",
+        "articleCode": "50 P6 E863B",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "E863B",
+        "articleCode": "50 P9 E863B",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "E863B",
+        "articleCode": "50 S1 E863B",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "E863B",
+        "articleCode": "50 S5 E863B",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "E863B",
+        "articleCode": "50 Q7 E863B",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "E863B",
+        "articleCode": "50 Q8 E863B",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "E863B",
+        "articleCode": "50 93 E863B",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      },
+      {
+        "part": "M063A",
+        "articleCode": "44 00 M063A",
+        "finishCode": "00",
+        "finishName": null
+      }
+    ],
+    "flow": {
+      "columns": [
+        "Pressure (bar)",
+        "Flow rate (l/min)"
+      ],
+      "rows": [
+        {
+          "pressureBar": "0.5",
+          "flowRate": "8.31"
+        },
+        {
+          "pressureBar": "1",
+          "flowRate": "13.58"
+        },
+        {
+          "pressureBar": "2",
+          "flowRate": "18.83"
+        },
+        {
+          "pressureBar": "3",
+          "flowRate": "23.86"
+        },
+        {
+          "pressureBar": "4",
+          "flowRate": "27.6"
+        }
+      ]
+    },
+    "drawings": [
+      {
+        "page": 2,
+        "values": [
+          "101",
+          "191",
+          "G",
+          "1/2\"",
+          "95",
+          "40",
+          "G",
+          "1/2\"",
+          "G",
+          "1/2\"",
+          "50",
+          "109",
+          "25",
+          "29",
+          "18",
+          "49",
+          "1",
+          "0.5",
+          "8.31",
+          "1",
+          "13.58",
+          "2",
+          "18.83",
+          "3",
+          "23.86",
+          "4",
+          "27.6"
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/5002e863b+4400m063a/ENG_NOSTROMO_E863BM063A_1775899499.txt",
+    "partRoles": [
+      {
+        "part": "E863B",
+        "role": "External piece"
+      },
+      {
+        "part": "M063A",
+        "role": "Built-in piece"
+      }
+    ]
+  },
+  "spareParts": {
+    "file": "documents/products/5002e863b+4400m063a/RIC_E863BM063A_1744190996.pdf",
+    "pages": 3,
+    "heading": "ART. E863B+M063A - Miscelatore doccia incasso / Built-in shower mixer / Mitigeur douche à encastrer",
+    "title": {
+      "it": "Miscelatore doccia incasso",
+      "en": "Built-in shower mixer",
+      "fr": "Mitigeur douche à encastrer"
+    },
+    "parts": [
+      {
+        "position": "1",
+        "code": "90__Q122",
+        "description": {
+          "it": "Maniglia completa",
+          "en": "Complete handle",
+          "fr": "Manette complète"
+        },
+        "validity": {
+          "it": "Fino a: Aprile 2023",
+          "en": "Until: Aprile 2023",
+          "fr": "Jusqu'à: Aprile 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Maniglia completa                                                Fino a: Aprile 2023",
+          "Complete handle                                                  Until: Aprile 2023",
+          "Manette complète                                                 Jusqu'à: Aprile 2023"
+        ]
+      },
+      {
+        "position": "1",
+        "code": "50__G949",
+        "description": {
+          "it": "Maniglia completa",
+          "en": "Complete handle",
+          "fr": "Manette complète"
+        },
+        "validity": {
+          "it": "Da: Maggio 2023",
+          "en": "From: Maggio 2023",
+          "fr": "A partir de: Maggio 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Maniglia completa                                                Da: Maggio 2023",
+          "Complete handle                                                  From: Maggio 2023",
+          "Manette complète                                                 A partir de: Maggio 2023"
+        ]
+      },
+      {
+        "position": "2",
+        "code": "90009540",
+        "description": {
+          "it": "Grano M4x8",
+          "en": "Locking screw M4x8",
+          "fr": "Vis de blocage M4x8"
+        },
+        "validity": {
+          "it": "Fino a: Aprile 2023",
+          "en": "Until: Aprile 2023",
+          "fr": "Jusqu'à: Aprile 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Grano M4x8                                                       Fino a: Aprile 2023",
+          "Locking screw M4x8                                               Until: Aprile 2023",
+          "Vis de blocage M4x8                                              Jusqu'à: Aprile 2023"
+        ]
+      },
+      {
+        "position": "2",
+        "code": "90008659",
+        "description": {
+          "it": "Grano M4x4",
+          "en": "Locking screw M4x4",
+          "fr": "Vis de blocage M4x4"
+        },
+        "validity": {
+          "it": "Da: Maggio 2023",
+          "en": "From: Maggio 2023",
+          "fr": "A partir de: Maggio 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Grano M4x4                                                       Da: Maggio 2023",
+          "Locking screw M4x4                                               From: Maggio 2023",
+          "Vis de blocage M4x4                                              A partir de: Maggio 2023"
+        ]
+      },
+      {
+        "position": "3",
+        "code": "90__Q976",
+        "description": {
+          "it": "Leva per maniglia",
+          "en": "Lever for handle",
+          "fr": "Levier pour manette"
+        },
+        "validity": {
+          "it": "Da: Maggio 2023",
+          "en": "From: Maggio 2023",
+          "fr": "A partir de: Maggio 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Leva per maniglia                                                Da: Maggio 2023",
+          "Lever for handle                                                 From: Maggio 2023",
+          "Levier pour manette                                              A partir de: Maggio 2023"
+        ]
+      },
+      {
+        "position": "3",
+        "code": "90__8673",
+        "description": {
+          "it": "Leva per maniglia",
+          "en": "Lever for handle",
+          "fr": "Levier pour manette"
+        },
+        "validity": {
+          "it": "Fino a: Aprile 2023",
+          "en": "Until: Aprile 2023",
+          "fr": "Jusqu'à: Aprile 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Leva per maniglia                                                Fino a: Aprile 2023",
+          "Lever for handle                                                 Until: Aprile 2023",
+          "Levier pour manette                                              Jusqu'à: Aprile 2023"
+        ]
+      },
+      {
+        "position": "4",
+        "code": "90__Q109",
+        "description": {
+          "it": "Cappuccio coprighiera",
+          "en": "Nut-ring cap",
+          "fr": "Capouchon sous manette"
+        },
+        "validity": {
+          "it": "Fino a: Aprile 2023",
+          "en": "Until: Aprile 2023",
+          "fr": "Jusqu'à: Aprile 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Cappuccio coprighiera                                            Fino a: Aprile 2023",
+          "Nut-ring cap                                                     Until: Aprile 2023",
+          "Capouchon sous manette                                           Jusqu'à: Aprile 2023"
+        ]
+      },
+      {
+        "position": "4",
+        "code": "90__Q435",
+        "description": {
+          "it": "Cappuccio coprighiera",
+          "en": "Nut-ring cap",
+          "fr": "Capouchon sous manette"
+        },
+        "validity": {
+          "it": "Da: Maggio 2023",
+          "en": "From: Maggio 2023",
+          "fr": "A partir de: Maggio 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Cappuccio coprighiera                                            Da: Maggio 2023",
+          "Nut-ring cap                                                     From: Maggio 2023",
+          "Capouchon sous manette                                           A partir de: Maggio 2023"
+        ]
+      },
+      {
+        "position": "5",
+        "code": "9000Q108",
+        "description": {
+          "it": "Ghiera bloccaggio per cartuccia",
+          "en": "Locking ring for cartridge",
+          "fr": "Écrou de serrage pour cartouche"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Ghiera bloccaggio per cartuccia",
+          "Locking ring for cartridge",
+          "Écrou de serrage pour cartouche"
+        ]
+      },
+      {
+        "position": "6",
+        "code": "9000Q977",
+        "description": {
+          "it": "Adattatore per maniglia",
+          "en": "Handle adaptor",
+          "fr": "Adaptateur pour manette"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Adattatore per maniglia",
+          "Handle adaptor",
+          "Adaptateur pour manette"
+        ]
+      },
+      {
+        "position": "7",
+        "code": "9000A570",
+        "description": {
+          "it": "Cartuccia Ø 35 mm",
+          "en": "Ø 35 mm cartridge",
+          "fr": "Cartouche Ø 35 mm Cartuccia Ø 35 mm"
+        },
+        "validity": {
+          "it": "Fino a: Aprile 2023",
+          "en": "Until: Aprile 2023",
+          "fr": "Jusqu'à: Aprile 2023"
+        },
+        "lineCount": 4,
+        "irregular": true,
+        "rawLines": [
+          "Cartuccia Ø 35 mm                                                Fino a: Aprile 2023",
+          "Ø 35 mm cartridge                                                Until: Aprile 2023",
+          "Cartouche Ø 35 mm                                                Jusqu'à: Aprile 2023",
+          "Cartuccia Ø 35 mm                                                Da: Maggio 2023"
+        ]
+      },
+      {
+        "position": "7",
+        "code": "9000M170",
+        "description": {
+          "it": "From: Maggio 2023",
+          "en": "Ø 35 mm cartridge",
+          "fr": "Cartouche Ø 35 mm"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "From: Maggio 2023",
+          "Ø 35 mm cartridge                                                A partir de: Maggio 2023",
+          "Cartouche Ø 35 mm"
+        ]
+      },
+      {
+        "position": "8",
+        "code": "90__Q978",
+        "description": {
+          "it": "Cannotto porta cartuccia",
+          "en": "Cartridge sleeve",
+          "fr": "Manchon pour cartouche"
+        },
+        "validity": {
+          "it": "Da: Maggio 2023",
+          "en": "From: Maggio 2023",
+          "fr": "A partir de: Maggio 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Cannotto porta cartuccia                                         Da: Maggio 2023",
+          "Cartridge sleeve                                                 From: Maggio 2023",
+          "Manchon pour cartouche                                           A partir de: Maggio 2023"
+        ]
+      },
+      {
+        "position": "8",
+        "code": "90__Q107",
+        "description": {
+          "it": "Canotto porta cartuccia",
+          "en": "Cartridge sleeve",
+          "fr": "Manchon pour cartouche"
+        },
+        "validity": {
+          "it": "Fino a: Aprile 2023",
+          "en": "Until: Aprile 2023",
+          "fr": "Jusqu'à: Aprile 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Canotto porta cartuccia                                          Fino a: Aprile 2023",
+          "Cartridge sleeve                                                 Until: Aprile 2023",
+          "Manchon pour cartouche                                           Jusqu'à: Aprile 2023"
+        ]
+      },
+      {
+        "position": "9",
+        "code": "9000Q352",
+        "description": {
+          "it": "Chiave bloccaggio cannotti",
+          "en": "Sleeve-locking key",
+          "fr": "Clé d'arret manchons"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Chiave bloccaggio cannotti",
+          "Sleeve-locking key",
+          "Clé d'arret manchons"
+        ]
+      },
+      {
+        "position": "10",
+        "code": "90__Q017",
+        "description": {
+          "it": "Rosone completo",
+          "en": "Complete backplate",
+          "fr": "Rosace complète"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Rosone completo",
+          "Complete backplate",
+          "Rosace complète"
+        ]
+      },
+      {
+        "position": "11",
+        "code": "9000Q383",
+        "description": {
+          "it": "Kit con O-ring e spessore per cartuccia",
+          "en": "Kit with O-ring and base for cartridge",
+          "fr": "Kit avec O-ring et epaisseur pour cartouche"
+        },
+        "validity": {
+          "it": "Fino a: Aprile 2023",
+          "en": "Until: Aprile 2023",
+          "fr": "Jusqu'à: Aprile 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Kit con O-ring e spessore per cartuccia                             Fino a: Aprile 2023",
+          "Kit with O-ring and base for cartridge                              Until: Aprile 2023",
+          "Kit avec O-ring et epaisseur pour cartouche                         Jusqu'à: Aprile 2023"
+        ]
+      },
+      {
+        "position": "11",
+        "code": "9000Q844",
+        "description": {
+          "it": "Kit con O-ring e spugna",
+          "en": "Kit with O-ring and sponge",
+          "fr": "Kit avec O-ring et éponge"
+        },
+        "validity": {
+          "it": "Da: Maggio 2023",
+          "en": "From: Maggio 2023",
+          "fr": "A partir de: Maggio 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Kit con O-ring e spugna                                             Da: Maggio 2023",
+          "Kit with O-ring and sponge                                          From: Maggio 2023",
+          "Kit avec O-ring et éponge                                           A partir de: Maggio 2023"
+        ]
+      },
+      {
+        "position": "12",
+        "code": "9100W109",
+        "description": {
+          "it": "Prolunga 2 cm",
+          "en": "2 cm extension",
+          "fr": "Rallonge 2 cm"
+        },
+        "validity": {
+          "it": "Da: Maggio 2023",
+          "en": "From: Maggio 2023",
+          "fr": "A partir de: Maggio 2023"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Prolunga 2 cm                                                       Da: Maggio 2023",
+          "2 cm extension                                                      From: Maggio 2023",
+          "Rallonge 2 cm                                                       A partir de: Maggio 2023"
+        ]
+      },
+      {
+        "position": "12",
+        "code": "91008493",
+        "description": {
+          "it": "Prolunga 2 cm",
+          "en": "2 cm extension",
+          "fr": "Rallonge 2 cm Prolunga 4 cm From: Maggio 2023 13  9100W109/4     4 cm extension Rallonge 4 cm"
+        },
+        "validity": {
+          "it": "Fino a: Aprile 2023",
+          "en": "Until: Aprile 2023",
+          "fr": "Jusqu'à: Aprile 2023"
+        },
+        "lineCount": 7,
+        "irregular": true,
+        "rawLines": [
+          "Prolunga 2 cm                                                       Fino a: Aprile 2023",
+          "2 cm extension                                                      Until: Aprile 2023",
+          "Rallonge 2 cm                                                       Jusqu'à: Aprile 2023",
+          "Prolunga 4 cm                                                       Da: Maggio 2023",
+          "From: Maggio 2023",
+          "13  9100W109/4     4 cm extension                                                      A partir de: Maggio 2023",
+          "Rallonge 4 cm"
+        ]
+      }
+    ],
+    "textFile": "documents/text/products/5002e863b+4400m063a/RIC_E863BM063A_1744190996.txt"
+  },
+  "technicalDrawing": {
+    "file": "documents/products/5002e863b+4400m063a/DIS_CC_E863BM063A_1696315797.pdf",
+    "values": [
+      "65",
+      "35",
+      "53",
+      "6",
+      "6",
+      "42,5",
+      "101",
+      "5",
+      "5",
+      "89",
+      "G1/2\"",
+      "4",
+      "4",
+      "40",
+      "95",
+      "G1/2\"",
+      "G1/2\"",
+      "50",
+      "3",
+      "3",
+      "191",
+      "29",
+      "25",
+      "109",
+      "2",
+      "Max",
+      "18",
+      "49",
+      "1",
+      "0"
+    ]
+  },
+  "assembly": [
+    {
+      "file": "documents/products/5002e863b+4400m063a/ISTR_E863B_M063A_1784904331.pdf",
+      "pages": 32,
+      "textFile": "documents/text/products/5002e863b+4400m063a/ISTR_E863B_M063A_1784904331.txt"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "art": "50022504wf",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/50022504wf/ENG_NOSTROMO_2504WF_1775898405.pdf",
+    "pages": 1,
+    "art": "2504WF",
+    "title": "Single-hole electronic washbasin mixer",
+    "bullets": [
+      "spout projection 11,5 cm",
+      "CYLINDRICAL handle",
+      "Progressive cartridge",
+      "flow restrictor 5 l/min at 3 bar",
+      "equipped with alcaline battery (4x1,5 type AA)",
+      "flexible supply lines",
+      "WITHOUT WASTE"
+    ],
+    "flowNote": null,
+    "finishes": [
+      {
+        "part": "2504WF",
+        "articleCode": "50 02 2504WF",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "2504WF",
+        "articleCode": "50 13 2504WF",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "2504WF",
+        "articleCode": "50 29 2504WF",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "2504WF",
+        "articleCode": "50 P5 2504WF",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "2504WF",
+        "articleCode": "50 P6 2504WF",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "2504WF",
+        "articleCode": "50 P9 2504WF",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "2504WF",
+        "articleCode": "50 S1 2504WF",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "2504WF",
+        "articleCode": "50 S5 2504WF",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "2504WF",
+        "articleCode": "50 Q7 2504WF",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "2504WF",
+        "articleCode": "50 Q8 2504WF",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "2504WF",
+        "articleCode": "50 93 2504WF",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      }
+    ],
+    "flow": null,
+    "drawings": [
+      {
+        "page": 1,
+        "values": [
+          "146",
+          "115",
+          "24",
+          "170",
+          "51",
+          "73",
+          "35",
+          "108",
+          "170",
+          "500",
+          "G",
+          "3/8\""
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/50022504wf/ENG_NOSTROMO_2504WF_1775898405.txt",
+    "partRoles": []
+  },
+  "spareParts": {
+    "file": "documents/products/50022504wf/RIC_2504WF_1648539079.pdf",
+    "pages": 2,
+    "heading": null,
+    "title": null,
+    "parts": [],
+    "textFile": "documents/text/products/50022504wf/RIC_2504WF_1648539079.txt"
+  },
+  "technicalDrawing": {
+    "file": "documents/products/50022504wf/DIS_CC_2504WF_1698929404.pdf",
+    "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "115",
+      "170",
+      "51",
+      "30°",
+      "73",
+      "MAX.",
+      "300",
+      "40",
+      "300",
+      "MAX.",
+      "MAX.",
+      "108",
+      "170",
+      "G3/8\"",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "assembly": [
+    {
+      "file": "documents/products/50022504wf/ISTR_1150000110000000_1570698716.pdf",
+      "pages": 32,
+      "textFile": "documents/text/products/50022504wf/ISTR_1150000110000000_1570698716.txt"
+    }
+  ]
+}

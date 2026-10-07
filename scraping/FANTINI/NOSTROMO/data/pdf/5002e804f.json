@@ -1,0 +1,552 @@
+{
+  "art": "5002e804f",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/5002e804f/ENG_NOSTROMO_E804F_1775896284.pdf",
+    "pages": 1,
+    "art": "E804F",
+    "title": "Single-hole washbasin mixer",
+    "bullets": [
+      "spout projection 11,5 cm",
+      "CYLINDRICAL handle with LEVER",
+      "flow restrictor 5 l/min at 3 bar",
+      "flexible supply lines",
+      "WITH pop-up WASTE"
+    ],
+    "flowNote": "Integrated aerator",
+    "finishes": [
+      {
+        "part": "E804F",
+        "articleCode": "50 02 E804F",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "E804F",
+        "articleCode": "50 13 E804F",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "E804F",
+        "articleCode": "50 29 E804F",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "E804F",
+        "articleCode": "50 P5 E804F",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "E804F",
+        "articleCode": "50 P6 E804F",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "E804F",
+        "articleCode": "50 P9 E804F",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "E804F",
+        "articleCode": "50 S1 E804F",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "E804F",
+        "articleCode": "50 S5 E804F",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "E804F",
+        "articleCode": "50 Q7 E804F",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "E804F",
+        "articleCode": "50 Q8 E804F",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "E804F",
+        "articleCode": "50 93 E804F",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      }
+    ],
+    "flow": {
+      "columns": [
+        "Pressure (bar)",
+        "Flow rate (l/min)"
+      ],
+      "rows": [
+        {
+          "pressureBar": "0.5",
+          "flowRate": "2.84"
+        },
+        {
+          "pressureBar": "1",
+          "flowRate": "3.96"
+        },
+        {
+          "pressureBar": "2",
+          "flowRate": "5.16"
+        },
+        {
+          "pressureBar": "3",
+          "flowRate": "5.49"
+        },
+        {
+          "pressureBar": "4",
+          "flowRate": "5.34"
+        }
+      ]
+    },
+    "drawings": [
+      {
+        "page": 1,
+        "values": [
+          "145",
+          "115",
+          "10",
+          "191",
+          "172",
+          "40",
+          "30",
+          "73",
+          "51",
+          "MAX",
+          "63.5",
+          "350",
+          "40",
+          "4-65",
+          "G",
+          "3/8\"",
+          "G",
+          "1/4"
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/5002e804f/ENG_NOSTROMO_E804F_1775896284.txt",
+    "partRoles": []
+  },
+  "spareParts": {
+    "file": "documents/products/5002e804f/RIC_E804F_1705662523.pdf",
+    "pages": 3,
+    "heading": "ART. E804F - Miscelatore lavabo monoforo / Single-hole washbasin mixer / Mitigeur lavabo monotrou",
+    "title": {
+      "it": "Miscelatore lavabo monoforo",
+      "en": "Single-hole washbasin mixer",
+      "fr": "Mitigeur lavabo monotrou"
+    },
+    "parts": [
+      {
+        "position": "1",
+        "code": "5000E848",
+        "description": {
+          "it": "Maniglia Nostromo",
+          "en": "Nostromo handle",
+          "fr": "Manette Nostromo"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Maniglia Nostromo",
+          "Nostromo handle",
+          "Manette Nostromo"
+        ]
+      },
+      {
+        "position": "2",
+        "code": "90__9533",
+        "description": {
+          "it": "Kit di fissaggio",
+          "en": "Fixing kit",
+          "fr": "Kit de fixation"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Kit di fissaggio",
+          "Fixing kit",
+          "Kit de fixation"
+        ]
+      },
+      {
+        "position": "3",
+        "code": "90__8673",
+        "description": {
+          "it": "Leva per maniglia",
+          "en": "Lever for handle",
+          "fr": "Levier pour manette"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Leva per maniglia",
+          "Lever for handle",
+          "Levier pour manette"
+        ]
+      },
+      {
+        "position": "4",
+        "code": "90__Q205",
+        "description": {
+          "it": "Cappuccio coprighiera",
+          "en": "Nut-ring cap",
+          "fr": "Capouchon sous manette"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Cappuccio coprighiera",
+          "Nut-ring cap",
+          "Capouchon sous manette"
+        ]
+      },
+      {
+        "position": "5",
+        "code": "9000Q206",
+        "description": {
+          "it": "Ghiera bloccaggio per cartuccia",
+          "en": "Locking ring for cartridge",
+          "fr": "Écrou de serrage pour cartouche"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Ghiera bloccaggio per cartuccia",
+          "Locking ring for cartridge",
+          "Écrou de serrage pour cartouche"
+        ]
+      },
+      {
+        "position": "6",
+        "code": "9000Z370",
+        "description": {
+          "it": "Adattatore per maniglia",
+          "en": "Handle's adaptor",
+          "fr": "Adaptateur pour manette"
+        },
+        "validity": {
+          "it": "Da 04/2022",
+          "en": "From 04/2022",
+          "fr": "A partir de 04/2022"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Adattatore per maniglia                                          Da 04/2022",
+          "Handle's adaptor                                                 From 04/2022",
+          "Adaptateur pour manette                                          A partir de 04/2022"
+        ]
+      },
+      {
+        "position": "7",
+        "code": "9000Z076",
+        "description": {
+          "it": "Kit con O-ring e grano",
+          "en": "Kit with O-ring and nut",
+          "fr": "Kit avec O-ring et vis"
+        },
+        "validity": {
+          "it": "Da 04/2022",
+          "en": "From 04/2022",
+          "fr": "A partir de 04/2022"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Kit con O-ring e grano                                           Da 04/2022",
+          "Kit with O-ring and nut                                          From 04/2022",
+          "Kit avec O-ring et vis                                           A partir de 04/2022"
+        ]
+      },
+      {
+        "position": "7",
+        "code": "9000Q381",
+        "description": {
+          "it": "Kit con O-ring, grano e prolunga asta cartuccia",
+          "en": "Kit with O-ring, nut and extension cartridge rod",
+          "fr": "Kit avec O-ring, vis et rallonge tige de la cartouche"
+        },
+        "validity": {
+          "it": "Fino a 03/2022",
+          "en": "Until 03/2022",
+          "fr": "Jusqu'à 03/2022"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Kit con O-ring, grano e prolunga asta cartuccia                  Fino a 03/2022",
+          "Kit with O-ring, nut and extension cartridge rod                 Until 03/2022",
+          "Kit avec O-ring, vis et rallonge tige de la cartouche            Jusqu'à 03/2022"
+        ]
+      },
+      {
+        "position": "8",
+        "code": "9000R470",
+        "description": {
+          "it": "Cartuccia Ø 25 mm",
+          "en": "Ø 25 mm cartridge",
+          "fr": "Cartouche Ø 25 mm"
+        },
+        "validity": {
+          "it": "Da 04/2022",
+          "en": "From 04/2022",
+          "fr": "A partir de 04/2022"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Cartuccia Ø 25 mm                                                Da 04/2022",
+          "Ø 25 mm cartridge                                                From 04/2022",
+          "Cartouche Ø 25 mm                                                A partir de 04/2022"
+        ]
+      },
+      {
+        "position": "8",
+        "code": "9000E070",
+        "description": {
+          "it": "Cartuccia Ø 25 mm",
+          "en": "Ø 25 mm cartridge",
+          "fr": "Cartouche Ø 25 mm"
+        },
+        "validity": {
+          "it": "Fino a 03/2022",
+          "en": "Until 03/2022",
+          "fr": "Jusqu'à 03/2022"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Cartuccia Ø 25 mm                                                Fino a 03/2022",
+          "Ø 25 mm cartridge                                                Until 03/2022",
+          "Cartouche Ø 25 mm                                                Jusqu'à 03/2022"
+        ]
+      },
+      {
+        "position": "9",
+        "code": "90009793",
+        "description": {
+          "it": "Aeratore M18,5x1 con chiave di smontaggio",
+          "en": "M18,5x1 aerator with disassembling key",
+          "fr": "Aérateur M18,5x1 avec clé pour demontage"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Aeratore M18,5x1 con chiave di smontaggio",
+          "M18,5x1 aerator with disassembling key",
+          "Aérateur M18,5x1 avec clé pour demontage"
+        ]
+      },
+      {
+        "position": "10",
+        "code": "90__9827",
+        "description": {
+          "it": "Anello base",
+          "en": "Base ring",
+          "fr": "Anneau base"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Anello base",
+          "Base ring",
+          "Anneau base"
+        ]
+      },
+      {
+        "position": "11",
+        "code": "9000Q209",
+        "description": {
+          "it": "Kit di fissaggio",
+          "en": "Fixing kit",
+          "fr": "Kit de fixation"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Kit di fissaggio",
+          "Fixing kit",
+          "Kit de fixation"
+        ]
+      },
+      {
+        "position": "12",
+        "code": "9002Q021",
+        "description": {
+          "it": "Coppia di flessibili M8x1 3/8'' 45 cm con guarnizione",
+          "en": "Pair of flexible hoses M8x1 3/8'' 45 cm with gasket",
+          "fr": "Paire de flexibles M8x1 3/8\" 45 cm avec joint"
+        },
+        "validity": null,
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Coppia di flessibili M8x1 3/8'' 45 cm con guarnizione",
+          "Pair of flexible hoses M8x1 3/8'' 45 cm with gasket",
+          "Paire de flexibles M8x1 3/8\" 45 cm avec joint"
+        ]
+      },
+      {
+        "position": "13",
+        "code": "91__8434",
+        "description": {
+          "it": "Scarico 1'' 1/4 con tappo a pressione",
+          "en": "1''1/4 waste with pop-up cap",
+          "fr": "Vidage 1''1/4 clapet à pression"
+        },
+        "validity": {
+          "it": "Da 01/2021",
+          "en": "From 01/2021",
+          "fr": "A partir de 01/2021"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Scarico 1'' 1/4 con tappo a pressione                            Da 01/2021",
+          "1''1/4 waste with pop-up cap                                     From 01/2021",
+          "Vidage 1''1/4 clapet à pression                                  A partir de 01/2021"
+        ]
+      },
+      {
+        "position": "13",
+        "code": "90020852",
+        "description": {
+          "it": "Scarico 1'' 1/4 con tappo a pressione",
+          "en": "1''1/4 waste with pop-up cap",
+          "fr": "Vidage 1''1/4 clapet à pression"
+        },
+        "validity": {
+          "it": "Fino a 12/2020",
+          "en": "Until 12/2020",
+          "fr": "Jusqu'à 12/2020"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Scarico 1'' 1/4 con tappo a pressione                            Fino a 12/2020",
+          "1''1/4 waste with pop-up cap                                     Until 12/2020",
+          "Vidage 1''1/4 clapet à pression                                  Jusqu'à 12/2020"
+        ]
+      },
+      {
+        "position": "14",
+        "code": "90__9345",
+        "description": {
+          "it": "Tappo per scarico",
+          "en": "Plug for waste",
+          "fr": "Clapet pour vidage"
+        },
+        "validity": {
+          "it": "Da 01/2021",
+          "en": "From 01/2021",
+          "fr": "A partir de 01/2021"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Tappo per scarico                                           Da 01/2021",
+          "Plug for waste                                              From 01/2021",
+          "Clapet pour vidage                                          A partir de 01/2021"
+        ]
+      },
+      {
+        "position": "14",
+        "code": "90021927",
+        "description": {
+          "it": "Tappo per scarico",
+          "en": "Plug for waste",
+          "fr": "Clapet pour vidage"
+        },
+        "validity": {
+          "it": "Fino a 12/2020",
+          "en": "Until 12/2020",
+          "fr": "Jusqu'à 12/2020"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Tappo per scarico                                           Fino a 12/2020",
+          "Plug for waste                                              Until 12/2020",
+          "Clapet pour vidage                                          Jusqu'à 12/2020"
+        ]
+      },
+      {
+        "position": "15",
+        "code": "90__Q382",
+        "description": {
+          "it": "Asta comando scarico con pomolo",
+          "en": "Pop-up driving rod with knob",
+          "fr": "Barre pour comande de vidage avec poignee"
+        },
+        "validity": {
+          "it": "Fino a 12/2020",
+          "en": "Until 12/2020",
+          "fr": "Jusqu'à 12/2020"
+        },
+        "lineCount": 3,
+        "irregular": false,
+        "rawLines": [
+          "Asta comando scarico con pomolo                             Fino a 12/2020",
+          "Pop-up driving rod with knob                                Until 12/2020",
+          "Barre pour comande de vidage avec poignee                   Jusqu'à 12/2020"
+        ]
+      }
+    ],
+    "textFile": "documents/text/products/5002e804f/RIC_E804F_1705662523.txt"
+  },
+  "technicalDrawing": {
+    "file": "documents/products/5002e804f/DIS_CC_E804F_1613490702.pdf",
+    "values": [
+      "6",
+      "16",
+      "1/4",
+      "63.5",
+      "45",
+      "G",
+      "4-65",
+      "73",
+      "12.5",
+      "30",
+      "3/8\"",
+      "145",
+      "115",
+      "G",
+      "MAX",
+      "40",
+      "172",
+      "195",
+      "350",
+      "40",
+      "51",
+      "10"
+    ]
+  },
+  "assembly": [
+    {
+      "file": "documents/products/5002e804f/ISTR_E804F_1591605018.pdf",
+      "pages": 24,
+      "textFile": "documents/text/products/5002e804f/ISTR_E804F_1591605018.txt"
+    }
+  ]
+}

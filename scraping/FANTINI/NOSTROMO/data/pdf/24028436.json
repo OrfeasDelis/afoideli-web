@@ -1,0 +1,154 @@
+{
+  "art": "24028436",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/24028436/ENG_NOSTROMO_8436_1775897967.pdf",
+    "pages": 1,
+    "art": "8436",
+    "title": "Washbasin spout",
+    "bullets": [
+      "h. 28 cm",
+      "spout projection 18,5 cm",
+      "flow restrictor 5 l/min at 3 bar",
+      "1/2'' inlet"
+    ],
+    "flowNote": "Integrated aerator",
+    "finishes": [
+      {
+        "part": "8436",
+        "articleCode": "24 02 8436",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "8436",
+        "articleCode": "24 13 8436",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "8436",
+        "articleCode": "24 29 8436",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "8436",
+        "articleCode": "24 P5 8436",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "8436",
+        "articleCode": "24 P6 8436",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "8436",
+        "articleCode": "24 P9 8436",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "8436",
+        "articleCode": "24 S1 8436",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "8436",
+        "articleCode": "24 S5 8436",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "8436",
+        "articleCode": "24 Q7 8436",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "8436",
+        "articleCode": "24 Q8 8436",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "8436",
+        "articleCode": "24 93 8436",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      }
+    ],
+    "flow": {
+      "columns": [
+        "Pressure (bar)",
+        "Flow rate (l/min)"
+      ],
+      "rows": [
+        {
+          "pressureBar": "0.5",
+          "flowRate": "2.34"
+        },
+        {
+          "pressureBar": "1",
+          "flowRate": "3.81"
+        },
+        {
+          "pressureBar": "2",
+          "flowRate": "5.09"
+        },
+        {
+          "pressureBar": "3",
+          "flowRate": "5.1"
+        },
+        {
+          "pressureBar": "4",
+          "flowRate": "5.38"
+        }
+      ]
+    },
+    "drawings": [
+      {
+        "page": 1,
+        "values": [
+          "280",
+          "185",
+          "22",
+          "177",
+          "58",
+          "453",
+          "G",
+          "1/2\""
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/24028436/ENG_NOSTROMO_8436_1775897967.txt",
+    "partRoles": []
+  },
+  "spareParts": null,
+  "technicalDrawing": {
+    "file": "documents/products/24028436/DIS_CC_8436_1613490981.pdf",
+    "values": [
+      "223",
+      "22",
+      "212",
+      "279",
+      "35",
+      "MAX",
+      "14",
+      "177",
+      "6",
+      "58",
+      "26/19",
+      "G",
+      "1/2\"",
+      "400",
+      "G",
+      "1/2\""
+    ]
+  },
+  "assembly": []
+}

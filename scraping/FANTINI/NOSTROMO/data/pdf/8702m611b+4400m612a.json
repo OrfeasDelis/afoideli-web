@@ -1,0 +1,167 @@
+{
+  "art": "8702m611b+4400m612a",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/8702m611b+4400m612a/ENG_NOSTROMO_M611BM612A_1775898615.pdf",
+    "pages": 2,
+    "art": "M611B+M612A",
+    "title": "Electronic wall-mounted basin mixer",
+    "bullets": [
+      "spout projection 20 cm",
+      "handle",
+      "Integrated sensor",
+      "Progressive cartridge",
+      "flow restrictor 5 l/min at 3 bar",
+      "equipped with alcaline battery (4x1,5 type AA)",
+      "WITHOUT WASTE"
+    ],
+    "flowNote": null,
+    "finishes": [
+      {
+        "part": "M611B",
+        "articleCode": "87 02 M611B",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "M611B",
+        "articleCode": "87 13 M611B",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "M611B",
+        "articleCode": "87 29 M611B",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "M611B",
+        "articleCode": "87 P5 M611B",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "M611B",
+        "articleCode": "87 P6 M611B",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "M611B",
+        "articleCode": "87 P9 M611B",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "M611B",
+        "articleCode": "87 S1 M611B",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "M611B",
+        "articleCode": "87 S5 M611B",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "M611B",
+        "articleCode": "87 Q7 M611B",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "M611B",
+        "articleCode": "87 Q8 M611B",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "M611B",
+        "articleCode": "87 93 M611B",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      },
+      {
+        "part": "M612A",
+        "articleCode": "44 00 M612A",
+        "finishCode": "00",
+        "finishName": null
+      }
+    ],
+    "flow": null,
+    "drawings": [
+      {
+        "page": 2,
+        "values": [
+          "35",
+          "30°",
+          "200",
+          "115",
+          "139",
+          "97,5",
+          "118",
+          "100",
+          "G1/2\"",
+          "G1/2\"",
+          "104",
+          "133",
+          "65",
+          "83"
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/8702m611b+4400m612a/ENG_NOSTROMO_M611BM612A_1775898615.txt",
+    "partRoles": [
+      {
+        "part": "M611B",
+        "role": "External piece"
+      },
+      {
+        "part": "M612A",
+        "role": "Built-in piece"
+      }
+    ]
+  },
+  "spareParts": null,
+  "technicalDrawing": {
+    "file": "documents/products/8702m611b+4400m612a/DIS_CC_M611BM612A_1769442955_92878052878.pdf",
+    "values": [
+      "6",
+      "6",
+      "35",
+      "5",
+      "5",
+      "30°",
+      "200",
+      "4",
+      "4",
+      "115",
+      "139",
+      "117",
+      "97,5",
+      "100",
+      "127",
+      "3",
+      "3",
+      "G1/2\"",
+      "G1/2\"",
+      "104",
+      "133",
+      "65",
+      "2",
+      "83",
+      "1",
+      "0"
+    ]
+  },
+  "assembly": [
+    {
+      "file": "documents/products/8702m611b+4400m612a/ISTR_M612A_1790071413.pdf",
+      "pages": 44,
+      "textFile": "documents/text/products/8702m611b+4400m612a/ISTR_M612A_1790071413.txt"
+    }
+  ]
+}

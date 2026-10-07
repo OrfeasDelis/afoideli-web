@@ -1,0 +1,2471 @@
+{
+  "retrieved": "2026-10-07",
+  "file": "documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+  "articles": [
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E904WF",
+        "E904F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo monoforo, interasse bocca 11,5 cm.",
+        "en": "Single-hole washbasin mixer, spout projection 11,5 cm.",
+        "fr": "Mitigeur lavabo monotrou, entraxe bec 11,5 cm.",
+        "de": "1-Loch-Waschtischmischer, Achsabstand Auslauf 11,5 cm.",
+        "es": "Monomando lavabo, distancia a chorro 11,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo monoforo, interasse bocca 11,5 cm.",
+        "Single-hole washbasin mixer, spout projection 11,5 cm.",
+        "Mitigeur lavabo monotrou, entraxe bec 11,5 cm.",
+        "1-Loch-Waschtischmischer, Achsabstand Auslauf 11,5 cm.",
+        "Monomando lavabo, distancia a chorro 11,5 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E906WF"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo alto monoforo, interasse bocca 14,5 cm.",
+        "en": "Single-hole high washbasin mixer, spout projection 14,5 cm.",
+        "fr": "Mitigeur lavabo surélevé monotrou, entraxe bec 14,5 cm.",
+        "de": "1-Loch-Waschtischmischer hoch, Achsabstand Auslauf 14,5 cm.",
+        "es": "Monomando lavabo alto, distancia a chorro 14,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo alto monoforo, interasse bocca 14,5 cm.",
+        "Single-hole high washbasin mixer, spout projection 14,5 cm.",
+        "Mitigeur lavabo surélevé monotrou, entraxe bec 14,5 cm.",
+        "1-Loch-Waschtischmischer hoch,",
+        "Achsabstand Auslauf 14,5 cm.",
+        "Monomando lavabo alto, distancia a chorro 14,5 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E809B+M111A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo da parete, interasse bocca 15 cm.",
+        "en": "Wall-mount washbasin mixer, spout projection 15 cm.",
+        "fr": "Mitigeur lavabo mural, entraxe bec 15 cm.",
+        "de": "Wandwaschtischmischer, Achsabstand Auslauf 15 cm.",
+        "es": "Monomando lavabo a pared, distancia a chorro 15 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [
+        {
+          "code": "E811B+M111A",
+          "note": "20 cm"
+        },
+        {
+          "code": "E812B+M111A",
+          "note": "25 cm"
+        }
+      ],
+      "rawLines": [
+        "Miscelatore lavabo da parete, interasse bocca 15 cm.",
+        "Wall-mount washbasin mixer, spout projection 15 cm.",
+        "Mitigeur lavabo mural, entraxe bec 15 cm.",
+        "Wandwaschtischmischer, Achsabstand Auslauf 15 cm.",
+        "Monomando lavabo a pared, distancia a chorro 15 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E010B+M111A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo da parete, interasse bocca 15 cm.",
+        "en": "Wall-mount washbasin mixer, spout projection 15 cm.",
+        "fr": "Mitigeur lavabo mural, entraxe bec 15 cm.",
+        "de": "Wandwaschtischmischer, Achsabstand Auslauf 15 cm.",
+        "es": "Monomando lavabo a pared, distancia a chorro 15 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [
+        {
+          "code": "E013B+M111A",
+          "note": "20 cm"
+        },
+        {
+          "code": "E014B+M111A",
+          "note": "25 cm"
+        }
+      ],
+      "rawLines": [
+        "Miscelatore lavabo da parete, interasse bocca 15 cm.",
+        "Wall-mount washbasin mixer, spout projection 15 cm.",
+        "Mitigeur lavabo mural, entraxe bec 15 cm.",
+        "Wandwaschtischmischer, Achsabstand Auslauf 15 cm.",
+        "Monomando lavabo a pared, distancia a chorro 15 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E803WF",
+        "E803F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo bocca prolungata monoforo, interasse bocca 14,5 cm.",
+        "en": "Single-hole washbasin mixer with extended spout, spout projection 14,5 cm.",
+        "fr": "Mitigeur lavabo bec rallongé, entraxe bec 14,5 cm.",
+        "de": "1-Loch-Waschtischmischer mit verlängertem Auslauf, Achsabstand Auslauf 14,5 cm.",
+        "es": "Monomando lavabo caño prolongado, distancia a chorro 14,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo bocca prolungata monoforo,",
+        "interasse bocca 14,5 cm.",
+        "Single-hole washbasin mixer with extended spout,",
+        "spout projection 14,5 cm.",
+        "Mitigeur lavabo bec rallongé, entraxe bec 14,5 cm.",
+        "1-Loch-Waschtischmischer mit verlängertem Auslauf,",
+        "Achsabstand Auslauf 14,5 cm.",
+        "Monomando lavabo caño prolongado,",
+        "distancia a chorro 14,5 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "G604WF"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo monoforo, interasse bocca 11,5 cm.",
+        "en": "Single-hole washbasin mixer, spout projection 11,5 cm.",
+        "fr": "Mitigeur lavabo monotrou, entraxe bec 11,5 cm.",
+        "de": "1-Loch-Waschtischmischer, Achsabstand Auslauf 11,5 cm.",
+        "es": "Monomando lavabo, distancia a chorro 11,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo monoforo, interasse bocca 11,5 cm.",
+        "Single-hole washbasin mixer, spout projection 11,5 cm.",
+        "Mitigeur lavabo monotrou, entraxe bec 11,5 cm.",
+        "1-Loch-Waschtischmischer, Achsabstand Auslauf 11,5 cm.",
+        "Monomando lavabo, distancia a chorro 11,5 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "1804WF",
+        "1804F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo monoforo, interasse bocca 13 cm.",
+        "en": "Single-hole washbasin mixer, spout projection 13 cm.",
+        "fr": "Mitigeur lavabo monotrou, entraxe bec 13 cm.",
+        "de": "1-Loch-Waschtischmischer, Achsabstand Auslauf 13 cm.",
+        "es": "Monomando lavabo, distancia a chorro 13 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo monoforo, interasse bocca 13 cm.",
+        "Single-hole washbasin mixer, spout projection 13 cm.",
+        "Mitigeur lavabo monotrou, entraxe bec 13 cm.",
+        "1-Loch-Waschtischmischer, Achsabstand Auslauf 13 cm.",
+        "Monomando lavabo, distancia a chorro 13 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E903WF",
+        "E903F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo bocca prolungata monoforo, interasse bocca 14,5 cm.",
+        "en": "Single-hole washbasin mixer with extended spout, spout projection 14,5 cm.",
+        "fr": "Mitigeur lavabo bec rallongé, entraxe bec 14,5 cm.",
+        "de": "1-Loch-Waschtischmischer mit verlängertem Auslauf, Achsabstand Auslauf 14,5 cm.",
+        "es": "Monomando lavabo caño prolongado, distancia a chorro 14,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo bocca prolungata monoforo,",
+        "interasse bocca 14,5 cm.",
+        "Single-hole washbasin mixer with extended spout,",
+        "spout projection 14,5 cm.",
+        "Mitigeur lavabo bec rallongé, entraxe bec 14,5 cm.",
+        "1-Loch-Waschtischmischer mit verlängertem Auslauf,",
+        "Achsabstand Auslauf 14,5 cm.",
+        "Monomando lavabo caño prolongado,",
+        "distancia a chorro 14,5 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E806WF"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo alto monoforo, interasse bocca 14,5 cm.",
+        "en": "Single-hole high washbasin mixer, spout projection 14,5 cm.",
+        "fr": "Mitigeur lavabo surélevé monotrou, entraxe bec 14,5 cm.",
+        "de": "1-Loch-Waschtischmischer hoch, Achsabstand Auslauf 14,5 cm.",
+        "es": "Monomando lavabo alto, distancia a chorro 14,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo alto monoforo, interasse bocca 14,5 cm.",
+        "Single-hole high washbasin mixer, spout projection 14,5 cm.",
+        "Mitigeur lavabo surélevé monotrou, entraxe bec 14,5 cm.",
+        "1-Loch-Waschtischmischer hoch,",
+        "Achsabstand Auslauf 14,5 cm.",
+        "Monomando lavabo alto, distancia a chorro 14,5 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E804WF",
+        "E804F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo monoforo, interasse bocca 11,5 cm.",
+        "en": "Single-hole washbasin mixer, spout projection 11,5 cm.",
+        "fr": "Mitigeur lavabo monotrou, entraxe bec 11,5 cm.",
+        "de": "1-Loch-Waschtischmischer, Achsabstand Auslauf 11,5 cm.",
+        "es": "Monomando lavabo, distancia a chorro 11,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo monoforo, interasse bocca 11,5 cm.",
+        "Single-hole washbasin mixer, spout projection 11,5 cm.",
+        "Mitigeur lavabo monotrou, entraxe bec 11,5 cm.",
+        "1-Loch-Waschtischmischer, Achsabstand Auslauf 11,5 cm.",
+        "Monomando lavabo, distancia a chorro 11,5 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "1806WF"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo alto monoforo, interasse bocca 13 cm.",
+        "en": "Single-hole high washbasin mixer, spout projection 13 cm.",
+        "fr": "Mitigeur lavabo surélevé monotrou, entraxe bec 13 cm.",
+        "de": "1-Loch-Waschtischmischer hoch, Achsabstand Auslauf 13 cm.",
+        "es": "Monomando lavabo alto, distancia a chorro 13 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo alto monoforo, interasse bocca 13 cm.",
+        "Single-hole high washbasin mixer, spout projection 13 cm.",
+        "Mitigeur lavabo surélevé monotrou, entraxe bec 13 cm.",
+        "1-Loch-Waschtischmischer hoch,",
+        "Achsabstand Auslauf 13 cm.",
+        "Monomando lavabo alto, distancia a chorro 13 cm."
+      ]
+    },
+    {
+      "page": 31,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E936B+3336A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo da pavimento, interasse bocca 19 cm.",
+        "en": "Floor-mount washbasin mixer, spout projection 19 cm.",
+        "fr": "Mitigeur lavabo installation au sol, entraxe bec 19 cm.",
+        "de": "Bodenstand-Waschtischmischer, Achsabstand Auslauf 19 cm.",
+        "es": "Monomando lavabo a suelo, distancia a chorro 19 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo da pavimento, interasse bocca 19 cm.",
+        "Floor-mount washbasin mixer, spout projection 19 cm.",
+        "Mitigeur lavabo installation au sol, entraxe bec 19 cm.",
+        "Bodenstand-Waschtischmischer,",
+        "Achsabstand Auslauf 19 cm.",
+        "Monomando lavabo a suelo, distancia a chorro 19 cm."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E836B+3336A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo da pavimento, interasse bocca 19 cm.",
+        "en": "Floor-mount washbasin mixer, spout projection 19 cm.",
+        "fr": "Mitigeur lavabo installation au sol, entraxe bec 19 cm.",
+        "de": "Bodenstand-Waschtischmischer, Achsabstand Auslauf 19 cm.",
+        "es": "Monomando lavabo a suelo, distancia a chorro 19 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo da pavimento,",
+        "interasse bocca 19 cm.",
+        "Floor-mount washbasin mixer, spout projection 19 cm.",
+        "Mitigeur lavabo installation au sol, entraxe bec 19 cm.",
+        "Bodenstand-Waschtischmischer,",
+        "Achsabstand Auslauf 19 cm.",
+        "Monomando lavabo a suelo, distancia a chorro 19 cm."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E863B+M063A"
+      ],
+      "descriptions": null,
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore doccia incasso, 1 uscita da 1/2”.",
+        "Built-in shower mixer, no. 1 1/2” outlet.",
+        "Mitigeur douche à encastrer, 1 sortie en 1/2”.",
+        "UP-Brausemischer, 1/2” 1 Ausgang.",
+        "Monomando ducha empotrado, 1 salida de 1/2”."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "E895"
+      ],
+      "descriptions": {
+        "it": "Miscelatore da piano.",
+        "en": "Deck mounted mixer.",
+        "fr": "Mitigeur sur plan.",
+        "de": "Waschtischmischer.",
+        "es": "Mezclador de repisa."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore da piano.",
+        "Deck mounted mixer.",
+        "Mitigeur sur plan.",
+        "Waschtischmischer.",
+        "Mezclador de repisa."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "9561"
+      ],
+      "descriptions": {
+        "it": "Bocca lavabo da pavimento, interasse bocca 24 cm.",
+        "en": "Floor-mount washbasin spout, spout projection 24 cm.",
+        "fr": "Bec lavabo installation au sol, entraxe bec 24 cm.",
+        "de": "Waschbeckenstandeinlauf, Achsabstand Auslauf 24 cm.",
+        "es": "Caño lavabo a suelo, distancia a chorro 24 cm."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Bocca lavabo da pavimento, interasse bocca 24 cm.",
+        "Floor-mount washbasin spout, spout projection 24 cm.",
+        "Bec lavabo installation au sol, entraxe bec 24 cm.",
+        "Waschbeckenstandeinlauf, Achsabstand Auslauf 24 cm.",
+        "Caño lavabo a suelo, distancia a chorro 24 cm."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "W259"
+      ],
+      "descriptions": {
+        "it": "Bocca lavabo da soffitto, lunghezza bocca 140 cm.",
+        "en": "Ceiling-mounted washbasin spout, spout length: 140 cm.",
+        "fr": "Bec lavabo à plafond, bec 140 cm.",
+        "de": "Deckenmontierter Waschtischauslauf, Auslauflänge: 140 cm.",
+        "es": "Caño lavabo a techo, longitud caño 140 cm."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Bocca lavabo da soffitto, lunghezza bocca 140 cm.",
+        "Ceiling-mounted washbasin spout,",
+        "spout length: 140 cm.",
+        "Bec lavabo à plafond, bec 140 cm.",
+        "Deckenmontierter Waschtischauslauf,",
+        "Auslauflänge: 140 cm.",
+        "Caño lavabo a techo, longitud caño 140 cm."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "2504WF"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo elettronico monoforo, interasse bocca 11,5 cm.",
+        "en": "Single-hole electronic washbasin mixer, spout projection 11,5 cm.",
+        "fr": "Mitigeur lavabo électronique monotrou, entraxe bec 11,5 cm.",
+        "de": "1-Loch-Waschtischmischer elektronisch, Achsabstand Auslauf 11,5 cm.",
+        "es": "Monomando lavabo electrónico, distancia a chorro 11,5 cm."
+      },
+      "cartridge": "Cartuccia progressiva / Progressive cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo elettronico monoforo,",
+        "interasse bocca 11,5 cm.",
+        "Single-hole electronic washbasin mixer,",
+        "spout projection 11,5 cm.",
+        "Mitigeur lavabo électronique monotrou,",
+        "entraxe bec 11,5 cm.",
+        "1-Loch-Waschtischmischer elektronisch,",
+        "Achsabstand Auslauf 11,5 cm.",
+        "Monomando lavabo electrónico,",
+        "distancia a chorro 11,5 cm."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "G311B+M012A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo elettronico da parete, interasse bocca 20 cm.",
+        "en": "Electronic wall-mounted basin mixer, spout projection 20 cm.",
+        "fr": "Mitigeur lavabo électronique mural, entraxe bec 20 cm.",
+        "de": "Wand-Waschtischmischer elektronisch, Achsabstand Auslauf 20 cm.",
+        "es": "Mezclador lavabo electrónico de pared, distancia a chorro 20 cm."
+      },
+      "cartridge": "Cartuccia progressiva / Progressive cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo elettronico da parete,",
+        "interasse bocca 20 cm.",
+        "Electronic wall-mounted basin mixer,",
+        "spout projection 20 cm.",
+        "Mitigeur lavabo électronique mural, entraxe bec 20 cm.",
+        "Wand-Waschtischmischer elektronisch,",
+        "Achsabstand Auslauf 20 cm.",
+        "Mezclador lavabo electrónico de pared,",
+        "distancia a chorro 20 cm."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "M611B+M612A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavabo elettronico da parete, interasse bocca 20 cm.",
+        "en": "Electronic wall-mounted basin mixer, spout projection 20 cm.",
+        "fr": "Mitigeur lavabo électronique mural, entraxe bec 20 cm.",
+        "de": "Wand-Waschtischmischer elektronisch, Achsabstand Auslauf 20 cm.",
+        "es": "Mezclador lavabo electrónico de pared, distancia a chorro 20 cm."
+      },
+      "cartridge": "Cartuccia progressiva / Progressive cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavabo elettronico da parete,",
+        "interasse bocca 20 cm.",
+        "Electronic wall-mounted basin mixer,",
+        "spout projection 20 cm.",
+        "Mitigeur lavabo électronique mural, entraxe bec 20 cm.",
+        "Wand-Waschtischmischer elektronisch,",
+        "Achsabstand Auslauf 20 cm.",
+        "Mezclador lavabo electrónico de pared,",
+        "distancia a chorro 20 cm."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "8436"
+      ],
+      "descriptions": null,
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [
+        {
+          "code": "Z346",
+          "note": "h. 52 cm"
+        }
+      ],
+      "rawLines": [
+        "Bocca lavabo, h. 28 cm, interasse bocca 18,5 cm.",
+        "Washbasin spout, h. 28 cm, spout projection 18,5 cm.",
+        "Bec lavabo, h. 28 cm, entraxe bec 18,5 cm.",
+        "Waschbeckenstandeinlauf, H. 28 cm,",
+        "Achsabstand Auslauf 18,5 cm.",
+        "Caño lavabo, h. 28 cm, distancia a chorro 18,5 cm."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "8496"
+      ],
+      "descriptions": null,
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Bocca lavabo, h. 13,6 cm, interasse bocca 14,5 cm.",
+        "Washbasin spout, h. 13,6 cm, spout projection 14,5 cm.",
+        "Bec lavabo, h. 13,6 cm, entraxe bec 14,5 cm.",
+        "Waschbeckenstandeinlauf, H. 13,6 cm,",
+        "Achsabstand Auslauf 14,5 cm.",
+        "Caño lavabo, h. 13,6 cm, distancia a chorro 14,5 cm."
+      ]
+    },
+    {
+      "page": 32,
+      "section": "LAVABO / WASHBASIN",
+      "codes": [
+        "Z294"
+      ],
+      "descriptions": {
+        "it": "Bocca lavabo da parete, interasse bocca 15 cm.",
+        "en": "Wall-mount washbasin spout, spout projection 15 cm.",
+        "fr": "Bec lavabo mural, entraxe bec 15 cm.",
+        "de": "Waschbeckenwandeinlauf, Achsabstand Auslauf 15 cm.",
+        "es": "Caño lavabo a pared, distancia a chorro 15 cm."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [
+        {
+          "code": "8430",
+          "note": "20 cm"
+        },
+        {
+          "code": "8431",
+          "note": "25 cm"
+        }
+      ],
+      "rawLines": [
+        "Bocca lavabo da parete, interasse bocca 15 cm.",
+        "Wall-mount washbasin spout, spout projection 15 cm.",
+        "Bec lavabo mural, entraxe bec 15 cm.",
+        "Waschbeckenwandeinlauf, Achsabstand Auslauf 15 cm.",
+        "Caño lavabo a pared, distancia a chorro 15 cm."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "E911B+M063A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore bidet monoforo, interasse bocca 11,8 cm.",
+        "en": "Single-hole bidet mixer, spout projection 11,8 cm.",
+        "fr": "Mitigeur bidet monotrou, entraxe bec 11,8 cm.",
+        "de": "1-Loch-Bidetmischer, Achsabstand Auslauf 11,8 cm.",
+        "es": "Monomando bidé, distancia a chorro 11,8 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore bidet monoforo, interasse bocca 11,8 cm.",
+        "Single-hole bidet mixer, spout projection 11,8 cm.",
+        "Mitigeur bidet monotrou, entraxe bec 11,8 cm.",
+        "1-Loch-Bidetmischer, Achsabstand Auslauf 11,8 cm.",
+        "Monomando bidé, distancia a chorro 11,8 cm."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "Z345"
+      ],
+      "descriptions": {
+        "it": "Bocca bidet, interasse bocca 11,8 cm.",
+        "en": "Bidet spout, spout projection 11,8 cm.",
+        "fr": "Bec de bidet, entraxe bec 11,8 cm.",
+        "de": "Bidet- Einlauf, Achsabstand Auslauf 11,8 cm.",
+        "es": "Caño bidé, distancia a chorro 11,8 cm."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Bocca bidet, interasse bocca 11,8 cm.",
+        "Bidet spout, spout projection 11,8 cm.",
+        "Bec de bidet, entraxe bec 11,8 cm.",
+        "Bidet- Einlauf, Achsabstand Auslauf 11,8 cm.",
+        "Caño bidé, distancia a chorro 11,8 cm."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "1808F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore bidet monoforo, interasse bocca 11,5 cm.",
+        "en": "Single-hole bidet mixer, spout projection 11,5 cm.",
+        "fr": "Mitigeur bidet monotrou, entraxe bec 11,5 cm.",
+        "de": "1-Loch-Bidetmischer, Achsabstand Auslauf 11,5 cm.",
+        "es": "Monomando bidé, distancia a chorro 11,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore bidet monoforo, interasse bocca 11,5 cm.",
+        "Single-hole bidet mixer, spout projection 11,5 cm.",
+        "Mitigeur bidet monotrou, entraxe bec 11,5 cm.",
+        "1-Loch-Bidetmischer, Achsabstand Auslauf 11,5 cm.",
+        "Monomando bidé, distancia a chorro 11,5 cm."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "E908WF",
+        "E908F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore bidet monoforo, interasse bocca 12,5 cm.",
+        "en": "Single-hole bidet mixer, spout projection 12,5 cm.",
+        "fr": "Mitigeur bidet monotrou, entraxe bec 12,5 cm.",
+        "de": "1-Loch-Bidetmischer, Achsabstand Auslauf 12,5 cm.",
+        "es": "Monomando bidé, distancia a chorro 12,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore bidet monoforo, interasse bocca 12,5 cm.",
+        "Single-hole bidet mixer, spout projection 12,5 cm.",
+        "Mitigeur bidet monotrou, entraxe bec 12,5 cm.",
+        "1-Loch-Bidetmischer, Achsabstand Auslauf 12,5 cm.",
+        "Monomando bidé, distancia a chorro 12,5 cm."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "E808WF",
+        "E808F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore bidet monoforo, interasse bocca 12,5 cm.",
+        "en": "Single-hole bidet mixer, spout projection 12,5 cm.",
+        "fr": "Mitigeur bidet monotrou, entraxe bec 12,5 cm.",
+        "de": "1-Loch-Bidetmischer, Achsabstand Auslauf 12,5 cm.",
+        "es": "Monomando bidé, distancia a chorro 12,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore bidet monoforo, interasse bocca 12,5 cm.",
+        "Single-hole bidet mixer, spout projection 12,5 cm.",
+        "Mitigeur bidet monotrou, entraxe bec 12,5 cm.",
+        "1-Loch-Bidetmischer, Achsabstand Auslauf 12,5 cm.",
+        "Monomando bidé, distancia a chorro 12,5 cm."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "G481B+M585A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore doccia incasso, deviatore a rotazione a 2 uscite.",
+        "en": "Built-in shower mixer, 2-way diverter with turning knob.",
+        "fr": "Mitigeur douche à encastrer, inverseur 2 sorties à rotation.",
+        "de": "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "es": "Monomando ducha empotrado, desviador giratorio 2 salidas."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore doccia incasso,",
+        "deviatore a rotazione a 2 uscite.",
+        "Built-in shower mixer, 2-way diverter with turning knob.",
+        "Mitigeur douche à encastrer,",
+        "inverseur 2 sorties à rotation.",
+        "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "Monomando ducha empotrado,",
+        "desviador giratorio 2 salidas."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "8130"
+      ],
+      "descriptions": {
+        "it": "Asta doccia con miscelatore esterno, deviatore a rotazione con chiusura a 2 uscite, soffione Ø 20 cm.",
+        "en": "Showerrail with external mixer, 2-way shut-off diverter with turning knob, shower head Ø 20 cm.",
+        "fr": "Barre de douche avec mitigeur externe, inverseur 2 sorties à rotation avec arrêt, pomme de douche Ø 20 cm.",
+        "de": "Duschstange mit Ap Mischer, Drehumsteller 2-Wege mit Absperrung, Kopfbrause Ø 20 cm.",
+        "es": "Barra de ducha con mezclador esterno, desviador giratorio con cierre 2 salidas, rociador Ø 20 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Asta doccia con miscelatore esterno, deviatore a",
+        "rotazione con chiusura a 2 uscite, soffione Ø 20 cm.",
+        "Showerrail with external mixer, 2-way shut-off diverter",
+        "with turning knob, shower head Ø 20 cm.",
+        "Barre de douche avec mitigeur externe, inverseur 2",
+        "sorties à rotation avec arrêt, pomme de douche Ø 20 cm.",
+        "Duschstange mit Ap Mischer, Drehumsteller 2-Wege mit",
+        "Absperrung, Kopfbrause Ø 20 cm.",
+        "Barra de ducha con mezclador esterno, desviador",
+        "giratorio con cierre 2 salidas, rociador Ø 20 cm."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "E863B+M063A"
+      ],
+      "descriptions": null,
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore doccia incasso, 1 uscita da 1/2”.",
+        "Built-in shower mixer, no. 1 1/2” outlet.",
+        "Mitigeur douche à encastrer, 1 sortie en 1/2”.",
+        "UP-Brausemischer, 1/2” 1 Ausgang.",
+        "Monomando ducha empotrado, 1 salida de 1/2”."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "G485B+M585A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore doccia incasso, deviatore a rotazione a 2 uscite.",
+        "en": "Built-in shower mixer, 2-way diverter with turning knob.",
+        "fr": "Mitigeur douche à encastrer, inverseur 2 sorties à rotation.",
+        "de": "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "es": "Monomando ducha empotrado, desviador giratorio 2 salidas."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore doccia incasso,",
+        "deviatore a rotazione a 2 uscite.",
+        "Built-in shower mixer, 2-way diverter with turning knob.",
+        "Mitigeur douche à encastrer,",
+        "inverseur 2 sorties à rotation.",
+        "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "Monomando ducha empotrado,",
+        "desviador giratorio 2 salidas."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "G482B+M685A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore doccia incasso, deviatore a rotazione a 2 uscite.",
+        "en": "Built-in shower mixer, 2-way diverter with turning knob.",
+        "fr": "Mitigeur douche à encastrer, inverseur 2 sorties à rotation.",
+        "de": "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "es": "Monomando ducha empotrado, desviador giratorio 2 salidas."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore doccia incasso,",
+        "deviatore a rotazione a 2 uscite.",
+        "Built-in shower mixer, 2-way diverter with turning knob.",
+        "Mitigeur douche à encastrer,",
+        "inverseur 2 sorties à rotation.",
+        "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "Monomando ducha empotrado,",
+        "desviador giratorio 2 salidas."
+      ]
+    },
+    {
+      "page": 33,
+      "section": "BIDET / BIDET",
+      "codes": [
+        "G481B+M685A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore doccia incasso, deviatore a rotazione a 2 uscite.",
+        "en": "Built-in shower mixer, 2-way diverter with turning knob.",
+        "fr": "Mitigeur douche à encastrer, inverseur 2 sorties à rotation.",
+        "de": "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "es": "Monomando ducha empotrado, desviador giratorio 2 salidas."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore doccia incasso,",
+        "deviatore a rotazione a 2 uscite.",
+        "Built-in shower mixer, 2-way diverter with turning knob.",
+        "Mitigeur douche à encastrer,",
+        "inverseur 2 sorties à rotation.",
+        "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "Monomando ducha empotrado,",
+        "desviador giratorio 2 salidas."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "M784B+D284A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore doccia incasso, deviatore a rotazione a 2 uscite.",
+        "en": "Built-in shower mixer, 2-way diverter with turning knob.",
+        "fr": "Mitigeur douche à encastrer, inverseur 2 sorties à rotation.",
+        "de": "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "es": "Monomando ducha empotrado, desviador giratorio 2 salidas."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore doccia incasso, deviatore a rotazione a 2 uscite.",
+        "Built-in shower mixer, 2-way diverter with turning knob.",
+        "Mitigeur douche à encastrer, inverseur 2 sorties à rotation.",
+        "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "Monomando ducha empotrado, desviador giratorio 2 salidas."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "E084B+D284A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore doccia incasso, deviatore a rotazione a 2 uscite.",
+        "en": "Built-in shower mixer, 2-way diverter with turning knob.",
+        "fr": "Mitigeur douche à encastrer, inverseur 2 sorties à rotation.",
+        "de": "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "es": "Monomando ducha empotrado, desviador giratorio 2 salidas."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore doccia incasso, deviatore a rotazione a 2 uscite.",
+        "Built-in shower mixer, 2-way diverter with turning knob.",
+        "Mitigeur douche à encastrer, inverseur 2 sorties à rotation.",
+        "UP-Brausemischer, Drehumsteller 2-Wege.",
+        "Monomando ducha empotrado, desviador giratorio 2 salidas."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "4035B+4035A"
+      ],
+      "descriptions": {
+        "it": "Rubinetto di arresto 1/2” / Vitone ceramico.",
+        "en": "1/2” stop valve / Ceramic cartridge.",
+        "fr": "Robinet d’arrêt 1/2” / Tête céramique.",
+        "de": "1/2” Absperrventil / Keramikventil.",
+        "es": "Llave de paso 1/2” / Cartucho de disco cerámico."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Rubinetto di arresto 1/2” / Vitone ceramico.",
+        "1/2” stop valve / Ceramic cartridge.",
+        "Robinet d’arrêt 1/2” / Tête céramique.",
+        "1/2” Absperrventil / Keramikventil.",
+        "Llave de paso 1/2” / Cartucho de disco cerámico."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "E829"
+      ],
+      "descriptions": {
+        "it": "Asta doccia con miscelatore esterno, deviatore a rotazione con chiusura a 2 uscite, soffione Ø 25 cm.",
+        "en": "Showerrail with external mixer, 2-way shut-off diverter with turning knob, shower head Ø 25 cm.",
+        "fr": "Barre de douche avec mitigeur externe, inverseur 2 sorties à rotation avec arrêt, pomme de douche Ø 25 cm.",
+        "de": "Duschstange mit Ap Mischer, Drehumsteller 2-Wege mit Absperrung, Kopfbrause Ø 25 cm.",
+        "es": "Barra de ducha con mezclador esterno, desviador giratorio con cierre 2 salidas, rociador Ø 25 cm."
+      },
+      "cartridge": "Cartuccia termostatica / Thermostatic cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Asta doccia con miscelatore esterno, deviatore a",
+        "rotazione con chiusura a 2 uscite, soffione Ø 25 cm.",
+        "Showerrail with external mixer, 2-way shut-off diverter",
+        "with turning knob, shower head Ø 25 cm.",
+        "Barre de douche avec mitigeur externe, inverseur 2",
+        "sorties à rotation avec arrêt, pomme de douche Ø 25 cm.",
+        "Duschstange mit Ap Mischer, Drehumsteller 2-Wege mit",
+        "Absperrung, Kopfbrause Ø 25 cm.",
+        "Barra de ducha con mezclador esterno, desviador",
+        "giratorio con cierre 2 salidas, rociador Ø 25 cm."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "G423B+M523A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore termostatico doccia incasso 1/2”, deviatore a rotazione a 2 uscite.",
+        "en": "1/2” built-in thermostatic shower mixer, 2-way diverter with turning knob.",
+        "fr": "Mitigeur thermostatique douche à encastrer 1/2”, inverseur 2 sorties à rotation.",
+        "de": "1/2” UP-Thermostatbrausemischer, Drehumsteller 2-Wege.",
+        "es": "Monomando termostático ducha empotrado 1/2”, desviador giratorio 2 salidas."
+      },
+      "cartridge": "Cartuccia termostatica / Thermostatic cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore termostatico doccia incasso 1/2”,",
+        "deviatore a rotazione a 2 uscite.",
+        "1/2” built-in thermostatic shower mixer,",
+        "2-way diverter with turning knob.",
+        "Mitigeur thermostatique douche à encastrer 1/2”,",
+        "inverseur 2 sorties à rotation.",
+        "1/2” UP-Thermostatbrausemischer,",
+        "Drehumsteller 2-Wege.",
+        "Monomando termostático ducha empotrado 1/2”,",
+        "desviador giratorio 2 salidas."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "G423B+M623A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore termostatico doccia incasso 1/2”, deviatore a rotazione a 2 uscite.",
+        "en": "1/2” built-in thermostatic shower mixer, 2-way diverter with turning knob.",
+        "fr": "Mitigeur thermostatique douche à encastrer 1/2”, inverseur 2 sorties à rotation.",
+        "de": "1/2” UP-Thermostatbrausemischer, Drehumsteller 2-Wege.",
+        "es": "Monomando termostático ducha empotrado 1/2”, desviador giratorio 2 salidas."
+      },
+      "cartridge": "Cartuccia termostatica / Thermostatic cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore termostatico doccia incasso 1/2”,",
+        "deviatore a rotazione a 2 uscite.",
+        "1/2” built-in thermostatic shower mixer,",
+        "2-way diverter with turning knob.",
+        "Mitigeur thermostatique douche à encastrer 1/2”,",
+        "inverseur 2 sorties à rotation.",
+        "1/2” UP-Thermostatbrausemischer,",
+        "Drehumsteller 2-Wege.",
+        "Monomando termostático ducha empotrado 1/2”,",
+        "desviador giratorio 2 salidas."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "H572B+H572A"
+      ],
+      "descriptions": null,
+      "cartridge": "Cartuccia termostatica / Thermostatic cartridge",
+      "finishCodes": [
+        "02",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore termostatico doccia incasso 3/4”, pulsanti",
+        "ON/OF con regolazione di portata, 2 uscite da 1/2”.",
+        "3/4” built-in thermostatic shower mixer, ON/OFF",
+        "buttons with flow rate adjustment, no. 2 1/2” outlets.",
+        "Mitigeur thermostatique douche à encastrer 3/4”, boutons",
+        "ON/OFF avec réglage de la portée, 2 sorties en 1/2”.",
+        "3/4” UP-Thermostatbrausemischer, ON/OFF-Schalter",
+        "mit Durchflussregelung, 1/2” 2 Ausgänge.",
+        "Monomando termostático ducha empotrado 3/4”,",
+        "botones ON/OFF con ajuste de caudal, 2 salidas de 1/2”."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "G572B+D372A"
+      ],
+      "descriptions": null,
+      "cartridge": "Cartuccia termostatica / Thermostatic cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore termostatico doccia incasso 3/4”,",
+        "2 uscite da 1/2”.",
+        "3/4” built-in thermostatic shower mixer,",
+        "no. 2 1/2” outlets.",
+        "Mitigeur thermostatique douche à encastrer 3/4”,",
+        "2 sorties en 1/2”.",
+        "3/4” UP-Thermostatbrausemischer, 1/2” 2 Ausgänge.",
+        "Monomando termostático ducha empotrado 3/4”,",
+        "2 salidas de 1/2”."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "H700B+H500A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore termostatico doccia incasso 3/4”.",
+        "en": "3/4” built-in thermostatic shower mixer.",
+        "fr": "Mitigeur thermostatique douche à encastrer 3/4”.",
+        "de": "3/4” UP-Thermostatbrausemischer.",
+        "es": "Monomando termostático ducha empotrado 3/4”."
+      },
+      "cartridge": "Cartuccia termostatica / Thermostatic cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore termostatico doccia incasso 3/4”.",
+        "3/4” built-in thermostatic shower mixer.",
+        "Mitigeur thermostatique douche à encastrer 3/4”.",
+        "3/4” UP-Thermostatbrausemischer.",
+        "Monomando termostático ducha empotrado 3/4”."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "H500B+H500A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore termostatico doccia incasso 3/4”.",
+        "en": "3/4” built-in thermostatic shower mixer.",
+        "fr": "Mitigeur thermostatique douche à encastrer 3/4”.",
+        "de": "3/4” UP-Thermostatbrausemischer.",
+        "es": "Monomando termostático ducha empotrado 3/4”."
+      },
+      "cartridge": "Cartuccia termostatica / Thermostatic cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore termostatico doccia incasso 3/4”.",
+        "3/4” built-in thermostatic shower mixer.",
+        "Mitigeur thermostatique douche à encastrer 3/4”.",
+        "3/4” UP-Thermostatbrausemischer.",
+        "Monomando termostático ducha empotrado 3/4”."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "H590B+H590A"
+      ],
+      "descriptions": {
+        "it": "Rubinetto di arresto, pulsante ON/OF con regolazione di portata serigrafia soffione.",
+        "en": "Stop valve, ON/OFF button with flow rate adjustment Screen-printing on showerhead.",
+        "fr": "Robinet d’arrêt, bouton ON/OFF avec réglage du débit sérigraphie pomme de douche.",
+        "de": "Absperrventil, ON/OFF-Taste mit Durchflussregelung Siebdruck von Kopfbrause.",
+        "es": "Llave de paso, botón ON/OFF con regulación de caudal serigrafía rociador."
+      },
+      "cartridge": "Cartuccia termostatica / Thermostatic cartridge",
+      "finishCodes": [
+        "02",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [
+        {
+          "code": "H591B+H590A",
+          "note": "serigrafia doccetta / Screen-printing"
+        },
+        {
+          "code": "H592B+H590A",
+          "note": "serigrafia AUX / Screen-printing on AUX"
+        }
+      ],
+      "rawLines": [
+        "Rubinetto di arresto, pulsante ON/OF",
+        "con regolazione di portata serigrafia soffione.",
+        "Stop valve, ON/OFF button with flow rate",
+        "adjustment Screen-printing on showerhead.",
+        "Robinet d’arrêt, bouton ON/OFF avec réglage",
+        "du débit sérigraphie pomme de douche.",
+        "Absperrventil, ON/OFF-Taste mit Durchflussregelung",
+        "Siebdruck von Kopfbrause.",
+        "Llave de paso, botón ON/OFF con regulación",
+        "de caudal serigrafía rociador."
+      ]
+    },
+    {
+      "page": 34,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "H790B+H590A"
+      ],
+      "descriptions": {
+        "it": "Rubinetto di arresto, pulsante ON/OF con regolazione di portata serigrafia soffione.",
+        "en": "Stop valve, ON/OFF button with flow rate adjustment Screen-printing on showerhead.",
+        "fr": "Robinet d’arrêt, bouton ON/OFF avec réglage du débit sérigraphie pomme de douche.",
+        "de": "Absperrventil, ON/OFF-Taste mit Durchflussregelung Siebdruck von Kopfbrause.",
+        "es": "Llave de paso, botón ON/OFF con regulación de caudal serigrafía rociador."
+      },
+      "cartridge": "Cartuccia termostatica / Thermostatic cartridge",
+      "finishCodes": [
+        "02",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [
+        {
+          "code": "H791B+H590A",
+          "note": "serigrafia doccetta / Screen-printing"
+        },
+        {
+          "code": "H792B+H590A",
+          "note": "serigrafia AUX / Screen-printing on AUX"
+        }
+      ],
+      "rawLines": [
+        "Rubinetto di arresto, pulsante ON/OF",
+        "con regolazione di portata serigrafia soffione.",
+        "Stop valve, ON/OFF button with flow rate",
+        "adjustment Screen-printing on showerhead.",
+        "Robinet d’arrêt, bouton ON/OFF avec réglage",
+        "du débit sérigraphie pomme de douche.",
+        "Absperrventil, ON/OFF-Taste mit Durchflussregelung",
+        "Siebdruck von Kopfbrause.",
+        "Llave de paso, botón ON/OFF con regulación",
+        "de caudal serigrafía rociador."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "K072"
+      ],
+      "descriptions": {
+        "it": "Soffione a pioggia, ACQUAFIT, Ø 30 cm, per installazione a soffitto: a filo.",
+        "en": "Rain showerhead, ACQUAFIT, Ø 30 cm, ceiling-moun: surface mounted.",
+        "fr": "Pomme de douche jet pluie, ACQUAFIT, Ø 30 cm, pour installation plafond: au ras du plafond.",
+        "de": "Regenkopfbrause, ACQUAFIT, Ø 30 cm, Deckenmontage: Aufputzteil.",
+        "es": "Rociador lluvia, ACQUAFIT, Ø 30 cm, para instalación a techo: a ras de techo."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "38",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Soffione a pioggia, ACQUAFIT, Ø 30 cm,",
+        "per installazione a soffitto: a filo.",
+        "Rain showerhead, ACQUAFIT, Ø 30 cm,",
+        "ceiling-moun: surface mounted.",
+        "Pomme de douche jet pluie, ACQUAFIT, Ø 30 cm,",
+        "pour installation plafond: au ras du plafond.",
+        "Regenkopfbrause, ACQUAFIT, Ø 30 cm,",
+        "Deckenmontage: Aufputzteil.",
+        "Rociador lluvia, ACQUAFIT, Ø 30 cm,",
+        "para instalación a techo: a ras de techo."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "8083"
+      ],
+      "descriptions": {
+        "it": "Soffione a pioggia, Ø 24 cm.",
+        "en": "Rain showerhead, Ø 24 cm.",
+        "fr": "Pomme de douche jet pluie, Ø 24 cm.",
+        "de": "Regenkopfbrause, Ø 24 cm.",
+        "es": "Rociador lluvia, Ø 24 cm."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Soffione a pioggia, Ø 24 cm.",
+        "Rain showerhead, Ø 24 cm.",
+        "Pomme de douche jet pluie, Ø 24 cm.",
+        "Regenkopfbrause, Ø 24 cm.",
+        "Rociador lluvia, Ø 24 cm."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "K073"
+      ],
+      "descriptions": {
+        "it": "Soffione a pioggia, ACQUAFIT, Ø 30 cm.",
+        "en": "Rain showerhead, ACQUAFIT, Ø 30 cm.",
+        "fr": "Pomme de douche jet pluie, ACQUAFIT, Ø 30 cm.",
+        "de": "Regenkopfbrause, ACQUAFIT, Ø 30 cm.",
+        "es": "Rociador lluvia, ACQUAFIT, Ø 30 cm."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "38",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Soffione a pioggia, ACQUAFIT, Ø 30 cm.",
+        "Rain showerhead, ACQUAFIT, Ø 30 cm.",
+        "Pomme de douche jet pluie, ACQUAFIT, Ø 30 cm.",
+        "Regenkopfbrause, ACQUAFIT, Ø 30 cm.",
+        "Rociador lluvia, ACQUAFIT, Ø 30 cm."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "8027"
+      ],
+      "descriptions": {
+        "it": "Braccio doccia, lunghezza 30 cm, per installazione a parete.",
+        "en": "Shower arm, 30 cm, wall-mount.",
+        "fr": "Bras de douche, longueur 30 cm, pour installation murale.",
+        "de": "Brausearm, Länge 30 cm, Wandmontage.",
+        "es": "Brazo ducha, longitud 30 cm, para instalación a pared."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [
+        {
+          "code": "8137",
+          "note": "35 cm"
+        },
+        {
+          "code": "8124",
+          "note": "40 cm"
+        },
+        {
+          "code": "8028",
+          "note": "45 cm"
+        }
+      ],
+      "rawLines": [
+        "Braccio doccia, lunghezza 30 cm, per installazione a parete.",
+        "Shower arm, 30 cm, wall-mount.",
+        "Bras de douche, longueur 30 cm, pour installation murale.",
+        "Brausearm, Länge 30 cm, Wandmontage.",
+        "Brazo ducha, longitud 30 cm, para instalación a pared."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "8093"
+      ],
+      "descriptions": {
+        "it": "Completo doccia.",
+        "en": "Shower set.",
+        "fr": "Combiné de douche.",
+        "de": "Brauseset.",
+        "es": "Conjunto de ducha."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Completo doccia.",
+        "Shower set.",
+        "Combiné de douche.",
+        "Brauseset.",
+        "Conjunto de ducha."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "8148"
+      ],
+      "descriptions": null,
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Completo doccia, per art. H500B/H572B.",
+        "Shower set, for art. H500B/H572B.",
+        "Combiné de douche, pour art. H500B/H572B.",
+        "Brauseset, für Art. H500B/H572B.",
+        "Conjunto de ducha, para art. H500B/H572B."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "8158"
+      ],
+      "descriptions": null,
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Completo doccia, per art. H700B/H772B.",
+        "Shower set, for art. H700B/H772B.",
+        "Combiné de douche, pour art. H700B/H772B.",
+        "Brauseset, für Art. H700B/H772B.",
+        "Conjunto de ducha, para art. H700B/H772B."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "1615"
+      ],
+      "descriptions": {
+        "it": "Miscelatore vasca esterno, interasse bocca 14 cm.",
+        "en": "Wall-mount bathtub mixer, spout projection 14 cm.",
+        "fr": "Mitigeur bain-douche externe, entraxe bec 14 cm.",
+        "de": "AP-Wannenmischer, Achsabstand Auslauf 14 cm.",
+        "es": "Monomando bañera externo, distancia a chorro 14 cm."
+      },
+      "cartridge": null,
+      "finishCodes": [],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore vasca esterno, interasse bocca 14 cm.",
+        "Wall-mount bathtub mixer, spout projection 14 cm.",
+        "Mitigeur bain-douche externe, entraxe bec 14 cm.",
+        "AP-Wannenmischer, Achsabstand Auslauf 14 cm.",
+        "Monomando bañera externo, distancia a chorro 14 cm."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "1618"
+      ],
+      "descriptions": null,
+      "cartridge": "Cartuccia joystick / Cartouche joystick",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Senza set doccia / Without shower set / Sans combiné",
+        "de douche / Ohne Brauseset / Sin conjunto de ducha."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "G576B+D376A"
+      ],
+      "descriptions": {
+        "it": "Deviatore incasso 2 uscite 1/2”, deviatore a rotazione con chiusura a 2 uscite.",
+        "en": "1/2” 2-way built-in diverter, 2-way shut-off diverter with turning knob.",
+        "fr": "Inverseur à encastrer 2 sorties 1/2”, inverseur 2 sorties à rotation avec arrêt.",
+        "de": "1/2” 2-Wege-UP-Umsteller, Drehumsteller 2-Wege mit Absperrung.",
+        "es": "Desviador empotrado 2 salidas 1/2”, desviador giratorio con cierre 2 salidas."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Deviatore incasso 2 uscite 1/2”,",
+        "deviatore a rotazione con chiusura a 2 uscite.",
+        "1/2” 2-way built-in diverter,",
+        "2-way shut-off diverter with turning knob.",
+        "Inverseur à encastrer 2 sorties 1/2”,",
+        "inverseur 2 sorties à rotation avec arrêt.",
+        "1/2” 2-Wege-UP-Umsteller,",
+        "Drehumsteller 2-Wege mit Absperrung.",
+        "Desviador empotrado 2 salidas 1/2”,",
+        "desviador giratorio con cierre 2 salidas."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "G490B+D491A"
+      ],
+      "descriptions": {
+        "it": "Rubinetto di arresto 3/4”.",
+        "en": "3/4” stop valve.",
+        "fr": "Robinet d’arrêt 3/4”.",
+        "de": "3/4” Absperrventil.",
+        "es": "Llave de paso 3/4”."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Rubinetto di arresto 3/4”.",
+        "3/4” stop valve.",
+        "Robinet d’arrêt 3/4”.",
+        "3/4” Absperrventil.",
+        "Llave de paso 3/4”."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "M720B+D220A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore vasca incasso, interasse bocca 15 cm.",
+        "en": "Built-in bathtub mixer, spout projection 15 cm.",
+        "fr": "Mitigeur bain-douche à encastrer, entraxe bec 15 cm.",
+        "de": "UP-Wannenmischer, Achsabstand Auslauf 15 cm.",
+        "es": "Monomando baño/ducha empotrado, distancia a chorro 15 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [
+        {
+          "code": "M721B+D220A",
+          "note": "20 cm"
+        }
+      ],
+      "rawLines": [
+        "Miscelatore vasca incasso, interasse bocca 15 cm.",
+        "Built-in bathtub mixer, spout projection 15 cm.",
+        "Mitigeur bain-douche à encastrer, entraxe bec 15 cm.",
+        "UP-Wannenmischer, Achsabstand Auslauf 15 cm.",
+        "Monomando baño/ducha empotrado,",
+        "distancia a chorro 15 cm."
+      ]
+    },
+    {
+      "page": 35,
+      "section": "DOCCE / SHOWERS",
+      "codes": [
+        "E020B+D220A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore vasca incasso, interasse bocca 15 cm.",
+        "en": "Built-in bathtub mixer, spout projection 15 cm.",
+        "fr": "Mitigeur bain-douche à encastrer, entraxe bec 15 cm.",
+        "de": "UP-Wannenmischer, Achsabstand Auslauf 15 cm.",
+        "es": "Monomando baño/ducha empotrado, distancia a chorro 15 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [
+        {
+          "code": "E021B+D220A",
+          "note": "20 cm"
+        }
+      ],
+      "rawLines": [
+        "Miscelatore vasca incasso, interasse bocca 15 cm.",
+        "Built-in bathtub mixer, spout projection 15 cm.",
+        "Mitigeur bain-douche à encastrer, entraxe bec 15 cm.",
+        "UP-Wannenmischer, Achsabstand Auslauf 15 cm.",
+        "Monomando baño/ducha empotrado,",
+        "distancia a chorro 15 cm."
+      ]
+    },
+    {
+      "page": 36,
+      "section": "CUCINA / KITCHEN",
+      "codes": [
+        "1651F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavello cucina monoforo, interasse bocca 22 cm.",
+        "en": "Single-hole sink mixer, spout projection 22 cm.",
+        "fr": "Mitigeur évier monotrou, entraxe bec 22 cm.",
+        "de": "1-Loch-Küchenmischer, Achsabstand Auslauf 22 cm.",
+        "es": "Monomando cocina, distancia a chorro 22 cm."
+      },
+      "cartridge": "Cartuccia joystick / Cartouche joystick",
+      "finishCodes": [
+        "02"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavello cucina monoforo,",
+        "interasse bocca 22 cm.",
+        "Single-hole sink mixer, spout projection 22 cm.",
+        "Mitigeur évier monotrou, entraxe bec 22 cm.",
+        "1-Loch-Küchenmischer, Achsabstand Auslauf 22 cm.",
+        "Monomando cocina, distancia a chorro 22 cm."
+      ]
+    },
+    {
+      "page": 36,
+      "section": "CUCINA / KITCHEN",
+      "codes": [
+        "1852F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavello cucina monoforo, interasse bocca 18,5 cm, doccetta estraibile monogetto.",
+        "en": "Single-hole sink mixer, spout projection 18,5 cm, one jet pull-out handshower.",
+        "fr": "Mitigeur évier monotrou, entraxe bec 18,5 cm, douchette extractible mono-jet.",
+        "de": "1-Loch-Küchenmischer, Achsabstand Auslauf 18,5 cm, herausziehbare Handbrause, einstrahlig.",
+        "es": "Monomando cocina, distancia a chorro 18,5 cm, teleducha extraíble monojet."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavello cucina monoforo,",
+        "interasse bocca 18,5 cm, doccetta estraibile monogetto.",
+        "Single-hole sink mixer, spout projection 18,5 cm,",
+        "one jet pull-out handshower.",
+        "Mitigeur évier monotrou, entraxe bec 18,5 cm,",
+        "douchette extractible mono-jet.",
+        "1-Loch-Küchenmischer, Achsabstand Auslauf 18,5 cm,",
+        "herausziehbare Handbrause, einstrahlig.",
+        "Monomando cocina, distancia a chorro 18,5 cm,",
+        "teleducha extraíble monojet."
+      ]
+    },
+    {
+      "page": 36,
+      "section": "CUCINA / KITCHEN",
+      "codes": [
+        "1855F"
+      ],
+      "descriptions": {
+        "it": "Miscelatore lavello cucina monoforo, interasse bocca 17,5 cm.",
+        "en": "Single-hole sink mixer, spout projection 17,5 cm.",
+        "fr": "Mitigeur évier monotrou, entraxe bec 17,5 cm.",
+        "de": "1-Loch-Küchenmischer, Achsabstand Auslauf 17,5 cm.",
+        "es": "Monomando cocina, distancia a chorro 17,5 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore lavello cucina monoforo,",
+        "interasse bocca 17,5 cm.",
+        "Single-hole sink mixer, spout projection 17,5 cm.",
+        "Mitigeur évier monotrou, entraxe bec 17,5 cm.",
+        "1-Loch-Küchenmischer, Achsabstand Auslauf 17,5 cm.",
+        "Monomando cocina, distancia a chorro 17,5 cm."
+      ]
+    },
+    {
+      "page": 36,
+      "section": "CUCINA / KITCHEN",
+      "codes": [
+        "8432"
+      ],
+      "descriptions": {
+        "it": "Bocca vasca da parete, interasse bocca 15 cm.",
+        "en": "Wall-mount bathtub spout, spout projection 15 cm.",
+        "fr": "Bec pour mitigeur bain-douche mural, entraxe bec 15 cm.",
+        "de": "Wannen-Wand-Auslauf, Achsabstand Auslauf 15 cm.",
+        "es": "Caño bañera a pared, distancia a chorro 15 cm."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [
+        {
+          "code": "8433",
+          "note": "20 cm"
+        },
+        {
+          "code": "Z334",
+          "note": "25 cm"
+        }
+      ],
+      "rawLines": [
+        "Bocca vasca da parete, interasse bocca 15 cm.",
+        "Wall-mount bathtub spout, spout projection 15 cm.",
+        "Bec pour mitigeur bain-douche mural, entraxe bec 15 cm.",
+        "Wannen-Wand-Auslauf, Achsabstand Auslauf 15 cm.",
+        "Caño bañera a pared, distancia a chorro 15 cm."
+      ]
+    },
+    {
+      "page": 36,
+      "section": "CUCINA / KITCHEN",
+      "codes": [
+        "9350"
+      ],
+      "descriptions": {
+        "it": "Bocca vasca da pavimento, interasse bocca 24 cm.",
+        "en": "Floor-mount bathtub spout, spout projection 24 cm.",
+        "fr": "Bec pour mitigeur bain-douche installation au sol, entraxe bec 24 cm.",
+        "de": "Bodenwannenstandeinlauf, Achsabstand Auslauf 24 cm.",
+        "es": "Caño bañera a suelo, distancia a chorro 24 cm."
+      },
+      "cartridge": null,
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Bocca vasca da pavimento, interasse bocca 24 cm.",
+        "Floor-mount bathtub spout, spout projection 24 cm.",
+        "Bec pour mitigeur bain-douche installation au sol,",
+        "entraxe bec 24 cm.",
+        "Bodenwannenstandeinlauf, Achsabstand Auslauf 24 cm.",
+        "Caño bañera a suelo, distancia a chorro 24 cm."
+      ]
+    },
+    {
+      "page": 36,
+      "section": "CUCINA / KITCHEN",
+      "codes": [
+        "E880B+R080A"
+      ],
+      "descriptions": {
+        "it": "Miscelatore vasca da pavimento, interasse bocca 20,1 cm.",
+        "en": "Floor-mount bathtub mixer, spout projection 20,1 cm.",
+        "fr": "Mitigeur bain-douche installation au sol, entraxe bec 20,1 cm.",
+        "de": "Bodenstand-Wannenmischer, Achsabstand Auslauf 20,1 cm.",
+        "es": "Monomando baño/ducha a suelo, distancia a chorro 20,1 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Miscelatore vasca da pavimento, interasse bocca 20,1 cm.",
+        "Floor-mount bathtub mixer, spout projection 20,1 cm.",
+        "Mitigeur bain-douche installation au sol, entraxe bec 20,1 cm.",
+        "Bodenstand-Wannenmischer, Achsabstand Auslauf 20,1 cm.",
+        "Monomando baño/ducha a suelo, distancia a chorro 20,1 cm."
+      ]
+    },
+    {
+      "page": 36,
+      "section": "CUCINA / KITCHEN",
+      "codes": [
+        "E965"
+      ],
+      "descriptions": {
+        "it": "Gruppo bordo vasca, interasse bocca 20 cm.",
+        "en": "Deck-mount bathtub mixer, spout projection 20 cm.",
+        "fr": "Mitigeur bain-douche sur gorge, entraxe bec 20 cm.",
+        "de": "Wannenrandmischer, Achsabstand Auslauf 20 cm.",
+        "es": "Grupo bañera repisa, distancia a chorro 20 cm."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Gruppo bordo vasca, interasse bocca 20 cm.",
+        "Deck-mount bathtub mixer, spout projection 20 cm.",
+        "Mitigeur bain-douche sur gorge, entraxe bec 20 cm.",
+        "Wannenrandmischer, Achsabstand Auslauf 20 cm.",
+        "Grupo bañera repisa, distancia a chorro 20 cm."
+      ]
+    },
+    {
+      "page": 36,
+      "section": "CUCINA / KITCHEN",
+      "codes": [
+        "E967"
+      ],
+      "descriptions": {
+        "it": "Gruppo bordo vasca.",
+        "en": "Deck-mount bathtub mixer.",
+        "fr": "Mitigeur bain-douche sur gorge.",
+        "de": "Wannenrandmischer.",
+        "es": "Grupo bañera repisa."
+      },
+      "cartridge": "Cartuccia tradizionale / Traditional cartridge",
+      "finishCodes": [
+        "02",
+        "13",
+        "29",
+        "P5",
+        "P6",
+        "P9",
+        "S1",
+        "S5",
+        "Q7",
+        "Q8",
+        "93"
+      ],
+      "variants": [],
+      "rawLines": [
+        "Gruppo bordo vasca.",
+        "Deck-mount bathtub mixer.",
+        "Mitigeur bain-douche sur gorge.",
+        "Wannenrandmischer.",
+        "Grupo bañera repisa."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "art": "5002v304w",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/5002v304w/ENG_NOSTROMO_V304W_1779355943.pdf",
+    "pages": 1,
+    "art": "V304W",
+    "title": "2-hole washbasin mixer",
+    "bullets": [
+      "spout projection 18,5 cm",
+      "handle",
+      "flow restrictor 5 l/min at 3 bar",
+      "flexible supply lines",
+      "WITHOUT WASTE"
+    ],
+    "flowNote": null,
+    "finishes": [
+      {
+        "part": "V304W",
+        "articleCode": "50 02 V304W",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "V304W",
+        "articleCode": "50 13 V304W",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "V304W",
+        "articleCode": "50 29 V304W",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "V304W",
+        "articleCode": "50 P5 V304W",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "V304W",
+        "articleCode": "50 P6 V304W",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "V304W",
+        "articleCode": "50 P9 V304W",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "V304W",
+        "articleCode": "50 S1 V304W",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "V304W",
+        "articleCode": "50 S5 V304W",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "V304W",
+        "articleCode": "50 Q7 V304W",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "V304W",
+        "articleCode": "50 Q8 V304W",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "V304W",
+        "articleCode": "50 93 V304W",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      }
+    ],
+    "flow": null,
+    "drawings": [
+      {
+        "page": 1,
+        "values": [
+          "100",
+          "279",
+          "183",
+          "177",
+          "G1/2\"",
+          "446",
+          "G1/2\"",
+          "G1/2\""
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/5002v304w/ENG_NOSTROMO_V304W_1779355943.txt",
+    "partRoles": []
+  },
+  "spareParts": null,
+  "technicalDrawing": {
+    "file": "documents/products/5002v304w/DIS_CC_V304W_1777908268.pdf",
+    "values": [
+      "100",
+      "6",
+      "6",
+      "5",
+      "5",
+      "279",
+      "183",
+      "177",
+      "4",
+      "4",
+      "G1/2\"",
+      "3",
+      "3",
+      "446",
+      "G1/2\"",
+      "2",
+      "G1/2\"",
+      "1",
+      "2",
+      "2",
+      "2",
+      "2"
+    ]
+  },
+  "assembly": [
+    {
+      "file": "documents/products/5002v304w/ISTR_V304W_1785240310.pdf",
+      "pages": 20,
+      "textFile": "documents/text/products/5002v304w/ISTR_V304W_1785240310.txt"
+    }
+  ]
+}

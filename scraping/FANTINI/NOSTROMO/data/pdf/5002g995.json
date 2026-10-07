@@ -1,0 +1,114 @@
+{
+  "art": "5002g995",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/5002g995/ENG_NOSTROMO_SMALL_G995_1776069763.pdf",
+    "pages": 1,
+    "art": "G995",
+    "title": "Deck mounted mixer",
+    "bullets": [
+      "handles: CYLINDRICAL and LEVER",
+      "flexible supply lines"
+    ],
+    "flowNote": null,
+    "finishes": [
+      {
+        "part": "G995",
+        "articleCode": "50 02 G995",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "G995",
+        "articleCode": "50 13 G995",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "G995",
+        "articleCode": "50 P5 G995",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "G995",
+        "articleCode": "50 P6 G995",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "G995",
+        "articleCode": "50 P9 G995",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "G995",
+        "articleCode": "50 S1 G995",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "G995",
+        "articleCode": "50 S5 G995",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "G995",
+        "articleCode": "50 Q7 G995",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "G995",
+        "articleCode": "50 Q8 G995",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "G995",
+        "articleCode": "50 93 G995",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      }
+    ],
+    "flow": null,
+    "drawings": [
+      {
+        "page": 1,
+        "values": [
+          "55",
+          "6",
+          "443",
+          "384"
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/5002g995/ENG_NOSTROMO_SMALL_G995_1776069763.txt",
+    "partRoles": []
+  },
+  "spareParts": null,
+  "technicalDrawing": {
+    "file": "documents/products/5002g995/DIS_CC_G995_1765802435.pdf",
+    "values": [
+      "6",
+      "6",
+      "55",
+      "5",
+      "6",
+      "5",
+      "4",
+      "4",
+      "384",
+      "443",
+      "3",
+      "3",
+      "2",
+      "1",
+      "0"
+    ]
+  },
+  "assembly": []
+}

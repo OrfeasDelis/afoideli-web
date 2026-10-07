@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 1,
+  "recordType": "product",
+  "id": "fantini-nostromo-5002e804f",
+  "slug": "fantini-nostromo-5002e804f",
+  "status": "review",
+  "category": "taps",
+  "sub": "fantini",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "name": "5002E804F",
+  "code": "5002E804F",
+  "designer": "Davide Mercatali",
+  "type": {
+    "en": "Single-hole washbasin mixer",
+    "el": null
+  },
+  "summary": null,
+  "printedDescription": "Single-hole washbasin mixer, spout projection 11,5 cm.",
+  "specs": {
+    "mounting": "Deck-mount",
+    "holes": "Single-hole",
+    "spoutProjection": "11,5 cm",
+    "spoutHeight": null,
+    "handle": "CYLINDRICAL handle with LEVER",
+    "cartridge": "Traditional cartridge",
+    "flowRestrictor": "5 l/min at 3 bar",
+    "waste": "WITH pop-up WASTE",
+    "supply": "flexible supply lines",
+    "material": null,
+    "hoseLength": null,
+    "connections": null
+  },
+  "features": [
+    "Integrated aerator"
+  ],
+  "components": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "code": "50 02 E804F",
+      "optionCode": "02",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_02_68489301a57.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_02_68489301a57.jpg",
+      "imageFile": "images/products/5002e804f-main.jpg",
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "code": "50 13 E804F",
+      "optionCode": "13",
+      "baseMaterial": "BRASS",
+      "ral": "9005",
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_13_684888ea9cc.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_13_684888ea9cc.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "code": "50 29 E804F",
+      "optionCode": "29",
+      "baseMaterial": "BRASS",
+      "ral": "9016",
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_29_68489454dc3.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_29_68489454dc3.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "code": "50 P5 E804F",
+      "optionCode": "P5",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P5_6849017f9f8.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P5_6849017f9f8.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "code": "50 P6 E804F",
+      "optionCode": "P6",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P6_684902595f4.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P6_684902595f4.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "code": "50 P9 E804F",
+      "optionCode": "P9",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P9_684903d5470.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P9_684903d5470.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "code": "50 S1 E804F",
+      "optionCode": "S1",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_S1_684934b03c8.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_S1_684934b03c8.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "code": "50 S5 E804F",
+      "optionCode": "S5",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_S5.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_S5.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "pure-brass-pvd",
+      "name": "Pure Brass PVD",
+      "code": "50 Q7 E804F",
+      "optionCode": "Q7",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_Q7_684932d98dd.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_Q7_684932d98dd.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "raw-metal-pvd",
+      "name": "Raw Metal PVD",
+      "code": "50 Q8 E804F",
+      "optionCode": "Q8",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_Q8_684933da1ca.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_Q8_684933da1ca.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "code": "50 93 E804F",
+      "optionCode": "93",
+      "baseMaterial": "STAINLESS STEEL AISI 316/316 L",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_93_684912cc344.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_93_684912cc344.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    }
+  ],
+  "technical": {
+    "columns": [
+      "0.5",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "source": "Fantini product details sheet ENG_NOSTROMO_E804F_1775896284.pdf: pressure (bar) in the header, flow rate (l/min) in the row",
+    "rows": [
+      {
+        "label": "Flow rate (l/min) at pressure (bar)",
+        "norm": null,
+        "values": [
+          "2.84",
+          "3.96",
+          "5.16",
+          "5.49",
+          "5.34"
+        ]
+      }
+    ]
+  },
+  "certifications": [
+    {
+      "name": null,
+      "file": "images/certifications/SVGW.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/SVGW.gif"
+    },
+    {
+      "name": null,
+      "file": "images/certifications/WEB_CSA.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/WEB_CSA.gif"
+    },
+    {
+      "name": null,
+      "file": "images/certifications/WEB_DVGW.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/WEB_DVGW.gif"
+    },
+    {
+      "name": null,
+      "file": "images/certifications/LEAD_FREE_762462c9760.jpg",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/LEAD_FREE_762462c9760.jpg"
+    },
+    {
+      "name": null,
+      "file": "images/certifications/WEB_BELGAQUA_762468c7534.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/WEB_BELGAQUA_762468c7534.gif"
+    }
+  ],
+  "spareParts": [
+    {
+      "position": "1",
+      "code": "5000E848",
+      "description": {
+        "it": "Maniglia Nostromo",
+        "en": "Nostromo handle",
+        "fr": "Manette Nostromo"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Maniglia Nostromo",
+        "Nostromo handle",
+        "Manette Nostromo"
+      ]
+    },
+    {
+      "position": "2",
+      "code": "90__9533",
+      "description": {
+        "it": "Kit di fissaggio",
+        "en": "Fixing kit",
+        "fr": "Kit de fixation"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Kit di fissaggio",
+        "Fixing kit",
+        "Kit de fixation"
+      ]
+    },
+    {
+      "position": "3",
+      "code": "90__8673",
+      "description": {
+        "it": "Leva per maniglia",
+        "en": "Lever for handle",
+        "fr": "Levier pour manette"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Leva per maniglia",
+        "Lever for handle",
+        "Levier pour manette"
+      ]
+    },
+    {
+      "position": "4",
+      "code": "90__Q205",
+      "description": {
+        "it": "Cappuccio coprighiera",
+        "en": "Nut-ring cap",
+        "fr": "Capouchon sous manette"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Cappuccio coprighiera",
+        "Nut-ring cap",
+        "Capouchon sous manette"
+      ]
+    },
+    {
+      "position": "5",
+      "code": "9000Q206",
+      "description": {
+        "it": "Ghiera bloccaggio per cartuccia",
+        "en": "Locking ring for cartridge",
+        "fr": "Écrou de serrage pour cartouche"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Ghiera bloccaggio per cartuccia",
+        "Locking ring for cartridge",
+        "Écrou de serrage pour cartouche"
+      ]
+    },
+    {
+      "position": "6",
+      "code": "9000Z370",
+      "description": {
+        "it": "Adattatore per maniglia",
+        "en": "Handle's adaptor",
+        "fr": "Adaptateur pour manette"
+      },
+      "validity": {
+        "it": "Da 04/2022",
+        "en": "From 04/2022",
+        "fr": "A partir de 04/2022"
+      },
+      "irregular": false,
+      "rawLines": [
+        "Adattatore per maniglia                                          Da 04/2022",
+        "Handle's adaptor                                                 From 04/2022",
+        "Adaptateur pour manette                                          A partir de 04/2022"
+      ]
+    },
+    {
+      "position": "7",
+      "code": "9000Z076",
+      "description": {
+        "it": "Kit con O-ring e grano",
+        "en": "Kit with O-ring and nut",
+        "fr": "Kit avec O-ring et vis"
+      },
+      "validity": {
+        "it": "Da 04/2022",
+        "en": "From 04/2022",
+        "fr": "A partir de 04/2022"
+      },
+      "irregular": false,
+      "rawLines": [
+        "Kit con O-ring e grano                                           Da 04/2022",
+        "Kit with O-ring and nut                                          From 04/2022",
+        "Kit avec O-ring et vis                                           A partir de 04/2022"
+      ]
+    },
+    {
+      "position": "7",
+      "code": "9000Q381",
+      "description": {
+        "it": "Kit con O-ring, grano e prolunga asta cartuccia",
+        "en": "Kit with O-ring, nut and extension cartridge rod",
+        "fr": "Kit avec O-ring, vis et rallonge tige de la cartouche"
+      },
+      "validity": {
+        "it": "Fino a 03/2022",
+        "en": "Until 03/2022",
+        "fr": "Jusqu'à 03/2022"
+      },
+      "irregular": false,
+      "rawLines": [
+        "Kit con O-ring, grano e prolunga asta cartuccia                  Fino a 03/2022",
+        "Kit with O-ring, nut and extension cartridge rod                 Until 03/2022",
+        "Kit avec O-ring, vis et rallonge tige de la cartouche            Jusqu'à 03/2022"
+      ]
+    },
+    {
+      "position": "8",
+      "code": "9000R470",
+      "description": {
+        "it": "Cartuccia Ø 25 mm",
+        "en": "Ø 25 mm cartridge",
+        "fr": "Cartouche Ø 25 mm"
+      },
+      "validity": {
+        "it": "Da 04/2022",
+        "en": "From 04/2022",
+        "fr": "A partir de 04/2022"
+      },
+      "irregular": false,
+      "rawLines": [
+        "Cartuccia Ø 25 mm                                                Da 04/2022",
+        "Ø 25 mm cartridge                                                From 04/2022",
+        "Cartouche Ø 25 mm                                                A partir de 04/2022"
+      ]
+    },
+    {
+      "position": "8",
+      "code": "9000E070",
+      "description": {
+        "it": "Cartuccia Ø 25 mm",
+        "en": "Ø 25 mm cartridge",
+        "fr": "Cartouche Ø 25 mm"
+      },
+      "validity": {
+        "it": "Fino a 03/2022",
+        "en": "Until 03/2022",
+        "fr": "Jusqu'à 03/2022"
+      },
+      "irregular": false,
+      "rawLines": [
+        "Cartuccia Ø 25 mm                                                Fino a 03/2022",
+        "Ø 25 mm cartridge                                                Until 03/2022",
+        "Cartouche Ø 25 mm                                                Jusqu'à 03/2022"
+      ]
+    },
+    {
+      "position": "9",
+      "code": "90009793",
+      "description": {
+        "it": "Aeratore M18,5x1 con chiave di smontaggio",
+        "en": "M18,5x1 aerator with disassembling key",
+        "fr": "Aérateur M18,5x1 avec clé pour demontage"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Aeratore M18,5x1 con chiave di smontaggio",
+        "M18,5x1 aerator with disassembling key",
+        "Aérateur M18,5x1 avec clé pour demontage"
+      ]
+    },
+    {
+      "position": "10",
+      "code": "90__9827",
+      "description": {
+        "it": "Anello base",
+        "en": "Base ring",
+        "fr": "Anneau base"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Anello base",
+        "Base ring",
+        "Anneau base"
+      ]
+    },
+    {
+      "position": "11",
+      "code": "9000Q209",
+      "description": {
+        "it": "Kit di fissaggio",
+        "en": "Fixing kit",
+        "fr": "Kit de fixation"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Kit di fissaggio",
+        "Fixing kit",
+        "Kit de fixation"
+      ]
+    },
+    {
+      "position": "12",
+      "code": "9002Q021",
+      "description": {
+        "it": "Coppia di flessibili M8x1 3/8'' 45 cm con guarnizione",
+        "en": "Pair of flexible hoses M8x1 3/8'' 45 cm with gasket",
+        "fr": "Paire de flexibles M8x1 3/8\" 45 cm avec joint"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Coppia di flessibili M8x1 3/8'' 45 cm con guarnizione",
+        "Pair of flexible hoses M8x1 3/8'' 45 cm with gasket",
+        "Paire de flexibles M8x1 3/8\" 45 cm avec joint"
+      ]
+    },
+    {
+      "position": "13",
+      "code": "91__8434",
+      "description": {
+        "it": "Scarico 1'' 1/4 con tappo a pressione",
+        "en": "1''1/4 waste with pop-up cap",
+        "fr": "Vidage 1''1/4 clapet à pression"
+      },
+      "validity": {
+        "it": "Da 01/2021",
+        "en": "From 01/2021",
+        "fr": "A partir de 01/2021"
+      },
+      "irregular": false,
+      "rawLines": [
+        "Scarico 1'' 1/4 con tappo a pressione                            Da 01/2021",
+        "1''1/4 waste with pop-up cap                                     From 01/2021",
+        "Vidage 1''1/4 clapet à pression                                  A partir de 01/2021"
+      ]
+    },
+    {
+      "position": "13",
+      "code": "90020852",
+      "description": {
+        "it": "Scarico 1'' 1/4 con tappo a pressione",
+        "en": "1''1/4 waste with pop-up cap",
+        "fr": "Vidage 1''1/4 clapet à pression"
+      },
+      "validity": {
+        "it": "Fino a 12/2020",
+        "en": "Until 12/2020",
+        "fr": "Jusqu'à 12/2020"
+      },
+      "irregular": false,
+      "rawLines": [
+        "Scarico 1'' 1/4 con tappo a pressione                            Fino a 12/2020",
+        "1''1/4 waste with pop-up cap                                     Until 12/2020",
+        "Vidage 1''1/4 clapet à pression                                  Jusqu'à 12/2020"
+      ]
+    },
+    {
+      "position": "14",
+      "code": "90__9345",
+      "description": {
+        "it": "Tappo per scarico",
+        "en": "Plug for waste",
+        "fr": "Clapet pour vidage"
+      },
+      "validity": {
+        "it": "Da 01/2021",
+        "en": "From 01/2021",
+        "fr": "A partir de 01/2021"
+      },
+      "irregular": false,
+      "rawLines": [
+        "Tappo per scarico                                           Da 01/2021",
+        "Plug for waste                                              From 01/2021",
+        "Clapet pour vidage                                          A partir de 01/2021"
+      ]
+    },
+    {
+      "position": "14",
+      "code": "90021927",
+      "description": {
+        "it": "Tappo per scarico",
+        "en": "Plug for waste",
+        "fr": "Clapet pour vidage"
+      },
+      "validity": {
+        "it": "Fino a 12/2020",
+        "en": "Until 12/2020",
+        "fr": "Jusqu'à 12/2020"
+      },
+      "irregular": false,
+      "rawLines": [
+        "Tappo per scarico                                           Fino a 12/2020",
+        "Plug for waste                                              Until 12/2020",
+        "Clapet pour vidage                                          Jusqu'à 12/2020"
+      ]
+    },
+    {
+      "position": "15",
+      "code": "90__Q382",
+      "description": {
+        "it": "Asta comando scarico con pomolo",
+        "en": "Pop-up driving rod with knob",
+        "fr": "Barre pour comande de vidage avec poignee"
+      },
+      "validity": {
+        "it": "Fino a 12/2020",
+        "en": "Until 12/2020",
+        "fr": "Jusqu'à 12/2020"
+      },
+      "irregular": false,
+      "rawLines": [
+        "Asta comando scarico con pomolo                             Fino a 12/2020",
+        "Pop-up driving rod with knob                                Until 12/2020",
+        "Barre pour comande de vidage avec poignee                   Jusqu'à 12/2020"
+      ]
+    }
+  ],
+  "drawings": [
+    {
+      "source": "Technical design PDF",
+      "file": "documents/products/5002e804f/DIS_CC_E804F_1613490702.pdf",
+      "values": [
+        "6",
+        "16",
+        "1/4",
+        "63.5",
+        "45",
+        "G",
+        "4-65",
+        "73",
+        "12.5",
+        "30",
+        "3/8\"",
+        "145",
+        "115",
+        "G",
+        "MAX",
+        "40",
+        "172",
+        "195",
+        "350",
+        "40",
+        "51",
+        "10"
+      ],
+      "note": "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say"
+    },
+    {
+      "source": "Product details sheet, page 1",
+      "file": "documents/products/5002e804f/ENG_NOSTROMO_E804F_1775896284.pdf",
+      "values": [
+        "145",
+        "115",
+        "10",
+        "191",
+        "172",
+        "40",
+        "30",
+        "73",
+        "51",
+        "MAX",
+        "63.5",
+        "350",
+        "40",
+        "4-65",
+        "G",
+        "3/8\"",
+        "G",
+        "1/4"
+      ],
+      "note": "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say"
+    }
+  ],
+  "related": [],
+  "images": [
+    {
+      "file": "images/products/5002e804f-main.jpg",
+      "url": "https://res.cloudinary.com/thinking/image/upload/q_auto:eco/fantiniProduzione/IMM_50_02_E804F_1662997872.jpg",
+      "role": "product",
+      "caption": null,
+      "alt": null,
+      "width": 3840,
+      "height": 3840,
+      "rights": "review"
+    }
+  ],
+  "downloads": [
+    {
+      "kind": "technical-drawing",
+      "label": "Technical design",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1775058489/fantiniProduzione/DIS_CC_E804F_1613490702.pdf",
+      "file": "documents/products/5002e804f/DIS_CC_E804F_1613490702.pdf",
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": 60839,
+      "languages": []
+    },
+    {
+      "kind": "assembly-instructions",
+      "label": "Assembly instructions - External piece",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1775058495/fantiniProduzione/ISTR_E804F_1591605018.pdf",
+      "file": "documents/products/5002e804f/ISTR_E804F_1591605018.pdf",
+      "textFile": "documents/text/products/5002e804f/ISTR_E804F_1591605018.txt",
+      "pages": 24,
+      "sizeBytes": 5371631,
+      "languages": []
+    },
+    {
+      "kind": "product-details",
+      "label": "Product details",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1776119817/fantiniProduzione/ENG_NOSTROMO_E804F_1775896284.pdf",
+      "file": "documents/products/5002e804f/ENG_NOSTROMO_E804F_1775896284.pdf",
+      "textFile": "documents/text/products/5002e804f/ENG_NOSTROMO_E804F_1775896284.txt",
+      "pages": 1,
+      "sizeBytes": 810817,
+      "languages": []
+    },
+    {
+      "kind": "spare-parts",
+      "label": "Item spare parts sheet",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1775058492/fantiniProduzione/RIC_E804F_1705662523.pdf",
+      "file": "documents/products/5002e804f/RIC_E804F_1705662523.pdf",
+      "textFile": "documents/text/products/5002e804f/RIC_E804F_1705662523.txt",
+      "pages": 3,
+      "sizeBytes": 1162386,
+      "languages": []
+    },
+    {
+      "kind": "cad-2d",
+      "label": "CAD 2d",
+      "type": "ZIP",
+      "url": "https://res.cloudinary.com/thinking/raw/upload/v1775058482/fantiniProduzione/E804F_ZIP2D_1644100032.zip",
+      "file": null,
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": null,
+      "languages": []
+    },
+    {
+      "kind": "cad-3d",
+      "label": "CAD 3d",
+      "type": "ZIP",
+      "url": "https://res.cloudinary.com/thinking/raw/upload/v1775058480/fantiniProduzione/E804F_ZIP_1643800539.zip",
+      "file": null,
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": null,
+      "languages": []
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "url": "https://www.fantini.it/en-ww/product/31-1015-5002e804f",
+      "file": "raw/pages/31-1015-5002e804f.html",
+      "page": "Taps for wahbasin mixer - Deck-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "url": null,
+      "file": "documents/products/5002e804f/ENG_NOSTROMO_E804F_1775896284.pdf",
+      "page": null,
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini spare-parts sheet (PDF)",
+      "url": null,
+      "file": "documents/products/5002e804f/RIC_E804F_1705662523.pdf",
+      "page": null,
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "url": null,
+      "file": "documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 31",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "flags": [],
+  "retrieved": "2026-10-07",
+  "unknown": [
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed"
+  ]
+}

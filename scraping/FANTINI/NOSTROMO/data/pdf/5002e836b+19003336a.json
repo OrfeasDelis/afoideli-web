@@ -1,0 +1,162 @@
+{
+  "art": "5002e836b+19003336a",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/5002e836b+19003336a/ENG_NOSTROMO_E836B3336A_1775897807.pdf",
+    "pages": 2,
+    "art": "E836B+3336A",
+    "title": "Floor-mount washbasin mixer",
+    "bullets": [
+      "spout projection 19 cm",
+      "CYLINDRICAL handle with LEVER",
+      "flow restrictor 5 l/min at 3 bar",
+      "1/2'' inlets",
+      "WITHOUT WASTE"
+    ],
+    "flowNote": null,
+    "finishes": [
+      {
+        "part": "E836B",
+        "articleCode": "50 02 E836B",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "E836B",
+        "articleCode": "50 13 E836B",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "E836B",
+        "articleCode": "50 29 E836B",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "E836B",
+        "articleCode": "50 P5 E836B",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "E836B",
+        "articleCode": "50 P6 E836B",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "E836B",
+        "articleCode": "50 P9 E836B",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "E836B",
+        "articleCode": "50 S1 E836B",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "E836B",
+        "articleCode": "50 S5 E836B",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "E836B",
+        "articleCode": "50 Q7 E836B",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "E836B",
+        "articleCode": "50 Q8 E836B",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "E836B",
+        "articleCode": "50 93 E836B",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      },
+      {
+        "part": "3336A",
+        "articleCode": "19 00 3336A",
+        "finishCode": "00",
+        "finishName": null
+      }
+    ],
+    "flow": null,
+    "drawings": [
+      {
+        "page": 2,
+        "values": [
+          "24",
+          "1057",
+          "959",
+          "90",
+          "15",
+          "58",
+          "G",
+          "1/2\"",
+          "G",
+          "1/2\""
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/5002e836b+19003336a/ENG_NOSTROMO_E836B3336A_1775897807.txt",
+    "partRoles": [
+      {
+        "part": "E836B",
+        "role": "External piece"
+      },
+      {
+        "part": "3336A",
+        "role": "Built-in piece"
+      }
+    ]
+  },
+  "spareParts": {
+    "file": "documents/products/5002e836b+19003336a/RIC_E836B3336A_1613491720.pdf",
+    "pages": 1,
+    "heading": "ART. E836B+3336A - Miscelatore lavabo da pavimento / Floor-mount washbasin mixer / Mitigeur lavabo installation au sol",
+    "title": {
+      "it": "Miscelatore lavabo da pavimento",
+      "en": "Floor-mount washbasin mixer",
+      "fr": "Mitigeur lavabo installation au sol"
+    },
+    "parts": [],
+    "textFile": "documents/text/products/5002e836b+19003336a/RIC_E836B3336A_1613491720.txt"
+  },
+  "technicalDrawing": {
+    "file": "documents/products/5002e836b+19003336a/DIS_CC_E836B3336A_1613490985.pdf",
+    "values": [
+      "190",
+      "40",
+      "1057",
+      "959",
+      "90",
+      "15",
+      "MAX.",
+      "MIN.",
+      "G1/2\"",
+      "G1/2\"",
+      "58"
+    ]
+  },
+  "assembly": [
+    {
+      "file": "documents/products/5002e836b+19003336a/ISTR_3336A_1623223483.pdf",
+      "pages": 12,
+      "textFile": "documents/text/products/5002e836b+19003336a/ISTR_3336A_1623223483.txt"
+    },
+    {
+      "file": "documents/products/5002e836b+19003336a/ISTR_E836B_3336A_1474024128.pdf",
+      "pages": 12,
+      "textFile": "documents/text/products/5002e836b+19003336a/ISTR_E836B_3336A_1474024128.txt"
+    }
+  ]
+}

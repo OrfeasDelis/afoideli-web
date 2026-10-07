@@ -1,0 +1,142 @@
+{
+  "art": "5002e905wf",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/5002e905wf/ENG_NOSTROMO_E905WF_1775896686.pdf",
+    "pages": 1,
+    "art": "E905WF",
+    "title": "Single-hole high washbasin mixer",
+    "bullets": [
+      "h. 26,1 cm",
+      "spout projection 14,5 cm",
+      "CYLINDRICAL handle",
+      "flow restrictor 5 l/min at 3 bar",
+      "flexible supply lines",
+      "WITHOUT WASTE"
+    ],
+    "flowNote": null,
+    "finishes": [
+      {
+        "part": "E905WF",
+        "articleCode": "50 02 E905WF",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "E905WF",
+        "articleCode": "50 13 E905WF",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "E905WF",
+        "articleCode": "50 29 E905WF",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "E905WF",
+        "articleCode": "50 P5 E905WF",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "E905WF",
+        "articleCode": "50 P6 E905WF",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "E905WF",
+        "articleCode": "50 P9 E905WF",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "E905WF",
+        "articleCode": "50 S1 E905WF",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "E905WF",
+        "articleCode": "50 S5 E905WF",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "E905WF",
+        "articleCode": "50 Q7 E905WF",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "E905WF",
+        "articleCode": "50 Q8 E905WF",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "E905WF",
+        "articleCode": "50 93 E905WF",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      }
+    ],
+    "flow": null,
+    "drawings": [
+      {
+        "page": 1,
+        "values": [
+          "175",
+          "145",
+          "30",
+          "261",
+          "165",
+          "40",
+          "50",
+          "488",
+          "G",
+          "3/8\""
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/5002e905wf/ENG_NOSTROMO_E905WF_1775896686.txt",
+    "partRoles": []
+  },
+  "spareParts": null,
+  "technicalDrawing": {
+    "file": "documents/products/5002e905wf/DIS_CC_E905WF_1770989996.pdf",
+    "values": [
+      "6",
+      "6",
+      "175",
+      "145",
+      "5",
+      "5",
+      "261",
+      "30",
+      "40",
+      "165",
+      "4",
+      "4",
+      "50",
+      "3",
+      "3",
+      "488",
+      "2",
+      "G",
+      "3/8\"",
+      "1",
+      "0"
+    ]
+  },
+  "assembly": [
+    {
+      "file": "documents/products/5002e905wf/ISTR_E905WF_1591605018.pdf",
+      "pages": 24,
+      "textFile": "documents/text/products/5002e905wf/ISTR_E905WF_1591605018.txt"
+    }
+  ]
+}

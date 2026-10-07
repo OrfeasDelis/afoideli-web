@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "recordType": "product",
+  "id": "fantini-nostromo-5002e936b-19003336a",
+  "slug": "fantini-nostromo-5002e936b-19003336a",
+  "status": "review",
+  "category": "taps",
+  "sub": "fantini",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "name": "5002E936B+19003336A",
+  "code": "5002E936B+19003336A",
+  "designer": "Davide Mercatali",
+  "type": {
+    "en": "Floor-mount washbasin mixer",
+    "el": null
+  },
+  "summary": null,
+  "printedDescription": "Floor-mount washbasin mixer, spout projection 19 cm.",
+  "specs": {
+    "mounting": "Floor-mount",
+    "holes": null,
+    "spoutProjection": "19 cm",
+    "spoutHeight": null,
+    "handle": "CYLINDRICAL handle",
+    "cartridge": "Traditional cartridge",
+    "flowRestrictor": "5 l/min at 3 bar",
+    "waste": "WITHOUT WASTE",
+    "supply": null,
+    "material": null,
+    "hoseLength": null,
+    "connections": "1/2'' inlets"
+  },
+  "features": [],
+  "components": [
+    {
+      "code": "5002E936B",
+      "role": "External piece",
+      "note": null
+    },
+    {
+      "code": "19003336A",
+      "role": "Built-in piece",
+      "note": "The datasheet prints this code as \"19 00 3336A\""
+    }
+  ],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "code": "50 02 E936B",
+      "optionCode": "02",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_02_68489301a57.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_02_68489301a57.jpg",
+      "imageFile": "images/products/5002e936b+19003336a-main.jpg",
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "code": "50 13 E936B",
+      "optionCode": "13",
+      "baseMaterial": "BRASS",
+      "ral": "9005",
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_13_684888ea9cc.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_13_684888ea9cc.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "code": "50 29 E936B",
+      "optionCode": "29",
+      "baseMaterial": "BRASS",
+      "ral": "9016",
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_29_68489454dc3.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_29_68489454dc3.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "code": "50 P5 E936B",
+      "optionCode": "P5",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P5_6849017f9f8.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P5_6849017f9f8.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "code": "50 P6 E936B",
+      "optionCode": "P6",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P6_684902595f4.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P6_684902595f4.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "code": "50 P9 E936B",
+      "optionCode": "P9",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P9_684903d5470.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P9_684903d5470.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "code": "50 S1 E936B",
+      "optionCode": "S1",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_S1_684934b03c8.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_S1_684934b03c8.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "code": "50 S5 E936B",
+      "optionCode": "S5",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_S5.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_S5.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "pure-brass-pvd",
+      "name": "Pure Brass PVD",
+      "code": "50 Q7 E936B",
+      "optionCode": "Q7",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_Q7_684932d98dd.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_Q7_684932d98dd.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "raw-metal-pvd",
+      "name": "Raw Metal PVD",
+      "code": "50 Q8 E936B",
+      "optionCode": "Q8",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_Q8_684933da1ca.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_Q8_684933da1ca.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "code": "50 93 E936B",
+      "optionCode": "93",
+      "baseMaterial": "STAINLESS STEEL AISI 316/316 L",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_93_684912cc344.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_93_684912cc344.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    }
+  ],
+  "technical": null,
+  "certifications": [
+    {
+      "name": null,
+      "file": "images/certifications/LEAD_FREE_762462c9760.jpg",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/LEAD_FREE_762462c9760.jpg"
+    },
+    {
+      "name": null,
+      "file": "images/certifications/WEB_BELGAQUA_762468c7534.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/WEB_BELGAQUA_762468c7534.gif"
+    }
+  ],
+  "spareParts": [],
+  "drawings": [
+    {
+      "source": "Technical design PDF",
+      "file": "documents/products/5002e936b+19003336a/DIS_CC_E936B3336A_1613490799.pdf",
+      "values": [
+        "190",
+        "40",
+        "1057",
+        "959",
+        "90",
+        "15",
+        "MAX.",
+        "MIN.",
+        "G1/2\"",
+        "G1/2\"",
+        "58"
+      ],
+      "note": "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say"
+    },
+    {
+      "source": "Product details sheet, page 2",
+      "file": "documents/products/5002e936b+19003336a/ENG_NOSTROMO_E936B3336A_1775897748.pdf",
+      "values": [
+        "24",
+        "1057",
+        "959",
+        "90",
+        "15",
+        "58",
+        "G",
+        "1/2\"",
+        "G",
+        "1/2\""
+      ],
+      "note": "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say"
+    }
+  ],
+  "related": [],
+  "images": [
+    {
+      "file": "images/products/5002e936b+19003336a-main.jpg",
+      "url": "https://res.cloudinary.com/thinking/image/upload/q_auto:eco/fantiniProduzione/IMM_50_02_E936B_1662992271.jpg",
+      "role": "product",
+      "caption": null,
+      "alt": null,
+      "width": 3840,
+      "height": 3840,
+      "rights": "review"
+    }
+  ],
+  "downloads": [
+    {
+      "kind": "technical-drawing",
+      "label": "Technical design",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1775063272/fantiniProduzione/DIS_CC_E936B3336A_1613490799.pdf",
+      "file": "documents/products/5002e936b+19003336a/DIS_CC_E936B3336A_1613490799.pdf",
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": 45220,
+      "languages": []
+    },
+    {
+      "kind": "assembly-instructions",
+      "label": "Assembly instructions - External piece",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1783966844/fantiniProduzione/ISTR_E936B_3336A_1474024128.pdf",
+      "file": "documents/products/5002e936b+19003336a/ISTR_E936B_3336A_1474024128.pdf",
+      "textFile": "documents/text/products/5002e936b+19003336a/ISTR_E936B_3336A_1474024128.txt",
+      "pages": 12,
+      "sizeBytes": 477456,
+      "languages": []
+    },
+    {
+      "kind": "assembly-instructions",
+      "label": "Assembly instructions - Built-in piece",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1775061323/fantiniProduzione/ISTR_3336A_1623223483.pdf",
+      "file": "documents/products/5002e936b+19003336a/ISTR_3336A_1623223483.pdf",
+      "textFile": "documents/text/products/5002e936b+19003336a/ISTR_3336A_1623223483.txt",
+      "pages": 12,
+      "sizeBytes": 3559198,
+      "languages": []
+    },
+    {
+      "kind": "product-details",
+      "label": "Product details",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1776122488/fantiniProduzione/ENG_NOSTROMO_E936B3336A_1775897748.pdf",
+      "file": "documents/products/5002e936b+19003336a/ENG_NOSTROMO_E936B3336A_1775897748.pdf",
+      "textFile": "documents/text/products/5002e936b+19003336a/ENG_NOSTROMO_E936B3336A_1775897748.txt",
+      "pages": 2,
+      "sizeBytes": 568719,
+      "languages": []
+    },
+    {
+      "kind": "spare-parts",
+      "label": "Item spare parts sheet",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1775063274/fantiniProduzione/RIC_E936B3336A_1613491737.pdf",
+      "file": "documents/products/5002e936b+19003336a/RIC_E936B3336A_1613491737.pdf",
+      "textFile": "documents/text/products/5002e936b+19003336a/RIC_E936B3336A_1613491737.txt",
+      "pages": 1,
+      "sizeBytes": 700632,
+      "languages": []
+    },
+    {
+      "kind": "cad-2d",
+      "label": "CAD 2d",
+      "type": "ZIP",
+      "url": "https://res.cloudinary.com/thinking/raw/upload/v1775063266/fantiniProduzione/E936B3336A_ZIP2D_1644100049.zip",
+      "file": null,
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": null,
+      "languages": []
+    },
+    {
+      "kind": "cad-3d",
+      "label": "CAD 3d",
+      "type": "ZIP",
+      "url": "https://res.cloudinary.com/thinking/raw/upload/v1775063264/fantiniProduzione/E936B3336A_ZIP_1643800555.zip",
+      "file": null,
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": null,
+      "languages": []
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "url": "https://www.fantini.it/en-ww/product/31-3391-5002e936b",
+      "file": "raw/pages/31-3391-5002e936b.html",
+      "page": "Taps for wahbasin mixer - Floor-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "url": null,
+      "file": "documents/products/5002e936b+19003336a/ENG_NOSTROMO_E936B3336A_1775897748.pdf",
+      "page": null,
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini spare-parts sheet (PDF)",
+      "url": null,
+      "file": "documents/products/5002e936b+19003336a/RIC_E936B3336A_1613491737.pdf",
+      "page": null,
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "url": null,
+      "file": "documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 31",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "flags": [],
+  "retrieved": "2026-10-07",
+  "unknown": [
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The datasheet prints no pressure and flow-rate table",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed",
+    "No spare-parts sheet is listed on the article's page"
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "recordType": "product",
+  "id": "fantini-nostromo-50028430",
+  "slug": "fantini-nostromo-50028430",
+  "status": "review",
+  "category": "taps",
+  "sub": "fantini",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "name": "50028430",
+  "code": "50028430",
+  "designer": "Davide Mercatali",
+  "type": {
+    "en": "Wall-mount washbasin spout",
+    "el": null
+  },
+  "summary": null,
+  "printedDescription": null,
+  "specs": {
+    "mounting": "Wall-mount",
+    "holes": null,
+    "spoutProjection": "20 cm",
+    "spoutHeight": null,
+    "handle": null,
+    "cartridge": null,
+    "flowRestrictor": "5 l/min at 3 bar",
+    "waste": null,
+    "supply": null,
+    "material": null,
+    "hoseLength": null,
+    "connections": "1/2'' inlet"
+  },
+  "features": [
+    "8430 - 20 cm",
+    "Integrated aerator"
+  ],
+  "components": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "code": "50 02 8430",
+      "optionCode": "02",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_02_68489301a57.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_02_68489301a57.jpg",
+      "imageFile": "images/products/50028430-main.jpg",
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "code": "50 13 8430",
+      "optionCode": "13",
+      "baseMaterial": "BRASS",
+      "ral": "9005",
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_13_684888ea9cc.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_13_684888ea9cc.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "code": "50 29 8430",
+      "optionCode": "29",
+      "baseMaterial": "BRASS",
+      "ral": "9016",
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_29_68489454dc3.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_29_68489454dc3.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "code": "50 P5 8430",
+      "optionCode": "P5",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P5_6849017f9f8.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P5_6849017f9f8.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "code": "50 P6 8430",
+      "optionCode": "P6",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P6_684902595f4.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P6_684902595f4.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "code": "50 P9 8430",
+      "optionCode": "P9",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P9_684903d5470.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P9_684903d5470.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "code": "50 S1 8430",
+      "optionCode": "S1",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_S1_684934b03c8.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_S1_684934b03c8.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "code": "50 S5 8430",
+      "optionCode": "S5",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_S5.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_S5.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "pure-brass-pvd",
+      "name": "Pure Brass PVD",
+      "code": "50 Q7 8430",
+      "optionCode": "Q7",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_Q7_684932d98dd.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_Q7_684932d98dd.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "raw-metal-pvd",
+      "name": "Raw Metal PVD",
+      "code": "50 Q8 8430",
+      "optionCode": "Q8",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_Q8_684933da1ca.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_Q8_684933da1ca.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "code": "50 93 8430",
+      "optionCode": "93",
+      "baseMaterial": "STAINLESS STEEL AISI 316/316 L",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_93_684912cc344.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_93_684912cc344.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    }
+  ],
+  "technical": {
+    "columns": [
+      "0.5",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "source": "Fantini product details sheet ENG_NOSTROMO_8430_1775898154.pdf: pressure (bar) in the header, flow rate (l/min) in the row",
+    "rows": [
+      {
+        "label": "Flow rate (l/min) at pressure (bar)",
+        "norm": null,
+        "values": [
+          "2.34",
+          "3.81",
+          "5.09",
+          "5.1",
+          "5.38"
+        ]
+      }
+    ]
+  },
+  "certifications": [
+    {
+      "name": null,
+      "file": "images/certifications/WEB_WM_762464bac51.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/WEB_WM_762464bac51.gif"
+    },
+    {
+      "name": null,
+      "file": "images/certifications/LEAD_FREE_762462c9760.jpg",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/LEAD_FREE_762462c9760.jpg"
+    }
+  ],
+  "spareParts": [],
+  "drawings": [
+    {
+      "source": "Technical design PDF",
+      "file": "documents/products/50028430/DIS_CC_8430_1654006764.pdf",
+      "values": [
+        "6",
+        "6",
+        "5",
+        "5",
+        "65",
+        "G1/2\"",
+        "24",
+        "4",
+        "4",
+        "60",
+        "40",
+        "200",
+        "3",
+        "3",
+        "2",
+        "8430",
+        "1",
+        "0"
+      ],
+      "note": "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say"
+    },
+    {
+      "source": "Product details sheet, page 1",
+      "file": "documents/products/50028430/ENG_NOSTROMO_8430_1775898154.pdf",
+      "values": [
+        "65",
+        "216",
+        "G",
+        "1/2\"",
+        "24",
+        "200"
+      ],
+      "note": "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say"
+    }
+  ],
+  "related": [],
+  "images": [
+    {
+      "file": "images/products/50028430-main.jpg",
+      "url": "https://res.cloudinary.com/thinking/image/upload/q_auto:eco/fantiniProduzione/IMM_50_02_8430_1662997842.jpg",
+      "role": "product",
+      "caption": null,
+      "alt": null,
+      "width": 3840,
+      "height": 3840,
+      "rights": "review"
+    }
+  ],
+  "downloads": [
+    {
+      "kind": "technical-drawing",
+      "label": "Technical design",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1775061040/fantiniProduzione/DIS_CC_8430_1654006764.pdf",
+      "file": "documents/products/50028430/DIS_CC_8430_1654006764.pdf",
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": 147289,
+      "languages": []
+    },
+    {
+      "kind": "product-details",
+      "label": "Product details",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1776121988/fantiniProduzione/ENG_NOSTROMO_8430_1775898154.pdf",
+      "file": "documents/products/50028430/ENG_NOSTROMO_8430_1775898154.pdf",
+      "textFile": "documents/text/products/50028430/ENG_NOSTROMO_8430_1775898154.txt",
+      "pages": 1,
+      "sizeBytes": 748726,
+      "languages": []
+    },
+    {
+      "kind": "cad-2d",
+      "label": "CAD 2d",
+      "type": "ZIP",
+      "url": "https://res.cloudinary.com/thinking/raw/upload/v1775061042/fantiniProduzione/8430_ZIP2D_1644100024.zip",
+      "file": null,
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": null,
+      "languages": []
+    },
+    {
+      "kind": "cad-3d",
+      "label": "CAD 3d",
+      "type": "ZIP",
+      "url": "https://res.cloudinary.com/thinking/raw/upload/v1775061033/fantiniProduzione/8430_ZIP_1643800531.zip",
+      "file": null,
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": null,
+      "languages": []
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "url": "https://www.fantini.it/en-ww/product/31-2907-50028430",
+      "file": "raw/pages/31-2907-50028430.html",
+      "page": "Taps for wahbasin mixer - Wall-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "url": null,
+      "file": "documents/products/50028430/ENG_NOSTROMO_8430_1775898154.pdf",
+      "page": null,
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "url": null,
+      "file": "documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 32",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "flags": [],
+  "retrieved": "2026-10-07",
+  "unknown": [
+    "The article page, datasheet and catalogue print no description of the article",
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed",
+    "No spare-parts sheet is listed on the article's page"
+  ]
+}

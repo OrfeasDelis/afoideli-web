@@ -1,0 +1,152 @@
+{
+  "art": "50029561",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/50029561/ENG_NOSTROMO_9561_1775898245.pdf",
+    "pages": 1,
+    "art": "9561",
+    "title": "Floor-mount washbasin spout",
+    "bullets": [
+      "spout projection 24 cm",
+      "1/2'' inlet"
+    ],
+    "flowNote": "Integrated aerator",
+    "finishes": [
+      {
+        "part": "9561",
+        "articleCode": "50 02 9561",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "9561",
+        "articleCode": "50 13 9561",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "9561",
+        "articleCode": "50 29 9561",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "9561",
+        "articleCode": "50 P5 9561",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "9561",
+        "articleCode": "50 P6 9561",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "9561",
+        "articleCode": "50 P9 9561",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "9561",
+        "articleCode": "50 S1 9561",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "9561",
+        "articleCode": "50 S5 9561",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "9561",
+        "articleCode": "50 Q7 9561",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "9561",
+        "articleCode": "50 Q8 9561",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "9561",
+        "articleCode": "50 93 9561",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      }
+    ],
+    "flow": {
+      "columns": [
+        "Pressure (bar)",
+        "Flow rate (l/min)"
+      ],
+      "rows": [
+        {
+          "pressureBar": "0.5",
+          "flowRate": "2.34"
+        },
+        {
+          "pressureBar": "1",
+          "flowRate": "3.81"
+        },
+        {
+          "pressureBar": "2",
+          "flowRate": "5.09"
+        },
+        {
+          "pressureBar": "3",
+          "flowRate": "5.1"
+        },
+        {
+          "pressureBar": "4",
+          "flowRate": "5.38"
+        }
+      ]
+    },
+    "drawings": [
+      {
+        "page": 1,
+        "values": [
+          "270",
+          "240",
+          "30",
+          "1175",
+          "1000",
+          "90",
+          "18",
+          "70"
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/50029561/ENG_NOSTROMO_9561_1775898245.txt",
+    "partRoles": []
+  },
+  "spareParts": null,
+  "technicalDrawing": {
+    "file": "documents/products/50029561/DIS_CC_9561_1613490716.pdf",
+    "values": [
+      "240",
+      "30",
+      "1000",
+      "1175",
+      "90",
+      "18",
+      "15",
+      "70",
+      "G",
+      "1/2\""
+    ]
+  },
+  "assembly": [
+    {
+      "file": "documents/products/50029561/ISTR_1190000060000000_1571651804.pdf",
+      "pages": 12,
+      "textFile": "documents/text/products/50029561/ISTR_1190000060000000_1571651804.txt"
+    }
+  ]
+}

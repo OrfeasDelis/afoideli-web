@@ -1,0 +1,236 @@
+[
+  {
+    "id": "taps",
+    "label": { "el": "Μπαταρίες", "en": "Taps" },
+    "basis": "uploaded",
+    "evidence": [
+      "Fantini Nostromo, scraped 2026-10-07 (scraping/FANTINI/NOSTROMO): spout projection, handle, flow restrictor, cartridge, waste, supply lines, mounting",
+      "Zucchetti Octo X records in content/products: material, flexible hose length, PVD finishes with codes, 2D and 3D drawings",
+      "Fantini Nostromo datasheets: a pressure and flow-rate table per article, which the technical block holds"
+    ],
+    "formats": false,
+    "technical": true,
+    "scope": false,
+    "specs": [
+      { "key": "mounting", "en": "Mounting", "el": "Τοποθέτηση", "hint": "As printed: Deck-mount, Wall-mount, Floor-mount, built-in" },
+      { "key": "holes", "en": "Holes", "el": "Οπές", "hint": "As printed, e.g. Single-hole" },
+      { "key": "spoutProjection", "en": "Spout projection", "el": "Προβολή στομίου", "hint": "As printed with its unit, e.g. 14,5 cm" },
+      { "key": "spoutHeight", "en": "Spout height", "el": "Ύψος στομίου", "hint": "As printed with its unit" },
+      { "key": "handle", "en": "Handle", "el": "Χειρολαβή", "hint": "As printed, e.g. CYLINDRICAL handle with LEVER" },
+      { "key": "cartridge", "en": "Cartridge", "el": "Φυσίγγιο", "hint": "As printed, e.g. Traditional cartridge" },
+      { "key": "flowRestrictor", "en": "Flow restrictor", "el": "Περιοριστής παροχής", "hint": "As printed with its pressure, e.g. 5 l/min at 3 bar" },
+      { "key": "waste", "en": "Waste", "el": "Βαλβίδα εκκένωσης", "hint": "As printed: WITH pop-up WASTE, WITHOUT WASTE" },
+      { "key": "supply", "en": "Supply lines", "el": "Σωληνώσεις παροχής", "hint": "As printed, e.g. flexible supply lines" },
+      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed, e.g. AISI 316L stainless steel" },
+      { "key": "hoseLength", "en": "Flexible hose length", "el": "Μήκος εύκαμπτου σωλήνα", "hint": "As printed with its unit, e.g. 1200 mm" },
+      { "key": "connections", "en": "Connections", "el": "Συνδέσεις", "hint": "As printed, e.g. thread sizes" }
+    ]
+  },
+  {
+    "id": "sanitary",
+    "label": { "el": "Είδη υγιεινής", "en": "Sanitary ware" },
+    "basis": "uploaded",
+    "evidence": [
+      "Ceramica Cielo Itaca records in content/products: dimensions as printed (cm 53 x 37 x 26 h), article codes, colour finishes with swatches, set scope, 2D/3D drawing ZIP"
+    ],
+    "formats": false,
+    "technical": false,
+    "scope": true,
+    "specs": [
+      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed with its unit and order, e.g. cm 53 x 37 x 26 h" },
+      { "key": "articleCodes", "en": "Article codes", "el": "Κωδικοί άρθρων", "hint": "As printed; several codes joined as the supplier joins them" },
+      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed, e.g. ceramic" },
+      { "key": "mounting", "en": "Mounting", "el": "Τοποθέτηση", "hint": "As printed: wall-hung, floor-standing, back-to-wall, countertop, semi-recessed" },
+      { "key": "drainage", "en": "Drainage", "el": "Αποχέτευση", "hint": "As printed: horizontal, vertical, adjustable outlet" },
+      { "key": "tapHoles", "en": "Tap holes", "el": "Οπές μπαταρίας", "hint": "As printed, e.g. 1 hole, no hole" },
+      { "key": "overflow", "en": "Overflow", "el": "Υπερχείλιση", "hint": "As printed" },
+      { "key": "capacity", "en": "Capacity", "el": "Χωρητικότητα", "hint": "As printed with its unit (baths)" },
+      { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" }
+    ]
+  },
+  {
+    "id": "tiles",
+    "label": { "el": "Πλακάκια", "en": "Tiles" },
+    "basis": "uploaded",
+    "evidence": [
+      "The site's Collection and Product shapes in lib/content/schemas/records.ts: colours, surfaces with thickness, formats with a code per colour, applications, format groups, technical table. The seeded records are placeholders; no supplier tile data has been uploaded yet"
+    ],
+    "formats": true,
+    "technical": true,
+    "scope": false,
+    "specs": [
+      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed, e.g. porcelain stoneware" },
+      { "key": "look", "en": "Look", "el": "Όψη", "hint": "As printed, e.g. concrete, wood, marble" },
+      { "key": "surface", "en": "Surface", "el": "Επιφάνεια", "hint": "As printed, e.g. matt, polished, structured" },
+      { "key": "edge", "en": "Edge", "el": "Ακμή", "hint": "As printed, e.g. rectified" },
+      { "key": "shadeVariation", "en": "Shade variation", "el": "Διαφοροποίηση απόχρωσης", "hint": "As printed, e.g. V2" },
+      { "key": "slipResistance", "en": "Slip resistance", "el": "Αντιολισθητικότητα", "hint": "As printed with its norm, e.g. R10" },
+      { "key": "waterAbsorption", "en": "Water absorption", "el": "Απορρόφηση νερού", "hint": "As printed with its norm" },
+      { "key": "applications", "en": "Applications", "el": "Χρήσεις", "hint": "One entry per use as printed: floor, wall, outdoor, pool, worktop", "list": true }
+    ]
+  },
+  {
+    "id": "furniture",
+    "label": { "el": "Έπιπλα μπάνιου", "en": "Bathroom furniture" },
+    "basis": "proposed",
+    "evidence": ["No supplier furniture has been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "formats": true,
+    "technical": false,
+    "scope": true,
+    "specs": [
+      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed with unit and order (width, depth, height)" },
+      { "key": "mounting", "en": "Mounting", "el": "Τοποθέτηση", "hint": "As printed: suspended, floor-standing" },
+      { "key": "carcass", "en": "Carcass", "el": "Σκελετός", "hint": "As printed" },
+      { "key": "front", "en": "Front", "el": "Μέτωπο", "hint": "As printed" },
+      { "key": "top", "en": "Top", "el": "Επιφάνεια", "hint": "As printed" },
+      { "key": "doorsDrawers", "en": "Doors and drawers", "el": "Πόρτες και συρτάρια", "hint": "As printed" },
+      { "key": "handle", "en": "Handle", "el": "Χειρολαβή", "hint": "As printed" },
+      { "key": "washbasin", "en": "Washbasin", "el": "Νιπτήρας", "hint": "As printed; whether it is included goes in scope" },
+      { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" }
+    ]
+  },
+  {
+    "id": "mirrors",
+    "label": { "el": "Καθρέφτες", "en": "Mirrors" },
+    "basis": "proposed",
+    "evidence": ["No supplier mirrors have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "formats": true,
+    "technical": false,
+    "scope": false,
+    "specs": [
+      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed with unit and order" },
+      { "key": "shape", "en": "Shape", "el": "Σχήμα", "hint": "As printed: round, rectangular, oval" },
+      { "key": "frame", "en": "Frame", "el": "Πλαίσιο", "hint": "As printed" },
+      { "key": "lighting", "en": "Lighting", "el": "Φωτισμός", "hint": "As printed, with colour temperature if printed" },
+      { "key": "power", "en": "Power", "el": "Ισχύς και τάση", "hint": "As printed with units" },
+      { "key": "protection", "en": "Protection rating", "el": "Βαθμός προστασίας", "hint": "As printed, e.g. IP44" },
+      { "key": "antiFog", "en": "Anti-fog", "el": "Αντιθαμβωτικό", "hint": "As printed" },
+      { "key": "glass", "en": "Glass", "el": "Κρύσταλλο", "hint": "As printed, with thickness if printed" },
+      { "key": "mounting", "en": "Mounting", "el": "Τοποθέτηση", "hint": "As printed" }
+    ]
+  },
+  {
+    "id": "enclosures",
+    "label": { "el": "Καμπίνες ντους", "en": "Shower enclosures" },
+    "basis": "proposed",
+    "evidence": ["No supplier enclosures have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "formats": true,
+    "technical": false,
+    "scope": true,
+    "specs": [
+      { "key": "type", "en": "Type", "el": "Τύπος", "hint": "As printed: walk-in, sliding, hinged, pivot, fixed panel" },
+      { "key": "opening", "en": "Opening", "el": "Άνοιγμα", "hint": "As printed" },
+      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed with unit; ranges as printed" },
+      { "key": "height", "en": "Height", "el": "Ύψος", "hint": "As printed with its unit" },
+      { "key": "glass", "en": "Glass", "el": "Κρύσταλλο", "hint": "As printed, e.g. tempered" },
+      { "key": "glassThickness", "en": "Glass thickness", "el": "Πάχος κρυστάλλου", "hint": "As printed with its unit" },
+      { "key": "treatment", "en": "Glass treatment", "el": "Επεξεργασία κρυστάλλου", "hint": "As printed, e.g. anti-limescale" },
+      { "key": "profile", "en": "Profile", "el": "Προφίλ", "hint": "As printed" },
+      { "key": "installation", "en": "Installation", "el": "Εγκατάσταση", "hint": "As printed: corner, alcove, niche" },
+      { "key": "reversible", "en": "Reversible", "el": "Αμφίπλευρη τοποθέτηση", "hint": "As printed" }
+    ]
+  },
+  {
+    "id": "wellness",
+    "label": { "el": "Wellness", "en": "Wellness" },
+    "basis": "proposed",
+    "evidence": ["No supplier wellness products have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "formats": false,
+    "technical": false,
+    "scope": true,
+    "specs": [
+      { "key": "kind", "en": "Kind", "el": "Είδος", "hint": "As printed: sauna, steam room, whirlpool, shower panel" },
+      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed with unit and order" },
+      { "key": "capacity", "en": "Capacity", "el": "Χωρητικότητα", "hint": "As printed: persons or litres" },
+      { "key": "power", "en": "Power", "el": "Ισχύς", "hint": "As printed with its unit" },
+      { "key": "voltage", "en": "Voltage", "el": "Τάση", "hint": "As printed" },
+      { "key": "heating", "en": "Heating", "el": "Θέρμανση", "hint": "As printed" },
+      { "key": "controls", "en": "Controls", "el": "Χειρισμός", "hint": "As printed" },
+      { "key": "jets", "en": "Jets", "el": "Ακροφύσια", "hint": "As printed" },
+      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed" },
+      { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" },
+      { "key": "installation", "en": "Installation", "el": "Εγκατάσταση", "hint": "As printed" }
+    ]
+  },
+  {
+    "id": "radiators",
+    "label": { "el": "Θερμαντικά σώματα", "en": "Radiators" },
+    "basis": "proposed",
+    "evidence": ["No supplier radiators have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "formats": true,
+    "technical": false,
+    "scope": false,
+    "specs": [
+      { "key": "kind", "en": "Kind", "el": "Είδος", "hint": "As printed: towel warmer, panel, column" },
+      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed with unit and order" },
+      { "key": "heatOutput", "en": "Heat output", "el": "Θερμική απόδοση", "hint": "As printed with its unit and the temperature difference it is stated for" },
+      { "key": "centreDistance", "en": "Connection centre distance", "el": "Απόσταση συνδέσεων", "hint": "As printed with its unit" },
+      { "key": "energy", "en": "Energy supply", "el": "Τροφοδοσία", "hint": "As printed: hydronic, electric, dual" },
+      { "key": "connection", "en": "Connection", "el": "Σύνδεση", "hint": "As printed" },
+      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed" },
+      { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" },
+      { "key": "waterContent", "en": "Water content", "el": "Περιεχόμενο νερού", "hint": "As printed with its unit" },
+      { "key": "maxPressure", "en": "Maximum pressure", "el": "Μέγιστη πίεση", "hint": "As printed with its unit" },
+      { "key": "maxTemperature", "en": "Maximum temperature", "el": "Μέγιστη θερμοκρασία", "hint": "As printed with its unit" }
+    ]
+  },
+  {
+    "id": "shading",
+    "label": { "el": "Σκίαση (celosias)", "en": "Shading (celosias)" },
+    "basis": "proposed",
+    "evidence": ["No supplier shading products have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "formats": true,
+    "technical": false,
+    "scope": false,
+    "specs": [
+      { "key": "system", "en": "System", "el": "Σύστημα", "hint": "As printed: fixed, sliding, folding, pivoting" },
+      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed" },
+      { "key": "slat", "en": "Slat", "el": "Πτερύγιο", "hint": "As printed: profile and size" },
+      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed; ranges as printed" },
+      { "key": "operation", "en": "Operation", "el": "Χειρισμός", "hint": "As printed: manual, motorised" },
+      { "key": "mounting", "en": "Mounting", "el": "Τοποθέτηση", "hint": "As printed" }
+    ]
+  },
+  {
+    "id": "kitchens",
+    "label": { "el": "Κουζίνες", "en": "Kitchens" },
+    "basis": "proposed",
+    "evidence": [
+      "No supplier kitchen has been uploaded or scraped yet: SCAVOLINI/POETICA/POETICA.txt holds no address. Kitchen composition pages and the Programme type are deferred in SITE_PLAN.md section 6, so a kitchen is collected today as a product record whose composition goes in scope and components"
+    ],
+    "formats": false,
+    "technical": false,
+    "scope": true,
+    "specs": [
+      { "key": "doorStyle", "en": "Door style", "el": "Τύπος πορτών", "hint": "As printed: flat, framed, handleless" },
+      { "key": "doorMaterial", "en": "Door material", "el": "Υλικό πορτών", "hint": "As printed" },
+      { "key": "carcass", "en": "Carcass", "el": "Σκελετός", "hint": "As printed" },
+      { "key": "worktop", "en": "Worktop", "el": "Πάγκος εργασίας", "hint": "As printed, with thickness if printed" },
+      { "key": "handleSystem", "en": "Handle system", "el": "Σύστημα χειρολαβών", "hint": "As printed" },
+      { "key": "island", "en": "Island", "el": "Νησίδα", "hint": "As printed" },
+      { "key": "columns", "en": "Tall units", "el": "Στήλες", "hint": "As printed" },
+      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed for the composition shown, with unit and order" },
+      { "key": "appliances", "en": "Appliances", "el": "Συσκευές", "hint": "As printed; whether they are included goes in scope" },
+      { "key": "lighting", "en": "Lighting", "el": "Φωτισμός", "hint": "As printed" }
+    ]
+  },
+  {
+    "id": "parquet",
+    "label": { "el": "Παρκέ", "en": "Parquet" },
+    "basis": "proposed",
+    "evidence": ["No supplier parquet has been uploaded or scraped. Fields are proposed from the category and the site's format shape (length, width, thickness with a code per finish) and need a first real record to confirm them"],
+    "formats": true,
+    "technical": true,
+    "scope": false,
+    "specs": [
+      { "key": "species", "en": "Wood species", "el": "Είδος ξύλου", "hint": "As printed" },
+      { "key": "grade", "en": "Grade", "el": "Ποιότητα", "hint": "As printed" },
+      { "key": "construction", "en": "Construction", "el": "Κατασκευή", "hint": "As printed: solid, engineered" },
+      { "key": "wearLayer", "en": "Wear layer", "el": "Στρώση φθοράς", "hint": "As printed with its unit" },
+      { "key": "surface", "en": "Surface", "el": "Επιφάνεια", "hint": "As printed: oiled, varnished, brushed" },
+      { "key": "edge", "en": "Edge", "el": "Ακμή", "hint": "As printed: bevelled, square" },
+      { "key": "installation", "en": "Installation", "el": "Τοποθέτηση", "hint": "As printed: glued, floating, nailed" },
+      { "key": "underfloorHeating", "en": "Underfloor heating", "el": "Ενδοδαπέδια θέρμανση", "hint": "As printed" }
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "art": "8702z692b+4400z692a",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/8702z692b+4400z692a/ENG_NOSTROMO_Z692BZ692A_1775898681.pdf",
+    "pages": 2,
+    "art": "Z692B+Z692A",
+    "title": "Electronic wall-mounted washbasin spout",
+    "bullets": [
+      "spout projection 20 cm",
+      "Integrated sensor",
+      "flow restrictor 5 l/min at 3 bar",
+      "WITHOUT WASTE",
+      "water temperature and flow rate controlled by a thermostat"
+    ],
+    "flowNote": null,
+    "finishes": [
+      {
+        "part": "Z692B",
+        "articleCode": "87 02 Z692B",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "Z692B",
+        "articleCode": "87 13 Z692B",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "Z692B",
+        "articleCode": "87 29 Z692B",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "Z692B",
+        "articleCode": "87 P5 Z692B",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "Z692B",
+        "articleCode": "87 P6 Z692B",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "Z692B",
+        "articleCode": "87 P9 Z692B",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "Z692B",
+        "articleCode": "87 S1 Z692B",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "Z692B",
+        "articleCode": "87 S5 Z692B",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "Z692B",
+        "articleCode": "87 Q7 Z692B",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "Z692B",
+        "articleCode": "87 Q8 Z692B",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "Z692B",
+        "articleCode": "87 93 Z692B",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      },
+      {
+        "part": "Z692A",
+        "articleCode": "44 00 Z692A",
+        "finishCode": "00",
+        "finishName": null
+      }
+    ],
+    "flow": null,
+    "drawings": [
+      {
+        "page": 2,
+        "values": [
+          "10",
+          "G1/2\"",
+          "30°",
+          "200",
+          "97,5",
+          "139",
+          "104",
+          "133",
+          "58"
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/8702z692b+4400z692a/ENG_NOSTROMO_Z692BZ692A_1775898681.txt",
+    "partRoles": [
+      {
+        "part": "Z692B",
+        "role": "External piece"
+      },
+      {
+        "part": "Z692A",
+        "role": "Built-in piece"
+      }
+    ]
+  },
+  "spareParts": null,
+  "technicalDrawing": null,
+  "assembly": [
+    {
+      "file": "documents/products/8702z692b+4400z692a/ISTR_Z692A_1790071433.pdf",
+      "pages": 44,
+      "textFile": "documents/text/products/8702z692b+4400z692a/ISTR_Z692A_1790071433.txt"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "art": "5002z346",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/5002z346/ENG_NOSTROMO_Z346_1775898014.pdf",
+    "pages": 1,
+    "art": "Z346",
+    "title": "Washbasin spout",
+    "bullets": [
+      "h. 50 cm",
+      "spout projection 18,5 cm",
+      "flow restrictor 5 l/min at 3 bar",
+      "1/2'' inlet"
+    ],
+    "flowNote": "Integrated aerator",
+    "finishes": [
+      {
+        "part": "Z346",
+        "articleCode": "50 02 Z346",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "Z346",
+        "articleCode": "50 13 Z346",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "Z346",
+        "articleCode": "50 29 Z346",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "Z346",
+        "articleCode": "50 P5 Z346",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "Z346",
+        "articleCode": "50 P6 Z346",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "Z346",
+        "articleCode": "50 P9 Z346",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "Z346",
+        "articleCode": "50 S1 Z346",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "Z346",
+        "articleCode": "50 S5 Z346",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "Z346",
+        "articleCode": "50 Q7 Z346",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "Z346",
+        "articleCode": "50 Q8 Z346",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "Z346",
+        "articleCode": "50 93 Z346",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      }
+    ],
+    "flow": {
+      "columns": [
+        "Pressure (bar)",
+        "Flow rate (l/min)"
+      ],
+      "rows": [
+        {
+          "pressureBar": "0.5",
+          "flowRate": "2.34"
+        },
+        {
+          "pressureBar": "1",
+          "flowRate": "3.81"
+        },
+        {
+          "pressureBar": "2",
+          "flowRate": "5.09"
+        },
+        {
+          "pressureBar": "3",
+          "flowRate": "5.1"
+        },
+        {
+          "pressureBar": "4",
+          "flowRate": "5.38"
+        }
+      ]
+    },
+    "drawings": [
+      {
+        "page": 1,
+        "values": [
+          "223",
+          "185",
+          "22",
+          "14",
+          "500",
+          "418",
+          "35",
+          "MAX",
+          "58",
+          "6",
+          "G1/2\"",
+          "400",
+          "G1/2\""
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/5002z346/ENG_NOSTROMO_Z346_1775898014.txt",
+    "partRoles": []
+  },
+  "spareParts": null,
+  "technicalDrawing": {
+    "file": "documents/products/5002z346/DIS_CC_Z346_1688463982.pdf",
+    "values": [
+      "223",
+      "6",
+      "6",
+      "14",
+      "5",
+      "5",
+      "183",
+      "22",
+      "519",
+      "418",
+      "4",
+      "4",
+      "35",
+      "58",
+      "MAX",
+      "3",
+      "3",
+      "6",
+      "G1/2\"",
+      "400",
+      "2",
+      "G1/2\"",
+      "1",
+      "0"
+    ]
+  },
+  "assembly": []
+}

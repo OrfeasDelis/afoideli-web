@@ -28,6 +28,12 @@ product configurators/data/.*.log
 # Firecrawl CLI output: scraped pages are review material, publication rights unknown (CLAUDE.md, section 3)
 .firecrawl/
 
+# Supplier scrapes (scraping/): cached pages, photographs and PDFs are review material, publication rights unknown
+# (CLAUDE.md, section 3). The collected data (data/, records/) and the schemas stay trackable.
+scraping/**/raw/
+scraping/**/images/
+scraping/**/documents/
+
 # Installed agent skills: skills-lock.json pins them; .claude/skills holds links into .agents
 .agents/
 .claude/skills/
@@ -36,3 +42,6 @@ product configurators/data/.*.log
 # Supplier data collected for the Zucchetti and Cielo configurators: raw files, scrapes, draft records and images.
 # Publication rights are unconfirmed (CLAUDE.md, section 3); scripts/import-configurators.ts reads it and writes prototype-data/.
 product configurators/
+
+# Python bytecode
+__pycache__/

@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "recordType": "product",
+  "id": "fantini-nostromo-5002e013b-4400m111a",
+  "slug": "fantini-nostromo-5002e013b-4400m111a",
+  "status": "review",
+  "category": "taps",
+  "sub": "fantini",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "name": "5002E013B+4400M111A",
+  "code": "5002E013B+4400M111A",
+  "designer": "Davide Mercatali",
+  "type": {
+    "en": "Wall-mount washbasin mixer",
+    "el": null
+  },
+  "summary": null,
+  "printedDescription": null,
+  "specs": {
+    "mounting": "Wall-mount",
+    "holes": null,
+    "spoutProjection": "20 cm",
+    "spoutHeight": null,
+    "handle": "CYLINDRICAL handle with LEVER",
+    "cartridge": "Traditional cartridge",
+    "flowRestrictor": "5 l/min at 3 bar",
+    "waste": "WITHOUT WASTE",
+    "supply": null,
+    "material": null,
+    "hoseLength": null,
+    "connections": "1/2'' inlets"
+  },
+  "features": [
+    "with plate",
+    "E013B+M111A - 20 cm",
+    "Integrated aerator"
+  ],
+  "components": [
+    {
+      "code": "5002E013B",
+      "role": "External piece",
+      "note": null
+    },
+    {
+      "code": "4400M111A",
+      "role": "Built-in piece",
+      "note": "The datasheet prints this code as \"44 00 M111A\""
+    }
+  ],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "code": "50 02 E013B",
+      "optionCode": "02",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_02_68489301a57.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_02_68489301a57.jpg",
+      "imageFile": "images/products/5002e013b+4400m111a-main.jpg",
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "code": "50 13 E013B",
+      "optionCode": "13",
+      "baseMaterial": "BRASS",
+      "ral": "9005",
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_13_684888ea9cc.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_13_684888ea9cc.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "code": "50 29 E013B",
+      "optionCode": "29",
+      "baseMaterial": "BRASS",
+      "ral": "9016",
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_29_68489454dc3.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_29_68489454dc3.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "code": "50 P5 E013B",
+      "optionCode": "P5",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P5_6849017f9f8.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P5_6849017f9f8.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "code": "50 P6 E013B",
+      "optionCode": "P6",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P6_684902595f4.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P6_684902595f4.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "code": "50 P9 E013B",
+      "optionCode": "P9",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P9_684903d5470.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P9_684903d5470.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "code": "50 S1 E013B",
+      "optionCode": "S1",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_S1_684934b03c8.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_S1_684934b03c8.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "code": "50 S5 E013B",
+      "optionCode": "S5",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_S5.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_S5.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "pure-brass-pvd",
+      "name": "Pure Brass PVD",
+      "code": "50 Q7 E013B",
+      "optionCode": "Q7",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_Q7_684932d98dd.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_Q7_684932d98dd.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "raw-metal-pvd",
+      "name": "Raw Metal PVD",
+      "code": "50 Q8 E013B",
+      "optionCode": "Q8",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_Q8_684933da1ca.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_Q8_684933da1ca.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "code": "50 93 E013B",
+      "optionCode": "93",
+      "baseMaterial": "STAINLESS STEEL AISI 316/316 L",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_93_684912cc344.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_93_684912cc344.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    }
+  ],
+  "technical": {
+    "columns": [
+      "0.5",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "source": "Fantini product details sheet ENG_NOSTROMO_E013BM111A_1779356941.pdf: pressure (bar) in the header, flow rate (l/min) in the row",
+    "rows": [
+      {
+        "label": "Flow rate (l/min) at pressure (bar)",
+        "norm": null,
+        "values": [
+          "2.32",
+          "3.1",
+          "4.1",
+          "5.1",
+          "5.54"
+        ]
+      }
+    ]
+  },
+  "certifications": [
+    {
+      "name": null,
+      "file": "images/certifications/LEAD_FREE_762462c9760.jpg",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/LEAD_FREE_762462c9760.jpg"
+    }
+  ],
+  "spareParts": [
+    {
+      "position": "1",
+      "code": "50__G949",
+      "description": {
+        "it": "Maniglia completa",
+        "en": "Complete handle",
+        "fr": "Manette complète"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Maniglia completa",
+        "Complete handle",
+        "Manette complète"
+      ]
+    },
+    {
+      "position": "2",
+      "code": "90__Q976",
+      "description": {
+        "it": "Leva per maniglia",
+        "en": "Lever for handle",
+        "fr": "Levier pour manette"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Leva per maniglia",
+        "Lever for handle",
+        "Levier pour manette"
+      ]
+    },
+    {
+      "position": "3",
+      "code": "90008659",
+      "description": {
+        "it": "Grano M4x4",
+        "en": "Locking screw M4x4",
+        "fr": "Vis de blocage M4x4"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Grano M4x4",
+        "Locking screw M4x4",
+        "Vis de blocage M4x4"
+      ]
+    },
+    {
+      "position": "4",
+      "code": "90__Q435",
+      "description": {
+        "it": "Cappuccio coprighiera",
+        "en": "Nut-ring cap",
+        "fr": "Capouchon sous manette"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Cappuccio coprighiera",
+        "Nut-ring cap",
+        "Capouchon sous manette"
+      ]
+    },
+    {
+      "position": "5",
+      "code": "9000Q108",
+      "description": {
+        "it": "Ghiera bloccaggio per cartuccia",
+        "en": "Locking ring for cartridge",
+        "fr": "Écrou de serrage pour cartouche"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Ghiera bloccaggio per cartuccia",
+        "Locking ring for cartridge",
+        "Écrou de serrage pour cartouche"
+      ]
+    },
+    {
+      "position": "6",
+      "code": "9000Q977",
+      "description": {
+        "it": "Adattatore per maniglia",
+        "en": "Handle adaptor",
+        "fr": "Adaptateur pour manette"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Adattatore per maniglia",
+        "Handle adaptor",
+        "Adaptateur pour manette"
+      ]
+    },
+    {
+      "position": "7",
+      "code": "9000M170",
+      "description": {
+        "it": "Cartuccia Ø 35 mm",
+        "en": "Ø 35 mm cartridge",
+        "fr": "Cartouche Ø 35 mm"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Cartuccia Ø 35 mm",
+        "Ø 35 mm cartridge",
+        "Cartouche Ø 35 mm"
+      ]
+    },
+    {
+      "position": "8",
+      "code": "90__Q978",
+      "description": {
+        "it": "Cannotto porta cartuccia",
+        "en": "Cartridge sleeve",
+        "fr": "Manchon pour cartouche"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Cannotto porta cartuccia",
+        "Cartridge sleeve",
+        "Manchon pour cartouche"
+      ]
+    },
+    {
+      "position": "9",
+      "code": "9000Q352",
+      "description": {
+        "it": "Chiave bloccaggio cannotti",
+        "en": "Sleeve-locking key",
+        "fr": "Clé d'arret manchons"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Chiave bloccaggio cannotti",
+        "Sleeve-locking key",
+        "Clé d'arret manchons"
+      ]
+    },
+    {
+      "position": "10",
+      "code": "90__Z790",
+      "description": {
+        "it": "Piastra completa",
+        "en": "Complete cover plate",
+        "fr": "Plaque complète"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Piastra completa",
+        "Complete cover plate",
+        "Plaque complète"
+      ]
+    },
+    {
+      "position": "11",
+      "code": "9000Q844",
+      "description": {
+        "it": "Kit con O-ring e spugna",
+        "en": "Kit with O-ring and sponge",
+        "fr": "Kit avec O-ring et éponge"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Kit con O-ring e spugna",
+        "Kit with O-ring and sponge",
+        "Kit avec O-ring et éponge"
+      ]
+    },
+    {
+      "position": "12",
+      "code": "90__9829",
+      "description": {
+        "it": "Bocca lavabo da parete - 20 cm",
+        "en": "Wall-mount washbasin spout - 20 cm",
+        "fr": "Bec lavabo mural - 20 cm"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Bocca lavabo da parete - 20 cm",
+        "Wall-mount washbasin spout - 20 cm",
+        "Bec lavabo mural - 20 cm"
+      ]
+    },
+    {
+      "position": "13",
+      "code": "90009793",
+      "description": {
+        "it": "Aeratore M18,5x1 con chiave di smontaggio",
+        "en": "M18,5x1 aerator with disassembling key",
+        "fr": "Aérateur M18,5x1 avec clé pour demontage"
+      },
+      "validity": null,
+      "irregular": false,
+      "rawLines": [
+        "Aeratore M18,5x1 con chiave di smontaggio",
+        "M18,5x1 aerator with disassembling key",
+        "Aérateur M18,5x1 avec clé pour demontage"
+      ]
+    },
+    {
+      "position": "14",
+      "code": "9100W109",
+      "description": {
+        "it": "Prolunga 2 cm",
+        "en": "2 cm extension",
+        "fr": "Rallonge 2 cm Prolunga 4 cm 15  9100W109/4     4 cm extension Rallonge 4 cm"
+      },
+      "validity": null,
+      "irregular": true,
+      "rawLines": [
+        "Prolunga 2 cm",
+        "2 cm extension",
+        "Rallonge 2 cm",
+        "Prolunga 4 cm",
+        "15  9100W109/4     4 cm extension",
+        "Rallonge 4 cm"
+      ]
+    }
+  ],
+  "drawings": [
+    {
+      "source": "Technical design PDF",
+      "file": "documents/products/5002e013b+4400m111a/DIS_CC_E013BM111A_1782312368.pdf",
+      "values": [
+        "6",
+        "185",
+        "6",
+        "53-83",
+        "65",
+        "39",
+        "71",
+        "24",
+        "30°",
+        "110",
+        "200",
+        "5",
+        "5",
+        "210",
+        "166",
+        "4",
+        "4",
+        "110",
+        "G",
+        "1/2\"",
+        "61",
+        "G",
+        "1/2\"",
+        "3",
+        "3",
+        "15,5",
+        "34",
+        "101",
+        "64",
+        "2",
+        "49",
+        "49",
+        "1",
+        "2"
+      ],
+      "note": "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say"
+    },
+    {
+      "source": "Product details sheet, page 2",
+      "file": "documents/products/5002e013b+4400m111a/ENG_NOSTROMO_E013BM111A_1779356941.pdf",
+      "values": [
+        "205",
+        "53-83",
+        "24",
+        "39",
+        "65",
+        "71",
+        "30°",
+        "110",
+        "200",
+        "210",
+        "162",
+        "110",
+        "1/2\"",
+        "61",
+        "G",
+        "1/2\"",
+        "14,5",
+        "34",
+        "64",
+        "115",
+        "MIN.",
+        "MAX.",
+        "35",
+        "49"
+      ],
+      "note": "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say"
+    }
+  ],
+  "related": [],
+  "images": [
+    {
+      "file": "images/products/5002e013b+4400m111a-main.jpg",
+      "url": "https://res.cloudinary.com/thinking/image/upload/q_auto:eco/fantiniProduzione/IMM_50_02_E013B_1662997913.jpg",
+      "role": "product",
+      "caption": null,
+      "alt": null,
+      "width": 3840,
+      "height": 3840,
+      "rights": "review"
+    }
+  ],
+  "downloads": [
+    {
+      "kind": "technical-drawing",
+      "label": "Technical design",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1782757112/fantiniProduzione/DIS_CC_E013BM111A_1782312368.pdf",
+      "file": "documents/products/5002e013b+4400m111a/DIS_CC_E013BM111A_1782312368.pdf",
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": 214635,
+      "languages": []
+    },
+    {
+      "kind": "assembly-instructions",
+      "label": "Assembly instructions - External piece",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1778785216/fantiniProduzione/ISTR_E013B_M111A_1778056406.pdf",
+      "file": "documents/products/5002e013b+4400m111a/ISTR_E013B_M111A_1778056406.pdf",
+      "textFile": "documents/text/products/5002e013b+4400m111a/ISTR_E013B_M111A_1778056406.txt",
+      "pages": 24,
+      "sizeBytes": 3785315,
+      "languages": []
+    },
+    {
+      "kind": "assembly-instructions",
+      "label": "Assembly instructions - Built-in piece",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1790014528/fantiniProduzione/ISTR_M111A_1789976370.pdf",
+      "file": "documents/products/5002e812b+4400m111a/ISTR_M111A_1789976370.pdf",
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": 9816123,
+      "languages": []
+    },
+    {
+      "kind": "product-details",
+      "label": "Product details",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1779368916/fantiniProduzione/ENG_NOSTROMO_E013BM111A_1779356941.pdf",
+      "file": "documents/products/5002e013b+4400m111a/ENG_NOSTROMO_E013BM111A_1779356941.pdf",
+      "textFile": "documents/text/products/5002e013b+4400m111a/ENG_NOSTROMO_E013BM111A_1779356941.txt",
+      "pages": 2,
+      "sizeBytes": 965486,
+      "languages": []
+    },
+    {
+      "kind": "spare-parts",
+      "label": "Item spare parts sheet",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1782757108/fantiniProduzione/RIC_E013BM111A_1782745073.pdf",
+      "file": "documents/products/5002e013b+4400m111a/RIC_E013BM111A_1782745073.pdf",
+      "textFile": "documents/text/products/5002e013b+4400m111a/RIC_E013BM111A_1782745073.txt",
+      "pages": 2,
+      "sizeBytes": 1187514,
+      "languages": []
+    },
+    {
+      "kind": "cad-2d",
+      "label": "CAD 2d",
+      "type": "ZIP",
+      "url": "https://res.cloudinary.com/thinking/raw/upload/v1783362776/fantiniProduzione/E013BM111A_ZIP2D_1783352380.zip",
+      "file": null,
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": null,
+      "languages": []
+    },
+    {
+      "kind": "cad-3d",
+      "label": "CAD 3d",
+      "type": "ZIP",
+      "url": "https://res.cloudinary.com/thinking/raw/upload/v1778785209/fantiniProduzione/E013BM111A_ZIP_1778749485.zip",
+      "file": null,
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": null,
+      "languages": []
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "url": "https://www.fantini.it/en-ww/product/31-6141-5002e013b",
+      "file": "raw/pages/31-6141-5002e013b.html",
+      "page": "Taps for wahbasin mixer - Wall-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "url": null,
+      "file": "documents/products/5002e013b+4400m111a/ENG_NOSTROMO_E013BM111A_1779356941.pdf",
+      "page": null,
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini spare-parts sheet (PDF)",
+      "url": null,
+      "file": "documents/products/5002e013b+4400m111a/RIC_E013BM111A_1782745073.pdf",
+      "page": null,
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "url": null,
+      "file": "documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 31",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "flags": [],
+  "retrieved": "2026-10-07",
+  "unknown": [
+    "The article page, datasheet and catalogue print no description of the article",
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed",
+    "Spare-part rows 14 are printed in an irregular layout; their text is kept in rawLines"
+  ]
+}

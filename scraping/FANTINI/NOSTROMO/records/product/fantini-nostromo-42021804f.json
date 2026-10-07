@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "recordType": "product",
+  "id": "fantini-nostromo-42021804f",
+  "slug": "fantini-nostromo-42021804f",
+  "status": "review",
+  "category": "taps",
+  "sub": "fantini",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "name": "42021804F",
+  "code": "42021804F",
+  "designer": "Davide Mercatali",
+  "type": {
+    "en": "Single-hole washbasin mixer",
+    "el": null
+  },
+  "summary": null,
+  "printedDescription": "Single-hole washbasin mixer, spout projection 13 cm.",
+  "specs": {
+    "mounting": "Deck-mount",
+    "holes": "Single-hole",
+    "spoutProjection": "13 cm",
+    "spoutHeight": null,
+    "handle": "handle",
+    "cartridge": "Traditional cartridge",
+    "flowRestrictor": "5 l/min at 3 bar",
+    "waste": "WITH WASTE",
+    "supply": "flexible supply lines",
+    "material": "BRASS",
+    "hoseLength": null,
+    "connections": null
+  },
+  "features": [
+    "turning spout"
+  ],
+  "components": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "code": "42 02 1804F",
+      "optionCode": "02",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_02_68489301a57.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_02_68489301a57.jpg",
+      "imageFile": "images/products/42021804f-main.jpg",
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "code": "42 P5 1804F",
+      "optionCode": "P5",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P5_6849017f9f8.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P5_6849017f9f8.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "code": "42 P6 1804F",
+      "optionCode": "P6",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P6_684902595f4.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P6_684902595f4.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "code": "42 P9 1804F",
+      "optionCode": "P9",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_P9_684903d5470.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_P9_684903d5470.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "code": "42 S1 1804F",
+      "optionCode": "S1",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_S1_684934b03c8.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_S1_684934b03c8.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "code": "42 S5 1804F",
+      "optionCode": "S5",
+      "baseMaterial": "BRASS",
+      "ral": null,
+      "appliesTo": null,
+      "family": null,
+      "swatchFile": "images/finishes/FINITURA_S5.jpg",
+      "swatchUrl": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/FINITURA_S5.jpg",
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    }
+  ],
+  "technical": null,
+  "certifications": [
+    {
+      "name": null,
+      "file": "images/certifications/WEB_CSA.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/WEB_CSA.gif"
+    },
+    {
+      "name": null,
+      "file": "images/certifications/WEB_VA_762472c41c0.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/WEB_VA_762472c41c0.gif"
+    },
+    {
+      "name": null,
+      "file": "images/certifications/WEB_JET_762470de614.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/WEB_JET_762470de614.gif"
+    },
+    {
+      "name": null,
+      "file": "images/certifications/WEB_BELGAQUA_762468c7534.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/WEB_BELGAQUA_762468c7534.gif"
+    },
+    {
+      "name": null,
+      "file": "images/certifications/WEB_ACS.gif",
+      "url": "https://res.cloudinary.com/thinking/image/upload/fantiniProduzione/WEB_ACS.gif"
+    }
+  ],
+  "spareParts": [],
+  "drawings": [
+    {
+      "source": "Technical design PDF",
+      "file": "documents/products/42021804f/DIS_CC_1804F_1613490957.pdf",
+      "values": [
+        "163",
+        "131",
+        "26",
+        "24",
+        "272",
+        "175",
+        "163",
+        "54",
+        "42",
+        "35",
+        "MAX",
+        "50",
+        "63",
+        "45",
+        "350",
+        "MAX",
+        "G",
+        "1",
+        "1/4\"",
+        "G",
+        "3/8\"",
+        "MAX",
+        "180"
+      ],
+      "note": "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say"
+    }
+  ],
+  "related": [],
+  "images": [
+    {
+      "file": "images/products/42021804f-main.jpg",
+      "url": "https://res.cloudinary.com/thinking/image/upload/q_auto:eco/fantiniProduzione/IMM_42_02_1804F_1696513807.jpg",
+      "role": "product",
+      "caption": null,
+      "alt": null,
+      "width": 3840,
+      "height": 3840,
+      "rights": "review"
+    }
+  ],
+  "downloads": [
+    {
+      "kind": "technical-drawing",
+      "label": "Technical design",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1775070511/fantiniProduzione/DIS_CC_1804F_1613490957.pdf",
+      "file": "documents/products/42021804f/DIS_CC_1804F_1613490957.pdf",
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": 36013,
+      "languages": []
+    },
+    {
+      "kind": "assembly-instructions",
+      "label": "Assembly instructions - External piece",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1783967186/fantiniProduzione/ISTR_1804F_1623223311.pdf",
+      "file": "documents/products/42021804f/ISTR_1804F_1623223311.pdf",
+      "textFile": "documents/text/products/42021804f/ISTR_1804F_1623223311.txt",
+      "pages": 40,
+      "sizeBytes": 4062091,
+      "languages": []
+    },
+    {
+      "kind": "product-details",
+      "label": "Product details",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1776243395/fantiniProduzione/ENG_NOSTROMO_1804F_1775896636.pdf",
+      "file": "documents/products/42021804f/ENG_NOSTROMO_1804F_1775896636.pdf",
+      "textFile": "documents/text/products/42021804f/ENG_NOSTROMO_1804F_1775896636.txt",
+      "pages": 1,
+      "sizeBytes": 663234,
+      "languages": []
+    },
+    {
+      "kind": "spare-parts",
+      "label": "Item spare parts sheet",
+      "type": "PDF",
+      "url": "https://res.cloudinary.com/thinking/image/upload/v1775070509/fantiniProduzione/RIC_1804F_1588670806.pdf",
+      "file": "documents/products/42021804f/RIC_1804F_1588670806.pdf",
+      "textFile": "documents/text/products/42021804f/RIC_1804F_1588670806.txt",
+      "pages": 1,
+      "sizeBytes": 824846,
+      "languages": []
+    },
+    {
+      "kind": "cad-2d",
+      "label": "CAD 2d",
+      "type": "ZIP",
+      "url": "https://res.cloudinary.com/thinking/raw/upload/v1775070513/fantiniProduzione/1804F_ZIP2D_1644099709.zip",
+      "file": null,
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": null,
+      "languages": []
+    },
+    {
+      "kind": "cad-3d",
+      "label": "CAD 3d",
+      "type": "ZIP",
+      "url": "https://res.cloudinary.com/thinking/raw/upload/v1775070502/fantiniProduzione/1804F_ZIP_1643800064.zip",
+      "file": null,
+      "textFile": null,
+      "pages": null,
+      "sizeBytes": null,
+      "languages": []
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "url": "https://www.fantini.it/en-ww/product/31-807-42021804f",
+      "file": "raw/pages/31-807-42021804f.html",
+      "page": "Taps for wahbasin mixer - Deck-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "url": null,
+      "file": "documents/products/42021804f/ENG_NOSTROMO_1804F_1775896636.pdf",
+      "page": null,
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini spare-parts sheet (PDF)",
+      "url": null,
+      "file": "documents/products/42021804f/RIC_1804F_1588670806.pdf",
+      "page": null,
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "url": null,
+      "file": "documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 31",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "flags": [],
+  "retrieved": "2026-10-07",
+  "unknown": [
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The datasheet prints no pressure and flow-rate table",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed",
+    "No spare-parts sheet is listed on the article's page"
+  ]
+}

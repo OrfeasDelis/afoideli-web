@@ -1,0 +1,101 @@
+{
+  "art": "42021804wf",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/42021804wf/ENG_NOSTROMO_1804WF_1775896585.pdf",
+    "pages": 1,
+    "art": "1804WF",
+    "title": "Single-hole washbasin mixer",
+    "bullets": [
+      "spout projection 13 cm",
+      "handle",
+      "turning spout",
+      "flow restrictor 5 l/min at 3 bar",
+      "flexible supply lines",
+      "WITHOUT WASTE"
+    ],
+    "flowNote": null,
+    "finishes": [
+      {
+        "part": "1804WF",
+        "articleCode": "42 02 1804WF",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "1804WF",
+        "articleCode": "42 P5 1804WF",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "1804WF",
+        "articleCode": "42 P6 1804WF",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "1804WF",
+        "articleCode": "42 P9 1804WF",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "1804WF",
+        "articleCode": "42 S1 1804WF",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "1804WF",
+        "articleCode": "42 S5 1804WF",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      }
+    ],
+    "flow": null,
+    "drawings": [],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/42021804wf/ENG_NOSTROMO_1804WF_1775896585.txt",
+    "partRoles": []
+  },
+  "spareParts": {
+    "file": "documents/products/42021804wf/RIC_1804WF_1588670932.pdf",
+    "pages": 1,
+    "heading": "ART. 1804WF - Miscelatore lavabo monoforo / Single-hole washbasin mixer / Mitigeur lavabo monotrou",
+    "title": {
+      "it": "Miscelatore lavabo monoforo",
+      "en": "Single-hole washbasin mixer",
+      "fr": "Mitigeur lavabo monotrou"
+    },
+    "parts": [],
+    "textFile": "documents/text/products/42021804wf/RIC_1804WF_1588670932.txt"
+  },
+  "technicalDrawing": {
+    "file": "documents/products/42021804wf/DIS_CC_1804WF_1613490879.pdf",
+    "values": [
+      "163",
+      "131",
+      "26",
+      "24",
+      "272",
+      "175",
+      "163",
+      "54",
+      "42",
+      "35",
+      "45",
+      "350",
+      "MAX",
+      "G",
+      "3/8\""
+    ]
+  },
+  "assembly": [
+    {
+      "file": "documents/products/42021804wf/ISTR_1804WF_1623223311.pdf",
+      "pages": 40,
+      "textFile": "documents/text/products/42021804wf/ISTR_1804WF_1623223311.txt"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "art": "5002e895",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/5002e895/ENG_NOSTROMO_E895_1775897920.pdf",
+    "pages": 1,
+    "art": "E895",
+    "title": "Deck mounted mixer",
+    "bullets": [
+      "CYLINDRICAL handle with LEVER",
+      "flexible supply lines"
+    ],
+    "flowNote": "Integrated aerator",
+    "finishes": [
+      {
+        "part": "E895",
+        "articleCode": "50 02 E895",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "E895",
+        "articleCode": "50 13 E895",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "E895",
+        "articleCode": "50 29 E895",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "E895",
+        "articleCode": "50 P5 E895",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "E895",
+        "articleCode": "50 P6 E895",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "E895",
+        "articleCode": "50 P9 E895",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "E895",
+        "articleCode": "50 S1 E895",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "E895",
+        "articleCode": "50 S5 E895",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "E895",
+        "articleCode": "50 Q7 E895",
+        "finishCode": "Q7",
+        "finishName": "Pure Brass PVD"
+      },
+      {
+        "part": "E895",
+        "articleCode": "50 Q8 E895",
+        "finishCode": "Q8",
+        "finishName": "Raw Metal PVD"
+      },
+      {
+        "part": "E895",
+        "articleCode": "50 93 E895",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      }
+    ],
+    "flow": {
+      "columns": [
+        "Pressure (bar)",
+        "Flow rate (l/min)"
+      ],
+      "rows": [
+        {
+          "pressureBar": "0.5",
+          "flowRate": "2.32"
+        },
+        {
+          "pressureBar": "1",
+          "flowRate": "3.1"
+        },
+        {
+          "pressureBar": "2",
+          "flowRate": "4.1"
+        },
+        {
+          "pressureBar": "3",
+          "flowRate": "5.1"
+        },
+        {
+          "pressureBar": "4",
+          "flowRate": "5.54"
+        }
+      ]
+    },
+    "drawings": [
+      {
+        "page": 1,
+        "values": [
+          "90",
+          "39",
+          "42",
+          "6",
+          "405",
+          "58",
+          "430",
+          "G",
+          "1/2\"",
+          "G",
+          "3/8\""
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/5002e895/ENG_NOSTROMO_E895_1775897920.txt",
+    "partRoles": []
+  },
+  "spareParts": {
+    "file": "documents/products/5002e895/RIC_E895_1613491819.pdf",
+    "pages": 1,
+    "heading": "ART. E895 - Comando remoto da piano / Deck-mount remote control / Commande déportée sur plan",
+    "title": {
+      "it": "Comando remoto da piano",
+      "en": "Deck-mount remote control",
+      "fr": "Commande déportée sur plan"
+    },
+    "parts": [],
+    "textFile": "documents/text/products/5002e895/RIC_E895_1613491819.txt"
+  },
+  "technicalDrawing": {
+    "file": "documents/products/5002e895/DIS_CC_E895_1613490780.pdf",
+    "values": [
+      "90",
+      "39",
+      "42",
+      "6",
+      "405",
+      "58",
+      "430",
+      "G",
+      "1/2\"",
+      "G",
+      "3/8\""
+    ]
+  },
+  "assembly": [
+    {
+      "file": "documents/products/5002e895/ISTR_E895_1715264793.pdf",
+      "pages": 16,
+      "textFile": "documents/text/products/5002e895/ISTR_E895_1715264793.txt"
+    }
+  ]
+}

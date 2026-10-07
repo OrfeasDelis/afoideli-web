@@ -1,0 +1,96 @@
+{
+  "art": "8702w259",
+  "retrieved": "2026-10-07",
+  "datasheet": {
+    "file": "documents/products/8702w259/ENG_NOSTROMO_W259_1775898290.pdf",
+    "pages": 1,
+    "art": "W259",
+    "title": "Ceiling-mount washbasin spout",
+    "bullets": [
+      "spout length: 140 cm",
+      "flow restrictor 5 l/min at 3 bar"
+    ],
+    "flowNote": null,
+    "finishes": [
+      {
+        "part": "W259",
+        "articleCode": "87 02 W259",
+        "finishCode": "02",
+        "finishName": "Chrome"
+      },
+      {
+        "part": "W259",
+        "articleCode": "87 13 W259",
+        "finishCode": "13",
+        "finishName": "Matt Black"
+      },
+      {
+        "part": "W259",
+        "articleCode": "87 29 W259",
+        "finishCode": "29",
+        "finishName": "Matt White"
+      },
+      {
+        "part": "W259",
+        "articleCode": "87 P5 W259",
+        "finishCode": "P5",
+        "finishName": "Matt Gun Metal PVD"
+      },
+      {
+        "part": "W259",
+        "articleCode": "87 P6 W259",
+        "finishCode": "P6",
+        "finishName": "Matt British Gold PVD"
+      },
+      {
+        "part": "W259",
+        "articleCode": "87 P9 W259",
+        "finishCode": "P9",
+        "finishName": "Matt Copper PVD"
+      },
+      {
+        "part": "W259",
+        "articleCode": "87 S1 W259",
+        "finishCode": "S1",
+        "finishName": "Deep Black PVD"
+      },
+      {
+        "part": "W259",
+        "articleCode": "87 S5 W259",
+        "finishCode": "S5",
+        "finishName": "Mokka PVD"
+      },
+      {
+        "part": "W259",
+        "articleCode": "87 93 W259",
+        "finishCode": "93",
+        "finishName": "Brushed Stainless Steel"
+      }
+    ],
+    "flow": null,
+    "drawings": [
+      {
+        "page": 1,
+        "values": [
+          "G1/2\"",
+          "12",
+          "100",
+          "1400",
+          "21"
+        ]
+      }
+    ],
+    "contact": "Fratelli Fantini Spa Pella (Novara), Italy - t. +39 0322 918411 fantini@fantini.it - www.fantini.it",
+    "textFile": "documents/text/products/8702w259/ENG_NOSTROMO_W259_1775898290.txt",
+    "partRoles": []
+  },
+  "spareParts": null,
+  "technicalDrawing": null,
+  "assembly": [
+    {
+      "file": "documents/products/8702w259/ISTR_W259_1726135354.pdf",
+      "pages": 16,
+      "textFile": "documents/text/products/8702w259/ISTR_W259_1726135354.txt"
+    }
+  ]
+}
