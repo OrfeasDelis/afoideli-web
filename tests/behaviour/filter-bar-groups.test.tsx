@@ -32,11 +32,12 @@ function item(id: string, finish: string, group?: { id: string; title: string })
 
 const BASIN = { id: "group-basin", title: "Νιπτήρας" };
 const BIDET = { id: "group-bidet", title: "Μπιντέ" };
+const BATH = { id: "group-bath", title: "Μπάνιο" };
 
-function renderListing(items: readonly FilterItem[]): HTMLElement {
+function renderListing(items: readonly FilterItem[], groupNav = false): HTMLElement {
   const { container } = renderClient(
     <div className="ad-page">
-      <FilterBar facets={FACETS} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν" />
+      <FilterBar facets={FACETS} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν" groupNav={groupNav} />
     </div>,
   );
   const page = container.querySelector<HTMLElement>(".ad-page");
@@ -73,6 +74,21 @@ describe("a grouped FilterBar", () => {
     expect(within(basin).getByRole("article", { name: "A2" })).toBeVisible();
     expect(page.querySelector("#group-bidet")).toHaveAttribute("hidden");
     expect(page.querySelector('[aria-label="A1"]')).toHaveAttribute("hidden");
+  });
+
+  it("links its page index to the groups that have cards showing, and brings a group back when the filters are cleared", async () => {
+    const page = renderListing([...grouped, item("C1", "gold", BATH)], true);
+    const nav = within(page).getByRole("navigation", { name: /σελίδα/ });
+    expect(within(nav).getAllByRole("link").map((link) => link.textContent)).toEqual(["Νιπτήρας", "Μπιντέ", "Μπάνιο"]);
+    await tickFinish(/Χρυσό/);
+    expect(within(nav).getAllByRole("link").map((link) => link.textContent)).toEqual(["Νιπτήρας", "Μπάνιο"]);
+    await userEvent.setup().click(within(page).getAllByRole("button", { name: /Καθαρισμός φίλτρων/ })[0] as HTMLElement);
+    expect(within(nav).getAllByRole("link").map((link) => link.textContent)).toEqual(["Νιπτήρας", "Μπιντέ", "Μπάνιο"]);
+  });
+
+  it("has no page index unless it is asked for", () => {
+    const page = renderListing(grouped);
+    expect(within(page).queryByRole("navigation", { name: /σελίδα/ })).toBeNull();
   });
 
   it("keeps the groups in the order they first appear", () => {

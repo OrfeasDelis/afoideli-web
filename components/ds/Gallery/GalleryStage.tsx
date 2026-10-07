@@ -7,6 +7,7 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { IconButton } from "@/components/ds/Button";
+import { SIZES_FULL } from "@/components/ds/Media";
 import type { ButtonBehaviour } from "@/components/ds/types";
 import type { GalleryImage } from "./types";
 
@@ -29,6 +30,7 @@ export function GalleryStage({ image, position, total, previous, next }: Gallery
         alt={image.alt}
         width={image.width}
         height={image.height}
+        sizes={SIZES_FULL}
         loading="eager"
         style={image.position ? { objectPosition: image.position } : undefined}
       />

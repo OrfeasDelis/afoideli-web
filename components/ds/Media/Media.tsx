@@ -21,9 +21,11 @@ export interface MediaProps {
   readonly contain?: boolean;
   /** Loads the image at once, as the template's eager option: images in the first view. Otherwise it loads lazily. */
   readonly eager?: boolean;
+  /** next/image's `sizes`: the slot's width, so the browser picks a file that fits it (see sizes.ts); without it the image's own width. */
+  readonly sizes?: string;
 }
 
-export function Media({ image, ratio, contain = false, eager = false }: MediaProps): ReactElement {
+export function Media({ image, ratio, contain = false, eager = false, sizes }: MediaProps): ReactElement {
   const t = useTranslations("ds");
   const frame = cx("ad-media", `ad-media--${ratio}`, contain && "ad-media--contain");
   if (!image?.src) {
@@ -44,6 +46,7 @@ export function Media({ image, ratio, contain = false, eager = false }: MediaPro
         alt={image.alt}
         width={image.width}
         height={image.height}
+        sizes={sizes}
         loading={eager ? "eager" : "lazy"}
         style={image.position ? { objectPosition: image.position } : undefined}
       />

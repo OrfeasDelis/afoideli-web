@@ -8,7 +8,7 @@ import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ds/Button";
 import { Eyebrow } from "@/components/ds/Eyebrow";
 import { cx } from "@/components/ds/html";
-import { Media, type MediaRatio } from "@/components/ds/Media";
+import { Media, SIZES_HALF, type MediaRatio } from "@/components/ds/Media";
 import { Shown, type ShownItem } from "@/components/ds/Shown";
 import type { ImageView, LinkView } from "@/components/ds/types";
 
@@ -47,7 +47,7 @@ export function EditorialSplit({
   return (
     <section className={cx("ad-editorial", reverse && "ad-editorial--reverse")}>
       <figure className="ad-editorial__media">
-        <Media image={image} ratio={ratio} />
+        <Media image={image} ratio={ratio} sizes={SIZES_HALF} />
       </figure>
       <div className="ad-editorial__text">
         {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}

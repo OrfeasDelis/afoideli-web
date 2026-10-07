@@ -10,7 +10,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button, EnquiryAction } from "@/components/ds/Button";
 import { Eyebrow } from "@/components/ds/Eyebrow";
-import { Media } from "@/components/ds/Media";
+import { Media, SIZES_FULL } from "@/components/ds/Media";
 import { Shown, type ShownItem } from "@/components/ds/Shown";
 import { KeyFacts, type KeyFact } from "@/components/ds/SpecTable";
 import type { ImageView } from "@/components/ds/types";
@@ -49,9 +49,11 @@ export interface CompositionModuleProps extends ModulesDrawingProps {
    * Without it the action is the system's button, which does nothing until a behaviour wires it.
    */
   readonly enquiryHref?: string;
+  /** The name's heading level: h2 as the system has it, h1 where the module is the page's own subject (a prototype option). */
+  readonly headingLevel?: "h1" | "h2";
 }
 
-type ProgrammeProps = Pick<CompositionModuleProps, "brand" | "name" | "summary" | "facts" | "integrates" | "enquiryHref"> & {
+type ProgrammeProps = Pick<CompositionModuleProps, "brand" | "name" | "summary" | "facts" | "integrates" | "enquiryHref" | "headingLevel"> & {
   /** The heading's id, which names the section. */
   readonly headingId: string;
 };
@@ -62,16 +64,17 @@ type FrontViewProps = ModulesDrawingProps & Pick<CompositionModuleProps, "note">
 /** The drawing's frame, as the template styles it: the column's width, its own height, a hairline round it. */
 const DRAWING_STYLE = { width: "100%", height: "auto", border: "1px solid var(--color-border-subtle)" } as const;
 
-function Programme({ headingId, brand, name, summary, facts, integrates, enquiryHref }: ProgrammeProps): ReactElement {
+function Programme({ headingId, brand, name, summary, facts, integrates, enquiryHref, headingLevel = "h2" }: ProgrammeProps): ReactElement {
   const ds = useTranslations("ds");
+  const Heading = headingLevel;
   const t = useTranslations("tpl.composition");
   return (
     <div className="ad-stack" style={{ "--ad-stack": "16px" }}>
       <Eyebrow>{t("eyebrow")}</Eyebrow>
       <p className="ad-brand-label">{brand}</p>
-      <h2 className="ad-h2" id={headingId}>
+      <Heading className={headingLevel === "h1" ? "ad-h1" : "ad-h2"} id={headingId}>
         {name}
-      </h2>
+      </Heading>
       <p className="ad-body-lg">{summary}</p>
       <KeyFacts rows={facts} compact />
       <div>
@@ -132,7 +135,7 @@ export function CompositionModule(props: CompositionModuleProps): ReactElement {
   return (
     <section className="ad-composition" aria-labelledby={headingId}>
       <figure>
-        <Media image={media.hero} ratio="wide" />
+        <Media image={media.hero} ratio="wide" sizes={SIZES_FULL} />
         <figcaption className="ad-figcaption">
           <Shown items={shown} />
         </figcaption>

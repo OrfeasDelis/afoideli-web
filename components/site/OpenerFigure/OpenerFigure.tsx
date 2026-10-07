@@ -6,7 +6,7 @@
 // below one another when the row is narrow. The image loads at once: it opens the page.
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ds/Button";
-import { Media } from "@/components/ds/Media";
+import { Media, SIZES_FULL } from "@/components/ds/Media";
 import type { ImageView, LinkView } from "@/components/ds/types";
 
 export interface OpenerFigureProps {
@@ -21,7 +21,7 @@ export interface OpenerFigureProps {
 export function OpenerFigure({ image, caption, link }: OpenerFigureProps): ReactElement {
   return (
     <figure className="site-bleed">
-      <Media image={image} ratio="wide" eager />
+      <Media image={image} ratio="wide" eager sizes={SIZES_FULL} />
       <figcaption className="ad-wrap site-bleed__caption">
         <p className="ad-caption">{caption}</p>
         {link ? <ArrowLink href={link.href}>{link.label}</ArrowLink> : null}

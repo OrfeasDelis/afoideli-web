@@ -6,7 +6,6 @@ import { CollectionCard } from "@/components/ds/CollectionCard";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { HeadRow } from "@/components/site/HeadRow";
-import { SitePageNav } from "@/components/site/Rhythm";
 import { getCollection } from "@/lib/content";
 import { BRAND_NAMES, facetsFor, imageView, productHref, valuesOf, ZUCCHETTI_ITEMS, type CatalogueItem } from "./catalogue";
 import { HREF } from "./nav";
@@ -21,7 +20,6 @@ const COMPANION_SERIES = ["Helm", "Sablier"].filter((series) => ZUCCHETTI_ITEMS.
 /** The groups of the product listing, in this order: what the faucet is for. */
 const FUNCTION_ORDER = ["basin", "bidet", "shower-bath"] as const;
 const groupId = (functionId: string): string => `taps-group-${functionId}`;
-const jumpTo = (id: string): `#${string}` => `#${id}`;
 
 const finishCount = (count: number): string => `${count} ${count === 1 ? "φινίρισμα" : "φινιρίσματα"}`;
 
@@ -88,20 +86,15 @@ export async function TapsListing(): Promise<ReactElement> {
     card: faucetCard(item),
     group: { id: groupId(item.function.id), title: item.function.label.el },
   }));
-  const jumps = FUNCTION_ORDER.flatMap((id) => {
-    const first = ordered.find((item) => item.function.id === id);
-    return first === undefined ? [] : [{ href: jumpTo(groupId(id)), label: first.function.label.el }];
-  });
   return (
-    <div className="ad-stack" style={{ gap: "var(--space-section-sm)" }}>
+    <div className="site-listing">
       <section aria-labelledby="taps-collections">
         <HeadRow id="taps-collections" title="Συλλογές" count={{ value: 1 + COMPANION_SERIES.length, unit: { one: "συλλογή", other: "συλλογές" } }} />
         <SeriesCards octo={octo} />
       </section>
       <section aria-labelledby="taps-products">
         <HeadRow id="taps-products" title="Προϊόντα" count={{ value: items.length, unit: COUNT }} />
-        <SitePageNav items={jumps} />
-        <FilterBar facets={facetsFor(ZUCCHETTI_ITEMS, true)} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν δεν ταιριάζει με αυτά τα φίλτρα." visitHref={HREF.contact} />
+        <FilterBar facets={facetsFor(ZUCCHETTI_ITEMS, true)} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν δεν ταιριάζει με αυτά τα φίλτρα." visitHref={HREF.contact} groupNav />
       </section>
     </div>
   );

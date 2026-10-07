@@ -8,7 +8,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState, type ReactElement } from "react";
 import { Icon } from "@/components/ds/Icon";
-import { Media } from "@/components/ds/Media";
+import { Media, SIZES_THIRD, SIZES_THUMB } from "@/components/ds/Media";
 import type { ImageView } from "@/components/ds/types";
 
 export interface CategoryIndexEntry {
@@ -40,7 +40,7 @@ export function CategoryIndex({ entries }: CategoryIndexProps): ReactElement {
               onFocus={() => setActive(entry.id)}
             >
               <span className="site-index__thumb" aria-hidden="true">
-                {entry.image === null ? null : <Image src={entry.image.src} alt="" width={entry.image.width} height={entry.image.height} />}
+                {entry.image === null ? null : <Image src={entry.image.src} alt="" width={entry.image.width} height={entry.image.height} sizes={SIZES_THUMB} />}
               </span>
               <span className="site-index__name ad-h2">{entry.label}</span>
               {entry.line === "" ? null : <span className="site-index__line ad-caption">{entry.line}</span>}
@@ -52,7 +52,7 @@ export function CategoryIndex({ entries }: CategoryIndexProps): ReactElement {
       {current === undefined ? null : (
         <figure className="ad-span-5 site-index__preview" aria-hidden="true">
           <div key={current.id} className="site-fade-in">
-            <Media image={current.image} ratio="4x5" />
+            <Media image={current.image} ratio="4x5" sizes={SIZES_THIRD} />
           </div>
         </figure>
       )}

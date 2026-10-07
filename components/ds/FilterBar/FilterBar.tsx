@@ -25,7 +25,7 @@ import {
   type SortOrder,
 } from "./filtering";
 import { FilterSheet, SheetButton } from "./FilterSheet";
-import { GroupedGrids, type FilterGroup } from "./GroupedGrids";
+import { GroupedGrids, GroupNav, type FilterGroup } from "./GroupedGrids";
 import { ListHead, type CountUnit } from "./ListHead";
 import { SortSelect } from "./SortSelect";
 import { useFilterState } from "./useFilterState";
@@ -58,6 +58,8 @@ export interface FilterBarProps {
   readonly emptyTitle: string;
   /** The showroom visit the empty state offers (Contact with the showroom request); without it the link is left out. */
   readonly visitHref?: string;
+  /** A grouped listing only: the page index above the filters, linking to the groups that have cards showing (GroupNav). */
+  readonly groupNav?: boolean;
   /** Preview only: the sheet shown inline (the system's inlineSheet). */
   readonly inlineSheet?: boolean;
   /** Preview only: the sheet open on first render (the system's sheetOpen). */
@@ -76,6 +78,7 @@ export function FilterBar({
   countUnit,
   emptyTitle,
   visitHref,
+  groupNav = false,
   inlineSheet = false,
   sheetOpen = false,
   defaultSelection,
@@ -94,6 +97,7 @@ export function FilterBar({
   const filtered = state.facets.length > 0;
   return (
     <>
+      {grouped && groupNav ? <GroupNav items={sorted} visible={state.visible} /> : null}
       <div className="ad-filterbar">
         {filtered && <SheetButton state={state} drawer={sheet} />}
         {filtered && (

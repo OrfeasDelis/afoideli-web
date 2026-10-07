@@ -11,7 +11,7 @@
 import { useEffect, useState, type ReactElement } from "react";
 import { ArrowLink, Button } from "@/components/ds/Button";
 import { Eyebrow } from "@/components/ds/Eyebrow";
-import { Media } from "@/components/ds/Media";
+import { Media, SIZES_FULL } from "@/components/ds/Media";
 import type { ImageView, LinkView } from "@/components/ds/types";
 import { useReducedMotion } from "@/components/site/use-reduced-motion";
 
@@ -81,7 +81,7 @@ export function HomeHero({ slides, eyebrow, title, body, primary, secondary }: H
               aria-hidden={position === index ? undefined : true}
               data-active={position === index ? "true" : undefined}
             >
-              <Media image={slide.image} ratio="wide" eager={position === 0} />
+              <Media image={slide.image} ratio="wide" eager={position === 0} sizes={SIZES_FULL} />
             </div>
           ))}
         </div>

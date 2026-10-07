@@ -6,6 +6,8 @@
 // listing; inside a group the cards keep the listing's order, or A–Z when the sort says so. A prototype piece
 // (DECISIONS.md, round 6): the system has no grouped listing, and a page index (.site-pagenav) jumps to each group.
 import { Fragment, type ReactElement } from "react";
+import { PageNav } from "@/components/ds/PageNav";
+import { PAGE_NAV_CLASS } from "@/components/site/Rhythm/classes";
 import type { FilterItem } from "./FilterBar";
 import type { CountUnit } from "./ListHead";
 import { useHiddenCards } from "./useHiddenCards";
@@ -71,6 +73,16 @@ function groupsOf(items: readonly FilterItem[]): readonly { readonly group: Filt
     }
   }
   return order.map((group) => ({ group, items: byId.get(group.id) ?? [] }));
+}
+
+/**
+ * The page index of a grouped listing: a jump to each group that has a card showing, so that a filter which empties a
+ * group removes its link with its heading. Nothing is drawn while fewer than two groups are showing.
+ */
+export function GroupNav({ items, visible }: Pick<GroupedGridsProps, "items" | "visible">): ReactElement | null {
+  const shown = groupsOf(items).filter(({ items: members }) => members.some((item) => visible.has(item.id)));
+  if (shown.length < 2) return null;
+  return <PageNav items={shown.map(({ group }) => ({ href: `#${group.id}`, label: group.title }))} className={PAGE_NAV_CLASS} />;
 }
 
 export function GroupedGrids({ items, visible, grid, countUnit }: GroupedGridsProps): ReactElement {

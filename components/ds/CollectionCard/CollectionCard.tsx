@@ -8,7 +8,7 @@ import Link from "next/link";
 import type { ReactElement } from "react";
 import { Facts } from "@/components/ds/Facts";
 import { cx } from "@/components/ds/html";
-import { Media } from "@/components/ds/Media";
+import { Media, SIZES_CARD_THREE } from "@/components/ds/Media";
 import { cardItem, SaveToggle } from "@/components/ds/SaveButton";
 import { SwatchStrip, type SwatchStripColour } from "@/components/ds/SwatchStrip";
 import type { ImageView, PreviewState } from "@/components/ds/types";
@@ -50,7 +50,7 @@ export function CollectionCard({
   return (
     <article className={cx("ad-card", "ad-card--collection", state)}>
       <div className="ad-card__media">
-        <Media image={image} ratio="4x5" eager={eager} />
+        <Media image={image} ratio="4x5" eager={eager} sizes={SIZES_CARD_THREE} />
         <SaveToggle item={cardItem("collection", { id, name, brand, href, image })} />
       </div>
       <div className="ad-card__body">

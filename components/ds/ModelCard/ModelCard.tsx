@@ -10,7 +10,7 @@ import type { ReactElement } from "react";
 import { Facts } from "@/components/ds/Facts";
 import { cx } from "@/components/ds/html";
 import { Icon } from "@/components/ds/Icon";
-import { Media } from "@/components/ds/Media";
+import { Media, SIZES_CARD_MODEL } from "@/components/ds/Media";
 import { cardItem, SaveToggle } from "@/components/ds/SaveButton";
 import type { ImageMode, ImageView, PreviewState } from "@/components/ds/types";
 
@@ -58,7 +58,7 @@ export function ModelCard({
   return (
     <article className={cx("ad-card", "ad-card--model", state)}>
       <div className="ad-card__media">
-        <Media image={namedImage(image, name)} ratio="1x1" contain={imageMode === "isolated"} />
+        <Media image={namedImage(image, name)} ratio="1x1" contain={imageMode === "isolated"} sizes={SIZES_CARD_MODEL} />
         <SaveToggle item={cardItem("model", { id, name, brand, href, image })} />
       </div>
       <div className="ad-card__body">

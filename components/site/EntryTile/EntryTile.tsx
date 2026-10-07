@@ -2,7 +2,7 @@
 // one line. No save toggle, facts or swatches. Five of them sit across on Home (.site-grid--five, deviation 2).
 import Link from "next/link";
 import type { ReactElement } from "react";
-import { Media } from "@/components/ds/Media";
+import { Media, SIZES_CARD_THREE } from "@/components/ds/Media";
 import type { ImageView } from "@/components/ds/types";
 
 export interface EntryTileProps {
@@ -19,7 +19,7 @@ export function EntryTile({ href, name, line, image, eager }: EntryTileProps): R
   return (
     <article className="ad-card ad-card--model">
       <div className="ad-card__media">
-        <Media image={image} ratio="4x5" eager={eager} />
+        <Media image={image} ratio="4x5" eager={eager} sizes={SIZES_CARD_THREE} />
       </div>
       <div className="ad-card__body">
         <h3 className="ad-card__name">

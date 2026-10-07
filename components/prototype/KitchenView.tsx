@@ -19,7 +19,7 @@ export function KitchenView(): ReactElement {
       <div className="ad-wrap">
         <BackLink href={categoryHref("kitchens")}>{categoryLabel("kitchens")}</BackLink>
         <div style={{ marginTop: "var(--space-4)" }}>
-          <CompositionModule {...compositionProps([kitchen, { lang: LANG }])} enquiryHref="#enquiry" />
+          <CompositionModule {...compositionProps([kitchen, { lang: LANG }])} enquiryHref="#enquiry" headingLevel="h1" />
         </div>
         <p className="ad-caption" style={{ marginTop: "var(--space-4)" }}>
           Το κουμπί «Προσθήκη στη λίστα επιλογών» της ενότητας δεν είναι ακόμη συνδεδεμένο στο πρωτότυπο: δεν αποθηκεύει τίποτα.

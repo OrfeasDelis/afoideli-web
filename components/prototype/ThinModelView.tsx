@@ -42,7 +42,7 @@ export function ThinModelView({ id, backHref, backLabel }: ThinModelViewProps): 
       </div>
       <div className="ad-wrap">
         <div className="ad-cols">
-          <Figure className="ad-span-8" image={image} caption={finishNote ?? alt} ratio="3x2" eager />
+          <Figure className="ad-span-8" image={image} caption={finishNote ?? alt} ratio="3x2" eager sizes="(min-width: 1440px) 900px, (min-width: 1024px) 66vw, 100vw" />
         </div>
       </div>
       <div className="ad-wrap">

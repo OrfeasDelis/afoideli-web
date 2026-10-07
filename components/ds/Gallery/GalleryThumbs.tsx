@@ -6,6 +6,7 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ariaFlag } from "@/components/ds/html";
+import { SIZES_THUMB } from "@/components/ds/Media";
 import type { GalleryImage } from "./types";
 
 export interface GalleryThumbsProps {
@@ -30,7 +31,7 @@ export function GalleryThumbs({ images, current, onSelect }: GalleryThumbsProps)
             aria-label={t("imageLabel", { index: String(index + 1), total, alt: image.alt })}
             onClick={() => onSelect(index)}
           >
-            <Image src={image.src} alt="" width={image.width} height={image.height} loading="lazy" />
+            <Image src={image.src} alt="" width={image.width} height={image.height} sizes={SIZES_THUMB} loading="lazy" />
           </button>
         </div>
       ))}

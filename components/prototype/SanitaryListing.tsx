@@ -8,7 +8,6 @@ import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { HeadRow } from "@/components/site/HeadRow";
-import { SitePageNav } from "@/components/site/Rhythm";
 import { getCollection } from "@/lib/content";
 import { BRAND_NAMES, CIELO_ITEMS, facetsFor, imageView, productHref, valuesOf, type CatalogueItem } from "./catalogue";
 import { HREF, type SanitarySub } from "./nav";
@@ -23,7 +22,6 @@ const GROUPS = [
 ] as const;
 const OTHER_GROUP = { id: "sanitary-group-other", title: "Kronos" } as const;
 const groupId = (functionId: string): string => `sanitary-group-${functionId}`;
-const jumpTo = (id: string): `#${string}` => `#${id}`;
 
 /**
  * The two photographs that show the product on its own, on a plain ground (judged by looking at the supplier's images, as
@@ -116,9 +114,6 @@ export async function SanitaryListing({ sub, extra }: SanitaryListingProps): Pro
     })),
     ...others.map((item) => ({ ...item, group: OTHER_GROUP })),
   ];
-  const jumps = [...new Map(items.flatMap((item) => (item.group === undefined ? [] : [[item.group.id, item.group.title] as const]))).entries()].map(
-    ([id, title]) => ({ href: jumpTo(id), label: title }),
-  );
   if (items.length === 0) {
     return (
       <Notice title="Δεν υπάρχουν ακόμη εγγραφές">
@@ -128,12 +123,11 @@ export async function SanitaryListing({ sub, extra }: SanitaryListingProps): Pro
   }
   const facets = [...brandFacet(shown, others), ...facetsFor(shown, false)];
   return (
-    <div className="ad-stack" style={{ gap: "var(--space-section-sm)" }}>
+    <div className="site-listing">
       {await ItacaCard()}
       <section aria-labelledby="sanitary-products">
         <HeadRow id="sanitary-products" title="Προϊόντα" count={{ value: items.length, unit: COUNT }} />
-        {jumps.length > 1 ? <SitePageNav items={jumps} /> : null}
-        <FilterBar facets={facets} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν δεν ταιριάζει με αυτά τα φίλτρα." visitHref={HREF.contact} />
+        <FilterBar facets={facets} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν δεν ταιριάζει με αυτά τα φίλτρα." visitHref={HREF.contact} groupNav />
       </section>
     </div>
   );

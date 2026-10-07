@@ -9,11 +9,15 @@ import { Button } from "@/components/ds/Button";
 import { Downloads } from "@/components/ds/Downloads";
 import { prefillEnquiry } from "@/components/ds/EnquiryForm";
 import { Icon } from "@/components/ds/Icon";
-import { Media } from "@/components/ds/Media";
+import { Media, SIZES_THIRD } from "@/components/ds/Media";
 import { SaveToggle } from "@/components/ds/SaveButton";
 import { SUMMARY_ID, type SummaryView } from "./types";
 
 export interface SummaryProps {
+  readonly summary: SummaryView;
+}
+
+export interface DocumentsProps {
   readonly summary: SummaryView;
   /** The address of the enquiry form on the page. */
   readonly enquiryHref: string;
@@ -24,7 +28,7 @@ function frameOf({ image, imageMode }: SummaryView): "4x5" | "3x2" {
   return imageMode === "context" && image !== null && image.width >= image.height ? "3x2" : "4x5";
 }
 
-export function Summary({ summary, enquiryHref }: SummaryProps): ReactElement {
+export function Summary({ summary }: SummaryProps): ReactElement {
   const { title, code } = summary;
   const ask = (): void => {
     prefillEnquiry({ type: "info", context: [summary.enquiry], focus: true });
@@ -35,7 +39,7 @@ export function Summary({ summary, enquiryHref }: SummaryProps): ReactElement {
         {code === null ? title : `${title}, ${code}`}
       </p>
       <figure key={summary.image?.src ?? "none"} className="site-config__stage">
-        <Media image={summary.image} ratio={frameOf(summary)} contain={summary.imageMode === "isolated"} eager />
+        <Media image={summary.image} ratio={frameOf(summary)} contain={summary.imageMode === "isolated"} eager sizes={SIZES_THIRD} />
         <figcaption className="ad-figcaption">
           <p className="ad-caption">{summary.caption}</p>
         </figcaption>
@@ -82,12 +86,21 @@ export function Summary({ summary, enquiryHref }: SummaryProps): ReactElement {
           Ρωτήστε για αυτή τη διαμόρφωση
         </Button>
       </div>
-      <section aria-labelledby="site-config-documents">
-        <h3 id="site-config-documents" className="type-h3">
-          Έγγραφα
-        </h3>
-        <Downloads items={summary.downloads} enquiryHref={enquiryHref} />
-      </section>
     </div>
+  );
+}
+
+/**
+ * The documents, a sibling of the steps and the summary in the configurator's grid, so that on a phone they follow the
+ * steps and from 1024px they sit under the summary, in its column (styles/site.css).
+ */
+export function Documents({ summary, enquiryHref }: DocumentsProps): ReactElement {
+  return (
+    <section className="site-config__documents" aria-labelledby="site-config-documents">
+      <h3 id="site-config-documents" className="type-h3">
+        Έγγραφα
+      </h3>
+      <Downloads items={summary.downloads} enquiryHref={enquiryHref} />
+    </section>
   );
 }

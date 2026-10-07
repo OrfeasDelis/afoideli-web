@@ -4,7 +4,7 @@
 // Imagery): the image record's caption line, then its «Στη φωτογραφία» rows. A figure with neither has no caption. A
 // missing image shows the system's dot grid and its label (Media).
 import type { ReactElement } from "react";
-import { Media, type MediaRatio } from "@/components/ds/Media";
+import { Media, SIZES_FULL, SIZES_HALF, type MediaRatio } from "@/components/ds/Media";
 import { Shown, type ShownItem } from "@/components/ds/Shown";
 import type { ImageView } from "@/components/ds/types";
 
@@ -24,12 +24,14 @@ export interface FigureProps extends FigureView {
   readonly className?: string;
   /** Loads the image at once: a photograph in the first view. */
   readonly eager?: boolean;
+  /** The image's `sizes` (ds/Media/sizes.ts): the page's width for a wide figure, about half of it otherwise. */
+  readonly sizes?: string;
 }
 
-export function Figure({ image, caption, shown = [], ratio, className, eager }: FigureProps): ReactElement {
+export function Figure({ image, caption, shown = [], ratio, className, eager, sizes }: FigureProps): ReactElement {
   return (
     <figure className={className}>
-      <Media image={image} ratio={ratio} eager={eager} />
+      <Media image={image} ratio={ratio} eager={eager} sizes={sizes ?? (ratio === "wide" && className === undefined ? SIZES_FULL : SIZES_HALF)} />
       {caption || shown.length > 0 ? (
         <figcaption className="ad-figcaption">
           {caption ? <p className="ad-caption">{caption}</p> : null}

@@ -6,7 +6,7 @@ import { useMemo, type ReactElement } from "react";
 import { OCTO_KEYS, chooseOcto, octoSteps, octoSummary, resolveOcto, type OctoData, type OctoKey } from "./octo-x";
 import { SelectionBar } from "./SelectionBar";
 import { Steps } from "./Steps";
-import { Summary } from "./Summary";
+import { Documents, Summary } from "./Summary";
 import { CONFIG_ID } from "./types";
 import { useQuery } from "./use-query";
 
@@ -28,8 +28,9 @@ export function OctoXConfigurator({ data, enquiryHref }: OctoXConfiguratorProps)
   };
   return (
     <div className="ad-cols site-config" id={CONFIG_ID}>
-      <Summary summary={summary} enquiryHref={enquiryHref} />
+      <Summary summary={summary} />
       <Steps steps={steps} onChoose={choose} />
+      <Documents summary={summary} enquiryHref={enquiryHref} />
       <SelectionBar summary={summary} containerId={CONFIG_ID} />
     </div>
   );
