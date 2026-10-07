@@ -20,10 +20,12 @@ import { ModelCard } from "@/components/ds/ModelCard";
 import { PageIntro, SiteMain } from "@/components/site/Rhythm";
 import { getSite } from "@/lib/content";
 import { modelCardFor } from "./cards";
-import { categoryEntry, photoCredit } from "./categories";
+import { CategoryIndex } from "@/components/site/CategoryIndex";
+import { HeadRow } from "@/components/site/HeadRow";
+import { categoryEntries, photoCredit } from "./categories";
 import { SanitaryListing } from "./SanitaryListing";
 import { TapsListing } from "./TapsListing";
-import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, navCategories, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
+import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, labelInSentence, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
 
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 const COUNT_MODELS = { one: "προϊόν", other: "προϊόντα" } as const;
@@ -32,7 +34,7 @@ const NOT_LISTED = "Τα προϊόντα αυτής της κατηγορίας
 const EMPTY_TITLE = "Καμία εγγραφή δεν ταιριάζει με αυτά τα φίλτρα.";
 
 /** The listing page's frame (SITE_PLAN.md 3.3): the page intro, the listing, then the assist block, in the page rhythm. */
-async function Page({ title, children }: { readonly title: string; readonly children: ReactElement | readonly ReactElement[] }): Promise<ReactElement> {
+async function Page({ title, children, more }: { readonly title: string; readonly children: ReactElement | readonly ReactElement[]; readonly more?: ReactElement }): Promise<ReactElement> {
   const site = await getSite("el");
   return (
     <SiteMain>
@@ -40,6 +42,7 @@ async function Page({ title, children }: { readonly title: string; readonly chil
         <PageIntro title={title} />
         {children}
       </div>
+      {more}
       <div className="ad-wrap">
         <Assist title={site.assist.title} body={site.assist.body} visitHref={HREF.contact} />
       </div>
@@ -160,11 +163,20 @@ export function KitchensView(): ReactElement {
 
 /** A category with no records: its photograph and brands, an honest line, a human route and the sibling categories. */
 export async function EmptyCategoryView({ id }: { readonly id: string }): Promise<ReactElement> {
-  const entry = await categoryEntry(id);
+  const entries = await categoryEntries();
+  const entry = entries.find((candidate) => candidate.id === id);
   const credit = photoCredit(id);
   const label = categoryLabel(id);
   return (
-    <Page title={label}>
+    <Page
+      title={label}
+      more={
+        <section className="ad-wrap" aria-labelledby="also-see">
+          <HeadRow id="also-see" title="Δείτε επίσης" />
+          <CategoryIndex entries={entries.filter((candidate) => candidate.id !== id)} />
+        </section>
+      }
+    >
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
         <div className="ad-cols">
           <figure className="ad-span-7">
@@ -185,33 +197,12 @@ export async function EmptyCategoryView({ id }: { readonly id: string }): Promis
             <p className="ad-body ad-measure">{NOT_LISTED}</p>
             <div className="ad-btnrow">
               <Button href={HREF.enquiry} variant="secondary">
-                {`Ρωτήστε μας για ${label}`}
+                {`Ρωτήστε μας για ${labelInSentence(label)}`}
               </Button>
             </div>
           </div>
         </div>
-        <AlsoSee currentId={id} />
       </div>
     </Page>
-  );
-}
-
-/** The other categories, as a row of links under «Δείτε επίσης». */
-function AlsoSee({ currentId }: { readonly currentId: string }): ReactElement {
-  return (
-    <nav className="ad-stack" aria-labelledby="also-see">
-      <h2 className="ad-h3" id="also-see">
-        Δείτε επίσης
-      </h2>
-      <div className="ad-btnrow">
-        {navCategories()
-          .filter((entry) => entry.id !== currentId)
-          .map((entry) => (
-            <ArrowLink key={entry.id} href={entry.href}>
-              {entry.label}
-            </ArrowLink>
-          ))}
-      </div>
-    </nav>
   );
 }

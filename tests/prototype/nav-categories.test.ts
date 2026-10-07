@@ -4,7 +4,7 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { categoryEntries } from "@/components/prototype/categories";
-import { categoryNavLinks, HREF, navCategories, productsPanelColumns } from "@/components/prototype/nav";
+import { categoryNavLinks, HREF, labelInSentence, navCategories, productsPanelColumns } from "@/components/prototype/nav";
 
 const homeIds = async (): Promise<readonly string[]> => (await categoryEntries()).map((entry) => entry.id);
 
@@ -35,6 +35,18 @@ describe("the category list", () => {
   it("keeps «Όψη terrazzo» under Πλακάκια", () => {
     const tiles = productsPanelColumns().flat().find((group) => group.id === "tiles");
     expect(tiles?.links.map((link) => link.label)).toContain("Όψη terrazzo");
+  });
+
+  it("puts Terrazzo first in the column of the floors, above Παρκέ", () => {
+    const column = productsPanelColumns().find((entries) => entries.some((group) => group.id === "parquet"));
+    expect(column?.slice(0, 2).map((group) => group.id)).toEqual(["terrazzo", "parquet"]);
+  });
+
+  it("writes a label in lower case after «για», keeping names that start in Latin letters", () => {
+    expect(labelInSentence("Καθρέπτες")).toBe("καθρέπτες");
+    expect(labelInSentence("Έπιπλα μπάνιου")).toBe("έπιπλα μπάνιου");
+    expect(labelInSentence("Terrazzo")).toBe("Terrazzo");
+    expect(labelInSentence("Wellness")).toBe("Wellness");
   });
 
   it("leaves the faucet brands and uses off the panel", () => {

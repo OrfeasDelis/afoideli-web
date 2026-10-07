@@ -91,6 +91,11 @@ export function navCategories(): readonly (LinkView & { readonly id: NavCategory
   );
 }
 
+/** A category's label in running text after «για»: lower case, except a name that starts in Latin letters (Terrazzo, Wellness). */
+export function labelInSentence(label: string): string {
+  return /^[A-Za-z]/.test(label) ? label : label.toLocaleLowerCase("el");
+}
+
 /** The same list as plain links, for the mobile navigation and the footer. */
 export function categoryNavLinks(): readonly LinkView[] {
   return navCategories().map(({ label, href }) => ({ label, href }));
@@ -114,10 +119,10 @@ export function categoryLabel(id: string): string {
 
 /** The products panel's columns, as the system lays the categories out (tpl.megaMenu); Terrazzo is a title of its own under Πλακάκια. */
 const PANEL_COLUMNS: readonly (readonly NavCategoryId[])[] = [
-  ["tiles", "terrazzo"],
+  ["tiles"],
   ["sanitary", "furniture", "mirrors", "enclosures"],
   ["taps"],
-  ["parquet", "kitchens", "wellness", "radiators", "shading"],
+  ["terrazzo", "parquet", "kitchens", "wellness", "radiators", "shading"],
 ];
 
 /** The sub-category whose photograph the panel shows while its link is hovered, as the preview of its own id (Terrazzo). */
