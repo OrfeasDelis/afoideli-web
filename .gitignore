@@ -25,6 +25,9 @@ product configurators/drafts/public/
 product configurators/data/.*.log
 .playwright-mcp/
 
+# Firecrawl CLI output: scraped pages are review material, publication rights unknown (CLAUDE.md, section 3)
+.firecrawl/
+
 # Installed agent skills: skills-lock.json pins them; .claude/skills holds links into .agents
 .agents/
 .claude/skills/
