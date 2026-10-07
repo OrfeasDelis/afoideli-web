@@ -8,7 +8,7 @@ import { createRequire } from "node:module";
 const { chromium } = createRequire(new URL("../../package.json", import.meta.url))("playwright");
 
 const BASE = process.argv[2] ?? "http://localhost:3100";
-const START = ["/", "/categories/mirrors", "/categories/tiles/terrazzo", "/contact"];
+const START = ["/", "/categories/mirrors", "/categories/tiles/terrazzo", "/contact", "/spaces/bathroom", "/spaces/kitchen", "/spaces/floors-walls", "/spaces/outdoor"];
 const SOON = "/soon";
 const ALLOWED_SOON = new Set(["Εταιρεία", "Moodboard"]);
 const CHROME = "header.ad-header a, .ad-mega a, .ad-drawer a, footer.ad-footer a";

@@ -39,6 +39,8 @@ export interface MobileNavProps {
   readonly links: readonly LinkView[];
   /** The system's «Προϊόντα» accordion, first; the site gives none. */
   readonly products?: MobileNavProducts;
+  /** A second accordion after it, in the same markup (a prototype extension, round 9: «Χώροι»). */
+  readonly spaces?: MobileNavProducts;
   /** This page's address in each language. */
   readonly languages: LanguageHrefs;
   readonly showrooms: readonly MobileNavShowroom[];
@@ -54,6 +56,7 @@ export function MobileNav({
   id,
   links,
   products,
+  spaces,
   languages,
   showrooms,
   open = false,
@@ -68,6 +71,7 @@ export function MobileNav({
       <div className="ad-drawer__body">
         <ul className="ad-navlist">
           {products === undefined ? null : <ProductsAccordion {...products} defaultOpen={productsOpen} />}
+          {spaces === undefined ? null : <ProductsAccordion {...spaces} />}
           {links.map((link) => (
             <li key={link.label}>
               <Link className="ad-navlist__item" href={link.href}>

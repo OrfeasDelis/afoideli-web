@@ -15,8 +15,8 @@ export interface MobileNavProducts {
   readonly label: string;
   /** The categories. */
   readonly links: readonly LinkView[];
-  /** The last link, in bold: «Όλα τα προϊόντα». */
-  readonly all: LinkView;
+  /** The last link, in bold: «Όλα τα προϊόντα». None for a group that has no page of its own (the spaces, round 9). */
+  readonly all?: LinkView;
 }
 
 export interface ProductsAccordionProps extends MobileNavProducts {
@@ -38,9 +38,11 @@ export function ProductsAccordion({ label, links, all, defaultOpen = false }: Pr
             {link.label}
           </Link>
         ))}
-        <Link href={all.href}>
-          <strong>{all.label}</strong>
-        </Link>
+        {all === undefined ? null : (
+          <Link href={all.href}>
+            <strong>{all.label}</strong>
+          </Link>
+        )}
       </div>
     </li>
   );

@@ -15,9 +15,13 @@ import { SiteHeader, type HeaderSection } from "@/components/ds/SiteHeader";
 import type { LinkView } from "@/components/ds/types";
 import { getSite, listShowrooms } from "@/lib/content";
 import { categoryEntries } from "./categories";
-import { categoryNavLinks, HREF, productsPanelColumns, searchHref } from "./nav";
+import { categoryNavLinks, HREF, productsPanelColumns, searchHref, spaceHref } from "./nav";
+import { SPACES } from "./spaces";
 
 const IDS = { drawerId: "nav-drawer", searchId: "search-drawer", listId: "list-drawer" } as const;
+/** The spaces' group in the Products menu, and their row in the mobile navigation (round 9). */
+const SPACES_LABEL = "Χώροι:";
+const SPACES_TITLE = "Χώροι";
 /** The language the prototype is in; English answers no page, so its link is left out. */
 const LANGUAGES = { el: HREF.home } as const;
 
@@ -31,6 +35,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
     link(HREF.soon, ds("moodboard")),
     link(HREF.contact, ds("contact")),
   ];
+  const spaceLinks = SPACES.map((space) => link(spaceHref(space.id), space.label));
   const sections: readonly HeaderSection[] = [
     { id: "company", label: ds("company"), href: HREF.soon },
     {
@@ -40,6 +45,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
         columns: productsPanelColumns(),
         previews: categories.map(({ id, label, line, href, image }) => ({ id, label, line, href, image })),
         links: [link(HREF.categories, ds("allProducts")), link(HREF.brands, ds("allBrands"))],
+        group: { label: SPACES_LABEL, links: spaceLinks },
       },
     },
     { id: "brands", label: ds("brands"), href: HREF.brands },
@@ -82,6 +88,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
             links: categoryNavLinks(),
             all: link(HREF.categories, ds("allProducts")),
           }}
+          spaces={{ label: SPACES_TITLE, links: spaceLinks }}
           links={[link(HREF.soon, ds("company")), link(HREF.brands, ds("brands")), link(HREF.soon, ds("moodboard")), link(HREF.showrooms, ds("showrooms")), link(HREF.contact, ds("contact"))]}
           languages={LANGUAGES}
           showrooms={showrooms.items.map((room) => ({ name: room.name, phone: phoneLink(room.phones[0] ?? "") }))}

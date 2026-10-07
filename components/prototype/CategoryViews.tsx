@@ -147,16 +147,19 @@ export function FurnitureView(): ReactElement {
   );
 }
 
-/** The kitchens are programmes sold as compositions, so the listing is one card per programme, never a product grid. */
-export function KitchensView(): ReactElement {
+/** The kitchen programme's card, also on the space pages. */
+export function kitchenCard(eager = true): ReactElement {
   const kitchen = demo.kitchen;
   const image = demoImage(kitchen.media.hero.src, localize(kitchen.media.hero.alt, "el"), "50% 62%");
   const facts = kitchen.facts.slice(1).map((fact) => localize(fact.value, "el"));
+  return <CollectionCard id={kitchen.id} brand={demo.brands.kronos.name} name={kitchen.name} href={HREF.kitchen} summary={localize(kitchen.summary, "el")} facts={facts} colours={[]} image={image} eager={eager} />;
+}
+
+/** The kitchens are programmes sold as compositions, so the listing is one card per programme, never a product grid. */
+export function KitchensView(): ReactElement {
   return (
     <Page title={categoryLabel("kitchens")}>
-      <div className="ad-grid ad-grid--collections">
-        <CollectionCard id={kitchen.id} brand={demo.brands.kronos.name} name={kitchen.name} href={HREF.kitchen} summary={localize(kitchen.summary, "el")} facts={facts} colours={[]} image={image} eager />
-      </div>
+      <div className="ad-grid ad-grid--collections">{kitchenCard()}</div>
     </Page>
   );
 }

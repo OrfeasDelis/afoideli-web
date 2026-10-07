@@ -1,0 +1,59 @@
+// The four spaces (round 9, task 5): browse by space as well as by type. Pure data: every category id is a real one, every
+// category sits in a space, the labels and order are the user's, and the collections of a space follow the data.
+import { describe, expect, it, vi } from "vitest";
+vi.mock("server-only", () => ({}));
+
+import { spaceCollectionRefs, SPACES } from "@/components/prototype/spaces";
+import { NAV_CATEGORY_IDS, spaceHref } from "@/components/prototype/nav";
+
+const space = (id: string) => {
+  const found = SPACES.find((entry) => entry.id === id);
+  if (found === undefined) throw new Error(`no space ${id}`);
+  return found;
+};
+
+describe("the spaces", () => {
+  it("are four, in the user's order, with their Greek labels", () => {
+    expect(SPACES.map((entry) => [entry.id, entry.label])).toEqual([
+      ["bathroom", "Μπάνιο"],
+      ["kitchen", "Κουζίνα"],
+      ["floors-walls", "Δάπεδα και τοίχοι"],
+      ["outdoor", "Εξωτερικοί χώροι"],
+    ]);
+  });
+
+  it("name only categories of the one category list", () => {
+    const known: readonly string[] = NAV_CATEGORY_IDS;
+    for (const entry of SPACES) for (const id of entry.categoryIds) expect(known).toContain(id);
+  });
+
+  it("hold every category in at least one space (none fits nowhere)", () => {
+    const placed = new Set(SPACES.flatMap((entry) => entry.categoryIds));
+    expect(NAV_CATEGORY_IDS.filter((id) => !placed.has(id))).toEqual([]);
+  });
+
+  it("map the categories as the user approved", () => {
+    expect(space("bathroom").categoryIds).toEqual(["sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators"]);
+    expect(space("kitchen").categoryIds).toEqual(["kitchens"]);
+    expect(space("floors-walls").categoryIds).toEqual(["tiles", "terrazzo", "parquet"]);
+    expect(space("outdoor").categoryIds).toEqual(["shading"]);
+  });
+
+  it("have an address under /spaces built by nav.ts", () => {
+    expect(SPACES.map((entry) => spaceHref(entry.id))).toEqual(["/spaces/bathroom", "/spaces/kitchen", "/spaces/floors-walls", "/spaces/outdoor"]);
+  });
+});
+
+describe("the collections of a space", () => {
+  const ids = (id: string) => spaceCollectionRefs(space(id)).map((ref) => `${ref.kind}:${ref.id}`);
+
+  it("follow the categories: the bathroom has Itaca and Octo X, the kitchen the Kover kitchen, floors and walls the tiles", () => {
+    expect(ids("bathroom")).toEqual(["record:ceramica-cielo-itaca", "record:zucchetti-octo-x"]);
+    expect(ids("kitchen")).toEqual(["kitchen:kover-kitchen-outdoor"]);
+    expect(ids("floors-walls")).toEqual(["tile:pierre-vive", "tile:sensiterre", "tile:kore", "tile:giant", "tile:crush"]);
+  });
+
+  it("are, outdoors, only those whose data states outdoor use (applications, or the kitchen's summary)", () => {
+    expect(ids("outdoor")).toEqual(["tile:pierre-vive", "tile:sensiterre", "tile:kore", "kitchen:kover-kitchen-outdoor"]);
+  });
+});

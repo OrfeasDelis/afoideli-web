@@ -65,10 +65,9 @@ export function sanitaryCard(item: CatalogueItem): ReactElement {
   });
 }
 
-async function ItacaCard(): Promise<ReactElement | null> {
-  const record = await getCollection("el", "ceramica-cielo-itaca");
-  if (record === null) return null;
-  const card = createElement(CollectionCard, {
+/** The Itaca collection's card, also on the space pages. */
+export function itacaCollectionCard(record: NonNullable<Awaited<ReturnType<typeof getCollection>>>, eager = true): ReactElement {
+  return createElement(CollectionCard, {
     id: record.id,
     brand: BRAND_NAMES["ceramica-cielo"],
     name: record.name,
@@ -77,8 +76,14 @@ async function ItacaCard(): Promise<ReactElement | null> {
     facts: [`${CIELO_ITEMS.length} προϊόντα`],
     colours: [],
     image: record.media.card,
-    eager: true,
+    eager,
   });
+}
+
+async function ItacaCard(): Promise<ReactElement | null> {
+  const record = await getCollection("el", "ceramica-cielo-itaca");
+  if (record === null) return null;
+  const card = itacaCollectionCard(record);
   return (
     <section aria-labelledby="sanitary-collections">
       <HeadRow id="sanitary-collections" title="Συλλογές" count={{ value: 1, unit: COLLECTIONS }} />

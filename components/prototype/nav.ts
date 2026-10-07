@@ -62,6 +62,14 @@ const CATEGORY_PAGES: Readonly<Record<string, string>> = Object.fromEntries(CATE
 export const NAV_CATEGORY_IDS = ["tiles", "terrazzo", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "shading"] as const;
 export type NavCategoryId = (typeof NAV_CATEGORY_IDS)[number];
 
+/** The four spaces the catalogue can also be browsed by (spaces.ts holds their labels and categories); the id is the slug. */
+export const SPACE_IDS = ["bathroom", "kitchen", "floors-walls", "outdoor"] as const;
+export type SpaceId = (typeof SPACE_IDS)[number];
+
+export function spaceHref(id: SpaceId): string {
+  return `/spaces/${id}`;
+}
+
 /** The sanitary ware sub-categories that have a page (Λεκάνες – Μπιντέ, Νιπτήρες, Μπανιέρες). */
 export const SANITARY_SUBS = ["wc", "washbasins", "baths"] as const;
 export type SanitarySub = (typeof SANITARY_SUBS)[number];

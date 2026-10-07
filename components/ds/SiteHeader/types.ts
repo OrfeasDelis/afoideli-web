@@ -44,6 +44,8 @@ export interface ProductsPanelView {
   readonly links: readonly LinkView[];
   /** The previews beside the columns; without them the panel is the system's, with no image. */
   readonly previews?: readonly ProductsPanelPreview[];
+  /** A labelled group of links in the foot after the arrow links (a prototype extension, round 9: the spaces, «Χώροι:»). */
+  readonly group?: { readonly label: string; readonly links: readonly LinkView[] };
 }
 
 /** The system's «Προϊόντα»: a section that opens the products panel instead of linking. The site has none (1.2). */

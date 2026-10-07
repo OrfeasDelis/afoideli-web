@@ -41,23 +41,27 @@ export function faucetCard(item: CatalogueItem): ReactElement {
   });
 }
 
-function SeriesCards({ octo }: { readonly octo: Awaited<ReturnType<typeof getCollection>> }): ReactElement {
+/** The Octo X collection's card, also on the space pages. */
+export function octoCollectionCard(octo: NonNullable<Awaited<ReturnType<typeof getCollection>>>, eager = true): ReactElement {
   const octoCount = ZUCCHETTI_ITEMS.filter((item) => item.series === "Octo X").length;
+  return createElement(CollectionCard, {
+    key: "octo-x",
+    id: octo.id,
+    brand: BRAND_NAMES.zucchetti,
+    name: octo.name,
+    href: HREF.octoX,
+    summary: octo.summary,
+    facts: [`${octoCount} προϊόντα`, finishCount(6)],
+    colours: [],
+    image: octo.media.card,
+    eager,
+  });
+}
+
+function SeriesCards({ octo }: { readonly octo: Awaited<ReturnType<typeof getCollection>> }): ReactElement {
   return (
     <div className="ad-grid ad-grid--collections">
-      {octo !== null &&
-        createElement(CollectionCard, {
-          key: "octo-x",
-          id: octo.id,
-          brand: BRAND_NAMES.zucchetti,
-          name: octo.name,
-          href: HREF.octoX,
-          summary: octo.summary,
-          facts: [`${octoCount} προϊόντα`, finishCount(6)],
-          colours: [],
-          image: octo.media.card,
-          eager: true,
-        })}
+      {octo !== null && octoCollectionCard(octo)}
       {COMPANION_SERIES.map((series) => {
         const items = ZUCCHETTI_ITEMS.filter((item) => item.series === series);
         return createElement(CollectionCard, {

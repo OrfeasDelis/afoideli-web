@@ -65,7 +65,7 @@ function PanelPreview({ previews, active }: { readonly previews: readonly Produc
   );
 }
 
-export function ProductsPanel({ id, hidden, ref, columns, links, previews }: ProductsPanelProps): ReactElement {
+export function ProductsPanel({ id, hidden, ref, columns, links, previews, group }: ProductsPanelProps): ReactElement {
   const [active, setActive] = useState(previews?.[0]?.id ?? "");
   const grid = (
     <div className="ad-mega__grid">
@@ -95,6 +95,16 @@ export function ProductsPanel({ id, hidden, ref, columns, links, previews }: Pro
               {link.label}
             </ArrowLink>
           ))}
+          {group === undefined ? null : (
+            <div className="site-mega__spaces" role="group" aria-label={group.label.replace(/:$/, "")}>
+              <span className="ad-caption">{group.label}</span>
+              {group.links.map((link) => (
+                <ArrowLink key={link.label} href={link.href}>
+                  {link.label}
+                </ArrowLink>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </div>
