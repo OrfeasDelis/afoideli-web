@@ -168,7 +168,25 @@ describe("the category list", () => {
 const BRANDS: readonly MarqueeBrand[] = [
   { id: "zucchetti", name: "Zucchetti", href: "/brands", logo: null },
   { id: "euval", name: "Euval", href: "/brands", logo: "/brands/euval.svg" },
+  { id: "fantini", name: "Fantini", logo: null },
 ];
+
+describe("the category list without a page", () => {
+  it("writes a row with no address as text with no arrow, and keeps the preview on the row in hand", () => {
+    stubMotion(false);
+    renderClient(
+      <div className="ad-page">
+        <CategoryIndex entries={[{ id: "a", label: "Alfa", href: "/a", line: "", image: null }, { id: "b", label: "Beta", line: "Πλακάκια", image: null }]} />
+      </div>,
+    );
+    expect(screen.getAllByRole("link")).toHaveLength(1);
+    const row = screen.getByText("Beta").closest(".site-index__row") as HTMLElement;
+    expect(row.tagName).toBe("DIV");
+    expect(row.querySelector(".site-index__arrow")).toBeNull();
+    fireEvent.mouseEnter(row);
+    expect(screen.getByRole("link")).toHaveAttribute("data-active", "true");
+  });
+});
 
 describe("the brand band", () => {
   it("writes the line twice and hides the copy from assistive technology and the tab order", () => {
@@ -195,6 +213,23 @@ describe("the brand band", () => {
     const logo = document.querySelector<HTMLElement>(".site-marquee__logo");
     expect(logo?.getAttribute("style")).toContain("url(/brands/euval.svg)");
     expect(logo).toHaveAttribute("aria-label", "Euval");
+  });
+
+  it("writes a brand with no page as text, not a link, in the visible list and the hidden copy", () => {
+    stubMotion(false);
+    renderClient(
+      <div className="ad-page">
+        <BrandMarquee title="Brands" brands={BRANDS} link={{ href: "/brands", label: "Όλα τα brands" }} />
+      </div>,
+    );
+    expect(screen.queryByRole("link", { name: "Fantini" })).toBeNull();
+    const lines = [...document.querySelectorAll(".site-marquee__line")];
+    for (const line of lines) {
+      const item = [...line.querySelectorAll("li")].find((entry) => entry.textContent === "Fantini");
+      expect(item).toBeDefined();
+      expect(item?.querySelector("a")).toBeNull();
+    }
+    expect(lines[0]?.querySelectorAll("a")).toHaveLength(2);
   });
 
   it("can be paused and started again", () => {

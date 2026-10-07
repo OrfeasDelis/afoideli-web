@@ -14,10 +14,24 @@ import type { ImageView } from "@/components/ds/types";
 export interface CategoryIndexEntry {
   readonly id: string;
   readonly label: string;
-  readonly href: string;
+  /** The row's page; none while it has none, and then the row is text: not a link, no arrow, no preview of its own. */
+  readonly href?: string;
   /** The brands the business carries in the category, or "". */
   readonly line: string;
   readonly image: ImageView;
+}
+
+function RowContent({ entry }: { readonly entry: CategoryIndexEntry }): ReactElement {
+  return (
+    <>
+      <span className="site-index__thumb" aria-hidden="true">
+        {entry.image === null ? null : <Image src={entry.image.src} alt="" width={entry.image.width} height={entry.image.height} sizes={SIZES_THUMB} />}
+      </span>
+      <span className="site-index__name ad-h2">{entry.label}</span>
+      {entry.line === "" ? null : <span className="site-index__line ad-caption">{entry.line}</span>}
+      {entry.href === undefined ? null : <Icon name="arrow-right" className="site-index__arrow" />}
+    </>
+  );
 }
 
 export interface CategoryIndexProps {
@@ -32,20 +46,21 @@ export function CategoryIndex({ entries }: CategoryIndexProps): ReactElement {
       <ul className="ad-span-7 site-index__list">
         {entries.map((entry) => (
           <li key={entry.id}>
-            <Link
-              className="site-index__row"
-              href={entry.href}
-              data-active={entry.id === current?.id ? "true" : undefined}
-              onMouseEnter={() => setActive(entry.id)}
-              onFocus={() => setActive(entry.id)}
-            >
-              <span className="site-index__thumb" aria-hidden="true">
-                {entry.image === null ? null : <Image src={entry.image.src} alt="" width={entry.image.width} height={entry.image.height} sizes={SIZES_THUMB} />}
-              </span>
-              <span className="site-index__name ad-h2">{entry.label}</span>
-              {entry.line === "" ? null : <span className="site-index__line ad-caption">{entry.line}</span>}
-              <Icon name="arrow-right" className="site-index__arrow" />
-            </Link>
+            {entry.href === undefined ? (
+              <div className="site-index__row" data-static="true">
+                <RowContent entry={entry} />
+              </div>
+            ) : (
+              <Link
+                className="site-index__row"
+                href={entry.href}
+                data-active={entry.id === current?.id ? "true" : undefined}
+                onMouseEnter={() => setActive(entry.id)}
+                onFocus={() => setActive(entry.id)}
+              >
+                <RowContent entry={entry} />
+              </Link>
+            )}
           </li>
         ))}
       </ul>

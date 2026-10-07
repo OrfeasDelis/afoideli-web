@@ -50,7 +50,7 @@ function cardHref(item: CatalogueItem): string {
   return query === undefined ? productHref(item) : `${HREF.itaca}?${query}#configurator`;
 }
 
-function sanitaryCard(item: CatalogueItem): ReactElement {
+export function sanitaryCard(item: CatalogueItem): ReactElement {
   const installation = item.installations.map((entry) => entry.label.el).join(" · ");
   return createElement(ModelCard, {
     key: item.id,

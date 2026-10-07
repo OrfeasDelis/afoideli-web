@@ -270,6 +270,8 @@
 .site-index__row[data-active="true"] { background: var(--color-surface-subtle); }
 .site-index__row:hover .site-index__arrow,
 .site-index__row[data-active="true"] .site-index__arrow { transform: translateX(var(--space-2)); }
+.site-index__row[data-static="true"]:hover { background: none; }
+.site-index__row[data-static="true"] .site-index__thumb { background: none; }
 .site-index__preview { display: none; }
 
 @container page (min-width: 1024px) {

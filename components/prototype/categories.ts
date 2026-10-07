@@ -9,6 +9,7 @@ import { demo, localize } from "@/components/ds-preview/demo/data";
 import type { ImageView } from "@/components/ds/types";
 import { getCollection } from "@/lib/content";
 import credits from "@/public/categories/credits.json";
+import { CATEGORY_BRAND_LINES } from "./category-brands";
 import { navCategories, type NavCategoryId } from "./nav";
 
 const LANG = "el";
@@ -25,17 +26,6 @@ export interface CategoryEntry {
 
 /** The entries are nav.ts's category list (the menu, the mobile navigation, the footer and Home read the same one). */
 export type CategoryId = NavCategoryId;
-
-/** The brands per category: the data's (Kronos, Florim, Zucchetti, Ceramica Cielo) and those the client named in a message of 2026-10-05. */
-const LINES: Readonly<Partial<Record<CategoryId, string>>> = {
-  tiles: "Kronos · Florim",
-  terrazzo: "Euval",
-  sanitary: "Ceramica Cielo",
-  taps: "Zucchetti",
-  wellness: "Effe",
-  kitchens: "Scavolini",
-  parquet: "Original Parquet",
-};
 
 /** What the freely licensed photographs show, for their alternative text. */
 const WEB_ALT: Readonly<Partial<Record<CategoryId, string>>> = {
@@ -86,7 +76,7 @@ async function photographOf(id: CategoryId): Promise<ImageView> {
 
 export async function categoryEntries(): Promise<readonly CategoryEntry[]> {
   return Promise.all(
-    navCategories().map(async ({ id, label, href }) => ({ id, label, href, line: LINES[id] ?? "", image: await photographOf(id) })),
+    navCategories().map(async ({ id, label, href }) => ({ id, label, href, line: CATEGORY_BRAND_LINES[id] ?? "", image: await photographOf(id) })),
   );
 }
 

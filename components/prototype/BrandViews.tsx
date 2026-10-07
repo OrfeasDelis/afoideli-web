@@ -1,17 +1,23 @@
-// The Brands index and the brand pages (Kronos, Florim), as SITE_PLAN.md 3.3 composes them: a page intro, then a
-// section per kind (collections with their count, products with theirs), each card leading to its page. A brand with no
-// products in the data shows no products section. Everything is the demo dataset's.
+// The Brands index, one row for each of the brands the business works with (a link only where the brand has a page), and
+// the Kronos and Florim pages, as SITE_PLAN.md 3.3 composes them: a page intro, then a section per kind (collections with
+// their count, products with theirs), each card leading to its page. A brand with no products in the data shows no products
+// section. The two pages are the demo dataset's; the pages of Zucchetti and Ceramica Cielo are BrandRecordView's.
 import { createElement, type ReactElement } from "react";
 import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
-import { demo } from "@/components/ds-preview/demo/data";
-import { ArrowLink } from "@/components/ds/Button";
+import { demoImage } from "@/components/ds-preview/demo/assets";
+import { demo, localize } from "@/components/ds-preview/demo/data";
+import { Assist } from "@/components/ds/Assist";
 import { BackLink } from "@/components/ds/BackLink";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { ModelCard } from "@/components/ds/ModelCard";
+import type { ImageView } from "@/components/ds/types";
+import { CategoryIndex } from "@/components/site/CategoryIndex";
 import { HeadRow } from "@/components/site/HeadRow";
 import { PageIntro, SiteMain } from "@/components/site/Rhythm";
+import { getCollection, getSite } from "@/lib/content";
+import { BRANDS, brandCategoryLine } from "./brands";
 import { modelCardFor } from "./cards";
-import { BRAND_IDS, brandHref, collectionHref, HREF, modelHref } from "./nav";
+import { BRAND_IDS, collectionHref, HREF, modelHref } from "./nav";
 
 type BrandId = (typeof BRAND_IDS)[number];
 
@@ -19,31 +25,40 @@ function brandOf(id: BrandId): { readonly id: string; readonly name: string; rea
   return demo.brands[id];
 }
 
+/** The collection whose hero stands for a brand with a content record. */
+const RECORD_HERO: Readonly<Record<string, string>> = { zucchetti: "zucchetti-octo-x", "ceramica-cielo": "ceramica-cielo-itaca" };
+
 const COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 const PRODUCTS = { one: "προϊόν", other: "προϊόντα" } as const;
-const countOf = (count: number, unit: { readonly one: string; readonly other: string }): string => `${count} ${count === 1 ? unit.one : unit.other}`;
 
-export function BrandsIndexView(): ReactElement {
+/** A brand's photograph on the index: a collection's hero from the demo dataset (Kronos, Florim) or from the brand's record. */
+async function brandPhotograph(id: string): Promise<ImageView> {
+  const slug = RECORD_HERO[id];
+  if (slug !== undefined) return (await getCollection("el", slug))?.media.hero ?? null;
+  const hero = demo.collections.find((collection) => collection.brand === id && collection.media.hero)?.media.hero;
+  return hero === undefined || hero === null ? null : demoImage(hero.src, localize(hero.alt, "el"), "50% 62%");
+}
+
+export async function BrandsIndexView(): Promise<ReactElement> {
+  const [site, photographs] = await Promise.all([getSite("el"), Promise.all(BRANDS.map((brand) => brandPhotograph(brand.id)))]);
+  const entries = BRANDS.map((brand, index) => ({
+    id: brand.id,
+    label: brand.name,
+    line: brandCategoryLine(brand),
+    image: photographs[index] ?? null,
+    ...(brand.href === undefined ? {} : { href: brand.href }),
+  }));
   return (
     <SiteMain>
       <div className="ad-wrap">
         <PageIntro title="Brands" />
-        <ul className="ad-stack" style={{ listStyle: "none", padding: 0, margin: 0 }}>
-          {BRAND_IDS.map((id) => {
-            const collections = demo.collections.filter((collection) => collection.brand === id).length;
-            const models = demo.models.filter((model) => model.brand === id).length;
-            const counts = [collections > 0 ? countOf(collections, COLLECTIONS) : null, models > 0 ? countOf(models, PRODUCTS) : null].filter(Boolean);
-            return (
-              <li
-                key={id}
-                style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "var(--space-2) var(--space-6)", paddingBottom: "var(--space-4)", borderBottom: "var(--border-hairline) solid var(--color-border-subtle)" }}
-              >
-                <ArrowLink href={brandHref(id)}>{brandOf(id).name}</ArrowLink>
-                <span className="ad-caption">{counts.join(" · ")}</span>
-              </li>
-            );
-          })}
-        </ul>
+        <p className="ad-resultcount">
+          <strong>{BRANDS.length}</strong> brands
+        </p>
+        <CategoryIndex entries={entries} />
+      </div>
+      <div className="ad-wrap">
+        <Assist title={site.assist.title} body={site.assist.body} visitHref={HREF.contact} />
       </div>
     </SiteMain>
   );

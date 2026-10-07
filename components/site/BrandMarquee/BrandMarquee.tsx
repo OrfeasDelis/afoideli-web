@@ -15,7 +15,8 @@ export interface MarqueeBrand {
   readonly id: string;
   /** The brand's name as it writes it. */
   readonly name: string;
-  readonly href: string;
+  /** The brand's page; none while it has no page, and then the name is written, not linked. */
+  readonly href?: string;
   /** The public address of its logo, or null until it is supplied. */
   readonly logo: string | null;
 }
@@ -27,15 +28,21 @@ export interface BrandMarqueeProps {
 }
 
 function BrandItem({ brand, hidden }: { readonly brand: MarqueeBrand; readonly hidden: boolean }): ReactElement {
+  const face =
+    brand.logo === null ? (
+      <span className="ad-h3">{brand.name}</span>
+    ) : (
+      <span className="site-marquee__logo" role="img" aria-label={brand.name} style={{ "--logo": `url(${brand.logo})` } as CSSProperties} />
+    );
   return (
     <li>
-      <Link className="site-marquee__brand" href={brand.href} tabIndex={hidden ? -1 : undefined} aria-label={hidden ? undefined : brand.name}>
-        {brand.logo === null ? (
-          <span className="ad-h3">{brand.name}</span>
-        ) : (
-          <span className="site-marquee__logo" role="img" aria-label={brand.name} style={{ "--logo": `url(${brand.logo})` } as CSSProperties} />
-        )}
-      </Link>
+      {brand.href === undefined ? (
+        <span className="site-marquee__brand">{face}</span>
+      ) : (
+        <Link className="site-marquee__brand" href={brand.href} tabIndex={hidden ? -1 : undefined} aria-label={hidden ? undefined : brand.name}>
+          {face}
+        </Link>
+      )}
     </li>
   );
 }

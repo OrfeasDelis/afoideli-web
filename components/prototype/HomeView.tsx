@@ -19,27 +19,16 @@ import { brandLogos } from "@/lib/brand-logos";
 import { getCollection, type ShowroomView } from "@/lib/content";
 import { showroomPhoto } from "@/lib/showroom-photos";
 import { categoryEntries } from "./categories";
-import { brandHref, HREF } from "./nav";
+import { BRANDS } from "./brands";
+import { HREF } from "./nav";
 
 const LANG = "el";
 const ENQUIRY_SHOWROOM = `${HREF.contact}#enquiry`;
 const CATEGORIES = { one: "κατηγορία", other: "κατηγορίες" } as const;
 
-/** The brands the business works with: the data's two, the faucet brands the system's taxonomy lists, and those the client named. */
-const BRAND_NAMES = [
-  "Zucchetti", "Ceramica Cielo", "Kronos", "Florim", "Antonio Lupi", "Fantini", "Fima", "Quadro", "Treemme", "Nicolazzi",
-  "Effe", "Scavolini", "Original Parquet", "Euval",
-] as const;
-
-const slug = (name: string): string => name.toLowerCase().replace(/\s+/g, "-");
-
 function marqueeBrands(): readonly MarqueeBrand[] {
   const logos = brandLogos();
-  return BRAND_NAMES.map((name) => {
-    const id = slug(name);
-    const href = brandHref(id);
-    return { id, name, href: href === HREF.soon ? HREF.brands : href, logo: logos[id] ?? null };
-  });
+  return BRANDS.map(({ id, name, href }) => ({ id, name, ...(href === undefined ? {} : { href }), logo: logos[id] ?? null }));
 }
 
 async function slides(): Promise<readonly HeroSlide[]> {
