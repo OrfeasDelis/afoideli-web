@@ -41,11 +41,8 @@ export function ContactView({ showrooms, company }: ContactViewProps): ReactElem
           <EnquiryForm {...form} showrooms={showrooms.map((room) => ({ id: room.id, name: room.name }))} />
         </section>
       </div>
-      <section className="ad-wrap" aria-labelledby="contact-showrooms">
-        <SiteSectionHead eyebrow="Έκθεση" title="Showrooms" />
-        <h2 className="ad-sr" id="contact-showrooms">
-          Showrooms
-        </h2>
+      <section className="ad-wrap" id="showrooms" aria-labelledby="contact-showrooms">
+        <SiteSectionHead eyebrow="Έκθεση" title="Showrooms" titleId="contact-showrooms" />
         <div className="ad-showrooms">
           {showrooms.map((room) => (
             <ShowroomCard

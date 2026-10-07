@@ -9,7 +9,7 @@ import { demo, localize } from "@/components/ds-preview/demo/data";
 import type { ImageView } from "@/components/ds/types";
 import { getCollection } from "@/lib/content";
 import credits from "@/public/categories/credits.json";
-import { categoryHref, categoryLabel, tileSubHref } from "./nav";
+import { navCategories, type NavCategoryId } from "./nav";
 
 const LANG = "el";
 
@@ -23,9 +23,8 @@ export interface CategoryEntry {
   readonly image: ImageView;
 }
 
-/** The entries, in the order the Home page lists them; the menu takes the ones it groups. */
-const ORDER = ["tiles", "terrazzo", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "shading"] as const;
-export type CategoryId = (typeof ORDER)[number];
+/** The entries are nav.ts's category list (the menu, the mobile navigation, the footer and Home read the same one). */
+export type CategoryId = NavCategoryId;
 
 /** The brands per category: the data's (Kronos, Florim, Zucchetti, Ceramica Cielo) and those the client named in a message of 2026-10-05. */
 const LINES: Readonly<Partial<Record<CategoryId, string>>> = {
@@ -85,11 +84,27 @@ async function photographOf(id: CategoryId): Promise<ImageView> {
   }
 }
 
-const hrefOf = (id: CategoryId): string => (id === "terrazzo" ? tileSubHref("terrazzo") : categoryHref(id));
-const labelOf = (id: CategoryId): string => (id === "terrazzo" ? "Terrazzo" : categoryLabel(id));
-
 export async function categoryEntries(): Promise<readonly CategoryEntry[]> {
   return Promise.all(
-    ORDER.map(async (id) => ({ id, label: labelOf(id), href: hrefOf(id), line: LINES[id] ?? "", image: await photographOf(id) })),
+    navCategories().map(async ({ id, label, href }) => ({ id, label, href, line: LINES[id] ?? "", image: await photographOf(id) })),
   );
+}
+
+/** One category's entry, with its photograph and brands; undefined for an id the list lacks. */
+export async function categoryEntry(id: string): Promise<CategoryEntry | undefined> {
+  return (await categoryEntries()).find((entry) => entry.id === id);
+}
+
+export interface PhotoCredit {
+  readonly creator: string;
+  readonly license: string;
+  /** The licence's page, or the photograph's source when the licence names none. */
+  readonly href: string;
+}
+
+/** The credit a freely licensed photograph asks for (an attribution licence, CC BY or CC BY-SA); null when it asks for none. */
+export function photoCredit(id: string): PhotoCredit | null {
+  const credit = credits.find((entry) => entry.id === id);
+  if (credit === undefined || !credit.license.startsWith("CC BY") || credit.creator === "") return null;
+  return { creator: credit.creator, license: credit.license, href: credit.licenseUrl === "" ? credit.sourceUrl : credit.licenseUrl };
 }

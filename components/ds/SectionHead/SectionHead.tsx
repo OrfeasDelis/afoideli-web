@@ -12,17 +12,19 @@ export interface SectionHeadProps {
   readonly eyebrow: string;
   /** The section's heading, in the page's language. */
   readonly title: string;
+  /** The heading's id, for a section that names itself by it (aria-labelledby). */
+  readonly titleId?: string;
   /** What follows the heading inside the head, such as one .ad-body.ad-muted.ad-measure sentence. */
   readonly children?: ReactNode;
   /** The page's class for the stack: site-sechead, which spaces it (SITE_PLAN.md M-11). */
   readonly className?: string;
 }
 
-export function SectionHead({ eyebrow, title, children, className }: SectionHeadProps): ReactElement {
+export function SectionHead({ eyebrow, title, titleId, children, className }: SectionHeadProps): ReactElement {
   return (
     <div className={cx("ad-stack", className)}>
       <Eyebrow>{eyebrow}</Eyebrow>
-      <h2 className="ad-h2">{title}</h2>
+      <h2 className="ad-h2" id={titleId}>{title}</h2>
       {children}
     </div>
   );

@@ -15,16 +15,20 @@ import { CategoryTabs } from "@/components/ds/CategoryTabs";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
+import { Media, SIZES_HALF } from "@/components/ds/Media";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { PageIntro, SiteMain } from "@/components/site/Rhythm";
 import { getSite } from "@/lib/content";
 import { modelCardFor } from "./cards";
+import { categoryEntry, photoCredit } from "./categories";
 import { SanitaryListing } from "./SanitaryListing";
 import { TapsListing } from "./TapsListing";
-import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
+import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, navCategories, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
 
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 const COUNT_MODELS = { one: "προϊόν", other: "προϊόντα" } as const;
+/** What a category with no records says: plainly, with no claim about stock or the showrooms. */
+const NOT_LISTED = "Τα προϊόντα αυτής της κατηγορίας δεν έχουν καταχωριστεί ακόμη στον ιστότοπο.";
 const EMPTY_TITLE = "Καμία εγγραφή δεν ταιριάζει με αυτά τα φίλτρα.";
 
 /** The listing page's frame (SITE_PLAN.md 3.3): the page intro, the listing, then the assist block, in the page rhythm. */
@@ -41,11 +45,6 @@ async function Page({ title, children }: { readonly title: string; readonly chil
       </div>
     </SiteMain>
   );
-}
-
-/** A labelled notice for what the dataset does not hold: stated plainly, never filled in. */
-function NoRecords({ children }: { readonly children: string }): ReactElement {
-  return <Notice title="Δεν υπάρχουν ακόμη εγγραφές">{children}</Notice>;
 }
 
 /** The tile looks (sub-categories) in the system's order, with their Greek labels. */
@@ -73,7 +72,12 @@ export function TilesView({ sub }: { readonly sub?: string }): ReactElement {
           label="Είδη πλακιδίων"
         />
         {items.length === 0 ? (
-          <NoRecords>Το σύνολο δεδομένων του πρωτοτύπου δεν περιέχει συλλογή σε αυτή την όψη. Δεν τοποθετούμε συλλογές με εικασία.</NoRecords>
+          <div className="ad-stack">
+            <p className="ad-body ad-measure">{NOT_LISTED}</p>
+            <div className="ad-btnrow">
+              <ArrowLink href={HREF.tiles}>Όλα τα πλακάκια</ArrowLink>
+            </div>
+          </div>
         ) : (
           <FilterBar facets={demoFacets("el")} items={items} grid="collections" countUnit={COUNT_COLLECTIONS} emptyTitle={EMPTY_TITLE} visitHref={HREF.contact} />
         )}
@@ -154,19 +158,60 @@ export function KitchensView(): ReactElement {
   );
 }
 
-/** A category the dataset holds no record for: said plainly, with a human route, never filled in. */
-export function EmptyCategoryView({ id }: { readonly id: string }): ReactElement {
+/** A category with no records: its photograph and brands, an honest line, a human route and the sibling categories. */
+export async function EmptyCategoryView({ id }: { readonly id: string }): Promise<ReactElement> {
+  const entry = await categoryEntry(id);
+  const credit = photoCredit(id);
+  const label = categoryLabel(id);
   return (
-    <Page title={categoryLabel(id)}>
+    <Page title={label}>
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
-        <NoRecords>Το σύνολο δεδομένων του πρωτοτύπου δεν περιέχει προϊόντα σε αυτή την κατηγορία. Δεν εμφανίζουμε προϊόντα με εικασία.</NoRecords>
-        <div className="ad-btnrow">
-          <Button href={HREF.contact} variant="secondary">
-            Ρωτήστε μας για αυτή την κατηγορία
-          </Button>
-          <ArrowLink href={HREF.home}>Όλες οι κατηγορίες</ArrowLink>
+        <div className="ad-cols">
+          <figure className="ad-span-7">
+            <Media image={entry?.image ?? null} ratio="3x2" sizes={SIZES_HALF} eager />
+            {credit === null ? null : (
+              <figcaption className="ad-figcaption">
+                <p className="ad-caption">
+                  {`Φωτογραφία: ${credit.creator} · `}
+                  <a href={credit.href} target="_blank" rel="noopener">
+                    {credit.license}
+                  </a>
+                </p>
+              </figcaption>
+            )}
+          </figure>
+          <div className="ad-span-5 ad-stack">
+            {entry === undefined || entry.line === "" ? null : <p className="ad-brand-label">{entry.line}</p>}
+            <p className="ad-body ad-measure">{NOT_LISTED}</p>
+            <div className="ad-btnrow">
+              <Button href={HREF.enquiry} variant="secondary">
+                {`Ρωτήστε μας για ${label}`}
+              </Button>
+            </div>
+          </div>
         </div>
+        <AlsoSee currentId={id} />
       </div>
     </Page>
+  );
+}
+
+/** The other categories, as a row of links under «Δείτε επίσης». */
+function AlsoSee({ currentId }: { readonly currentId: string }): ReactElement {
+  return (
+    <nav className="ad-stack" aria-labelledby="also-see">
+      <h2 className="ad-h3" id="also-see">
+        Δείτε επίσης
+      </h2>
+      <div className="ad-btnrow">
+        {navCategories()
+          .filter((entry) => entry.id !== currentId)
+          .map((entry) => (
+            <ArrowLink key={entry.id} href={entry.href}>
+              {entry.label}
+            </ArrowLink>
+          ))}
+      </div>
+    </nav>
   );
 }

@@ -10,7 +10,8 @@ import type { ReactElement } from "react";
 /** This page's address in each language. */
 export interface LanguageHrefs {
   readonly el: string;
-  readonly en: string;
+  /** Left out when the site has no English page to go to (the Greek-only prototype); the link is then not written. */
+  readonly en?: string;
 }
 
 export interface LanguageLinksProps {
@@ -28,18 +29,21 @@ export function LanguageLinks({ hrefs }: LanguageLinksProps): ReactElement {
   const locale = useLocale();
   return (
     <>
-      {LANGUAGES.map((language) => (
-        <Link
-          key={language.code}
-          href={hrefs[language.code]}
-          lang={language.code}
-          hrefLang={language.code}
-          aria-label={t(language.name)}
-          aria-current={language.code === locale ? "true" : undefined}
-        >
-          {t(language.text)}
-        </Link>
-      ))}
+      {LANGUAGES.map((language) => {
+        const href = hrefs[language.code];
+        return href === undefined ? null : (
+          <Link
+            key={language.code}
+            href={href}
+            lang={language.code}
+            hrefLang={language.code}
+            aria-label={t(language.name)}
+            aria-current={language.code === locale ? "true" : undefined}
+          >
+            {t(language.text)}
+          </Link>
+        );
+      })}
     </>
   );
 }

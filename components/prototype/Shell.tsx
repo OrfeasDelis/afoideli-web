@@ -15,13 +15,11 @@ import { SiteHeader, type HeaderSection } from "@/components/ds/SiteHeader";
 import type { LinkView } from "@/components/ds/types";
 import { getSite, listShowrooms } from "@/lib/content";
 import { categoryEntries } from "./categories";
-import { categoryLabel, categoryLinks, HREF, productsPanelColumns, searchHref } from "./nav";
+import { categoryNavLinks, HREF, productsPanelColumns, searchHref } from "./nav";
 
 const IDS = { drawerId: "nav-drawer", searchId: "search-drawer", listId: "list-drawer" } as const;
-/** The language the prototype is in; English is listed as "not in the prototype yet". */
-const LANGUAGES = { el: HREF.home, en: HREF.soon } as const;
-/** The catalogue column of the footer: the categories the system's footer lists, in its order. */
-const FOOTER_CATEGORIES = ["tiles", "sanitary", "taps", "furniture", "parquet", "kitchens"] as const;
+/** The language the prototype is in; English answers no page, so its link is left out. */
+const LANGUAGES = { el: HREF.home } as const;
 
 export async function Shell({ children }: { readonly children: ReactNode }): Promise<ReactElement> {
   const ds = await getTranslations("ds");
@@ -41,11 +39,12 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
       panel: {
         columns: productsPanelColumns(),
         previews: categories.map(({ id, label, line, href, image }) => ({ id, label, line, href, image })),
-        links: [link(HREF.soon, ds("allProducts")), link(HREF.brands, ds("allBrands"))],
+        links: [link(HREF.categories, ds("allProducts")), link(HREF.brands, ds("allBrands"))],
       },
     },
     { id: "brands", label: ds("brands"), href: HREF.brands },
     { id: "moodboard", label: ds("moodboard"), href: HREF.soon },
+    { id: "showrooms", label: ds("showrooms"), href: HREF.showrooms },
     { id: "contact", label: ds("contact"), href: HREF.contact },
   ];
   const index = demoSearchIndex("el").map((entry) => ({ ...entry, href: searchHref(entry.name) }));
@@ -61,10 +60,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
           columns={[
             {
               title: ds("products"),
-              links: [
-                ...FOOTER_CATEGORIES.map((id) => link(categoryLinks().find((entry) => entry.id === id)?.href ?? HREF.soon, categoryLabel(id))),
-                link(HREF.soon, ds("allProducts")),
-              ],
+              links: [...categoryNavLinks(), link(HREF.categories, ds("allProducts"))],
             },
             { title: ds("company"), links: companyLinks },
           ]}
@@ -83,10 +79,10 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
           id={IDS.drawerId}
           products={{
             label: ds("products"),
-            links: categoryLinks().map(({ href, label }) => link(href, label)),
-            all: link(HREF.soon, ds("allProducts")),
+            links: categoryNavLinks(),
+            all: link(HREF.categories, ds("allProducts")),
           }}
-          links={[link(HREF.soon, ds("company")), link(HREF.brands, ds("brands")), link(HREF.soon, ds("moodboard")), link(HREF.contact, ds("contact"))]}
+          links={[link(HREF.soon, ds("company")), link(HREF.brands, ds("brands")), link(HREF.soon, ds("moodboard")), link(HREF.showrooms, ds("showrooms")), link(HREF.contact, ds("contact"))]}
           languages={LANGUAGES}
           showrooms={showrooms.items.map((room) => ({ name: room.name, phone: phoneLink(room.phones[0] ?? "") }))}
         />

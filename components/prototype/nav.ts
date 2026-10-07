@@ -20,6 +20,8 @@ export const HREF = {
   kitchen: "/kitchens/kover-kitchen-outdoor",
   contact: "/contact",
   enquiry: "/contact#enquiry",
+  showrooms: "/contact#showrooms",
+  categories: "/#categories",
   soon: "/soon",
 } as const;
 
@@ -50,6 +52,13 @@ export type CategoryId = (typeof CATEGORY_IDS)[number];
 
 const CATEGORY_PAGES: Readonly<Record<string, string>> = Object.fromEntries(CATEGORY_IDS.map((id) => [id, `/categories/${id}`]));
 
+/**
+ * The categories as the menu, the mobile navigation, the footer and Home list them, in Home's order: the eleven with a page,
+ * and Terrazzo, the tile look the business carries as a category of its own (Euval), at its look's page.
+ */
+export const NAV_CATEGORY_IDS = ["tiles", "terrazzo", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "shading"] as const;
+export type NavCategoryId = (typeof NAV_CATEGORY_IDS)[number];
+
 /** The sanitary ware sub-categories that have a page (Λεκάνες – Μπιντέ, Νιπτήρες, Μπανιέρες). */
 export const SANITARY_SUBS = ["wc", "washbasins", "baths"] as const;
 export type SanitarySub = (typeof SANITARY_SUBS)[number];
@@ -75,6 +84,18 @@ export function subCategoryHref(categoryId: string, subId: string): string {
     : HREF.soon;
 }
 
+/** The one category list: id, label and address, pure and synchronous (Home adds the photographs and brands to it). */
+export function navCategories(): readonly (LinkView & { readonly id: NavCategoryId })[] {
+  return NAV_CATEGORY_IDS.map((id) =>
+    id === "terrazzo" ? { id, label: "Terrazzo", href: tileSubHref("terrazzo") } : { id, label: categoryLabel(id), href: categoryHref(id) },
+  );
+}
+
+/** The same list as plain links, for the mobile navigation and the footer. */
+export function categoryNavLinks(): readonly LinkView[] {
+  return navCategories().map(({ label, href }) => ({ label, href }));
+}
+
 /** The demo's category, found by id; throws, naming it, when the dataset lacks it. */
 function category(id: string): (typeof demo.categories)[number] {
   const found = demo.categories.find((candidate) => candidate.id === id);
@@ -91,19 +112,9 @@ export function categoryLabel(id: string): string {
   return category(id).el;
 }
 
-/** The eleven categories in the system's order, each with its page (or the shared page). */
-export function categoryLinks(): readonly (LinkView & { readonly id: string; readonly inPrototype: boolean })[] {
-  return demo.categories.map((entry) => ({
-    id: entry.id,
-    label: entry.el,
-    href: categoryHref(entry.id),
-    inPrototype: entry.id in CATEGORY_PAGES,
-  }));
-}
-
-/** The products panel's columns, as the system lays the categories out (tpl.megaMenu). */
-const PANEL_COLUMNS: readonly (readonly string[])[] = [
-  ["tiles"],
+/** The products panel's columns, as the system lays the categories out (tpl.megaMenu); Terrazzo is a title of its own under Πλακάκια. */
+const PANEL_COLUMNS: readonly (readonly NavCategoryId[])[] = [
+  ["tiles", "terrazzo"],
   ["sanitary", "furniture", "mirrors", "enclosures"],
   ["taps"],
   ["parquet", "kitchens", "wellness", "radiators", "shading"],
@@ -112,19 +123,21 @@ const PANEL_COLUMNS: readonly (readonly string[])[] = [
 /** The sub-category whose photograph the panel shows while its link is hovered, as the preview of its own id (Terrazzo). */
 const SUB_PREVIEWS: ReadonlySet<string> = new Set(["terrazzo"]);
 
+/** A category's sub-links that have a page: the faucet brands and uses have none yet and are left off. */
+function panelLinks(id: NavCategoryId): ProductsPanelGroup["links"] {
+  const subs = demo.categories.find((candidate) => candidate.id === id)?.subs ?? [];
+  return subs
+    .map((sub) => ({ href: subCategoryHref(id, sub.id), label: cleanLabel(sub.el), ...(SUB_PREVIEWS.has(sub.id) ? { previewId: sub.id } : {}) }))
+    .filter((link) => link.href !== HREF.soon);
+}
+
 export function productsPanelColumns(): readonly (readonly ProductsPanelGroup[])[] {
+  const entries = new Map(navCategories().map((entry) => [entry.id, entry]));
   return PANEL_COLUMNS.map((ids) =>
     ids.map((id) => {
-      const entry = category(id);
-      return {
-        id,
-        title: { href: categoryHref(id), label: entry.el },
-        links: entry.subs.map((sub) => ({
-          href: subCategoryHref(id, sub.id),
-          label: cleanLabel(sub.el),
-          ...(SUB_PREVIEWS.has(sub.id) ? { previewId: sub.id } : {}),
-        })),
-      };
+      const entry = entries.get(id);
+      if (entry === undefined) throw new Error(`The category list has no ${id}`);
+      return { id, title: { href: entry.href, label: entry.label }, links: panelLinks(id) };
     }),
   );
 }
