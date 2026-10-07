@@ -52,3 +52,12 @@ export function spaceCollectionRefs(space: Space): readonly SpaceCollectionRef[]
     return record === undefined ? [] : [{ kind: "record", id: record }];
   });
 }
+
+/**
+ * The one line of a space's tile on Home: how many categories it gathers («7 κατηγορίες»). The count is shorter than the
+ * labels joined (seven names do not fit a tile four across) and cannot be cut mid-name; the names are on the space's page.
+ */
+export function spaceTileLine(space: Space): string {
+  const count = space.categoryIds.length;
+  return `${count} ${count === 1 ? "κατηγορία" : "κατηγορίες"}`;
+}

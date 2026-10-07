@@ -9,6 +9,10 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BrandMarquee, type MarqueeBrand } from "@/components/site/BrandMarquee";
 import { CategoryIndex, type CategoryIndexEntry } from "@/components/site/CategoryIndex";
 import { HERO_INTERVAL_MS, HomeHero, nextSlide, type HeroSlide } from "@/components/site/HomeHero";
+import { SpaceTiles, VisitBand, WideFeature, type SpaceTile } from "@/components/prototype/HomeSections";
+import { spaceHref } from "@/components/prototype/nav";
+import { SPACES, spaceTileLine } from "@/components/prototype/spaces";
+import type { ShowroomView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 /** A matchMedia that answers the reduced-motion query as given and never changes. */
@@ -255,5 +259,110 @@ describe("the brand band", () => {
     );
     expect(document.querySelector(".site-marquee")).toHaveAttribute("data-motion", "reduce");
     expect(screen.queryByRole("button", { name: "Παύση" })).toBeNull();
+  });
+});
+
+// Round 9, task 6: the Home sections between the opener and the brand band.
+describe("the category list with few rows", () => {
+  it("shows no side preview and keeps each row's own photograph when the list has fewer than three rows", () => {
+    stubMotion(false);
+    const { container } = renderClient(
+      <div className="ad-page">
+        <CategoryIndex entries={ENTRIES} />
+      </div>,
+    );
+    expect(container.querySelector(".site-index")).toHaveClass("site-index--short");
+    expect(container.querySelector(".site-index__preview")).toBeNull();
+    expect(container.querySelectorAll(".site-index__thumb")).toHaveLength(2);
+  });
+
+  it("keeps the side preview from three rows", () => {
+    stubMotion(false);
+    const three = [...ENTRIES, { id: "c", label: "Γάμμα", href: "/c", line: "", image: null }];
+    const { container } = renderClient(
+      <div className="ad-page">
+        <CategoryIndex entries={three} />
+      </div>,
+    );
+    expect(container.querySelector(".site-index")).not.toHaveClass("site-index--short");
+    expect(container.querySelector(".site-index__preview")).not.toBeNull();
+  });
+});
+
+const TILES: readonly SpaceTile[] = SPACES.map((space) => ({ id: space.id, label: space.label, href: spaceHref(space.id), line: spaceTileLine(space), image: null }));
+
+describe("the space tiles", () => {
+  it("are four, each one link to its space page, in a four-across grid", () => {
+    const { container } = renderClient(
+      <div className="ad-page">
+        <SpaceTiles tiles={TILES} />
+      </div>,
+    );
+    expect(container.querySelector(".ad-grid")).toHaveClass("site-grid--four");
+    expect(screen.getAllByRole("link").map((link) => link.getAttribute("href"))).toEqual(["/spaces/bathroom", "/spaces/kitchen", "/spaces/floors-walls", "/spaces/outdoor"]);
+    expect(screen.getByRole("heading", { level: 2, name: "Χώροι" })).toBeInTheDocument();
+  });
+
+  it("write the line as the count of the space's categories", () => {
+    expect(TILES.map((tile) => tile.line)).toEqual(["7 κατηγορίες", "1 κατηγορία", "3 κατηγορίες", "1 κατηγορία"]);
+  });
+});
+
+describe("the wide feature", () => {
+  it("is headed by the programme's name, with a wide figure, its facts and one arrow link to its page", () => {
+    const { container } = renderClient(
+      <div className="ad-page">
+        <WideFeature />
+      </div>,
+    );
+    expect(screen.getByRole("heading", { level: 2, name: /Kover Kitchen Outdoor/ })).toBeInTheDocument();
+    expect(container.querySelector(".ad-media--wide")).not.toBeNull();
+    expect(container.querySelectorAll(".ad-specs__row").length).toBeGreaterThan(0);
+    const arrow = container.querySelector("a.ad-arrowlink");
+    expect(arrow).toHaveAttribute("href", "/kitchens/kover-kitchen-outdoor");
+    expect(arrow).toHaveTextContent("Δείτε το Kover Kitchen Outdoor");
+    expect(container.querySelector(".ad-shown")).not.toBeNull();
+  });
+});
+
+const room = (id: string, name: string): ShowroomView =>
+  ({ id, name, address: ["Οδός 1"], phones: ["210 1111111"], email: "a@b.gr", maps: "https://maps.example/x", hours: [{ days: "Δευ", time: "9:00" }] }) as unknown as ShowroomView;
+
+describe("the visit band", () => {
+  const photo = { src: "/showrooms/peristeri.jpg", width: 300, height: 200 };
+
+  it("is a clay band with eyebrow, h2, one line and exactly one primary button, over both showroom cards", () => {
+    const { container } = renderClient(
+      <div className="ad-page">
+        <VisitBand showrooms={[{ room: room("peristeri", "Περιστέρι"), photo }, { room: room("kolonaki", "Κολωνάκι"), photo: null }]} />
+      </div>,
+    );
+    const band = container.querySelector("section");
+    expect(band).toHaveClass("ad-section", "site-section--request");
+    expect(screen.getByRole("heading", { level: 2, name: "Κλείστε ραντεβού σε showroom" })).toBeInTheDocument();
+    const primary = container.querySelectorAll(".ad-btn--primary");
+    expect(primary).toHaveLength(1);
+    expect(primary[0]).toHaveTextContent("Κλείστε ραντεβού");
+    expect(primary[0]).toHaveAttribute("href", "/contact#enquiry");
+    expect(container.querySelectorAll(".ad-showroom")).toHaveLength(2);
+  });
+
+  it("draws a photograph frame only for a showroom that has a photograph, and no placeholder", () => {
+    const { container } = renderClient(
+      <div className="ad-page">
+        <VisitBand showrooms={[{ room: room("peristeri", "Περιστέρι"), photo: null }, { room: room("kolonaki", "Κολωνάκι"), photo: null }]} />
+      </div>,
+    );
+    expect(container.querySelectorAll(".site-showroom__media")).toHaveLength(0);
+    expect(container.textContent).not.toContain("Εικόνα σε αναμονή");
+  });
+
+  it("draws one frame for the one photograph", () => {
+    const { container } = renderClient(
+      <div className="ad-page">
+        <VisitBand showrooms={[{ room: room("peristeri", "Περιστέρι"), photo }, { room: room("kolonaki", "Κολωνάκι"), photo: null }]} />
+      </div>,
+    );
+    expect(container.querySelectorAll(".site-showroom__media")).toHaveLength(1);
   });
 });

@@ -122,6 +122,9 @@
 /* ---------- M-5 Five entry tiles across from 1024px (deviation 2): the system grid's own column count ---------- */
 @container page (min-width: 1024px) { .site-grid--five { --ad-cols: 5; } }
 
+/* ---------- M-5 Four entry tiles across from 1024px (the spaces on Home; a prototype decision of round 9): the same column count ---------- */
+@container page (min-width: 1024px) { .site-grid--four { --ad-cols: 4; } }
+
 /* The request areas (contact, every enquiry band) stand on the site's one clay surface, a surface only: the form's inputs,
    selects and choice cards keep the system's paper ground and control borders, so their boundaries stay above 3:1. */
 .site-section--request { background: var(--site-color-surface-request); }
@@ -284,8 +287,8 @@
 .site-index__preview { display: none; }
 
 @container page (min-width: 1024px) {
-  .site-index__row { grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "name line arrow"; column-gap: var(--space-8); padding-block: var(--space-5); padding-inline: var(--space-2); }
-  .site-index__row[data-active="true"] { padding-inline-start: var(--space-6); }
+  .site-index:not(.site-index--short) .site-index__row { grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "name line arrow"; column-gap: var(--space-8); padding-block: var(--space-5); padding-inline: var(--space-2); }
+  .site-index:not(.site-index--short) .site-index__row[data-active="true"] { padding-inline-start: var(--space-6); }
   .site-index__thumb { display: none; }
   .site-index__preview { display: block; position: sticky; top: var(--space-6); }
 }

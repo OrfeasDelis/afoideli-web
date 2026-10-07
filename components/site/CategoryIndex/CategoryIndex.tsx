@@ -3,7 +3,8 @@
 // its name, the brands the business carries there and an arrow, ruled by hairlines, and beside the list a photograph of the
 // category the pointer or focus is on, which changes with a short fade. Every row is one link, so the whole list is
 // browsable at a glance and by keyboard; below 1024px, where there is no hover, each row carries its own small photograph
-// and the large one is hidden.
+// and the large one is hidden. A list of fewer than three rows has no large one at any width: it would stand much taller
+// than the list, so its rows keep their own photographs, as on a phone.
 import Image from "next/image";
 import Link from "next/link";
 import { useState, type ReactElement } from "react";
@@ -38,12 +39,16 @@ export interface CategoryIndexProps {
   readonly entries: readonly CategoryIndexEntry[];
 }
 
+/** Below this many rows the list is shorter than the side photograph would be, so the photograph is not drawn. */
+export const MIN_ROWS_FOR_PREVIEW = 3;
+
 export function CategoryIndex({ entries }: CategoryIndexProps): ReactElement {
   const [active, setActive] = useState(entries[0]?.id ?? "");
   const current = entries.find((entry) => entry.id === active) ?? entries[0];
+  const short = entries.length < MIN_ROWS_FOR_PREVIEW;
   return (
-    <div className="ad-cols site-index">
-      <ul className="ad-span-7 site-index__list">
+    <div className={short ? "ad-cols site-index site-index--short" : "ad-cols site-index"}>
+      <ul className={short ? "ad-span-12 site-index__list" : "ad-span-7 site-index__list"}>
         {entries.map((entry) => (
           <li key={entry.id}>
             {entry.href === undefined ? (
@@ -64,7 +69,7 @@ export function CategoryIndex({ entries }: CategoryIndexProps): ReactElement {
           </li>
         ))}
       </ul>
-      {current === undefined ? null : (
+      {current === undefined || short ? null : (
         <figure className="ad-span-5 site-index__preview" aria-hidden="true">
           <div key={current.id} className="site-fade-in">
             <Media image={current.image} ratio="4x5" sizes={SIZES_THIRD} />
