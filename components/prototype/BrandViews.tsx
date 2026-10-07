@@ -15,7 +15,7 @@ import { CategoryIndex } from "@/components/site/CategoryIndex";
 import { HeadRow } from "@/components/site/HeadRow";
 import { PageIntro, SiteMain } from "@/components/site/Rhythm";
 import { getCollection, getSite } from "@/lib/content";
-import { BRANDS, brandCategoryLine } from "./brands";
+import { BRANDS, brandCategoryLine, pickPhotograph } from "./brands";
 import { modelCardFor } from "./cards";
 import { BRAND_IDS, collectionHref, HREF, modelHref } from "./nav";
 
@@ -31,12 +31,15 @@ const RECORD_HERO: Readonly<Record<string, string>> = { zucchetti: "zucchetti-oc
 const COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 const PRODUCTS = { one: "προϊόν", other: "προϊόντα" } as const;
 
-/** A brand's photograph on the index: a collection's hero from the demo dataset (Kronos, Florim) or from the brand's record. */
+/** A brand's photograph on the index: a collection's hero, else its first collection's card image (what the listing's card shows), from the demo dataset (Kronos, Florim) or from the brand's record. */
 async function brandPhotograph(id: string): Promise<ImageView> {
   const slug = RECORD_HERO[id];
-  if (slug !== undefined) return (await getCollection("el", slug))?.media.hero ?? null;
-  const hero = demo.collections.find((collection) => collection.brand === id && collection.media.hero)?.media.hero;
-  return hero === undefined || hero === null ? null : demoImage(hero.src, localize(hero.alt, "el"), "50% 62%");
+  if (slug !== undefined) return pickPhotograph((await getCollection("el", slug))?.media.hero, (await getCollection("el", slug))?.media.card);
+  const own = demo.collections.filter((collection) => collection.brand === id);
+  const hero = own.find((collection) => collection.media.hero)?.media.hero;
+  const first = own[0];
+  const card = first === undefined ? undefined : collectionCardProps([first, { lang: "el" }]).image;
+  return pickPhotograph(hero === undefined ? null : demoImage(hero.src, localize(hero.alt, "el"), "50% 62%"), card);
 }
 
 export async function BrandsIndexView(): Promise<ReactElement> {
