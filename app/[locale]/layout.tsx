@@ -8,6 +8,8 @@ import { routing } from "@/i18n/routing";
 // The three global stylesheets, imported once and in this order (SITE_PLAN.md 4.1): the tokens generated from
 // tokens.json, the design system's bundle.css unchanged, then the site's own rules.
 import "@/design-system/generated/tokens.css";
+// The site's one added colour, the clay behind the request areas (DECISIONS.md, round 8 and 9).
+import "@/design-system/site/tokens.css";
 import "@/design-system/vendor/components/bundle.css";
 import "@/styles/site.css";
 

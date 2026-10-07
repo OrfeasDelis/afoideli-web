@@ -122,6 +122,14 @@
 /* ---------- M-5 Five entry tiles across from 1024px (deviation 2): the system grid's own column count ---------- */
 @container page (min-width: 1024px) { .site-grid--five { --ad-cols: 5; } }
 
+/* The request areas (contact, every enquiry band) stand on the site's one clay surface, a surface only: the form's inputs,
+   selects and choice cards keep the system's paper ground and control borders, so their boundaries stay above 3:1. */
+.site-section--request { background: var(--site-color-surface-request); }
+
+/* The contact band's left column: each showroom's name and its phones, under the company's links. */
+.site-contactgroup { display: grid; gap: var(--space-2); }
+.site-contactgroup + .site-contactgroup { margin-top: var(--space-4); }
+
 /* The page's last section keeps the section gap above the footer. */
 .site-main { padding-bottom: var(--space-section-sm); }
 

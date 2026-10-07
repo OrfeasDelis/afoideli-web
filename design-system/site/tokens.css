@@ -1,0 +1,7 @@
+/* The site's one added colour (DECISIONS.md, round 8: the user approved one clay tone behind the request areas, a knowing
+   exception to CLAUDE.md 3 "Add no other hue"). A surface only, never text or a button. Measured on it: base-ink 12.9:1,
+   color-text-secondary (stone-600) 4.69:1, color-border-control (stone-500) 3.21:1; the warmer #EADBCD fails secondary
+   text at 4.38:1. Tested in tests/site/request-token.test.ts. */
+:root {
+  --site-color-surface-request: #EFE3D6;
+}
