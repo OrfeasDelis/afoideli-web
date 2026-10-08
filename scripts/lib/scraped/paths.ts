@@ -22,6 +22,6 @@ export function swatchPath(brand: string, finish: { readonly id: string; readonl
   return `/media/${brand}/finishes/${slugify(finish.optionCode ?? finish.id)}-${finish.id}.webp`;
 }
 
-export function collectionPicturePath(brand: string, collectionSlug: string, name: "card" | "hero"): string {
+export function collectionPicturePath(brand: string, collectionSlug: string, name: "card" | "hero" | "editorial"): string {
   return `/media/${brand}/${collectionShort(brand, collectionSlug)}/${name}.webp`;
 }

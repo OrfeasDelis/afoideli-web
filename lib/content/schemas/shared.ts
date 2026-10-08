@@ -120,6 +120,8 @@ export const Option = z.strictObject({
   swatch: z.string().nullable(),
   status: z.enum(OPTION_STATUSES),
   note: Localized.optional(),
+  /** What the option belongs to when a list holds several kinds: a door type, or the part of a composition it finishes. */
+  group: Localized.optional(),
 });
 
 /**

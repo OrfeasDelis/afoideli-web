@@ -3238,10 +3238,9 @@
     "The catalogue's own photographs were not extracted; only the web page's photographs are collected.",
     "The page prints a statement about prices and the catalogue one about custom-sized elements (cost and lead time); both are deliberately not stored.",
     "The Scavolini footer states that downloading, copying and modifying the page's text and photographs and distributing them is prohibited: every image and PDF is review material and its publication rights are not cleared.",
+    "Resolved 2026-10-08, by the client: the web page captions a swatch 'Pecan Ash' but its file is named 'SCAV996 Rovere Pecan.jpg'. The catalogue is the authority (page 55: SCAV 996 is Pecan Oak, ROVERE PECAN; page 54: Pecan Ash is SCAV 1029), so the caption is a supplier error; the file is the swatch of SCAV 996 Pecan Oak and Pecan Ash (SCAV 1029) has no swatch.",
     "The page's warranty statement ('Scavolini No Problem', 5 years / 60 months) is a supplier claim stored as printed; the business has not confirmed it."
   ],
-  "flags": [
-    "The web page captions a swatch 'Pecan Ash' but the swatch file is named 'SCAV996 Rovere Pecan.jpg' (SCAV 996, the catalogue's veneered-slat Pecan Oak), while the catalogue gives Pecan Ash as SCAV 1029; the file is attached to the SCAV 996 colour by its name, and the Pecan Ash colour has no swatch, until the supplier confirms which finish it shows."
-  ],
+  "flags": [],
   "retrieved": "2026-10-08"
 }

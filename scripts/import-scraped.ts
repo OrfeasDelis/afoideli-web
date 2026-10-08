@@ -16,17 +16,20 @@ import { pathToFileURL } from "node:url";
 import sharp from "sharp";
 import { BrandSchema, CollectionSchema, ProductSchema } from "../lib/content/schemas/records.ts";
 import { FANTINI_NOSTROMO } from "./lib/scraped/fantini-nostromo.ts";
+import { SCAVOLINI_POETICA } from "./lib/scraped/scavolini-poetica.ts";
+import { shownColours } from "./lib/scraped/colours.ts";
 import { mapBrand, mapCollection, mapProduct } from "./lib/scraped/map-record.ts";
 import { planMedia } from "./lib/scraped/media-plan.ts";
 import type { MediaJob } from "./lib/scraped/media-plan.ts";
-import { staleSlugs } from "./lib/scraped/translate.ts";
-import type { ScrapedBrand, ScrapedCollection, ScrapedProduct, SpecLabels, SupplierCopy } from "./lib/scraped/types.ts";
+import { fitInside, staleSlugs } from "./lib/scraped/translate.ts";
+import { swatchPath } from "./lib/scraped/paths.ts";
+import type { MapContext, ScrapedBrand, ScrapedCollection, ScrapedProduct, SpecLabels, SupplierCopy } from "./lib/scraped/types.ts";
 
 export const ROOT = join(import.meta.dirname, "..");
 const WEBP_QUALITY = 82;
 
 /** The supplier folders this importer has Greek wording for, by their path under scraping/. */
-const SUPPLIERS: Readonly<Record<string, SupplierCopy>> = { "FANTINI/NOSTROMO": FANTINI_NOSTROMO };
+const SUPPLIERS: Readonly<Record<string, SupplierCopy>> = { "FANTINI/NOSTROMO": FANTINI_NOSTROMO, "SCAVOLINI/POETICA": SCAVOLINI_POETICA };
 
 const readJson = <T>(path: string): T => JSON.parse(readFileSync(path, "utf8")) as T;
 const jsonFiles = (dir: string): string[] => readdirSync(dir).filter((name) => name.endsWith(".json")).sort();
@@ -43,15 +46,28 @@ function specLabels(category: string): SpecLabels {
   return Object.fromEntries(found.specs.map((spec) => [spec.key, { el: spec.el, en: spec.en }]));
 }
 
+/** The swatch path of each supplier colour code that the collection shows a picture for. */
+function swatchesByCode(collection: ScrapedCollection, copy: SupplierCopy): ReadonlyMap<string, string> {
+  const withPicture = shownColours(collection.colours, copy).filter((finish) => finish.swatchFile !== null && finish.optionCode !== null);
+  return new Map(withPicture.map((finish) => [finish.optionCode ?? "", swatchPath(collection.brand, finish)]));
+}
+
+/**
+ * The size a photograph is written at when it is fitted inside a square box: the one the records name (fitInside), asked of
+ * sharp as an exact size, since sharp's own rounding of the shorter side can differ by a pixel and the check compares them.
+ */
+async function insideSize(from: string, max: number): Promise<{ width: number; height: number; fit: "fill" }> {
+  const { width = 0, height = 0, orientation = 1 } = await sharp(from).metadata();
+  const upright = orientation >= 5 ? { width: height, height: width } : { width, height };
+  return { ...fitInside(upright.width, upright.height, max), fit: "fill" };
+}
+
 async function convert(job: MediaJob, supplierDir: string): Promise<void> {
   const from = join(supplierDir, job.from);
   if (!existsSync(from)) throw new Error(`Import: the picture ${job.from} is not in ${supplierDir}`);
   const to = join(ROOT, "public", job.to);
   mkdirSync(dirname(to), { recursive: true });
-  const resize =
-    job.fit === "inside"
-      ? { width: job.width, height: job.height, fit: "inside" as const, withoutEnlargement: true }
-      : { width: job.width, height: job.height, fit: "cover" as const, position: job.position ?? "centre" };
+  const resize = job.fit === "inside" ? await insideSize(from, job.width) : { width: job.width, height: job.height, fit: "cover" as const, position: job.position ?? "centre" };
   await sharp(from).rotate().resize(resize).webp({ quality: WEBP_QUALITY }).toFile(to);
 }
 
@@ -73,7 +89,14 @@ export async function importSupplier(path: string): Promise<ImportResult> {
   const brand = readJson<ScrapedBrand>(join(records, "brand", brandFile));
   const collection = readJson<ScrapedCollection>(join(records, "collection", collectionFile));
   const products = jsonFiles(join(records, "product")).map((name) => readJson<ScrapedProduct>(join(records, "product", name)));
-  const context = { copy, folder: `scraping/${path}`, brandLegal: brand.legal, specLabels: specLabels(collection.category) };
+  const context: MapContext = {
+    copy,
+    folder: `scraping/${path}`,
+    brandLegal: brand.legal,
+    specLabels: specLabels(collection.category),
+    // A composition's finish shows the swatch the collection holds for the same supplier colour code.
+    ...(copy.composition === undefined ? {} : { swatchByCode: swatchesByCode(collection, copy) }),
+  };
 
   // Map and validate everything before anything is written.
   const siteBrand = BrandSchema.parse(mapBrand(brand, context));

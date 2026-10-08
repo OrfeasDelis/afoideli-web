@@ -1,6 +1,7 @@
 // Which supplier pictures the importer converts, and to what: the pictures the mapped records name, no others. Pure: the
 // plan only lists files; scripts/import-scraped.ts reads and writes them.
 import { collectionPicturePath, PRODUCT_MAX, productImagePath, SWATCH_SIDE, swatchPath } from "./paths.ts";
+import { shownColours } from "./colours.ts";
 import type { ScrapedCollection, ScrapedFinish, ScrapedProduct, SupplierCopy } from "./types.ts";
 
 export interface MediaJob {
@@ -21,8 +22,11 @@ function swatchJobs(brand: string, finishes: readonly ScrapedFinish[]): MediaJob
   );
 }
 
-function productJobs(product: ScrapedProduct): MediaJob[] {
-  const files = [...new Set(product.images.filter((image) => image.role === "product").map((image) => image.file))];
+/** The picture roles a product's gallery is made of: its photographs, or a composition's scene photograph. */
+export const productImageRoles = (copy: SupplierCopy): readonly string[] => (copy.composition === undefined ? ["product"] : ["ambient"]);
+
+function productJobs(product: ScrapedProduct, roles: readonly string[]): MediaJob[] {
+  const files = [...new Set(product.images.filter((image) => roles.includes(image.role)).map((image) => image.file))];
   return files.map((file) => ({ from: file, to: productImagePath(product.brand, product.slug, file), fit: "inside" as const, width: PRODUCT_MAX, height: PRODUCT_MAX }));
 }
 
@@ -33,7 +37,28 @@ export function planMedia(collection: ScrapedCollection, products: readonly Scra
     const picture = copy.collection[name];
     return { from: picture.file, to: collectionPicturePath(brand, collection.slug, name), fit: "cover", width: picture.width, height: picture.height, position: picture.position };
   });
-  const jobs = [...pictures, ...swatchJobs(brand, collection.colours), ...products.flatMap((product) => [...swatchJobs(brand, product.finishes), ...productJobs(product)])];
+  const editorial = copy.collection.editorial;
+  const extra: MediaJob[] =
+    editorial === undefined
+      ? []
+      : [
+          {
+            from: editorial.picture.file,
+            to: collectionPicturePath(brand, collection.slug, "editorial"),
+            fit: "cover",
+            width: editorial.picture.width,
+            height: editorial.picture.height,
+            position: editorial.picture.position,
+          },
+        ];
+  const roles = productImageRoles(copy);
+  const colours = shownColours(collection.colours, copy);
+  const jobs = [
+    ...pictures,
+    ...extra,
+    ...swatchJobs(brand, colours),
+    ...products.flatMap((product) => [...swatchJobs(brand, product.finishes), ...productJobs(product, roles)]),
+  ];
   const byTarget = new Map<string, MediaJob>();
   for (const job of jobs) {
     const earlier = byTarget.get(job.to);

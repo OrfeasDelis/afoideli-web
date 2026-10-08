@@ -1,0 +1,205 @@
+{
+  "id": "scavolini-poetica-7",
+  "slug": "scavolini-poetica-7",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Scavolini, Poetica page (Greek site)",
+      "file": "scraping/SCAVOLINI/POETICA/raw/pages/gr-main.html",
+      "url": "https://www.scavolini.com/gr/kouzines/kouzina-poetica",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini, Poetica page (English site)",
+      "file": "scraping/SCAVOLINI/POETICA/raw/pages/en-main.html",
+      "url": "https://www.scavolini.com/ww/kitchens/poetica-kitchen",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini Poetica catalogue (PDF, seven languages, no Greek)",
+      "file": "scraping/SCAVOLINI/POETICA/documents/POETICA_UA.pdf",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/document/scavolini/633020c6-4e20-4d0c-81a0-26a55acdedce/nuctwf/WEB/POETICA_UA.pdf",
+      "page": "catalogue pages 80/99",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "unknown": [
+    "No source states the door style of this composition as a field; the page tags the collection 'flat door' and 'frame door' without saying which composition has which.",
+    "No source prints the dimensions of this composition; the catalogue's modularity pages give module sizes in drawings, not the size of a composition.",
+    "No source states which appliances this composition shows or whether any is included.",
+    "No source states lighting or tall units (columns) for this composition, and its island only through the caption.",
+    "Which catalogue pages belong to this composition is read from the section number printed in each page footer, not from a table.",
+    "The Greek page prints no caption for this composition (it shows the photograph without one), so there is no Greek caption from the supplier.",
+    "The structure (carcass) colour of this composition is not printed in its legend."
+  ],
+  "name": "Poetica 7",
+  "brand": "scavolini",
+  "collection": "scavolini-poetica",
+  "category": "kitchens",
+  "type": {
+    "el": "Σύνθεση σχήματος Π",
+    "en": "U-shaped composition"
+  },
+  "summary": {
+    "el": "Σύνθεση σχήματος Π, πόρτες PET microdecor Pearl Gold, ματ λακαρισμένες πόρτες Matera Grey και ξύλινες πόρτες με πλαίσιο Pecan Ash",
+    "en": "U-shaped composition, Pearl Gold microdecor PET doors, Matera Grey matt lacquered doors and Pecan Ash wooden frame doors"
+  },
+  "features": [
+    {
+      "el": "Στρογγυλός πάγκος πρωινού: πάχος 2 cm, Pecan Ash με καπλαμά, προφίλ 4N",
+      "en": "ROUND BREAKFAST BENCH: 2 cm thick Pecan Ash veneered, profile 4N"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "pearl-gold-scav-1033-door",
+      "name": "Pearl Gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "SCAV 1033",
+        "en": "SCAV 1033"
+      },
+      "group": {
+        "el": "Πόρτα",
+        "en": "Door"
+      }
+    },
+    {
+      "id": "matera-grey-scav-899-door",
+      "name": "Matera Grey",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "SCAV 899",
+        "en": "SCAV 899"
+      },
+      "group": {
+        "el": "Πόρτα",
+        "en": "Door"
+      }
+    },
+    {
+      "id": "pecan-ash-scav-1029-wooden-frame-door",
+      "name": "Pecan Ash",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "SCAV 1029",
+        "en": "SCAV 1029"
+      },
+      "group": {
+        "el": "Ξύλινη πόρτα με πλαίσιο",
+        "en": "Wooden frame door"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό πορτών",
+        "en": "Door material"
+      },
+      "value": {
+        "el": "Πόρτα: Pearl Gold SCAV 1033 PET microdecor· Πόρτα: Matera Grey SCAV 899 ματ λάκα· Ξύλινη πόρτα με πλαίσιο: Pecan Ash SCAV 1029",
+        "en": "DOOR: Pearl Gold SCAV 1033 microdecor PET; DOOR: Matera Grey SCAV 899 matt lacquered; WOODEN FRAME DOOR: Pecan Ash SCAV 1029"
+      }
+    },
+    {
+      "label": {
+        "el": "Πάγκος εργασίας",
+        "en": "Worktop"
+      },
+      "value": {
+        "el": "Πάχος 2 cm, Cosmolite Starwhite, προφίλ 3D59",
+        "en": "2 cm thick Cosmolite Starwhite, profile 3D59"
+      }
+    },
+    {
+      "label": {
+        "el": "Σύστημα χειρολαβών",
+        "en": "Handle system"
+      },
+      "value": {
+        "el": "Χωνευτό προφίλ λαβής και πλίνθος: Titanium",
+        "en": "Titanium recessed grip profile and plinth"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Λήψη του καταλόγου",
+        "en": "Download the catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "es",
+        "ru",
+        "zh"
+      ],
+      "source": "SCAVOLINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/scavolini/scavolini-poetica-7/9c185b5d-poetica-pag-82-83.webp",
+      "width": 1200,
+      "height": 710,
+      "alt": {
+        "el": "Poetica 7: σύνθεση σχήματος Π, πόρτες PET microdecor Pearl Gold, ματ λακαρισμένες πόρτες Matera Grey και ξύλινες πόρτες με πλαίσιο Pecan Ash",
+        "en": "Poetica 7: u-shaped composition, Pearl Gold microdecor PET doors, Matera Grey matt lacquered doors and Pecan Ash wooden frame doors"
+      },
+      "caption": {
+        "el": "Σύνθεση σχήματος Π, πόρτες PET microdecor Pearl Gold, ματ λακαρισμένες πόρτες Matera Grey και ξύλινες πόρτες με πλαίσιο Pecan Ash",
+        "en": "U-shaped composition, Pearl Gold microdecor PET doors, Matera Grey matt lacquered doors and Pecan Ash wooden frame doors"
+      },
+      "rights": "review",
+      "shown": [
+        {
+          "role": "Πόρτα",
+          "product": "Pearl Gold SCAV 1033",
+          "size": null
+        },
+        {
+          "role": "Πόρτα",
+          "product": "Matera Grey SCAV 899",
+          "size": null
+        },
+        {
+          "role": "Ξύλινη πόρτα με πλαίσιο",
+          "product": "Pecan Ash SCAV 1029",
+          "size": null
+        }
+      ]
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/scavolini/scavolini-poetica-7/9c185b5d-poetica-pag-82-83.webp",
+      "width": 1200,
+      "height": 710,
+      "alt": {
+        "el": "Poetica 7: σύνθεση σχήματος Π, πόρτες PET microdecor Pearl Gold, ματ λακαρισμένες πόρτες Matera Grey και ξύλινες πόρτες με πλαίσιο Pecan Ash",
+        "en": "Poetica 7: u-shaped composition, Pearl Gold microdecor PET doors, Matera Grey matt lacquered doors and Pecan Ash wooden frame doors"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context"
+}

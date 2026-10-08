@@ -302,17 +302,16 @@ function collectionUnknown() {
     "The catalogue's own photographs were not extracted; only the web page's photographs are collected.",
     "The page prints a statement about prices and the catalogue one about custom-sized elements (cost and lead time); both are deliberately not stored.",
     "The Scavolini footer states that downloading, copying and modifying the page's text and photographs and distributing them is prohibited: every image and PDF is review material and its publication rights are not cleared.",
+    "Resolved 2026-10-08, by the client: the web page captions a swatch 'Pecan Ash' but its file is named 'SCAV996 Rovere Pecan.jpg'. The catalogue is the authority (page 55: SCAV 996 is Pecan Oak, ROVERE PECAN; page 54: Pecan Ash is SCAV 1029), so the caption is a supplier error; the file is the swatch of SCAV 996 Pecan Oak and Pecan Ash (SCAV 1029) has no swatch.",
     "The page's warranty statement ('Scavolini No Problem', 5 years / 60 months) is a supplier claim stored as printed; the business has not confirmed it.",
   ];
 }
 
+// The web page's swatch caption "Pecan Ash" over the file "SCAV996 Rovere Pecan.jpg" was flagged here until 2026-10-08. The
+// client decided to follow the catalogue (page 55: SCAV 996 is Pecan Oak, ROVERE PECAN; Pecan Ash is SCAV 1029, page 54), so
+// the caption is a supplier error, the file stays attached to the SCAV 996 colour and Pecan Ash has no swatch. See collectionUnknown.
 function collectionFlags() {
-  const pair = en.colourPairs.find((candidate) => candidate.names.includes("Pecan Ash"));
-  const swatch = pair?.swatches.find((image) => /Pecan/i.test(image.fileName));
-  if (!swatch) return [];
-  return [
-    `The web page captions a swatch 'Pecan Ash' but the swatch file is named '${swatch.fileName}' (SCAV 996, the catalogue's veneered-slat Pecan Oak), while the catalogue gives Pecan Ash as SCAV 1029; the file is attached to the SCAV 996 colour by its name, and the Pecan Ash colour has no swatch, until the supplier confirms which finish it shows.`,
-  ];
+  return [];
 }
 
 function collectionRecord() {

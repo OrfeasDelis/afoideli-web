@@ -1,0 +1,180 @@
+{
+  "id": "scavolini-poetica-5",
+  "slug": "scavolini-poetica-5",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Scavolini, Poetica page (Greek site)",
+      "file": "scraping/SCAVOLINI/POETICA/raw/pages/gr-main.html",
+      "url": "https://www.scavolini.com/gr/kouzines/kouzina-poetica",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini, Poetica page (English site)",
+      "file": "scraping/SCAVOLINI/POETICA/raw/pages/en-main.html",
+      "url": "https://www.scavolini.com/ww/kitchens/poetica-kitchen",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini Poetica catalogue (PDF, seven languages, no Greek)",
+      "file": "scraping/SCAVOLINI/POETICA/documents/POETICA_UA.pdf",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/document/scavolini/633020c6-4e20-4d0c-81a0-26a55acdedce/nuctwf/WEB/POETICA_UA.pdf",
+      "page": "catalogue pages 60/69",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "unknown": [
+    "No source states the door style of this composition as a field; the page tags the collection 'flat door' and 'frame door' without saying which composition has which.",
+    "No source prints the dimensions of this composition; the catalogue's modularity pages give module sizes in drawings, not the size of a composition.",
+    "No source states which appliances this composition shows or whether any is included.",
+    "No source states lighting or tall units (columns) for this composition, and its island only through the caption.",
+    "Which catalogue pages belong to this composition is read from the section number printed in each page footer, not from a table.",
+    "The Greek page prints this composition's caption in English, so there is no Greek caption from the supplier.",
+    "The structure (carcass) colour of this composition is not printed in its legend."
+  ],
+  "name": "Poetica 5",
+  "brand": "scavolini",
+  "collection": "scavolini-poetica",
+  "category": "kitchens",
+  "type": {
+    "el": "Γωνιακή σύνθεση",
+    "en": "Corner composition"
+  },
+  "summary": {
+    "el": "Γωνιακή σύνθεση, ξύλινες πόρτες με πλαίσιο Rice Ash, ξύλινες πόρτες με πλαίσιο Iron Grey Ash και Rice Ash με ριγέ σατινέ γυαλί",
+    "en": "Corner composition, Rice Ash wooden frame doors, Iron Grey Ash and Rice Ash wooden frame doors with Satin finish Ribbed glass"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "rice-ash-scav-1028-wooden-frame-door",
+      "name": "Rice Ash",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "SCAV 1028",
+        "en": "SCAV 1028"
+      },
+      "group": {
+        "el": "Ξύλινη πόρτα με πλαίσιο",
+        "en": "Wooden frame door"
+      }
+    },
+    {
+      "id": "iron-grey-ash-scav-1030-wooden-frame-door",
+      "name": "Iron Grey Ash",
+      "swatch": "/media/scavolini/finishes/scav-1030-iron-grey-ash-scav-1030-anta-telaio-legno-vetro-millerighe-sp-2-3-cm.webp",
+      "status": "documented",
+      "note": {
+        "el": "SCAV 1030",
+        "en": "SCAV 1030"
+      },
+      "group": {
+        "el": "Ξύλινη πόρτα με πλαίσιο",
+        "en": "Wooden frame door"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό πορτών",
+        "en": "Door material"
+      },
+      "value": {
+        "el": "Ξύλινη πόρτα με πλαίσιο: Rice Ash SCAV 1028· Ξύλινη πόρτα με πλαίσιο: Iron Grey Ash SCAV 1030· Ξύλινη πόρτα με πλαίσιο: Rice Ash SCAV 1028 και ριγέ σατινέ γυαλί",
+        "en": "WOODEN FRAME DOOR: Rice Ash SCAV 1028; WOODEN FRAME DOOR: Iron Grey Ash SCAV 1030; WOODEN FRAME DOOR: Rice Ash SCAV 1028 and Satin finish Ribbed glass"
+      }
+    },
+    {
+      "label": {
+        "el": "Πάγκος εργασίας",
+        "en": "Worktop"
+      },
+      "value": {
+        "el": "Πάχος 2 cm, Pietra Beige πορσελανάτο, προφίλ 3D59",
+        "en": "2 cm thick Pietra Beige porcelain stoneware, profile 3D59"
+      }
+    },
+    {
+      "label": {
+        "el": "Σύστημα χειρολαβών",
+        "en": "Handle system"
+      },
+      "value": {
+        "el": "Χωνευτό προφίλ λαβής και πλίνθος: Iron Grey",
+        "en": "Iron Grey recessed grip profile and plinth"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Λήψη του καταλόγου",
+        "en": "Download the catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "es",
+        "ru",
+        "zh"
+      ],
+      "source": "SCAVOLINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/scavolini/scavolini-poetica-5/b814b8f3-poetica-pag-64-65.webp",
+      "width": 1200,
+      "height": 749,
+      "alt": {
+        "el": "Poetica 5: γωνιακή σύνθεση, ξύλινες πόρτες με πλαίσιο Rice Ash, ξύλινες πόρτες με πλαίσιο Iron Grey Ash και Rice Ash με ριγέ σατινέ γυαλί",
+        "en": "Poetica 5: corner composition, Rice Ash wooden frame doors, Iron Grey Ash and Rice Ash wooden frame doors with Satin finish Ribbed glass"
+      },
+      "caption": {
+        "el": "Γωνιακή σύνθεση, ξύλινες πόρτες με πλαίσιο Rice Ash, ξύλινες πόρτες με πλαίσιο Iron Grey Ash και Rice Ash με ριγέ σατινέ γυαλί",
+        "en": "Corner composition, Rice Ash wooden frame doors, Iron Grey Ash and Rice Ash wooden frame doors with Satin finish Ribbed glass"
+      },
+      "rights": "review",
+      "shown": [
+        {
+          "role": "Ξύλινη πόρτα με πλαίσιο",
+          "product": "Rice Ash SCAV 1028",
+          "size": null
+        },
+        {
+          "role": "Ξύλινη πόρτα με πλαίσιο",
+          "product": "Iron Grey Ash SCAV 1030",
+          "size": null
+        }
+      ]
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/scavolini/scavolini-poetica-5/b814b8f3-poetica-pag-64-65.webp",
+      "width": 1200,
+      "height": 749,
+      "alt": {
+        "el": "Poetica 5: γωνιακή σύνθεση, ξύλινες πόρτες με πλαίσιο Rice Ash, ξύλινες πόρτες με πλαίσιο Iron Grey Ash και Rice Ash με ριγέ σατινέ γυαλί",
+        "en": "Poetica 5: corner composition, Rice Ash wooden frame doors, Iron Grey Ash and Rice Ash wooden frame doors with Satin finish Ribbed glass"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context"
+}

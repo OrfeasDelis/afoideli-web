@@ -36,6 +36,7 @@ export interface SpaceCollectionRef {
 const RECORD_COLLECTIONS: Readonly<Partial<Record<NavCategoryId, readonly string[]>>> = {
   sanitary: ["ceramica-cielo-itaca"],
   taps: ["zucchetti-octo-x", "fantini-nostromo"],
+  kitchens: ["scavolini-poetica"],
 };
 
 /** The kitchen's summary states outdoor use in words; the programme has no `applications` field. */
@@ -50,7 +51,8 @@ export function spaceCollectionRefs(space: Space): readonly SpaceCollectionRef[]
   }
   return space.categoryIds.flatMap((categoryId): readonly SpaceCollectionRef[] => {
     if (categoryId === "tiles") return demo.collections.map((collection) => ({ kind: "tile", id: collection.id }));
-    if (categoryId === "kitchens") return [{ kind: "kitchen", id: demo.kitchen.id }];
+    // The kitchens category lists the Kover programme (the demo dataset) first, then the content records (Poetica).
+    if (categoryId === "kitchens") return [{ kind: "kitchen", id: demo.kitchen.id }, ...(RECORD_COLLECTIONS.kitchens ?? []).map((id) => ({ kind: "record" as const, id }))];
     return (RECORD_COLLECTIONS[categoryId] ?? []).map((id) => ({ kind: "record" as const, id }));
   });
 }

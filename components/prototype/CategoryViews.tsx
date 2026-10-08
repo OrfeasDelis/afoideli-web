@@ -18,11 +18,12 @@ import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
 import { Media, SIZES_HALF } from "@/components/ds/Media";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { PageIntro, SiteMain } from "@/components/site/Rhythm";
-import { getSite } from "@/lib/content";
+import { getCollection, getSite } from "@/lib/content";
 import { modelCardFor } from "./cards";
 import { CategoryIndex } from "@/components/site/CategoryIndex";
 import { HeadRow } from "@/components/site/HeadRow";
 import { categoryEntries, photoCredit } from "./categories";
+import { recordCollectionCard } from "./RecordCollectionView";
 import { SanitaryListing } from "./SanitaryListing";
 import { TapsListing } from "./TapsListing";
 import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, labelInSentence, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
@@ -156,10 +157,14 @@ export function kitchenCard(eager = true): ReactElement {
 }
 
 /** The kitchens are programmes sold as compositions, so the listing is one card per programme, never a product grid. */
-export function KitchensView(): ReactElement {
+export async function KitchensView(): Promise<ReactElement> {
+  const poetica = await getCollection("el", "scavolini-poetica");
   return (
     <Page title={categoryLabel("kitchens")}>
-      <div className="ad-grid ad-grid--collections">{kitchenCard()}</div>
+      <div className="ad-grid ad-grid--collections">
+        {kitchenCard()}
+        {poetica === null ? null : recordCollectionCard(poetica, HREF.poetica)}
+      </div>
     </Page>
   );
 }

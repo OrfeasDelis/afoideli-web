@@ -18,6 +18,7 @@ export const HREF = {
   octoX: "/products/zucchetti-octo-x",
   itaca: "/collections/ceramica-cielo-itaca",
   nostromo: "/collections/fantini-nostromo",
+  poetica: "/collections/scavolini-poetica",
   kitchen: "/kitchens/kover-kitchen-outdoor",
   contact: "/contact",
   enquiry: "/contact#enquiry",
@@ -43,11 +44,23 @@ export function modelHref(id: string): string {
 /** The brands whose page is built from the demo dataset (the address is /brands/<id>). */
 export const BRAND_IDS = ["kronos", "florim"] as const;
 
-/** The brands whose page is built from a content record (Zucchetti, Ceramica Cielo, Fantini). */
-export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini"] as const;
+/** The brands whose page is built from a content record (Zucchetti, Ceramica Cielo, Fantini, Scavolini). */
+export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini", "scavolini"] as const;
 
 /** The collections whose page is built from a content record by the one record template (the address is /collections/<id>). */
-export const RECORD_COLLECTION_IDS = ["fantini-nostromo"] as const;
+export const RECORD_COLLECTION_IDS = ["fantini-nostromo", "scavolini-poetica"] as const;
+
+/** The record collections whose products are kitchen compositions: each has its own kitchen page, not a product page. */
+const COMPOSITION_COLLECTION_IDS: readonly string[] = ["scavolini-poetica"];
+
+export function isCompositionCollection(slug: string): boolean {
+  return COMPOSITION_COLLECTION_IDS.includes(slug);
+}
+
+/** A kitchen composition's page (/kitchens/<slug>): the kitchen route serves the Kover programme and every composition record. */
+export function kitchenHref(slug: string): string {
+  return `/kitchens/${slug}`;
+}
 
 export function brandHref(id: string): string {
   return (BRAND_IDS as readonly string[]).includes(id) || (RECORD_BRAND_IDS as readonly string[]).includes(id) ? `${HREF.brands}/${id}` : HREF.soon;

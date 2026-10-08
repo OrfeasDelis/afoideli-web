@@ -118,9 +118,7 @@ compositions whose pages print none. The price statement on the page and the cat
 (cost and lead time) are deliberately not stored. The Greek page prints no caption for compositions 6 and 7 and prints the
 other captions in English.
 
-**Flagged:** the web page's swatch captioned "Pecan Ash" is a file named `SCAV996 Rovere Pecan.jpg`, while the catalogue's
-Pecan Ash is SCAV 1029 (SCAV 996 is Pecan Oak). The collection record is not published until the supplier settles it.
-Legend rows for compositions 3.1 and 4.1 share a page with 3 and 4 and are split by position (`legendSplitByLayout` in
+**Resolved 2026-10-08 (the client):** the web page's swatch captioned "Pecan Ash" is `SCAV996 Rovere Pecan.jpg`; the catalogue is the authority (SCAV 996 is Pecan Oak, Pecan Ash is SCAV 1029), so the caption is a supplier error and the record is no longer flagged. Legend rows for compositions 3.1 and 4.1 share a page with 3 and 4 and are split by position (`legendSplitByLayout` in
 `data/catalogue.json`). The footer forbids copying the page's text and photographs: everything is review material.
 
 Limits: the catalogue's own photographs, its modularity drawings and its recommended furniture pairings are not extracted.

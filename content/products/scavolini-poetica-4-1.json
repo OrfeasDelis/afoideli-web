@@ -1,0 +1,181 @@
+{
+  "id": "scavolini-poetica-4-1",
+  "slug": "scavolini-poetica-4-1",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Scavolini, Poetica page (Greek site)",
+      "file": "scraping/SCAVOLINI/POETICA/raw/pages/gr-main.html",
+      "url": "https://www.scavolini.com/gr/kouzines/kouzina-poetica",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini, Poetica page (English site)",
+      "file": "scraping/SCAVOLINI/POETICA/raw/pages/en-main.html",
+      "url": "https://www.scavolini.com/ww/kitchens/poetica-kitchen",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini Poetica catalogue (PDF, seven languages, no Greek)",
+      "file": "scraping/SCAVOLINI/POETICA/documents/POETICA_UA.pdf",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/document/scavolini/633020c6-4e20-4d0c-81a0-26a55acdedce/nuctwf/WEB/POETICA_UA.pdf",
+      "page": "catalogue pages 56/59",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "unknown": [
+    "No source states the door style of this composition as a field; the page tags the collection 'flat door' and 'frame door' without saying which composition has which.",
+    "No source prints the dimensions of this composition; the catalogue's modularity pages give module sizes in drawings, not the size of a composition.",
+    "No source states which appliances this composition shows or whether any is included.",
+    "No source states lighting or tall units (columns) for this composition, and its island only through the caption.",
+    "Which catalogue pages belong to this composition is read from the section number printed in each page footer, not from a table.",
+    "The Greek page prints this composition's caption in English, so there is no Greek caption from the supplier.",
+    "The structure (carcass) colour of this composition is not printed in its legend.",
+    "This composition shares a legend page with its '.1' variant; the rows were split by their position on the page (the variant's start in the lower half) and checked against the captions' door names."
+  ],
+  "name": "Poetica 4.1",
+  "brand": "scavolini",
+  "collection": "scavolini-poetica",
+  "category": "kitchens",
+  "type": {
+    "el": "Γραμμική σύνθεση",
+    "en": "Linear composition"
+  },
+  "summary": {
+    "el": "Γραμμική σύνθεση, ξύλινες πόρτες με πλαίσιο Rice Ash και Pecan Ash",
+    "en": "Linear composition, Rice Ash and Pecan Ash wooden frame doors"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "rice-ash-scav-1028-wooden-frame-door",
+      "name": "Rice Ash",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "SCAV 1028",
+        "en": "SCAV 1028"
+      },
+      "group": {
+        "el": "Ξύλινη πόρτα με πλαίσιο",
+        "en": "Wooden frame door"
+      }
+    },
+    {
+      "id": "pecan-ash-scav-1029-wooden-frame-door",
+      "name": "Pecan Ash",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "SCAV 1029",
+        "en": "SCAV 1029"
+      },
+      "group": {
+        "el": "Ξύλινη πόρτα με πλαίσιο",
+        "en": "Wooden frame door"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό πορτών",
+        "en": "Door material"
+      },
+      "value": {
+        "el": "Ξύλινη πόρτα με πλαίσιο: Rice Ash SCAV 1028· Ξύλινη πόρτα με πλαίσιο: Pecan Ash SCAV 1029",
+        "en": "WOODEN FRAME DOOR: Rice Ash SCAV 1028; WOODEN FRAME DOOR: Pecan Ash SCAV 1029"
+      }
+    },
+    {
+      "label": {
+        "el": "Πάγκος εργασίας",
+        "en": "Worktop"
+      },
+      "value": {
+        "el": "Πάχος 4 cm, Street Beige laminate, προφίλ 1I59",
+        "en": "4 cm thick Street Beige laminate, profile 1I59"
+      }
+    },
+    {
+      "label": {
+        "el": "Σύστημα χειρολαβών",
+        "en": "Handle system"
+      },
+      "value": {
+        "el": "Χωνευτό προφίλ λαβής και πλίνθος: Titanium",
+        "en": "Titanium recessed grip profile and plinth"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Λήψη του καταλόγου",
+        "en": "Download the catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "es",
+        "ru",
+        "zh"
+      ],
+      "source": "SCAVOLINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/scavolini/scavolini-poetica-4-1/bc2e7931-poetica-pag-56-57.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": {
+        "el": "Poetica 4.1: γραμμική σύνθεση, ξύλινες πόρτες με πλαίσιο Rice Ash και Pecan Ash",
+        "en": "Poetica 4.1: linear composition, Rice Ash and Pecan Ash wooden frame doors"
+      },
+      "caption": {
+        "el": "Γραμμική σύνθεση, ξύλινες πόρτες με πλαίσιο Rice Ash και Pecan Ash",
+        "en": "Linear composition, Rice Ash and Pecan Ash wooden frame doors"
+      },
+      "rights": "review",
+      "shown": [
+        {
+          "role": "Ξύλινη πόρτα με πλαίσιο",
+          "product": "Rice Ash SCAV 1028",
+          "size": null
+        },
+        {
+          "role": "Ξύλινη πόρτα με πλαίσιο",
+          "product": "Pecan Ash SCAV 1029",
+          "size": null
+        }
+      ]
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/scavolini/scavolini-poetica-4-1/bc2e7931-poetica-pag-56-57.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": {
+        "el": "Poetica 4.1: γραμμική σύνθεση, ξύλινες πόρτες με πλαίσιο Rice Ash και Pecan Ash",
+        "en": "Poetica 4.1: linear composition, Rice Ash and Pecan Ash wooden frame doors"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context"
+}

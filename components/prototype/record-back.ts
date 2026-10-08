@@ -7,6 +7,7 @@ import { categoryHref, categoryLabel, HREF } from "./nav";
 const CATEGORY_BY_BRAND: Readonly<Record<string, string>> = {
   zucchetti: "taps",
   fantini: "taps",
+  scavolini: "kitchens",
   "ceramica-cielo": "sanitary",
 };
 

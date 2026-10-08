@@ -3,7 +3,7 @@ import { BRANDS, brandCategoryLine, pickPhotograph } from "@/components/prototyp
 import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
 import { brandHref, HREF } from "@/components/prototype/nav";
 
-const WITH_PAGE = ["kronos", "florim", "zucchetti", "ceramica-cielo", "fantini"];
+const WITH_PAGE = ["kronos", "florim", "zucchetti", "ceramica-cielo", "fantini", "scavolini"];
 
 describe("the brand list", () => {
   test("holds the fourteen brands in order, with unique ids", () => {
@@ -14,7 +14,7 @@ describe("the brand list", () => {
     expect(new Set(BRANDS.map((brand) => brand.id)).size).toBe(BRANDS.length);
   });
 
-  test("has an address exactly for the five brands with a page", () => {
+  test("has an address exactly for the six brands with a page", () => {
     expect(BRANDS.filter((brand) => brand.href !== undefined).map((brand) => brand.id).sort()).toEqual([...WITH_PAGE].sort());
     for (const brand of BRANDS) expect(brand.href).toBe(WITH_PAGE.includes(brand.id) ? brandHref(brand.id) : undefined);
     expect(BRANDS.every((brand) => brand.href !== HREF.soon)).toBe(true);

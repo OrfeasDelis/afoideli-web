@@ -18,6 +18,10 @@ export interface ScrapedSource {
 
 export interface ScrapedFinish {
   readonly id: string;
+  /** What the finish is for, as printed: a door type in a collection's list, a part of a composition in a product's legend. */
+  readonly appliesTo?: string | null;
+  /** A note: the catalogue page it is read from, or a description of the material. */
+  readonly note?: string | null;
   readonly name: string;
   readonly code: string | null;
   readonly optionCode: string | null;
@@ -75,6 +79,12 @@ export interface ScrapedCollection extends ScrapedRecord {
   readonly designer: string | null;
   readonly colours: readonly ScrapedFinish[];
   readonly downloads: readonly ScrapedDownload[];
+  /** The supplier's introduction, English and (where its Greek page prints it) Greek, one paragraph per entry. */
+  readonly printedIntro?: readonly string[];
+  readonly printedIntroEl?: readonly string[];
+  /** The supplier's statements about the collection, English and Greek, as printed. */
+  readonly facts?: readonly string[];
+  readonly factsEl?: readonly string[];
 }
 
 export interface ScrapedProduct extends ScrapedRecord {
@@ -87,11 +97,13 @@ export interface ScrapedProduct extends ScrapedRecord {
   readonly type: { readonly en: string; readonly el: string | null };
   readonly summary: unknown;
   readonly printedDescription: string | null;
+  /** The Greek the supplier prints for the description; it may be the English text, which its Greek page repeats. */
+  readonly printedDescriptionEl?: string | null;
   readonly specs: Readonly<Record<string, string | null>>;
   readonly features: readonly string[];
   readonly components: readonly { readonly code: string; readonly role: string; readonly note: string | null }[];
   readonly finishes: readonly ScrapedFinish[];
-  readonly technical: ScrapedTechnical | null;
+  readonly technical?: ScrapedTechnical | null;
   readonly images: readonly ScrapedImage[];
   readonly downloads: readonly ScrapedDownload[];
   readonly retrieved: string;
@@ -115,16 +127,48 @@ export interface Picture {
   readonly alt: L;
 }
 
+/** A key fact the importer writes itself, from counts the records give. */
+export interface FactRow {
+  readonly label: L;
+  readonly value: string;
+}
+
+/**
+ * What a supplier whose products are compositions (a kitchen) needs beyond the common copy: the colours of the collection
+ * listed by the kind of door they are for, and the parts of a composition a finish is for.
+ */
+export interface CompositionCopy {
+  /** The headings the catalogue prints, in both languages. A colour whose heading is not here is not shown. */
+  readonly groups: Readonly<Record<string, L>>;
+  /** The legend's parts of a composition (a printed `appliesTo`), in both languages. */
+  readonly roles: Readonly<Record<string, L>>;
+  /** The key facts the colours give (the groups counted); they replace the finish count. */
+  readonly facts: (shown: readonly ScrapedFinish[]) => readonly FactRow[];
+  /** The `unknown` sentences as the site states them, from the carried ones and the colours left out. */
+  readonly unknown: (carried: readonly string[], hidden: readonly ScrapedFinish[]) => readonly string[];
+  /** The label of the designer's row: the supplier prints "Design Vuesse", a credit that is not a person's name alone. */
+  readonly designerLabel: L;
+}
+
+export interface EditorialCopy {
+  readonly title: L;
+  readonly body: L;
+  readonly picture: Picture;
+}
+
 export interface SupplierCopy {
   readonly brandSummary: L;
   readonly collection: {
     readonly summary: L;
-    readonly intro: L;
+    readonly intro: L | ((collection: ScrapedCollection) => L);
     /** The collection's printed facts, in both languages; the finish counts come from the records. */
-    readonly facts: (colours: readonly ScrapedFinish[]) => readonly L[];
+    readonly facts: (colours: readonly ScrapedFinish[], collection: ScrapedCollection) => readonly L[];
     readonly card: Picture;
     readonly hero: Picture;
+    readonly editorial?: EditorialCopy;
   };
+  /** Set for a supplier whose products are compositions: see CompositionCopy. */
+  readonly composition?: CompositionCopy;
   /** A printed base material, in both languages. */
   readonly baseMaterials: Readonly<Record<string, L>>;
   readonly types: Table;
@@ -141,6 +185,8 @@ export interface SupplierCopy {
 
 export interface MapContext {
   readonly copy: SupplierCopy;
+  /** The swatch path of each supplier colour code the collection shows a picture for (compositions only). */
+  readonly swatchByCode?: ReadonlyMap<string, string>;
   /** The supplier folder from the repo root, such as scraping/FANTINI/NOSTROMO: a source's file is written under it. */
   readonly folder: string;
   readonly brandLegal: string;

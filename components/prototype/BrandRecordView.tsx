@@ -13,7 +13,7 @@ import { TitleRow } from "@/components/site/TitleRow";
 import { getBrand, getCollection, type CollectionCard as CollectionCardView } from "@/lib/content";
 import { CIELO_ITEMS, ZUCCHETTI_ITEMS } from "./catalogue";
 import { EnquirySection } from "./EnquirySection";
-import { HREF, type RECORD_BRAND_IDS } from "./nav";
+import { HREF, isCompositionCollection, kitchenHref, type RECORD_BRAND_IDS } from "./nav";
 import { sanitaryCard } from "./SanitaryListing";
 import { faucetCard } from "./TapsListing";
 
@@ -29,6 +29,7 @@ const COLLECTION_PAGES: Readonly<Record<string, string>> = {
   "zucchetti-octo-x": HREF.octoX,
   "ceramica-cielo-itaca": HREF.itaca,
   "fantini-nostromo": HREF.nostromo,
+  "scavolini-poetica": HREF.poetica,
 };
 
 interface Listing {
@@ -46,7 +47,7 @@ async function recordProductCards(slug: string): Promise<readonly ReactElement[]
       brand: card.brand.name,
       collection: card.collection?.name,
       name: card.name,
-      href: card.href,
+      href: isCompositionCollection(slug) ? kitchenHref(card.slug) : card.href,
       type: card.type,
       image: card.image,
       imageMode: card.imageMode,
@@ -56,6 +57,7 @@ async function recordProductCards(slug: string): Promise<readonly ReactElement[]
 
 async function productListing(id: RecordBrandId): Promise<Listing> {
   if (id === "fantini") return { href: HREF.nostromo, cards: await recordProductCards("fantini-nostromo") };
+  if (id === "scavolini") return { href: HREF.poetica, cards: await recordProductCards("scavolini-poetica") };
   return id === "zucchetti"
     ? { href: HREF.taps, cards: ZUCCHETTI_ITEMS.slice(0, SHOWN_PRODUCTS).map(faucetCard) }
     : { href: HREF.sanitary, cards: CIELO_ITEMS.slice(0, SHOWN_PRODUCTS).map(sanitaryCard) };

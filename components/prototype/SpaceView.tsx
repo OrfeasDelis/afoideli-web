@@ -15,6 +15,7 @@ import { kitchenCard } from "./CategoryViews";
 import { collectionHref, HREF } from "./nav";
 import { itacaCollectionCard } from "./SanitaryListing";
 import { spaceCollectionRefs, type Space, type SpaceCollectionRef } from "./spaces";
+import { recordCollectionCard } from "./RecordCollectionView";
 import { nostromoCollectionCard, octoCollectionCard } from "./TapsListing";
 
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
@@ -30,6 +31,7 @@ async function cardOf(ref: SpaceCollectionRef, index: number): Promise<ReactElem
   if (record === null) return null;
   if (ref.id === "zucchetti-octo-x") return octoCollectionCard(record, eager);
   if (ref.id === "fantini-nostromo") return nostromoCollectionCard(record, eager);
+  if (ref.id === "scavolini-poetica") return recordCollectionCard(record, HREF.poetica, eager);
   return itacaCollectionCard(record, eager);
 }
 

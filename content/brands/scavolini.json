@@ -1,0 +1,30 @@
+{
+  "id": "scavolini",
+  "slug": "scavolini",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Scavolini website footer (English page)",
+      "file": "scraping/SCAVOLINI/POETICA/raw/pages/en-main.html",
+      "url": "https://www.scavolini.com/ww/kitchens/poetica-kitchen",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini website footer (Greek page)",
+      "file": "scraping/SCAVOLINI/POETICA/raw/pages/gr-main.html",
+      "url": "https://www.scavolini.com/gr/kouzines/kouzina-poetica",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "unknown": [
+    "The brand description is not collected: only the Poetica collection was read.",
+    "The Greek page prints the number as 'Numero verde: 800.814.815' (an Italian toll-free format); whether it can be called from Greece is not stated, and no e-mail address is printed."
+  ],
+  "name": "Scavolini",
+  "legal": "SCAVOLINI S.P.A.",
+  "website": "https://www.scavolini.com",
+  "summary": {
+    "el": "Κουζίνες της Scavolini S.p.A., Montelabbate (PU), Ιταλία.",
+    "en": "Kitchens by Scavolini S.p.A., Montelabbate (PU), Italy."
+  }
+}

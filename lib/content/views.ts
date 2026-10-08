@@ -92,6 +92,8 @@ export interface OptionView {
   readonly swatch: string | null;
   readonly status: OptionStatus;
   readonly note?: string;
+  /** What the option belongs to (a door type, the part of a composition it finishes); left out when the list has one kind. */
+  readonly group?: string;
   /** A product finish's photograph, as its position in the product's `gallery`; left out when the finish shows none. */
   readonly image?: number;
 }

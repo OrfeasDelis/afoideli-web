@@ -116,7 +116,15 @@ export function navItemView(ctx: Context, item: NavItem): NavItemView {
 }
 
 export function optionView(ctx: Context, option: Option | ProductOption): OptionView {
-  const view = { id: option.id, name: text(ctx, option.name), swatch: option.swatch, status: option.status, note: optionalLocalized(ctx, option.note) };
+  const group = optionalLocalized(ctx, option.group);
+  const view = {
+    id: option.id,
+    name: text(ctx, option.name),
+    swatch: option.swatch,
+    status: option.status,
+    note: optionalLocalized(ctx, option.note),
+    ...(group === undefined ? {} : { group }),
+  };
   return "image" in option && option.image !== undefined ? { ...view, image: option.image } : view;
 }
 
