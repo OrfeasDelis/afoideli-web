@@ -194,9 +194,10 @@
   {
     "id": "kitchens",
     "label": { "el": "Κουζίνες", "en": "Kitchens" },
-    "basis": "proposed",
+    "basis": "uploaded",
     "evidence": [
-      "No supplier kitchen has been uploaded or scraped yet: SCAVOLINI/POETICA/POETICA.txt holds no address. Kitchen composition pages and the Programme type are deferred in SITE_PLAN.md section 6, so a kitchen is collected today as a product record whose composition goes in scope and components"
+      "Scavolini Poetica, scraped 2026-10-08 (scraping/SCAVOLINI/POETICA): the page and catalogue print a kitchen as nine numbered compositions (island, linear, corner, U-shaped), each with a legend of door finishes with SCAV codes, worktop with thickness and profile, structure colour, drawers and baskets, and the recessed grip profile and plinth finish. A composition is therefore the product; no composition prints dimensions, appliances or lighting, so those fields are null with an unknown note until a source prints them",
+      "Kitchen composition pages and the Programme type are deferred in SITE_PLAN.md section 6, so a kitchen is collected as a product record whose composition goes in scope and components"
     ],
     "formats": false,
     "technical": false,
@@ -206,6 +207,7 @@
       { "key": "doorMaterial", "en": "Door material", "el": "Υλικό πορτών", "hint": "As printed" },
       { "key": "carcass", "en": "Carcass", "el": "Σκελετός", "hint": "As printed" },
       { "key": "worktop", "en": "Worktop", "el": "Πάγκος εργασίας", "hint": "As printed, with thickness if printed" },
+      { "key": "drawers", "en": "Drawers and baskets", "el": "Συρτάρια και καλάθια", "hint": "As printed, with the finish and its SCAV code" },
       { "key": "handleSystem", "en": "Handle system", "el": "Σύστημα χειρολαβών", "hint": "As printed" },
       { "key": "island", "en": "Island", "el": "Νησίδα", "hint": "As printed" },
       { "key": "columns", "en": "Tall units", "el": "Στήλες", "hint": "As printed" },

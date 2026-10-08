@@ -29,7 +29,15 @@ scraping/
     records/                     the same, in the collection format: brand/, collection/, product/
     raw/pages/  images/  documents/    cached HTML, photographs and swatches, PDFs and their extracted text  (git-ignored)
   SCAVOLINI/POETICA/
-    POETICA.txt                  empty: no address to scrape yet
+    POETICA.txt                  the list (the Greek page; the English page is found through its hreflang link)
+    scrape.py                    plain-HTTP scraper (the pages are server-rendered): pages -> raw/pages, data/pages.json;
+                                 --images and --documents download the photographs, the catalogue and the colour chart
+    extract_pdfs.py              reads the catalogue and the colour chart (text only: pdftotext and PyMuPDF)
+    build-records.mjs            data/ -> records/ in the collection format
+    data/                        pages.json, catalogue.json, colour-chart.json: what the pages and PDFs print, as printed
+    records/                     brand/, collection/, product/ (one product per numbered composition)
+    raw/pages/  images/  documents/    cached HTML, photographs and swatches, PDFs and their text  (git-ignored)
+    KITCHENS SCHEMA.txt          generated: the kitchens category's fields
 ```
 
 ## Adding a supplier collection
@@ -81,3 +89,38 @@ Other limits, also recorded in `data/series.json`:
 - The assembly instructions (24 pages, five languages, shared by a family of articles) and the catalogue's brand story are
   saved as text (`documents/text/`) but not turned into fields.
 - Article `8702W259` appears in no variants list, so its page-level group is unknown; its title comes from its datasheet.
+
+## Scavolini Poetica, scraped 2026-10-08
+
+The Greek page, its English counterpart (`/ww/kitchens/poetica-kitchen`, found through the `hreflang="en"` link), 22
+photographs, the catalogue (71 pages, in Italian, English, French, German, Spanish, Russian and Chinese; no Greek) and the
+colour chart the page links (7 pages, English). robots.txt disallows only `/download/*`; nothing there is fetched, and the
+catalogue comes from Scavolini's media CDN. Pages are fetched two seconds apart.
+
+**What a kitchen "product" is.** The page and the catalogue print a kitchen as nine numbered compositions (`Poetica 1`,
+`2`, `3`, `3.1`, `4`, `4.1`, `5`, `6`, `7`: island, linear, corner and U-shaped), each with a photograph, a caption and a
+legend. A composition is the product; the collection record carries what is shared. There are no article codes, so a
+product's `code` is null and its finish codes are the supplier's `SCAV nnnn` codes.
+
+**Collected for the collection:** the introduction in Greek and English (the catalogue's second paragraph in English only),
+the designer (`Design Vuesse`), the feature tags, the four "must-have" frame doors with the catalogue's four door
+descriptions, 155 catalogue swatch cells (`SCAV` code, Italian and English name, door-type group read from the page layout)
+plus the colour chart's names that no catalogue swatch matches, the chart's 34 groups verbatim, the English "Product
+specifications" (61 entries: panels, structure, doors, drawers, accessories, hardware), the "to combine with" lists
+(12 tables, 12 chairs, 6 stools), and the materials and warranty statements.
+**Collected for each composition:** the caption, the legend rows in English (doors with `SCAV` codes, worktop with
+thickness and profile, structure colour, drawers and baskets, breakfast bench), the recessed grip profile and plinth
+finish, and the photograph.
+
+**Not printed, so null with a note in `unknown`:** dimensions of any composition (the catalogue's module sizes are
+drawings and are not turned into fields), appliances, lighting, tall units, door style per composition, and a legend for
+compositions whose pages print none. The price statement on the page and the catalogue's "custom-sized elements" note
+(cost and lead time) are deliberately not stored. The Greek page prints no caption for compositions 6 and 7 and prints the
+other captions in English.
+
+**Flagged:** the web page's swatch captioned "Pecan Ash" is a file named `SCAV996 Rovere Pecan.jpg`, while the catalogue's
+Pecan Ash is SCAV 1029 (SCAV 996 is Pecan Oak). The collection record is not published until the supplier settles it.
+Legend rows for compositions 3.1 and 4.1 share a page with 3 and 4 and are split by position (`legendSplitByLayout` in
+`data/catalogue.json`). The footer forbids copying the page's text and photographs: everything is review material.
+
+Limits: the catalogue's own photographs, its modularity drawings and its recommended furniture pairings are not extracted.

@@ -242,9 +242,10 @@ Also uses: `formats` (size rows with a code per finish).
 
 ### Kitchens (`kitchens`)
 
-**Basis:** Proposed from the category: no supplier data yet, so a first real record should confirm or change these fields.
+**Basis:** Grounded in records already on the site or scraped from a supplier.
 
-- No supplier kitchen has been uploaded or scraped yet: SCAVOLINI/POETICA/POETICA.txt holds no address. Kitchen composition pages and the Programme type are deferred in SITE_PLAN.md section 6, so a kitchen is collected today as a product record whose composition goes in scope and components
+- Scavolini Poetica, scraped 2026-10-08 (scraping/SCAVOLINI/POETICA): the page and catalogue print a kitchen as nine numbered compositions (island, linear, corner, U-shaped), each with a legend of door finishes with SCAV codes, worktop with thickness and profile, structure colour, drawers and baskets, and the recessed grip profile and plinth finish. A composition is therefore the product; no composition prints dimensions, appliances or lighting, so those fields are null with an unknown note until a source prints them
+- Kitchen composition pages and the Programme type are deferred in SITE_PLAN.md section 6, so a kitchen is collected as a product record whose composition goes in scope and components
 
 Also uses: `scope` (what is included, sold separately, shown).
 
@@ -254,6 +255,7 @@ Also uses: `scope` (what is included, sold separately, shown).
 | `doorMaterial` | Door material | Υλικό πορτών | text | As printed |
 | `carcass` | Carcass | Σκελετός | text | As printed |
 | `worktop` | Worktop | Πάγκος εργασίας | text | As printed, with thickness if printed |
+| `drawers` | Drawers and baskets | Συρτάρια και καλάθια | text | As printed, with the finish and its SCAV code |
 | `handleSystem` | Handle system | Σύστημα χειρολαβών | text | As printed |
 | `island` | Island | Νησίδα | text | As printed |
 | `columns` | Tall units | Στήλες | text | As printed |

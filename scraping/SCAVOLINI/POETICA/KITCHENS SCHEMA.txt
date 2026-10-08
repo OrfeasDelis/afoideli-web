@@ -1,5 +1,5 @@
 KITCHENS SCHEMA (kitchens)
-Basis: Proposed from the category: no supplier data yet, so a first real record should confirm or change these fields.
+Basis: Grounded in records already on the site or scraped from a supplier.
 
 Record: scraping/schemas/templates/product.kitchens.json (copy it, one file per article)
 Check:  node scraping/schemas/validate.mjs <record.json>
@@ -14,6 +14,8 @@ specs (each value as the supplier prints it, null if the source is silent):
                      As printed
   worktop            Worktop / Πάγκος εργασίας
                      As printed, with thickness if printed
+  drawers            Drawers and baskets / Συρτάρια και καλάθια
+                     As printed, with the finish and its SCAV code
   handleSystem       Handle system / Σύστημα χειρολαβών
                      As printed
   island             Island / Νησίδα

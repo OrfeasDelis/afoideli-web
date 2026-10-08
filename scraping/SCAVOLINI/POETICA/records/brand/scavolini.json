@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "recordType": "brand",
+  "id": "scavolini",
+  "slug": "scavolini",
+  "status": "review",
+  "name": "Scavolini",
+  "legal": "SCAVOLINI S.P.A.",
+  "website": "https://www.scavolini.com",
+  "contact": "Via Risara, 60/70 - 74/78, 61025 Montelabbate (PU) / ITALIA - Numero verde: 800.814.815",
+  "summary": null,
+  "printedDescription": null,
+  "images": [],
+  "downloads": [],
+  "sources": [
+    {
+      "label": "Scavolini website footer (English page)",
+      "url": "https://www.scavolini.com/ww/kitchens/poetica-kitchen",
+      "file": "raw/pages/en-main.html",
+      "page": null,
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini website footer (Greek page)",
+      "url": "https://www.scavolini.com/gr/kouzines/kouzina-poetica",
+      "file": "raw/pages/gr-main.html",
+      "page": null,
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "unknown": [
+    "The brand description is not collected: only the Poetica collection was read.",
+    "The Greek page prints the number as 'Numero verde: 800.814.815' (an Italian toll-free format); whether it can be called from Greece is not stated, and no e-mail address is printed."
+  ],
+  "flags": [],
+  "retrieved": "2026-10-08"
+}

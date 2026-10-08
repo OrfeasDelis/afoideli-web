@@ -157,6 +157,18 @@
         }
       ]
     },
+    "printedDescriptionEl": {
+      "description": "The supplier's own Greek description, verbatim, when its Greek site prints one",
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
     "specs": {
       "type": "object",
       "properties": {

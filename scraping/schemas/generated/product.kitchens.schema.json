@@ -157,6 +157,18 @@
         }
       ]
     },
+    "printedDescriptionEl": {
+      "description": "The supplier's own Greek description, verbatim, when its Greek site prints one",
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
     "specs": {
       "type": "object",
       "properties": {
@@ -218,6 +230,21 @@
           "title": "Worktop",
           "description": "As printed, with thickness if printed",
           "x-label-el": "Πάγκος εργασίας",
+          "x-site": "keyFacts"
+        },
+        "drawers": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Drawers and baskets",
+          "description": "As printed, with the finish and its SCAV code",
+          "x-label-el": "Συρτάρια και καλάθια",
           "x-site": "keyFacts"
         },
         "handleSystem": {
@@ -316,6 +343,7 @@
         "doorMaterial",
         "carcass",
         "worktop",
+        "drawers",
         "handleSystem",
         "island",
         "columns",

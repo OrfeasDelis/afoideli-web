@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "recordType": "product",
+  "id": "scavolini-poetica-1",
+  "slug": "scavolini-poetica-1",
+  "status": "review",
+  "category": "kitchens",
+  "sub": null,
+  "brand": "scavolini",
+  "collection": "scavolini-poetica",
+  "name": "Poetica 1",
+  "code": null,
+  "designer": null,
+  "type": {
+    "en": "Composition with island",
+    "el": null
+  },
+  "summary": null,
+  "printedDescription": "Composition with island, Pecan Ash wooden frame doors and Space Black microdecor PET doors",
+  "printedDescriptionEl": "Composition with island, Pecan Ash wooden frame doors and Space Black microdecor PET doors",
+  "specs": {
+    "doorStyle": null,
+    "doorMaterial": "WOODEN FRAME DOOR: Pecan Ash SCAV 1029; DOOR: Space Black SCAV 1031 microdecor PET",
+    "carcass": "Seagull Grey SCAV 380",
+    "worktop": "2 cm thick Cosmolite Star Green, profile 3D59",
+    "drawers": "Delhi SCAV 930 oleomalta",
+    "handleSystem": "Titanium recessed grip profile and plinth",
+    "island": "Composition with island",
+    "columns": null,
+    "dimensions": null,
+    "appliances": null,
+    "lighting": null
+  },
+  "features": [
+    "OVAL BREAKFAST BENCH: 4 cm thick Pecan Ash veneered, profile 1I"
+  ],
+  "components": [
+    {
+      "code": "SCAV 1029",
+      "role": "WOODEN FRAME DOOR",
+      "note": "Pecan Ash SCAV 1029"
+    },
+    {
+      "code": "SCAV 1031",
+      "role": "DOOR",
+      "note": "Space Black SCAV 1031 microdecor PET"
+    },
+    {
+      "code": "SCAV 380",
+      "role": "STRUCTURE",
+      "note": "Seagull Grey SCAV 380"
+    },
+    {
+      "code": "SCAV 930",
+      "role": "DRAWERS AND BASKETS",
+      "note": "Delhi SCAV 930 oleomalta"
+    }
+  ],
+  "finishes": [
+    {
+      "id": "pecan-ash-scav-1029-wooden-frame-door",
+      "name": "Pecan Ash",
+      "code": null,
+      "optionCode": "SCAV 1029",
+      "baseMaterial": null,
+      "ral": null,
+      "appliesTo": "WOODEN FRAME DOOR",
+      "family": null,
+      "swatchFile": null,
+      "swatchUrl": null,
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "space-black-scav-1031-door",
+      "name": "Space Black",
+      "code": null,
+      "optionCode": "SCAV 1031",
+      "baseMaterial": null,
+      "ral": null,
+      "appliesTo": "DOOR",
+      "family": null,
+      "swatchFile": null,
+      "swatchUrl": null,
+      "imageFile": null,
+      "status": "documented",
+      "note": "microdecor PET"
+    },
+    {
+      "id": "seagull-grey-scav-380-structure",
+      "name": "Seagull Grey",
+      "code": null,
+      "optionCode": "SCAV 380",
+      "baseMaterial": null,
+      "ral": null,
+      "appliesTo": "STRUCTURE",
+      "family": null,
+      "swatchFile": null,
+      "swatchUrl": null,
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "delhi-scav-930-drawers-and-baskets",
+      "name": "Delhi",
+      "code": null,
+      "optionCode": "SCAV 930",
+      "baseMaterial": null,
+      "ral": null,
+      "appliesTo": "DRAWERS AND BASKETS",
+      "family": null,
+      "swatchFile": null,
+      "swatchUrl": null,
+      "imageFile": null,
+      "status": "documented",
+      "note": "oleomalta"
+    }
+  ],
+  "scope": {
+    "included": [],
+    "separate": [],
+    "shown": [
+      "Composition with island, Pecan Ash wooden frame doors and Space Black microdecor PET doors"
+    ]
+  },
+  "certifications": [],
+  "spareParts": [],
+  "drawings": [],
+  "related": [],
+  "images": [
+    {
+      "file": "images/873a4caa-POETICA_pag_8-9.jpg",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/image/scavolini/873a4caa-b1e8-4edc-81e6-996dfdf2b66a/nuctwf/std/0x0/POETICA_pag_8-9.jpg",
+      "role": "ambient",
+      "caption": "Composition with island, Pecan Ash wooden frame doors and Space Black microdecor PET doors",
+      "alt": null,
+      "width": 4096,
+      "height": 2351,
+      "rights": "review"
+    }
+  ],
+  "downloads": [
+    {
+      "kind": "catalogue",
+      "label": "Download the catalogue",
+      "type": "PDF",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/document/scavolini/633020c6-4e20-4d0c-81a0-26a55acdedce/nuctwf/WEB/POETICA_UA.pdf",
+      "file": "documents/POETICA_UA.pdf",
+      "textFile": "documents/text/catalogue.txt",
+      "pages": 71,
+      "sizeBytes": 47323610,
+      "languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "es",
+        "ru",
+        "zh"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Scavolini, Poetica page (Greek site)",
+      "url": "https://www.scavolini.com/gr/kouzines/kouzina-poetica",
+      "file": "raw/pages/gr-main.html",
+      "page": null,
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini, Poetica page (English site)",
+      "url": "https://www.scavolini.com/ww/kitchens/poetica-kitchen",
+      "file": "raw/pages/en-main.html",
+      "page": null,
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini Poetica catalogue (PDF, seven languages, no Greek)",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/document/scavolini/633020c6-4e20-4d0c-81a0-26a55acdedce/nuctwf/WEB/POETICA_UA.pdf",
+      "file": "documents/POETICA_UA.pdf",
+      "page": "catalogue pages 04/17",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "unknown": [
+    "No source states the door style of this composition as a field; the page tags the collection 'flat door' and 'frame door' without saying which composition has which.",
+    "No source prints the dimensions of this composition; the catalogue's modularity pages give module sizes in drawings, not the size of a composition.",
+    "No source states which appliances this composition shows or whether any is included.",
+    "No source states lighting or tall units (columns) for this composition, and its island only through the caption.",
+    "Which catalogue pages belong to this composition is read from the section number printed in each page footer, not from a table.",
+    "The Greek page prints this composition's caption in English, so there is no Greek caption from the supplier."
+  ],
+  "flags": [],
+  "retrieved": "2026-10-08"
+}

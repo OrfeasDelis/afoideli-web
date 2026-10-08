@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "recordType": "product",
+  "id": "scavolini-poetica-7",
+  "slug": "scavolini-poetica-7",
+  "status": "review",
+  "category": "kitchens",
+  "sub": null,
+  "brand": "scavolini",
+  "collection": "scavolini-poetica",
+  "name": "Poetica 7",
+  "code": null,
+  "designer": null,
+  "type": {
+    "en": "U-shaped composition",
+    "el": null
+  },
+  "summary": null,
+  "printedDescription": "U-shaped composition, Pearl Gold microdecor PET doors, Matera Grey matt lacquered doors and Pecan Ash wooden frame doors",
+  "printedDescriptionEl": null,
+  "specs": {
+    "doorStyle": null,
+    "doorMaterial": "DOOR: Pearl Gold SCAV 1033 microdecor PET; DOOR: Matera Grey SCAV 899 matt lacquered; WOODEN FRAME DOOR: Pecan Ash SCAV 1029",
+    "carcass": null,
+    "worktop": "2 cm thick Cosmolite Starwhite, profile 3D59",
+    "drawers": null,
+    "handleSystem": "Titanium recessed grip profile and plinth",
+    "island": null,
+    "columns": null,
+    "dimensions": null,
+    "appliances": null,
+    "lighting": null
+  },
+  "features": [
+    "ROUND BREAKFAST BENCH: 2 cm thick Pecan Ash veneered, profile 4N"
+  ],
+  "components": [
+    {
+      "code": "SCAV 1033",
+      "role": "DOOR",
+      "note": "Pearl Gold SCAV 1033 microdecor PET"
+    },
+    {
+      "code": "SCAV 899",
+      "role": "DOOR",
+      "note": "Matera Grey SCAV 899 matt lacquered"
+    },
+    {
+      "code": "SCAV 1029",
+      "role": "WOODEN FRAME DOOR",
+      "note": "Pecan Ash SCAV 1029"
+    }
+  ],
+  "finishes": [
+    {
+      "id": "pearl-gold-scav-1033-door",
+      "name": "Pearl Gold",
+      "code": null,
+      "optionCode": "SCAV 1033",
+      "baseMaterial": null,
+      "ral": null,
+      "appliesTo": "DOOR",
+      "family": null,
+      "swatchFile": null,
+      "swatchUrl": null,
+      "imageFile": null,
+      "status": "documented",
+      "note": "microdecor PET"
+    },
+    {
+      "id": "matera-grey-scav-899-door",
+      "name": "Matera Grey",
+      "code": null,
+      "optionCode": "SCAV 899",
+      "baseMaterial": null,
+      "ral": null,
+      "appliesTo": "DOOR",
+      "family": null,
+      "swatchFile": null,
+      "swatchUrl": null,
+      "imageFile": null,
+      "status": "documented",
+      "note": "matt lacquered"
+    },
+    {
+      "id": "pecan-ash-scav-1029-wooden-frame-door",
+      "name": "Pecan Ash",
+      "code": null,
+      "optionCode": "SCAV 1029",
+      "baseMaterial": null,
+      "ral": null,
+      "appliesTo": "WOODEN FRAME DOOR",
+      "family": null,
+      "swatchFile": null,
+      "swatchUrl": null,
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    }
+  ],
+  "scope": {
+    "included": [],
+    "separate": [],
+    "shown": [
+      "U-shaped composition, Pearl Gold microdecor PET doors, Matera Grey matt lacquered doors and Pecan Ash wooden frame doors"
+    ]
+  },
+  "certifications": [],
+  "spareParts": [],
+  "drawings": [],
+  "related": [],
+  "images": [
+    {
+      "file": "images/9c185b5d-POETICA_pag_82-83.jpg",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/image/scavolini/9c185b5d-a2c7-449e-8cc5-27c22d967623/nuctwf/std/0x0/POETICA_pag_82-83.jpg",
+      "role": "ambient",
+      "caption": "U-shaped composition, Pearl Gold microdecor PET doors, Matera Grey matt lacquered doors and Pecan Ash wooden frame doors",
+      "alt": null,
+      "width": 4096,
+      "height": 2422,
+      "rights": "review"
+    }
+  ],
+  "downloads": [
+    {
+      "kind": "catalogue",
+      "label": "Download the catalogue",
+      "type": "PDF",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/document/scavolini/633020c6-4e20-4d0c-81a0-26a55acdedce/nuctwf/WEB/POETICA_UA.pdf",
+      "file": "documents/POETICA_UA.pdf",
+      "textFile": "documents/text/catalogue.txt",
+      "pages": 71,
+      "sizeBytes": 47323610,
+      "languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "es",
+        "ru",
+        "zh"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Scavolini, Poetica page (Greek site)",
+      "url": "https://www.scavolini.com/gr/kouzines/kouzina-poetica",
+      "file": "raw/pages/gr-main.html",
+      "page": null,
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini, Poetica page (English site)",
+      "url": "https://www.scavolini.com/ww/kitchens/poetica-kitchen",
+      "file": "raw/pages/en-main.html",
+      "page": null,
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini Poetica catalogue (PDF, seven languages, no Greek)",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/document/scavolini/633020c6-4e20-4d0c-81a0-26a55acdedce/nuctwf/WEB/POETICA_UA.pdf",
+      "file": "documents/POETICA_UA.pdf",
+      "page": "catalogue pages 80/99",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "unknown": [
+    "No source states the door style of this composition as a field; the page tags the collection 'flat door' and 'frame door' without saying which composition has which.",
+    "No source prints the dimensions of this composition; the catalogue's modularity pages give module sizes in drawings, not the size of a composition.",
+    "No source states which appliances this composition shows or whether any is included.",
+    "No source states lighting or tall units (columns) for this composition, and its island only through the caption.",
+    "Which catalogue pages belong to this composition is read from the section number printed in each page footer, not from a table.",
+    "The Greek page prints no caption for this composition (it shows the photograph without one), so there is no Greek caption from the supplier.",
+    "The structure (carcass) colour of this composition is not printed in its legend."
+  ],
+  "flags": [],
+  "retrieved": "2026-10-08"
+}

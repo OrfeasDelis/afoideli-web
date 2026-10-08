@@ -114,7 +114,23 @@
       },
       "description": "The supplier's paragraphs about the series, verbatim, in order"
     },
+    "printedIntroEl": {
+      "description": "The same paragraphs as the supplier's Greek site prints them, when it does",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
     "facts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "factsEl": {
+      "description": "The Greek counterpart of facts, when the supplier's Greek site prints it",
       "type": "array",
       "items": {
         "type": "string",

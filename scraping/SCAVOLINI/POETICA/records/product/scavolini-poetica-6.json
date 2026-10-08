@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "recordType": "product",
+  "id": "scavolini-poetica-6",
+  "slug": "scavolini-poetica-6",
+  "status": "review",
+  "category": "kitchens",
+  "sub": null,
+  "brand": "scavolini",
+  "collection": "scavolini-poetica",
+  "name": "Poetica 6",
+  "code": null,
+  "designer": null,
+  "type": {
+    "en": "Composition with island",
+    "el": null
+  },
+  "summary": null,
+  "printedDescription": "Composition with island, Rice Ash wooden frame doors and Steel Stopsol glass doors",
+  "printedDescriptionEl": null,
+  "specs": {
+    "doorStyle": null,
+    "doorMaterial": "WOODEN FRAME DOOR: Rice Ash SCAV 1028; GLASS DOOR: Steel Stopsol SCAV 378_V",
+    "carcass": null,
+    "worktop": "3 cm thick Fusion White porcelain stoneware, profile 5G59",
+    "drawers": null,
+    "handleSystem": "Titanium recessed grip profile and plinth",
+    "island": "Composition with island",
+    "columns": null,
+    "dimensions": null,
+    "appliances": null,
+    "lighting": null
+  },
+  "features": [],
+  "components": [
+    {
+      "code": "SCAV 1028",
+      "role": "WOODEN FRAME DOOR",
+      "note": "Rice Ash SCAV 1028"
+    },
+    {
+      "code": "SCAV 378_V",
+      "role": "GLASS DOOR",
+      "note": "Steel Stopsol SCAV 378_V"
+    }
+  ],
+  "finishes": [
+    {
+      "id": "rice-ash-scav-1028-wooden-frame-door",
+      "name": "Rice Ash",
+      "code": null,
+      "optionCode": "SCAV 1028",
+      "baseMaterial": null,
+      "ral": null,
+      "appliesTo": "WOODEN FRAME DOOR",
+      "family": null,
+      "swatchFile": null,
+      "swatchUrl": null,
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    },
+    {
+      "id": "steel-stopsol-scav-378-v-glass-door",
+      "name": "Steel Stopsol",
+      "code": null,
+      "optionCode": "SCAV 378_V",
+      "baseMaterial": null,
+      "ral": null,
+      "appliesTo": "GLASS DOOR",
+      "family": null,
+      "swatchFile": null,
+      "swatchUrl": null,
+      "imageFile": null,
+      "status": "documented",
+      "note": null
+    }
+  ],
+  "scope": {
+    "included": [],
+    "separate": [],
+    "shown": [
+      "Composition with island, Rice Ash wooden frame doors and Steel Stopsol glass doors"
+    ]
+  },
+  "certifications": [],
+  "spareParts": [],
+  "drawings": [],
+  "related": [],
+  "images": [
+    {
+      "file": "images/0e5239bd-POETICA_pag_72-73.jpg",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/image/scavolini/0e5239bd-901e-432c-ac96-358473d28a92/nuctwf/std/0x0/POETICA_pag_72-73.jpg",
+      "role": "ambient",
+      "caption": "Composition with island, Rice Ash wooden frame doors and Steel Stopsol glass doors",
+      "alt": null,
+      "width": 4096,
+      "height": 3070,
+      "rights": "review"
+    }
+  ],
+  "downloads": [
+    {
+      "kind": "catalogue",
+      "label": "Download the catalogue",
+      "type": "PDF",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/document/scavolini/633020c6-4e20-4d0c-81a0-26a55acdedce/nuctwf/WEB/POETICA_UA.pdf",
+      "file": "documents/POETICA_UA.pdf",
+      "textFile": "documents/text/catalogue.txt",
+      "pages": 71,
+      "sizeBytes": 47323610,
+      "languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "es",
+        "ru",
+        "zh"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Scavolini, Poetica page (Greek site)",
+      "url": "https://www.scavolini.com/gr/kouzines/kouzina-poetica",
+      "file": "raw/pages/gr-main.html",
+      "page": null,
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini, Poetica page (English site)",
+      "url": "https://www.scavolini.com/ww/kitchens/poetica-kitchen",
+      "file": "raw/pages/en-main.html",
+      "page": null,
+      "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini Poetica catalogue (PDF, seven languages, no Greek)",
+      "url": "https://scavolini-cdn.thron.com/delivery/public/document/scavolini/633020c6-4e20-4d0c-81a0-26a55acdedce/nuctwf/WEB/POETICA_UA.pdf",
+      "file": "documents/POETICA_UA.pdf",
+      "page": "catalogue pages 70/79",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "unknown": [
+    "No source states the door style of this composition as a field; the page tags the collection 'flat door' and 'frame door' without saying which composition has which.",
+    "No source prints the dimensions of this composition; the catalogue's modularity pages give module sizes in drawings, not the size of a composition.",
+    "No source states which appliances this composition shows or whether any is included.",
+    "No source states lighting or tall units (columns) for this composition, and its island only through the caption.",
+    "Which catalogue pages belong to this composition is read from the section number printed in each page footer, not from a table.",
+    "The Greek page prints no caption for this composition (it shows the photograph without one), so there is no Greek caption from the supplier.",
+    "The structure (carcass) colour of this composition is not printed in its legend."
+  ],
+  "flags": [],
+  "retrieved": "2026-10-08"
+}
