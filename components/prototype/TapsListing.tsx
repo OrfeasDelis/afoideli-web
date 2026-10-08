@@ -9,6 +9,7 @@ import { HeadRow } from "@/components/site/HeadRow";
 import { getCollection } from "@/lib/content";
 import { BRAND_NAMES, facetsFor, imageView, productHref, valuesOf, ZUCCHETTI_ITEMS, type CatalogueItem } from "./catalogue";
 import { HREF } from "./nav";
+import { recordCollectionCard } from "./RecordCollectionView";
 
 const COUNT = { one: "προϊόν", other: "προϊόντα" } as const;
 /**
@@ -58,10 +59,16 @@ export function octoCollectionCard(octo: NonNullable<Awaited<ReturnType<typeof g
   });
 }
 
-function SeriesCards({ octo }: { readonly octo: Awaited<ReturnType<typeof getCollection>> }): ReactElement {
+/** The Fantini Nostromo collection's card, after Octo X: a collection of its own record, with its own page. */
+export function nostromoCollectionCard(record: NonNullable<Awaited<ReturnType<typeof getCollection>>>, eager = true): ReactElement {
+  return recordCollectionCard(record, HREF.nostromo, eager);
+}
+
+function SeriesCards({ octo, nostromo }: { readonly octo: Awaited<ReturnType<typeof getCollection>>; readonly nostromo: Awaited<ReturnType<typeof getCollection>> }): ReactElement {
   return (
     <div className="ad-grid ad-grid--collections">
       {octo !== null && octoCollectionCard(octo)}
+      {nostromo !== null && nostromoCollectionCard(nostromo)}
       {COMPANION_SERIES.map((series) => {
         const items = ZUCCHETTI_ITEMS.filter((item) => item.series === series);
         return createElement(CollectionCard, {
@@ -81,7 +88,7 @@ function SeriesCards({ octo }: { readonly octo: Awaited<ReturnType<typeof getCol
 }
 
 export async function TapsListing(): Promise<ReactElement> {
-  const octo = await getCollection("el", "zucchetti-octo-x");
+  const [octo, nostromo] = await Promise.all([getCollection("el", "zucchetti-octo-x"), getCollection("el", "fantini-nostromo")]);
   const ordered = FUNCTION_ORDER.flatMap((id) => ZUCCHETTI_ITEMS.filter((item) => item.function.id === id));
   const items: readonly FilterItem[] = ordered.map((item) => ({
     id: item.id,
@@ -93,8 +100,8 @@ export async function TapsListing(): Promise<ReactElement> {
   return (
     <div className="site-listing">
       <section aria-labelledby="taps-collections">
-        <HeadRow id="taps-collections" title="Συλλογές" count={{ value: 1 + COMPANION_SERIES.length, unit: { one: "συλλογή", other: "συλλογές" } }} />
-        <SeriesCards octo={octo} />
+        <HeadRow id="taps-collections" title="Συλλογές" count={{ value: 1 + (nostromo === null ? 0 : 1) + COMPANION_SERIES.length, unit: { one: "συλλογή", other: "συλλογές" } }} />
+        <SeriesCards octo={octo} nostromo={nostromo} />
       </section>
       <section aria-labelledby="taps-products">
         <HeadRow id="taps-products" title="Προϊόντα" count={{ value: items.length, unit: COUNT }} />

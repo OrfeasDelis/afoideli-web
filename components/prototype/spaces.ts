@@ -33,7 +33,10 @@ export interface SpaceCollectionRef {
 }
 
 /** The content records that are collections, by the category they belong to. */
-const RECORD_COLLECTIONS: Readonly<Partial<Record<NavCategoryId, string>>> = { sanitary: "ceramica-cielo-itaca", taps: "zucchetti-octo-x" };
+const RECORD_COLLECTIONS: Readonly<Partial<Record<NavCategoryId, readonly string[]>>> = {
+  sanitary: ["ceramica-cielo-itaca"],
+  taps: ["zucchetti-octo-x", "fantini-nostromo"],
+};
 
 /** The kitchen's summary states outdoor use in words; the programme has no `applications` field. */
 const kitchenStatesOutdoor = (): boolean => localize(demo.kitchen.summary, "el").includes("εξωτερικού χώρου");
@@ -48,8 +51,7 @@ export function spaceCollectionRefs(space: Space): readonly SpaceCollectionRef[]
   return space.categoryIds.flatMap((categoryId): readonly SpaceCollectionRef[] => {
     if (categoryId === "tiles") return demo.collections.map((collection) => ({ kind: "tile", id: collection.id }));
     if (categoryId === "kitchens") return [{ kind: "kitchen", id: demo.kitchen.id }];
-    const record = RECORD_COLLECTIONS[categoryId];
-    return record === undefined ? [] : [{ kind: "record", id: record }];
+    return (RECORD_COLLECTIONS[categoryId] ?? []).map((id) => ({ kind: "record" as const, id }));
   });
 }
 

@@ -1,0 +1,228 @@
+{
+  "id": "fantini-nostromo-8702w259",
+  "slug": "fantini-nostromo-8702w259",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/31-5448-8702w259.html",
+      "url": "https://www.fantini.it/en-ww/product/31-5448-8702w259",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/8702w259/ENG_NOSTROMO_W259_1775898290.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 32",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "unknown": [
+    "Product title is not printed on the supplier's pages",
+    "Product group is not printed on the supplier's pages",
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The datasheet prints no pressure and flow-rate table",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed",
+    "No spare-parts sheet is listed on the article's page"
+  ],
+  "name": "8702W259",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "category": "taps",
+  "type": {
+    "el": "Στόμιο νιπτήρα οροφής",
+    "en": "Ceiling-mount washbasin spout"
+  },
+  "summary": {
+    "el": "Στόμιο νιπτήρα οροφής, μήκος στομίου: 140 cm.",
+    "en": "Ceiling-mounted washbasin spout, spout length: 140 cm."
+  },
+  "features": [
+    {
+      "el": "Μήκος στομίου: 140 cm",
+      "en": "spout length: 140 cm"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "swatch": "/media/fantini/finishes/02-chrome.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 02 W259",
+        "en": "87 02 W259"
+      },
+      "image": 0
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "swatch": "/media/fantini/finishes/13-matt-black.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 13 W259",
+        "en": "87 13 W259"
+      }
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "swatch": "/media/fantini/finishes/29-matt-white.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 29 W259",
+        "en": "87 29 W259"
+      }
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "swatch": "/media/fantini/finishes/p5-matt-gun-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 P5 W259",
+        "en": "87 P5 W259"
+      }
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "swatch": "/media/fantini/finishes/p6-matt-british-gold-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 P6 W259",
+        "en": "87 P6 W259"
+      }
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "swatch": "/media/fantini/finishes/p9-matt-copper-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 P9 W259",
+        "en": "87 P9 W259"
+      }
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "swatch": "/media/fantini/finishes/s1-deep-black-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 S1 W259",
+        "en": "87 S1 W259"
+      }
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "swatch": "/media/fantini/finishes/s5-mokka-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 S5 W259",
+        "en": "87 S5 W259"
+      }
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "swatch": "/media/fantini/finishes/93-brushed-stainless-steel.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 93 W259",
+        "en": "87 93 W259"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "CRS Fantini"
+    },
+    {
+      "label": {
+        "el": "Περιοριστής παροχής",
+        "en": "Flow restrictor"
+      },
+      "value": {
+        "el": "5 l/min στα 3 bar",
+        "en": "5 l/min at 3 bar"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Στοιχεία προϊόντος",
+        "en": "Product details"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης - Εξωτερικό τμήμα",
+        "en": "Assembly instructions - External piece"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fantini/fantini-nostromo-8702w259/8702w259-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "8702W259, στόμιο νιπτήρα οροφής, φινίρισμα Chrome",
+        "en": "8702W259, ceiling-mount washbasin spout, Chrome finish"
+      },
+      "caption": {
+        "el": "87 02 W259: Chrome",
+        "en": "87 02 W259: Chrome"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fantini/fantini-nostromo-8702w259/8702w259-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "8702W259, στόμιο νιπτήρα οροφής, φινίρισμα Chrome",
+        "en": "8702W259, ceiling-mount washbasin spout, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -10,6 +10,7 @@ describe("recordBack", () => {
     expect(recordBack("zucchetti")).toEqual({ href: categoryHref("taps"), label: categoryLabel("taps") });
     expect(recordBack("ceramica-cielo")).toEqual({ href: categoryHref("sanitary"), label: categoryLabel("sanitary") });
     expect(recordBack("zucchetti")?.href).toBe("/categories/taps");
+    expect(recordBack("fantini")).toEqual({ href: categoryHref("taps"), label: categoryLabel("taps") });
   });
 
   it("leads any other brand to the prototype's «not yet» page, so the link never leads to Not found", () => {

@@ -1,0 +1,28 @@
+{
+  "id": "fantini",
+  "slug": "fantini",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": null,
+      "url": "https://www.fantini.it",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF), footer",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/24028436/ENG_NOSTROMO_8436_1775897967.pdf",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "unknown": [
+    "The brand description is not collected: only the Nostromo series was read"
+  ],
+  "name": "Fantini",
+  "legal": "Fratelli Fantini Spa",
+  "website": "https://www.fantini.it",
+  "summary": {
+    "el": "Μπαταρίες της Fratelli Fantini Spa, Pella (Novara), Ιταλία.",
+    "en": "Taps by Fratelli Fantini Spa, Pella (Novara), Italy."
+  }
+}

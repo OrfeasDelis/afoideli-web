@@ -17,6 +17,7 @@ export const HREF = {
   brands: "/brands",
   octoX: "/products/zucchetti-octo-x",
   itaca: "/collections/ceramica-cielo-itaca",
+  nostromo: "/collections/fantini-nostromo",
   kitchen: "/kitchens/kover-kitchen-outdoor",
   contact: "/contact",
   enquiry: "/contact#enquiry",
@@ -42,8 +43,11 @@ export function modelHref(id: string): string {
 /** The brands whose page is built from the demo dataset (the address is /brands/<id>). */
 export const BRAND_IDS = ["kronos", "florim"] as const;
 
-/** The brands whose page is built from a content record (Zucchetti, Ceramica Cielo). */
-export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo"] as const;
+/** The brands whose page is built from a content record (Zucchetti, Ceramica Cielo, Fantini). */
+export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini"] as const;
+
+/** The collections whose page is built from a content record by the one record template (the address is /collections/<id>). */
+export const RECORD_COLLECTION_IDS = ["fantini-nostromo"] as const;
 
 export function brandHref(id: string): string {
   return (BRAND_IDS as readonly string[]).includes(id) || (RECORD_BRAND_IDS as readonly string[]).includes(id) ? `${HREF.brands}/${id}` : HREF.soon;

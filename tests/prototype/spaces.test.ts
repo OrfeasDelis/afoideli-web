@@ -47,8 +47,8 @@ describe("the spaces", () => {
 describe("the collections of a space", () => {
   const ids = (id: string) => spaceCollectionRefs(space(id)).map((ref) => `${ref.kind}:${ref.id}`);
 
-  it("follow the categories: the bathroom has Itaca and Octo X, the kitchen the Kover kitchen, floors and walls the tiles", () => {
-    expect(ids("bathroom")).toEqual(["record:ceramica-cielo-itaca", "record:zucchetti-octo-x"]);
+  it("follow the categories: the bathroom has Itaca, Octo X and Nostromo, the kitchen the Kover kitchen, floors and walls the tiles", () => {
+    expect(ids("bathroom")).toEqual(["record:ceramica-cielo-itaca", "record:zucchetti-octo-x", "record:fantini-nostromo"]);
     expect(ids("kitchen")).toEqual(["kitchen:kover-kitchen-outdoor"]);
     expect(ids("floors-walls")).toEqual(["tile:pierre-vive", "tile:sensiterre", "tile:kore", "tile:giant", "tile:crush"]);
   });

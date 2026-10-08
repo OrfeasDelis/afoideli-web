@@ -1,0 +1,344 @@
+{
+  "id": "fantini-nostromo-8702m611b-4400m612a",
+  "slug": "fantini-nostromo-8702m611b-4400m612a",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/31-6352-8702m611b.html",
+      "url": "https://www.fantini.it/en-ww/product/31-6352-8702m611b",
+      "page": "Taps for wahbasin mixer - Wall-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/8702m611b+4400m612a/ENG_NOSTROMO_M611BM612A_1775898615.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 32",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "unknown": [
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The datasheet prints no pressure and flow-rate table",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed",
+    "No spare-parts sheet is listed on the article's page"
+  ],
+  "name": "8702M611B+4400M612A",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "category": "taps",
+  "type": {
+    "el": "Ηλεκτρονική επίτοιχη μπαταρία νιπτήρα",
+    "en": "Electronic wall-mounted basin mixer"
+  },
+  "summary": {
+    "el": "Ηλεκτρονική επίτοιχη μπαταρία νιπτήρα, προβολή στομίου 20 cm.",
+    "en": "Electronic wall-mounted basin mixer, spout projection 20 cm."
+  },
+  "features": [
+    {
+      "el": "Ενσωματωμένος αισθητήρας λέιζερ",
+      "en": "integrated laser sensor"
+    },
+    {
+      "el": "Απαιτείται τροφοδοσία ρεύματος, να χρησιμοποιείται με τα κωδ. 8304 ή 8303",
+      "en": "power supply required, must be used with art. 8304 or art. 8303"
+    },
+    {
+      "el": "Ενσωματωμένος αισθητήρας",
+      "en": "Integrated sensor"
+    },
+    {
+      "el": "Με αλκαλική μπαταρία (4x1,5 τύπου AA)",
+      "en": "equipped with alcaline battery (4x1,5 type AA)"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "swatch": "/media/fantini/finishes/02-chrome.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 02 M611B",
+        "en": "87 02 M611B"
+      },
+      "image": 0
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "swatch": "/media/fantini/finishes/13-matt-black.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 13 M611B",
+        "en": "87 13 M611B"
+      }
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "swatch": "/media/fantini/finishes/29-matt-white.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 29 M611B",
+        "en": "87 29 M611B"
+      }
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "swatch": "/media/fantini/finishes/p5-matt-gun-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 P5 M611B",
+        "en": "87 P5 M611B"
+      }
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "swatch": "/media/fantini/finishes/p6-matt-british-gold-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 P6 M611B",
+        "en": "87 P6 M611B"
+      }
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "swatch": "/media/fantini/finishes/p9-matt-copper-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 P9 M611B",
+        "en": "87 P9 M611B"
+      }
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "swatch": "/media/fantini/finishes/s1-deep-black-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 S1 M611B",
+        "en": "87 S1 M611B"
+      }
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "swatch": "/media/fantini/finishes/s5-mokka-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 S5 M611B",
+        "en": "87 S5 M611B"
+      }
+    },
+    {
+      "id": "pure-brass-pvd",
+      "name": "Pure Brass PVD",
+      "swatch": "/media/fantini/finishes/q7-pure-brass-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 Q7 M611B",
+        "en": "87 Q7 M611B"
+      }
+    },
+    {
+      "id": "raw-metal-pvd",
+      "name": "Raw Metal PVD",
+      "swatch": "/media/fantini/finishes/q8-raw-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 Q8 M611B",
+        "en": "87 Q8 M611B"
+      }
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "swatch": "/media/fantini/finishes/93-brushed-stainless-steel.webp",
+      "status": "documented",
+      "note": {
+        "el": "87 93 M611B",
+        "en": "87 93 M611B"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "967arch"
+    },
+    {
+      "label": {
+        "el": "Τοποθέτηση",
+        "en": "Mounting"
+      },
+      "value": {
+        "el": "Επίτοιχη",
+        "en": "Wall-mount"
+      }
+    },
+    {
+      "label": {
+        "el": "Προβολή στομίου",
+        "en": "Spout projection"
+      },
+      "value": "20 cm"
+    },
+    {
+      "label": {
+        "el": "Χειρολαβή",
+        "en": "Handle"
+      },
+      "value": {
+        "el": "Χειρολαβή",
+        "en": "handle"
+      }
+    },
+    {
+      "label": {
+        "el": "Φυσίγγιο",
+        "en": "Cartridge"
+      },
+      "value": {
+        "el": "Προοδευτικό φυσίγγιο",
+        "en": "Progressive cartridge"
+      }
+    },
+    {
+      "label": {
+        "el": "Περιοριστής παροχής",
+        "en": "Flow restrictor"
+      },
+      "value": {
+        "el": "5 l/min στα 3 bar",
+        "en": "5 l/min at 3 bar"
+      }
+    },
+    {
+      "label": {
+        "el": "Βαλβίδα εκκένωσης",
+        "en": "Waste"
+      },
+      "value": {
+        "el": "Χωρίς βαλβίδα εκκένωσης",
+        "en": "WITHOUT WASTE"
+      }
+    }
+  ],
+  "scope": {
+    "included": [
+      {
+        "el": "Εξωτερικό τμήμα: 8702M611B",
+        "en": "External piece: 8702M611B"
+      },
+      {
+        "el": "Εντοιχιζόμενο τμήμα: 4400M612A",
+        "en": "Built-in piece: 4400M612A"
+      }
+    ],
+    "separate": [],
+    "shown": []
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical design"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης - Εντοιχιζόμενο τμήμα",
+        "en": "Assembly instructions - Built-in piece"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Στοιχεία προϊόντος",
+        "en": "Product details"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 3D",
+        "en": "CAD 3d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fantini/fantini-nostromo-8702m611b-4400m612a/8702m611b-4400m612a-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "8702M611B+4400M612A, ηλεκτρονική επίτοιχη μπαταρία νιπτήρα, φινίρισμα Chrome",
+        "en": "8702M611B+4400M612A, electronic wall-mounted basin mixer, Chrome finish"
+      },
+      "caption": {
+        "el": "87 02 M611B: Chrome",
+        "en": "87 02 M611B: Chrome"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fantini/fantini-nostromo-8702m611b-4400m612a/8702m611b-4400m612a-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "8702M611B+4400M612A, ηλεκτρονική επίτοιχη μπαταρία νιπτήρα, φινίρισμα Chrome",
+        "en": "8702M611B+4400M612A, electronic wall-mounted basin mixer, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

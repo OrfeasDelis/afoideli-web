@@ -1,0 +1,403 @@
+{
+  "id": "fantini-nostromo-5002e803wf",
+  "slug": "fantini-nostromo-5002e803wf",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/31-1013-5002e803wf.html",
+      "url": "https://www.fantini.it/en-ww/product/31-1013-5002e803wf",
+      "page": "Taps for wahbasin mixer - Deck-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/5002e803wf/ENG_NOSTROMO_E803WF_1775896335.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini spare-parts sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/5002e803wf/RIC_E803WF_1705663222.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 31",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "unknown": [
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed"
+  ],
+  "name": "5002E803WF",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "category": "taps",
+  "type": {
+    "el": "Μπαταρία νιπτήρα μίας οπής με επιμηκυμένο στόμιο",
+    "en": "Single-hole washbasin mixer with extended spout"
+  },
+  "summary": {
+    "el": "Μπαταρία νιπτήρα μίας οπής με επιμηκυμένο στόμιο, προβολή στομίου 14,5 cm.",
+    "en": "Single-hole washbasin mixer with extended spout, spout projection 14,5 cm."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "swatch": "/media/fantini/finishes/02-chrome.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 02 E803WF",
+        "en": "50 02 E803WF"
+      },
+      "image": 0
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "swatch": "/media/fantini/finishes/13-matt-black.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 13 E803WF",
+        "en": "50 13 E803WF"
+      }
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "swatch": "/media/fantini/finishes/29-matt-white.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 29 E803WF",
+        "en": "50 29 E803WF"
+      }
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "swatch": "/media/fantini/finishes/p5-matt-gun-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P5 E803WF",
+        "en": "50 P5 E803WF"
+      }
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "swatch": "/media/fantini/finishes/p6-matt-british-gold-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P6 E803WF",
+        "en": "50 P6 E803WF"
+      }
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "swatch": "/media/fantini/finishes/p9-matt-copper-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P9 E803WF",
+        "en": "50 P9 E803WF"
+      }
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "swatch": "/media/fantini/finishes/s1-deep-black-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 S1 E803WF",
+        "en": "50 S1 E803WF"
+      }
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "swatch": "/media/fantini/finishes/s5-mokka-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 S5 E803WF",
+        "en": "50 S5 E803WF"
+      }
+    },
+    {
+      "id": "pure-brass-pvd",
+      "name": "Pure Brass PVD",
+      "swatch": "/media/fantini/finishes/q7-pure-brass-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 Q7 E803WF",
+        "en": "50 Q7 E803WF"
+      }
+    },
+    {
+      "id": "raw-metal-pvd",
+      "name": "Raw Metal PVD",
+      "swatch": "/media/fantini/finishes/q8-raw-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 Q8 E803WF",
+        "en": "50 Q8 E803WF"
+      }
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "swatch": "/media/fantini/finishes/93-brushed-stainless-steel.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 93 E803WF",
+        "en": "50 93 E803WF"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Davide Mercatali"
+    },
+    {
+      "label": {
+        "el": "Τοποθέτηση",
+        "en": "Mounting"
+      },
+      "value": {
+        "el": "Επιτραπέζια",
+        "en": "Deck-mount"
+      }
+    },
+    {
+      "label": {
+        "el": "Οπές",
+        "en": "Holes"
+      },
+      "value": {
+        "el": "Μίας οπής",
+        "en": "Single-hole"
+      }
+    },
+    {
+      "label": {
+        "el": "Προβολή στομίου",
+        "en": "Spout projection"
+      },
+      "value": "14,5 cm"
+    },
+    {
+      "label": {
+        "el": "Χειρολαβή",
+        "en": "Handle"
+      },
+      "value": {
+        "el": "Κυλινδρική χειρολαβή με μοχλό",
+        "en": "CYLINDRICAL handle with LEVER"
+      }
+    },
+    {
+      "label": {
+        "el": "Φυσίγγιο",
+        "en": "Cartridge"
+      },
+      "value": {
+        "el": "Παραδοσιακό φυσίγγιο",
+        "en": "Traditional cartridge"
+      }
+    },
+    {
+      "label": {
+        "el": "Περιοριστής παροχής",
+        "en": "Flow restrictor"
+      },
+      "value": {
+        "el": "5 l/min στα 3 bar",
+        "en": "5 l/min at 3 bar"
+      }
+    },
+    {
+      "label": {
+        "el": "Βαλβίδα εκκένωσης",
+        "en": "Waste"
+      },
+      "value": {
+        "el": "Χωρίς βαλβίδα εκκένωσης",
+        "en": "WITHOUT WASTE"
+      }
+    },
+    {
+      "label": {
+        "el": "Σωληνώσεις παροχής",
+        "en": "Supply lines"
+      },
+      "value": {
+        "el": "Εύκαμπτες σωληνώσεις παροχής",
+        "en": "flexible supply lines"
+      }
+    }
+  ],
+  "technical": {
+    "columns": [
+      "0,5",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "source": {
+      "el": "Φύλλο στοιχείων προϊόντος Fantini ENG_NOSTROMO_E803WF_1775896335.pdf: η πίεση (bar) στην επικεφαλίδα, η παροχή (l/min) στη γραμμή",
+      "en": "Fantini product details sheet ENG_NOSTROMO_E803WF_1775896335.pdf: pressure (bar) in the header, flow rate (l/min) in the row"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Παροχή (l/min) ανά πίεση (bar)",
+          "en": "Flow rate (l/min) at pressure (bar)"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "2,34",
+            "en": "2.34"
+          },
+          {
+            "el": "3,81",
+            "en": "3.81"
+          },
+          {
+            "el": "5,09",
+            "en": "5.09"
+          },
+          {
+            "el": "5,1",
+            "en": "5.1"
+          },
+          {
+            "el": "5,38",
+            "en": "5.38"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical design"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης - Εξωτερικό τμήμα",
+        "en": "Assembly instructions - External piece"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Στοιχεία προϊόντος",
+        "en": "Product details"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Φύλλο ανταλλακτικών του είδους",
+        "en": "Item spare parts sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 2D",
+        "en": "CAD 2d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 3D",
+        "en": "CAD 3d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fantini/fantini-nostromo-5002e803wf/5002e803wf-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "5002E803WF, μπαταρία νιπτήρα μίας οπής με επιμηκυμένο στόμιο, φινίρισμα Chrome",
+        "en": "5002E803WF, single-hole washbasin mixer with extended spout, Chrome finish"
+      },
+      "caption": {
+        "el": "50 02 E803WF: Chrome",
+        "en": "50 02 E803WF: Chrome"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fantini/fantini-nostromo-5002e803wf/5002e803wf-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "5002E803WF, μπαταρία νιπτήρα μίας οπής με επιμηκυμένο στόμιο, φινίρισμα Chrome",
+        "en": "5002E803WF, single-hole washbasin mixer with extended spout, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

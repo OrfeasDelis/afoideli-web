@@ -6,7 +6,7 @@ export const CATEGORY_BRAND_LINES: Readonly<Partial<Record<NavCategoryId, string
   tiles: "Kronos · Florim",
   terrazzo: "Euval",
   sanitary: "Ceramica Cielo",
-  taps: "Zucchetti",
+  taps: "Zucchetti · Fantini",
   wellness: "Effe",
   kitchens: "Scavolini",
   parquet: "Original Parquet",

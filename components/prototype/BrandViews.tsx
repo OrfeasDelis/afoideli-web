@@ -26,7 +26,7 @@ function brandOf(id: BrandId): { readonly id: string; readonly name: string; rea
 }
 
 /** The collection whose hero stands for a brand with a content record. */
-const RECORD_HERO: Readonly<Record<string, string>> = { zucchetti: "zucchetti-octo-x", "ceramica-cielo": "ceramica-cielo-itaca" };
+const RECORD_HERO: Readonly<Record<string, string>> = { zucchetti: "zucchetti-octo-x", "ceramica-cielo": "ceramica-cielo-itaca", fantini: "fantini-nostromo" };
 
 const COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 const PRODUCTS = { one: "προϊόν", other: "προϊόντα" } as const;

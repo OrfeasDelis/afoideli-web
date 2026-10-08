@@ -6,6 +6,7 @@ import { categoryHref, categoryLabel, HREF } from "./nav";
 /** The category page each installed brand's products belong to (content/taxonomy/categories.json). */
 const CATEGORY_BY_BRAND: Readonly<Record<string, string>> = {
   zucchetti: "taps",
+  fantini: "taps",
   "ceramica-cielo": "sanitary",
 };
 

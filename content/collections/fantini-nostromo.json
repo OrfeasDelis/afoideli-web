@@ -1,0 +1,220 @@
+{
+  "id": "fantini-nostromo",
+  "slug": "fantini-nostromo",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/concept.html",
+      "url": "https://www.fantini.it/en-ww/serie/nostromo/concept",
+      "page": "Nostromo series: concept",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/gallery.html",
+      "url": "https://www.fantini.it/en-ww/serie/nostromo/gallery",
+      "page": "Nostromo series: gallery",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/downloads.html",
+      "url": "https://www.fantini.it/en-ww/serie/nostromo/downloads",
+      "page": "Nostromo series: downloads",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo technical manual (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/series/MANUALE_TECNICO-NOSTROMO_ENG_1775653588.pdf",
+      "page": "p. 3, technical information, base materials and finishing",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "unknown": [
+    "The series' /products tab returns HTTP 500 on the supplier's server, so the product list comes from the concept page and each article page's variants list",
+    "Nostromo Small is a separate series on the supplier's site and is not part of this record",
+    "The catalogue's and the manual's full text is saved (textFile) but only the manual's page 3 is parsed into facts and finishes"
+  ],
+  "name": "Nostromo",
+  "brand": "fantini",
+  "category": "taps",
+  "sub": "fantini",
+  "summary": {
+    "el": "Μπαταρίες και στόμια νιπτήρα από ορείχαλκο ή ανοξείδωτο ατσάλι AISI 316/316 L.",
+    "en": "Washbasin mixers and spouts in brass or AISI 316/316 L stainless steel."
+  },
+  "intro": {
+    "el": "Η μπαταρία Nostromo εκπλήσσει με την τυπική της αυστηρότητα, που επιτυγχάνεται με μια προσέγγιση σχεδιασμού βασισμένη στην αφαίρεση, ώστε να φτάσει στην ουσία της λειτουργίας.",
+    "en": "The Nostromo mixer surprises with its formal rigour, achieved by means of a design approach based on subtraction in order to arrive at the essence of function."
+  },
+  "facts": [
+    {
+      "el": "Όλες οι μπαταρίες νιπτήρα και μπιντέ διαθέτουν περιοριστές παροχής 5 l/min",
+      "en": "All washbasin and bidet mixers are fitted with 5 l/min flow restrictors"
+    },
+    {
+      "el": "Το Nostromo παρέχεται στάνταρ με χειρολαβή",
+      "en": "Nostromo is supplied as standard with handle"
+    },
+    {
+      "el": "11 φινιρίσματα: 10 σε ορείχαλκο και 1 σε ανοξείδωτο ατσάλι AISI 316/316 L",
+      "en": "11 finishes: 10 in brass and 1 in AISI 316/316 L stainless steel"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Matteo Thun & Antonio Rodriguez"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ορείχαλκος · Ανοξείδωτο ατσάλι AISI 316/316 L",
+        "en": "Brass · Stainless steel AISI 316/316 L"
+      }
+    },
+    {
+      "label": {
+        "el": "Φινιρίσματα",
+        "en": "Finishes"
+      },
+      "value": "11"
+    }
+  ],
+  "colours": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "swatch": "/media/fantini/finishes/02-chrome.webp",
+      "status": "documented"
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "swatch": "/media/fantini/finishes/13-matt-black.webp",
+      "status": "documented"
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "swatch": "/media/fantini/finishes/29-matt-white.webp",
+      "status": "documented"
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "swatch": "/media/fantini/finishes/p5-matt-gun-metal-pvd.webp",
+      "status": "documented"
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "swatch": "/media/fantini/finishes/p6-matt-british-gold-pvd.webp",
+      "status": "documented"
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "swatch": "/media/fantini/finishes/p9-matt-copper-pvd.webp",
+      "status": "documented"
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "swatch": "/media/fantini/finishes/s1-deep-black-pvd.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "swatch": "/media/fantini/finishes/s5-mokka-pvd.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pure-brass-pvd",
+      "name": "Pure Brass PVD",
+      "swatch": "/media/fantini/finishes/q7-pure-brass-pvd.webp",
+      "status": "documented"
+    },
+    {
+      "id": "raw-metal-pvd",
+      "name": "Raw Metal PVD",
+      "swatch": "/media/fantini/finishes/q8-raw-metal-pvd.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "swatch": "/media/fantini/finishes/93-brushed-stainless-steel.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/fantini/nostromo/card.webp",
+      "width": 1200,
+      "height": 1000,
+      "alt": {
+        "el": "Μπαταρία νιπτήρα Nostromo σε σκούρο φινίρισμα, πάνω σε πάγκο με ενσωματωμένο νιπτήρα, με ένα μπουκάλι και βιβλία στο βάθος",
+        "en": "Nostromo washbasin mixer in a dark finish on a counter with an integrated basin, with a bottle and books behind"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/fantini/nostromo/hero.webp",
+      "width": 1200,
+      "height": 600,
+      "alt": {
+        "el": "Μπάνιο με τοίχους σε χρώμα τερακότα: ντους Nostromo στα αριστερά και δύο μπαταρίες νιπτήρα Nostromo πάνω σε διπλό νιπτήρα",
+        "en": "Bathroom with terracotta-coloured walls: a Nostromo shower on the left and two Nostromo washbasin mixers on a double washbasin"
+      },
+      "rights": "review"
+    }
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος",
+        "en": "Catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό εγχειρίδιο",
+        "en": "Technical manual"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  }
+}

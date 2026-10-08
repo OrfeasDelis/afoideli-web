@@ -1,0 +1,326 @@
+{
+  "id": "fantini-nostromo-42021804f",
+  "slug": "fantini-nostromo-42021804f",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/31-807-42021804f.html",
+      "url": "https://www.fantini.it/en-ww/product/31-807-42021804f",
+      "page": "Taps for wahbasin mixer - Deck-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/42021804f/ENG_NOSTROMO_1804F_1775896636.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini spare-parts sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/42021804f/RIC_1804F_1588670806.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 31",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "unknown": [
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The datasheet prints no pressure and flow-rate table",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed",
+    "No spare-parts sheet is listed on the article's page"
+  ],
+  "name": "42021804F",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "category": "taps",
+  "type": {
+    "el": "Μπαταρία νιπτήρα μίας οπής",
+    "en": "Single-hole washbasin mixer"
+  },
+  "summary": {
+    "el": "Μπαταρία νιπτήρα μίας οπής, προβολή στομίου 13 cm.",
+    "en": "Single-hole washbasin mixer, spout projection 13 cm."
+  },
+  "features": [
+    {
+      "el": "Περιστρεφόμενο στόμιο",
+      "en": "turning spout"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "swatch": "/media/fantini/finishes/02-chrome.webp",
+      "status": "documented",
+      "note": {
+        "el": "42 02 1804F",
+        "en": "42 02 1804F"
+      },
+      "image": 0
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "swatch": "/media/fantini/finishes/p5-matt-gun-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "42 P5 1804F",
+        "en": "42 P5 1804F"
+      }
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "swatch": "/media/fantini/finishes/p6-matt-british-gold-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "42 P6 1804F",
+        "en": "42 P6 1804F"
+      }
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "swatch": "/media/fantini/finishes/p9-matt-copper-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "42 P9 1804F",
+        "en": "42 P9 1804F"
+      }
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "swatch": "/media/fantini/finishes/s1-deep-black-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "42 S1 1804F",
+        "en": "42 S1 1804F"
+      }
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "swatch": "/media/fantini/finishes/s5-mokka-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "42 S5 1804F",
+        "en": "42 S5 1804F"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Davide Mercatali"
+    },
+    {
+      "label": {
+        "el": "Τοποθέτηση",
+        "en": "Mounting"
+      },
+      "value": {
+        "el": "Επιτραπέζια",
+        "en": "Deck-mount"
+      }
+    },
+    {
+      "label": {
+        "el": "Οπές",
+        "en": "Holes"
+      },
+      "value": {
+        "el": "Μίας οπής",
+        "en": "Single-hole"
+      }
+    },
+    {
+      "label": {
+        "el": "Προβολή στομίου",
+        "en": "Spout projection"
+      },
+      "value": "13 cm"
+    },
+    {
+      "label": {
+        "el": "Χειρολαβή",
+        "en": "Handle"
+      },
+      "value": {
+        "el": "Χειρολαβή",
+        "en": "handle"
+      }
+    },
+    {
+      "label": {
+        "el": "Φυσίγγιο",
+        "en": "Cartridge"
+      },
+      "value": {
+        "el": "Παραδοσιακό φυσίγγιο",
+        "en": "Traditional cartridge"
+      }
+    },
+    {
+      "label": {
+        "el": "Περιοριστής παροχής",
+        "en": "Flow restrictor"
+      },
+      "value": {
+        "el": "5 l/min στα 3 bar",
+        "en": "5 l/min at 3 bar"
+      }
+    },
+    {
+      "label": {
+        "el": "Βαλβίδα εκκένωσης",
+        "en": "Waste"
+      },
+      "value": {
+        "el": "Με βαλβίδα εκκένωσης",
+        "en": "WITH WASTE"
+      }
+    },
+    {
+      "label": {
+        "el": "Σωληνώσεις παροχής",
+        "en": "Supply lines"
+      },
+      "value": {
+        "el": "Εύκαμπτες σωληνώσεις παροχής",
+        "en": "flexible supply lines"
+      }
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Ορείχαλκος",
+        "en": "BRASS"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical design"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης - Εξωτερικό τμήμα",
+        "en": "Assembly instructions - External piece"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Στοιχεία προϊόντος",
+        "en": "Product details"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Φύλλο ανταλλακτικών του είδους",
+        "en": "Item spare parts sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 2D",
+        "en": "CAD 2d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 3D",
+        "en": "CAD 3d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fantini/fantini-nostromo-42021804f/42021804f-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "42021804F, μπαταρία νιπτήρα μίας οπής, φινίρισμα Chrome",
+        "en": "42021804F, single-hole washbasin mixer, Chrome finish"
+      },
+      "caption": {
+        "el": "42 02 1804F: Chrome",
+        "en": "42 02 1804F: Chrome"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fantini/fantini-nostromo-42021804f/42021804f-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "42021804F, μπαταρία νιπτήρα μίας οπής, φινίρισμα Chrome",
+        "en": "42021804F, single-hole washbasin mixer, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

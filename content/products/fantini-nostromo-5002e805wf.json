@@ -1,0 +1,346 @@
+{
+  "id": "fantini-nostromo-5002e805wf",
+  "slug": "fantini-nostromo-5002e805wf",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/31-6399-5002e805wf.html",
+      "url": "https://www.fantini.it/en-ww/product/31-6399-5002e805wf",
+      "page": "Taps for wahbasin mixer - Deck-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/5002e805wf/ENG_NOSTROMO_E805WF_1775896738.pdf",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "unknown": [
+    "The article page, datasheet and catalogue print no description of the article",
+    "The catalogue does not list this article",
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The datasheet prints no pressure and flow-rate table",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed",
+    "No spare-parts sheet is listed on the article's page"
+  ],
+  "name": "5002E805WF",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "category": "taps",
+  "type": {
+    "el": "Ψηλή μπαταρία νιπτήρα μίας οπής",
+    "en": "Single-hole high washbasin mixer"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
+    "en": "[PLACEHOLDER] Product description"
+  },
+  "features": [
+    {
+      "el": "Ύψος 26,1 cm",
+      "en": "h. 26,1 cm"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "swatch": "/media/fantini/finishes/02-chrome.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 02 E805WF",
+        "en": "50 02 E805WF"
+      },
+      "image": 0
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "swatch": "/media/fantini/finishes/13-matt-black.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 13 E805WF",
+        "en": "50 13 E805WF"
+      }
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "swatch": "/media/fantini/finishes/29-matt-white.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 29 E805WF",
+        "en": "50 29 E805WF"
+      }
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "swatch": "/media/fantini/finishes/p5-matt-gun-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P5 E805WF",
+        "en": "50 P5 E805WF"
+      }
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "swatch": "/media/fantini/finishes/p6-matt-british-gold-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P6 E805WF",
+        "en": "50 P6 E805WF"
+      }
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "swatch": "/media/fantini/finishes/p9-matt-copper-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P9 E805WF",
+        "en": "50 P9 E805WF"
+      }
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "swatch": "/media/fantini/finishes/s1-deep-black-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 S1 E805WF",
+        "en": "50 S1 E805WF"
+      }
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "swatch": "/media/fantini/finishes/s5-mokka-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 S5 E805WF",
+        "en": "50 S5 E805WF"
+      }
+    },
+    {
+      "id": "pure-brass-pvd",
+      "name": "Pure Brass PVD",
+      "swatch": "/media/fantini/finishes/q7-pure-brass-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 Q7 E805WF",
+        "en": "50 Q7 E805WF"
+      }
+    },
+    {
+      "id": "raw-metal-pvd",
+      "name": "Raw Metal PVD",
+      "swatch": "/media/fantini/finishes/q8-raw-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 Q8 E805WF",
+        "en": "50 Q8 E805WF"
+      }
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "swatch": "/media/fantini/finishes/93-brushed-stainless-steel.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 93 E805WF",
+        "en": "50 93 E805WF"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Davide Mercatali"
+    },
+    {
+      "label": {
+        "el": "Τοποθέτηση",
+        "en": "Mounting"
+      },
+      "value": {
+        "el": "Επιτραπέζια",
+        "en": "Deck-mount"
+      }
+    },
+    {
+      "label": {
+        "el": "Οπές",
+        "en": "Holes"
+      },
+      "value": {
+        "el": "Μίας οπής",
+        "en": "Single-hole"
+      }
+    },
+    {
+      "label": {
+        "el": "Προβολή στομίου",
+        "en": "Spout projection"
+      },
+      "value": "14,5 cm"
+    },
+    {
+      "label": {
+        "el": "Χειρολαβή",
+        "en": "Handle"
+      },
+      "value": {
+        "el": "Κυλινδρική χειρολαβή με μοχλό",
+        "en": "CYLINDRICAL handle with LEVER"
+      }
+    },
+    {
+      "label": {
+        "el": "Φυσίγγιο",
+        "en": "Cartridge"
+      },
+      "value": {
+        "el": "Παραδοσιακό φυσίγγιο",
+        "en": "Traditional cartridge"
+      }
+    },
+    {
+      "label": {
+        "el": "Περιοριστής παροχής",
+        "en": "Flow restrictor"
+      },
+      "value": {
+        "el": "5 l/min στα 3 bar",
+        "en": "5 l/min at 3 bar"
+      }
+    },
+    {
+      "label": {
+        "el": "Βαλβίδα εκκένωσης",
+        "en": "Waste"
+      },
+      "value": {
+        "el": "Χωρίς βαλβίδα εκκένωσης",
+        "en": "WITHOUT WASTE"
+      }
+    },
+    {
+      "label": {
+        "el": "Σωληνώσεις παροχής",
+        "en": "Supply lines"
+      },
+      "value": {
+        "el": "Εύκαμπτες σωληνώσεις παροχής",
+        "en": "flexible supply lines"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical design"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης - Εξωτερικό τμήμα",
+        "en": "Assembly instructions - External piece"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Στοιχεία προϊόντος",
+        "en": "Product details"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 2D",
+        "en": "CAD 2d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 3D",
+        "en": "CAD 3d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fantini/fantini-nostromo-5002e805wf/5002e805wf-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "5002E805WF, ψηλή μπαταρία νιπτήρα μίας οπής, φινίρισμα Chrome",
+        "en": "5002E805WF, single-hole high washbasin mixer, Chrome finish"
+      },
+      "caption": {
+        "el": "50 02 E805WF: Chrome",
+        "en": "50 02 E805WF: Chrome"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fantini/fantini-nostromo-5002e805wf/5002e805wf-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "5002E805WF, ψηλή μπαταρία νιπτήρα μίας οπής, φινίρισμα Chrome",
+        "en": "5002E805WF, single-hole high washbasin mixer, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

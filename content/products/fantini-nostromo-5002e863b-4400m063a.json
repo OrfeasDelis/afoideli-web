@@ -1,0 +1,393 @@
+{
+  "id": "fantini-nostromo-5002e863b-4400m063a",
+  "slug": "fantini-nostromo-5002e863b-4400m063a",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/31-3366-5002e863b.html",
+      "url": "https://www.fantini.it/en-ww/product/31-3366-5002e863b",
+      "page": "Taps for wahbasin mixer - Wall-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/5002e863b+4400m063a/ENG_NOSTROMO_E863BM063A_1775899499.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini spare-parts sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/5002e863b+4400m063a/RIC_E863BM063A_1744190996.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 32",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "unknown": [
+    "The article page, datasheet and catalogue print no description of the article",
+    "The catalogue's description of this article (p. 32) could not be split by language; its lines are in data/catalogue.json",
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed",
+    "Spare-part rows 7, 12 are printed in an irregular layout; their text is kept in rawLines"
+  ],
+  "name": "5002E863B+4400M063A",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "category": "taps",
+  "type": {
+    "el": "Εντοιχιζόμενη μπαταρία ντους",
+    "en": "Built-in shower mixer"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
+    "en": "[PLACEHOLDER] Product description"
+  },
+  "features": [
+    {
+      "el": "1 έξοδος 1/2''",
+      "en": "no. 1 1/2'' outlet"
+    },
+    {
+      "el": "Ηχομονωτικό",
+      "en": "soundproof"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "swatch": "/media/fantini/finishes/02-chrome.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 02 E863B",
+        "en": "50 02 E863B"
+      },
+      "image": 0
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "swatch": "/media/fantini/finishes/13-matt-black.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 13 E863B",
+        "en": "50 13 E863B"
+      }
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "swatch": "/media/fantini/finishes/29-matt-white.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 29 E863B",
+        "en": "50 29 E863B"
+      }
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "swatch": "/media/fantini/finishes/p5-matt-gun-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P5 E863B",
+        "en": "50 P5 E863B"
+      }
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "swatch": "/media/fantini/finishes/p6-matt-british-gold-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P6 E863B",
+        "en": "50 P6 E863B"
+      }
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "swatch": "/media/fantini/finishes/p9-matt-copper-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P9 E863B",
+        "en": "50 P9 E863B"
+      }
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "swatch": "/media/fantini/finishes/s1-deep-black-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 S1 E863B",
+        "en": "50 S1 E863B"
+      }
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "swatch": "/media/fantini/finishes/s5-mokka-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 S5 E863B",
+        "en": "50 S5 E863B"
+      }
+    },
+    {
+      "id": "pure-brass-pvd",
+      "name": "Pure Brass PVD",
+      "swatch": "/media/fantini/finishes/q7-pure-brass-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 Q7 E863B",
+        "en": "50 Q7 E863B"
+      }
+    },
+    {
+      "id": "raw-metal-pvd",
+      "name": "Raw Metal PVD",
+      "swatch": "/media/fantini/finishes/q8-raw-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 Q8 E863B",
+        "en": "50 Q8 E863B"
+      }
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "swatch": "/media/fantini/finishes/93-brushed-stainless-steel.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 93 E863B",
+        "en": "50 93 E863B"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Davide Mercatali"
+    },
+    {
+      "label": {
+        "el": "Τοποθέτηση",
+        "en": "Mounting"
+      },
+      "value": {
+        "el": "Επίτοιχη",
+        "en": "Wall-mount"
+      }
+    },
+    {
+      "label": {
+        "el": "Χειρολαβή",
+        "en": "Handle"
+      },
+      "value": {
+        "el": "Κυλινδρική χειρολαβή με μοχλό",
+        "en": "CYLINDRICAL handle with LEVER"
+      }
+    },
+    {
+      "label": {
+        "el": "Φυσίγγιο",
+        "en": "Cartridge"
+      },
+      "value": {
+        "el": "Παραδοσιακό φυσίγγιο",
+        "en": "Traditional cartridge"
+      }
+    },
+    {
+      "label": {
+        "el": "Συνδέσεις",
+        "en": "Connections"
+      },
+      "value": {
+        "el": "Είσοδοι 1/2''",
+        "en": "1/2'' inlets"
+      }
+    }
+  ],
+  "technical": {
+    "columns": [
+      "0,5",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "source": {
+      "el": "Φύλλο στοιχείων προϊόντος Fantini ENG_NOSTROMO_E863BM063A_1775899499.pdf: η πίεση (bar) στην επικεφαλίδα, η παροχή (l/min) στη γραμμή",
+      "en": "Fantini product details sheet ENG_NOSTROMO_E863BM063A_1775899499.pdf: pressure (bar) in the header, flow rate (l/min) in the row"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Παροχή (l/min) ανά πίεση (bar)",
+          "en": "Flow rate (l/min) at pressure (bar)"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "8,31",
+            "en": "8.31"
+          },
+          {
+            "el": "13,58",
+            "en": "13.58"
+          },
+          {
+            "el": "18,83",
+            "en": "18.83"
+          },
+          {
+            "el": "23,86",
+            "en": "23.86"
+          },
+          {
+            "el": "27,6",
+            "en": "27.6"
+          }
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "included": [
+      {
+        "el": "Εξωτερικό τμήμα: 5002E863B",
+        "en": "External piece: 5002E863B"
+      },
+      {
+        "el": "Εντοιχιζόμενο τμήμα: 4400M063A",
+        "en": "Built-in piece: 4400M063A"
+      }
+    ],
+    "separate": [],
+    "shown": []
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical design"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης - Εξωτερικό τμήμα",
+        "en": "Assembly instructions - External piece"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Στοιχεία προϊόντος",
+        "en": "Product details"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Φύλλο ανταλλακτικών του είδους",
+        "en": "Item spare parts sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 2D",
+        "en": "CAD 2d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 3D",
+        "en": "CAD 3d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fantini/fantini-nostromo-5002e863b-4400m063a/5002e863b-4400m063a-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "5002E863B+4400M063A, εντοιχιζόμενη μπαταρία ντους, φινίρισμα Chrome",
+        "en": "5002E863B+4400M063A, built-in shower mixer, Chrome finish"
+      },
+      "caption": {
+        "el": "50 02 E863B: Chrome",
+        "en": "50 02 E863B: Chrome"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fantini/fantini-nostromo-5002e863b-4400m063a/5002e863b-4400m063a-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "5002E863B+4400M063A, εντοιχιζόμενη μπαταρία ντους, φινίρισμα Chrome",
+        "en": "5002E863B+4400M063A, built-in shower mixer, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

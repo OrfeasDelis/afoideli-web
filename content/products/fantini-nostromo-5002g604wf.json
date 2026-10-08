@@ -1,0 +1,319 @@
+{
+  "id": "fantini-nostromo-5002g604wf",
+  "slug": "fantini-nostromo-5002g604wf",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/31-3720-5002g604wf.html",
+      "url": "https://www.fantini.it/en-ww/product/31-3720-5002g604wf",
+      "page": "Taps for wahbasin mixer - Deck-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/5002g604wf/ENG_NOSTROMO_G604WF_1775896434.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini spare-parts sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/5002g604wf/RIC_G604WF_1648485928.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 31",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "unknown": [
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed"
+  ],
+  "name": "5002G604WF",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "category": "taps",
+  "type": {
+    "el": "Μπαταρία νιπτήρα μίας οπής",
+    "en": "Single-hole washbasin mixer"
+  },
+  "summary": {
+    "el": "Μπαταρία νιπτήρα μίας οπής, προβολή στομίου 11,5 cm.",
+    "en": "Single-hole washbasin mixer, spout projection 11,5 cm."
+  },
+  "features": [
+    {
+      "el": "Ενσωματωμένο αερατέρ",
+      "en": "Integrated aerator"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "swatch": "/media/fantini/finishes/02-chrome.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 02 G604WF",
+        "en": "50 02 G604WF"
+      },
+      "image": 0
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "swatch": "/media/fantini/finishes/93-brushed-stainless-steel.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 93 G604WF",
+        "en": "50 93 G604WF"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Davide Mercatali"
+    },
+    {
+      "label": {
+        "el": "Τοποθέτηση",
+        "en": "Mounting"
+      },
+      "value": {
+        "el": "Επιτραπέζια",
+        "en": "Deck-mount"
+      }
+    },
+    {
+      "label": {
+        "el": "Οπές",
+        "en": "Holes"
+      },
+      "value": {
+        "el": "Μίας οπής",
+        "en": "Single-hole"
+      }
+    },
+    {
+      "label": {
+        "el": "Προβολή στομίου",
+        "en": "Spout projection"
+      },
+      "value": "11,5 cm"
+    },
+    {
+      "label": {
+        "el": "Χειρολαβή",
+        "en": "Handle"
+      },
+      "value": {
+        "el": "Μακριά χειρολαβή μοχλού",
+        "en": "long lever handle"
+      }
+    },
+    {
+      "label": {
+        "el": "Φυσίγγιο",
+        "en": "Cartridge"
+      },
+      "value": {
+        "el": "Παραδοσιακό φυσίγγιο",
+        "en": "Traditional cartridge"
+      }
+    },
+    {
+      "label": {
+        "el": "Περιοριστής παροχής",
+        "en": "Flow restrictor"
+      },
+      "value": {
+        "el": "5 l/min στα 3 bar",
+        "en": "5 l/min at 3 bar"
+      }
+    },
+    {
+      "label": {
+        "el": "Βαλβίδα εκκένωσης",
+        "en": "Waste"
+      },
+      "value": {
+        "el": "Χωρίς βαλβίδα εκκένωσης",
+        "en": "WITHOUT WASTE"
+      }
+    },
+    {
+      "label": {
+        "el": "Σωληνώσεις παροχής",
+        "en": "Supply lines"
+      },
+      "value": {
+        "el": "Εύκαμπτες σωληνώσεις παροχής",
+        "en": "flexible supply lines"
+      }
+    }
+  ],
+  "technical": {
+    "columns": [
+      "0,5",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "source": {
+      "el": "Φύλλο στοιχείων προϊόντος Fantini ENG_NOSTROMO_G604WF_1775896434.pdf: η πίεση (bar) στην επικεφαλίδα, η παροχή (l/min) στη γραμμή",
+      "en": "Fantini product details sheet ENG_NOSTROMO_G604WF_1775896434.pdf: pressure (bar) in the header, flow rate (l/min) in the row"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Παροχή (l/min) ανά πίεση (bar)",
+          "en": "Flow rate (l/min) at pressure (bar)"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "2,34",
+            "en": "2.34"
+          },
+          {
+            "el": "3,81",
+            "en": "3.81"
+          },
+          {
+            "el": "5,09",
+            "en": "5.09"
+          },
+          {
+            "el": "5,1",
+            "en": "5.1"
+          },
+          {
+            "el": "5,38",
+            "en": "5.38"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical design"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης - Εξωτερικό τμήμα",
+        "en": "Assembly instructions - External piece"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Στοιχεία προϊόντος",
+        "en": "Product details"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Φύλλο ανταλλακτικών του είδους",
+        "en": "Item spare parts sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 2D",
+        "en": "CAD 2d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 3D",
+        "en": "CAD 3d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fantini/fantini-nostromo-5002g604wf/5002g604wf-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "5002G604WF, μπαταρία νιπτήρα μίας οπής, φινίρισμα Chrome",
+        "en": "5002G604WF, single-hole washbasin mixer, Chrome finish"
+      },
+      "caption": {
+        "el": "50 02 G604WF: Chrome",
+        "en": "50 02 G604WF: Chrome"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fantini/fantini-nostromo-5002g604wf/5002g604wf-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "5002G604WF, μπαταρία νιπτήρα μίας οπής, φινίρισμα Chrome",
+        "en": "5002G604WF, single-hole washbasin mixer, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

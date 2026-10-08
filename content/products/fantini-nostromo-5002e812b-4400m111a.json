@@ -1,0 +1,435 @@
+{
+  "id": "fantini-nostromo-5002e812b-4400m111a",
+  "slug": "fantini-nostromo-5002e812b-4400m111a",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Fantini Rubinetti, website",
+      "file": "scraping/FANTINI/NOSTROMO/raw/pages/31-6146-5002e812b.html",
+      "url": "https://www.fantini.it/en-ww/product/31-6146-5002e812b",
+      "page": "Taps for wahbasin mixer - Wall-mount",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini product details sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/5002e812b+4400m111a/ENG_NOSTROMO_E812BM111A_1779356989.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini spare-parts sheet (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/products/5002e812b+4400m111a/RIC_E812BM111A_1782723731.pdf",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "label": "Fantini Nostromo catalogue (PDF)",
+      "file": "scraping/FANTINI/NOSTROMO/documents/series/CATALOGO-NOSTROMO_ENG_1770040672.pdf",
+      "page": "p. 31",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "unknown": [
+    "The article page, datasheet and catalogue print no description of the article",
+    "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
+    "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
+    "The base material depends on the finish: see finishes[].baseMaterial",
+    "Spout height is not printed as a named value",
+    "Flexible hose length is not printed",
+    "Spare-part rows 15 are printed in an irregular layout; their text is kept in rawLines"
+  ],
+  "name": "5002E812B+4400M111A",
+  "brand": "fantini",
+  "collection": "fantini-nostromo",
+  "category": "taps",
+  "type": {
+    "el": "Επίτοιχη μπαταρία νιπτήρα",
+    "en": "Wall-mount washbasin mixer"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
+    "en": "[PLACEHOLDER] Product description"
+  },
+  "features": [
+    {
+      "el": "Με ροζέτες",
+      "en": "with rosaces"
+    },
+    {
+      "el": "E812B+M111A - 25 cm",
+      "en": "E812B+M111A - 25 cm"
+    },
+    {
+      "el": "Ενσωματωμένο αερατέρ",
+      "en": "Integrated aerator"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "swatch": "/media/fantini/finishes/02-chrome.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 02 E812B",
+        "en": "50 02 E812B"
+      },
+      "image": 0
+    },
+    {
+      "id": "matt-black",
+      "name": "Matt Black",
+      "swatch": "/media/fantini/finishes/13-matt-black.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 13 E812B",
+        "en": "50 13 E812B"
+      }
+    },
+    {
+      "id": "matt-white",
+      "name": "Matt White",
+      "swatch": "/media/fantini/finishes/29-matt-white.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 29 E812B",
+        "en": "50 29 E812B"
+      }
+    },
+    {
+      "id": "matt-gun-metal-pvd",
+      "name": "Matt Gun Metal PVD",
+      "swatch": "/media/fantini/finishes/p5-matt-gun-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P5 E812B",
+        "en": "50 P5 E812B"
+      }
+    },
+    {
+      "id": "matt-british-gold-pvd",
+      "name": "Matt British Gold PVD",
+      "swatch": "/media/fantini/finishes/p6-matt-british-gold-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P6 E812B",
+        "en": "50 P6 E812B"
+      }
+    },
+    {
+      "id": "matt-copper-pvd",
+      "name": "Matt Copper PVD",
+      "swatch": "/media/fantini/finishes/p9-matt-copper-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 P9 E812B",
+        "en": "50 P9 E812B"
+      }
+    },
+    {
+      "id": "deep-black-pvd",
+      "name": "Deep Black PVD",
+      "swatch": "/media/fantini/finishes/s1-deep-black-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 S1 E812B",
+        "en": "50 S1 E812B"
+      }
+    },
+    {
+      "id": "mokka-pvd",
+      "name": "Mokka PVD",
+      "swatch": "/media/fantini/finishes/s5-mokka-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 S5 E812B",
+        "en": "50 S5 E812B"
+      }
+    },
+    {
+      "id": "pure-brass-pvd",
+      "name": "Pure Brass PVD",
+      "swatch": "/media/fantini/finishes/q7-pure-brass-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 Q7 E812B",
+        "en": "50 Q7 E812B"
+      }
+    },
+    {
+      "id": "raw-metal-pvd",
+      "name": "Raw Metal PVD",
+      "swatch": "/media/fantini/finishes/q8-raw-metal-pvd.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 Q8 E812B",
+        "en": "50 Q8 E812B"
+      }
+    },
+    {
+      "id": "brushed-stainless-steel",
+      "name": "Brushed Stainless Steel",
+      "swatch": "/media/fantini/finishes/93-brushed-stainless-steel.webp",
+      "status": "documented",
+      "note": {
+        "el": "50 93 E812B",
+        "en": "50 93 E812B"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Davide Mercatali"
+    },
+    {
+      "label": {
+        "el": "Τοποθέτηση",
+        "en": "Mounting"
+      },
+      "value": {
+        "el": "Επίτοιχη",
+        "en": "Wall-mount"
+      }
+    },
+    {
+      "label": {
+        "el": "Προβολή στομίου",
+        "en": "Spout projection"
+      },
+      "value": "25 cm"
+    },
+    {
+      "label": {
+        "el": "Χειρολαβή",
+        "en": "Handle"
+      },
+      "value": {
+        "el": "Κυλινδρική χειρολαβή με μοχλό",
+        "en": "CYLINDRICAL handle with LEVER"
+      }
+    },
+    {
+      "label": {
+        "el": "Φυσίγγιο",
+        "en": "Cartridge"
+      },
+      "value": {
+        "el": "Παραδοσιακό φυσίγγιο",
+        "en": "Traditional cartridge"
+      }
+    },
+    {
+      "label": {
+        "el": "Περιοριστής παροχής",
+        "en": "Flow restrictor"
+      },
+      "value": {
+        "el": "5 l/min στα 3 bar",
+        "en": "5 l/min at 3 bar"
+      }
+    },
+    {
+      "label": {
+        "el": "Βαλβίδα εκκένωσης",
+        "en": "Waste"
+      },
+      "value": {
+        "el": "Χωρίς βαλβίδα εκκένωσης",
+        "en": "WITHOUT WASTE"
+      }
+    },
+    {
+      "label": {
+        "el": "Συνδέσεις",
+        "en": "Connections"
+      },
+      "value": {
+        "el": "Είσοδοι 1/2''",
+        "en": "1/2'' inlets"
+      }
+    }
+  ],
+  "technical": {
+    "columns": [
+      "0,5",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "source": {
+      "el": "Φύλλο στοιχείων προϊόντος Fantini ENG_NOSTROMO_E812BM111A_1779356989.pdf: η πίεση (bar) στην επικεφαλίδα, η παροχή (l/min) στη γραμμή",
+      "en": "Fantini product details sheet ENG_NOSTROMO_E812BM111A_1779356989.pdf: pressure (bar) in the header, flow rate (l/min) in the row"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Παροχή (l/min) ανά πίεση (bar)",
+          "en": "Flow rate (l/min) at pressure (bar)"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "2,32",
+            "en": "2.32"
+          },
+          {
+            "el": "3,1",
+            "en": "3.1"
+          },
+          {
+            "el": "4,1",
+            "en": "4.1"
+          },
+          {
+            "el": "5,1",
+            "en": "5.1"
+          },
+          {
+            "el": "5,54",
+            "en": "5.54"
+          }
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "included": [
+      {
+        "el": "Εξωτερικό τμήμα: 5002E812B",
+        "en": "External piece: 5002E812B"
+      },
+      {
+        "el": "Εντοιχιζόμενο τμήμα: 4400M111A",
+        "en": "Built-in piece: 4400M111A"
+      }
+    ],
+    "separate": [],
+    "shown": []
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical design"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης - Εξωτερικό τμήμα",
+        "en": "Assembly instructions - External piece"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης - Εντοιχιζόμενο τμήμα",
+        "en": "Assembly instructions - Built-in piece"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Στοιχεία προϊόντος",
+        "en": "Product details"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Φύλλο ανταλλακτικών του είδους",
+        "en": "Item spare parts sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 2D",
+        "en": "CAD 2d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "CAD 3D",
+        "en": "CAD 3d"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Fratelli Fantini Spa",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fantini/fantini-nostromo-5002e812b-4400m111a/5002e812b-4400m111a-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "5002E812B+4400M111A, επίτοιχη μπαταρία νιπτήρα, φινίρισμα Chrome",
+        "en": "5002E812B+4400M111A, wall-mount washbasin mixer, Chrome finish"
+      },
+      "caption": {
+        "el": "50 02 E812B: Chrome",
+        "en": "50 02 E812B: Chrome"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fantini/fantini-nostromo-5002e812b-4400m111a/5002e812b-4400m111a-main.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "5002E812B+4400M111A, επίτοιχη μπαταρία νιπτήρα, φινίρισμα Chrome",
+        "en": "5002E812B+4400M111A, wall-mount washbasin mixer, Chrome finish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}
