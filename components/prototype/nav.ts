@@ -50,16 +50,16 @@ export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini", "scav
 /** The collections whose page is built from a content record by the one record template (the address is /collections/<id>). */
 export const RECORD_COLLECTION_IDS = ["fantini-nostromo", "scavolini-poetica"] as const;
 
-/** The record collections whose products are kitchen compositions: each has its own kitchen page, not a product page. */
+/** The record collections whose products are kitchen compositions: they have no page of their own, the collection page shows them. */
 const COMPOSITION_COLLECTION_IDS: readonly string[] = ["scavolini-poetica"];
 
 export function isCompositionCollection(slug: string): boolean {
   return COMPOSITION_COLLECTION_IDS.includes(slug);
 }
 
-/** A kitchen composition's page (/kitchens/<slug>): the kitchen route serves the Kover programme and every composition record. */
-export function kitchenHref(slug: string): string {
-  return `/kitchens/${slug}`;
+/** A composition's place on its collection page: its photograph carries the composition's slug as its id. */
+export function compositionHref(slug: string): string {
+  return `${HREF.poetica}#${slug}`;
 }
 
 export function brandHref(id: string): string {

@@ -70,6 +70,45 @@
   padding-bottom: var(--space-10);
 }
 .site-titlerow__name { overflow-wrap: anywhere; hyphens: auto; }
+/* A button that names a product with a long code wraps its label inside the cell instead of widening the page. */
+.site-titlerow > * { min-width: var(--space-0); }
+.site-titlerow .ad-btn { max-width: 100%; height: auto; padding-block: var(--space-2); white-space: normal; text-align: center; }
+
+/* Defensive long content and text wrapping (good-css.com): a long code or name breaks instead of widening the page;
+   running text avoids a lone last word and headings balance their lines. */
+.site-main { overflow-wrap: break-word; text-wrap: pretty; }
+.site-main :is(h1, h2, h3, h4) { text-wrap: balance; }
+
+/* ---------- Editorial sequence: a content grid with breakouts (good-css.com), the Poetica page ----------
+   Named lines: content (the reading measure), wide (the page width inside the margins), full (the window's edges). A child
+   chooses its width by the line it spans. The parent sets the space between children (flow space), as the section gap.
+   Each figure takes the full width and inherits the lines (subgrid): the photograph spans its breakout, the caption
+   always stays in the reading column. */
+.site-editorial {
+  --site-editorial-margin: var(--layout-margin-sm);
+  --site-editorial-side: calc((var(--layout-max-width) - 2 * var(--site-editorial-margin) - var(--layout-measure)) / 2);
+  display: grid;
+  grid-template-columns:
+    [full-start] minmax(var(--site-editorial-margin), 1fr)
+    [wide-start] minmax(var(--space-0), var(--site-editorial-side))
+    [content-start] min(100% - 2 * var(--site-editorial-margin), var(--layout-measure)) [content-end]
+    minmax(var(--space-0), var(--site-editorial-side)) [wide-end]
+    minmax(var(--site-editorial-margin), 1fr) [full-end];
+  row-gap: var(--space-section-sm);
+}
+.site-editorial__head { grid-column: content; }
+.site-editorial__head .site-sechead { margin-bottom: var(--space-0); }
+.site-editorial__item {
+  grid-column: full;
+  display: grid;
+  grid-template-columns: subgrid;
+  row-gap: var(--space-4);
+}
+.site-editorial__item > .ad-media { grid-column: content; background: var(--card-media-bg); }
+.site-editorial__item--wide > .ad-media { grid-column: wide; }
+.site-editorial__item--full > .ad-media { grid-column: full; }
+.site-editorial__caption { grid-column: content; display: grid; gap: var(--space-2); }
+
 
 /* ---------- M-6 Range selector: the surface list ---------- */
 .site-surfaces { display: grid; }
@@ -103,11 +142,14 @@
 @container page (min-width: 600px) {
   .site-main > * + *,
   .site-listing > * + * { margin-top: var(--space-section); }
+  .site-editorial { --site-editorial-margin: var(--layout-margin-md); row-gap: var(--space-section); }
   .site-statement--home { padding-block: var(--space-section); }
 }
 
 /* ---------- From 1024px ---------- */
 @container page (min-width: 1024px) {
+  .site-editorial { --site-editorial-margin: var(--layout-margin-lg); }
+  .site-editorial__item--full > .ad-media { aspect-ratio: var(--aspect-wide); }
   .site-statement { grid-column: 4 / span 6; }
   .site-statement--home { padding-block: var(--space-32); }
   .site-grid--five { --ad-cols: 5; }

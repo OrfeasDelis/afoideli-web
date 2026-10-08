@@ -1,15 +1,15 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { CompositionView } from "@/components/prototype/CompositionView";
 import { KitchenView } from "@/components/prototype/KitchenView";
+import { compositionHref } from "@/components/prototype/nav";
 import { listProducts } from "@/lib/content";
 
-/** The Kover Kitchen Outdoor programme, built from the demo dataset: the one kitchen page that is not a content record. */
+/** The Kover Kitchen Outdoor programme, built from the demo dataset: the one kitchen page. */
 const KOVER = "kover-kitchen-outdoor";
 /** The prototype is Greek only (the site layout answers Not found for any other language). */
 const LANG = "el";
 
-/** The compositions of the content records: every product of the kitchens category. */
+/** The compositions of the content records: every product of the kitchens category. They once had pages here. */
 async function compositionSlugs(): Promise<readonly string[]> {
   return (await listProducts(LANG, { category: "kitchens" })).items.map((card) => card.slug);
 }
@@ -24,6 +24,7 @@ export default async function KitchenPage({ params }: { params: Promise<{ locale
   const { locale, kitchen } = await params;
   setRequestLocale(locale);
   if (kitchen === KOVER) return <KitchenView />;
+  // A composition has no page of its own: its old address leads, permanently, to its place on the collection page.
   if (!(await compositionSlugs()).includes(kitchen)) notFound();
-  return <CompositionView slug={kitchen} />;
+  permanentRedirect(compositionHref(kitchen));
 }

@@ -1,7 +1,7 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { HighlineView } from "@/components/prototype/ModelViews";
-import { categoryHref, kitchenHref } from "@/components/prototype/nav";
+import { categoryHref, compositionHref } from "@/components/prototype/nav";
 import { ThinModelView } from "@/components/prototype/ThinModelView";
 import { recordBack } from "@/components/prototype/record-back";
 import { ProductPage as RecordPage } from "@/components/site/ProductPage";
@@ -26,8 +26,8 @@ export default async function ProductPage({ params }: { params: Promise<{ locale
   if (product === "dave-cabinet-highline") return <HighlineView />;
   if (product === "flow") return <ThinModelView id="flow" backHref={categoryHref("sanitary")} backLabel="Είδη υγιεινής" />;
   if (product === "dave-cabinet-backwall") return <ThinModelView id="backwall" backHref={categoryHref("furniture")} backLabel="Έπιπλα μπάνιου" />;
-  // A kitchen composition has one canonical page, the kitchen route's; its product address leads there.
-  if ((await listProducts(LANG, { category: "kitchens" })).items.some((card) => card.slug === product)) permanentRedirect(kitchenHref(product));
+  // A kitchen composition has no page of its own: its product address leads to its place on the collection page.
+  if ((await listProducts(LANG, { category: "kitchens" })).items.some((card) => card.slug === product)) permanentRedirect(compositionHref(product));
   const record = await getProduct(LANG, product);
   if (record === null) notFound();
   // The brand and collection pages are not built yet, so the back link goes to the prototype's category page.

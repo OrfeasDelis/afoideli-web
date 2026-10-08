@@ -1,11 +1,9 @@
-// The page of a collection that is a content record with no configurator (Fantini Nostromo, Scavolini Poetica), as ItacaView
+// The page of a collection that is a content record with no configurator (Fantini Nostromo), as ItacaView
 // composes a collection from existing pieces: the compact introduction (back link, manufacturer, name, introduction, two or
 // three counted facts, the one action, the hero photograph), the finishes and the collection's facts in the product page's
 // two columns, the products as model cards, then the enquiry. Every count is read from the record. The finish group only
 // shows the range: each product's own page lists the finishes its source documents for it.
-// A kitchen collection (Poetica) differs in three ways, each read from the record: its products are compositions, which have
-// their own kitchen pages; its finishes come in groups by door type, one swatch group each; and its editorial split (the
-// supplier's introduction, continued) follows the compositions, as an editorial module follows the range.
+// Scavolini Poetica has its own editorial page (PoeticaView); this file still gives its card, for the listings.
 import { createElement, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { EditorialSplit } from "@/components/ds/EditorialSplit";
@@ -19,20 +17,19 @@ import { SWATCH_PIXELS } from "@/components/site/product-pictures";
 import { SiteMain, SiteSectionHead } from "@/components/site/Rhythm";
 import { getCollection, type CollectionView, type OptionView, type ProductCard } from "@/lib/content";
 import { EnquirySection } from "./EnquirySection";
-import { isCompositionCollection, kitchenHref } from "./nav";
+import { isCompositionCollection } from "./nav";
+import { doorTypeNames } from "./poetica-editorial";
 import { recordBack } from "./record-back";
 
 const LANG = "el";
 const MODELS = { one: "προϊόν", other: "προϊόντα" } as const;
 const COMPOSITIONS = { one: "σύνθεση", other: "συνθέσεις" } as const;
 const DESIGNER_LABELS = ["Σχεδιαστής", "Σχεδιασμός"] as const;
-/** Where a kitchen's wide photograph is held in its frame: the room's working height. */
-const SCENE_POSITION = "50% 60%";
 
 const finishCount = (count: number): string => `${count} ${count === 1 ? "φινίρισμα" : "φινιρίσματα"}`;
 const unitsOf = (record: CollectionView): typeof MODELS | typeof COMPOSITIONS => (isCompositionCollection(record.slug) ? COMPOSITIONS : MODELS);
 const countLabel = (count: number, unit: typeof MODELS | typeof COMPOSITIONS): string => `${count} ${count === 1 ? unit.one : unit.other}`;
-const doorTypeCount = (record: CollectionView): string => `${doorTypes(record).length} τύποι πόρτας και σκελετού`;
+const doorTypeCount = (record: CollectionView): string => `${doorTypeNames(record.colours.map((colour) => colour.group ?? "")).length} τύποι πόρτας`;
 
 /** The collection's card in a listing: the record's summary and card photograph, with the product and finish counts. */
 export function recordCollectionCard(record: CollectionView, href: string, eager = true): ReactElement {
@@ -51,14 +48,14 @@ export function recordCollectionCard(record: CollectionView, href: string, eager
   });
 }
 
-function modelCard(card: ProductCard, compositions: boolean): ReactElement {
+function modelCard(card: ProductCard): ReactElement {
   return createElement(ModelCard, {
     key: card.id,
     id: card.id,
     brand: card.brand.name,
     collection: card.collection?.name,
     name: card.name,
-    href: compositions ? kitchenHref(card.slug) : card.href,
+    href: card.href,
     type: card.type,
     image: card.image,
     imageMode: card.imageMode,
@@ -75,31 +72,12 @@ function swatchOption(colour: OptionView): SwatchOption {
   };
 }
 
-/** The colours by door type, in the order the record lists them. */
-function doorTypes(record: CollectionView): readonly { readonly legend: string; readonly options: readonly SwatchOption[] }[] {
-  const groups = new Map<string, SwatchOption[]>();
-  for (const colour of record.colours) {
-    const legend = colour.group ?? "";
-    groups.set(legend, [...(groups.get(legend) ?? []), swatchOption(colour)]);
-  }
-  return [...groups].map(([legend, options]) => ({ legend, options }));
-}
-
 function Finishes({ record }: { readonly record: CollectionView }): ReactElement {
-  const compositions = isCompositionCollection(record.slug);
   return (
     <div className="ad-span-6 ad-stack site-col" id="finishes">
       <SiteSectionHead eyebrow="Γκάμα" title="Φινιρίσματα" />
-      {compositions ? (
-        doorTypes(record).map((group) => <SwatchGroup key={group.legend} legend={group.legend} options={group.options} size="lg" defaultValue={null} />)
-      ) : (
-        <SwatchGroup legend="Φινίρισμα" options={record.colours.map(swatchOption)} size="lg" />
-      )}
-      <p className="ad-caption">
-        {compositions
-          ? "Οι πόρτες και τα χρώματα του καταλόγου, ανά τύπο πόρτας. Κάθε σύνθεση δείχνει στη σελίδα της μόνο τα φινιρίσματα που αναγράφει το υπόμνημά της."
-          : "Τα φινιρίσματα που αναγράφονται για κάθε είδος βρίσκονται στη σελίδα του."}
-      </p>
+      <SwatchGroup legend="Φινίρισμα" options={record.colours.map(swatchOption)} size="lg" />
+      <p className="ad-caption">Τα φινιρίσματα που αναγράφονται για κάθε είδος βρίσκονται στη σελίδα του.</p>
     </div>
   );
 }
@@ -131,19 +109,14 @@ function designerFact(record: CollectionView): readonly string[] {
 }
 
 function introFacts(record: CollectionView): readonly string[] {
-  const counts = isCompositionCollection(record.slug)
-    ? [countLabel(record.products.total, COMPOSITIONS), doorTypeCount(record)]
-    : [countLabel(record.products.total, MODELS), finishCount(record.colours.length)];
-  return [...designerFact(record), ...counts];
+  return [...designerFact(record), countLabel(record.products.total, MODELS), finishCount(record.colours.length)];
 }
 
 export async function RecordCollectionView({ slug }: { readonly slug: string }): Promise<ReactElement | null> {
   const record = await getCollection(LANG, slug);
   if (record === null) return null;
-  const compositions = isCompositionCollection(slug);
   const back = recordBack(record.brand.slug);
-  const hero = record.media.hero && compositions ? { ...record.media.hero, position: SCENE_POSITION } : record.media.hero;
-  const units = unitsOf(record);
+  const hero = record.media.hero;
   return (
     <SiteMain>
       <div className="ad-wrap">
@@ -167,8 +140,8 @@ export async function RecordCollectionView({ slug }: { readonly slug: string }):
       </section>
       {record.products.items.length > 0 ? (
         <section className="ad-wrap" aria-labelledby="record-collection-models">
-          <HeadRow id="record-collection-models" title={compositions ? "Συνθέσεις" : "Προϊόντα"} count={{ value: record.products.total, unit: units }} />
-          <div className="ad-grid ad-grid--models">{record.products.items.map((card) => modelCard(card, compositions))}</div>
+          <HeadRow id="record-collection-models" title="Προϊόντα" count={{ value: record.products.total, unit: MODELS }} />
+          <div className="ad-grid ad-grid--models">{record.products.items.map(modelCard)}</div>
         </section>
       ) : null}
       {record.editorial?.image ? (
