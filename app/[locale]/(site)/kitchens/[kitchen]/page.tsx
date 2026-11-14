@@ -1,8 +1,10 @@
+import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { KitchenView } from "@/components/prototype/KitchenView";
 import { compositionHref } from "@/components/prototype/nav";
 import { listProducts } from "@/lib/content";
+import { KITCHEN_TITLE, titleMeta } from "@/components/prototype/page-titles";
 
 /** The Kover Kitchen Outdoor programme, built from the demo dataset: the one kitchen page. */
 const KOVER = "kover-kitchen-outdoor";
@@ -19,6 +21,12 @@ export async function generateStaticParams() {
 }
 
 export const dynamicParams = false;
+
+export async function generateMetadata({ params }: { params: Promise<{ kitchen: string }> }): Promise<Metadata> {
+  const { kitchen } = await params;
+  // A composition address redirects to the collection page, which names itself.
+  return titleMeta(kitchen === KOVER ? KITCHEN_TITLE : undefined);
+}
 
 export default async function KitchenPage({ params }: { params: Promise<{ locale: string; kitchen: string }> }) {
   const { locale, kitchen } = await params;

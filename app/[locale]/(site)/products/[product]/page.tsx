@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { HighlineView } from "@/components/prototype/ModelViews";
@@ -6,6 +7,7 @@ import { ThinModelView } from "@/components/prototype/ThinModelView";
 import { recordBack } from "@/components/prototype/record-back";
 import { ProductPage as RecordPage } from "@/components/site/ProductPage";
 import { getProduct, listProducts, listSlugs } from "@/lib/content";
+import { modelTitle, titleMeta } from "@/components/prototype/page-titles";
 
 /** The prototype's own models, built from the demo dataset; every other product is a record of content/. */
 const PRODUCTS = ["dave-cabinet-highline", "dave-cabinet-backwall", "flow"] as const;
@@ -19,6 +21,16 @@ export async function generateStaticParams() {
 }
 
 export const dynamicParams = false;
+
+/** The prototype model pages' names, by their address, in the demo dataset. */
+const MODEL_IDS: Readonly<Record<string, string>> = { "dave-cabinet-highline": "highline", flow: "flow", "dave-cabinet-backwall": "backwall" };
+
+export async function generateMetadata({ params }: { params: Promise<{ product: string }> }): Promise<Metadata> {
+  const { product } = await params;
+  const modelId = MODEL_IDS[product];
+  if (modelId !== undefined) return titleMeta(modelTitle(modelId));
+  return titleMeta((await getProduct(LANG, product))?.name);
+}
 
 export default async function ProductPage({ params }: { params: Promise<{ locale: string; product: string }> }) {
   const { locale, product } = await params;

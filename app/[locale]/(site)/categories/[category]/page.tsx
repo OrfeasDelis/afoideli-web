@@ -1,13 +1,20 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { EmptyCategoryView, FurnitureView, KitchensView, SanitaryView, TapsView, TilesView } from "@/components/prototype/CategoryViews";
 import { CATEGORY_IDS } from "@/components/prototype/nav";
+import { categoryTitle, titleMeta } from "@/components/prototype/page-titles";
 
 export function generateStaticParams() {
   return CATEGORY_IDS.map((category) => ({ category }));
 }
 
 export const dynamicParams = false;
+
+export async function generateMetadata({ params }: { params: Promise<{ category: string }> }): Promise<Metadata> {
+  const { category } = await params;
+  return titleMeta(categoryTitle(category));
+}
 
 export default async function CategoryPage({ params }: { params: Promise<{ locale: string; category: string }> }) {
   const { locale, category } = await params;
