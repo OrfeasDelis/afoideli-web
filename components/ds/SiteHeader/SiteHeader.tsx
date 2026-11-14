@@ -33,6 +33,11 @@ export interface SiteHeaderProps {
   readonly searchId?: string;
   /** The id of the saved list's drawer. */
   readonly listId?: string;
+  /**
+   * Site-level addition (round 12): a second logo link beside the first, with the paper lockup and the class site-header__logo-inverse,
+   * which styles/site.css shows only where the header lies over a photograph. Without it the markup is the system's.
+   */
+  readonly inverseLogo?: boolean;
 }
 
 interface HeaderNavProps {
@@ -61,12 +66,13 @@ function HeaderNav({ sections, current }: HeaderNavProps): ReactElement {
   );
 }
 
-export function SiteHeader({ homeHref, sections, current, languages, drawerId, searchId, listId }: SiteHeaderProps): ReactElement {
+export function SiteHeader({ homeHref, sections, current, languages, drawerId, searchId, listId, inverseLogo }: SiteHeaderProps): ReactElement {
   const t = useTranslations("tpl.header");
   const panels = sections.filter(isPanelSection);
   const bar = (
     <div className="ad-wrap ad-header__bar">
       <Logo href={homeHref} className="ad-header__logo" />
+      {inverseLogo === true ? <Logo href={homeHref} ground="ink" className="ad-header__logo site-header__logo-inverse" /> : null}
       <HeaderNav sections={sections} current={current} />
       <div className="ad-header__tools">
         <SearchButton searchId={searchId} />

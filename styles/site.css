@@ -421,6 +421,30 @@
   .site-frame .ad-header__nav > ul { gap: var(--space-6); }
 }
 
+/* ---------- Header over the Home opener (round 12; DECISIONS.md): the user chose a transparent header on Home, knowing it departs from the system's rules for logo and text on a photograph.
+   SiteFrame sets data-header="over" on Home only. The header leaves the flow and lies over the top of the page (absolute, not fixed or sticky: it scrolls away with the page);
+   its ground is the scrim, its words, tools and marks the inverse tones, its focus ring the inverse one. Only the bar is restated: the products panel, drawers and the skip link keep their own grounds. ---------- */
+.site-header__logo-inverse { display: none; }
+.site-frame[data-header="over"] .ad-header { position: absolute; top: var(--space-0); left: var(--space-0); right: var(--space-0); border-bottom: 0; background: var(--color-scrim); }
+.site-frame[data-header="over"] .ad-header__logo:not(.site-header__logo-inverse) { display: none; }
+.site-frame[data-header="over"] .ad-header__logo.site-header__logo-inverse { display: block; }
+.site-frame[data-header="over"] .ad-header__bar :focus-visible { outline-color: var(--color-focus-ring-inverse); }
+.site-frame[data-header="over"] .ad-header__bar .ad-navlink,
+.site-frame[data-header="over"] .ad-header__bar .ad-iconbtn { color: var(--color-text-inverse); }
+.site-frame[data-header="over"] .ad-header__bar .ad-lang a { color: var(--color-text-inverse-secondary); }
+.site-frame[data-header="over"] .ad-header__bar .ad-lang a[aria-current="true"] { color: var(--color-text-inverse); }
+.site-frame[data-header="over"] .ad-header__bar .ad-iconbtn:hover { background: var(--color-scrim); }
+.site-frame[data-header="over"] .ad-header__bar .ad-navlink:hover::after { background: var(--color-text-inverse-secondary); }
+.site-frame[data-header="over"] .ad-header__bar .ad-navlink[aria-current="page"]::after,
+.site-frame[data-header="over"] .ad-header__bar .ad-navlink[aria-expanded="true"]::after { background: var(--color-text-inverse); }
+.site-frame[data-header="over"] .ad-header__bar .ad-count { background: var(--color-surface-page); color: var(--color-text-primary); }
+/* The opener starts at the top of the window: its frame is the window's height less the caption row only. */
+/* Below 600px the caption and the controls stand on two rows, so two rows are left under the photograph. */
+.site-frame[data-header="over"] .site-hero .ad-media--wide { height: calc(100svh - var(--space-3) - var(--space-2) - 2 * var(--size-touch)); }
+@container page (min-width: 600px) {
+  .site-frame[data-header="over"] .site-hero .ad-media--wide { height: calc(100svh - var(--space-3) - var(--size-touch)); }
+}
+
 .site-frame .ad-segmented { display: flex; align-items: flex-start; gap: 0 var(--space-6); padding: 0; border: 0; border-bottom: var(--border-hairline) solid var(--color-border-subtle); border-radius: var(--radius-none); }
 .site-frame .ad-segmented button {
   position: relative;

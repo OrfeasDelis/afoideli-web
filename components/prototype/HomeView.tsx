@@ -34,11 +34,13 @@ function marqueeBrands(): readonly MarqueeBrand[] {
 async function slides(): Promise<readonly HeroSlide[]> {
   const pierre = demo.collections.find((entry) => entry.id === "pierre-vive");
   const tiles = pierre?.media.hero;
-  const [itaca, octo] = await Promise.all([getCollection(LANG, "ceramica-cielo-itaca"), getCollection(LANG, "zucchetti-octo-x")]);
+  // The header lies over these photographs in the inverse tone (round 12), so each is dark enough along its top for paper
+  // text: the faucet slide is Fantini Nostromo's, since Octo X's photograph is light throughout.
+  const [itaca, nostromo] = await Promise.all([getCollection(LANG, "ceramica-cielo-itaca"), getCollection(LANG, "fantini-nostromo")]);
   const candidates: readonly { readonly id: string; readonly image: ImageView; readonly kicker: string; readonly title: string; readonly href: string }[] = [
     { id: "pierre-vive", image: tiles ? demoImage(tiles.src, localize(tiles.alt, LANG), "50% 62%") : null, kicker: "Πλακάκια", title: "Pierre Vive", href: HREF.pierreVive },
     { id: "itaca", image: itaca?.media.hero ?? null, kicker: "Είδη υγιεινής", title: "Itaca", href: HREF.itaca },
-    { id: "octo-x", image: octo?.media.hero ?? null, kicker: "Μπαταρίες", title: "Octo X", href: HREF.octoX },
+    { id: "nostromo", image: nostromo?.media.hero ?? null, kicker: "Μπαταρίες", title: "Nostromo", href: HREF.nostromo },
     { id: "kitchen", image: demoImage(demo.kitchen.media.hero.src, localize(demo.kitchen.media.hero.alt, LANG), "50% 62%"), kicker: "Κουζίνες", title: demo.kitchen.name, href: HREF.kitchen },
   ];
   return candidates.filter((entry) => entry.image !== null).map((entry) => ({ ...entry, linkLabel: `Δείτε το ${entry.title}` }));

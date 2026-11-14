@@ -16,6 +16,7 @@ import type { LinkView } from "@/components/ds/types";
 import { getSite, listShowrooms } from "@/lib/content";
 import { categoryEntries } from "./categories";
 import { categoryNavLinks, HREF, productsPanelColumns, searchHref, showroomHref, spaceHref } from "./nav";
+import { SiteFrame } from "./SiteFrame";
 import { SPACES } from "./spaces";
 
 const IDS = { drawerId: "nav-drawer", searchId: "search-drawer", listId: "list-drawer" } as const;
@@ -64,9 +65,9 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
 
   return (
     <SaveMarkProvider mark="plus">
-      {/* site-frame scopes the prototype's own styles of the system's controls (styles/site.css); it draws no box. */}
-      <div className="site-frame">
-        <SiteHeader homeHref={HREF.home} sections={sections} languages={LANGUAGES} {...IDS} />
+      {/* SiteFrame renders div.site-frame, which scopes the prototype's own styles of the system's controls (styles/site.css); it draws no box. */}
+      <SiteFrame>
+        <SiteHeader homeHref={HREF.home} sections={sections} languages={LANGUAGES} inverseLogo {...IDS} />
         {children}
         <Footer
           line={site.footer.line}
@@ -103,7 +104,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
         />
         <SearchDrawer id={IDS.searchId} index={index} adviserHref={HREF.contact} />
         <Shortlist id={IDS.listId} enquiryHref={HREF.enquiry} />
-      </div>
+      </SiteFrame>
     </SaveMarkProvider>
   );
 }
