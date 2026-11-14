@@ -22,10 +22,15 @@ export const HREF = {
   kitchen: "/kitchens/kover-kitchen-outdoor",
   contact: "/contact",
   enquiry: "/contact#enquiry",
-  showrooms: "/contact#showrooms",
+  showrooms: "/showrooms",
   categories: "/#categories",
   soon: "/soon",
 } as const;
+
+/** A showroom's own page, by its id (the record's slug): /showrooms/peristeri. */
+export function showroomHref(id: string): string {
+  return `${HREF.showrooms}/${id}`;
+}
 
 /** The collections that have a page, by their id in the demo dataset (the address is /collections/<id>). */
 export const COLLECTION_IDS = ["pierre-vive", "sensiterre", "kore", "giant", "crush"] as const;

@@ -16,7 +16,8 @@ import { Figure } from "@/components/site/Figure";
 import { HeadRow } from "@/components/site/HeadRow";
 import type { ShowroomView } from "@/lib/content";
 import type { ShowroomPhoto } from "@/lib/showroom-photos";
-import { HREF } from "./nav";
+import { HREF, showroomHref } from "./nav";
+import { showroomLinkLabel } from "./ShowroomEntry";
 import { withPageLinks } from "./shown-links";
 
 export interface SpaceTile {
@@ -101,6 +102,7 @@ export function VisitBand({ showrooms }: { readonly showrooms: readonly VisitSho
                   maps={room.maps}
                   enquiryHref={`${HREF.contact}#enquiry`}
                 />
+                <ArrowLink href={showroomHref(room.id)}>{showroomLinkLabel(room.name)}</ArrowLink>
               </article>
             ))}
           </div>

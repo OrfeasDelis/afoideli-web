@@ -15,7 +15,7 @@ import { SiteHeader, type HeaderSection } from "@/components/ds/SiteHeader";
 import type { LinkView } from "@/components/ds/types";
 import { getSite, listShowrooms } from "@/lib/content";
 import { categoryEntries } from "./categories";
-import { categoryNavLinks, HREF, productsPanelColumns, searchHref, spaceHref } from "./nav";
+import { categoryNavLinks, HREF, productsPanelColumns, searchHref, showroomHref, spaceHref } from "./nav";
 import { SPACES } from "./spaces";
 
 const IDS = { drawerId: "nav-drawer", searchId: "search-drawer", listId: "list-drawer" } as const;
@@ -76,6 +76,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
           ]}
           showrooms={showrooms.items.map((room) => ({
             name: room.name,
+            href: showroomHref(room.id),
             address: room.address,
             phones: room.phones.map(phoneLink),
             hours: room.hours.map((line) => ({ days: line.daysShort ?? line.days, time: line.time })),

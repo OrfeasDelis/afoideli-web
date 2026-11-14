@@ -30,4 +30,10 @@ describe("ContactView", () => {
     expect(container.querySelectorAll("#showrooms .site-showroom")).toHaveLength(2);
     expect(container.querySelectorAll("#showrooms h2")).toHaveLength(1);
   });
+
+  it("leads each showroom card on to its own page with an arrow link, and keeps the card's booking on this page's form", () => {
+    const { container } = renderClient(<ContactView showrooms={rooms} company={{ email: "a@b.gr", web: "example.gr" }} />);
+    expect(screen.getByRole("link", { name: "Δείτε το showroom στο Περιστέρι" })).toHaveAttribute("href", "/showrooms/peristeri");
+    expect(container.querySelectorAll('#showrooms a[href="#enquiry"]')).toHaveLength(2);
+  });
 });
