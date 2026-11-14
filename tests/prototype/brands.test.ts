@@ -6,10 +6,10 @@ import { brandHref, HREF } from "@/components/prototype/nav";
 const WITH_PAGE = ["kronos", "florim", "zucchetti", "ceramica-cielo", "fantini", "scavolini"];
 
 describe("the brand list", () => {
-  test("holds the fourteen brands in order, with unique ids", () => {
+  test("holds the seventeen brands in order, with unique ids", () => {
     expect(BRANDS.map((brand) => brand.name)).toEqual([
       "Zucchetti", "Ceramica Cielo", "Kronos", "Florim", "Antonio Lupi", "Fantini", "Fima", "Quadro", "Treemme", "Nicolazzi",
-      "Effe", "Scavolini", "Original Parquet", "Euval",
+      "Effe", "Scavolini", "Original Parquet", "Euval", "Inda", "Tubes", "Ceràmica Ferrés",
     ]);
     expect(new Set(BRANDS.map((brand) => brand.id)).size).toBe(BRANDS.length);
   });

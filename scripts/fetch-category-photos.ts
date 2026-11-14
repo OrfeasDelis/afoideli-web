@@ -1,8 +1,10 @@
-// Fetches the photographs of the product categories the supplier data has no photograph for (shading, enclosures, mirrors,
-// wellness, radiators, parquet, terrazzo): freely licensed images from Openverse and Wikimedia Commons, each chosen by eye,
-// resized to 1600px wide into public/categories/, with public/categories/credits.json recording the title, creator, licence
-// and source of every one (the CC BY and CC BY-SA licences ask for the credit). They are placeholders for the client's own
-// photographs of the materials and products. Run with `npm run fetch:category-photos`.
+// Fetches the photographs of the product categories the supplier data has no photograph for (mirrors, enclosures, radiators,
+// shading, terrazzo, wellness, parquet): one photograph of a real collection from the brand's own site, at the direct image
+// address chosen by eye (round 12, task 3), resized to at most 1600px wide (never enlarged) into public/categories/<id>-<collection>.jpg,
+// with public/categories/credits.json recording the brand, the collection, the collection's page, the image address and
+// rights "review" of every one. They are supplier imagery, review material until the publication rights are confirmed
+// (CLAUDE.md 3). Run with `npm run fetch:category-photos`; a download that fails is reported and left without an entry, so the
+// category shows the system's pending frame.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import sharp from "sharp";
@@ -15,91 +17,35 @@ const PAUSE_MS = 2500;
 
 interface Pick {
   readonly id: string;
-  readonly source: "openverse" | "commons";
-  /** An Openverse image id, or a Commons file name. */
-  readonly ref: string;
-  /** The title to credit, when the source gives none. */
-  readonly title?: string;
-  /** A crop as fractions of the image, when the whole frame would show more than the product. */
-  readonly crop?: { readonly left: number; readonly top: number; readonly width: number; readonly height: number };
+  /** The brand as the site writes it in prose. */
+  readonly brand: string;
+  readonly collection: string;
+  /** The collection's or product's page on the brand's site. */
+  readonly sourceUrl: string;
+  /** The direct address of the image. */
+  readonly imageUrl: string;
 }
 
 const PICKS: readonly Pick[] = [
-  { id: "shading", source: "openverse", ref: "dc1ecb21-03f0-423c-b8fb-f526caabbca4", title: "Venetian blinds on a brick façade" },
-  { id: "enclosures", source: "commons", ref: "USVI IMG 5251 - Clean white tiles modern shower with handheld nozzle and glass enclosure neatly arranged toiletries on the wall.jpg" },
-  { id: "mirrors", source: "commons", ref: "Modern bathroom design with wooden accents and glass shower enclosure.jpg" },
-  { id: "wellness", source: "openverse", ref: "36d55e8c-1dbb-4299-96f1-0c31b43379a5", title: "Heat is sauna room" },
-  { id: "radiators", source: "commons", ref: "Bathroom-radiator.jpg", crop: { left: 0, top: 0, width: 0.72, height: 1 } },
-  { id: "parquet", source: "openverse", ref: "b9b0a22e-6fef-4a7e-9a85-194ef26f6dc3", title: "Herringbone wood floor texture background" },
-  { id: "terrazzo", source: "commons", ref: "Terrazzo Musikverein.jpg" },
+  { id: "mirrors", brand: "Antonio Lupi", collection: "Circus", sourceUrl: "https://www.antoniolupi.it/en/products/mirrors-lamps/circus", imageUrl: "https://www.antoniolupi.it/resources/fullhd/5e6f46da66d10a004db448c8/uploads/2022/4/5/al_showroom_2020_02_13_circus_200_04_1649152683372.jpg" },
+  { id: "enclosures", brand: "Inda", collection: "Indissima Walk In", sourceUrl: "https://www.inda.net/en/products/shower-enclosures/indissima-walk-in", imageUrl: "https://admin.inda.net//media/1723212678.png" },
+  { id: "radiators", brand: "Tubes", collection: "Terre", sourceUrl: "https://www.tubesradiatori.com/en/products/terre/", imageUrl: "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_Ph_Omar-Sartor_Terracotta-smaltata-trasparente_LR_02-1.jpg" },
+  { id: "shading", brand: "Ceràmica Ferrés", collection: "Medes", sourceUrl: "https://ceramicaferres.com/productos/medes/", imageUrl: "https://ceramicaferres.com/wp-content/uploads/2025/11/Medes-Ceramica-Ferres-02.jpg" },
+  { id: "terrazzo", brand: "Euval", collection: "Matheria", sourceUrl: "https://euval.com/en/collections/matheria/83-10-koren/", imageUrl: "https://euval.com/wp-content/uploads/83.10-KOREN-still-1536x1536.jpg" },
+  { id: "wellness", brand: "Effe", collection: "Yoku SH", sourceUrl: "https://www.effe.it/en-us/product/yoku-sh/", imageUrl: "https://static.effe.it/website/2021/07/Slider-Yoku-SH-1.jpg" },
+  { id: "parquet", brand: "Original Parquet", collection: "Foyles", sourceUrl: "https://originalparquet.com/ambientazioni/", imageUrl: "https://originalparquet.com/wp-content/uploads/2025/10/Foyles-natural-oil-1.jpg" },
 ];
 
-interface Credit {
-  readonly id: string;
+interface Credit extends Pick {
   readonly file: string;
   readonly width: number;
   readonly height: number;
-  readonly title: string;
-  readonly creator: string;
-  readonly license: string;
-  readonly licenseUrl: string;
-  readonly sourceUrl: string;
-  /** Set only when the file is a crop of the source image: the licences ask that a change is stated. */
-  readonly cropped?: true;
-}
-
-interface Found {
-  readonly url: string;
-  readonly title: string;
-  readonly creator: string;
-  readonly license: string;
-  readonly licenseUrl: string;
-  readonly sourceUrl: string;
+  readonly rights: "review";
+  /** The date of the run, YYYY-MM-DD. */
+  readonly retrieved: string;
 }
 
 const sleep = (ms: number): Promise<void> => new Promise((resolve) => setTimeout(resolve, ms));
-const plain = (html: string): string => html.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
-
-async function getJson(url: string): Promise<unknown> {
-  await sleep(PAUSE_MS);
-  const response = await fetch(url, { headers: { "User-Agent": USER_AGENT } });
-  const text = await response.text();
-  try {
-    return JSON.parse(text);
-  } catch {
-    throw new Error(`${url} did not answer with JSON: ${text.slice(0, 80)}`);
-  }
-}
-
-async function fromOpenverse(id: string): Promise<Found> {
-  const json = (await getJson(`https://api.openverse.org/v1/images/${id}/`)) as Record<string, string | null>;
-  const license = `${(json.license ?? "").toUpperCase()} ${json.license_version ?? ""}`.trim();
-  return {
-    url: String(json.url),
-    title: plain(json.title ?? id),
-    creator: json.creator ?? "",
-    license: license.startsWith("CC0") ? "CC0 1.0" : `CC ${license}`,
-    licenseUrl: json.license_url ?? "",
-    sourceUrl: json.foreign_landing_url ?? "",
-  };
-}
-
-async function fromCommons(file: string): Promise<Found> {
-  const api = "https://commons.wikimedia.org/w/api.php";
-  const query = `${api}?action=query&format=json&titles=${encodeURIComponent(`File:${file}`)}&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=2400`;
-  const json = (await getJson(query)) as { query: { pages: Record<string, { imageinfo: { thumburl: string; descriptionurl: string; extmetadata: Record<string, { value: string }> }[] }> } };
-  const info = Object.values(json.query.pages)[0]?.imageinfo[0];
-  if (info === undefined) throw new Error(`Commons has no file ${file}`);
-  const meta = info.extmetadata;
-  return {
-    url: info.thumburl,
-    title: file.replace(/\.[a-z]+$/i, ""),
-    creator: plain(meta.Artist?.value ?? ""),
-    license: meta.LicenseShortName?.value ?? "",
-    licenseUrl: meta.LicenseUrl?.value ?? "",
-    sourceUrl: info.descriptionurl,
-  };
-}
 
 async function download(url: string): Promise<Buffer> {
   await sleep(PAUSE_MS);
@@ -108,24 +54,34 @@ async function download(url: string): Promise<Buffer> {
   return Buffer.from(await response.arrayBuffer());
 }
 
+async function fetchOne(pick: Pick, retrieved: string): Promise<Credit> {
+  // The file is named by the category and the collection, so a new pick never reuses an address a cache still holds.
+  const file = `${pick.id}-${pick.collection.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}.jpg`;
+  await sharp(await download(pick.imageUrl)).resize({ width: WIDTH, withoutEnlargement: true }).jpeg({ quality: QUALITY, mozjpeg: true }).toFile(join(OUT, file));
+  const { width = 0, height = 0 } = await sharp(join(OUT, file)).metadata();
+  return { id: pick.id, file, width, height, brand: pick.brand, collection: pick.collection, sourceUrl: pick.sourceUrl, imageUrl: pick.imageUrl, rights: "review", retrieved };
+}
+
 async function main(): Promise<void> {
   mkdirSync(OUT, { recursive: true });
+  const retrieved = new Date().toISOString().slice(0, 10);
   const credits: Credit[] = [];
+  const failed: string[] = [];
   for (const pick of PICKS) {
-    const found = pick.source === "openverse" ? await fromOpenverse(pick.ref) : await fromCommons(pick.ref);
-    let image = sharp(await download(found.url));
-    if (pick.crop !== undefined) {
-      const { width = 0, height = 0 } = await image.metadata();
-      const { crop } = pick;
-      image = sharp(await image.extract({ left: Math.round(crop.left * width), top: Math.round(crop.top * height), width: Math.round(crop.width * width), height: Math.round(crop.height * height) }).toBuffer());
+    try {
+      const credit = await fetchOne(pick, retrieved);
+      credits.push(credit);
+      console.log(`${pick.id}: ${credit.width}x${credit.height}, ${pick.brand} ${pick.collection}`);
+    } catch (error) {
+      failed.push(pick.id);
+      console.error(`${pick.id}: failed, ${error instanceof Error ? error.message : String(error)}`);
     }
-    const file = `${pick.id}.jpg`;
-    await image.resize({ width: WIDTH, withoutEnlargement: true }).jpeg({ quality: QUALITY, mozjpeg: true }).toFile(join(OUT, file));
-    const { width = 0, height = 0 } = await sharp(join(OUT, file)).metadata();
-    credits.push({ id: pick.id, file, width, height, title: pick.title ?? found.title, creator: found.creator, license: found.license, licenseUrl: found.licenseUrl, sourceUrl: found.sourceUrl, ...(pick.crop === undefined ? {} : { cropped: true as const }) });
-    console.log(`${pick.id}: ${found.license}, ${found.creator || "no creator named"}`);
   }
   writeFileSync(join(OUT, "credits.json"), `${JSON.stringify(credits, null, 2)}\n`);
+  if (failed.length > 0) {
+    console.error(`Failed: ${failed.join(", ")}`);
+    process.exitCode = 1;
+  }
 }
 
 await main();

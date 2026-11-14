@@ -1,14 +1,13 @@
-// The photograph credits page (/credits, round 11, task 4): the sources of the seven freely licensed category photographs
-// (public/categories/credits.json: title, creator, licence, licence page, source page), which the CC BY and CC BY-SA licences
-// ask to be given before the site is published (DECISIONS.md round 7), and one sentence on the supplier photographs, which are
-// review material until their publication rights are confirmed (CLAUDE.md 3). Every value is a field of credits.json; a creator
-// the record does not name is left out, never guessed. Only the system's classes and layout: the three-across collection grid.
+// The photograph credits page (/credits, round 11 task 4, round 12 task 3): the sources of the seven category photographs from
+// the manufacturers' sites (public/categories/credits.json: brand, collection, source page), and one sentence on the supplier
+// photographs, which are review material until their publication rights are confirmed (CLAUDE.md 3); that sentence now covers
+// these seven too. Every value is a field of credits.json. Only the system's classes and layout: the three-across collection grid.
 import type { ReactElement } from "react";
 import { Media, SIZES_CARD_THREE } from "@/components/ds/Media";
 import { PageIntro, SiteMain, SiteSectionHead } from "@/components/site/Rhythm";
 import { photoSources, type PhotoSource } from "./categories";
 
-const INTRO = "Φωτογραφίες ελεύθερης άδειας που εμφανίζονται στις κατηγορίες χωρίς καταχωρισμένα προϊόντα.";
+const INTRO = "Φωτογραφίες συλλογών από τους ιστότοπους των κατασκευαστών, για τις κατηγορίες χωρίς καταχωρισμένα προϊόντα.";
 const SUPPLIER_TITLE = "Φωτογραφίες προϊόντων";
 const SUPPLIER_SENTENCE = "Οι φωτογραφίες των προϊόντων και των συλλογών είναι των κατασκευαστών τους και εμφανίζονται για αξιολόγηση· τα δικαιώματα δημοσίευσης δεν έχουν επιβεβαιωθεί.";
 
@@ -29,16 +28,10 @@ function CreditEntry({ source, eager }: { readonly source: PhotoSource; readonly
         <p className="ad-caption">
           <a href={source.href}>{source.label}</a>
         </p>
+        <p className="ad-caption">{`${source.brand} · ${source.collection}`}</p>
         <p className="ad-caption">
-          <span lang="en">{source.title}</span>
-        </p>
-        {source.creator === "" ? null : <p className="ad-caption">{`Δημιουργός: ${source.creator}`}</p>}
-        <p className="ad-caption">
-          {source.licenseUrl === "" ? source.license : <External href={source.licenseUrl}>{source.license}</External>}
-          {" · "}
           <External href={source.sourceUrl}>Πηγή</External>
         </p>
-        {source.cropped ? <p className="ad-caption">Περικομμένη</p> : null}
       </figcaption>
     </figure>
   );

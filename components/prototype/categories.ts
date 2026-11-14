@@ -1,13 +1,16 @@
 // The product categories as the menu and the Home page show them: each with its address, the brands the business carries in
-// it, and a photograph. A category the data has records for takes a photograph of one of them (a tile collection, the Itaca
-// scene, Octo X, a bathroom cabinet, the kitchen); the others take a freely licensed photograph from public/categories/,
-// fetched by scripts/fetch-category-photos.ts, each with its credit in credits.json. They stand in until the client's own
-// photographs of the materials and products replace them. Terrazzo is the system's tile look «Όψη terrazzo», shown as an
-// entry of its own because the business carries it as a category (Euval).
+// it, and a photograph of a real collection. A category the data has records for takes a photograph read from them through
+// the adapters, with the alternative text the data gives (a still-life of SensiTerre's tile shapes, an Itaca washbasin, the
+// Fantini Nostromo card image, Highline's vanity with open shelves, Poetica 6); the others take a photograph from the
+// brand's own site in public/categories/, fetched by scripts/fetch-category-photos.ts, each with its brand, collection and
+// source page in credits.json. These are supplier photographs, review material until their publication rights are confirmed
+// (CLAUDE.md 3); they stand in until the client's own photographs replace them. Terrazzo is the system's tile look «Όψη
+// terrazzo», shown as an entry of its own because the business carries it as a category (Euval). The alternative text and the
+// crop position of the seven brand photographs are kept here, in one place, beside the file each names.
 import { demoImage } from "@/components/ds-preview/demo/assets";
 import { demo, localize } from "@/components/ds-preview/demo/data";
 import type { ImageView } from "@/components/ds/types";
-import { getCollection } from "@/lib/content";
+import { getCollection, getProduct } from "@/lib/content";
 import credits from "@/public/categories/credits.json";
 import { CATEGORY_BRAND_LINES } from "./category-brands";
 import { navCategories, type NavCategoryId } from "./nav";
@@ -27,21 +30,23 @@ export interface CategoryEntry {
 /** The entries are nav.ts's category list (the menu, the mobile navigation, the footer and Home read the same one). */
 export type CategoryId = NavCategoryId;
 
-/** What the freely licensed photographs show, for their alternative text. */
-const WEB_ALT: Readonly<Partial<Record<CategoryId, string>>> = {
-  shading: "Περσίδες παραθύρου σε όψη από τούβλο",
-  enclosures: "Μπάνιο με γυάλινη καμπίνα ντους και τηλέφωνο ντους",
-  mirrors: "Μπάνιο με οβάλ καθρέπτη, ξύλινο πάγκο με νιπτήρα και γυάλινη καμπίνα",
-  wellness: "Σάουνα με ξύλινα καθίσματα και φωτισμό",
-  radiators: "Χρωμέ θερμαντικό σώμα πετσετών σε μπάνιο με πλακάκια",
-  parquet: "Παρκέ δρυός σε σχέδιο ψαροκόκαλο",
-  terrazzo: "Δάπεδο terrazzo με ενθέματα και πλαίσιο",
+/** What each brand photograph shows, for its alternative text, and where its crop sits in a frame. */
+const WEB_PHOTOS: Readonly<Partial<Record<CategoryId, { readonly alt: string; readonly position: string }>>> = {
+  mirrors: { alt: "Στρογγυλός καθρέπτης Circus της Antonio Lupi με περιμετρικό φωτισμό, πίσω από επιδαπέδιο νιπτήρα", position: "50% 50%" },
+  enclosures: { alt: "Διαχωριστικό ντους Indissima Walk In της Inda από διάφανο γυαλί, σε ντους με επένδυση όψης terrazzo", position: "60% 50%" },
+  radiators: { alt: "Κάθετο θερμαντικό σώμα Terre της Tubes σε απόχρωση τερακότα, σε τοίχο στο χρώμα της άμμου", position: "60% 42%" },
+  shading: { alt: "Κεραμικά στοιχεία celosía Medes της Ceràmica Ferrés σε κόκκινο και ανοιχτό πηλό, σε γκρι φόντο", position: "45% 50%" },
+  terrazzo: { alt: "Πλάκα terrazzo 83.10 Koren της συλλογής Matheria της Euval, με δείγματα υφάσματος και πέτρας", position: "60% 50%" },
+  wellness: { alt: "Σάουνα και χαμάμ Yoku SH της Effe: ξύλινη καμπίνα με γυάλινη πρόσοψη", position: "55% 60%" },
+  parquet: { alt: "Ξύλινο δάπεδο Foyles της Original Parquet, με γυάλινη καράφα και ποτήρι", position: "35% 35%" },
 };
 
+/** A brand photograph of credits.json; null (the pending frame) when the category has no entry or no alternative text. */
 function webImage(id: CategoryId): ImageView {
   const credit = credits.find((entry) => entry.id === id);
-  if (credit === undefined) return null;
-  return { src: `/categories/${credit.file}`, width: credit.width, height: credit.height, alt: WEB_ALT[id] ?? credit.title };
+  const photo = WEB_PHOTOS[id];
+  if (credit === undefined || photo === undefined) return null;
+  return { src: `/categories/${credit.file}`, width: credit.width, height: credit.height, alt: photo.alt, position: photo.position };
 }
 
 function demoPhoto(photo: { readonly src: string; readonly alt: { readonly el: string; readonly en: string } }, position?: string): ImageView {
@@ -52,23 +57,35 @@ async function recordHero(slug: string): Promise<ImageView> {
   return (await getCollection(LANG, slug))?.media.hero ?? null;
 }
 
+/** The first photograph of a product record's gallery, or null when the record or the file is missing. */
+async function productFirstPhoto(slug: string): Promise<ImageView> {
+  return (await getProduct(LANG, slug))?.gallery[0] ?? null;
+}
+
+/** The photograph of the demo model Highline at a position of its gallery, or null. */
+function highlinePhoto(index: number): ImageView {
+  const model = demo.models.find((entry) => entry.id === "highline" && "gallery" in entry);
+  const photo = model !== undefined && "gallery" in model ? model.gallery?.[index] : undefined;
+  return photo === undefined ? null : demoPhoto(photo);
+}
+
+/** Each of the five data-backed photographs is read from its record; where the record lacks it, the category shows its earlier photograph. */
 async function photographOf(id: CategoryId): Promise<ImageView> {
   switch (id) {
     case "tiles": {
+      const sensiTerre = demo.collections.find((entry) => entry.id === "sensiterre")?.media.configurations;
       const hero = demo.collections.find((entry) => entry.id === "pierre-vive")?.media.hero;
+      if (sensiTerre !== undefined) return demoPhoto(sensiTerre);
       return hero === undefined || hero === null ? null : demoPhoto(hero, "50% 62%");
     }
     case "sanitary":
-      return recordHero("ceramica-cielo-itaca");
+      return (await productFirstPhoto("ceramica-cielo-itaca-round-freestanding-washbasin")) ?? recordHero("ceramica-cielo-itaca");
     case "taps":
-      return recordHero("zucchetti-octo-x");
-    case "furniture": {
-      const first = demo.models.find((entry) => entry.id === "highline" && "gallery" in entry);
-      const photo = first !== undefined && "gallery" in first ? first.gallery?.[0] : undefined;
-      return photo === undefined ? null : demoPhoto(photo);
-    }
+      return (await getCollection(LANG, "fantini-nostromo"))?.media.card ?? recordHero("zucchetti-octo-x");
+    case "furniture":
+      return highlinePhoto(3) ?? highlinePhoto(0);
     case "kitchens":
-      return demoPhoto(demo.kitchen.media.hero, "50% 62%");
+      return (await productFirstPhoto("scavolini-poetica-6")) ?? demoPhoto(demo.kitchen.media.hero, "50% 62%");
     default:
       return webImage(id);
   }
@@ -86,36 +103,29 @@ export async function categoryEntry(id: string): Promise<CategoryEntry | undefin
 }
 
 export interface PhotoCredit {
-  readonly creator: string;
-  readonly license: string;
-  /** The licence's page, or the photograph's source when the licence names none. */
+  readonly brand: string;
+  readonly collection: string;
+  /** The collection's (or product's) page on the brand's site. */
   readonly href: string;
 }
 
-/** The credit a freely licensed photograph asks for (an attribution licence, CC BY or CC BY-SA); null when it asks for none. */
+/** The credit under a brand photograph: the brand, the collection and the source page; null for a category whose photograph is not in credits.json. */
 export function photoCredit(id: string): PhotoCredit | null {
   const credit = credits.find((entry) => entry.id === id);
-  if (credit === undefined || !credit.license.startsWith("CC BY") || credit.creator === "") return null;
-  return { creator: credit.creator, license: credit.license, href: credit.licenseUrl === "" ? credit.sourceUrl : credit.licenseUrl };
+  return credit === undefined ? null : { brand: credit.brand, collection: credit.collection, href: credit.sourceUrl };
 }
 
-/** One freely licensed photograph with everything the credits page prints of it, each value a field of credits.json. */
+/** One brand photograph with everything the credits page prints of it, each value a field of credits.json. */
 export interface PhotoSource {
   readonly id: CategoryId;
   /** The category it shows, and that category's page. */
   readonly label: string;
   readonly href: string;
   readonly image: ImageView;
-  /** The title as the source prints it (English). */
-  readonly title: string;
-  /** The creator, or "" when the source names none. */
-  readonly creator: string;
-  readonly license: string;
-  /** The licence's page, or "" when the source gives none. */
-  readonly licenseUrl: string;
+  readonly brand: string;
+  readonly collection: string;
+  /** The collection's or product's page on the brand's site. */
   readonly sourceUrl: string;
-  /** True when the file is a crop of the source image (fetch-category-photos.ts records it). */
-  readonly cropped: boolean;
 }
 
 /** The photographs of credits.json, in the order of the category list (the credits page prints one entry for each). */
@@ -123,6 +133,6 @@ export function photoSources(): readonly PhotoSource[] {
   return navCategories().flatMap(({ id, label, href }) => {
     const credit = credits.find((entry) => entry.id === id);
     if (credit === undefined) return [];
-    return [{ id, label, href, image: webImage(id), title: credit.title, creator: credit.creator, license: credit.license, licenseUrl: credit.licenseUrl, sourceUrl: credit.sourceUrl, cropped: credit.cropped === true }];
+    return [{ id, label, href, image: webImage(id), brand: credit.brand, collection: credit.collection, sourceUrl: credit.sourceUrl }];
   });
 }

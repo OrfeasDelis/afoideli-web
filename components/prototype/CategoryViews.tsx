@@ -192,9 +192,9 @@ export async function EmptyCategoryView({ id }: { readonly id: string }): Promis
             {credit === null ? null : (
               <figcaption className="ad-figcaption">
                 <p className="ad-caption">
-                  {`Φωτογραφία: ${credit.creator} · `}
+                  {`Φωτογραφία: ${credit.brand}, ${credit.collection} · `}
                   <a href={credit.href} target="_blank" rel="noopener">
-                    {credit.license}
+                    Πηγή
                   </a>
                 </p>
               </figcaption>

@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
-// The photograph credits page (round 11, task 4): one entry for each photograph of credits.json, in the category list's order,
-// each value a field of the record; a creator is printed only where the record has one, and every attribution licence has one.
+// The photograph credits page (round 11 task 4, round 12 task 3): one entry for each photograph of credits.json, in the
+// category list's order, each value a field of the record (the category as a link, «brand · collection», and «Πηγή» linking
+// the source page); no creator, licence or crop line, since the photographs are the manufacturers' own, under review.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -22,15 +23,11 @@ describe("photoSources", () => {
     expect(photoSources()).toHaveLength(7);
   });
 
-  it("carries a creator for every attribution licence (CC BY, CC BY-SA)", () => {
-    const attribution = photoSources().filter((source) => source.license.startsWith("CC BY"));
-
-    expect(attribution.length).toBeGreaterThan(0);
-    for (const source of attribution) expect(source.creator).not.toBe("");
-  });
-
-  it("records that the radiators photograph is a crop and no other is", () => {
-    expect(photoSources().filter((source) => source.cropped).map((source) => source.id)).toEqual(["radiators"]);
+  it("carries the brand, the collection and the source page of the record", () => {
+    for (const source of photoSources()) {
+      const entry = credits.find((candidate) => candidate.id === source.id);
+      expect({ brand: source.brand, collection: source.collection, sourceUrl: source.sourceUrl }).toEqual({ brand: entry?.brand, collection: entry?.collection, sourceUrl: entry?.sourceUrl });
+    }
   });
 });
 
@@ -40,12 +37,12 @@ describe("CreditsView", () => {
 
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Πηγές φωτογραφιών");
-    expect(container).toHaveTextContent("Φωτογραφίες ελεύθερης άδειας που εμφανίζονται στις κατηγορίες χωρίς καταχωρισμένα προϊόντα.");
+    expect(container).toHaveTextContent("Φωτογραφίες συλλογών από τους ιστότοπους των κατασκευαστών, για τις κατηγορίες χωρίς καταχωρισμένα προϊόντα.");
     expect(screen.getByRole("heading", { level: 2, name: "Φωτογραφίες προϊόντων" })).toBeInTheDocument();
     expect(container).toHaveTextContent("τα δικαιώματα δημοσίευσης δεν έχουν επιβεβαιωθεί");
   });
 
-  it("has seven entries, each with its licence and a source link, opening outside the site", () => {
+  it("has seven entries, each with «brand · collection» and a source link, opening outside the site", () => {
     const { container } = renderClient(<CreditsView />);
 
     const entries = [...container.querySelectorAll("figure")];
@@ -53,7 +50,7 @@ describe("CreditsView", () => {
     expect(entries).toHaveLength(7);
     for (const entry of entries) {
       const source = photoSources().find((candidate) => candidate.id === entry.id);
-      expect(entry).toHaveTextContent(source?.license ?? "missing");
+      expect(entry).toHaveTextContent(`${source?.brand} · ${source?.collection}`);
       const link = within(entry as HTMLElement).getByRole("link", { name: "Πηγή" });
       expect(link).toHaveAttribute("href", source?.sourceUrl);
       expect(link).toHaveAttribute("target", "_blank");
@@ -61,28 +58,13 @@ describe("CreditsView", () => {
     }
   });
 
-  it("prints a creator only where the record has one, and the title in English", () => {
+  it("prints no creator, licence or crop line", () => {
     const { container } = renderClient(<CreditsView />);
 
-    for (const source of photoSources()) {
-      const entry = container.querySelector(`figure#${source.id}`);
-      if (source.creator === "") expect(entry).not.toHaveTextContent("Δημιουργός");
-      else expect(entry).toHaveTextContent(`Δημιουργός: ${source.creator}`);
-      expect(entry?.querySelector('span[lang="en"]')).toHaveTextContent(source.title);
-    }
-  });
-
-  it("links the licence where the record gives its page, names it plainly where it does not, and says the radiators photograph is cropped", () => {
-    const { container } = renderClient(<CreditsView />);
-
-    const mirrors = container.querySelector("figure#mirrors");
-    const enclosures = container.querySelector("figure#enclosures");
-
-    expect(within(mirrors as HTMLElement).getByRole("link", { name: "CC BY 2.0" })).toHaveAttribute("href", "https://creativecommons.org/licenses/by/2.0");
-    expect(within(enclosures as HTMLElement).queryByRole("link", { name: "Public domain" })).toBeNull();
-    expect(enclosures).toHaveTextContent("Public domain");
-    expect(container.querySelector("figure#radiators")).toHaveTextContent("Περικομμένη");
-    expect(container.querySelector("figure#mirrors")).not.toHaveTextContent("Περικομμένη");
+    expect(container).not.toHaveTextContent("Δημιουργός");
+    expect(container).not.toHaveTextContent("Περικομμένη");
+    expect(container).not.toHaveTextContent("CC BY");
+    expect(container).not.toHaveTextContent("Public domain");
   });
 
   it("links each category's label to its page and no link to \"#\" or the shared page", () => {

@@ -17,7 +17,7 @@ export interface BrandEntry {
 
 const NAMES = [
   "Zucchetti", "Ceramica Cielo", "Kronos", "Florim", "Antonio Lupi", "Fantini", "Fima", "Quadro", "Treemme", "Nicolazzi",
-  "Effe", "Scavolini", "Original Parquet", "Euval",
+  "Effe", "Scavolini", "Original Parquet", "Euval", "Inda", "Tubes", "Ceràmica Ferrés",
 ] as const;
 
 const slug = (name: string): string => name.toLowerCase().replace(/\s+/g, "-");
