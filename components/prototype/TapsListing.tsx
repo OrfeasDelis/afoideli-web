@@ -1,6 +1,7 @@
 // Μπαταρίες: the Zucchetti products from the supplier data. The collections come first (Octo X, which has a page with
-// its configurator, and the two companion design series Helm and Sablier, which are cards only), then every faucet as a
-// card that leads with its function and installation, then its code, with filters only for the fields the data holds.
+// its configurator, and Fantini Nostromo), then every faucet as a card that leads with its function and installation, then
+// its code, with filters only for the fields the data holds. A companion series (Helm) has no page, so it has no collection
+// card: its products stay in the listing below, with their series label.
 import { createElement, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
@@ -12,11 +13,6 @@ import { HREF } from "./nav";
 import { recordCollectionCard } from "./RecordCollectionView";
 
 const COUNT = { one: "προϊόν", other: "προϊόντα" } as const;
-/**
- * The named design series that are not Octo X, when the listing holds products of them: Sablier's items are all accessories
- * and spare parts, which this listing leaves out. Zucchetti's other groupings in the data (Shower, Miscellaneous) are not collections.
- */
-const COMPANION_SERIES = ["Helm", "Sablier"].filter((series) => ZUCCHETTI_ITEMS.some((item) => item.series === series));
 
 /** The groups of the product listing, in this order: what the faucet is for. */
 const FUNCTION_ORDER = ["basin", "bidet", "shower-bath"] as const;
@@ -69,20 +65,6 @@ function SeriesCards({ octo, nostromo }: { readonly octo: Awaited<ReturnType<typ
     <div className="ad-grid ad-grid--collections">
       {octo !== null && octoCollectionCard(octo)}
       {nostromo !== null && nostromoCollectionCard(nostromo)}
-      {COMPANION_SERIES.map((series) => {
-        const items = ZUCCHETTI_ITEMS.filter((item) => item.series === series);
-        return createElement(CollectionCard, {
-          key: series,
-          id: `zucchetti-${series.toLowerCase()}`,
-          brand: BRAND_NAMES.zucchetti,
-          name: series,
-          href: HREF.soon,
-          summary: "Συνοδευτική σειρά στον κατάλογο Octo X.",
-          facts: [`${items.length} προϊόντα`],
-          colours: [],
-          image: imageView(items[0]?.image ?? null),
-        });
-      })}
     </div>
   );
 }
@@ -100,7 +82,7 @@ export async function TapsListing(): Promise<ReactElement> {
   return (
     <div className="site-listing">
       <section aria-labelledby="taps-collections">
-        <HeadRow id="taps-collections" title="Συλλογές" count={{ value: 1 + (nostromo === null ? 0 : 1) + COMPANION_SERIES.length, unit: { one: "συλλογή", other: "συλλογές" } }} />
+        <HeadRow id="taps-collections" title="Συλλογές" count={{ value: (octo === null ? 0 : 1) + (nostromo === null ? 0 : 1), unit: { one: "συλλογή", other: "συλλογές" } }} />
         <SeriesCards octo={octo} nostromo={nostromo} />
       </section>
       <section aria-labelledby="taps-products">

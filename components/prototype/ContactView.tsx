@@ -3,7 +3,6 @@
 // showrooms, each card under its photograph. Hours and addresses stand once, on the cards. The values are the seed's records, which the design
 // system recorded from afoideli.gr (status review). The form never sends and says so.
 import type { ReactElement } from "react";
-import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
 import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { EnquiryForm } from "@/components/ds/EnquiryForm";
 import { Icon } from "@/components/ds/Icon";
@@ -14,6 +13,7 @@ import type { ImageView } from "@/components/ds/types";
 import { PageIntro, SiteMain, SiteSectionHead } from "@/components/site/Rhythm";
 import type { ShowroomView } from "@/lib/content";
 import { showroomPhoto } from "@/lib/showroom-photos";
+import { prototypeEnquiryFormProps } from "./enquiry-consent";
 
 interface ContactViewProps {
   readonly showrooms: readonly ShowroomView[];
@@ -21,7 +21,7 @@ interface ContactViewProps {
 }
 
 export function ContactView({ showrooms, company }: ContactViewProps): ReactElement {
-  const form = enquiryFormProps([{ lang: "el", type: "info", title: "Το αίτημά σας" }]);
+  const form = prototypeEnquiryFormProps([{ lang: "el", type: "info", title: "Το αίτημά σας" }]);
   const email = emailLink(company.email);
   return (
     <SiteMain>

@@ -53,7 +53,11 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
     { id: "showrooms", label: ds("showrooms"), href: HREF.showrooms },
     { id: "contact", label: ds("contact"), href: HREF.contact },
   ];
-  const index = demoSearchIndex("el").map((entry) => ({ ...entry, href: searchHref(entry.name) }));
+  // A result whose page the prototype has not built is left out: none leads to the shared page.
+  const index = demoSearchIndex("el").flatMap((entry) => {
+    const href = searchHref(entry.name);
+    return href === undefined ? [] : [{ ...entry, href }];
+  });
 
   return (
     <SaveMarkProvider mark="plus">

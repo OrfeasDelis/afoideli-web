@@ -44,6 +44,11 @@ export function modelTitle(id: string): string | undefined {
   return demo.models.find((model) => model.id === id)?.name;
 }
 
+/** A decor's name (Vestige, Trace Mix), as its page's h1 shows it. */
+export function decorTitle(id: string): string | undefined {
+  return demo.collections.flatMap((collection) => collection.decors ?? []).find((decor) => decor.id === id)?.name;
+}
+
 /** The kitchen programme's name, as its page's h1 shows it. */
 export const KITCHEN_TITLE: string = demo.kitchen.name;
 

@@ -17,6 +17,7 @@ import { HeadRow } from "@/components/site/HeadRow";
 import type { ShowroomView } from "@/lib/content";
 import type { ShowroomPhoto } from "@/lib/showroom-photos";
 import { HREF } from "./nav";
+import { withPageLinks } from "./shown-links";
 
 export interface SpaceTile {
   readonly id: string;
@@ -44,7 +45,7 @@ export function SpaceTiles({ tiles }: { readonly tiles: readonly SpaceTile[] }):
 /** The kitchen programme as a wide feature: its name, the photograph with what it shows, the summary and the facts. */
 export function WideFeature(): ReactElement {
   const programme = compositionProps([demo.kitchen, { lang: "el" }]);
-  const shown = (programme.shown ?? []).map((item) => (item.href === "#" ? { ...item, href: undefined } : item));
+  const shown = withPageLinks(programme.shown ?? []);
   return (
     <section className="ad-wrap" aria-labelledby="home-feature">
       <HeadRow id="home-feature" title={programme.name} />

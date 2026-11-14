@@ -34,8 +34,38 @@ export function collectionHref(id: string): string {
   return (COLLECTION_IDS as readonly string[]).includes(id) ? `/collections/${id}` : HREF.soon;
 }
 
-/** The models that have a page, by their id in the demo dataset (the address names the product in full). */
-const MODEL_PAGES: Readonly<Record<string, string>> = { highline: HREF.highline, backwall: HREF.backwall, flow: HREF.flow };
+/** A decor's page (round 11): the address names the collection and the decor, as the dataset's id writes it after its collection's prefix (pv-trace-mix). */
+export interface DecorPage {
+  readonly id: string;
+  /** The product address's last segment: `pierre-vive-trace-mix`. */
+  readonly slug: string;
+  readonly href: string;
+  /** The title the search lists it under: the collection's name, then the decor's. */
+  readonly searchName: string;
+}
+
+/** The decors of the collections that have a page, each with a thin product page of its own. */
+export const DECOR_PAGES: readonly DecorPage[] = demo.collections
+  .filter((collection) => (COLLECTION_IDS as readonly string[]).includes(collection.id))
+  .flatMap((collection) =>
+    (collection.decors ?? []).map((decor) => {
+      const slug = `${collection.id}-${decor.id.replace(/^[a-z]+-/, "")}`;
+      return { id: decor.id, slug, href: `/products/${slug}`, searchName: `${collection.name} ${decor.name}` };
+    }),
+  );
+
+/** The decor a product address (its last segment) names, or undefined. */
+export function decorPage(slug: string): DecorPage | undefined {
+  return DECOR_PAGES.find((page) => page.slug === slug);
+}
+
+/** The models that have a page, by their id in the demo dataset (the address names the product in full), and the decors. */
+const MODEL_PAGES: Readonly<Record<string, string>> = {
+  highline: HREF.highline,
+  backwall: HREF.backwall,
+  flow: HREF.flow,
+  ...Object.fromEntries(DECOR_PAGES.map((page) => [page.id, page.href])),
+};
 
 export function modelHref(id: string): string {
   return MODEL_PAGES[id] ?? HREF.soon;
@@ -175,8 +205,9 @@ export function productsPanelColumns(): readonly (readonly ProductsPanelGroup[])
   );
 }
 
-/** The prototype page a search result leads to, by the record's name; the shared page for the rest. */
+/** The prototype page a search result leads to, by the record's name. */
 const SEARCH_TARGETS: Readonly<Record<string, string>> = {
+  ...Object.fromEntries(DECOR_PAGES.map((page) => [page.searchName, page.href])),
   "Pierre Vive": HREF.pierreVive,
   SensiTerre: collectionHref("sensiterre"),
   Kore: collectionHref("kore"),
@@ -190,6 +221,7 @@ const SEARCH_TARGETS: Readonly<Record<string, string>> = {
   Florim: brandHref("florim"),
 };
 
-export function searchHref(name: string): string {
-  return SEARCH_TARGETS[name] ?? HREF.soon;
+/** A search result's page, or undefined when the prototype has none: such a result is left out of the index, never sent to the shared page. */
+export function searchHref(name: string): string | undefined {
+  return SEARCH_TARGETS[name];
 }

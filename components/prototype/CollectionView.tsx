@@ -24,7 +24,8 @@ import { Figure } from "@/components/site/Figure";
 import { SiteMain, SitePageNav } from "@/components/site/Rhythm";
 import { TitleRow } from "@/components/site/TitleRow";
 import { EnquirySection } from "./EnquirySection";
-import { categoryLabel, cleanLabel, HREF } from "./nav";
+import { categoryLabel, cleanLabel, HREF, modelHref } from "./nav";
+import { withPageLinks } from "./shown-links";
 
 const LANG = "el";
 const collection = byId(demo.collections, "pierre-vive", "collection");
@@ -110,7 +111,7 @@ function Decors(): ReactElement {
         {(collection.decors ?? []).map((decor) => {
           // A decor whose thickness the supplier prints two ways shows its size only.
           const facts = "flag" in decor && decor.flag ? [`${decor.format} cm`] : [`${decor.format} cm`, `${decor.thickness} mm`];
-          return <ModelCard key={decor.id} {...modelCardProps([decor, { lang: LANG, facts, href: HREF.soon }])} />;
+          return <ModelCard key={decor.id} {...modelCardProps([decor, { lang: LANG, facts, href: modelHref(decor.id) }])} />;
         })}
       </div>
     </section>
@@ -120,13 +121,12 @@ function Decors(): ReactElement {
 function Editorial(): ReactElement {
   const editorial = required(collection.editorial, "pierre-vive editorial block");
   const media = { editorial: required(collection.media.editorial, "pierre-vive editorial photograph") };
+  const props = editorialProps([
+    { lang: LANG, image: media.editorial, eyebrow: editorial.eyebrow, title: editorial.title, body: editorial.body, ratio: "ad-media--3x2", pos: "50% 55%" },
+  ]);
   return (
     <section className="ad-wrap">
-      <EditorialSplit
-        {...editorialProps([
-          { lang: LANG, image: media.editorial, eyebrow: editorial.eyebrow, title: editorial.title, body: editorial.body, ratio: "ad-media--3x2", pos: "50% 55%" },
-        ])}
-      />
+      <EditorialSplit {...props} shown={withPageLinks(props.shown ?? [], { href: HREF.pierreVive, anchor: "#range" })} />
     </section>
   );
 }

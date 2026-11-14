@@ -103,6 +103,15 @@ describe("the title row", () => {
   });
 });
 
+describe("the enquiry form", () => {
+  it("has a consent line with no link, since the site has no privacy page to lead to", () => {
+    const container = render(view());
+    expect(container.querySelector(".ad-consent")).not.toBeNull();
+    expect(container.querySelector(".ad-consent a")).toBeNull();
+    expect([...container.querySelectorAll("a")].filter((link) => link.getAttribute("href") === "#")).toEqual([]);
+  });
+});
+
 describe("the gallery and the finishes", () => {
   it("shows the first finish's photograph, and a finish chosen shows its own and says so", async () => {
     const container = render(view());

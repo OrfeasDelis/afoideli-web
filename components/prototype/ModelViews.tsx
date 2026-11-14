@@ -23,6 +23,7 @@ import { KeyFacts } from "@/components/ds/SpecTable";
 import { SiteMain } from "@/components/site/Rhythm";
 import { EnquirySection } from "./EnquirySection";
 import { categoryHref, categoryLabel, HREF } from "./nav";
+import { withPageLinks } from "./shown-links";
 
 const LANG = "el";
 const highline = byId(demo.models, "highline", "model");
@@ -50,7 +51,7 @@ function relatedCard(model: typeof backwall | typeof flow, href: string): ReactE
 }
 
 export function HighlineView(): ReactElement {
-  const gallery = required(highline.gallery, "highline gallery");
+  const gallery = galleryProps([required(highline.gallery, "highline gallery"), { lang: LANG }]);
   const info = infoPanelProps([highline, { lang: LANG }]);
   const files = downloadsProps([required(highline.downloads, "highline downloads"), { lang: LANG }], demoFile);
   return (
@@ -59,7 +60,7 @@ export function HighlineView(): ReactElement {
         <BackLink href={categoryHref("furniture")}>{categoryLabel("furniture")}</BackLink>
         <div className="ad-product" style={{ marginTop: "var(--space-2)" }}>
           <div className="ad-product__media">
-            <Gallery {...galleryProps([gallery, { lang: LANG }])} />
+            <Gallery images={gallery.images.map((entry) => (entry.shown === undefined ? entry : { ...entry, shown: withPageLinks(entry.shown) }))} />
           </div>
           <div className="ad-product__info">
             <InfoPanel {...info} item={{ ...info.item, href: HREF.highline }} enquiryHref="#enquiry" visitHref={HREF.contact} />

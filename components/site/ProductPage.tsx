@@ -5,7 +5,6 @@
 // list (M-12, which needs sizes and thicknesses; DECISIONS.md). The enquiry form is the system's demonstration.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
 import { BackLink } from "@/components/ds/BackLink";
 import { EnquiryAction } from "@/components/ds/Button";
 import { Downloads } from "@/components/ds/Downloads";
@@ -19,6 +18,7 @@ import { SaveToggle } from "@/components/ds/SaveButton";
 import { SectionHead } from "@/components/ds/SectionHead";
 import { SetScope } from "@/components/ds/SetScope";
 import { KeyFacts } from "@/components/ds/SpecTable";
+import { prototypeEnquiryFormProps } from "@/components/prototype/enquiry-consent";
 import type { Locale, ProductView } from "@/lib/content";
 import { FinishLinkProvider } from "./FinishLink";
 import { LinkedFinishes } from "./LinkedFinishes";
@@ -121,7 +121,7 @@ function EnquiryBand({ product, locale }: ProductPageProps): ReactElement {
           <div className="ad-stack">
             <SectionHead className="site-sechead" eyebrow={t("enquiryEyebrow")} title={t("enquiryTitle", { name: product.name })} />
           </div>
-          <EnquiryForm {...enquiryFormProps([{ lang: locale, type, context: [product.name], title: t("enquiryForm") }])} />
+          <EnquiryForm {...prototypeEnquiryFormProps([{ lang: locale, type, context: [product.name], title: t("enquiryForm") }])} />
         </div>
       </div>
     </section>
