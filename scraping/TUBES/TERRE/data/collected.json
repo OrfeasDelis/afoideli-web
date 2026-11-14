@@ -1,0 +1,649 @@
+{
+  "retrieved": "2026-11-14",
+  "robots": "robots.txt has an empty Disallow for all user agents (everything allowed), no Crawl-delay, and lists a Yoast sitemap.",
+  "brand": {
+    "name": "Tubes Radiatori",
+    "site": "https://www.tubesradiatori.com",
+    "about": "Tubes products cater to the expressive needs of the designer: a host of dimensional variants, 140 different colours, 20 galvanic finishes, 4 anodised finishes and multiple accessories to create millions of possible combinations.",
+    "sourceUrl": "https://www.tubesradiatori.com/en/products/terre/"
+  },
+  "collection": {
+    "name": "TERRE",
+    "category": "radiators",
+    "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+    "designer": "Sebastian Herkner",
+    "year": "2026",
+    "range": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "TERRE, designed by Sebastian Herkner, is a designer electric radiator that combines elemental material and contemporary technology, transforming the radiator into a sculptural element with a strong decorative value. The heating body is made of terracotta obtained from a premium clay extracted exclusively from the Impruneta quarry, in the Tuscan Chianti region. A radiator whose aesthetic is intensely tactile and 'warm', thanks to the extruded terracotta, giving TERRE a unique identity, profoundly unlike that of traditional metal radiators.",
+        "sourceUrl": "https://www.tubesradiatori.com/en/products/terre/"
+      },
+      {
+        "lang": "en",
+        "text": "The smooth and luminous glazed surface retains slight variations and micro-porosity: authentic marks of the material's intrinsic character. It is precisely these imperfections that make each element unique, becoming the defining mark and greatest asset of the design. TERRE is available in five exclusive glazes : Vitreous White, Bark Brown, Mineral Grey, Ocean Blue, and in a transparent version that allows the natural colour of the terracotta to emerge.",
+        "sourceUrl": "https://www.tubesradiatori.com/en/products/terre/"
+      },
+      {
+        "lang": "en",
+        "text": "At its core — made from recycled and recyclable aluminium developed in-house by Tubes — lies a 220/240V heating element with a safety thermostat, designed to maintain a constant temperature and optimise energy consumption.",
+        "sourceUrl": "https://www.tubesradiatori.com/en/products/terre/"
+      },
+      {
+        "lang": "en",
+        "text": "A shelf can also be added to the monolithic version (supplied without accessories), available in White Carrara marble, Black Marquina marble, or matt painted MDF in different shades.",
+        "sourceUrl": "https://www.tubesradiatori.com/en/products/terre/"
+      },
+      {
+        "lang": "en",
+        "text": "Compact and vertical in its proportions, the radiator thus finds a natural place in living rooms or entrance halls too, where the shelf becomes a practical trinket tray or a surface for small everyday objects.",
+        "sourceUrl": "https://www.tubesradiatori.com/en/products/terre/"
+      },
+      {
+        "lang": "it",
+        "text": "TERRE, disegnato da Sebastian Herkner, è un radiatore elettrico di design che unisce materia primordiale e tecnologia contemporanea, trasformando il calorifero in un elemento scultoreo dal forte valore decorativo. Il corpo scaldante è costituito da terracotta ricavata da una pregiata argilla estratta esclusivamente nella cava di Impruneta, nel Chianti toscano. Un calorifero dall’estetica intensamente materica e “calda”, grazie alla terracotta estrusa, che conferisce a TERRE un’identità unica e profondamente diversa rispetto ai tradizionali radiatori in metallo.",
+        "sourceUrl": "https://www.tubesradiatori.com/it/prodotti/terre/"
+      },
+      {
+        "lang": "it",
+        "text": "La superficie smaltata, liscia e luminosa, conserva leggere variazioni e micro-porosità: tracce autentiche della natura del materiale da cui nasce. Proprio queste imperfezioni rendono ogni elemento unico, trasformandosi nel segno distintivo e nel pregio del progetto.",
+        "sourceUrl": "https://www.tubesradiatori.com/it/prodotti/terre/"
+      },
+      {
+        "lang": "it",
+        "text": "TERRE è disponibile in cinque smaltature esclusive: Bianco Vetroso, Marrone Corteccia, Grigio Minerale, Blu Oceano e nella versione trasparente che lascia emergere il colore naturale della terracotta.",
+        "sourceUrl": "https://www.tubesradiatori.com/it/prodotti/terre/"
+      },
+      {
+        "lang": "it",
+        "text": "A renderlo un elemento scultoreo capace di diffondere calore è un’anima in alluminio riciclato e riciclabile, sviluppata internamente da Tubes, nella quale è integrata una resistenza a 220/240 volt con termostato di sicurezza, progettata per mantenere costante la temperatura e ottimizzare i consumi energetici.",
+        "sourceUrl": "https://www.tubesradiatori.com/it/prodotti/terre/"
+      },
+      {
+        "lang": "it",
+        "text": "Alla versione monolite, senza accessori, può inoltre essere aggiunta una mensola, proposta in marmo Bianco di Carrara, marmo Nero Marquina oppure in MDF verniciato opaco in differenti tonalità.",
+        "sourceUrl": "https://www.tubesradiatori.com/it/prodotti/terre/"
+      },
+      {
+        "lang": "it",
+        "text": "Compatto e verticale nelle proporzioni, il radiatore trova così una collocazione naturale anche negli spazi living o negli ingressi, dove la mensola diventa un pratico svuotatasche o un piano d’appoggio per piccoli oggetti quotidiani.",
+        "sourceUrl": "https://www.tubesradiatori.com/it/prodotti/terre/"
+      }
+    ],
+    "features": [
+      {
+        "text": "Operation mode: Electric",
+        "sourceUrl": "https://www.tubesradiatori.com/en/products/terre/"
+      }
+    ],
+    "finishes": [
+      {
+        "name": "Vitreous White",
+        "code": "S157",
+        "swatch": "images/TERRE_swatch_chart_S157_Vitreous-White.png",
+        "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf"
+      },
+      {
+        "name": "Mineral Grey",
+        "code": "S158",
+        "swatch": "images/TERRE_swatch_chart_S158_Mineral-Grey.png",
+        "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf"
+      },
+      {
+        "name": "Bark Brown",
+        "code": "S570",
+        "swatch": "images/TERRE_swatch_chart_S570_Bark-Brown.png",
+        "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf"
+      },
+      {
+        "name": "Transparent Glazed Terracotta",
+        "code": "M40S",
+        "swatch": "images/TERRE_swatch_chart_M40S_Transparent-Glazed-Terracotta.png",
+        "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf"
+      },
+      {
+        "name": "Ocean Blue",
+        "code": "S758",
+        "swatch": "images/TERRE_swatch_chart_S758_Ocean-Blue.png",
+        "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/TUBES_TERRE_Terracotta-trasparente_LR_01.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_Ph_Omar-Sartor_Terracotta-smaltata-trasparente_LR_01-2.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1701,
+        "height": 1276
+      },
+      {
+        "file": "images/TUBES_TERRE_Terracotta-trasparente_LR_02.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_Ph_Omar-Sartor_Terracotta-smaltata-trasparente_LR_02-1.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "ambient",
+        "caption": "TERRE",
+        "width": 1224,
+        "height": 1701
+      },
+      {
+        "file": "images/TUBES_TERRE_Terracotta-trasparente_LR_03.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_Ph_Omar-Sartor_Terracotta-smaltata-trasparente_LR_03-2.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "ambient",
+        "caption": "TERRE-8",
+        "width": 1151,
+        "height": 1701
+      },
+      {
+        "file": "images/TUBES_TERRE_Marrone-Corteccia_LR.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_Ph_Omar-Sartor_Marrone-Corteccia_LR-1.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "ambient",
+        "caption": "TERRE-4",
+        "width": 1152,
+        "height": 1701
+      },
+      {
+        "file": "images/TUBES_TERRE-con-Mensola_Blu-Oceano_LR.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE-con-Mensola_Ph_Omar-Sartor_Blu-Oceano_LR-1.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "ambient",
+        "caption": "TERRE-1",
+        "width": 1152,
+        "height": 1701
+      },
+      {
+        "file": "images/TUBES_Mensola-TERRE_RAL-7044_LR.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_Mensola-TERRE_Ph_Omar-Sartor_RAL-7044_LR-1.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "detail",
+        "caption": "TERRE-7",
+        "width": 1152,
+        "height": 1701
+      },
+      {
+        "file": "images/TUBES_Mensola-TERRE_Marmo-Nero-Marquina_LR_02.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_-Mensola-TERRE-Marmo-Nero-Marquina_Ph_Omar-Sartor_LR_02-1.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "detail",
+        "caption": "TERRE-2",
+        "width": 1152,
+        "height": 1701
+      },
+      {
+        "file": "images/TUBES_Mensola-TERRE_Marmo-Bianco-Calacatta_LR.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_-Mensola-TERRE-Marmo-Bianco-Calacatta_Ph_Omar-Sartor_LR-1.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "detail",
+        "caption": "TERRE-6",
+        "width": 1152,
+        "height": 1701
+      },
+      {
+        "file": "images/TUBES_TERRE-Bathroom_Grigio-Minerale_LR.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE-Bathroom_Ph_Omar-Sartor_Grigio-Minerale_LR-1.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "ambient",
+        "caption": "TERRE bathroom",
+        "width": 1151,
+        "height": 1701
+      },
+      {
+        "file": "images/TUBES_MDW_2026-48.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_MDW_2026-48.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "detail",
+        "caption": "TERRE-3",
+        "width": 1667,
+        "height": 2500
+      },
+      {
+        "file": "images/TUBES_MDW_2026-45.jpg",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_MDW_2026-45-1.jpg",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "ambient",
+        "caption": "TERRE-5",
+        "width": 1667,
+        "height": 2500
+      },
+      {
+        "file": "images/TERRE_swatch_chart_S157_Vitreous-White.png",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "swatch",
+        "caption": "colour chart page for cod. S157",
+        "width": 737,
+        "height": 1287
+      },
+      {
+        "file": "images/TERRE_swatch_chart_S158_Mineral-Grey.png",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "swatch",
+        "caption": "colour chart page for cod. S158",
+        "width": 737,
+        "height": 1287
+      },
+      {
+        "file": "images/TERRE_swatch_chart_S570_Bark-Brown.png",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "swatch",
+        "caption": "colour chart page for cod. S570",
+        "width": 737,
+        "height": 1287
+      },
+      {
+        "file": "images/TERRE_swatch_chart_M40S_Transparent-Glazed-Terracotta.png",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "swatch",
+        "caption": "colour chart page for cod. M40S",
+        "width": 737,
+        "height": 1287
+      },
+      {
+        "file": "images/TERRE_swatch_chart_S758_Ocean-Blue.png",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf",
+        "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+        "kind": "swatch",
+        "caption": "colour chart page for cod. S758",
+        "width": 737,
+        "height": 1287
+      },
+      {
+        "file": "images/TERRE_drawing_datasheet_p12_dimensions.png",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
+        "pageUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
+        "kind": "drawing",
+        "caption": null,
+        "width": 1126,
+        "height": 1536
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/TUBES_TERRE_EN.pdf",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
+        "title": "TERRE ELECTRIC",
+        "kind": "technical",
+        "pages": 4,
+        "textFile": "documents/text/TUBES_TERRE_EN.txt"
+      },
+      {
+        "file": "documents/TUBES_TERRE_ITA.pdf",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_ITA.pdf",
+        "title": "TERRE",
+        "kind": "technical",
+        "pages": 4,
+        "textFile": "documents/text/TUBES_TERRE_ITA.txt"
+      },
+      {
+        "file": "documents/TUBES_TERRE_2026_COLOUR_CHART.pdf",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf",
+        "title": "TABELLA COLORI - COLOUR CHART",
+        "kind": "other",
+        "pages": 9,
+        "textFile": "documents/text/TUBES_TERRE_2026_COLOUR_CHART.txt"
+      },
+      {
+        "file": "documents/TUBES_INSTALLATION_MANUAL_TERRE_IT_EN.pdf",
+        "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_INSTALLATION_MANUAL_TERRE_IT_EN.pdf",
+        "title": "TERRE Manuale d’installazione/Installation Manual 03",
+        "kind": "instructions",
+        "pages": 13,
+        "textFile": "documents/text/TUBES_INSTALLATION_MANUAL_TERRE_IT_EN.txt"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "TERRE Electric h.140 Colored",
+      "code": "TE# 1400 tttt",
+      "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+      "type": "Electric DESIGN radiator in ALUMINIUM and TERRACOTTA",
+      "description": "Electric DESIGN radiator in ALUMINIUM and TERRACOTTA",
+      "specs": [
+        {
+          "label": "Operation mode",
+          "value": "Electric",
+          "sourceUrl": "https://www.tubesradiatori.com/en/products/terre/"
+        },
+        {
+          "label": "Dimensions H (cm)",
+          "value": "140,0",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "Dimensions L (cm)",
+          "value": "11,0",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "Electrical resistance (Watt)",
+          "value": "500 w",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "Heating element",
+          "value": "220/240V heating element with a safety thermostat",
+          "sourceUrl": "https://www.tubesradiatori.com/en/products/terre/"
+        },
+        {
+          "label": "Weight (data sheet)",
+          "value": "weighs about 30 kg",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "Weight (installation manual)",
+          "value": "circa 30kg",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_INSTALLATION_MANUAL_TERRE_IT_EN.pdf"
+        },
+        {
+          "label": "Connection cable to the power supply",
+          "value": "(W.150 cm)",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Vitreous White",
+          "code": "S157"
+        },
+        {
+          "name": "Mineral Grey",
+          "code": "S158"
+        },
+        {
+          "name": "Bark Brown",
+          "code": "S570"
+        },
+        {
+          "name": "Transparent Glazed Terracotta",
+          "code": "M40S"
+        },
+        {
+          "name": "Ocean Blue",
+          "code": "S758"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/TERRE_drawing_datasheet_p12_dimensions.png",
+          "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
+          "pageUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1126,
+          "height": 1536
+        }
+      ],
+      "documents": []
+    },
+    {
+      "name": "TERRE Bathroom Electric h.140 Coloured with Coloured Towel Rail",
+      "code": "tttt xxxx",
+      "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+      "type": "Electric DESIGN radiator in ALUMINIUM and TERRACOTTA, bathroom version",
+      "description": "ATTENTION: the TERRE BATHROOM model does not include the Shelf.",
+      "specs": [
+        {
+          "label": "Dimensions H (cm)",
+          "value": "140,0",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "Dimensions L* (cm)",
+          "value": "26,0",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "* footnote",
+          "value": "*Including towel rail",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "Electrical resistance (Watt)",
+          "value": "500 w",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "Weight (data sheet)",
+          "value": "weighs about 30 kg",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": []
+    },
+    {
+      "name": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail",
+      "code": "tttt yyy",
+      "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+      "type": "Electric DESIGN radiator in ALUMINIUM and TERRACOTTA, bathroom version",
+      "description": "ATTENTION: the TERRE BATHROOM model does not include the Shelf.",
+      "specs": [
+        {
+          "label": "Dimensions H (cm)",
+          "value": "140,0",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "Dimensions L* (cm)",
+          "value": "26,0",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "* footnote",
+          "value": "*Including towel rail",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "Electrical resistance (Watt)",
+          "value": "500 w",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        },
+        {
+          "label": "Weight (data sheet)",
+          "value": "weighs about 30 kg",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": []
+    },
+    {
+      "name": "SHELF - MARBLE finish Calacatta Carrara White",
+      "code": "ZATEM# BCO",
+      "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+      "type": "Shelf accessory for TERRE Electric (ordered separately)",
+      "description": "ATTENTION: the TERRE and TERRE BATHROOM model does not include the Shelf. It is shown here as an accessory and must be ordered separately.",
+      "specs": [
+        {
+          "label": "Finish",
+          "value": "MARBLE finish Calacatta Carrara White",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": []
+    },
+    {
+      "name": "SHELF - MARBLE finish Marquina Black",
+      "code": "ZATEM# NEM",
+      "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+      "type": "Shelf accessory for TERRE Electric (ordered separately)",
+      "description": "ATTENTION: the TERRE and TERRE BATHROOM model does not include the Shelf. It is shown here as an accessory and must be ordered separately.",
+      "specs": [
+        {
+          "label": "Finish",
+          "value": "MARBLE finish Marquina Black",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": []
+    },
+    {
+      "name": "SHELF - COLOURED finish",
+      "code": "ZATEL# xxxx",
+      "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+      "type": "Shelf accessory for TERRE Electric (ordered separately)",
+      "description": "ATTENTION: the TERRE and TERRE BATHROOM model does not include the Shelf. It is shown here as an accessory and must be ordered separately.",
+      "specs": [
+        {
+          "label": "Finish",
+          "value": "COLOURED finish",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Matt Shadow Grey",
+          "code": "722P"
+        },
+        {
+          "name": "Matt Grey-Brown",
+          "code": "819P"
+        },
+        {
+          "name": "Matt Grey White",
+          "code": "902P"
+        },
+        {
+          "name": "Matt Silk Grey",
+          "code": "704P"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "name": "TOWEL RAIL with HOOKS - COLOURED finish",
+      "code": "ZATEPS#P xxxx",
+      "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+      "type": "Towel rail with hooks accessory for TERRE Electric",
+      "description": "TOWEL RAIL for TERRE Electric model supplied as an accessory",
+      "specs": [
+        {
+          "label": "Finish",
+          "value": "COLOURED finish",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": []
+    },
+    {
+      "name": "TOWEL RAIL with HOOKS - GALVANIC finish",
+      "code": "ZATEPSG#P yyy",
+      "pageUrl": "https://www.tubesradiatori.com/en/products/terre/",
+      "type": "Towel rail with hooks accessory for TERRE Electric",
+      "description": "TOWEL RAIL for TERRE Electric model supplied as an accessory",
+      "specs": [
+        {
+          "label": "Finish",
+          "value": "GALVANIC finish G0/G2 and GALVANIC finish G1/G3/G5 (both as printed)",
+          "sourceUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "G1-CRS Satin Chrome",
+          "code": "G1-CRS"
+        },
+        {
+          "name": "G1-NIS Satin Nickel",
+          "code": "G1-NIS"
+        },
+        {
+          "name": "G5-014 14K Gold finish",
+          "code": "G5-014"
+        },
+        {
+          "name": "G2-STL Polished Tin",
+          "code": "G2-STL"
+        },
+        {
+          "name": "G2-NNO Matt Black Nickel",
+          "code": "G2-NNO"
+        },
+        {
+          "name": "G3-OTO Matt Brass",
+          "code": "G3-OTO"
+        },
+        {
+          "name": "G2-NNE Glossy Black Nickel",
+          "code": "G2-NNE"
+        },
+        {
+          "name": "G0-CRO Polished Chrome",
+          "code": "G0-CRO"
+        }
+      ],
+      "images": [],
+      "documents": []
+    },
+    {
+      "name": "WI-FI Thermostat Matt WHITE",
+      "code": "ZRF081",
+      "pageUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
+      "type": "Thermostat accessory",
+      "description": "The use of Thermostats allows room temperature control, managing up to 5 radiators.",
+      "specs": [],
+      "finishes": [],
+      "images": [],
+      "documents": []
+    },
+    {
+      "name": "WI-FI Thermostat Matt BLACK",
+      "code": "ZRF082",
+      "pageUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
+      "type": "Thermostat accessory",
+      "description": "The use of Thermostats allows room temperature control, managing up to 5 radiators.",
+      "specs": [],
+      "finishes": [],
+      "images": [],
+      "documents": []
+    },
+    {
+      "name": "WIRELESS Thermostat Matt WHITE",
+      "code": "ZRF007",
+      "pageUrl": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
+      "type": "Thermostat accessory",
+      "description": "The use of Thermostats allows room temperature control, managing up to 5 radiators.",
+      "specs": [],
+      "finishes": [],
+      "images": [],
+      "documents": []
+    }
+  ],
+  "notes": [
+    "Range: none printed on the TERRE page or the sheets; set to null. The page links a separate TERRE bathroom page (https://www.tubesradiatori.com/en/products/terre-bathroom/), not collected.",
+    "Not printed for this electric model, so left out: heat output with conditions, hydronic connections, centre distance, water content, maximum pressure and temperature. The sheets give electrical resistance 500 w and the page says Operation mode: Electric.",
+    "Weight: the EN data sheet warning says weighs about 30 kg (TERRE and TERRE BATHROOM); the installation manual says circa 30kg. Both recorded as printed.",
+    "Cable: the installation manual shows MAX 150 cm L and CAVO/CABLE 180 cm near the wiring diagram; the meaning is unclear, so not recorded as a spec. The data sheet gives (W.150 cm) for the power supply cable.",
+    "Shelf drawing values 30, 24,7 and 18,0 and towel-rail drawing values 26, 22, 14, 15,4, 3,5 on data sheet page 12 have no axis labels in the text layer; not recorded as specs.",
+    "Price category C3 and the price column of the data sheet are not recorded (no prices).",
+    "Codes are copied as printed: tttt is the colour-code placeholder, xxxx and yyy the colour placeholders, and # is printed as-is in ZATEM#, ZATEL#, ZATEPS#P, ZATEPSG#P.",
+    "Colour names: the EN page lists Vitreous White, Bark Brown, Mineral Grey, Ocean Blue and the transparent version; the Italian page lists Bianco Vetroso, Marrone Corteccia, Grigio Minerale, Blu Oceano. The colour chart PDF matches both (codes S157, S570, S158, S758, M40S). The EN page says five exclusive glazes and names five.",
+    "Swatches: the site has no raster colour swatches; the five swatch images are renders of the colour chart PDF pages, not cropped colour chips.",
+    "The drawing image is a render of data sheet page 12 (dimension drawings), since no separate drawing file is published on the page. Wiring diagrams (data sheet pages 13-14, manual) are not collected as images.",
+    "The Technical drawings download on the page is 3D_TERRE.zip (https://www.tubesradiatori.com/contrib/uploads/3D_TERRE.zip); not downloaded (a 3D archive, not an image or PDF).",
+    "Photo captions: the page img alt texts (TERRE, TERRE-1 to TERRE-8, TERRE bathroom) are used as captions; they are generic alt names. The first photo is a CSS background image with no alt text, so its caption is null. Kinds were assigned by viewing the photographs.",
+    "Two photographs (TUBES_MDW_2026-45 and -48) come from the MDW26 news block on the page; their alt text names the TERRE product. Publication rights not checked.",
+    "The Italian data sheet (TUBES_TERRE_ITA.pdf) has little text layer; its tables are graphic, so its text file is incomplete. The EN sheet text layer was checked against rendered page 12.",
+    "The Sebastian Herkner portrait on the page is not collected: it is a designer portrait, not a product image.",
+    "The page Electric icon (Tavola-disegno-1-copia.svg) is a feature icon, not a drawing; not collected.",
+    "Brand about is the Tubes product statement printed on the page, used because no company description is printed on this page.",
+    "No login, form or sign-up was used. No prices, stock or delivery times recorded."
+  ]
+}

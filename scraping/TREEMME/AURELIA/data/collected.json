@@ -1,0 +1,895 @@
+{
+  "retrieved": "2026-11-14",
+  "robots": "Allows the paths used; disallows /*/download-wishlist, /api/*, /storage/reclami/ and /storage/lavora_con_noi/ (the /api/ endpoints were not called).",
+  "brand": {
+    "name": "Rubinetterie Treemme",
+    "site": "https://www.rubinetterie3m.it/en/",
+    "about": null,
+    "sourceUrl": "https://www.rubinetterie3m.it/en/"
+  },
+  "collection": {
+    "name": "Aurelia",
+    "category": "taps",
+    "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia",
+    "designer": "Danilo Fedeli",
+    "year": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "The Aurelia collection, designed for Rubinetterie Treemme by Danilo Fedeli, reinterprets classical forms with modern shapes and proportions, creating a stark and sculptural effect for each piece. The collection was designed to be timeless, always on trend and perfectly suited for many types of bathroom The concept plays with showcasing light and its reflections, through incisions on cylindrical surfaces. The result is a fusion of lines in a refined and elegant balance.",
+        "sourceUrl": "https://www.rubinetterie3m.it/en/design/aurelia"
+      },
+      {
+        "lang": "en",
+        "text": "Aurelia is a complete collection of single-lever faucets, made of brass and available in 12 finishes. This wide range of colors makes the design as versatile as a chameleon.",
+        "sourceUrl": "https://www.rubinetterie3m.it/en/design/aurelia"
+      },
+      {
+        "lang": "it",
+        "text": "La collezione Aurelia disegnata da Danilo Fedeli per Rubinetterie Treemme reinterpreta forme classiche con geometrie e proporzioni moderne che definiscono l’oggetto in un aspetto rigoroso e scultoreo. La collezione nasce proprio con l’obiettivo di essere una proposta senza tempo, sempre attuale e perfetta per diverse tipologie di ambiente bagno.",
+        "sourceUrl": "https://www.rubinetterie3m.it/it/design/aurelia"
+      },
+      {
+        "lang": "it",
+        "text": "Il concept è quello di esaltare la luce e i riflessi attraverso tagli sulle superfici cilindriche. Il risultato è una fusione di linee in un equilibrio raffinato ed elegante.",
+        "sourceUrl": "https://www.rubinetterie3m.it/it/design/aurelia"
+      },
+      {
+        "lang": "it",
+        "text": "Aurelia è una collezione completa di rubinetti monocomando, realizzata in ottone e disponibile in 12 finiture. Questa ampia varietà cromatica rende l’intero progetto versatile e camaleontico",
+        "sourceUrl": "https://www.rubinetterie3m.it/it/design/aurelia"
+      }
+    ],
+    "features": [
+      {
+        "text": "Aurelia is a complete collection of single-lever faucets, made of brass and available in 12 finishes. This wide range of colors makes the design as versatile as a chameleon.",
+        "sourceUrl": "https://www.rubinetterie3m.it/en/design/aurelia"
+      }
+    ],
+    "finishes": [],
+    "images": [
+      {
+        "file": "images/aurelia-ambient-01.png",
+        "url": "https://cdn.rubinetterie3m.it/storage/assets/653669e26a519.png",
+        "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1818,
+        "height": 1175
+      },
+      {
+        "file": "images/aurelia-ambient-02.png",
+        "url": "https://cdn.rubinetterie3m.it/storage/assets/653669e4e4c4a.png",
+        "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia",
+        "kind": "ambient",
+        "caption": null,
+        "width": 911,
+        "height": 1175
+      },
+      {
+        "file": "images/aurelia-ambient-03.png",
+        "url": "https://cdn.rubinetterie3m.it/storage/assets/653669e606c71.png",
+        "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia",
+        "kind": "ambient",
+        "caption": null,
+        "width": 911,
+        "height": 1175
+      },
+      {
+        "file": "images/aurelia-ambient-04.png",
+        "url": "https://cdn.rubinetterie3m.it/storage/assets/653669e7d7889.png",
+        "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia",
+        "kind": "ambient",
+        "caption": null,
+        "width": 532,
+        "height": 684
+      },
+      {
+        "file": "images/aurelia-ambient-05.png",
+        "url": "https://cdn.rubinetterie3m.it/storage/assets/653669e8536bb.png",
+        "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia",
+        "kind": "ambient",
+        "caption": null,
+        "width": 911,
+        "height": 1175
+      }
+    ],
+    "documents": []
+  },
+  "products": [
+    {
+      "name": "Washbasin mixer 96",
+      "code": "IT 2C11 CC AU ZZ",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/it-2c11-cc-au-zz-pwashbasin-mixer-96p",
+      "type": "Washbasin",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTVT255ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAE137ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAT105ZZ"
+        },
+        {
+          "label": null,
+          "value": "5 l/min"
+        },
+        {
+          "label": null,
+          "value": "CCS"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-it-2c11-cc-au-zz.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-it-2c11-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9323/photo-catalog-it-2c11-cc-au-zz.pdf?v=1770032923",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/instructions-it-2c11-cc-au-zz.pdf",
+          "pages": 16,
+          "textFile": "documents/text/instructions-it-2c11-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-instruction/9323/instructions-it-2c11-cc-au-zz.pdf?v=1770032923",
+          "title": "Instructions",
+          "kind": "instructions"
+        },
+        {
+          "file": "documents/data-sheet-it-2c11-cc-au-zz.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-it-2c11-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9323/data-sheet-it-2c11-cc-au-zz.pdf?v=1770032923",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "Washbasin mixer 230",
+      "code": "IT 2C18 CC AU ZZ",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/it-2c18-cc-au-zz-pwashbasin-mixer-230p",
+      "type": "Washbasin",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTVT255ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAE137ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAT105ZZ"
+        },
+        {
+          "label": null,
+          "value": "5 l/min"
+        },
+        {
+          "label": null,
+          "value": "CCS"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-it-2c18-cc-au-zz.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-it-2c18-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9324/photo-catalog-it-2c18-cc-au-zz.pdf?v=1770032938",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/instructions-it-2c18-cc-au-zz.pdf",
+          "pages": 16,
+          "textFile": "documents/text/instructions-it-2c18-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-instruction/9324/instructions-it-2c18-cc-au-zz.pdf?v=1770032938",
+          "title": "Instructions",
+          "kind": "instructions"
+        },
+        {
+          "file": "documents/data-sheet-it-2c18-cc-au-zz.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-it-2c18-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9324/data-sheet-it-2c18-cc-au-zz.pdf?v=1770032938",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "Concealed washbasin mixer 187",
+      "code": "RWIT 2CA5 CC 01",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/rwit-2ca5-cc-01-pconcealed-washbasin-mixer-187p",
+      "type": "Built-in washbasin",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTVT254ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAE145ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAT118ZZ"
+        },
+        {
+          "label": null,
+          "value": "RWIT51C5ZZ90"
+        },
+        {
+          "label": null,
+          "value": "6 l/min"
+        },
+        {
+          "label": null,
+          "value": "C3"
+        },
+        {
+          "label": null,
+          "value": "1,5 CM --> RWIT51A5ZZ80"
+        },
+        {
+          "label": null,
+          "value": "3 CM --> RWIT51A5ZZ85"
+        },
+        {
+          "label": null,
+          "value": "5 CM --> RWIT51A5ZZ90"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-rwit-2ca5-cc-01.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-rwit-2ca5-cc-01.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9325/photo-catalog-rwit-2ca5-cc-01.pdf?v=1748431448",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/instructions-rwit-2ca5-cc-01.pdf",
+          "pages": 16,
+          "textFile": "documents/text/instructions-rwit-2ca5-cc-01.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-instruction/9325/instructions-rwit-2ca5-cc-01.pdf?v=1748431448",
+          "title": "Instructions",
+          "kind": "instructions"
+        },
+        {
+          "file": "documents/data-sheet-rwit-2ca5-cc-01.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-rwit-2ca5-cc-01.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9325/data-sheet-rwit-2ca5-cc-01.pdf?v=1748431448",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "Floor standing washbasin mixer",
+      "code": "RWIT 2C14 CC 50",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/rwit-2c14-cc-01-pfloor-standing-washbasin-mixerp",
+      "type": "Washbasin",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTVT167ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAE145ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAT118ZZ"
+        },
+        {
+          "label": null,
+          "value": "RWIT5703ZZ50"
+        },
+        {
+          "label": null,
+          "value": "6 l/min"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-rwit-2c14-cc-50.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-rwit-2c14-cc-50.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9329/photo-catalog-rwit-2c14-cc-50.pdf?v=1750411129",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/instructions-rwit-2c14-cc-50.pdf",
+          "pages": 8,
+          "textFile": "documents/text/instructions-rwit-2c14-cc-50.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-instruction/9329/instructions-rwit-2c14-cc-50.pdf?v=1750411129",
+          "title": "Instructions",
+          "kind": "instructions"
+        },
+        {
+          "file": "documents/data-sheet-rwit-2c14-cc-50.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-rwit-2c14-cc-50.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9329/data-sheet-rwit-2c14-cc-50.pdf?v=1750411129",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "Bidet mixer",
+      "code": "IT 2C22 CC AU ZZ",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/it-2c22-cc-au-zz-pbidet-mixerp",
+      "type": "Bidet",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTVT255ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAE184ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAT105ZZ"
+        },
+        {
+          "label": null,
+          "value": "5 l/min"
+        },
+        {
+          "label": null,
+          "value": "CCS"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-it-2c22-cc-au-zz.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-it-2c22-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9334/photo-catalog-it-2c22-cc-au-zz.pdf?v=1770032950",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/instructions-it-2c22-cc-au-zz.pdf",
+          "pages": 16,
+          "textFile": "documents/text/instructions-it-2c22-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-instruction/9334/instructions-it-2c22-cc-au-zz.pdf?v=1770032950",
+          "title": "Instructions",
+          "kind": "instructions"
+        },
+        {
+          "file": "documents/data-sheet-it-2c22-cc-au-zz.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-it-2c22-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9334/data-sheet-it-2c22-cc-au-zz.pdf?v=1770032950",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "Wall-mtd spout 230",
+      "code": "IT 2C61 CC ZZ ZZ",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/it-2c61-cc-zz-zz-pwall-mtd-spout-230p",
+      "type": "Built-in washbasin",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTAE145ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAT118ZZ"
+        },
+        {
+          "label": null,
+          "value": "6 l/min"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-it-2c61-cc-zz-zz.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-it-2c61-cc-zz-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9333/photo-catalog-it-2c61-cc-zz-zz.pdf?v=1724753983",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/data-sheet-it-2c61-cc-zz-zz.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-it-2c61-cc-zz-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9333/data-sheet-it-2c61-cc-zz-zz.pdf?v=1724753983",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "Deck mounted control mixer",
+      "code": "RWIT 2C68 CC 01",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/rwit-2c68-cc-01-pdeck-mounted-control-mixerp",
+      "type": "Washbasin, Bathtub",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTVT131ZZ"
+        },
+        {
+          "label": null,
+          "value": "20 l/min"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-rwit-2c68-cc-01.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-rwit-2c68-cc-01.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9330/photo-catalog-rwit-2c68-cc-01.pdf?v=1752649514",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/instructions-rwit-2c68-cc-01.pdf",
+          "pages": 8,
+          "textFile": "documents/text/instructions-rwit-2c68-cc-01.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-instruction/9330/instructions-rwit-2c68-cc-01.pdf?v=1752649514",
+          "title": "Instructions",
+          "kind": "instructions"
+        },
+        {
+          "file": "documents/data-sheet-rwit-2c68-cc-01.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-rwit-2c68-cc-01.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9330/data-sheet-rwit-2c68-cc-01.pdf?v=1752649514",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "Concealed bath/shower mixer",
+      "code": "RWIT 2CD7 CC 01",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/rwit-2cd7-cc-01-pconcealed-bathshower-mixerp",
+      "type": "Bathtub",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTVT254ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAE123ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAT114ZZ"
+        },
+        {
+          "label": null,
+          "value": "1,5 M PVC"
+        },
+        {
+          "label": null,
+          "value": "METAL"
+        },
+        {
+          "label": null,
+          "value": "22 l/min"
+        },
+        {
+          "label": null,
+          "value": "8 l/min"
+        },
+        {
+          "label": null,
+          "value": "1,5 cm RWIT51A5ZZ80 x 2"
+        },
+        {
+          "label": null,
+          "value": "3 cm RWIT51A5ZZ85 x 2"
+        },
+        {
+          "label": null,
+          "value": "RWIT51D7ZZ50"
+        },
+        {
+          "label": null,
+          "value": "1,5 CM --> RWIT51A5ZZ80 X 2"
+        },
+        {
+          "label": null,
+          "value": "3 CM --> RWIT51A5ZZ85 X 2"
+        },
+        {
+          "label": null,
+          "value": "5 CM --> RWIT51A5ZZ90 X 2"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-rwit-2cd7-cc-01.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-rwit-2cd7-cc-01.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9337/photo-catalog-rwit-2cd7-cc-01.pdf?v=1740386477",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/instructions-rwit-2cd7-cc-01.pdf",
+          "pages": 9,
+          "textFile": "documents/text/instructions-rwit-2cd7-cc-01.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-instruction/9337/instructions-rwit-2cd7-cc-01.pdf?v=1740386477",
+          "title": "Instructions",
+          "kind": "instructions"
+        },
+        {
+          "file": "documents/data-sheet-rwit-2cd7-cc-01.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-rwit-2cd7-cc-01.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9337/data-sheet-rwit-2cd7-cc-01.pdf?v=1740386477",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "4 hole deck-mounted bathtub",
+      "code": "IT 2C68 CC AU ZZ",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/it-2c68-cc-au-zz-p4-hole-deck-mounted-bathtubp",
+      "type": "Bathtub",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTVT167ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAE123ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAT114ZZ"
+        },
+        {
+          "label": null,
+          "value": "1,5 M PVC"
+        },
+        {
+          "label": null,
+          "value": "METAL"
+        },
+        {
+          "label": null,
+          "value": "26 l/min"
+        },
+        {
+          "label": null,
+          "value": "8 l/min"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-it-2c68-cc-au-zz.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-it-2c68-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9340/photo-catalog-it-2c68-cc-au-zz.pdf?v=1740386514",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/instructions-it-2c68-cc-au-zz.pdf",
+          "pages": 8,
+          "textFile": "documents/text/instructions-it-2c68-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-instruction/9340/instructions-it-2c68-cc-au-zz.pdf?v=1740386514",
+          "title": "Instructions",
+          "kind": "instructions"
+        },
+        {
+          "file": "documents/data-sheet-it-2c68-cc-au-zz.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-it-2c68-cc-au-zz.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9340/data-sheet-it-2c68-cc-au-zz.pdf?v=1740386514",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "Concealed shower-head",
+      "code": "IT RTBR 364 CC",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/it-rtbr-364-cc-650aefabe4f94-pconcealed-shower-headp",
+      "type": "Shower heads",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "METAL 500x500 mm"
+        },
+        {
+          "label": null,
+          "value": "12 l/min"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-it-rtbr-364-cc.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-it-rtbr-364-cc.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9360/photo-catalog-it-rtbr-364-cc.pdf?v=1779194855",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/data-sheet-it-rtbr-364-cc.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-it-rtbr-364-cc.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9360/data-sheet-it-rtbr-364-cc.pdf?v=1779194855",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "Concealed thermostatic with 2 ways diverter",
+      "code": "RWIT 8A46 CC 03",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/rwit-8a46-cc-03-650ae1c5db578-pconcealed-thermostatic-with-2-ways-diverterp",
+      "type": "Shower",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTMT208ZZ"
+        },
+        {
+          "label": null,
+          "value": "RWIT8A46__21"
+        },
+        {
+          "label": null,
+          "value": "2 IN - 2 OUT"
+        },
+        {
+          "label": null,
+          "value": "RWIT8A72ZZ90"
+        },
+        {
+          "label": null,
+          "value": "ITRTVT297ZZ"
+        },
+        {
+          "label": null,
+          "value": "N° 13"
+        },
+        {
+          "label": null,
+          "value": "21 l/min"
+        },
+        {
+          "label": null,
+          "value": "RWIT22A2__06"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-rwit-8a46-cc-03.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-rwit-8a46-cc-03.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9356/photo-catalog-rwit-8a46-cc-03.pdf?v=1778744667",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/instructions-rwit-8a46-cc-03.pdf",
+          "pages": 3,
+          "textFile": "documents/text/instructions-rwit-8a46-cc-03.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-instruction/9356/instructions-rwit-8a46-cc-03.pdf?v=1778744667",
+          "title": "Instructions",
+          "kind": "instructions"
+        },
+        {
+          "file": "documents/data-sheet-rwit-8a46-cc-03.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-rwit-8a46-cc-03.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9356/data-sheet-rwit-8a46-cc-03.pdf?v=1778744667",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    },
+    {
+      "name": "Floor standing bathub mixer",
+      "code": "RWIT 2C03 CC 50",
+      "pageUrl": "https://www.rubinetterie3m.it/en/design/aurelia/rwit-2c03-cc-01-pfloor-standing-bathub-mixerp",
+      "type": "Bathtub",
+      "description": null,
+      "specs": [
+        {
+          "label": null,
+          "value": "ITRTVT167ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTVT174ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAE123ZZ"
+        },
+        {
+          "label": null,
+          "value": "ITRTAT114ZZ"
+        },
+        {
+          "label": null,
+          "value": "1,5 M PVC"
+        },
+        {
+          "label": null,
+          "value": "METAL"
+        },
+        {
+          "label": null,
+          "value": "20 l/min"
+        },
+        {
+          "label": null,
+          "value": "8 l/min"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [
+        {
+          "file": "documents/photo-catalog-rwit-2c03-cc-50.pdf",
+          "pages": 12,
+          "textFile": "documents/text/photo-catalog-rwit-2c03-cc-50.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9339/photo-catalog-rwit-2c03-cc-50.pdf?v=1770651349",
+          "title": "Photographic catalog",
+          "kind": "other"
+        },
+        {
+          "file": "documents/instructions-rwit-2c03-cc-50.pdf",
+          "pages": 8,
+          "textFile": "documents/text/instructions-rwit-2c03-cc-50.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-instruction/9339/instructions-rwit-2c03-cc-50.pdf?v=1770651349",
+          "title": "Instructions",
+          "kind": "instructions"
+        },
+        {
+          "file": "documents/data-sheet-rwit-2c03-cc-50.pdf",
+          "pages": 1,
+          "textFile": "documents/text/data-sheet-rwit-2c03-cc-50.txt",
+          "url": "https://www.rubinetterie3m.it/en/prd-data-sheet/9339/data-sheet-rwit-2c03-cc-50.pdf?v=1770651349",
+          "title": "Data sheet",
+          "kind": "technical"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Collection found: \"Aurelia\", exactly as printed. English page https://www.rubinetterie3m.it/en/design/aurelia; Italian page https://www.rubinetterie3m.it/it/design/aurelia. Site collection id 53 (attribute on the page).",
+    "Designer is printed in the intro as \"Danilo Fedeli\". Year is not printed: null.",
+    "Collection finishes: the page says \"available in 12 finishes\" but the list is not in the static HTML. It comes from the site API (window.api.getFiniture), which robots.txt disallows (/api/*); the API was not called, so finishes is empty and no swatches were collected. The header menu lists 22 finishes site-wide (for example \"Brushed Stainless Steel\" with code \"IS\"); it is not specific to Aurelia and was not recorded as Aurelia finishes.",
+    "Collection product grid is loaded by JavaScript from the site API (lista-prodotti, collezione-id 53), which robots.txt disallows; it was not used. The 44 Aurelia product addresses come from the English sitemap (raw/sitemap-en.xml; list in raw/aurelia-urls.txt). 12 were chosen to cover washbasin, bidet, wall-mounted spout, bath, shower and shower-head uses.",
+    "Product finishes: no product page prints a finish list in its static HTML, so every product has finishes []. The header finish icons are site-wide, not product data.",
+    "Product photographs: no product photograph appears in the static HTML of the product pages; images is [] for every product. The \"Photographic catalog\" PDF of each product is collected in documents and may hold the photographs.",
+    "Drawings: Exploded, 3D (glb and 3ds), DXF and DWG links are marked with a lock icon (fa-lock, data-disable-tm) and were not downloaded. No login was attempted. The 3D configurator iframe (configuratore.rubinetterie3m.it) was not fetched.",
+    "Descriptions: no description text is printed on the product pages (only title, article code, type and icon values), so description is null for all products.",
+    "Specifications: the pages print only icon values under \"Characteristics\" (for example ITRTVT255ZZ, 5 l/min, CCS) with no printed labels. Each value is stored as printed, with label null. The \"In stock\" icon is not recorded.",
+    "Conflict: RWIT 2C03 page. The article code is \"RWIT 2C03 CC 50\" (page heading and the PDF file names), but the meta description says \"RWIT 2C03 CC 01\". The code field uses the heading; both values are printed on the page.",
+    "The product type for RWIT 2C68 is printed as \"Washbasin, Bathtub\" (two values on the page); recorded as printed.",
+    "Catalogues: the site catalogue page (/en/catalogues) lists no Aurelia catalogue PDF; Aurelia appears there only as a link to /en/design/aurelia. The collection has no catalogue document.",
+    "Video: product pages embed YouTube videos (Video Instructions); the links are not collected as documents.",
+    "Ambient photographs: five images are in the collection page swiper. Their alt text is empty, so captions are null. Full-size files were taken from storage/assets/<file> (the thumbs path is storage/assets/thumbs/<id>/1080x_/<file>).",
+    "robots.txt: the paths used are allowed. Disallowed and not used: /*/download-wishlist, /api/*, /storage/reclami/, /storage/lavora_con_noi/.",
+    "IT 2C11 CC AU ZZ: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9323/exploded-it-2c11-cc-au-zz.pdf?v=1770032923",
+    "IT 2C11 CC AU ZZ: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9323/3d-it-2c11-cc-au-zz.3ds?v=1770032923",
+    "IT 2C11 CC AU ZZ: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9323/3d-it-2c11-cc-au-zz.3ds?v=1770032923",
+    "IT 2C11 CC AU ZZ: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9323/it-2c11-cc-au-zz.dxf?v=1770032923",
+    "IT 2C11 CC AU ZZ: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9323/it-2c11-cc-au-zz.dwg?v=1770032923",
+    "IT 2C18 CC AU ZZ: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9324/exploded-it-2c18-cc-au-zz.pdf?v=1770032938",
+    "IT 2C18 CC AU ZZ: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9324/3d-it-2c18-cc-au-zz.3ds?v=1770032938",
+    "IT 2C18 CC AU ZZ: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9324/3d-it-2c18-cc-au-zz.3ds?v=1770032938",
+    "IT 2C18 CC AU ZZ: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9324/it-2c18-cc-au-zz.dxf?v=1770032938",
+    "IT 2C18 CC AU ZZ: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9324/it-2c18-cc-au-zz.dwg?v=1770032938",
+    "RWIT 2CA5 CC 01: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9325/exploded-rwit-2ca5-cc-01.pdf?v=1748431448",
+    "RWIT 2CA5 CC 01: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9325/3d-rwit-2ca5-cc-01.3ds?v=1748431448",
+    "RWIT 2CA5 CC 01: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9325/3d-rwit-2ca5-cc-01.3ds?v=1748431448",
+    "RWIT 2CA5 CC 01: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9325/rwit-2ca5-cc-01.dxf?v=1748431448",
+    "RWIT 2CA5 CC 01: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9325/rwit-2ca5-cc-01.dwg?v=1748431448",
+    "RWIT 2C14 CC 50: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9329/exploded-rwit-2c14-cc-50.pdf?v=1750411129",
+    "RWIT 2C14 CC 50: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9329/3d-rwit-2c14-cc-50.3ds?v=1750411129",
+    "RWIT 2C14 CC 50: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9329/3d-rwit-2c14-cc-50.3ds?v=1750411129",
+    "RWIT 2C14 CC 50: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9329/rwit-2c14-cc-50.dxf?v=1750411129",
+    "RWIT 2C14 CC 50: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9329/rwit-2c14-cc-50.dwg?v=1750411129",
+    "IT 2C22 CC AU ZZ: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9334/exploded-it-2c22-cc-au-zz.pdf?v=1770032950",
+    "IT 2C22 CC AU ZZ: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9334/3d-it-2c22-cc-au-zz.3ds?v=1770032950",
+    "IT 2C22 CC AU ZZ: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9334/3d-it-2c22-cc-au-zz.3ds?v=1770032950",
+    "IT 2C22 CC AU ZZ: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9334/it-2c22-cc-au-zz.dxf?v=1770032950",
+    "IT 2C22 CC AU ZZ: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9334/it-2c22-cc-au-zz.dwg?v=1770032950",
+    "IT 2C61 CC ZZ ZZ: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9333/exploded-it-2c61-cc-zz-zz.pdf?v=1724753983",
+    "IT 2C61 CC ZZ ZZ: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9333/3d-it-2c61-cc-zz-zz.3ds?v=1724753983",
+    "IT 2C61 CC ZZ ZZ: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9333/3d-it-2c61-cc-zz-zz.3ds?v=1724753983",
+    "IT 2C61 CC ZZ ZZ: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9333/it-2c61-cc-zz-zz.dxf?v=1724753983",
+    "IT 2C61 CC ZZ ZZ: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9333/it-2c61-cc-zz-zz.dwg?v=1724753983",
+    "RWIT 2C68 CC 01: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9330/exploded-rwit-2c68-cc-01.pdf?v=1752649514",
+    "RWIT 2C68 CC 01: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9330/3d-rwit-2c68-cc-01.3ds?v=1752649514",
+    "RWIT 2C68 CC 01: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9330/3d-rwit-2c68-cc-01.3ds?v=1752649514",
+    "RWIT 2C68 CC 01: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9330/rwit-2c68-cc-01.dxf?v=1752649514",
+    "RWIT 2C68 CC 01: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9330/rwit-2c68-cc-01.dwg?v=1752649514",
+    "RWIT 2CD7 CC 01: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9337/exploded-rwit-2cd7-cc-01.pdf?v=1740386477",
+    "RWIT 2CD7 CC 01: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9337/3d-rwit-2cd7-cc-01.3ds?v=1740386477",
+    "RWIT 2CD7 CC 01: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9337/3d-rwit-2cd7-cc-01.3ds?v=1740386477",
+    "RWIT 2CD7 CC 01: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9337/rwit-2cd7-cc-01.dxf?v=1740386477",
+    "RWIT 2CD7 CC 01: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9337/rwit-2cd7-cc-01.dwg?v=1740386477",
+    "IT 2C68 CC AU ZZ: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9340/exploded-it-2c68-cc-au-zz.pdf?v=1740386514",
+    "IT 2C68 CC AU ZZ: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9340/3d-it-2c68-cc-au-zz.3ds?v=1740386514",
+    "IT 2C68 CC AU ZZ: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9340/3d-it-2c68-cc-au-zz.3ds?v=1740386514",
+    "IT 2C68 CC AU ZZ: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9340/it-2c68-cc-au-zz.dxf?v=1740386514",
+    "IT 2C68 CC AU ZZ: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9340/it-2c68-cc-au-zz.dwg?v=1740386514",
+    "IT RTBR 364 CC: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9360/3d-it-rtbr-364-cc.3ds?v=1779194855",
+    "IT RTBR 364 CC: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9360/3d-it-rtbr-364-cc.3ds?v=1779194855",
+    "IT RTBR 364 CC: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9360/it-rtbr-364-cc.dxf?v=1779194855",
+    "IT RTBR 364 CC: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9360/it-rtbr-364-cc.dwg?v=1779194855",
+    "RWIT 8A46 CC 03: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9356/exploded-rwit-8a46-cc-03.pdf?v=1778744667",
+    "RWIT 8A46 CC 03: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9356/3d-rwit-8a46-cc-03.3ds?v=1778744667",
+    "RWIT 8A46 CC 03: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9356/3d-rwit-8a46-cc-03.3ds?v=1778744667",
+    "RWIT 8A46 CC 03: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9356/rwit-8a46-cc-03.dxf?v=1778744667",
+    "RWIT 8A46 CC 03: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9356/rwit-8a46-cc-03.dwg?v=1778744667",
+    "RWIT 2C03 CC 50: \"Exploded\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-exploded/9339/exploded-rwit-2c03-cc-50.pdf?v=1770651349",
+    "RWIT 2C03 CC 50: \"3D(glb)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9339/3d-rwit-2c03-cc-50.3ds?v=1770651349",
+    "RWIT 2C03 CC 50: \"3D(3ds)\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-3ds/9339/3d-rwit-2c03-cc-50.3ds?v=1770651349",
+    "RWIT 2C03 CC 50: \"DXF\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dxf/9339/rwit-2c03-cc-50.dxf?v=1770651349",
+    "RWIT 2C03 CC 50: \"DWG\" is locked (fa-lock, data-disable-tm), not downloaded: https://www.rubinetterie3m.it/en/prd-dwg/9339/rwit-2c03-cc-50.dwg?v=1770651349",
+    "Text extraction: documents/text/instructions-rwit-8a46-cc-03.txt is empty (3 bytes) and documents/text/data-sheet-rwit-8a46-cc-03.txt holds only 172 bytes; the PDFs are probably image-only (scanned or drawn). Their pages were not read by eye.",
+    "Photographs: the Photographic catalog PDFs (12 pages each in the collected products) carry the product photographs; they were not extracted as separate images because no PDF image tool is installed."
+  ]
+}

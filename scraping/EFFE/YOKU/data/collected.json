@@ -1,0 +1,808 @@
+{
+ "retrieved": "2026-11-14",
+ "robots": "robots.txt allows all paths except /materiale_prodotto/ (User-agent *); no Yoku page or document used is disallowed.",
+ "brand": {
+  "name": "Effe Perfect Wellness",
+  "site": "https://www.effe.it",
+  "about": null,
+  "sourceUrl": "https://www.effe.it/en-us/yoku-collection/"
+ },
+ "collection": {
+  "name": "Yoku",
+  "category": "wellness",
+  "pageUrl": "https://www.effe.it/en-us/yoku-collection/",
+  "designer": "Marco Williams Fagioli",
+  "year": null,
+  "intro": [
+   {
+    "lang": "en",
+    "text": "Yoku, designed by Marco Williams Fagioli, recreates the sensation of being totally immersed in nature, with all the surprising benefits this can have on our health. The collection is named after the branch of Japanese natural medicine, Shinrin-yoku, which promotes this practice we call forest bathing. While the design is essential, well-balanced and minimalist, it is also warm, welcoming and natural.",
+    "sourceUrl": "https://www.effe.it/en-us/yoku-collection/"
+   },
+   {
+    "lang": "it",
+    "text": "Yoku, disegnata da Marco Williams Fagioli, porta con se l'idea di immergersi completamente nella natura avendo effetti benefici sorprendenti sulla salute, così come sostiene un ramo della medicina naturale giapponese, Shinrin-yoku o bagno nella foresta da cui deriva il suo nome. Pur avendo un design essenziale, equilibrato e rigoroso, è accogliente, calda e naturale.",
+    "sourceUrl": "https://www.effe.it/yoku-collection/"
+   }
+  ],
+  "features": [
+   {
+    "text": "Yoku is a highly versatile modular system, ideal for both residential and public spaces. Its design is characterised by the extensive use of wood and three distinct front panel options: Shelf, Glass, and Door.",
+    "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+   }
+  ],
+  "finishes": [
+   {
+    "name": "Heat-Treated Aspen (smooth)",
+    "code": null,
+    "swatch": "images/swatch-heat-treated-aspen-smooth.jpg",
+    "sourceUrl": "https://www.effe.it/en-us/product/yoku-sh/"
+   },
+   {
+    "name": "Heat-Treated Aspen (slats)",
+    "code": null,
+    "swatch": "images/swatch-heat-treated-aspen-slats.jpg",
+    "sourceUrl": "https://www.effe.it/en-us/product/yoku-sh/"
+   },
+   {
+    "name": "Dark Heat-treated Wood (smooth)",
+    "code": null,
+    "swatch": "images/swatch-dark-heat-treated-wood-smooth.jpg",
+    "sourceUrl": "https://www.effe.it/en-us/product/yoku-sh/"
+   },
+   {
+    "name": "Canaletto Walnut (smooth)",
+    "code": null,
+    "swatch": "images/swatch-canaletto-walnut-smooth.jpg",
+    "sourceUrl": "https://www.effe.it/en-us/product/yoku-sh/"
+   },
+   {
+    "name": "Grès Porcelain Calacatta Gold Extra",
+    "code": null,
+    "swatch": "images/swatch-calacatta-gold-extra.jpg",
+    "sourceUrl": "https://www.effe.it/en-us/product/yoku-sh/"
+   },
+   {
+    "name": "Grès Porcelain Fior di Bosco Tortora",
+    "code": null,
+    "swatch": "images/swatch-fior-di-bosco-tortora.jpg",
+    "sourceUrl": "https://www.effe.it/en-us/product/yoku-sh/"
+   },
+   {
+    "name": "Travertino Light",
+    "code": null,
+    "swatch": "images/swatch-travertino-light.jpg",
+    "sourceUrl": "https://www.effe.it/en-us/product/yoku-sh/"
+   },
+   {
+    "name": "Travertino Dark",
+    "code": null,
+    "swatch": "images/swatch-travertino-dark.jpg",
+    "sourceUrl": "https://www.effe.it/en-us/product/yoku-sh/"
+   }
+  ],
+  "images": [
+   {
+    "file": "images/collection-yoku-1.png",
+    "url": "https://www.effe.it/wp-content/uploads/2021/08/yoku@2x.png",
+    "pageUrl": "https://www.effe.it/en-us/yoku-collection/",
+    "kind": "drawing",
+    "caption": "Isometric drawings labelled YOKU SPA, YOKU SH, YOKU S, YOKU H",
+    "width": 2760,
+    "height": 870
+   },
+   {
+    "file": "images/swatch-heat-treated-aspen-smooth.jpg",
+    "url": "https://static.effe.it/website/2021/07/AspenTermotrattato.jpg",
+    "pageUrl": "https://www.effe.it/en-us/product/yoku-sh/",
+    "kind": "swatch",
+    "caption": "Heat-Treated Aspen (smooth)",
+    "width": 697,
+    "height": 451
+   },
+   {
+    "file": "images/swatch-heat-treated-aspen-slats.jpg",
+    "url": "https://static.effe.it/website/2021/07/15172724/AspenTermotrattato-Doghe_1-1.jpg",
+    "pageUrl": "https://www.effe.it/en-us/product/yoku-sh/",
+    "kind": "swatch",
+    "caption": "Heat-Treated Aspen (slats)",
+    "width": 696,
+    "height": 451
+   },
+   {
+    "file": "images/swatch-dark-heat-treated-wood-smooth.jpg",
+    "url": "https://static.effe.it/website/2021/07/LegnoMassiccioTermotratrScuro-Liscio.jpg",
+    "pageUrl": "https://www.effe.it/en-us/product/yoku-sh/",
+    "kind": "swatch",
+    "caption": "Dark Heat-treated Wood (smooth)",
+    "width": 697,
+    "height": 451
+   },
+   {
+    "file": "images/swatch-canaletto-walnut-smooth.jpg",
+    "url": "https://static.effe.it/website/2021/07/NoceCanaletto-Liscio.jpg",
+    "pageUrl": "https://www.effe.it/en-us/product/yoku-sh/",
+    "kind": "swatch",
+    "caption": "Canaletto Walnut (smooth)",
+    "width": 697,
+    "height": 451
+   },
+   {
+    "file": "images/swatch-calacatta-gold-extra.jpg",
+    "url": "https://static.effe.it/website/2021/07/CalacattaGoldExtra.jpg",
+    "pageUrl": "https://www.effe.it/en-us/product/yoku-sh/",
+    "kind": "swatch",
+    "caption": "Grès Porcelain Calacatta Gold Extra",
+    "width": 697,
+    "height": 451
+   },
+   {
+    "file": "images/swatch-fior-di-bosco-tortora.jpg",
+    "url": "https://static.effe.it/website/2021/07/FiorDiBoscoTortora.jpg",
+    "pageUrl": "https://www.effe.it/en-us/product/yoku-sh/",
+    "kind": "swatch",
+    "caption": "Grès Porcelain Fior di Bosco Tortora",
+    "width": 697,
+    "height": 451
+   },
+   {
+    "file": "images/swatch-travertino-light.jpg",
+    "url": "https://static.effe.it/website/2024/04/09101435/Travertino-Light.jpg",
+    "pageUrl": "https://www.effe.it/en-us/product/yoku-sh/",
+    "kind": "swatch",
+    "caption": "Travertino Light",
+    "width": 697,
+    "height": 451
+   },
+   {
+    "file": "images/swatch-travertino-dark.jpg",
+    "url": "https://static.effe.it/website/2024/04/09101433/Travertino-Dark.jpg",
+    "pageUrl": "https://www.effe.it/en-us/product/yoku-sh/",
+    "kind": "swatch",
+    "caption": "Travertino Dark",
+    "width": 697,
+    "height": 451
+   }
+  ],
+  "documents": [
+   {
+    "file": "documents/yoku-sh-brochure-en.pdf",
+    "url": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link",
+    "title": "Brochure (Yoku SH, catalogue pages 50-63)",
+    "kind": "catalogue",
+    "pages": 7,
+    "textFile": "documents/text/yoku-sh-brochure-en.txt"
+   },
+   {
+    "file": "documents/yoku-h-yoku-s-catalogue-en.pdf",
+    "url": "https://drive.google.com/file/d/1pOpZ8mDReKKax3xRbmSNL9Ng7bLAh8fO/view",
+    "title": "Yoku H and Yoku S catalogue (multilingual)",
+    "kind": "catalogue",
+    "pages": 7,
+    "textFile": "documents/text/yoku-h-yoku-s-catalogue-en.txt"
+   }
+  ]
+ },
+ "products": [
+  {
+   "name": "Yoku SH",
+   "code": null,
+   "pageUrl": "https://www.effe.it/en-us/product/yoku-sh/",
+   "type": "Sauna + Hammam + Shower (page label SAUNA+HAMMAM)",
+   "description": "The key features of the Yoku SH system are the large recessed glass wall in bronze smoked glass along the front and the vertical elements in natural wood which create the feeling of being outdoors, in the middle of a forest, bringing elegance and privacy to the heat experience. In the sauna comfort is provided by two benches of the same size and in the Hammam by one single, very deep seat. The bookcase can also be used as a separate element outside the spa, placing it next to the glass panels where it can act as a filter to create private, highly personalised spaces.",
+   "specs": [
+    {
+     "label": "Absorbed power",
+     "value": "10,5 KW MAX; 6,0 KW SAUNA + 4,5 KW HAMMAM",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Supply (English brochure)",
+     "value": "208VAC 3PH 60HZ; 240VAC 1PH 60HZ",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Supply (Italian catalogue)",
+     "value": "230VAC 1N 50-60HZ; 400VAC 3N 50-60HZ",
+     "sourceUrl": "https://drive.google.com/file/d/1pOpZ8mDReKKax3xRbmSNL9Ng7bLAh8fO/view"
+    },
+    {
+     "label": "Heater (hybrid option)",
+     "value": "Combined IR + Finnish sauna solution: infrared radiation mode or traditional stove heating. IR (hybrid option): 2 FAR INFRARED EMITTERS, EACH 300 W",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Steam generator (hammam)",
+     "value": "Nuvola Smart",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Controls",
+     "value": "REMOTE CONTROL: the product can be remotely controlled via the My Effe app",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Glass (doors), English",
+     "value": "3/8\" clear tempered glass with brushed aluminium hinges and finish",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Glass (doors), Italian",
+     "value": "vetri temperati chiari da 8 mm con cerniere e finitura in alluminio spazzolato",
+     "sourceUrl": "https://drive.google.com/file/d/1pOpZ8mDReKKax3xRbmSNL9Ng7bLAh8fO/view"
+    },
+    {
+     "label": "Materials",
+     "value": "Sauna interior and fittings: wood; Hammam interior and fittings: grès porcelain; Exposed exterior walls: wood; Doors: 3/8\" clear tempered glass with brushed aluminium hinges and finish",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Hybrid sauna option",
+     "value": "Available on request only in Yoku S version",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Dimensions (brochure, cm)",
+     "value": "CM 342 x 170 x 214 H",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Dimensions (brochure, imperial)",
+     "value": "11'2 5/8\" x 5'6 7/8\" x 7'2/8\"",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Dimensions (product page, imperial)",
+     "value": "11' 3\" x 5' 7\" x 7' 0\"",
+     "sourceUrl": "https://www.effe.it/en-us/product/yoku-sh/"
+    },
+    {
+     "label": "Dimensions (product page, cm)",
+     "value": "342 x 170 x 214 cm",
+     "sourceUrl": "https://www.effe.it/prodotto/yoku-sh/"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Yoku SH Door",
+     "code": null,
+     "dimensions": "11' 3\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 342 x 170 x 214 cm"
+    },
+    {
+     "name": "Yoku SH Glass",
+     "code": null,
+     "dimensions": "11' 3\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 342 x 170 x 214 cm"
+    },
+    {
+     "name": "Yoku SH Shelf",
+     "code": null,
+     "dimensions": "11' 3\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 342 x 170 x 214 cm"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "ASPEN - CALACATTA",
+     "code": null
+    },
+    {
+     "name": "DARK HEAT-TREATED WOOD - FIOR DI BOSCO",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO - CALACATTA",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO-FIOR DI BOSCO",
+     "code": null
+    },
+    {
+     "name": "ASPEN - TRAVERTINO LIGHT",
+     "code": null
+    },
+    {
+     "name": "DARK HEAT-TREATED WOOD - TRAVERTINO DARK",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO - TRAVERTINO LIGHT",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO - TRAVERTINO DARK",
+     "code": null
+    }
+   ],
+   "images": [
+    {
+     "file": "images/sh-gallery-1.jpg",
+     "url": "https://static.effe.it/website/2021/07/Yoku-SH-1%402x.jpg",
+     "kind": "ambient",
+     "caption": null,
+     "width": 1660,
+     "height": 1528
+    },
+    {
+     "file": "images/sh-gallery-3.jpg",
+     "url": "https://static.effe.it/website/2021/07/Yoku-SH-3%402x.jpg",
+     "kind": "ambient",
+     "caption": null,
+     "width": 1660,
+     "height": 1525
+    },
+    {
+     "file": "images/sh-version-door.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku_SH_Door%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2001
+    },
+    {
+     "file": "images/sh-version-glass.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku_SH_Glass%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2001
+    },
+    {
+     "file": "images/sh-version-shelf.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku_SH_Shelf%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2001
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/yoku-sh-brochure-en.pdf",
+     "url": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link",
+     "title": "Brochure",
+     "kind": "other",
+     "pages": 7,
+     "textFile": "documents/text/yoku-sh-brochure-en.txt"
+    }
+   ]
+  },
+  {
+   "name": "Yoku Spa",
+   "code": null,
+   "pageUrl": "https://www.effe.it/en-us/product/yoku-spa/",
+   "type": "Sauna + Hammam + Shower (collection list: Sauna + Hammam + Doccia / Sauna + Hammam + Shower)",
+   "description": "The key features of the Yoku Spa system are the large recessed glass wall in bronze smoked glass along the front and the vertical elements in natural wood which create the feeling of being outdoors, in the middle of a forest, bringing elegance and privacy to the heat experience. In the sauna comfort is provided by two benches of the same size and in the Hammam by one single, very deep seat. The bookcase can also be used as a separate element outside the spa, placing it next to the glass panels where it can act as a filter to create private, highly personalised spaces.",
+   "specs": [
+    {
+     "label": "Dimensions (brochure, cm)",
+     "value": "CM 444 x 170 x 214 H",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Dimensions (brochure, imperial)",
+     "value": "14'6 6/8\" x 5'6 7/8\" x 7'2/8\"",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    },
+    {
+     "label": "Dimensions (product page, imperial)",
+     "value": "14 '7\" x 5' 7\" x 7' 0\"",
+     "sourceUrl": "https://www.effe.it/en-us/product/yoku-spa/"
+    },
+    {
+     "label": "Dimensions (product page, cm)",
+     "value": "444 x 170 x 214 cm",
+     "sourceUrl": "https://www.effe.it/prodotto/yoku-spa/"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Yoku Spa Door",
+     "code": null,
+     "dimensions": "14 '7\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 444 x 170 x 214 cm"
+    },
+    {
+     "name": "Yoku Spa Glass",
+     "code": null,
+     "dimensions": "14 '7\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 444 x 170 x 214 cm"
+    },
+    {
+     "name": "Yoku Spa Shelf",
+     "code": null,
+     "dimensions": "14 '7\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 444 x 170 x 214 cm"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "ASPEN - CALACATTA",
+     "code": null
+    },
+    {
+     "name": "DARK HEAT-TREATED WOOD - FIOR DI BOSCO",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO - CALACATTA",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO-FIOR DI BOSCO",
+     "code": null
+    },
+    {
+     "name": "ASPEN - TRAVERTINO LIGHT",
+     "code": null
+    },
+    {
+     "name": "DARK HEAT-TREATED WOOD - TRAVERTINO DARK",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO - TRAVERTINO LIGHT",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO - TRAVERTINO DARK",
+     "code": null
+    }
+   ],
+   "images": [
+    {
+     "file": "images/spa-gallery-1.jpg",
+     "url": "https://static.effe.it/website/2021/07/Yoku-Spa-1-scaled.jpg",
+     "kind": "ambient",
+     "caption": null,
+     "width": 2560,
+     "height": 1609
+    },
+    {
+     "file": "images/spa-version-door.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku_Spa_Door%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2001
+    },
+    {
+     "file": "images/spa-version-glass.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku_Spa_Glass%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2001
+    },
+    {
+     "file": "images/spa-version-shelf.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku_Spa_Shelf%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2001
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/yoku-sh-brochure-en.pdf",
+     "url": "https://drive.google.com/file/d/1ma82UirGSrFcaSPNSJsgkqPjJ4fn1tvt/view?usp=drive_link",
+     "title": "Brochure (same file as Yoku SH brochure)",
+     "kind": "other",
+     "pages": 7,
+     "textFile": "documents/text/yoku-sh-brochure-en.txt"
+    }
+   ]
+  },
+  {
+   "name": "Yoku H",
+   "code": null,
+   "pageUrl": "https://www.effe.it/en-us/product/yoku-h/",
+   "type": "Hammam + Shower (collection list: Hammam + Shower / Hammam + Doccia)",
+   "description": "The key features of Yoku H are the large recessed glass wall in bronze smoked glass along the front and the vertical elements in natural wood which create the feeling of being outdoors, in the middle of a forest, bringing elegance and privacy to the heat experience. Inside the Hammam, comfort is provided by one single, very deep seat. The bookcase can also be used as a separate element outside, placing it next to the glass panels where it can act as a filter to create private, highly personalised spaces. The perfect Turkish bath is achieved when the density of the steam remains optimal and constant over time and the temperature is above 40°C. All Effe Hammam steam generators have a specified steam temperature and quantity to guarantee a truly relaxing experience and a product that will last.",
+   "specs": [
+    {
+     "label": "Dimensions (catalogue, cm)",
+     "value": "CM 174 x 170 x 214 H",
+     "sourceUrl": "https://drive.google.com/file/d/1pOpZ8mDReKKax3xRbmSNL9Ng7bLAh8fO/view"
+    },
+    {
+     "label": "Dimensions (catalogue, imperial)",
+     "value": "5'8 4/8\" x 5'6 7/8\" x 7'2/8\"",
+     "sourceUrl": "https://drive.google.com/file/d/1pOpZ8mDReKKax3xRbmSNL9Ng7bLAh8fO/view"
+    },
+    {
+     "label": "Dimensions (product page, imperial)",
+     "value": "5' 9\" x 5' 7\" x 7' 0\"",
+     "sourceUrl": "https://www.effe.it/en-us/product/yoku-h/"
+    },
+    {
+     "label": "Dimensions (product page, cm)",
+     "value": "174 x 170 x 214 cm",
+     "sourceUrl": "https://www.effe.it/prodotto/yoku-h/"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Yoku H Glass",
+     "code": null,
+     "dimensions": "5' 9\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 174 x 170 x 214 cm"
+    },
+    {
+     "name": "Yoku H Shelf",
+     "code": null,
+     "dimensions": "5' 9\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 174 x 170 x 214 cm"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "ASPEN - CALACATTA",
+     "code": null
+    },
+    {
+     "name": "DARK HEAT-TREATED WOOD - FIOR DI BOSCO",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO - CALACATTA",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO-FIOR DI BOSCO",
+     "code": null
+    },
+    {
+     "name": "ASPEN - TRAVERTINO LIGHT",
+     "code": null
+    },
+    {
+     "name": "DARK HEAT-TREATED WOOD - TRAVERTINO DARK",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO - TRAVERTINO LIGHT",
+     "code": null
+    },
+    {
+     "name": "WALNUT CANALETTO - TRAVERTINO DARK",
+     "code": null
+    }
+   ],
+   "images": [
+    {
+     "file": "images/h-gallery-1.jpg",
+     "url": "https://static.effe.it/website/2021/07/Yoku-H-1%402x.jpg",
+     "kind": "ambient",
+     "caption": null,
+     "width": 1660,
+     "height": 1742
+    },
+    {
+     "file": "images/h-version-glass.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku_H_Glass%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2001
+    },
+    {
+     "file": "images/h-version-shelf.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku_H_Shelf%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2001
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/yoku-h-yoku-s-catalogue-en.pdf",
+     "url": "https://drive.google.com/file/d/1pOpZ8mDReKKax3xRbmSNL9Ng7bLAh8fO/view",
+     "title": "Brochure (same file as Yoku S brochure)",
+     "kind": "other",
+     "pages": 7,
+     "textFile": "documents/text/yoku-h-yoku-s-catalogue-en.txt"
+    }
+   ]
+  },
+  {
+   "name": "Yoku S",
+   "code": null,
+   "pageUrl": "https://www.effe.it/en-us/product/yoku-s/",
+   "type": "Sauna",
+   "description": "Three different designs available in three different types of wood mean the sauna meets all aesthetic needs. The heater is built into the lowest bench, creating an uncluttered, linear effect. The name comes from a particular branch of Japanese natural medicine based on the beneficial effects of contact with plants and the forest atmosphere.",
+   "specs": [
+    {
+     "label": "Heater",
+     "value": "The heater is built into the lowest bench",
+     "sourceUrl": "https://www.effe.it/en-us/product/yoku-s/"
+    },
+    {
+     "label": "Dimensions (catalogue, cm) Yoku S 105",
+     "value": "CM 230 x 200 x 214",
+     "sourceUrl": "https://drive.google.com/file/d/1wDmcKDps18v7aNBeZQBIvZYUfmVq82Nz/view?usp=sharing"
+    },
+    {
+     "label": "Dimensions (catalogue, imperial) Yoku S 105",
+     "value": "7'6 1/2\" x 6'6 6/8\" x 7'2/8\"",
+     "sourceUrl": "https://drive.google.com/file/d/1wDmcKDps18v7aNBeZQBIvZYUfmVq82Nz/view?usp=sharing"
+    },
+    {
+     "label": "Dimensions (catalogue, cm) Yoku S 80",
+     "value": "CM 202 x 180 x 214",
+     "sourceUrl": "https://drive.google.com/file/d/1wDmcKDps18v7aNBeZQBIvZYUfmVq82Nz/view?usp=sharing"
+    },
+    {
+     "label": "Dimensions (catalogue, imperial) Yoku S 80",
+     "value": "6'7 1/2\" x 5'10 7/8\" x 7'2/8\"",
+     "sourceUrl": "https://drive.google.com/file/d/1wDmcKDps18v7aNBeZQBIvZYUfmVq82Nz/view?usp=sharing"
+    },
+    {
+     "label": "Dimensions (catalogue, cm) Yoku S 60",
+     "value": "CM 174 x 170 x 214",
+     "sourceUrl": "https://drive.google.com/file/d/1wDmcKDps18v7aNBeZQBIvZYUfmVq82Nz/view?usp=sharing"
+    },
+    {
+     "label": "Dimensions (catalogue, imperial) Yoku S 60",
+     "value": "5'8 1/2\" x 5'6 7/8\" x 7'2/8\"",
+     "sourceUrl": "https://drive.google.com/file/d/1wDmcKDps18v7aNBeZQBIvZYUfmVq82Nz/view?usp=sharing"
+    },
+    {
+     "label": "Dimensions (catalogue, cm) Yoku S 45",
+     "value": "CM 174 x 132 x 214",
+     "sourceUrl": "https://drive.google.com/file/d/1wDmcKDps18v7aNBeZQBIvZYUfmVq82Nz/view?usp=sharing"
+    },
+    {
+     "label": "Dimensions (catalogue, imperial) Yoku S 45",
+     "value": "5'8 1/2\" x 4'4\" x 7'2/8\"",
+     "sourceUrl": "https://drive.google.com/file/d/1wDmcKDps18v7aNBeZQBIvZYUfmVq82Nz/view?usp=sharing"
+    },
+    {
+     "label": "Hybrid sauna option",
+     "value": "Available on request only in Yoku S version",
+     "sourceUrl": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link"
+    }
+   ],
+   "versions": [
+    {
+     "name": "Yoku S Door 45",
+     "code": null,
+     "dimensions": "5' 9\" x 4' 4\" x 7' 0\"",
+     "other": "IT page: 174 x 132 x 214 cm"
+    },
+    {
+     "name": "Yoku S Glass 45",
+     "code": null,
+     "dimensions": "5' 9\" x 4' 4\" x 7' 0\"",
+     "other": "IT page: 174 x 132 x 214 cm"
+    },
+    {
+     "name": "Yoku S Shelf 45",
+     "code": null,
+     "dimensions": "5' 9\" x 4' 4\" x 7' 0\"",
+     "other": "IT page: 174 x 132 x 214 cm"
+    },
+    {
+     "name": "Yoku S Door 60",
+     "code": null,
+     "dimensions": "5' 9\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 174 x 170 x 214 cm"
+    },
+    {
+     "name": "Yoku S Glass 60",
+     "code": null,
+     "dimensions": "5' 9\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 174 x 170 x 214 cm"
+    },
+    {
+     "name": "Yoku S Shelf 60",
+     "code": null,
+     "dimensions": "5' 9\" x 5' 7\" x 7' 0\"",
+     "other": "IT page: 174 x 170 x 214 cm"
+    },
+    {
+     "name": "Yoku S Door 80",
+     "code": null,
+     "dimensions": "6' 8\" x 5' 11\" x 7' 0\"",
+     "other": "IT page: 202 x 180 x 214 cm"
+    },
+    {
+     "name": "Yoku S Glass 80",
+     "code": null,
+     "dimensions": "6' 8\" x 5' 11\" x 7' 0\"",
+     "other": "IT page: 202 x 180 x 214 cm"
+    },
+    {
+     "name": "Yoku S Shelf 80",
+     "code": null,
+     "dimensions": "6' 8\" x 5' 11\" x 7' 0\"",
+     "other": "IT page: 202 x 180 x 214 cm"
+    },
+    {
+     "name": "Yoku S Door 105",
+     "code": null,
+     "dimensions": "7' 7\" x 6' 7\" x 7' 0\"",
+     "other": "IT page: 230 x 200 x 214 cm"
+    },
+    {
+     "name": "Yoku S Glass 105",
+     "code": null,
+     "dimensions": "7' 7\" x 6' 7\" x 7' 0\"",
+     "other": "IT page: 230 x 200 x 214 cm"
+    },
+    {
+     "name": "Yoku S Shelf 105",
+     "code": null,
+     "dimensions": "7' 7\" x 6' 7\" x 7' 0\"",
+     "other": "IT page: 230 x 200 x 214 cm"
+    }
+   ],
+   "finishes": [],
+   "images": [
+    {
+     "file": "images/s-gallery-1.jpg",
+     "url": "https://static.effe.it/website/2021/07/Yoku-S-1%402x.jpg",
+     "kind": "ambient",
+     "caption": null,
+     "width": 1660,
+     "height": 2309
+    },
+    {
+     "file": "images/s-version-glass-45.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku-S-Glass-45%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2000
+    },
+    {
+     "file": "images/s-version-glass-80.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku-S-Glass-80%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2000
+    },
+    {
+     "file": "images/s-version-glass-105.png",
+     "url": "https://static.effe.it/website/2021/08/Yoku-S-Glass-105%404x.png",
+     "kind": "product",
+     "caption": null,
+     "width": 2400,
+     "height": 2000
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/yoku-h-yoku-s-catalogue-en.pdf",
+     "url": "https://drive.google.com/file/d/1wDmcKDps18v7aNBeZQBIvZYUfmVq82Nz/view?usp=sharing",
+     "title": "Brochure",
+     "kind": "other",
+     "pages": 7,
+     "textFile": "documents/text/yoku-h-yoku-s-catalogue-en.txt"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Collection page (en-us) lists four products: Yoku Spa, Yoku SH, Yoku S, Yoku H. No article codes are printed; code is null throughout. Year not printed.",
+  "Designer printed as Marco Williams Fagioli. The product pages carry a designer bio (Compasso d'Oro ADI mentions) which is not transcribed here.",
+  "CONFLICT dimensions (Yoku SH): product page (en-us) prints 11' 3\" x 5' 7\" x 7' 0\"; brochure prints CM 342 x 170 x 214 H and 11'2 5/8\" x 5'6 7/8\" x 7'2/8\". Both kept as printed.",
+  "CONFLICT dimensions (Yoku S): product page imperial values differ from the catalogue imperial values for every size (e.g. 105: page 7' 7\" x 6' 7\" x 7' 0\"; catalogue 7'6 1/2\" x 6'6 6/8\" x 7'2/8\"). The cm values agree between the Italian page and the catalogue.",
+  "CONFLICT electrical (SH): English brochure 208VAC 3PH 60HZ / 240VAC 1PH 60HZ; Italian catalogue 230VAC 1N 50-60HZ / 400VAC 3N 50-60HZ. Both kept.",
+  "CONFLICT glass (SH doors): English brochure 3/8 inch clear tempered glass; Italian catalogue 8 mm. Both kept.",
+  "Power figures (10,5 KW MAX; 6,0 KW SAUNA + 4,5 KW HAMMAM; 2 IR emitters of 300 W) are printed once on a shared sheet, not per model. They are attached to Yoku SH only. Yoku S, H and Spa have no power, voltage or heater rating in the sources read.",
+  "Area Pro login: 2D, 3D, FBX, IFC, RFA, SKP, DWG, Sketchup files, the assembly and use manuals and the technical drawings (Disegni tecnici) are behind the Professional Area login (links to /en-us/area-pro and /area-pro). Not accessed.",
+  "Preinstallation cards (Google Drive links on the product pages, several for Yoku S) return a Google sign-in page to an anonymous download. Not downloaded.",
+  "Duplicate files: the Yoku Spa brochure link resolves to the same bytes as the Yoku SH brochure; the Yoku H and Yoku S brochure links resolve to the same catalogue file. One copy of each is saved and product entries reference it.",
+  "PDFs: 2 saved (7 pages each). Text in documents/text/ via pdftotext -layout. Page 1 of the SH brochure was rendered to read the dimension table.",
+  "Images: 25 saved at the largest version printed (2x JPG or 4x PNG renders; collection image 2760 x 870). Not saved because of the 25-image cap: remaining gallery photographs, other version renders (Yoku S Door and Shelf, Yoku S Glass 60), and the other material photographs.",
+  "Finishes per product are parsed from the uppercase material headings of each English product page; verify them against the pages before import.",
+  "Collection finishes (swatches) are the material names of the Yoku SH materials list. The images are the material photographs from that list, not colour samples.",
+  "Brand 'about' sentence not read and set to null. Brand name as the site header reads 'Effe Perfect Wellness'; the footer copyright reads 'Effegibi'."
+ ]
+}

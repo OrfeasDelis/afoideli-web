@@ -1,0 +1,1819 @@
+{
+ "retrieved": "2026-11-14",
+ "robots": "decor-walther.de/robots.txt: all agents Allow: /; disallows cart, checkout, account, admin, orders and sort/filter collection URLs; product, collection and page paths are allowed; sitemap listed at decor-walther.com.",
+ "brand": {
+  "name": "Decor Walther",
+  "site": "https://www.decor-walther.de/en/",
+  "about": "That’s how Decor Walther began in 1973 as a small specialty shop for brass, door, and furniture hardware—featuring a lion’s head as a door handle.",
+  "sourceUrl": "https://www.decor-walther.de/en/pages/about"
+ },
+ "collection": {
+  "name": "Accessories (a selection, not a collection of the supplier)",
+  "category": "accessories",
+  "pageUrl": "https://www.decor-walther.de/en/collections/accessories",
+  "series": [
+   {
+    "name": "BROWNIE",
+    "description": "With its elegant look, the collection serves as both a stylish accessory and a modular storage solution. The surface features faux leather with a tone-on-tone stitching effect. BROWNIE is available in the chic, soft colors taupe and sand, as well as the classic black and white.",
+    "pageUrl": "https://www.decor-walther.de/en/collections/brownie"
+   },
+   {
+    "name": "STONE",
+    "description": "Pebbles on the lakeshore, smoothed by the water. How pleasant they feel in your hand. It is precisely this tactile experience that the STONE collection evokes. The sculptural simplicity of its design language is its defining feature. STONE is made from 100% recyclable solid surface material, whose non-porous surface is particularly hygienic.",
+    "pageUrl": "https://www.decor-walther.de/en/collections/stone"
+   },
+   {
+    "name": "CRYSTAL",
+    "description": "Cast in glass. Heavy and expressive. Contrasted by the lightness with which the light refracts within it. KRISTALL plays with reflections, with color, with the moment. Sometimes clear, sometimes intense. Sometimes loud, sometimes soft. Between dramatic gesture and glamorous elegance. Polarizing in the best sense of the word.",
+    "pageUrl": "https://www.decor-walther.de/en/collections/kristall"
+   }
+  ],
+  "images": [
+   {
+    "file": "images/brownie-sbg-1-06.jpg",
+    "url": "https://www.decor-walther.com/cdn/shop/files/EMO_BROWNIE_black_04_1_5174a522-9a6c-4a10-a0eb-c2c50493475b.jpg?v=1774863005",
+    "pageUrl": "https://www.decor-walther.com/en/products/brownie-sbg-1",
+    "kind": "ambient",
+    "caption": null,
+    "width": 4000,
+    "height": 3000
+   },
+   {
+    "file": "images/stone-hte-16.jpg",
+    "url": "https://www.decor-walther.com/cdn/shop/files/EMO_STONE_STONE_DMD_L_M_S_STONE_KBQ_STONE_TAB_STONE_STS_1.jpg?v=1775638065",
+    "pageUrl": "https://www.decor-walther.com/en/products/stone-hte",
+    "kind": "ambient",
+    "caption": null,
+    "width": 4000,
+    "height": 3000
+   },
+   {
+    "file": "images/kr-kb-09.jpg",
+    "url": "https://www.decor-walther.com/cdn/shop/files/EMO_Kristall_Set_Group_1_1.jpg?v=1775128369",
+    "pageUrl": "https://www.decor-walther.com/en/products/kr-kb",
+    "kind": "ambient",
+    "caption": null,
+    "width": 3000,
+    "height": 4002
+   },
+   {
+    "file": "images/kr-tab-37.jpg",
+    "url": "https://www.decor-walther.com/cdn/shop/files/DecorWalther_Emo_Kristall_CapriBlue_Chrome_241031_03_2.jpg?v=1775133347",
+    "pageUrl": "https://www.decor-walther.com/en/products/kr-tab",
+    "kind": "ambient",
+    "caption": null,
+    "width": 4000,
+    "height": 3000
+   }
+  ],
+  "documents": []
+ },
+ "products": [
+  {
+   "name": "BROWNIE SSP",
+   "series": "BROWNIE",
+   "code": "0937250",
+   "pageUrl": "https://www.decor-walther.com/en/products/brownie-ssp-2",
+   "type": "Soap dispenser, Porcelain insert, Square, Washable, Freestanding",
+   "description": "The Brownie soap dispenser, with its elegant leather-look finish, is a stylish accessory for your vanity or bathroom shelf: The soap dispenser features a white porcelain insert with a black pump. The low-maintenance material is ideal for the bathroom: it feels pleasantly soft, is washable, and water-repellent.",
+   "specs": [
+    {
+     "label": "Diameter (cm)",
+     "value": "0 cm"
+    },
+    {
+     "label": "EAN",
+     "value": "4250412890515"
+    },
+    {
+     "label": "Customs tariff number",
+     "value": "84798997"
+    },
+    {
+     "label": "Width",
+     "value": "9.9 cm"
+    },
+    {
+     "label": "Height",
+     "value": "14.7 cm"
+    },
+    {
+     "label": "Depth",
+     "value": "9.9 cm"
+    },
+    {
+     "label": "Fill volume",
+     "value": "430ml"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "White / White",
+     "code": "0937250"
+    },
+    {
+     "name": "Black / White",
+     "code": "0937260"
+    },
+    {
+     "name": "Sand / White",
+     "code": "0937247"
+    },
+    {
+     "name": "Sand / Black",
+     "code": "0937847"
+    },
+    {
+     "name": "Black / Black",
+     "code": "0937860"
+    },
+    {
+     "name": "White / Black",
+     "code": "0937850"
+    },
+    {
+     "name": "Taupe / Black",
+     "code": "0937849"
+    },
+    {
+     "name": "Taupe / White",
+     "code": "0937249"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/brownie-ssp-2-01.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937250_BROWNIE_SSP_white_white_black.png?v=1790336451",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-ssp-2-02.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937850_BROWNIE_SSP_white_black_black.png?v=1790336493",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-ssp-2-03.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937260_BROWNIE_SSP_black_white_black.png?v=1790336590",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-ssp-2-04.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937247_BROWNIE_SSP_sand_white_black.png?v=1790336986",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-ssp-2-05.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937847_BROWNIE_SSP_sand_black_black.png?v=1790337033",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-ssp-2-06.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937860_BROWNIE_SSP_black_black_black_1.png?v=1790337152",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-ssp-2-07.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937849_BROWNIE_SSP_taupe_black_black.png?v=1790337235",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-ssp-2-08.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937249_BROWNIE_SSP_taupe_white_black.png?v=1790337744",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/brownie-ssp-2-01.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+     "title": "Manufacturer's certificate (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/brownie-ssp-2-01.txt"
+    }
+   ]
+  },
+  {
+   "name": "BROWNIE STS",
+   "series": "BROWNIE",
+   "code": "0937350",
+   "pageUrl": "https://www.decor-walther.com/en/products/brownie-sts-1",
+   "type": "Soap dish, with porcelain insert, Rectangular shape, Leather-look, Washable",
+   "description": "The Brownie soap dish, with its elegant leather-like finish, is a stylish accessory for your vanity or bathroom shelf: the soap dish features a white porcelain insert. The low-maintenance material is ideal for the bathroom: it feels pleasantly soft, is washable, and water-repellent.",
+   "specs": [
+    {
+     "label": "Diameter (cm)",
+     "value": "0 cm"
+    },
+    {
+     "label": "EAN",
+     "value": "4250412890256"
+    },
+    {
+     "label": "Customs tariff number",
+     "value": "69119000"
+    },
+    {
+     "label": "Width",
+     "value": "13 cm"
+    },
+    {
+     "label": "Height",
+     "value": "3.7 cm"
+    },
+    {
+     "label": "Depth",
+     "value": "9.5 cm"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "White / White",
+     "code": "0937350"
+    },
+    {
+     "name": "Black / White",
+     "code": "0937360"
+    },
+    {
+     "name": "Sand / White",
+     "code": "0937347"
+    },
+    {
+     "name": "Black / Black",
+     "code": "0937960"
+    },
+    {
+     "name": "Taupe / White",
+     "code": "0937349"
+    },
+    {
+     "name": "Taupe / Black",
+     "code": "0937949"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/brownie-sts-1-01.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937350_BROWNIE_STS_white_white.png?v=1791208404",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-sts-1-02.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937360_BROWNIE_STS_black_white.png?v=1791208449",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-sts-1-03.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937347_BROWNIE_STS_sand_white.png?v=1791208508",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-sts-1-04.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937960_BROWNIE_STS_black_black.png?v=1791208552",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-sts-1-05.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937349_BROWNIE_STS_taupe_white.png?v=1791208598",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-sts-1-06.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937949_BROWNIE_STS_taupe_black.png?v=1791208641",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/brownie-sts-1-01.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+     "title": "Manufacturer's certificate (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/brownie-sts-1-01.txt"
+    }
+   ]
+  },
+  {
+   "name": "BROWNIE SBG",
+   "series": "BROWNIE",
+   "code": "0940547",
+   "pageUrl": "https://www.decor-walther.com/en/products/brownie-sbg-1",
+   "type": "Toilet Brush Set, Vegan leather, Porcelain Toilet Brush Holder, Freestanding model, Toilet brush handle in chrome or black",
+   "description": "Give your bathroom a stylish upgrade with the high-quality toilet brush set from the Brownie series. The elegant brush holder, crafted from fine porcelain, is stylishly wrapped in vegan leather, combining design and sustainability at the highest level. Designed as a practical freestanding model, the set can be placed flexibly anywhere in the bathroom. The brush handle is available in either chrome or elegant black—for a modern look that blends harmoniously into any bathroom setting. Choose stylish hygiene and discover the perfect combination of functionality and design.",
+   "specs": [
+    {
+     "label": "Diameter (cm)",
+     "value": "0 cm"
+    },
+    {
+     "label": "EAN",
+     "value": "4252005711696"
+    },
+    {
+     "label": "Customs tariff number",
+     "value": "96039091"
+    },
+    {
+     "label": "Width",
+     "value": "11.5 cm"
+    },
+    {
+     "label": "Height",
+     "value": "46 cm"
+    },
+    {
+     "label": "Depth",
+     "value": "11.5 cm"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "Sand / White",
+     "code": "0940547"
+    },
+    {
+     "name": "Taupe / White",
+     "code": "0940549"
+    },
+    {
+     "name": "White / White",
+     "code": "0940550"
+    },
+    {
+     "name": "Black / White",
+     "code": "0940560"
+    },
+    {
+     "name": "Black / Black",
+     "code": "0940760"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/brownie-sbg-1-01.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0940547_BROWNIE_SBG_sand_white_chrome.png?v=1790335658",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-sbg-1-02.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0940549_BROWNIE_SBG_taupe_white_chrome.png?v=1790335744",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-sbg-1-03.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0940550_BROWNIE_SBG_white_white_chrome.png?v=1790335806",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-sbg-1-04.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0940560_BROWNIE_SBG_black_white_chrome.png?v=1790335896",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-sbg-1-05.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0940760_BROWNIE_SBG_black_black_chrome.png?v=1790335951",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/brownie-sbg-1-06.jpg",
+     "url": "https://www.decor-walther.com/cdn/shop/files/EMO_BROWNIE_black_04_1_5174a522-9a6c-4a10-a0eb-c2c50493475b.jpg?v=1774863005",
+     "kind": "ambient",
+     "caption": null,
+     "width": 4000,
+     "height": 3000
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/brownie-sbg-1-01.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/0940xxx_Brownie_SBG_Masszeichnung.pdf",
+     "title": "0940xxx Brownie SBG dimensional drawing (PDF)",
+     "kind": "technical",
+     "pages": 1,
+     "textFile": "documents/text/brownie-sbg-1-01.txt"
+    },
+    {
+     "file": "documents/brownie-sbg-1-02.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+     "title": "Manufacturer's certificate (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/brownie-sbg-1-02.txt"
+    }
+   ]
+  },
+  {
+   "name": "BROWNIE AWB",
+   "series": "BROWNIE",
+   "code": "0937547",
+   "pageUrl": "https://www.decor-walther.com/en/products/brownie-awb-1",
+   "type": "Trash can, Leather-look, Inner container, Removable lid, Available in three colors",
+   "description": "The Brownie storage bin lets you tidy up in a flash. Its spacious capacity and stylish, angular design make it a practical and decorative accessory for any room. The matching lid ensures that no one can see what’s inside.",
+   "specs": [
+    {
+     "label": "Diameter (cm)",
+     "value": "0 cm"
+    },
+    {
+     "label": "EAN",
+     "value": "4250412894643"
+    },
+    {
+     "label": "Customs tariff number",
+     "value": "94036090"
+    },
+    {
+     "label": "Width",
+     "value": "38 cm"
+    },
+    {
+     "label": "Height",
+     "value": "67 cm"
+    },
+    {
+     "label": "Depth",
+     "value": "32 cm"
+    },
+    {
+     "label": "Floor / Wall",
+     "value": "Stand"
+    },
+    {
+     "label": "Other information",
+     "value": "optional acrylic inner container (Art.:0006089)"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "Sand",
+     "code": "0937547"
+    },
+    {
+     "name": "White",
+     "code": "0937550"
+    },
+    {
+     "name": "Black",
+     "code": "0937560"
+    },
+    {
+     "name": "Taupe",
+     "code": "0937549"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/brownie-awb-1-01.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937547_BROWNIE_AWB_sand_1.png?v=1791267411",
+     "kind": "product",
+     "caption": null,
+     "width": 2177,
+     "height": 2177
+    },
+    {
+     "file": "images/brownie-awb-1-02.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937549_BROWNIE_AWB_taupe.png?v=1791267308",
+     "kind": "product",
+     "caption": null,
+     "width": 2177,
+     "height": 2177
+    },
+    {
+     "file": "images/brownie-awb-1-03.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937550_BROWNIE_AWB_white.png?v=1791267443",
+     "kind": "product",
+     "caption": null,
+     "width": 2177,
+     "height": 2177
+    },
+    {
+     "file": "images/brownie-awb-1-04.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0937560_BROWNIE_AWB_black.png?v=1791267483",
+     "kind": "product",
+     "caption": null,
+     "width": 2177,
+     "height": 2177
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/brownie-awb-1-01.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/20220216_Brownie_AWB.pdf",
+     "title": "20220216 Brownie AWB (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/brownie-awb-1-01.txt"
+    },
+    {
+     "file": "documents/brownie-awb-1-02.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+     "title": "Manufacturer's certificate (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/brownie-awb-1-02.txt"
+    },
+    {
+     "file": "documents/brownie-awb-1-03.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/20220216_Brownie_AWB_(002).pdf",
+     "title": "20220216 Brownie AWB (002) (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/brownie-awb-1-03.txt"
+    }
+   ]
+  },
+  {
+   "name": "STONE HTE",
+   "series": "STONE",
+   "code": "0975054",
+   "pageUrl": "https://www.decor-walther.com/en/products/stone-hte",
+   "type": "Towel rack, Towel bar, Wall-mounted model, 100% recyclable mineral material, Pleasant to the touch, Durable, Homogeneous, Chemical-resistant, Water-repellent, Non-porous surface, Easy to maintain",
+   "description": "The Stone towel rack has a soft, smooth texture that is appealing at first glance. The specially processed solid surface material, which is dyed throughout, stands out for its low-maintenance properties, making it particularly well-suited for the bathroom. Not only is it 100% recyclable, but it is also resistant to dirt and chemicals that can damage the surface over time. The towel rail is made of high-quality polished stainless steel, which, in combination with the mineral cast, exudes a purist elegance in the bathroom. Available in various sizes and finishes.",
+   "specs": [
+    {
+     "label": "Diameter (cm)",
+     "value": "0 cm"
+    },
+    {
+     "label": "EAN",
+     "value": "4250412866220"
+    },
+    {
+     "label": "Customs tariff number",
+     "value": "73249000"
+    },
+    {
+     "label": "Width",
+     "value": "30 cm"
+    },
+    {
+     "label": "Height",
+     "value": "4 cm"
+    },
+    {
+     "label": "Depth",
+     "value": "4.5 cm"
+    },
+    {
+     "label": "Fixing type",
+     "value": "for screwing"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "Matte White / Chrome / 30 cm",
+     "code": "0975054"
+    },
+    {
+     "name": "Matte White / Brushed stainless steel / 30 cm",
+     "code": "0975055"
+    },
+    {
+     "name": "Matte White / Chrome / 45 cm",
+     "code": "0975154"
+    },
+    {
+     "name": "Matte White / Chrome / 60 cm",
+     "code": "0975254"
+    },
+    {
+     "name": "Matte White / Chrome / 80 cm",
+     "code": "0975354"
+    },
+    {
+     "name": "Matte White / Brushed stainless steel / 45 cm",
+     "code": "0975155"
+    },
+    {
+     "name": "Matte White / Brushed stainless steel / 60 cm",
+     "code": "0975255"
+    },
+    {
+     "name": "Matte White / Brushed stainless steel / 80 cm",
+     "code": "0975355"
+    },
+    {
+     "name": "Matte Black / Chrome / 30 cm",
+     "code": "0975064"
+    },
+    {
+     "name": "Matte Black / Brushed stainless steel / 30 cm",
+     "code": "0975065"
+    },
+    {
+     "name": "Matte Black / Chrome / 45 cm",
+     "code": "0975164"
+    },
+    {
+     "name": "Matte Black / Brushed stainless steel / 45 cm",
+     "code": "0975165"
+    },
+    {
+     "name": "Matte Black / Chrome / 60 cm",
+     "code": "0975264"
+    },
+    {
+     "name": "Matte Black / Brushed stainless steel / 60 cm",
+     "code": "0975265"
+    },
+    {
+     "name": "Matte Black / Chrome / 80 cm",
+     "code": "0975364"
+    },
+    {
+     "name": "Matte Black / Brushed stainless steel / 80 cm",
+     "code": "0975365"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/stone-hte-01.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/6bcc1d365a1a4475bd58a6ad65db4d08.png?v=1774457378",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-02.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/ef851b32e8ea494f8b55fc8f719815ea.png?v=1774457321",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-03.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/ea094cbffb714ec0aad6cca76108c183.png?v=1774457328",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-04.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/dadf5b9022e44eea853bdea62d5888ba.png?v=1774457336",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-05.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/da5bc4dc7a904a078dba21c248607a3d.png?v=1774457342",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-06.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/d56ff403b4d94b788803cacae33f9900.png?v=1774457346",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-07.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/cdc747e2852b4824ac627c0c686b30cf.png?v=1774457351",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-08.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/b7a644cb6ce442d2aca09eb52ad59371.png?v=1774457355",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-09.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/ae16e06dffb94a89b9a7bc3a178028e9.png?v=1774457360",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-10.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/a2fbd6cdba294b84bbacd03848779899.png?v=1774457364",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-11.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/9814b75da02a429293a0fc8d8e14d2a8.png?v=1774457369",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-12.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/6d29cae3b37541a1a2f419b42fd6bde7.png?v=1774457373",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-13.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/5ef01c2a99fb40c1b520bddab01c1d95.png?v=1774457382",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-14.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/2476f38f56a94da48420a1d513195788.png?v=1774457386",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-15.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/000c8a24fdaa49d1a0ee897b5cdabc48.png?v=1774457390",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-hte-16.jpg",
+     "url": "https://www.decor-walther.com/cdn/shop/files/EMO_STONE_STONE_DMD_L_M_S_STONE_KBQ_STONE_TAB_STONE_STS_1.jpg?v=1775638065",
+     "kind": "ambient",
+     "caption": null,
+     "width": 4000,
+     "height": 3000
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/stone-hte-01.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/09750xx_STONE_HTE_30.pdf",
+     "title": "Dimensional drawing (PDF)",
+     "kind": "technical",
+     "pages": 1,
+     "textFile": "documents/text/stone-hte-01.txt"
+    },
+    {
+     "file": "documents/stone-hte-02.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+     "title": "Manufacturer's certificate (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/stone-hte-02.txt"
+    }
+   ]
+  },
+  {
+   "name": "STONE BER",
+   "series": "STONE",
+   "code": "0971550",
+   "pageUrl": "https://www.decor-walther.com/en/products/stone-ber-1",
+   "type": "Toothbrush cup, Toothbrush holder, Round, Stand model, Made of mineral composite, 100% recyclable and eco-friendly, Pleasant to the touch, Durable and impact-resistant, Homogeneous, Chemical-resistant, Water-repellent, Non-porous surface, Easy to maintain",
+   "description": "This naturally shaped cup, made of smooth mineral cast, resembles a smooth, rounded stone from the sea. Its pleasant feel and highly hygienic material properties create a completely natural atmosphere that promotes well-being and relaxation. The round cup also serves as a practical container for storing a toothbrush. Available in black or white.",
+   "specs": [
+    {
+     "label": "Diameter (cm)",
+     "value": "8 cm"
+    },
+    {
+     "label": "EAN",
+     "value": "4250412849322"
+    },
+    {
+     "label": "Customs tariff number",
+     "value": "39249000"
+    },
+    {
+     "label": "Width",
+     "value": "8 cm"
+    },
+    {
+     "label": "Height",
+     "value": "10 cm"
+    },
+    {
+     "label": "Depth",
+     "value": "8 cm"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "Matte White",
+     "code": "0971550"
+    },
+    {
+     "name": "Matte Black",
+     "code": "0971560"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/stone-ber-1-01.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/f099072e38b34366b5a63a782db26935.png?v=1774457302",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-ber-1-02.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/e3150765e60240c2aafb69065626adee.png?v=1774457311",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/stone-ber-1-01.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+     "title": "Manufacturer's certificate (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/stone-ber-1-01.txt"
+    }
+   ]
+  },
+  {
+   "name": "STONE HTLA",
+   "series": "STONE",
+   "code": "0932050",
+   "pageUrl": "https://www.decor-walther.com/en/products/stone-htla",
+   "type": "Towel rack with 3 shelves, 5-tier, For wall mounting, including mounting hardware, Made of high-quality solid surface, 100% recyclable, Pleasant to the touch, Water-repellent properties, Chemical-resistant",
+   "description": "Sustainably beautiful. The Stone urban towel rack impresses not only with its sleek silhouette but also with its minimal environmental footprint: This elegantly designed towel rack with shelf is made from fully recyclable mineral composite with a smooth, supple texture that perfectly complements the authentic, natural look of any bathroom. The 5-step towel ladder is mounted directly on the wall, ensuring it stands securely and cannot tip over. The 3 shelves made from the same material serve as additional storage space for stacked towels or matching accessories from the Stone collection of the same name, which deserve a decorative spot. The Stone towel ladder and all other accessories in the Stone collection are available in white or matte black.",
+   "specs": [
+    {
+     "label": "Diameter (cm)",
+     "value": "0 cm"
+    },
+    {
+     "label": "EAN",
+     "value": "4250412850335"
+    },
+    {
+     "label": "Customs tariff number",
+     "value": "39249000"
+    },
+    {
+     "label": "Width",
+     "value": "60 cm"
+    },
+    {
+     "label": "Height",
+     "value": "180 cm"
+    },
+    {
+     "label": "Depth",
+     "value": "34 cm"
+    },
+    {
+     "label": "Other information",
+     "value": "Towel ladder, for screwing"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "Matte White",
+     "code": "0932050"
+    },
+    {
+     "name": "Matte Black",
+     "code": "0932060"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/stone-htla-01.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/644bf85c84774dacb0fe3d386bcf059a.png?v=1774457312",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    },
+    {
+     "file": "images/stone-htla-02.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/e4e13ebff46b4ae08108a5466cbdf124.png?v=1774457304",
+     "kind": "product",
+     "caption": null,
+     "width": 3000,
+     "height": 3000
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/stone-htla-01.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/09320xx_BASKET%20TAB%202.pdf",
+     "title": "Dimensional drawing (PDF)",
+     "kind": "technical",
+     "pages": 1,
+     "textFile": "documents/text/stone-htla-01.txt"
+    },
+    {
+     "file": "documents/stone-htla-02.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+     "title": "Manufacturer's certificate (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/stone-htla-02.txt"
+    }
+   ]
+  },
+  {
+   "name": "KR KB",
+   "series": "CRYSTAL",
+   "code": "0931556",
+   "pageUrl": "https://www.decor-walther.com/en/products/kr-kb",
+   "type": "Kleenex box, Paper Towel Holder, Made of high-quality crystal glass, High-quality craftsmanship and cut",
+   "description": "The paper towel dispenser from the Kristall series is round and features a lid with an opening for easy access to the paper towels. Its delicate finish makes this practical accessory sparkle in the light and captivates with its modern opulence.",
+   "specs": [
+    {
+     "label": "Diameter (cm)",
+     "value": "15 cm"
+    },
+    {
+     "label": "EAN",
+     "value": "4250412840336"
+    },
+    {
+     "label": "Customs tariff number",
+     "value": "70139900"
+    },
+    {
+     "label": "Width",
+     "value": "15 cm"
+    },
+    {
+     "label": "Height",
+     "value": "15 cm"
+    },
+    {
+     "label": "Depth",
+     "value": "15 cm"
+    },
+    {
+     "label": "Floor / Wall",
+     "value": "Stand"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "Crystal clear",
+     "code": "0931556"
+    },
+    {
+     "name": "Pink",
+     "code": "0931561"
+    },
+    {
+     "name": "Purple",
+     "code": "0931580"
+    },
+    {
+     "name": "English green",
+     "code": "0931596"
+    },
+    {
+     "name": "Capri Blue",
+     "code": "0931595"
+    },
+    {
+     "name": "Amber",
+     "code": "0931581"
+    },
+    {
+     "name": "Anthracite",
+     "code": "0931594"
+    },
+    {
+     "name": "Rich Burgundy",
+     "code": "0931597"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/kr-kb-01.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931556_KRKB_crystalclear.png?v=1790161495",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-kb-02.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931561_KRKB_pink.png?v=1790161544",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-kb-03.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931580_KRKB_purple.png?v=1790161597",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-kb-04.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931596_KRKB_englishgreen.png?v=1790162832",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-kb-05.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931595_KRKB_capriblue.png?v=1790162890",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-kb-06.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931581_KRKB_amber.png?v=1790162948",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-kb-07.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931594_KRKB_anthracite.png?v=1790163012",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-kb-08.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931597_KRKB_richburgundy.png?v=1790163058",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-kb-09.jpg",
+     "url": "https://www.decor-walther.com/cdn/shop/files/EMO_Kristall_Set_Group_1_1.jpg?v=1775128369",
+     "kind": "ambient",
+     "caption": null,
+     "width": 3000,
+     "height": 4002
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/kr-kb-01.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/09315xx_KR%20KB.pdf",
+     "title": "Dimensional drawing (PDF)",
+     "kind": "technical",
+     "pages": 1,
+     "textFile": "documents/text/kr-kb-01.txt"
+    },
+    {
+     "file": "documents/kr-kb-02.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+     "title": "Manufacturer's certificate (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/kr-kb-02.txt"
+    }
+   ]
+  },
+  {
+   "name": "KR TAB",
+   "series": "CRYSTAL",
+   "code": "0942456",
+   "pageUrl": "https://www.decor-walther.com/en/products/kr-tab",
+   "type": "Tray made of brilliant crystal glass, Handles in various colors, Sturdy construction, Rounded edges, Available in various vibrant colors, Packaged in an elegant black gift box",
+   "description": "This high-quality crystal tray, crafted from brilliant crystal glass, is the perfect addition to any bathroom or living space. It combines elegant design with practical functionality, turning the act of storing combs, brushes, or grooming accessories into a special experience. The gently rounded edges and the crystal’s mesmerizing play of light in daylight give the tray an exclusive touch. Thanks to the wide range of color options and customizable handle designs, the tray can be perfectly adapted to any interior style—from modern to classic. Thanks to transparent rubber pads on the underside, it reliably protects delicate surfaces from scratches—ideal for marble, glass, or high-quality furniture.",
+   "specs": [
+    {
+     "label": "Diameter (cm)",
+     "value": "0 cm"
+    },
+    {
+     "label": "EAN",
+     "value": "4252005715410"
+    },
+    {
+     "label": "Customs tariff number",
+     "value": "70139900"
+    },
+    {
+     "label": "Width",
+     "value": "36 cm"
+    },
+    {
+     "label": "Height",
+     "value": "5.8 cm"
+    },
+    {
+     "label": "Depth",
+     "value": "18.5 cm"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "Crystal clear / Chrome",
+     "code": "0942456"
+    },
+    {
+     "name": "Pink / Chrome",
+     "code": "0942461"
+    },
+    {
+     "name": "Purple / Chrome",
+     "code": "0942480"
+    },
+    {
+     "name": "Amber / Chrome",
+     "code": "0942481"
+    },
+    {
+     "name": "Anthracite / Chrome",
+     "code": "0942494"
+    },
+    {
+     "name": "Capri Blue / Chrome",
+     "code": "0942495"
+    },
+    {
+     "name": "English green / Chrome",
+     "code": "0942496"
+    },
+    {
+     "name": "Crystal clear / 24-karat gold",
+     "code": "0942556"
+    },
+    {
+     "name": "Pink / 24-karat gold",
+     "code": "0942561"
+    },
+    {
+     "name": "Purple / 24-karat gold",
+     "code": "0942580"
+    },
+    {
+     "name": "Amber / 24-karat gold",
+     "code": "0942581"
+    },
+    {
+     "name": "Anthracite / 24-karat gold",
+     "code": "0942594"
+    },
+    {
+     "name": "Capri Blue / 24-karat gold",
+     "code": "0942595"
+    },
+    {
+     "name": "English green / 24-karat gold",
+     "code": "0942596"
+    },
+    {
+     "name": "Crystal clear / 24-karat matte gold",
+     "code": "0942656"
+    },
+    {
+     "name": "Pink / 24-karat matte gold",
+     "code": "0942661"
+    },
+    {
+     "name": "Purple / 24-karat matte gold",
+     "code": "0942680"
+    },
+    {
+     "name": "Amber / 24-karat matte gold",
+     "code": "0942681"
+    },
+    {
+     "name": "Anthracite / 24-karat matte gold",
+     "code": "0942694"
+    },
+    {
+     "name": "Capri Blue / 24-karat matte gold",
+     "code": "0942695"
+    },
+    {
+     "name": "English green / 24-karat matte gold",
+     "code": "0942696"
+    },
+    {
+     "name": "Crystal clear / Matte Black",
+     "code": "0942756"
+    },
+    {
+     "name": "Anthracite / Matte Black",
+     "code": "0942794"
+    },
+    {
+     "name": "Capri Blue / Matte Black",
+     "code": "0942795"
+    },
+    {
+     "name": "Crystal clear / Satin-finished nickel",
+     "code": "0942856"
+    },
+    {
+     "name": "Pink / Satin-finished nickel",
+     "code": "0942861"
+    },
+    {
+     "name": "Purple / Satin-finished nickel",
+     "code": "0942880"
+    },
+    {
+     "name": "Amber / Satin-finished nickel",
+     "code": "0942881"
+    },
+    {
+     "name": "Anthracite / Satin-finished nickel",
+     "code": "0942894"
+    },
+    {
+     "name": "Capri Blue / Satin-finished nickel",
+     "code": "0942895"
+    },
+    {
+     "name": "English green / Satin-finished nickel",
+     "code": "0942896"
+    },
+    {
+     "name": "Rich Burgundy / 24-karat matte gold",
+     "code": "0942697"
+    },
+    {
+     "name": "Rich Burgundy / 24-karat gold",
+     "code": "0942597"
+    },
+    {
+     "name": "Rich Burgundy / Chrome",
+     "code": "0942497"
+    },
+    {
+     "name": "Rich Burgundy / Matte Black",
+     "code": "0942797"
+    },
+    {
+     "name": "Rich Burgundy / Satin-finished nickel",
+     "code": "0942897"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/kr-tab-01.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942456_KRTAB_crystalclear_chrome.png?v=1790321444",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-02.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942556_KRTAB_crystalclear_gold24k.png?v=1790321502",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-03.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942656_KRTAB_crystalclear_goldmatt24k.png?v=1790321611",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-04.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942756_KRTAB_crystalclear_black.png?v=1790321674",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-05.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942856_KRTAB_crystalclear_nickelsatin.png?v=1790321788",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-06.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942461_KRTAB_pink_chrome.png?v=1790322576",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-07.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942561_KRTAB_pink_gold24k.png?v=1790322647",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-08.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942661_KRTAB_pink_goldmatt24k.png?v=1790322731",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-09.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942861_KRTAB_pink_nickelsatin.png?v=1790322850",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-10.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942480_KRTAB_purple_chrome.png?v=1790323297",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-11.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942580_KRTAB_purple_gold24k.png?v=1790323394",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-12.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942680_KRTAB_purple_goldmatt24k.png?v=1790323438",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-13.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942880_KRTAB_purple_nickelsatin.png?v=1790323557",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-14.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942481_KRTAB_amber_chrome.png?v=1790323752",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-15.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942581_KRTAB_amber_gold24k.png?v=1790323812",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-16.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942681_KRTAB_amber_goldmatt24k.png?v=1790323911",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-17.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942881_KRTAB_amber_nickelsatin.png?v=1790324078",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-18.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942494_KRTAB_anthracite_chrome.png?v=1790325825",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-19.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942594_KRTAB_anthracite_gold24k.png?v=1790325871",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-20.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942694_KRTAB_anthracite_goldmatt24k.png?v=1790325919",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-21.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942794_KRTAB_anthracite_black_matt.png?v=1790325968",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-22.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942894_KRTAB_anthracite_nickelsatin.png?v=1790326016",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-23.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942495_KRTAB_capriblue_chrome.png?v=1790326129",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-24.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942595_KRTAB_capriblue_gold24k.png?v=1790326178",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-25.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942695_KRTAB_capriblue_goldmatt24k.png?v=1790326226",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-26.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942795_KRTAB_capriblue_black_matt.png?v=1790326309",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-27.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942895_KRTAB_capriblue_nickelsatin.png?v=1790326355",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-28.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942496_KRTAB_englishgreen_chrome.png?v=1790326533",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-29.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942596_KRTAB_englishgreen_gold24k.png?v=1790326595",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-30.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942696_KRTAB_englishgreen_goldmatt24k.png?v=1790326657",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-31.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942896_KRTAB_englishgreen_nickelsatin.png?v=1790326758",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-32.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942697_KRTAB_richburgundy_goldmatt24k.png?v=1790326893",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-33.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942597_KRTAB_richburgundy_gold24k.png?v=1790326992",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-34.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942497_KRTAB_richburgundy_chrome.png?v=1790327073",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-35.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942797_KRTAB_richburgundy_black_matt.png?v=1790327125",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-36.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0942897_KRTAB_richburgundy_nickelsatin.png?v=1790327184",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-tab-37.jpg",
+     "url": "https://www.decor-walther.com/cdn/shop/files/DecorWalther_Emo_Kristall_CapriBlue_Chrome_241031_03_2.jpg?v=1775133347",
+     "kind": "ambient",
+     "caption": null,
+     "width": 4000,
+     "height": 3000
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/kr-tab-01.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/0942xxx_KR_TAB_Masszeichnung.pdf",
+     "title": "0942xxx KR TAB Dimension drawing (PDF)",
+     "kind": "technical",
+     "pages": 1,
+     "textFile": "documents/text/kr-tab-01.txt"
+    },
+    {
+     "file": "documents/kr-tab-02.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+     "title": "Manufacturer's certificate (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/kr-tab-02.txt"
+    }
+   ]
+  },
+  {
+   "name": "KR BMD",
+   "series": "CRYSTAL",
+   "code": "0931456",
+   "pageUrl": "https://www.decor-walther.com/en/products/kr-bmd-1",
+   "type": "Utensil container, With lid, Made of high-quality crystal glass, High material density, High-quality craftsmanship and cut",
+   "description": "The crystal utensil holder is a true showpiece in its own right, keeping your most beautiful items safe beneath its lid. The delicate craftsmanship of the glass and the container’s clear design exude a unique sense of elegance that never goes out of style.",
+   "specs": [
+    {
+     "label": "Diameter (cm)",
+     "value": "9 cm"
+    },
+    {
+     "label": "EAN",
+     "value": "4250412840213"
+    },
+    {
+     "label": "Customs tariff number",
+     "value": "70139900"
+    },
+    {
+     "label": "Width",
+     "value": "9 cm"
+    },
+    {
+     "label": "Height",
+     "value": "14 cm"
+    },
+    {
+     "label": "Depth",
+     "value": "9 cm"
+    }
+   ],
+   "finishes": [
+    {
+     "name": "Crystal clear",
+     "code": "0931456"
+    },
+    {
+     "name": "Pink",
+     "code": "0931461"
+    },
+    {
+     "name": "Purple",
+     "code": "0931480"
+    },
+    {
+     "name": "English green",
+     "code": "0931496"
+    },
+    {
+     "name": "Capri Blue",
+     "code": "0931495"
+    },
+    {
+     "name": "Amber",
+     "code": "0931481"
+    },
+    {
+     "name": "Anthracite",
+     "code": "0931494"
+    },
+    {
+     "name": "Rich Burgundy",
+     "code": "0931497"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/kr-bmd-1-01.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931456_KRBMD_crystalclear.png?v=1790168487",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-bmd-1-02.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931461_KRBMD_pink.png?v=1790168536",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-bmd-1-03.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931480_KRBMD_purple.png?v=1790168585",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-bmd-1-04.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931496_KRBMD_englishgreen.png?v=1790168644",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-bmd-1-05.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931495_KRBMD_capriblue.png?v=1790168694",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-bmd-1-06.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931481_KRBMD_amber.png?v=1790168735",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-bmd-1-07.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931494_KRBMD_anthracite.png?v=1790168777",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "file": "images/kr-bmd-1-08.png",
+     "url": "https://www.decor-walther.com/cdn/shop/files/0931497_KRBMD_richburgundy.png?v=1790168825",
+     "kind": "product",
+     "caption": null,
+     "width": 1080,
+     "height": 1080
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/kr-bmd-1-01.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/09314xx_KR%20BMD.pdf",
+     "title": "Dimensional drawing (PDF)",
+     "kind": "technical",
+     "pages": 1,
+     "textFile": "documents/text/kr-bmd-1-01.txt"
+    },
+    {
+     "file": "documents/kr-bmd-1-02.pdf",
+     "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+     "title": "Manufacturer's certificate (PDF)",
+     "kind": "other",
+     "pages": 1,
+     "textFile": "documents/text/kr-bmd-1-02.txt"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "BROWNIE SSP: EAN differs by finish: 4250412890515 (White / White); 4250412890522 (Black / White); 4250412890539 (Sand / White); 4250412897859 (Sand / Black); 4250412897866 (Black / Black); 4250412897873 (White / Black); 4250412898825 (Taupe / Black); 4250412898849 (Taupe / White)",
+  "BROWNIE STS: EAN differs by finish: 4250412890256 (White / White); 4250412890263 (Black / White); 4250412890270 (Sand / White); 4250412897804 (Black / Black); 4250412898856 (Taupe / White); 4250412898863 (Taupe / Black)",
+  "BROWNIE SBG: EAN differs by finish: 4252005711696 (Sand / White); 4252005711719 (Taupe / White); 4252005711733 (White / White); 4252005711757 (Black / White); 4252005711771 (Black / Black)",
+  "BROWNIE AWB: the page colour list does not match the spec blocks; finish names matched through the article number in each gallery file name (0937547=Sand, 0937550=White, 0937560=Black, 0937549=Taupe)",
+  "BROWNIE AWB: EAN differs by finish: 4250412894643 (Sand); 4250412894636 (White); 4250412894629 (Black); 4250412898658 (Taupe)",
+  "STONE HTE: EAN differs by finish: 4250412866220 (Matte White / Chrome / 30 cm); 4250412866237 (Matte White / Brushed stainless steel / 30 cm); 4250412866244 (Matte White / Chrome / 45 cm); 4250412866268 (Matte White / Chrome / 60 cm); 4250412866282 (Matte White / Chrome / 80 cm); 4250412866251 (Matte White / Brushed stainless steel / 45 cm); 4250412866275 (Matte White / Brushed stainless steel / 60 cm); 4250412866299 (Matte White / Brushed stainless steel / 80 cm); 4250412874027 (Matte Black / Chrome / 30 cm); 4250412874034 (Matte Black / Brushed stainless steel / 30 cm); 4250412874041 (Matte Black / Chrome / 45 cm); 4250412874058 (Matte Black / Brushed stainless steel / 45 cm); 4250412874065 (Matte Black / Chrome / 60 cm); 4250412874072 (Matte Black / Brushed stainless steel / 60 cm); 4250412874089 (Matte Black / Chrome / 80 cm); 4250412874096 (Matte Black / Brushed stainless steel / 80 cm)",
+  "STONE HTE: Width differs by finish: 30 cm (Matte White / Chrome / 30 cm, Matte White / Brushed stainless steel / 30 cm, Matte Black / Chrome / 30 cm, Matte Black / Brushed stainless steel / 30 cm); 45 cm (Matte White / Chrome / 45 cm, Matte White / Brushed stainless steel / 45 cm, Matte Black / Chrome / 45 cm, Matte Black / Brushed stainless steel / 45 cm); 60 cm (Matte White / Chrome / 60 cm, Matte White / Brushed stainless steel / 60 cm, Matte Black / Chrome / 60 cm, Matte Black / Brushed stainless steel / 60 cm); 80 cm (Matte White / Chrome / 80 cm, Matte White / Brushed stainless steel / 80 cm, Matte Black / Chrome / 80 cm, Matte Black / Brushed stainless steel / 80 cm)",
+  "STONE BER: EAN differs by finish: 4250412849322 (Matte White); 4250412873617 (Matte Black)",
+  "STONE HTLA: EAN differs by finish: 4250412850335 (Matte White); 4250412873662 (Matte Black)",
+  "KR KB: EAN differs by finish: 4250412840336 (Crystal clear); 4250412840343 (Pink); 4250412840350 (Purple); 4250412840367 (English green); 4250412840374 (Capri Blue); 4250412840381 (Amber); 4250412867050 (Anthracite); 4252005718190 (Rich Burgundy)",
+  "KR TAB: EAN differs by finish: 4252005715410 (Crystal clear / Chrome); 4252005715427 (Pink / Chrome); 4252005715434 (Purple / Chrome); 4252005715441 (Amber / Chrome); 4252005715458 (Anthracite / Chrome); 4252005715465 (Capri Blue / Chrome); 4252005715472 (English green / Chrome); 4252005715489 (Crystal clear / 24-karat gold); 4252005715496 (Pink / 24-karat gold); 4252005715502 (Purple / 24-karat gold); 4252005715519 (Amber / 24-karat gold); 4252005715526 (Anthracite / 24-karat gold); 4252005715533 (Capri Blue / 24-karat gold); 4252005715540 (English green / 24-karat gold); 4252005715557 (Crystal clear / 24-karat matte gold); 4252005715564 (Pink / 24-karat matte gold); 4252005715571 (Purple / 24-karat matte gold); 4252005715588 (Amber / 24-karat matte gold); 4252005715595 (Anthracite / 24-karat matte gold); 4252005715601 (Capri Blue / 24-karat matte gold); 4252005715618 (English green / 24-karat matte gold); 4252005715625 (Crystal clear / Matte Black); 4252005715663 (Anthracite / Matte Black); 4252005715670 (Capri Blue / Matte Black); 4252005715694 (Crystal clear / Satin-finished nickel); 4252005715700 (Pink / Satin-finished nickel); 4252005715717 (Purple / Satin-finished nickel); 4252005715724 (Amber / Satin-finished nickel); 4252005715731 (Anthracite / Satin-finished nickel); 4252005715748 (Capri Blue / Satin-finished nickel); 4252005715755 (English green / Satin-finished nickel); 4252005719289 (Rich Burgundy / 24-karat matte gold); 4252005719319 (Rich Burgundy / 24-karat gold); 4252005719326 (Rich Burgundy / Chrome); 4252005719333 (Rich Burgundy / Matte Black); 4252005719340 (Rich Burgundy / Satin-finished nickel)",
+  "KR BMD: EAN differs by finish: 4250412840213 (Crystal clear); 4250412840220 (Pink); 4250412840237 (Purple); 4250412840244 (English green); 4250412840251 (Capri Blue); 4250412840268 (Amber); 4250412867067 (Anthracite); 4252005718183 (Rich Burgundy)"
+ ]
+}

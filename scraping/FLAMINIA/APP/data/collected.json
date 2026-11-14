@@ -1,0 +1,1889 @@
+{
+  "retrieved": "2026-11-14",
+  "robots": "Allows all user agents except /wp-content/uploads/wc-logs/, woocommerce_transient_files, woocommerce_uploads, ?add-to-cart= URLs and /wp-admin/ (admin-ajax.php allowed); sitemap listed; no crawl-delay.",
+  "brand": {
+    "name": "Ceramica Flaminia",
+    "site": "https://www.ceramicaflaminia.it",
+    "about": null,
+    "sourceUrl": "https://www.ceramicaflaminia.it/en/company/"
+  },
+  "collection": {
+    "name": "APP - APPLIGHT",
+    "category": "sanitary",
+    "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+    "designer": "FLAMINIA DESIGN TEAM",
+    "year": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "App is a collection that expresses versatility and style. Designed to adapt naturally to any setting—from private residences to contract environments—it combines essential design with soft lines. It is the brand’s most comprehensive family: WCs, bidets, urinals, washbasins, and mixers are unified through form and proportion. Its rounded, light, and welcoming lines define its identity, while the AppLight washbasins introduce a more defined, rigorous, and geometric aesthetic. Each element is designed to meet a wide range of functional and design needs, thanks to an extensive selection of sizes and solutions. App interprets the bathroom space with elegance, balance, and compositional freedom.",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/collection/app/"
+      },
+      {
+        "lang": "en",
+        "text": "App Light is a range of washbasins designed to meet different needs and adapt to any interior style. The collection includes models in various sizes and types, all unified by an essential, contemporary design. Each washbasin is conceived to ensure maximum versatility, making it ideal for modern and contemporary environments. In the wall-hung version, some models can be complemented with a practical and functional towel rail bracket.",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/collection/app/"
+      },
+      {
+        "lang": "it",
+        "text": "App è una collezione che esprime versatilità e stile. Progettata per adattarsi con naturalezza a ogni contesto, dall’abitazione privata al contract, unisce design essenziale e linee morbide. È la famiglia più completa del brand: vasi, bidet, orinatoi, lavabi e miscelatori dialogano per forma e proporzioni. Le linee arrotondate, leggere e accoglienti ne definiscono l’identità, mentre i lavabi AppLight introducono un segno più deciso, rigoroso e geometrico. Ogni elemento è studiato per rispondere a diverse esigenze funzionali e progettuali, grazie a un’ampia gamma di dimensioni e soluzioni. App interpreta lo spazio bagno con eleganza, equilibrio e libertà compositiva.",
+        "sourceUrl": "https://www.ceramicaflaminia.it/collezione/app/"
+      }
+    ],
+    "features": [],
+    "finishes": [
+      {
+        "name": "White - glossy",
+        "code": null,
+        "swatch": "images/swatch/Bianco_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-wallhung/"
+      },
+      {
+        "name": "Silver Black - matt",
+        "code": null,
+        "swatch": "images/swatch/SilverBlack_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Silver White - matt",
+        "code": null,
+        "swatch": "images/swatch/SilverWhite_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Argilla - matt",
+        "code": null,
+        "swatch": "images/swatch/Argilla_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Avana - glossy",
+        "code": null,
+        "swatch": "images/swatch/Avana_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Azzurro Polvere - glossy",
+        "code": null,
+        "swatch": "images/swatch/AzzurroPolvere_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Menta - matt",
+        "code": null,
+        "swatch": "images/swatch/Menta_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Terracotta - glossy",
+        "code": null,
+        "swatch": "images/swatch/Terracotta_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Uva - matt",
+        "code": null,
+        "swatch": "images/swatch/Uva_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Verde Giada - glossy",
+        "code": null,
+        "swatch": "images/swatch/VerdeGiada_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Carbone - matt",
+        "code": null,
+        "swatch": "images/swatch/Carbone_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Nuvola - matt",
+        "code": null,
+        "swatch": "images/swatch/Nuvola_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Cenere - matt",
+        "code": null,
+        "swatch": "images/swatch/Cenere_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Black - glossy",
+        "code": null,
+        "swatch": "images/swatch/Nero_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Fango - matt",
+        "code": null,
+        "swatch": "images/swatch/Fango_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Latte - matt",
+        "code": null,
+        "swatch": "images/swatch/Latte_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/"
+      },
+      {
+        "name": "Petrolio - matt",
+        "code": null,
+        "swatch": "images/swatch/Petrolio_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/basins/app-62/"
+      },
+      {
+        "name": "Rosso Rubens - matt",
+        "code": null,
+        "swatch": "images/swatch/RossoRubens_finish.png",
+        "sourceUrl": "https://www.ceramicaflaminia.it/en/product/basins/app-62/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/App.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2020/10/App.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1586
+      },
+      {
+        "file": "images/App_2.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2020/10/App_2.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1620
+      },
+      {
+        "file": "images/App_3.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2020/10/App_3.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1686
+      },
+      {
+        "file": "images/App_4.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2020/10/App_4.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1288
+      },
+      {
+        "file": "images/App_6.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2020/10/App_6.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1455
+      },
+      {
+        "file": "images/App_7.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2020/10/App_7.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1204
+      },
+      {
+        "file": "images/App_8.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2020/10/App_8.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1800
+      },
+      {
+        "file": "images/App_10.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2020/10/App_10.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1589
+      },
+      {
+        "file": "images/App_11.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2020/10/App_11.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1162
+      },
+      {
+        "file": "images/App_12.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2020/10/App_12.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1205
+      },
+      {
+        "file": "images/colori_collezione_APP.jpg",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2025/05/colori_collezione_APP.jpg",
+        "pageUrl": "https://www.ceramicaflaminia.it/en/collection/app/",
+        "kind": "swatch",
+        "caption": null,
+        "width": 1080,
+        "height": 550
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/App_en.pdf",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2024/05/App_en.pdf",
+        "title": "DATASHEET",
+        "kind": "catalogue",
+        "pages": 59,
+        "textFile": "documents/text/App_en.txt"
+      },
+      {
+        "file": "documents/drawings/App_2D.zip",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/04/App_2D.zip",
+        "title": "2D FILE",
+        "kind": "other",
+        "pages": null,
+        "textFile": null
+      },
+      {
+        "file": "documents/drawings/App_3D.zip",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/App_3D.zip",
+        "title": "3D FILE",
+        "kind": "other",
+        "pages": null,
+        "textFile": null
+      },
+      {
+        "file": "documents/materiali_completo_EN_24.pdf",
+        "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/06/materiali_completo_EN_24.pdf",
+        "title": "CLEANING AND MAINTENANCE",
+        "kind": "other",
+        "pages": 6,
+        "textFile": "documents/text/materiali_completo_EN_24.txt"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "APP wall hung wc",
+      "code": "AP118",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-wallhung/",
+      "type": "wall hung wc",
+      "description": "Wall hung wc. Fixing kit art. 9008 included.",
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Wall hung wc (fixing kit included art. 9008)"
+        },
+        {
+          "label": "Weight",
+          "value": "22 kg"
+        },
+        {
+          "label": "Pz. Pallet n°",
+          "value": "18"
+        },
+        {
+          "label": "Standard",
+          "value": "UNI EN 997"
+        },
+        {
+          "label": "Dop-No",
+          "value": "997"
+        },
+        {
+          "label": "Year (datasheet)",
+          "value": "2014"
+        },
+        {
+          "label": "Complements",
+          "value": "Soft-closing thermosetting wrapping seat&cover (QKCW07); SLIM soft-closing thermosetting seat&cover (QKCW09); Line accessories: TWO - HOOP - FOLD"
+        },
+        {
+          "label": "Technical accessories",
+          "value": "Universal fixing bracket for wall hung wc/bidet (41/P)"
+        },
+        {
+          "label": "Note",
+          "value": "Flaminia does not recommend combining this toilet model with rapid-flow/flushometer systems or traditional high tanks"
+        },
+        {
+          "label": "Drawing note",
+          "value": "sizes in mm; Please consider a 2% tolerance on indicated measurements"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "White - glossy",
+          "code": "AP118."
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP118_imm-prod-1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/07/AP118_imm-prod-1.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-wallhung/",
+          "kind": "product",
+          "caption": null,
+          "width": 2667,
+          "height": 2667
+        },
+        {
+          "file": "images/drawings/AP118_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP118_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-wallhung/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/AP118_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP118_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 1,
+          "textFile": "documents/text/AP118_en.txt"
+        },
+        {
+          "file": "documents/drawings/AP118_2D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP118_2D.zip",
+          "title": "2D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/AP118_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP118_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/9008_fixing_kit_wall-hung_wc-bidet.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/9008_fixing_kit_wall-hung_wc-bidet.pdf",
+          "title": "INSTRUCTIONS",
+          "kind": "instructions",
+          "pages": 1,
+          "textFile": "documents/text/9008_fixing_kit_wall-hung_wc-bidet.txt"
+        }
+      ]
+    },
+    {
+      "name": "APP gosilent wall-hung wc",
+      "code": "AP118S",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/",
+      "type": "wall-hung wc",
+      "description": "Wall-hung wc with gosilent system. Fixing kit art. 9008 included.",
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Wall hung wc with gosilent system (fixing kit included art. 9008 and flow rate reduced art. RIDFLUGOS)"
+        },
+        {
+          "label": "Weight",
+          "value": "24 kg"
+        },
+        {
+          "label": "Pz. Pallet n°",
+          "value": "18"
+        },
+        {
+          "label": "Standard",
+          "value": "UNI EN 997"
+        },
+        {
+          "label": "Dop-No",
+          "value": "997"
+        },
+        {
+          "label": "Complements",
+          "value": "Soft-closing thermosetting wrapping seat&cover (QKCW07); Line accessories: TWO - HOOP - FOLD"
+        },
+        {
+          "label": "Technical accessories",
+          "value": "Universal fixing bracket for wall hung wc/bidet (41/P)"
+        },
+        {
+          "label": "Note",
+          "value": "Flaminia does not recommend combining this toilet model with rapid-flow/flushometer systems or traditional high tanks"
+        },
+        {
+          "label": "Drawing note",
+          "value": "sizes in mm; Please consider a 2% tolerance on indicated measurements"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Silver Black - matt",
+          "code": "AP118SSCP"
+        },
+        {
+          "name": "Silver White - matt",
+          "code": "AP118SSLP"
+        },
+        {
+          "name": "Argilla - matt",
+          "code": "AP118SARG"
+        },
+        {
+          "name": "Avana - glossy",
+          "code": "AP118SAV"
+        },
+        {
+          "name": "Azzurro Polvere - glossy",
+          "code": "AP118SAP"
+        },
+        {
+          "name": "Menta - matt",
+          "code": "AP118SME"
+        },
+        {
+          "name": "Terracotta - glossy",
+          "code": "AP118STC"
+        },
+        {
+          "name": "Uva - matt",
+          "code": "AP118SUV"
+        },
+        {
+          "name": "Verde Giada - glossy",
+          "code": "AP118SVG"
+        },
+        {
+          "name": "White - glossy",
+          "code": "AP118S."
+        },
+        {
+          "name": "Carbone - matt",
+          "code": "AP118SCAR"
+        },
+        {
+          "name": "Nuvola - matt",
+          "code": "AP118SNUV"
+        },
+        {
+          "name": "Cenere - matt",
+          "code": "AP118SCEN"
+        },
+        {
+          "name": "Black - glossy",
+          "code": "AP118SNER"
+        },
+        {
+          "name": "Fango - matt",
+          "code": "AP118SFAN"
+        },
+        {
+          "name": "Latte - matt",
+          "code": "AP118SLAT"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP118S_imm-prod.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2022/02/AP118S_imm-prod.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/",
+          "kind": "product",
+          "caption": null,
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "file": "images/drawings/AP118S_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2022/02/AP118S_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/AP118S_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2022/02/AP118S_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 1,
+          "textFile": "documents/text/AP118S_en.txt"
+        },
+        {
+          "file": "documents/drawings/AP118S_2D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2022/02/AP118S_2D.zip",
+          "title": "2D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/AP118S_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2022/02/AP118S_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/Wc-sospeso-gosilent_istruzioni.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2025/04/Wc-sospeso-gosilent_istruzioni.zip",
+          "title": "INSTRUCTIONS",
+          "kind": "instructions",
+          "pages": null,
+          "textFile": null
+        }
+      ]
+    },
+    {
+      "name": "APP goclean wall-hung wc",
+      "code": "AP118G",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean/",
+      "type": "wall-hung wc",
+      "description": "Wall-hung wc with goclean system. Fixing kit art. 9008 included.",
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Wall hung wc with goclean system (fixing kit included art. 9008)"
+        },
+        {
+          "label": "Weight",
+          "value": "22,5 kg"
+        },
+        {
+          "label": "Pz. Pallet n°",
+          "value": "18"
+        },
+        {
+          "label": "Standard",
+          "value": "UNI EN 997"
+        },
+        {
+          "label": "Dop-No",
+          "value": "997"
+        },
+        {
+          "label": "Year (datasheet)",
+          "value": "2014"
+        },
+        {
+          "label": "Complements",
+          "value": "Soft-closing thermosetting wrapping seat&cover (QKCW07); Line accessories: TWO - HOOP - FOLD"
+        },
+        {
+          "label": "Technical accessories",
+          "value": "Universal fixing bracket for wall hung wc/bidet (41/P)"
+        },
+        {
+          "label": "Note",
+          "value": "Flaminia does not recommend combining this toilet model with rapid-flow/flushometer systems or traditional high tanks"
+        },
+        {
+          "label": "Drawing note",
+          "value": "sizes in mm; Please consider a 2% tolerance on indicated measurements"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Silver Black - matt",
+          "code": "AP118GSCP"
+        },
+        {
+          "name": "Silver White - matt",
+          "code": "AP118GSLP"
+        },
+        {
+          "name": "Argilla - matt",
+          "code": "AP118GARG"
+        },
+        {
+          "name": "Avana - glossy",
+          "code": "AP118GAV"
+        },
+        {
+          "name": "Azzurro Polvere - glossy",
+          "code": "AP118GAP"
+        },
+        {
+          "name": "Menta - matt",
+          "code": "AP118GME"
+        },
+        {
+          "name": "Terracotta - glossy",
+          "code": "AP118GTC"
+        },
+        {
+          "name": "Uva - matt",
+          "code": "AP118GUV"
+        },
+        {
+          "name": "Verde Giada - glossy",
+          "code": "AP118GVG"
+        },
+        {
+          "name": "White - glossy",
+          "code": "AP118G."
+        },
+        {
+          "name": "Carbone - matt",
+          "code": "AP118GCAR"
+        },
+        {
+          "name": "Nuvola - matt",
+          "code": "AP118GNUV"
+        },
+        {
+          "name": "Cenere - matt",
+          "code": "AP118GCEN"
+        },
+        {
+          "name": "Black - glossy",
+          "code": "AP118GNER"
+        },
+        {
+          "name": "Fango - matt",
+          "code": "AP118GFAN"
+        },
+        {
+          "name": "Latte - matt",
+          "code": "AP118GLAT"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP118G_imm-prod-1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/07/AP118G_imm-prod-1.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean/",
+          "kind": "product",
+          "caption": null,
+          "width": 2667,
+          "height": 2667
+        },
+        {
+          "file": "images/drawings/AP118G_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP118G_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/AP118G_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP118G_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 1,
+          "textFile": "documents/text/AP118G_en.txt"
+        },
+        {
+          "file": "documents/drawings/AP118G_2D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP118G_2D.zip",
+          "title": "2D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/AP118G_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP118G_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/9008_fixing_kit_wall-hung_wc-bidet.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/9008_fixing_kit_wall-hung_wc-bidet.pdf",
+          "title": "INSTRUCTIONS",
+          "kind": "instructions",
+          "pages": 1,
+          "textFile": "documents/text/9008_fixing_kit_wall-hung_wc-bidet.txt"
+        }
+      ]
+    },
+    {
+      "name": "APP PLUS goclean back to wall wc",
+      "code": "AP117RG",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-plus-goclean/",
+      "type": "back to wall wc",
+      "description": "Back to wall wc PLUS with goclean system.",
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Back to wall wc PLUS* goclean"
+        },
+        {
+          "label": "Weight",
+          "value": "28 kg"
+        },
+        {
+          "label": "Pz. Pallet n°",
+          "value": "15"
+        },
+        {
+          "label": "Standard",
+          "value": "UNI EN 997"
+        },
+        {
+          "label": "Dop-No",
+          "value": "997"
+        },
+        {
+          "label": "Year (datasheet)",
+          "value": "2018"
+        },
+        {
+          "label": "Complements",
+          "value": "Soft-closing thermosetting wrapping seat&cover (QKCW07)"
+        },
+        {
+          "label": "Technical accessories",
+          "value": "*Kit suitable for wall trap H 230 mm (LKR00); *Kit suitable for floor trap from 50 to 80 mm (LKR90); *Kit suitable for floor trap from 80 to 100 mm (LK8010); *Kit suitable for floor trap from 100 to 120 mm (LK1012); *Kit suitable for floor trap from 120 to 140 mm (LK1214); *Kit suitable for floor trap from 140 to 160 mm (LK1416); *Kit suitable for floor trap from 160 to 180 mm (LKRS); *Kit suitable for floor trap from 180 to 200 mm (LK1820); *Kit suitable for floor trap from 200 to 220 mm (LK2022); *Kit suitable for floor trap from 220 to 320 mm (LK2233); Floor fixing kit (9003)"
+        },
+        {
+          "label": "Drain range (drawing)",
+          "value": "da/from 50 a/to 320 mm"
+        },
+        {
+          "label": "Note",
+          "value": "Flaminia does not recommend combining this toilet model with rapid-flow/flushometer systems or traditional high tanks; ATTENTION: THE DRAINAGE CONNECTORS ARE NOT INCLUDED"
+        },
+        {
+          "label": "Drawing note",
+          "value": "sizes in mm; Please consider a 2% tolerance on indicated measurements"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Argilla - matt",
+          "code": "AP117RGARG"
+        },
+        {
+          "name": "Avana - glossy",
+          "code": "AP117RGAV"
+        },
+        {
+          "name": "Azzurro Polvere - glossy",
+          "code": "AP117RGAP"
+        },
+        {
+          "name": "Menta - matt",
+          "code": "AP117RGME"
+        },
+        {
+          "name": "Terracotta - glossy",
+          "code": "AP117RGTC"
+        },
+        {
+          "name": "Uva - matt",
+          "code": "AP117RGUV"
+        },
+        {
+          "name": "Verde Giada - glossy",
+          "code": "AP117RGVG"
+        },
+        {
+          "name": "White - glossy",
+          "code": "AP117RG."
+        },
+        {
+          "name": "Carbone - matt",
+          "code": "AP117RGCAR"
+        },
+        {
+          "name": "Cenere - matt",
+          "code": "AP117RGCEN"
+        },
+        {
+          "name": "Black - glossy",
+          "code": "AP117RGNER"
+        },
+        {
+          "name": "Fango - matt",
+          "code": "AP117RGFAN"
+        },
+        {
+          "name": "Latte - matt",
+          "code": "AP117RGLAT"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP117RG_imm-prod-1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/07/AP117RG_imm-prod-1.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-plus-goclean/",
+          "kind": "product",
+          "caption": null,
+          "width": 2667,
+          "height": 2667
+        },
+        {
+          "file": "images/drawings/AP117RG_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP117RG_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-plus-goclean/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        },
+        {
+          "file": "images/drawings/AP117RG_p2.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP117RG_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-plus-goclean/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/AP117RG_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP117RG_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 2,
+          "textFile": "documents/text/AP117RG_en.txt"
+        },
+        {
+          "file": "documents/drawings/AP117RG_2D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2026/05/AP117RG_2D.zip",
+          "title": "2D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/AP117RG_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP117RG_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/PlusSystem_istruzioni.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2025/04/PlusSystem_istruzioni.pdf",
+          "title": "INSTRUCTIONS",
+          "kind": "instructions",
+          "pages": 4,
+          "textFile": "documents/text/PlusSystem_istruzioni.txt"
+        }
+      ]
+    },
+    {
+      "name": "MINI APP goclean wall-hung wc",
+      "code": "AP119G",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/mini-app-goclean/",
+      "type": "wall-hung wc",
+      "description": "Wall-hung wc with goclean system. Fixing kit art. 9008 included.",
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Vaso sospeso con sistema goclean (completo di kit fissaggio art. 9008)"
+        },
+        {
+          "label": "Peso",
+          "value": "21,5 kg"
+        },
+        {
+          "label": "Pz. Pallet n°",
+          "value": "18"
+        },
+        {
+          "label": "Standard",
+          "value": "UNI EN 997"
+        },
+        {
+          "label": "Dop-No",
+          "value": "997"
+        },
+        {
+          "label": "Year (datasheet)",
+          "value": "2014"
+        },
+        {
+          "label": "Complementi",
+          "value": "Coprivaso avvolgente in termoindurente; Accessori linea TWO - HOOP - FOLD"
+        },
+        {
+          "label": "Accessori",
+          "value": "Staffa di fissaggio universale per vasi e bidet sospesi (41/P)"
+        },
+        {
+          "label": "Drawing note",
+          "value": "dimensioni in mm Le misure dimensionali riportate hanno una tolleranza del 2%"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Argilla - matt",
+          "code": "AP119GARG"
+        },
+        {
+          "name": "White - glossy",
+          "code": "AP119G."
+        },
+        {
+          "name": "Carbone - matt",
+          "code": "AP119GCAR"
+        },
+        {
+          "name": "Cenere - matt",
+          "code": "AP119GCEN"
+        },
+        {
+          "name": "Black - glossy",
+          "code": "AP119GNER"
+        },
+        {
+          "name": "Fango - matt",
+          "code": "AP119GFAN"
+        },
+        {
+          "name": "Latte - matt",
+          "code": "AP119GLAT"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP119G_imm-prod-1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/07/AP119G_imm-prod-1.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/mini-app-goclean/",
+          "kind": "product",
+          "caption": null,
+          "width": 2667,
+          "height": 2667
+        },
+        {
+          "file": "images/drawings/AP119G_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP119G_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/mini-app-goclean/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/AP119G_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP119G_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 1,
+          "textFile": "documents/text/AP119G_en.txt"
+        },
+        {
+          "file": "documents/drawings/AP119G_2D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP119G_2D.zip",
+          "title": "2D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/AP119G_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP119G_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/9008_fixing_kit_wall-hung_wc-bidet.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/9008_fixing_kit_wall-hung_wc-bidet.pdf",
+          "title": "INSTRUCTIONS",
+          "kind": "instructions",
+          "pages": 1,
+          "textFile": "documents/text/9008_fixing_kit_wall-hung_wc-bidet.txt"
+        }
+      ]
+    },
+    {
+      "name": "APP goclean KIT monoblock wc goclean",
+      "code": "KITAP116G",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/monoblock/kit-monoblock-app/",
+      "type": "KIT monoblock wc goclean",
+      "description": "Complete monoblock wc Kit consisting of: monoblock wc goclean with S/P trap (art. AP116RG), drainage connectors (art. LK5018), ceramic cistern (art. AP39), discharge mechanism (art. MBBO), seat&cover (art. APCW07) and floor fixing kit (art. 9003). The cistern has the water inlet hole at the top center; it is not possible to request a lateral one in the kit.",
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Monoblock wc goclean with S/P trap (art. AP116RG), drainage connectors (art. LK5018), ceramic cistern (art. AP39), discharge mechanism (art. MBBO), seat&cover (art. APCW07) and floor fixing kit (art. 9003)."
+        },
+        {
+          "label": "Weight (kit)",
+          "value": "34 kg"
+        },
+        {
+          "label": "Pz. Pallet n° (kit)",
+          "value": "18"
+        },
+        {
+          "label": "wc Weight",
+          "value": "14 kg"
+        },
+        {
+          "label": "wc Pz. Pallet n°",
+          "value": "36"
+        },
+        {
+          "label": "Standard",
+          "value": "UNI EN 997 pag. 1/2"
+        },
+        {
+          "label": "Dop-No",
+          "value": "997"
+        },
+        {
+          "label": "Year (datasheet)",
+          "value": "2019"
+        },
+        {
+          "label": "Complements",
+          "value": "Line accessories: TWO - HOOP - FOLD - STIL"
+        },
+        {
+          "label": "Drawing note",
+          "value": "sizes in mm; Please consider a 2% tolerance on indicated measurements"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Argilla - matt",
+          "code": "KITAP116GARG"
+        },
+        {
+          "name": "White - glossy",
+          "code": "KITAP116G."
+        },
+        {
+          "name": "Carbone - matt",
+          "code": "KITAP116GCAR"
+        },
+        {
+          "name": "Cenere - matt",
+          "code": "KITAP116GCEN"
+        },
+        {
+          "name": "Latte - matt",
+          "code": "KITAP116GLAT"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP116G-AP39-APCW07_Bianco.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2022/04/AP116G-AP39-APCW07_Bianco.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/monoblock/kit-monoblock-app/",
+          "kind": "product",
+          "caption": null,
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "file": "images/drawings/KITAP116G_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/KITAP116G_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/monoblock/kit-monoblock-app/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        },
+        {
+          "file": "images/drawings/KITAP116G_p2.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/KITAP116G_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/monoblock/kit-monoblock-app/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/KITAP116G_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/KITAP116G_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 2,
+          "textFile": "documents/text/KITAP116G_en.txt"
+        },
+        {
+          "file": "documents/drawings/KITAP116G_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2026/02/KITAP116G_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/MBBO-Flaminia.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2026/02/MBBO-Flaminia.pdf",
+          "title": "INSTRUCTIONS",
+          "kind": "instructions",
+          "pages": 9,
+          "textFile": "documents/text/MBBO-Flaminia.txt"
+        }
+      ]
+    },
+    {
+      "name": "APP wall hung bidet",
+      "code": "AP218",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/bidet/app/",
+      "type": "wall hung bidet",
+      "description": "Wall hung single-hole bidet. Fixing kit art. 9008 included.",
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Wall hung single-hole bidet (fixing kit included art. 9008)"
+        },
+        {
+          "label": "Weight",
+          "value": "17,5 kg"
+        },
+        {
+          "label": "Pz. Pallet n°",
+          "value": "18"
+        },
+        {
+          "label": "Standard",
+          "value": "UNI EN 14528 - CL20"
+        },
+        {
+          "label": "Dop-No",
+          "value": "14528"
+        },
+        {
+          "label": "Overflow and tap holes",
+          "value": "•with overflow •without hole/3 tap hole on demand"
+        },
+        {
+          "label": "Complements",
+          "value": "Line taps bidet: ONE - NOKÈ - SI - FOLD - X1 - STIL; Line accessories: TWO - HOOP - FOLD"
+        },
+        {
+          "label": "Technical accessories",
+          "value": "Short chrome siphon for bidet (SIFB/CR); Stop & Go drain (PLSG); CERAMIC Stop & Go drain (PLCE); Two piece set chrome tap filters (RF026); Universal fixing bracket for wall hung wc/bidet (41/P)"
+        },
+        {
+          "label": "Drawing note",
+          "value": "sizes in mm; Please consider a 2% tolerance on indicated measurements"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Silver Black - matt",
+          "code": "AP218SCP"
+        },
+        {
+          "name": "Silver White - matt",
+          "code": "AP218SLP"
+        },
+        {
+          "name": "Argilla - matt",
+          "code": "AP218ARG"
+        },
+        {
+          "name": "Avana - glossy",
+          "code": "AP218AV"
+        },
+        {
+          "name": "Azzurro Polvere - glossy",
+          "code": "AP218AP"
+        },
+        {
+          "name": "Menta - matt",
+          "code": "AP218MEN"
+        },
+        {
+          "name": "Terracotta - glossy",
+          "code": "AP218TC"
+        },
+        {
+          "name": "Uva - matt",
+          "code": "AP218UV"
+        },
+        {
+          "name": "Verde Giada - glossy",
+          "code": "AP218VG"
+        },
+        {
+          "name": "White - glossy",
+          "code": "AP218."
+        },
+        {
+          "name": "Carbone - matt",
+          "code": "AP218CAR"
+        },
+        {
+          "name": "Nuvola - matt",
+          "code": "AP218NUV"
+        },
+        {
+          "name": "Cenere - matt",
+          "code": "AP218CEN"
+        },
+        {
+          "name": "Black - glossy",
+          "code": "AP218NER"
+        },
+        {
+          "name": "Fango - matt",
+          "code": "AP218FAN"
+        },
+        {
+          "name": "Latte - matt",
+          "code": "AP218LAT"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP218_imm-prod-1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/07/AP218_imm-prod-1.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/bidet/app/",
+          "kind": "product",
+          "caption": null,
+          "width": 2667,
+          "height": 2667
+        },
+        {
+          "file": "images/drawings/AP218_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP218_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/bidet/app/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        },
+        {
+          "file": "images/drawings/AP218_p2.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP218_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/bidet/app/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/AP218_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP218_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 2,
+          "textFile": "documents/text/AP218_en.txt"
+        },
+        {
+          "file": "documents/drawings/AP218_2D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP218_2D.zip",
+          "title": "2D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/AP218_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP218_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/9008_fixing_kit_wall-hung_wc-bidet.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/9008_fixing_kit_wall-hung_wc-bidet.pdf",
+          "title": "INSTRUCTIONS",
+          "kind": "instructions",
+          "pages": 1,
+          "textFile": "documents/text/9008_fixing_kit_wall-hung_wc-bidet.txt"
+        }
+      ]
+    },
+    {
+      "name": "APP soft-close cover for urinal",
+      "code": "AP28CW03",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/app-4/",
+      "type": "soft-close cover for urinal",
+      "description": null,
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Thermosetting soft-close cover suitable for urinal with quick- release hinges"
+        },
+        {
+          "label": "Weight",
+          "value": "1,3 kg"
+        },
+        {
+          "label": "Pz. Pallet n°",
+          "value": "-"
+        },
+        {
+          "label": "Year (datasheet)",
+          "value": "2020"
+        },
+        {
+          "label": "Complements",
+          "value": "App urinal (AP28G)"
+        },
+        {
+          "label": "Drawing note",
+          "value": "sizes in mm; Please consider a 2% tolerance on indicated measurements"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "White - glossy",
+          "code": "AP28CW03."
+        },
+        {
+          "name": "Carbone - matt",
+          "code": "AP28CW03CAR"
+        },
+        {
+          "name": "Cenere - matt",
+          "code": "AP28CW03CEN"
+        },
+        {
+          "name": "Latte - matt",
+          "code": "AP28CW03LAT"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP28CW03_imm-prod-1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/07/AP28CW03_imm-prod-1.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/app-4/",
+          "kind": "product",
+          "caption": null,
+          "width": 2667,
+          "height": 2667
+        },
+        {
+          "file": "images/drawings/AP28CW03_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP28CW03_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/app-4/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/AP28CW03_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP28CW03_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 1,
+          "textFile": "documents/text/AP28CW03_en.txt"
+        },
+        {
+          "file": "documents/drawings/AP28CW03_2D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP28CW03_2D.zip",
+          "title": "2D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/AP28G_AP28CW03_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP28G_AP28CW03_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        }
+      ]
+    },
+    {
+      "name": "APPLIGHT 5025 countertop basin",
+      "code": "AP5025",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/basins/applight-5025/",
+      "type": "countertop basin",
+      "description": null,
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Reversible countertop basin 50x25 cm with tap ledge"
+        },
+        {
+          "label": "Overflow and tap holes",
+          "value": "•without overflow •arranged for single-tap hole"
+        },
+        {
+          "label": "Weight",
+          "value": "11 kg"
+        },
+        {
+          "label": "Pz. Pallet n°",
+          "value": "40"
+        },
+        {
+          "label": "Standard",
+          "value": "UNI EN 14688 - CL00"
+        },
+        {
+          "label": "Dop-No",
+          "value": "14688"
+        },
+        {
+          "label": "Year (datasheet)",
+          "value": "2023"
+        },
+        {
+          "label": "Complements",
+          "value": "Line taps basin: ONE - NOKÉ - SI - FOLD - X1 - STIL; Line accessories: TWO - HOOP - FOLD"
+        },
+        {
+          "label": "Technical accessories",
+          "value": "Chrome siphon (SIFL/CR); Telescopic chrome siphon (SIFL066); Chrome waste with automatic integrated overflow (PLTPCR); Waste with automatic integrated overflow and ceramic cover (PLTPCE); Stop & Go drain (PLSG); CERAMIC Stop & Go drain (PLCE); Two piece set chrome tap filters (RF026)"
+        },
+        {
+          "label": "Drawing note",
+          "value": "sizes in mm; Please consider a 2% tolerance on indicated measurements"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Argilla - matt",
+          "code": "AP5025ARG"
+        },
+        {
+          "name": "Avana - glossy",
+          "code": "AP5025AV"
+        },
+        {
+          "name": "Azzurro Polvere - glossy",
+          "code": "AP5025AP"
+        },
+        {
+          "name": "Menta - matt",
+          "code": "AP5025ME"
+        },
+        {
+          "name": "Terracotta - glossy",
+          "code": "AP5025TC"
+        },
+        {
+          "name": "Uva - matt",
+          "code": "AP5025UV"
+        },
+        {
+          "name": "Verde Giada - glossy",
+          "code": "AP5025VG"
+        },
+        {
+          "name": "White - glossy",
+          "code": "AP5025."
+        },
+        {
+          "name": "Carbone - matt",
+          "code": "AP5025CAR"
+        },
+        {
+          "name": "Nuvola - matt",
+          "code": "AP5025NUV"
+        },
+        {
+          "name": "Cenere - matt",
+          "code": "AP5025CEN"
+        },
+        {
+          "name": "Latte - matt",
+          "code": "AP5025LAT"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP5025_imm-prod.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/07/AP5025_imm-prod.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/basins/applight-5025/",
+          "kind": "product",
+          "caption": null,
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "file": "images/drawings/AP5025_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/07/AP5025_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/basins/applight-5025/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/AP5025_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/07/AP5025_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 1,
+          "textFile": "documents/text/AP5025_en.txt"
+        },
+        {
+          "file": "documents/drawings/AP5025_2D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/07/AP5025_2D.zip",
+          "title": "2D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/AP5025_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/07/AP5025_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        }
+      ]
+    },
+    {
+      "name": "APP 62 countertop basin",
+      "code": "AP62A",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/basins/app-62/",
+      "type": "countertop basin",
+      "description": null,
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Countertop basin 62 cm"
+        },
+        {
+          "label": "Overflow and tap holes",
+          "value": "•without overflow •without tap ledge"
+        },
+        {
+          "label": "Weight",
+          "value": "11 kg"
+        },
+        {
+          "label": "Pz. Pallet n°",
+          "value": "30"
+        },
+        {
+          "label": "Standard",
+          "value": "UNI EN 14688 - CL00"
+        },
+        {
+          "label": "Dop-No",
+          "value": "14688"
+        },
+        {
+          "label": "Year (datasheet)",
+          "value": "2020"
+        },
+        {
+          "label": "Complements",
+          "value": "FORTY6 shelf (F6BL); Furniture CUBIKA - depth. 37 / 50 cm; Furniture DENVER (DV103M); Filo 75 structure (FI75SV - FI75SC); Line taps basin: ONE - NOKÉ - SI - FOLD - X1 - STIL; Line accessories: TWO - HOOP - FOLD"
+        },
+        {
+          "label": "Technical accessories",
+          "value": "Chrome siphon (SIFL/CR); Telescopic chrome siphon (SIFL066); Stop & Go drain (PLSG); CERAMIC Stop & Go drain (PLCE); Chrome waste with automatic integrated overflow (PLTPCR); Waste with automatic integrated overflow and ceramic cover (PLTPCE)"
+        },
+        {
+          "label": "Drawing note",
+          "value": "sizes in mm; Please consider a 2% tolerance on indicated measurements"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Argilla - matt",
+          "code": "AP62AARG"
+        },
+        {
+          "name": "Avana - glossy",
+          "code": "AP62AAV"
+        },
+        {
+          "name": "Azzurro Polvere - glossy",
+          "code": "AP62AAP"
+        },
+        {
+          "name": "Menta - matt",
+          "code": "AP62AME"
+        },
+        {
+          "name": "Terracotta - glossy",
+          "code": "AP62ATC"
+        },
+        {
+          "name": "Uva - matt",
+          "code": "AP62AUV"
+        },
+        {
+          "name": "Verde Giada - glossy",
+          "code": "AP62AVG"
+        },
+        {
+          "name": "White - glossy",
+          "code": "AP62A."
+        },
+        {
+          "name": "Carbone - matt",
+          "code": "AP62ACAR"
+        },
+        {
+          "name": "Nuvola - matt",
+          "code": "AP62ANUV"
+        },
+        {
+          "name": "Cenere - matt",
+          "code": "AP62ACEN"
+        },
+        {
+          "name": "Black - glossy",
+          "code": "AP62ANER"
+        },
+        {
+          "name": "Fango - matt",
+          "code": "AP62AFAN"
+        },
+        {
+          "name": "Latte - matt",
+          "code": "AP62ALAT"
+        },
+        {
+          "name": "Petrolio - matt",
+          "code": "AP62APET"
+        },
+        {
+          "name": "Rosso Rubens - matt",
+          "code": "AP62ARRU"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP62A_imm-prod-1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/07/AP62A_imm-prod-1.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/basins/app-62/",
+          "kind": "product",
+          "caption": null,
+          "width": 2667,
+          "height": 2667
+        },
+        {
+          "file": "images/drawings/AP62A_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP62A_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/basins/app-62/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/AP62A_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/AP62A_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 1,
+          "textFile": "documents/text/AP62A_en.txt"
+        },
+        {
+          "file": "documents/drawings/AP62A_2D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP62A_2D.zip",
+          "title": "2D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/AP62A_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP62A_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        }
+      ]
+    },
+    {
+      "name": "APPLIGHT 120 countertop – wall hung basin",
+      "code": "AP120L",
+      "pageUrl": "https://www.ceramicaflaminia.it/en/product/basins/applight-120/",
+      "type": "countertop – wall hung basin",
+      "description": null,
+      "specs": [
+        {
+          "label": "Datasheet title",
+          "value": "Countertop - wall hung basin 120x47 cm with double basin"
+        },
+        {
+          "label": "Overflow and tap holes",
+          "value": "•with overflow •arranged for two/six tap holes"
+        },
+        {
+          "label": "Weight",
+          "value": "38,5 kg"
+        },
+        {
+          "label": "Pz. Pallet n°",
+          "value": "10"
+        },
+        {
+          "label": "Standard",
+          "value": "UNI EN 14688 - CL20"
+        },
+        {
+          "label": "Dop-No",
+          "value": "14688"
+        },
+        {
+          "label": "Year (datasheet)",
+          "value": "2023"
+        },
+        {
+          "label": "Complements",
+          "value": "Furniture CUBIKA - depth. 50 cm; Line taps basin: ONE - NOKÉ - SI - FOLD - X1 - STIL; Line accessories: TWO - HOOP - FOLD"
+        },
+        {
+          "label": "Technical accessories",
+          "value": "Stop & Go drain (PLSG); CERAMIC Stop & Go drain (PLCE); Two piece set chrome tap filters (RF026); Fixing kit for wall (9002)"
+        },
+        {
+          "label": "Drawing note",
+          "value": "sizes in mm; Please consider a 2% tolerance on indicated measurements; ø 35 suggested holes on the top"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Argilla - matt",
+          "code": "AP120LARG"
+        },
+        {
+          "name": "Avana - glossy",
+          "code": "AP120LAV"
+        },
+        {
+          "name": "Azzurro Polvere - glossy",
+          "code": "AP120LAP"
+        },
+        {
+          "name": "Menta - matt",
+          "code": "AP120LME"
+        },
+        {
+          "name": "Terracotta - glossy",
+          "code": "AP120LTC"
+        },
+        {
+          "name": "Uva - matt",
+          "code": "AP120LUV"
+        },
+        {
+          "name": "Verde Giada - glossy",
+          "code": "AP120LVG"
+        },
+        {
+          "name": "White - glossy",
+          "code": "AP120L."
+        },
+        {
+          "name": "Carbone - matt",
+          "code": "AP120LCAR"
+        },
+        {
+          "name": "Nuvola - matt",
+          "code": "AP120LNUV"
+        },
+        {
+          "name": "Cenere - matt",
+          "code": "AP120LCEN"
+        },
+        {
+          "name": "Latte - matt",
+          "code": "AP120LLAT"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/AP120L_Bianco.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/06/AP120L_Bianco.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/basins/applight-120/",
+          "kind": "product",
+          "caption": null,
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "file": "images/drawings/AP120L_p1.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/06/AP120L_en.pdf",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/basins/applight-120/",
+          "kind": "drawing",
+          "caption": null,
+          "width": 1241,
+          "height": 1754
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/AP120L_en.pdf",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/06/AP120L_en.pdf",
+          "title": "DATA SHEET",
+          "kind": "technical",
+          "pages": 1,
+          "textFile": "documents/text/AP120L_en.txt"
+        },
+        {
+          "file": "documents/drawings/AP120L_2D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/06/AP120L_2D.zip",
+          "title": "2D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/drawings/AP120L_3D.zip",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/06/AP120L_3D.zip",
+          "title": "3D FILE",
+          "kind": "other",
+          "pages": null,
+          "textFile": null
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Collection: the page /en/collection/app/ is titled \"APP - APPLIGHT\" by the site (the Italian page is /collezione/app/, the same collection). The brief name \"App\" is that collection; AppLight washbasins are part of it. App Solution and App Tub are separate collections in the sitemap and were not collected.",
+    "Year: no collection-level year is printed. Datasheets print a year per product: 2014 (AP118, AP118G, AP119G), 2018 (AP117RG), 2019 (KITAP116G), 2020 (AP28CW03, AP62A), 2023 (AP5025, AP120L). AP118S and AP218 datasheets print no year. Designer is printed as FLAMINIA DESIGN TEAM on every page.",
+    "Intro: the English page prints two paragraphs; the Italian page prints one paragraph only (recorded as printed). No separate feature list is printed, so features is empty.",
+    "Colours: the colour chart image (images/colori_collezione_APP.jpg) has empty alt text and its names were not transcribed; collection finish names come from the colour lists on the product pages (18 names). Not every product offers every colour (e.g. AP118 offers only \"White - glossy\").",
+    "SKUs: the variation data prints the white-glossy codes with a trailing full stop (e.g. \"AP118.\" and \"AP118G.\"); kept exactly as printed in product finish codes.",
+    "Dimensions: product pages print no dimensions and no descriptive text beyond one line. Sizes and package dimensions appear only as drawing numbers in the datasheets, and the text layer shows no value for \"Package dim.\" rows, so those rows are omitted. Each datasheet page is rendered to images/drawings/<code>_p<n>.png (kind drawing) for the importer to read.",
+    "AP119G: the file named AP119G_en.pdf is printed largely in Italian (labels Peso, Complementi, Accessori kept as printed).",
+    "AP218: the datasheet has a second page showing pairing with AP115S/AP115SE; it is kept as a drawing of AP218 and no second product was created.",
+    "Documents: the 2D and 3D files and the AP118S instructions are ZIP archives, not PDFs; they sit under documents/drawings/ with pages and textFile null. The monoblock 2D archive https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP116G_AP39_2D.zip returned 0 bytes from the server, so it is not collected and is left out of KITAP116G documents. App_3D.zip is about 160 MB.",
+    "Collection documents: DATASHEET (App_en.pdf, 59 pages) is the catalogue of the wider App and AppLight range; only the 11 products below are in products[]. CLEANING AND MAINTENANCE links to materiali_completo_EN_24.pdf, a general materials guide (6 pages) not specific to App.",
+    "Product selection: 11 products covering wall-hung WCs (AP118, AP118S, AP118G, AP119G), a back-to-wall WC (AP117RG), a monoblock kit (KITAP116G), a bidet (AP218), washbasins (AP62A, AP5025, AP120L) and a seat cover for urinal (AP28CW03). Cisterns (AP39), urinals, taps, furniture and other products were not collected.",
+    "Product names are the two heading lines printed on each page joined by a space (e.g. \"APP\" + \"wall hung wc\"); type is the second heading line as printed. AP28CW03 prints no category on its page.",
+    "Datasheet spec labels are kept as printed in the text layer; for example \"Dop-No997\" is recorded as label \"Dop-No\", value \"997\".",
+    "About: the company page /en/company/ carries the sentence \"Ceramica Flaminia is based on a key concept: innovation...\" only in its meta description, not in visible text, so about is null.",
+    "Login: no login-gated content was found or used; the Reserved Area was not visited. Requests were paced at 2 seconds; robots.txt allowed the paths used."
+  ]
+}
