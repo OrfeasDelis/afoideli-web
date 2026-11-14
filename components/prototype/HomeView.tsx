@@ -1,34 +1,30 @@
-// Home: a rotating opener whose band says where the visitor has landed, the four spaces, the list of the product categories
-// with a photograph of the one in hand, three collections, the kitchen programme as a wide feature, the band of the brands
-// the business works with, and the invitation to visit with the two showrooms. The photographs of the slides
-// are those of the collections the data has (review material, rights unconfirmed); the category and brand lines are the
-// client's (a message of 2026-10-05); the opener's words are a draft for the client to rewrite. Nothing on the page is a
-// claim the data does not support.
-import { createElement, type ReactElement } from "react";
+// Home (round 12, after the reference's landing page): a photograph-only opener that fills the window, the statement in two
+// columns, «Προϊόντα» as one sideways row of entry tiles (by type or by space), the kitchen programme's photograph running
+// to the window's edges, «Συλλογές» as one sideways row of every collection's card, the band of the brands the business works
+// with, and the invitation to visit with the two showrooms. The photographs of the slides are those of the collections the
+// data has (review material, rights unconfirmed); the category and brand lines are the client's (a message of 2026-10-05);
+// the statement's words are a draft for the client to rewrite. Nothing on the page is a claim the data does not support.
+import type { ReactElement } from "react";
 import { demoImage } from "@/components/ds-preview/demo/assets";
 import { demo, localize } from "@/components/ds-preview/demo/data";
-import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
-import { CollectionCard } from "@/components/ds/CollectionCard";
 import type { ImageView } from "@/components/ds/types";
 import { BrandMarquee, type MarqueeBrand } from "@/components/site/BrandMarquee";
-import { CategoryIndex } from "@/components/site/CategoryIndex";
-import { HeadRow } from "@/components/site/HeadRow";
+import { CentreHead } from "@/components/site/CentreHead";
 import { HomeHero, type HeroSlide } from "@/components/site/HomeHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { brandLogos } from "@/lib/brand-logos";
 import { getCollection, type ShowroomView } from "@/lib/content";
 import { showroomPhoto } from "@/lib/showroom-photos";
-import { SpaceTiles, VisitBand, WideFeature, type SpaceTile } from "./HomeSections";
-import { itacaCollectionCard } from "./SanitaryListing";
-import { octoCollectionCard } from "./TapsListing";
+import { loadCollectionEntries } from "./CollectionsView";
+import { HomeBrowse, type BrowseTile } from "./HomeBrowse";
+import { HomeCollections, HomeStatement, VisitBand, WideFeature } from "./HomeSections";
 import { SPACES, spaceTileLine } from "./spaces";
 import { categoryEntries } from "./categories";
 import { BRANDS } from "./brands";
-import { collectionHref, HREF, spaceHref } from "./nav";
+import { HREF, spaceHref } from "./nav";
 
 const LANG = "el";
 const ENQUIRY_SHOWROOM = `${HREF.contact}#enquiry`;
-const CATEGORIES = { one: "κατηγορία", other: "κατηγορίες" } as const;
 
 function marqueeBrands(): readonly MarqueeBrand[] {
   const logos = brandLogos();
@@ -49,7 +45,7 @@ async function slides(): Promise<readonly HeroSlide[]> {
 }
 
 /** The photograph of each space's tile: the hero of a collection the data has in it (Kore for the outdoors: its data states outdoor use). */
-async function spaceTiles(): Promise<readonly SpaceTile[]> {
+async function spaceTiles(): Promise<readonly BrowseTile[]> {
   const [itaca, pierre, kore] = await Promise.all([getCollection(LANG, "ceramica-cielo-itaca"), demoHero("pierre-vive"), demoCard("kore")]);
   const images: Readonly<Record<string, ImageView>> = {
     bathroom: itaca?.media.hero ?? null,
@@ -71,39 +67,24 @@ function demoCard(id: string): ImageView {
   return image ? demoImage(image.src, localize(image.alt, LANG)) : null;
 }
 
-/** Three collections the data has in full; the client chooses the featured ones later. */
-async function featuredCollections(): Promise<readonly ReactElement[]> {
-  const pierre = demo.collections.find((entry) => entry.id === "pierre-vive");
-  const [itaca, octo] = await Promise.all([getCollection(LANG, "ceramica-cielo-itaca"), getCollection(LANG, "zucchetti-octo-x")]);
-  return [
-    ...(pierre ? [createElement(CollectionCard, { key: "pierre-vive", ...collectionCardProps([pierre, { lang: LANG, href: collectionHref(pierre.id) }]) })] : []),
-    ...(itaca ? [itacaCollectionCard(itaca, false)] : []),
-    ...(octo ? [octoCollectionCard(octo, false)] : []),
-  ];
-}
-
 export async function HomeView({ showrooms }: { readonly showrooms: readonly ShowroomView[] }): Promise<ReactElement> {
-  const [entries, heroSlides, tiles, collections] = await Promise.all([categoryEntries(), slides(), spaceTiles(), featuredCollections()]);
+  const [entries, heroSlides, tiles, collections] = await Promise.all([categoryEntries(), slides(), spaceTiles(), loadCollectionEntries()]);
   return (
     <SiteMain>
-      <HomeHero
-        slides={heroSlides}
+      <HomeHero slides={heroSlides} />
+      <HomeStatement
         eyebrow="Showrooms σε Περιστέρι και Κολωνάκι"
         title="Πλακάκια, είδη υγιεινής, κουζίνες και δάπεδα"
         body="Δύο showrooms, στο Περιστέρι και στο Κολωνάκι. Δείτε τις κατηγορίες ή κλείστε ραντεβού."
         primary={{ href: "#categories", label: "Δείτε τις κατηγορίες" }}
         secondary={{ href: ENQUIRY_SHOWROOM, label: "Κλείστε ραντεβού" }}
       />
-      <SpaceTiles tiles={tiles} />
       <section className="ad-wrap" id="categories" aria-labelledby="home-categories">
-        <HeadRow id="home-categories" title="Ανά είδος" count={{ value: entries.length, unit: CATEGORIES }} />
-        <CategoryIndex entries={entries} />
-      </section>
-      <section className="ad-wrap" aria-labelledby="home-collections">
-        <HeadRow id="home-collections" title="Συλλογές" link={{ href: HREF.collections, label: "Όλες οι συλλογές" }} />
-        <div className="ad-grid ad-grid--collections">{collections}</div>
+        <CentreHead id="home-categories" title="Προϊόντα" />
+        <HomeBrowse categories={entries} spaces={tiles} />
       </section>
       <WideFeature />
+      <HomeCollections cards={collections.map((entry) => entry.card)} />
       <BrandMarquee title="Brands" brands={marqueeBrands()} link={{ href: HREF.brands, label: "Όλα τα brands" }} />
       <VisitBand showrooms={showrooms.map((room) => ({ room, photo: showroomPhoto(room.id) }))} />
     </SiteMain>

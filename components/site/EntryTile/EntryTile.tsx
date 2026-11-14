@@ -9,7 +9,7 @@ export interface EntryTileProps {
   readonly href: string;
   readonly name: string;
   /** The one line under the name, in the page's language. */
-  readonly line: string;
+  readonly line?: string;
   /** The photograph; null shows the system's placeholder. */
   readonly image: ImageView;
   readonly eager?: boolean;
@@ -25,7 +25,7 @@ export function EntryTile({ href, name, line, image, eager }: EntryTileProps): R
         <h3 className="ad-card__name">
           <Link href={href}>{name}</Link>
         </h3>
-        <p className="ad-card__type">{line}</p>
+        {line ? <p className="ad-card__type">{line}</p> : null}
       </div>
     </article>
   );

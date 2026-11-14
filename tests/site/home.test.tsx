@@ -1,5 +1,6 @@
 // @vitest-environment jsdom
-// The Home page's three client pieces (DECISIONS.md, round 7): the opener rotates by itself, and can be stopped (WCAG 2.2.2:
+// The Home page's pieces (DECISIONS.md, round 7; reshaped in round 12: statement, browser rails, collections rail, the photograph
+// between sections, and the whole page's order): the opener rotates by itself, and can be stopped (WCAG 2.2.2:
 // the pause button, hover and focus; none at all under reduced motion); the category list shows a photograph of the row in
 // hand; the brand band writes its line twice for the loop, hides the copy, and gives a visitor who asks for reduced motion a
 // static list without the pause button.
@@ -9,7 +10,13 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BrandMarquee, type MarqueeBrand } from "@/components/site/BrandMarquee";
 import { CategoryIndex, type CategoryIndexEntry } from "@/components/site/CategoryIndex";
 import { HERO_INTERVAL_MS, HomeHero, nextSlide, type HeroSlide } from "@/components/site/HomeHero";
-import { SpaceTiles, VisitBand, WideFeature, type SpaceTile } from "@/components/prototype/HomeSections";
+vi.mock("server-only", () => ({}));
+
+import { loadCollectionEntries } from "@/components/prototype/CollectionsView";
+import { HomeBrowse, type BrowseTile } from "@/components/prototype/HomeBrowse";
+import { HomeCollections, HomeStatement, VisitBand, WideFeature } from "@/components/prototype/HomeSections";
+import { HomeView } from "@/components/prototype/HomeView";
+import { categoryEntries } from "@/components/prototype/categories";
 import { spaceHref } from "@/components/prototype/nav";
 import { SPACES, spaceTileLine } from "@/components/prototype/spaces";
 import type { ShowroomView } from "@/lib/content";
@@ -37,7 +44,7 @@ const SLIDES: readonly HeroSlide[] = ["a", "b", "c"].map((id) => ({
 function renderHero(): void {
   renderClient(
     <div className="ad-page">
-      <HomeHero slides={SLIDES} eyebrow="Eyebrow" title="Ο τίτλος" body="Το κείμενο." primary={{ href: "#c", label: "Πρώτη" }} secondary={{ href: "#s", label: "Δεύτερη" }} />
+      <HomeHero slides={SLIDES} />
     </div>,
   );
 }
@@ -68,7 +75,8 @@ describe("the Home opener", () => {
     expect(shownSlide()).toBe(0);
     const slides = [...document.querySelectorAll(".site-hero__slide")];
     expect(slides.map((slide) => slide.getAttribute("aria-hidden"))).toEqual([null, "true", "true"]);
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Ο τίτλος");
+    expect(screen.queryByRole("heading")).toBeNull();
+    expect(screen.queryByRole("link", { name: /^Πρώτη|^Δεύτερη/ })).toBeNull();
   });
 
   it("rotates by itself and wraps", async () => {
@@ -289,34 +297,147 @@ describe("the category list with few rows", () => {
   });
 });
 
-const TILES: readonly SpaceTile[] = SPACES.map((space) => ({ id: space.id, label: space.label, href: spaceHref(space.id), line: spaceTileLine(space), image: null }));
+const TILES: readonly BrowseTile[] = SPACES.map((space) => ({ id: space.id, label: space.label, href: spaceHref(space.id), line: spaceTileLine(space), image: null }));
+const CATEGORY_TILES: readonly BrowseTile[] = ["tiles", "sanitary", "taps", "kitchens"].map((id, index) => ({ id, label: `Κατηγορία ${id}`, href: `/c/${id}`, line: index === 3 ? "" : `Brand ${id}`, image: null }));
 
 describe("the space tiles", () => {
-  it("are four, each one link to its space page, in a four-across grid", () => {
-    const { container } = renderClient(
-      <div className="ad-page">
-        <SpaceTiles tiles={TILES} />
-      </div>,
-    );
-    expect(container.querySelector(".ad-grid")).toHaveClass("site-grid--four");
-    expect(screen.getAllByRole("link").map((link) => link.getAttribute("href"))).toEqual(["/spaces/bathroom", "/spaces/kitchen", "/spaces/floors-walls", "/spaces/outdoor"]);
-    expect(screen.getByRole("heading", { level: 2, name: "Χώροι" })).toBeInTheDocument();
-  });
-
   it("write the line as the count of the space's categories", () => {
     expect(TILES.map((tile) => tile.line)).toEqual(["7 κατηγορίες", "1 κατηγορία", "3 κατηγορίες", "1 κατηγορία"]);
   });
 });
 
+const hiddenRows = (container: HTMLElement): (boolean)[] => [...container.querySelectorAll(".site-rail")].map((rail) => (rail.parentElement as HTMLElement).hidden);
+
+describe("the browser of Home", () => {
+  it("is a radio group «Προβολή» with the choice by type first, over two rails of which one is hidden", () => {
+    stubMotion(false);
+    const { container } = renderClient(
+      <div className="ad-page">
+        <HomeBrowse categories={CATEGORY_TILES} spaces={TILES} />
+      </div>,
+    );
+    const group = screen.getByRole("radiogroup", { name: /Προβολή/ });
+    expect(within(group).getAllByRole("radio").map((radio) => radio.textContent)).toEqual(["Ανά είδος", "Ανά χώρο"]);
+    expect(screen.getByRole("radio", { name: "Ανά είδος" })).toHaveAttribute("aria-checked", "true");
+    expect(hiddenRows(container)).toEqual([false, true]);
+  });
+
+  it("switches the rails by the choice and by the arrow keys, with both rows in the page", () => {
+    stubMotion(false);
+    const { container } = renderClient(
+      <div className="ad-page">
+        <HomeBrowse categories={CATEGORY_TILES} spaces={TILES} />
+      </div>,
+    );
+    const rows = [...container.querySelectorAll<HTMLElement>(".site-rail")];
+    expect(rows.map((row) => row.querySelectorAll("li").length)).toEqual([4, 4]);
+    fireEvent.click(screen.getByRole("radio", { name: "Ανά χώρο" }));
+    expect(hiddenRows(container)).toEqual([true, false]);
+    expect([...(rows[1] as HTMLElement).querySelectorAll("a")].map((link) => link.getAttribute("href"))).toEqual(["/spaces/bathroom", "/spaces/kitchen", "/spaces/floors-walls", "/spaces/outdoor"]);
+    const chosen = screen.getByRole("radio", { name: "Ανά χώρο" });
+    fireEvent.keyDown(chosen, { key: "ArrowLeft" });
+    expect(screen.getByRole("radio", { name: "Ανά είδος" })).toHaveAttribute("aria-checked", "true");
+    expect(hiddenRows(container)).toEqual([false, true]);
+  });
+
+  it("names its rows and writes a tile with no brands without a line", () => {
+    stubMotion(false);
+    const { container } = renderClient(
+      <div className="ad-page">
+        <HomeBrowse categories={CATEGORY_TILES} spaces={TILES} />
+      </div>,
+    );
+    expect(screen.getByRole("region", { name: "Κατηγορίες προϊόντων", hidden: true })).toBeInTheDocument();
+    expect(screen.getByRole("region", { name: "Χώροι", hidden: true })).toBeInTheDocument();
+    const [first] = container.querySelectorAll(".site-rail");
+    const lines = [...(first as HTMLElement).querySelectorAll("article")].map((card) => card.querySelector(".ad-card__type")?.textContent ?? null);
+    expect(lines).toEqual(["Brand tiles", "Brand sanitary", "Brand taps", null]);
+  });
+});
+
+const COPY = { eyebrow: "Showrooms", title: "Ο τίτλος", body: "Το κείμενο.", primary: { href: "#categories", label: "Δείτε τις κατηγορίες" }, secondary: { href: "/contact#enquiry", label: "Κλείστε ραντεβού" } };
+
+describe("the statement of Home", () => {
+  it("holds the page's one h1 with the eyebrow, the paragraph and one primary button with a secondary", () => {
+    const { container } = renderClient(
+      <div className="ad-page">
+        <HomeStatement {...COPY} />
+      </div>,
+    );
+    const section = container.querySelector("#intro") as HTMLElement;
+    expect(section).toHaveClass("site-statement--home");
+    expect(within(section).getAllByRole("heading", { level: 1 })).toHaveLength(1);
+    expect(section.querySelector(".ad-eyebrow")).toHaveTextContent("Showrooms");
+    expect(section.querySelector(".ad-body-lg")).toHaveTextContent("Το κείμενο.");
+    expect(section.querySelectorAll(".ad-btn--primary")).toHaveLength(1);
+    expect(screen.getByRole("link", { name: "Δείτε τις κατηγορίες" })).toHaveAttribute("href", "#categories");
+    expect(screen.getByRole("link", { name: "Κλείστε ραντεβού" })).toHaveAttribute("href", "/contact#enquiry");
+  });
+});
+
+describe("the collections of Home", () => {
+  it("are a rail of the ten cards under a centred head with the count, and one button to the index", async () => {
+    stubMotion(false);
+    const entries = await loadCollectionEntries();
+    const { container } = renderClient(
+      <div className="ad-page">
+        <HomeCollections cards={entries.map((entry) => entry.card)} />
+      </div>,
+    );
+    expect(screen.getByRole("heading", { level: 2, name: "Συλλογές" }).closest(".site-centrehead")).not.toBeNull();
+    expect(container.querySelector(".ad-resultcount")).toHaveTextContent("10 συλλογές");
+    const rail = container.querySelector(".site-rail__row") as HTMLElement;
+    expect(rail).toHaveAttribute("aria-label", "Συλλογές");
+    expect(rail.querySelectorAll(".site-rail__item")).toHaveLength(10);
+    expect(rail.closest(".site-rail")).toHaveClass("site-rail--card");
+    const all = screen.getByRole("link", { name: "Όλες οι συλλογές" });
+    expect(all).toHaveAttribute("href", "/collections");
+    expect(all).toHaveClass("ad-btn--secondary");
+  });
+});
+
+describe("the page of Home", () => {
+  const rooms = [{ id: "peristeri", name: "Περιστέρι" }, { id: "kolonaki", name: "Κολωνάκι" }].map(({ id, name }) => ({ id, name, address: ["Οδός 1"], phones: ["210 1111111"], email: "a@b.gr", maps: "https://maps.example/x", hours: [{ days: "Δευ", time: "9:00" }] }) as unknown as ShowroomView);
+
+  it("has one h1, in the statement, the sections in order, twelve categories and four spaces, and no dead link", async () => {
+    stubMotion(true);
+    const { container } = renderClient(await HomeView({ showrooms: rooms }));
+    const h1s = container.querySelectorAll("h1");
+    expect(h1s).toHaveLength(1);
+    expect(h1s[0]?.closest("#intro")).not.toBeNull();
+    const main = container.querySelector("main") as HTMLElement;
+    const [opener, statement, browse, pause, collections] = [...main.children];
+    expect(opener).toHaveClass("site-hero");
+    expect(statement?.id).toBe("intro");
+    expect(browse?.id).toBe("categories");
+    expect(pause).toHaveClass("site-pause");
+    expect(collections).toHaveAttribute("aria-labelledby", "home-collections");
+    const categories = container.querySelector("#categories") as HTMLElement;
+    expect(within(categories).getByRole("heading", { level: 2, name: "Προϊόντα" })).toBeInTheDocument();
+    const rails = categories.querySelectorAll(".site-rail");
+    expect(rails[0]?.querySelectorAll("li")).toHaveLength((await categoryEntries()).length);
+    expect(rails[0]?.querySelectorAll("li")).toHaveLength(12);
+    expect(rails[1]?.querySelectorAll("li")).toHaveLength(SPACES.length);
+    expect(screen.getByRole("link", { name: "Δείτε τις κατηγορίες" })).toHaveAttribute("href", "#categories");
+    const dead = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href")).filter((href) => href === "#" || href === "/soon");
+    expect(dead).toEqual([]);
+    expect(screen.queryByRole("heading", { level: 2, name: "Χώροι" })).toBeNull();
+  });
+});
+
 describe("the wide feature", () => {
-  it("is headed by the programme's name, with a wide figure, its facts and one arrow link to its page", () => {
+  it("is headed by the programme's name, with a photograph at the window's edges, its facts and one arrow link to its page", () => {
     const { container } = renderClient(
       <div className="ad-page">
         <WideFeature />
       </div>,
     );
     expect(screen.getByRole("heading", { level: 2, name: /Kover Kitchen Outdoor/ })).toBeInTheDocument();
-    expect(container.querySelector(".ad-media--wide")).not.toBeNull();
+    const photograph = container.querySelector(".ad-media--3x2") as HTMLElement;
+    expect(photograph).not.toBeNull();
+    expect(photograph.closest(".ad-wrap")).toBeNull();
+    expect(container.querySelector(".ad-shown")?.closest(".ad-wrap")).not.toBeNull();
+    expect(screen.getByRole("heading", { level: 2 }).closest(".ad-wrap")).not.toBeNull();
     expect(container.querySelectorAll(".ad-specs__row").length).toBeGreaterThan(0);
     const arrow = container.querySelector("a.ad-arrowlink");
     expect(arrow).toHaveAttribute("href", "/kitchens/kover-kitchen-outdoor");

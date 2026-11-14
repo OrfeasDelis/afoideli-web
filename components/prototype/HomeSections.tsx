@@ -1,57 +1,114 @@
-// The Home sections between the opener and the brand band (round 9, task 6): the four spaces as entry tiles, the wide
-// feature of the kitchen programme (SITE_PLAN.md 3.5, M-9) and the visit band with both showrooms on the clay surface.
-// Everything is read from the data the other pages already show; nothing is written here but the labels of the sections.
+// The Home sections around the browser (round 9, task 6, reshaped in round 12 after the reference): the statement under the
+// opener, the collections rail, the wide feature of the kitchen programme as the photograph between sections (SITE_PLAN.md
+// 3.5, M-9) and the visit band with both showrooms on the clay surface. Everything is read from the data the other pages
+// already show; nothing is written here but the labels of the sections.
 import type { ReactElement } from "react";
 import { demo } from "@/components/ds-preview/demo/data";
 import { compositionProps } from "@/components/ds-preview/demo/props/composition";
 import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { ArrowLink, Button } from "@/components/ds/Button";
+import { Eyebrow } from "@/components/ds/Eyebrow";
 import { KeyFacts } from "@/components/ds/SpecTable";
-import { Media } from "@/components/ds/Media";
+import { Media, SIZES_FULL } from "@/components/ds/Media";
 import { SectionHead } from "@/components/ds/SectionHead";
+import { Shown } from "@/components/ds/Shown";
 import { ShowroomCard } from "@/components/ds/ShowroomCard";
-import type { ImageView } from "@/components/ds/types";
-import { EntryTile } from "@/components/site/EntryTile";
-import { Figure } from "@/components/site/Figure";
+import type { LinkView } from "@/components/ds/types";
+import { CentreHead } from "@/components/site/CentreHead";
 import { HeadRow } from "@/components/site/HeadRow";
+import { Rail } from "@/components/site/Rail";
 import type { ShowroomView } from "@/lib/content";
 import type { ShowroomPhoto } from "@/lib/showroom-photos";
 import { HREF, showroomHref } from "./nav";
 import { showroomLinkLabel } from "./ShowroomEntry";
 import { withPageLinks } from "./shown-links";
 
-export interface SpaceTile {
-  readonly id: string;
-  readonly label: string;
-  readonly href: string;
-  /** The tile's one line. */
-  readonly line: string;
-  readonly image: ImageView;
+export interface HomeStatementProps {
+  readonly eyebrow: string;
+  /** The page's one h1. */
+  readonly title: string;
+  readonly body: string;
+  /** The page's one primary action. */
+  readonly primary: LinkView;
+  readonly secondary: LinkView;
 }
 
-/** «Χώροι»: one entry tile per space, two across below 1024px and four across from it (.site-grid--four). */
-export function SpaceTiles({ tiles }: { readonly tiles: readonly SpaceTile[] }): ReactElement {
+/**
+ * The statement under the opener (round 12): air above and below, then two columns, the eyebrow and the page's h1 in the
+ * first four, the paragraph and the buttons in columns 7 to 12; stacked below 1024px. The page's one h1 and one primary action.
+ */
+export function HomeStatement({ eyebrow, title, body, primary, secondary }: HomeStatementProps): ReactElement {
   return (
-    <section className="ad-wrap" aria-labelledby="home-spaces">
-      <HeadRow id="home-spaces" title="Χώροι" />
-      <div className="ad-grid ad-grid--models site-grid--four">
-        {tiles.map((tile, index) => (
-          <EntryTile key={tile.id} href={tile.href} name={tile.label} line={tile.line} image={tile.image} eager={index < 2} />
-        ))}
+    <section className="site-flush site-statement--home" id="intro" aria-labelledby="home-title">
+      <div className="ad-wrap">
+        <div className="ad-cols">
+          <div className="ad-span-4 ad-stack">
+            <Eyebrow>{eyebrow}</Eyebrow>
+            <h1 className="ad-h1" id="home-title">
+              {title}
+            </h1>
+          </div>
+          <div className="ad-span-6 ad-start-7 ad-stack">
+            <p className="ad-body-lg">{body}</p>
+            <div className="ad-btnrow">
+              <Button variant="primary" href={primary.href}>
+                {primary.label}
+              </Button>
+              <Button variant="secondary" href={secondary.href}>
+                {secondary.label}
+              </Button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
 }
 
-/** The kitchen programme as a wide feature: its name, the photograph with what it shows, the summary and the facts. */
+const COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
+
+/** «Συλλογές»: the centred head with the count, the rail of every collection's card, and the one button to the index. */
+export function HomeCollections({ cards }: { readonly cards: readonly ReactElement[] }): ReactElement {
+  return (
+    <section className="ad-wrap" aria-labelledby="home-collections">
+      <CentreHead id="home-collections" title="Συλλογές">
+        <p className="ad-resultcount">
+          <strong>{cards.length}</strong>
+          {` ${cards.length === 1 ? COLLECTIONS.one : COLLECTIONS.other}`}
+        </p>
+      </CentreHead>
+      <Rail label="Συλλογές" size="card">
+        {cards}
+      </Rail>
+      <div className="site-centreaction">
+        <Button variant="secondary" href={HREF.collections}>
+          Όλες οι συλλογές
+        </Button>
+      </div>
+    </section>
+  );
+}
+
+/**
+ * The kitchen programme as a wide feature, after the reference's photograph between sections: the photograph runs from window
+ * edge to window edge (3:2 below 1024px, the wide ratio from it), and under it, inside the page width, what it shows, the
+ * programme's name, the summary, the facts and the link.
+ */
 export function WideFeature(): ReactElement {
   const programme = compositionProps([demo.kitchen, { lang: "el" }]);
   const shown = withPageLinks(programme.shown ?? []);
   return (
-    <section className="ad-wrap" aria-labelledby="home-feature">
-      <HeadRow id="home-feature" title={programme.name} />
-      <div className="ad-stack">
-        <Figure image={programme.media.hero} ratio="wide" shown={shown} />
+    <section className="site-pause" aria-labelledby="home-feature">
+      <figure>
+        <Media image={programme.media.hero} ratio="3x2" sizes={SIZES_FULL} />
+        {shown.length > 0 ? (
+          <figcaption className="ad-wrap ad-figcaption">
+            <Shown items={shown} />
+          </figcaption>
+        ) : null}
+      </figure>
+      <div className="ad-wrap site-pause__body">
+        <HeadRow id="home-feature" title={programme.name} />
         <div className="ad-cols">
           <p className="ad-body-lg ad-span-6">{programme.summary}</p>
           <div className="ad-span-5 ad-start-8 ad-stack">

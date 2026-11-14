@@ -164,9 +164,6 @@
 /* ---------- M-5 Five entry tiles across from 1024px (deviation 2): the system grid's own column count ---------- */
 @container page (min-width: 1024px) { .site-grid--five { --ad-cols: 5; } }
 
-/* ---------- M-5 Four entry tiles across from 1024px (the spaces on Home; a prototype decision of round 9): the same column count ---------- */
-@container page (min-width: 1024px) { .site-grid--four { --ad-cols: 4; } }
-
 /* The request areas (contact, every enquiry band) stand on the site's one clay surface, a surface only: the form's inputs,
    selects and choice cards keep the system's paper ground and control borders, so their boundaries stay above 3:1. */
 .site-section--request { background: var(--site-color-surface-request); }
@@ -284,7 +281,6 @@
   transition: opacity calc(var(--duration-slow) * 2) var(--easing-standard), visibility 0s linear calc(var(--duration-slow) * 2);
 }
 .site-hero__slide[data-active="true"] { opacity: 1; visibility: visible; transition-delay: 0s; }
-.site-hero__band { display: grid; gap: var(--space-4); align-content: start; padding-block: var(--space-8); background: var(--color-surface-page); }
 .site-hero__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-6); padding-top: var(--space-3); }
 .site-hero__caption { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-6); }
 .site-hero__controls { display: flex; align-items: center; gap: var(--space-4); }
@@ -295,9 +291,46 @@
 
 @container page (min-width: 1024px) {
   .site-showroom .ad-media--3x2 { aspect-ratio: var(--aspect-wide); }
-  .site-hero .ad-media--wide { width: 100%; aspect-ratio: var(--aspect-editorial); max-height: calc(100svh - var(--layout-header-height)); }
-  .site-hero__bandwrap { position: absolute; inset-inline: var(--space-0); bottom: var(--space-0); }
-  .site-hero__band { padding: var(--space-10); }
+}
+
+/* Round 12: the opener's photograph fills the window under the header, less the caption row (its padding-top and the dots' size-touch), at every width.
+   A departure the user's instruction covers: the frame is the window's height, not an aspect token. The minimum keeps a very short window from crushing it. */
+.site-hero .ad-media--wide {
+  width: 100%;
+  aspect-ratio: auto;
+  height: calc(100svh - var(--layout-header-height-sm) - var(--space-3) - var(--size-touch));
+  min-height: calc(var(--space-32) * 3);
+}
+
+/* ---------- Centred section head (round 12), the choice under it and the one centred action under a rail ---------- */
+.site-centrehead { display: grid; justify-items: center; gap: var(--space-3); margin-bottom: var(--space-6); text-align: center; }
+.site-browse__choice { display: flex; justify-content: center; margin-bottom: var(--space-6); }
+.site-centreaction { display: flex; justify-content: center; margin-top: var(--space-8); }
+
+/* ---------- Rail (round 12): one row that scrolls sideways with snapping. A tile rail shows 1.5, 2.5 and 4.5 items, a card rail 1.25, 2.25 and 3.25;
+   an item is the row's width less the gaps it shows, over the count. The row's padding leaves room for a card's focus ring; its negative margin takes it back. ---------- */
+.site-rail { --site-rail-gap: var(--layout-gutter-sm); }
+.site-rail__nav { display: flex; justify-content: center; gap: var(--space-2); margin-bottom: var(--space-4); }
+.site-rail__row { overflow-x: auto; scroll-snap-type: x; scroll-padding-inline: var(--space-2); padding: var(--space-2); margin-inline: calc(-1 * var(--space-2)); }
+.site-rail__list { display: flex; gap: var(--site-rail-gap); padding: var(--space-0); list-style: none; }
+.site-rail__item { flex: 0 0 auto; min-width: 0; scroll-snap-align: start; }
+.site-rail--tile .site-rail__item { flex-basis: calc((100% - var(--site-rail-gap)) / 1.5); }
+.site-rail--card .site-rail__item { flex-basis: calc((100% - var(--site-rail-gap)) / 1.25); }
+
+/* ---------- The photograph between sections (round 12): the wide feature's photograph runs to the window's edges, its words stay inside the page width ---------- */
+.site-pause__body { margin-top: var(--space-8); }
+
+@container page (min-width: 600px) {
+  .site-rail { --site-rail-gap: var(--layout-gutter-lg); }
+  .site-rail--tile .site-rail__item { flex-basis: calc((100% - 2 * var(--site-rail-gap)) / 2.5); }
+  .site-rail--card .site-rail__item { flex-basis: calc((100% - 2 * var(--site-rail-gap)) / 2.25); }
+}
+
+@container page (min-width: 1024px) {
+  .site-rail--tile .site-rail__item { flex-basis: calc((100% - 4 * var(--site-rail-gap)) / 4.5); }
+  .site-rail--card .site-rail__item { flex-basis: calc((100% - 3 * var(--site-rail-gap)) / 3.25); }
+  .site-pause .ad-media--3x2 { aspect-ratio: var(--aspect-wide); }
+  .site-hero .ad-media--wide { height: calc(100svh - var(--layout-header-height) - var(--space-3) - var(--size-touch)); }
 }
 
 /* ---------- Home categories: one large row each, the photograph of the one in hand beside the list ---------- */
