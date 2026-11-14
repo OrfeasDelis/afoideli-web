@@ -27,27 +27,30 @@ const LANGUAGES = { el: HREF.home } as const;
 
 export async function Shell({ children }: { readonly children: ReactNode }): Promise<ReactElement> {
   const ds = await getTranslations("ds");
+  const nav = await getTranslations("site.nav");
   const [site, showrooms, categories] = await Promise.all([getSite("el"), listShowrooms("el"), categoryEntries()]);
   const link = (href: string, label: string): LinkView => ({ href, label });
   const companyLinks: readonly LinkView[] = [
     link(HREF.soon, ds("company")),
     link(HREF.brands, ds("brands")),
     link(HREF.soon, ds("moodboard")),
+    link(HREF.showrooms, ds("showrooms")),
     link(HREF.contact, ds("contact")),
+    link(HREF.credits, nav("credits")),
   ];
   const spaceLinks = SPACES.map((space) => link(spaceHref(space.id), space.label));
   const sections: readonly HeaderSection[] = [
-    { id: "company", label: ds("company"), href: HREF.soon },
     {
       id: "products",
       label: ds("products"),
       panel: {
         columns: productsPanelColumns(),
         previews: categories.map(({ id, label, line, href, image }) => ({ id, label, line, href, image })),
-        links: [link(HREF.categories, ds("allProducts")), link(HREF.brands, ds("allBrands"))],
+        links: [link(HREF.categories, ds("allProducts")), link(HREF.collections, nav("allCollections")), link(HREF.brands, ds("allBrands"))],
         group: { label: SPACES_LABEL, links: spaceLinks },
       },
     },
+    { id: "collections", label: nav("collections"), href: HREF.collections },
     { id: "brands", label: ds("brands"), href: HREF.brands },
     { id: "moodboard", label: ds("moodboard"), href: HREF.soon },
     { id: "showrooms", label: ds("showrooms"), href: HREF.showrooms },
@@ -70,7 +73,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
           columns={[
             {
               title: ds("products"),
-              links: [...categoryNavLinks(), link(HREF.categories, ds("allProducts"))],
+              links: [...categoryNavLinks(), link(HREF.categories, ds("allProducts")), link(HREF.collections, nav("allCollections"))],
             },
             { title: ds("company"), links: companyLinks },
           ]}
@@ -94,7 +97,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
             all: link(HREF.categories, ds("allProducts")),
           }}
           spaces={{ label: SPACES_TITLE, links: spaceLinks }}
-          links={[link(HREF.soon, ds("company")), link(HREF.brands, ds("brands")), link(HREF.soon, ds("moodboard")), link(HREF.showrooms, ds("showrooms")), link(HREF.contact, ds("contact"))]}
+          links={[link(HREF.collections, nav("collections")), link(HREF.brands, ds("brands")), link(HREF.soon, ds("moodboard")), link(HREF.showrooms, ds("showrooms")), link(HREF.contact, ds("contact"))]}
           languages={LANGUAGES}
           showrooms={showrooms.items.map((room) => ({ name: room.name, phone: phoneLink(room.phones[0] ?? "") }))}
         />

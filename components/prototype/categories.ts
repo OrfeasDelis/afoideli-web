@@ -98,3 +98,31 @@ export function photoCredit(id: string): PhotoCredit | null {
   if (credit === undefined || !credit.license.startsWith("CC BY") || credit.creator === "") return null;
   return { creator: credit.creator, license: credit.license, href: credit.licenseUrl === "" ? credit.sourceUrl : credit.licenseUrl };
 }
+
+/** One freely licensed photograph with everything the credits page prints of it, each value a field of credits.json. */
+export interface PhotoSource {
+  readonly id: CategoryId;
+  /** The category it shows, and that category's page. */
+  readonly label: string;
+  readonly href: string;
+  readonly image: ImageView;
+  /** The title as the source prints it (English). */
+  readonly title: string;
+  /** The creator, or "" when the source names none. */
+  readonly creator: string;
+  readonly license: string;
+  /** The licence's page, or "" when the source gives none. */
+  readonly licenseUrl: string;
+  readonly sourceUrl: string;
+  /** True when the file is a crop of the source image (fetch-category-photos.ts records it). */
+  readonly cropped: boolean;
+}
+
+/** The photographs of credits.json, in the order of the category list (the credits page prints one entry for each). */
+export function photoSources(): readonly PhotoSource[] {
+  return navCategories().flatMap(({ id, label, href }) => {
+    const credit = credits.find((entry) => entry.id === id);
+    if (credit === undefined) return [];
+    return [{ id, label, href, image: webImage(id), title: credit.title, creator: credit.creator, license: credit.license, licenseUrl: credit.licenseUrl, sourceUrl: credit.sourceUrl, cropped: credit.cropped === true }];
+  });
+}

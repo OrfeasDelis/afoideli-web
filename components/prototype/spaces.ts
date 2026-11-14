@@ -5,7 +5,7 @@
 // demo dataset's `applications` (floor, wall, outdoor, pool, worktop) and, for the kitchen, its summary («κουζίνα
 // εξωτερικού χώρου»). Nothing is added by assumption: Μπαταρίες holds no kitchen faucet today, so the kitchen has none.
 import { demo, localize } from "@/components/ds-preview/demo/data";
-import type { NavCategoryId, SpaceId } from "./nav";
+import { NAV_CATEGORY_IDS, type NavCategoryId, type SpaceId } from "./nav";
 
 export interface Space {
   readonly id: SpaceId;
@@ -55,6 +55,32 @@ export function spaceCollectionRefs(space: Space): readonly SpaceCollectionRef[]
     if (categoryId === "kitchens") return [{ kind: "kitchen", id: demo.kitchen.id }, ...(RECORD_COLLECTIONS.kitchens ?? []).map((id) => ({ kind: "record" as const, id }))];
     return (RECORD_COLLECTIONS[categoryId] ?? []).map((id) => ({ kind: "record" as const, id }));
   });
+}
+
+/** The category a collection belongs to: its records' category (a tile collection, the kitchen programme, a record by RECORD_COLLECTIONS). */
+export function collectionCategoryId(ref: SpaceCollectionRef): NavCategoryId {
+  if (ref.kind === "tile") return "tiles";
+  if (ref.kind === "kitchen") return "kitchens";
+  const found = NAV_CATEGORY_IDS.find((categoryId) => (RECORD_COLLECTIONS[categoryId] ?? []).includes(ref.id));
+  if (found === undefined) throw new Error(`The record collection ${ref.id} belongs to no category`);
+  return found;
+}
+
+/**
+ * Every collection the spaces hold, once each (Kover is in two spaces, the outdoor tile collections in two), in the order of
+ * the category list: the tile collections, then Itaca, Octo X, Fantini Nostromo, the kitchen programme and Poetica. The
+ * Collections index lists these; there is no second list to drift from the spaces.
+ */
+export function allCollectionRefs(): readonly SpaceCollectionRef[] {
+  const seen = new Set<string>();
+  const unique = SPACES.flatMap((space) => spaceCollectionRefs(space)).filter((ref) => {
+    const key = `${ref.kind}:${ref.id}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  const rank = (ref: SpaceCollectionRef): number => NAV_CATEGORY_IDS.indexOf(collectionCategoryId(ref));
+  return unique.map((ref, index) => ({ ref, index })).sort((a, b) => rank(a.ref) - rank(b.ref) || a.index - b.index).map(({ ref }) => ref);
 }
 
 /**

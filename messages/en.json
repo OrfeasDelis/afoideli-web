@@ -227,6 +227,11 @@
     }
   },
   "site": {
+    "nav": {
+      "collections": "Collections",
+      "allCollections": "All collections",
+      "credits": "Photograph credits"
+    },
     "finishLink": {
       "shown": "Showing the photograph of the finish “{finish}”.",
       "none": "There is no photograph for the finish “{finish}”: the image stays as it is."

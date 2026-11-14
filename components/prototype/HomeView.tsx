@@ -28,7 +28,6 @@ import { collectionHref, HREF, spaceHref } from "./nav";
 
 const LANG = "el";
 const ENQUIRY_SHOWROOM = `${HREF.contact}#enquiry`;
-const COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 const CATEGORIES = { one: "κατηγορία", other: "κατηγορίες" } as const;
 
 function marqueeBrands(): readonly MarqueeBrand[] {
@@ -101,7 +100,7 @@ export async function HomeView({ showrooms }: { readonly showrooms: readonly Sho
         <CategoryIndex entries={entries} />
       </section>
       <section className="ad-wrap" aria-labelledby="home-collections">
-        <HeadRow id="home-collections" title="Συλλογές" count={{ value: collections.length, unit: COLLECTIONS }} />
+        <HeadRow id="home-collections" title="Συλλογές" link={{ href: HREF.collections, label: "Όλες οι συλλογές" }} />
         <div className="ad-grid ad-grid--collections">{collections}</div>
       </section>
       <WideFeature />

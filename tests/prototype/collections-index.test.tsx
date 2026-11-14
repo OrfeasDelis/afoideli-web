@@ -1,0 +1,93 @@
+// @vitest-environment jsdom
+// The Collections index (round 11, task 4): one list of every collection built from the spaces' references, the cards the
+// listings draw, the FilterBar with its two facets, and the navigation that leads to it.
+import "@testing-library/jest-dom/vitest";
+import { cleanup, screen } from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
+vi.mock("server-only", () => ({}));
+
+import { CollectionsView, collectionFacets, loadCollectionEntries } from "@/components/prototype/CollectionsView";
+import { HREF } from "@/components/prototype/nav";
+import { allCollectionRefs, collectionCategoryId } from "@/components/prototype/spaces";
+import { renderClient } from "../behaviour/render-client.tsx";
+
+afterEach(cleanup);
+
+const assist = { title: "Χρειάζεστε βοήθεια;", body: "Μιλήστε μαζί μας." };
+const TEN = ["tile:pierre-vive", "tile:sensiterre", "tile:kore", "tile:giant", "tile:crush", "record:ceramica-cielo-itaca", "record:zucchetti-octo-x", "record:fantini-nostromo", "kitchen:kover-kitchen-outdoor", "record:scavolini-poetica"];
+
+describe("nav addresses", () => {
+  it("leads Collections to its index and the credits to their page", () => {
+    expect(HREF.collections).toBe("/collections");
+    expect(HREF.credits).toBe("/credits");
+  });
+});
+
+describe("allCollectionRefs", () => {
+  it("holds the ten collections once each, in the order of the category list", () => {
+    const keys = allCollectionRefs().map((ref) => `${ref.kind}:${ref.id}`);
+
+    expect(keys).toEqual(TEN);
+    expect(new Set(keys).size).toBe(keys.length);
+  });
+
+  it("puts each collection in the category of its own page", () => {
+    const categories = allCollectionRefs().map((ref) => collectionCategoryId(ref));
+
+    expect(categories).toEqual(["tiles", "tiles", "tiles", "tiles", "tiles", "sanitary", "taps", "taps", "kitchens", "kitchens"]);
+  });
+});
+
+describe("loadCollectionEntries", () => {
+  it("has a card for each of the ten, each leading to a real page and never to the shared page", async () => {
+    const entries = await loadCollectionEntries();
+    const real = [HREF.itaca, HREF.octoX, HREF.nostromo, HREF.kitchen, HREF.poetica, "/collections/pierre-vive", "/collections/sensiterre", "/collections/kore", "/collections/giant", "/collections/crush"];
+
+    expect(entries).toHaveLength(10);
+    expect(entries.map((entry) => entry.card.props.href).sort()).toEqual([...real].sort());
+  });
+});
+
+describe("collectionFacets", () => {
+  it("offers Brand and Κατηγορία, each with at least two options, and no facet for fewer", async () => {
+    const entries = await loadCollectionEntries();
+
+    const facets = collectionFacets(entries);
+
+    expect(facets.map((facet) => facet.label)).toEqual(["Brand", "Κατηγορία"]);
+    for (const facet of facets) expect(facet.options.length).toBeGreaterThanOrEqual(2);
+    expect(facets[1]?.options.map((option) => option.label)).toEqual(["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Κουζίνες"]);
+    expect(collectionFacets(entries.slice(0, 1))).toEqual([]);
+  });
+});
+
+describe("CollectionsView", () => {
+  it("has one h1 «Συλλογές», no sentence under it, ten cards and the count", async () => {
+    const entries = await loadCollectionEntries();
+    const { container } = renderClient(<CollectionsView entries={entries} assist={assist} />);
+
+    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Συλλογές");
+    expect(container.querySelector(".site-pageintro p")).toBeNull();
+    expect(container.querySelectorAll("article")).toHaveLength(10);
+    expect(container).toHaveTextContent("10 συλλογές");
+    expect(container).not.toHaveTextContent("[PLACEHOLDER]");
+  });
+
+  it("shows both facets as filter buttons", async () => {
+    const entries = await loadCollectionEntries();
+    renderClient(<CollectionsView entries={entries} assist={assist} />);
+
+    expect(screen.getAllByRole("button", { name: /^Brand/ }).length).toBeGreaterThan(0);
+    expect(screen.getAllByRole("button", { name: /^Κατηγορία/ }).length).toBeGreaterThan(0);
+  });
+
+  it("links to no \"#\" and no shared page", async () => {
+    const entries = await loadCollectionEntries();
+    const { container } = renderClient(<CollectionsView entries={entries} assist={assist} />);
+
+    const hrefs = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href"));
+
+    expect(hrefs.filter((href) => href === "#" || href === "/soon")).toEqual([]);
+  });
+});

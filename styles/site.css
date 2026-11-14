@@ -383,6 +383,11 @@
 /* ---------- Dimension-line options (DECISIONS.md, round 8): no box; the options on one hairline, the chosen one standing on a short ink bar ---------- */
 .site-frame { display: contents; }
 
+/* ---------- Header (SITE_PLAN.md 5, six header items between 1024 and about 1100px; DECISIONS.md, round 11): the gaps between the six items tighten by one spacing step, so the items and the tools fit at 1024px. No breakpoint is added. ---------- */
+@container page (min-width: 1024px) {
+  .site-frame .ad-header__nav > ul { gap: var(--space-6); }
+}
+
 .site-frame .ad-segmented { display: flex; align-items: flex-start; gap: 0 var(--space-6); padding: 0; border: 0; border-bottom: var(--border-hairline) solid var(--color-border-subtle); border-radius: var(--radius-none); }
 .site-frame .ad-segmented button {
   position: relative;

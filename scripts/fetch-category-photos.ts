@@ -44,6 +44,8 @@ interface Credit {
   readonly license: string;
   readonly licenseUrl: string;
   readonly sourceUrl: string;
+  /** Set only when the file is a crop of the source image: the licences ask that a change is stated. */
+  readonly cropped?: true;
 }
 
 interface Found {
@@ -120,7 +122,7 @@ async function main(): Promise<void> {
     const file = `${pick.id}.jpg`;
     await image.resize({ width: WIDTH, withoutEnlargement: true }).jpeg({ quality: QUALITY, mozjpeg: true }).toFile(join(OUT, file));
     const { width = 0, height = 0 } = await sharp(join(OUT, file)).metadata();
-    credits.push({ id: pick.id, file, width, height, title: pick.title ?? found.title, creator: found.creator, license: found.license, licenseUrl: found.licenseUrl, sourceUrl: found.sourceUrl });
+    credits.push({ id: pick.id, file, width, height, title: pick.title ?? found.title, creator: found.creator, license: found.license, licenseUrl: found.licenseUrl, sourceUrl: found.sourceUrl, ...(pick.crop === undefined ? {} : { cropped: true as const }) });
     console.log(`${pick.id}: ${found.license}, ${found.creator || "no creator named"}`);
   }
   writeFileSync(join(OUT, "credits.json"), `${JSON.stringify(credits, null, 2)}\n`);
