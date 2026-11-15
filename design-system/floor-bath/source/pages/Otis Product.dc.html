@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+    .otp-grid{display:grid;grid-template-columns:minmax(300px,1.2fr) minmax(300px,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+    @media(max-width:900px){.otp-grid{grid-template-columns:1fr}}
+  </style>
+</helmet>
+<div data-screen-label="Otis Product">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <article class="product-study">
+    <section class="product-hero" style="padding:var(--s-row) 0 var(--s-block)">
+      <div class="shell">
+        <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Breadcrumb" items="{{ crumbItems }}" current="{{ title }}" hint-size="100%,32px"></x-import>
+        <div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:var(--gap);align-items:start">
+          <div>
+            <p class="kicker" style="margin:0 0 10px"><a href="Brand Profile.dc.html#ceramica-cielo" style="text-decoration:none">Ceramica Cielo</a> · <a href="Collection Otis.dc.html" style="text-decoration:none">Otis</a> · <a href="{{ typeHref }}" style="text-decoration:none">{{ typeName }}</a> · {{ installation }}</p>
+            <h1 style="margin:0 0 var(--s-row);font-size:var(--t-display);line-height:.9;letter-spacing:-.035em;font-weight:500">{{ title }}</h1>
+            <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.FactRail" facts="{{ facts }}" hint-size="100%,84px"></x-import>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-tight) var(--gap);margin-top:var(--s-row)">
+              <a class="button" href="{{ enquiryHref }}">Enquire about this configuration</a>
+              <sc-if value="{{ hasSheet }}" hint-placeholder-val="{{ false }}"><a class="editorial-link" href="{{ sheetHref }}" target="_blank" rel="noopener">Open the technical PDF ↗</a></sc-if>
+              <a class="editorial-link" href="{{ sourceHref }}" target="_blank" rel="noopener">Official product page ↗</a>
+            </div>
+            <sc-if value="{{ hasFeatures }}" hint-placeholder-val="{{ false }}"><p style="margin:12px 0 0;font-size:13px;color:#777168;max-width:56ch">{{ features }}</p></sc-if>
+          </div>
+          <figure class="image" style="margin:0;aspect-ratio:4/3;min-height:0;position:relative;background:#E4DED4"><img id="otp-stage" src="assets/otis/collection-01.webp" alt="{{ title }}" style="width:100%;height:100%;object-fit:contain"><span class="image-credit">Supplier media · internal review</span></figure>
+        </div>
+      </div>
+    </section>
+    <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.SectionNav" sections="{{ sections }}" hint-size="100%,44px"></x-import>
+    <section class="shell" id="configure" style="padding:var(--s-block) var(--g) 0">
+      <div style="border-top:1px solid #1D1C19;padding-top:var(--gap-tight);margin-bottom:var(--s-row)"><p class="kicker" style="margin:0 0 6px">01 · Configure</p><p style="margin:0;font-size:13px;color:#777168;max-width:62ch">Each step appears once the previous choice makes it valid. Articles and finish codes stay separate and are never composed into one code.</p></div>
+      <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Stepper" steps="{{ steps }}" summary="{{ summary }}" enquiry-href="{{ enquiryHref }}" secondary="{{ summarySecondary }}" note="Valid evidenced state · draft review required" hint-size="100%,520px"></x-import>
+    </section>
+    <section class="shell" id="components" style="padding:var(--s-block) var(--g) 0">
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:var(--gap);border-top:1px solid #1D1C19;padding-top:var(--gap-tight)">
+        <div><p class="kicker" style="margin:0 0 6px">02 · Components · {{ componentCount }}</p><p style="margin:0;font-size:13px;color:#777168">Related by supplier evidence. Requiredness is stated where the pack states it.</p></div>
+        <div>
+          <sc-for list="{{ relatedComponents }}" as="r" hint-placeholder-count="2">
+            <a href="{{ r.href }}" style="display:grid;grid-template-columns:90px 1fr auto;gap:16px;align-items:baseline;padding:11px 0;border-bottom:1px solid rgba(29,28,25,.14);text-decoration:none"><span style="font-size:11px;letter-spacing:.1em;font-variant-numeric:tabular-nums">{{ r.article }}</span><span><b style="font-weight:500;font-size:14px">{{ r.label }}</b><br><small style="font-size:12px;color:#777168">{{ r.finishes }}</small></span><span class="kicker" style="margin:0">{{ r.status }}</span></a>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+    <section class="shell" id="technical" style="padding:var(--s-block) var(--g) 0">
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:var(--gap);border-top:1px solid #1D1C19;padding-top:var(--gap-tight)">
+        <div><p class="kicker" style="margin:0 0 6px">03 · Technical · {{ technicalCount }} rows</p><p style="margin:0;font-size:13px;color:#777168">Dimensions, weights and supplier articles from the Otis pack; finish codes are listed with the configuration above.</p></div>
+        <div style="display:grid;gap:var(--s-row)"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.TechnicalTable" rows="{{ technical }}" hint-size="100%,200px"></x-import><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.DownloadsGrid" docs="{{ docCards }}" hint-size="100%,180px"></x-import></div>
+      </div>
+    </section>
+    <section class="shell" id="related" style="padding:var(--s-block) var(--g) var(--s-section)">
+      <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.RelatedRail" kicker="Related · Otis" title="More from the Otis collection." items="{{ related }}" action="{{ relatedAction }}" hint-size="100%,320px"></x-import>
+    </section>
+  </article>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="Technical information is linked to supplier evidence. Final availability, article codes and installation requirements are reconfirmed during specification." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Draft model state · supplier media internal review</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false, id: 'oval-basin', bodyFinish: 'BL', pedestalFinish: 'BL', version: 0, shelf: 'None', shelfMaterial: 'Ceramic', shelfFinish: 'BL', rail: 'None', railFinish: 'NM', ready: false };
+  routes = window.AFOI_ROUTES;
+  componentDidMount() {
+    const readHash = () => {
+      let h = decodeURIComponent((window.location.hash || '').slice(1)).replace(/^otis-/, '');
+      if (h && window.AFOI_OTIS && window.AFOI_OTIS.models.some((m) => m.id === h)) this.setState({ id: h, shelf: 'None', rail: 'None', version: 0 });
+    };
+    this._poll = setInterval(() => { if (window.AFOI_OTIS) { clearInterval(this._poll); readHash(); this.setState({ ready: true }); } }, 60);
+    window.addEventListener('hashchange', readHash);
+  }
+  componentWillUnmount() { clearInterval(this._poll); }
+  componentDidUpdate() {
+    if (!window.AFOI_OTIS) return;
+    const m = window.AFOI_OTIS.models.find((x) => x.id === this.state.id) || window.AFOI_OTIS.models[0];
+    const img = document.getElementById('otp-stage');
+    if (img && img.getAttribute('src') !== m.img) { img.src = m.img; img.alt = m.title; }
+  }
+  sw(set, code, key) { return set.map((f) => ({ name: f.name + ' · ' + f.family, cls: f.code === code ? 'active' : '', style: { '--swatch': f.hex }, onClick: () => this.setState({ [key]: f.code }) })); }
+  renderVals() { const v = this.renderPage(); return { ...v, ...window.AFOI_NAV_VALS(this, v.typeSlug) }; }
+  renderPage() {
+    const O = window.AFOI_OTIS;
+    const base = { menuOpen: this.state.menuOpen, onNav: (l) => { window.location.href = encodeURI(this.routes[l] || '1. Home Page.dc.html'); }, onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }), footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Draft model state · Otis'] };
+    if (!O) return { ...base, hasFeatures: false, hasSheet: false, title: '', typeName: '', installation: '', facts: [], steps: [], summary: [], sections: [], relatedComponents: [], docCards: [], technical: [], related: [], crumbItems: [], componentCount: '00', technicalCount: '00' };
+    const st = this.state;
+    const models = O.models;
+    const m = models.find((x) => x.id === st.id) || models[0];
+    const i = models.indexOf(m);
+    const prev = models[(i + models.length - 1) % models.length];
+    const next = models[(i + 1) % models.length];
+    const isBasin = m.group === 'Washbasins';
+    const isShelf = m.type === 'Shelf';
+    const isSanitary = m.group === 'Sanitaryware';
+    const bodySet = O.finishSets[m.bodySet] || [];
+    const bodyF = bodySet.find((f) => f.code === st.bodyFinish) || bodySet[0];
+    const CAT = window.AFOI_CATALOG;
+    const pedProduct = CAT && m.pedestal ? CAT.product(m.id === 'twin-pedestal' ? 'otis-pedestal-twin' : 'otis-pedestal-smooth') : null;
+    const pedRole = pedProduct && pedProduct.finish_sets ? pedProduct.finish_sets[0] : null;
+    const pedSet = (pedRole && O.finishSets[pedRole.key]) || bodySet;
+    const pedF = pedSet.find((f) => f.code === st.pedestalFinish) || pedSet[0];
+    const version = m.versions ? m.versions[Math.min(st.version, m.versions.length - 1)] : null;
+    const shelfIroko = isShelf && st.shelfMaterial === 'Iroko';
+    const shelfF = O.finishSets.ceramic_full_27.find((f) => f.code === st.shelfFinish) || O.finishSets.ceramic_full_27[0];
+    const railOn = isBasin && st.rail !== 'None';
+    const railF = O.finishSets.towel_rail_10.find((f) => f.code === st.railFinish) || O.finishSets.towel_rail_10[0];
+    // selected articles + finish codes, always separate
+    const articles = [];
+    const finishes = [];
+    if (isShelf) {
+      const semi = m.id === 'shelf-semicircular';
+      articles.push(shelfIroko ? (semi ? 'OTMSE' : 'OTMTE') : (semi ? 'OTMS' : 'OTMT'));
+      finishes.push(shelfIroko ? 'Iroko (IR)' : shelfF.name + ' (' + shelfF.code + ')');
+    } else {
+      articles.push(version ? version.article : m.articles);
+      finishes.push(bodyF.name + ' (' + bodyF.code + ')');
+      if (m.pedestal) { articles.push(m.pedestal); finishes.push(pedF.name + ' (' + pedF.code + ')'); }
+      if (isBasin && st.shelf !== 'None') {
+        const semi = st.shelf === 'Semicircular';
+        const iroko = st.shelfMaterial === 'Iroko';
+        articles.push(iroko ? (semi ? 'OTMSE' : 'OTMTE') : (semi ? 'OTMS' : 'OTMT'));
+        finishes.push(iroko ? 'Iroko (IR)' : shelfF.name + ' (' + shelfF.code + ')');
+      }
+      if (railOn) { articles.push(st.rail === 'Left' ? 'OTPLSX' : 'OTPLDX'); finishes.push(railF.name + ' (' + railF.code + ')'); }
+    }
+    const cat = m.group === 'Accessories' ? ['Accessories', 'Material Category.dc.html#accessories'] : ['Sanitary Ware', 'Material Category.dc.html#sanitary-ware'];
+    const C = window.AFOI_CATALOG;
+    const rec = C ? C.product('otis-' + m.id) : null;
+    const typeNode = rec && C ? C.node(rec.type) : null;
+    const typeName = typeNode ? typeNode.name : (isBasin ? 'Basins' : m.type);
+    const typeHref = typeNode ? C.route.category(typeNode.slug) : encodeURI(cat[1]);
+    const RELATION = { required: 'Required component', optional: 'Optional component', unresolved: 'Compatible accessory · requiredness unresolved' };
+    const related = rec && C ? rec.components.map((c) => { const p = C.product(c.slug); return { article: p ? (p.article || p.articles || '') : c.slug, label: p ? p.name : c.slug, finishes: p ? (p.finishSets || []).join(' · ') || (p.material || []).join(' · ') : '', status: RELATION[c.relation] || c.relation, href: C.route.product(c.slug) }; }) : [];
+    const docs = [{ label: 'Official product page', href: m.source }];
+    if (m.doc) docs.push({ label: 'Technical sheet', href: m.doc });
+    if (isBasin) docs.push({ label: 'Basin + towel rail sheet', href: 'assets/docs/otis/OTLS_OTLSSF_OTPLSX_OTPLDX.pdf' });
+    const opt = (set, code) => set.map((f) => ({ label: f.name + ' · ' + f.family, value: f.code, hex: f.hex }));
+    const nameToCode = (set, name) => (set.find((f) => f.name + ' · ' + f.family === name) || {}).code;
+    const swatchStep = (id, label, set, code, key) => ({ id, label, kind: 'swatches', options: opt(set, code), value: (set.find((f) => f.code === code) || {}).name ? (set.find((f) => f.code === code).name + ' · ' + set.find((f) => f.code === code).family) : '', onChange: (v) => this.setState({ [key]: nameToCode(set, v) }) });
+    const optStep = (id, label, names, value, key, optional) => ({ id, label, options: names.map((n) => ({ label: n })), value, optional: !!optional, onChange: (v) => this.setState({ [key]: v }) });
+    const steps = [];
+    if (isShelf) { steps.push(optStep('material', 'Material', ['Ceramic', 'Iroko'], st.shelfMaterial, 'shelfMaterial')); if (!shelfIroko) steps.push(swatchStep('finish', 'Ceramic finish · 27', O.finishSets.ceramic_full_27, shelfF.code, 'shelfFinish')); }
+    else {
+      if (m.versions) steps.push({ id: 'version', label: 'Tap-hole version', options: m.versions.map((v) => ({ label: v.label })), value: version ? version.label : '', onChange: (v) => this.setState({ version: m.versions.findIndex((x) => x.label === v) }) });
+      steps.push(swatchStep('body', isSanitary ? 'Ceramic finish · 21' : 'Basin finish · 27', bodySet, bodyF.code, 'bodyFinish'));
+      if (m.pedestal) steps.push(swatchStep('pedestal', 'Pedestal finish · ' + (pedProduct ? pedProduct.article : ''), pedSet, pedF.code, 'pedestalFinish'));
+      if (isBasin) { steps.push(optStep('shelf', 'Shelf · optional', ['None', 'Semicircular', 'Round'], st.shelf, 'shelf', true)); if (st.shelf !== 'None') { steps.push(optStep('shelfMaterial', 'Shelf material', ['Ceramic', 'Iroko'], st.shelfMaterial, 'shelfMaterial')); if (st.shelfMaterial === 'Ceramic') steps.push(swatchStep('shelfFinish', 'Shelf finish · 27', O.finishSets.ceramic_full_27, shelfF.code, 'shelfFinish')); } steps.push({ ...optStep('rail', 'Towel rail · optional', ['None', 'Left', 'Right'], st.rail, 'rail', true), note: 'Rail requiredness unresolved in the supplier pack.' }); if (railOn) steps.push(swatchStep('railFinish', 'Rail finish · 10', O.finishSets.towel_rail_10, railF.code, 'railFinish')); }
+    }
+    const summary = [{ label: 'Model', value: m.title }, { label: 'Articles', value: articles.join(' + ') }, { label: 'Finish codes', value: finishes.join(' · ') }, { label: 'Installation', value: m.installation }];
+    const others = models.filter((x) => x.id !== m.id).slice(0, 4).map((x) => ({ image: x.img, alt: x.title, brand: 'Ceramica Cielo', type: x.group, title: x.title, fact: x.dims, href: '#' + x.id, contain: true }));
+    const technical = [['Dimensions', m.dims], ['Weight', m.weight || '—'], ['Installation', m.installation], ['Supplier articles', m.articles], ['Group', m.group], ['Status', 'Evidence-linked · draft']].filter((r) => r[1]).map(([label, value]) => ({ label, value }));
+    return {
+      ...base,
+      typeSlug: rec ? rec.type : '', crumbItems: [{ label: 'Products', href: C ? C.route.root() : '#' }].concat(rec && C ? C.crumbs(rec.type).map((c) => ({ label: c.name, href: c.href })) : []).concat([{ label: 'Otis', href: 'Collection Otis.dc.html' }]),
+      facts: [{ label: 'Dimensions', value: m.dims }, { label: 'Weight', value: m.weight || '—' }, { label: 'Installation', value: m.installation }, { label: 'Articles', value: m.articles }],
+      hasSheet: !!m.doc, sheetHref: m.doc || '#', sourceHref: m.source,
+      sections: [{ id: 'configure', label: 'Configure' }, { id: 'components', label: 'Components' }, { id: 'technical', label: 'Technical' }, { id: 'related', label: 'Related' }],
+      steps, summary, summarySecondary: m.doc ? { label: 'Open the technical PDF ↗', href: m.doc, external: true } : null,
+      componentCount: String(related.length).padStart(2, '0'), technicalCount: String(technical.length).padStart(2, '0'), technical,
+      docCards: docs.map((d) => ({ kind: d.href.endsWith('.pdf') ? 'PDF' : 'Supplier page', title: d.label, href: d.href, action: d.href.endsWith('.pdf') ? 'Open the PDF ↗' : 'Open ↗' })),
+      related: others, relatedAction: { label: 'The complete Otis collection ↗', href: 'Collection Otis.dc.html' },
+      typeHref, typeName,
+      modelNo: m.n, group: m.group, title: m.title, dims: m.dims, weight: m.weight || '—', installation: m.installation, articles: m.articles,
+      hasFeatures: !!m.features, features: m.features || '',
+      isShelf, isBasin,
+      shelfMaterial: st.shelfMaterial,
+      materialOptions: ['Ceramic', 'Iroko'].map((name) => ({ name, cls: st.shelfMaterial === name ? 'active' : '', onClick: () => this.setState({ shelfMaterial: name }) })),
+      hasVersions: !!m.versions,
+      versionLabel: version ? version.label : '—',
+      versionOptions: (m.versions || []).map((v, ix) => ({ name: v.label, cls: version && version.article === v.article ? 'active' : '', onClick: () => this.setState({ version: ix }) })),
+      showBodyFinishes: !isShelf || !shelfIroko,
+      bodyLabel: isShelf ? 'Ceramic finish (27)' : (isSanitary ? 'Ceramic finish (21)' : 'Basin finish (27)'),
+      bodyFinishName: isShelf ? shelfF.name : bodyF.name,
+      bodySwatches: isShelf ? this.sw(O.finishSets.ceramic_full_27, shelfF.code, 'shelfFinish') : this.sw(bodySet, bodyF.code, 'bodyFinish'),
+      hasPedestal: !!m.pedestal,
+      pedestalFinishName: pedF.name,
+      pedestalSwatches: this.sw(pedSet, pedF.code, 'pedestalFinish'),
+      pedestalArticle: pedProduct ? 'component ' + pedProduct.article : '',
+      shelfChoice: st.shelf, shelfOn: isBasin && st.shelf !== 'None', shelfCeramic: isBasin && st.shelf !== 'None' && st.shelfMaterial === 'Ceramic',
+      shelfOptions: ['None', 'Semicircular', 'Round'].map((name) => ({ name, cls: st.shelf === name ? 'active' : '', onClick: () => this.setState({ shelf: name }) })),
+      shelfMaterialOptions: ['Ceramic', 'Iroko'].map((name) => ({ name, cls: st.shelfMaterial === name ? 'active' : '', onClick: () => this.setState({ shelfMaterial: name }) })),
+      shelfSwatches: this.sw(O.finishSets.ceramic_full_27, shelfF.code, 'shelfFinish'),
+      railChoice: st.rail, railOn,
+      railOptions: ['None', 'Left', 'Right'].map((name) => ({ name, cls: st.rail === name ? 'active' : '', onClick: () => this.setState({ rail: name }) })),
+      railSwatches: this.sw(O.finishSets.towel_rail_10, railF.code, 'railFinish'),
+      rArticles: articles.join(' + '),
+      rFinishes: finishes.join(' · '),
+      rState: 'Valid evidenced state · draft review required',
+      enquiryHref: C ? C.route.contact({ product: 'otis-' + m.id, collection: 'otis', articles: articles.join(' + '), finishes: finishes.join(' · ') }) : '#',
+      relatedComponents: related,
+      docs,
+      prevHref: '#' + prev.id, prevTitle: prev.title, nextHref: '#' + next.id, nextTitle: next.title,
+    };
+  }
+}
+</script>
+</body>
+</html>

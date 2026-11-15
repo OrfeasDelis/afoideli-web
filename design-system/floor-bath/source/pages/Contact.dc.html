@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Contact">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="contact-intro"><div class="shell"><p class="kicker">Start with the need</p><h1>What can we help you resolve?</h1><p>Choose the closest route. We will take the conversation from there.</p></div></section>
+  <section class="shell" style="padding-top:0"><sc-if value="{{ hasCtx }}" hint-placeholder-val="{{ false }}">
+        <div style="border:1px solid rgba(29,28,25,.35);background:#F7F3EB;padding:20px 24px;margin-bottom:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px">
+          <div><p class="kicker" style="margin:0 0 4px">Collection</p><b style="font-size:14px;font-weight:600">{{ ctxCollection }}</b></div>
+          <div><p class="kicker" style="margin:0 0 4px">Model</p><b style="font-size:14px;font-weight:600">{{ ctxModel }}</b></div>
+          <div><p class="kicker" style="margin:0 0 4px">Articles</p><b style="font-size:14px;font-weight:600">{{ ctxArticle }}</b></div>
+          <div><p class="kicker" style="margin:0 0 4px">Finish codes</p><b style="font-size:14px;font-weight:600">{{ ctxFinish }}</b></div>
+          <p style="grid-column:1/-1;margin:0;font-size:11.5px;color:#777168">Enquiry context carried from the product state. Final technical compatibility, availability and article codes are confirmed with the supplier during specification.</p>
+        </div>
+      </sc-if></section>
+  <section class="contact-chooser">
+    <div class="shell"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Tabs" items="{{ routeTabs }}" value="{{ route }}" on-change="{{ onRoute }}" size="large" label="Enquiry route" hint-size="100%,160px"></x-import></div>
+  </section>
+  <section class="contact-studio">
+    <div class="shell" style="padding-bottom:0">
+      
+    </div>
+    <div class="shell contact-studio-grid">
+      <aside><p class="kicker">Your project note</p><h2>A good first message is simple.</h2><p>Tell us the space, approximate stage and the product or atmosphere you are considering. Plans, references and a preferred showroom can follow in the conversation.</p><div class="contact-location-list"><a href="Showrooms.dc.html"><span>Peristeri</span><b>Showroom 01 <i class="xplus">+</i></b></a><a href="Showrooms.dc.html"><span>Kolonaki</span><b>Showroom 02 <i class="xplus">+</i></b></a></div>
+      <div style="margin-top:28px">
+        <p class="kicker" style="margin:0 0 12px">Find us</p>
+        <div style="border:1px solid rgba(29,28,25,.23)"><iframe src="https://www.google.com/maps?q=AFOI+DELI+Peristeri+Athens&output=embed" title="AFOI DELI Peristeri showroom map" loading="lazy" referrerPolicy="no-referrer-when-downgrade" style="display:block;width:100%;height:200px;border:0;filter:grayscale(1) contrast(1.04)"></iframe><span style="display:block;padding:8px 12px;font-size:10px;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:#777168;border-top:1px solid rgba(29,28,25,.23)">Showroom 01 · Peristeri</span></div>
+        <div style="border:1px solid rgba(29,28,25,.23);border-top:0"><iframe src="https://www.google.com/maps?q=Kolonaki+Athens&output=embed" title="AFOI DELI Kolonaki showroom map" loading="lazy" referrerPolicy="no-referrer-when-downgrade" style="display:block;width:100%;height:200px;border:0;filter:grayscale(1) contrast(1.04)"></iframe><span style="display:block;padding:8px 12px;font-size:10px;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:#777168;border-top:1px solid rgba(29,28,25,.23)">Showroom 02 · Kolonaki</span></div>
+      </div></aside>
+      <form class="form contact-form" onSubmit="{{ onSubmit }}">
+        <div class="field-row"><div class="field"><label for="name">Name</label><input id="name" name="name" autoComplete="name" required></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autoComplete="email" required></div></div>
+        <div class="field"><label for="type">What do you need?</label><select id="type" name="type" value="{{ enquiryType }}" onChange="{{ onType }}"><option>Project consultation</option><option>Samples and product enquiry</option><option>Showroom appointment</option><option>Kitchen consultation</option><option>Other</option></select></div>
+        <div class="field"><label for="location">Preferred showroom</label><select id="location" name="location"><option>No preference yet</option><option>Peristeri</option><option>Kolonaki</option></select></div>
+        <div class="field"><label for="message">A few useful details</label><textarea id="message" name="message" placeholder="Space, project stage, product category, timing…"></textarea></div>
+        <div class="contact-submit-row"><button class="submit">Prepare enquiry</button><p class="status muted" aria-live="polite">{{ status }}</p></div>
+      </form>
+    </div>
+  </section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="One clear note is enough to begin." note="{{ footerNote }}" bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · contact flow</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const CHOICES = ['Project consultation', 'Samples and product enquiry', 'Showroom appointment'];
+class Component extends DCLogic {
+  state = { menuOpen: false, choice: '', enquiryType: 'Project consultation', status: 'Prototype form · no data is transmitted.', ctx: null };
+  componentDidMount() {
+    // /contact/?product=&collection=&articles=&finishes= (prototype: same keys in the hash); legacy #ctx=a|b|c|d still resolves
+    const raw = (window.location.hash || '').slice(1);
+    const m = raw.match(/^ctx=(.*)$/);
+    if (m) {
+      const parts = decodeURIComponent(m[1]).split('|');
+      this.setState({ ctx: { collection: parts[0] || '—', model: parts[1] || '—', article: parts[2] || '—', finish: parts[3] || '—' }, enquiryType: 'Samples and product enquiry' });
+      return;
+    }
+    const p = new URLSearchParams(raw);
+    if (!p.get('product') && !p.get('collection')) return;
+    const apply = () => {
+      const C = window.AFOI_CATALOG;
+      const prod = C && p.get('product') ? C.product(p.get('product')) : null;
+      const coll = C && p.get('collection') ? C.collection(p.get('collection')) : null;
+      this.setState({ ctx: { collection: coll ? coll.name : (p.get('collection') || '—'), model: prod ? prod.name : (p.get('product') || '—'), article: p.get('articles') || '—', finish: p.get('finishes') || '—' }, enquiryType: 'Samples and product enquiry' });
+    };
+    this._poll = setInterval(() => { if (window.AFOI_CATALOG && window.AFOI_OTIS) { clearInterval(this._poll); apply(); } }, 60);
+  }
+  componentWillUnmount() { clearInterval(this._poll); }
+  routes = window.AFOI_ROUTES;
+  choose(i) {
+    this.setState({ choice: CHOICES[i], enquiryType: CHOICES[i] });
+    const el = document.querySelector('.contact-studio');
+    if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY, behavior: 'smooth' });
+    window.setTimeout(() => { const n = document.querySelector('#name'); if (n) n.focus({ preventScroll: true }); }, 450);
+  }
+  renderVals() { return { ...this.renderPage(), ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    const st = this.state;
+    return {
+      menuOpen: st.menuOpen,
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      routeTabs: [['Project consultation', 'A complete residence, hospitality space, bath or kitchen, from early plan to specification.'], ['Samples & product', 'A collection, finish, dimension or technical detail you want confirmed or sampled.'], ['Showroom appointment', 'A focused visit to Peristeri or Kolonaki for comparison, selection and samples.']].map(([label, deck], i) => ({ id: CHOICES[i], label, deck })), route: st.choice, onRoute: (id) => this.choose(CHOICES.indexOf(id)),
+      hasCtx: !!st.ctx,
+      ctxCollection: st.ctx ? st.ctx.collection : '', ctxModel: st.ctx ? st.ctx.model : '', ctxArticle: st.ctx ? st.ctx.article : '', ctxFinish: st.ctx ? st.ctx.finish : '',
+      enquiryType: st.enquiryType,
+      onType: (e) => this.setState({ enquiryType: e.target.value }),
+      status: st.status,
+      onSubmit: (e) => { e.preventDefault(); this.setState({ status: 'Prototype only — no message was sent.' }); },
+      footerNote: null,
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Project enquiries'],
+    };
+  }
+}
+</script>
+</body>
+</html>

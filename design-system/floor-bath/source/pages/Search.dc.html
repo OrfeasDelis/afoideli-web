@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+    .search-field{width:100%;background:transparent;border:none;border-bottom:1px solid #1D1C19;padding:14px 0;font:inherit;font-size:clamp(28px,3.4vw,54px);font-weight:600;letter-spacing:-.02em;color:#1D1C19;outline:none}
+    .search-field::placeholder{color:rgba(29,28,25,.35)}
+  </style>
+</helmet>
+<div data-screen-label="Search · /search/?q=">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" search="{{ false }}" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+<main>
+  <section class="page-hero" style="padding:var(--s-row) 0 var(--s-row)"><div class="shell">
+    <sc-if value="{{ hasQuery }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Breadcrumb" items="{{ crumbItems }}" current="{{ crumbCurrent }}" hint-size="100%,32px"></x-import></sc-if>
+    <p class="kicker" style="margin:0 0 10px">Search · products, collections, brands</p>
+    <h1 style="margin:0 0 var(--s-row);font-size:var(--t-display);line-height:.9;letter-spacing:-.035em;font-weight:500">Search</h1>
+    <label style="display:block"><span class="sr-only">Search the library</span><input id="page-search" class="search-field" type="search" placeholder="Search the library" autocomplete="off" autoFocus="{{ true }}" value="{{ query }}" onChange="{{ onQuery }}"></label>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--gap-tight);margin-top:var(--s-row)">
+      <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Tabs" items="{{ typeTabs }}" value="{{ type }}" on-change="{{ onType }}" label="Result type" hint-size="auto,40px"></x-import>
+      <p class="library-count" style="margin:0"><span>{{ count }}</span> {{ countLabel }}</p>
+    </div>
+  </div></section>
+  <section class="shell" style="padding-top:20px;padding-bottom:120px">
+    <sc-if value="{{ hasResults }}" hint-placeholder-val="{{ true }}">
+      <sc-for list="{{ groups }}" as="g" hint-placeholder-count="3">
+        <div style="margin-bottom:44px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding-bottom:10px;border-bottom:1px solid #1D1C19"><p class="kicker" style="margin:0">{{ g.label }}</p><span style="font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#777168">{{ g.count }}</span></div>
+          <sc-for list="{{ g.items }}" as="r" hint-placeholder-count="4">
+            <a href="{{ r.href }}" style="display:grid;grid-template-columns:minmax(120px,.5fr) 1.6fr minmax(160px,1fr) 24px;gap:20px;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(29,28,25,.14);text-decoration:none" style-hover="background:rgba(29,28,25,.035);padding-left:8px">
+              <span style="font-size:10px;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:#777168">{{ r.type }}</span>
+              <b style="font-size:clamp(16px,1.4vw,20px);font-weight:600;line-height:1.15">{{ r.label }}</b>
+              <span style="font-size:12.5px;color:#777168">{{ r.meta }}</span>
+              <span style="font-size:12px;justify-self:end"><i class="xplus">+</i></span>
+            </a>
+          </sc-for>
+        </div>
+      </sc-for>
+    </sc-if>
+    <sc-if value="{{ isEmpty }}" hint-placeholder-val="{{ false }}">
+      <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.EmptySearchState" query="{{ query }}" on-reset="{{ onClear }}" hint-size="100%,200px"></x-import>
+    </sc-if>
+    <sc-if value="{{ isIdle }}" hint-placeholder-val="{{ false }}">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px 40px;max-width:900px">
+        <div><p class="kicker" style="margin:0 0 8px">Products</p><p style="margin:0;font-size:14px;line-height:1.5">Model names, supplier articles, brand, category, installation and material. <a href="Product Index.dc.html" style="text-decoration:underline">Browse the product archive</a>.</p></div>
+        <div><p class="kicker" style="margin:0 0 8px">Collections</p><p style="margin:0;font-size:14px;line-height:1.5">Collection and brand names. <a href="Collection Archive.dc.html" style="text-decoration:underline">Browse all collections</a>.</p></div>
+        <div><p class="kicker" style="margin:0 0 8px">Brands</p><p style="margin:0;font-size:14px;line-height:1.5">Partner names, descriptors and origin. <a href="Brands.dc.html" style="text-decoration:underline">See the partners</a>.</p></div>
+      </div>
+    </sc-if>
+  </section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="Stub records and staging-only records are excluded from search results." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · global search</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false, q: '', type: 'all', ready: false };
+  componentDidMount() {
+    const readHash = () => { const p = new URLSearchParams((window.location.hash || '').slice(1)); this.setState({ q: p.get('q') || '', type: p.get('type') || 'all' }); };
+    readHash(); window.addEventListener('hashchange', readHash);
+    this._poll = setInterval(() => { if (window.AFOI_CATALOG && window.AFOI_SIGNATURE_PRODUCTS && window.AFOI_OTIS && window.AFOI_BRAND_PROFILES) { clearInterval(this._poll); this.setState({ ready: true }); } }, 60);
+  }
+  componentWillUnmount() { clearInterval(this._poll); }
+  renderVals() { return { ...this.renderPage(), ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    const st = this.state;
+    const C = window.AFOI_CATALOG;
+    const base = { menuOpen: st.menuOpen, onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }), footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Search · v1'], query: st.q, onQuery: (e) => { const q = e.target.value; this.setState({ q }); const p = new URLSearchParams(); if (q) p.set('q', q); if (st.type !== 'all') p.set('type', st.type); history.replaceState(null, '', '#' + p.toString()); }, onClear: () => this.setState({ q: '', type: 'all' }), typePills: [], groups: [] };
+    if (!C || !st.ready) return { ...base, count: '00', countLabel: 'results', hasResults: false, isEmpty: false, isIdle: true, hasQuery: false, crumbItems: [], crumbCurrent: '', typeTabs: [], type: st.type, onType: () => {} };
+    const q = st.q.trim().toLowerCase();
+    const hit = (t) => !q || t.toLowerCase().includes(q);
+    const nodeText = (slug) => { const n = C.node(slug); return n ? C.crumbs(n.slug).map((c) => c.name).join(' ') : ''; };
+    // result.type · result.label · result.url — stub and staging records excluded (§11)
+    const products = q ? C.listed().filter((p) => { const s = p.signature ? C.signature(p.signature) : null; return hit([p.name, p.brand, nodeText(p.type), p.mounting.join(' '), p.material.join(' '), p.article || p.articles || '', p.note || '', s ? s.intro + ' ' + s.finishes.join(' ') : ''].join(' ')); }).map((p) => { const n = C.node(p.type); return { type: 'Product', label: p.name, meta: p.brand + (n ? ' · ' + n.name : '') + (p.dims ? ' · ' + p.dims : ''), href: C.route.product(p.slug) }; }) : [];
+    const collections = q ? C.listedCollections().filter((c) => hit(c.name + ' ' + c.brand + ' ' + nodeText(c.type) + ' collection')).map((c) => { const n = C.node(c.type); return { type: c.layout === 'editorial' ? 'Editorial collection' : 'Collection', label: c.name, meta: c.brand + (n ? ' · ' + n.name : ''), href: C.route.collection(c.slug) }; }) : [];
+    const brands = q ? (window.AFOI_BRAND_PROFILES || []).filter((b) => hit(b.name + ' ' + b.category + ' ' + b.origin)).map((b) => ({ type: 'Brand', label: b.name, meta: b.category + ' · ' + b.origin, href: C.route.brand(b.name) })) : [];
+    const groups = [['products', 'Products', products], ['collections', 'Collections', collections], ['brands', 'Brands', brands]].filter(([key, , items]) => items.length && (st.type === 'all' || st.type === key)).map(([key, label, items]) => ({ key, label, count: String(items.length).padStart(2, '0'), items }));
+    const total = groups.reduce((n, g) => n + g.items.length, 0);
+    const counts = { all: products.length + collections.length + brands.length, products: products.length, collections: collections.length, brands: brands.length };
+    return {
+      ...base,
+      typeTabs: [['all', 'All'], ['products', 'Products'], ['collections', 'Collections'], ['brands', 'Brands']].map(([id, label]) => ({ id, label, count: q ? String(counts[id]).padStart(2, '0') : undefined })), type: st.type, onType: (v) => this.setState({ type: v }),
+      hasQuery: !!q, crumbItems: [{ label: 'Products', href: C.route.root() }, { label: 'All products', href: C.route.productArchive() }], crumbCurrent: '“' + st.q.trim() + '”',
+      count: String(total).padStart(2, '0'), countLabel: total === 1 ? 'result' : 'results',
+      groups,
+      hasResults: total > 0, isEmpty: !!q && total === 0, isIdle: !q,
+    };
+  }
+}
+</script>
+</body>
+</html>

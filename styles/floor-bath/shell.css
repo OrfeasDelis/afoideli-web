@@ -1,0 +1,75 @@
+/* The Floor + Bath shell's own rules (round 13, task 1): what the design's stylesheet leaves to the page that uses it. Hand-written,
+   prefix fb-. The header, menu panel, breadcrumb and footer themselves are the design's (design-system/floor-bath/generated). */
+
+/* The header is sticky (74px, 66px on phones): an in-page jump leaves its target clear of it. */
+html {
+  scroll-padding-top: var(--header-h);
+}
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: var(--header-h-mobile);
+  }
+}
+
+/* The site's header carries a third button, «Λίστα», where the design has two, so on phones the buttons and the wordmark are a step
+   smaller and the wordmark never shrinks. An open search field takes the whole row (the wordmark steps aside) and lists its picks
+   under the header across its width; they are absolute against the header row, not fixed, because the header's backdrop filter
+   would make a fixed child's box the header's. */
+.logo {
+  flex: none;
+}
+.logo img {
+  max-width: none;
+}
+@media (max-width: 760px) {
+  .header .hbtn {
+    font-size: var(--kicker-size);
+    letter-spacing: 0.08em;
+    gap: 5px;
+    padding: 0 2px;
+  }
+  .header .logo img {
+    height: 28px;
+  }
+  .header-cluster {
+    gap: 6px;
+  }
+  .header-in {
+    position: relative;
+  }
+  .header-in:has(.header-search-field) {
+    grid-template-columns: 1fr;
+  }
+  .header-in:has(.header-search-field) .logo {
+    display: none;
+  }
+  .header-in:has(.header-search-field) .header-cluster {
+    justify-self: stretch;
+  }
+  .header-search-field {
+    position: static;
+    flex: 1;
+    min-width: 0;
+  }
+  .header-search-field input {
+    width: 100%;
+  }
+  .header-picks {
+    top: 100%;
+    left: 0;
+    right: 0;
+    min-width: 0;
+  }
+}
+
+/* A column of the menu panel stacks its categories; below 1050px they become the accordion's rows, as the design lays them out. */
+.fb-menu-stack {
+  display: grid;
+  align-content: start;
+  gap: var(--s-row);
+}
+@media (max-width: 1050px) {
+  .fb-menu-stack {
+    display: contents;
+  }
+}

@@ -1,0 +1,14 @@
+/* AFOI DELI typography tokens. One family, four weights. Editorial headings: tight leading + negative tracking. */
+:root{
+--font-sans:Manrope,Arial,sans-serif;
+--weight-light:300;--weight-regular:400;--weight-medium:500;--weight-semibold:600;
+--text-base:15px;--leading-body:1.55;
+/* utility label (kicker) */
+--kicker-size:10px;--kicker-tracking:.17em;
+/* display scale (current "weightier editorial" edition) */
+/* practicality dial (Phase 2): five display steps, max and vw −20%, min −15% (lead floored at body size) */
+--t-page:clamp(62px,8.4vw,132px);/* @kind font */--t-display:clamp(52px,6.4vw,110px);/* @kind font */--t-section:clamp(39px,4.6vw,70px);/* @kind font */--t-card:clamp(21px,2vw,31px);/* @kind font */--t-lead:clamp(15px,1.1vw,18px);/* @kind font */
+--display-hero:var(--t-display);--display-page:var(--t-page);--display-section:var(--t-section);--display-card:var(--t-card);
+--display-weight:500;--display-tracking:-.035em;--display-leading:.86;
+--label-size:11px;--label-tracking:.12em;
+}

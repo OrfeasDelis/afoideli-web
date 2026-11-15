@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Collection · SensiTerre">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="lab-hero"><div class="shell">
+    <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Breadcrumb" items="{{ crumbItems }}" current="{{ crumbCurrent }}" hint-size="100%,32px"></x-import>
+    <div class="lab-head">
+      <div class="lab-brand"><p class="kicker"><a href="Brand Profile.dc.html#florim" style="color:inherit;text-decoration:none" style-hover="text-decoration:underline">Florim</a></p><p>Curated collection · source-linked</p></div>
+      <div><h1>SensiTerre</h1></div>
+      <p class="lab-deck">Colour, surface, format, thickness, performance, decorative modules and special pieces are presented as distinct parts of one architectural material system.</p>
+    </div>
+    <figure class="lab-hero-media "><img src="assets/reference/florim-sensiterre.webp" alt="SensiTerre"><figcaption class="lab-credit">AFOI collection reference · supplier gallery below</figcaption></figure>
+    <dl class="lab-facts"><div><dt>Product logic</dt><dd>Finite SKU matrix</dd></div><div><dt>Colour system</dt><dd>6 earthy colours</dd></div><div><dt>Core thicknesses</dt><dd>6 / 9 / 20 mm</dd></div><div><dt>Selection</dt><dd>Valid states only</dd></div></dl>
+  </div></section>
+  <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.SectionNav" sections="{{ sections }}" hint-size="100%,44px"></x-import>
+  <section class="lab-section" id="configure"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">01 · Configure</p><h2>Choose the material, not an impossible combination.</h2><p>The controls follow the published availability matrix.</p></div>
+    <div class="lab-config">
+      <aside class="config-panel">
+        <div class="config-group"><label>Colour <span>{{ colour }}</span></label>
+          <div class="swatch-row">
+            <sc-for list="{{ colourSwatches }}" as="s" hint-placeholder-count="6">
+              <button type="button" class="swatch {{ s.cls }}" aria-pressed="{{ s.pressed }}" style="{{ s.style }}" onClick="{{ s.onClick }}"><i></i><span>{{ s.name }}</span></button>
+            </sc-for>
+          </div>
+        </div>
+        <div class="config-group"><label>Surface <span>{{ surface }}</span></label>
+          <div class="option-row">
+            <sc-for list="{{ surfaceOptions }}" as="o" hint-placeholder-count="3">
+              <button type="button" class="option {{ o.cls }}" aria-pressed="{{ o.pressed }}" onClick="{{ o.onClick }}">{{ o.name }}</button>
+            </sc-for>
+          </div>
+        </div>
+        <div class="config-group"><label>Thickness <span>{{ thickness }}</span></label>
+          <div class="option-row">
+            <sc-for list="{{ thicknessOptions }}" as="o" hint-placeholder-count="1">
+              <button type="button" class="option {{ o.cls }}" aria-pressed="{{ o.pressed }}" onClick="{{ o.onClick }}">{{ o.name }}</button>
+            </sc-for>
+          </div>
+        </div>
+        <div class="config-readout">
+          <div><small>Material</small><b>Porcelain stoneware</b></div>
+          <div><small>Colour</small><b>{{ colour }}</b></div>
+          <div><small>Surface</small><b>{{ surface }}</b></div>
+          <div><small>Thickness</small><b>{{ rThickness }}</b></div>
+          <div><small>Size</small><b>{{ rSize }}</b></div>
+          <div><small>Performance</small><b>{{ rRating }}</b></div>
+          <div><small>Application</small><b>{{ rApp }}</b></div>
+          <div><small>Supplier SKU</small><b>{{ rSku }}</b></div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:var(--gap-tight) var(--gap);margin-top:var(--gap-tight)"><a class="editorial-link" href="assets/docs/florim-sensiterre-01-2026.pdf" target="_blank" rel="noopener">Open the technical PDF ↗</a><a class="editorial-link" href="{{ enquiryHref }}">Enquire about this configuration ↗</a></div>
+      </aside>
+      <div>
+        <sc-if value="{{ ready }}" hint-placeholder-val="{{ false }}"><div class="config-preview"><img src="{{ previewSrc }}" alt="SensiTerre material reference"><span class="preview-note">Material reference · published product matrix</span></div></sc-if>
+        <p class="config-label">Available sizes <span>Choose one to expose its SKU</span></p>
+        <div class="variant-grid">
+          <sc-for list="{{ variantCards }}" as="v" hint-placeholder-count="8">
+            <button type="button" class="variant-card {{ v.cls }}" aria-pressed="{{ v.pressed }}" onClick="{{ v.onClick }}"><div class="v-size">{{ v.size }}</div><div class="v-meta">{{ v.meta }}</div><code class="v-code">{{ v.sku }}</code></button>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </div></section>
+  <section class="lab-section alt" id="groups"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">02 · Product groups</p><h2>Product groups.</h2><p>Brick/Onda, mesh-mounted compositions and trims are separate product roles with their own sizes and supplier codes—not miscellaneous notes under the field tile.</p></div>
+    <div class="lab-tabs">
+      <sc-for list="{{ decorTabs }}" as="t" hint-placeholder-count="3">
+        <button type="button" class="lab-tab {{ t.cls }}" onClick="{{ t.onClick }}">{{ t.name }}</button>
+      </sc-for>
+    </div>
+    <div class="decor-grid">
+      <sc-for list="{{ decorCards }}" as="d" hint-placeholder-count="6">
+        <article class="decor-card"><div class="decor-visual" style="{{ d.style }}"><span>{{ d.badge }}</span></div><h3>{{ d.title }}</h3><p>{{ d.meta }}</p><code>{{ d.code }}</code></article>
+      </sc-for>
+    </div>
+  </div></section>
+  <section class="lab-section" id="gallery"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">03 · Gallery · 15 images</p><h2>Gallery.</h2><p>The gallery remains image-led.</p></div>
+    <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Gallery" images="{{ galleryImages }}" hint-size="100%,560px"></x-import>
+  </div></section>
+  <section class="lab-section dark" id="technical"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">04 · Technical</p><h2>Technical.</h2><p>The exact catalogue, official collection page and configuration hierarchy remain available without interrupting the editorial presentation.</p></div>
+    <div class="lab-docs">
+      <a href="https://www.florim.com/en/products/all-collections/sensiterre" target="_blank" rel="noopener noreferrer"><small>Official source</small><strong>Florim collection page</strong><b>Open / download <i class="xplus">+</i></b></a>
+      <a href="https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2c340e6-3b08-480b-894e-ba8f8f7440e7/pdf/CATALOGO%20SENSI%20TERRE_01_2026.pdf" target="_blank" rel="noopener noreferrer"><small>Technical catalogue</small><strong>SensiTerre 01/2026 PDF</strong><b>Open / download <i class="xplus">+</i></b></a>
+      <a href="assets/docs/florim-sensiterre-01-2026.pdf" target="_blank" rel="noopener noreferrer"><small>Download catalogue</small><strong>SensiTerre PDF</strong><b>Open / download <i class="xplus">+</i></b></a>
+    </div>
+    <details class="technical-drawer"><summary><span>View catalogue structure</span><span>Technical hierarchy + evidence</span></summary><div class="technical-drawer-grid"><div><small>Configuration path</small><p>Core porcelain → colour → surface → thickness → size → supplier SKU.</p></div><div><small>Separate product families</small><p>Glazed wall products, mesh-mounted compositions and special pieces retain their own codes.</p></div><div><small>Evidence</small><p>Availability is finite and source-linked; unlisted colour, surface, size and thickness combinations are hidden.</p></div></div></details>
+    <div class="collection-pdf"><p class="kicker">Catalogue viewer</p><iframe src="assets/docs/florim-sensiterre-01-2026.pdf#view=FitH" title="SensiTerre technical catalogue"></iframe></div>
+  </div></section>
+  <section class="shell" id="related"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.RelatedRail" kicker="Related collections" title="Continue through the collection library." items="{{ relatedItems }}" action="{{ relatedAction }}" hint-size="100%,320px"></x-import></section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="Technical information is linked to supplier evidence. Final availability, article codes and installation requirements are reconfirmed during specification." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Collection edition · source-linked information</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const tileColors = { Cotone: '#d7cfc1', Sabbia: '#c8b49a', Rosato: '#bd8c82', Mattone: '#9c624d', Amaranto: '#6f3d3d', Carbone: '#3b3a38' };
+const tileVariants = [];
+const matteSizes = ['120×120','60×120','80×80','60×60','30×60','15×30','20×20','22×20'];
+const matteCodes = {
+  Cotone:['781530','781483','781524','781499','781505','781783','781792','781804'],
+  Sabbia:['781531','781484','781525','781500','781507','781853','781793','781806'],
+  Rosato:['781532','781485','781526','781501','781508','781784','781794','781805'],
+  Mattone:['781533','781486','781527','781502','781509','781785','781795','781807'],
+  Amaranto:['781534','781487','781528','781503','781510','781786','781796','781808'],
+  Carbone:['781535','781488','781529','781504','781511','781787','781797','781809']
+};
+Object.entries(matteCodes).forEach(([colour, codes]) => codes.forEach((code, i) => tileVariants.push({ colour, surface: 'Matte R10', size: matteSizes[i], thickness: '9 mm', rating: 'R10', application: 'Floor / Wall', code })));
+const grana9Sizes = ['120×120','120×120','60×120','60×120','60×60','30×60','15×30','20×20','22×20'];
+const grana9Thickness = ['9 mm','20 mm','9 mm','20 mm','9 mm','9 mm','9 mm','9 mm','9 mm'];
+const granaCodes = {
+  Cotone:['781536','781542','781489','781548','781512','781518','781788','781798','781810'],
+  Sabbia:['781537','781543','781490','781549','781513','781519','781855','781799','781812'],
+  Rosato:['781538','781544','781491','781550','781514','781520','781854','781800','781811'],
+  Mattone:['781539','781546','781492','781551','781515','781521','781789','781801','781813'],
+  Amaranto:['781540',null,'781493',null,'781516','781522','781790','781802','781814'],
+  Carbone:['781541',null,'781494',null,'781517','781523','781791','781803','781815']
+};
+Object.entries(granaCodes).forEach(([colour, codes]) => codes.forEach((code, i) => { if (code) tileVariants.push({ colour, surface: 'Grana Grip R11', size: grana9Sizes[i], thickness: grana9Thickness[i], rating: 'R11', application: 'Floor / Wall', code }); }));
+const grana6Codes = {
+  Cotone:['782422','782416','782410'], Sabbia:['782423','782417','782411'], Rosato:['782424','782418','782412'],
+  Mattone:['782425','782419','782413'], Amaranto:['782426','782420','782414'], Carbone:['782427','782421','782415']
+};
+const grana6Sizes = ['120×240','120×120','60×120'];
+Object.entries(grana6Codes).forEach(([colour, codes]) => codes.forEach((code, i) => tileVariants.push({ colour, surface: 'Grana Matte R10', size: grana6Sizes[i], thickness: '6 mm', rating: 'R10', application: 'Floor / Wall', code })));
+[['Sabbia','Rigatino R10','781497','Floor / Wall'],['Mattone','Rigatino R10','781498','Floor / Wall'],['Sabbia','Cannettato','781495','Wall'],['Mattone','Cannettato','781496','Wall']].forEach((v) => tileVariants.push({ colour: v[0], surface: v[1], size: '60×120', thickness: '9 mm', rating: v[1].includes('R10') ? 'R10' : '—', application: v[3], code: v[2] }));
+const brick = {
+  Cotone:['787112','787174','787180'], Sabbia:['787113','787175','787181'], Rosato:['787114','787176','787182'],
+  Mattone:['787115','787177','787183'], Amaranto:['787117','787178','787184'], Carbone:['787118','787179','787185']
+};
+const compositions = [
+  ['Listello','Rosato','30×30','781828'],['Listello','Mattone','30×30','781829'],['Listello','Amaranto','30×30','781830'],['Listello','Carbone','30×30','781831'],
+  ['Intreccio','Cotone + Mattone','30×30','781836'],['Intreccio','Mattone + Cotone','30×30','781837'],['Intreccio','Rosato + Amaranto','30×30','781838'],['Intreccio','Amaranto + Rosato','30×30','781839'],
+  ['Spina','Rosato','23×44','781824'],['Spina','Mattone','23×44','781825'],['Spina','Amaranto','23×44','781826'],['Spina','Carbone','23×44','781827'],
+  ['Tappeto','Cotone + Mattone','55×32','781832'],['Tappeto','Mattone + Cotone','55×32','781833'],['Tappeto','Rosato + Amaranto','55×32','781834'],['Tappeto','Amaranto + Rosato','55×32','781835'],
+  ['Cubo','Cotone + Rosato + Mattone','37×46','781840'],['Cubo','Rosato + Amaranto + Carbone','37×46','781841'],
+  ['Tavella + Listello','Cotone','30×40','781816'],['Tavella + Listello','Mattone','30×40','781817'],['Tavella + Listello','Amaranto','30×40','781818'],['Tavella + Listello','Carbone','30×40','781819'],
+  ['Tavella + Listello / Matte + Grana','Cotone','30×40','781820'],['Tavella + Listello / Matte + Grana','Mattone','30×40','781821'],['Tavella + Listello / Matte + Grana','Amaranto','30×40','781822'],['Tavella + Listello / Matte + Grana','Carbone','30×40','781823']
+];
+const trimCodes = {
+  Cotone:{Matte:['781868','781880','781881'],Grana:['781874','781898','781887']},
+  Sabbia:{Matte:['781869','781893','781882'],Grana:['781875','781899','781888']},
+  Rosato:{Matte:['781870','781894','781883'],Grana:['781876','781900','781889']},
+  Mattone:{Matte:['781871','781895','781884'],Grana:['781877','781901','781890']},
+  Amaranto:{Matte:['781872','781896','781885'],Grana:['781878','781902','781891']},
+  Carbone:{Matte:['781873','781897','781886'],Grana:['781879','781903','781892']}
+};
+const florimGallery = [
+  ['assets/reference/florim-sensiterre.webp','SensiTerre architectural setting','AFOI DELI collection reference'],
+  ['assets/products/sensiterre-02.webp','SensiTerre material view','Florim collection photography'],
+  ['assets/products/sensiterre-grana.webp','SensiTerre Grana detail','Florim collection photography'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/88cc1cd8-9d5d-4912-99e7-fff5363ea2fc/image/01.jpg?format=webp&q=75&w=3840','SensiTerre environment 01','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/14f20f3c-3fab-407d-943c-f28690de4aad/image/02.jpg?format=webp&q=75&w=3840','SensiTerre environment 02','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/702d0048-28cc-4510-a755-26ab2c97acab/image/04.jpg?format=webp&q=75&w=3840','SensiTerre environment 04','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d1fb4499-9919-4cda-b001-7419a4a1801c/image/05.jpg?format=webp&q=75&w=3840','SensiTerre environment 05','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a1ee287e-e09d-4681-98c3-ed977f1ea4af/image/06.jpg?format=webp&q=75&w=3840','SensiTerre environment 06','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/919c3ea2-f74b-4dd7-b722-f5673f6a9770/image/08.jpg?format=webp&q=75&w=3840','SensiTerre environment 08','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eca35bd5-fc8b-4e9f-ae63-ad118bed343d/image/09.jpg?format=webp&q=75&w=3840','SensiTerre environment 09','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd99631b-57d5-4651-bb47-7d2345d91ff8/image/F1_Intreccio%2520rosato%2520amaranto_sabbia%2520120x120_Listello%2520naturale%2520rosato_Naturale%2520rosato%252060x120_3.jpg?format=webp&q=75&w=3840','Intreccio composition','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6528670c-df78-4c4c-ac44-719c98330060/image/10.jpg?format=webp&q=75&w=3840','SensiTerre environment 10','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1c9db0fe-e61e-4849-983a-fdf192c9a06e/image/11.jpg?format=webp&q=75&w=3840','SensiTerre environment 11','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e011e6e9-cc90-49d8-b3f4-5c55a4179e8e/image/12.jpg?format=webp&q=75&w=3840','SensiTerre environment 12','Official Florim remote asset'],
+  ['https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/30400095-1f9b-41f7-a3f2-c8bd7a15febc/image/13.jpg?format=webp&q=75&w=3840','SensiTerre environment 13','Official Florim remote asset']
+];
+const NAV_CRUMBS = [{"label":"Collections","href":"Collection Archive.dc.html"},{"label":"Surfaces","href":"Material Category.dc.html#surfaces"},{"label":"Ceramic surfaces","href":"Material Category.dc.html#ceramic-surfaces"}]; const NAV_SECTIONS = [{"id":"configure","label":"Configure"},{"id":"groups","label":"Product groups"},{"id":"gallery","label":"Gallery"},{"id":"technical","label":"Technical"},{"id":"related","label":"Related"}]; const NAV_SELF = 'sensiterre'; const NAV_L2 = 'ceramic-surfaces';
+const navExtras = (galleryArr) => { const C = window.AFOI_CATALOG; const related = C ? ['sensiterre', 'otis', 'i-catini', 'pan-s', 'elements'].filter((x) => x !== NAV_SELF).map((x) => C.collection(x)).filter(Boolean).slice(0, 4).map((c) => { const im = C.collectionImageFor(c.slug); const n = C.node(c.type); return { image: im.src, alt: im.alt, brand: c.brand, type: n ? n.name : '', title: c.name, fact: (C.productsFor(c.slug).length ? String(C.productsFor(c.slug).length).padStart(2, '0') + ' products' : 'Configurator'), href: C.route.collection(c.slug), action: 'Collection ↗' }; }) : [];
+  return { crumbItems: NAV_CRUMBS, crumbCurrent: "SensiTerre", sections: NAV_SECTIONS, relatedItems: related, relatedAction: { label: 'All collections ↗', href: C ? C.route.collectionArchive() : 'Collection Archive.dc.html' }, galleryImages: (galleryArr || []).map((x) => ({ src: x[0], alt: x[1], credit: x[2] })) }; };
+class Component extends DCLogic {
+  state = { menuOpen: false, colour: 'Cotone', surface: 'Matte R10', thickness: '9 mm', size: '', decorTab: 'brick', galleryIndex: 0 };
+  routes = window.AFOI_ROUTES;
+  renderVals() { return { ...this.renderPage(), enquiryHref: (window.AFOI_CATALOG ? window.AFOI_CATALOG.route.contact({ collection: 'sensiterre', finishes: [this.state.colour, this.state.surface, this.state.thickness, this.state.size].filter(Boolean).join(' · ') }) : '#'), ...navExtras(florimGallery), ...window.AFOI_NAV_VALS(this, NAV_L2) }; }
+  renderPage() {
+    const st = this.state;
+    const surfaces = [...new Set(tileVariants.filter((v) => v.colour === st.colour).map((v) => v.surface))];
+    const surface = surfaces.includes(st.surface) ? st.surface : surfaces[0];
+    const thicknesses = [...new Set(tileVariants.filter((v) => v.colour === st.colour && v.surface === surface).map((v) => v.thickness))];
+    const thickness = thicknesses.includes(st.thickness) ? st.thickness : thicknesses[0];
+    const rows = tileVariants.filter((v) => v.colour === st.colour && v.surface === surface && v.thickness === thickness);
+    const size = rows.some((v) => v.size === st.size) ? st.size : (rows[0] ? rows[0].size : '');
+    const selected = rows.find((v) => v.size === size);
+    let decorCards = [];
+    if (st.decorTab === 'brick') decorCards = Object.entries(brick).flatMap(([colour, codes]) => ['Brick', 'Onda 5', 'Onda 7'].map((name, i) => ({ badge: name, title: colour + ' · ' + name, meta: '5.7 × 23.2 cm · 8.5 mm · Matte Silk · glazed wall product', code: 'SKU ' + codes[i], style: { background: tileColors[colour], backgroundImage: 'repeating-linear-gradient(' + (name === 'Brick' ? '90deg' : '0deg') + ',rgba(255,255,255,.18) 0 2px,transparent 2px 22px)' } })));
+    if (st.decorTab === 'compositions') decorCards = compositions.map((d, i) => ({ badge: d[0], title: d[0], meta: d[1] + ' · module ' + d[2] + ' · 9 mm · mesh mounted', code: 'SKU ' + d[3], style: { background: i % 2 ? '#b98d7e' : '#c9bba8', backgroundImage: 'linear-gradient(45deg,transparent 42%,rgba(255,255,255,.42) 43% 57%,transparent 58%),linear-gradient(-45deg,transparent 42%,rgba(29,28,25,.12) 43% 57%,transparent 58%)', backgroundSize: '44px 44px' } }));
+    if (st.decorTab === 'trims') decorCards = Object.entries(trimCodes).flatMap(([colour, sets]) => Object.entries(sets).map(([surf, codes]) => ({ badge: surf, title: colour + ' · ' + surf, meta: 'Battiscopa 4.6×120 · Gradino 33×120×3 · Elemento Elle 20×40×6', code: codes.join(' · '), style: { background: tileColors[colour] } })));
+    const gi = st.galleryIndex;
+    const g = florimGallery[gi];
+    return {
+      menuOpen: st.menuOpen,
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      ready: true,
+      colour: st.colour, surface, thickness,
+      colourSwatches: Object.entries(tileColors).map(([name, c]) => ({ name, cls: name === st.colour ? 'active' : '', pressed: name === st.colour, style: { '--swatch': c }, onClick: () => this.setState({ colour: name }) })),
+      surfaceOptions: surfaces.map((name) => ({ name, cls: name === surface ? 'active' : '', pressed: name === surface, onClick: () => this.setState({ surface: name }) })),
+      thicknessOptions: thicknesses.map((name) => ({ name, cls: name === thickness ? 'active' : '', pressed: name === thickness, onClick: () => this.setState({ thickness: name }) })),
+      variantCards: rows.map((v) => ({ size: v.size, meta: v.application + ' · ' + v.rating + ' · ' + v.thickness, sku: 'SKU ' + v.code, cls: v.size === size ? 'active' : '', pressed: v.size === size, onClick: () => this.setState({ size: v.size }) })),
+      rThickness: selected ? selected.thickness : '—', rSize: selected ? selected.size : '—', rRating: selected ? selected.rating : '—', rApp: selected ? selected.application : '—', rSku: selected ? selected.code : '—',
+      previewSrc: surface.includes('Grana') ? 'assets/products/sensiterre-grana.webp' : 'assets/products/sensiterre-02.webp',
+      decorTabs: [['brick', 'Brick + Onda'], ['compositions', 'Mesh compositions'], ['trims', 'Special trims']].map(([id, name]) => ({ name, cls: st.decorTab === id ? 'active' : '', onClick: () => this.setState({ decorTab: id }) })),
+      decorCards,
+      stageSrc: g[0], stageAlt: g[1], stageCredit: g[2],
+      galleryThumbs: florimGallery.map((x, i) => ({ src: x[0], label: 'Show ' + x[1], cls: i === gi ? 'active' : '', pressed: i === gi, onClick: () => this.setState({ galleryIndex: i }) })),
+      onPrev: () => this.setState((s) => ({ galleryIndex: (s.galleryIndex + florimGallery.length - 1) % florimGallery.length })),
+      onNext: () => this.setState((s) => ({ galleryIndex: (s.galleryIndex + 1) % florimGallery.length })),
+      onImgErr: (e) => { e.target.onerror = null; e.target.src = 'assets/reference/florim-sensiterre.webp'; },
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Structured collection edition'],
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Collection · Otis">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="lab-hero"><div class="shell">
+    <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Breadcrumb" items="{{ crumbItems }}" current="{{ crumbCurrent }}" hint-size="100%,32px"></x-import>
+    <div class="lab-head">
+      <div class="lab-brand"><p class="kicker"><a href="Brand Profile.dc.html#ceramica-cielo" style="color:inherit;text-decoration:none" style-hover="text-decoration:underline">Ceramica Cielo</a></p><p>Andrea Parisio · Giuseppe Pezzano</p></div>
+      <div><h1>Otis</h1></div>
+      <p class="lab-deck">Otis builds a bathroom landscape from one broad oval basin: suspended, on a counter, or paired with one or two freestanding ceramic pedestals. Wall-hung and back-to-wall sanitaryware extend the softened geometry; shelves and slim towel rails complete the system.</p>
+    </div>
+    <figure class="lab-hero-media"><img src="assets/otis/collection-01.webp" alt="Otis oval basin with twin pedestal in a warm interior"><figcaption class="lab-credit">Supplier photography · Ceramica Cielo (internal review)</figcaption></figure>
+    <dl class="lab-facts"><div><dt>Public models</dt><dd>09 states</dd></div><div><dt>Ceramic palette</dt><dd>27 / 21 finishes</dd></div><div><dt>Finish logic</dt><dd>Component-specific</dd></div><div><dt>Status</dt><dd>Draft · evidence-linked</dd></div></dl>
+  </div></section>
+  <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.SectionNav" sections="{{ sections }}" hint-size="100%,44px"></x-import>
+  <section class="lab-section" id="models"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">01 · Models</p><h2>Nine models, one softened geometry.</h2><p>Choose a model to open its state.</p></div>
+    <div class="lab-tabs" aria-label="Choose by product type">
+      <sc-for list="{{ groupTabs }}" as="t" hint-placeholder-count="5">
+        <button type="button" class="lab-tab {{ t.cls }}" onClick="{{ t.onClick }}">{{ t.name }}</button>
+      </sc-for>
+    </div>
+    <div class="model-browser">
+      <div class="model-list">
+        <sc-for list="{{ modelButtons }}" as="m" hint-placeholder-count="9">
+          <button type="button" class="model-btn {{ m.cls }}" aria-pressed="{{ m.pressed }}" onClick="{{ m.onClick }}"><span>{{ m.n }} · {{ m.group }}</span><strong>{{ m.name }}</strong><em>{{ m.dims }}</em></button>
+        </sc-for>
+      </div>
+      <div>
+        <figure style="margin:0;background:#D8D1C5"><img id="otis-stage-img" src="assets/otis/product-otis1.webp" alt="Otis model reference" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover"><figcaption style="display:flex;justify-content:space-between;gap:14px;padding:9px 12px;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#777168"><span>{{ modelTitle }}</span><span>Supplier media · internal review</span></figcaption></figure>
+        <div class="finish-columns" style="margin-top:18px">
+          <div><h4>{{ bodyLabel }} <small style="color:#777168">· {{ bodySetLabel }}</small></h4>
+            <div class="finish-mini">
+              <sc-for list="{{ bodySwatches }}" as="f" hint-placeholder-count="27">
+                <button type="button" class="{{ f.cls }}" aria-pressed="{{ f.pressed }}" title="{{ f.name }}" style="{{ f.style }}" onClick="{{ f.onClick }}"></button>
+              </sc-for>
+            </div>
+          </div>
+          <div class="{{ versionGroupCls }}"><h4>Tap-hole version</h4>
+            <div class="option-row">
+              <sc-for list="{{ versionOptions }}" as="o" hint-placeholder-count="2">
+                <button type="button" class="option {{ o.cls }}" aria-pressed="{{ o.pressed }}" onClick="{{ o.onClick }}">{{ o.name }}</button>
+              </sc-for>
+            </div>
+          </div>
+          <div class="{{ railGroupCls }}"><h4>Towel rail · optional</h4>
+            <div class="option-row">
+              <sc-for list="{{ railOptions }}" as="o" hint-placeholder-count="3">
+                <button type="button" class="option {{ o.cls }}" aria-pressed="{{ o.pressed }}" onClick="{{ o.onClick }}">{{ o.name }}</button>
+              </sc-for>
+            </div>
+            <div class="finish-mini" style="margin-top:8px">
+              <sc-for list="{{ railSwatches }}" as="f" hint-placeholder-count="10">
+                <button type="button" class="{{ f.cls }}" aria-pressed="{{ f.pressed }}" disabled="{{ f.disabled }}" title="{{ f.name }}" style="{{ f.style }}" onClick="{{ f.onClick }}"></button>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+        <div class="config-readout">
+          <div><small>Model</small><b>{{ modelTitle }}</b></div>
+          <div><small>Supplier article</small><b>{{ rArticle }}</b></div>
+          <div><small>Finish (kept separate)</small><b>{{ rFinish }}</b></div>
+          <div><small>Dimensions</small><b>{{ rDims }}</b></div>
+          <div><small>Weight</small><b>{{ rWeight }}</b></div>
+          <div><small>Installation</small><b>{{ rInstall }}</b></div>
+        </div>
+        <a href="{{ modelRouteHref }}" style="display:inline-block;margin-top:14px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgba(29,28,25,.4);padding-bottom:4px">Open the full model state <i class="xplus">+</i></a>
+        <p style="margin:12px 0 0;font-size:12px;color:#777168;max-width:70ch">Article and finish codes are shown separately: the supplier’s composed-SKU pattern is an unverified inference and is excluded from import (evidence E015). {{ modelNote }}</p>
+      </div>
+    </div>
+  </div></section>
+  <section class="lab-section alt" id="components"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">02 · Components</p><h2>Components.</h2><p>Seats, towel rails and pedestals are supplier-listed components with their own articles and finish domains.</p></div>
+    <div class="spec-choice">
+      <sc-for list="{{ components }}" as="c" hint-placeholder-count="3">
+        <a href="{{ c.href }}" style="text-decoration:none"><article><p class="kicker">{{ c.article }}</p><h3>{{ c.label }} <i class="xplus">+</i></h3><p>{{ c.finishes }}</p><p style="font-size:12px;color:#777168">{{ c.status }}</p></article></a>
+      </sc-for>
+    </div>
+  </div></section>
+  <section class="lab-section" id="gallery"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">03 · Gallery · 7 images</p><h2>Gallery.</h2><p>Supplier photography is stored for internal review only; republication permission is explicitly unverified and is recorded as a blocker in the pack.</p></div>
+    <div class="lab-gallery">
+      <figure class="lab-gallery-stage"><img id="otis-gallery-img" src="assets/otis/collection-01.webp" alt="Otis collection campaign"><figcaption><span id="otis-gallery-caption">Otis basin with twin pedestal in the collection campaign</span><span>Ceramica Cielo · internal review</span></figcaption></figure>
+      <div class="lab-gallery-thumbs">
+        <sc-for list="{{ galleryThumbs }}" as="g" hint-placeholder-count="7">
+          <button type="button" class="{{ g.cls }}" aria-pressed="{{ g.pressed }}" aria-label="{{ g.label }}" onClick="{{ g.onClick }}"><img src="{{ g.src }}" alt=""></button>
+        </sc-for>
+      </div>
+      <div class="lab-gallery-controls"><span>7 supplier views</span><div><button type="button" aria-label="Previous image" onClick="{{ onPrev }}">←</button><button type="button" aria-label="Next image" onClick="{{ onNext }}">→</button></div></div>
+    </div>
+  </div></section>
+  <section class="lab-section dark" id="technical"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">04 · Technical</p><h2>Technical.</h2><p>Technical sheets travel with the models; the normalization pack records fifteen evidence entries and the open questions that block publication.</p></div>
+    <div class="lab-docs">
+      <a href="https://www.ceramicacielo.it/en/collections/otis/41" target="_blank" rel="noopener noreferrer"><small>Official collection</small><strong>Otis</strong><b>Open / download <i class="xplus">+</i></b></a>
+      <a href="assets/docs/otis/OTLS_OTLSSF_OTPLSX_OTPLDX.pdf" target="_blank" rel="noopener noreferrer"><small>Technical sheet</small><strong>Basin + towel rails</strong><b>Open / download <i class="xplus">+</i></b></a>
+      <a href="assets/docs/otis/OTVSK.pdf" target="_blank" rel="noopener noreferrer"><small>Technical sheet</small><strong>Wall-hung WC · OTVSK</strong><b>Open / download <i class="xplus">+</i></b></a>
+      <a href="assets/docs/otis/OTVAK.pdf" target="_blank" rel="noopener noreferrer"><small>Technical sheet</small><strong>Back-to-wall WC · OTVAK</strong><b>Open / download <i class="xplus">+</i></b></a>
+      <a href="assets/docs/otis/OTBI.pdf" target="_blank" rel="noopener noreferrer"><small>Technical sheet</small><strong>Back-to-wall bidet · OTBI</strong><b>Open / download <i class="xplus">+</i></b></a>
+      <a href="assets/docs/otis/OTMS_OTMSE.pdf" target="_blank" rel="noopener noreferrer"><small>Technical sheet</small><strong>Semicircular shelf</strong><b>Open / download <i class="xplus">+</i></b></a>
+    </div>
+    <details class="technical-drawer"><summary><span>Import status + open questions</span><span>Open drawer</span></summary><div class="technical-drawer-grid"><div><small>Publication status</small><p>Draft review required. Nothing is published; every CMS record must be created as a draft.</p></div><div><small>Media rights</small><p>Supplier media was downloaded for this internal test only — republication permission is unverified.</p></div><div><small>Unresolved</small><p>Seat requiredness, shelf/rail combination rules and composed SKUs remain open questions and are not asserted here.</p></div></div></details>
+  </div></section>
+  <section class="shell" id="related"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.RelatedRail" kicker="Related collections" title="Continue through the collection library." items="{{ relatedItems }}" action="{{ relatedAction }}" hint-size="100%,320px"></x-import></section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="Technical information is linked to supplier evidence. Final availability, article codes and installation requirements are reconfirmed during specification." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Draft collection · supplier media internal review</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const NAV_CRUMBS = [{"label":"Collections","href":"Collection Archive.dc.html"},{"label":"Bathroom equipment","href":"Material Category.dc.html#bathroom-equipment"},{"label":"Sanitary ware","href":"Material Category.dc.html#sanitary-ware"},{"label":"accessories","href":"Material Category.dc.html#accessories"}]; const NAV_SECTIONS = [{"id":"models","label":"Models"},{"id":"components","label":"Components"},{"id":"gallery","label":"Gallery"},{"id":"technical","label":"Technical"},{"id":"related","label":"Related"}]; const NAV_SELF = 'otis'; const NAV_L2 = 'sanitary-ware';
+const navExtras = (galleryArr) => { const C = window.AFOI_CATALOG; const related = C ? ['sensiterre', 'otis', 'i-catini', 'pan-s', 'elements'].filter((x) => x !== NAV_SELF).map((x) => C.collection(x)).filter(Boolean).slice(0, 4).map((c) => { const im = C.collectionImageFor(c.slug); const n = C.node(c.type); return { image: im.src, alt: im.alt, brand: c.brand, type: n ? n.name : '', title: c.name, fact: (C.productsFor(c.slug).length ? String(C.productsFor(c.slug).length).padStart(2, '0') + ' products' : 'Configurator'), href: C.route.collection(c.slug), action: 'Collection ↗' }; }) : [];
+  return { crumbItems: NAV_CRUMBS, crumbCurrent: "Otis", sections: NAV_SECTIONS, relatedItems: related, relatedAction: { label: 'All collections ↗', href: C ? C.route.collectionArchive() : 'Collection Archive.dc.html' }, galleryImages: (galleryArr || []).map((x) => ({ src: x[0], alt: x[1], credit: x[2] })) }; };
+class Component extends DCLogic {
+  state = { menuOpen: false, modelId: 'oval-basin', bodyFinish: 'BL', version: 0, rail: 'None', railFinish: 'NM', galleryIndex: 0, ready: false, groupTab: 'All' };
+  groupMatch(m, tab) {
+    if (tab === 'All') return true;
+    if (tab === 'Washbasins') return m.group === 'Washbasins';
+    if (tab === 'WCs') return m.type === 'WC';
+    if (tab === 'Bidets') return m.type === 'Bidet';
+    return m.group === 'Accessories';
+  }
+  routes = window.AFOI_ROUTES;
+  componentDidMount() {
+    const readHash = () => {
+      const h = decodeURIComponent((window.location.hash || '').slice(1));
+      if (h && window.AFOI_OTIS && window.AFOI_OTIS.models.some((m) => m.id === h)) this.setState({ modelId: h });
+    };
+    this._poll = setInterval(() => { if (window.AFOI_OTIS) { clearInterval(this._poll); readHash(); this.setState({ ready: true }); } }, 60);
+    window.addEventListener('hashchange', readHash);
+  }
+  componentWillUnmount() { clearInterval(this._poll); }
+  componentDidUpdate() { this.syncMedia(); }
+  syncMedia() {
+    if (!window.AFOI_OTIS) return;
+    const m = window.AFOI_OTIS.models.find((x) => x.id === this.state.modelId) || window.AFOI_OTIS.models[0];
+    const stage = document.getElementById('otis-stage-img');
+    if (stage && stage.getAttribute('src') !== m.img) { stage.src = m.img; stage.alt = m.title; }
+    const g = window.AFOI_OTIS.gallery[this.state.galleryIndex];
+    const gal = document.getElementById('otis-gallery-img');
+    if (gal && g && gal.getAttribute('src') !== g[0]) { gal.src = g[0]; gal.alt = g[1]; const cap = document.getElementById('otis-gallery-caption'); if (cap) cap.textContent = g[1]; }
+  }
+  renderVals() { return { ...this.renderPage(), ...navExtras(null), ...window.AFOI_NAV_VALS(this, NAV_L2) }; }
+  renderPage() {
+    const O = window.AFOI_OTIS;
+    if (!O) return { menuOpen: this.state.menuOpen, onNav: (l) => { window.location.href = encodeURI(this.routes[l] || '1. Home Page.dc.html'); }, onMenu: () => {}, modelButtons: [], bodySwatches: [], versionOptions: [], railOptions: [], railSwatches: [], components: [], galleryThumbs: [], footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Draft collection'] };
+    const st = this.state;
+    const model = O.models.find((m) => m.id === st.modelId) || O.models[0];
+    const bodySet = O.finishSets[model.bodySet] || [];
+    const bodyFinish = bodySet.some((f) => f.code === st.bodyFinish) ? st.bodyFinish : bodySet[0].code;
+    const bodyF = bodySet.find((f) => f.code === bodyFinish);
+    const hasVersions = !!model.versions;
+    const version = model.versions ? model.versions[Math.min(st.version, model.versions.length - 1)] : null;
+    const hasRail = !!model.rail;
+    const railOn = hasRail && st.rail !== 'None';
+    const article = version ? version.article + (model.pedestal ? ' + ' + model.pedestal : '') : model.articles;
+    const railArticle = railOn ? (st.rail === 'Left' ? 'OTPLSX' : 'OTPLDX') : null;
+    const railF = O.finishSets.towel_rail_10.find((f) => f.code === st.railFinish) || O.finishSets.towel_rail_10[0];
+    return {
+      menuOpen: st.menuOpen,
+      onNav: (l) => { window.location.href = encodeURI(this.routes[l] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      groupTabs: ['All', 'Washbasins', 'WCs', 'Bidets', 'Shelves & accessories'].map((name) => ({ name, cls: st.groupTab === name ? 'active' : '', onClick: () => {
+        const first = O.models.find((m) => this.groupMatch(m, name));
+        this.setState({ groupTab: name, modelId: first ? first.id : st.modelId });
+      } })),
+      modelRouteHref: encodeURI('Otis Product.dc.html') + '#' + model.id,
+      modelButtons: O.models.filter((m) => this.groupMatch(m, st.groupTab)).map((m) => ({ n: m.n, group: m.group, name: m.title, dims: m.dims, cls: m.id === model.id ? 'active' : '', pressed: m.id === model.id, onClick: () => this.setState({ modelId: m.id, version: 0 }) })),
+      modelTitle: model.title,
+      bodyLabel: model.type === 'Shelf' ? 'Ceramic version finish' : 'Ceramic finish',
+      bodySetLabel: model.bodySet === 'ceramic_full_27' ? '27 finishes' : '21 finishes',
+      bodySwatches: bodySet.map((f) => ({ name: f.name + ' · ' + f.family, cls: f.code === bodyFinish ? 'active' : '', pressed: f.code === bodyFinish, style: { '--swatch': f.hex }, onClick: () => this.setState({ bodyFinish: f.code }) })),
+      versionGroupCls: hasVersions ? '' : 'unavailable',
+      versionOptions: (model.versions || [{ article: model.articles, label: 'Single version' }]).map((v, i) => ({ name: v.label, cls: (version && version.article === v.article) ? 'active' : '', pressed: version && version.article === v.article, onClick: () => hasVersions && this.setState({ version: i }) })),
+      railGroupCls: hasRail ? '' : 'unavailable',
+      railOptions: ['None', 'Left', 'Right'].map((name) => ({ name, cls: (hasRail ? st.rail : 'None') === name ? 'active' : '', pressed: (hasRail ? st.rail : 'None') === name, onClick: () => hasRail && this.setState({ rail: name }) })),
+      railSwatches: O.finishSets.towel_rail_10.map((f) => ({ name: f.name, cls: railOn && f.code === railF.code ? 'active' : '', pressed: railOn && f.code === railF.code, disabled: !railOn, style: { '--swatch': f.hex }, onClick: () => this.setState({ railFinish: f.code }) })),
+      rArticle: article + (railArticle ? ' + ' + railArticle : ''),
+      rFinish: bodyF.name + ' (' + bodyF.code + ')' + (railOn ? ' · rail ' + railF.name + ' (' + railF.code + ')' : ''),
+      rDims: model.dims, rWeight: model.weight || '—', rInstall: model.installation,
+      modelNote: model.features ? 'Model notes: ' + model.features + '.' : '',
+      components: (() => { const C = window.AFOI_CATALOG; if (!C) return O.components.map((c) => ({ ...c, href: '#' })); return ['otis-pedestal-smooth', 'otis-pedestal-twin', 'otis-towel-rail-left', 'otis-towel-rail-right', 'otis-seat-cover', 'otis-seat-cover-soft-close'].map((s) => C.product(s)).filter(Boolean).map((p) => ({ article: p.article, label: p.name, finishes: (p.finishSets || []).join(' · '), status: p.note, href: C.route.product(p.slug) })); })(),
+      galleryThumbs: O.gallery.map((g, i) => ({ src: g[0], label: 'Show ' + g[1], cls: i === st.galleryIndex ? 'active' : '', pressed: i === st.galleryIndex, onClick: () => this.setState({ galleryIndex: i }) })),
+      onPrev: () => this.setState((s) => ({ galleryIndex: (s.galleryIndex + O.gallery.length - 1) % O.gallery.length })),
+      onNext: () => this.setState((s) => ({ galleryIndex: (s.galleryIndex + 1) % O.gallery.length })),
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Draft collection · Otis'],
+    };
+  }
+}
+</script>
+</body>
+</html>

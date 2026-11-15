@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+    .compact-heading h2{font-size:clamp(32px,3.2vw,46px);font-weight:600}
+    .company-band h2{font-weight:600}
+    @keyframes catFadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    @keyframes heroFade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+    .category-editorial-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+    @media(max-width:900px){.category-editorial-grid{grid-template-columns:repeat(2,1fr)}.category-editorial-grid>a{grid-column:span 2 !important}}
+  </style>
+</helmet>
+<div data-screen-label="Home">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="over-image" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section style="position:relative;min-height:94vh;display:flex;align-items:center;overflow:hidden;background:#2b2a27">
+    <img data-hero-world="0" src="assets/landing-surfaces.jpg" alt="Terracotta architectural blocks" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 0.8s ease;opacity:{{ world0Opacity }}">
+    <img data-hero-world="1" src="assets/landing-bath.jpg" alt="Blue ceramic bathroom with timber walls" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 0.8s ease;opacity:{{ world1Opacity }}">
+    <img data-hero-world="2" src="assets/landing-kitchens.jpg" alt="Metal faucet handles in mixed finishes" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 0.8s ease;opacity:{{ world2Opacity }}">
+    <img data-hero-world="3" src="assets/landing-kitchen.jpg" alt="Warm timber kitchen with copper pendants" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 0.8s ease;opacity:{{ world3Opacity }}">
+    <img data-hero-world="4" src="assets/products/cabanon-hero.webp" alt="Effe Cabanon outdoor sauna" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 0.8s ease;opacity:{{ world4Opacity }}">
+    <span style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,28,25,0.78) 0%,rgba(29,28,25,0.42) 52%,rgba(29,28,25,0.1) 100%),linear-gradient(180deg,rgba(29,28,25,0.55) 0%,transparent 28%);pointer-events:none"></span>
+    <div class="shell" style="position:relative;width:100%;padding-top:calc(var(--header-h) + var(--s-hero));padding-bottom:64px;color:#f5f0e6">
+      <nav aria-label="Product worlds" style="display:flex;flex-direction:column;align-items:flex-start;margin-top:0">
+        <sc-for list="{{ worldLinks }}" as="w" hint-placeholder-count="5">
+          <a href="{{ w.href }}" onMouseEnter="{{ w.onEnter }}" onFocus="{{ w.onEnter }}" style="{{ w.style }}" style-hover="transform:translateX(14px)">{{ w.name }}</a>
+        </sc-for>
+      </nav>
+      <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:30px;margin-top:46px;animation:heroFade 0.8s ease 0.36s both">
+        <a href="Product Index.dc.html" style="font-size:13px;letter-spacing:0.11em;text-transform:uppercase;text-decoration:none;color:#f5f0e6;border-bottom:1px solid rgba(245,240,230,0.5);padding-bottom:5px" style-hover="border-bottom-color:#ffffff">All products ↗</a>
+        <a href="Collections.dc.html" style="font-size:13px;letter-spacing:0.11em;text-transform:uppercase;text-decoration:none;color:rgba(245,240,230,0.75);border-bottom:1px solid rgba(245,240,230,0.28);padding-bottom:5px" style-hover="color:#f5f0e6;border-bottom-color:rgba(245,240,230,0.6)">Explore categories ↗</a>
+      </div>
+    </div>
+  </section>
+  <section class="home-categories rule" style="padding-top:clamp(44px,5vw,64px)">
+    <div class="shell">
+      <div style="display:grid;grid-template-columns:minmax(260px,1.1fr) 1fr;gap:40px;align-items:end;padding-bottom:22px;margin-bottom:28px;border-bottom:1px solid rgba(29,28,25,0.16)">
+        <div><p class="kicker">Products &amp; categories</p><h2 style="margin:10px 0 0;font-size:clamp(28px,2.8vw,40px);font-weight:600;line-height:1.04">Start with what you need.</h2></div>
+        <div><p style="margin:0;max-width:52ch;font-size:15px">A material library, not a menu. Each category gathers the collections we actually specify—surface first, then water, then the systems that complete the room—so a palette can be built the way an interior is planned.</p><a href="Product Index.dc.html" style="display:inline-block;margin-top:18px;font-size:13px;letter-spacing:0.11em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgba(29,28,25,0.4);padding-bottom:5px" style-hover="border-bottom-color:#1d1c19">Browse all products <i class="xplus">+</i></a></div>
+      </div>
+      <div class="category-editorial-grid" style="{{ categoryGridStyle }}">
+        <sc-for list="{{ homeTiles }}" as="t" hint-placeholder-count="13">
+          <a href="{{ t.href }}" style="{{ t.style }}"><img src="{{ t.img }}" alt="{{ t.alt }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 0.8s cubic-bezier(0.2,0.65,0.2,1)" style-hover="transform:scale(1.03)"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,28,25,0.04) 38%,rgba(29,28,25,0.66));pointer-events:none"></span><span style="position:absolute;top:16px;left:18px;font-size:12px;letter-spacing:0.14em;color:rgba(245,240,230,0.85);pointer-events:none">{{ t.n }}</span><span style="position:absolute;top:16px;right:18px;font-size:14px;color:rgba(245,240,230,0.85);pointer-events:none"><i class="xplus">+</i></span><span style="position:absolute;left:18px;right:18px;bottom:16px;pointer-events:none"><b style="display:block;font-size:clamp(22px,2vw,30px);font-weight:600;line-height:1.08;color:#f5f0e6">{{ t.title }}</b><i style="display:block;font-style:normal;font-size:12.5px;margin-top:6px;color:rgba(245,240,230,0.78)">{{ t.deck }}</i></span></a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+  <section class="company-band" style="{{ bandStyle }}">
+    <div class="shell company-band-grid">
+      <p class="kicker">Our company</p>
+      <div><h2>An Athens material house, built around the whole interior.</h2><p>AFOI DELI works with architects, designers and private clients across surfaces, bathroom systems and kitchens. The role is both editorial and practical: build the palette, test the sample, resolve the junction and coordinate the order.</p><a class="button button-light" href="Brands.dc.html">Meet our partners</a></div>
+      <dl><div><dt>02</dt><dd>Athens showrooms</dd></div><div><dt>19</dt><dd>Product categories</dd></div><div><dt>01</dt><dd>Coordinated material language</dd></div></dl>
+    </div>
+    <div style="overflow:hidden;margin-top:56px;border-top:1px solid rgba(245,240,230,0.22);padding-top:36px">
+      <div class="brand-logo-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:1px solid rgba(245,240,230,0.22);border-left:1px solid rgba(245,240,230,0.22)"><a href="Brand Profile.dc.html#atlas-concorde" style="display:grid;place-items:center;aspect-ratio:3/2;background:#1D1C19;padding:var(--gap-tight);border-right:1px solid rgba(245,240,230,0.22);border-bottom:1px solid rgba(245,240,230,0.22);transition:background .35s cubic-bezier(.2,.65,.2,1)" style-hover="background:#34322D" aria-label="Atlas Concorde"><img src="assets/brands/logos/atlas-concorde.png" alt="Atlas Concorde" loading="lazy" style="max-width:70%;max-height:60%;object-fit:contain;filter:invert(1) brightness(1.08) sepia(.18) saturate(.9);opacity:.92"></a><a href="Brand Profile.dc.html#ceramica-santagostino" style="display:grid;place-items:center;aspect-ratio:3/2;background:#1D1C19;padding:var(--gap-tight);border-right:1px solid rgba(245,240,230,0.22);border-bottom:1px solid rgba(245,240,230,0.22);transition:background .35s cubic-bezier(.2,.65,.2,1)" style-hover="background:#34322D" aria-label="Ceramica Sant’Agostino"><img src="assets/brands/logos/santagostino.svg" alt="Ceramica Sant’Agostino" loading="lazy" style="max-width:70%;max-height:60%;object-fit:contain;filter:invert(1) brightness(1.08) sepia(.18) saturate(.9);opacity:.92"></a><a href="Brand Profile.dc.html#fantini" style="display:grid;place-items:center;aspect-ratio:3/2;background:#1D1C19;padding:var(--gap-tight);border-right:1px solid rgba(245,240,230,0.22);border-bottom:1px solid rgba(245,240,230,0.22);transition:background .35s cubic-bezier(.2,.65,.2,1)" style-hover="background:#34322D" aria-label="Fantini"><img src="assets/brands/logos/fantini.svg" alt="Fantini" loading="lazy" style="max-width:70%;max-height:60%;object-fit:contain;filter:invert(1) brightness(1.08) sepia(.18) saturate(.9);opacity:.92"></a><a href="Brand Profile.dc.html#falper" style="display:grid;place-items:center;aspect-ratio:3/2;background:#1D1C19;padding:var(--gap-tight);border-right:1px solid rgba(245,240,230,0.22);border-bottom:1px solid rgba(245,240,230,0.22);transition:background .35s cubic-bezier(.2,.65,.2,1)" style-hover="background:#34322D" aria-label="Falper"><img src="assets/brands/logos/falper.svg" alt="Falper" loading="lazy" style="max-width:70%;max-height:60%;object-fit:contain;filter:invert(1) brightness(1.08) sepia(.18) saturate(.9);opacity:.92"></a><a href="Brand Profile.dc.html#florim" style="display:grid;place-items:center;aspect-ratio:3/2;background:#1D1C19;padding:var(--gap-tight);border-right:1px solid rgba(245,240,230,0.22);border-bottom:1px solid rgba(245,240,230,0.22);transition:background .35s cubic-bezier(.2,.65,.2,1)" style-hover="background:#34322D" aria-label="Florim"><img src="assets/brands/logos/florim.png" alt="Florim" loading="lazy" style="max-width:70%;max-height:60%;object-fit:contain;filter:invert(1) brightness(1.08) sepia(.18) saturate(.9);opacity:.92"></a><a href="Brand Profile.dc.html#mutina" style="display:grid;place-items:center;aspect-ratio:3/2;background:#1D1C19;padding:var(--gap-tight);border-right:1px solid rgba(245,240,230,0.22);border-bottom:1px solid rgba(245,240,230,0.22);transition:background .35s cubic-bezier(.2,.65,.2,1)" style-hover="background:#34322D" aria-label="Mutina"><img src="assets/brands/logos/mutina.svg" alt="Mutina" loading="lazy" style="max-width:70%;max-height:60%;object-fit:contain;filter:invert(1) brightness(1.08) sepia(.18) saturate(.9);opacity:.92"></a><a href="Brand Profile.dc.html#scavolini" style="display:grid;place-items:center;aspect-ratio:3/2;background:#1D1C19;padding:var(--gap-tight);border-right:1px solid rgba(245,240,230,0.22);border-bottom:1px solid rgba(245,240,230,0.22);transition:background .35s cubic-bezier(.2,.65,.2,1)" style-hover="background:#34322D" aria-label="Scavolini"><img src="assets/brands/logos/scavolini.svg" alt="Scavolini" loading="lazy" style="max-width:70%;max-height:60%;object-fit:contain;filter:invert(1) brightness(1.08) sepia(.18) saturate(.9);opacity:.92"></a><a href="Brand Profile.dc.html#41zero42" style="display:grid;place-items:center;aspect-ratio:3/2;background:#1D1C19;padding:var(--gap-tight);border-right:1px solid rgba(245,240,230,0.22);border-bottom:1px solid rgba(245,240,230,0.22);transition:background .35s cubic-bezier(.2,.65,.2,1)" style-hover="background:#34322D" aria-label="41zero42"><img src="assets/brands/logos/41zero42.png" alt="41zero42" loading="lazy" style="max-width:70%;max-height:60%;object-fit:contain;filter:invert(1) brightness(1.08) sepia(.18) saturate(.9);opacity:.92"></a><a href="Brand Profile.dc.html#antonio-lupi" style="display:grid;place-items:center;aspect-ratio:3/2;background:#1D1C19;padding:var(--gap-tight);border-right:1px solid rgba(245,240,230,0.22);border-bottom:1px solid rgba(245,240,230,0.22);transition:background .35s cubic-bezier(.2,.65,.2,1)" style-hover="background:#34322D" aria-label="Antonio Lupi"><img src="assets/brands/logos/antonio-lupi.svg" alt="Antonio Lupi" loading="lazy" style="max-width:70%;max-height:60%;object-fit:contain;filter:invert(1) brightness(1.08) sepia(.18) saturate(.9);opacity:.92"></a></div>
+    </div>
+  </section>
+  <section class="home-services rule" style="padding:44px 0">
+    <div class="shell" style="display:grid;grid-template-columns:minmax(200px,0.8fr) 2fr;gap:36px;align-items:start">
+      <div><p class="kicker">What we do</p><h2 style="margin:8px 0 0;font-size:clamp(20px,2vw,26px);font-weight:600">From search to specification.</h2></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 32px">
+        <article style="display:flex;gap:14px;align-items:baseline;padding:10px 0;border-top:1px solid rgba(29,28,25,0.16)"><span style="font-size:11px;letter-spacing:0.14em">01</span><div><h3 style="margin:0;font-size:15px;font-weight:600;display:inline">Material edit</h3><p style="margin:0;font-size:13.5px;color:#777168">Use, atmosphere, budget, technical requirement.</p></div></article>
+        <article style="display:flex;gap:14px;align-items:baseline;padding:10px 0;border-top:1px solid rgba(29,28,25,0.16)"><span style="font-size:11px;letter-spacing:0.14em">02</span><div><h3 style="margin:0;font-size:15px;font-weight:600;display:inline">Samples &amp; comparison</h3><p style="margin:0;font-size:13.5px;color:#777168">Colour, scale and finish under real light.</p></div></article>
+        <article style="display:flex;gap:14px;align-items:baseline;padding:10px 0;border-top:1px solid rgba(29,28,25,0.16)"><span style="font-size:11px;letter-spacing:0.14em">03</span><div><h3 style="margin:0;font-size:15px;font-weight:600;display:inline">Specification support</h3><p style="margin:0;font-size:13.5px;color:#777168">Dimensions, codes and compatible elements.</p></div></article>
+        <article style="display:flex;gap:14px;align-items:baseline;padding:10px 0;border-top:1px solid rgba(29,28,25,0.16)"><span style="font-size:11px;letter-spacing:0.14em">04</span><div><h3 style="margin:0;font-size:15px;font-weight:600;display:inline">Project coordination</h3><p style="margin:0;font-size:13.5px;color:#777168">Ordering and delivery with the project team.</p></div></article>
+      </div>
+    </div>
+  </section>
+  <section class="home-showrooms rule" style="{{ showroomsStyle }}">
+    <div class="shell">
+      <div class="compact-heading"><div><p class="kicker">Two Athens destinations</p><h2>See the material at full scale.</h2></div><p>Both showrooms offer consultation, samples and a direct route into the complete product library.</p></div>
+      <div class="home-showroom-grid">
+        <a href="Showrooms.dc.html"><div class="image"><img src="assets/showroom-peristeri.webp" alt="Peristeri AFOI DELI showroom" loading="lazy"></div><div><span>Showroom 01</span><h3>Peristeri</h3><p style="margin:6px 0 0;font-size:14px;max-width:38ch;color:#777168">The main showroom—the complete material library at working scale.</p><b>Plan a visit <i class="xplus">+</i></b></div></a>
+        <a href="Showrooms.dc.html"><div class="image"><img src="assets/showroom-kolonaki.webp" alt="Kolonaki AFOI DELI showroom" loading="lazy"></div><div><span>Showroom 02</span><h3>Kolonaki</h3><p style="margin:6px 0 0;font-size:14px;max-width:38ch;color:#777168">The architect’s boutique in the centre of Athens.</p><b>Plan a visit <i class="xplus">+</i></b></div></a>
+      </div>
+    </div>
+  </section>
+  <section class="home-journal rule" style="{{ journalStyle }}">
+    <div class="shell">
+      <div class="compact-heading"><div><p class="kicker">Moodboards &amp; journal</p><h2>Material ideas, kept useful.</h2></div><p>Colour studies, technical notes and applications worth bringing into the next project conversation.</p></div>
+      <div class="home-journal-grid">
+        <a href="Moodboards.dc.html"><div class="image"><img src="assets/moodboards/tonal-earth.png" alt="Warm earth architectural material moodboard" loading="lazy"></div><span>Palette 01</span><h3>Tonal Earth</h3></a>
+        <a href="Article.dc.html#bespoke-porcelain"><div class="image"><img src="assets/moodboards/chromatic-grid.png" alt="Chromatic small-format ceramic moodboard" loading="lazy"></div><span>Technology</span><h3>Beyond the slab</h3></a>
+        <a href="Article.dc.html#terracotta-filters"><div class="image"><img src="assets/moodboards/water-monolith.png" alt="Bath and water architecture moodboard" loading="lazy"></div><span>Technique</span><h3>Depth, light, filter</h3></a>
+      </div>
+      <a class="button home-journal-button" href="Moodboards.dc.html">Open moodboards &amp; journal</a>
+    </div>
+  </section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · product edition</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;heroWorld&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;surfaces&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;surfaces&quot;, &quot;sanitary-ware&quot;, &quot;faucets&quot;, &quot;kitchen&quot;, &quot;wellness&quot;], &quot;section&quot;: &quot;Hero&quot;},
+  &quot;categoryStyle&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;compact&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;compact&quot;, &quot;spacious&quot;], &quot;section&quot;: &quot;Sections&quot;},
+  &quot;showJournal&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sections&quot;},
+  &quot;showShowrooms&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sections&quot;},
+  &quot;bandTone&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;charcoal&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;charcoal&quot;, &quot;clay&quot;, &quot;olive&quot;], &quot;section&quot;: &quot;Company band&quot;}
+}">
+const HERO_FALLBACK = [
+  { key: 'surfaces', name: 'Surfaces', href: 'Material Category.dc.html#surfaces' },
+  { key: 'sanitary-ware', name: 'Sanitary Ware', href: 'Material Category.dc.html#sanitary-ware' },
+  { key: 'faucets', name: 'Faucets', href: 'Material Category.dc.html#faucets' },
+  { key: 'kitchen', name: 'Kitchen', href: 'Kitchens.dc.html' },
+  { key: 'wellness', name: 'Wellness', href: 'Material Category.dc.html#wellness' },
+];
+// site.hero_terms[] (ordered product_type terms) → hero world links
+const WORLDS = () => { const C = window.AFOI_CATALOG; if (!C) return HERO_FALLBACK; return C.site.hero_terms.map((slug) => { const n = C.node(slug); return { key: slug, name: n ? n.name : slug, href: n ? C.route.category(slug) : '#' }; }); };
+class Component extends DCLogic {
+  state = { menuOpen: false, active: -1, searchQ: '' };
+  search(q) {
+    const query = q.trim().toLowerCase();
+    if (!query) return [];
+    const deepRoutes = { sensiterre: 'Collection SensiTerre.dc.html' };
+    const O = window.AFOI_OTIS;
+    const otis = O ? [
+      ...O.models.map((m) => ({ meta: 'Otis · ' + m.type, label: m.title, href: encodeURI('Otis Product.dc.html') + '#' + m.id, text: (m.title + ' ' + m.type + ' ' + m.installation + ' otis ceramica cielo').toLowerCase() })),
+    ].filter((e) => e.text.includes(query)) : [];
+    const brands = (window.AFOI_BRAND_PROFILES || [])
+      .filter((b) => (b.name + ' ' + b.category + ' ' + b.origin).toLowerCase().includes(query))
+      .map((b) => ({ meta: 'Supplier · ' + b.category, label: b.name, href: encodeURI('Brand Profile.dc.html') + '#' + b.slug }));
+    const products = (window.AFOI_SIGNATURE_PRODUCTS || [])
+      .filter((p) => (p.title + ' ' + p.brand + ' ' + p.category + ' ' + p.finishes.join(' ')).toLowerCase().includes(query))
+      .map((p) => { const C = window.AFOI_CATALOG; const isColl = C && C.isSignatureCollection(p.slug); return { meta: (isColl ? 'Collection · ' : 'Product · ') + p.brand, label: p.title, href: isColl ? C.route.collection(p.slug) : encodeURI('Product.dc.html') + '#' + p.slug }; });
+    const C = window.AFOI_CATALOG;
+    const colls = C ? C.listedCollections().filter((c) => (c.name + ' ' + c.brand + ' collection').toLowerCase().includes(query)).map((c) => ({ meta: 'Collection · ' + c.brand, label: c.name, href: C.route.collection(c.slug) })) : [];
+    const catalog = C ? C.listed().filter((p) => !p.otisId && !p.signature && (p.name + ' ' + p.brand + ' ' + (p.type || '')).toLowerCase().includes(query)).map((p) => ({ meta: 'Product · ' + p.brand, label: p.name, href: C.route.product(p.slug) })) : [];
+    const seen = new Set();
+    return [...brands, ...colls, ...otis, ...products, ...catalog].filter((r) => !seen.has(r.href) && seen.add(r.href)).slice(0, 8);
+  }
+  syncHeroImages() {
+    const C = window.AFOI_CATALOG; if (!C || !C.heroImageFor) return;
+    document.querySelectorAll('main > section:first-child > img[data-hero-world]').forEach((img, i) => {
+      const slug = C.site.hero_terms[i]; if (!slug) { img.style.display = 'none'; return; }
+      const h = C.heroImageFor(slug);
+      if (img.getAttribute('src') !== h.src) { img.src = h.src; img.alt = h.alt; }
+    });
+  }
+  componentDidMount() {
+    this._heroPoll = setInterval(() => { if (window.AFOI_CATALOG) { clearInterval(this._heroPoll); this.syncHeroImages(); this.forceUpdate(); } }, 60);
+    this._worldCleanups = [];
+    const attach = () => {
+      const links = document.querySelectorAll('[aria-label="Product worlds"] a');
+      if (!links.length) { this._retry = setTimeout(attach, 200); return; }
+      const imgs = document.querySelectorAll('main > section:first-child > img[data-hero-world]');
+      links.forEach((el, i) => {
+        const on = () => {
+          imgs.forEach((img) => { img.style.opacity = 0; });
+          if (imgs[i]) imgs[i].style.opacity = 1; // DOM order = site.hero_terms[] order
+          links.forEach((l, j) => { l.style.color = j === i ? '#f5f0e6' : 'rgba(245,240,230,0.42)'; });
+          this.setState({ active: i });
+          this.forceUpdate();
+        };
+        el.addEventListener('mouseenter', on);
+        el.addEventListener('focus', on);
+        this._worldCleanups.push(() => { el.removeEventListener('mouseenter', on); el.removeEventListener('focus', on); });
+      });
+    };
+    attach();
+  }
+  componentWillUnmount() {
+    clearTimeout(this._retry); clearInterval(this._heroPoll);
+    (this._worldCleanups || []).forEach((fn) => fn());
+  }
+  routes = window.AFOI_ROUTES;
+  bandTones = { charcoal: null, clay: 'oklch(0.38 0.06 40)', olive: 'oklch(0.4 0.05 120)' };
+  categories = [
+    ['01', 'ceramic-surfaces', 'Ceramic Surfaces', 'Tile · porcelain · large format · interior / exterior', 'assets/reference/florim-sensiterre.webp', 3],
+    ['02', 'architectural-slabs', 'Architectural Slabs', 'Large format · worktops · façades', 'assets/products/grande-075.webp', 3],
+    ['03', 'small-format', 'Small Format', 'Mosaic · colour · crafted modules', 'assets/products/sensicolore-6991.webp', 2],
+    ['04', 'timber-floors', 'Timber Floors', 'Parquet · plank · natural finishes', 'assets/products/secolare-cortina.webp', 2],
+    ['05', 'bath-ceramics', 'Bath Ceramics', 'Basins · sanitaryware · baths', 'assets/products/teseo-02.webp', 2],
+    ['06', 'water-architecture', 'Water Architecture', 'Faucets · mixers · shower systems', 'assets/products/ffqt-amb1.webp', 3],
+    ['07', 'shower-enclosures', 'Shower Enclosures', 'Glass · panels · spatial partitions', 'assets/bath-wide.webp', 3],
+    ['08', 'bath-furniture', 'Bath Furniture', 'Vanities · storage · modular systems', 'assets/products/lineadacqua-01.webp', 2],
+    ['09', 'mirrors-light', 'Mirrors & Light', 'Reflection · integrated light · atmosphere', 'assets/products/collage-01.webp', 2],
+    ['10', 'bath-complements', 'Bath Complements', 'Accessories · rails · finishing objects', 'assets/products/onyo-natural.webp', 2],
+    ['11', 'wellness-water', 'Wellness & Water', 'Spa systems · immersion · ritual', 'assets/products/cabanon-hero.webp', 3],
+    ['12', 'kitchen-systems', 'Kitchen Systems', 'Cabinetry · worktops · living systems', 'assets/products/poetica-02.webp', 3],
+    ['13', 'solar-screens', 'Solar Screens', 'Sunbreaks · celosias · exterior rhythm', 'assets/products/tally-04.webp', 3],
+    ['All', null, 'Product Index', 'Every currently published collection', null, 3],
+  ];
+  renderVals() { return { ...this.renderPage(), ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    const worlds = WORLDS();
+    const C = window.AFOI_CATALOG;
+    const defaultWorld = Math.max(0, worlds.findIndex((w) => w.key === (this.props.heroWorld ?? 'surfaces')));
+    const a = this.state.active >= 0 ? this.state.active : defaultWorld;
+    const bandTone = this.bandTones[this.props.bandTone ?? 'charcoal'];
+    const categoryCards = this.categories.map(([n, slug, title, deck, img, span], i) => ({
+      n, title, deck, img, alt: title + ' — selected products', hasImage: !!img,
+      href: slug ? encodeURI('Material Category.dc.html') + '#' + slug : encodeURI('Product Index.dc.html'),
+      cardStyle: {
+        position: 'relative', display: 'block', overflow: 'hidden', gridColumn: 'span ' + span,
+        aspectRatio: span === 3 ? '16 / 9.5' : '4 / 3.4', background: '#2b2a27', borderRadius: '2px',
+        animation: 'catFadeUp 0.7s cubic-bezier(0.2,0.6,0.2,1) both', animationDelay: (i * 0.05) + 's',
+      },
+    }));
+    const results = this.search(this.state.searchQ);
+    return {
+      ready: true,
+      menuOpen: this.state.menuOpen,
+      searchQ: this.state.searchQ,
+      onSearch: (e) => this.setState({ searchQ: e.target.value }),
+      searchAllHref: encodeURI('Search.dc.html') + (this.state.searchQ.trim() ? '#q=' + encodeURIComponent(this.state.searchQ.trim()) : ''),
+      onSearchKey: (e) => {
+        if (e.key === 'Enter') { const q = this.state.searchQ.trim(); window.location.href = encodeURI('Search.dc.html') + (q ? '#q=' + encodeURIComponent(q) : ''); }
+        if (e.key === 'Escape') this.setState({ searchQ: '' });
+      },
+      searchOpen: this.state.searchQ.trim().length > 0,
+      searchResults: results,
+      searchEmpty: this.state.searchQ.trim().length > 0 && results.length === 0,
+      searchCount: this.state.searchQ.trim() ? String(results.length).padStart(2, '0') + ' results' : '12 products · 09 suppliers',
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => {
+        const open = !s.menuOpen;
+        document.body.classList.toggle('menu-open', open);
+        return { menuOpen: open };
+      }),
+      world0Opacity: a === 0 ? 1 : 0, world1Opacity: a === 1 ? 1 : 0, world2Opacity: a === 2 ? 1 : 0, world3Opacity: a === 3 ? 1 : 0, world4Opacity: a === 4 ? 1 : 0,
+      worldLinks: worlds.map((w, i) => ({
+        name: w.name, href: w.href.indexOf('%') >= 0 ? w.href : encodeURI(w.href),
+        onEnter: () => this.setState({ active: i }),
+        style: { display: 'block', textDecoration: 'none', font: 'inherit', fontSize: 'clamp(34px,4.6vw,72px)', lineHeight: 1.06, fontWeight: 600, letterSpacing: '-0.01em', color: i === a ? '#f5f0e6' : 'rgba(245,240,230,0.42)', transition: 'color 0.4s ease, transform 0.5s cubic-bezier(0.2,0.6,0.2,1)', animation: 'heroFade 0.8s ease both', animationDelay: (0.08 + i * 0.07) + 's' },
+      })),
+      categoryGridStyle: (this.props.categoryStyle ?? 'compact') === 'spacious' ? { gap: '28px' } : null,
+      homeTiles: C ? C.site.home_categories.map((slug, i, list) => { const n = C.node(slug); const im = C.imageFor(slug); const span = C.site.tileSpan(i, list.length); return { href: C.route.category(slug), n: String(i + 1).padStart(2, '0'), title: n ? n.name : slug, deck: n ? (n.tagline || '') : '', img: im.src, alt: (n ? n.name : slug) + ' — selected products', style: { position: 'relative', display: 'block', overflow: 'hidden', gridColumn: 'span ' + span, aspectRatio: span === 3 ? '16/9.5' : '4/3.4', background: '#2b2a27', animation: 'catFadeUp 0.7s cubic-bezier(0.2,0.6,0.2,1) both', animationDelay: (i * 0.05).toFixed(2) + 's' } }; }) : [],
+      bandStyle: bandTone ? { background: bandTone } : null,
+      showroomsStyle: (this.props.showShowrooms ?? true) ? null : { display: 'none' },
+      journalStyle: (this.props.showJournal ?? true) ? null : { display: 'none' },
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Showrooms">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="page-hero showroom-page-hero"><div class="shell page-hero-grid"><p class="kicker">Two Athens destinations</p><h1>Showrooms</h1><p>Two distinct settings with equal access to the AFOI DELI product library, material expertise and project conversation.</p></div></section>
+  <section class="shell showroom-grid showroom-grid-equal">
+    <article><div class="image"><img src="assets/showroom-peristeri.webp" alt="Peristeri showroom material library"></div><div class="showroom-card-meta"><span>Showroom 01</span><span>Peristeri · Athens</span></div><h2>Peristeri</h2><p>A broad, working material library for comparing large-format surfaces, ceramic collections, timber, bath systems and project combinations at scale.</p><a class="button" href="Contact.dc.html">Plan a Peristeri visit</a></article>
+    <article><div class="image"><img src="assets/showroom-kolonaki.webp" alt="Kolonaki showroom ceramic and material displays"></div><div class="showroom-card-meta"><span>Showroom 02</span><span>Kolonaki · Athens</span></div><h2>Kolonaki</h2><p>A central design destination for architects, designers and private clients to build palettes, review samples and develop an edited specification.</p><a class="button" href="Contact.dc.html">Plan a Kolonaki visit</a></article>
+  </section>
+  <section class="showroom-shared rule"><div class="shell"><div class="compact-heading"><div><p class="kicker">At either showroom</p><h2>The same project depth.</h2></div><p>Choose the location that works for you; the conversation remains complete.</p></div><div class="service-compact-grid"><article><span>01</span><h3>Compare</h3><p>Put scale, colour, finish and texture side by side in consistent light.</p></article><article><span>02</span><h3>Specify</h3><p>Review dimensions, applications, technical constraints and compatible pieces.</p></article><article><span>03</span><h3>Coordinate</h3><p>Connect surfaces, bath objects and kitchens into one material language.</p></article><article><span>04</span><h3>Take forward</h3><p>Leave with a focused shortlist, samples and a clear next project step.</p></article></div></div></section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="See, compare and specify in person." note="{{ footerNote }}" bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · showroom edition</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false };
+  routes = window.AFOI_ROUTES;
+  renderVals() { return { ...this.renderPage(), ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    return {
+      menuOpen: this.state.menuOpen,
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      footerNote: null,
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Two showrooms'],
+    };
+  }
+}
+</script>
+</body>
+</html>

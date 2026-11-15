@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Journal">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="page-hero journal-hero"><div class="shell page-hero-grid"><p class="kicker">A working sourcebook · journal</p><h1>Journal</h1><p>Original palette studies and concise editorial notes on how materials are changing—and where they can go next.</p></div></section>
+  <section class="shell" style="padding-top:0;padding-bottom:0"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Tabs" items="{{ typeTabs }}" value="all" label="Journal type" hint-size="auto,40px"></x-import><div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px"><span style="font-size:10px;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:#777168;min-width:96px">Type</span><sc-for list="{{ typePills }}" as="t" hint-placeholder-count="3"><button type="button" onClick="{{ t.onClick }}" style="{{ t.style }}">{{ t.label }}</button></sc-for></div></section>
+  <sc-if value="{{ showMoodboards }}" hint-placeholder-val="{{ true }}">
+  <section class="moodboard-section rule" id="moodboards">
+    <div class="shell">
+      <div class="compact-heading"><div><p class="kicker">Material moodboards</p><h2>Three palettes. No prescribed room.</h2></div><p>Use them as starting points: swap a tone, change the scale, or carry one material across several applications.</p></div>
+      <div class="moodboard-grid">
+        <article><figure class="image"><img src="assets/moodboards/tonal-earth.png" alt="Tonal earth material moodboard with clay, stone, oak and steel"></figure><div class="moodboard-meta"><span>MB · 01</span><span>Warm / Mineral / Tactile</span></div><h3>Tonal Earth</h3><p>Clay and limestone are sharpened by brushed steel, then softened with oak and open-weave linen.</p><div class="moodboard-swatches"><i style="--swatch:#b86135"></i><i style="--swatch:#d8b078"></i><i style="--swatch:#e0d3bc"></i><i style="--swatch:#a9a7a1"></i></div></article>
+        <article><figure class="image"><img src="assets/moodboards/chromatic-grid.png" alt="Chromatic small-format tile moodboard"></figure><div class="moodboard-meta"><span>MB · 02</span><span>Colour / Glaze / Rhythm</span></div><h3>Chromatic Grid</h3><p>Cobalt, oxblood and mist green turn the joint into part of the composition rather than something to hide.</p><div class="moodboard-swatches"><i style="--swatch:#132d67"></i><i style="--swatch:#6c1f22"></i><i style="--swatch:#d9aa4e"></i><i style="--swatch:#9aa993"></i></div></article>
+        <article><figure class="image"><img src="assets/moodboards/water-monolith.png" alt="Water monolith bathroom material moodboard"></figure><div class="moodboard-meta"><span>MB · 03</span><span>Water / Reflection / Volume</span></div><h3>Water Monolith</h3><p>Pale stone and white ceramic hold the field; burgundy glaze, mirror and steel bring depth and precision.</p><div class="moodboard-swatches"><i style="--swatch:#eeeae1"></i><i style="--swatch:#d0c3ae"></i><i style="--swatch:#521820"></i><i style="--swatch:#282622"></i></div></article>
+      </div>
+    </div>
+  </section>
+  </sc-if>
+  <sc-if value="{{ showArticles }}" hint-placeholder-val="{{ true }}">
+  <section class="journal-index" id="journal">
+    <div class="shell">
+      <div class="compact-heading journal-index-heading"><div><p class="kicker">Material journal</p><h2>Applications, methods, new possibilities.</h2></div><p>Short, sourced reads for an early design conversation—not a substitute for current technical documentation.</p></div>
+      <div class="journal-list">
+        <a href="Article.dc.html#bespoke-porcelain"><span>01</span><div class="image"><img src="assets/moodboards/tonal-earth.png" alt="Warm material fragments" loading="lazy"></div><div><p class="kicker">Technology · K-Lab</p><h3>Beyond the slab: the bespoke ceramic object.</h3><p>How industrial porcelain becomes a sink, threshold, shelf, stair or one-off piece through drawing and workshop fabrication.</p></div><b>Read <i class="xplus">+</i></b></a>
+        <a href="Article.dc.html#countertop-continuity"><span>02</span><div class="image"><img src="assets/products/poetica-02.webp" alt="Scavolini Poetica kitchen with continuous work surface" loading="lazy"></div><div><p class="kicker">Application · Countertops</p><h3>The countertop becomes the room.</h3><p>Large porcelain surfaces can connect worktop, splashback and island volume while preserving a controlled material field.</p></div><b>Read <i class="xplus">+</i></b></a>
+        <a href="Article.dc.html#terracotta-filters"><span>03</span><div class="image"><img src="assets/products/tally-01.webp" alt="Mutina Tally extruded terracotta elements" loading="lazy"></div><div><p class="kicker">Technique · Extrusion</p><h3>A wall that changes with the viewpoint.</h3><p>Three-dimensional terracotta turns the screen into a calibrated instrument for light, privacy, texture and movement.</p></div><b>Read <i class="xplus">+</i></b></a>
+      </div>
+    </div>
+  </section>
+  </sc-if>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Bring the reference. Test the material." note="Moodboards are original AFOI DELI visual studies. Editorial articles link to the relevant manufacturer source; always verify the current technical document before specification." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · editorial journal</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false, type: 'all' };
+  routes = window.AFOI_ROUTES;
+  renderVals() { return { ...this.renderPage(), typeTabs: [{ id: 'all', label: 'All' }, { id: 'moodboards', label: 'Moodboards', href: '#moodboards' }, { id: 'journal', label: 'Journal', href: '#journal' }], ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    return {
+      showMoodboards: this.state.type !== 'article', showArticles: this.state.type !== 'moodboard',
+      typePills: [['All', 'all'], ['Articles', 'article'], ['Moodboards', 'moodboard']].map(([label, key]) => ({ label, style: { border: '1px solid ' + (this.state.type === key ? '#1D1C19' : 'rgba(29,28,25,.4)'), background: this.state.type === key ? '#1D1C19' : 'transparent', color: this.state.type === key ? '#F5F0E6' : '#1D1C19', borderRadius: '18px', padding: '8px 16px', font: 'inherit', fontSize: '11px', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', cursor: 'pointer', whiteSpace: 'nowrap' }, onClick: () => this.setState({ type: key }) })),
+      menuOpen: this.state.menuOpen,
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Material journal'],
+    };
+  }
+}
+</script>
+</body>
+</html>

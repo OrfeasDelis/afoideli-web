@@ -5,6 +5,12 @@ import { setRequestLocale } from "next-intl/server";
 import { Shell } from "@/components/prototype/Shell";
 import { siteTitle } from "@/components/prototype/page-titles";
 import { getSite } from "@/lib/content";
+// The prototype's pages sit on the Floor + Bath system (round 13): its generated stylesheet, the bridge that maps the old
+// tokens onto it, then the shell's own rules. Imported here and not in the locale layout, so the design-system preview
+// pages keep the old system untouched. They come after the locale layout's stylesheets.
+import "@/design-system/floor-bath/generated/floor-bath.css";
+import "@/styles/floor-bath/bridge.css";
+import "@/styles/floor-bath/shell.css";
 
 // Every tab reads «<page name> · <company name>» and Home the company name alone; the company name is the site record's.
 // The review stage (SITE_PLAN.md 1.3) keeps every page out of search engines: noindex, nofollow here, and robots.ts.

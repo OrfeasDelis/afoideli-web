@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <style>body{margin:0;background:#F5F0E6;color:#1D1C19;font-family:Manrope,Arial,sans-serif}a{color:inherit}a:hover{color:inherit}</style>
+</helmet>
+<div data-screen-label="Navigation Reconstruction Report" style="max-width:1240px;margin:0 auto;padding:56px clamp(20px,4vw,56px) 96px;font-size:14px;line-height:1.5">
+  <header style="border-bottom:1px solid #1D1C19;padding-bottom:26px;margin-bottom:34px">
+    <p style="margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:#777168">AFOI DELI · Phase 2 report · navigation reconstruction + practicality dial · 6 September 2026</p>
+    <h1 style="margin:0 0 12px;font-size:clamp(32px,4vw,52px);line-height:1.02;font-weight:600;letter-spacing:-.01em">One header, one panel, one toolbar — and a nine-token scale.</h1>
+    <p style="margin:0;max-width:80ch;font-size:15px">28 pages now mount the same navigation components and carry no page-level navigation styling or scripts. The type and rhythm scale is nine tokens plus two gap tokens; 233 hand-set values were re-mapped. Numbers below come from <code>data/_audit/phase2-audit.json</code>, <code>scale-mapping.txt</code> and <code>scale-deviations.txt</code>.</p>
+  </header>
+
+  <section style="margin-bottom:44px">
+    <h2 style="margin:0 0 12px;font-size:24px;font-weight:600">(a) Page → devices removed / components used</h2>
+    <div style="display:grid;grid-template-columns:1.1fr 1.5fr 1.5fr;gap:14px;padding:6px 0;border-bottom:1px solid #1D1C19;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#777168"><span>Page</span><span>Removed</span><span>Components now</span></div>
+    <sc-for list="{{ pages }}" as="p" hint-placeholder-count="12"><div style="display:grid;grid-template-columns:1.1fr 1.5fr 1.5fr;gap:14px;padding:8px 0;border-bottom:1px solid rgba(29,28,25,.16);font-size:13px"><b style="font-weight:600">{{ p.page }}</b><span>{{ p.removed }}</span><span>{{ p.now }}</span></div></sc-for>
+    <p style="margin:12px 0 0;font-size:13px;color:#3d3b36">Every page: `&lt;style&gt;` header patch (V1–V7) deleted · `__afoiNavWired` / `__afoiSearchWired` deleted · `.header-search` block, MobileMenu, MegaMenu imports, per-page `routes` objects and the Follow band deleted · weights 640/650/680/700 → 600. MegaMenu.dc.html removed from the project. Six drafts carry "Superseded by …" in their notice and are reachable from the wireframes page only.</p>
+  </section>
+
+  <section style="margin-bottom:44px">
+    <h2 style="margin:0 0 12px;font-size:24px;font-weight:600">(b) Component API as built — <code>_ds/…/_ds_nav.js</code></h2>
+    <sc-for list="{{ api }}" as="a" hint-placeholder-count="11"><div style="display:grid;grid-template-columns:150px 1fr;gap:14px;padding:8px 0;border-bottom:1px solid rgba(29,28,25,.16);font-size:13px"><b style="font-weight:600">{{ a.name }}</b><span><code style="font-size:12px">{{ a.props }}</code><br><span style="color:#3d3b36">{{ a.note }}</span></span></div></sc-for>
+    <p style="margin:12px 0 0;font-size:13px;color:#3d3b36">Data: <code>catalog.js</code> gained <code>menuTree()</code>, <code>l1Of(slug)</code>, <code>facetTerms(slug, tax, pool)</code>; <code>site-nav.js</code> is now one <code>AFOI_ROUTES</code> (Home fixed), <code>AFOI_NAV_LINKS {label, href}</code>, <code>AFOI_SHOWROOMS</code>, <code>AFOI_SOCIAL</code>, <code>AFOI_SEARCH.picks(q)</code> and a minimal <code>AFOI_NAV_VALS(page, currentSlug)</code> that returns menu state and current L1/L2/L3 marks. Header, Footer, Wordmark and MobileMenu were removed from <code>_ds_bundle.js</code> so exactly one definition exists.</p>
+  </section>
+
+  <section style="margin-bottom:44px">
+    <h2 style="margin:0 0 12px;font-size:24px;font-weight:600">(c) Scale mapping and final tokens</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 24px;font-size:13px">
+      <sc-for list="{{ tokens }}" as="t" hint-placeholder-count="11"><div style="border-top:1px solid rgba(29,28,25,.16);padding-top:8px"><code style="font-size:12px">{{ t.name }}</code><br><b style="font-weight:600">{{ t.value }}</b><br><span style="color:#777168">{{ t.use }}</span></div></sc-for>
+    </div>
+    <p style="margin:16px 0 0;font-size:13px;max-width:90ch">280 clamp() values in site.css + catalogue.css: 233 type/rhythm → steps, 44 gap → <code>--gap</code>/<code>--gap-tight</code> (undialled), 3 kept (two photo heights, the gutter). Rule applied: nearest step to 80% of today's maximum within a −20%…+36% window; h1 ≥120px → <code>--t-page</code>; footer h2 → <code>--t-section</code>. <b>112 rules land outside −10%…−30%</b> (27 grow 3–17% into the step above, 19 shrink 36–45% because the 31→70px gap between <code>--t-card</code> and <code>--t-section</code> has no intermediate step — e.g. journal-list h3 56→31, contact-choice h2 56→31, manifesto padding 215→124). Full lists: <code>scale-mapping.txt</code>, <code>scale-deviations.txt</code>. Old tokens <code>--display-*</code> / <code>--section-pad</code> alias to the new steps. 640/650 no longer occur anywhere; 3 clamp() remain (kept sizes).</p>
+  </section>
+
+  <section style="margin-bottom:44px">
+    <h2 style="margin:0 0 12px;font-size:24px;font-weight:600">(d) Copy changes and relocations</h2>
+    <sc-for list="{{ copy }}" as="c" hint-placeholder-count="8"><div style="display:grid;grid-template-columns:180px 1fr;gap:14px;padding:8px 0;border-bottom:1px solid rgba(29,28,25,.16);font-size:13px"><b style="font-weight:600">{{ c.page }}</b><span>{{ c.change }}</span></div></sc-for>
+    <p style="margin:12px 0 0;font-size:13px;color:#3d3b36">Data-driven paragraphs over 60 words: none in the templates; catalogue <code>intro</code> fields are cut to their first sentence as decks on category pages (the full <code>intro</code> stays in the guide via <code>detail</code>). Product <code>statement</code> is now the single pull quote after Technical; <code>intro</code> remains the deck.</p>
+  </section>
+
+  <section style="margin-bottom:44px">
+    <h2 style="margin:0 0 12px;font-size:24px;font-weight:600">(e) Audits and click counts</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 28px;font-size:13px">
+      <sc-for list="{{ audit }}" as="a" hint-placeholder-count="8"><div style="border-top:1px solid rgba(29,28,25,.16);padding-top:8px"><b style="font-weight:600">{{ a.k }}</b><br>{{ a.v }}</div></sc-for>
+    </div>
+    <h3 style="margin:26px 0 8px;font-size:16px;font-weight:600">Six prototype tasks</h3>
+    <sc-for list="{{ tasks }}" as="t" hint-placeholder-count="6"><div style="display:grid;grid-template-columns:1fr 120px;gap:14px;padding:8px 0;border-bottom:1px solid rgba(29,28,25,.16);font-size:13px"><span><b style="font-weight:600">{{ t.task }}</b> — {{ t.path }}</span><span style="{{ t.style }}">{{ t.result }}</span></div></sc-for>
+  </section>
+
+  <section style="margin-bottom:44px">
+    <h2 style="margin:0 0 12px;font-size:24px;font-weight:600">Design-system consumers (today 0 → n)</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px"><sc-for list="{{ consumers }}" as="c" hint-placeholder-count="20"><span style="border:1px solid rgba(29,28,25,.35);border-radius:999px;padding:6px 12px"><b style="font-weight:600">{{ c.name }}</b> {{ c.n }}</span></sc-for></div>
+    <p style="margin:12px 0 0;font-size:13px;color:#3d3b36">SelectorGroup, SwatchGroup and ConfigReadout render inside Stepper (Otis product); EditorialGallery's image model is wrapped by Gallery; FilterPill geometry is reused by Tabs and PageToolbar; RelatedRoute and SearchField are superseded by RelatedRail and the Header search; VariantCard still has 0 consumers (SensiTerre variant cards remain page markup — open item).</p>
+  </section>
+
+  <section style="margin-bottom:44px">
+    <h2 style="margin:0 0 12px;font-size:24px;font-weight:600">Spec v1.3 deltas (not applied to the spec)</h2>
+    <ol style="margin:0;padding-left:20px;font-size:13.5px;display:grid;gap:6px">
+      <li>§8 Library column = WP `primary` menu (Brands · Journal · Showrooms · Contact) + the archive links Products · Collections; showrooms and social from the `showroom` CPT and `site.social[]`.</li>
+      <li>§7 `/products/` (By category) and `/products/all/` (All products) are two views of one Products template; "Product index" retires as a label only.</li>
+      <li>No sort field: sort is name · brand, computed client-side.</li>
+      <li>`product_type.filters` also drives facet term counts (`facetTerms()`), computed from `listed()` so stubs never count.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2 style="margin:0 0 12px;font-size:24px;font-weight:600">(f) Open items</h2>
+    <ol style="margin:0;padding-left:20px;font-size:13.5px;display:grid;gap:6px">
+      <li>Deep collections Otis, I Catini and ZPA551 keep their bespoke gallery / model-browser markup (no `lab-gallery` block to swap); SensiTerre and SOHO use `Gallery`. Their configurators still run on page-level selectors, not `Stepper`.</li>
+      <li>Category hubs: Kitchens keeps its own page (editorial hub variant with Breadcrumb and functional labels); the other 9 hub states render in Material Category — one template would need Kitchens folded into it.</li>
+      <li>Guideline cards (Global, Catalogue, Motion, Voice) live in the design-system project, which is read-only from here — the readme carries the new component list and the `+` / `↗` rule; the cards need the same text.</li>
+      <li>Journal type Tabs are anchor jumps, not URL-synced filters; Project pages have no breadcrumb (no ancestor in the nav).</li>
+      <li>19 scale rules shrink more than 35% (listed in `scale-deviations.txt`) — an intermediate type step (~48px) would remove them if wanted.</li>
+      <li>Home hero world links keep their large editorial scale by design; the `.compact-heading`/`.company-band` weights moved to 600.</li>
+    </ol>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    const pages = [
+      ['1. Home Page', 'over-image patch (V1), hero search, marquee, inline nav reveal', 'Header over-image · MenuPanel · static logo grid · Footer'],
+      ['Collections (Products root)', 'FilterPill row, page CSS grids, featured cards', 'Tabs (By category / All products) · branch index · CollectionCard grid · RelatedRail · Footer'],
+      ['Product Index (All products)', 'L1 pills, chip row, custom cards', 'Tabs · PageToolbar (branch tabs, brand/installation/material facets, query, sort) · ProductCard · EmptySearchState'],
+      ['Material Category (36 states)', 'mixed breadcrumb, Look list, type buttons, material chips, search ×2, Show more', 'Breadcrumb · PageToolbar (type + installation Tabs rows, facets, applied chips, count) · grid · RelatedRail · guide'],
+      ['Product (12 states)', 'custom gallery, palette list, chip row, next/prev', 'Breadcrumb · FactRail · actions · SectionNav · Tabs (attributes, finishes) · TechnicalTable · DownloadsGrid · Gallery · RelatedRail'],
+      ['Otis Product (9 states)', 'bespoke selectors, readout, related list, prev/next', 'Breadcrumb · FactRail · Stepper (SelectorGroup / SwatchGroup / ConfigReadout) · SectionNav · TechnicalTable · DownloadsGrid · RelatedRail'],
+      ['Collection (14 states)', 'custom gallery, palette, next', 'Breadcrumb · FactRail · SectionNav · ProductCard grid · Tabs (finishes) · Gallery · TechnicalTable · DownloadsGrid · RelatedRail'],
+      ['SensiTerre · Otis · I Catini · ZPA551 · SOHO', 'lab-breadcrumb, .lab-mode dots, 01–04 statement heads, pilot rail; SensiTerre/SOHO custom gallery', 'Breadcrumb · SectionNav · functional 01–04 heads · Gallery (2 of 5) · RelatedRail'],
+      ['Search', 'chip pills, custom type filter', 'Header without search · Breadcrumb (Products › All products › query) · Tabs (result type) · EmptySearchState'],
+      ['Collection Archive', 'brand pills, horizontal rows', 'branch → category index · CollectionCard grids per category · "Open category ↗"'],
+      ['Kitchens (hub, editorial variant)', '—', 'Breadcrumb · functional labels (Kitchen categories · 03 / Kitchen collections · 01)'],
+      ['Brand Profile · Article', 'mixed breadcrumbs', 'Breadcrumb; brand library block moved before the brief'],
+      ['Brands · Moodboards · Showrooms · Project', 'header patch only', 'Header · MenuPanel · Footer (Moodboards: Tabs type jumps)'],
+      ['Contact', 'route cards (buttons + page CSS)', 'context block first · Tabs large variant · form'],
+      ['6 drafts', 'header patch; legacy product links', 'Header · MenuPanel · Footer · "Superseded by …" notice'],
+    ].map(([page, removed, now]) => ({ page, removed, now }));
+    const api = [
+      ['Wordmark', "{ href, mark:'text'|'image', light, onClick }", 'image mark = <img> of logo-black/white; no background hack'],
+      ['Header', "{ variant:'sticky'|'over-image', mark, light, active, search:boolean, menuOpen, onMenuToggle, panelId }", 'Search + opens SearchPicks inline (picks via AFOI_SEARCH); Enter → Search page; Escape closes and returns focus; not rendered on Search page (search=false)'],
+      ['MenuPanel', '{ open, onClose, returnFocusTo, current:{l1,l2,l3}, id }', 'tree from menuTree(); counts from listed(); L3 where menu_expand; Library column; showrooms; social; Escape, focus move/trap/return, scroll lock, scrim; ≤1050 sheet with <details> accordions and search on top'],
+      ['Breadcrumb', '{ items:[{label,href}], current }', 'mobile: parent › current with "…" expander'],
+      ['Tabs', "{ items:[{id,label,count,href,deck}], value, onChange, size:'pill'|'large', label }", 'role=tablist, arrow keys; href items switch routes'],
+      ['PageToolbar', '{ primary, secondary, facets:[{tax,label,value,terms:[{slug,label,count}]}], onFacet, query, onQuery, applied:[{label,onRemove}], onClearAll, count, countLabel, sort:{value,onChange}, sticky }', 'facets render only with matches; sticky under the header; ≤1050 compact bar + bottom sheet'],
+      ['Stepper', "{ steps:[{id,label,kind:'options'|'swatches',options:[{label,value,hex,state}],value,optional,onChange,note}], summary, enquiryHref, enquiryLabel, secondary, note }", 'shows a step once the previous one is set; unavailable = disabled + line-through; sticky summary, bottom bar on mobile'],
+      ['SectionNav', '{ sections:[{id,label}], label }', 'sticky, scroll-spy via IntersectionObserver, smooth scroll (off under reduced motion)'],
+      ['RelatedRail', '{ kicker, title, items:[{image,alt,brand,type,title,fact,href,action,contain}], action }', '≤4 cards; grid on desktop, horizontal scroll only ≤1050'],
+      ['Gallery', '{ images:[{src,alt,credit,thumb}], contain, kicker }', 'arrows · thumbnails · "n / N" · credit in one place; keyboard arrows; swipe; no autoplay'],
+      ['Footer', '{ headline, columns:[{title,links:[{label,href,meta,external}]}], note, bottom }', 'default columns Products (4 L1 + All products) · Library · Visit · Contact from AFOI data'],
+    ].map(([name, props, note]) => ({ name, props, note }));
+    const tokens = [['--t-page', 'clamp(62px,8.4vw,132px)', '7 rules · h1 ≥120px'], ['--t-display', 'clamp(52px,6.4vw,110px)', 'display h1/h2'], ['--t-section', 'clamp(39px,4.6vw,70px)', 'section h2, footer h2'], ['--t-card', 'clamp(21px,2vw,31px)', 'card / list titles'], ['--t-lead', 'clamp(15px,1.1vw,18px)', 'decks, lead paragraphs (min = body)'], ['--s-section', 'clamp(68px,8vw,124px)', 'section padding'], ['--s-hero', 'clamp(58px,7.2vw,108px)', 'page-hero padding, hero image offsets'], ['--s-block', 'clamp(30px,4vw,64px)', 'block padding / margins'], ['--s-row', 'clamp(17px,2vw,29px)', 'row rhythm, fact rails'], ['--gap', 'clamp(18px,3vw,50px)', 'grid gaps (undialled)'], ['--gap-tight', 'clamp(10px,1.4vw,22px)', 'tight gaps ≤30px (undialled)']].map(([name, value, use]) => ({ name, value, use }));
+    const copy = [
+      ['SensiTerre', '01 · Configure keeps "Choose the material, not an impossible combination." · 02 · Product groups · 03 · Gallery · 15 images · 04 · Technical; rationale statements dropped; "Continue through the collection library" → Related collections rail'],
+      ['Otis', 'hero keeps "Nine models, one softened geometry." · 02 · Components · 03 · Gallery · 04 · Technical'],
+      ['I Catini', '01 · Models keeps "Begin with the actual model family." · 02 · Product groups · 03 · Finishes by role · 04 · Technical'],
+      ['ZPA551', '01 · Finish keeps "A finish picker that knows the SKU." · 02 · Collection structure · 03 · Gallery · 04 · Technical'],
+      ['SOHO', '01 · Configure keeps "Expose the choices that help specification." · 02 · Data levels · 03 · Gallery · 04 · Technical'],
+      ['Product / Collection', '"Photographic study — Material in context." → Gallery · n images · "Critical facts, before the sample." → Technical · n rows (before the gallery) · "Palette / language" → Finishes · n · "Official PDF" → Downloads · 01 file · statement → single pull quote after Technical'],
+      ['Category grid', '"{Category} only." heading and long intro removed; deck = first sentence of intro; count in the toolbar; Look list → facet'],
+      ['Products root · Kitchens · Contact', '"Five records, resolved in depth." → Featured collections · 05 · "Three product types." → Kitchen categories · 03 · "Start with a developed system." → Kitchen collections · 01 · Contact route cards → Tabs with one-sentence decks'],
+      ['Home', 'hero links "Products +" / "Categories +" → "All products ↗" / "Explore categories ↗"; hero search removed (header owns Search +); marquee → static logo grid'],
+    ].map(([page, change]) => ({ page, change }));
+    const audit = [['Pages swept', '28 of 28 — 0 header patches, 0 injected scripts, 0 MobileMenu/MegaMenu imports, 0 per-page routes, 0 weights 640/650/680/700'], ['Link audit', '360 internal references across 28 pages → 0 broken (11 legacy links in superseded drafts repointed to collection routes)'], ['Menu / footer / breadcrumb entries', '51 generated entries (4 L1, 19 L2, 13 L3, Library, showrooms, archives, Home) → 0 broken'], ['Counts', 'every L2 count equals listed() · 3 stub records (Teseo, FFQT, ONYO) never appear in menus, grids or search'], ['Hex literals in nav components', '0 — tokens and site.css classes only'], ['Keyboard', 'Menu + → Enter opens; Tab cycles inside; Escape closes and focus returns to Menu +; Tabs use arrow keys; facets are buttons with aria-pressed'], ['Reduced motion', 'panel and + rotation transitions off; scroll uses auto'], ['Responsive', 'header 74/66px; panel → sheet, toolbar → bar + bottom sheet, breadcrumb truncates, stepper summary → bottom bar, related → scroll at ≤1050']].map(([k, v]) => ({ k, v }));
+    const ok = { color: '#1D1C19', fontWeight: 600 }, warn = { color: 'oklch(0.5 0.12 40)', fontWeight: 600 };
+    const tasks = [
+      ['Home → wall-hung WC product', 'Menu + → Sanitary Ware › WC (L3 chip) → product card = 3 clicks · Search + → type "wall-hung WC", Enter → result = 3 clicks', '3 / 3 ✓', ok],
+      ['SensiTerre → valid colour · surface · thickness · size → technical PDF', 'four selections in 01 · Configure, then "Open the technical PDF ↗" beside the readout = 5 clicks (4 when the default colour is kept)', '5 (target 4)', warn],
+      ['Category grid → Otis model → collection → back with filters', 'filters write to the URL (#slug?mounting=…&q=…); back restores them', '✓', ok],
+      ['Mobile: Menu + → Surfaces → Wooden Floors → material filter → product', 'sheet accordion → L2 row → Filters (n) + → Material term → Done → card = 6 taps', '6 taps', ok],
+      ['Keyboard only', 'Tab to Menu +, Enter, Tab to Sanitary Ware › WC, Escape → focus returns to Menu + (fixed after verification: return runs on close regardless of where focus was); toolbar facets open with Enter, apply, Clear all', '✓', ok],
+      ['Product state → Enquire → Contact', 'Otis Stepper "Enquire about this configuration" → Contact with Collection · Model · Articles · Finish codes filled, context block first = 1 click', '1 ✓', ok],
+    ].map(([task, path, result, style]) => ({ task, path, result, style }));
+    const consumers = [['Header', 28], ['MenuPanel', 28], ['Footer', 28], ['PrototypeNotice', 28], ['Breadcrumb', 12], ['RelatedRail', 10], ['SectionNav', 8], ['Tabs', 7], ['Gallery', 4], ['FactRail', 3], ['TechnicalTable', 3], ['DownloadsGrid', 3], ['CollectionCard', 3], ['EmptySearchState', 3], ['PageToolbar', 2], ['ProductCard', 2], ['Stepper', 1], ['SelectorGroup (via Stepper)', 1], ['SwatchGroup (via Stepper)', 1], ['ConfigReadout (via Stepper)', 1], ['VariantCard', 0], ['EditorialGallery (wrapped)', 0], ['RelatedRoute (retired)', 0], ['SearchField (superseded)', 0], ['FilterPill (geometry reused)', 0]].map(([name, n]) => ({ name, n: String(n).padStart(2, '0') }));
+    return { pages, api, tokens, copy, audit, tasks, consumers };
+  }
+}
+</script>
+</body>
+</html>

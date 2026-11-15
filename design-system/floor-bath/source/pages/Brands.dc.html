@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Brands">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="page-hero brand-index-hero"><div class="shell page-hero-grid"><p class="kicker">Ten design partners</p><h1>Brand<br>Partners</h1><p>A considered network of Italian makers, selected for material intelligence, technical depth and the way their work contributes to architecture.</p></div></section>
+  <section class="brand-index-intro"><div class="shell"><p class="kicker">The directory</p><h2>Names become material stories.</h2><p>Each profile is a short architectural reading—not a generic supplier listing. Open a partner to understand its design language, core materials and place within the AFOI DELI collection.</p></div></section>
+  <section class="shell brand-directory" aria-label="AFOI DELI brand partners">
+    <a class="brand-card" href="Brand Profile.dc.html#atlas-concorde"><div class="brand-card-logo "><img src="assets/brands/logos/atlas-concorde.png" alt="Atlas Concorde logo" loading="lazy"></div><div class="brand-card-copy"><div class="brand-card-meta"><span>01 / 10</span><span>Ceramic &amp; porcelain surfaces</span></div><h2>Atlas Concorde</h2><p>A complete ceramic system, drawn at the scale of architecture.</p><span class="brand-card-link">View partner profile <b><i class="xplus">+</i></b></span></div></a>
+    <a class="brand-card" href="Brand Profile.dc.html#ceramica-santagostino"><div class="brand-card-logo "><img src="assets/brands/logos/santagostino.svg" alt="Ceramica Sant’Agostino logo" loading="lazy"></div><div class="brand-card-copy"><div class="brand-card-meta"><span>02 / 10</span><span>Ceramic surfaces</span></div><h2>Ceramica Sant’Agostino</h2><p>Ceramic research with a precise eye for colour, relief and atmosphere.</p><span class="brand-card-link">View partner profile <b><i class="xplus">+</i></b></span></div></a>
+    <a class="brand-card" href="Brand Profile.dc.html#fantini"><div class="brand-card-logo "><img src="assets/brands/logos/fantini.svg" alt="Fantini logo" loading="lazy"></div><div class="brand-card-copy"><div class="brand-card-meta"><span>03 / 10</span><span>Water architecture</span></div><h2>Fantini</h2><p>Water fittings shaped by precision—and by the landscape of Lake Orta.</p><span class="brand-card-link">View partner profile <b><i class="xplus">+</i></b></span></div></a>
+    <a class="brand-card" href="Brand Profile.dc.html#falper"><div class="brand-card-logo "><img src="assets/brands/logos/falper.svg" alt="Falper logo" loading="lazy"></div><div class="brand-card-copy"><div class="brand-card-meta"><span>04 / 10</span><span>Bathroom &amp; kitchen furniture</span></div><h2>Falper</h2><p>Furniture-scale thinking gives the bathroom a domestic, architectural presence.</p><span class="brand-card-link">View partner profile <b><i class="xplus">+</i></b></span></div></a>
+    <a class="brand-card" href="Brand Profile.dc.html#florim"><div class="brand-card-logo "><img src="assets/brands/logos/florim.png" alt="Florim logo" loading="lazy"></div><div class="brand-card-copy"><div class="brand-card-meta"><span>05 / 10</span><span>Architectural surfaces</span></div><h2>Florim</h2><p>Large-format surfaces let colour and texture travel through space.</p><span class="brand-card-link">View partner profile <b><i class="xplus">+</i></b></span></div></a>
+    <a class="brand-card" href="Brand Profile.dc.html#mutina"><div class="brand-card-logo "><img src="assets/brands/logos/mutina.svg" alt="Mutina logo" loading="lazy"></div><div class="brand-card-copy"><div class="brand-card-meta"><span>06 / 10</span><span>Designer ceramics &amp; elements</span></div><h2>Mutina</h2><p>Ceramic becomes an authored language of scale, rhythm and composition.</p><span class="brand-card-link">View partner profile <b><i class="xplus">+</i></b></span></div></a>
+    <a class="brand-card" href="Brand Profile.dc.html#scavolini"><div class="brand-card-logo brand-logo-square"><img src="assets/brands/logos/scavolini.svg" alt="Scavolini logo" loading="lazy"></div><div class="brand-card-copy"><div class="brand-card-meta"><span>07 / 10</span><span>Kitchen &amp; living systems</span></div><h2>Scavolini</h2><p>Modular intelligence turns the kitchen into part of the living architecture.</p><span class="brand-card-link">View partner profile <b><i class="xplus">+</i></b></span></div></a>
+    <a class="brand-card" href="Brand Profile.dc.html#41zero42"><div class="brand-card-logo brand-logo-square"><img src="assets/brands/logos/41zero42.png" alt="41zero42 logo" loading="lazy"></div><div class="brand-card-copy"><div class="brand-card-meta"><span>08 / 10</span><span>Ceramic research</span></div><h2>41zero42</h2><p>A ceramic laboratory where storytelling, colour and imperfection meet.</p><span class="brand-card-link">View partner profile <b><i class="xplus">+</i></b></span></div></a>
+    <a class="brand-card" href="Brand Profile.dc.html#antonio-lupi"><div class="brand-card-logo "><img src="assets/brands/logos/antonio-lupi.svg" alt="Antonio Lupi logo" loading="lazy"></div><div class="brand-card-copy"><div class="brand-card-meta"><span>09 / 10</span><span>Bathroom architecture</span></div><h2>Antonio Lupi</h2><p>The bathroom is imagined as a complete architecture of water, reflection and volume.</p><span class="brand-card-link">View partner profile <b><i class="xplus">+</i></b></span></div></a>
+    <a class="brand-card" href="Brand Profile.dc.html#ceramica-cielo"><div class="brand-card-logo" style="display:grid;place-items:center"><span style="font-size:19px;font-weight:600;letter-spacing:.01em;text-align:center;padding:8px">Ceramica Cielo</span></div><div class="brand-card-copy"><div class="brand-card-meta"><span>10 / 10</span><span>Bath ceramics &amp; furniture</span></div><h2>Ceramica Cielo</h2><p>Ceramic bathroom architecture, published here through the I Catini and Otis collections.</p><span class="brand-card-link">View partner profile <b><i class="xplus">+</i></b></span></div></a>
+  </section>
+  <section class="brand-index-note"><div class="shell"><p class="kicker">A living edit</p><h2>Specified with context.</h2><div><p>We select from each partner according to the character and technical demands of the project. The profiles provide orientation; the final edit is developed through samples, drawings and conversation.</p><a class="button button-light" href="Contact.dc.html">Request a focused selection</a></div></div></section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="Supplier marks and selected photography are presented as credited editorial references. Availability and final specifications are confirmed during project development." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · official reference photography</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false };
+  routes = window.AFOI_ROUTES;
+  renderVals() { return { ...this.renderPage(), ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    return {
+      menuOpen: this.state.menuOpen,
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Partner edition · v1'],
+    };
+  }
+}
+</script>
+</body>
+</html>

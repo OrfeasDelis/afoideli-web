@@ -57,6 +57,12 @@ export default defineConfig([
     // The vendored design system is an unmodified copy; generated files are script output.
     "design-system/vendor/**",
     "design-system/generated/**",
+    // The Floor + Bath system (round 13): its vendored files and the design's pages are unmodified copies, the generated stylesheet script output.
+    "design-system/floor-bath/vendor/**",
+    "design-system/floor-bath/source/**",
+    "design-system/floor-bath/generated/**",
+    // Scraped supplier pages (git-ignored raw downloads of third-party scripts): material for the importers, not site code.
+    "scraping/**",
     ".agents/**",
     "reference/**",
   ]),

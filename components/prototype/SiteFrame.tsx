@@ -10,8 +10,13 @@ import type { ReactElement, ReactNode } from "react";
 /** The addresses at which Home is served: the root, and the rewrite the middleware makes of it. */
 const HOME_PATHS: readonly string[] = ["/", "/el"];
 
+/** Whether the path is Home: the page whose opener photograph the header lies over (FrameNav reads it for the header's variant). */
+export function isHomePath(pathname: string): boolean {
+  return HOME_PATHS.includes(pathname);
+}
+
 export function SiteFrame({ children }: { readonly children: ReactNode }): ReactElement {
-  const isHome = HOME_PATHS.includes(usePathname());
+  const isHome = isHomePath(usePathname());
   return (
     <div className="site-frame" data-header={isHome ? "over" : undefined}>
       {children}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Products (category root)">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="page-hero library-hero" style="padding-bottom:0"><div class="shell">
+    <p class="kicker">{{ kicker }}</p>
+    <div style="display:grid;grid-template-columns:minmax(320px,1.5fr) 1fr;gap:40px;align-items:end;margin-top:20px">
+      <div><h1 style="margin:0 0 var(--s-row)">Products</h1><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Tabs" items="{{ viewTabs }}" value="by-category" label="Products view" hint-size="auto,40px"></x-import></div>
+      <p style="margin:0 0 12px;max-width:46ch;font-size:17px;justify-self:end">The product-type tree: four branches, then the categories inside each. Look, installation, finish, material and brand are filters inside a category, never pages of their own.</p>
+    </div>
+  </div></section>
+  <section class="shell" aria-label="Branch index" style="padding-top:0">
+    <nav class="branch-index">
+      <sc-for list="{{ branches }}" as="b" hint-placeholder-count="4">
+        <div style="border-top:1px solid #1D1C19;padding:18px 0 28px">
+          <span style="display:block;font-size:10px;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:#777168">{{ b.n }} · Branch</span>
+          <a href="#{{ b.slug }}" onClick="{{ b.onJump }}" style="display:inline-block;margin-top:10px;font-size:clamp(24px,2.3vw,36px);font-weight:500;letter-spacing:-.03em;line-height:1;text-decoration:none" style-hover="color:#777168">{{ b.name }} <i class="xplus" style="font-size:.66em;vertical-align:.14em">+</i></a>
+          <span style="display:block;margin-top:10px;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#777168">{{ b.countLabel }}</span>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-top:18px">
+            <sc-for list="{{ b.links }}" as="l" hint-placeholder-count="4"><a href="{{ l.href }}" style="font-size:14px;font-weight:500;line-height:1.3;text-decoration:none;display:flex;justify-content:space-between;align-items:baseline;gap:10px" style-hover="color:#777168"><span>{{ l.name }}</span><span style="font-size:10px;color:#777168;letter-spacing:.1em;white-space:nowrap">{{ l.meta }}</span></a></sc-for>
+          </div>
+        </div>
+      </sc-for>
+    </nav>
+  </section>
+  <section class="shell" style="padding-top:clamp(30px,4vw,60px)">
+    <sc-for list="{{ branches }}" as="b" hint-placeholder-count="4">
+      <section id="{{ b.anchor }}" style="border-top:1px solid #1D1C19;padding:clamp(30px,3.6vw,52px) 0 clamp(26px,3vw,44px)">
+        <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-bottom:clamp(20px,2.6vw,34px)">
+          <div><p class="kicker" style="margin:0 0 10px">{{ b.n }} · Branch · {{ b.countLabel }}</p><h2 style="margin:0;font-size:clamp(28px,3.2vw,48px);font-weight:500;letter-spacing:-.03em;line-height:1">{{ b.name }}</h2></div>
+          <a href="{{ b.hubHref }}" style="font-size:11px;font-weight:600;letter-spacing:.17em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgba(29,28,25,.4);padding-bottom:3px;white-space:nowrap">Open branch ↗</a>
+        </div>
+        <div class="cat-compact-grid">
+          <sc-for list="{{ b.cards }}" as="c" hint-placeholder-count="5">
+            <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.CollectionCard" number="{{ c.n }}" title="{{ c.title }}" image="{{ c.image }}" alt="{{ c.alt }}" contain="{{ c.contain }}" facts="{{ c.facts }}" href="{{ c.href }}" hint-size="100%,300px"></x-import>
+          </sc-for>
+        </div>
+      </section>
+    </sc-for>
+  </section>
+  <section class="shell"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.RelatedRail" kicker="Featured collections · 05" title="Five records, resolved in depth." items="{{ featured }}" action="{{ featuredAction }}" hint-size="100%,340px"></x-import></section>
+  <section class="library-cta"><div class="shell"><p class="kicker">A project is more specific than a category</p><h2>Bring us a plan, a fragment or a question.</h2><div><p>We can build a focused material edit, coordinate samples and align surfaces, fittings and systems across the project.</p><a class="button" href="Contact.dc.html">Begin a specification</a></div></div></section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="Official reference photography from the featured manufacturers. Private visual-direction prototype." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · reference photography</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false, ready: false };
+  componentDidMount() {
+    const legacy = { Surfaces: 'surfaces', Bath: 'bathroom-equipment', Kitchens: 'kitchen', Exterior: 'surfaces', Wellness: 'wellness' };
+    this._readHash = () => { const h = decodeURIComponent((window.location.hash || '').slice(1)); if (h) this.jump(legacy[h] || h, true); };
+    window.addEventListener('hashchange', this._readHash);
+    this._poll = setInterval(() => { if (window.AFOI_CATALOG && window.AFOI_SIGNATURE_PRODUCTS) { clearInterval(this._poll); this.setState({ ready: true }); setTimeout(this._readHash, 120); } }, 60);
+  }
+  componentWillUnmount() { clearInterval(this._poll); window.removeEventListener('hashchange', this._readHash); }
+  jump(slug, silent) {
+    const el = document.getElementById('branch-' + slug); if (!el) return;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 92, behavior: reduce ? 'auto' : 'smooth' });
+    if (!silent) history.replaceState(null, '', '#' + slug);
+  }
+  renderVals() { return { ...this.renderPage(), ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    const C = window.AFOI_CATALOG;
+    const pad = (n) => String(n).padStart(2, '0');
+    const base = { menuOpen: this.state.menuOpen, onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }), footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Products edition · v7'], branches: [] };
+    if (!C) return { ...base, kicker: '', featured: [], viewTabs: [] };
+    const l2 = C.l2();
+    const branches = C.roots.map((r, i) => {
+      const cats = l2.filter((n) => n.root === r);
+      return {
+        slug: r, anchor: 'branch-' + r, n: pad(i + 1), name: C.node(r).name, hubHref: C.route.category(r),
+        countLabel: pad(cats.length) + (cats.length === 1 ? ' category' : ' categories'),
+        onJump: (e) => { if (e && e.preventDefault) e.preventDefault(); this.jump(r); },
+        links: cats.map((n) => ({ name: n.name, href: C.route.category(n.slug), meta: n.editorial ? 'Editorial' : pad(C.collectionsIn(n.slug).length) })),
+        cards: cats.map((n, j) => ({ n: pad(j + 1), title: n.name, image: C.imageFor(n.slug).src, alt: C.imageFor(n.slug).alt, contain: false, href: C.route.category(n.slug),
+          facts: [{ label: n.children.length ? 'Types' : 'Products', value: pad(n.children.length ? n.children.length : C.productsIn(n.slug).length) }, { label: 'Collections', value: n.editorial ? 'Editorial' : pad(C.collectionsIn(n.slug).length) }] })),
+      };
+    });
+    const featured = ['sensiterre', 'pan-s', 'i-catini', 'elements', 'otis'].map((slug) => C.collection(slug)).filter(Boolean).slice(0, 4).map((c) => { const im = C.collectionImageFor(c.slug); const n = C.node(c.type); return { image: im.src, alt: im.alt, brand: c.brand, type: n ? n.name : '', title: c.name, fact: c.configurator ? 'Configurator · ' + pad(C.productsFor(c.slug).length) + ' products' : pad(C.productsFor(c.slug).length) + ' products', href: C.route.collection(c.slug), action: 'Collection ↗' }; });
+    return { ...base, kicker: pad(C.roots.length) + ' branches · ' + pad(l2.length) + ' categories', branches, featured, featuredAction: { label: 'All collections ↗', href: C.route.collectionArchive() }, viewTabs: [{ id: 'by-category', label: 'By category' }, { id: 'all', label: 'All products', count: pad(C.listed().length), href: C.route.productArchive() }] };
+  }
+}
+</script>
+</body>
+</html>

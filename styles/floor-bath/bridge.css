@@ -1,0 +1,62 @@
+/* The bridge (round 13, task 1): the old system's components (the .ad-* classes, tokens from design-system/generated/tokens.css)
+   standing on the Floor + Bath system (design-system/floor-bath/generated/floor-bath.css). Loaded after both, for the prototype's
+   pages only (app/[locale]/(site)/layout.tsx). Hand-written; the new layer's own classes are prefixed fb-. Each remap names the
+   new value the old token takes, so that every old component already reads as the new system through its tokens. */
+
+:root {
+  /* The new token --muted is #777168, which measures 3.99:1 on --paper, below AA for small text; #6a635a measures 4.89:1. */
+  --muted: #6a635a;
+
+  /* Ink, and the paper the old system calls white. */
+  --base-ink: #1d1c19;
+  --base-ink-hover: #34322d;
+  --base-scrim: rgba(29, 28, 25, 0.48);
+
+  /* Surfaces: the page is paper, quiet bands and overlays paper2, isolated products and swatch grounds the contained-image stone. */
+  --color-surface-page: var(--paper);
+  --color-surface-subtle: var(--paper2);
+  --color-surface-overlay: var(--paper2);
+  --color-surface-sunken: var(--img-contain-bg);
+  --color-text-inverse: var(--paper);
+  --color-on-action-primary: var(--paper);
+  --color-on-selected: var(--paper);
+  --color-focus-ring-inverse: var(--paper);
+
+  /* Secondary text is the new system's darker reference grey (#625e57): 5.3:1 on paper and 4.8:1 on the sunken ground
+     (#e4ded4), where the old stone-600 would measure 4.3:1 and fail AA for small text. */
+  --color-text-secondary: var(--muted-on-reference);
+
+  /* Hairlines, and square controls: the new system has no radius on buttons, inputs or chips. */
+  --color-border-subtle: var(--line);
+  --radius-xs: 0px;
+
+  /* Layout: the shell's width, margins and header heights are the new system's. The gutters between columns stay the old ones. */
+  --layout-max-width: var(--max);
+  --layout-margin-lg: var(--g);
+  --layout-margin-md: var(--g);
+  --layout-margin-sm: var(--g);
+  --layout-header-height: var(--header-h);
+  --layout-header-height-sm: var(--header-h-mobile);
+  --header-bg: var(--paper);
+  --footer-bg: var(--ink);
+}
+
+/* The new base text size and leading, carried by inheritance: .site-frame is display: contents, and .ad-page's own 16px/26px sits above it. */
+.site-frame {
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+/* Keyboard focus stays a 2px ring at 2px offset on everything (.ad-page :focus-visible), in paper on ink and over photographs. */
+.header--light :focus-visible,
+.footer :focus-visible {
+  outline-color: var(--paper);
+}
+/* The browser's own clear button in a search field is blue; Escape clears the field. */
+.header-search-field input::-webkit-search-cancel-button {
+  display: none;
+}
+.header-search-field input:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Project Case Study">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="detail"><div class="shell">
+    <div class="detail-top"><div><p class="kicker">{{ kicker }}</p><h1>{{ title }}</h1></div><p>A cinematic project-detail route with room for brief, collaborators, material selection and AFOI DELI’s role. Project facts are marked as prototype content.</p></div>
+    <div class="image cover"><img src="{{ cover }}" alt="{{ title }}"></div>
+  </div></section>
+  <section class="shell detail-body">
+    <dl class="spec">
+      <div><dt>Project ID</dt><dd>{{ id }}</dd></div>
+      <div><dt>Typology</dt><dd>{{ typology }}</dd></div>
+      <div><dt>Location</dt><dd>{{ location }}</dd></div>
+      <div><dt>Year</dt><dd>Prototype</dd></div>
+      <div><dt>Content status</dt><dd>Prototype</dd></div>
+    </dl>
+    <div class="story">
+      <p class="kicker">Material story</p>
+      <h2>Atmosphere, assembled through precise choices.</h2>
+      <p>Production content would connect the spatial concept to the selected surfaces, fittings, furniture and technical requirements. Related collections can remain structured in WordPress rather than duplicated in prose.</p>
+      <div class="gallery">
+        <div class="image"><img src="{{ img1 }}" alt="{{ img1Alt }}" loading="lazy"></div>
+        <div class="image"><img src="{{ img2 }}" alt="{{ img2Alt }}" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+  <section class="shell next-chapter"><a href="{{ nextHref }}" onClick="{{ onNextProject }}"><div><p class="kicker">Next case study</p><h2>{{ nextTitle }}</h2></div><b><i class="xplus">+</i></b></a></section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="{{ footerNote }}" bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · temporary photography</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const projects = [
+  { slug: 'athens-residence', id: 'PRJ-001', title: 'Athens Residence', typology: 'Private residence', location: 'Athens', cover: 'assets/residence-wide.webp', img1: 'assets/residence-portrait.webp', img2: 'assets/bath-detail.webp' },
+  { slug: 'cycladic-retreat', id: 'PRJ-002', title: 'Cycladic Retreat', typology: 'Hospitality', location: 'Cyclades', cover: 'assets/bath-wide.webp', img1: 'assets/bath-detail.webp', img2: 'assets/residence-portrait.webp' },
+  { slug: 'material-gallery', id: 'PRJ-003', title: 'Material Gallery', typology: 'Retail environment', location: 'Athens', cover: 'assets/retail-wide.webp', img1: 'assets/retail-portrait.webp', img2: 'assets/arches-portrait.webp' },
+  { slug: 'urban-kitchen', id: 'PRJ-004', title: 'Urban Kitchen', typology: 'Private residence', location: 'Athens', cover: 'assets/kitchen-wide.webp', img1: 'assets/kitchen-portrait.webp', img2: 'assets/retail-portrait.webp' },
+  { slug: 'quiet-hospitality', id: 'PRJ-005', title: 'Quiet Hospitality', typology: 'Hospitality', location: 'Greece', cover: 'assets/hospitality-wide.webp', img1: 'assets/hospitality-portrait.webp', img2: 'assets/arches-portrait.webp' }
+];
+class Component extends DCLogic {
+  state = { menuOpen: false, slug: 'athens-residence' };
+  routes = window.AFOI_ROUTES;
+  componentDidMount() {
+    const readHash = () => {
+      const h = decodeURIComponent((window.location.hash || '').slice(1));
+      if (projects.some((p) => p.slug === h)) this.setState({ slug: h });
+    };
+    readHash();
+    window.addEventListener('hashchange', readHash);
+  }
+  renderVals() { return { ...this.renderPage(), ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    const st = this.state;
+    const p = projects.find((x) => x.slug === st.slug) || projects[0];
+    const next = projects[(projects.indexOf(p) + 1) % projects.length];
+    return {
+      menuOpen: st.menuOpen,
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      kicker: 'Case study · ' + p.id,
+      title: p.title, id: p.id, typology: p.typology, location: p.location, cover: p.cover,
+      img1: p.img1, img1Alt: p.title + ' detail', img2: p.img2, img2Alt: p.title + ' material detail',
+      nextHref: '#' + next.slug,
+      onNextProject: (e) => { e.preventDefault(); window.location.hash = next.slug; window.scrollTo(0, 0); },
+      nextTitle: next.title,
+      footerNote: null,
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Products & materials'],
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Collection">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <article class="product-study">
+    <section class="product-hero" style="padding:var(--s-row) 0 var(--s-block)">
+      <div class="shell">
+        <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Breadcrumb" items="{{ crumbItems }}" current="{{ title }}" hint-size="100%,32px"></x-import>
+        <div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:var(--gap);align-items:start">
+          <div>
+            <p class="kicker" style="margin:0 0 10px"><a href="{{ brandHref }}" style="text-decoration:none">{{ brand }}</a> · {{ layoutLabel }}<sc-if value="{{ hasDesigner }}" hint-placeholder-val="{{ false }}"> · {{ designer }}</sc-if></p>
+            <h1 style="margin:0 0 var(--s-row);font-size:var(--t-display);line-height:.9;letter-spacing:-.035em;font-weight:500">{{ title }}</h1>
+            <p style="margin:0 0 var(--s-row);font-size:var(--t-lead);line-height:1.45;max-width:52ch">{{ intro }}</p>
+            <sc-if value="{{ hasFacts }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.FactRail" facts="{{ facts }}" hint-size="100%,84px"></x-import></sc-if>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-tight) var(--gap);margin-top:var(--s-row)">
+              <a class="button" href="{{ enquiryHref }}">Enquire about this collection</a>
+              <sc-if value="{{ hasCatalog }}" hint-placeholder-val="{{ false }}"><a class="editorial-link" href="{{ catalogDownload }}" target="_blank" rel="noopener">Open the technical PDF ↗</a></sc-if>
+              <sc-if value="{{ hasSource }}" hint-placeholder-val="{{ false }}"><a class="editorial-link" href="{{ source }}" target="_blank" rel="noopener">Official collection page ↗</a></sc-if>
+            </div>
+            <sc-if value="{{ isPending }}" hint-placeholder-val="{{ false }}"><p style="margin:12px 0 0;font-size:13px;color:#777168;max-width:56ch">{{ pendingText }}</p></sc-if>
+          </div>
+          <sc-if value="{{ showHero }}" hint-placeholder-val="{{ false }}"><figure class="{{ heroFigureCls }}" style="min-height:0;max-width:100%;margin:0;aspect-ratio:4/3"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dyn-img="hero" alt="{{ heroAlt }}"><figcaption>{{ heroCredit }}</figcaption></figure></sc-if>
+        </div>
+      </div>
+    </section>
+    <sc-if value="{{ isEditorial }}" hint-placeholder-val="{{ false }}">
+      <section class="shell" id="story" style="padding:var(--s-block) var(--g) 0"><div class="product-editorial-grid" style="border-top:1px solid #1D1C19;padding-top:var(--gap-tight)"><p class="kicker">{{ storyKicker }}</p><div><h2 style="font-size:var(--t-section);font-weight:500;letter-spacing:-.03em;line-height:.95;margin:0 0 var(--s-row)">{{ statement }}</h2><sc-for list="{{ story }}" as="s" hint-placeholder-count="2"><p style="max-width:62ch">{{ s }}</p></sc-for></div></div></section>
+    </sc-if>
+    <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.SectionNav" sections="{{ sections }}" hint-size="100%,44px"></x-import>
+    <sc-if value="{{ hasProducts }}" hint-placeholder-val="{{ false }}">
+      <section class="shell" id="products" style="padding:var(--s-block) var(--g) 0">
+        <div style="border-top:1px solid #1D1C19;padding-top:var(--gap-tight);margin-bottom:var(--s-row);display:flex;justify-content:space-between;gap:var(--gap-tight);align-items:baseline"><p class="kicker" style="margin:0">Products in this collection · {{ productCount }}</p><p style="margin:0;font-size:13px;color:#777168">Each model is a product record with its own route.</p></div>
+        <div class="signature-grid">
+          <sc-for list="{{ productCards }}" as="p" hint-placeholder-count="4">
+            <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.ProductCard" href="{{ p.href }}" image="{{ p.img }}" alt="{{ p.alt }}" number="{{ p.number }}" brand="{{ p.type }}" title="{{ p.title }}" specs="{{ p.highlights }}" chapter="{{ p.chapter }}" hint-size="100%,420px"></x-import>
+          </sc-for>
+        </div>
+      </section>
+    </sc-if>
+    <sc-if value="{{ hasPalette }}" hint-placeholder-val="{{ false }}">
+      <section class="shell" id="finishes" style="padding:var(--s-block) var(--g) 0"><div style="border-top:1px solid #1D1C19;padding-top:var(--gap-tight)"><p class="kicker" style="margin:0 0 10px">Finishes · {{ finishCount }}</p><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Tabs" items="{{ finishTabs }}" label="Finishes" hint-size="100%,40px"></x-import></div></section>
+    </sc-if>
+    <sc-if value="{{ showGallery }}" hint-placeholder-val="{{ false }}">
+      <section class="shell" id="gallery" style="padding:var(--s-block) var(--g) 0"><div style="border-top:1px solid #1D1C19;padding-top:var(--gap-tight)"><p class="kicker" style="margin:0 0 var(--gap-tight)">Gallery · {{ galleryTotal }} images</p><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Gallery" images="{{ galleryImages }}" contain="{{ contain }}" hint-size="100%,520px"></x-import></div></section>
+    </sc-if>
+    <sc-if value="{{ hasTechnical }}" hint-placeholder-val="{{ false }}">
+      <section class="shell" id="technical" style="padding:var(--s-block) var(--g) 0"><div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:var(--gap);border-top:1px solid #1D1C19;padding-top:var(--gap-tight)"><div><p class="kicker" style="margin:0 0 6px">Technical · {{ technicalCount }} rows</p><sc-if value="{{ hasSource }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:12px"><span style="color:#777168">{{ verifiedLabel }} · </span><a href="{{ source }}" target="_blank" rel="noopener">{{ verifyLabel }} ↗</a></p></sc-if></div><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.TechnicalTable" rows="{{ technical }}" hint-size="100%,200px"></x-import></div></section>
+    </sc-if>
+    <sc-if value="{{ hasCatalog }}" hint-placeholder-val="{{ false }}">
+      <section class="shell" id="downloads" style="padding:var(--s-block) var(--g) 0"><div style="border-top:1px solid #1D1C19;padding-top:var(--gap-tight)"><p class="kicker" style="margin:0 0 var(--gap-tight)">Downloads · 01 file</p><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.DownloadsGrid" docs="{{ docs }}" hint-size="100%,180px"></x-import></div></section>
+    </sc-if>
+    <sc-if value="{{ hasStoryStandard }}" hint-placeholder-val="{{ false }}">
+      <section class="shell" id="story" style="padding:var(--s-block) var(--g) 0"><div class="product-editorial-grid" style="border-top:1px solid #1D1C19;padding-top:var(--gap-tight)"><p class="kicker">{{ storyKicker }}</p><div><h2 style="font-size:var(--t-card);font-weight:500;letter-spacing:-.025em;margin:0 0 var(--s-row)">{{ statement }}</h2><sc-for list="{{ story }}" as="s" hint-placeholder-count="2"><p style="max-width:62ch">{{ s }}</p></sc-for></div></div></section>
+    </sc-if>
+    <section class="shell" id="related" style="padding:var(--s-block) var(--g) var(--s-section)"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.RelatedRail" kicker="Related collections" title="{{ relatedTitle }}" items="{{ related }}" action="{{ relatedAction }}" hint-size="100%,320px"></x-import></section>
+  </article>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="Official collection photography and technical information are credited on each study. Availability and final specifications are confirmed during project development." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · collection record</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const BLANK = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+class Component extends DCLogic {
+  state = { menuOpen: false, slug: '', galleryIndex: 0, dataReady: false };
+  componentDidMount() {
+    const readHash = () => { const h = decodeURIComponent((window.location.hash || '').slice(1)); if (h) this.setState({ slug: h, galleryIndex: 0 }); };
+    readHash();
+    window.addEventListener('hashchange', readHash);
+    this._poll = setInterval(() => { if (window.AFOI_CATALOG && window.AFOI_SIGNATURE_PRODUCTS && window.AFOI_OTIS) { clearInterval(this._poll); this.setState({ dataReady: true }); } }, 60);
+  }
+  componentWillUnmount() { clearInterval(this._poll); }
+  componentDidUpdate() { this.syncImgs(); }
+  syncImgs() {
+    const d = this._dyn || {};
+    document.querySelectorAll('img[data-dyn-img]').forEach((img) => { const src = d[img.getAttribute('data-dyn-img')]; if (src && img.getAttribute('src') !== src) img.src = src; });
+  }
+  renderVals() { const v = this.renderPage(); this._dyn = { hero: v.heroImg }; const C = window.AFOI_CATALOG; const col = C ? C.collection(this.state.slug) : null; const ex = this.navExtras(C, col, v); return { ...v, ...ex, ...window.AFOI_NAV_VALS(this, col ? col.type : '') }; }
+  navExtras(C, col, v) {
+    const pad = (n) => String(n).padStart(2, '0');
+    if (!C || !col) return { crumbItems: [], sections: [], related: [], finishTabs: [], galleryImages: [], docs: [], hasDesigner: false, isEditorial: false, hasStoryStandard: false, productCount: '00', finishCount: '00', technicalCount: '00', galleryTotal: '00', enquiryHref: '#', relatedTitle: '', contain: false };
+    const isEditorial = col.layout === 'editorial';
+    const crumbItems = [{ label: 'Collections', href: C.route.collectionArchive() }].concat(C.crumbs(col.type).map((c) => ({ label: c.name, href: c.href })));
+    const sections = [].concat(v.hasProducts ? [{ id: 'products', label: 'Products' }] : []).concat(v.hasPalette ? [{ id: 'finishes', label: 'Finishes' }] : []).concat(v.showGallery ? [{ id: 'gallery', label: 'Gallery' }] : []).concat(v.hasTechnical ? [{ id: 'technical', label: 'Technical' }] : []).concat(v.hasCatalog ? [{ id: 'downloads', label: 'Downloads' }] : []).concat(v.hasStory ? [{ id: 'story', label: 'Story' }] : []).concat([{ id: 'related', label: 'Related' }]);
+    const sameType = C.listedCollections().filter((c) => c.slug !== col.slug && C.l1Of(c.type) === C.l1Of(col.type)).slice(0, 4);
+    const related = sameType.map((c) => { const im = C.collectionImageFor(c.slug); const n = C.node(c.type); return { image: im.src, alt: im.alt, brand: c.brand, type: n ? n.name : '', title: c.name, fact: c.layout === 'editorial' ? 'Editorial collection' : (C.productsFor(c.slug).length ? pad(C.productsFor(c.slug).length) + ' products' : (c.configurator ? 'Configurator' : '')), href: C.route.collection(c.slug), action: 'Collection ↗' }; });
+    const gal = this._galleryImages || [];
+    return { crumbItems, sections, related, relatedTitle: 'More in ' + (C.node(C.l1Of(col.type)) || {}).name + '.', relatedAction: { label: 'All collections ↗', href: C.route.collectionArchive() }, hasDesigner: !!v.designer, isEditorial, hasStoryStandard: !isEditorial && !!v.hasStory, productCount: pad((v.productCards || []).length), finishCount: pad((v.finishLinks || []).length), technicalCount: pad((v.technical || []).length), galleryTotal: pad(gal.length), galleryImages: gal, docs: v.hasCatalog ? [{ kind: v.catalogMeta || 'PDF', title: v.catalogTitle, href: v.catalogDownload, action: 'Open the technical PDF ↗' }] : [], finishTabs: (v.finishLinks || []).map((f) => ({ id: f.name, label: f.name.split(' — ')[0], href: f.href })), enquiryHref: C.route.contact({ collection: col.slug }), contain: /product-image-contain/.test(v.heroFigureCls || '') };
+  }
+  renderPage() {
+    const st = this.state;
+    const C = window.AFOI_CATALOG;
+    const base = { menuOpen: st.menuOpen, onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }), footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Collection edition · v1'], crumbs: [], facts: [], galleryThumbs: [], story: [], finishLinks: [], productCards: [], technical: [] };
+    if (!C || !st.dataReady) return { ...base, ready: false, showHero: false, showGallery: false, layoutLabel: '', designer: '', tagline: '', nextKicker: '', nextBrand: '', nextTitle: '', nextHref: '#', heroImg: BLANK, heroAlt: '', heroCredit: '', stageSrc: BLANK, stageAlt: '', stageCredit: '', heroFigureCls: 'product-hero-image', stageCls: 'product-gallery-stage', galleryCount: '', title: '', brand: '', intro: '', hasHero: false, hasFacts: false, hasGallery: false, hasStory: false, hasProducts: false, hasTechnical: false, hasCatalog: false, isPending: false, hasPalette: false, hasSource: false };
+    // generic-page collections only (deep pages have their own route)
+    const list = C.listedCollections().filter((c) => !c.route);
+    const col = C.collection(st.slug) && !C.collection(st.slug).route ? C.collection(st.slug) : list[0];
+    if (col && C.collection(st.slug) && C.collection(st.slug).route) { window.location.replace(C.route.collection(st.slug)); }
+    const sig = col.signature ? C.signature(col.signature) : null;
+    const idx = list.indexOf(col);
+    const next = list[(idx + 1) % list.length];
+    const gallery = sig ? sig.gallery : (col.hero ? [[col.hero, col.name, col.heroCredit || '']] : (col.status === 'stub' ? [(function (h) { return [h.src, h.alt, h.credit]; })(C.collectionImageFor(col.slug))] : []));
+    this._galleryImages = gallery.map((x) => ({ src: x[0], alt: x[1], credit: x[2] }));
+    const gi = Math.min(st.galleryIndex, Math.max(0, gallery.length - 1));
+    const g = gallery[gi] || ['', '', ''];
+    const contain = !!(sig && sig.galleryMode === 'contain');
+    const typeNode = C.node(col.type);
+    const catHref = C.route.category(col.type);
+    const products = C.productsFor(col.slug);
+    const editorial = col.layout === 'editorial';
+    const finishes = sig ? sig.finishes : [];
+    return {
+      ...base,
+      crumbs: C.crumbs(col.type),
+      layoutLabel: col.status === 'stub' ? 'Collection · stub' : (editorial ? 'Editorial collection' : 'Collection'),
+      brand: col.brand, brandHref: C.route.brand(col.brand),
+      designer: sig ? sig.designer : (col.designer || ''),
+      tagline: sig ? sig.subtitle : '', title: col.name,
+      intro: sig ? sig.intro : (col.intro || ''),
+      ready: true, showHero: gallery.length > 0, showGallery: gallery.length > 1,
+      hasHero: gallery.length > 0, heroFigureCls: 'product-hero-image' + (contain ? ' product-image-contain' : ''),
+      heroImg: gallery[0] ? gallery[0][0] : '', heroAlt: gallery[0] ? gallery[0][1] : '', heroCredit: gallery[0] ? gallery[0][2] : '',
+      hasFacts: !!sig || products.length > 0,
+      facts: sig ? sig.highlights.map(([label, value]) => ({ label, value })) : [{ label: 'Brand', value: col.brand }, { label: 'Category', value: typeNode ? typeNode.name : '' }, { label: 'Products', value: String(products.length).padStart(2, '0') }, { label: 'Status', value: col.status }],
+      hasGallery: gallery.length > 1,
+      galleryCount: String(gi + 1).padStart(2, '0') + ' / ' + String(gallery.length).padStart(2, '0'),
+      stageCls: 'product-gallery-stage' + (contain ? ' product-image-contain' : ''), stageSrc: g[0], stageAlt: g[1], stageCredit: g[2],
+      galleryThumbs: gallery.map((image, i) => ({ src: image[0], n: String(i + 1).padStart(2, '0'), label: 'Show photograph ' + (i + 1), cls: (i === gi ? 'active' : '') + (contain ? ' product-image-contain' : ''), onClick: () => this.setState({ galleryIndex: i }) })),
+      onPrev: () => this.setState((s) => ({ galleryIndex: (s.galleryIndex + gallery.length - 1) % gallery.length })),
+      onNext: () => this.setState((s) => ({ galleryIndex: (s.galleryIndex + 1) % gallery.length })),
+      hasStory: !!sig, storyKicker: editorial ? 'Editorial' : 'Editorial reading',
+      statement: sig ? sig.statement : '', story: sig ? sig.story : [],
+      hasPalette: finishes.length > 0 && !editorial,
+      finishLinks: finishes.map((f) => ({ name: f, title: 'All ' + (typeNode ? typeNode.name : '') + ' with this finish', href: catHref + '?finish=' + encodeURIComponent(C.slugify(f.split(' — ')[0])) })),
+      hasSource: !!(sig && sig.source), source: sig ? sig.source : '#',
+      hasProducts: products.length > 0 && !editorial,
+      productsHeading: String(products.length).padStart(2, '0') + (products.length === 1 ? ' product record.' : ' product records.'),
+      productCards: products.map((p, i) => { const sg = p.signature ? C.signature(p.signature) : null; return { href: C.route.product(p.slug), img: p.img || (sg ? sg.gallery[0][0] : (gallery[0] ? gallery[0][0] : C.imageFor(p.type).src)), alt: p.name, number: String(i + 1).padStart(2, '0'), type: C.node(p.type) ? C.node(p.type).name : '', title: p.name, chapter: [p.articles ? 'Articles ' + p.articles : '', p.variantsNote || '', p.configurator ? 'Configurable' : ''].filter(Boolean).join(' · '), highlights: [{ label: 'Installation', value: p.mounting.map((m) => C.label('mounting', m)).join(' / ') || '—' }, { label: 'Dimensions', value: p.dims || (sg ? sg.highlights[0][1] : '—') }] }; }),
+      hasTechnical: !!sig && !editorial,
+      technical: sig ? sig.technical.map(([label, value]) => ({ label, value })) : [],
+      verifiedLabel: 'Specification checked 06 August 2026', verifyLabel: 'Verify at ' + col.brand,
+      hasCatalog: !!(sig && sig.catalog && sig.catalog.download),
+      catalogTitle: sig ? sig.catalog.title : '', catalogMeta: sig ? sig.catalog.meta : '', catalogEmbed: sig ? sig.catalog.embed : '', catalogDownload: sig ? sig.catalog.download : '',
+      isPending: !sig && (col.status === 'draft' || col.status === 'stub'),
+      pendingKicker: col.status === 'stub' ? 'Collection record · stub' : 'Editorial collection · content pending',
+      pendingText: col.status === 'stub' ? 'Stub record: it exists so product records can resolve their collection. Excluded from the archive, category grids and search until the supplier pack is received.' : 'This record exists so the category and navigation resolve. Story, gallery and downloads are added when the supplier pack is received; no content is invented before then.',
+      nextHref: C.route.collection(next.slug), nextKicker: 'Next collection', nextBrand: next.brand, nextTitle: next.name,
+    };
+  }
+}
+</script>
+</body>
+</html>

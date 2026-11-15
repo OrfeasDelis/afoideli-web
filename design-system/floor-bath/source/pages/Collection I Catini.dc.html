@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Collection · I Catini">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="lab-hero"><div class="shell">
+    <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Breadcrumb" items="{{ crumbItems }}" current="{{ crumbCurrent }}" hint-size="100%,32px"></x-import>
+    <div class="lab-head">
+      <div class="lab-brand"><p class="kicker"><a href="Brand Profile.dc.html#ceramica-cielo" style="color:inherit;text-decoration:none" style-hover="text-decoration:underline">Ceramica Cielo</a></p><p>Curated collection · source-linked</p></div>
+      <div><h1>I Catini</h1></div>
+      <p class="lab-deck">The complete collection family comes first. Each washbasin model then opens its own state, with ceramic, countertop or shelf material and metal-frame finish kept independent where the product supports them.</p>
+    </div>
+    <figure class="lab-hero-media "><img src="assets/reference/cielo-bath.webp" alt="I Catini"><figcaption class="lab-credit">AFOI collection reference · Ceramica Cielo</figcaption></figure>
+    <dl class="lab-facts"><div><dt>Collection scope</dt><dd>Washbasins → mirrors</dd></div><div><dt>Washbasin models</dt><dd>9 model/version families</dd></div><div><dt>Components</dt><dd>Independent finish domains</dd></div><div><dt>Selection</dt><dd>Model-aware state</dd></div></dl>
+  </div></section>
+  <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.SectionNav" sections="{{ sections }}" hint-size="100%,44px"></x-import>
+  <section class="lab-section" id="models"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">01 · Models</p><h2>Begin with the actual model family.</h2><p>Choose a washbasin model to open its own shareable product state.</p></div>
+    <div class="model-browser">
+      <div class="model-list">
+        <sc-for list="{{ modelButtons }}" as="m" hint-placeholder-count="9">
+          <button type="button" class="model-btn {{ m.cls }}" aria-pressed="{{ m.pressed }}" onClick="{{ m.onClick }}"><span>{{ m.n }}</span><strong>{{ m.name }}</strong><em>{{ m.dims }}</em></button>
+        </sc-for>
+      </div>
+      <div>
+        <div class="model-stage" style="{{ stageStyle }}">{{ basinDiagram }}<div class="model-caption"><p class="kicker">{{ modelType }}</p><h3>{{ modelName }}</h3><p>{{ modelDims }}</p></div></div>
+        <div class="finish-columns">
+          <div><h4>Body · ceramic</h4>
+            <div class="finish-mini">
+              <sc-for list="{{ basinSwatches }}" as="f" hint-placeholder-count="25">
+                <button type="button" class="{{ f.cls }}" aria-pressed="{{ f.pressed }}" title="{{ f.name }}" style="{{ f.style }}" onClick="{{ f.onClick }}"></button>
+              </sc-for>
+            </div>
+          </div>
+          <div class="{{ topGroupCls }}"><h4>Top · marble</h4>
+            <div class="finish-mini">
+              <sc-for list="{{ topSwatches }}" as="f" hint-placeholder-count="3">
+                <button type="button" class="{{ f.cls }}" aria-pressed="{{ f.pressed }}" disabled="{{ f.disabled }}" title="{{ f.name }}" style="{{ f.style }}" onClick="{{ f.onClick }}"></button>
+              </sc-for>
+            </div>
+          </div>
+          <div class="{{ frameGroupCls }}"><h4>Frame · metal</h4>
+            <div class="finish-mini">
+              <sc-for list="{{ frameSwatches }}" as="f" hint-placeholder-count="11">
+                <button type="button" class="{{ f.cls }}" aria-pressed="{{ f.pressed }}" disabled="{{ f.disabled }}" title="{{ f.name }}" style="{{ f.style }}" onClick="{{ f.onClick }}"></button>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+        <div class="config-readout">
+          <div><small>Model</small><b>{{ modelName }}</b></div>
+          <div><small>Basin</small><b>{{ rBasin }}</b></div>
+          <div><small>Countertop / shelf</small><b>{{ rTop }}</b></div>
+          <div><small>Frame</small><b>{{ rFrame }}</b></div>
+          <div><small>Product record</small><b><a href="{{ modelRouteHref }}" style="color:inherit">Open {{ modelName }} <i class="xplus">+</i></a></b></div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+  <section class="lab-section alt" id="groups"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">02 · Product groups</p><h2>Product groups.</h2><p>I Catini contains sanitaryware, baths, shower trays and mirrors.</p></div>
+    <details class="inventory-group" open><summary><span>Washbasins + frameworks</span><span>6 records</span></summary><ul><li>Tiberio</li><li>Catino Rettangolare 80</li><li>Catino Round</li><li>Catino Ovale</li><li>Catino Doppio with drawer</li><li>Catino Rettangolare with shelf</li></ul></details>
+    <details class="inventory-group"><summary><span>On-top washbasins</span><span>3 records</span></summary><ul><li>Round on top bowl Catino 45</li><li>Oval on top bowl Catino 55</li><li>Oval on top bowl Catino 65</li></ul></details>
+    <details class="inventory-group"><summary><span>WC + bidet</span><span>2 records</span></summary><ul><li>Catino wall-hung — rimless</li><li>Wall-hung one-hole bidet Catino</li></ul></details>
+    <details class="inventory-group"><summary><span>Baths + shower</span><span>5 records</span></summary><ul><li>Ofelia Solid Surface bathtub with framework</li><li>Ofelia Solid Surface bathtub</li><li>Ottavia Solid Surface bathtub with framework</li><li>Ottavia Solid Surface bathtub</li><li>Augusto shower tray</li></ul></details>
+    <details class="inventory-group"><summary><span>Mirrors</span><span>9 records</span></summary><ul><li>Round Box mirror</li><li>Round Box mirror 75</li><li>Oval Box mirror left</li><li>Oval Box mirror</li><li>Round Mirror</li><li>Round Mirror 75</li><li>Round Mirror 60</li><li>Oval mirror</li><li>Mirror Ø60 with leather belt</li></ul></details>
+  </div></section>
+  <section class="lab-section" id="finishes"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">03 · Finishes by role</p><h2>Finishes by role.</h2><p>A ceramic colour should not silently recolour the metal structure or marble top.</p></div>
+    <div class="spec-choice">
+      <article><p class="kicker">Role · body</p><h3>25 colours</h3><p>Essential Colors, Le Terre di Cielo and Le Acque di Cielo states map to the ceramic body (finish_sets · body).</p></article>
+      <article><p class="kicker">Role · top</p><h3>3 finishes</h3><p>Bianco Carrara, Nero Marquinia and Azul Noche are the top finish set (finish_sets · top).</p></article>
+      <article><p class="kicker">Role · frame</p><h3>11 finishes</h3><p>The frame has its own finish set (finish_sets · frame) and is configured independently.</p></article>
+    </div>
+  </div></section>
+  <section class="lab-section dark" id="technical"><div class="shell">
+    <div class="lab-section-head"><p class="kicker">04 · Technical</p><h2>Technical.</h2><p>Cielo’s technical area holds current 2D, 3D and data sheets, while each model state retains its dimensions, version attributes and component relationships.</p></div>
+    <div class="lab-docs">
+      <a href="https://www.ceramicacielo.it/en/collections/i%2Bcatini/1" target="_blank" rel="noopener noreferrer"><small>Official collection</small><strong>I Catini</strong><b>Open / download <i class="xplus">+</i></b></a>
+      <a href="https://www.ceramicacielo.it/en/products/i%2Bcatini/washbasins%2Bwith%2Bcabinets%257C%257Cframeworks/catino%2Bround/138" target="_blank" rel="noopener noreferrer"><small>Example product source</small><strong>Catino Round</strong><b>Open / download <i class="xplus">+</i></b></a>
+      <a href="https://www.ceramicacielo.it/en/download/download%2B2d%2B%257C%257C%2B3d%2B-%2Bdata%2Bsheets/i%2Bcatini" target="_blank" rel="noopener noreferrer"><small>Technical downloads</small><strong>I Catini 2D / 3D / data sheets</strong><b>Open / download <i class="xplus">+</i></b></a>
+    </div>
+    <details class="technical-drawer"><summary><span>Selected model data</span><span>Open details</span></summary><div class="technical-drawer-grid"><div><small>Model / version</small><p>{{ techModel }}</p></div><div><small>Dimensions</small><p>{{ modelDims }}</p></div><div><small>Version attributes</small><p>{{ techAttributes }}</p><small>Tap-hole configuration</small><p>Exposed only when the selected model’s technical evidence supplies an explicit option; no universal state is inferred.</p></div></div></details>
+  </div></section>
+  <section class="shell" id="related"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.RelatedRail" kicker="Related collections" title="Continue through the collection library." items="{{ relatedItems }}" action="{{ relatedAction }}" hint-size="100%,320px"></x-import></section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="Technical information is linked to supplier evidence. Final availability, article codes and installation requirements are reconfirmed during specification." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Collection edition · source-linked information</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const cieloCeramic = [
+  ['Gloss white','#eee9df'],['Fumo','#817f79'],['Talpa','#9b8d7c'],['Talco','#d6cec0'],['Pomice','#aaa49b'],['Brina','#cbc9c2'],
+  ['Cemento','#98948d'],['Basalto','#555653'],['Lavagna','#4d4d4c'],['Fango','#75685d'],['Cacao','#72584b'],['Arenaria','#af9476'],['Avena','#c7ad8a'],
+  ['Muschio','#777e65'],['Agave','#798874'],['Lino','#c8bdab'],['Canapa','#ad9d84'],['Cipria','#c89f98'],['Polvere','#a98d89'],['Alga','#657a68'],
+  ['Anemone','#b36b67'],['Ninfea','#a56d78'],['Corallo','#b55448'],['Smeraldo','#446c62'],['Oltremare','#465a75']
+];
+const cieloMetal = [['Matt black','#292927'],['Bronzo spazzolato','#806850'],['Cemento','#98948d'],['Fumo','#817f79'],['Talpa','#9b8d7c'],['Oltremare','#465a75'],['Smeraldo','#446c62'],['Alga','#657a68'],['Corallo','#b55448'],['Ninfea','#a56d78'],['Anemone','#b36b67']];
+const cieloMarble = [['Bianco Carrara','#dad7d0'],['Nero Marquinia','#2e302f'],['Azul Noche','#3c4650']];
+const cieloModels = [
+  { id:'tiberio', name:'Tiberio', dims:'56 × 48 × 85 h cm', type:'Framework basin', shape:'rect', components:true, attributes:['Framework','Component-configurable'] },
+  { id:'rett80', name:'Catino Rettangolare 80', dims:'80 × 54 × 83 h cm', type:'Framework basin', shape:'rect', components:true, attributes:['Framework','80 cm model','Component-configurable'] },
+  { id:'round', name:'Catino Round', dims:'Ø 50 × 83 h cm', type:'Framework basin', shape:'round', components:true, attributes:['Framework','Round basin','Component-configurable'] },
+  { id:'oval', name:'Catino Ovale', dims:'70 × 50 × 83 h cm', type:'Framework basin', shape:'oval', components:true, attributes:['Framework','Oval basin','Component-configurable'] },
+  { id:'double', name:'Catino Doppio with drawer', dims:'110 × 54 × 83 h cm', type:'Double basin system', shape:'double', components:true, attributes:['Double washbasin','Drawer version','Component-configurable'] },
+  { id:'rett110', name:'Catino Rettangolare with shelf', dims:'110 × 54 × 83 h cm', type:'Framework basin', shape:'rectwide', components:true, attributes:['Framework','Shelf version','Component-configurable'] },
+  { id:'top45', name:'Round on top bowl Catino 45', dims:'45 × 45 × 16 h cm', type:'On-top basin', shape:'topround', components:false, attributes:['Countertop bowl','45 cm model'] },
+  { id:'top55', name:'Oval on top bowl Catino 55', dims:'55 × 42 × 16 h cm', type:'On-top basin', shape:'topoval', components:false, attributes:['Countertop bowl','55 cm model'] },
+  { id:'top65', name:'Oval on top bowl Catino 65', dims:'65 × 44 × 16 h cm', type:'On-top basin', shape:'topovalwide', components:false, attributes:['Countertop bowl','65 cm model'] }
+];
+const NAV_CRUMBS = [{"label":"Collections","href":"Collection Archive.dc.html"},{"label":"Bathroom equipment","href":"Material Category.dc.html#bathroom-equipment"},{"label":"Sanitary ware","href":"Material Category.dc.html#sanitary-ware"},{"label":"furniture","href":"Material Category.dc.html#bathroom-furniture"}]; const NAV_SECTIONS = [{"id":"models","label":"Models"},{"id":"groups","label":"Product groups"},{"id":"finishes","label":"Finishes by role"},{"id":"technical","label":"Technical"},{"id":"related","label":"Related"}]; const NAV_SELF = 'i-catini'; const NAV_L2 = 'sanitary-ware';
+const navExtras = (galleryArr) => { const C = window.AFOI_CATALOG; const related = C ? ['sensiterre', 'otis', 'i-catini', 'pan-s', 'elements'].filter((x) => x !== NAV_SELF).map((x) => C.collection(x)).filter(Boolean).slice(0, 4).map((c) => { const im = C.collectionImageFor(c.slug); const n = C.node(c.type); return { image: im.src, alt: im.alt, brand: c.brand, type: n ? n.name : '', title: c.name, fact: (C.productsFor(c.slug).length ? String(C.productsFor(c.slug).length).padStart(2, '0') + ' products' : 'Configurator'), href: C.route.collection(c.slug), action: 'Collection ↗' }; }) : [];
+  return { crumbItems: NAV_CRUMBS, crumbCurrent: "I Catini", sections: NAV_SECTIONS, relatedItems: related, relatedAction: { label: 'All collections ↗', href: C ? C.route.collectionArchive() : 'Collection Archive.dc.html' }, galleryImages: (galleryArr || []).map((x) => ({ src: x[0], alt: x[1], credit: x[2] })) }; };
+class Component extends DCLogic {
+  state = { menuOpen: false, modelId: 'round', basin: 'Gloss white', top: 'Bianco Carrara', frame: 'Matt black' };
+  routes = window.AFOI_ROUTES;
+  componentDidMount() {
+    const h = decodeURIComponent((window.location.hash || '').slice(1));
+    if (cieloModels.some((m) => m.id === h)) this.setState({ modelId: h });
+  }
+  basinDiagram(model) {
+    const e = React.createElement;
+    const shapes = {
+      round: [e('ellipse', { key: 'a', className: 'basin', cx: 420, cy: 125, rx: 130, ry: 90 }), e('ellipse', { key: 'b', fill: 'rgba(255,255,255,.28)', cx: 420, cy: 125, rx: 75, ry: 47 })],
+      oval: [e('ellipse', { key: 'a', className: 'basin', cx: 420, cy: 125, rx: 185, ry: 82 }), e('ellipse', { key: 'b', fill: 'rgba(255,255,255,.28)', cx: 420, cy: 125, rx: 120, ry: 43 })],
+      double: [e('rect', { key: 'a', className: 'basin', x: 190, y: 55, width: 460, height: 140, rx: 36 }), e('ellipse', { key: 'b', fill: 'rgba(255,255,255,.25)', cx: 330, cy: 125, rx: 82, ry: 42 }), e('ellipse', { key: 'c', fill: 'rgba(255,255,255,.25)', cx: 510, cy: 125, rx: 82, ry: 42 })],
+      rect: [e('rect', { key: 'a', className: 'basin', x: 260, y: 55, width: 320, height: 140, rx: 35 }), e('rect', { key: 'b', fill: 'rgba(255,255,255,.24)', x: 320, y: 92, width: 200, height: 68, rx: 24 })],
+      rectwide: [e('rect', { key: 'a', className: 'basin', x: 185, y: 55, width: 470, height: 140, rx: 35 }), e('rect', { key: 'b', fill: 'rgba(255,255,255,.24)', x: 275, y: 92, width: 290, height: 68, rx: 24 })],
+      topround: [e('ellipse', { key: 'a', className: 'basin', cx: 420, cy: 210, rx: 145, ry: 92 }), e('ellipse', { key: 'b', fill: 'rgba(255,255,255,.28)', cx: 420, cy: 202, rx: 88, ry: 47 })],
+      topoval: [e('ellipse', { key: 'a', className: 'basin', cx: 420, cy: 210, rx: 185, ry: 88 }), e('ellipse', { key: 'b', fill: 'rgba(255,255,255,.28)', cx: 420, cy: 202, rx: 120, ry: 43 })],
+      topovalwide: [e('ellipse', { key: 'a', className: 'basin', cx: 420, cy: 210, rx: 215, ry: 88 }), e('ellipse', { key: 'b', fill: 'rgba(255,255,255,.28)', cx: 420, cy: 202, rx: 140, ry: 43 })]
+    };
+    const kids = [...(shapes[model.shape] || shapes.rect)];
+    if (model.components) {
+      kids.push(e('rect', { key: 'top', className: 'top', x: 145, y: 235, width: 550, height: 30, rx: 5 }));
+      kids.push(e('path', { key: 'frame', className: 'frame', d: 'M180 260V398M660 260V398M180 398H660' }));
+    }
+    return e('svg', { className: 'basin-diagram', viewBox: '0 0 840 430', role: 'img', 'aria-label': model.name + ' schematic' }, kids);
+  }
+  renderVals() { return { ...this.renderPage(), ...navExtras(null), ...window.AFOI_NAV_VALS(this, NAV_L2) }; }
+  renderPage() {
+    const st = this.state;
+    const model = cieloModels.find((m) => m.id === st.modelId) || cieloModels[2];
+    const swatch = (list, key, disabledAll) => list.map(([name, colour]) => ({ name, cls: st[key] === name ? 'active' : '', pressed: st[key] === name, disabled: !!disabledAll, style: { '--swatch': colour }, onClick: () => this.setState({ [key]: name }) }));
+    const colourOf = (list, name) => (list.find((f) => f[0] === name) || list[0])[1];
+    return {
+      menuOpen: st.menuOpen,
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      modelButtons: cieloModels.map((m, i) => ({ n: String(i + 1).padStart(2, '0'), name: m.name, dims: m.dims, cls: m.id === model.id ? 'active' : '', pressed: m.id === model.id, onClick: () => this.setState({ modelId: m.id }) })),
+      basinDiagram: this.basinDiagram(model),
+      stageStyle: { '--basin': colourOf(cieloCeramic, st.basin), '--top': colourOf(cieloMarble, st.top), '--frame': colourOf(cieloMetal, st.frame) },
+      modelType: model.type, modelName: model.name, modelDims: model.dims,
+      modelRouteHref: encodeURI('Product.dc.html') + '#catini-' + model.id,
+      basinSwatches: swatch(cieloCeramic, 'basin', false),
+      topSwatches: swatch(cieloMarble, 'top', !model.components),
+      frameSwatches: swatch(cieloMetal, 'frame', !model.components),
+      topGroupCls: model.components ? '' : 'unavailable',
+      frameGroupCls: model.components ? '' : 'unavailable',
+      rBasin: st.basin,
+      rTop: model.components ? st.top : 'Not applicable',
+      rFrame: model.components ? st.frame : 'Not applicable',
+      techModel: model.name + ' · ' + model.type,
+      techAttributes: model.attributes.join(' · '),
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Structured collection edition'],
+    };
+  }
+}
+</script>
+</body>
+</html>

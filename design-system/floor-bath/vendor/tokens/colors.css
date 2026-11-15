@@ -1,0 +1,10 @@
+/* AFOI DELI color tokens — base values verbatim from site.css, plus semantic aliases. */
+:root{
+--paper:#eee9df;--paper2:#f7f3eb;--ink:#1d1c19;--muted:#777168;--line:rgba(29,28,25,.23);
+--img-placeholder:#c8c1b6;--img-contain-bg:#e4ded4;--surface-reference:#d8d1c5;--surface-category-all:#ddd6ca;
+--ink-panel-hover:#34322d;--line-on-ink:rgba(255,255,255,.24);--muted-on-ink:#aaa59b;--muted-on-reference:#625e57;
+/* semantic aliases */
+--surface-page:var(--paper);--surface-editorial:var(--paper2);--surface-dark:var(--ink);
+--text-body:var(--ink);--text-muted:var(--muted);--text-on-dark:var(--paper);
+--border-rule:var(--line);--border-rule-dark:var(--line-on-ink);
+}

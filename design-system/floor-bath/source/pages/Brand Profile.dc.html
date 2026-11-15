@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Brand Profile">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="brand-profile-hero">
+    <div class="shell">
+      <div class="brand-profile-breadcrumb"><a href="Brands.dc.html">Brand partners</a><span>{{ breadcrumb }}</span></div>
+      <div class="brand-profile-heading">
+        <sc-if value="{{ showImgMark }}" hint-placeholder-val="{{ false }}"><div class="{{ markCls }}"><img src="{{ logo }}" alt="{{ logoAlt }}"></div></sc-if>
+        <sc-if value="{{ showTextMark }}" hint-placeholder-val="{{ false }}"><div class="brand-profile-mark" style="display:grid;place-items:center"><span style="font-size:20px;font-weight:600;text-align:center;padding:8px">{{ name }}</span></div></sc-if>
+        <div><p class="kicker">{{ category }}</p><h1>{{ name }}</h1></div>
+        <p>{{ deck }}</p>
+      </div>
+      <sc-if value="{{ ready }}" hint-placeholder-val="{{ false }}"><figure class="brand-profile-image"><img src="{{ hero }}" alt="{{ heroAlt }}"><figcaption>{{ heroCredit }}</figcaption></figure></sc-if>
+      <dl class="brand-fact-rail">
+        <sc-for list="{{ facts }}" as="f" hint-placeholder-count="4">
+          <div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>
+        </sc-for>
+      </dl>
+    </div>
+  </section>
+  <section class="brand-featured">
+    <div class="shell">
+      <div class="brand-featured-heading"><div><p class="kicker">In the library · collections &amp; products</p><h2>A short material edit.</h2></div><p>Curated collections first, then the brand’s own product records from the current AFOI DELI library.</p></div>
+      <div class="brand-featured-grid">
+        <sc-for list="{{ featured }}" as="p" hint-placeholder-count="2">
+          <a href="{{ p.href }}">
+            <figure class="{{ p.figureCls }}"><img src="{{ p.img }}" alt="{{ p.alt }}" loading="lazy"></figure>
+            <div class="brand-featured-meta"><span>{{ p.brand }}</span><span>{{ p.category }}</span></div>
+            <h3>{{ p.title }}</h3>
+            <dl>
+              <sc-for list="{{ p.highlights }}" as="h" hint-placeholder-count="2">
+                <div><dt>{{ h.label }}</dt><dd>{{ h.value }}</dd></div>
+              </sc-for>
+            </dl>
+            <b>View collection <i class="xplus">+</i></b>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+  <section class="brand-brief">
+    <div class="shell brand-brief-grid">
+      <p class="kicker">Brief presentation</p>
+      <div class="brand-story"><h2>{{ storyTitle }}</h2>
+        <sc-for list="{{ story }}" as="s" hint-placeholder-count="2"><p>{{ s }}</p></sc-for>
+      </div>
+      <aside><p>{{ statement }}</p><a class="button" href="{{ official }}" target="_blank" rel="noreferrer">Visit official website</a>
+        <div style="display:flex;flex-direction:column;gap:9px;margin-top:20px">
+          <sc-for list="{{ collectionLinks }}" as="l" hint-placeholder-count="0">
+            <a href="{{ l.href }}" style="font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgba(29,28,25,.4);padding-bottom:4px;align-self:flex-start">{{ l.label }} <i class="xplus">+</i></a>
+          </sc-for>
+        </div></aside>
+    </div>
+  </section>
+  
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="Supplier marks and selected photography are presented as credited editorial references. Availability and final specifications are confirmed during project development." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · official reference photography</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false, slug: 'atlas-concorde', dataReady: false };
+  routes = window.AFOI_ROUTES;
+  componentDidMount() {
+    const readHash = () => {
+      const h = decodeURIComponent((window.location.hash || '').slice(1));
+      if (h) this.setState({ slug: h });
+    };
+    readHash();
+    window.addEventListener('hashchange', readHash);
+    this._poll = setInterval(() => { if (window.AFOI_BRAND_PROFILES && window.AFOI_SIGNATURE_PRODUCTS) { clearInterval(this._poll); this.setState({ dataReady: true }); } }, 60);
+  }
+  componentWillUnmount() { clearInterval(this._poll); }
+  renderVals() { return { ...this.renderPage(), crumbItems: [{ label: 'Brands', href: 'Brands.dc.html' }], ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    const st = this.state;
+    const brands = window.AFOI_BRAND_PROFILES || [];
+    const products = window.AFOI_SIGNATURE_PRODUCTS || [];
+    const featuredMap = window.AFOI_BRAND_FEATURED || {};
+    const empty = { number: '—', name: '', logo: '', category: '', origin: '', statement: '', deck: '', storyTitle: '', story: [], facts: [], hero: 'assets/hero-bath.webp', heroAlt: '', heroCredit: '', official: '#' };
+    const slugOf = window.AFOI_BRAND_SLUG || ((n) => String(n || '').toLowerCase().replace(/[^a-z0-9]+/g, '-'));
+    let brand = brands.find((b) => b.slug === st.slug);
+    if (!brand && st.slug && brands.length) {
+      // brand term referenced by products but without an editorial profile yet: render a pending profile from live product data
+      const own = products.filter((p) => slugOf(p.brand) === st.slug);
+      const stub = (window.AFOI_BRAND_STUBS || {})[st.slug] || {};
+      const name = stub.name || (own[0] && own[0].brand) || st.slug.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+      let official = '#'; try { if (own[0] && own[0].source) official = new URL(own[0].source).origin; } catch (e) {}
+      brand = { ...empty, slug: st.slug, name, category: stub.category || (own[0] ? own[0].category : 'Partner'), origin: 'Stub record · profile pending', deck: 'Stub brand record. The collections and products below are live in the library; logo, presentation and facts follow when the brand record is completed.', storyTitle: 'Profile in preparation.', story: ['status_workflow · stub: this partner is referenced by products in the current library, so the record exists as a link target. It is excluded from the brand index until published.'], facts: [['Products in library', String(own.length).padStart(2, '0')], ['Categories', [...new Set(own.map((p) => p.category))].join(' · ') || '—'], ['Status', 'stub']], hero: own[0] ? own[0].gallery[0][0] : empty.hero, heroAlt: own[0] ? own[0].gallery[0][1] : '', heroCredit: own[0] ? own[0].gallery[0][2] : '', official, collections: stub.collections || [] };
+    }
+    brand = brand || brands[0] || empty;
+    const deepRoutes = { sensiterre: 'Collection SensiTerre.dc.html' };
+    const featuredSlugs = featuredMap[brand.slug] || [];
+    const featured = featuredSlugs.map((slug) => products.find((p) => p.slug === slug)).filter(Boolean)
+      .concat(products.filter((p) => slugOf(p.brand) === brand.slug && !featuredSlugs.includes(p.slug)));
+    return {
+      menuOpen: st.menuOpen,
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      ready: true,
+      breadcrumb: brand.number === '—' ? brand.origin : brand.number + ' / 10 · ' + brand.origin,
+      markCls: 'brand-profile-mark ' + (brand.logoClass || ''),
+      showImgMark: !!brand.logo, showTextMark: !brand.logo && !!brand.name,
+      collectionLinks: (() => { const C = window.AFOI_CATALOG; const own = C ? C.byBrand(brand.name).collections.map((c) => ({ label: c.name + ' — collection', href: C.route.collection(c.slug) })) : []; const manual = (brand.collections || []).map((l) => ({ label: l.label, href: encodeURI(l.href) })); const seen = new Set(); return own.concat(manual).filter((l) => !seen.has(l.href) && seen.add(l.href)); })(),
+      logo: brand.logo, logoAlt: brand.name + ' logo',
+      category: brand.category, name: brand.name, deck: brand.deck,
+      hero: brand.hero, heroAlt: brand.heroAlt, heroCredit: brand.heroCredit,
+      facts: brand.facts.map(([label, value]) => ({ label, value })),
+      storyTitle: brand.storyTitle, story: brand.story, statement: brand.statement, official: brand.official,
+      featured: (() => {
+        const C = window.AFOI_CATALOG;
+        const sigCards = featured.map((p) => ({
+          href: C && C.isSignatureCollection(p.slug) ? C.route.collection(p.slug) : encodeURI('Product.dc.html') + '#' + p.slug,
+          figureCls: 'image' + (p.galleryMode === 'contain' ? ' product-image-contain' : ''),
+          img: p.gallery[0][0], alt: p.gallery[0][1],
+          brand: p.brand, category: (C && C.isSignatureCollection(p.slug) ? 'Collection · ' : 'Product · ') + p.category, title: p.title,
+          highlights: p.highlights.slice(0, 2).map(([label, value]) => ({ label, value })),
+        }));
+        const own = C ? C.byBrand(brand.name).products.filter((p) => !p.signature).slice(0, 4).map((p) => { const n = C.node(p.type); return { href: C.route.product(p.slug), figureCls: 'image', img: p.img || (n ? n.img : ''), alt: p.name, brand: p.brand, category: 'Product · ' + (n ? n.name : ''), title: p.name, highlights: [{ label: 'Installation', value: p.mounting.map((x) => C.label('mounting', x)).join(' / ') || '—' }, { label: 'Dimensions', value: p.dims || '—' }] }; }) : [];
+        return sigCards.concat(own).slice(0, 6);
+      })(),
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Partner edition · v1'],
+    };
+  }
+}
+</script>
+</body>
+</html>

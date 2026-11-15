@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Kitchens">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="page-hero kitchen-page-hero"><div class="shell page-hero-grid"><p class="kicker">Complete kitchen planning</p><h1>Kitchens</h1><p>Cabinetry, worktops, surfaces and equipment developed as one architectural system.</p></div></section>
+  <section class="shell kitchen-lead"><figure class="image"><img src="assets/products/poetica-02.webp" alt="Scavolini Poetica kitchen in Pecan Ash"></figure><div><p class="kicker"><a href="Brand Profile.dc.html#scavolini" style="color:inherit;text-decoration:none" style-hover="text-decoration:underline">Scavolini</a> · <a href="Collection.dc.html#poetica" style="color:inherit;text-decoration:none" style-hover="text-decoration:underline">Poetica</a></p><h2>A warmer modernity.</h2><p>Framed ash doors, precise island volumes and carefully layered surfaces allow the kitchen to feel crafted without becoming nostalgic.</p><a class="button" href="Collection.dc.html#poetica">Explore Poetica</a></div></section>
+  <section class="kitchen-services rule"><div class="shell service-compact-grid"><article><span>01</span><h3>Plan</h3><p>Circulation, working zones, storage and the relationship to adjacent living space.</p></article><article><span>02</span><h3>Compose</h3><p>Doors, worktops, flooring, wall surfaces, lighting and hardware in one palette.</p></article><article><span>03</span><h3>Coordinate</h3><p>Product definition, ordering, delivery and collaboration with the wider project team.</p></article><article><span>04</span><h3>Resolve</h3><p>Junctions, edge details and material transitions reviewed before the room is built.</p></article></div></section>
+  <section class="shell" style="padding-top:10px;padding-bottom:10px">
+    <div class="compact-heading"><div><p class="kicker">Kitchen categories</p><h2>Kitchen categories · 03</h2></div><p>Systems, faucets and sinks are separate product types in the library; each opens its own category grid with filters.</p></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px">
+        <a href="Material Category.dc.html#kitchen-systems" style="position:relative;display:block;overflow:hidden;aspect-ratio:16/10;background:#2b2a27"><img src="assets/products/poetica-02.webp" alt="Kitchen Systems" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 0.8s cubic-bezier(0.2,0.65,0.2,1)" style-hover="transform:scale(1.03)"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,28,25,0.04) 38%,rgba(29,28,25,0.66));pointer-events:none"></span><span style="position:absolute;top:16px;left:18px;font-size:12px;letter-spacing:0.14em;color:rgba(245,240,230,0.85);pointer-events:none">01</span><span style="position:absolute;top:16px;right:18px;font-size:14px;color:rgba(245,240,230,0.85);pointer-events:none"><i class="xplus">+</i></span><span style="position:absolute;left:18px;right:18px;bottom:16px;pointer-events:none"><b style="display:block;font-size:clamp(20px,1.8vw,26px);font-weight:600;line-height:1.08;color:#f5f0e6">Kitchen Systems</b><i style="display:block;font-style:normal;font-size:12.5px;margin-top:6px;color:rgba(245,240,230,0.78)">Cabinetry · worktops · living systems</i></span></a>
+        <a href="Material Category.dc.html#kitchen-faucets" style="position:relative;display:block;overflow:hidden;aspect-ratio:16/10;background:#2b2a27"><img src="assets/landing-kitchens.jpg" alt="Kitchen Faucets" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 0.8s cubic-bezier(0.2,0.65,0.2,1)" style-hover="transform:scale(1.03)"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,28,25,0.04) 38%,rgba(29,28,25,0.66));pointer-events:none"></span><span style="position:absolute;top:16px;left:18px;font-size:12px;letter-spacing:0.14em;color:rgba(245,240,230,0.85);pointer-events:none">02</span><span style="position:absolute;top:16px;right:18px;font-size:14px;color:rgba(245,240,230,0.85);pointer-events:none"><i class="xplus">+</i></span><span style="position:absolute;left:18px;right:18px;bottom:16px;pointer-events:none"><b style="display:block;font-size:clamp(20px,1.8vw,26px);font-weight:600;line-height:1.08;color:#f5f0e6">Kitchen Faucets</b><i style="display:block;font-style:normal;font-size:12.5px;margin-top:6px;color:rgba(245,240,230,0.78)">Mixers · pull-outs · boiling & filtered water</i></span></a>
+        <a href="Material Category.dc.html#kitchen-sinks" style="position:relative;display:block;overflow:hidden;aspect-ratio:16/10;background:#2b2a27"><img src="assets/products/poetica-03.webp" alt="Kitchen Sinks" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 0.8s cubic-bezier(0.2,0.65,0.2,1)" style-hover="transform:scale(1.03)"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,28,25,0.04) 38%,rgba(29,28,25,0.66));pointer-events:none"></span><span style="position:absolute;top:16px;left:18px;font-size:12px;letter-spacing:0.14em;color:rgba(245,240,230,0.85);pointer-events:none">03</span><span style="position:absolute;top:16px;right:18px;font-size:14px;color:rgba(245,240,230,0.85);pointer-events:none"><i class="xplus">+</i></span><span style="position:absolute;left:18px;right:18px;bottom:16px;pointer-events:none"><b style="display:block;font-size:clamp(20px,1.8vw,26px);font-weight:600;line-height:1.08;color:#f5f0e6">Kitchen Sinks</b><i style="display:block;font-style:normal;font-size:12.5px;margin-top:6px;color:rgba(245,240,230,0.78)">Steel · ceramic · composite bowls</i></span></a>
+    </div>
+  </section>
+  <section class="kitchen-collection-section">
+    <div class="shell"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Breadcrumb" items="{{ crumbItems }}" current="Kitchen" hint-size="100%,32px"></x-import>
+      <div class="compact-heading"><div><p class="kicker">Kitchen collections</p><h2>Kitchen collections · 01</h2></div><p>The collection route brings together the photography, finishes, critical dimensions, technical notes and official catalogue.</p></div>
+      <div class="kitchen-collection-grid">
+        <a class="kitchen-featured-card" href="Collection.dc.html#poetica"><div class="image"><img src="assets/products/poetica-01.webp" alt="Poetica kitchen opening onto a soft pink dining room" loading="lazy"></div><div><span>Collection 01 · Scavolini</span><h3>Poetica</h3><p>Framed ash · porcelain worktops · lacquer · glass</p><b>Collection page <i class="xplus">+</i></b></div></a>
+        <div class="kitchen-detail-card"><div class="image"><img src="assets/products/poetica-03.webp" alt="Poetica linear kitchen composition" loading="lazy"></div><div><p class="kicker">The wider library</p><h3>Compare every kitchen collection in one place.</h3><p>As new systems are added, they enter the same searchable category grid with their materials, finishes and catalogue access visible.</p><a class="button" href="Material Category.dc.html#kitchen-systems">Go to kitchen collections</a></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="kitchen-consultation rule"><div class="shell"><p class="kicker">By appointment</p><h2>Bring the plan. Leave with a material direction.</h2><div><p>Review cabinetry and surfaces together, at the scale and in the light in which they will be experienced.</p><a class="button" href="Contact.dc.html">Book a kitchen consultation</a></div></div></section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Build the kitchen as part of the whole interior." note="Poetica photography is presented as an official Scavolini product reference. Availability and final configuration are confirmed during project development." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · kitchen edition</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false };
+  routes = window.AFOI_ROUTES;
+  renderVals() { return { ...this.renderPage(), crumbItems: [{ label: 'Products', href: 'Collections.dc.html' }], ...window.AFOI_NAV_VALS(this, 'kitchen') }; }
+  renderPage() {
+    return {
+      menuOpen: this.state.menuOpen,
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Kitchen systems'],
+    };
+  }
+}
+</script>
+</body>
+</html>

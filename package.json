@@ -26,6 +26,7 @@
     "ds:sync": "node scripts/ds-sync.ts",
     "ds:verify": "node scripts/ds-verify.ts",
     "tokens:build": "node scripts/build-tokens.ts",
+    "floor-bath:build": "node scripts/build-floor-bath.ts",
     "import:configurators": "node scripts/import-configurators.ts",
     "import:scraped": "node scripts/import-scraped.ts",
     "demo-assets:build": "node scripts/build-demo-assets.ts",

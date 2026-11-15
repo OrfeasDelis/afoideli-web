@@ -232,6 +232,33 @@
       "allCollections": "Όλες οι συλλογές",
       "credits": "Πηγές φωτογραφιών"
     },
+    "shell": {
+      "logoLabel": "AFOI DELI · Floor + Bath · Αρχική",
+      "listShort": "Λίστα",
+      "searchPlaceholder": "Προϊόν, συλλογή ή brand",
+      "searchResults": "{count, plural, one {# αποτέλεσμα} other {# αποτελέσματα}}",
+      "searchNone": "Δεν βρέθηκαν αποτελέσματα",
+      "kindBrand": "Brand",
+      "kindCollection": "Συλλογή",
+      "kindProduct": "Προϊόν",
+      "menuLabel": "Μενού προϊόντων",
+      "panelSearch": "Αναζήτηση στη βιβλιοθήκη",
+      "categoriesCount": "{count, plural, one {# κατηγορία} other {# κατηγορίες}}",
+      "openCategory": "Άνοιγμα: {name} ↗",
+      "library": "Βιβλιοθήκη",
+      "showrooms": "Showrooms",
+      "startEnquiry": "Στείλτε αίτημα ↗",
+      "footerHeadline": "Ξεκινήστε από το υλικό. Χτίστε την ατμόσφαιρα.",
+      "footerMap": "Χάρτης ιστότοπου",
+      "footerProducts": "Προϊόντα",
+      "footerVisit": "Επίσκεψη",
+      "footerContact": "Επικοινωνία",
+      "planVisit": "Σχεδιάστε μια επίσκεψη ↗",
+      "contactLink": "Επικοινωνία ↗",
+      "location": "Αθήνα · Ελλάδα",
+      "breadcrumb": "Διαδρομή πλοήγησης",
+      "breadcrumbMore": "Εμφάνιση πλήρους διαδρομής"
+    },
     "finishLink": {
       "shown": "Εμφανίζεται η φωτογραφία του φινιρίσματος «{finish}».",
       "none": "Δεν υπάρχει φωτογραφία για το φινίρισμα «{finish}»: η εικόνα παραμένει ως έχει."

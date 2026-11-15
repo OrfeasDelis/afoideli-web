@@ -232,6 +232,33 @@
       "allCollections": "All collections",
       "credits": "Photograph credits"
     },
+    "shell": {
+      "logoLabel": "AFOI DELI · Floor + Bath · Home",
+      "listShort": "List",
+      "searchPlaceholder": "Product, collection or brand",
+      "searchResults": "{count, plural, one {# result} other {# results}}",
+      "searchNone": "No results found",
+      "kindBrand": "Brand",
+      "kindCollection": "Collection",
+      "kindProduct": "Product",
+      "menuLabel": "Products menu",
+      "panelSearch": "Search the library",
+      "categoriesCount": "{count, plural, one {# category} other {# categories}}",
+      "openCategory": "Open {name} ↗",
+      "library": "Library",
+      "showrooms": "Showrooms",
+      "startEnquiry": "Send an enquiry ↗",
+      "footerHeadline": "Begin with the material. Build the atmosphere.",
+      "footerMap": "Site map",
+      "footerProducts": "Products",
+      "footerVisit": "Visit",
+      "footerContact": "Contact",
+      "planVisit": "Plan a visit ↗",
+      "contactLink": "Contact ↗",
+      "location": "Athens · Greece",
+      "breadcrumb": "Breadcrumb",
+      "breadcrumbMore": "Show full path"
+    },
     "finishLink": {
       "shown": "Showing the photograph of the finish “{finish}”.",
       "none": "There is no photograph for the finish “{finish}”: the image stays as it is."

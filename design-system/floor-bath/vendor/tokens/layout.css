@@ -1,0 +1,11 @@
+/* AFOI DELI layout tokens. */
+:root{
+--max:1560px;--g:clamp(18px,3vw,50px);/* @kind spacing */
+--header-h:74px;--header-h-mobile:66px;--stepper-bar-h:56px;
+--bp-nav-collapse:1050px;--bp-mobile:760px;
+/* rhythm steps (Phase 2 dial) */
+--s-section:clamp(68px,8vw,124px);--s-hero:clamp(58px,7.2vw,108px);--s-block:clamp(30px,4vw,64px);--s-row:clamp(17px,2vw,29px);
+--gap:clamp(18px,3vw,50px);--gap-tight:clamp(10px,1.4vw,22px);
+--section-pad:var(--s-section);
+--hover-scale:1.025;/* @kind other */--hover-scale-duration:.8s;/* @kind other */--ease-image:cubic-bezier(.2,.65,.2,1);/* @kind other */
+}

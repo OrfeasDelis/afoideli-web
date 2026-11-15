@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <script src="assets/journal.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Journal Article">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <article class="journal-article">
+    <section class="journal-article-hero">
+      <div class="shell">
+        <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Breadcrumb" items="{{ crumbItems }}" current="{{ breadcrumb }}" hint-size="100%,32px"></x-import>
+        <div class="journal-article-title"><p class="kicker">{{ type }}</p><h1>{{ title }}</h1><p>{{ deck }}</p></div>
+        <sc-if value="{{ ready }}" hint-placeholder-val="{{ false }}"><figure class="image"><img src="{{ hero }}" alt="{{ heroAlt }}"><figcaption>{{ heroCredit }}</figcaption></figure></sc-if>
+        <dl>
+          <sc-for list="{{ facts }}" as="f" hint-placeholder-count="4">
+            <div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>
+          </sc-for>
+        </dl>
+      </div>
+    </section>
+    <section class="journal-article-body">
+      <div class="shell journal-article-grid">
+        <aside><p class="kicker">Editorial note</p><p>{{ lead }}</p><a class="button" href="{{ source }}" target="_blank" rel="noopener">{{ sourceTitle }}</a></aside>
+        <div class="journal-article-copy">
+          <sc-for list="{{ sections }}" as="s" hint-placeholder-count="2">
+            <section><h2>{{ s.title }}</h2>
+              <sc-for list="{{ s.paragraphs }}" as="p" hint-placeholder-count="2"><p>{{ p }}</p></sc-for>
+            </section>
+          </sc-for>
+          <blockquote>{{ note }}</blockquote>
+        </div>
+      </div>
+    </section>
+    <section class="journal-related"><a class="shell" href="{{ relatedHref }}"><sc-if value="{{ ready }}" hint-placeholder-val="{{ false }}"><div class="image"><img src="{{ relatedImage }}" alt="{{ relatedTitle }}" loading="lazy"></div></sc-if><div><p class="kicker">Related collection</p><h2>{{ relatedTitle }}</h2><p>{{ relatedDeck }}</p></div><b><i class="xplus">+</i></b></a></section>
+  </article>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Read the idea. Verify the detail." note="Editorial notes summarize official manufacturer information for early design orientation. Current product documentation governs final specification." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · sourced editorial</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false, slug: 'bespoke-porcelain', dataReady: false };
+  routes = window.AFOI_ROUTES;
+  componentDidMount() {
+    const readHash = () => {
+      const h = decodeURIComponent((window.location.hash || '').slice(1));
+      if (h) this.setState({ slug: h });
+    };
+    readHash();
+    window.addEventListener('hashchange', readHash);
+    this._poll = setInterval(() => { if (window.AFOI_JOURNAL_STORIES) { clearInterval(this._poll); this.setState({ dataReady: true }); } }, 60);
+  }
+  componentWillUnmount() { clearInterval(this._poll); }
+  renderVals() { return { ...this.renderPage(), crumbItems: [{ label: 'Journal', href: 'Moodboards.dc.html' }], ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    const st = this.state;
+    const stories = window.AFOI_JOURNAL_STORIES || [];
+    const empty = { number: '—', type: '', title: '', deck: '', hero: 'assets/moodboards/tonal-earth.png', heroAlt: '', heroCredit: '', facts: [], lead: '', sections: [], note: '', sourceTitle: '', source: '#', relatedTitle: '', relatedDeck: '', relatedHref: '#', relatedImage: 'assets/moodboards/tonal-earth.png' };
+    const story = stories.find((s) => s.slug === st.slug) || stories[0] || empty;
+    const relatedMap = { 'material.html?category=architectural-slabs': 'Material Category.dc.html#ceramic-surfaces?format=large-format', 'product.html?product=poetica': 'Collection.dc.html#poetica', 'product.html?product=tally': 'Collection.dc.html#tally' };
+    return {
+      menuOpen: st.menuOpen,
+      onNav: (label) => { window.location.href = encodeURI(this.routes[label] || '1. Home Page.dc.html'); },
+      onMenu: () => this.setState((s) => { const open = !s.menuOpen; document.body.classList.toggle('menu-open', open); return { menuOpen: open }; }),
+      ready: true,
+      breadcrumb: 'Journal ' + story.number + ' / 03',
+      type: story.type, title: story.title, deck: story.deck,
+      hero: story.hero, heroAlt: story.heroAlt, heroCredit: story.heroCredit,
+      facts: story.facts.map(([label, value]) => ({ label, value })),
+      lead: story.lead, source: story.source, sourceTitle: story.sourceTitle,
+      sections: story.sections, note: story.note,
+      relatedHref: (() => { const r = relatedMap[story.relatedHref] || story.relatedHref || '#'; const i = r.indexOf('#'); return i >= 0 ? encodeURI(r.slice(0, i)) + r.slice(i) : encodeURI(r); })(),
+      relatedImage: story.relatedImage, relatedTitle: story.relatedTitle, relatedDeck: story.relatedDeck,
+      footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'Material journal'],
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/site.css">
+  <link rel="stylesheet" href="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/css/catalogue.css">
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_bundle.js"></script>
+  <script src="_ds/afoi-deli-design-system-69624308-b629-4fcd-9ee7-58c80edbd1e8/_ds_nav.js"></script>
+  <script src="assets/products.js"></script>
+  <script src="assets/brands.js"></script>
+  <script src="assets/otis-data.js"></script>
+  <script src="assets/catalog.js"></script>
+  <script src="assets/site-nav.js"></script>
+  <style>
+    a{color:inherit}a:hover{color:inherit}
+  </style>
+</helmet>
+<div data-screen-label="Product archive · /products/all/">
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Header" variant="sticky" mark="image" active="{{ activeL1 }}" menu-open="{{ menuOpen }}" on-menu-toggle="{{ onMenuToggle }}" hint-size="100%,74px"></x-import>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.MenuPanel" open="{{ menuOpen }}" on-close="{{ onMenuClose }}" current="{{ navCurrent }}" hint-size="100%,0px"></x-import>
+
+<main>
+  <section class="page-hero library-hero" style="padding-bottom:0"><div class="shell">
+    <p class="kicker">{{ kicker }}</p>
+    <div style="display:grid;grid-template-columns:minmax(320px,1.5fr) 1fr;gap:var(--gap);align-items:end;margin-top:20px">
+      <div><h1 style="margin:0 0 var(--s-row)">Products</h1><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Tabs" items="{{ viewTabs }}" value="all" label="Products view" hint-size="auto,40px"></x-import></div>
+      <p style="margin:0 0 12px;max-width:46ch;font-size:var(--t-lead);justify-self:end">Every published product record across the four branches. Collections have their own archive.</p>
+    </div>
+  </div></section>
+  <section class="shell" style="padding-top:var(--s-row)">
+    <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PageToolbar" primary="{{ worldTabs }}" facets="{{ facets }}" on-facet="{{ onFacet }}" query="{{ query }}" on-query="{{ onQuery }}" applied="{{ applied }}" on-clear-all="{{ onClear }}" count="{{ count }}" count-label="products" sort="{{ sortCtl }}" hint-size="100%,120px"></x-import>
+    <sc-if value="{{ hasResults }}" hint-placeholder-val="{{ true }}">
+      <div class="signature-grid" style="margin-top:var(--s-row)">
+        <sc-for list="{{ cards }}" as="p" hint-placeholder-count="12">
+          <x-import component-from-global-scope="AFOIDELIDesignSystem_696243.ProductCard" href="{{ p.href }}" image="{{ p.image }}" alt="{{ p.alt }}" number="{{ p.number }}" brand="{{ p.brand }}" category="{{ p.category }}" title="{{ p.title }}" specs="{{ p.specs }}" chapter="{{ p.chapter }}" contain="{{ p.contain }}" hint-size="100%,420px"></x-import>
+        </sc-for>
+      </div>
+    </sc-if>
+    <sc-if value="{{ noResults }}" hint-placeholder-val="{{ false }}"><div style="padding:var(--s-block) 0"><x-import component-from-global-scope="AFOIDELIDesignSystem_696243.EmptySearchState" query="{{ emptyQuery }}" on-reset="{{ onClear }}" hint-size="100%,160px"></x-import><a class="editorial-link" href="Contact.dc.html" style="display:inline-block;margin-top:var(--s-row)">Ask for a focused selection ↗</a></div></sc-if>
+  </section>
+</main>
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.Footer" headline="Begin with the material. Build the atmosphere." note="Official product photography and technical information are credited on each study. Product availability and final specifications are confirmed during project development." bottom="{{ footerBottom }}" hint-size="100%,420px"></x-import>
+
+<x-import component-from-global-scope="AFOIDELIDesignSystem_696243.PrototypeNotice" hint-size="auto,30px">Prototype · official reference photography</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const pad = (n) => String(n).padStart(2, '0');
+class Component extends DCLogic {
+  state = { menuOpen: false, world: 'All', query: '', facets: {}, sort: 'name', ready: false };
+  componentDidMount() {
+    const readHash = () => { const p = new URLSearchParams((window.location.hash || '').slice(1)); const facets = {}; ['brand', 'mounting', 'material'].forEach((k) => { if (p.get(k)) facets[k] = p.get(k); }); this.setState({ world: p.get('world') || 'All', query: p.get('q') || '', facets }); };
+    readHash(); window.addEventListener('hashchange', readHash);
+    this._poll = setInterval(() => { if (window.AFOI_CATALOG && window.AFOI_SIGNATURE_PRODUCTS && window.AFOI_OTIS) { clearInterval(this._poll); this.setState({ ready: true }); } }, 60);
+  }
+  componentWillUnmount() { clearInterval(this._poll); }
+  setFacet(k, v) { this.setState((s) => { const facets = { ...s.facets, [k]: v }; if (!v) delete facets[k]; return { facets }; }); }
+  renderVals() { return { ...this.renderPage(), ...window.AFOI_NAV_VALS(this) }; }
+  renderPage() {
+    const st = this.state; const C = window.AFOI_CATALOG;
+    const base = { menuOpen: st.menuOpen, footerBottom: ['© 2026 AFOI DELI', 'Athens · Greece', 'All products · v1'], viewTabs: [], worldTabs: null, facets: [], applied: [], cards: [], query: st.query, count: 0, hasResults: true, noResults: false, onQuery: () => {}, onClear: () => {}, onFacet: () => {}, sortCtl: null, emptyQuery: '' };
+    if (!C || !st.ready) return { ...base, kicker: '' };
+    const all = C.listed();
+    const q = st.query.trim().toLowerCase();
+    const inWorld = (p) => st.world === 'All' || C.l1Of(p.type) === st.world;
+    const pool = all.filter(inWorld);
+    const active = Object.keys(st.facets);
+    const matches = (p) => active.every((k) => (k === 'brand' ? C.slugify(p.brand) === st.facets[k] : (p[k] || []).includes(st.facets[k]))) && (!q || (p.name + ' ' + p.brand + ' ' + (p.article || p.articles || '') + ' ' + (C.node(p.type) || {}).name).toLowerCase().includes(q));
+    const visible = pool.filter(matches).sort((a, b) => (st.sort === 'brand' ? (a.brand.localeCompare(b.brand) || a.name.localeCompare(b.name)) : a.name.localeCompare(b.name)));
+    const brandTerms = () => { const c = {}; pool.forEach((p) => { c[C.slugify(p.brand)] = (c[C.slugify(p.brand)] || 0) + 1; }); return Object.keys(c).sort().map((k) => ({ slug: k, label: (pool.find((p) => C.slugify(p.brand) === k) || {}).brand, count: c[k] })); };
+    const facets = [{ tax: 'brand', label: 'Brand', value: st.facets.brand || '', terms: brandTerms() }, { tax: 'mounting', label: 'Installation', value: st.facets.mounting || '', terms: C.facetTerms(null, 'mounting', pool) }, { tax: 'material', label: 'Material', value: st.facets.material || '', terms: C.facetTerms(null, 'material', pool) }];
+    const labelOf = (k, v) => (facets.find((f) => f.tax === k).terms.find((t) => t.slug === v) || { label: v }).label;
+    const applied = active.map((k) => ({ label: facets.find((f) => f.tax === k).label + ' · ' + labelOf(k, st.facets[k]), onRemove: () => this.setFacet(k, '') })).concat(q ? [{ label: 'Search · ' + st.query, onRemove: () => this.setState({ query: '' }) }] : []);
+    const cards = visible.map((p, i) => { const sig = p.signature ? C.signature(p.signature) : null; const im = sig ? sig.gallery[0] : [p.img || C.imageFor(p.type).src, p.name, '']; const n = C.node(p.type); const coll = p.collection && C.collection(p.collection) ? C.collection(p.collection).name : '';
+      return { href: C.route.product(p.slug), image: im[0], alt: im[1], number: String(i + 1).padStart(3, '0'), brand: p.brand, category: n ? n.name : '', title: p.name, specs: (sig ? sig.highlights.slice(0, 2) : [['Dimensions', p.dims || '—'], ['Installation', (p.mounting || []).map((m) => C.label('mounting', m)).join(' / ') || '—']]).map(([label, value]) => ({ label, value })), chapter: [coll, n ? C.node(n.root).name : ''].filter(Boolean).join(' · '), contain: !!(sig && sig.galleryMode === 'contain') || !!p.img }; });
+    return { ...base,
+      kicker: pad(all.length) + ' products · ' + pad(C.roots.length) + ' branches',
+      viewTabs: [{ id: 'by-category', label: 'By category', href: C.route.root() }, { id: 'all', label: 'All products', count: pad(all.length) }],
+      worldTabs: { label: 'Branch', items: [{ id: 'All', label: 'All', count: pad(all.length) }].concat(C.roots.map((r) => ({ id: r, label: C.node(r).name, count: pad(all.filter((p) => C.l1Of(p.type) === r).length) }))), value: st.world, onChange: (v) => this.setState({ world: v, facets: {} }) },
+      facets: facets.filter((f) => f.terms.length > 1), onFacet: (k, v) => this.setFacet(k, v), applied, onQuery: (v) => this.setState({ query: v }), onClear: () => this.setState({ facets: {}, query: '', world: 'All' }),
+      sortCtl: { value: st.sort, onChange: (v) => this.setState({ sort: v }) }, count: visible.length, hasResults: visible.length > 0, noResults: visible.length === 0, emptyQuery: [st.query].concat(active.map((k) => labelOf(k, st.facets[k]))).filter(Boolean).join(' · '), cards };
+  }
+}
+</script>
+</body>
+</html>
