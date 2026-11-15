@@ -7,10 +7,11 @@ import { CollectionCard } from "@/components/ds/CollectionCard";
 import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { HeadRow } from "@/components/site/HeadRow";
+import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { getCollection } from "@/lib/content";
 import { BRAND_NAMES, CIELO_ITEMS, facetsFor, imageView, productHref, valuesOf, type CatalogueItem } from "./catalogue";
 import { HREF, type SanitarySub } from "./nav";
+import { countLabel } from "./trails";
 
 const COUNT = { one: "προϊόν", other: "προϊόντα" } as const;
 const COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
@@ -86,7 +87,7 @@ async function ItacaCard(): Promise<ReactElement | null> {
   const card = itacaCollectionCard(record);
   return (
     <section aria-labelledby="sanitary-collections">
-      <HeadRow id="sanitary-collections" title="Συλλογές" count={{ value: 1, unit: COLLECTIONS }} />
+      <SectionHeading id="sanitary-collections" title="Συλλογές" kicker={countLabel(1, COLLECTIONS)} />
       <div className="ad-grid ad-grid--collections">{card}</div>
     </section>
   );
@@ -131,7 +132,7 @@ export async function SanitaryListing({ sub, extra }: SanitaryListingProps): Pro
     <div className="site-listing">
       {await ItacaCard()}
       <section aria-labelledby="sanitary-products">
-        <HeadRow id="sanitary-products" title="Προϊόντα" count={{ value: items.length, unit: COUNT }} />
+        <SectionHeading id="sanitary-products" title="Προϊόντα" kicker={countLabel(items.length, COUNT)} />
         <FilterBar facets={facets} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν δεν ταιριάζει με αυτά τα φίλτρα." visitHref={HREF.contact} groupNav />
       </section>
     </div>

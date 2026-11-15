@@ -2,16 +2,20 @@
 // model, finish, with the summary beside it), then the enquiry band. The configurator's data is the import's
 // (prototype-data/octo-x.json): every choice is one of its products; the page's copy and photograph are the
 // collection record's drafts, under review.
+import Link from "next/link";
 import type { ReactElement } from "react";
 import type { ShownItem } from "@/components/ds/Shown";
-import { ProductIntro } from "@/components/site/ProductIntro";
+import { Button } from "@/components/ds/Button";
+import { FactRail, LabSection, ProductHead } from "@/components/floor-bath/detail";
+import { Figure } from "@/components/site/Figure";
 import { SiteMain } from "@/components/site/Rhythm";
 import { getCollection } from "@/lib/content";
 import { octoHref, resolveOcto, type OctoData } from "./configurator/octo-x";
 import { octoXData } from "./configurator/octo-x-data";
 import { OctoXConfigurator } from "./configurator/OctoXConfigurator";
 import { EnquirySection } from "./EnquirySection";
-import { categoryHref } from "./nav";
+import { brandHref, categoryHref, categoryLabel } from "./nav";
+import { detailTrail } from "./trails";
 
 const LANG = "el";
 
@@ -40,25 +44,23 @@ export async function OctoXView(): Promise<ReactElement> {
   const hero = record?.media.hero ?? null;
   return (
     <SiteMain>
-      <div className="ad-wrap">
-        <ProductIntro
-          backHref={categoryHref("taps")}
-          backLabel="Μπαταρίες"
-          brand="Zucchetti"
-          name={data.name}
-          intro={record?.summary ?? ""}
-          facts={[`${models} μοντέλα`, `${data.finishes.length} φινιρίσματα`]}
-          primary={{ href: "#configurator", label: "Διαμορφώστε το προϊόν σας" }}
-          image={hero}
-          shown={heroShown(data)}
-        />
-      </div>
-      <section className="ad-wrap site-tight" id="configurator" aria-labelledby="configurator-title">
-        <h2 className="ad-h2 site-config__title" id="configurator-title">
-          Επιλέξτε μοντέλο και φινίρισμα
-        </h2>
+      <ProductHead
+        trail={detailTrail({ href: categoryHref("taps"), label: categoryLabel("taps") })}
+        current={data.name}
+        kicker={<Link href={brandHref("zucchetti")}>Zucchetti</Link>}
+        title={data.name}
+        lead={record?.summary ?? ""}
+        facts={<FactRail facts={[{ label: "Μοντέλα", value: String(models) }, { label: "Φινιρίσματα", value: String(data.finishes.length) }]} />}
+        actions={
+          <Button variant="primary" href="#configurator">
+            Διαμορφώστε το προϊόν σας
+          </Button>
+        }
+        media={<Figure image={hero} shown={heroShown(data)} ratio="3x2" eager />}
+      />
+      <LabSection id="configurator" kicker="Διαμόρφωση" title="Επιλέξτε μοντέλο και φινίρισμα">
         <OctoXConfigurator data={data} enquiryHref="#enquiry" />
-      </section>
+      </LabSection>
       <EnquirySection name={data.name} />
     </SiteMain>
   );

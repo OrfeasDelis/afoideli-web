@@ -27,7 +27,7 @@ export function OctoXConfigurator({ data, enquiryHref }: OctoXConfiguratorProps)
     if (key !== undefined) update({ ...chooseOcto(data, query, key, value) });
   };
   return (
-    <div className="ad-cols site-config" id={CONFIG_ID}>
+    <div className="lab-config fb-lab-config site-config" id={CONFIG_ID}>
       <Summary summary={summary} />
       <Steps steps={steps} onChoose={choose} />
       <Documents summary={summary} enquiryHref={enquiryHref} />

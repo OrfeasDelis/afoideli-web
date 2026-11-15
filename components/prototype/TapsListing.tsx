@@ -6,10 +6,11 @@ import { createElement, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { HeadRow } from "@/components/site/HeadRow";
+import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { getCollection } from "@/lib/content";
 import { BRAND_NAMES, facetsFor, imageView, productHref, valuesOf, ZUCCHETTI_ITEMS, type CatalogueItem } from "./catalogue";
 import { HREF } from "./nav";
+import { countLabel } from "./trails";
 import { recordCollectionCard } from "./RecordCollectionView";
 
 const COUNT = { one: "προϊόν", other: "προϊόντα" } as const;
@@ -82,11 +83,11 @@ export async function TapsListing(): Promise<ReactElement> {
   return (
     <div className="site-listing">
       <section aria-labelledby="taps-collections">
-        <HeadRow id="taps-collections" title="Συλλογές" count={{ value: (octo === null ? 0 : 1) + (nostromo === null ? 0 : 1), unit: { one: "συλλογή", other: "συλλογές" } }} />
+        <SectionHeading id="taps-collections" title="Συλλογές" kicker={countLabel((octo === null ? 0 : 1) + (nostromo === null ? 0 : 1), { one: "συλλογή", other: "συλλογές" })} />
         <SeriesCards octo={octo} nostromo={nostromo} />
       </section>
       <section aria-labelledby="taps-products">
-        <HeadRow id="taps-products" title="Προϊόντα" count={{ value: items.length, unit: COUNT }} />
+        <SectionHeading id="taps-products" title="Προϊόντα" kicker={countLabel(items.length, COUNT)} />
         <FilterBar facets={facetsFor(ZUCCHETTI_ITEMS, true)} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν δεν ταιριάζει με αυτά τα φίλτρα." visitHref={HREF.contact} groupNav />
       </section>
     </div>

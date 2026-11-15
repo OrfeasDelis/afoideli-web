@@ -4,15 +4,16 @@
 // the cards are the collection record's products that the configurator does not cover.
 import { createElement, type ReactElement } from "react";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { HeadRow } from "@/components/site/HeadRow";
-import { ProductIntro } from "@/components/site/ProductIntro";
+import { Button } from "@/components/ds/Button";
+import { FactRail, HeroMedia, LabHead, LabSection, SectionNav } from "@/components/floor-bath/detail";
 import { SiteMain } from "@/components/site/Rhythm";
 import { getCollection, type ProductCard } from "@/lib/content";
 import { CIELO_ITEMS } from "./catalogue";
 import { itacaData } from "./configurator/itaca-data";
 import { ItacaConfigurator } from "./configurator/ItacaConfigurator";
 import { EnquirySection } from "./EnquirySection";
-import { sanitarySubHref } from "./nav";
+import { brandHref, categoryHref, categoryLabel, sanitarySubHref } from "./nav";
+import { detailTrail } from "./trails";
 
 const LANG = "el";
 const MODELS = { one: "προϊόν", other: "προϊόντα" } as const;
@@ -44,30 +45,31 @@ export async function ItacaView(): Promise<ReactElement> {
   const washbasins = Object.keys(data.products).filter((id) => id !== "355").length;
   return (
     <SiteMain>
-      <div className="ad-wrap">
-        <ProductIntro
-          backHref={sanitarySubHref("washbasins")}
-          backLabel="Νιπτήρες"
-          brand="Ceramica Cielo"
-          name={data.name}
-          intro={record?.summary ?? ""}
-          facts={[`Σχεδιασμός ${data.designer}`, `${washbasins} νιπτήρες`]}
-          primary={{ href: "#configurator", label: "Διαμορφώστε τον νιπτήρα σας" }}
-          image={hero}
-          caption={hero?.alt}
-        />
-      </div>
-      <section className="ad-wrap site-tight" id="configurator" aria-labelledby="configurator-title">
-        <h2 className="ad-h2 site-config__title" id="configurator-title">
-          Επιλέξτε νιπτήρα, χρώμα και φινίρισμα
-        </h2>
+      <LabHead
+        trail={detailTrail({ href: categoryHref("sanitary"), label: categoryLabel("sanitary") }, { href: sanitarySubHref("washbasins"), label: "Νιπτήρες" })}
+        current={data.name}
+        brand={{ name: "Ceramica Cielo", href: brandHref("ceramica-cielo") }}
+        title={data.name}
+        deck={record?.summary ?? ""}
+        actions={
+          <Button variant="primary" href="#configurator">
+            Διαμορφώστε τον νιπτήρα σας
+          </Button>
+        }
+      >
+        <HeroMedia image={hero} />
+        <FactRail facts={[{ label: "Σχεδιασμός", value: data.designer }, { label: "Νιπτήρες", value: String(washbasins) }]} />
+      </LabHead>
+      <SectionNav
+        sections={[{ id: "configurator", label: "Διαμόρφωση" }, ...(cards.length === 0 ? [] : [{ id: "models", label: "Λεκάνες, μπιντέ και αξεσουάρ" }])]}
+      />
+      <LabSection id="configurator" kicker="Διαμόρφωση" title="Επιλέξτε νιπτήρα, χρώμα και φινίρισμα">
         <ItacaConfigurator data={data} enquiryHref="#enquiry" />
-      </section>
+      </LabSection>
       {cards.length === 0 ? null : (
-        <section className="ad-wrap" aria-labelledby="itaca-models">
-          <HeadRow id="itaca-models" title="Λεκάνες, μπιντέ και αξεσουάρ" count={{ value: cards.length, unit: MODELS }} />
+        <LabSection id="models" alt kicker={`${cards.length} ${cards.length === 1 ? MODELS.one : MODELS.other}`} title="Λεκάνες, μπιντέ και αξεσουάρ">
           <div className="ad-grid ad-grid--models">{cards.map(modelCard)}</div>
-        </section>
+        </LabSection>
       )}
       <EnquirySection name={data.name} />
     </SiteMain>

@@ -264,6 +264,9 @@
       "none": "There is no photograph for the finish “{finish}”: the image stays as it is."
     },
     "product": {
+      "factType": "Type",
+      "factFinishes": "Finishes",
+      "factFiles": "Files",
       "gallery": "Photographs",
       "finishesEyebrow": "Options",
       "finishesTitle": "Finishes",

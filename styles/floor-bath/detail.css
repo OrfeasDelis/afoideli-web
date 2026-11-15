@@ -1,0 +1,290 @@
+/* The collection, product and kitchen pages, as the Floor + Bath design's detail pages draw them (round 13, task 5): the lab head
+   (.lab-hero, .lab-head), the hero photograph and fact rail, the section nav, the .lab-section blocks with their heads, the
+   product head (.product-hero) and the configuration layout (.lab-config). The design's own classes come from floor-bath.css;
+   this file holds the pieces the design styled inline (moved here under fb- classes) and the readings the Greek language forces:
+   large headings run at leading 1, not the design's .82 to .9, so that accented capitals and descenders do not collide on two
+   lines, and a long name or code breaks inside its column rather than push the page wide. Breakpoints are the design's. */
+
+/* ---------- The page opens with its head: the main gives up its own top padding and section gaps ---------- */
+.site-frame .site-main:has(> .fb-detail-head:first-child) {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.site-frame .site-main:has(> .fb-detail-head:first-child) > * + * {
+  margin-top: 0;
+}
+
+/* ---------- Lab head (collections) ---------- */
+.fb-lab-hero {
+  padding: var(--s-row) 0 0;
+}
+.fb-lab-hero .lab-head {
+  padding-top: var(--s-block);
+  padding-bottom: var(--s-block);
+}
+.fb-lab-hero .lab-head > * {
+  min-width: 0;
+}
+.fb-lab-hero .lab-head h1 {
+  margin: 8px 0 0;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.fb-lab-hero .lab-brand .kicker {
+  margin: 0;
+}
+.fb-lab-hero .lab-brand .kicker a {
+  text-decoration: none;
+}
+.fb-lab-hero .lab-brand .kicker a:hover {
+  text-decoration: underline;
+}
+.fb-lab-head__deck {
+  display: grid;
+  gap: var(--s-row);
+  justify-items: start;
+  align-self: end;
+}
+.fb-lab-head__deck .lab-deck {
+  font-size: 13px;
+}
+.fb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-tight) var(--gap);
+}
+
+/* The photograph keeps its product: a contained image is never cropped, a covering one is held at its chosen position. */
+.fb-lab-hero .lab-hero-media {
+  min-height: 0;
+  aspect-ratio: 16 / 7.5;
+}
+.fb-lab-hero .lab-hero-media > img {
+  position: absolute;
+  inset: 0;
+}
+
+/* ---------- Sections ---------- */
+.lab-section {
+  scroll-margin-top: calc(var(--header-h) + 56px);
+}
+.lab-section-head > * {
+  min-width: 0;
+}
+.lab-section-head h2 {
+  max-width: 20ch;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  overflow-wrap: break-word;
+}
+.lab-section-head .kicker {
+  margin: 0;
+  align-self: start;
+}
+.fb-lab-section__body {
+  display: grid;
+  gap: var(--s-block);
+}
+.fb-lab-section__body > * {
+  min-width: 0;
+}
+
+/* The section nav sits flush under the head; its jump links are the system's .section-nav. */
+.section-nav {
+  margin-top: var(--s-block);
+}
+
+/* ---------- Product head (.product-hero) ---------- */
+.fb-product-head {
+  padding: var(--s-row) 0 var(--s-block);
+}
+.fb-product-head__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: var(--gap);
+  align-items: start;
+}
+.fb-product-head__text,
+.fb-product-head__media {
+  min-width: 0;
+}
+.fb-product-head__text {
+  display: grid;
+  gap: var(--s-row);
+  justify-items: start;
+}
+.fb-product-head__text > * {
+  margin: 0;
+  max-width: 100%;
+}
+.fb-product-head .kicker a {
+  text-decoration: none;
+}
+.fb-product-head .kicker a:hover {
+  text-decoration: underline;
+}
+.fb-product-head h1 {
+  font-size: var(--t-display);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.fb-product-head__lead {
+  font-size: var(--t-lead);
+  line-height: 1.5;
+  max-width: 52ch;
+}
+.fb-product-head__note {
+  font-size: 13px;
+  color: var(--muted);
+  max-width: 56ch;
+}
+.fb-product-head .lab-facts {
+  width: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+.fb-product-head__media figure {
+  margin: 0;
+}
+
+/* ---------- Configuration (.lab-config) ---------- */
+.fb-config-aside {
+  display: grid;
+  gap: var(--s-row);
+  min-width: 0;
+}
+.fb-lab-config > * {
+  min-width: 0;
+}
+
+@media (max-width: 1050px) {
+  .fb-product-head__grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .fb-lab-hero .lab-hero-media {
+    aspect-ratio: 4 / 5;
+  }
+  .fb-lab-hero .lab-head h1,
+  .fb-product-head h1 {
+    font-size: var(--t-section);
+  }
+  .lab-section-head h2 {
+    max-width: none;
+  }
+}
+
+/* A notice between the section nav and the first section. */
+.fb-notice-row {
+  padding-top: var(--s-block);
+  padding-bottom: var(--s-block);
+}
+/* Two or three columns of plain lists and photographs inside a section. */
+.fb-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--s-block) var(--gap);
+}
+.fb-columns__title {
+  margin: 0 0 var(--s-row);
+  font-size: var(--t-lead);
+  font-weight: 500;
+}
+.fb-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--s-row) var(--gap);
+}
+.fb-photo-pair > * {
+  min-width: 0;
+}
+
+/* The editorial sequence's head sits in the reading column, so its three-part grid stacks there. */
+.site-editorial__head .lab-section-head {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 0;
+}
+.site-editorial__head .lab-section-head h2 {
+  max-width: none;
+}
+.lab-section.site-editorial {
+  padding-block: var(--s-section);
+}
+
+/* ---------- The configurators on the design's .lab-config: the steps as the selector panel, the summary beside it ---------- */
+.site-frame .fb-lab-config {
+  grid-template-rows: auto auto 1fr;
+}
+.site-frame .fb-lab-config .site-config__steps,
+.site-frame .fb-lab-config .site-config__summary,
+.site-frame .fb-lab-config .site-config__documents {
+  grid-column: 1;
+  grid-row: auto;
+}
+.site-frame .fb-lab-config .config-panel {
+  position: static;
+  gap: 0;
+}
+.site-frame .fb-lab-config .config-group > fieldset,
+.site-frame .fb-lab-config .config-group > .site-optionlist-group {
+  margin: 0;
+}
+@media (min-width: 1051px) {
+  .site-frame .fb-lab-config .site-config__steps {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+  }
+  .site-frame .fb-lab-config .site-config__summary,
+  .site-frame .fb-lab-config .site-config__documents {
+    grid-column: 2;
+  }
+  .site-frame .fb-lab-config .site-config__summary {
+    grid-row: 1;
+  }
+  .site-frame .fb-lab-config .site-config__documents {
+    grid-row: 2;
+  }
+}
+
+/* The kitchen's composition: the photograph's rows and chips beside the front view and the manufacturer's drawing. */
+.fb-columns--composition {
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+}
+.fb-figure {
+  margin: 0;
+}
+.fb-figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+@media (max-width: 1050px) {
+  .fb-columns--composition {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* The summary's identity and lists step down to the card size: the page's own h1 is the largest type on it. */
+.site-frame .fb-lab-config .site-config__id .type-h2 {
+  font-size: var(--t-card);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+.site-frame .fb-lab-config .site-config__summary .type-h3,
+.site-frame .fb-lab-config .site-config__documents .type-h3 {
+  font-size: var(--t-lead);
+  font-weight: 500;
+  line-height: 1.3;
+}

@@ -11,15 +11,16 @@ import { Icon } from "@/components/ds/Icon";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { SwatchGroup, type SwatchOption } from "@/components/ds/Swatch";
 import { KeyFacts } from "@/components/ds/SpecTable";
-import { HeadRow } from "@/components/site/HeadRow";
-import { ProductIntro } from "@/components/site/ProductIntro";
+import { Button } from "@/components/ds/Button";
+import { FactRail, HeroMedia, LabHead, LabSection, SectionNav, type Fact, type SectionLink } from "@/components/floor-bath/detail";
 import { SWATCH_PIXELS } from "@/components/site/product-pictures";
-import { SiteMain, SiteSectionHead } from "@/components/site/Rhythm";
+import { SiteMain } from "@/components/site/Rhythm";
 import { getCollection, type CollectionView, type OptionView, type ProductCard } from "@/lib/content";
 import { EnquirySection } from "./EnquirySection";
-import { isCompositionCollection } from "./nav";
+import { brandHref, isCompositionCollection } from "./nav";
 import { doorTypeNames } from "./poetica-editorial";
 import { recordBack } from "./record-back";
+import { detailTrail } from "./trails";
 
 const LANG = "el";
 const MODELS = { one: "προϊόν", other: "προϊόντα" } as const;
@@ -72,44 +73,42 @@ function swatchOption(colour: OptionView): SwatchOption {
   };
 }
 
-function Finishes({ record }: { readonly record: CollectionView }): ReactElement {
+function Finishes({ record, alt }: { readonly record: CollectionView; readonly alt: boolean }): ReactElement {
   return (
-    <div className="ad-span-6 ad-stack site-col" id="finishes">
-      <SiteSectionHead eyebrow="Γκάμα" title="Φινιρίσματα" />
+    <LabSection id="finishes" alt={alt} kicker="Γκάμα" title="Φινιρίσματα" note="Τα φινιρίσματα που αναγράφονται για κάθε είδος βρίσκονται στη σελίδα του.">
       <SwatchGroup legend="Φινίρισμα" options={record.colours.map(swatchOption)} size="lg" />
-      <p className="ad-caption">Τα φινιρίσματα που αναγράφονται για κάθε είδος βρίσκονται στη σελίδα του.</p>
-    </div>
+    </LabSection>
   );
 }
 
-function Facts({ record }: { readonly record: CollectionView }): ReactElement {
+function Specs({ record, alt }: { readonly record: CollectionView; readonly alt: boolean }): ReactElement {
   return (
-    <div className="ad-span-5 ad-start-8 ad-stack site-col" id="specs">
-      <SiteSectionHead eyebrow="Συλλογή" title="Στοιχεία" />
-      {record.keyFacts.length > 0 ? <KeyFacts rows={record.keyFacts} /> : null}
-      {record.facts.length > 0 ? (
-        <ul className="ad-features">
-          {record.facts.map((fact, position) => (
-            <li key={`${position} ${fact}`}>
-              <Icon name="check" />
-              <span>{fact}</span>
-            </li>
-          ))}
-        </ul>
-      ) : null}
-    </div>
+    <LabSection id="specs" alt={alt} kicker="Συλλογή" title="Στοιχεία">
+      <div className="fb-columns">
+        {record.keyFacts.length > 0 ? <KeyFacts rows={record.keyFacts} /> : null}
+        {record.facts.length > 0 ? (
+          <ul className="ad-features">
+            {record.facts.map((fact, position) => (
+              <li key={`${position} ${fact}`}>
+                <Icon name="check" />
+                <span>{fact}</span>
+              </li>
+            ))}
+          </ul>
+        ) : null}
+      </div>
+    </LabSection>
   );
 }
 
-/** The designer as the intro line gives it: «Σχεδιασμός Χ» for a person's name, the supplier's own credit line as printed. */
-function designerFact(record: CollectionView): readonly string[] {
-  const row = record.keyFacts.find((candidate) => (DESIGNER_LABELS as readonly string[]).includes(candidate.label));
-  if (row === undefined) return [];
-  return [row.label === "Σχεδιαστής" ? `Σχεδιασμός ${row.value}` : row.value];
-}
-
-function introFacts(record: CollectionView): readonly string[] {
-  return [...designerFact(record), countLabel(record.products.total, MODELS), finishCount(record.colours.length)];
+/** The rail's facts: the designer as the record gives it, then the counts the record states. */
+function railFacts(record: CollectionView): readonly Fact[] {
+  const designer = record.keyFacts.find((candidate) => (DESIGNER_LABELS as readonly string[]).includes(candidate.label));
+  return [
+    ...(designer === undefined ? [] : [{ label: designer.label, value: designer.value }]),
+    { label: "Προϊόντα", value: String(record.products.total) },
+    ...(record.colours.length > 0 ? [{ label: "Φινιρίσματα", value: String(record.colours.length) }] : []),
+  ];
 }
 
 export async function RecordCollectionView({ slug }: { readonly slug: string }): Promise<ReactElement | null> {
@@ -117,37 +116,45 @@ export async function RecordCollectionView({ slug }: { readonly slug: string }):
   if (record === null) return null;
   const back = recordBack(record.brand.slug);
   const hero = record.media.hero;
+  const hasSpecs = record.keyFacts.length > 0 || record.facts.length > 0;
+  const hasEditorial = record.editorial?.image !== undefined && record.editorial.image !== null;
+  const sections: readonly SectionLink[] = [
+    ...(record.colours.length > 0 ? [{ id: "finishes", label: "Φινιρίσματα" }] : []),
+    ...(hasSpecs ? [{ id: "specs", label: "Στοιχεία" }] : []),
+    ...(record.products.items.length > 0 ? [{ id: "models", label: "Προϊόντα" }] : []),
+    ...(hasEditorial ? [{ id: "editorial", label: "Η συλλογή" }] : []),
+  ];
+  /** The sections alternate between the page ground and the paler one, whichever of them the record has. */
+  const altOf = (id: string): boolean => sections.findIndex((section) => section.id === id) % 2 === 1;
   return (
     <SiteMain>
-      <div className="ad-wrap">
-        <ProductIntro
-          backHref={back.href}
-          backLabel={back.label}
-          brand={record.brand.name}
-          name={record.name}
-          intro={record.intro}
-          facts={introFacts(record)}
-          primary={{ href: "#enquiry", label: `Ζητήστε πληροφορίες για το ${record.name}` }}
-          image={hero}
-          caption={hero?.alt}
-        />
-      </div>
-      <section className="ad-wrap" aria-label="Φινιρίσματα και στοιχεία">
-        <div className="ad-cols">
-          {record.colours.length > 0 ? <Finishes record={record} /> : null}
-          <Facts record={record} />
-        </div>
-      </section>
+      <LabHead
+        trail={detailTrail(back)}
+        current={record.name}
+        brand={{ name: record.brand.name, href: brandHref(record.brand.slug) }}
+        title={record.name}
+        deck={record.intro}
+        actions={
+          <Button variant="primary" href="#enquiry">
+            {`Ζητήστε πληροφορίες για το ${record.name}`}
+          </Button>
+        }
+      >
+        <HeroMedia image={hero} />
+        <FactRail facts={railFacts(record)} />
+      </LabHead>
+      <SectionNav sections={sections} />
+      {record.colours.length > 0 ? <Finishes record={record} alt={altOf("finishes")} /> : null}
+      {hasSpecs ? <Specs record={record} alt={altOf("specs")} /> : null}
       {record.products.items.length > 0 ? (
-        <section className="ad-wrap" aria-labelledby="record-collection-models">
-          <HeadRow id="record-collection-models" title="Προϊόντα" count={{ value: record.products.total, unit: MODELS }} />
+        <LabSection id="models" alt={altOf("models")} kicker={countLabel(record.products.total, MODELS)} title="Προϊόντα">
           <div className="ad-grid ad-grid--models">{record.products.items.map(modelCard)}</div>
-        </section>
+        </LabSection>
       ) : null}
       {record.editorial?.image ? (
-        <section className="ad-wrap" aria-label={record.editorial.title}>
+        <LabSection id="editorial" alt={altOf("editorial")} label={record.editorial.title}>
           <EditorialSplit image={record.editorial.image} eyebrow={record.editorial.eyebrow} title={record.editorial.title} body={record.editorial.body} />
-        </section>
+        </LabSection>
       ) : null}
       <EnquirySection name={record.name} type="info" />
     </SiteMain>

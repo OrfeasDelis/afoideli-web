@@ -58,7 +58,7 @@ describe("DecorView", () => {
   it("shows size, thickness and codes as the dataset prints them, with a non-breaking space before the unit", () => {
     const { container } = renderClient(<DecorView id="pv-vestige" />);
 
-    const facts = [...container.querySelectorAll(".ad-specs__row")].map((row) => [row.querySelector("dt")?.textContent, row.querySelector("dd")?.textContent]);
+    const facts = [...container.querySelectorAll(".lab-facts > div")].map((row) => [row.querySelector("dt")?.textContent, row.querySelector("dd")?.textContent]);
 
     expect(facts).toEqual([
       ["Μέγεθος", "60×120 cm"],
@@ -71,7 +71,7 @@ describe("DecorView", () => {
   it("leaves the thickness out for the decor whose thickness the supplier prints two ways, and says why", () => {
     const { container } = renderClient(<DecorView id="pv-mosaico-3x3" />);
 
-    const labels = [...container.querySelectorAll(".ad-specs__row dt")].map((term) => term.textContent);
+    const labels = [...container.querySelectorAll(".lab-facts dt")].map((term) => term.textContent);
 
     expect(labels).toEqual(["Μέγεθος", "Κωδικοί"]);
     expect(screen.getByText(/«3 mm» στη λεζάντα σ\.120/)).toBeInTheDocument();

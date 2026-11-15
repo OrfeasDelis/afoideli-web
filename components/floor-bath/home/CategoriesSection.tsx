@@ -43,13 +43,20 @@ export function CategoriesSection({ categories, allHref }: CategoriesSectionProp
             </Link>
           </div>
         </div>
-        <div className="fb-home-grid">
-          {categories.map((category, index) => (
-            <Tile key={category.id} category={category} index={index} count={categories.length} />
-          ))}
-        </div>
+        <CategoryTiles categories={categories} />
       </div>
     </section>
+  );
+}
+
+/** The tiles alone, on the six-column grid: Home's section and the pages that list a few categories (a space, an empty category) draw them. */
+export function CategoryTiles({ categories }: { readonly categories: readonly CategoryTile[] }): ReactElement {
+  return (
+    <div className="fb-home-grid">
+      {categories.map((category, index) => (
+        <Tile key={category.id} category={category} index={index} count={categories.length} />
+      ))}
+    </div>
   );
 }
 

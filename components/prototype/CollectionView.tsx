@@ -1,7 +1,8 @@
-// Pierre Vive, the tile collection page, in the order of the system's own collection composition
-// (AfoiDeli.pages.collection): title row with the photograph, range, size matrix, decors, editorial, technical data and
-// files, then the enquiry. Every value is the demo dataset's (Kronos catalogue tables); the system's hand-written page
-// sentences are not carried over, and the source contradictions the dataset records (`flags`) are shown, not hidden.
+// Pierre Vive, the tile collection page, as the Floor + Bath design draws a collection (Collection SensiTerre: breadcrumb, lab
+// head, hero photograph, fact rail, section nav, then the .lab-section blocks, alternating): range, size matrix, decors,
+// editorial, technical data and files, then the enquiry. Every value is the demo dataset's (Kronos catalogue tables); the
+// system's hand-written page sentences are not carried over, and the source contradictions the dataset records (`flags`)
+// are shown, not hidden.
 import type { ReactElement } from "react";
 import { demoFile, demoImage } from "@/components/ds-preview/demo/assets";
 import { brandName, byId, demo, localize, required } from "@/components/ds-preview/demo/data";
@@ -11,59 +12,62 @@ import { downloadsProps } from "@/components/ds-preview/demo/props/downloads";
 import { formatMatrixProps } from "@/components/ds-preview/demo/props/format-matrix";
 import { modelCardProps } from "@/components/ds-preview/demo/props/model-card";
 import { techTableProps } from "@/components/ds-preview/demo/props/spec-table";
-import { BackLink } from "@/components/ds/BackLink";
+import { Button } from "@/components/ds/Button";
 import { Downloads } from "@/components/ds/Downloads";
 import { EditorialSplit } from "@/components/ds/EditorialSplit";
 import { Notice } from "@/components/ds/Feedback";
 import { FormatMatrix } from "@/components/ds/FormatMatrix";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { RangeExplorer } from "@/components/ds/RangeExplorer";
-import { SectionHead } from "@/components/ds/SectionHead";
+import { SaveToggle } from "@/components/ds/SaveButton";
 import { TechTable } from "@/components/ds/SpecTable";
-import { Figure } from "@/components/site/Figure";
-import { SiteMain, SitePageNav } from "@/components/site/Rhythm";
-import { TitleRow } from "@/components/site/TitleRow";
+import { FactRail, factsFromLines, HeroMedia, LabHead, LabSection, SectionNav } from "@/components/floor-bath/detail";
+import { SiteMain } from "@/components/site/Rhythm";
 import { EnquirySection } from "./EnquirySection";
-import { categoryLabel, cleanLabel, HREF, modelHref } from "./nav";
+import { brandHref, categoryLabel, cleanLabel, HREF, modelHref, tileSubHref } from "./nav";
 import { withPageLinks } from "./shown-links";
+import { detailTrail } from "./trails";
 
 const LANG = "el";
 const collection = byId(demo.collections, "pierre-vive", "collection");
+const SECTIONS = [
+  { id: "range", label: "Χρώματα" },
+  { id: "sizes", label: "Μεγέθη" },
+  { id: "decors", label: "Διακοσμητικά" },
+  { id: "technical", label: "Τεχνικά" },
+  { id: "files", label: "Αρχεία" },
+] as const;
 
-function TitleBlock(): ReactElement {
+function Head(): ReactElement {
   const source = required(collection.media.hero, "pierre-vive hero photograph");
   const alt = localize(source.alt, LANG);
   const hero = demoImage(source.src, alt, "50% 62%");
-  const look = demo.categories.find((category) => category.id === "tiles")?.subs.find((sub) => sub.id === collection.sub)?.el;
+  const lookLabel = demo.categories.find((category) => category.id === "tiles")?.subs.find((sub) => sub.id === collection.sub)?.el;
+  const look = lookLabel === undefined ? undefined : cleanLabel(lookLabel);
+  const trail = detailTrail({ href: HREF.tiles, label: categoryLabel("tiles") }, ...(look === undefined || collection.sub === null ? [] : [{ href: tileSubHref(collection.sub), label: look }]));
   return (
-    <>
-      <div className="ad-wrap">
-        <BackLink href={HREF.tiles} caption={look === undefined ? undefined : cleanLabel(look)}>
-          {categoryLabel("tiles")}
-        </BackLink>
-        <TitleRow
-          page="collection"
-          label={brandName(collection.brand)}
-          name={collection.name}
-          intro={localize(collection.intro, LANG)}
-          facts={collection.facts.el}
-          primary={{ href: "#enquiry", label: "Ζητήστε δείγματα" }}
-          save={{ id: collection.id, kind: "collection", name: collection.name, brand: brandName(collection.brand), href: HREF.pierreVive, ...(hero ? { image: hero.src } : {}) }}
-        />
-        <SitePageNav
-          items={[
-            { href: "#range", label: "Χρώματα" },
-            { href: "#sizes", label: "Μεγέθη" },
-            { href: "#decors", label: "Διακοσμητικά" },
-            { href: "#technical", label: "Τεχνικά" },
-            { href: "#files", label: "Αρχεία" },
-          ]}
-        />
-      </div>
-      <div className="ad-wrap">
-        <Figure image={hero} caption={alt} ratio="wide" eager />
-      </div>
-    </>
+    <LabHead
+      trail={trail}
+      current={collection.name}
+      brand={{ name: brandName(collection.brand), href: brandHref(collection.brand) }}
+      note={look}
+      title={collection.name}
+      deck={localize(collection.intro, LANG)}
+      actions={
+        <div className="fb-actions">
+          <Button variant="primary" href="#enquiry">
+            Ζητήστε δείγματα
+          </Button>
+          <SaveToggle
+            variant="secondary"
+            item={{ id: collection.id, kind: "collection", name: collection.name, brand: brandName(collection.brand), href: HREF.pierreVive, ...(hero ? { image: hero.src } : {}) }}
+          />
+        </div>
+      }
+    >
+      <HeroMedia image={hero} />
+      <FactRail facts={factsFromLines(collection.facts.el)} />
+    </LabHead>
   );
 }
 
@@ -72,7 +76,7 @@ function OpenSourceIssues(): ReactElement | null {
   const flags = collection.flags ?? [];
   if (flags.length === 0) return null;
   return (
-    <div className="ad-wrap">
+    <div className="shell fb-notice-row">
       <Notice title="Σε έλεγχο με τον κατασκευαστή">
         <ul>
           {flags.map((flag) => (
@@ -87,26 +91,23 @@ function OpenSourceIssues(): ReactElement | null {
 function Range(): ReactElement {
   const props = explorerProps([collection, { lang: LANG, colour: "loire", surface: "noble" }]);
   return (
-    <section className="ad-wrap" id="range">
-      <SectionHead className="site-sechead" eyebrow="Γκάμα" title="Χρώματα και επιφάνειες" />
+    <LabSection id="range" kicker="Γκάμα" title="Χρώματα και επιφάνειες">
       <RangeExplorer {...props} href={HREF.pierreVive} enquiryHref="#enquiry" />
-    </section>
+    </LabSection>
   );
 }
 
 function Sizes(): ReactElement {
   return (
-    <section className="ad-wrap" id="sizes">
-      <SectionHead className="site-sechead" eyebrow="Μεγέθη" title="Μεγέθη ανά επιφάνεια και πάχος" />
+    <LabSection id="sizes" alt kicker="Μεγέθη" title="Μεγέθη ανά επιφάνεια και πάχος">
       <FormatMatrix {...formatMatrixProps([collection, { lang: LANG }])} />
-    </section>
+    </LabSection>
   );
 }
 
 function Decors(): ReactElement {
   return (
-    <section className="ad-wrap" id="decors">
-      <SectionHead className="site-sechead" eyebrow="Διακοσμητικά" title="Διακοσμητικά και ψηφιδωτά" />
+    <LabSection id="decors" kicker="Διακοσμητικά" title="Διακοσμητικά και ψηφιδωτά">
       <div className="ad-grid ad-grid--models">
         {(collection.decors ?? []).map((decor) => {
           // A decor whose thickness the supplier prints two ways shows its size only.
@@ -114,7 +115,7 @@ function Decors(): ReactElement {
           return <ModelCard key={decor.id} {...modelCardProps([decor, { lang: LANG, facts, href: modelHref(decor.id) }])} />;
         })}
       </div>
-    </section>
+    </LabSection>
   );
 }
 
@@ -125,42 +126,41 @@ function Editorial(): ReactElement {
     { lang: LANG, image: media.editorial, eyebrow: editorial.eyebrow, title: editorial.title, body: editorial.body, ratio: "ad-media--3x2", pos: "50% 55%" },
   ]);
   return (
-    <section className="ad-wrap">
+    <LabSection id="editorial" alt label={localize(editorial.title, LANG)}>
       <EditorialSplit {...props} shown={withPageLinks(props.shown ?? [], { href: HREF.pierreVive, anchor: "#range" })} />
-    </section>
+    </LabSection>
   );
 }
 
-function TechnicalAndFiles(): ReactElement {
+function Technical(): ReactElement {
+  return (
+    <LabSection id="technical" kicker="Τεχνικά" title="Τεχνικά χαρακτηριστικά">
+      <TechTable {...techTableProps([collection.technical, { lang: LANG }])} />
+    </LabSection>
+  );
+}
+
+function Files(): ReactElement {
   const downloads = downloadsProps([collection.downloads, { lang: LANG }], demoFile);
   return (
-    <section className="ad-section ad-section--subtle" id="technical">
-      <div className="ad-wrap">
-        <SectionHead className="site-sechead" eyebrow="Τεχνικά" title="Τεχνικά χαρακτηριστικά" />
-        <TechTable {...techTableProps([collection.technical, { lang: LANG }])} />
-        <div className="ad-cols" id="files" style={{ marginTop: "var(--space-16)" }}>
-          <div className="ad-span-7">
-            <h3 className="ad-h3" style={{ marginBottom: "var(--space-4)" }}>
-              Αρχεία
-            </h3>
-            <Downloads {...downloads} enquiryHref="#enquiry" />
-          </div>
-        </div>
-      </div>
-    </section>
+    <LabSection id="files" alt kicker="Αρχεία" title="Αρχεία">
+      <Downloads {...downloads} enquiryHref="#enquiry" />
+    </LabSection>
   );
 }
 
 export function CollectionView(): ReactElement {
   return (
     <SiteMain>
-      <TitleBlock />
+      <Head />
+      <SectionNav sections={SECTIONS} />
       <OpenSourceIssues />
       <Range />
       <Sizes />
       <Decors />
       <Editorial />
-      <TechnicalAndFiles />
+      <Technical />
+      <Files />
       <EnquirySection name={collection.name} type="samples" />
     </SiteMain>
   );

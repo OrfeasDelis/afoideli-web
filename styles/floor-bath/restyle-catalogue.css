@@ -67,23 +67,7 @@
   color: var(--paper);
   border-color: var(--ink);
 }
-/* Home's categories index and the showroom card. */
-.site-frame .site-index__list {
-  border-top: 1px solid var(--line);
-}
-.site-frame .site-index__row {
-  border-bottom: 1px solid var(--line);
-  transition:
-    padding 0.25s,
-    background 0.25s;
-}
-.site-frame .site-index__row:hover,
-.site-frame .site-index__row[data-active="true"] {
-  background: rgb(29 28 25 / 3.5%);
-}
-.site-frame .site-index__thumb {
-  background: var(--img-contain-bg);
-}
+/* The showroom card. */
 .site-frame .ad-showroom {
   gap: 14px;
   padding-top: 11px;

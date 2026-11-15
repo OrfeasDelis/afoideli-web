@@ -39,18 +39,6 @@
   margin-bottom: var(--space-8);
 }
 
-/* ---------- M-4 Title row ---------- */
-.site-titlerow {
-  align-items: end;
-  row-gap: var(--space-4);
-  padding-top: var(--space-8);
-  padding-bottom: var(--space-10);
-}
-.site-titlerow__name { overflow-wrap: anywhere; hyphens: auto; }
-/* A button that names a product with a long code wraps its label inside the cell instead of widening the page. */
-.site-titlerow > * { min-width: var(--space-0); }
-.site-titlerow .ad-btn { max-width: 100%; height: auto; padding-block: var(--space-2); white-space: normal; text-align: center; }
-
 /* Defensive long content and text wrapping (good-css.com): a long code or name breaks instead of widening the page;
    running text avoids a lone last word and headings balance their lines. */
 .site-main { overflow-wrap: break-word; text-wrap: pretty; }
@@ -221,10 +209,6 @@
 .site-selectionbar__text { min-width: var(--space-0); }
 @container page (min-width: 1024px) { .site-selectionbar { display: none; } }
 
-/* ---------- Compact product introduction (DECISIONS.md, round 7): text beside the photograph, the variations right below ---------- */
-.site-intro { align-items: start; row-gap: var(--space-6); }
-.site-intro__text { display: grid; gap: var(--space-6); align-content: start; }
-.site-intro__figure { min-width: var(--space-0); }
 .site-main > .site-tight { margin-top: var(--space-8); }
 .site-config__title { margin-bottom: var(--space-6); }
 
@@ -240,41 +224,6 @@
 @container page (min-width: 1024px) {
   .site-showroom .ad-media--3x2 { aspect-ratio: var(--aspect-wide); }
 }
-/* ---------- Home categories: one large row each, the photograph of the one in hand beside the list ---------- */
-.site-index { align-items: start; }
-.site-index__list { display: grid; border-top: var(--border-hairline) solid var(--color-border-subtle); }
-.site-index__row {
-  display: grid;
-  grid-template-columns: var(--space-16) minmax(0, 1fr) auto;
-  grid-template-areas: "thumb name arrow" "thumb line arrow";
-  align-items: center;
-  column-gap: var(--space-4);
-  padding-block: var(--space-3);
-  border-bottom: var(--border-hairline) solid var(--color-border-subtle);
-  color: var(--color-text-primary);
-  text-decoration: none;
-  transition: background-color var(--duration-fast) var(--easing-standard), padding var(--duration-base) var(--easing-standard);
-}
-.site-index__thumb { grid-area: thumb; width: var(--space-16); height: var(--space-16); overflow: hidden; background: var(--color-surface-sunken); }
-.site-index__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.site-index__name { grid-area: name; }
-.site-index__line { grid-area: line; }
-.site-index__arrow { grid-area: arrow; transition: transform var(--duration-base) var(--easing-standard); }
-.site-index__row:hover,
-.site-index__row[data-active="true"] { background: var(--color-surface-subtle); }
-.site-index__row:hover .site-index__arrow,
-.site-index__row[data-active="true"] .site-index__arrow { transform: translateX(var(--space-2)); }
-.site-index__row[data-static="true"]:hover { background: none; }
-.site-index__row[data-static="true"] .site-index__thumb { background: none; }
-.site-index__preview { display: none; }
-
-@container page (min-width: 1024px) {
-  .site-index:not(.site-index--short) .site-index__row { grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "name line arrow"; column-gap: var(--space-8); padding-block: var(--space-5); padding-inline: var(--space-2); }
-  .site-index:not(.site-index--short) .site-index__row[data-active="true"] { padding-inline-start: var(--space-6); }
-  .site-index__thumb { display: none; }
-  .site-index__preview { display: block; position: sticky; top: var(--space-6); }
-}
-
 /* ---------- Home showrooms: the photograph, its name on a solid band, and the system's card under it ---------- */
 .site-showroom { display: grid; gap: var(--space-6); align-content: start; }
 .site-showroom__media { position: relative; overflow: hidden; }

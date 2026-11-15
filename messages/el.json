@@ -264,6 +264,9 @@
       "none": "Δεν υπάρχει φωτογραφία για το φινίρισμα «{finish}»: η εικόνα παραμένει ως έχει."
     },
     "product": {
+      "factType": "Τύπος",
+      "factFinishes": "Φινιρίσματα",
+      "factFiles": "Αρχεία",
       "gallery": "Φωτογραφίες",
       "finishesEyebrow": "Επιλογές",
       "finishesTitle": "Φινιρίσματα",

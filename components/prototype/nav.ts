@@ -232,3 +232,8 @@ const SEARCH_TARGETS: Readonly<Record<string, string>> = {
 export function searchHref(name: string): string | undefined {
   return SEARCH_TARGETS[name];
 }
+
+/** The collection pages the prototype has: the demo collections, the record collections and the Itaca page. */
+export function hasCollectionPage(slug: string): boolean {
+  return (COLLECTION_IDS as readonly string[]).includes(slug) || (RECORD_COLLECTION_IDS as readonly string[]).includes(slug) || slug === "ceramica-cielo-itaca";
+}

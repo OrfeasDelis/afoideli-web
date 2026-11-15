@@ -21,8 +21,8 @@ import { PageHero, type Trail } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { getCollection, getSite } from "@/lib/content";
 import { modelCardFor } from "./cards";
-import { CategoryIndex } from "@/components/site/CategoryIndex";
-import { HeadRow } from "@/components/site/HeadRow";
+import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
+import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { categoryEntries, photoCredit } from "./categories";
 import { categoryTrail, countLabel, HOME_TRAIL } from "./trails";
 import { recordCollectionCard } from "./RecordCollectionView";
@@ -36,6 +36,9 @@ const COUNT_MODELS = { one: "προϊόν", other: "προϊόντα" } as const
 /** What a category with no records says: plainly, with no claim about stock or the showrooms. */
 const NOT_LISTED = "Τα προϊόντα αυτής της κατηγορίας δεν έχουν καταχωριστεί ακόμη στον ιστότοπο.";
 const EMPTY_TITLE = "Καμία εγγραφή δεν ταιριάζει με αυτά τα φίλτρα.";
+
+/** The kicker of a category or sub-category with nothing listed under it. */
+const NO_LISTED_PRODUCTS = "Χωρίς καταχωρισμένα προϊόντα";
 
 /** The listing page's frame (SITE_PLAN.md 3.3, drawn as the design's Material Category): the hero with its breadcrumb, the listing, then the assist block. */
 async function Page({ title, kicker, trail, current, children, more }: { readonly title: string; readonly kicker: string; readonly trail?: Trail; readonly current?: string; readonly children: ReactElement | readonly ReactElement[]; readonly more?: ReactElement }): Promise<ReactElement> {
@@ -71,7 +74,7 @@ export function TilesView({ sub }: { readonly sub?: string }): ReactElement {
   return (
     <Page
       title={categoryLabel("tiles")}
-      kicker={countLabel(shown.length, COUNT_COLLECTIONS)}
+      kicker={shown.length === 0 ? NO_LISTED_PRODUCTS : countLabel(shown.length, COUNT_COLLECTIONS)}
       {...(sub === undefined ? {} : { trail: categoryTrail("tiles"), current: subs.find((entry) => entry.id === sub)?.label ?? sub })}
     >
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
@@ -193,11 +196,11 @@ export async function EmptyCategoryView({ id }: { readonly id: string }): Promis
   return (
     <Page
       title={label}
-      kicker="Χωρίς καταχωρισμένα προϊόντα"
+      kicker={NO_LISTED_PRODUCTS}
       more={
         <section className="ad-wrap" aria-labelledby="also-see">
-          <HeadRow id="also-see" title="Δείτε επίσης" />
-          <CategoryIndex entries={entries.filter((candidate) => candidate.id !== id)} />
+          <SectionHeading id="also-see" title="Δείτε επίσης" />
+          <CategoryTiles categories={entries.filter((candidate) => candidate.id !== id)} />
         </section>
       }
     >

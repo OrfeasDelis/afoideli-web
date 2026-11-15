@@ -16,21 +16,16 @@ export interface StepsProps {
 
 export function Steps({ steps, onChoose }: StepsProps): ReactElement {
   return (
-    <div className="site-config__steps">
-      {steps.map((step) =>
-        step.display === "list" ? (
-          <OptionList key={step.id} legend={step.legend} options={step.options} value={step.value} onValueChange={(value) => onChoose(step.id, value)} />
-        ) : (
-        <SwatchGroup
-          key={step.id}
-          legend={step.legend}
-          options={step.options}
-          value={step.value}
-          size={step.size}
-          onValueChange={(value) => onChoose(step.id, value)}
-        />
-        ),
-      )}
+    <div className="site-config__steps config-panel">
+      {steps.map((step) => (
+        <div key={step.id} className="config-group">
+          {step.display === "list" ? (
+            <OptionList legend={step.legend} options={step.options} value={step.value} onValueChange={(value) => onChoose(step.id, value)} />
+          ) : (
+            <SwatchGroup legend={step.legend} options={step.options} value={step.value} size={step.size} onValueChange={(value) => onChoose(step.id, value)} />
+          )}
+        </div>
+      ))}
     </div>
   );
 }

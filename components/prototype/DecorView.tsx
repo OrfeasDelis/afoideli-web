@@ -4,18 +4,19 @@
 // facts, a notice for what the source does not give, then the enquiry band. Every value is the record's, as printed. A decor
 // whose thickness the supplier prints two ways (`flag`) shows no thickness and gives the conflict as the collection page's
 // notice words it.
+import Link from "next/link";
 import type { ReactElement } from "react";
 import { demoImage } from "@/components/ds-preview/demo/assets";
 import { brandName, demo, localize, required } from "@/components/ds-preview/demo/data";
-import { BackLink } from "@/components/ds/BackLink";
+import { Button } from "@/components/ds/Button";
 import { Notice } from "@/components/ds/Feedback";
-import { SectionHead } from "@/components/ds/SectionHead";
-import { KeyFacts } from "@/components/ds/SpecTable";
+import { SaveToggle } from "@/components/ds/SaveButton";
+import { FactRail, ProductHead } from "@/components/floor-bath/detail";
 import { Figure } from "@/components/site/Figure";
 import { SiteMain } from "@/components/site/Rhythm";
-import { TitleRow } from "@/components/site/TitleRow";
 import { EnquirySection } from "./EnquirySection";
-import { HREF, modelHref } from "./nav";
+import { brandHref, categoryLabel, HREF, modelHref } from "./nav";
+import { detailTrail } from "./trails";
 
 const LANG = "el";
 /** A number and its unit stay together. */
@@ -62,28 +63,30 @@ export function DecorView({ id }: { readonly id: string }): ReactElement {
   const conflicts = decorConflicts(collection, decor);
   return (
     <SiteMain>
-      <div className="ad-wrap">
-        <BackLink href={`${HREF.pierreVive}#decors`}>{collection.name}</BackLink>
-        <TitleRow
-          page="product"
-          label={brandName(decor.brand)}
-          caption={collection.name}
-          name={decor.name}
-          intro={localize(decor.type, LANG)}
-          primary={{ href: "#enquiry", label: "Ζητήστε πληροφορίες" }}
-          save={{ id: decor.id, kind: "model", name: decor.name, brand: brandName(decor.brand), href: modelHref(decor.id), ...(image ? { image: image.src } : {}) }}
-        />
-      </div>
-      <div className="ad-wrap">
-        <div className="ad-cols">
-          <Figure className="ad-span-8" image={image} caption={alt} ratio="3x2" eager sizes="(min-width: 1440px) 900px, (min-width: 1024px) 66vw, 100vw" />
-          <div className="ad-span-4">
-            <SectionHead className="site-sechead" eyebrow="Στοιχεία" title="Βασικά στοιχεία" />
-            <KeyFacts rows={decorKeyFacts(decor)} />
-          </div>
-        </div>
-      </div>
-      <div className="ad-wrap">
+      <ProductHead
+        trail={detailTrail({ href: HREF.tiles, label: categoryLabel("tiles") }, { href: `${HREF.pierreVive}#decors`, label: collection.name })}
+        current={decor.name}
+        kicker={
+          <>
+            <Link href={brandHref(decor.brand)}>{brandName(decor.brand)}</Link>
+            {" · "}
+            <Link href={HREF.pierreVive}>{collection.name}</Link>
+          </>
+        }
+        title={decor.name}
+        lead={localize(decor.type, LANG)}
+        facts={<FactRail facts={decorKeyFacts(decor)} />}
+        actions={
+          <>
+            <Button variant="primary" size="lg" href="#enquiry">
+              Ζητήστε πληροφορίες
+            </Button>
+            <SaveToggle variant="secondary" item={{ id: decor.id, kind: "model", name: decor.name, brand: brandName(decor.brand), href: modelHref(decor.id), ...(image ? { image: image.src } : {}) }} />
+          </>
+        }
+        media={<Figure image={image} caption={alt} ratio="3x2" eager sizes="(min-width: 1050px) 55vw, 100vw" />}
+      />
+      <div className="shell fb-notice-row">
         <div className="ad-stack">
           {isFlagged(decor) ? (
             <Notice title="Σε έλεγχο με τον κατασκευαστή">

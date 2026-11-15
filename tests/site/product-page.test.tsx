@@ -65,28 +65,29 @@ const askAbout = t.tpl.infoPanel.askAbout.replace("{name}", NAME);
 
 afterEach(cleanup);
 
-describe("the title row", () => {
+describe("the head", () => {
   it("names the manufacturer, the collection, the product and its summary, with the one h1", () => {
     const container = render(view());
     expect(screen.getByRole("heading", { level: 1, name: NAME })).toBeInTheDocument();
-    expect(container.querySelector(".ad-brand-label")).toHaveTextContent("Zucchetti");
-    expect(container.querySelector(".site-titlerow .ad-caption")).toHaveTextContent("Octo X");
+    expect(container.querySelector(".fb-product-head .kicker")).toHaveTextContent("Zucchetti · Octo X");
     expect(screen.getByText("Μπαταρία νιπτήρα από ανοξείδωτο ατσάλι.")).toBeInTheDocument();
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
   });
 
-  it("links back to the collection, or to the brand when the product has none", () => {
+  it("opens with the breadcrumb: Home, the page it leads back to (the collection, or the brand when the product has none), then the product", () => {
     render(view());
-    expect(screen.getByRole("link", { name: /Octo X/ })).toHaveAttribute("href", "/collections/zucchetti-octo-x");
+    const trail = screen.getByRole("navigation", { name: t.site.shell.breadcrumb });
+    expect(within(trail).getByRole("link", { name: "Αρχική" })).toHaveAttribute("href", "/");
+    expect(within(trail).getByRole("link", { name: "Octo X" })).toHaveAttribute("href", "/collections/zucchetti-octo-x");
+    expect(trail.querySelector("[aria-current=page]")).toHaveTextContent(NAME);
     cleanup();
     render(view({ collection: null, back: { label: "Zucchetti", href: "/brands/zucchetti", external: false } }));
-    expect(document.querySelector(".ad-backlink")).toHaveAttribute("href", "/brands/zucchetti");
+    expect(within(screen.getByRole("navigation", { name: t.site.shell.breadcrumb })).getByRole("link", { name: "Zucchetti" })).toHaveAttribute("href", "/brands/zucchetti");
   });
 
   it("links to the page it is given instead, while the collection's own page does not exist yet", () => {
     renderClient(<ProductPage product={view()} locale="el" back={{ href: "/categories/taps", label: "Μπαταρίες" }} />);
-    expect(document.querySelector(".ad-backlink")).toHaveAttribute("href", "/categories/taps");
-    expect(screen.getByRole("link", { name: /Μπαταρίες/ })).toBeInTheDocument();
+    expect(within(screen.getByRole("navigation", { name: t.site.shell.breadcrumb })).getByRole("link", { name: "Μπαταρίες" })).toHaveAttribute("href", "/categories/taps");
     expect(screen.queryByRole("link", { name: /Octo X/ })).not.toBeInTheDocument();
   });
 
@@ -141,10 +142,10 @@ describe("the gallery and the finishes", () => {
   });
 
   it("contains an isolated product on the stage, and lets a context photograph cover it", () => {
-    expect(render(view({ imageMode: "isolated" })).querySelector(".ad-gallery")).toHaveClass("site-gallery--wide", "site-gallery--contain");
+    expect(render(view({ imageMode: "isolated" })).querySelector(".ad-gallery")).toHaveClass("site-gallery--contain");
     cleanup();
     const context = render(view({ imageMode: "context" })).querySelector(".ad-gallery");
-    expect(context).toHaveClass("site-gallery--wide");
+    expect(context).not.toHaveClass("site-gallery--contain");
     expect(context).not.toHaveClass("site-gallery--contain");
   });
 
@@ -183,6 +184,6 @@ describe("the sections", () => {
   it("indexes the page by its sections", () => {
     render(view());
     const index = screen.getByRole("navigation", { name: t.tpl.pageNav.label });
-    expect(within(index).getAllByRole("link").map((link) => link.getAttribute("href"))).toEqual(["#finishes", "#specs", "#files"]);
+    expect(within(index).getAllByRole("link").map((link) => link.getAttribute("href"))).toEqual(["#finishes", "#specs", "#files", "#related"]);
   });
 });

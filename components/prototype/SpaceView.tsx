@@ -3,7 +3,7 @@
 // collection shows no «Συλλογές» heading. Composition from existing pieces only (SITE_PLAN.md 3.3, the listing frame).
 import { Fragment, type ReactElement } from "react";
 import { Assist } from "@/components/ds/Assist";
-import { CategoryIndex } from "@/components/site/CategoryIndex";
+import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { SiteMain } from "@/components/site/Rhythm";
@@ -29,7 +29,7 @@ export async function SpaceView({ space }: { readonly space: Space }): Promise<R
         <div className="site-listing">
           <section aria-labelledby="space-categories">
             <SectionHeading id="space-categories" kicker={countLabel(rows.length, COUNT_CATEGORIES)} title="Κατηγορίες" />
-            <CategoryIndex entries={rows} />
+            <CategoryTiles categories={rows} />
           </section>
           {cards.length === 0 ? null : (
             <section aria-labelledby="space-collections">

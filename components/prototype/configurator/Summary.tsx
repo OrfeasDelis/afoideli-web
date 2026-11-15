@@ -11,6 +11,7 @@ import { prefillEnquiry } from "@/components/ds/EnquiryForm";
 import { Icon } from "@/components/ds/Icon";
 import { Media, SIZES_THIRD } from "@/components/ds/Media";
 import { SaveToggle } from "@/components/ds/SaveButton";
+import { ConfigReadout } from "@/components/floor-bath/detail";
 import { SUMMARY_ID, type SummaryView } from "./types";
 
 export interface SummaryProps {
@@ -54,14 +55,7 @@ export function Summary({ summary }: SummaryProps): ReactElement {
           </p>
         )}
       </div>
-      <dl className="ad-specs ad-specs--compact">
-        {summary.rows.map((row) => (
-          <div key={row.label} className="ad-specs__row">
-            <dt>{row.label}</dt>
-            <dd>{row.value}</dd>
-          </div>
-        ))}
-      </dl>
+      <ConfigReadout entries={summary.rows} />
       {summary.lists.map((list) => (
         <section key={list.id} aria-labelledby={`site-config-${list.id}`}>
           <h3 id={`site-config-${list.id}`} className="type-h3">

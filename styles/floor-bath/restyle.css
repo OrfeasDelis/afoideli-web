@@ -68,12 +68,7 @@
   color: var(--color-text-secondary);
 }
 
-/* The title row and the section head: the design's rhythm steps. */
-.site-frame .site-titlerow {
-  padding-top: var(--s-block);
-  padding-bottom: var(--s-block);
-  row-gap: var(--s-row);
-}
+/* The section head: the design's rhythm steps. */
 .site-frame .site-sechead {
   --ad-stack: var(--s-row);
   margin-bottom: var(--s-block);
