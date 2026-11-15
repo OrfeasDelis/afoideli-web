@@ -16,24 +16,27 @@ const room = (id: string, name: string, phone: string): ShowroomView =>
 const rooms = [room("peristeri", "Περιστέρι", "210 1111111"), room("kolonaki", "Κολωνάκι", "210 2222222")];
 
 describe("ContactView", () => {
-  it("puts the enquiry on the request band and lists each showroom's phone once there", () => {
+  it("puts the enquiry on the studio band and lists each showroom's phone once there", () => {
     const { container } = renderClient(<ContactView showrooms={rooms} company={{ email: "a@b.gr", web: "example.gr" }} />);
     const band = container.querySelector("#enquiry");
-    expect(band).toHaveClass("ad-section", "site-section--request");
+    expect(band).toHaveClass("contact-studio");
     expect(band?.querySelectorAll('a[href^="tel:"]')).toHaveLength(2);
-    expect(band?.querySelector(".ad-enquiry")).not.toBeNull();
+    expect(band?.querySelector("form")).not.toBeNull();
   });
 
-  it("has one h1 and a showrooms section with a card for each showroom", () => {
+  it("has one h1, the breadcrumb Αρχική then Επικοινωνία, and the demonstration notice", () => {
     const { container } = renderClient(<ContactView showrooms={rooms} company={{ email: "a@b.gr", web: "example.gr" }} />);
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    expect(container.querySelectorAll("#showrooms .site-showroom")).toHaveLength(2);
-    expect(container.querySelectorAll("#showrooms h2")).toHaveLength(1);
+    const crumb = screen.getByRole("navigation", { name: "Διαδρομή πλοήγησης" });
+    expect(crumb.querySelector('a[href="/"]')).toHaveTextContent("Αρχική");
+    expect(crumb.querySelector('[aria-current="page"]')).toHaveTextContent("Επικοινωνία");
+    expect(container).toHaveTextContent("δεν αποστέλλεται τίποτα");
   });
 
-  it("leads each showroom card on to its own page with an arrow link, and keeps the card's booking on this page's form", () => {
+  it("lists each showroom with its address as a link to its own page, and embeds no map", () => {
     const { container } = renderClient(<ContactView showrooms={rooms} company={{ email: "a@b.gr", web: "example.gr" }} />);
-    expect(screen.getByRole("link", { name: "Δείτε το showroom στο Περιστέρι" })).toHaveAttribute("href", "/showrooms/peristeri");
-    expect(container.querySelectorAll('#showrooms a[href="#enquiry"]')).toHaveLength(2);
+    const links = [...container.querySelectorAll("#showrooms a")].map((link) => link.getAttribute("href"));
+    expect(links).toEqual(["/showrooms/peristeri", "/showrooms/kolonaki"]);
+    expect(container.querySelector("iframe")).toBeNull();
   });
 });

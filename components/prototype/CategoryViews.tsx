@@ -17,15 +17,18 @@ import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
 import { Media, SIZES_HALF } from "@/components/ds/Media";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { PageIntro, SiteMain } from "@/components/site/Rhythm";
+import { PageHero, type Trail } from "@/components/floor-bath/PageHero";
+import { SiteMain } from "@/components/site/Rhythm";
 import { getCollection, getSite } from "@/lib/content";
 import { modelCardFor } from "./cards";
 import { CategoryIndex } from "@/components/site/CategoryIndex";
 import { HeadRow } from "@/components/site/HeadRow";
 import { categoryEntries, photoCredit } from "./categories";
+import { categoryTrail, countLabel, HOME_TRAIL } from "./trails";
 import { recordCollectionCard } from "./RecordCollectionView";
 import { SanitaryListing } from "./SanitaryListing";
 import { TapsListing } from "./TapsListing";
+import { CIELO_ITEMS, ZUCCHETTI_ITEMS } from "./catalogue";
 import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, labelInSentence, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
 
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
@@ -34,15 +37,13 @@ const COUNT_MODELS = { one: "προϊόν", other: "προϊόντα" } as const
 const NOT_LISTED = "Τα προϊόντα αυτής της κατηγορίας δεν έχουν καταχωριστεί ακόμη στον ιστότοπο.";
 const EMPTY_TITLE = "Καμία εγγραφή δεν ταιριάζει με αυτά τα φίλτρα.";
 
-/** The listing page's frame (SITE_PLAN.md 3.3): the page intro, the listing, then the assist block, in the page rhythm. */
-async function Page({ title, children, more }: { readonly title: string; readonly children: ReactElement | readonly ReactElement[]; readonly more?: ReactElement }): Promise<ReactElement> {
+/** The listing page's frame (SITE_PLAN.md 3.3, drawn as the design's Material Category): the hero with its breadcrumb, the listing, then the assist block. */
+async function Page({ title, kicker, trail, current, children, more }: { readonly title: string; readonly kicker: string; readonly trail?: Trail; readonly current?: string; readonly children: ReactElement | readonly ReactElement[]; readonly more?: ReactElement }): Promise<ReactElement> {
   const site = await getSite("el");
   return (
     <SiteMain>
-      <div className="ad-wrap">
-        <PageIntro title={title} />
-        {children}
-      </div>
+      <PageHero variant="split" size="display" trail={trail ?? HOME_TRAIL} {...(current === undefined ? {} : { current })} kicker={kicker} title={title} />
+      <div className="ad-wrap">{children}</div>
       {more}
       <div className="ad-wrap">
         <Assist title={site.assist.title} body={site.assist.body} visitHref={HREF.contact} />
@@ -68,7 +69,11 @@ export function TilesView({ sub }: { readonly sub?: string }): ReactElement {
     card: createElement(CollectionCard, collectionCardProps([collection, { lang: "el", href: collectionHref(collection.id), eager: index < 3 }])),
   }));
   return (
-    <Page title={categoryLabel("tiles")}>
+    <Page
+      title={categoryLabel("tiles")}
+      kicker={countLabel(shown.length, COUNT_COLLECTIONS)}
+      {...(sub === undefined ? {} : { trail: categoryTrail("tiles"), current: subs.find((entry) => entry.id === sub)?.label ?? sub })}
+    >
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
         <CategoryTabs
           items={[{ id: "all", label: "Όλα", href: HREF.tiles }, ...subs.map((entry) => ({ ...entry, href: tileSubHref(entry.id) }))]}
@@ -117,9 +122,19 @@ function modelItems(categoryId: string): readonly FilterItem[] {
     }));
 }
 
+/** The label of a sanitary sub-category, as its tab reads. */
+function sanitarySubLabel(sub: SanitarySub): string {
+  return demo.categories.find((category) => category.id === "sanitary")?.subs.find((entry) => entry.id === sub)?.el ?? sub;
+}
+
 export function SanitaryView({ sub }: { readonly sub?: SanitarySub }): ReactElement {
+  const count = CIELO_ITEMS.filter((item) => sub === undefined || item.sub === sub).length + (sub === undefined ? modelItems("sanitary").length : 0);
   return (
-    <Page title={categoryLabel("sanitary")}>
+    <Page
+      title={categoryLabel("sanitary")}
+      kicker={countLabel(count, COUNT_MODELS)}
+      {...(sub === undefined ? {} : { trail: categoryTrail("sanitary"), current: cleanLabel(sanitarySubLabel(sub)) })}
+    >
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
         <SanitaryTabs current={sub ?? "all"} />
         <SanitaryListing sub={sub} extra={modelItems("sanitary")} />
@@ -130,7 +145,7 @@ export function SanitaryView({ sub }: { readonly sub?: SanitarySub }): ReactElem
 
 export function TapsView(): ReactElement {
   return (
-    <Page title={categoryLabel("taps")}>
+    <Page title={categoryLabel("taps")} kicker={countLabel(ZUCCHETTI_ITEMS.length, COUNT_MODELS)}>
       <TapsListing />
     </Page>
   );
@@ -139,7 +154,7 @@ export function TapsView(): ReactElement {
 export function FurnitureView(): ReactElement {
   const items = modelItems("furniture");
   return (
-    <Page title={categoryLabel("furniture")}>
+    <Page title={categoryLabel("furniture")} kicker={countLabel(items.length, COUNT_MODELS)}>
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
         <FilterBar facets={[]} items={items} grid="models" countUnit={COUNT_MODELS} emptyTitle={EMPTY_TITLE} visitHref={HREF.contact} />
         <Notice>Το σύνολο δεδομένων έχει δύο εγγραφές στην κατηγορία, και οι δύο του ίδιου brand· τα φίλτρα εμφανίζονται όταν υπάρχουν τουλάχιστον δύο τιμές.</Notice>
@@ -160,7 +175,7 @@ export function kitchenCard(eager = true): ReactElement {
 export async function KitchensView(): Promise<ReactElement> {
   const poetica = await getCollection("el", "scavolini-poetica");
   return (
-    <Page title={categoryLabel("kitchens")}>
+    <Page title={categoryLabel("kitchens")} kicker={countLabel(1 + (poetica === null ? 0 : 1), COUNT_COLLECTIONS)}>
       <div className="ad-grid ad-grid--collections">
         {kitchenCard()}
         {poetica === null ? null : recordCollectionCard(poetica, HREF.poetica)}
@@ -178,6 +193,7 @@ export async function EmptyCategoryView({ id }: { readonly id: string }): Promis
   return (
     <Page
       title={label}
+      kicker="Χωρίς καταχωρισμένα προϊόντα"
       more={
         <section className="ad-wrap" aria-labelledby="also-see">
           <HeadRow id="also-see" title="Δείτε επίσης" />

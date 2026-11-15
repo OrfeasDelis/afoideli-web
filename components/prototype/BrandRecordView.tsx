@@ -3,16 +3,17 @@
 // photograph of the brand's collection, the collections with their count, a few of the brand's products with a link to the
 // category listing, and the enquiry. Cards lead to the prototype's own pages for the collection and the products.
 import { createElement, type ReactElement } from "react";
-import { BackLink } from "@/components/ds/BackLink";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { Figure } from "@/components/site/Figure";
-import { HeadRow } from "@/components/site/HeadRow";
+import { BrandProfileHero } from "@/components/floor-bath/pages/BrandProfileHero";
+import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { SiteMain } from "@/components/site/Rhythm";
-import { TitleRow } from "@/components/site/TitleRow";
+import { brandLogos } from "@/lib/brand-logos";
 import { getBrand, getCollection, type CollectionCard as CollectionCardView } from "@/lib/content";
+import { brandFacts, brandKicker, COLLECTIONS } from "./BrandViews";
 import { CIELO_ITEMS, ZUCCHETTI_ITEMS } from "./catalogue";
 import { EnquirySection } from "./EnquirySection";
+import { BRANDS_TRAIL, countLabel } from "./trails";
 import { HREF, compositionHref, isCompositionCollection, type RECORD_BRAND_IDS } from "./nav";
 import { sanitaryCard } from "./SanitaryListing";
 import { faucetCard } from "./TapsListing";
@@ -20,7 +21,6 @@ import { faucetCard } from "./TapsListing";
 export type RecordBrandId = (typeof RECORD_BRAND_IDS)[number];
 
 const LANG = "el";
-const COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 /** How many products the page shows before the link to the category listing. */
 const SHOWN_PRODUCTS = 6;
 
@@ -84,31 +84,29 @@ export async function BrandRecordView({ id }: { readonly id: RecordBrandId }): P
   const collections = brand.collections.items.filter((card) => COLLECTION_PAGES[card.slug] !== undefined);
   const hero = brand.media.hero ?? collections[0]?.image ?? null;
   const listing = await productListing(id);
+  const logo = brandLogos()[id];
   return (
     <SiteMain>
-      <div className="ad-wrap">
-        <BackLink href={HREF.brands}>Brands</BackLink>
-        <TitleRow
-          page="brand"
-          label="Brand"
-          caption={brand.legal}
-          name={brand.name}
-          intro={brand.summary}
-          primary={{ href: "#enquiry", label: `Ζητήστε πληροφορίες για ${brand.name}` }}
-        />
-      </div>
-      <div className="ad-wrap">
-        <Figure image={hero} caption={hero?.alt} ratio="wide" eager />
-      </div>
+      <BrandProfileHero
+        trail={BRANDS_TRAIL}
+        name={brand.name}
+        kicker={brandKicker(id)}
+        deck={brand.summary}
+        {...(logo === undefined ? {} : { logo })}
+        image={hero}
+        facts={[...(brand.legal === undefined || brand.legal === "" ? [] : [{ label: "Επωνυμία", value: brand.legal }]), ...brandFacts(id, collections.length, null)]}
+      >
+        <a className="button" href="#enquiry">{`Ζητήστε πληροφορίες για ${brand.name}`}</a>
+      </BrandProfileHero>
       {collections.length > 0 && (
-        <section className="ad-wrap" aria-labelledby="brand-collections">
-          <HeadRow id="brand-collections" title="Συλλογές" count={{ value: collections.length, unit: COLLECTIONS }} />
+        <section className="shell fb-brand-section" aria-labelledby="brand-collections">
+          <SectionHeading id="brand-collections" kicker={countLabel(collections.length, COLLECTIONS)} title="Συλλογές" />
           <div className="ad-grid ad-grid--collections">{collections.map(collectionCard)}</div>
         </section>
       )}
       {listing.cards.length > 0 && (
-        <section className="ad-wrap" aria-labelledby="brand-products">
-          <HeadRow id="brand-products" title="Προϊόντα" link={{ href: listing.href, label: "Όλα τα προϊόντα" }} />
+        <section className="shell fb-brand-section" aria-labelledby="brand-products">
+          <SectionHeading id="brand-products" title="Προϊόντα" link={{ href: listing.href, label: "Όλα τα προϊόντα" }} />
           <div className="ad-grid ad-grid--models">{listing.cards}</div>
         </section>
       )}

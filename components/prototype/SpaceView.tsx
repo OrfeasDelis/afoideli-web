@@ -1,17 +1,20 @@
-// A space page (/spaces/<space>), round 9: the page intro (the space's name, no sentence of its own), the space's categories
+// A space page (/spaces/<space>), round 9: the hero (breadcrumb, the space's name; round 13, task 4), the space's categories
 // as Home's category rows, then its collections as the listings' own cards, then the assist block. A space whose data gives no
 // collection shows no «Συλλογές» heading. Composition from existing pieces only (SITE_PLAN.md 3.3, the listing frame).
 import { Fragment, type ReactElement } from "react";
 import { Assist } from "@/components/ds/Assist";
 import { CategoryIndex } from "@/components/site/CategoryIndex";
-import { HeadRow } from "@/components/site/HeadRow";
-import { PageIntro, SiteMain } from "@/components/site/Rhythm";
+import { PageHero } from "@/components/floor-bath/PageHero";
+import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
+import { SiteMain } from "@/components/site/Rhythm";
 import { getSite } from "@/lib/content";
 import { categoryEntries } from "./categories";
 import { cardOf } from "./CollectionCards";
 import { HREF } from "./nav";
+import { countLabel, HOME_TRAIL } from "./trails";
 import { spaceCollectionRefs, type Space } from "./spaces";
 
+const COUNT_CATEGORIES = { one: "κατηγορία", other: "κατηγορίες" } as const;
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 
 export async function SpaceView({ space }: { readonly space: Space }): Promise<ReactElement> {
@@ -21,16 +24,16 @@ export async function SpaceView({ space }: { readonly space: Space }): Promise<R
   const cards = (await Promise.all(refs.map((ref, index) => cardOf(ref, index)))).flatMap((card, index) => (card === null ? [] : [{ key: `${refs[index]?.kind}-${refs[index]?.id}`, card }]));
   return (
     <SiteMain>
+      <PageHero variant="split" size="display" trail={HOME_TRAIL} kicker="Χώρος" title={space.label} />
       <div className="ad-wrap">
-        <PageIntro title={space.label} />
         <div className="site-listing">
           <section aria-labelledby="space-categories">
-            <HeadRow id="space-categories" title="Κατηγορίες" />
+            <SectionHeading id="space-categories" kicker={countLabel(rows.length, COUNT_CATEGORIES)} title="Κατηγορίες" />
             <CategoryIndex entries={rows} />
           </section>
           {cards.length === 0 ? null : (
             <section aria-labelledby="space-collections">
-              <HeadRow id="space-collections" title="Συλλογές" count={{ value: cards.length, unit: COUNT_COLLECTIONS }} />
+              <SectionHeading id="space-collections" kicker={countLabel(cards.length, COUNT_COLLECTIONS)} title="Συλλογές" />
               <div className="ad-grid ad-grid--collections">
                 {cards.map(({ key, card }) => (
                   <Fragment key={key}>{card}</Fragment>

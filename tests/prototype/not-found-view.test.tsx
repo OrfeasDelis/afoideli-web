@@ -51,6 +51,13 @@ describe("NotYetView", () => {
   it("leads its secondary button to the categories, as Not found does", () => {
     renderClient(<NotYetView />);
     expect(screen.getByRole("link", { name: "Προϊόντα" })).toHaveAttribute("href", HREF.categories);
-    expect(screen.getByRole("link", { name: "Αρχική" })).toHaveAttribute("href", HREF.home);
+    expect(screen.getAllByRole("link", { name: "Αρχική" }).every((link) => link.getAttribute("href") === HREF.home)).toBe(true);
+  });
+
+  it("opens with the breadcrumb Αρχική, then the page as text", () => {
+    renderClient(<NotYetView />);
+    const crumb = screen.getByRole("navigation", { name: "Διαδρομή πλοήγησης" });
+    expect(crumb.querySelector('a[href="/"]')).not.toBeNull();
+    expect(crumb.querySelector('[aria-current="page"]')).toHaveTextContent("Η σελίδα ετοιμάζεται");
   });
 });

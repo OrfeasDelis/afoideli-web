@@ -15,9 +15,8 @@
 .site-main > .site-flush,
 .site-main > .site-flush + * { margin-top: var(--space-0); }
 
-/* The proof pages' inline spacing, as tokens: the section head, the page intro and the page index. */
+/* The proof pages' inline spacing, as tokens: the section head and the page index. */
 .site-sechead { --ad-stack: var(--space-3); margin-bottom: var(--space-8); }
-.site-pageintro { --ad-stack: var(--space-2); margin-bottom: var(--space-6); }
 .site-pagenav { margin-top: var(--space-6); }
 
 /* Three system helpers whose targets bundle.css draws below size-touch (SITE_PLAN.md 3.9; DECISIONS.md 1.9). */

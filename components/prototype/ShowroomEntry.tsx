@@ -17,12 +17,19 @@ export function showroomLinkLabel(name: string): string {
   return `Δείτε το showroom στο ${name}`;
 }
 
-export function ShowroomEntry({ room, enquiryHref }: { readonly room: ShowroomView; readonly enquiryHref: string }): ReactElement {
+/** «Showroom 02»: a showroom's number in the list, as the design's showroom cards write it. */
+const showroomNumber = (index: number): string => `Showroom ${String(index + 1).padStart(2, "0")}`;
+
+export function ShowroomEntry({ room, enquiryHref, index }: { readonly room: ShowroomView; readonly enquiryHref: string; readonly index: number }): ReactElement {
   const photo = showroomPhoto(room.id);
   const image: ImageView = photo === null ? null : { ...photo, alt: `Το showroom στο ${room.name}` };
   return (
     <article className="ad-span-6 site-showroom">
       <Media image={image} ratio="3x2" />
+      <div className="showroom-card-meta">
+        <span>{showroomNumber(index)}</span>
+        <span>{room.address[room.address.length - 1] ?? room.name}</span>
+      </div>
       <ShowroomCard
         name={room.name}
         address={room.address}

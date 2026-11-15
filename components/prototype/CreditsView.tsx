@@ -4,7 +4,9 @@
 // these seven too. Every value is a field of credits.json. Only the system's classes and layout: the three-across collection grid.
 import type { ReactElement } from "react";
 import { Media, SIZES_CARD_THREE } from "@/components/ds/Media";
-import { PageIntro, SiteMain, SiteSectionHead } from "@/components/site/Rhythm";
+import { PageHero } from "@/components/floor-bath/PageHero";
+import { SiteMain, SiteSectionHead } from "@/components/site/Rhythm";
+import { HOME_TRAIL } from "./trails";
 import { photoSources, type PhotoSource } from "./categories";
 
 const INTRO = "Φωτογραφίες συλλογών από τους ιστότοπους των κατασκευαστών, για τις κατηγορίες χωρίς καταχωρισμένα προϊόντα.";
@@ -41,8 +43,8 @@ export function CreditsView(): ReactElement {
   const sources = photoSources();
   return (
     <SiteMain>
+      <PageHero trail={HOME_TRAIL} kicker={`${sources.length} φωτογραφίες`} title="Πηγές φωτογραφιών" deck={INTRO} />
       <div className="ad-wrap">
-        <PageIntro title="Πηγές φωτογραφιών" intro={INTRO} />
         <div className="ad-grid ad-grid--collections">
           {sources.map((source, index) => (
             <CreditEntry key={source.id} source={source} eager={index < 3} />

@@ -39,8 +39,3 @@ export function brandCategoryLine(brand: BrandEntry): string {
   const labels = new Map(navCategories().map((entry) => [entry.id, entry.label]));
   return brand.categories.map((id) => labels.get(id) ?? id).join(" · ");
 }
-
-/** A brand's photograph: the first of the candidates (a collection's hero, then a collection's card image) that exists; null shows the placeholder. */
-export function pickPhotograph<T>(...candidates: readonly (T | null | undefined)[]): T | null {
-  return candidates.find((candidate) => candidate !== null && candidate !== undefined) ?? null;
-}

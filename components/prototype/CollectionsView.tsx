@@ -2,18 +2,21 @@
 // page intro, the FilterBar (facets brand and category; sort; count; chips; empty state), the CollectionCard grid, the assist
 // block. The cards are the listings' own (CollectionCards.tsx, by the references spaces.ts gathers), so the index holds what
 // the category pages hold and no list of its own. A facet's options come from the cards' brand and category; the system offers
-// a facet only when the listing holds at least two values for it. The h1 has no sentence: there is no approved copy for one.
+// a facet only when the listing holds at least two values for it. The hero (round 13, task 4) counts what the index holds.
 import type { ReactElement } from "react";
 import { Assist } from "@/components/ds/Assist";
 import type { CollectionCardProps } from "@/components/ds/CollectionCard";
 import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ds/FilterBar";
-import { PageIntro, SiteMain } from "@/components/site/Rhythm";
+import { PageHero } from "@/components/floor-bath/PageHero";
+import { SiteMain } from "@/components/site/Rhythm";
 import { getSite } from "@/lib/content";
 import { cardOf } from "./CollectionCards";
 import { categoryLabel, HREF } from "./nav";
+import { HOME_TRAIL } from "./trails";
 import { allCollectionRefs, collectionCategoryId, type SpaceCollectionRef } from "./spaces";
 
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
+const DECK = "Κάθε συλλογή ανήκει σε ένα brand και σε μία κύρια κατηγορία. Φιλτράρετε ανά brand ή κατηγορία.";
 const EMPTY_TITLE = "Καμία συλλογή δεν ταιριάζει με αυτά τα φίλτρα.";
 
 /** One collection of the index: its reference, its card as the listings draw it, and what the facets read of it. */
@@ -61,8 +64,14 @@ export function CollectionsView({ entries, assist }: { readonly entries: readonl
   }));
   return (
     <SiteMain>
+      <PageHero
+        variant="split"
+        trail={HOME_TRAIL}
+        kicker={`${entries.length} ${entries.length === 1 ? COUNT_COLLECTIONS.one : COUNT_COLLECTIONS.other} · ${new Set(entries.map(({ brand }) => brand)).size} brands`}
+        title="Συλλογές"
+        deck={DECK}
+      />
       <div className="ad-wrap">
-        <PageIntro title="Συλλογές" />
         <FilterBar facets={collectionFacets(entries)} items={items} grid="collections" countUnit={COUNT_COLLECTIONS} emptyTitle={EMPTY_TITLE} visitHref={HREF.contact} />
       </div>
       <div className="ad-wrap">

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { BRANDS, brandCategoryLine, pickPhotograph } from "@/components/prototype/brands";
+import { BRANDS, brandCategoryLine } from "@/components/prototype/brands";
 import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
 import { brandHref, HREF } from "@/components/prototype/nav";
 
@@ -38,13 +38,5 @@ describe("the brand list", () => {
 
   test("never lists the placeholder seed brands", () => {
     expect(BRANDS.some((brand) => /^brand-/.test(brand.id))).toBe(false);
-  });
-});
-
-describe("a brand's photograph", () => {
-  test("takes the hero first, then the collection's card image, then nothing", () => {
-    expect(pickPhotograph("hero", "card")).toBe("hero");
-    expect(pickPhotograph(null, "card")).toBe("card");
-    expect(pickPhotograph(undefined, undefined)).toBeNull();
   });
 });

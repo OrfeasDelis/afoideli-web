@@ -4,7 +4,8 @@
 import type { ReactElement } from "react";
 import { Assist } from "@/components/ds/Assist";
 import { Button } from "@/components/ds/Button";
-import { PageIntro, SiteMain } from "@/components/site/Rhythm";
+import { PageHero } from "@/components/floor-bath/PageHero";
+import { SiteMain } from "@/components/site/Rhythm";
 import { HREF } from "./nav";
 
 export const NOT_FOUND_TITLE = "Η σελίδα δεν βρέθηκε";
@@ -12,8 +13,8 @@ export const NOT_FOUND_TITLE = "Η σελίδα δεν βρέθηκε";
 export function NotFoundView({ assist }: { readonly assist: { readonly title: string; readonly body: string } }): ReactElement {
   return (
     <SiteMain>
+      <PageHero kicker="404" title={NOT_FOUND_TITLE} deck="Η διεύθυνση δεν αντιστοιχεί σε σελίδα του ιστότοπου." />
       <div className="ad-wrap">
-        <PageIntro title={NOT_FOUND_TITLE} intro="Η διεύθυνση δεν αντιστοιχεί σε σελίδα του ιστότοπου." />
         <div className="ad-btnrow">
           <Button href={HREF.home} variant="primary">
             Αρχική

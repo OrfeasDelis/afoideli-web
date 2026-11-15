@@ -1,23 +1,24 @@
-// The Brands index, one row for each of the brands the business works with (a link only where the brand has a page), and
-// the Kronos and Florim pages, as SITE_PLAN.md 3.3 composes them: a page intro, then a section per kind (collections with
-// their count, products with theirs), each card leading to its page. A brand with no products in the data shows no products
+// The Brands index, one cell for each of the brands the business works with (a link only where the brand has a page), and
+// the Kronos and Florim pages, as the Floor + Bath design's Brands and Brand Profile pages compose them (round 13, task 4): the
+// hero, then a section per kind (collections with their count, products with theirs), each card leading to its page. A brand with no products in the data shows no products
 // section. The two pages are the demo dataset's; the pages of Zucchetti and Ceramica Cielo are BrandRecordView's.
 import { createElement, type ReactElement } from "react";
 import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
-import { demoImage } from "@/components/ds-preview/demo/assets";
-import { demo, localize } from "@/components/ds-preview/demo/data";
+import { demo } from "@/components/ds-preview/demo/data";
 import { Assist } from "@/components/ds/Assist";
-import { BackLink } from "@/components/ds/BackLink";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { ModelCard } from "@/components/ds/ModelCard";
-import type { ImageView } from "@/components/ds/types";
-import { CategoryIndex } from "@/components/site/CategoryIndex";
-import { HeadRow } from "@/components/site/HeadRow";
-import { PageIntro, SiteMain } from "@/components/site/Rhythm";
-import { getCollection, getSite } from "@/lib/content";
-import { BRANDS, brandCategoryLine, pickPhotograph } from "./brands";
+import { BrandDirectory, type DirectoryBrand } from "@/components/floor-bath/pages/BrandDirectory";
+import { BrandProfileHero, type BrandFact } from "@/components/floor-bath/pages/BrandProfileHero";
+import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
+import { PageHero } from "@/components/floor-bath/PageHero";
+import { SiteMain } from "@/components/site/Rhythm";
+import { brandLogos } from "@/lib/brand-logos";
+import { getSite } from "@/lib/content";
+import { BRANDS, brandCategoryLine } from "./brands";
 import { modelCardFor } from "./cards";
 import { BRAND_IDS, collectionHref, HREF, modelHref } from "./nav";
+import { BRANDS_TRAIL, countLabel, HOME_TRAIL } from "./trails";
 
 type BrandId = (typeof BRAND_IDS)[number];
 
@@ -25,41 +26,41 @@ function brandOf(id: BrandId): { readonly id: string; readonly name: string; rea
   return demo.brands[id];
 }
 
-/** The collection whose hero stands for a brand with a content record. */
-const RECORD_HERO: Readonly<Record<string, string>> = { zucchetti: "zucchetti-octo-x", "ceramica-cielo": "ceramica-cielo-itaca", fantini: "fantini-nostromo", scavolini: "scavolini-poetica" };
+export const COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
+export const PRODUCTS = { one: "προϊόν", other: "προϊόντα" } as const;
+const BRANDS_DECK = "Τα brands με τα οποία συνεργαζόμαστε, με τις κατηγορίες στις οποίες τα παρουσιάζουμε. Όπου υπάρχει σελίδα brand, ανοίγει από τη λίστα.";
 
-const COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
-const PRODUCTS = { one: "προϊόν", other: "προϊόντα" } as const;
+/** The facts a brand's fact rail states, all from the page's own data: its categories and the counts of what the page lists. */
+export function brandFacts(id: string, collections: number, products: number | null): readonly BrandFact[] {
+  const entry = BRANDS.find((brand) => brand.id === id);
+  const line = entry === undefined ? "" : brandCategoryLine(entry);
+  return [
+    ...(line === "" ? [] : [{ label: "Κατηγορίες", value: line }]),
+    ...(collections === 0 ? [] : [{ label: "Συλλογές", value: String(collections) }]),
+    ...(products === null || products === 0 ? [] : [{ label: "Προϊόντα", value: String(products) }]),
+  ];
+}
 
-/** A brand's photograph on the index: a collection's hero, else its first collection's card image (what the listing's card shows), from the demo dataset (Kronos, Florim) or from the brand's record. */
-async function brandPhotograph(id: string): Promise<ImageView> {
-  const slug = RECORD_HERO[id];
-  if (slug !== undefined) return pickPhotograph((await getCollection("el", slug))?.media.hero, (await getCollection("el", slug))?.media.card);
-  const own = demo.collections.filter((collection) => collection.brand === id);
-  const hero = own.find((collection) => collection.media.hero)?.media.hero;
-  const first = own[0];
-  const card = first === undefined ? undefined : collectionCardProps([first, { lang: "el" }]).image;
-  return pickPhotograph(hero === undefined ? null : demoImage(hero.src, localize(hero.alt, "el"), "50% 62%"), card);
+/** The kicker over a brand's name: the categories line, or none. */
+export function brandKicker(id: string): string {
+  const entry = BRANDS.find((brand) => brand.id === id);
+  return entry === undefined ? "" : brandCategoryLine(entry);
 }
 
 export async function BrandsIndexView(): Promise<ReactElement> {
-  const [site, photographs] = await Promise.all([getSite("el"), Promise.all(BRANDS.map((brand) => brandPhotograph(brand.id)))]);
-  const entries = BRANDS.map((brand, index) => ({
+  const site = await getSite("el");
+  const logos = brandLogos();
+  const brands: readonly DirectoryBrand[] = BRANDS.map((brand) => ({
     id: brand.id,
-    label: brand.name,
+    name: brand.name,
     line: brandCategoryLine(brand),
-    image: photographs[index] ?? null,
+    ...(logos[brand.id] === undefined ? {} : { logo: logos[brand.id] }),
     ...(brand.href === undefined ? {} : { href: brand.href }),
   }));
   return (
     <SiteMain>
-      <div className="ad-wrap">
-        <PageIntro title="Brands" />
-        <p className="ad-resultcount">
-          <strong>{BRANDS.length}</strong> brands
-        </p>
-        <CategoryIndex entries={entries} />
-      </div>
+      <PageHero trail={HOME_TRAIL} kicker={`${BRANDS.length} brands`} title="Brands" deck={BRANDS_DECK} />
+      <BrandDirectory brands={brands} />
       <div className="ad-wrap">
         <Assist title={site.assist.title} body={site.assist.body} visitHref={HREF.contact} />
       </div>
@@ -71,17 +72,20 @@ export function BrandView({ id }: { readonly id: BrandId }): ReactElement {
   const brand = brandOf(id);
   const collections = demo.collections.filter((collection) => collection.brand === id);
   const models = demo.models.filter((model) => model.brand === id);
+  const logo = brandLogos()[id];
   return (
     <SiteMain>
-      <div className="ad-wrap">
-        <BackLink href={HREF.brands}>Brands</BackLink>
-        <div style={{ marginTop: "var(--space-4)" }}>
-          <PageIntro title={brand.name} intro={brand.legal} />
-        </div>
-      </div>
+      <BrandProfileHero
+        trail={BRANDS_TRAIL}
+        name={brand.name}
+        kicker={brandKicker(id)}
+        {...(brand.legal === undefined ? {} : { deck: brand.legal })}
+        {...(logo === undefined ? {} : { logo })}
+        facts={brandFacts(id, collections.length, models.length)}
+      />
       {collections.length > 0 && (
-        <section className="ad-wrap" aria-labelledby="brand-collections">
-          <HeadRow id="brand-collections" title="Συλλογές" count={{ value: collections.length, unit: COLLECTIONS }} />
+        <section className="shell fb-brand-section" aria-labelledby="brand-collections">
+          <SectionHeading id="brand-collections" kicker={countLabel(collections.length, COLLECTIONS)} title="Συλλογές" />
           <div className="ad-grid ad-grid--collections">
             {collections.map((collection, index) =>
               createElement(CollectionCard, { key: collection.id, ...collectionCardProps([collection, { lang: "el", href: collectionHref(collection.id), eager: index < 3 }]) }),
@@ -90,8 +94,8 @@ export function BrandView({ id }: { readonly id: BrandId }): ReactElement {
         </section>
       )}
       {models.length > 0 && (
-        <section className="ad-wrap" aria-labelledby="brand-products">
-          <HeadRow id="brand-products" title="Προϊόντα" count={{ value: models.length, unit: PRODUCTS }} />
+        <section className="shell fb-brand-section" aria-labelledby="brand-products">
+          <SectionHeading id="brand-products" kicker={countLabel(models.length, PRODUCTS)} title="Προϊόντα" />
           <div className="ad-grid ad-grid--models">
             {models.map((model) => createElement(ModelCard, { key: model.id, ...modelCardFor(model, modelHref(model.id)) }))}
           </div>

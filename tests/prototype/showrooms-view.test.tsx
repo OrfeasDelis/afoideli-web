@@ -43,11 +43,12 @@ describe("nav addresses", () => {
 });
 
 describe("ShowroomsView", () => {
-  it("has one h1 «Showrooms» and no sentence under it", () => {
+  it("has one h1 «Showrooms», its breadcrumb and the real count", () => {
     const { container } = renderClient(<ShowroomsView showrooms={rooms} assist={assist} />);
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Showrooms");
-    expect(container.querySelector(".site-pageintro p")).toBeNull();
+    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent("2 showrooms στην Αθήνα");
+    expect(container.querySelector('.crumb a[href="/"]')).toHaveTextContent("Αρχική");
   });
 
   it("shows both showrooms with an arrow link to each page and a booking link to that page's form", () => {

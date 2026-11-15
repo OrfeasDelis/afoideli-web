@@ -1,0 +1,273 @@
+/* The index and information pages, as the Floor + Bath design's pages draw them (round 13, task 4): the page hero with its
+   breadcrumb (Brands, Showrooms, Contact, Material Category, Collection Archive), the brand directory, the brand profile's top,
+   the showrooms' grid, the contact studio. The design's own classes (.page-hero, .brand-card, .showroom-grid-equal,
+   .contact-studio, ...) come from floor-bath.css; this file holds the pieces the design styled inline (moved here under fb-
+   classes) and the readings the Greek language forces: the headings' leading is 1, not the design's .82 to .9, so that accented
+   capitals and descenders do not collide on two lines, and a long word may break rather than push the page wide. Breakpoints
+   are the design's, 1050px and 760px. */
+
+/* ---------- Page hero ---------- */
+.fb-page-hero {
+  padding: var(--s-row) 0 var(--s-block);
+}
+.fb-page-hero h1 {
+  margin: 0;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  overflow-wrap: break-word;
+}
+.fb-page-hero .kicker {
+  margin: 0 0 10px;
+  justify-self: start;
+  max-width: none;
+  color: var(--muted);
+}
+.fb-page-hero h1 {
+  font-size: var(--t-page);
+}
+.fb-page-hero--display h1 {
+  font-size: var(--t-display);
+}
+.fb-page-hero__deck {
+  display: grid;
+  gap: var(--s-row);
+  justify-items: start;
+  justify-self: end;
+  max-width: 31ch;
+  color: var(--muted);
+}
+.fb-page-hero__deck p {
+  margin: 0;
+  max-width: none;
+}
+.fb-page-hero--no-kicker .page-hero-grid {
+  grid-template-columns: minmax(0, 1.52fr) minmax(0, 0.55fr);
+}
+
+/* The two-part arrangement of Material Category and Collection Archive: title left, deck right. */
+.fb-page-hero__split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(260px, 0.9fr);
+  gap: var(--gap);
+  align-items: end;
+}
+.fb-page-hero--split .fb-page-hero__deck {
+  justify-self: start;
+  max-width: 46ch;
+  color: var(--ink);
+  font-size: var(--t-lead);
+  line-height: 1.5;
+}
+
+/* The stacked arrangement of Contact: kicker, title and deck one under the other. */
+.fb-page-hero--stack {
+  padding: var(--s-row) 0 var(--s-block);
+}
+.fb-page-hero--stack h1 {
+  max-width: 12ch;
+  margin: 0 0 var(--s-row);
+}
+.fb-page-hero--stack .fb-page-hero__deck {
+  justify-self: start;
+  max-width: 43ch;
+  font-size: 14px;
+}
+
+/* ---------- Brands ---------- */
+.fb-brand-directory {
+  margin-top: var(--s-row);
+  border-top: 1px solid var(--line);
+}
+.fb-brand-directory .brand-card:nth-child(n) {
+  min-height: 0;
+  border-top: 0;
+  border-bottom: 1px solid var(--line);
+}
+.fb-brand-card h2 {
+  margin-top: var(--s-row);
+}
+.fb-brand-card .brand-card-logo {
+  height: clamp(150px, 15vw, 210px);
+}
+.fb-brand-logo__name {
+  padding: 8px;
+  font-size: var(--t-lead);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+.fb-brand-card h2 {
+  overflow-wrap: break-word;
+}
+.fb-brand-card .brand-card-link {
+  padding-top: var(--s-row);
+}
+.fb-brand-card--static:hover,
+.fb-brand-card--static:focus-visible {
+  background: transparent;
+}
+/* A cell with no link has no hover on its logo either. */
+.fb-brand-card--static:hover .brand-card-logo img {
+  transform: none;
+}
+@media (max-width: 1050px) {
+  .fb-brand-directory {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fb-brand-directory .brand-card:nth-child(n) {
+    border-left: 0;
+  }
+  .fb-brand-directory .brand-card:nth-child(2n + 1) {
+    border-left: 1px solid var(--line);
+  }
+}
+@media (max-width: 760px) {
+  .fb-brand-directory {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fb-brand-directory .brand-card:nth-child(n) {
+    border-left: 1px solid var(--line);
+  }
+}
+
+/* ---------- Brand profile ---------- */
+.fb-brand-hero {
+  padding: var(--s-row) 0 var(--s-block);
+}
+.fb-brand-hero .brand-profile-heading h1 {
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  overflow-wrap: break-word;
+}
+.fb-brand-hero__heading--no-mark {
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 0.65fr);
+}
+.fb-brand-hero__deck {
+  display: grid;
+  gap: var(--s-row);
+  justify-items: start;
+  max-width: 37ch;
+  color: var(--muted);
+  font-size: 12px;
+}
+.fb-brand-hero__deck p {
+  margin: 0;
+}
+.fb-brand-hero__deck .button {
+  color: var(--ink);
+}
+.fb-brand-hero__image {
+  margin-top: var(--s-block);
+}
+.fb-brand-hero__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fb-brand-hero__facts {
+  margin-top: var(--s-block);
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+.fb-brand-hero__facts dd {
+  overflow-wrap: break-word;
+}
+.fb-brand-section {
+  padding-bottom: var(--s-section);
+}
+@media (max-width: 1050px) {
+  .fb-brand-hero__heading,
+  .fb-brand-hero__heading--no-mark {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-row);
+  }
+  .fb-brand-hero__image {
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+  }
+}
+
+/* ---------- Section heading ---------- */
+.fb-section-heading__link {
+  justify-self: end;
+}
+.fb-section-heading h2 {
+  overflow-wrap: break-word;
+}
+
+/* ---------- Showrooms ---------- */
+.fb-showroom-grid article {
+  min-width: 0;
+}
+.fb-showroom-other {
+  padding-bottom: var(--s-section);
+}
+
+/* ---------- Contact ---------- */
+.fb-contact-studio {
+  padding-top: var(--s-block);
+}
+.fb-contact-studio aside h2 {
+  max-width: none;
+  font-size: var(--t-card);
+  line-height: 1.1;
+  overflow-wrap: break-word;
+}
+.fb-contact-studio .contact-location-list {
+  margin-top: var(--s-row);
+}
+.fb-contact-studio .contact-location-list a {
+  align-items: baseline;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 13px;
+}
+.fb-contact-studio .contact-location-list b {
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 9px;
+}
+
+/* ---------- The hero on narrow screens ---------- */
+@media (max-width: 1050px) {
+  .fb-page-hero__split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-row);
+  }
+}
+@media (max-width: 760px) {
+  .fb-page-hero h1,
+  .fb-page-hero--display h1 {
+    font-size: var(--t-section);
+  }
+  .fb-page-hero__deck {
+    justify-self: start;
+    max-width: none;
+  }
+}
+
+/* The breadcrumb's «…» button is for narrow screens: the design's .crumb li rule would show it at every width. */
+.crumb li.crumb-more {
+  display: none;
+}
+.crumb li.crumb-more + li::before {
+  content: none;
+}
+@media (max-width: 1050px) {
+  .crumb:not(.expanded) li.crumb-more {
+    display: inline-flex;
+  }
+  .crumb:not(.expanded) li.crumb-more + li::before {
+    content: "›";
+  }
+}
+
+/* The hero sits under the header with the design's own padding, and the first section follows it without the section gap. */
+.site-frame .site-main:has(> :is(.fb-page-hero, .fb-brand-hero):first-child) {
+  padding-top: 0;
+}
+.site-frame .site-main > :is(.fb-page-hero, .fb-brand-hero) + * {
+  margin-top: 0;
+}

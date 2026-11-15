@@ -2,7 +2,7 @@
 // children are the page's sections, spaced by space-section-sm and, from 600px, space-section, with space-8 above the
 // first unless the Home opener comes first (styles/site.css). .ad-stack is not used on main, since its gap would be
 // inherited by every stack inside. Three patterns the proof pages space with inline styles get a site class instead:
-// the section head (SectionHead with .site-sechead), the page intro (.site-pageintro) and the page index (PageNav with
+// the section head (SectionHead with .site-sechead), the page index (PageNav with
 // .site-pagenav, whose links are raised to size-touch, 3.9). A band carries .ad-section, its inner padding, and
 // .ad-section--subtle, its ground; .ad-section is used on bands only, since on a plain section it would double the gap.
 import type { ReactElement, ReactNode } from "react";
@@ -21,23 +21,6 @@ export function SiteMain({ children }: SiteMainProps): ReactElement {
     <main id="main" className="site-main">
       {children}
     </main>
-  );
-}
-
-export interface PageIntroProps {
-  /** The page's name: its one h1. */
-  readonly title: string;
-  /** One sentence, within the measure; none leaves it out. */
-  readonly intro?: string;
-}
-
-/** The page intro of the pages without an artboard, as the system's category page writes it. */
-export function PageIntro({ title, intro }: PageIntroProps): ReactElement {
-  return (
-    <div className="ad-stack site-pageintro">
-      <h1 className="ad-h1">{title}</h1>
-      {intro ? <p className="ad-body ad-muted ad-measure">{intro}</p> : null}
-    </div>
   );
 }
 

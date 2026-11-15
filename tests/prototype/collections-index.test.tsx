@@ -62,13 +62,14 @@ describe("collectionFacets", () => {
 });
 
 describe("CollectionsView", () => {
-  it("has one h1 «Συλλογές», no sentence under it, ten cards and the count", async () => {
+  it("has one h1 «Συλλογές» in the hero with its breadcrumb and counts, ten cards and the count", async () => {
     const entries = await loadCollectionEntries();
     const { container } = renderClient(<CollectionsView entries={entries} assist={assist} />);
 
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Συλλογές");
-    expect(container.querySelector(".site-pageintro p")).toBeNull();
+    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent(/^10 συλλογές · \d+ brands$/);
+    expect(container.querySelector('.crumb a[href="/"]')).toHaveTextContent("Αρχική");
     expect(container.querySelectorAll("article")).toHaveLength(10);
     expect(container).toHaveTextContent("10 συλλογές");
     expect(container).not.toHaveTextContent("[PLACEHOLDER]");

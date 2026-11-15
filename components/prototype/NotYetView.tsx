@@ -2,16 +2,18 @@
 // and a button row with a primary button to Home and a secondary one to the products (the categories on Home), as the Not found page does.
 import type { ReactElement } from "react";
 import { Button } from "@/components/ds/Button";
-import { PageIntro, SiteMain } from "@/components/site/Rhythm";
+import { PageHero } from "@/components/floor-bath/PageHero";
+import { SiteMain } from "@/components/site/Rhythm";
 import { HREF } from "./nav";
+import { HOME_TRAIL } from "./trails";
 
 export const NOT_YET_TITLE = "Η σελίδα ετοιμάζεται";
 
 export function NotYetView(): ReactElement {
   return (
     <SiteMain>
+      <PageHero trail={HOME_TRAIL} kicker="Πρωτότυπο" title={NOT_YET_TITLE} deck="Αυτή η σελίδα δεν είναι ακόμη στο πρωτότυπο." />
       <div className="ad-wrap">
-        <PageIntro title={NOT_YET_TITLE} intro="Αυτή η σελίδα δεν είναι ακόμη στο πρωτότυπο." />
         <div className="ad-btnrow">
           <Button href={HREF.home} variant="primary">
             Αρχική
