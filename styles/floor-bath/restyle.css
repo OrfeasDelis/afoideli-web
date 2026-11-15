@@ -1,0 +1,393 @@
+/* The shared pieces of every page, drawn as the Floor + Bath system draws its own (round 13, task 3). The old system's components
+   (.ad-*, bundle.css) and the site layer (.site-*, styles/site.css) are unchanged; this layer sits on them, scoped under .site-frame
+   so that the design-system preview pages keep the old look, and takes every value from the new system's tokens and from how its
+   stylesheet (design-system/floor-bath/generated/floor-bath.css) draws the equivalent piece. Loaded after home.css.
+   Parts, each imported by app/[locale]/(site)/layout.tsx: this file (type, labels, buttons and links, rhythm, page index, back
+   link), restyle-catalogue.css (cards, filters, tabs, tables, downloads, swatches, options, gallery), restyle-forms.css (forms,
+   notices, drawers, request areas, the rest).
+   Two readings of the design that the Greek language forces: the headings' leading is 1 where the design has .82 to .9, because
+   accented capitals (Έ, Ά, Ώ) and descenders collide on two lines below that; and uppercase labels are the design's own
+   (the browser drops Greek accents in capitals, as Greek typography does). */
+
+/* ---------- 1. Type ---------- */
+
+/* Page titles: the design's page heading, one step down (--t-display) so that product names and codes keep to the page. */
+.site-frame .ad-display,
+.site-frame .ad-h1,
+.site-frame .type-display,
+.site-frame .type-h1 {
+  font-size: var(--t-display);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+/* Section headings: the design's section step. */
+.site-frame .ad-h2,
+.site-frame .type-h2 {
+  font-size: var(--t-section);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.036em;
+  line-height: 1.02;
+}
+/* Sub-sections, panel and drawer titles: the card step. */
+.site-frame .ad-h3,
+.site-frame .type-h3 {
+  font-size: var(--t-card);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+/* Body, lead, small and captions: the design's 15px / 1.55, its lead step, and its small muted metadata. */
+.site-frame .type-body {
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+}
+.site-frame .ad-body-lg,
+.site-frame .type-body-lg {
+  font-size: var(--t-lead);
+  line-height: 1.5;
+}
+.site-frame .ad-body-sm,
+.site-frame .type-body-sm {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.site-frame .ad-caption,
+.site-frame .type-caption {
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.site-frame .ad-label,
+.site-frame .type-label {
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: var(--weight-medium);
+}
+.site-frame .ad-muted {
+  color: var(--color-text-secondary);
+}
+
+/* The title row, the page intro and the section head: the design's rhythm steps. */
+.site-frame .site-titlerow {
+  padding-top: var(--s-block);
+  padding-bottom: var(--s-block);
+  row-gap: var(--s-row);
+}
+.site-frame .site-sechead {
+  --ad-stack: var(--s-row);
+  margin-bottom: var(--s-block);
+}
+.site-frame .site-pageintro {
+  --ad-stack: var(--gap-tight);
+  margin-bottom: var(--s-row);
+}
+.site-frame .site-main :is(h1, h2, h3, h4) {
+  text-wrap: balance;
+}
+
+/* ---------- 2. Eyebrows and labels: the design's .kicker, without the lead rule ---------- */
+.site-frame .ad-eyebrow,
+.site-frame .ad-brand-label,
+.site-frame .ad-card__brand,
+.site-frame .type-eyebrow,
+.site-frame .type-brand-label {
+  display: block;
+  font-size: var(--kicker-size);
+  line-height: 1.5;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.site-frame .ad-eyebrow::before {
+  content: none;
+}
+.site-frame .ad-inverse .ad-eyebrow,
+.site-frame .ad-inverse .ad-brand-label {
+  color: var(--muted-on-ink);
+}
+
+/* ---------- 3. Buttons and links ----------
+   The design's buttons are not boxes: uppercase tracked text over a 1px bottom rule and a trailing arrow that moves on hover.
+   The rule is a background line, not a border, so that the target keeps the old system's size-touch height with the rule under
+   the text. The only filled button is a form's submit: an ink block, square. */
+.site-frame .ad-btn,
+.site-frame .ad-arrowlink {
+  --fb-rule-gap: calc((var(--size-touch) - 16px) / 2 - 4px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  min-height: var(--size-touch);
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(currentColor, currentColor) left bottom var(--fb-rule-gap) / 100% 1px no-repeat;
+  color: var(--ink);
+  font-size: var(--label-size);
+  line-height: 16px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--label-tracking);
+  text-transform: uppercase;
+  white-space: normal;
+  text-align: start;
+  transition:
+    color var(--duration-fast, 0.15s) ease,
+    background-size var(--duration-fast, 0.15s) ease;
+}
+.site-frame .ad-btn::after,
+.site-frame .ad-arrowlink::after {
+  content: "↗";
+  flex: none;
+  transition: transform 0.2s;
+}
+.site-frame .ad-btn:hover::after,
+.site-frame .ad-arrowlink:hover::after {
+  transform: translate(3px, -3px);
+}
+/* The arrow is the device; a leading icon in a button, and the old arrow icon in an arrow link, step aside. */
+.site-frame .ad-btn > .ad-icon,
+.site-frame .ad-arrowlink > .ad-icon {
+  display: none;
+}
+.site-frame .ad-arrowlink span {
+  text-decoration: none;
+}
+.site-frame .ad-btn:hover,
+.site-frame .ad-arrowlink:hover {
+  color: var(--muted);
+  background-color: transparent;
+}
+.site-frame .ad-btn--lg {
+  font-size: var(--label-size);
+}
+.site-frame .ad-btn--block {
+  width: 100%;
+  justify-content: space-between;
+}
+/* Secondary: the design's .button-outline, in the muted ink. Ghost: no rule until hover. */
+.site-frame .ad-btn--secondary {
+  color: var(--color-text-secondary);
+}
+.site-frame .ad-btn--ghost {
+  color: var(--ink);
+  background-size: 0 1px;
+}
+.site-frame .ad-btn--ghost:hover {
+  background-size: 100% 1px;
+}
+/* A toggled button keeps the rule and doubles it; a busy one waits; a disabled one is struck through the rule's own place. */
+.site-frame .ad-btn[aria-pressed="true"],
+.site-frame .ad-btn[aria-expanded="true"] {
+  background-size: 100% 2px;
+}
+.site-frame .ad-btn[aria-busy="true"] {
+  cursor: progress;
+}
+.site-frame .ad-btn[disabled],
+.site-frame .ad-btn[aria-disabled="true"] {
+  background-color: transparent;
+  color: var(--color-text-disabled);
+  border-color: transparent;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+.site-frame .ad-btn[disabled]::after,
+.site-frame .ad-btn[aria-disabled="true"]::after {
+  transform: none;
+}
+/* The one filled button: a form's submit. */
+.site-frame .ad-btn--primary[type="submit"] {
+  justify-content: center;
+  padding: 0 20px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--kicker-size);
+  letter-spacing: var(--label-tracking);
+}
+.site-frame .ad-btn--primary[type="submit"]::after {
+  content: none;
+}
+.site-frame .ad-btn--primary[type="submit"]:hover {
+  background: var(--ink-panel-hover);
+  color: var(--paper);
+}
+.site-frame .ad-btn--primary[type="submit"][disabled],
+.site-frame .ad-btn--primary[type="submit"][aria-disabled="true"] {
+  background: var(--img-contain-bg);
+  color: var(--color-text-disabled);
+}
+.site-frame .ad-spinner {
+  width: 12px;
+  height: 12px;
+}
+
+/* Icon buttons (close, filter sheet, the card's save toggle) are square or round with a hairline; hover inks them, as the design's
+   round gallery controls do. */
+.site-frame .ad-iconbtn {
+  border-radius: 0;
+  color: var(--ink);
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+.site-frame .ad-iconbtn:hover {
+  background: transparent;
+  color: var(--muted);
+}
+.site-frame .ad-iconbtn--boxed {
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+.site-frame .ad-iconbtn--boxed:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Links: inline links stay underlined (a link is never marked by colour alone), thin and set off from the text. */
+.site-frame .ad-link {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.site-frame .ad-link:hover {
+  text-decoration-thickness: 1px;
+  color: var(--muted);
+}
+.site-frame .ad-clear {
+  font-size: var(--label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--label-tracking);
+  text-transform: uppercase;
+  text-underline-offset: 4px;
+}
+
+/* ---------- 5. Section rhythm: the design's steps; sections stand apart by space ---------- */
+.site-frame .site-main {
+  padding-top: var(--s-block);
+  padding-bottom: var(--s-section);
+}
+.site-frame .site-main > * + *,
+.site-frame .site-listing > * + * {
+  margin-top: var(--s-section);
+}
+.site-frame .site-main > .site-flush,
+.site-frame .site-main > .site-flush + * {
+  margin-top: 0;
+}
+.site-frame .site-main > .site-tight {
+  margin-top: var(--s-block);
+}
+.site-frame .site-groups {
+  gap: var(--s-section);
+}
+.site-frame .site-group .site-headrow {
+  margin-bottom: var(--s-row);
+}
+.site-frame .ad-section {
+  padding-block: var(--s-section);
+}
+.site-frame .ad-section--tight {
+  padding-block: var(--s-block);
+}
+.site-frame .ad-cols {
+  row-gap: var(--s-block);
+  column-gap: var(--gap);
+}
+.site-frame .ad-grid {
+  gap: var(--s-block) var(--gap);
+}
+.site-frame .ad-assist {
+  background: var(--paper2);
+  padding: var(--s-block) var(--g);
+}
+/* The row of a section's heading with its count or link: the cards under it carry the hairline (the design's card top rule). */
+.site-frame .site-headrow {
+  align-items: flex-end;
+  gap: var(--gap-tight);
+  padding-bottom: 0;
+  border-bottom: 0;
+  margin-bottom: var(--s-block);
+}
+.site-frame .site-headrow .ad-h2 {
+  font-size: var(--t-section);
+}
+.site-frame .ad-resultcount {
+  font-size: var(--kicker-size);
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.site-frame .ad-resultcount strong {
+  color: var(--ink);
+  font-weight: var(--weight-semibold);
+}
+
+/* ---------- 6. Page index and back link ---------- */
+/* The design's .section-nav: small tracked labels in a row between two rules, the current one on an ink bar. */
+.site-frame .ad-pagenav {
+  gap: 0 var(--gap);
+  padding-block: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.site-frame .ad-pagenav__label {
+  font-size: var(--kicker-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.site-frame .ad-pagenav a {
+  min-height: var(--size-touch);
+  font-size: var(--label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  border-bottom: 2px solid transparent;
+}
+.site-frame .ad-pagenav a .ad-icon {
+  display: none;
+}
+.site-frame .ad-pagenav a:hover {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+.site-frame .ad-pagenav a:hover span {
+  text-decoration: none;
+}
+.site-frame .site-pagenav {
+  margin-top: var(--s-row);
+}
+/* The back link, in the design's breadcrumb look: a rule, then small tracked muted text. */
+.site-frame .ad-backlink {
+  display: flex;
+  width: 100%;
+  gap: 8px;
+  min-height: var(--size-touch);
+  padding-top: 0;
+  border-top: 1px solid var(--line);
+  font-size: var(--label-size);
+  font-weight: var(--weight-regular);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.site-frame .ad-backlink .ad-icon {
+  width: 14px;
+  height: 14px;
+}
+.site-frame .ad-backlink span {
+  text-decoration: none;
+}
+.site-frame .ad-backlink:hover {
+  color: var(--ink);
+}
+.site-frame .ad-backlink:hover span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}

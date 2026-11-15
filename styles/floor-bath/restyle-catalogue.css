@@ -1,0 +1,589 @@
+/* Restyle, part 2 (round 13, task 3): the catalogue's pieces, drawn as the Floor + Bath system draws its own. Scoped under .site-frame. */
+
+/* ---------- 4. Cards: collection and model cards, the index rows, the showroom card ---------- */
+.site-frame .ad-card {
+  border-top: 1px solid var(--line);
+  padding-top: 11px;
+}
+.site-frame .ad-card__media .ad-media > img {
+  transition: transform var(--hover-scale-duration) var(--ease-image);
+}
+.site-frame .ad-card:hover .ad-card__media .ad-media > img,
+.site-frame .ad-card.is-hover .ad-card__media .ad-media > img {
+  transform: scale(var(--hover-scale));
+}
+.site-frame .ad-card__body {
+  padding-top: 14px;
+}
+.site-frame .ad-card__name {
+  margin-top: 6px;
+  font-size: var(--t-card);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+.site-frame .ad-card--model .ad-card__name {
+  font-size: var(--t-lead);
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+.site-frame .ad-card__desc,
+.site-frame .ad-card__type {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+/* The meta row: the card's two or three facts under a hairline, in small tabular muted text. */
+.site-frame .ad-facts {
+  gap: 0 8px;
+  margin-top: 14px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: var(--label-size);
+  line-height: 1.5;
+}
+.site-frame .ad-status {
+  font-size: 12px;
+  line-height: 1.5;
+}
+.site-frame .ad-swatchstrip > li {
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+/* The save toggle: a round paper disc on the photograph; saved, it inks and its plus turns to a cross (site.css). */
+.site-frame .ad-savebtn {
+  top: 22px;
+  right: 12px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+}
+.site-frame .ad-savebtn:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.site-frame .ad-savebtn[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+/* Home's categories index and the showroom card. */
+.site-frame .site-index__list {
+  border-top: 1px solid var(--line);
+}
+.site-frame .site-index__row {
+  border-bottom: 1px solid var(--line);
+  transition:
+    padding 0.25s,
+    background 0.25s;
+}
+.site-frame .site-index__row:hover,
+.site-frame .site-index__row[data-active="true"] {
+  background: rgb(29 28 25 / 3.5%);
+}
+.site-frame .site-index__thumb {
+  background: var(--img-contain-bg);
+}
+.site-frame .ad-showroom {
+  gap: 14px;
+  padding-top: 11px;
+  border-top: 1px solid var(--line);
+}
+.site-frame .ad-showroom__name {
+  font-size: var(--t-card);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+.site-frame .ad-showroom address {
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+}
+.site-frame .ad-hours {
+  gap: 4px 16px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.site-frame .ad-hours dt {
+  color: var(--color-text-secondary);
+}
+.site-frame .ad-contactlist a {
+  font-size: 14px;
+}
+.site-frame .site-showroom__tag {
+  font-size: var(--kicker-size);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+}
+.site-frame .ad-media--empty {
+  background-color: var(--img-contain-bg);
+}
+.site-frame .ad-media--empty .ad-media__msg {
+  background: var(--img-contain-bg);
+  font-size: 12px;
+}
+.site-frame .ad-figcaption {
+  margin-top: 10px;
+}
+
+/* ---------- 7. Filters, chips, sort and tabs: the design's page toolbar, pills and tabs ---------- */
+.site-frame .ad-filterbar {
+  padding-top: var(--gap-tight);
+  border-top: 1px solid var(--ink);
+}
+.site-frame .ad-listhead {
+  gap: var(--gap-tight);
+  padding: var(--gap-tight) 0;
+  border-bottom: 1px solid var(--line);
+}
+.site-frame .ad-filterbar,
+.site-frame .ad-filterbar__facets {
+  gap: 8px;
+}
+.site-frame .ad-filterbtn,
+.site-frame .ad-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--size-touch);
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--label-size);
+  font-weight: var(--weight-regular);
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.site-frame .ad-filterbtn:hover,
+.site-frame .ad-tab:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.site-frame .ad-filterbtn[aria-expanded="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+.site-frame .ad-filterbtn__n {
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 10px;
+  line-height: 18px;
+  font-weight: var(--weight-semibold);
+}
+.site-frame .ad-filterbtn[aria-expanded="true"] .ad-filterbtn__n {
+  background: var(--paper);
+  color: var(--ink);
+}
+.site-frame .ad-filterbtn .ad-icon {
+  width: 14px;
+  height: 14px;
+}
+/* The facet popover floats: paper2, an ink border, no shadow, as the design's facet list. */
+.site-frame .ad-popover {
+  background: var(--paper2);
+  border: 1px solid var(--ink);
+  box-shadow: none;
+  padding: 4px 16px 12px;
+}
+.site-frame .ad-popover__foot {
+  border-top: 1px solid var(--line);
+}
+.site-frame .ad-check {
+  font-size: 13px;
+}
+.site-frame .ad-check input,
+.site-frame .ad-consent input {
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background-color: transparent;
+}
+.site-frame .ad-check input:checked,
+.site-frame .ad-consent input:checked {
+  background-color: var(--ink);
+}
+.site-frame .ad-check__n {
+  font-size: var(--label-size);
+}
+/* Applied chips: outlined ink pills with their cross (the cross, and the words, are the cue). */
+.site-frame .ad-chip,
+.site-frame .ad-listhead .ad-chip {
+  gap: 8px;
+  min-height: var(--size-touch);
+  padding: 0 12px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: var(--weight-regular);
+}
+.site-frame .ad-chip:hover,
+.site-frame .ad-listhead .ad-chip:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.site-frame .ad-chip--static {
+  background: var(--paper2);
+  border-color: var(--line);
+  color: var(--ink);
+}
+.site-frame .ad-chip--context {
+  border-color: var(--line);
+  background: transparent;
+}
+.site-frame .ad-listhead .ad-chiprow {
+  column-gap: 8px;
+}
+.site-frame .ad-select select,
+.site-frame .ad-filterbar__sort select {
+  min-height: var(--size-touch);
+  padding: 0 28px 0 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  font-size: 13px;
+  font-weight: var(--weight-regular);
+}
+.site-frame .ad-select select:hover,
+.site-frame .ad-filterbar__sort select:hover {
+  border-bottom-color: var(--ink);
+}
+.site-frame .ad-select .ad-icon {
+  right: 2px;
+}
+.site-frame .ad-empty {
+  background: var(--paper2);
+}
+/* Category tabs: pills, the current one inked. */
+.site-frame .ad-tabs {
+  margin-bottom: var(--s-row);
+}
+.site-frame .ad-tabs__list {
+  gap: 8px;
+  border-bottom: 0;
+}
+.site-frame .ad-tab[aria-current="page"],
+.site-frame .ad-tab[aria-current="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+.site-frame .ad-tab[aria-current="page"]::after,
+.site-frame .ad-tab[aria-current="true"]::after {
+  content: none;
+}
+.site-frame .ad-tabs::after {
+  background: linear-gradient(to right, transparent, var(--paper));
+}
+.site-frame .ad-accordion {
+  border-top: 1px solid var(--ink);
+}
+.site-frame .ad-accordion > div {
+  border-bottom: 1px solid var(--line);
+}
+.site-frame .ad-accordion__btn {
+  font-size: var(--t-lead);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.01em;
+}
+.site-frame .ad-accordion__val {
+  font-size: 12px;
+}
+
+/* ---------- 9. Option groups, swatches, range explorer ---------- */
+.site-frame .ad-optiongroup > legend,
+.site-frame .ad-fieldset > legend {
+  font-size: var(--kicker-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.site-frame .ad-optiongroup > legend output {
+  letter-spacing: 0.06em;
+  color: var(--ink);
+}
+/* The options (the design's .option and .lab-tab): bordered cells, the chosen one inked; unavailable ones struck through. */
+.site-frame .ad-segmented {
+  gap: 7px;
+  padding: 0;
+  border: 0;
+}
+.site-frame .ad-segmented button {
+  min-height: var(--size-touch);
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--label-size);
+  font-weight: var(--weight-regular);
+  letter-spacing: 0.04em;
+}
+.site-frame .ad-segmented button::before {
+  content: none;
+}
+.site-frame .ad-segmented button:hover {
+  border-color: var(--ink);
+  background: transparent;
+  color: var(--ink);
+}
+.site-frame .ad-segmented button[aria-checked="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: var(--weight-semibold);
+}
+.site-frame .ad-segmented button[aria-disabled="true"] {
+  color: var(--color-text-disabled);
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.site-frame .site-optionlist {
+  border-top: 1px solid var(--line);
+}
+.site-frame .site-optionlist__row {
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.site-frame .site-optionlist__row::before {
+  content: none;
+}
+.site-frame .site-optionlist__row:hover {
+  background: rgb(29 28 25 / 3.5%);
+}
+.site-frame .site-optionlist__row[aria-checked="true"] {
+  background: var(--paper2);
+  font-weight: var(--weight-semibold);
+}
+.site-frame .ad-swatches {
+  gap: 14px 8px;
+}
+.site-frame .ad-swatch__chip {
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.site-frame .ad-swatch__name {
+  font-size: var(--label-size);
+  line-height: 1.25;
+}
+.site-frame .ad-swatch__note {
+  font-size: 11px;
+}
+.site-frame .ad-swatch[aria-checked="true"] .ad-swatch__chip {
+  outline: 2px solid var(--ink);
+}
+.site-frame .ad-swatch[aria-checked="true"] .ad-swatch__chip::after {
+  background-color: var(--ink);
+}
+.site-frame .ad-swatch[aria-checked="true"] .ad-swatch__name {
+  font-weight: var(--weight-semibold);
+}
+.site-frame .ad-badge {
+  padding: 4px 7px;
+  border: 1px solid var(--line);
+  font-size: 9px;
+  line-height: 1.2;
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.site-frame .ad-badge--ink {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+.site-frame .ad-explorer__media {
+  background: var(--img-contain-bg);
+}
+.site-frame .ad-explorer__tag {
+  background: var(--paper);
+  font-size: var(--kicker-size);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+}
+.site-frame .ad-formatlist {
+  border-top: 1px solid var(--ink);
+}
+.site-frame .ad-formatlist__row {
+  font-size: 13px;
+  border-bottom: 1px solid var(--line);
+}
+.site-frame .ad-formatlist__code {
+  font-size: 12px;
+}
+
+/* ---------- 9. Technical data (on a light ground, as the client decided), key facts and the info panel ---------- */
+.site-frame .ad-tablewrap,
+.site-frame .ad-specs,
+.site-frame .ad-downloads {
+  border-top: 1px solid var(--line);
+}
+.site-frame .ad-table th,
+.site-frame .ad-table td {
+  padding: 11px 16px 11px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.site-frame .ad-table thead th {
+  font-size: var(--kicker-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.site-frame .ad-table tbody th {
+  font-weight: var(--weight-medium);
+}
+.site-frame .ad-table__norm {
+  font-size: 11px;
+}
+.site-frame .ad-legend {
+  font-size: 12px;
+}
+.site-frame .ad-specs__row {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+.site-frame .ad-specs dt {
+  font-size: 12px;
+  font-weight: var(--weight-regular);
+}
+.site-frame .ad-specs dd {
+  font-size: 14px;
+  line-height: 1.45;
+}
+@container page (min-width: 600px) {
+  .site-frame .ad-specs__row {
+    grid-template-columns: minmax(140px, 0.42fr) minmax(0, 1.58fr);
+  }
+}
+.site-frame .ad-info__programme {
+  font-size: 12px;
+}
+.site-frame .ad-features li,
+.site-frame .ad-scope__list li {
+  font-size: 14px;
+  border-bottom-color: var(--line);
+}
+.site-frame .ad-scope__title {
+  font-size: var(--kicker-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+}
+.site-frame .ad-shown {
+  font-size: 12px;
+}
+/* Downloads: the design's document grid (.lab-docs), cells sharing hairlines on paper2. */
+.site-frame .ad-downloads {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.site-frame .ad-download {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 150px;
+  padding: 20px;
+  border: 0;
+  background: var(--paper2);
+}
+.site-frame .ad-download__type {
+  width: auto;
+  height: auto;
+  padding: 0;
+  background: none;
+  font-size: var(--kicker-size);
+  letter-spacing: var(--kicker-tracking);
+  color: var(--color-text-secondary);
+}
+.site-frame .ad-download__name {
+  font-size: var(--t-lead);
+  font-weight: var(--weight-regular);
+  letter-spacing: -0.01em;
+}
+.site-frame .ad-download__meta {
+  font-size: var(--label-size);
+}
+.site-frame .ad-download__action {
+  justify-self: start;
+}
+
+/* ---------- 10. Gallery: the design's stage, hairline thumbs and round controls ---------- */
+.site-frame .ad-gallery__nav {
+  gap: 8px;
+}
+.site-frame .ad-gallery__nav .ad-iconbtn {
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+}
+.site-frame .ad-gallery__nav .ad-iconbtn:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.site-frame .ad-gallery__counter {
+  padding: 5px 10px;
+  background: var(--paper);
+  font-size: var(--label-size);
+  letter-spacing: 0.1em;
+}
+.site-frame .ad-gallery__thumbs {
+  gap: 8px;
+  padding: 4px 2px;
+}
+.site-frame .ad-gallery__thumb {
+  width: 80px;
+  height: 60px;
+  border: 1px solid var(--line);
+  background: var(--img-placeholder);
+  overflow: hidden;
+}
+.site-frame .ad-gallery__thumb img {
+  opacity: 0.7;
+}
+.site-frame .ad-gallery__thumb[aria-current="true"] {
+  border-color: var(--ink);
+  outline: 0;
+}
+.site-frame .ad-gallery__thumb[aria-current="true"] img {
+  opacity: 1;
+}
+.site-frame .ad-gallery__thumb:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* ---------- 9. Configurator pieces ---------- */
+.site-frame .site-config__note {
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+}
+.site-frame .site-config__list {
+  font-size: 14px;
+}
+.site-frame .site-selectionbar {
+  border-top: 1px solid var(--ink);
+  background: var(--paper2);
+  box-shadow: none;
+}
+.site-frame .site-selectionbar__thumb {
+  background: var(--img-contain-bg);
+}
+.site-frame .ad-editorial__text {
+  gap: var(--s-row);
+}

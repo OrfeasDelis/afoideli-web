@@ -1,0 +1,209 @@
+/* Restyle, part 3 (round 13, task 3): forms and the enquiry, notices, drawers and overlays, the request areas, and what is left.
+   Scoped under .site-frame. The form follows the design's Contact page (.field, .submit, .contact-form, .contact-choice-grid). */
+
+/* ---------- 8. Forms: borderless fields on a 1px bottom line, small tracked labels, cells sharing hairlines ---------- */
+.site-frame .ad-form {
+  gap: 28px;
+}
+.site-frame .ad-form__row {
+  gap: 25px;
+}
+.site-frame .ad-field {
+  gap: 7px;
+}
+.site-frame .ad-field__label {
+  font-size: var(--kicker-size);
+  line-height: 1.4;
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.site-frame .ad-field__opt {
+  letter-spacing: 0.06em;
+}
+.site-frame .ad-field__hint {
+  font-size: 12px;
+}
+.site-frame .ad-input,
+.site-frame .ad-textarea {
+  min-height: var(--size-control);
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  background: transparent;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.site-frame .ad-textarea {
+  min-height: 145px;
+}
+.site-frame .ad-input:hover,
+.site-frame .ad-textarea:hover {
+  border-bottom-color: var(--ink);
+  background: rgb(29 28 25 / 3.5%);
+}
+.site-frame .ad-input::placeholder,
+.site-frame .ad-textarea::placeholder {
+  color: var(--color-text-secondary);
+}
+.site-frame .ad-input:focus-visible,
+.site-frame .ad-textarea:focus-visible {
+  outline-offset: 2px;
+  border-bottom-width: 2px;
+}
+.site-frame .ad-input[aria-invalid="true"],
+.site-frame .ad-textarea[aria-invalid="true"] {
+  border-bottom: 2px solid var(--input-border-invalid);
+  box-shadow: none;
+}
+.site-frame .ad-input:disabled {
+  background: transparent;
+  border-bottom-style: dashed;
+}
+.site-frame .ad-field__error {
+  font-size: 13px;
+}
+.site-frame .ad-search__input {
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  background: transparent;
+  font-size: 14px;
+}
+/* The request types: a row of bordered cells that share their hairlines; the chosen one is an ink cell with a filled radio mark. */
+.site-frame .ad-choices {
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.site-frame .ad-choice {
+  min-height: 96px;
+  padding: 15px 44px 15px 18px;
+  border: 0;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  transition: background 0.25s;
+}
+.site-frame .ad-choice:hover {
+  background: rgb(29 28 25 / 3.5%);
+}
+.site-frame .ad-choice__title {
+  font-size: var(--t-lead);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.02em;
+}
+.site-frame .ad-choice__desc {
+  font-size: 12px;
+}
+.site-frame .ad-choice::after {
+  border-color: var(--ink);
+}
+.site-frame .ad-choice:has(input:checked) {
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: none;
+}
+.site-frame .ad-choice:has(input:checked) .ad-choice__desc {
+  color: var(--muted-on-ink);
+}
+.site-frame .ad-choice:has(input:checked)::after {
+  border: 5px solid var(--paper);
+}
+.site-frame .ad-choice:has(input:focus-visible) {
+  outline: 2px solid currentColor;
+  outline-offset: -5px;
+}
+.site-frame .ad-consent {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.site-frame .ad-context__item {
+  border-bottom: 1px solid var(--line);
+}
+.site-frame .ad-context__name {
+  font-size: 14px;
+}
+.site-frame .ad-context__sel {
+  font-size: 12px;
+}
+.site-frame .ad-enquiry {
+  gap: var(--s-block) var(--gap);
+}
+
+/* ---------- Notices: the feedback tokens keep their icon and words; square, on the system's type ---------- */
+.site-frame .ad-notice {
+  padding: 16px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.site-frame .ad-notice__title {
+  font-size: 14px;
+}
+.site-frame .ad-toast {
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--label-size);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: none;
+}
+
+/* ---------- 11. Drawers and overlays: paper2, hairlines; the shadow stays only where a panel floats ---------- */
+.site-frame .ad-drawer__panel {
+  background: var(--paper2);
+  border-left: 1px solid var(--ink);
+}
+.site-frame .ad-drawer--bottom .ad-drawer__panel {
+  border-left: 0;
+  border-top: 1px solid var(--ink);
+}
+.site-frame .ad-drawer__head,
+.site-frame .ad-drawer__foot {
+  background: var(--paper2);
+  border-color: var(--line);
+}
+.site-frame .ad-shortlist__item {
+  border-bottom: 1px solid var(--line);
+}
+.site-frame .ad-shortlist__empty {
+  font-size: 14px;
+}
+.site-frame .ad-search {
+  background: var(--paper2);
+}
+.site-frame .ad-search__option[aria-selected="true"],
+.site-frame .ad-search__option:hover {
+  background: rgb(29 28 25 / 3.5%);
+}
+
+/* ---------- 12. The request areas: a surface of the new system. Paper2 is the design's contact ground (.contact-studio); ink on it
+   measures 15:1 and the secondary text 5.3:1. The fields stand on it with their own bottom lines. ---------- */
+.site-frame .site-section--request {
+  background: var(--paper2);
+}
+.site-frame .site-contactgroup {
+  gap: 4px;
+}
+.site-frame .site-contactgroup + .site-contactgroup {
+  margin-top: var(--gap-tight);
+}
+.site-frame .ad-contactlist {
+  gap: 0;
+}
+.site-frame .ad-contactlist a {
+  border-bottom: 1px solid var(--line);
+  min-height: var(--size-touch);
+}
+
+/* ---------- 13. The rest: lists in running text, figure captions ---------- */
+.site-frame .ad-features,
+.site-frame .site-config__list {
+  line-height: var(--leading-body);
+}
+.site-frame .site-editorial__caption {
+  gap: 8px;
+}

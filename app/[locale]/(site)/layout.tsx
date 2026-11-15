@@ -12,6 +12,10 @@ import "@/design-system/floor-bath/generated/floor-bath.css";
 import "@/styles/floor-bath/bridge.css";
 import "@/styles/floor-bath/shell.css";
 import "@/styles/floor-bath/home.css";
+// Round 13, task 3: the shared pieces of every other page, restyled as the new system draws its own (scoped under .site-frame).
+import "@/styles/floor-bath/restyle.css";
+import "@/styles/floor-bath/restyle-catalogue.css";
+import "@/styles/floor-bath/restyle-forms.css";
 
 // Every tab reads «<page name> · <company name>» and Home the company name alone; the company name is the site record's.
 // The review stage (SITE_PLAN.md 1.3) keeps every page out of search engines: noindex, nofollow here, and robots.ts.

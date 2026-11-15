@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-// Round 12, task 2: the frame around every page knows when the page is Home, so that only there the header lies over
-// the opener's photograph (styles/site.css, .site-frame[data-header="over"]). The middleware rewrites / to /el, so both
-// are Home; every other path leaves the frame without the attribute. The header's second (paper) logo is asserted here too:
+// Round 13, task 3: the frame around every page is a plain div.site-frame; the data-header mark of round 12 is gone (nothing read it),
+// and isHomePath, which FrameNav reads for the header's variant, still names the addresses at which Home is served. The header's
+// second (paper) logo is asserted here too:
 // without the prop SiteHeader's markup is the system's, with it a second home link carries the paper lockup.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, render, screen } from "@testing-library/react";
@@ -10,7 +10,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 const pathname = vi.hoisted(() => ({ value: "/" }));
 vi.mock("next/navigation", () => ({ usePathname: () => pathname.value }));
 
-import { SiteFrame } from "@/components/prototype/SiteFrame";
+import { SiteFrame, isHomePath } from "@/components/prototype/SiteFrame";
 import { SiteHeader } from "@/components/ds/SiteHeader";
 import { renderClient } from "../behaviour/render-client.tsx";
 
@@ -25,16 +25,21 @@ function frameAt(path: string): HTMLElement {
 }
 
 describe("SiteFrame", () => {
-  it.each(["/", "/el"])("marks %s as Home with data-header=over", (path) => {
-    expect(frameAt(path)).toHaveAttribute("data-header", "over");
-  });
-
-  it.each(["/contact", "/collections/pierre-vive", "/el/contact", "/elsewhere", "/en"])("leaves %s without the attribute", (path) => {
-    expect(frameAt(path)).not.toHaveAttribute("data-header");
+  it.each(["/", "/el", "/contact"])("renders a plain div.site-frame at %s, with no data-header mark", (path) => {
+    const frame = frameAt(path);
+    expect(frame).not.toHaveAttribute("data-header");
   });
 
   it("keeps its children inside the same div.site-frame", () => {
     expect(frameAt("/")).toHaveTextContent("content");
+  });
+
+  it.each(["/", "/el"])("isHomePath names %s as Home", (path) => {
+    expect(isHomePath(path)).toBe(true);
+  });
+
+  it.each(["/contact", "/el/contact", "/elsewhere", "/en"])("isHomePath leaves %s out", (path) => {
+    expect(isHomePath(path)).toBe(false);
   });
 });
 
