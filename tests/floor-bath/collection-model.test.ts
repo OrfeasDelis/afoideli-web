@@ -6,7 +6,9 @@ import {
   familyOf,
   headStatements,
   missingNote,
+  optionsWord,
   primaryRequest,
+  rangeTitle,
   showsSizes,
   stageImages,
   thicknessValue,
@@ -126,9 +128,49 @@ describe("stageImages and missingNote", () => {
     expect(stageImages(collection({ media: { card: null, hero: null } }))).toEqual([]);
   });
 
-  it("says what the source does not give only when the record has no sizes, technical data, files or products", () => {
-    expect(missingNote(MINIMAL)).toMatch(/δεν δίνονται στην πηγή/);
+  it("says nothing when the page shows every kind, or when the record's products carry their own details", () => {
     expect(missingNote(TILE)).toBeUndefined();
     expect(missingNote(FITTINGS)).toBeUndefined();
+  });
+
+  it("names everything a record without data lacks, the options in its family's word", () => {
+    expect(missingNote(MINIMAL)).toBe("Φινιρίσματα, μεγέθη, κωδικοί, τεχνικά στοιχεία και αρχεία δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.");
+    expect(missingNote({ ...MINIMAL, category: "tiles" })).toMatch(/^Χρώματα, μεγέθη, κωδικοί/);
+  });
+
+  it("leaves out sizes and codes when the range shows them, naming only technical data and files", () => {
+    const view = { ...TILE, technical: undefined, downloads: [] };
+    expect(missingNote(view)).toBe("Τεχνικά στοιχεία και αρχεία δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.");
+  });
+
+  it("counts sizes a key fact states as shown, and size rows without codes as sizes without codes", () => {
+    const stated = collection({ category: "tiles", colours: TILE.colours, keyFacts: [{ label: "Μεγέθη", value: "60×120 cm" }] });
+    const rowsWithoutCodes = collection({ category: "tiles", colours: TILE.colours, formats: { _: [{ format: "160x320 cm", thickness: `12${NB}mm`, codes: {} }] } });
+
+    expect(missingNote(stated)).toBe("Κωδικοί, τεχνικά στοιχεία και αρχεία δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.");
+    expect(missingNote(rowsWithoutCodes)).toBe(missingNote(stated));
+    expect(missingNote({ ...TILE, technical: undefined })).toBe("Τεχνικά στοιχεία δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.");
+  });
+});
+
+describe("the options' own word", () => {
+  const textures = collection({
+    category: "tiles",
+    colours: [
+      { id: "t1", name: "TEXTURE ONE", swatch: null, status: "documented", group: "Υφές" },
+      { id: "t2", name: "TEXTURE TWO", swatch: null, status: "documented", group: "Υφές" },
+    ],
+  });
+
+  it("titles the range by the word every option's group shares, the source's term, else by the family's word", () => {
+    expect(rangeTitle(textures, familyOf("tiles"))).toBe("Υφές");
+    expect(collectionSections(textures, { configurator: false }).map((section) => section.label)).toEqual(["Υφές"]);
+    expect(optionsWord(textures, familyOf("tiles"))).toBe("Υφές");
+    expect(rangeTitle(TILE, familyOf("tiles"))).toBe("Χρώματα και επιφάνειες");
+    expect(optionsWord(TILE, familyOf("tiles"))).toBe("Χρώματα");
+  });
+
+  it("keeps a kitchen's door types, whose groups name several kinds", () => {
+    expect(optionsWord(KITCHEN, familyOf("kitchens"))).toBe("Πόρτες και υλικά");
   });
 });

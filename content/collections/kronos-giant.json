@@ -1,0 +1,179 @@
+{
+  "id": "kronos-giant",
+  "slug": "kronos-giant",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, Kore & More, The Art of Making (2026), journal (PDF)",
+      "file": "scraping/KRONOS/CRUSH/documents/KoreMore.pdf",
+      "page": "PDF page 9",
+      "retrieved": "2026-11-15"
+    }
+  ],
+  "unknown": [
+    "Designer, year, colours, finishes (polished, matt or similar), article codes, real size, weight, certificates and decors are not printed for Giant.",
+    "The introduction's 'excellent technical performance' and 'strength, safety, and reliability' state no measured value; no technical value or norm is printed, so none is shown.",
+    "The photograph on PDF page 9 carries no caption: which texture it shows is not printed.",
+    "No price, stock or delivery data is printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (KoreMore.pdf, PDF page 9) and awaits the owner's review."
+  ],
+  "name": "Giant",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλάκες γρες για πάγκους κουζίνας, επιφάνειες εργασίας, τραπέζια και έπιπλα κατά παραγγελία.",
+    "en": "Stoneware slabs for kitchen worktops, work surfaces, tables and bespoke furniture."
+  },
+  "intro": {
+    "el": "Πλάκες γρες 160×320 cm, πάχους 12 mm. Από πάγκους κουζίνας και επιφάνειες εργασίας μέχρι τραπέζια και έπιπλα κατά παραγγελία, το GIANT επεκτείνει τη χρήση του γρες σε νέες εφαρμογές.",
+    "en": "160×320 cm stoneware slabs, 12 mm thick. From kitchen worktops and work surfaces, to tables and bespoke furniture, GIANT expands the use of stoneware into new applications."
+  },
+  "facts": [
+    {
+      "el": "8 υφές",
+      "en": "8 textures"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "160x320 cm"
+    }
+  ],
+  "colours": [
+    {
+      "id": "nativa-aurum-vena",
+      "name": "NATIVA AURUM VENA",
+      "swatch": "/media/kronos/giant/giant-p9-2.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υφές",
+        "en": "Textures"
+      }
+    },
+    {
+      "id": "nativa-lapillo-vena",
+      "name": "NATIVA LAPILLO VENA",
+      "swatch": "/media/kronos/giant/giant-p9-3.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υφές",
+        "en": "Textures"
+      }
+    },
+    {
+      "id": "piasentina-stone-flamed",
+      "name": "PIASENTINA STONE FLAMED",
+      "swatch": "/media/kronos/giant/giant-p9-4.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υφές",
+        "en": "Textures"
+      }
+    },
+    {
+      "id": "pierre-vive-loire-noble",
+      "name": "PIERRE VIVE LOIRE NOBLE",
+      "swatch": "/media/kronos/giant/giant-p9-5.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υφές",
+        "en": "Textures"
+      }
+    },
+    {
+      "id": "essence-ambre",
+      "name": "ESSENCE AMBRE",
+      "swatch": "/media/kronos/giant/giant-p9-6.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υφές",
+        "en": "Textures"
+      }
+    },
+    {
+      "id": "materia-seta",
+      "name": "MATERIA SETA",
+      "swatch": "/media/kronos/giant/giant-p9-7.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υφές",
+        "en": "Textures"
+      }
+    },
+    {
+      "id": "rocks-porfido",
+      "name": "ROCKS PORFIDO",
+      "swatch": "/media/kronos/giant/giant-p9-8.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υφές",
+        "en": "Textures"
+      }
+    },
+    {
+      "id": "nativa-aurum-falda",
+      "name": "NATIVA AURUM FALDA",
+      "swatch": "/media/kronos/giant/giant-p9-9.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υφές",
+        "en": "Textures"
+      }
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {}
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "worktop"
+  ],
+  "thickness": [
+    12
+  ],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/giant/giant-p9-1.webp",
+      "width": 1123,
+      "height": 1600,
+      "alt": {
+        "el": "Κοντινό σε ανοιχτόχρωμη ανάγλυφη επιφάνεια, η φωτογραφία της σελίδας Giant στο περιοδικό Kore & More",
+        "en": "Close-up of a light, textured surface, the photograph of the Giant page in the Kore & More journal"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/kronos/giant/giant-p9-1.webp",
+      "width": 1123,
+      "height": 1600,
+      "alt": {
+        "el": "Κοντινό σε ανοιχτόχρωμη ανάγλυφη επιφάνεια, η φωτογραφία της σελίδας Giant στο περιοδικό Kore & More",
+        "en": "Close-up of a light, textured surface, the photograph of the Giant page in the Kore & More journal"
+      },
+      "rights": "review"
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

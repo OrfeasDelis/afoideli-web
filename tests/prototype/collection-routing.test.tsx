@@ -49,7 +49,18 @@ describe("the collection route", () => {
   it("builds a page for every served collection record and every demo collection, the new record among them", async () => {
     const slugs = (await generateStaticParams()).map((entry) => entry.collection);
 
-    expect(slugs).toEqual(["pierre-vive", "sensiterre", "kore", "giant", "crush", "brand-a-collection-1", "brand-b-collection-1", "brand-b-new-collection"]);
+    expect(slugs).toEqual([
+      "pierre-vive",
+      "sensiterre",
+      "brand-a-collection-1",
+      "brand-b-collection-1",
+      "brand-b-new-collection",
+      // The addresses whose page stands elsewhere are built too, so that each answers with its redirect.
+      "zucchetti-octo-x",
+      "kore",
+      "giant",
+      "crush",
+    ]);
   });
 
   it("renders the new record through the one template, titled by its name", async () => {
@@ -66,11 +77,19 @@ describe("the collection route", () => {
   });
 
   it("renders a demo collection through the same template", async () => {
-    const page = (await CollectionRoute(params("kore"))) as ReactElement;
+    const page = (await CollectionRoute(params("sensiterre"))) as ReactElement;
     const { container } = renderClient(page);
 
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Kore");
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("SensiTerre");
     expect(container.querySelector("main.fb-collection")).not.toBeNull();
+  });
+
+  it.each([
+    ["kore", "/collections/kronos-kore"],
+    ["giant", "/collections/kronos-giant"],
+    ["crush", "/collections/kronos-crush"],
+  ])("leads the old demo address /collections/%s to its record's page, %s", async (old, address) => {
+    await expect(CollectionRoute(params(old))).rejects.toThrow(`NEXT_REDIRECT;${address}`);
   });
 
   it("answers Not found for a slug that names no served collection", async () => {

@@ -1,0 +1,453 @@
+{
+ "retrieved": "2026-11-15",
+ "robots": null,
+ "brand": {
+  "name": "Kronos Ceramiche",
+  "site": "https://www.kronosceramiche.com",
+  "about": null,
+  "sourceUrl": "KoreMore.pdf#page=23"
+ },
+ "collection": {
+  "name": "Kore",
+  "category": "tiles",
+  "pageUrl": null,
+  "designer": null,
+  "year": null,
+  "intro": [
+   {
+    "lang": "it",
+    "text": "Kore nasce dalla collaborazione con CuoreCarpenito, studio di ceramica fondato a Reggio Emilia nel 2012 da Claudia Carpenito, restauratrice d’arte con una profonda conoscenza delle tecniche e dei materiali della tradizione. La collezione è il risultato di un percorso condiviso di ricerca, disegno e sperimentazione, sviluppato attraverso lavorazioni artigianali e uno studio approfondito di forme, superfici, texture e smalti, elementi che ne definiscono il carattere materico e cromatico.",
+    "sourceUrl": "KoreMore.pdf#page=3"
+   },
+   {
+    "lang": "en",
+    "text": "Kore was born from a collaboration with CuoreCarpenito, a ceramics studio founded in Reggio Emilia in 2012 by Claudia Carpenito, an art conservator with an in-depth knowledge of traditional techniques and materials. The collection is the outcome of a shared process of research, design and experimentation, developed through artisanal craftsmanship and an extensive exploration of forms, surfaces, textures and glazes elements that define its distinctive tactile and chromatic character.",
+    "sourceUrl": "KoreMore.pdf#page=3"
+   },
+   {
+    "lang": "it",
+    "text": "KORE, la nuova collezione tutta massa che reinterpreta l’anima più autentica del gres, esaltandone il carattere artigianale, materico ed espressivo.",
+    "sourceUrl": "KoreMore.pdf#page=5"
+   },
+   {
+    "lang": "en",
+    "text": "KORE, the new full-body collection that reinterprets the very essence of stoneware, enhancing its artisanal, richly textured, and expressive character.",
+    "sourceUrl": "KoreMore.pdf#page=5"
+   }
+  ],
+  "features": [
+   {
+    "lang": "it",
+    "text": "KORE esalta la forza tattile e l’identità materica del gres attraverso sei colorazioni e due diverse superfici: una finitura naturale, morbida e autentica, e GROOVE, più intensa e tridimensionale, capace di amplificarne profondità ed espressività.",
+    "sourceUrl": "KoreMore.pdf#page=4"
+   },
+   {
+    "lang": "en",
+    "text": "KORE celebrates the tactile quality and material identity of stoneware through six colours and two different surface finishes: a natural finish that is soft and authentic, and GROOVE, which is more intense and three-dimensional, amplifying its depth and expressiveness.",
+    "sourceUrl": "KoreMore.pdf#page=4"
+   },
+   {
+    "lang": "it",
+    "text": "Il formato brick 5×30 ne sottolinea il carattere contemporaneo, mentre la possibilità di utilizzo indoor e outdoor amplia la libertà progettuale e le possibilità di applicazione.",
+    "sourceUrl": "KoreMore.pdf#page=4"
+   },
+   {
+    "lang": "en",
+    "text": "The 5×30 brick size emphasises its contemporary character, whilst its suitability for both indoor and outdoor use extends design freedom and the range of applications.",
+    "sourceUrl": "KoreMore.pdf#page=4"
+   },
+   {
+    "lang": "it",
+    "text": "KORE è ideale anche per l’outdoor, piscine e aree bagnate. La sua struttura tutta massa consente inoltre di realizzare con facilità angoli, bordi e lavorazioni su misura, ampliando le possibilità progettuali.",
+    "sourceUrl": "KoreMore.pdf#page=7"
+   },
+   {
+    "lang": "en",
+    "text": "KORE is also ideal for outdoor use, pools and wet areas. Its full-body structure also makes it easy to create corners, edges and bespoke pieces, thereby expanding the design possibilities.",
+    "sourceUrl": "KoreMore.pdf#page=7"
+   },
+   {
+    "lang": "it",
+    "text": "La collezione si arricchisce di una selezione di elementi decorativi, Kurinuki e Rake, disponibili in 9 colori. Modellati in 3D nella materia e successivamente rifiniti con una smaltatura lucida, introducono profondità, riflessi e contrasti, ampliando le possibilità compositive della superficie.",
+    "sourceUrl": "KoreMore.pdf#page=8"
+   },
+   {
+    "lang": "en",
+    "text": "The collection is further enhanced by a selection of decorative elements, Kurinuki and Rake, available in 9 colours. 3D-modelled in the material and subsequently finished with a glossy glaze, they introduce depth, reflections and contrasts, expanding the compositional possibilities of the surface.",
+    "sourceUrl": "KoreMore.pdf#page=8"
+   }
+  ],
+  "colours": [
+   {
+    "name": "Kaolin",
+    "codes": {
+     "Kaolin": "KO001",
+     "Kaolin Groove": "KO007"
+    },
+    "swatch": null,
+    "sourceUrl": "KoreMore.pdf#page=8"
+   },
+   {
+    "name": "Shell",
+    "codes": {
+     "Shell": "KO002",
+     "Shell Groove": "KO008"
+    },
+    "swatch": null,
+    "sourceUrl": "KoreMore.pdf#page=8"
+   },
+   {
+    "name": "Desert",
+    "codes": {
+     "Desert": "KO003",
+     "Desert Groove": "KO009"
+    },
+    "swatch": null,
+    "sourceUrl": "KoreMore.pdf#page=8"
+   },
+   {
+    "name": "Canyon",
+    "codes": {
+     "Canyon": "KO004",
+     "Canyon Groove": "KO010"
+    },
+    "swatch": null,
+    "sourceUrl": "KoreMore.pdf#page=8"
+   },
+   {
+    "name": "Umber",
+    "codes": {
+     "Umber": "KO005",
+     "Umber Groove": "KO011"
+    },
+    "swatch": null,
+    "sourceUrl": "KoreMore.pdf#page=8"
+   },
+   {
+    "name": "Forest",
+    "codes": {
+     "Forest": "KO006",
+     "Forest Groove": "KO012"
+    },
+    "swatch": null,
+    "sourceUrl": "KoreMore.pdf#page=8"
+   }
+  ],
+  "surfaces": [
+   {
+    "name": "natural finish",
+    "printed": "finitura naturale (IT); natural finish (EN)",
+    "description": "a natural finish that is soft and authentic",
+    "sourceUrl": "KoreMore.pdf#page=4"
+   },
+   {
+    "name": "GROOVE",
+    "printed": "GROOVE",
+    "description": "more intense and three-dimensional, amplifying its depth and expressiveness",
+    "sourceUrl": "KoreMore.pdf#page=4"
+   }
+  ],
+  "sizes": [
+   {
+    "size": "5x30 cm - 2”x12”",
+    "thickness": "8 mm",
+    "realSize": null,
+    "surfaces": [
+     "natural finish",
+     "GROOVE"
+    ],
+    "colours": [
+     "Kaolin",
+     "Shell",
+     "Desert",
+     "Canyon",
+     "Umber",
+     "Forest"
+    ],
+    "codes": {
+     "Kaolin": "KO001",
+     "Kaolin Groove": "KO007",
+     "Shell": "KO002",
+     "Shell Groove": "KO008",
+     "Desert": "KO003",
+     "Desert Groove": "KO009",
+     "Canyon": "KO004",
+     "Canyon Groove": "KO010",
+     "Umber": "KO005",
+     "Umber Groove": "KO011",
+     "Forest": "KO006",
+     "Forest Groove": "KO012"
+    },
+    "sourceUrl": "KoreMore.pdf#page=8"
+   }
+  ],
+  "decors": [
+   {
+    "name": "Kurinuki",
+    "size": "2,5x30 cm - 1”x12” / 5x15 cm - 2”x6”",
+    "thickness": null,
+    "realSize": null,
+    "surface": "glossy glaze",
+    "colours": [
+     "Kaolin",
+     "Shell",
+     "Desert",
+     "Canyon",
+     "Umber",
+     "Forest",
+     "Caramel",
+     "Celadon",
+     "Garnet"
+    ],
+    "codes": {},
+    "image": null,
+    "sourceUrl": "KoreMore.pdf#page=8"
+   },
+   {
+    "name": "Rake",
+    "size": "2,5x30 cm - 1”x12” / 5x15 cm - 2”x6”",
+    "thickness": null,
+    "realSize": null,
+    "surface": "glossy glaze",
+    "colours": [
+     "Kaolin",
+     "Shell",
+     "Desert",
+     "Canyon",
+     "Umber",
+     "Forest",
+     "Caramel",
+     "Celadon",
+     "Garnet"
+    ],
+    "codes": {},
+    "image": null,
+    "sourceUrl": "KoreMore.pdf#page=8"
+   }
+  ],
+  "technical": [],
+  "applications": [
+   {
+    "text": "FLOOR (caption)",
+    "sourceUrl": "KoreMore.pdf#page=6"
+   },
+   {
+    "text": "WALL (caption)",
+    "sourceUrl": "KoreMore.pdf#page=7"
+   },
+   {
+    "text": "POOL EDGE (caption)",
+    "sourceUrl": "KoreMore.pdf#page=7"
+   },
+   {
+    "text": "indoor and outdoor use; outdoor use, pools and wet areas (text)",
+    "sourceUrl": "KoreMore.pdf#page=4"
+   }
+  ],
+  "images": [
+   {
+    "file": "images/kore-p2-1.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=2",
+    "kind": "ambient",
+    "caption": "FLOOR: KORE Canyon 5x30 - 2\"x12\" / KORE Canyon Groove 5x30 - 2\"x12\"",
+    "width": 1678,
+    "height": 2386
+   },
+   {
+    "file": "images/kore-p3-1.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=3",
+    "kind": "ambient",
+    "caption": "FLOOR: KORE Desert 5x30 - 2\"x12\" / KORE Desert Groove 5x30 - 2\"x12\"",
+    "width": 1677,
+    "height": 2386
+   },
+   {
+    "file": "images/kore-p3-2.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=3",
+    "kind": "ambient",
+    "caption": "FLOOR: KORE Kaolin 5x30 - 2\"x12\" / KORE Kaolin Groove 5x30 - 2\"x12\"",
+    "width": 626,
+    "height": 989
+   },
+   {
+    "file": "images/kore-p4-1.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=4",
+    "kind": "swatch",
+    "caption": null,
+    "width": 3350,
+    "height": 2386
+   },
+   {
+    "file": "images/kore-p5-1.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=5",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1677,
+    "height": 2386
+   },
+   {
+    "file": "images/kore-p5-2.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=5",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1335,
+    "height": 2041
+   },
+   {
+    "file": "images/kore-p6-1.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=6",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1677,
+    "height": 2386
+   },
+   {
+    "file": "images/kore-p6-2.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=6",
+    "kind": "ambient",
+    "caption": "FLOOR: KORE Umber 5x30 - 2\"x12\" / KORE Umber Groove 5x30 - 2\"x12\"",
+    "width": 1156,
+    "height": 1618
+   },
+   {
+    "file": "images/kore-p7-1.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=7",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1677,
+    "height": 2386
+   },
+   {
+    "file": "images/kore-p7-2.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=7",
+    "kind": "ambient",
+    "caption": "WALL: KORE Forest 5x30 - 2\"x12\" / KORE Forest Groove 5x30 - 2\"x12\"\"",
+    "width": 775,
+    "height": 1085
+   },
+   {
+    "file": "images/kore-p7-3.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=7",
+    "kind": "ambient",
+    "caption": "POOL EDGE: KORE Forest 5x30 - 2\"x12\" / KORE Forest Groove 5x30 - 2\"x12\"",
+    "width": 557,
+    "height": 779
+   },
+   {
+    "file": "images/kore-p8-1.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=8",
+    "kind": "swatch",
+    "caption": null,
+    "width": 225,
+    "height": 315
+   },
+   {
+    "file": "images/kore-p8-2.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=8",
+    "kind": "swatch",
+    "caption": null,
+    "width": 225,
+    "height": 315
+   },
+   {
+    "file": "images/kore-p8-3.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=8",
+    "kind": "swatch",
+    "caption": null,
+    "width": 225,
+    "height": 315
+   },
+   {
+    "file": "images/kore-p8-4.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=8",
+    "kind": "swatch",
+    "caption": null,
+    "width": 225,
+    "height": 315
+   },
+   {
+    "file": "images/kore-p8-5.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=8",
+    "kind": "swatch",
+    "caption": null,
+    "width": 225,
+    "height": 315
+   },
+   {
+    "file": "images/kore-p8-6.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=8",
+    "kind": "swatch",
+    "caption": null,
+    "width": 225,
+    "height": 315
+   },
+   {
+    "file": "images/kore-p8-7.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=8",
+    "kind": "swatch",
+    "caption": null,
+    "width": 92,
+    "height": 305
+   }
+  ],
+  "documents": [
+   {
+    "file": "documents/KoreMore.pdf",
+    "url": null,
+    "title": "Kore & More, The Art of Making (2026)",
+    "kind": "journal",
+    "pages": 23,
+    "textFile": "documents/text/KoreMore.txt"
+   }
+  ]
+ },
+ "products": [],
+ "notes": [
+  "Structure of the PDF: the journal 'Kore & More, The Art of Making (2026)' has 23 PDF pages (page 1 cover, pages 2 to 22 printed spreads, page 23 back cover). Kore is one section, on PDF pages 2 to 8 (printed 2-15). PDF page 2 carries the contents and the Canyon floor caption; PDF page 3 (printed 4-5) the introduction and the CuoreCarpenito text; PDF page 4 (printed 6-7) the six colours and two finishes; PDF page 5 (printed 8-9) the 5x30 Indoor/Outdoor size and the new-collection text; PDF pages 6 and 7 (printed 10-13) floor, wall and pool photographs; PDF page 8 (printed 14-15) the colour and code table and the Kurinuki and Rake decors.",
+  "Relation to the other sections of the journal: Kore, Giant (PDF page 9) and Crush (PDF page 10) are separate sections, each with its own heading. Kore & More is the journal's title and its design concept; it is not a product name. Kover (PDF pages 11-18), Flow (PDF pages 19-20) and Takta (PDF page 21) are other sections and are not collected here.",
+  "Codes: the article codes KO001 to KO012 are printed under the 5x30 strips on PDF page 8 (read from the rendered page and confirmed in the text layer). Each colour has two codes, one for the natural finish and one for GROOVE. The PDF prints codes for the 5x30 format only; no codes are printed for the decors Kurinuki and Rake.",
+  "Colours and surfaces: the six tile colours (Kaolin, Shell, Desert, Canyon, Umber, Forest) appear in both finishes in the table on PDF page 8, so all 12 combinations are printed. The PDF does not give the natural finish a name of its own: it is called 'natural finish' (EN) and 'finitura naturale' (IT) on PDF page 4.",
+  "Decors: Kurinuki and Rake are printed with one shared size line ('2,5x30 cm - 1”x12” / 5x15 cm - 2”x6”') and the nine colours Kaolin, Shell, Desert, Canyon, Umber, Forest, Caramel, Celadon and Garnet. The PDF does not say which decor takes which size or which colour, so the size line is recorded for each decor and not split. Caramel, Celadon and Garnet are printed only for the decors, not for the tile.",
+  "Technical and format: the only technical value printed is the thickness '8 mm' with 'Indoor/Outdoor' (PDF page 5). No norms, slip, water absorption, breaking strength, real size or weight are printed for Kore, so the technical list is empty and no real size is recorded. Designer and year are not printed: the CuoreCarpenito collaboration is named, but the PDF does not call it a design credit. No price, stock or delivery data is recorded.",
+  "Printed discrepancy, recorded as printed: the WALL caption on PDF page 7 reads 'KORE Forest 5x30 - 2”x12” / KORE Forest Groove 5x30 - 2”x12””', with two closing quotes after the Groove size. No other discrepancy was found.",
+  "Caption placement: the Canyon caption (PDF page 2) sits on the left page while the photograph it names is on the right page; the Desert and Kaolin captions (PDF page 3) sit on the photographs they name; the Umber caption (PDF page 6) sits under the left photograph. The placement is stated here, and each caption is stored with the photograph it names.",
+  "Photographs: eighteen embedded images were extracted: eleven colour and ambient photographs (PDF pages 2 to 7) and seven images from the colour table (PDF pages 4 and 8). The seven PDF page 8 images (kore-p8-1 to kore-p8-7) are narrow strip images from the colour table; the PDF does not state which colour each shows, so they carry no caption and are not matched to a colour. Not extracted: the craftsman process photographs on PDF page 8 (they show making, not the collection) and the portrait of Claudia Carpenito on PDF page 3.",
+  "Pages read as images: PDF pages 2 to 8 were rendered at 150 dpi (raw/pages/page-002.png to page-008.png) and read visually. The colour table on PDF page 8 was checked against the text layer for the codes and the decor size and colour lines."
+ ]
+}

@@ -1,0 +1,310 @@
+{
+  "id": "kronos-kore",
+  "slug": "kronos-kore",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, Kore & More, The Art of Making (2026), journal (PDF)",
+      "file": "scraping/KRONOS/CRUSH/documents/KoreMore.pdf",
+      "page": "PDF pages 2, 3, 4, 5, 6, 7, 8",
+      "retrieved": "2026-11-15"
+    }
+  ],
+  "unknown": [
+    "Designer and year are not printed: the journal names a collaboration with CuoreCarpenito, a ceramics studio, but does not call it a design credit.",
+    "No technical values are printed for Kore (norms, slip resistance, water absorption, breaking strength), nor a real size or a weight; the only measure besides the size is the thickness 8 mm.",
+    "Kurinuki and Rake are printed with one shared size line and nine colours; the journal does not say which decor takes which size or which colour, and prints no codes for them.",
+    "The journal gives the natural finish no name of its own ('natural finish', 'finitura naturale'); the record names it with those words.",
+    "No price, stock or delivery data is printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (KoreMore.pdf, PDF pages 4, 5 and 7) and awaits the owner's review."
+  ],
+  "name": "Kore",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "bricklane",
+  "summary": {
+    "el": "Ολόσωμο γρες σε έξι χρώματα και δύο επιφάνειες, για εσωτερικούς και εξωτερικούς χώρους.",
+    "en": "Full-body stoneware in six colours and two surface finishes, for indoor and outdoor use."
+  },
+  "intro": {
+    "el": "Το KORE αναδεικνύει την απτική ποιότητα και την υλική ταυτότητα του γρες μέσα από έξι χρώματα και δύο διαφορετικές επιφάνειες: ένα φυσικό φινίρισμα, απαλό και αυθεντικό, και το GROOVE, πιο έντονο και τρισδιάστατο. Η ολόσωμη δομή του διευκολύνει την κατασκευή γωνιών, ακμών και κομματιών κατά παραγγελία.",
+    "en": "KORE celebrates the tactile quality and material identity of stoneware through six colours and two different surface finishes: a natural finish that is soft and authentic, and GROOVE, which is more intense and three-dimensional. Its full-body structure makes it easy to create corners, edges and bespoke pieces."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "2 επιφάνειες",
+      "en": "2 surface finishes"
+    },
+    {
+      "el": "Διακοσμητικά Kurinuki και Rake: 2,5x30 cm - 1”x12” / 5x15 cm - 2”x6”, σε 9 χρώματα (Kaolin, Shell, Desert, Canyon, Umber, Forest, Caramel, Celadon, Garnet), γυαλιστερό σμάλτο.",
+      "en": "Decorative elements Kurinuki and Rake: 2,5x30 cm - 1”x12” / 5x15 cm - 2”x6”, in 9 colours (Kaolin, Shell, Desert, Canyon, Umber, Forest, Caramel, Celadon, Garnet), glossy glaze."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x30 cm - 2”x12”"
+    }
+  ],
+  "colours": [
+    {
+      "id": "kaolin",
+      "name": "Kaolin",
+      "swatch": "/media/kronos/kore/kore-p8-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "shell",
+      "name": "Shell",
+      "swatch": "/media/kronos/kore/kore-p8-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "desert",
+      "name": "Desert",
+      "swatch": "/media/kronos/kore/kore-p8-5.webp",
+      "status": "documented"
+    },
+    {
+      "id": "canyon",
+      "name": "Canyon",
+      "swatch": "/media/kronos/kore/kore-p8-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "umber",
+      "name": "Umber",
+      "swatch": "/media/kronos/kore/kore-p8-4.webp",
+      "status": "documented"
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "swatch": "/media/kronos/kore/kore-p8-6.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "natural",
+      "name": "Natural finish",
+      "desc": {
+        "el": "Απαλό και αυθεντικό",
+        "en": "Soft and authentic"
+      },
+      "thickness": [
+        8
+      ]
+    },
+    {
+      "id": "groove",
+      "name": "GROOVE",
+      "desc": {
+        "el": "Πιο έντονο και τρισδιάστατο",
+        "en": "More intense and three-dimensional"
+      },
+      "thickness": [
+        8
+      ]
+    }
+  ],
+  "formats": {
+    "natural": [
+      {
+        "format": "5x30 cm - 2”x12”",
+        "thickness": 8,
+        "codes": {
+          "kaolin": "KO001",
+          "shell": "KO002",
+          "desert": "KO003",
+          "canyon": "KO004",
+          "umber": "KO005",
+          "forest": "KO006"
+        }
+      }
+    ],
+    "groove": [
+      {
+        "format": "5x30 cm - 2”x12”",
+        "thickness": 8,
+        "codes": {
+          "kaolin": "KO007",
+          "shell": "KO008",
+          "desert": "KO009",
+          "canyon": "KO010",
+          "umber": "KO011",
+          "forest": "KO012"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "kaolin": {
+      "natural": {
+        "src": "/media/kronos/kore/kore-p8-2.webp",
+        "swatch": "/media/kronos/kore/kore-p8-2.webp"
+      },
+      "groove": {
+        "src": "/media/kronos/kore/kore-p8-2.webp",
+        "swatch": "/media/kronos/kore/kore-p8-2.webp"
+      }
+    },
+    "shell": {
+      "natural": {
+        "src": "/media/kronos/kore/kore-p8-3.webp",
+        "swatch": "/media/kronos/kore/kore-p8-3.webp"
+      },
+      "groove": {
+        "src": "/media/kronos/kore/kore-p8-3.webp",
+        "swatch": "/media/kronos/kore/kore-p8-3.webp"
+      }
+    },
+    "desert": {
+      "natural": {
+        "src": "/media/kronos/kore/kore-p8-5.webp",
+        "swatch": "/media/kronos/kore/kore-p8-5.webp"
+      },
+      "groove": {
+        "src": "/media/kronos/kore/kore-p8-5.webp",
+        "swatch": "/media/kronos/kore/kore-p8-5.webp"
+      }
+    },
+    "canyon": {
+      "natural": {
+        "src": "/media/kronos/kore/kore-p8-1.webp",
+        "swatch": "/media/kronos/kore/kore-p8-1.webp"
+      },
+      "groove": {
+        "src": "/media/kronos/kore/kore-p8-1.webp",
+        "swatch": "/media/kronos/kore/kore-p8-1.webp"
+      }
+    },
+    "umber": {
+      "natural": {
+        "src": "/media/kronos/kore/kore-p8-4.webp",
+        "swatch": "/media/kronos/kore/kore-p8-4.webp"
+      },
+      "groove": {
+        "src": "/media/kronos/kore/kore-p8-4.webp",
+        "swatch": "/media/kronos/kore/kore-p8-4.webp"
+      }
+    },
+    "forest": {
+      "natural": {
+        "src": "/media/kronos/kore/kore-p8-6.webp",
+        "swatch": "/media/kronos/kore/kore-p8-6.webp"
+      },
+      "groove": {
+        "src": "/media/kronos/kore/kore-p8-6.webp",
+        "swatch": "/media/kronos/kore/kore-p8-6.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "pool",
+    "outdoor"
+  ],
+  "thickness": [
+    8
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kore/kore-p2-1.webp",
+      "width": 1125,
+      "height": 1600,
+      "alt": {
+        "el": "Δάπεδο Kore Canyon και Canyon Groove σε ψαροκόκαλο, με ξύλινο σκαμπό μπροστά σε διάφανη κουρτίνα",
+        "en": "Kore Canyon and Canyon Groove floor in herringbone, with a wooden stool before a sheer curtain"
+      },
+      "rights": "review",
+      "shown": [
+        {
+          "role": "floor",
+          "product": "KORE Canyon",
+          "size": "5x30 - 2\"x12\""
+        },
+        {
+          "role": "floor",
+          "product": "KORE Canyon Groove",
+          "size": "5x30 - 2\"x12\""
+        }
+      ]
+    },
+    "hero": {
+      "src": "/media/kronos/kore/kore-p4-1.webp",
+      "width": 1600,
+      "height": 1140,
+      "alt": {
+        "el": "Έξι πλακίδια Kore στοιβαγμένα σε γκρίζο φόντο, από πάνω προς τα κάτω Kaolin, Shell, Desert, Canyon, Umber και Forest",
+        "en": "Six Kore tiles stacked on a grey ground, from top to bottom Kaolin, Shell, Desert, Canyon, Umber and Forest"
+      },
+      "rights": "review"
+    },
+    "portraits": [
+      {
+        "src": "/media/kronos/kore/kore-p6-2.webp",
+        "width": 1143,
+        "height": 1600,
+        "alt": {
+          "el": "Δάπεδο Kore Umber και Umber Groove σε ψαροκόκαλο, με κάδρα, βιβλία και ένα βάζο",
+          "en": "Kore Umber and Umber Groove floor in herringbone, with framed pictures, books and a vase"
+        },
+        "rights": "review",
+        "shown": [
+          {
+            "role": "floor",
+            "product": "KORE Umber",
+            "size": "5x30 - 2\"x12\""
+          },
+          {
+            "role": "floor",
+            "product": "KORE Umber Groove",
+            "size": "5x30 - 2\"x12\""
+          }
+        ]
+      },
+      {
+        "src": "/media/kronos/kore/kore-p7-2.webp",
+        "width": 775,
+        "height": 1085,
+        "alt": {
+          "el": "Εξωτερικός τοίχος σε Kore Forest και Forest Groove, σε κάθετη τοποθέτηση, πίσω από φυλλώματα",
+          "en": "Outdoor wall in Kore Forest and Forest Groove, laid vertically, behind foliage"
+        },
+        "rights": "review",
+        "shown": [
+          {
+            "role": "wall",
+            "product": "KORE Forest",
+            "size": "5x30 - 2\"x12\""
+          },
+          {
+            "role": "wall",
+            "product": "KORE Forest Groove",
+            "size": "5x30 - 2\"x12\""
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

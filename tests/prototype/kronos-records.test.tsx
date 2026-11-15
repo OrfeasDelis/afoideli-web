@@ -1,0 +1,152 @@
+// @vitest-environment jsdom
+// Kore, Giant and Crush as content records made by the digest step from the Kronos journal (round 13, task D), through
+// the one collection template: Kore's range in both surfaces with the size and the code of each pair, Giant's textures
+// under the journal's word and its one size, Crush's head, photographs and enquiry only, each with the one line on what
+// the source does not give. Then the places that list them: the Kronos brand page and Πλακάκια.
+import "@testing-library/jest-dom/vitest";
+import { cleanup, fireEvent, screen, within } from "@testing-library/react";
+import type { ReactElement } from "react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+vi.mock("server-only", () => ({}));
+
+import { CollectionPage } from "@/components/floor-bath/collection";
+import { BrandView } from "@/components/prototype/BrandViews";
+import { tileItems } from "@/components/prototype/CategoryViews";
+import type { FilterItem } from "@/components/ds/FilterBar";
+import { getCollection, type CollectionView } from "@/lib/content";
+import { renderClient } from "../behaviour/render-client.tsx";
+
+const NB = " ";
+const cardHref = (item: FilterItem): unknown => (item.card as ReactElement<{ readonly href?: string }>).props.href;
+
+/** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
+class QuietObserver {
+  observe(): void {}
+  unobserve(): void {}
+  disconnect(): void {}
+}
+
+beforeEach(() => {
+  vi.stubGlobal("IntersectionObserver", QuietObserver);
+});
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
+
+async function record(slug: string): Promise<CollectionView> {
+  const view = await getCollection("el", slug);
+  if (view === null) throw new Error(`no record ${slug}`);
+  return view;
+}
+
+const render = async (slug: string) => renderClient(<CollectionPage collection={await record(slug)} />);
+const sectionIds = (container: HTMLElement): string[] => [...container.querySelectorAll("section.fb-collection-section")].map((section) => section.id);
+const headFacts = (container: HTMLElement): string[][] =>
+  [...container.querySelectorAll(".fb-collection-facts > div")].map((fact) => [fact.querySelector("dt")?.textContent ?? "", fact.querySelector("dd")?.textContent ?? ""]);
+const note = (container: HTMLElement): string | null | undefined => container.querySelector(".fb-collection-head__note")?.textContent;
+
+describe("Kore", () => {
+  it("states the printed size, counts, thickness and uses, the decors as printed, and asks for samples", async () => {
+    const { container } = await render("kronos-kore");
+
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Kore");
+    expect(container.querySelector(".fb-collection-head .kicker a")).toHaveAttribute("href", "/brands/kronos");
+    expect([...container.querySelectorAll(".crumb a")].map((link) => link.textContent)).toEqual(["Αρχική", "Πλακάκια", "Bricklane"]);
+    expect(headFacts(container)).toEqual([
+      ["Μέγεθος", `5x30${NB}cm - 2”x12”`],
+      ["Χρώματα", "6"],
+      ["Επιφάνειες", "2"],
+      ["Πάχος", `8${NB}mm`],
+      ["Χρήση", "Δάπεδα · Τοίχοι · Πισίνες · Εξωτερικοί χώροι"],
+    ]);
+    expect(container.querySelector(".fb-collection-notes")).toHaveTextContent("Διακοσμητικά Kurinuki και Rake");
+    expect(container.querySelector(".fb-collection-head .ad-btn--primary")).toHaveTextContent("Ζητήστε δείγματα");
+  });
+
+  it("shows the range in both surfaces, each colour's code for the chosen pair, and the size table", async () => {
+    const { container } = await render("kronos-kore");
+    const range = container.querySelector("#range") as HTMLElement;
+
+    expect(sectionIds(container)).toEqual(["range", "sizes"]);
+    expect(range.querySelector(".ad-explorer")).not.toBeNull();
+    expect(within(range).getAllByRole("radio").map((radio) => radio.textContent?.trim() || radio.getAttribute("aria-label"))).toEqual(
+      expect.arrayContaining(["Natural finish", "GROOVE"]),
+    );
+    expect(range.querySelector(".ad-formatlist")).toHaveTextContent("KO001");
+    fireEvent.click(within(range).getByRole("radio", { name: /GROOVE/ }));
+    expect(range.querySelector(".ad-formatlist")).toHaveTextContent("KO007");
+    const sizes = container.querySelector("#sizes") as HTMLElement;
+    expect([...sizes.querySelectorAll("thead th")].map((cell) => cell.textContent)).toEqual(expect.arrayContaining(["Natural finish", "GROOVE"]));
+    expect(sizes).toHaveTextContent("5x30 cm - 2”x12”");
+  });
+
+  it("says only that technical data and files are not given", async () => {
+    const { container } = await render("kronos-kore");
+
+    expect(note(container)).toBe("Τεχνικά στοιχεία και αρχεία δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.");
+    expect(container).not.toHaveTextContent("[PLACEHOLDER]");
+  });
+});
+
+describe("Giant", () => {
+  it("shows its eight textures under the journal's word, as printed, with the one size and thickness", async () => {
+    const { container } = await render("kronos-giant");
+    const range = container.querySelector("#range") as HTMLElement;
+
+    expect(sectionIds(container)).toEqual(["range", "sizes"]);
+    expect(range.querySelector("h2")).toHaveTextContent("Υφές");
+    expect(within(range).getAllByRole("radio")).toHaveLength(8);
+    expect(range).toHaveTextContent("NATIVA AURUM VENA");
+    expect(range).toHaveTextContent("PIERRE VIVE LOIRE NOBLE");
+    expect(headFacts(container)).toEqual([
+      ["Μέγεθος", `160x320${NB}cm`],
+      ["Υφές", "8"],
+      ["Πάχος", `12${NB}mm`],
+      ["Χρήση", "Πάγκοι και έπιπλα"],
+    ]);
+    expect(container.querySelector("#sizes")).toHaveTextContent("160x320 cm");
+    expect(note(container)).toBe("Κωδικοί, τεχνικά στοιχεία και αρχεία δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.");
+  });
+});
+
+describe("Crush", () => {
+  it("is its head, its three photographs and the enquiry, with the line on what the source does not give", async () => {
+    const { container } = await render("kronos-crush");
+
+    expect(sectionIds(container)).toEqual([]);
+    expect([...container.querySelectorAll("main > section")].map((section) => section.id || "head")).toEqual(["head", "enquiry"]);
+    expect(container.querySelectorAll(".fb-collection-gallery .ad-gallery__thumb")).toHaveLength(3);
+    expect(headFacts(container)).toEqual([["Χρήση", "Δάπεδα"]]);
+    expect(container).toHaveTextContent("CRUSH Nativa Aurum");
+    expect(note(container)).toBe("Χρώματα, μεγέθη, κωδικοί, τεχνικά στοιχεία και αρχεία δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.");
+  });
+});
+
+describe("the pages that list them", () => {
+  it("puts the three records on the Kronos brand page after Pierre Vive, each card at its record's address", async () => {
+    const { container } = renderClient((await BrandView({ id: "kronos" })) as ReactElement);
+    const section = container.querySelector('[aria-labelledby="brand-collections"]') as HTMLElement;
+
+    expect([...section.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual([
+      "/collections/pierre-vive",
+      "/collections/kronos-crush",
+      "/collections/kronos-giant",
+      "/collections/kronos-kore",
+    ]);
+    expect(section).toHaveTextContent("8 υφές");
+    expect(section).toHaveTextContent("6 χρώματα");
+  });
+
+  it("lists them on Πλακάκια with the listing's filter values, and no card leads to an old demo address", async () => {
+    const items = await tileItems();
+
+    expect(items.map(cardHref)).toEqual(["/collections/pierre-vive", "/collections/sensiterre", "/collections/kronos-crush", "/collections/kronos-giant", "/collections/kronos-kore"]);
+    expect(items.find((item) => item.id === "kronos-kore")?.values).toEqual({ brand: ["kronos"], look: ["bricklane"], app: ["floor", "wall", "pool", "outdoor"], group: ["brick"], thk: ["8"] });
+    expect(items.find((item) => item.id === "kronos-giant")?.values).toMatchObject({ app: ["worktop"], group: ["slab"], thk: ["12"] });
+  });
+
+  it("keeps Kore on its sub-category, Bricklane", async () => {
+    expect((await tileItems("bricklane")).map(cardHref)).toEqual(["/collections/kronos-kore"]);
+  });
+});

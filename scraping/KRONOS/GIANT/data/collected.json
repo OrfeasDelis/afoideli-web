@@ -1,0 +1,234 @@
+{
+ "retrieved": "2026-11-15",
+ "robots": null,
+ "brand": {
+  "name": "Kronos Ceramiche",
+  "site": "https://www.kronosceramiche.com",
+  "about": null,
+  "sourceUrl": "KoreMore.pdf#page=23"
+ },
+ "collection": {
+  "name": "Giant",
+  "category": "tiles",
+  "pageUrl": null,
+  "designer": null,
+  "year": null,
+  "intro": [
+   {
+    "lang": "it",
+    "text": "Le nuove lastre in gres 160×320 cm, spessore 12 mm, uniscono grande formato e prestazioni tecniche elevate, garantendo resistenza, sicurezza e affidabilità. Una superficie evoluta, pensata per ampliare le possibilità dell’architettura e dell’interior design, superando il concetto tradizionale di rivestimento. Dai top cucina ai piani di lavoro, dai tavoli agli arredi su misura, GIANT estende il gres a nuove applicazioni, trasformandolo in una materia progettuale continua, versatile e contemporanea.",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   },
+   {
+    "lang": "en",
+    "text": "The new 160×320 cm stoneware slabs, 12 mm thick, combine large-size design with excellent technical performance, ensuring strength, safety, and reliability. An advanced surface, designed to expand architectural and interior design possibilities, going beyond the traditional concept of coverings. From kitchen worktops and work surfaces, to tables and bespoke furniture, GIANT expands the use of stoneware into new applications, transforming it into a seamless, versatile and contemporary design material.",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   }
+  ],
+  "features": [],
+  "colours": [],
+  "surfaces": [
+   {
+    "name": "NATIVA AURUM VENA",
+    "printed": "NATIVA AURUM VENA (swatch label, three lines: NATIVA / AURUM / VENA)",
+    "description": "texture",
+    "swatch": "images/giant-p9-2.jpeg",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   },
+   {
+    "name": "NATIVA LAPILLO VENA",
+    "printed": "NATIVA LAPILLO VENA (swatch label, three lines)",
+    "description": "texture",
+    "swatch": "images/giant-p9-3.jpeg",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   },
+   {
+    "name": "PIASENTINA STONE FLAMED",
+    "printed": "PIASENTINA STONE FLAMED (swatch label, two lines)",
+    "description": "texture",
+    "swatch": "images/giant-p9-4.jpeg",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   },
+   {
+    "name": "PIERRE VIVE LOIRE NOBLE",
+    "printed": "PIERRE VIVE / LOIRE / NOBLE (swatch label, three lines)",
+    "description": "texture",
+    "swatch": "images/giant-p9-5.jpeg",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   },
+   {
+    "name": "ESSENCE AMBRE",
+    "printed": "ESSENCE / AMBRE (swatch label, two lines)",
+    "description": "texture",
+    "swatch": "images/giant-p9-6.jpeg",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   },
+   {
+    "name": "MATERIA SETA",
+    "printed": "MATERIA / SETA (swatch label, two lines)",
+    "description": "texture",
+    "swatch": "images/giant-p9-7.jpeg",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   },
+   {
+    "name": "ROCKS PORFIDO",
+    "printed": "ROCKS / PORFIDO (swatch label, two lines)",
+    "description": "texture",
+    "swatch": "images/giant-p9-8.jpeg",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   },
+   {
+    "name": "NATIVA AURUM FALDA",
+    "printed": "NATIVA AURUM FALDA (swatch label, three lines: NATIVA / AURUM / FALDA)",
+    "description": "texture",
+    "swatch": "images/giant-p9-9.jpeg",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   }
+  ],
+  "sizes": [
+   {
+    "size": "160x320 cm",
+    "thickness": "12 mm",
+    "realSize": null,
+    "surfaces": [
+     "NATIVA AURUM VENA",
+     "NATIVA LAPILLO VENA",
+     "PIASENTINA STONE FLAMED",
+     "PIERRE VIVE LOIRE NOBLE",
+     "ESSENCE AMBRE",
+     "MATERIA SETA",
+     "ROCKS PORFIDO",
+     "NATIVA AURUM FALDA"
+    ],
+    "colours": [],
+    "codes": {},
+    "sourceUrl": "KoreMore.pdf#page=9"
+   }
+  ],
+  "decors": [],
+  "technical": [],
+  "applications": [
+   {
+    "text": "kitchen worktops and work surfaces (EN)",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   },
+   {
+    "text": "tables and bespoke furniture (EN)",
+    "sourceUrl": "KoreMore.pdf#page=9"
+   }
+  ],
+  "images": [
+   {
+    "file": "images/giant-p9-1.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=9",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1675,
+    "height": 2386
+   },
+   {
+    "file": "images/giant-p9-2.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=9",
+    "kind": "swatch",
+    "caption": "NATIVA AURUM VENA",
+    "width": 339,
+    "height": 339
+   },
+   {
+    "file": "images/giant-p9-3.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=9",
+    "kind": "swatch",
+    "caption": "NATIVA LAPILLO VENA",
+    "width": 339,
+    "height": 339
+   },
+   {
+    "file": "images/giant-p9-4.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=9",
+    "kind": "swatch",
+    "caption": "PIASENTINA STONE FLAMED",
+    "width": 339,
+    "height": 339
+   },
+   {
+    "file": "images/giant-p9-5.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=9",
+    "kind": "swatch",
+    "caption": "PIERRE VIVE LOIRE NOBLE",
+    "width": 339,
+    "height": 339
+   },
+   {
+    "file": "images/giant-p9-6.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=9",
+    "kind": "swatch",
+    "caption": "ESSENCE AMBRE",
+    "width": 335,
+    "height": 339
+   },
+   {
+    "file": "images/giant-p9-7.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=9",
+    "kind": "swatch",
+    "caption": "MATERIA SETA",
+    "width": 339,
+    "height": 339
+   },
+   {
+    "file": "images/giant-p9-8.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=9",
+    "kind": "swatch",
+    "caption": "ROCKS PORFIDO",
+    "width": 339,
+    "height": 339
+   },
+   {
+    "file": "images/giant-p9-9.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=9",
+    "kind": "swatch",
+    "caption": "NATIVA AURUM FALDA",
+    "width": 339,
+    "height": 339
+   }
+  ],
+  "documents": [
+   {
+    "file": "documents/KoreMore.pdf",
+    "url": null,
+    "title": "Kore & More, The Art of Making (2026)",
+    "kind": "journal",
+    "pages": 23,
+    "textFile": "documents/text/KoreMore.txt"
+   }
+  ]
+ },
+ "products": [],
+ "notes": [
+  "Structure of the PDF: Giant is one section on PDF page 9 (printed 16-17) of the journal 'Kore & More, The Art of Making (2026)'. The left page carries the heading 'Giant', the size line '160x320 cm _ 12 mm', the introduction in Italian and English, and a dimension diagram (160 cm by 320 cm with a human figure). The right page carries the heading '8 texture' and eight circular texture swatches. The contents page lists Giant at 16.",
+  "Relation to the other sections: Giant is a separate section from Kore (PDF pages 2-8) and Crush (PDF page 10). The PDF does not describe Giant as a family of Kore or Crush. The name 'Nativa Aurum' appears here as two textures, 'NATIVA AURUM VENA' and 'NATIVA AURUM FALDA'. The Crush caption (PDF page 10) names only 'Nativa Aurum', so the PDF does not say which Giant texture Crush uses.",
+  "Textures: the PDF calls them 'texture' and gives eight names, each printed on its swatch. The names are recorded in the uppercase in which the swatches print them. Some labels break over two or three lines; the lines are joined with a space (for example 'PIERRE VIVE / LOIRE / NOBLE' becomes 'PIERRE VIVE LOIRE NOBLE'). The file numbers giant-p9-2 to giant-p9-9 follow the swatch placement on the rendered page, top row first.",
+  "Not printed for Giant, so null or empty: designer, year, page URL, colours, finishes (polished, matt or similar), article codes, sizes other than 160x320 cm, real size, technical values and norms (the intro says 'excellent technical performance' and 'strength, safety, and reliability' without any measured value), weight, certificates and decors. No price, stock or delivery data is recorded.",
+  "Printed statements, recorded as printed: the only values are 160x320 cm and 12 mm, stated in the heading and again in the Italian and English introductions. The introduction names the applications 'kitchen worktops and work surfaces' and 'tables and bespoke furniture'. No conflict was found between the heading and the introductions.",
+  "Photographs: giant-p9-1 is the left-page photograph with the dimension diagram over it; its surface is not named and it has no caption. The eight swatches giant-p9-2 to giant-p9-9 are the printed circles, each captioned with its printed name. Publication rights are unconfirmed: review material only.",
+  "Cross-reference, not Giant data: PDF page 20 (Flow) prints 'PIERRE VIVE Loire Noble' as a shower wall and floor product. That is a Kronos product named in another section and is not a Giant fact. Kover uses other PIERRE VIVE products (Brionne Noble, Morvan Noble), also not Giant.",
+  "Pages read as images: PDF page 9 was rendered at 150 dpi (raw/pages/page-009.png) and read visually. The eight swatch names were read from the image and checked against the text layer ('NATIVA AURUM VENA', 'NATIVA AURUM FALDA', 'NATIVA LAPILLO VENA', 'PIASENTINA STONE FLAMED', 'PIERRE VIVE LOIRE NOBLE', 'ESSENCE AMBRE', 'MATERIA SETA', 'ROCKS PORFIDO')."
+ ]
+}

@@ -14,9 +14,12 @@ export interface CollectionPageData {
   readonly slots: CollectionSlots;
 }
 
-/** Every slug the route builds: the demo collections, then the served collection records, each once. */
+/**
+ * Every slug the route builds: the demo collections, then the served collection records, then the addresses whose page
+ * stands elsewhere (their redirect is built too, since the route builds no other slug), each once.
+ */
 export async function collectionPageSlugs(): Promise<readonly string[]> {
-  return [...new Set([...DEMO_COLLECTION_IDS, ...(await listSlugs("collection"))])];
+  return [...new Set([...DEMO_COLLECTION_IDS, ...(await listSlugs("collection")), ...Object.keys(COLLECTION_PAGES_ELSEWHERE)])];
 }
 
 /** Where a slug's page stands when it is not the collection template, or undefined. */

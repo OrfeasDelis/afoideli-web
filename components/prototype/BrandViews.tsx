@@ -1,7 +1,8 @@
 // The Brands index, one cell for each of the brands the business works with (a link only where the brand has a page), and
 // the Kronos and Florim pages, as the Floor + Bath design's Brands and Brand Profile pages compose them (round 13, task 4): the
 // hero, then a section per kind (collections with their count, products with theirs), each card leading to its page. A brand with no products in the data shows no products
-// section. The two pages are the demo dataset's; the pages of Zucchetti and Ceramica Cielo are BrandRecordView's.
+// section. The two pages are the demo dataset's, with the brand's collection records after its demo collections (Kronos:
+// Kore, Giant and Crush, round 13 task D); the pages of Zucchetti, Ceramica Cielo, Fantini and Scavolini are BrandRecordView's.
 import { createElement, type ReactElement } from "react";
 import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
 import { demo } from "@/components/ds-preview/demo/data";
@@ -14,10 +15,11 @@ import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { brandLogos } from "@/lib/brand-logos";
-import { getSite } from "@/lib/content";
+import { getCollection, getSite, listCollections, type CollectionView } from "@/lib/content";
 import { BRANDS, brandCategoryLine } from "./brands";
 import { modelCardFor } from "./cards";
-import { BRAND_IDS, collectionHref, HREF, modelHref } from "./nav";
+import { BRAND_IDS, COLLECTION_IDS, collectionHref, collectionPageHref, hasCollectionPage, HREF, modelHref } from "./nav";
+import { recordCollectionCard } from "./record-collection-card";
 import { BRANDS_TRAIL, countLabel, HOME_TRAIL } from "./trails";
 
 type BrandId = (typeof BRAND_IDS)[number];
@@ -68,9 +70,22 @@ export async function BrandsIndexView(): Promise<ReactElement> {
   );
 }
 
-export function BrandView({ id }: { readonly id: BrandId }): ReactElement {
+/** The brand's collection records (Kronos: Kore, Giant, Crush since round 13, task D), as the listings draw their cards. */
+async function recordCollectionCards(id: string, from: number): Promise<readonly ReactElement[]> {
+  const cards = (await listCollections("el", { brand: id })).items;
+  const views = await Promise.all(cards.map((card) => getCollection("el", card.slug)));
+  return views
+    .filter((view): view is CollectionView => view !== null && hasCollectionPage(view.slug))
+    .map((view, index) => recordCollectionCard(view, collectionPageHref(view.slug), from + index < 3));
+}
+
+export async function BrandView({ id }: { readonly id: BrandId }): Promise<ReactElement> {
   const brand = brandOf(id);
-  const collections = demo.collections.filter((collection) => collection.brand === id);
+  const demoCollections = demo.collections.filter((collection) => collection.brand === id && (COLLECTION_IDS as readonly string[]).includes(collection.id));
+  const demoCards = demoCollections.map((collection, index) =>
+    createElement(CollectionCard, { key: collection.id, ...collectionCardProps([collection, { lang: "el", href: collectionHref(collection.id), eager: index < 3 }]) }),
+  );
+  const collections = [...demoCards, ...(await recordCollectionCards(id, demoCards.length))];
   const models = demo.models.filter((model) => model.brand === id);
   const logo = brandLogos()[id];
   return (
@@ -86,11 +101,7 @@ export function BrandView({ id }: { readonly id: BrandId }): ReactElement {
       {collections.length > 0 && (
         <section className="shell fb-brand-section" aria-labelledby="brand-collections">
           <SectionHeading id="brand-collections" kicker={countLabel(collections.length, COLLECTIONS)} title="Συλλογές" />
-          <div className="ad-grid ad-grid--collections">
-            {collections.map((collection, index) =>
-              createElement(CollectionCard, { key: collection.id, ...collectionCardProps([collection, { lang: "el", href: collectionHref(collection.id), eager: index < 3 }]) }),
-            )}
-          </div>
+          <div className="ad-grid ad-grid--collections">{collections}</div>
         </section>
       )}
       {models.length > 0 && (

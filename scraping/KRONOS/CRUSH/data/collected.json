@@ -1,0 +1,93 @@
+{
+ "retrieved": "2026-11-15",
+ "robots": null,
+ "brand": {
+  "name": "Kronos Ceramiche",
+  "site": "https://www.kronosceramiche.com",
+  "about": null,
+  "sourceUrl": "KoreMore.pdf#page=23"
+ },
+ "collection": {
+  "name": "Crush",
+  "category": "tiles",
+  "pageUrl": null,
+  "designer": null,
+  "year": null,
+  "intro": [
+   {
+    "lang": "it",
+    "text": "CRUSH nasce da una lavorazione artigianale dei bordi, pensata per trasformare la superficie in qualcosa di unico e irripetibile. Il profilo della materia viene lavorato, spezzato e ricomposto visivamente per evocare il carattere della palladiana, con il suo equilibrio spontaneo tra frammento, geometria e casualità.",
+    "sourceUrl": "KoreMore.pdf#page=10"
+   },
+   {
+    "lang": "en",
+    "text": "CRUSH is the result of a handcrafted finishing process applied to the edges, designed to transform the surface into something unique and one-of-a-kind. The edge of the material is worked, broken up and visually reassembled to evoke the character of Palladiana, with its spontaneous balance of fragments, geometry and chance.",
+    "sourceUrl": "KoreMore.pdf#page=10"
+   }
+  ],
+  "features": [],
+  "colours": [],
+  "surfaces": [],
+  "sizes": [],
+  "decors": [],
+  "technical": [],
+  "applications": [
+   {
+    "text": "FLOOR: CRUSH Nativa Aurum",
+    "sourceUrl": "KoreMore.pdf#page=10"
+   }
+  ],
+  "images": [
+   {
+    "file": "images/crush-p10-1.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=10",
+    "kind": "ambient",
+    "caption": "FLOOR: CRUSH Nativa Aurum",
+    "width": 1678,
+    "height": 2386
+   },
+   {
+    "file": "images/crush-p10-2.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=10",
+    "kind": "detail",
+    "caption": null,
+    "width": 878,
+    "height": 1175
+   },
+   {
+    "file": "images/crush-p10-3.jpeg",
+    "url": null,
+    "pageUrl": null,
+    "sourceUrl": "KoreMore.pdf#page=10",
+    "kind": "detail",
+    "caption": null,
+    "width": 511,
+    "height": 759
+   }
+  ],
+  "documents": [
+   {
+    "file": "documents/KoreMore.pdf",
+    "url": null,
+    "title": "Kore & More, The Art of Making (2026)",
+    "kind": "journal",
+    "pages": 23,
+    "textFile": "documents/text/KoreMore.txt"
+   }
+  ]
+ },
+ "products": [],
+ "notes": [
+  "Structure of the PDF: 'Kore & More, The Art of Making (2026)', Kronos 2 Ceramiche S.p.A. It has 23 PDF pages: page 1 is the cover, pages 2 to 22 are printed spreads (printed pages 2-3 on PDF page 2, up to 42-43 on PDF page 22), page 23 is the back cover. The contents page (printed 2) lists Kore 06, Giant 16, Crush 18, Kover 20, Flow 38, Takta 40, News 42.",
+  "Crush is one section of the journal and occupies PDF page 10 (printed 18-19) only. The contents line 'Crush 18' is the only other reference to it in the PDF.",
+  "How Crush relates to the others, as the PDF states it: Kore (PDF pages 2-8, printed 6-15), Giant (PDF page 9, printed 16-17) and Crush (PDF page 10) are separate sections, each with its own heading and introduction. The Crush text describes a handcrafted edge-finishing process ('lavorazione artigianale dei bordi') that gives the surface a broken, irregular edge evoking palladiana. The one product the PDF names for it is 'FLOOR: CRUSH Nativa Aurum' (caption, PDF page 10).",
+  "The PDF does not say whether Crush is made on the Giant slab (160x320 cm, 12 mm), in a Kore format, or as its own product. The name 'Nativa Aurum' is also printed twice on the Giant page (PDF page 9) as 'NATIVA AURUM VENA' and 'NATIVA AURUM FALDA'. The Crush caption gives neither suffix, so the texture cannot be identified and Crush cannot be attached to Giant or to any one texture from the PDF.",
+  "Not printed for Crush, so null or empty: designer, year, page URL, colours, surfaces, sizes, thickness, decors, article codes, technical values and norms. The PDF prints no finish name beyond the edge process. No price, stock or delivery data is recorded.",
+  "Photographs: the captioned ambient photograph (FLOOR: CRUSH Nativa Aurum, printed on the photograph) and two detail photographs (the stone edges and the floor) on PDF page 10 were extracted. No other Crush image is in the PDF. Publication rights are unconfirmed: review material only.",
+  "Pages read as images: PDF pages 2 to 10 were rendered at 150 dpi (raw/pages/page-002.png to page-010.png) and read visually. Page 10 was checked against the text layer: the caption 'FLOOR: CRUSH Nativa Aurum' is printed on the left, ambient photograph."
+ ]
+}

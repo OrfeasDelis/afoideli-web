@@ -1,0 +1,158 @@
+// The digest step's shell (scraping/README.md, "From collected.json to a site record"): reads a collection folder's
+// data/collected.json, its sidecar data/site.json and its brand folder's brand.json, has scripts/lib/digest map them
+// (pure, tested), checks the result against the site's record schemas and each picture against collected.json, and
+// only then writes:
+//   content/collections/<slug>.json      always (rewritten the same on a rerun)
+//   content/brands/<brand>.json          only when the brand has no record yet
+//   content/products/<slug>.json         one per collected product, if any
+//   public/media/<brand>/<folder>/*.webp the chosen pictures, under their own file names
+// A rerun writes the same files and removes the pictures and product records of this collection it no longer produces.
+// Nothing else is touched. Supplier pictures are review material: every record holds rights "review".
+//
+// Usage: node scripts/digest-collected.ts scraping/<BRAND>/<COLLECTION>   (npm run digest -- scraping/KRONOS/KORE)
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { pathToFileURL } from "node:url";
+import sharp from "sharp";
+import { BrandSchema, CollectionSchema, ProductSchema } from "../lib/content/schemas/records.ts";
+import { digestCollection, type Digest, type TaxonomyCategory } from "./lib/digest/digest.ts";
+import { MAX_SIDE, type PictureJob } from "./lib/digest/media.ts";
+import { DigestError, parseBrandSidecar, parseCollected, parseSiteSidecar } from "./lib/digest/schemas.ts";
+
+export const ROOT = join(import.meta.dirname, "..");
+const WEBP_QUALITY = 82;
+
+/** The collection folder an argument names, written as the records name it: scraping/<BRAND>/<COLLECTION>. */
+export function collectionFolder(argument: string): string {
+  const folder = argument.replace(/\\/g, "/").replace(/^\.\//, "").replace(/\/+$/, "");
+  if (!/^scraping\/[^/]+\/[^/]+$/.test(folder)) throw new DigestError(`${argument}: give a collection folder, scraping/<BRAND>/<COLLECTION>`);
+  return folder;
+}
+
+function readJson(relative: string): unknown {
+  const path = join(ROOT, relative);
+  if (!existsSync(path)) throw new DigestError(`${relative}: the file does not exist`);
+  try {
+    return JSON.parse(readFileSync(path, "utf8"));
+  } catch (error) {
+    throw new DigestError(`${relative}: not valid JSON (${error instanceof Error ? error.message : String(error)})`);
+  }
+}
+
+const writeJson = (relative: string, value: unknown): void => {
+  const path = join(ROOT, relative);
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, `${JSON.stringify(value, null, 2)}\n`, "utf8");
+};
+
+function taxonomy(): readonly TaxonomyCategory[] {
+  const categories = readJson("content/taxonomy/categories.json") as readonly { id: string; subs?: readonly { id: string }[] }[];
+  return categories.map((category) => ({ id: category.id, subs: (category.subs ?? []).map((sub) => ({ id: sub.id })) }));
+}
+
+/** Every planned picture exists, and its pixel size is the one collected.json records. */
+async function checkPictures(folder: string, pictures: readonly PictureJob[]): Promise<void> {
+  for (const job of pictures) {
+    const from = join(ROOT, folder, job.from);
+    if (!existsSync(from)) throw new DigestError(`${folder}/data/collected.json: collection.images: ${job.from} is not in ${folder}`);
+    const { width, height } = await sharp(from).metadata();
+    if (job.sourceWidth !== null && (width !== job.sourceWidth || height !== job.sourceHeight)) {
+      throw new DigestError(`${folder}/data/collected.json: collection.images: ${job.from} is ${width}×${height} px, but collected.json records ${job.sourceWidth}×${job.sourceHeight}`);
+    }
+  }
+}
+
+async function writePicture(folder: string, job: PictureJob): Promise<void> {
+  const to = join(ROOT, "public", job.to);
+  mkdirSync(dirname(to), { recursive: true });
+  // sharp is asked for the size the record names, so the file and the record always agree to the pixel.
+  const resize =
+    job.width !== null && job.height !== null
+      ? { width: job.width, height: job.height, fit: "fill" as const }
+      : { width: MAX_SIDE, height: MAX_SIDE, fit: "inside" as const, withoutEnlargement: true };
+  await sharp(join(ROOT, folder, job.from)).rotate().resize(resize).webp({ quality: WEBP_QUALITY }).toFile(to);
+}
+
+/** The pictures of the folders this digest writes to that it no longer plans. */
+function stalePictures(pictures: readonly PictureJob[], folders: readonly string[]): readonly string[] {
+  const planned = new Set(pictures.map((job) => job.to));
+  return folders.flatMap((folder) => {
+    const path = join(ROOT, "public", folder);
+    if (!existsSync(path)) return [];
+    return readdirSync(path)
+      .filter((name) => name.endsWith(".webp") && !planned.has(`${folder}/${name}`))
+      .map((name) => `${folder}/${name}`);
+  });
+}
+
+/** The product records of this collection that the digest no longer produces. */
+function staleProducts(collectionId: string, kept: readonly string[]): readonly string[] {
+  const folder = join(ROOT, "content", "products");
+  if (!existsSync(folder)) return [];
+  return readdirSync(folder)
+    .filter((name) => name.endsWith(".json"))
+    .map((name) => name.replace(/\.json$/, ""))
+    .filter((slug) => !kept.includes(slug) && (JSON.parse(readFileSync(join(folder, `${slug}.json`), "utf8")) as { collection?: unknown }).collection === collectionId)
+    .sort();
+}
+
+export interface DigestResult {
+  readonly collection: string;
+  readonly brandWritten: boolean;
+  readonly products: number;
+  readonly pictures: number;
+  readonly removed: readonly string[];
+}
+
+/** Reads, maps and checks everything before anything is written; then writes, and removes this collection's stale files. */
+export async function digestFolder(argument: string): Promise<DigestResult> {
+  const folder = collectionFolder(argument);
+  const brandFolder = folder.split("/").slice(0, 2).join("/");
+  const digest: Digest = digestCollection({
+    folder,
+    brandFolder,
+    collected: parseCollected(readJson(`${folder}/data/collected.json`), `${folder}/data/collected.json`),
+    site: parseSiteSidecar(readJson(`${folder}/data/site.json`), `${folder}/data/site.json`),
+    brand: parseBrandSidecar(readJson(`${brandFolder}/brand.json`), `${brandFolder}/brand.json`),
+    taxonomy: taxonomy(),
+  });
+  const collection = CollectionSchema.parse(digest.collection);
+  const brand = BrandSchema.parse(digest.brand);
+  const products = digest.products.map((product) => ProductSchema.parse(product));
+  await checkPictures(folder, digest.pictures);
+
+  const productSlugs = products.map((product) => product.slug);
+  const oldProducts = staleProducts(collection.id, productSlugs);
+  const mediaFolders = [...new Set([`/media/${brand.slug}/${collection.slug.slice(brand.slug.length + 1)}`, ...digest.pictures.map((job) => dirname(job.to))])];
+  const oldPictures = stalePictures(digest.pictures, mediaFolders);
+  for (const path of oldPictures) rmSync(join(ROOT, "public", path));
+  for (const slug of oldProducts) {
+    rmSync(join(ROOT, "content", "products", `${slug}.json`));
+    rmSync(join(ROOT, "public", "media", brand.slug, slug), { recursive: true, force: true });
+  }
+  for (const job of digest.pictures) await writePicture(folder, job);
+  const brandFile = `content/brands/${brand.slug}.json`;
+  const brandWritten = !existsSync(join(ROOT, brandFile));
+  if (brandWritten) writeJson(brandFile, brand);
+  writeJson(`content/collections/${collection.slug}.json`, collection);
+  for (const product of products) writeJson(`content/products/${product.slug}.json`, product);
+  return { collection: collection.slug, brandWritten, products: products.length, pictures: digest.pictures.length, removed: [...oldPictures, ...oldProducts] };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const argument = process.argv[2];
+  if (argument === undefined) {
+    console.error("usage: node scripts/digest-collected.ts scraping/<BRAND>/<COLLECTION>   (npm run digest -- scraping/<BRAND>/<COLLECTION>)");
+    process.exitCode = 1;
+  } else {
+    try {
+      const result = await digestFolder(argument);
+      console.log(`digest ${argument}: content/collections/${result.collection}.json, ${result.products} products, ${result.pictures} pictures; brand record ${result.brandWritten ? "written" : "kept"}`);
+      if (result.removed.length > 0) console.log(`  removed, no longer produced: ${result.removed.join(", ")}`);
+      console.log("  next: npm run content:check");
+    } catch (error) {
+      console.error(error instanceof DigestError ? error.message : error);
+      process.exitCode = 1;
+    }
+  }
+}

@@ -47,26 +47,31 @@ describe("the spaces", () => {
 describe("the collections of a space", () => {
   /** The collection records with the categories their records name, as CollectionCards.loadRecordCollectionRefs reads them. */
   const RECORDS: readonly RecordCollectionRef[] = [
+    { id: "kronos-crush", category: "tiles", outdoor: false },
+    { id: "kronos-giant", category: "tiles", outdoor: false },
+    { id: "kronos-kore", category: "tiles", outdoor: true },
     { id: "ceramica-cielo-itaca", category: "sanitary" },
     { id: "zucchetti-octo-x", category: "taps" },
     { id: "fantini-nostromo", category: "taps" },
     { id: "scavolini-poetica", category: "kitchens" },
   ];
   const ids = (id: string, records: readonly RecordCollectionRef[] = RECORDS) => spaceCollectionRefs(space(id), records).map((ref) => `${ref.kind}:${ref.id}`);
+  const TILES = ["tile:pierre-vive", "tile:sensiterre", "record:kronos-crush", "record:kronos-giant", "record:kronos-kore"];
 
   it("follow the categories: the bathroom has Itaca, Octo X and Nostromo, the kitchen the Kover kitchen and Poetica, floors and walls the tiles", () => {
     expect(ids("bathroom")).toEqual(["record:ceramica-cielo-itaca", "record:zucchetti-octo-x", "record:fantini-nostromo"]);
     expect(ids("kitchen")).toEqual(["kitchen:kover-kitchen-outdoor", "record:scavolini-poetica"]);
-    expect(ids("floors-walls")).toEqual(["tile:pierre-vive", "tile:sensiterre", "tile:kore", "tile:giant", "tile:crush"]);
+    // The demo collections that keep a demo page, then the tile records (Kore, Giant and Crush since round 13, task D).
+    expect(ids("floors-walls")).toEqual(TILES);
   });
 
   it("take in a new record by the category its record names, with no code", () => {
     const records = [...RECORDS, { id: "new-tile-collection", category: "tiles" as const }];
-    expect(ids("floors-walls", records)).toEqual(["tile:pierre-vive", "tile:sensiterre", "tile:kore", "tile:giant", "tile:crush", "record:new-tile-collection"]);
+    expect(ids("floors-walls", records)).toEqual([...TILES, "record:new-tile-collection"]);
     expect(ids("bathroom", records)).not.toContain("record:new-tile-collection");
   });
 
   it("are, outdoors, only those whose data states outdoor use (applications, or the kitchen's summary)", () => {
-    expect(ids("outdoor")).toEqual(["tile:pierre-vive", "tile:sensiterre", "tile:kore", "kitchen:kover-kitchen-outdoor"]);
+    expect(ids("outdoor")).toEqual(["tile:pierre-vive", "tile:sensiterre", "record:kronos-kore", "kitchen:kover-kitchen-outdoor"]);
   });
 });

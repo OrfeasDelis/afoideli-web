@@ -1,4 +1,5 @@
-// The demo dataset's collections (Pierre Vive, SensiTerre, Kore, Giant, Crush) as the content layer's CollectionView, so
+// The demo dataset's collections that still have a demo page (Pierre Vive, SensiTerre; Kore, Giant and Crush are content
+// records since round 13, task D, made by the digest step from the Kronos journal) as the content layer's CollectionView, so
 // that they go through the one collection template (round 13, task B). The dataset's entries have their own shape (the
 // design system's Collection), not the content records': this adapter reads each field the entry states, validated at
 // this boundary, and carries it into the view's field for it, and nothing else. It is the one transitional exception to

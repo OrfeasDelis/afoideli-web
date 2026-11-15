@@ -10,7 +10,7 @@ import { SwatchGroup } from "@/components/ds/Swatch";
 import { materialsText } from "@/components/prototype/poetica-editorial";
 import type { CollectionView, SurfaceView } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";
-import { doorTypes, explorerProps, rangeTitle, showsExplorer, swatchOption, type Family } from "./model";
+import { doorTypes, explorerProps, optionsWord, rangeTitle, showsExplorer, swatchOption, type Family } from "./model";
 
 /** Said where the range is a family's finishes and each product has a page of its own. */
 const FINISHES_NOTE = "Τα φινιρίσματα που αναγράφονται για κάθε είδος βρίσκονται στη σελίδα του.";
@@ -52,7 +52,9 @@ export function RangeSection({ view, family }: { readonly view: CollectionView; 
       </CollectionSection>
     );
   }
-  const legend = family.options === "colours" ? ds("colour") : "Φινίρισμα";
+  // The source's own word for its options when the record gives one (Giant's «Υφές»), else the family's singular.
+  const own = optionsWord(view, family);
+  const legend = own !== optionsWord({ colours: [] }, family) ? own : family.options === "colours" ? ds("colour") : "Φινίρισμα";
   return (
     <CollectionSection id="range" kicker="Γκάμα" title={title} note={note}>
       <div className={view.colours.length > 0 && view.surfaces.length > 0 ? "fb-collection-range fb-collection-range--two" : "fb-collection-range"}>

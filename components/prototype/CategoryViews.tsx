@@ -1,8 +1,9 @@
-// The three category pages of the prototype: Πλακάκια (the demo's five tile collections, with the system's filters),
-// Είδη υγιεινής (with its three sub-categories) and Μπαταρίες. Everything shown is a record of the vendored demo dataset
-// (review material from supplier catalogues, with sources); where the dataset has no record the page says so instead of
-// showing one. FilterBar leaves out any facet the listing holds fewer than two values for, which is why a listing of one
-// record (sanitary ware) or none (faucets) shows no filters.
+// The three category pages of the prototype: Πλακάκια (the demo's two tile collections that keep a demo page and the tile
+// records of the content layer, with the system's filters), Είδη υγιεινής (with its three sub-categories) and Μπαταρίες.
+// Everything shown is a record of the vendored demo dataset or of content/ (review material from supplier catalogues,
+// with sources); where neither has a record the page says so instead of showing one. FilterBar leaves out any facet the
+// listing holds fewer than two values for, which is why a listing of one record (sanitary ware) or none (faucets) shows
+// no filters.
 import { createElement, type ReactElement } from "react";
 import { demoFacets } from "@/components/ds-preview/demo/props/filter-bar";
 import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
@@ -15,11 +16,12 @@ import { CategoryTabs } from "@/components/ds/CategoryTabs";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
+import type { FacetValues } from "@/components/ds/FilterBar/filtering";
 import { Media, SIZES_HALF } from "@/components/ds/Media";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { PageHero, type Trail } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
-import { getCollection, getSite } from "@/lib/content";
+import { getCollection, getSite, listCollections, type CollectionView } from "@/lib/content";
 import { modelCardFor } from "./cards";
 import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
@@ -29,7 +31,20 @@ import { recordCollectionCard } from "./record-collection-card";
 import { SanitaryListing } from "./SanitaryListing";
 import { TapsListing } from "./TapsListing";
 import { CIELO_ITEMS, ZUCCHETTI_ITEMS } from "./catalogue";
-import { categoryLabel, cleanLabel, collectionHref, HREF, modelHref, labelInSentence, SANITARY_SUBS, sanitarySubHref, tileSubHref, type SanitarySub } from "./nav";
+import {
+  categoryLabel,
+  cleanLabel,
+  COLLECTION_IDS,
+  collectionHref,
+  collectionPageHref,
+  HREF,
+  modelHref,
+  labelInSentence,
+  SANITARY_SUBS,
+  sanitarySubHref,
+  tileSubHref,
+  type SanitarySub,
+} from "./nav";
 
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 const COUNT_MODELS = { one: "προϊόν", other: "προϊόντα" } as const;
@@ -62,19 +77,51 @@ export function tileSubs(): readonly { readonly id: string; readonly label: stri
   return tiles.subs.map((sub) => ({ id: sub.id, label: cleanLabel(sub.el) }));
 }
 
-export function TilesView({ sub }: { readonly sub?: string }): ReactElement {
+/** What the listing's filters read of a tile record, in the demo facets' option ids (brand, look, use, format, thickness). */
+export function recordFacetValues(view: CollectionView): FacetValues {
+  return {
+    brand: [view.brand.slug],
+    look: view.sub === null ? [] : [view.sub],
+    app: [...view.applications],
+    group: [...view.formatGroups],
+    thk: view.thickness.map((value) => value.replace(/[\s ]*mm$/u, "").replace(",", ".")),
+  };
+}
+
+/** The tile records of the content layer, in its recommended order, with their whole views (a sub-category keeps its own). */
+async function tileRecords(sub: string | undefined): Promise<readonly CollectionView[]> {
+  const cards = (await listCollections("el", { category: "tiles" })).items;
+  const views = await Promise.all(cards.map((card) => getCollection("el", card.slug)));
+  return views.filter((view): view is CollectionView => view !== null && (sub === undefined || view.sub === sub));
+}
+
+/** Πλακάκια's items: the demo collections that keep a demo page, then the tile records (Kore, Giant and Crush since round 13, task D). */
+export async function tileItems(sub?: string): Promise<readonly FilterItem[]> {
+  const demoShown = demo.collections.filter((collection) => (COLLECTION_IDS as readonly string[]).includes(collection.id) && (sub === undefined || collection.sub === sub));
+  const records = await tileRecords(sub);
+  return [
+    ...demoShown.map((collection, index) => ({
+      id: collection.id,
+      name: collection.name,
+      values: demoFacetValues(collection),
+      card: createElement(CollectionCard, collectionCardProps([collection, { lang: "el", href: collectionHref(collection.id), eager: index < 3 }])),
+    })),
+    ...records.map((view, index) => ({
+      id: view.id,
+      name: view.name,
+      values: recordFacetValues(view),
+      card: recordCollectionCard(view, collectionPageHref(view.slug), demoShown.length + index < 3),
+    })),
+  ];
+}
+
+export async function TilesView({ sub }: { readonly sub?: string }): Promise<ReactElement> {
   const subs = tileSubs();
-  const shown = demo.collections.filter((collection) => sub === undefined || collection.sub === sub);
-  const items: readonly FilterItem[] = shown.map((collection, index) => ({
-    id: collection.id,
-    name: collection.name,
-    values: demoFacetValues(collection),
-    card: createElement(CollectionCard, collectionCardProps([collection, { lang: "el", href: collectionHref(collection.id), eager: index < 3 }])),
-  }));
+  const items = await tileItems(sub);
   return (
     <Page
       title={categoryLabel("tiles")}
-      kicker={shown.length === 0 ? NO_LISTED_PRODUCTS : countLabel(shown.length, COUNT_COLLECTIONS)}
+      kicker={items.length === 0 ? NO_LISTED_PRODUCTS : countLabel(items.length, COUNT_COLLECTIONS)}
       {...(sub === undefined ? {} : { trail: categoryTrail("tiles"), current: subs.find((entry) => entry.id === sub)?.label ?? sub })}
     >
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>

@@ -15,8 +15,9 @@ function page(id: string) {
 }
 
 describe("demoCollectionPage", () => {
-  it("serves the five demo collections and nothing else", () => {
-    expect(DEMO_COLLECTION_IDS).toEqual(["pierre-vive", "sensiterre", "kore", "giant", "crush"]);
+  it("serves the two demo collections that keep a demo page and nothing else: Kore, Giant and Crush are records now", () => {
+    expect(DEMO_COLLECTION_IDS).toEqual(["pierre-vive", "sensiterre"]);
+    for (const moved of ["kore", "giant", "crush"]) expect(demoCollectionPage(moved)).toBeNull();
     expect(demoCollectionPage("fantini-nostromo")).toBeNull();
     expect(demoCollectionPage("no-such")).toBeNull();
   });
@@ -95,13 +96,6 @@ describe("demoCollectionPage", () => {
     expect(sensiterre.products.total).toBe(0);
     expect(sensiterre.surfaces.map((surface) => surface.desc)).toEqual([undefined, undefined, undefined, undefined]);
     expect(sensiterre.media.portraits).toHaveLength(2);
-
-    expect(page("kore").view.keyFacts.map((fact) => fact.label)).toEqual(["Κωδικοί", "Διακοσμητικά"]);
-    expect(page("giant").view.media.portraits).toBeUndefined();
-    expect(page("giant").view.media.wide).toBeUndefined();
-    const crush = page("crush").view;
-    expect(crush.colours).toEqual([]);
-    expect(crush.media.wide?.alt).toBe("Κοντινό στις ακανόνιστες ακμές του Crush");
-    expect(page("crush").openIssues).toEqual([]);
+    expect(page("sensiterre").openIssues).toEqual([]);
   });
 });

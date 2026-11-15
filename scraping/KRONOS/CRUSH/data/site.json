@@ -1,0 +1,62 @@
+{
+  "slug": "kronos-crush",
+  "category": "tiles",
+  "sub": null,
+  "copy": {
+    "summary": {
+      "el": "Χειροποίητη επεξεργασία των ακμών, που θυμίζει τον χαρακτήρα της Palladiana.",
+      "en": "A handcrafted finishing process applied to the edges, evoking the character of Palladiana."
+    },
+    "intro": {
+      "el": "Το CRUSH είναι αποτέλεσμα χειροποίητης επεξεργασίας των ακμών. Η ακμή του υλικού δουλεύεται, σπάει και επανασυντίθεται οπτικά, ώστε να θυμίζει τον χαρακτήρα της Palladiana, με την αυθόρμητη ισορροπία της ανάμεσα σε θραύσμα, γεωμετρία και τύχη.",
+      "en": "CRUSH is the result of a handcrafted finishing process applied to the edges. The edge of the material is worked, broken up and visually reassembled to evoke the character of Palladiana, with its spontaneous balance of fragments, geometry and chance."
+    },
+    "source": "KoreMore.pdf, PDF page 10",
+    "greek": "translated"
+  },
+  "applications": [{ "from": "FLOOR: CRUSH Nativa Aurum", "as": ["floor"] }],
+  "roles": { "FLOOR": "floor" },
+  "media": {
+    "card": {
+      "file": "images/crush-p10-1.jpeg",
+      "alt": {
+        "el": "Καθιστικό με δάπεδο CRUSH Nativa Aurum από ακανόνιστα κομμάτια, καναπέ, ξύλινο τραπέζι και άνοιγμα προς πισίνα και ελιές",
+        "en": "Living room with a CRUSH Nativa Aurum floor of irregular pieces, a sofa, a wooden table and an opening onto a pool and olive trees"
+      }
+    },
+    "hero": {
+      "file": "images/crush-p10-1.jpeg",
+      "alt": {
+        "el": "Καθιστικό με δάπεδο CRUSH Nativa Aurum από ακανόνιστα κομμάτια, καναπέ, ξύλινο τραπέζι και άνοιγμα προς πισίνα και ελιές",
+        "en": "Living room with a CRUSH Nativa Aurum floor of irregular pieces, a sofa, a wooden table and an opening onto a pool and olive trees"
+      }
+    },
+    "portraits": [
+      {
+        "file": "images/crush-p10-2.jpeg",
+        "alt": {
+          "el": "Κοντινό σε δάπεδο Crush από ακανόνιστα κομμάτια με σπασμένες ακμές, δίπλα σε κουρτίνα",
+          "en": "Close-up of a Crush floor of irregular pieces with broken edges, beside a curtain"
+        }
+      },
+      {
+        "file": "images/crush-p10-3.jpeg",
+        "alt": {
+          "el": "Κομμάτια Crush με σπασμένες ακμές, το ένα πάνω στο άλλο",
+          "en": "Crush pieces with broken edges, laid one on another"
+        }
+      }
+    ]
+  },
+  "enquiry": ["info"],
+  "unknown": [
+    "The journal does not say whether Crush is made on the Giant slab, in a Kore format or as a product of its own, and prints no size, thickness, colour, surface, code or technical value for it.",
+    "The caption names 'Nativa Aurum' without the suffix VENA or FALDA that the Giant page prints, so the texture cannot be identified.",
+    "The two detail photographs on PDF page 10 carry no caption.",
+    "No price, stock or delivery data is printed."
+  ],
+  "notes": [
+    "Copy: the English is the journal's English text on PDF page 10 shortened by selection; 'designed to transform the surface into something unique and one-of-a-kind' was left out as a claim. The Greek translates the same sentences and awaits the owner's review.",
+    "Palladiana is written as the journal writes it in English, as a name."
+  ]
+}

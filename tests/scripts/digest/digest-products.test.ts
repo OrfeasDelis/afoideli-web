@@ -1,0 +1,77 @@
+// The digest step on a product family (taps, sanitary ware and the like): the collection's finishes become its options,
+// each collected product its own product record of the collection, through the same sidecar and mapping as a tile range.
+import { describe, expect, it } from "vitest";
+import { CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
+import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
+import { FAMILY_BRAND_SIDECAR, FAMILY_COLLECTED, FAMILY_SIDECAR, input, NBSP } from "./fixtures.ts";
+
+const FOLDER = "scraping/TAP-TEST/RIVO";
+const family = (collected: unknown = FAMILY_COLLECTED, site: unknown = FAMILY_SIDECAR) => digestCollection(input(collected, site, FAMILY_BRAND_SIDECAR, FOLDER));
+
+describe("a product family", () => {
+  it("takes the finishes as the collection's options, the designer as a key fact, the catalogue as a request", () => {
+    const { collection } = family();
+
+    expect(() => CollectionSchema.parse(collection)).not.toThrow();
+    expect(collection.colours).toEqual([
+      { id: "chrome", name: "Chrome", swatch: "/media/tap-test/rivo/swatch-chrome.webp", status: "documented" },
+      { id: "matt-black", name: "Matt Black", swatch: null, status: "documented" },
+    ]);
+    expect(collection.keyFacts).toEqual([{ label: { el: "Σχεδιαστής", en: "Designer" }, value: "Studio Test" }]);
+    expect(collection.downloads).toEqual([{ label: { el: "Κατάλογος", en: "Catalogue" }, type: "PDF", sizeBytes: null, languages: [], source: "Tap Test", status: "request", file: null }]);
+    expect(collection.sources).toEqual([
+      { label: "Tap Test, Catalogue, catalogue (PDF)", file: `${FOLDER}/documents/rivo-catalogue.pdf`, url: "https://www.example.org/rivo.pdf", retrieved: "2026-11-15" },
+      { label: "Tap Test, website", file: null, url: "https://www.example.org/rivo", retrieved: "2026-11-15" },
+    ]);
+  });
+
+  it("writes each product as a record of the collection, named and coded as printed, its type and summary in Greek", () => {
+    const { products } = family();
+    const [mixer, spout] = products;
+
+    for (const product of products) expect(() => ProductSchema.parse(product)).not.toThrow();
+    expect(products.map((product) => product.slug)).toEqual(["tap-test-rivo-rv-100", "tap-test-rivo-rivo-spout"]);
+    expect(mixer).toMatchObject({
+      name: "Rivo basin mixer",
+      brand: "tap-test",
+      collection: "tap-test-rivo",
+      category: "taps",
+      type: { el: "Μπαταρία νιπτήρα", en: "Basin mixer" },
+      summary: { el: "Μπαταρία νιπτήρα μονής λαβής.", en: "Single-lever basin mixer." },
+      finishes: [{ id: "chrome", name: "Chrome", swatch: "/media/tap-test/rivo/swatch-chrome.webp", status: "documented", note: { el: "RV 100 CR", en: "RV 100 CR" } }],
+      keyFacts: [
+        { label: { el: "Κωδικός", en: "Code" }, value: "RV 100" },
+        { label: { el: "Παροχή", en: "Flow rate" }, value: `5${NBSP}l/min` },
+      ],
+      imageMode: "isolated",
+      enquiry: { types: ["info", "showroom"] },
+    });
+    expect(mixer?.gallery).toEqual([
+      { src: "/media/tap-test/tap-test-rivo-rv-100/rv100.webp", width: 1500, height: 1500, alt: { el: "Rivo basin mixer, μπαταρία νιπτήρα", en: "Rivo basin mixer, basin mixer" }, rights: "review" },
+    ]);
+    expect(mixer?.downloads).toEqual([{ label: { el: "Τεχνικό φύλλο", en: "Data sheet" }, type: "PDF", sizeBytes: null, languages: [], source: "Tap Test", status: "request", file: null }]);
+    expect(mixer?.unknown).toEqual(["1 printed value has no label and is not shown: XX12"]);
+    expect(spout?.summary).toEqual({ el: "[PLACEHOLDER] Περιγραφή προϊόντος", en: "[PLACEHOLDER] Product description" });
+    expect(spout?.media.card).toMatchObject({ src: null, width: null, height: null });
+  });
+
+  it("plans the products' pictures in a folder of their own and the finishes' swatches with the collection's", () => {
+    expect(family().pictures.map((picture) => picture.to)).toEqual([
+      "/media/tap-test/rivo/rivo-scene.webp",
+      "/media/tap-test/rivo/swatch-chrome.webp",
+      "/media/tap-test/tap-test-rivo-rv-100/rv100.webp",
+    ]);
+  });
+
+  it("refuses a product type with no Greek, naming it", () => {
+    const glossary = Object.fromEntries(Object.entries(FAMILY_SIDECAR.glossary).filter(([english]) => english !== "Spout"));
+
+    expect(() => family(FAMILY_COLLECTED, { ...FAMILY_SIDECAR, glossary })).toThrow(/site\.json: glossary: no Greek for "Spout"/);
+  });
+
+  it("refuses products without a sidecar's image mode", () => {
+    const site = Object.fromEntries(Object.entries(FAMILY_SIDECAR).filter(([key]) => key !== "products"));
+
+    expect(() => family(FAMILY_COLLECTED, site)).toThrow(/site\.json: products: collected\.json holds 2 products; give products\.imageMode/);
+  });
+});

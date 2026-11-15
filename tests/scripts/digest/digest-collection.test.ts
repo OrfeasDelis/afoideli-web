@@ -1,0 +1,243 @@
+// The digest step (scripts/lib/digest): a collection folder's collected.json and its two sidecars become a site record
+// that the content schemas accept, with every printed value carried as printed and nothing added. Pure: no file is read.
+import { describe, expect, it } from "vitest";
+import { BrandSchema, CollectionSchema } from "../../../lib/content/schemas/records.ts";
+import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
+import { parseCollected, parseSiteSidecar } from "../../../scripts/lib/digest/schemas.ts";
+import { BRAND_SIDECAR, edited, input, MINIMAL_COLLECTED, MINIMAL_SIDECAR, NBSP, TILE_COLLECTED, TILE_SIDECAR } from "./fixtures.ts";
+
+const tile = () => digestCollection(input(TILE_COLLECTED, TILE_SIDECAR));
+
+describe("a tile collection: colours × surfaces × codes", () => {
+  it("writes a record the content schema accepts, in review, with its slug, category and sub", () => {
+    const { collection } = tile();
+
+    expect(() => CollectionSchema.parse(collection)).not.toThrow();
+    expect(collection).toMatchObject({ id: "brand-test-tessera", slug: "brand-test-tessera", status: "review", name: "Tessera", brand: "brand-test", category: "tiles", sub: "bricklane" });
+  });
+
+  it("names the colours as printed, each with the image the sidecar proves, else none", () => {
+    expect(tile().collection.colours).toEqual([
+      { id: "alba", name: "Alba", swatch: "/media/brand-test/tessera/t-p4-1.webp", status: "documented" },
+      { id: "notte", name: "Notte", swatch: null, status: "documented" },
+    ]);
+  });
+
+  it("gives each surface the sidecar's id, label and description and the thicknesses its rows print", () => {
+    expect(tile().collection.surfaces).toEqual([
+      { id: "natural", name: "Natural finish", desc: { el: "Απαλή", en: "Soft" }, thickness: [8] },
+      { id: "rigata", name: "RIGATA", desc: { el: "Ραβδωτή", en: "Ribbed" }, thickness: [8] },
+    ]);
+  });
+
+  it("writes one size row per surface with the printed size, thickness and the code of each colour in that surface", () => {
+    const { formats } = tile().collection;
+
+    expect(formats).toEqual({
+      natural: [{ format: "5x30 cm - 2”x12”", thickness: 8, codes: { alba: "TS01", notte: "TS02" } }],
+      rigata: [{ format: "5x30 cm - 2”x12”", thickness: 8, codes: { alba: "TS03", notte: "TS04" } }],
+    });
+  });
+
+  it("ties a material image only to the colour and surfaces the sidecar proves", () => {
+    const image = { src: "/media/brand-test/tessera/t-p4-1.webp", swatch: "/media/brand-test/tessera/t-p4-1.webp" };
+    expect(tile().collection.material).toEqual({ alba: { natural: image, rigata: image } });
+  });
+
+  it("states the thickness, the uses the sidecar reads from the collected applications, the format groups and the size", () => {
+    const { collection } = tile();
+
+    expect(collection.thickness).toEqual([8]);
+    expect(collection.applications).toEqual(["floor", "wall", "outdoor"]);
+    expect(collection.formatGroups).toEqual(["brick"]);
+    expect(collection.keyFacts).toEqual([{ label: { el: "Μέγεθος", en: "Size" }, value: `5x30${NBSP}cm - 2”x12”` }]);
+  });
+
+  it("states the decors as printed in one line, sizes and colours shared, never as products or size rows", () => {
+    const { facts } = tile().collection;
+
+    expect(facts).toEqual([
+      { el: "2 χρώματα", en: "2 colours" },
+      {
+        el: `Διακοσμητικά Onda και Riga: 2,5x30${NBSP}cm, σε 3 χρώματα (Alba, Notte, Rosa), γυαλιστερό σμάλτο.`,
+        en: `Decorative elements Onda and Riga: 2,5x30${NBSP}cm, in 3 colours (Alba, Notte, Rosa), glossy glaze.`,
+      },
+    ]);
+  });
+
+  it("takes the copy from the sidecar, units joined by a non-breaking space", () => {
+    const { collection } = tile();
+
+    expect(collection.summary).toEqual({ el: "Ολόσωμο γρες σε δύο χρώματα.", en: "Full-body stoneware in two colours." });
+    expect(collection.intro.en).toBe(`Tessera is a test, 8${NBSP}mm thick. It suits floors.`);
+  });
+
+  it("names its source document, the pages read and the date, and marks translated copy for the owner's review", () => {
+    const { collection } = tile();
+
+    expect(collection.sources).toEqual([
+      { label: "Brand Test Ceramiche, Test Journal (2026), journal (PDF)", file: "scraping/BRAND-TEST/ONE/documents/Journal.pdf", page: "PDF pages 2, 3, 4, 5", retrieved: "2026-11-15" },
+    ]);
+    expect(collection.unknown).toEqual([
+      "No technical values are printed.",
+      "The source prints no Greek: the Greek copy of this record translates its English text (Journal.pdf#page=3) and awaits the owner's review.",
+    ]);
+    expect(collection.flags).toBeUndefined();
+  });
+
+  it("frames the chosen photographs, fitted inside 1600 px, with the sidecar's alt text and the printed caption as rows", () => {
+    const { media } = tile().collection;
+
+    expect(media.card).toEqual({
+      src: "/media/brand-test/tessera/t-p2-1.webp",
+      width: 1067,
+      height: 1600,
+      alt: { el: "Δάπεδο Tessera Alba", en: "Tessera Alba floor" },
+      position: "50% 60%",
+      rights: "review",
+      shown: [
+        { role: "floor", product: "TESSERA Alba", size: '5x30 - 2"x12"' },
+        { role: "floor", product: "TESSERA Alba Rigata", size: '5x30 - 2"x12"' },
+      ],
+    });
+    expect(media.hero).toMatchObject({ src: "/media/brand-test/tessera/t-p5-1.webp", width: 1600, height: 1000, shown: [{ role: "wall", product: "TESSERA Notte", size: '5x30 - 2"x12"' }] });
+  });
+
+  it("plans one picture per file, named after the collected file, never enlarged", () => {
+    expect(tile().pictures).toEqual([
+      { from: "images/t-p2-1.jpeg", to: "/media/brand-test/tessera/t-p2-1.webp", width: 1067, height: 1600, sourceWidth: 1600, sourceHeight: 2400 },
+      { from: "images/t-p4-1.jpeg", to: "/media/brand-test/tessera/t-p4-1.webp", width: 225, height: 315, sourceWidth: 225, sourceHeight: 315 },
+      { from: "images/t-p5-1.jpeg", to: "/media/brand-test/tessera/t-p5-1.webp", width: 1600, height: 1000, sourceWidth: 3200, sourceHeight: 2000 },
+    ]);
+  });
+
+  it("writes the brand record from the brand sidecar", () => {
+    const { brand } = tile();
+
+    expect(() => BrandSchema.parse(brand)).not.toThrow();
+    expect(brand).toEqual({
+      id: "brand-test",
+      slug: "brand-test",
+      status: "review",
+      sources: [{ label: "Brand Test, Test Journal (2026), back cover", file: "scraping/BRAND-TEST/ONE/documents/Journal.pdf", page: "PDF page 12", retrieved: "2026-11-15" }],
+      unknown: ["The brand's history is not collected."],
+      name: "Brand Test",
+      legal: "Brand Test S.p.A.",
+      website: "https://www.example.com",
+      summary: { el: "Πλακίδια της Brand Test S.p.A.", en: "Tiles by Brand Test S.p.A." },
+    });
+  });
+
+  it("gives the same output twice, so a rerun rewrites the same files", () => {
+    const first = tile();
+    const second = tile();
+
+    expect(second).toEqual(first);
+    expect(JSON.stringify(second.collection)).toBe(JSON.stringify(first.collection));
+  });
+
+  it("does not change its inputs", () => {
+    const collected = structuredClone(TILE_COLLECTED);
+    const site = structuredClone(TILE_SIDECAR);
+    digestCollection(input(collected, site));
+
+    expect(collected).toEqual(TILE_COLLECTED);
+    expect(site).toEqual(TILE_SIDECAR);
+  });
+});
+
+describe("surfaces as the options: a range the source names by texture, one size for all", () => {
+  const textures = () => {
+    const collected = edited(TILE_COLLECTED, (c) => {
+      Object.assign(c.collection, {
+        colours: [],
+        decors: [],
+        surfaces: [
+          { name: "PIETRA VENA", description: "texture", swatch: "images/t-p4-1.jpeg", sourceUrl: "Journal.pdf#page=9" },
+          { name: "ROCCIA", description: "texture", swatch: "images/t-p4-2.jpeg", sourceUrl: "Journal.pdf#page=9" },
+        ],
+        sizes: [{ size: "160x320 cm", thickness: "12 mm", realSize: null, surfaces: ["PIETRA VENA", "ROCCIA"], colours: [], codes: {}, sourceUrl: "Journal.pdf#page=9" }],
+      });
+    });
+    const site = edited(TILE_SIDECAR, (s) => {
+      Object.assign(s, { options: "surfaces", optionsGroup: { el: "Υφές", en: "Textures" }, surfaces: [], optionImages: [], formatGroups: ["slab"] });
+      Object.assign(s.copy.intro, { el: "Πλάκες 160x320 cm. Πάχος 12 mm.", en: "Slabs of 160x320 cm. 12 mm thick." });
+    });
+    return digestCollection(input(collected, site)).collection;
+  };
+
+  it("takes the surfaces as the options, each with the collector's swatch and the source's word as its group", () => {
+    expect(textures().colours).toEqual([
+      { id: "pietra-vena", name: "PIETRA VENA", swatch: "/media/brand-test/tessera/t-p4-1.webp", status: "documented", group: { el: "Υφές", en: "Textures" } },
+      { id: "roccia", name: "ROCCIA", swatch: "/media/brand-test/tessera/t-p4-2.webp", status: "documented", group: { el: "Υφές", en: "Textures" } },
+    ]);
+    expect(textures().surfaces).toEqual([]);
+  });
+
+  it("writes the one size under no surface, with no code since none is printed", () => {
+    const collection = textures();
+
+    expect(collection.formats).toEqual({ _: [{ format: "160x320 cm", thickness: 12, codes: {} }] });
+    expect(collection.thickness).toEqual([12]);
+    expect(collection.material).toEqual({});
+  });
+});
+
+describe("a minimal collection: one captioned photograph and a use", () => {
+  const minimal = () => digestCollection(input(MINIMAL_COLLECTED, MINIMAL_SIDECAR, BRAND_SIDECAR, "scraping/BRAND-TEST/ROTTA"));
+
+  it("leaves every list empty that the source gives nothing for", () => {
+    const { collection } = minimal();
+
+    expect(() => CollectionSchema.parse(collection)).not.toThrow();
+    expect(collection).toMatchObject({ colours: [], surfaces: [], formats: {}, material: {}, thickness: [], keyFacts: [], facts: [], formatLegend: [], formatGroups: [], downloads: [] });
+    expect(collection.applications).toEqual(["floor"]);
+    expect(collection.enquiry).toEqual({ types: ["info"] });
+  });
+
+  it("reads a caption without a size as one row with no size, and plans the one file once", () => {
+    const { collection, pictures } = minimal();
+
+    expect(collection.media.hero.shown).toEqual([{ role: "floor", product: "ROTTA Pietra", size: null }]);
+    expect(pictures).toHaveLength(1);
+  });
+});
+
+describe("refusals: the digest stops, naming the file and the field", () => {
+  const refuse = (collected: unknown, site: unknown) => () => digestCollection(input(collected, site));
+
+  it.each([
+    ["a code whose label names no colour × surface", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!.codes, { "Alba Lucida": "TS09" })), TILE_SIDECAR, /collected\.json: collection\.sizes\[0\]\.codes: "Alba Lucida" names no colour × surface/],
+    ["a thickness in another unit", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!, { thickness: "0,8 cm" })), TILE_SIDECAR, /collected\.json: collection\.sizes\[0\]\.thickness: "0,8 cm" is not printed in mm/],
+    ["a technical table", edited(TILE_COLLECTED, (c) => Object.assign(c.collection, { technical: [{ label: "slip", value: "R10" }] })), TILE_SIDECAR, /collected\.json: collection\.technical: 1 row.*not mapped yet/],
+    ["a decor with codes", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.decors[0]!, { codes: { Alba: "D1" } })), TILE_SIDECAR, /collected\.json: collection\.decors\[0\]\.codes: .*not mapped yet/],
+    ["an absolute image path", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.images[0]!, { file: "C:/Users/x/images/t-p2-1.jpeg" })), TILE_SIDECAR, /collected\.json: collection\.images\[0\]\.file: .*relative to the collection folder/],
+    ["an option image for an option that does not exist", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s.optionImages[0]!, { option: "Albo" })), /site\.json: optionImages\[0\]\.option: "Albo" is not an option of collected\.json \(Alba, Notte\)/],
+    ["an option image that is not a collected image", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s.optionImages[0]!, { image: "images/none.jpeg" })), /site\.json: optionImages\[0\]\.image: "images\/none\.jpeg" is not an image of collected\.json/],
+    ["a printed word with no Greek", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s, { glossary: {} })), /site\.json: glossary: no Greek for "glossy glaze"/],
+    ["an introduction of three sentences", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s.copy.intro, { en: "One. Two. Three." })), /site\.json: copy\.intro\.en: 3 sentences; an introduction has two at most/],
+    ["prestige wording", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s.copy.summary, { en: "Premium stoneware." })), /site\.json: copy\.summary\.en: "premium" describes prestige/],
+    ["a measure the source does not print", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => s.facts.push({ el: "160x320 cm", en: "160x320 cm" })), /site\.json: facts\[1\]\.el: "160x320 cm" is not printed in collected\.json/],
+    ["a collected use with no entry", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => s.applications.pop()), /site\.json: applications: "outdoor use \(text\)" of collected\.json has no entry/],
+    ["a use the source does not print", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => s.applications.push({ from: "pools", as: ["pool"] })), /site\.json: applications\[3\]\.from: "pools" is not an application of collected\.json/],
+    ["a caption role with no system role", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s, { roles: { FLOOR: "floor" } })), /site\.json: roles: no system role for the printed role "WALL"/],
+    ["a correction to a value not printed elsewhere", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s.media.card.fixes[0]!, { use: "5x31" })), /site\.json: media\.card\.fixes\[0\]\.use: "5x31" is not printed elsewhere in collected\.json/],
+    ["a correction to text the caption does not hold", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s.media.card.fixes[0]!, { printed: "7x7" })), /site\.json: media\.card\.fixes\[0\]\.printed: "7x7" is not in the caption of images\/t-p2-1\.jpeg/],
+    ["a photograph that is not collected", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s.media.hero, { file: "images/none.jpeg" })), /site\.json: media\.hero\.file: "images\/none\.jpeg" is not an image of collected\.json/],
+    ["a category the site does not have", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s, { category: "floors" })), /site\.json: category: "floors" is not a site category \(tiles, taps\)/],
+    ["a sub-category of another category", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s, { sub: "wc" })), /site\.json: sub: "wc" is not a sub-category of tiles \(bricklane, stone\)/],
+    ["a slug without the brand's prefix", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s, { slug: "tessera" })), /site\.json: slug: "tessera" must begin with "brand-test-"/],
+    ["a collected surface the sidecar leaves out", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => s.surfaces.pop()), /site\.json: surfaces: the collected surface "RIGATA" has no entry/],
+  ])("refuses %s", (_, collected, site, message) => {
+    expect(refuse(collected, site)).toThrow(message);
+  });
+});
+
+describe("the boundary: collected.json and the sidecar are validated as they are read", () => {
+  it("names the file and the field of a value of the wrong form", () => {
+    expect(() => parseSiteSidecar({ ...TILE_SIDECAR, slug: "Bad Slug" }, "scraping/X/Y/data/site.json")).toThrow(/scraping\/X\/Y\/data\/site\.json: slug: /);
+    expect(() => parseSiteSidecar({ ...TILE_SIDECAR, colour: "x" }, "scraping/X/Y/data/site.json")).toThrow(/site\.json: .*colour/);
+    expect(() => parseCollected(edited(TILE_COLLECTED, (c) => Object.assign(c.collection, { name: "" })), "scraping/X/Y/data/collected.json")).toThrow(/collected\.json: collection\.name: /);
+    expect(() => parseCollected({ ...TILE_COLLECTED, retrieved: "15/11/2026" }, "scraping/X/Y/data/collected.json")).toThrow(/collected\.json: retrieved: /);
+  });
+});

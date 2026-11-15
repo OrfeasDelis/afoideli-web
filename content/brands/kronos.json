@@ -1,0 +1,24 @@
+{
+  "id": "kronos",
+  "slug": "kronos",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, Kore & More, The Art of Making (2026), back cover",
+      "file": "scraping/KRONOS/CRUSH/documents/KoreMore.pdf",
+      "page": "PDF page 23: Kronos 2 ceramiche S.p.A., Fiorano Modenese (Mo), www.kronosceramiche.com",
+      "retrieved": "2026-11-15"
+    }
+  ],
+  "unknown": [
+    "The brand's history and description are not collected: only the Kore & More journal was read.",
+    "The journal prints the maker as «Kronos Ceramiche» in its text and logo and «Kronos 2 ceramiche S.p.A.» on its back cover; the site already lists the brand as Kronos, so the record's name is Kronos and the back cover's name is its legal name."
+  ],
+  "name": "Kronos",
+  "legal": "Kronos 2 ceramiche S.p.A.",
+  "website": "https://www.kronosceramiche.com",
+  "summary": {
+    "el": "Πλακίδια και πλάκες γρες της Kronos 2 ceramiche S.p.A., Ιταλία.",
+    "en": "Stoneware tiles and slabs by Kronos 2 ceramiche S.p.A., Italy."
+  }
+}

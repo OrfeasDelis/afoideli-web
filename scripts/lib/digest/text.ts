@@ -1,0 +1,68 @@
+// The checks on the sidecar's hand-written words (CLAUDE.md 4): an introduction of two sentences at most, no prestige
+// wording, and no measure the collected file does not print. Copy keeps the site's typography: a non-breaking space
+// between a number and its unit.
+import { nbsp } from "../scraped/translate.ts";
+import type { Context } from "./context.ts";
+import { refuse } from "./schemas.ts";
+
+export interface Words {
+  readonly el: string;
+  readonly en: string;
+}
+
+const PRESTIGE = /\b(premium|luxury|luxurious|exclusive|exclusivity)\b|(πολυτελ\p{L}*|αποκλειστικ\p{L}*)/iu;
+const MEASURE = /\d+(?:[.,]\d+)?(?:\s?[x×]\s?\d+(?:[.,]\d+)?)*\s?(?:cm|mm)(?![\p{L}])/giu;
+const SENTENCE_END = /[.!?](?=\s|$)/g;
+/** The most sentences an introduction has (CLAUDE.md 3, Type: type-body-lg is two sentences at most). */
+const INTRO_SENTENCES = 2;
+
+/** A measure as the checks compare it: no spaces, × as x, lower case. */
+function normalised(text: string): string {
+  return text.toLowerCase().replace(/[\s ]+/g, "").replace(/×/g, "x");
+}
+
+/** Everything collected.json prints that a measure in the copy may repeat, normalised once. */
+export function printedText(ctx: Context): string {
+  const { collection } = ctx.collected;
+  const parts = [
+    ...collection.sizes.flatMap((size) => [size.size, size.thickness ?? "", size.realSize ?? ""]),
+    ...collection.decors.flatMap((decor) => [decor.size ?? "", decor.thickness ?? ""]),
+    ...[...collection.intro, ...collection.features].map((text) => text.text),
+    ...collection.images.map((image) => image.caption ?? ""),
+    ...collection.surfaces.map((surface) => surface.description ?? ""),
+  ];
+  return normalised(parts.join("|"));
+}
+
+/** Stops on prestige wording or on a measure collected.json does not print. */
+export function checkWords(ctx: Context, field: string, text: string, printed: string): void {
+  const prestige = PRESTIGE.exec(text);
+  if (prestige !== null) refuse(ctx.files.site, field, `"${prestige[0].toLowerCase()}" describes prestige; describe material and use`);
+  for (const measure of text.match(MEASURE) ?? []) {
+    if (!printed.includes(normalised(measure))) refuse(ctx.files.site, field, `"${measure}" is not printed in collected.json`);
+  }
+}
+
+export function checkCopy(ctx: Context, field: string, copy: Words, printed: string): void {
+  checkWords(ctx, `${field}.el`, copy.el, printed);
+  checkWords(ctx, `${field}.en`, copy.en, printed);
+}
+
+/** An introduction: the copy checks, and two sentences at most in each language. */
+export function checkIntro(ctx: Context, field: string, copy: Words, printed: string): void {
+  for (const lang of ["el", "en"] as const) {
+    const count = copy[lang].match(SENTENCE_END)?.length ?? 0;
+    if (count > INTRO_SENTENCES) refuse(ctx.files.site, `${field}.${lang}`, `${count} sentences; an introduction has two at most`);
+  }
+  checkCopy(ctx, field, copy, printed);
+}
+
+/** Copy with a non-breaking space between each number and its unit. */
+export function typeset(copy: Words): Words {
+  return { el: nbsp(copy.el), en: nbsp(copy.en) };
+}
+
+/** A value written one way in both languages is a plain string, as the content schemas keep names and codes. */
+export function textValue(copy: Words): string | Words {
+  return copy.el === copy.en ? copy.el : copy;
+}

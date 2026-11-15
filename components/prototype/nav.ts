@@ -34,10 +34,19 @@ export function showroomHref(id: string): string {
   return `${HREF.showrooms}/${id}`;
 }
 
-/** The collections that have a page, by their id in the demo dataset (the address is /collections/<id>). */
-export const COLLECTION_IDS = ["pierre-vive", "sensiterre", "kore", "giant", "crush"] as const;
+/** The collections whose page is built from the demo dataset, by their id there (the address is /collections/<id>). */
+export const COLLECTION_IDS = ["pierre-vive", "sensiterre"] as const;
 
+/**
+ * The demo collections that are now content records made by the digest step (round 13, task D), by their demo id: the
+ * record's slug. Their one page is the record's; the old address leads there.
+ */
+export const DEMO_COLLECTIONS_NOW_RECORDS: Readonly<Record<string, string>> = { kore: "kronos-kore", giant: "kronos-giant", crush: "kronos-crush" };
+
+/** A demo collection's page: its own, the record's that replaced it, or the shared page. */
 export function collectionHref(id: string): string {
+  const record = DEMO_COLLECTIONS_NOW_RECORDS[id];
+  if (record !== undefined) return `/collections/${record}`;
   return (COLLECTION_IDS as readonly string[]).includes(id) ? `/collections/${id}` : HREF.soon;
 }
 
@@ -85,10 +94,14 @@ export const BRAND_IDS = ["kronos", "florim"] as const;
 export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini", "scavolini"] as const;
 
 /**
- * The collection records whose one canonical page is not the collection template (CLAUDE.md: one canonical page per
- * collection): Octo X is its configurator's product page. Their /collections/<slug> address leads there.
+ * The collection addresses whose one canonical page stands elsewhere (CLAUDE.md: one canonical page per collection): Octo X
+ * is its configurator's product page, and Kore, Giant and Crush, once demo pages, are their records' pages. Their
+ * /collections/<slug> address leads there with a permanent redirect.
  */
-export const COLLECTION_PAGES_ELSEWHERE: Readonly<Record<string, string>> = { "zucchetti-octo-x": HREF.octoX };
+export const COLLECTION_PAGES_ELSEWHERE: Readonly<Record<string, string>> = {
+  "zucchetti-octo-x": HREF.octoX,
+  ...Object.fromEntries(Object.entries(DEMO_COLLECTIONS_NOW_RECORDS).map(([id, slug]) => [id, `/collections/${slug}`])),
+};
 
 /** A collection's page: /collections/<slug>, or the page that stands for it. */
 export function collectionPageHref(slug: string): string {

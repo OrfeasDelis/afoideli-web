@@ -1,0 +1,144 @@
+{
+  "slug": "kronos-kore",
+  "category": "tiles",
+  "sub": "bricklane",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Ολόσωμο γρες σε έξι χρώματα και δύο επιφάνειες, για εσωτερικούς και εξωτερικούς χώρους.",
+      "en": "Full-body stoneware in six colours and two surface finishes, for indoor and outdoor use."
+    },
+    "intro": {
+      "el": "Το KORE αναδεικνύει την απτική ποιότητα και την υλική ταυτότητα του γρες μέσα από έξι χρώματα και δύο διαφορετικές επιφάνειες: ένα φυσικό φινίρισμα, απαλό και αυθεντικό, και το GROOVE, πιο έντονο και τρισδιάστατο. Η ολόσωμη δομή του διευκολύνει την κατασκευή γωνιών, ακμών και κομματιών κατά παραγγελία.",
+      "en": "KORE celebrates the tactile quality and material identity of stoneware through six colours and two different surface finishes: a natural finish that is soft and authentic, and GROOVE, which is more intense and three-dimensional. Its full-body structure makes it easy to create corners, edges and bespoke pieces."
+    },
+    "source": "KoreMore.pdf, PDF pages 4, 5 and 7",
+    "greek": "translated"
+  },
+  "facts": [
+    { "el": "6 χρώματα", "en": "6 colours" },
+    { "el": "2 επιφάνειες", "en": "2 surface finishes" }
+  ],
+  "glossary": {
+    "glossy glaze": "γυαλιστερό σμάλτο"
+  },
+  "surfaces": [
+    {
+      "name": "natural finish",
+      "id": "natural",
+      "label": "Natural finish",
+      "desc": { "el": "Απαλό και αυθεντικό", "en": "Soft and authentic" },
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "GROOVE",
+      "id": "groove",
+      "desc": { "el": "Πιο έντονο και τρισδιάστατο", "en": "More intense and three-dimensional" },
+      "codeKey": "{colour} Groove"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Kaolin",
+      "image": "images/kore-p8-2.jpeg",
+      "surfaces": ["natural finish", "GROOVE"],
+      "proof": "PDF page 8: embedded image xref 319 (225x315 px, the same bytes as kore-p8-2.jpeg, SHA-1 6677e33689dc...) is placed at x 74.6-187.0, y 291.3-448.6 pt; «Kaolin» (x 85.0) and «Kaolin Groove» (x 128.0) are printed on its top edge (y 286.8) and the codes KO001 (x 85.0) and KO007 (x 128.0) on its bottom edge (y 444.8). The image shows Kaolin in both surfaces: the natural finish under «Kaolin», GROOVE under «Kaolin Groove»."
+    },
+    {
+      "option": "Shell",
+      "image": "images/kore-p8-3.jpeg",
+      "surfaces": ["natural finish", "GROOVE"],
+      "proof": "PDF page 8: embedded image xref 321 (225x315 px, the same bytes as kore-p8-3.jpeg, SHA-1 8f25d5a4edd4...) is placed at x 226.9-339.3, y 291.3-448.6 pt; «Shell» (x 236.7) and «Shell Groove» (x 279.9) are printed on its top edge (y 286.8) and KO002 (x 237.4) and KO008 (x 280.4) on its bottom edge (y 444.8)."
+    },
+    {
+      "option": "Desert",
+      "image": "images/kore-p8-5.jpeg",
+      "surfaces": ["natural finish", "GROOVE"],
+      "proof": "PDF page 8: embedded image xref 325 (225x315 px, the same bytes as kore-p8-5.jpeg, SHA-1 c370778e29aa...) is placed at x 376.7-489.0, y 291.3-448.6 pt; «Desert» (x 386.2) and «Desert Groove» (x 430.2) are printed on its top edge (y 286.8) and KO003 (x 387.9) and KO009 (x 430.8) on its bottom edge (y 444.8)."
+    },
+    {
+      "option": "Canyon",
+      "image": "images/kore-p8-1.jpeg",
+      "surfaces": ["natural finish", "GROOVE"],
+      "proof": "PDF page 8: embedded image xref 317 (225x315 px, the same bytes as kore-p8-1.jpeg, SHA-1 1ad39cf58e2e...) is placed at x 74.6-187.0, y 477.5-634.8 pt; «Canyon» (x 85.0) and «Canyon Groove» (x 128.0) are printed on its top edge (y 470.1) and KO004 (x 85.0) and KO010 (x 128.0) on its bottom edge (y 630.9)."
+    },
+    {
+      "option": "Umber",
+      "image": "images/kore-p8-4.jpeg",
+      "surfaces": ["natural finish", "GROOVE"],
+      "proof": "PDF page 8: embedded image xref 323 (225x315 px, the same bytes as kore-p8-4.jpeg, SHA-1 6d5c2a77148c...) is placed at x 226.9-339.3, y 477.5-634.8 pt; «Umber» (x 236.7) and «Umber Groove» (x 279.9) are printed on its top edge (y 470.1) and KO005 (x 237.4) and KO011 (x 280.4) on its bottom edge (y 630.9)."
+    },
+    {
+      "option": "Forest",
+      "image": "images/kore-p8-6.jpeg",
+      "surfaces": ["natural finish", "GROOVE"],
+      "proof": "PDF page 8: embedded image xref 327 (225x315 px, the same bytes as kore-p8-6.jpeg, SHA-1 c13463fb2a58...) is placed at x 376.7-489.0, y 477.5-634.8 pt; «Forest» (x 386.2) and «Forest Groove» (x 430.2) are printed on its top edge (y 470.1) and KO006 (x 387.9) and KO012 (x 430.8) on its bottom edge (y 630.9)."
+    }
+  ],
+  "applications": [
+    { "from": "FLOOR (caption)", "as": ["floor"] },
+    { "from": "WALL (caption)", "as": ["wall"] },
+    { "from": "POOL EDGE (caption)", "as": ["pool"] },
+    { "from": "indoor and outdoor use; outdoor use, pools and wet areas (text)", "as": ["outdoor", "pool"] }
+  ],
+  "formatGroups": ["brick"],
+  "roles": {
+    "FLOOR": "floor",
+    "WALL": "wall",
+    "POOL EDGE": "poolEdge"
+  },
+  "media": {
+    "card": {
+      "file": "images/kore-p2-1.jpeg",
+      "alt": {
+        "el": "Δάπεδο Kore Canyon και Canyon Groove σε ψαροκόκαλο, με ξύλινο σκαμπό μπροστά σε διάφανη κουρτίνα",
+        "en": "Kore Canyon and Canyon Groove floor in herringbone, with a wooden stool before a sheer curtain"
+      }
+    },
+    "hero": {
+      "file": "images/kore-p4-1.jpeg",
+      "alt": {
+        "el": "Έξι πλακίδια Kore στοιβαγμένα σε γκρίζο φόντο, από πάνω προς τα κάτω Kaolin, Shell, Desert, Canyon, Umber και Forest",
+        "en": "Six Kore tiles stacked on a grey ground, from top to bottom Kaolin, Shell, Desert, Canyon, Umber and Forest"
+      }
+    },
+    "portraits": [
+      {
+        "file": "images/kore-p6-2.jpeg",
+        "alt": {
+          "el": "Δάπεδο Kore Umber και Umber Groove σε ψαροκόκαλο, με κάδρα, βιβλία και ένα βάζο",
+          "en": "Kore Umber and Umber Groove floor in herringbone, with framed pictures, books and a vase"
+        }
+      },
+      {
+        "file": "images/kore-p7-2.jpeg",
+        "alt": {
+          "el": "Εξωτερικός τοίχος σε Kore Forest και Forest Groove, σε κάθετη τοποθέτηση, πίσω από φυλλώματα",
+          "en": "Outdoor wall in Kore Forest and Forest Groove, laid vertically, behind foliage"
+        },
+        "fixes": [
+          {
+            "printed": "5x30 - 2\"x12\"\"",
+            "use": "5x30 - 2\"x12\"",
+            "note": "The WALL caption on PDF page 7 prints the Groove size with a doubled closing quote (2”x12””). The page shows the size as the same caption prints it for Forest and as every other caption prints it."
+          }
+        ]
+      }
+    ]
+  },
+  "enquiry": ["samples", "info"],
+  "unknown": [
+    "Designer and year are not printed: the journal names a collaboration with CuoreCarpenito, a ceramics studio, but does not call it a design credit.",
+    "No technical values are printed for Kore (norms, slip resistance, water absorption, breaking strength), nor a real size or a weight; the only measure besides the size is the thickness 8 mm.",
+    "Kurinuki and Rake are printed with one shared size line and nine colours; the journal does not say which decor takes which size or which colour, and prints no codes for them.",
+    "The journal gives the natural finish no name of its own ('natural finish', 'finitura naturale'); the record names it with those words.",
+    "No price, stock or delivery data is printed."
+  ],
+  "notes": [
+    "Source: scraping/KRONOS/CRUSH/documents/KoreMore.pdf (the one copy of the journal), its text layer documents/text/KoreMore.txt and the rendered pages raw/pages/page-002.png to page-008.png.",
+    "Copy: the English is the journal's English text shortened by selection (PDF page 4 for the colours, surfaces and summary, page 5 for full-body, page 7 for the full-body structure); 'whilst its suitability…' and 'KORE is also ideal…' were left out as claims. The Greek translates the same sentences and awaits the owner's review.",
+    "Colour images: tied by position on PDF page 8 (PyMuPDF page.get_image_rects for each embedded image, page.get_text('words') for the names and codes printed on its edges); each extracted file has the same SHA-1 as the embedded image. Each strip image shows its colour in both surfaces, so it is the colour's swatch and the material image of both pairs. Not tied: kore-p8-7 (a decor drawing above KURINUKI) and kore-p4-1 (all six colours in one photograph, used as the hero).",
+    "Photographs not used: kore-p3-1 is captioned 'FLOOR: KORE Desert' but shows a wall, a printed discrepancy that would change what a visitor reads; kore-p3-2 (626x989) and kore-p7-3 (557x779) are too small for the stage; kore-p5-1, kore-p5-2, kore-p6-1 and kore-p7-1 carry no caption, so the products in them are not named by the source.",
+    "The size is printed '5x30 cm - 2”x12”' in the table and '5x30 - 2\"x12\"' in the captions; collected.json writes the captions' quotes straight where the text layer prints curly ones for the Groove lines. The page shows each caption's size as collected.json gives it."
+  ]
+}

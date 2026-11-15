@@ -16,7 +16,7 @@ afterEach(cleanup);
 
 const assist = { title: "Χρειάζεστε βοήθεια;", body: "Μιλήστε μαζί μας." };
 // The records follow the content layer's recommended order inside their category (Nostromo before Octo X, by name).
-const TEN = ["tile:pierre-vive", "tile:sensiterre", "tile:kore", "tile:giant", "tile:crush", "record:ceramica-cielo-itaca", "record:fantini-nostromo", "record:zucchetti-octo-x", "kitchen:kover-kitchen-outdoor", "record:scavolini-poetica"];
+const TEN = ["tile:pierre-vive", "tile:sensiterre", "record:kronos-crush", "record:kronos-giant", "record:kronos-kore", "record:ceramica-cielo-itaca", "record:fantini-nostromo", "record:zucchetti-octo-x", "kitchen:kover-kitchen-outdoor", "record:scavolini-poetica"];
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {
@@ -43,7 +43,7 @@ describe("allCollectionRefs", () => {
 describe("loadCollectionEntries", () => {
   it("has a card for each of the ten, each leading to a real page and never to the shared page", async () => {
     const entries = await loadCollectionEntries();
-    const real = [HREF.itaca, HREF.octoX, HREF.nostromo, HREF.kitchen, HREF.poetica, "/collections/pierre-vive", "/collections/sensiterre", "/collections/kore", "/collections/giant", "/collections/crush"];
+    const real = [HREF.itaca, HREF.octoX, HREF.nostromo, HREF.kitchen, HREF.poetica, "/collections/pierre-vive", "/collections/sensiterre", "/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"];
 
     expect(entries).toHaveLength(10);
     expect(entries.map((entry) => entry.card.props.href).sort()).toEqual([...real].sort());

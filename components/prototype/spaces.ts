@@ -2,10 +2,11 @@
 // is a Greek label and the categories of nav.ts's one list it gathers. Every category sits in a space; none fits nowhere.
 // A space's collections follow the categories (a category's records are its collections), except Εξωτερικοί χώροι, whose
 // categories are only Σκίαστρα (no records): its collections are those whose source data states outdoor use, by the
-// demo dataset's `applications` (floor, wall, outdoor, pool, worktop) and, for the kitchen, its summary («κουζίνα
-// εξωτερικού χώρου»). Nothing is added by assumption: Μπαταρίες holds no kitchen faucet today, so the kitchen has none.
+// `applications` (floor, wall, outdoor, pool, worktop) of the demo dataset and of the content records and, for the
+// kitchen, its summary («κουζίνα εξωτερικού χώρου»). Nothing is added by assumption: Μπαταρίες holds no kitchen faucet
+// today, so the kitchen has none.
 import { demo, localize } from "@/components/ds-preview/demo/data";
-import { NAV_CATEGORY_IDS, type NavCategoryId, type SpaceId } from "./nav";
+import { COLLECTION_IDS, NAV_CATEGORY_IDS, type NavCategoryId, type SpaceId } from "./nav";
 
 export interface Space {
   readonly id: SpaceId;
@@ -30,7 +31,12 @@ export function spaceById(id: string): Space | undefined {
 export interface RecordCollectionRef {
   readonly id: string;
   readonly category: NavCategoryId;
+  /** True when the record's `applications` state outdoor use, which puts it in Εξωτερικοί χώροι as well. */
+  readonly outdoor?: boolean;
 }
+
+/** The demo dataset's collections that still have a demo page (nav.ts); the others are content records now. */
+const demoCollections = () => demo.collections.filter((collection) => (COLLECTION_IDS as readonly string[]).includes(collection.id));
 
 /** A collection of a space: a tile collection or the kitchen (the demo dataset), or a content record with its category. */
 export type SpaceCollectionRef =
@@ -52,12 +58,13 @@ function recordsOf(records: readonly RecordCollectionRef[], categoryId: NavCateg
 export function spaceCollectionRefs(space: Space, records: readonly RecordCollectionRef[]): readonly SpaceCollectionRef[] {
   if (space.outdoorUse) {
     return [
-      ...demo.collections.filter((collection) => (collection.applications ?? []).includes("outdoor")).map((collection) => ({ kind: "tile" as const, id: collection.id })),
+      ...demoCollections().filter((collection) => (collection.applications ?? []).includes("outdoor")).map((collection) => ({ kind: "tile" as const, id: collection.id })),
+      ...records.filter((record) => record.outdoor === true).map((record) => ({ kind: "record" as const, id: record.id, category: record.category })),
       ...(kitchenStatesOutdoor() ? [{ kind: "kitchen" as const, id: demo.kitchen.id }] : []),
     ];
   }
   return space.categoryIds.flatMap((categoryId): readonly SpaceCollectionRef[] => {
-    if (categoryId === "tiles") return [...demo.collections.map((collection) => ({ kind: "tile" as const, id: collection.id })), ...recordsOf(records, categoryId)];
+    if (categoryId === "tiles") return [...demoCollections().map((collection) => ({ kind: "tile" as const, id: collection.id })), ...recordsOf(records, categoryId)];
     // The kitchens category lists the Kover programme (the demo dataset) first, then the content records (Poetica).
     if (categoryId === "kitchens") return [{ kind: "kitchen", id: demo.kitchen.id }, ...recordsOf(records, categoryId)];
     return recordsOf(records, categoryId);

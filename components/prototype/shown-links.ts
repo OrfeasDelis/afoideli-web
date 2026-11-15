@@ -4,12 +4,12 @@
 // canonical page per collection), so it links to its collection's page when the prototype has one; any other row has no link.
 import { demo } from "@/components/ds-preview/demo/data";
 import type { ShownItem } from "@/components/ds/Shown";
-import { COLLECTION_IDS, collectionHref } from "./nav";
+import { collectionHref, HREF } from "./nav";
 
-/** The collections that have a page, longest name first so that the most specific name wins. */
+/** The collections that have a page (a demo page, or the record's that replaced it), longest name first so that the most specific name wins. */
 const COLLECTION_PAGES = demo.collections
-  .filter((collection) => (COLLECTION_IDS as readonly string[]).includes(collection.id))
   .map((collection) => ({ name: collection.name, href: collectionHref(collection.id) }))
+  .filter((page) => page.href !== HREF.soon)
   .sort((a, b) => b.name.length - a.name.length);
 
 /** The page of the collection a row's product belongs to (the product name starts with the collection's whole name), or undefined. */

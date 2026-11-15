@@ -90,9 +90,19 @@ export function showsRange(view: CollectionView, family: Family): boolean {
 
 const OPTION_WORDS: Readonly<Record<Family["options"], string>> = { colours: "Χρώματα", finishes: "Φινιρίσματα", "door-types": "Πόρτες και υλικά" };
 
+/**
+ * The options' word: the group every option of the record shares, when they share one (the source's own term, Giant's
+ * «Υφές», round 13 task D), else the family's. A kitchen's groups name several door types, so it keeps its family's word.
+ */
+export function optionsWord(view: Pick<CollectionView, "colours">, family: Family): string {
+  const groups = new Set(view.colours.map((colour) => colour.group ?? ""));
+  const [shared] = groups;
+  return family.options !== "door-types" && groups.size === 1 && shared !== undefined && shared !== "" ? shared : OPTION_WORDS[family.options];
+}
+
 /** The range section's heading: the options' word, «και επιφάνειες» when the record names surfaces. */
 export function rangeTitle(view: CollectionView, family: Family): string {
-  const word = OPTION_WORDS[family.options];
+  const word = optionsWord(view, family);
   return family.options !== "door-types" && view.surfaces.length > 0 ? `${word} και επιφάνειες` : word;
 }
 
@@ -122,7 +132,7 @@ function documentsLabel(view: Omit<DocumentsView, "enquiry">): string {
 export function collectionSections(view: CollectionView, slots: PageSlots): readonly SectionEntry[] {
   const family = familyOf(view.category);
   const present: Readonly<Record<SectionId, string | null>> = {
-    range: showsRange(view, family) ? OPTION_WORDS[family.options] : null,
+    range: showsRange(view, family) ? optionsWord(view, family) : null,
     sizes: showsSizes(view, family) ? "Μεγέθη" : null,
     products: view.products.items.length > 0 ? productUnits(family).title : null,
     configurator: slots.configurator ? "Διαμόρφωση" : null,
@@ -216,12 +226,48 @@ export function headStatements(view: CollectionView, appLabel: (application: App
   return { facts, notes };
 }
 
-/** Said under the actions of a record that gives no sizes, technical data, files or products: nothing is filled in. */
-export const MISSING_NOTE = "Μεγέθη, κωδικοί, τεχνικά στοιχεία και αρχεία δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.";
+/** The labels the head states a fact under, lower case: its key facts and its fact lines that are measures or counts. */
+function statedLabels(view: CollectionView): ReadonlySet<string> {
+  const lines = view.facts.flatMap((line) => {
+    const fact = lineFact(line);
+    return fact === null ? [] : [fact.label];
+  });
+  return new Set([...view.keyFacts.map((fact) => fact.label), ...lines].map(keyOf));
+}
 
+const SIZE_LABELS: readonly string[] = ["μέγεθος", "μεγέθη"];
+const CODE_LABELS: readonly string[] = ["κωδικός", "κωδικοί"];
+/** The view writes a code the source does not give as this marker (lib/content, formatRowView). */
+const NO_CODE = "[PLACEHOLDER]";
+
+function hasCodes(view: CollectionView): boolean {
+  return Object.values(view.formats).some((rows) => rows.some((row) => Object.values(row.codes).some((code) => code !== "" && code !== NO_CODE)));
+}
+
+/** What the line names, in its order, each with whether the page shows it. */
+function shownKinds(view: CollectionView, family: Family): readonly (readonly [string, boolean])[] {
+  const labels = statedLabels(view);
+  const options: readonly (readonly [string, boolean])[] =
+    family.options === "door-types" ? [] : [[optionsWord(view, family).toLocaleLowerCase("el"), view.colours.length > 0 || view.surfaces.length > 0]];
+  return [
+    ...options,
+    ["μεγέθη", sizedSurfaces(view) > 0 || SIZE_LABELS.some((label) => labels.has(label))],
+    ["κωδικοί", hasCodes(view) || CODE_LABELS.some((label) => labels.has(label))],
+    ["τεχνικά στοιχεία", view.technical !== undefined],
+    ["αρχεία", view.downloads.length > 0],
+  ];
+}
+
+/**
+ * Said under the actions: the kinds of data the page does not show because the source does not give them, by name, and
+ * nothing when it shows every kind. A record whose products hold their own sizes, codes and files says nothing either.
+ */
 export function missingNote(view: CollectionView): string | undefined {
-  const empty = sizedSurfaces(view) === 0 && view.technical === undefined && view.downloads.length === 0 && view.products.total === 0;
-  return empty ? MISSING_NOTE : undefined;
+  if (view.products.total > 0) return undefined;
+  const absent = shownKinds(view, familyOf(view.category)).flatMap(([name, shown]) => (shown ? [] : [name]));
+  if (absent.length === 0) return undefined;
+  const list = absent.length === 1 ? (absent[0] ?? "") : `${absent.slice(0, -1).join(", ")} και ${absent[absent.length - 1]}`;
+  return `${capitalised(list)} δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.`;
 }
 
 /** The request the page's one action makes: samples where offered, else the family's preference, else information. */

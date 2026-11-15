@@ -19,7 +19,7 @@ import { octoCollectionCard } from "./TapsListing";
  */
 export async function loadRecordCollectionRefs(): Promise<readonly RecordCollectionRef[]> {
   const lists = await Promise.all(NAV_CATEGORY_IDS.map(async (category) => ({ category, list: await listCollections("el", { category }) })));
-  return lists.flatMap(({ category, list }) => list.items.map((card) => ({ id: card.slug, category })));
+  return lists.flatMap(({ category, list }) => list.items.map((card) => ({ id: card.slug, category, outdoor: card.applications.includes("outdoor") })));
 }
 
 /** A collection's card, with the brand it shows (the Collections index filters by it); null when the data lacks the collection. */

@@ -12,9 +12,9 @@ describe("productPageHref", () => {
     expect(productPageHref("Pierre Vive Morvan Noble 2.0")).toBe("/collections/pierre-vive");
   });
 
-  it("matches the whole name of a collection, not a longer word that starts with it", () => {
-    expect(productPageHref("Kore Umber · Umber Groove")).toBe("/collections/kore");
-    expect(productPageHref("Crush · Nativa Aurum")).toBe("/collections/crush");
+  it("matches the whole name of a collection, not a longer word that starts with it, leading Kore and Crush to their records' pages", () => {
+    expect(productPageHref("Kore Umber · Umber Groove")).toBe("/collections/kronos-kore");
+    expect(productPageHref("Crush · Nativa Aurum")).toBe("/collections/kronos-crush");
     expect(productPageHref("Koreana Umber")).toBeUndefined();
   });
 
@@ -55,7 +55,7 @@ describe("withPageLinks", () => {
 
     const linked = withPageLinks(rows, { href: "/collections/pierre-vive", anchor: "#range" });
 
-    expect(linked.map((row) => row.href)).toEqual(["#range", "/collections/kore"]);
+    expect(linked.map((row) => row.href)).toEqual(["#range", "/collections/kronos-kore"]);
   });
 
   it("does not change the rows it is given", () => {

@@ -78,13 +78,16 @@ Collections index, with no code. The sections keep one order; a section renders 
 | `colours`, `surfaces`, `material`, `formats` | Range: the range explorer (colour × surface, close-up, sizes with codes) | colours, surfaces and one material close-up |
 | `colours`, `surfaces` | Range: the swatch group (documented, unavailable, «Κατόπιν ερωτήματος»), the surfaces listed | otherwise, when either exists |
 | `colours[].group` | Range for kitchens: one paragraph naming the door types | category `kitchens` |
+| `colours[].group`, the same on every option | the range's heading and legend, the card's count: the source's own word for the options (Giant: «Υφές») | any other family |
 | `formats`, `formatLegend` | Sizes: the format matrix | rows on two or more surfaces, or rows no range explorer lists |
 | (`components/prototype/collection-slots.tsx`) | Configurator | the slug has a slot (Itaca) |
 | `editorial` | the editorial split | declared |
 | `technical`, `downloads` | Technical data and files: the downloads beside one closed disclosure | either |
 | `enquiry.types` | the one action and the enquiry band: samples where offered, else a showroom visit for kitchens, else information | always |
 
-A record that gives no sizes, technical data, files or products shows one line saying so under its action. Family rules
+Under its action a record without products names, in one line, what the page does not show because the source does not
+give it: the options, sizes, codes, technical data or files, only those absent (sizes stated in a key fact count as
+shown); a record that shows them all, or whose products carry them, says nothing. Family rules
 come from `category` only (`model.ts`, `FAMILIES`): `tiles` calls the options «Χρώματα» and prefers samples; `kitchens`
 shows door types and compositions, no fact sentences, and offers a design appointment; every other category calls them
 «Φινιρίσματα» and offers information.
@@ -97,6 +100,104 @@ the placeholder); `enquiry.types`; and the lists, empty when the source gives no
 `category` so it joins its category, its space and the index. Each product is its own `content/products/<slug>.json`
 with `collection` set to the record's id. A value the source does not give stays out (null, with a sentence in
 `unknown`); a conflict between sources goes in `flags`.
+
+## From `collected.json` to a site record
+
+The digest step turns a collection folder into the site's records with no code per supplier:
+`scripts/digest-collected.ts`, a thin shell around the pure, tested mapping in `scripts/lib/digest/`. (The older
+`scripts/import-scraped.ts` still imports Fantini Nostromo and Scavolini Poetica from their `records/` folders.)
+
+**The inputs.** Two, plus one per brand:
+
+- `data/collected.json`: the facts, as the collector read them (fields in `schemas/FIELDS.md`). Never edited for the site:
+  a value that is wrong against the source is corrected in the sidecar (`fixes`) or reported, not rewritten.
+- `data/site.json`, the sidecar, hand-written: only what the facts cannot give.
+- `<BRAND>/brand.json`, once per brand folder: the brand's slug, its name as the maker writes it, its legal name, web
+  site, the `status` of every record of the brand (`review` until rights and copy are confirmed), its summary in both
+  languages, its sources, and `documents`: a document's file name and its one copy in the brand folder, for collections
+  that cite it without holding it (`"KoreMore.pdf": "CRUSH/documents/KoreMore.pdf"`).
+
+**The sidecar's fields** (validated by `SiteSidecarSchema` in `scripts/lib/digest/schemas.ts`; an unknown key is refused):
+
+| Field | What it holds |
+| --- | --- |
+| `slug` | the record's slug: the brand's slug, a hyphen, the collection (`kronos-kore`) |
+| `category`, `sub` | a site category and sub-category of `content/taxonomy/categories.json` (`sub` may be null) |
+| `options` | which collected list is the record's options: `colours` (with the collected surfaces), `surfaces` (a range the source names by surface or texture, no surfaces of its own) or `finishes` (a product family); default colours, or finishes when only finishes are collected |
+| `optionsGroup` | the source's own word for the options when it is not the family's, both languages (`{ "el": "Υφές", "en": "Textures" }`) |
+| `copy` | `summary` (one line) and `intro` (two sentences at most) in `el` and `en`, `source` (the document and pages the English comes from) and `greek`: `translated` adds the sentence to `unknown` that marks the Greek for the owner's review |
+| `facts`, `keyFacts` | lines and label–value rows that only words can state («6 χρώματα»); sizes, thicknesses, decors and the designer come from the facts |
+| `glossary` | the Greek of each printed English string the record shows (a decor's surface, a product's type, a spec label) |
+| `surfaces` | one entry per collected surface: its `name` there, the record's `id`, an optional `label` and `desc`, and `codeKey`, how the code table names a colour in it (`"{colour}"`, `"{colour} Groove"`) |
+| `optionImages` | an image tied to an option, with the `proof` of the tie (where the source prints the option's name against the image); with `surfaces` it is also the material image of each pair |
+| `applications` | each collected application text (`from`) and the site uses it states (`as`, possibly `[]`) |
+| `formatGroups`, `roles` | the site's format groups; each printed caption role and the system's role key (`"POOL EDGE": "poolEdge"`) |
+| `media` | `card`, `hero`, optional `portraits` (two) and `wide`: a collected image `file`, its `alt` in both languages, an optional `position`, and `fixes` (`printed` text of its caption shown as `use`, a value printed elsewhere, with a `note`) |
+| `downloads` | collected documents offered on request, with their label |
+| `products` | `imageMode` of the product records (`isolated` or `context`), required when products are collected |
+| `enquiry`, `unknown`, `flags` | the request types; sentences on what the source does not give; conflicts that change what a visitor reads (a flagged record is not published) |
+| `notes` | for the next person: how a value was read or why a photograph was left out; never written to the record |
+
+An example, shortened from `KRONOS/KORE/data/site.json`:
+
+```json
+{
+  "slug": "kronos-kore",
+  "category": "tiles",
+  "sub": "bricklane",
+  "copy": { "summary": { "el": "Ολόσωμο γρες …", "en": "Full-body stoneware …" }, "intro": { "el": "…", "en": "…" }, "source": "KoreMore.pdf, PDF pages 4, 5 and 7", "greek": "translated" },
+  "facts": [{ "el": "6 χρώματα", "en": "6 colours" }],
+  "glossary": { "glossy glaze": "γυαλιστερό σμάλτο" },
+  "surfaces": [
+    { "name": "natural finish", "id": "natural", "label": "Natural finish", "codeKey": "{colour}" },
+    { "name": "GROOVE", "id": "groove", "codeKey": "{colour} Groove" }
+  ],
+  "optionImages": [{ "option": "Kaolin", "image": "images/kore-p8-2.jpeg", "surfaces": ["natural finish", "GROOVE"], "proof": "PDF page 8: …" }],
+  "applications": [{ "from": "FLOOR (caption)", "as": ["floor"] }],
+  "roles": { "FLOOR": "floor" },
+  "media": { "card": { "file": "images/kore-p2-1.jpeg", "alt": { "el": "…", "en": "…" } }, "hero": { "file": "images/kore-p4-1.jpeg", "alt": { "el": "…", "en": "…" } } },
+  "enquiry": ["samples", "info"],
+  "unknown": ["Designer and year are not printed: …"]
+}
+```
+
+**What the record gets from the facts.** The name; the options, named as printed, each with its image; the surfaces with
+the thicknesses their rows print; one size row per surface with the printed size, the thickness in mm and the code of each
+option in that surface (only codes the table prints: a combination the source does not code is not written); the material
+images the sidecar proves; the thicknesses; a «Μέγεθος» key fact; the decors as one printed line each (names, shared size
+line, colours, surface), never as products; the designer; the sources (the document, the pages read, the date; the web
+page); each chosen photograph fitted inside 1600 px under its own file name in `public/media/<brand>/<collection>/`, its
+«Στη φωτογραφία» rows its printed caption, its rights `review`; for a product family, one product record per collected
+product (type, description, spec labels and file titles through the glossary; a spec printed without a label is left out
+and named in `unknown`).
+
+**The command.** `npm run digest -- scraping/<BRAND>/<COLLECTION>`, then `npm run content:check`. Everything is read,
+mapped and checked against the site's schemas, and every picture against `collected.json`, before anything is written;
+the collection record is rewritten, the brand record written only if it does not exist yet. A rerun writes the same files
+and removes the pictures and product records of this collection that it no longer produces.
+
+**What it refuses**, naming the file and the field: a value of the wrong form in any of the three files; a category, sub or
+slug the site does not have; a code whose label names no option × surface (check `codeKey`); a thickness not printed in
+mm (no unit is converted); a size row without a thickness; an option image for an option or file that does not exist, or
+that contradicts the collector's swatch; a collected surface or application with no sidecar entry, or an entry with no
+collected counterpart; a printed English string with no Greek in the glossary; an introduction of more than two sentences;
+prestige wording («premium», «πολυτελ…», «exclusive»); a measure in the copy that `collected.json` does not print; a
+caption role with no system role; a correction whose `printed` text is not in the caption or whose `use` is not printed
+elsewhere; an image path that is absolute or not in `collected.json`, or a file whose pixel size differs from it; and what
+it does not map yet: technical tables, decors with codes.
+
+**Adding a collection**
+
+1. Collect it: `data/collected.json` beside the list file, with the images and documents (git-ignored).
+2. Read the collector's `notes` and the source pages it names; decide what is printed and what is not.
+3. If the brand folder has no `brand.json`, write it.
+4. Write `data/site.json`: slug, category and sub, the copy (English selected from the source, Greek translated), the
+   options' mode and any `optionsGroup`, the surfaces with their code keys, the uses, the photographs with their alt text,
+   the request types, and `unknown` for what the source does not give.
+5. Tie an image to an option only with proof (where the source prints the name against the image); record the proof.
+6. `npm run digest -- scraping/<BRAND>/<COLLECTION>`; fix the sidecar until it stops refusing.
+7. `npm run content:check`, then look at `/collections/<slug>` at 390 and 1440 px.
+8. Commit the sidecars, `collected.json`, the list file, the records and the pictures; never `raw/`, `images/` or `documents/`.
 
 ## Fantini Nostromo, scraped 2026-10-07
 

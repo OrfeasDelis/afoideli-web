@@ -1,0 +1,12 @@
+Source: documents/KoreMore.pdf (Kronos Ceramiche, "Kore & More, The Art of Making (2026)", 23 pages, copied from the user's download; the original is not modified).
+Text layer: documents/text/KoreMore.txt (pdftotext -layout -enc UTF-8).
+
+Crush pages used:
+- PDF page 10 (printed 18-19): section text (IT and EN), the floor caption "FLOOR: CRUSH Nativa Aurum", three photographs.
+- PDF page 9 (printed 16-17, Giant): read only to check the Nativa Aurum textures; not Crush data.
+- Contents page, PDF page 2: the "Crush 18" entry.
+
+Photographs extracted (images/): crush-p10-1.jpeg, crush-p10-2.jpeg, crush-p10-3.jpeg.
+Rendered pages (raw/pages/): page-002.png to page-010.png.
+
+Data: data/collected.json.
