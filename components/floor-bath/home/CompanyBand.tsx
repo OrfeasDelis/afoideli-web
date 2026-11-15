@@ -1,18 +1,11 @@
 // Home's dark company band (section.company-band of the design's Home page): the company paragraph with its button, three counts
-// the site's own data gives (showrooms, categories, brands), and the grid of the brands' logos. The copy is the design's, in
-// Greek: a draft for the client. The logo grid keeps the design's filter (a logo turned to paper on ink); a cell is a link only
-// when the brand has a page. A brand with no logo file has no cell, and with no logo files at all the grid is left out.
+// the site's own data gives (showrooms, categories, brands), and the line of every brand sliding slowly across the band
+// (BrandLine), where the design has a static grid of logos. The copy is the design's, in Greek: a draft for the client.
 import Link from "next/link";
 import type { ReactElement } from "react";
+import { BrandLine, type LineBrand } from "./BrandLine";
 
-export interface BandBrand {
-  readonly id: string;
-  readonly name: string;
-  /** The brand's page, only when it exists. */
-  readonly href?: string;
-  /** The logo file's address. */
-  readonly logo: string;
-}
+export type BandBrand = LineBrand;
 
 export interface CompanyBandProps {
   readonly showroomCount: number;
@@ -53,31 +46,7 @@ export function CompanyBand({ showroomCount, categoryCount, brandCount, brands, 
           ))}
         </dl>
       </div>
-      {brands.length === 0 ? null : (
-        <div className="fb-home-logos">
-          <ul className="brand-logo-grid fb-home-logo-grid" aria-label="Brands">
-            {brands.map((brand) => (
-              <li key={brand.id}>
-                {brand.href === undefined ? (
-                  <div className="fb-home-logo">
-                    <LogoImage brand={brand} />
-                  </div>
-                ) : (
-                  <Link className="fb-home-logo" href={brand.href} aria-label={brand.name}>
-                    <LogoImage brand={brand} />
-                  </Link>
-                )}
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
+      <BrandLine brands={brands} />
     </section>
   );
-}
-
-function LogoImage({ brand }: { readonly brand: BandBrand }): ReactElement {
-  // A plain img: the logo files are SVG or PNG of unknown size, drawn contained in the cell.
-  // eslint-disable-next-line @next/next/no-img-element
-  return <img src={brand.logo} alt={brand.name} loading="lazy" />;
 }

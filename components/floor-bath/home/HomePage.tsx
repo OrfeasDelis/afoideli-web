@@ -1,5 +1,5 @@
 // Home, rebuilt as the Floor + Bath design's Home page (round 13, task 2): the opener with the product worlds, the category
-// tiles, the dark company band with its counts and the brands' logos, «Τι κάνουμε», and the two showrooms. The design's
+// tiles, the dark company band with its counts and the sliding line of brands, «Τι κάνουμε», and the two showrooms. The design's
 // «Moodboards & journal» section and its prototype notice are left out (the site has no Moodboard page). The data is the site's
 // own (categories, showrooms, brands); the editorial strings that carry no fact are the design's copy in Greek, a draft for the
 // client, kept in the section files. Templates read content only through @/lib/content and the prototype's own lists.
@@ -37,11 +37,16 @@ function heroWorlds(entries: readonly CategoryEntry[]): readonly HeroWorld[] {
   });
 }
 
+/** Logo files the band's filter (paper on ink, home.css) cannot draw: Scavolini's is a red square with white lettering, which the
+ * filter turns into a solid block, so the band writes the name. */
+const NOT_DRAWABLE_ON_INK: ReadonlySet<string> = new Set(["scavolini"]);
+
+/** Every brand, in the list's order: with its logo where the band can draw one, otherwise to be written by name. */
 function bandBrands(): readonly BandBrand[] {
   const logos = brandLogos();
-  return BRANDS.flatMap(({ id, name, href }) => {
-    const logo = logos[id];
-    return logo === undefined ? [] : [{ id, name, logo, ...(href === undefined ? {} : { href }) }];
+  return BRANDS.map(({ id, name, href }) => {
+    const logo = NOT_DRAWABLE_ON_INK.has(id) ? undefined : logos[id];
+    return { id, name, ...(href === undefined ? {} : { href }), ...(logo === undefined ? {} : { logo }) };
   });
 }
 

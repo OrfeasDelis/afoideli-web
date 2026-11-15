@@ -1,9 +1,11 @@
 // @vitest-environment jsdom
-// Round 13, task 2: Home's sections (components/floor-bath/home): the opener, the category tiles, the company band and the
-// showroom cards.
+// Round 13, task 2: Home's sections (components/floor-bath/home): the opener, the category tiles, the company band with its
+// sliding line of brands (the review of round 13), and the showroom cards.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { BrandLine, PAUSE_LABEL, PLAY_LABEL, type LineBrand } from "@/components/floor-bath/home/BrandLine";
+import { offsetToShow } from "@/components/floor-bath/home/brand-line";
 import { CategoriesSection, type CategoryTile } from "@/components/floor-bath/home/CategoriesSection";
 import { CompanyBand } from "@/components/floor-bath/home/CompanyBand";
 import { Hero, type HeroWorld } from "@/components/floor-bath/home/Hero";
@@ -96,6 +98,12 @@ describe("CategoriesSection", () => {
   });
 });
 
+const LINE_BRANDS: readonly LineBrand[] = [
+  { id: "fantini", name: "Fantini", href: "/brands/fantini", logo: "/brands/fantini.svg" },
+  { id: "antonio-lupi", name: "Antonio Lupi", logo: "/brands/antonio-lupi.svg" },
+  { id: "inda", name: "Inda" },
+];
+
 describe("CompanyBand", () => {
   it("writes the counts it is given, padded to two digits", () => {
     render(<CompanyBand showroomCount={2} categoryCount={12} brandCount={7} brands={[]} partnersHref="/brands" />);
@@ -106,29 +114,130 @@ describe("CompanyBand", () => {
     expect(screen.getByRole("link", { name: "Γνωρίστε τους συνεργάτες μας" })).toHaveAttribute("href", "/brands");
   });
 
-  it("draws a logo cell for each brand: a link when the brand has a page, a plain cell when not", () => {
-    render(
-      <CompanyBand
-        showroomCount={2}
-        categoryCount={12}
-        brandCount={2}
-        brands={[
-          { id: "fantini", name: "Fantini", href: "/brands/fantini", logo: "/brands/fantini.svg" },
-          { id: "kronos", name: "Kronos", logo: "/brands/kronos.png" },
-        ]}
-        partnersHref="/brands"
-      />,
-    );
-    const grid = screen.getByRole("list", { name: "Brands" });
-    expect(within(grid).getAllByRole("listitem")).toHaveLength(2);
-    expect(within(grid).getByRole("link", { name: "Fantini" })).toHaveAttribute("href", "/brands/fantini");
-    expect(within(grid).queryByRole("link", { name: "Kronos" })).toBeNull();
-    expect(within(grid).getByAltText("Kronos")).toHaveAttribute("src", "/brands/kronos.png");
+  it("holds the line of brands, and leaves it out when there are none", () => {
+    const { unmount } = render(<CompanyBand showroomCount={2} categoryCount={12} brandCount={3} brands={LINE_BRANDS} partnersHref="/brands" />);
+    expect(within(screen.getByRole("list", { name: "Brands" })).getAllByRole("listitem")).toHaveLength(3);
+    unmount();
+    render(<CompanyBand showroomCount={2} categoryCount={12} brandCount={0} brands={[]} partnersHref="/brands" />);
+    expect(screen.queryByRole("list", { name: "Brands" })).toBeNull();
+  });
+});
+
+/** A matchMedia that answers the reduced-motion query as given. */
+function stubReducedMotion(reduced: boolean): void {
+  vi.stubGlobal("matchMedia", (query: string) => ({
+    matches: query.includes("prefers-reduced-motion") ? reduced : false,
+    media: query,
+    addEventListener: () => undefined,
+    removeEventListener: () => undefined,
+  }));
+}
+
+describe("BrandLine", () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
   });
 
-  it("leaves the logo grid out when no logo file has been supplied", () => {
-    render(<CompanyBand showroomCount={2} categoryCount={12} brandCount={7} brands={[]} partnersHref="/brands" />);
-    expect(screen.queryByRole("list", { name: "Brands" })).toBeNull();
+  it("names every brand once to assistive technology, in order", () => {
+    render(<BrandLine brands={LINE_BRANDS} />);
+    const line = screen.getByRole("list", { name: "Brands" });
+    const items = within(line).getAllByRole("listitem");
+    expect(items.map((item) => item.querySelector("img")?.getAttribute("alt") ?? item.textContent)).toEqual(["Fantini", "Antonio Lupi", "Inda"]);
+    expect(screen.getAllByRole("link", { name: "Fantini" })).toHaveLength(1);
+    expect(screen.getAllByRole("img", { name: "Antonio Lupi" })).toHaveLength(1);
+    expect(screen.getAllByRole("listitem")).toHaveLength(3);
+  });
+
+  it("writes the line a second time for the loop, hidden from assistive technology and out of the tab order", () => {
+    const { container } = render(<BrandLine brands={LINE_BRANDS} />);
+    const lines = Array.from(container.querySelectorAll(".fb-home-brands__line"));
+    expect(lines).toHaveLength(2);
+    expect(lines[0]).not.toHaveAttribute("aria-hidden");
+    expect(lines[1]).toHaveAttribute("aria-hidden", "true");
+    expect(lines[1]?.querySelectorAll("li")).toHaveLength(3);
+    const copyLinks = Array.from(lines[1]?.querySelectorAll("a") ?? []);
+    expect(copyLinks).toHaveLength(1);
+    for (const link of copyLinks) expect(link).toHaveAttribute("tabindex", "-1");
+    for (const image of Array.from(lines[1]?.querySelectorAll("img") ?? [])) expect(image).toHaveAttribute("alt", "");
+  });
+
+  it("links a brand that has a page and writes one without as plain text", () => {
+    render(<BrandLine brands={LINE_BRANDS} />);
+    expect(screen.getByRole("link", { name: "Fantini" })).toHaveAttribute("href", "/brands/fantini");
+    expect(screen.queryByRole("link", { name: "Antonio Lupi" })).toBeNull();
+    expect(screen.queryByRole("link", { name: "Inda" })).toBeNull();
+    const line = screen.getByRole("list", { name: "Brands" });
+    expect(within(line).getAllByRole("link")).toHaveLength(1);
+  });
+
+  it("draws the logo where one is given and sets the name in type where not", () => {
+    render(<BrandLine brands={LINE_BRANDS} />);
+    const line = screen.getByRole("list", { name: "Brands" });
+    expect(within(line).getByRole("img", { name: "Fantini" })).toHaveAttribute("src", "/brands/fantini.svg");
+    expect(within(line).getByRole("img", { name: "Antonio Lupi" })).toHaveAttribute("src", "/brands/antonio-lupi.svg");
+    const inda = within(line).getByText("Inda");
+    expect(inda).toHaveClass("fb-home-brand__name");
+    expect(inda.closest("li")?.querySelector("img")).toBeNull();
+  });
+
+  it("gives the track the number of brands, which sets the pace of one pass", () => {
+    const { container } = render(<BrandLine brands={LINE_BRANDS} />);
+    expect(container.querySelector<HTMLElement>(".fb-home-brands__track")?.style.getPropertyValue("--fb-brands-count")).toBe("3");
+  });
+
+  it("is paused and started again by its button", () => {
+    const { container } = render(<BrandLine brands={LINE_BRANDS} />);
+    const band = container.querySelector(".fb-home-brands");
+    expect(band).not.toHaveAttribute("data-paused");
+    const pause = screen.getByRole("button", { name: PAUSE_LABEL });
+    expect(pause).toHaveAttribute("aria-controls", "home-brands-line");
+    fireEvent.click(pause);
+    expect(band).toHaveAttribute("data-paused", "true");
+    fireEvent.click(screen.getByRole("button", { name: PLAY_LABEL }));
+    expect(band).not.toHaveAttribute("data-paused");
+    expect(screen.getByRole("button", { name: PAUSE_LABEL })).toBeInTheDocument();
+  });
+
+  it("has no pause button when the visitor asks for reduced motion, since nothing moves", () => {
+    stubReducedMotion(true);
+    render(<BrandLine brands={LINE_BRANDS} />);
+    expect(screen.queryByRole("button")).toBeNull();
+    expect(within(screen.getByRole("list", { name: "Brands" })).getAllByRole("listitem")).toHaveLength(3);
+  });
+
+  it("keeps the pause button when the visitor does not ask for reduced motion", () => {
+    stubReducedMotion(false);
+    render(<BrandLine brands={LINE_BRANDS} />);
+    expect(screen.getByRole("button", { name: PAUSE_LABEL })).toBeInTheDocument();
+  });
+
+  it("takes focus without a running slide (no Web Animations here) and leaves the line as it is", () => {
+    render(<BrandLine brands={LINE_BRANDS} />);
+    const link = screen.getByRole("link", { name: "Fantini" });
+    link.focus();
+    expect(link).toHaveFocus();
+  });
+});
+
+describe("offsetToShow", () => {
+  const LINE = 2000;
+  const BOX = 1000;
+
+  it("keeps the offset when the brand already shows whole", () => {
+    expect(offsetToShow({ start: 600, width: 200 }, BOX, 300, LINE)).toBe(300);
+  });
+
+  it("brings a brand that lies to the left to the box's left edge", () => {
+    expect(offsetToShow({ start: 400, width: 200 }, BOX, 500, LINE)).toBe(400);
+    expect(offsetToShow({ start: 0, width: 200 }, BOX, 141, LINE)).toBe(0);
+  });
+
+  it("brings a brand that lies to the right to the box's right edge", () => {
+    expect(offsetToShow({ start: 1700, width: 200 }, BOX, 300, LINE)).toBe(900);
+  });
+
+  it("stays within one line's width", () => {
+    expect(offsetToShow({ start: 3500, width: 200 }, BOX, 0, LINE)).toBe(LINE);
   });
 });
 

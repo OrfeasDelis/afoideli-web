@@ -25,6 +25,12 @@
 }
 
 /* ---------- Opener ---------- */
+/* The opener starts at the very top of the window, under the transparent header: the main's top padding (restyle.css, the
+   design's --s-block) is for pages whose first section sits below the sticky header, and here it left a paper band above the
+   photograph with the header's paper words on it. */
+.site-frame .site-main:has(> .fb-home-hero:first-child) {
+  padding-top: 0;
+}
 .fb-home-hero {
   position: relative;
   min-height: 94vh;
@@ -250,45 +256,91 @@
 .fb-home-band h2 {
   font-weight: 600;
 }
-.fb-home-logos {
-  overflow: hidden;
-  margin-top: 56px;
-  border-top: 1px solid rgba(245, 240, 230, 0.22);
-  padding-top: 36px;
+/* The brands' line (BrandLine.tsx), in place of the design's static logo grid: the grid's cells and hairlines in one row across
+   the band, written twice and slid by half its width, so the loop has no seam. One pass takes 4.5s per brand (17 brands: about
+   76s). It pauses under the pointer, with focus inside it, and from its «Παύση» button; under reduced motion it is the
+   design's static grid. A logo is drawn in paper by the design's filter, after grayscale(1), which keeps a coloured mark
+   (Florim's green stroke) from turning purple; a brand without a drawable logo is written by name, in the Brands directory's
+   weight and tracking. */
+@keyframes fbBrandsSlide {
+  to {
+    transform: translateX(-50%);
+  }
 }
-.fb-home-logo-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 0;
+.fb-home-brands {
+  margin-top: var(--s-block);
+}
+.fb-home-brands__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-tight);
+  margin-bottom: var(--s-row);
+}
+.fb-home-brands__head .kicker {
+  margin: 0;
+  color: var(--muted-on-ink);
+}
+/* Clipped, not a scroll box: focus never scrolls it (BrandLine.tsx moves the paused slide to the focused brand instead). */
+.fb-home-brands__viewport {
+  overflow: hidden;
+  overflow: clip;
+  border-top: 1px solid var(--line-on-ink);
+  border-bottom: 1px solid var(--line-on-ink);
+}
+.fb-home-brands__track {
+  display: flex;
+  width: max-content;
+  animation: fbBrandsSlide calc(var(--fb-brands-count, 16) * 4.5s) linear infinite;
+}
+.fb-home-brands[data-paused="true"] .fb-home-brands__track,
+.fb-home-brands__viewport:hover .fb-home-brands__track,
+.fb-home-brands__viewport:focus-within .fb-home-brands__track {
+  animation-play-state: paused;
+}
+.fb-home-brands__line {
+  display: flex;
+  flex: none;
   margin: 0;
   padding: 0;
   list-style: none;
-  border-top: 1px solid rgba(245, 240, 230, 0.22);
-  border-left: 1px solid rgba(245, 240, 230, 0.22);
 }
-.fb-home-logo {
-  display: grid;
-  place-items: center;
-  height: 100%;
-  aspect-ratio: 3 / 2;
-  background: #1d1c19;
-  padding: var(--gap-tight);
-  border-right: 1px solid rgba(245, 240, 230, 0.22);
-  border-bottom: 1px solid rgba(245, 240, 230, 0.22);
-  transition: background 0.35s cubic-bezier(0.2, 0.65, 0.2, 1);
+.fb-home-brand {
+  display: flex;
 }
-a.fb-home-logo:hover {
-  background: #34322d;
+.fb-home-brand__cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: clamp(150px, 14vw, 220px);
+  height: clamp(84px, 8vw, 112px);
+  padding: 0 var(--gap-tight);
+  border-right: 1px solid var(--line-on-ink);
+  color: var(--paper);
+  text-decoration: none;
+  transition: background 0.35s var(--ease-image);
 }
-a.fb-home-logo:focus-visible {
-  outline: 2px solid #f5f0e6;
+a.fb-home-brand__cell:hover {
+  background: var(--ink-panel-hover);
+}
+a.fb-home-brand__cell:focus-visible {
+  outline: 2px solid var(--paper);
   outline-offset: -6px;
 }
-.fb-home-logo img {
-  max-width: 70%;
-  max-height: 60%;
+.fb-home-brand__logo {
+  width: clamp(104px, 9vw, 140px);
+  height: clamp(30px, 2.6vw, 40px);
   object-fit: contain;
-  filter: invert(1) brightness(1.08) sepia(0.18) saturate(0.9);
+  filter: grayscale(1) invert(1) brightness(1.08) sepia(0.18) saturate(0.9);
+  opacity: 0.92;
+}
+/* The name's capitals stand as tall as the logos' lettering (about 24px at 1440px), so a name and a logo weigh alike. */
+.fb-home-brand__name {
+  font-size: clamp(18px, 1.6vw, 24px);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  white-space: nowrap;
   opacity: 0.92;
 }
 
@@ -385,12 +437,40 @@ a.fb-home-logo:focus-visible {
   .fb-home-hero__links,
   .fb-home-tile,
   .fb-home-tile__image,
-  .fb-home-logo {
+  .fb-home-brand__cell {
     animation: none;
     transition: none;
   }
   .fb-home-world:hover,
   .fb-home-tile:hover .fb-home-tile__image {
     transform: none;
+  }
+  /* The brands stand still as the design's logo grid: the copy and the pause button are gone. */
+  .fb-home-brands__track {
+    display: block;
+    width: auto;
+    animation: none;
+  }
+  .fb-home-brands__viewport {
+    border-bottom: 0;
+  }
+  .fb-home-brands__line {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    border-left: 1px solid var(--line-on-ink);
+  }
+  .fb-home-brand__cell {
+    flex: 1;
+    min-width: 0;
+    border-bottom: 1px solid var(--line-on-ink);
+  }
+  /* A long name wraps inside its cell rather than run into the hairlines. */
+  .fb-home-brand__name {
+    white-space: normal;
+    text-align: center;
+  }
+  .fb-home-brands__line[aria-hidden="true"],
+  .fb-home-brands__toggle {
+    display: none;
   }
 }

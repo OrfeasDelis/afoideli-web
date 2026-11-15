@@ -11,6 +11,12 @@ html {
   }
 }
 
+/* The header over the opener photograph (Home only: FrameNav) lies on the photograph's top gradient with no line under it; the
+   design's 1px rule there read as a bar across the picture. The colour is cleared, not the border, so the header keeps its height. */
+.header.header--over {
+  border-bottom-color: transparent;
+}
+
 /* The site's header carries a third button, «Λίστα», where the design has two, so on phones the buttons and the wordmark are a step
    smaller and the wordmark never shrinks. An open search field takes the whole row (the wordmark steps aside) and lists its picks
    under the header across its width; they are absolute against the header row, not fixed, because the header's backdrop filter

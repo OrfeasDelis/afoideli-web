@@ -1,7 +1,7 @@
 // The brand logos the client supplies, found in public/brands/: a file named <slug>.svg, .png or .webp (the slug is the
-// brand's name in lower case, with hyphens: ceramica-cielo.svg). The Home page's brand band draws each one in the beige of
-// the page's palette, as a mask, so a logo in any single colour with a transparent ground works; a brand with no file is
-// written by name until its logo arrives. Read at build time, on the server.
+// brand's name in lower case, with hyphens: ceramica-cielo.svg). The Home page's brand line draws each one in paper on its ink
+// band through a filter, so a logo in one dark colour on a transparent ground works best; a brand with no file, or with a file
+// the filter cannot draw (HomePage.tsx), is written by name. Read at build time, on the server.
 import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
