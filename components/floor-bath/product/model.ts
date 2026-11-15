@@ -1,0 +1,238 @@
+// The draft product sheet's model (round 13, task C): one template for every product, so these rules are its whole logic,
+// pure and tested (tests/floor-bath/product-model.test.ts). The sheet has a fixed order: the title row, the photographs
+// beside one column of blocks (the facts, the options, the action), then the technical data with the files, the related
+// products and the enquiry band. A block or section appears only when the record declares data for it; the facts state
+// only what the record states, each once; nothing branches on a slug or a brand. Content arrives only through the view.
+import type { GalleryImage } from "@/components/ds/Gallery/types";
+import type { SwatchOption } from "@/components/ds/Swatch";
+import { HREF } from "@/components/prototype/nav";
+import { recordBack, type RecordBack } from "@/components/prototype/record-back";
+import type { FinishChoice } from "@/components/site/finish-link";
+import { productPictures } from "@/components/site/product-pictures";
+import type { EnquiryType, OptionView, ProductView, SetScopeView } from "@/lib/content";
+import { arrangeFacts, familyOf, gripName, legendLine, primaryRequest, swatchOption, type HeadFact } from "../collection/model";
+
+// ---------------------------------------------------------------- which blocks and sections
+
+/** The blocks of the column beside the photographs, in their one order. */
+export type PanelBlock = "facts" | "options" | "action";
+export const PANEL_ORDER: readonly PanelBlock[] = ["facts", "options", "action"];
+
+/** The sections under the sheet, in their one order, before the enquiry band. */
+export type SheetSection = "documents" | "related";
+export const SHEET_SECTION_ORDER: readonly SheetSection[] = ["documents", "related"];
+
+/** The stage: the system's placeholder, one photograph in its frame, or the gallery with its thumbnails. */
+export type StageMode = "pending" | "single" | "gallery";
+
+export interface SheetPlan {
+  readonly stage: StageMode;
+  readonly panel: readonly PanelBlock[];
+  readonly sections: readonly SheetSection[];
+}
+
+/** Two strings say the same when they match without regard to case or spacing. */
+const keyOf = (text: string): string => text.toLocaleLowerCase("el").replace(/\s+/gu, " ").trim();
+
+// ---------------------------------------------------------------- the facts
+
+export interface SheetFacts {
+  /** Label and value: the product's type, when the summary does not already say it, then its key facts. */
+  readonly facts: readonly HeadFact[];
+  /** The record's features, as it writes them, without one a fact already states. */
+  readonly notes: readonly string[];
+  /** What a set includes, what is sold separately and what the photograph shows besides it. */
+  readonly scope?: SetScopeView;
+}
+
+const TYPE_LABEL = "Τύπος";
+
+function statesType(view: ProductView): boolean {
+  return view.type.trim() !== "" && !keyOf(view.summary).includes(keyOf(view.type));
+}
+
+function hasScope(scope: SetScopeView): boolean {
+  return scope.included.length > 0 || scope.separate.length > 0 || scope.shown.length > 0;
+}
+
+export function sheetFacts(view: ProductView): SheetFacts {
+  const facts = arrangeFacts([...(statesType(view) ? [{ label: TYPE_LABEL, value: view.type }] : []), ...view.keyFacts]);
+  const stated = new Set([keyOf(view.summary), ...facts.flatMap((fact) => [keyOf(fact.value), keyOf(`${fact.label} ${fact.value}`)])]);
+  const notes = view.features.filter((line) => !stated.has(keyOf(line)));
+  const scope = view.scope !== undefined && hasScope(view.scope) ? view.scope : undefined;
+  return { facts, notes, ...(scope === undefined ? {} : { scope }) };
+}
+
+// ---------------------------------------------------------------- the options
+
+/** One option group: its legend and its options, in the record's order. */
+export interface FinishGroup {
+  readonly legend: string;
+  readonly options: readonly SwatchOption[];
+}
+
+const FINISH_LEGEND = "Φινίρισμα";
+
+/** An option without its note, when the note is said once, as its group's legend. */
+function withoutNote({ value, name, swatch, status }: SwatchOption): SwatchOption {
+  return { value, name, swatch, ...(status === undefined ? {} : { status }) };
+}
+
+/** The groups, in the order their names first appear, each holding its options in the record's order. */
+function grouped(finishes: readonly OptionView[], nameOf: (finish: OptionView) => string, keepNote: boolean): readonly FinishGroup[] {
+  return [...new Set(finishes.map(nameOf))].map((legend) => ({
+    legend,
+    options: finishes.filter((finish) => nameOf(finish) === legend).map((finish) => (keepNote ? swatchOption(finish) : withoutNote(swatchOption(finish)))),
+  }));
+}
+
+/**
+ * Whether the notes name the groups the supplier puts the options in (Cielo's «Βασικά χρώματα», «Le Terre di Cielo»;
+ * «Φινιρίσματα κεραμικού νιπτήρα»): every option has one, every note is shared by another option, and none reads as a
+ * code (a code carries a digit, as Fantini's «24 02 8436» or Zucchetti's «Z94125.X»).
+ */
+function notesNameGroups(finishes: readonly OptionView[]): boolean {
+  const notes = finishes.map((finish) => finish.note);
+  return notes.every((note) => note !== undefined && !/\d/u.test(note) && notes.filter((other) => other === note).length >= 2);
+}
+
+/**
+ * The finishes as option groups: by the record's own group when it gives one; by their note when the notes name the
+ * supplier's groups, so the group's name is said once, as the legend, and not under every option; else one group, each
+ * option with its note (its code) under its name. The three states stay the system's swatch's.
+ */
+export function finishGroups(finishes: readonly OptionView[]): readonly FinishGroup[] {
+  if (finishes.length === 0) return [];
+  if (finishes.some((finish) => finish.group !== undefined)) return grouped(finishes, (finish) => finish.group ?? FINISH_LEGEND, true);
+  if (notesNameGroups(finishes)) return grouped(finishes, (finish) => finish.note ?? "", false);
+  return [{ legend: FINISH_LEGEND, options: finishes.map(swatchOption) }];
+}
+
+/** How many options each of several groups shows before «Εμφάνιση όλων (n)». */
+export const GROUP_SHOWN = 4;
+
+/** A group's chips: the system's swatch size and how many show before the rest (undefined: the system's default). */
+export interface GroupDisplay {
+  readonly size?: "sm";
+  readonly max?: number;
+}
+
+/**
+ * One group keeps the system's swatches (eight, then «Εμφάνιση όλων»). Several groups take the small chip and show
+ * their first four each, so every group and the action stay on the first screen; a group of five shows all five rather
+ * than hide one behind a button.
+ */
+export function groupDisplay(groupCount: number, optionCount: number): GroupDisplay {
+  if (groupCount <= 1) return {};
+  return optionCount > GROUP_SHOWN + 1 ? { size: "sm", max: GROUP_SHOWN } : { size: "sm" };
+}
+
+/** A size row as the sheet's table shows it: the size and its variant as printed, the codes by finish. */
+export interface SizeRow {
+  readonly size: string;
+  /** The thickness, the record's anti-slip word and the supplier's label: «6 mm (2.0)», «9 mm Grip». */
+  readonly variant: string;
+  readonly codes: readonly string[];
+  readonly note?: string;
+}
+
+/**
+ * A finish's name in a code line; with its group when another finish has the same name. The content check (rule-3)
+ * holds every code's key to a finish of the record, so the id stands only for a record that has not passed it.
+ */
+function finishLabel(finishes: readonly OptionView[], id: string): string {
+  const finish = finishes.find((candidate) => candidate.id === id);
+  if (finish === undefined) return id;
+  const shared = finishes.some((other) => other.id !== id && other.name === finish.name);
+  const group = finish.group ?? finish.note;
+  return shared && group !== undefined ? `${finish.name} (${group})` : finish.name;
+}
+
+export function sizeRows(view: ProductView): readonly SizeRow[] {
+  const grip = gripName(view);
+  const named = view.finishes.length > 1;
+  const nameOf = (id: string): string => finishLabel(view.finishes, id);
+  return view.formats.map((row) => ({
+    size: row.format,
+    variant: `${row.thickness}${row.grip === true ? ` ${grip}` : ""}${row.label === undefined ? "" : ` (${row.label})`}`,
+    codes: Object.entries(row.codes).map(([id, code]) => (named ? `${nameOf(id)}: ${code}` : code)),
+    ...(row.note === undefined ? {} : { note: row.note }),
+  }));
+}
+
+/** The record's legend of the size table, as one line. */
+export function sizeLegend(view: ProductView): string | undefined {
+  return legendLine(view);
+}
+
+// ---------------------------------------------------------------- the stage
+
+/** A photograph of the stage, with the caption the record gives it. */
+export interface StagePicture extends GalleryImage {
+  readonly caption?: string;
+}
+
+export interface StagePictures {
+  /** The photographs that have a file, in the record's order. */
+  readonly images: readonly StagePicture[];
+  /** The finishes as the shared selection takes them, each with its photograph's place among `images`. */
+  readonly finishes: readonly FinishChoice[];
+}
+
+export function stagePictures(view: ProductView): StagePictures {
+  const { images, finishes } = productPictures(view.gallery, view.finishes);
+  const captions = view.gallery.flatMap((image) => (image === null ? [] : [image.caption]));
+  return {
+    images: images.map((image, position) => {
+      const caption = captions[position];
+      return caption === undefined || caption === "" ? image : { ...image, caption };
+    }),
+    finishes,
+  };
+}
+
+function stageMode(view: ProductView): StageMode {
+  const count = view.gallery.filter((image) => image !== null).length;
+  if (count === 0) return "pending";
+  return count === 1 ? "single" : "gallery";
+}
+
+// ---------------------------------------------------------------- the plan
+
+export function sheetPlan(view: ProductView): SheetPlan {
+  const facts = sheetFacts(view);
+  const panel: Readonly<Record<PanelBlock, boolean>> = {
+    facts: facts.facts.length > 0 || facts.notes.length > 0 || facts.scope !== undefined,
+    options: view.finishes.length > 0 || view.formats.length > 0,
+    action: true,
+  };
+  const sections: Readonly<Record<SheetSection, boolean>> = {
+    documents: view.downloads.length > 0 || view.technical !== undefined,
+    related: view.related.length > 0,
+  };
+  return {
+    stage: stageMode(view),
+    panel: PANEL_ORDER.filter((block) => panel[block]),
+    sections: SHEET_SECTION_ORDER.filter((section) => sections[section]),
+  };
+}
+
+// ---------------------------------------------------------------- the request, the way back, the related products
+
+/** The request the one action makes: samples where offered, else information, else the record's first. */
+export function sheetRequest(view: ProductView): EnquiryType {
+  return primaryRequest(view.enquiry.types, familyOf(null));
+}
+
+/** Where the trail leads back to: the brand's category page, as the current page's, else the record's own way back. */
+export function sheetBack(view: ProductView): RecordBack {
+  const back = recordBack(view.brand.slug);
+  return back.href === HREF.soon ? { href: view.back.href, label: view.back.label } : back;
+}
+
+/** The related products' heading: the collection's, when every one of them belongs to the product's collection. */
+export function relatedTitle(view: ProductView): string {
+  const { collection } = view;
+  if (collection === null) return "Σχετικά προϊόντα";
+  return view.related.every((card) => card.collection?.slug === collection.slug) ? `Από τη συλλογή ${collection.name}` : "Σχετικά προϊόντα";
+}

@@ -3,10 +3,12 @@
    apart (not --s-section), each section's kicker and heading sit on one hairline row at the card step, and the name stands at
    the section step (not the page step). Text a visitor reads is ink at the body size; the design's 8 to 10px sizes stay for
    kickers and labels only, and nothing a visitor must read is under 12px. Large Greek headings keep a leading of 1 or more,
-   so that accented capitals are not cut. Breakpoints are the design's: 1050px and 760px. */
+   so that accented capitals are not cut. Breakpoints are the design's: 1050px and 760px.
+   Round 13, task C: the draft product sheet (product.css, main.fb-product) shares this page's rhythm and its fact list,
+   notes, caption, stage frame, subheads, card grid and request band; those rules name both pages in an :is() list. */
 
 /* ---------- The rhythm ---------- */
-.site-frame .fb-collection {
+.site-frame :is(.fb-collection, .fb-product) {
   /* Between sections, above the section nav and above the enquiry band. */
   --fb-c-space: var(--s-block);
   /* From a section's head row to its body, and between the head's blocks. */
@@ -21,7 +23,7 @@
   padding-top: 0;
   padding-bottom: 0;
 }
-.site-frame .fb-collection > * + * {
+.site-frame :is(.fb-collection, .fb-product) > * + * {
   margin-top: 0;
 }
 
@@ -81,7 +83,7 @@
   line-height: var(--leading-body);
   color: var(--ink);
 }
-.fb-collection-notes {
+:is(.fb-collection-notes, .fb-product-notes) {
   display: grid;
   gap: 4px;
   max-width: 60ch;
@@ -90,11 +92,11 @@
   font-size: 14px;
   line-height: 1.5;
 }
-.fb-collection-notes li {
+:is(.fb-collection-notes, .fb-product-notes) li {
   position: relative;
   padding-left: 14px;
 }
-.fb-collection-notes li::before {
+:is(.fb-collection-notes, .fb-product-notes) li::before {
   content: "·";
   position: absolute;
   left: 2px;
@@ -102,29 +104,29 @@
 }
 /* The facts: label over value, in cells that share hairlines and grow to fill their row, so every rule runs the list's
    width; a long value takes a row of its own. */
-.fb-collection-facts {
+:is(.fb-collection-facts, .fb-product-facts) {
   display: flex;
   flex-wrap: wrap;
   width: 100%;
   border-top: 1px solid var(--line);
 }
-.fb-collection-facts > div {
+:is(.fb-collection-facts, .fb-product-facts) > div {
   flex: 1 1 120px;
   min-width: 0;
   padding: 9px 14px 9px 0;
   border-bottom: 1px solid var(--line);
 }
-.fb-collection-facts > .fb-collection-facts__wide {
+:is(.fb-collection-facts, .fb-product-facts) > :is(.fb-collection-facts__wide, .fb-product-facts__wide) {
   flex-basis: 100%;
 }
-.fb-collection-facts dt {
+:is(.fb-collection-facts, .fb-product-facts) dt {
   font-size: var(--kicker-size);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--kicker-tracking);
   text-transform: uppercase;
   color: var(--color-text-secondary);
 }
-.fb-collection-facts dd {
+:is(.fb-collection-facts, .fb-product-facts) dd {
   margin: 4px 0 0;
   font-size: var(--fb-c-read);
   line-height: 1.35;
@@ -139,34 +141,34 @@
 }
 
 /* The stage: one photograph in the editorial frame, or the gallery with its thumbnails; the caption under it. */
-.fb-collection-figure {
+:is(.fb-collection-figure, .fb-product-figure) {
   display: grid;
   gap: 8px;
   margin: 0;
 }
-.fb-collection-figure figcaption {
+:is(.fb-collection-figure, .fb-product-figure) figcaption {
   display: grid;
   gap: 8px;
 }
-.fb-collection-figure .ad-media,
-.fb-collection-gallery .ad-gallery__stage {
+:is(.fb-collection-figure, .fb-product-figure) .ad-media,
+:is(.fb-collection-gallery, .fb-product-gallery) .ad-gallery__stage {
   aspect-ratio: var(--aspect-editorial);
 }
-.fb-collection-stage {
+:is(.fb-collection-stage, .fb-product-stage) {
   display: grid;
   gap: 8px;
 }
-.site-frame .fb-collection-gallery .ad-gallery__thumb {
+.site-frame :is(.fb-collection-gallery, .fb-product-gallery) .ad-gallery__thumb {
   width: 72px;
   height: 54px;
 }
-.site-frame .fb-collection-head__media :is(.ad-figcaption, .ad-shown) {
+.site-frame :is(.fb-collection-head__media, .fb-product-stage) :is(.ad-figcaption, .ad-shown) {
   margin-top: 0;
 }
-.site-frame .fb-collection-gallery .ad-figcaption:empty {
+.site-frame :is(.fb-collection-gallery, .fb-product-gallery) .ad-figcaption:empty {
   display: none;
 }
-.fb-collection-caption {
+:is(.fb-collection-caption, .fb-product-caption) {
   margin: 0;
   font-size: var(--fb-c-small);
   line-height: 1.45;
@@ -223,7 +225,7 @@
   font-size: var(--fb-c-read);
   line-height: var(--leading-body);
 }
-.fb-collection-subhead {
+:is(.fb-collection-subhead, .fb-product-subhead) {
   margin: 0 0 8px;
   font-size: var(--kicker-size);
   font-weight: var(--weight-semibold);
@@ -270,21 +272,21 @@
 }
 
 /* ---------- Products: four across, three, two on phones; the page states the brand once ---------- */
-.fb-collection-grid {
+:is(.fb-collection-grid, .fb-product-related) {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--s-row) var(--fb-c-gap);
 }
-.fb-collection-grid > * {
+:is(.fb-collection-grid, .fb-product-related) > * {
   min-width: 0;
 }
-.site-frame .fb-collection-grid .ad-card__brand {
+.site-frame :is(.fb-collection-grid, .fb-product-related--brand-stated) .ad-card__brand {
   display: none;
 }
-.site-frame .fb-collection-grid .ad-card__body {
+.site-frame :is(.fb-collection-grid, .fb-product-related) .ad-card__body {
   padding-top: 10px;
 }
-.site-frame .fb-collection-grid .ad-card__name {
+.site-frame :is(.fb-collection-grid, .fb-product-related) .ad-card__name {
   margin-top: 0;
   overflow-wrap: anywhere;
 }
@@ -322,26 +324,26 @@
 
 /* ---------- The editorial split and the enquiry band, at the page's compact steps ---------- */
 .site-frame .fb-collection .ad-editorial .ad-h2,
-.site-frame .fb-collection .site-section--request .ad-h2 {
+.site-frame :is(.fb-collection, .fb-product) .site-section--request .ad-h2 {
   font-size: var(--t-card);
   line-height: 1.1;
 }
-.site-frame .fb-collection > .site-section--request {
+.site-frame :is(.fb-collection, .fb-product) > .site-section--request {
   margin-top: var(--fb-c-space);
   padding-block: var(--fb-c-space);
 }
 
 /* ---------- Readable sizes for what a visitor reads inside the system's pieces ---------- */
-.site-frame .fb-collection :is(.ad-swatch__name, .ad-swatch__note, .ad-facts, .ad-table__norm, .ad-download__meta) {
+.site-frame :is(.fb-collection, .fb-product) :is(.ad-swatch__name, .ad-swatch__note, .ad-facts, .ad-table__norm, .ad-download__meta) {
   font-size: var(--fb-c-least);
 }
-.site-frame .fb-collection .ad-badge {
+.site-frame :is(.fb-collection, .fb-product) .ad-badge {
   font-size: 11px;
 }
 
 /* ---------- From 761px: three products across ---------- */
 @media (min-width: 761px) {
-  .fb-collection-grid {
+  :is(.fb-collection-grid, .fb-product-related) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
@@ -365,7 +367,7 @@
   .fb-collection-head__body {
     grid-area: body;
   }
-  .fb-collection-grid {
+  :is(.fb-collection-grid, .fb-product-related) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
   .site-frame .fb-collection .ad-explorer {

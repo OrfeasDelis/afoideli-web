@@ -21,6 +21,7 @@ import { SetScope } from "@/components/ds/SetScope";
 import { KeyFacts } from "@/components/ds/SpecTable";
 import { FactRail, LabSection, ProductHead, SectionNav, type Fact, type SectionLink } from "@/components/floor-bath/detail";
 import { prototypeEnquiryFormProps } from "@/components/prototype/enquiry-consent";
+import { LayoutDraftLine } from "@/components/prototype/LayoutDraftLine";
 import { brandHref, hasCollectionPage } from "@/components/prototype/nav";
 import { productTrail } from "@/components/prototype/trails";
 import type { Locale, ProductView } from "@/lib/content";
@@ -154,6 +155,7 @@ export function ProductPage({ product, locale, back = product.back }: ProductPag
 
   return (
     <main id="main" className="site-main">
+      <LayoutDraftLine slug={product.slug} href={product.href} on="current" />
       <FinishLinkProvider finishes={pictures.finishes}>
         <ProductHead
           trail={productTrail(back, product.collection)}

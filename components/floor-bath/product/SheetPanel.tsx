@@ -1,0 +1,141 @@
+// The column beside the photographs: compact blocks in one fixed order, each only when the record has data for it. The
+// facts, as a label-and-value list whose cells share hairlines, the features as short notes and a set's scope; the
+// options, as the finishes' option groups and the sizes with their codes in a table that scrolls inside a labelled region
+// with its first column pinned; then the one primary action and the save toggle.
+import { useTranslations } from "next-intl";
+import type { ReactElement } from "react";
+import { EnquiryAction } from "@/components/ds/Button";
+import { SaveToggle } from "@/components/ds/SaveButton";
+import { SetScope } from "@/components/ds/SetScope";
+import type { EnquiryType, ProductView } from "@/lib/content";
+import { finishGroups, sheetFacts, sizeLegend, sizeRows, type PanelBlock, type SizeRow } from "./model";
+import { SheetOptions } from "./SheetOptions";
+
+function FactsBlock({ view }: { readonly view: ProductView }): ReactElement {
+  const { facts, notes, scope } = sheetFacts(view);
+  return (
+    <section className="fb-product-block" data-block="facts" aria-labelledby="sheet-facts-title">
+      <h2 id="sheet-facts-title" className="fb-product-subhead">
+        Στοιχεία
+      </h2>
+      {facts.length === 0 ? null : (
+        <dl className="fb-product-facts">
+          {facts.map((fact) => (
+            <div key={fact.label} className={fact.wide ? "fb-product-facts__wide" : undefined}>
+              <dt>{fact.label}</dt>
+              <dd>{fact.value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      {notes.length === 0 ? null : (
+        <ul className="fb-product-notes">
+          {notes.map((line, position) => (
+            <li key={`${position} ${line}`}>{line}</li>
+          ))}
+        </ul>
+      )}
+      {scope === undefined ? null : <SetScope {...scope} />}
+    </section>
+  );
+}
+
+function SizesTable({ rows, legend }: { readonly rows: readonly SizeRow[]; readonly legend: string | undefined }): ReactElement {
+  const ds = useTranslations("ds");
+  return (
+    <div className="fb-product-sizes">
+      <div className="ad-tablewrap" tabIndex={0} role="region" aria-label="Μεγέθη">
+        <table className="ad-table">
+          <thead>
+            <tr>
+              <th scope="col">{`${ds("format")} (cm)`}</th>
+              <th scope="col">Πάχος</th>
+              <th scope="col">Κωδικοί</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((row, position) => (
+              <tr key={`${position} ${row.size} ${row.variant}`}>
+                <th scope="row">{row.size}</th>
+                <td>{row.variant}</td>
+                <td>
+                  {row.codes.map((code, line) => (
+                    <span key={`${line} ${code}`} className="fb-product-code">
+                      {code}
+                    </span>
+                  ))}
+                  {row.note === undefined ? null : <span className="fb-product-code">{row.note}</span>}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {legend === undefined ? null : <p className="fb-product-legend">{legend}</p>}
+    </div>
+  );
+}
+
+function OptionsBlock({ view }: { readonly view: ProductView }): ReactElement {
+  const rows = sizeRows(view);
+  return (
+    <section className="fb-product-block" data-block="options" aria-labelledby="sheet-options-title">
+      <h2 id="sheet-options-title" className="fb-product-subhead">
+        Επιλογές
+      </h2>
+      <SheetOptions groups={finishGroups(view.finishes)} />
+      {rows.length === 0 ? null : <SizesTable rows={rows} legend={sizeLegend(view)} />}
+    </section>
+  );
+}
+
+/**
+ * The one action's words: the system's, for the request the sheet makes. The action stands beside the product's name and
+ * photograph, so it does not repeat the name (CLAUDE.md 4: buttons name the product when they sit away from it).
+ */
+function useActionLabel(request: EnquiryType): string {
+  const ds = useTranslations("ds");
+  if (request === "samples") return ds("requestSamples");
+  if (request === "showroom") return ds("book");
+  if (request === "project") return ds("discussProject");
+  return ds("askAbout");
+}
+
+function ActionBlock({ view, request }: { readonly view: ProductView; readonly request: EnquiryType }): ReactElement {
+  const label = useActionLabel(request);
+  const image = view.media.card ?? view.gallery.find((picture) => picture !== null) ?? null;
+  return (
+    <div className="fb-actions fb-product-action" data-block="action">
+      <EnquiryAction variant="primary" enquiryHref={view.enquiry.href}>
+        {label}
+      </EnquiryAction>
+      <SaveToggle
+        variant="secondary"
+        item={{ id: view.id, kind: "model", name: view.name, brand: view.brand.name, href: view.href, ...(image === null ? {} : { image: image.src }) }}
+      />
+    </div>
+  );
+}
+
+export interface SheetPanelProps {
+  readonly view: ProductView;
+  readonly blocks: readonly PanelBlock[];
+  readonly request: EnquiryType;
+}
+
+export function SheetPanel({ view, blocks, request }: SheetPanelProps): ReactElement {
+  return (
+    <div className="fb-product-panel">
+      {blocks.map((block) => {
+        switch (block) {
+          case "facts":
+            return <FactsBlock key={block} view={view} />;
+          case "options":
+            return <OptionsBlock key={block} view={view} />;
+          case "action":
+            return <ActionBlock key={block} view={view} request={request} />;
+        }
+      })}
+    </div>
+  );
+}

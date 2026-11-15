@@ -68,6 +68,14 @@ export function pathFor(type: RoutedType, slug: string, locale: Locale): string 
   return localizePath(`/${SEGMENTS[type]}/${assertSlug(slug, `${type} slug`)}`, locale);
 }
 
+/**
+ * The draft of an alternative product page layout (round 13, task C): /draft/products/<slug>, served beside the
+ * product's own page while the owner compares the two. It goes when the owner has chosen.
+ */
+export function draftProductPath(slug: string, locale: Locale): string {
+  return localizePath(`/draft/${SEGMENTS.product}/${assertSlug(slug, "product slug")}`, locale);
+}
+
 /** Stories have no route in this iteration (SITE_PLAN.md 1.3, Reserved): a story is its block on the Moodboard page. */
 export function storyPath(id: string, locale: Locale): string {
   return `${pagePath("moodboard", locale)}#${assertSlug(id, "story id")}`;

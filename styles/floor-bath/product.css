@@ -1,0 +1,188 @@
+/* The draft of an alternative product page layout (round 13, task C; components/floor-bath/product): a "sheet". The title
+   row runs across the page; from 1051px the photograph stage stands beside one column of compact blocks (facts, options,
+   the one action) and stays in view while the column scrolls, where the window is tall enough to hold it; then technical
+   data and files, the related products and the enquiry band, full width. The rhythm, the fact list, the notes, the
+   caption, the stage frame, the subheads, the card grid and the request band are the collection page's, shared from
+   collection.css; this file holds only what the sheet adds. Values are the Floor + Bath custom properties; breakpoints are
+   the design's, 1050px and 760px. */
+
+/* ---------- The review line: a note about the page, never product content ---------- */
+.fb-product-review {
+  padding-block: 7px;
+  background: var(--surface-editorial);
+}
+.fb-product-review p {
+  margin-block: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+.fb-product-review a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+/* The line's link and the kicker's links are short words in small type: each takes the touch size as its target, its
+   padding taken back by a margin of the same size, so the line keeps its height. */
+.fb-product-review a,
+.fb-product-title .kicker a {
+  display: inline-block;
+  padding-block: calc((var(--size-touch) - 18px) / 2);
+  margin-block: calc((18px - var(--size-touch)) / 2);
+}
+/* On the current product page the line stands above the head, which keeps the spacing it had as the page's first child. */
+.site-frame .site-main:has(> .fb-product-review:first-child + .fb-detail-head) {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.site-frame .site-main:has(> .fb-product-review:first-child + .fb-detail-head) > * + * {
+  margin-top: 0;
+}
+
+/* ---------- The name: a step under the collection's, so a long product name keeps to two lines ---------- */
+.site-frame .fb-product {
+  --fb-p-name: calc(var(--t-section) * 0.72);
+}
+
+/* ---------- The title row ---------- */
+.fb-product-title {
+  padding-top: var(--fb-c-gap);
+}
+.fb-product-title .crumb {
+  margin-bottom: var(--fb-c-gap);
+}
+.fb-product-title__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px var(--gap);
+}
+.fb-product-title__grid > *,
+.fb-product-title__name > * {
+  min-width: 0;
+  margin: 0;
+}
+.fb-product-title__name {
+  display: grid;
+  gap: 8px;
+}
+.fb-product-title .kicker {
+  color: var(--color-text-secondary);
+}
+.fb-product-title .kicker a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.fb-product-title .kicker a:hover {
+  text-decoration: underline;
+}
+.site-frame .fb-product-title h1 {
+  font-size: var(--fb-p-name);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  line-height: 1.04;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.fb-product-title__summary {
+  max-width: 60ch;
+  font-size: var(--fb-c-read);
+  line-height: var(--leading-body);
+  color: var(--ink);
+}
+
+/* ---------- The sheet: the stage, then the column of blocks ---------- */
+.fb-product-sheet {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-row) var(--gap);
+  padding-top: var(--fb-c-gap);
+}
+.fb-product-sheet > * {
+  min-width: 0;
+}
+.fb-product-stage {
+  align-content: start;
+}
+.fb-product-panel {
+  display: grid;
+  gap: var(--fb-c-gap);
+  align-content: start;
+}
+.fb-product-block {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+.fb-product-block > * {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+.fb-product-block > :is(.fb-product-facts, .fb-product-options, .fb-product-sizes, .ad-scope) {
+  width: 100%;
+}
+
+/* The finishes: the groups a step apart; the status line takes no room until it says something. */
+.fb-product-options > * {
+  margin: 0;
+}
+.fb-product-options > * + * {
+  margin-top: 14px;
+}
+.fb-product-options > .fb-product-status:empty {
+  margin-top: 0;
+}
+
+/* The sizes: the table scrolls inside its region, the codes in tabular figures, the legend under it. */
+.fb-product-sizes {
+  display: grid;
+  gap: 8px;
+}
+.fb-product-code {
+  display: block;
+  font-variant-numeric: tabular-nums;
+}
+.fb-product-legend {
+  margin: 0;
+  font-size: var(--fb-c-small);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- From 1051px: the summary beside the name, the stage beside the column ---------- */
+@media (min-width: 1051px) {
+  .fb-product-title__grid,
+  .fb-product-sheet {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  }
+  .fb-product-title__grid {
+    align-items: end;
+  }
+  .fb-product-sheet {
+    align-items: start;
+  }
+  /* The action stays the column's last block; while the column runs past the window's foot (a record rich in facts and
+     finishes), it holds at the foot, on the page's ground under a hairline, so the first screen always carries it. */
+  .fb-product-action {
+    position: sticky;
+    bottom: 0;
+    /* Above the chosen swatch's outline, which the system draws outside its chip and so past the column's edges: the
+       ground reaches a step past both edges, under the hairline's length. */
+    z-index: 1;
+    padding-block: 12px;
+    border-top: 1px solid var(--line);
+    background: var(--surface-page);
+    box-shadow:
+      calc(-1 * var(--fb-c-gap)) 0 0 var(--surface-page),
+      var(--fb-c-gap) 0 0 var(--surface-page);
+  }
+}
+
+/* The stage stays in view while the column scrolls only where the window holds the whole stage under the header: at the
+   widest page (1560px) the frame, its thumbnails and a two-line caption reach about 780px from the window's top. */
+@media (min-width: 1051px) and (min-height: 800px) {
+  .fb-product-stage {
+    position: sticky;
+    top: calc(var(--header-h) + var(--fb-c-gap));
+  }
+}

@@ -6,7 +6,7 @@ import type { ExplorerFormatRow, RangeExplorerProps } from "@/components/ds/Rang
 import type { FormatMatrixProps } from "@/components/ds/FormatMatrix";
 import type { SwatchOption } from "@/components/ds/Swatch";
 import { doorTypeNames } from "@/components/prototype/poetica-editorial";
-import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView, OptionView } from "@/lib/content";
+import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView, OptionView, SpecRowView } from "@/lib/content";
 
 // ---------------------------------------------------------------- families
 
@@ -103,14 +103,17 @@ export function productUnits(family: Family): { readonly one: string; readonly o
     : { one: "προϊόν", other: "προϊόντα", title: "Προϊόντα" };
 }
 
+/** What the technical data and files section reads of a record: a collection's, or a product's (round 13, task C). */
+export type DocumentsView = Pick<CollectionView, "downloads" | "technical" | "enquiry">;
+
 /** «Τεχνικά στοιχεία και αρχεία», or the one of the two the record has. */
-export function documentsTitle(view: CollectionView): string {
+export function documentsTitle(view: Omit<DocumentsView, "enquiry">): string {
   const files = view.downloads.length > 0;
   if (view.technical === undefined) return "Αρχεία";
   return files ? "Τεχνικά στοιχεία και αρχεία" : "Τεχνικά στοιχεία";
 }
 
-function documentsLabel(view: CollectionView): string {
+function documentsLabel(view: Omit<DocumentsView, "enquiry">): string {
   if (view.technical === undefined) return "Αρχεία";
   return view.downloads.length > 0 ? "Τεχνικά και αρχεία" : "Τεχνικά";
 }
@@ -179,6 +182,19 @@ export function thicknessValue(values: readonly string[]): string {
 }
 
 /**
+ * Facts as a fact list shows them (the collection head's, and the draft product sheet's, round 13, task C): each label
+ * once, the first given wins; the short facts fill the cells first and the long ones, each a whole row, follow them,
+ * so no cell stands alone.
+ */
+export function arrangeFacts(candidates: readonly SpecRowView[]): readonly HeadFact[] {
+  const kept = candidates.reduce<readonly HeadFact[]>(
+    (list, fact) => (list.some((other) => keyOf(other.label) === keyOf(fact.label)) ? list : [...list, { ...fact, wide: fact.value.length > WIDE_VALUE }]),
+    [],
+  );
+  return [...kept.filter((fact) => !fact.wide), ...kept.filter((fact) => fact.wide)];
+}
+
+/**
  * What the head states: the record's key facts; its fact lines that are counts or measures; its thicknesses when no line
  * gives them; its applications; and how many products it holds. Each label once, the first given wins. The other fact
  * lines are the notes, unless the family keeps them off the page.
@@ -187,19 +203,14 @@ export function headStatements(view: CollectionView, appLabel: (application: App
   const family = familyOf(view.category);
   const lines = view.facts.map((line) => ({ line, fact: lineFact(line) }));
   const total = view.products.total;
-  const candidates: readonly { readonly label: string; readonly value: string }[] = [
+  const candidates: readonly SpecRowView[] = [
     ...view.keyFacts,
     ...lines.flatMap(({ fact }) => (fact === null ? [] : [fact])),
     ...(view.thickness.length > 0 ? [{ label: "Πάχος", value: thicknessValue(view.thickness) }] : []),
     ...(view.applications.length > 0 ? [{ label: "Χρήση", value: view.applications.map(appLabel).join(" · ") }] : []),
     ...(total > 0 ? [{ label: productUnits(family).title, value: String(total) }] : []),
   ];
-  const kept = candidates.reduce<readonly HeadFact[]>(
-    (list, fact) => (list.some((other) => keyOf(other.label) === keyOf(fact.label)) ? list : [...list, { ...fact, wide: fact.value.length > WIDE_VALUE }]),
-    [],
-  );
-  // The short facts fill the cells first; the long ones, each a whole row, follow them, so no cell stands alone.
-  const facts = [...kept.filter((fact) => !fact.wide), ...kept.filter((fact) => fact.wide)];
+  const facts = arrangeFacts(candidates);
   const stated = new Set([...facts.map((fact) => keyOf(fact.value)), ...view.applications.map((application) => keyOf(appLabel(application)))]);
   const notes = family.sentences ? lines.flatMap(({ line, fact }) => (fact === null && !stated.has(keyOf(line)) ? [line] : [])) : [];
   return { facts, notes };
@@ -249,7 +260,7 @@ export function swatchOption(option: OptionView): SwatchOption {
  * The record's name for its anti-slip rows: the legend's badge that is a word, not a measure («Grip»). A record whose
  * legend names none is shown with the system's word, which Kronos prints too.
  */
-export function gripName(view: CollectionView): string {
+export function gripName(view: Pick<CollectionView, "formatLegend">): string {
   return view.formatLegend.find((item) => item.badge !== "" && !/\d/u.test(item.badge))?.badge ?? "Grip";
 }
 
@@ -263,8 +274,8 @@ function matrixRow(row: FormatRowView, grip: string): ExplorerFormatRow {
   };
 }
 
-/** The record's legend as the one line under the explorer's size list. */
-function legendLine(view: CollectionView): string | undefined {
+/** The record's legend as the one line under the explorer's size list (and the draft product sheet's size table). */
+export function legendLine(view: Pick<CollectionView, "formatLegend">): string | undefined {
   const parts = view.formatLegend.map((item) => (item.badge === "" ? item.meaning : `${item.badge}: ${item.meaning}`));
   return parts.length === 0 ? undefined : parts.join(" · ");
 }

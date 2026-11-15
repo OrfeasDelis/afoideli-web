@@ -26,6 +26,12 @@ export function titleMeta(name: string | null | undefined): Metadata {
   return title === undefined ? {} : { title };
 }
 
+/** The draft product page's name (round 13, task C): the product's, marked as the draft, so its tab tells apart from the current page's. */
+export function draftTitle(name: string | null | undefined): string | undefined {
+  const title = cleanTitle(name);
+  return title === undefined ? undefined : `${title} (πρόχειρο)`;
+}
+
 export function categoryTitle(id: string): string | undefined {
   return (CATEGORY_IDS as readonly string[]).includes(id) ? categoryLabel(id) : undefined;
 }

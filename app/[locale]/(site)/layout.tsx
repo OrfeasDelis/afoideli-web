@@ -22,6 +22,8 @@ import "@/styles/floor-bath/pages.css";
 import "@/styles/floor-bath/detail.css";
 // Round 13, task B: the one compact collection template for every product family.
 import "@/styles/floor-bath/collection.css";
+// Round 13, task C: the draft of an alternative product page layout, at /draft/products/<slug>, and its review line.
+import "@/styles/floor-bath/product.css";
 
 // Every tab reads «<page name> · <company name>» and Home the company name alone; the company name is the site record's.
 // The review stage (SITE_PLAN.md 1.3) keeps every page out of search engines: noindex, nofollow here, and robots.ts.
