@@ -3,7 +3,7 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { spaceCollectionRefs, SPACES } from "@/components/prototype/spaces";
+import { spaceCollectionRefs, SPACES, type RecordCollectionRef } from "@/components/prototype/spaces";
 import { NAV_CATEGORY_IDS, spaceHref } from "@/components/prototype/nav";
 
 const space = (id: string) => {
@@ -45,12 +45,25 @@ describe("the spaces", () => {
 });
 
 describe("the collections of a space", () => {
-  const ids = (id: string) => spaceCollectionRefs(space(id)).map((ref) => `${ref.kind}:${ref.id}`);
+  /** The collection records with the categories their records name, as CollectionCards.loadRecordCollectionRefs reads them. */
+  const RECORDS: readonly RecordCollectionRef[] = [
+    { id: "ceramica-cielo-itaca", category: "sanitary" },
+    { id: "zucchetti-octo-x", category: "taps" },
+    { id: "fantini-nostromo", category: "taps" },
+    { id: "scavolini-poetica", category: "kitchens" },
+  ];
+  const ids = (id: string, records: readonly RecordCollectionRef[] = RECORDS) => spaceCollectionRefs(space(id), records).map((ref) => `${ref.kind}:${ref.id}`);
 
   it("follow the categories: the bathroom has Itaca, Octo X and Nostromo, the kitchen the Kover kitchen and Poetica, floors and walls the tiles", () => {
     expect(ids("bathroom")).toEqual(["record:ceramica-cielo-itaca", "record:zucchetti-octo-x", "record:fantini-nostromo"]);
     expect(ids("kitchen")).toEqual(["kitchen:kover-kitchen-outdoor", "record:scavolini-poetica"]);
     expect(ids("floors-walls")).toEqual(["tile:pierre-vive", "tile:sensiterre", "tile:kore", "tile:giant", "tile:crush"]);
+  });
+
+  it("take in a new record by the category its record names, with no code", () => {
+    const records = [...RECORDS, { id: "new-tile-collection", category: "tiles" as const }];
+    expect(ids("floors-walls", records)).toEqual(["tile:pierre-vive", "tile:sensiterre", "tile:kore", "tile:giant", "tile:crush", "record:new-tile-collection"]);
+    expect(ids("bathroom", records)).not.toContain("record:new-tile-collection");
   });
 
   it("are, outdoors, only those whose data states outdoor use (applications, or the kitchen's summary)", () => {

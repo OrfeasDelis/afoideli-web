@@ -9,7 +9,7 @@ import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { SiteMain } from "@/components/site/Rhythm";
 import { getSite } from "@/lib/content";
 import { categoryEntries } from "./categories";
-import { cardOf } from "./CollectionCards";
+import { cardOf, loadRecordCollectionRefs } from "./CollectionCards";
 import { HREF } from "./nav";
 import { countLabel, HOME_TRAIL } from "./trails";
 import { spaceCollectionRefs, type Space } from "./spaces";
@@ -18,9 +18,9 @@ const COUNT_CATEGORIES = { one: "κατηγορία", other: "κατηγορίε
 const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
 
 export async function SpaceView({ space }: { readonly space: Space }): Promise<ReactElement> {
-  const [site, entries] = await Promise.all([getSite("el"), categoryEntries()]);
+  const [site, entries, records] = await Promise.all([getSite("el"), categoryEntries(), loadRecordCollectionRefs()]);
   const rows = space.categoryIds.flatMap((id) => entries.filter((entry) => entry.id === id));
-  const refs = spaceCollectionRefs(space);
+  const refs = spaceCollectionRefs(space, records);
   const cards = (await Promise.all(refs.map((ref, index) => cardOf(ref, index)))).flatMap((card, index) => (card === null ? [] : [{ key: `${refs[index]?.kind}-${refs[index]?.id}`, card }]));
   return (
     <SiteMain>

@@ -64,7 +64,7 @@ export function DecorView({ id }: { readonly id: string }): ReactElement {
   return (
     <SiteMain>
       <ProductHead
-        trail={detailTrail({ href: HREF.tiles, label: categoryLabel("tiles") }, { href: `${HREF.pierreVive}#decors`, label: collection.name })}
+        trail={detailTrail({ href: HREF.tiles, label: categoryLabel("tiles") }, { href: `${HREF.pierreVive}#products`, label: collection.name })}
         current={decor.name}
         kicker={
           <>

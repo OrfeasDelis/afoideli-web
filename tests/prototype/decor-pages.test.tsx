@@ -87,7 +87,7 @@ describe("DecorView", () => {
   it("goes back to the decors of the collection", () => {
     const { container } = renderClient(<DecorView id="pv-papillon" />);
 
-    expect(container.querySelector('a[href="/collections/pierre-vive#decors"]')).not.toBeNull();
+    expect(container.querySelector('a[href="/collections/pierre-vive#products"]')).not.toBeNull();
   });
 
   it.each(decors.map((decor) => decor.id))("has no link to \"#\" or the shared page on %s", (id) => {

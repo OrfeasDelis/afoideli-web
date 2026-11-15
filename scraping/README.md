@@ -59,6 +59,45 @@ Edit `schemas/categories.json` (or `schemas/model.mjs` for fields every record s
 A category marked `proposed` in `categories.json` has no supplier data behind it yet: its first real record should confirm
 or change its fields before they are relied on.
 
+## What the collection page shows from a record
+
+Every `/collections/<slug>` page is one template (`components/floor-bath/collection/`), built from the site record
+`content/collections/<slug>.json` alone. A valid record adds its page, its breadcrumb, its card in its space and on the
+Collections index, with no code. The sections keep one order; a section renders only when the record has data for it.
+
+| Record field | Where it shows | Shown when |
+| --- | --- | --- |
+| `name`, `brand` | head: the name (the page's one h1), the brand above it | always |
+| `category`, `sub` | breadcrumb (category, then sub-category where it has a page), the family rules below, the index and spaces | `category` is a site category (else the trail goes through Συλλογές and no listing holds it) |
+| `intro` (else `summary`) | head: the introduction, in ink at body size | not empty |
+| `keyFacts` | head: label and value, first | any |
+| `facts` | head: a count or a measure («4 χρώματα», «6 / 9 / 20 mm», «160×320 cm») as label and value; any other line as a sentence | any (kitchens: no sentences) |
+| `thickness`, `applications` | head: Πάχος (when no fact line gives it), Χρήση | any |
+| products whose `collection` is this record | head: their count; then the Products section: model cards (kitchens: the compositions' photographs in sequence) | any |
+| `media.hero`, `portraits`, `wide`, `card` | head: one stage, the gallery with thumbnails from two photographs; captions and «Στη φωτογραφία» rows from each image | a file exists (none: the placeholder) |
+| `colours`, `surfaces`, `material`, `formats` | Range: the range explorer (colour × surface, close-up, sizes with codes) | colours, surfaces and one material close-up |
+| `colours`, `surfaces` | Range: the swatch group (documented, unavailable, «Κατόπιν ερωτήματος»), the surfaces listed | otherwise, when either exists |
+| `colours[].group` | Range for kitchens: one paragraph naming the door types | category `kitchens` |
+| `formats`, `formatLegend` | Sizes: the format matrix | rows on two or more surfaces, or rows no range explorer lists |
+| (`components/prototype/collection-slots.tsx`) | Configurator | the slug has a slot (Itaca) |
+| `editorial` | the editorial split | declared |
+| `technical`, `downloads` | Technical data and files: the downloads beside one closed disclosure | either |
+| `enquiry.types` | the one action and the enquiry band: samples where offered, else a showroom visit for kitchens, else information | always |
+
+A record that gives no sizes, technical data, files or products shows one line saying so under its action. Family rules
+come from `category` only (`model.ts`, `FAMILIES`): `tiles` calls the options «Χρώματα» and prefers samples; `kitchens`
+shows door types and compositions, no fact sentences, and offers a design appointment; every other category calls them
+«Φινιρίσματα» and offers information.
+
+**The minimum for a page**: a record that passes `npm run content:check` (`lib/content/schemas/records.ts`): `id` the
+file's name, `slug` unique and beginning with the brand's slug and a hyphen; `status` and `sources`; `name` as the manufacturer writes it;
+`brand` naming a brand record; `summary` and `intro` in `el` and `en`; `media.card` and `media.hero` (a `src` of null shows
+the placeholder); `enquiry.types`; and the lists, empty when the source gives nothing (`facts`, `keyFacts`, `colours`,
+`surfaces`, `formats`, `formatLegend`, `material`, `applications`, `thickness`, `formatGroups`, `downloads`). Give it a
+`category` so it joins its category, its space and the index. Each product is its own `content/products/<slug>.json`
+with `collection` set to the record's id. A value the source does not give stays out (null, with a sentence in
+`unknown`); a conflict between sources goes in `flags`.
+
 ## Fantini Nostromo, scraped 2026-10-07
 
 42 articles, the series page and its gallery, 123 images, 153 PDFs (the catalogue, the technical manual, and each article's

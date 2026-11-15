@@ -26,23 +26,30 @@ export function spaceById(id: string): Space | undefined {
   return SPACES.find((space) => space.id === id);
 }
 
-/** A collection of a space: a tile collection or the kitchen (the demo dataset), or a content record (Itaca, Octo X). */
-export interface SpaceCollectionRef {
-  readonly kind: "tile" | "kitchen" | "record";
+/** A content record that is a collection, with the category its record names (CollectionCards.loadRecordCollectionRefs). */
+export interface RecordCollectionRef {
   readonly id: string;
+  readonly category: NavCategoryId;
 }
 
-/** The content records that are collections, by the category they belong to. */
-const RECORD_COLLECTIONS: Readonly<Partial<Record<NavCategoryId, readonly string[]>>> = {
-  sanitary: ["ceramica-cielo-itaca"],
-  taps: ["zucchetti-octo-x", "fantini-nostromo"],
-  kitchens: ["scavolini-poetica"],
-};
+/** A collection of a space: a tile collection or the kitchen (the demo dataset), or a content record with its category. */
+export type SpaceCollectionRef =
+  | { readonly kind: "tile" | "kitchen"; readonly id: string }
+  | { readonly kind: "record"; readonly id: string; readonly category: NavCategoryId };
 
 /** The kitchen's summary states outdoor use in words; the programme has no `applications` field. */
 const kitchenStatesOutdoor = (): boolean => localize(demo.kitchen.summary, "el").includes("εξωτερικού χώρου");
 
-export function spaceCollectionRefs(space: Space): readonly SpaceCollectionRef[] {
+/** The records of one category, as space references. */
+function recordsOf(records: readonly RecordCollectionRef[], categoryId: NavCategoryId): readonly SpaceCollectionRef[] {
+  return records.filter((record) => record.category === categoryId).map((record) => ({ kind: "record" as const, id: record.id, category: record.category }));
+}
+
+/**
+ * A space's collections. The categories' records are read from the content layer by the caller (round 13, task B: the
+ * category comes from the record, so a new record joins its space with no code).
+ */
+export function spaceCollectionRefs(space: Space, records: readonly RecordCollectionRef[]): readonly SpaceCollectionRef[] {
   if (space.outdoorUse) {
     return [
       ...demo.collections.filter((collection) => (collection.applications ?? []).includes("outdoor")).map((collection) => ({ kind: "tile" as const, id: collection.id })),
@@ -50,30 +57,27 @@ export function spaceCollectionRefs(space: Space): readonly SpaceCollectionRef[]
     ];
   }
   return space.categoryIds.flatMap((categoryId): readonly SpaceCollectionRef[] => {
-    if (categoryId === "tiles") return demo.collections.map((collection) => ({ kind: "tile", id: collection.id }));
+    if (categoryId === "tiles") return [...demo.collections.map((collection) => ({ kind: "tile" as const, id: collection.id })), ...recordsOf(records, categoryId)];
     // The kitchens category lists the Kover programme (the demo dataset) first, then the content records (Poetica).
-    if (categoryId === "kitchens") return [{ kind: "kitchen", id: demo.kitchen.id }, ...(RECORD_COLLECTIONS.kitchens ?? []).map((id) => ({ kind: "record" as const, id }))];
-    return (RECORD_COLLECTIONS[categoryId] ?? []).map((id) => ({ kind: "record" as const, id }));
+    if (categoryId === "kitchens") return [{ kind: "kitchen", id: demo.kitchen.id }, ...recordsOf(records, categoryId)];
+    return recordsOf(records, categoryId);
   });
 }
 
-/** The category a collection belongs to: its records' category (a tile collection, the kitchen programme, a record by RECORD_COLLECTIONS). */
+/** The category a collection belongs to: tiles for a tile collection, kitchens for the programme, a record's own category. */
 export function collectionCategoryId(ref: SpaceCollectionRef): NavCategoryId {
-  if (ref.kind === "tile") return "tiles";
-  if (ref.kind === "kitchen") return "kitchens";
-  const found = NAV_CATEGORY_IDS.find((categoryId) => (RECORD_COLLECTIONS[categoryId] ?? []).includes(ref.id));
-  if (found === undefined) throw new Error(`The record collection ${ref.id} belongs to no category`);
-  return found;
+  if (ref.kind === "record") return ref.category;
+  return ref.kind === "tile" ? "tiles" : "kitchens";
 }
 
 /**
  * Every collection the spaces hold, once each (Kover is in two spaces, the outdoor tile collections in two), in the order of
- * the category list: the tile collections, then Itaca, Octo X, Fantini Nostromo, the kitchen programme and Poetica. The
+ * the category list: the tile collections, then the records of each category, the kitchen programme before Poetica. The
  * Collections index lists these; there is no second list to drift from the spaces.
  */
-export function allCollectionRefs(): readonly SpaceCollectionRef[] {
+export function allCollectionRefs(records: readonly RecordCollectionRef[]): readonly SpaceCollectionRef[] {
   const seen = new Set<string>();
-  const unique = SPACES.flatMap((space) => spaceCollectionRefs(space)).filter((ref) => {
+  const unique = SPACES.flatMap((space) => spaceCollectionRefs(space, records)).filter((ref) => {
     const key = `${ref.kind}:${ref.id}`;
     if (seen.has(key)) return false;
     seen.add(key);

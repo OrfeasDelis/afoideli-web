@@ -77,6 +77,8 @@ export function collectionView(ctx: Context, collection: Collection): Collection
     name: collection.name,
     brand: card.brand,
     back: { label: card.brand.name, href: card.brand.href, external: false },
+    category: collection.category ?? null,
+    sub: collection.sub ?? null,
     summary: card.summary,
     intro: collection.intro[ctx.locale],
     facts: card.facts,

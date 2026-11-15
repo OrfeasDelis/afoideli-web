@@ -1,0 +1,392 @@
+/* The collection page (round 13, task B): one compact template for every product family (components/floor-bath/collection).
+   The rhythm is defined once, as custom properties on the page's main, from the Floor + Bath steps: sections stand --s-block
+   apart (not --s-section), each section's kicker and heading sit on one hairline row at the card step, and the name stands at
+   the section step (not the page step). Text a visitor reads is ink at the body size; the design's 8 to 10px sizes stay for
+   kickers and labels only, and nothing a visitor must read is under 12px. Large Greek headings keep a leading of 1 or more,
+   so that accented capitals are not cut. Breakpoints are the design's: 1050px and 760px. */
+
+/* ---------- The rhythm ---------- */
+.site-frame .fb-collection {
+  /* Between sections, above the section nav and above the enquiry band. */
+  --fb-c-space: var(--s-block);
+  /* From a section's head row to its body, and between the head's blocks. */
+  --fb-c-gap: var(--gap-tight);
+  /* The collection's name: the design's section step. */
+  --fb-c-name: var(--t-section);
+  /* Running text: the design's body size, in ink. */
+  --fb-c-read: var(--text-base);
+  /* Notes, captions and metadata a visitor reads: never under 12px. */
+  --fb-c-small: 13px;
+  --fb-c-least: 12px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.site-frame .fb-collection > * + * {
+  margin-top: 0;
+}
+
+/* ---------- The head: the name, the introduction, the facts and the action beside the photographs ---------- */
+.fb-collection-head {
+  padding-top: var(--fb-c-gap);
+}
+.fb-collection-head .crumb {
+  margin-bottom: var(--fb-c-gap);
+}
+.fb-collection-head__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--fb-c-gap);
+}
+.fb-collection-head__grid > * {
+  min-width: 0;
+}
+.fb-collection-head__title {
+  display: grid;
+  gap: 8px;
+}
+.fb-collection-head__title > * {
+  margin: 0;
+}
+.fb-collection-head__title .kicker {
+  color: var(--color-text-secondary);
+}
+.fb-collection-head__title .kicker a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.fb-collection-head__title .kicker a:hover {
+  text-decoration: underline;
+}
+.site-frame .fb-collection-head h1 {
+  font-size: var(--fb-c-name);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.fb-collection-head__body {
+  display: grid;
+  gap: var(--fb-c-gap);
+  align-content: start;
+  justify-items: start;
+}
+.fb-collection-head__body > * {
+  margin: 0;
+  max-width: 100%;
+}
+.fb-collection-head__lead {
+  max-width: 60ch;
+  font-size: var(--fb-c-read);
+  line-height: var(--leading-body);
+  color: var(--ink);
+}
+.fb-collection-notes {
+  display: grid;
+  gap: 4px;
+  max-width: 60ch;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.fb-collection-notes li {
+  position: relative;
+  padding-left: 14px;
+}
+.fb-collection-notes li::before {
+  content: "·";
+  position: absolute;
+  left: 2px;
+  color: var(--color-text-secondary);
+}
+/* The facts: label over value, in cells that share hairlines and grow to fill their row, so every rule runs the list's
+   width; a long value takes a row of its own. */
+.fb-collection-facts {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  border-top: 1px solid var(--line);
+}
+.fb-collection-facts > div {
+  flex: 1 1 120px;
+  min-width: 0;
+  padding: 9px 14px 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.fb-collection-facts > .fb-collection-facts__wide {
+  flex-basis: 100%;
+}
+.fb-collection-facts dt {
+  font-size: var(--kicker-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.fb-collection-facts dd {
+  margin: 4px 0 0;
+  font-size: var(--fb-c-read);
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.fb-collection-head__note {
+  max-width: 60ch;
+  font-size: var(--fb-c-small);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+/* The stage: one photograph in the editorial frame, or the gallery with its thumbnails; the caption under it. */
+.fb-collection-figure {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+.fb-collection-figure figcaption {
+  display: grid;
+  gap: 8px;
+}
+.fb-collection-figure .ad-media,
+.fb-collection-gallery .ad-gallery__stage {
+  aspect-ratio: var(--aspect-editorial);
+}
+.fb-collection-stage {
+  display: grid;
+  gap: 8px;
+}
+.site-frame .fb-collection-gallery .ad-gallery__thumb {
+  width: 72px;
+  height: 54px;
+}
+.site-frame .fb-collection-head__media :is(.ad-figcaption, .ad-shown) {
+  margin-top: 0;
+}
+.site-frame .fb-collection-gallery .ad-figcaption:empty {
+  display: none;
+}
+.fb-collection-caption {
+  margin: 0;
+  font-size: var(--fb-c-small);
+  line-height: 1.45;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- The section nav sits a step under the head; the open issues under it ---------- */
+.site-frame .fb-collection > .section-nav {
+  margin-top: var(--fb-c-space);
+}
+.fb-collection-issues {
+  padding-top: var(--fb-c-space);
+}
+
+/* ---------- Sections: one hairline row of kicker and heading, then the body ---------- */
+.fb-collection-section {
+  padding-top: var(--fb-c-space);
+  scroll-margin-top: calc(var(--header-h) + 44px);
+}
+.fb-collection-section__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px var(--fb-c-gap);
+  margin-bottom: var(--fb-c-gap);
+  padding-top: 10px;
+  border-top: 1px solid var(--ink);
+}
+.fb-collection-section__head > * {
+  min-width: 0;
+  margin: 0;
+}
+.fb-collection-section__head .kicker {
+  color: var(--color-text-secondary);
+}
+.site-frame .fb-collection-section__head h2 {
+  font-size: var(--t-card);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+.fb-collection-section__note {
+  flex: 1 1 22em;
+  max-width: 56ch;
+  margin-left: auto;
+  font-size: var(--fb-c-small);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+.fb-collection-text {
+  max-width: 60ch;
+  margin: 0;
+  font-size: var(--fb-c-read);
+  line-height: var(--leading-body);
+}
+.fb-collection-subhead {
+  margin: 0 0 8px;
+  font-size: var(--kicker-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- The range: the explorer with a square close-up; or the swatches beside the surfaces ---------- */
+.site-frame .fb-collection .ad-explorer__media {
+  aspect-ratio: var(--aspect-swatch);
+}
+.site-frame .fb-collection .ad-explorer__panel {
+  gap: var(--fb-c-gap);
+}
+.fb-collection-range {
+  display: grid;
+  gap: var(--fb-c-gap) var(--gap);
+  align-items: start;
+}
+.fb-collection-range > * {
+  min-width: 0;
+}
+.fb-collection-surfaces dl {
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+.fb-collection-surfaces dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 0.4fr) minmax(0, 0.6fr);
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.fb-collection-surfaces dt {
+  font-size: var(--fb-c-read);
+  font-weight: var(--weight-medium);
+}
+.fb-collection-surfaces dd {
+  margin: 0;
+  font-size: var(--fb-c-small);
+  line-height: 1.45;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- Products: four across, three, two on phones; the page states the brand once ---------- */
+.fb-collection-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-row) var(--fb-c-gap);
+}
+.fb-collection-grid > * {
+  min-width: 0;
+}
+.site-frame .fb-collection-grid .ad-card__brand {
+  display: none;
+}
+.site-frame .fb-collection-grid .ad-card__body {
+  padding-top: 10px;
+}
+.site-frame .fb-collection-grid .ad-card__name {
+  margin-top: 0;
+  overflow-wrap: anywhere;
+}
+/* A kitchen's compositions: the editorial sequence, its photographs a step apart. */
+.site-frame .fb-collection .fb-collection-sequence {
+  row-gap: var(--fb-c-space);
+}
+
+/* ---------- Technical data and files: the downloads beside the one disclosure, on the light ground ---------- */
+.fb-collection-docs {
+  display: grid;
+  gap: var(--fb-c-gap) var(--gap);
+  align-items: start;
+}
+.fb-collection-docs > * {
+  min-width: 0;
+}
+/* Each document its own bordered cell: an empty place in the last row stays the page's ground, not a filled block. */
+.site-frame .fb-collection-docs .ad-downloads {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 8px;
+  background: transparent;
+  border: 0;
+}
+.site-frame .fb-collection-docs .ad-download {
+  min-height: 0;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+}
+.fb-collection-disclosure__title {
+  margin: 0;
+  font: inherit;
+}
+
+/* ---------- The editorial split and the enquiry band, at the page's compact steps ---------- */
+.site-frame .fb-collection .ad-editorial .ad-h2,
+.site-frame .fb-collection .site-section--request .ad-h2 {
+  font-size: var(--t-card);
+  line-height: 1.1;
+}
+.site-frame .fb-collection > .site-section--request {
+  margin-top: var(--fb-c-space);
+  padding-block: var(--fb-c-space);
+}
+
+/* ---------- Readable sizes for what a visitor reads inside the system's pieces ---------- */
+.site-frame .fb-collection :is(.ad-swatch__name, .ad-swatch__note, .ad-facts, .ad-table__norm, .ad-download__meta) {
+  font-size: var(--fb-c-least);
+}
+.site-frame .fb-collection .ad-badge {
+  font-size: 11px;
+}
+
+/* ---------- From 761px: three products across ---------- */
+@media (min-width: 761px) {
+  .fb-collection-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ---------- From 1051px: the head's two columns, four products across, the range and the documents side by side ---------- */
+@media (min-width: 1051px) {
+  .fb-collection-head__grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "title media"
+      "body media";
+    column-gap: var(--gap);
+  }
+  .fb-collection-head__title {
+    grid-area: title;
+  }
+  .fb-collection-head__media {
+    grid-area: media;
+  }
+  .fb-collection-head__body {
+    grid-area: body;
+  }
+  .fb-collection-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .site-frame .fb-collection .ad-explorer {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: var(--gap);
+  }
+  .fb-collection-range--two {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  }
+  .fb-collection-docs--two {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+  /* The sequence's page-wide photographs take the wide frame, as its window-wide ones do: a kitchen scene in a strip. */
+  .site-frame .fb-collection-sequence .site-editorial__item--wide > .ad-media {
+    aspect-ratio: var(--aspect-wide);
+  }
+}
+
+/* ---------- To 760px: the name a step smaller, so that a long name fits one or two lines at 390px ---------- */
+@media (max-width: 760px) {
+  .site-frame .fb-collection {
+    --fb-c-name: calc(var(--t-section) * 0.82);
+  }
+}

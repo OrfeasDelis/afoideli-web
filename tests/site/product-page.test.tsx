@@ -26,6 +26,7 @@ const RELATED: ProductCard = {
   brand: { slug: "zucchetti", name: "Zucchetti", href: "/brands/zucchetti" },
   collection: null,
   type: "Μπαταρία νιπτήρα",
+  summary: "Μπαταρία νιπτήρα.",
   image: photo("related"),
   imageMode: "isolated",
   href: "/products/other",

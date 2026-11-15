@@ -20,6 +20,8 @@ import "@/styles/floor-bath/restyle-forms.css";
 import "@/styles/floor-bath/pages.css";
 // Round 13, task 5: the collection, product and kitchen pages' head, section blocks and configuration layout.
 import "@/styles/floor-bath/detail.css";
+// Round 13, task B: the one compact collection template for every product family.
+import "@/styles/floor-bath/collection.css";
 
 // Every tab reads «<page name> · <company name>» and Home the company name alone; the company name is the site record's.
 // The review stage (SITE_PLAN.md 1.3) keeps every page out of search engines: noindex, nofollow here, and robots.ts.

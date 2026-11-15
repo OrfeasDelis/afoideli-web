@@ -25,7 +25,7 @@ import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { categoryEntries, photoCredit } from "./categories";
 import { categoryTrail, countLabel, HOME_TRAIL } from "./trails";
-import { recordCollectionCard } from "./RecordCollectionView";
+import { recordCollectionCard } from "./record-collection-card";
 import { SanitaryListing } from "./SanitaryListing";
 import { TapsListing } from "./TapsListing";
 import { CIELO_ITEMS, ZUCCHETTI_ITEMS } from "./catalogue";

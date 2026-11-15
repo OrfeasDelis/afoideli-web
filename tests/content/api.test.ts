@@ -250,6 +250,7 @@ describe("products", () => {
       brand: { slug: "brand-a", name: `${P} Brand A`, href: "/en/brands/brand-a" },
       collection: { slug: "brand-a-collection-1", name: `${P} Collection A1`, href: "/en/collections/brand-a-collection-1" },
       type: `${P} Product function line`,
+      summary: `${P} Product summary, one sentence`,
       image: null,
       imageMode: "context",
       href: "/en/products/brand-a-product-1",

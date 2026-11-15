@@ -1,0 +1,83 @@
+// @vitest-environment jsdom
+// /collections/<slug> (round 13, task B; SITE_PLAN.md 4.4 step 6: "a test adds one JSON file and gets a new page with no
+// code change"): the route builds a page for every collection record the content layer serves and every demo
+// collection, renders each through the one template, redirects a record whose page stands elsewhere and answers Not
+// found for any other slug. The content layer reads the test fixtures plus one new record, through the memory adapter,
+// as tests/content/index.test.ts does; notFound and permanentRedirect throw as Next.js's do.
+import "@testing-library/jest-dom/vitest";
+import { cleanup, screen } from "@testing-library/react";
+import type { ReactElement } from "react";
+import { afterEach, describe, expect, it, vi } from "vitest";
+
+vi.mock("server-only", () => ({}));
+const navigation = vi.hoisted(() => ({
+  notFound: vi.fn((): never => {
+    throw new Error("NEXT_HTTP_ERROR_FALLBACK;404");
+  }),
+  permanentRedirect: vi.fn((to: string): never => {
+    throw new Error(`NEXT_REDIRECT;${to}`);
+  }),
+}));
+vi.mock("next/navigation", () => navigation);
+vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
+vi.mock("@/lib/content/sources/json", async () => {
+  const { createMemorySource } = await import("@/lib/content/sources/memory");
+  const { contentFiles, withFile } = await import("../content/fixtures");
+  const files = contentFiles();
+  const template = files["collections/brand-b-collection-1.json"] as Readonly<Record<string, unknown>>;
+  // One new record, as an importer would write it: a new slug (its brand's slug first), a name, a category; no code names it.
+  const record = { ...template, id: "brand-b-new-collection", slug: "brand-b-new-collection", name: "[PLACEHOLDER] New Collection", category: "tiles" };
+  return { createJsonSource: () => createMemorySource(withFile(files, "collections/brand-b-new-collection.json", record)) };
+});
+
+import CollectionRoute, { generateMetadata, generateStaticParams } from "@/app/[locale]/(site)/collections/[collection]/page";
+import { renderClient } from "../behaviour/render-client.tsx";
+
+/** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
+class QuietObserver {
+  observe(): void {}
+  unobserve(): void {}
+  disconnect(): void {}
+}
+vi.stubGlobal("IntersectionObserver", QuietObserver);
+
+afterEach(cleanup);
+
+const params = (collection: string) => ({ params: Promise.resolve({ locale: "el", collection }) });
+
+describe("the collection route", () => {
+  it("builds a page for every served collection record and every demo collection, the new record among them", async () => {
+    const slugs = (await generateStaticParams()).map((entry) => entry.collection);
+
+    expect(slugs).toEqual(["pierre-vive", "sensiterre", "kore", "giant", "crush", "brand-a-collection-1", "brand-b-collection-1", "brand-b-new-collection"]);
+  });
+
+  it("renders the new record through the one template, titled by its name", async () => {
+    const page = (await CollectionRoute(params("brand-b-new-collection"))) as ReactElement;
+    const { container } = renderClient(page);
+
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("[PLACEHOLDER] New Collection");
+    expect(container.querySelector("main.fb-collection")).not.toBeNull();
+    expect(container.querySelector("#enquiry")).not.toBeNull();
+    // Its category, read from the record, places it under Πλακάκια in the trail.
+    expect([...container.querySelectorAll(".crumb a")].map((link) => link.textContent)).toEqual(["Αρχική", "Πλακάκια"]);
+    // A tab's title never carries the placeholder marker (round 11).
+    expect((await generateMetadata(params("brand-b-new-collection"))).title).toBe("New Collection");
+  });
+
+  it("renders a demo collection through the same template", async () => {
+    const page = (await CollectionRoute(params("kore"))) as ReactElement;
+    const { container } = renderClient(page);
+
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Kore");
+    expect(container.querySelector("main.fb-collection")).not.toBeNull();
+  });
+
+  it("answers Not found for a slug that names no served collection", async () => {
+    await expect(CollectionRoute(params("no-such-collection"))).rejects.toThrow(/404/);
+  });
+
+  it("leads a collection whose page stands elsewhere to that page", async () => {
+    await expect(CollectionRoute(params("zucchetti-octo-x"))).rejects.toThrow("NEXT_REDIRECT;/products/zucchetti-octo-x");
+  });
+});

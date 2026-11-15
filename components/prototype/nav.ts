@@ -84,8 +84,16 @@ export const BRAND_IDS = ["kronos", "florim"] as const;
 /** The brands whose page is built from a content record (Zucchetti, Ceramica Cielo, Fantini, Scavolini). */
 export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini", "scavolini"] as const;
 
-/** The collections whose page is built from a content record by the one record template (the address is /collections/<id>). */
-export const RECORD_COLLECTION_IDS = ["fantini-nostromo", "scavolini-poetica"] as const;
+/**
+ * The collection records whose one canonical page is not the collection template (CLAUDE.md: one canonical page per
+ * collection): Octo X is its configurator's product page. Their /collections/<slug> address leads there.
+ */
+export const COLLECTION_PAGES_ELSEWHERE: Readonly<Record<string, string>> = { "zucchetti-octo-x": HREF.octoX };
+
+/** A collection's page: /collections/<slug>, or the page that stands for it. */
+export function collectionPageHref(slug: string): string {
+  return COLLECTION_PAGES_ELSEWHERE[slug] ?? `/collections/${slug}`;
+}
 
 /** The record collections whose products are kitchen compositions: they have no page of their own, the collection page shows them. */
 const COMPOSITION_COLLECTION_IDS: readonly string[] = ["scavolini-poetica"];
@@ -233,7 +241,10 @@ export function searchHref(name: string): string | undefined {
   return SEARCH_TARGETS[name];
 }
 
-/** The collection pages the prototype has: the demo collections, the record collections and the Itaca page. */
+/**
+ * Whether a collection a record names has a page of the collection template: every demo collection and every served
+ * collection record does (the route serves them all), except those whose page stands elsewhere.
+ */
 export function hasCollectionPage(slug: string): boolean {
-  return (COLLECTION_IDS as readonly string[]).includes(slug) || (RECORD_COLLECTION_IDS as readonly string[]).includes(slug) || slug === "ceramica-cielo-itaca";
+  return COLLECTION_PAGES_ELSEWHERE[slug] === undefined;
 }

@@ -1,32 +1,29 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { CollectionView } from "@/components/prototype/CollectionView";
-import { COLLECTION_IDS, isCompositionCollection, RECORD_COLLECTION_IDS } from "@/components/prototype/nav";
-import { PoeticaView } from "@/components/prototype/PoeticaView";
-import { RecordCollectionView } from "@/components/prototype/RecordCollectionView";
-import { ThinCollectionView } from "@/components/prototype/ThinCollectionView";
-import { collectionTitle, titleMeta } from "@/components/prototype/page-titles";
-import { getCollection } from "@/lib/content";
+import { CollectionPage as Template } from "@/components/floor-bath/collection";
+import { collectionElsewhere, collectionPageSlugs, loadCollectionPage } from "@/components/prototype/collection-pages";
+import { titleMeta } from "@/components/prototype/page-titles";
 
-export function generateStaticParams() {
-  return [...COLLECTION_IDS, ...RECORD_COLLECTION_IDS].map((collection) => ({ collection }));
+// Every collection page is the one template: each served collection record and each demo collection, so adding a record
+// adds a page with no code (round 13, task B). A record whose page stands elsewhere redirects there; any other slug is Not found.
+export async function generateStaticParams() {
+  return (await collectionPageSlugs()).map((collection) => ({ collection }));
 }
 
 export const dynamicParams = false;
 
 export async function generateMetadata({ params }: { params: Promise<{ collection: string }> }): Promise<Metadata> {
   const { collection } = await params;
-  if ((RECORD_COLLECTION_IDS as readonly string[]).includes(collection)) return titleMeta((await getCollection("el", collection))?.name);
-  return titleMeta(collectionTitle(collection));
+  return titleMeta((await loadCollectionPage(collection))?.view.name);
 }
 
 export default async function CollectionPage({ params }: { params: Promise<{ locale: string; collection: string }> }) {
   const { locale, collection } = await params;
   setRequestLocale(locale);
-  if (collection === "pierre-vive") return <CollectionView />;
-  if ((COLLECTION_IDS as readonly string[]).includes(collection)) return <ThinCollectionView id={collection} />;
-  if (isCompositionCollection(collection)) return <PoeticaView slug={collection} />;
-  if ((RECORD_COLLECTION_IDS as readonly string[]).includes(collection)) return <RecordCollectionView slug={collection} />;
-  notFound();
+  const elsewhere = collectionElsewhere(collection);
+  if (elsewhere !== undefined) permanentRedirect(elsewhere);
+  const page = await loadCollectionPage(collection);
+  if (page === null) notFound();
+  return <Template collection={page.view} configurator={page.slots.configurator} openIssues={page.openIssues} />;
 }

@@ -4,13 +4,23 @@ import { createElement, type ReactElement } from "react";
 import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
 import { demo } from "@/components/ds-preview/demo/data";
 import { CollectionCard, type CollectionCardProps } from "@/components/ds/CollectionCard";
-import { getCollection } from "@/lib/content";
+import { getCollection, listCollections } from "@/lib/content";
 import { kitchenCard } from "./CategoryViews";
-import { collectionHref, HREF } from "./nav";
+import { collectionHref, collectionPageHref, NAV_CATEGORY_IDS } from "./nav";
+import { recordCollectionCard } from "./record-collection-card";
 import { itacaCollectionCard } from "./SanitaryListing";
-import type { SpaceCollectionRef } from "./spaces";
-import { recordCollectionCard } from "./RecordCollectionView";
-import { nostromoCollectionCard, octoCollectionCard } from "./TapsListing";
+import type { RecordCollectionRef, SpaceCollectionRef } from "./spaces";
+import { octoCollectionCard } from "./TapsListing";
+
+/**
+ * The collection records the spaces and the Collections index hold: every served record whose category is one of the
+ * prototype's categories, read from the record (round 13, task B), so that a new record joins them with no code. In the
+ * category list's order, then the content layer's recommended order.
+ */
+export async function loadRecordCollectionRefs(): Promise<readonly RecordCollectionRef[]> {
+  const lists = await Promise.all(NAV_CATEGORY_IDS.map(async (category) => ({ category, list: await listCollections("el", { category }) })));
+  return lists.flatMap(({ category, list }) => list.items.map((card) => ({ id: card.slug, category })));
+}
 
 /** A collection's card, with the brand it shows (the Collections index filters by it); null when the data lacks the collection. */
 export async function cardOf(ref: SpaceCollectionRef, index: number): Promise<ReactElement<CollectionCardProps> | null> {
@@ -22,8 +32,8 @@ export async function cardOf(ref: SpaceCollectionRef, index: number): Promise<Re
   }
   const record = await getCollection("el", ref.id);
   if (record === null) return null;
+  // Two listing cards count what their category pages list (the catalogue's items), not the record's products.
   if (ref.id === "zucchetti-octo-x") return octoCollectionCard(record, eager) as ReactElement<CollectionCardProps>;
-  if (ref.id === "fantini-nostromo") return nostromoCollectionCard(record, eager) as ReactElement<CollectionCardProps>;
-  if (ref.id === "scavolini-poetica") return recordCollectionCard(record, HREF.poetica, eager) as ReactElement<CollectionCardProps>;
-  return itacaCollectionCard(record, eager) as ReactElement<CollectionCardProps>;
+  if (ref.id === "ceramica-cielo-itaca") return itacaCollectionCard(record, eager) as ReactElement<CollectionCardProps>;
+  return recordCollectionCard(record, collectionPageHref(record.slug), eager) as ReactElement<CollectionCardProps>;
 }

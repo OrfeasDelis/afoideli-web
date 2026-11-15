@@ -215,6 +215,10 @@ export interface ProductCard {
   readonly brand: RefView;
   readonly collection: RefView | null;
   readonly type: string;
+  /** The product's one-sentence summary, as the record gives it (a composition's door line is read from it). */
+  readonly summary: string;
+  /** The facts that tell the product apart, as a source states them; the content records give none yet. */
+  readonly facts?: readonly string[];
   readonly image: ImageView | null;
   readonly imageMode: ImageMode;
   readonly href: string;
@@ -244,6 +248,10 @@ export interface CollectionView extends PageCommon {
   readonly name: string;
   readonly brand: RefView;
   readonly back: LinkView;
+  /** The taxonomy category the record names (tiles, taps, kitchens…), or null; the page's family is read from it. */
+  readonly category: string | null;
+  /** The sub-category the record names, or null. */
+  readonly sub: string | null;
   readonly summary: string;
   readonly intro: string;
   readonly facts: readonly string[];

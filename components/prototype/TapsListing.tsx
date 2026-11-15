@@ -11,7 +11,7 @@ import { getCollection } from "@/lib/content";
 import { BRAND_NAMES, facetsFor, imageView, productHref, valuesOf, ZUCCHETTI_ITEMS, type CatalogueItem } from "./catalogue";
 import { HREF } from "./nav";
 import { countLabel } from "./trails";
-import { recordCollectionCard } from "./RecordCollectionView";
+import { recordCollectionCard } from "./record-collection-card";
 
 const COUNT = { one: "προϊόν", other: "προϊόντα" } as const;
 

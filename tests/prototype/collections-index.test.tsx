@@ -6,6 +6,7 @@ import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
+import { loadRecordCollectionRefs } from "@/components/prototype/CollectionCards";
 import { CollectionsView, collectionFacets, loadCollectionEntries } from "@/components/prototype/CollectionsView";
 import { HREF } from "@/components/prototype/nav";
 import { allCollectionRefs, collectionCategoryId } from "@/components/prototype/spaces";
@@ -14,7 +15,8 @@ import { renderClient } from "../behaviour/render-client.tsx";
 afterEach(cleanup);
 
 const assist = { title: "Χρειάζεστε βοήθεια;", body: "Μιλήστε μαζί μας." };
-const TEN = ["tile:pierre-vive", "tile:sensiterre", "tile:kore", "tile:giant", "tile:crush", "record:ceramica-cielo-itaca", "record:zucchetti-octo-x", "record:fantini-nostromo", "kitchen:kover-kitchen-outdoor", "record:scavolini-poetica"];
+// The records follow the content layer's recommended order inside their category (Nostromo before Octo X, by name).
+const TEN = ["tile:pierre-vive", "tile:sensiterre", "tile:kore", "tile:giant", "tile:crush", "record:ceramica-cielo-itaca", "record:fantini-nostromo", "record:zucchetti-octo-x", "kitchen:kover-kitchen-outdoor", "record:scavolini-poetica"];
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {
@@ -24,15 +26,15 @@ describe("nav addresses", () => {
 });
 
 describe("allCollectionRefs", () => {
-  it("holds the ten collections once each, in the order of the category list", () => {
-    const keys = allCollectionRefs().map((ref) => `${ref.kind}:${ref.id}`);
+  it("holds the ten collections once each, in the order of the category list, the records read with their categories", async () => {
+    const keys = allCollectionRefs(await loadRecordCollectionRefs()).map((ref) => `${ref.kind}:${ref.id}`);
 
     expect(keys).toEqual(TEN);
     expect(new Set(keys).size).toBe(keys.length);
   });
 
-  it("puts each collection in the category of its own page", () => {
-    const categories = allCollectionRefs().map((ref) => collectionCategoryId(ref));
+  it("puts each collection in the category of its own page, a record in the category its record names", async () => {
+    const categories = allCollectionRefs(await loadRecordCollectionRefs()).map((ref) => collectionCategoryId(ref));
 
     expect(categories).toEqual(["tiles", "tiles", "tiles", "tiles", "tiles", "sanitary", "taps", "taps", "kitchens", "kitchens"]);
   });

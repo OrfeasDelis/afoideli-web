@@ -5,12 +5,10 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { ConfigReadout, FactRail, factsFromLines, LabSection, SectionNav } from "@/components/floor-bath/detail";
-import { CollectionView } from "@/components/prototype/CollectionView";
+import { ConfigReadout, FactRail, LabSection, SectionNav } from "@/components/floor-bath/detail";
 import { DecorView } from "@/components/prototype/DecorView";
 import { KitchenView } from "@/components/prototype/KitchenView";
 import { HighlineView } from "@/components/prototype/ModelViews";
-import { ThinCollectionView } from "@/components/prototype/ThinCollectionView";
 import { ThinModelView } from "@/components/prototype/ThinModelView";
 import { detailTrail, productTrail } from "@/components/prototype/trails";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -37,14 +35,6 @@ describe("the fact rail", () => {
   it("draws nothing when the record states no fact", () => {
     const { container } = renderClient(<FactRail facts={[]} />);
     expect(container.querySelector(".lab-facts")).toBeNull();
-  });
-
-  it("reads a counted line as a value under its noun, a thickness as «Πάχος», and keeps any other line whole", () => {
-    expect(factsFromLines(["4 χρώματα", "6 / 9 / 20 mm", "Σε τρία μεγέθη"])).toEqual([
-      { label: "Χρώματα", value: "4" },
-      { label: "Πάχος", value: "6 / 9 / 20 mm" },
-      { label: "Συλλογή", value: "Σε τρία μεγέθη" },
-    ]);
   });
 });
 
@@ -112,35 +102,6 @@ describe("the trails", () => {
     expect(labels(productTrail({ href: real.href, label: "Nostromo" }, real))).toEqual(["Αρχική", "Nostromo"]);
     expect(labels(productTrail(back, { slug: "zucchetti-octo-x", name: "Octo X", href: "/collections/zucchetti-octo-x" }))).toEqual(["Αρχική", "Μπαταρίες"]);
     expect(labels(productTrail(back, null))).toEqual(["Αρχική", "Μπαταρίες"]);
-  });
-});
-
-describe("the collection pages", () => {
-  it("open Pierre Vive with one h1, the trail from Home through its look, and a rail of the three stated facts", () => {
-    const { container } = renderClient(<CollectionView />);
-    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Pierre Vive");
-    expect(trailOf(container)).toEqual(["Αρχική", "Πλακάκια", "Όψη πέτρας", "Pierre Vive"]);
-    expect(railOf(container)).toEqual([
-      ["Χρώματα", "4"],
-      ["Επιφάνειες", "3"],
-      ["Πάχος", "6 / 9 / 20 mm"],
-    ]);
-  });
-
-  it("order Pierre Vive's sections as the design does, each opened by its own h2", () => {
-    const { container } = renderClient(<CollectionView />);
-    const sections = [...container.querySelectorAll("section.lab-section")].map((section) => section.id);
-    expect(sections).toEqual(["range", "sizes", "decors", "editorial", "technical", "files"]);
-    expect(container.querySelector(".section-nav")).not.toBeNull();
-    expect(container.querySelectorAll("section.lab-section.alt")).toHaveLength(3);
-  });
-
-  it("give a thin collection only the facts its record states, and say what the source lacks", () => {
-    const { container } = renderClient(<ThinCollectionView id="sensiterre" />);
-    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    expect(railOf(container).map((fact) => fact[0])).toEqual(["Χρώματα", "Επιφάνειες", "Πάχος"]);
-    expect(screen.getByText("Δεν αναφέρονται στην πηγή")).toBeInTheDocument();
   });
 });
 

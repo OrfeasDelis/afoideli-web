@@ -3,7 +3,9 @@
    product head (.product-hero) and the configuration layout (.lab-config). The design's own classes come from floor-bath.css;
    this file holds the pieces the design styled inline (moved here under fb- classes) and the readings the Greek language forces:
    large headings run at leading 1, not the design's .82 to .9, so that accented capitals and descenders do not collide on two
-   lines, and a long name or code breaks inside its column rather than push the page wide. Breakpoints are the design's. */
+   lines, and a long name or code breaks inside its column rather than push the page wide. Breakpoints are the design's.
+   Since round 13, task B, the collection pages are one compact template with their own stylesheet (collection.css); the lab
+   head here serves the kitchen page. */
 
 /* ---------- The page opens with its head: the main gives up its own top padding and section gaps ---------- */
 .site-frame .site-main:has(> .fb-detail-head:first-child) {
@@ -197,28 +199,6 @@
   margin: 0 0 var(--s-row);
   font-size: var(--t-lead);
   font-weight: 500;
-}
-.fb-photo-pair {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: var(--s-row) var(--gap);
-}
-.fb-photo-pair > * {
-  min-width: 0;
-}
-
-/* The editorial sequence's head sits in the reading column, so its three-part grid stacks there. */
-.site-editorial__head .lab-section-head {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 16px;
-  margin-bottom: 0;
-}
-.site-editorial__head .lab-section-head h2 {
-  max-width: none;
-}
-.lab-section.site-editorial {
-  padding-block: var(--s-section);
 }
 
 /* ---------- The configurators on the design's .lab-config: the steps as the selector panel, the summary beside it ---------- */

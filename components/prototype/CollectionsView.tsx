@@ -10,7 +10,7 @@ import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ds/Fi
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { getSite } from "@/lib/content";
-import { cardOf } from "./CollectionCards";
+import { cardOf, loadRecordCollectionRefs } from "./CollectionCards";
 import { categoryLabel, HREF } from "./nav";
 import { HOME_TRAIL } from "./trails";
 import { allCollectionRefs, collectionCategoryId, type SpaceCollectionRef } from "./spaces";
@@ -30,7 +30,7 @@ export interface CollectionEntry {
 
 /** Every collection the spaces hold, with its card; one the data lacks is left out. */
 export async function loadCollectionEntries(): Promise<readonly CollectionEntry[]> {
-  const refs = allCollectionRefs();
+  const refs = allCollectionRefs(await loadRecordCollectionRefs());
   const cards = await Promise.all(refs.map((ref, index) => cardOf(ref, index)));
   return cards.flatMap((card, index) => {
     const ref = refs[index];
