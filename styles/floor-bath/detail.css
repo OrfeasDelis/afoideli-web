@@ -1,11 +1,12 @@
-/* The collection, product and kitchen pages, as the Floor + Bath design's detail pages draw them (round 13, task 5): the lab head
-   (.lab-hero, .lab-head), the hero photograph and fact rail, the section nav, the .lab-section blocks with their heads, the
-   product head (.product-hero) and the configuration layout (.lab-config). The design's own classes come from floor-bath.css;
-   this file holds the pieces the design styled inline (moved here under fb- classes) and the readings the Greek language forces:
-   large headings run at leading 1, not the design's .82 to .9, so that accented capitals and descenders do not collide on two
-   lines, and a long name or code breaks inside its column rather than push the page wide. Breakpoints are the design's.
-   Since round 13, task B, the collection pages are one compact template with their own stylesheet (collection.css); the lab
-   head here serves the kitchen page. */
+/* The detail pages' shared pieces, as the Floor + Bath design's detail pages draw them (round 13, task 5): the lab head
+   (.lab-hero, .lab-head), the hero photograph and fact rail, the section nav, the .lab-section blocks with their heads and the
+   configuration layout (.lab-config). The design's own classes come from floor-bath.css; this file holds the pieces the design
+   styled inline (moved here under fb- classes) and the readings the Greek language forces: large headings run at leading 1,
+   not the design's .82 to .9, so that accented capitals and descenders do not collide on two lines, and a long name or code
+   breaks inside its column rather than push the page wide. Breakpoints are the design's. Since round 13, task B, the
+   collection pages are one compact template with their own stylesheet (collection.css), and since round 14, task E, every
+   product page is the sheet (product.css); the lab head here serves the kitchen page, the configuration layout the two
+   configurators. */
 
 /* ---------- The page opens with its head: the main gives up its own top padding and section gaps ---------- */
 .site-frame .site-main:has(> .fb-detail-head:first-child) {
@@ -101,61 +102,6 @@
   margin-top: var(--s-block);
 }
 
-/* ---------- Product head (.product-hero) ---------- */
-.fb-product-head {
-  padding: var(--s-row) 0 var(--s-block);
-}
-.fb-product-head__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  gap: var(--gap);
-  align-items: start;
-}
-.fb-product-head__text,
-.fb-product-head__media {
-  min-width: 0;
-}
-.fb-product-head__text {
-  display: grid;
-  gap: var(--s-row);
-  justify-items: start;
-}
-.fb-product-head__text > * {
-  margin: 0;
-  max-width: 100%;
-}
-.fb-product-head .kicker a {
-  text-decoration: none;
-}
-.fb-product-head .kicker a:hover {
-  text-decoration: underline;
-}
-.fb-product-head h1 {
-  font-size: var(--t-display);
-  font-weight: 500;
-  letter-spacing: -0.035em;
-  line-height: 1;
-  overflow-wrap: anywhere;
-  hyphens: auto;
-}
-.fb-product-head__lead {
-  font-size: var(--t-lead);
-  line-height: 1.5;
-  max-width: 52ch;
-}
-.fb-product-head__note {
-  font-size: 13px;
-  color: var(--muted);
-  max-width: 56ch;
-}
-.fb-product-head .lab-facts {
-  width: 100%;
-  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-}
-.fb-product-head__media figure {
-  margin: 0;
-}
-
 /* ---------- Configuration (.lab-config) ---------- */
 .fb-config-aside {
   display: grid;
@@ -166,17 +112,11 @@
   min-width: 0;
 }
 
-@media (max-width: 1050px) {
-  .fb-product-head__grid {
-    grid-template-columns: 1fr;
-  }
-}
 @media (max-width: 760px) {
   .fb-lab-hero .lab-hero-media {
     aspect-ratio: 4 / 5;
   }
-  .fb-lab-hero .lab-head h1,
-  .fb-product-head h1 {
+  .fb-lab-hero .lab-head h1 {
     font-size: var(--t-section);
   }
   .lab-section-head h2 {
@@ -184,11 +124,6 @@
   }
 }
 
-/* A notice between the section nav and the first section. */
-.fb-notice-row {
-  padding-top: var(--s-block);
-  padding-bottom: var(--s-block);
-}
 /* Two or three columns of plain lists and photographs inside a section. */
 .fb-columns {
   display: grid;

@@ -1,15 +1,14 @@
 // @vitest-environment jsdom
-// The draft product sheet (round 13, task C), rendered from fixture views: a product rich in options and files, one with
-// grouped finishes, one with a single photograph and few facts, and a minimal record. The blocks always come in the one
-// order and an absent one is simply missing; there is one h1 and one primary action; the stage's gallery steps with the
-// keyboard and its caption follows; the finishes keep the three states; the technical data stays in one closed
-// disclosure beside the files; and the review line links the draft and the current page both ways.
+// The product sheet (round 13, task C; the product page since round 14, task E), rendered from fixture views: a product rich
+// in options and files, one with grouped finishes, one with a single photograph and few facts, and a minimal record. The
+// blocks always come in the one order and an absent one is simply missing; there is one h1 and one primary action; the
+// stage's gallery steps with the keyboard and its caption follows; the finishes keep the three states; the technical data
+// stays in one closed disclosure beside the files; a configurator, given in the sheet's slot, follows the sheet.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { ProductSheet } from "@/components/floor-bath/product";
-import { ProductPage } from "@/components/site/ProductPage";
 import type { ProductView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { GROUPED, MINIMAL, NB, RICH, SINGLE } from "./product-fixtures";
@@ -30,7 +29,7 @@ afterEach(() => {
 });
 
 const render = (view: ProductView) => renderClient(<ProductSheet product={view} />);
-/** The page's blocks in document order: the review line, the title row, the sheet, each section, the enquiry band. */
+/** The page's blocks in document order: the title row, the sheet, each section, the enquiry band. */
 const blocks = (container: HTMLElement): string[] =>
   [...(container.querySelector("main")?.children ?? [])].map((block) => (block as HTMLElement).dataset.block ?? block.id);
 const panel = (container: HTMLElement): string[] =>
@@ -39,10 +38,10 @@ const sheet = (container: HTMLElement): HTMLElement => container.querySelector("
 
 describe("the sheet, one order for every product", () => {
   it.each([
-    ["a product rich in options and files", RICH, ["review", "title", "sheet", "documents", "related", "enquiry"], ["facts", "options", "action"]],
-    ["a product with grouped finishes", GROUPED, ["review", "title", "sheet", "documents", "related", "enquiry"], ["facts", "options", "action"]],
-    ["a product with a single photograph", SINGLE, ["review", "title", "sheet", "documents", "related", "enquiry"], ["facts", "options", "action"]],
-    ["a minimal record", MINIMAL, ["review", "title", "sheet", "enquiry"], ["facts", "action"]],
+    ["a product rich in options and files", RICH, ["title", "sheet", "documents", "related", "enquiry"], ["facts", "options", "action"]],
+    ["a product with grouped finishes", GROUPED, ["title", "sheet", "documents", "related", "enquiry"], ["facts", "options", "action"]],
+    ["a product with a single photograph", SINGLE, ["title", "sheet", "documents", "related", "enquiry"], ["facts", "options", "action"]],
+    ["a minimal record", MINIMAL, ["title", "sheet", "enquiry"], ["facts", "action"]],
   ] as const)("renders %s with only the blocks its record has data for, in the one order", (_, view, page, blocksOfPanel) => {
     const { container } = render(view);
 
@@ -103,21 +102,23 @@ describe("the sheet, one order for every product", () => {
   });
 });
 
-describe("the review line", () => {
-  it("says the page is a draft and links to the current page", () => {
-    const { container } = render(RICH);
-    const line = container.querySelector("[data-block=review]") as HTMLElement;
+describe("the configurator slot", () => {
+  const configurator = { title: "Επιλέξτε δοκιμή", content: <p data-testid="configurator">Διαμόρφωση δοκιμής</p> };
 
-    expect(line).toHaveTextContent("Πρόχειρο εναλλακτικής διάταξης");
-    expect(within(line).getByRole("link", { name: "Δείτε την τρέχουσα σελίδα" })).toHaveAttribute("href", "/products/rich-test");
+  it("places the configurator after the sheet and before the technical data, under its own heading", () => {
+    const { container } = renderClient(<ProductSheet product={RICH} configurator={configurator} />);
+    const section = container.querySelector("#configurator") as HTMLElement;
+
+    expect(blocks(container)).toEqual(["title", "sheet", "configurator", "documents", "related", "enquiry"]);
+    expect(within(section).getByRole("heading", { level: 2, name: "Επιλέξτε δοκιμή" })).toBeInTheDocument();
+    expect(within(section).getByTestId("configurator")).toBeInTheDocument();
+    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
   });
 
-  it("stands on the current page too, linking to the draft", () => {
-    const { container } = renderClient(<ProductPage product={RICH} locale="el" />);
-    const line = container.querySelector("[data-block=review]") as HTMLElement;
+  it("gives a product without a configurator no such section", () => {
+    const { container } = render(MINIMAL);
 
-    expect(container.querySelector("main")?.firstElementChild).toBe(line);
-    expect(within(line).getByRole("link", { name: "Δείτε την εναλλακτική διάταξη (πρόχειρο)" })).toHaveAttribute("href", "/draft/products/rich-test");
+    expect(container.querySelector("#configurator")).toBeNull();
   });
 });
 

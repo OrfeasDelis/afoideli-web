@@ -1,5 +1,6 @@
-// The draft product sheet's model (round 13, task C): one template for every product, so these pure rules decide what
-// it shows. A block or section appears only when the record declares data for it, in one fixed order; the facts state
+// The product sheet's model (round 13, task C; the product page since round 14, task E): one template for every product,
+// so these pure rules decide what it shows. A block or section appears only when the record declares data for it, or the
+// page gives it a slot, in one fixed order; the facts state
 // only what the record states, each once; finishes are grouped by the part they finish when the record says so; the
 // stage shows the photographs that have a file, each with its caption.
 import { describe, expect, it } from "vitest";
@@ -45,6 +46,13 @@ describe("which blocks and sections a product's sheet shows", () => {
 
   it("shows sizes as options even when the record lists no finish", () => {
     expect(sheetPlan(product({ formats: RICH.formats })).panel).toContain("options");
+  });
+
+  it("places a configurator the page gives first among the sections, and none when it gives none", () => {
+    expect(sheetPlan(RICH, { configurator: true }).sections).toEqual(["configurator", "documents", "related"]);
+    expect(sheetPlan(MINIMAL, { configurator: true }).sections).toEqual(["configurator"]);
+    expect(sheetPlan(RICH, { configurator: false }).sections).toEqual(sheetPlan(RICH).sections);
+    expect(SHEET_SECTION_ORDER).toEqual(["configurator", "documents", "related"]);
   });
 });
 

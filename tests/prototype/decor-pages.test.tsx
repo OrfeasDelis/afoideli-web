@@ -1,20 +1,50 @@
 // @vitest-environment jsdom
-// The decors of Pierre Vive have a thin product page each (round 11, task 2): the addresses nav.ts builds, the facts the page
-// shows as the dataset prints them, no thickness for the decor whose thickness the supplier prints two ways, and no link in
-// the page that goes to "#" or the shared page. Search leads each decor to its page and lists no result that has none.
+// The decors of Pierre Vive have a product page each (round 11, task 2), on the one product sheet since round 14, task E: the
+// addresses nav.ts builds, the facts the page shows as the dataset prints them, no thickness for the decor whose thickness
+// the supplier prints two ways, and no link in the page that goes to "#" or the shared page. Search leads each decor to its
+// page and lists no result that has none.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+vi.mock("server-only", () => ({}));
+
 import { demo } from "@/components/ds-preview/demo/data";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
-import { DecorView } from "@/components/prototype/DecorView";
+import { ProductSheet } from "@/components/floor-bath/product";
+import { demoProductPage } from "@/components/prototype/demo-product-view";
 import { DECOR_PAGES, decorPage, HREF, modelHref, searchHref } from "@/components/prototype/nav";
-import { decorTitle } from "@/components/prototype/page-titles";
+import type { ProductView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 
-afterEach(cleanup);
+/** jsdom has no IntersectionObserver, which the system's pieces may reach for. */
+class QuietObserver {
+  observe(): void {}
+  unobserve(): void {}
+  disconnect(): void {}
+}
+
+beforeEach(() => {
+  vi.stubGlobal("IntersectionObserver", QuietObserver);
+});
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
 
 const decors = demo.collections.flatMap((collection) => collection.decors ?? []);
+/** The non-breaking space between a value and its unit, as the views write it. */
+const NB = " ";
+
+function decorView(id: string): ProductView {
+  const page = DECOR_PAGES.find((entry) => entry.id === id);
+  const view = page === undefined ? null : demoProductPage(page.slug);
+  if (view === null) throw new Error(`no decor page ${id}`);
+  return view;
+}
+
+const renderDecor = (id: string): HTMLElement => renderClient(<ProductSheet product={decorView(id)} />).container;
+const factsOf = (container: HTMLElement): (string | null | undefined)[][] =>
+  [...container.querySelectorAll(".fb-product-facts > div")].map((row) => [row.querySelector("dt")?.textContent, row.querySelector("dd")?.textContent]);
 
 describe("the decor addresses", () => {
   it("gives each of the six Pierre Vive decors an address under /products", () => {
@@ -37,8 +67,9 @@ describe("the decor addresses", () => {
   });
 
   it("names each decor's page by the name its h1 shows", () => {
-    expect(decorTitle("pv-trace-mix")).toBe("Trace Mix");
-    expect(decorTitle("nothing")).toBeUndefined();
+    expect(decorView("pv-trace-mix").name).toBe("Trace Mix");
+    renderDecor("pv-trace-mix");
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Trace Mix");
   });
 });
 
@@ -54,44 +85,48 @@ describe("the search index", () => {
   });
 });
 
-describe("DecorView", () => {
-  it("shows size, thickness and codes as the dataset prints them, with a non-breaking space before the unit", () => {
-    const { container } = renderClient(<DecorView id="pv-vestige" />);
+describe("a decor's page", () => {
+  it("shows its type, size, thickness and codes as the dataset prints them, with a non-breaking space before the unit", () => {
+    const container = renderDecor("pv-vestige");
 
-    const facts = [...container.querySelectorAll(".lab-facts > div")].map((row) => [row.querySelector("dt")?.textContent, row.querySelector("dd")?.textContent]);
-
-    expect(facts).toEqual([
-      ["Μέγεθος", "60×120 cm"],
-      ["Πάχος", "9 mm"],
+    expect(factsOf(container)).toEqual([
+      ["Τύπος", "Διακοσμητικό πλακίδιο"],
+      ["Μέγεθος", `60×120${NB}cm`],
+      ["Πάχος", `9${NB}mm`],
       ["Κωδικοί", "PV136–PV139"],
     ]);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Vestige");
   });
 
-  it("leaves the thickness out for the decor whose thickness the supplier prints two ways, and says why", () => {
-    const { container } = renderClient(<DecorView id="pv-mosaico-3x3" />);
+  it("leaves the thickness out for the decor whose thickness the supplier prints two ways", () => {
+    const container = renderDecor("pv-mosaico-3x3");
 
-    const labels = [...container.querySelectorAll(".lab-facts dt")].map((term) => term.textContent);
-
-    expect(labels).toEqual(["Μέγεθος", "Κωδικοί"]);
-    expect(screen.getByText(/«3 mm» στη λεζάντα σ\.120/)).toBeInTheDocument();
-    expect(screen.getByText("Σε έλεγχο με τον κατασκευαστή")).toBeInTheDocument();
+    // Its long type takes a row of its own, after the short facts, as the sheet lays out every long value.
+    expect(factsOf(container).map(([label]) => label)).toEqual(["Μέγεθος", "Κωδικοί", "Τύπος"]);
+    // The source's other thickness, «3 mm», is not shown either.
+    expect(container.querySelector("main")).not.toHaveTextContent(/\b3\smm/u);
   });
 
-  it("says what the source does not give, which is colours, surfaces and availability", () => {
-    renderClient(<DecorView id="pv-vestige" />);
+  it("goes back through Πλακάκια and its collection, and names the collection beside the brand", () => {
+    const container = renderDecor("pv-papillon");
 
-    expect(screen.getByText(/Χρώματα, επιφάνειες και διαθεσιμότητα δεν αναφέρονται/)).toBeInTheDocument();
+    expect([...container.querySelectorAll(".crumb a")].map((link) => [link.textContent, link.getAttribute("href")])).toEqual([
+      ["Αρχική", "/"],
+      ["Πλακάκια", "/categories/tiles"],
+      ["Pierre Vive", "/collections/pierre-vive"],
+    ]);
+    expect(container.querySelector(".fb-product-title .kicker")).toHaveTextContent("Kronos · Pierre Vive");
   });
 
-  it("goes back to the decors of the collection", () => {
-    const { container } = renderClient(<DecorView id="pv-papillon" />);
+  it("lists the collection's other decors as its related products", () => {
+    const container = renderDecor("pv-papillon");
+    const related = container.querySelector("#related") as HTMLElement;
 
-    expect(container.querySelector('a[href="/collections/pierre-vive#products"]')).not.toBeNull();
+    expect([...related.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual(DECOR_PAGES.filter((page) => page.id !== "pv-papillon").map((page) => page.href));
   });
 
   it.each(decors.map((decor) => decor.id))("has no link to \"#\" or the shared page on %s", (id) => {
-    const { container } = renderClient(<DecorView id={id} />);
+    const container = renderDecor(id);
 
     const hrefs = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href"));
 

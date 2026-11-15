@@ -1,5 +1,5 @@
 // Technical data and files: the downloads beside the one technical disclosure (SITE_PLAN.md 3.3 item 10 and M-8), either
-// alone when the record has only one of the two. A collection's, and the draft product sheet's (round 13, task C).
+// alone when the record has only one of the two. A collection's, and the product sheet's (round 13, task C).
 import type { ReactElement } from "react";
 import { Downloads } from "@/components/ds/Downloads";
 import { CollectionSection } from "./CollectionSection";

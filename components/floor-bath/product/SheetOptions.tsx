@@ -5,7 +5,7 @@
 // (groupDisplay). The three states stay the system's swatch's: unavailable is
 // struck through, dimmed, aria-disabled and reads «Μη διαθέσιμο»; unknown has a dashed outline and reads «Κατόπιν
 // ερωτήματος» unless the record gives a note. One status line under the groups says which photograph is shown, or that
-// the finish has none (the words of site.finishLink, as the current page's).
+// the finish has none (the words of site.finishLink).
 import { useTranslations } from "next-intl";
 import type { MouseEvent, ReactElement } from "react";
 import { SwatchGroup } from "@/components/ds/Swatch";

@@ -192,7 +192,7 @@ export function thicknessValue(values: readonly string[]): string {
 }
 
 /**
- * Facts as a fact list shows them (the collection head's, and the draft product sheet's, round 13, task C): each label
+ * Facts as a fact list shows them (the collection head's, and the product sheet's, round 13, task C): each label
  * once, the first given wins; the short facts fill the cells first and the long ones, each a whole row, follow them,
  * so no cell stands alone.
  */
@@ -320,7 +320,7 @@ function matrixRow(row: FormatRowView, grip: string): ExplorerFormatRow {
   };
 }
 
-/** The record's legend as the one line under the explorer's size list (and the draft product sheet's size table). */
+/** The record's legend as the one line under the explorer's size list (and the product sheet's size table). */
 export function legendLine(view: Pick<CollectionView, "formatLegend">): string | undefined {
   const parts = view.formatLegend.map((item) => (item.badge === "" ? item.meaning : `${item.badge}: ${item.meaning}`));
   return parts.length === 0 ? undefined : parts.join(" · ");

@@ -1,8 +1,9 @@
-// The draft product sheet's model (round 13, task C): one template for every product, so these rules are its whole logic,
-// pure and tested (tests/floor-bath/product-model.test.ts). The sheet has a fixed order: the title row, the photographs
-// beside one column of blocks (the facts, the options, the action), then the technical data with the files, the related
-// products and the enquiry band. A block or section appears only when the record declares data for it; the facts state
-// only what the record states, each once; nothing branches on a slug or a brand. Content arrives only through the view.
+// The product sheet's model (round 13, task C; every product's page since round 14, task E): one template for every
+// product, so these rules are its whole logic, pure and tested (tests/floor-bath/product-model.test.ts). The sheet has a
+// fixed order: the title row, the photographs beside one column of blocks (the facts, the options, the action), then the
+// configurator when the page gives one in its slot, the technical data with the files, the related products and the
+// enquiry band. A block or section appears only when the record declares data for it; the facts state only what the
+// record states, each once; nothing branches on a slug or a brand. Content arrives only through the view.
 import type { GalleryImage } from "@/components/ds/Gallery/types";
 import type { SwatchOption } from "@/components/ds/Swatch";
 import { HREF } from "@/components/prototype/nav";
@@ -19,8 +20,15 @@ export type PanelBlock = "facts" | "options" | "action";
 export const PANEL_ORDER: readonly PanelBlock[] = ["facts", "options", "action"];
 
 /** The sections under the sheet, in their one order, before the enquiry band. */
-export type SheetSection = "documents" | "related";
-export const SHEET_SECTION_ORDER: readonly SheetSection[] = ["documents", "related"];
+export type SheetSection = "configurator" | "documents" | "related";
+export const SHEET_SECTION_ORDER: readonly SheetSection[] = ["configurator", "documents", "related"];
+
+/** What the page gives the sheet besides the record: whether its configurator slot is filled. */
+export interface SheetSlots {
+  readonly configurator: boolean;
+}
+
+const NO_SLOTS: SheetSlots = { configurator: false };
 
 /** The stage: the system's placeholder, one photograph in its frame, or the gallery with its thumbnails. */
 export type StageMode = "pending" | "single" | "gallery";
@@ -199,7 +207,7 @@ function stageMode(view: ProductView): StageMode {
 
 // ---------------------------------------------------------------- the plan
 
-export function sheetPlan(view: ProductView): SheetPlan {
+export function sheetPlan(view: ProductView, slots: SheetSlots = NO_SLOTS): SheetPlan {
   const facts = sheetFacts(view);
   const panel: Readonly<Record<PanelBlock, boolean>> = {
     facts: facts.facts.length > 0 || facts.notes.length > 0 || facts.scope !== undefined,
@@ -207,6 +215,7 @@ export function sheetPlan(view: ProductView): SheetPlan {
     action: true,
   };
   const sections: Readonly<Record<SheetSection, boolean>> = {
+    configurator: slots.configurator,
     documents: view.downloads.length > 0 || view.technical !== undefined,
     related: view.related.length > 0,
   };
@@ -224,7 +233,7 @@ export function sheetRequest(view: ProductView): EnquiryType {
   return primaryRequest(view.enquiry.types, familyOf(null));
 }
 
-/** Where the trail leads back to: the brand's category page, as the current page's, else the record's own way back. */
+/** Where the trail leads back to: the brand's category page, else the view's own way back (a demo product's category page). */
 export function sheetBack(view: ProductView): RecordBack {
   const back = recordBack(view.brand.slug);
   return back.href === HREF.soon ? { href: view.back.href, label: view.back.label } : back;

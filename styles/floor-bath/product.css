@@ -1,42 +1,17 @@
-/* The draft of an alternative product page layout (round 13, task C; components/floor-bath/product): a "sheet". The title
-   row runs across the page; from 1051px the photograph stage stands beside one column of compact blocks (facts, options,
-   the one action) and stays in view while the column scrolls, where the window is tall enough to hold it; then technical
-   data and files, the related products and the enquiry band, full width. The rhythm, the fact list, the notes, the
-   caption, the stage frame, the subheads, the card grid and the request band are the collection page's, shared from
-   collection.css; this file holds only what the sheet adds. Values are the Floor + Bath custom properties; breakpoints are
-   the design's, 1050px and 760px. */
+/* The product page (round 13, task C, as a draft; every product's page since round 14, task E; components/floor-bath/product):
+   a "sheet". The title row runs across the page; from 1051px the photograph stage stands beside one column of compact blocks
+   (facts, options, the one action) and stays in view while the column scrolls, where the window is tall enough to hold it;
+   then the configurator where the page has one, technical data and files, the related products and the enquiry band, full
+   width. The rhythm, the fact list, the notes, the caption, the stage frame, the section heads, the subheads, the card grid
+   and the request band are the collection page's, shared from collection.css; this file holds only what the sheet adds.
+   Values are the Floor + Bath custom properties; breakpoints are the design's, 1050px and 760px. */
 
-/* ---------- The review line: a note about the page, never product content ---------- */
-.fb-product-review {
-  padding-block: 7px;
-  background: var(--surface-editorial);
-}
-.fb-product-review p {
-  margin-block: 0;
-  font-size: 12px;
-  line-height: 1.5;
-  color: var(--color-text-secondary);
-}
-.fb-product-review a {
-  color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-/* The line's link and the kicker's links are short words in small type: each takes the touch size as its target, its
-   padding taken back by a margin of the same size, so the line keeps its height. */
-.fb-product-review a,
+/* The kicker's links are short words in small type: each takes the touch size as its target, its padding taken back by a
+   margin of the same size, so the line keeps its height. */
 .fb-product-title .kicker a {
   display: inline-block;
   padding-block: calc((var(--size-touch) - 18px) / 2);
   margin-block: calc((18px - var(--size-touch)) / 2);
-}
-/* On the current product page the line stands above the head, which keeps the spacing it had as the page's first child. */
-.site-frame .site-main:has(> .fb-product-review:first-child + .fb-detail-head) {
-  padding-top: 0;
-  padding-bottom: 0;
-}
-.site-frame .site-main:has(> .fb-product-review:first-child + .fb-detail-head) > * + * {
-  margin-top: 0;
 }
 
 /* ---------- The name: a step under the collection's, so a long product name keeps to two lines ---------- */

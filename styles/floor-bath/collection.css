@@ -4,7 +4,7 @@
    the section step (not the page step). Text a visitor reads is ink at the body size; the design's 8 to 10px sizes stay for
    kickers and labels only, and nothing a visitor must read is under 12px. Large Greek headings keep a leading of 1 or more,
    so that accented capitals are not cut. Breakpoints are the design's: 1050px and 760px.
-   Round 13, task C: the draft product sheet (product.css, main.fb-product) shares this page's rhythm and its fact list,
+   Round 13, task C: the product sheet (product.css, main.fb-product) shares this page's rhythm and its fact list,
    notes, caption, stage frame, subheads, card grid and request band; those rules name both pages in an :is() list. */
 
 /* ---------- The rhythm ---------- */

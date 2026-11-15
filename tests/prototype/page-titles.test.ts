@@ -7,7 +7,6 @@ import {
   cleanTitle,
   collectionTitle,
   KITCHEN_TITLE,
-  modelTitle,
   sanitarySubTitle,
   siteTitle,
   tileSubTitle,
@@ -46,15 +45,14 @@ describe("titleMeta", () => {
 });
 
 describe("the names of the pages built from the demo dataset", () => {
-  it("are the category, brand, collection, model and kitchen names the views show", () => {
+  // A product page's name is its view's (tests/prototype/product-routing.test.tsx), for the demo products as for records.
+  it("are the category, brand, collection and kitchen names the views show", () => {
     expect(categoryTitle("sanitary")).toBe("Είδη υγιεινής");
     expect(categoryTitle("not-a-category")).toBeUndefined();
     expect(brandTitle("kronos")).toBe("Kronos");
     expect(brandTitle("nope")).toBeUndefined();
     expect(collectionTitle("pierre-vive")).toBe("Pierre Vive");
     expect(collectionTitle("nope")).toBeUndefined();
-    expect(modelTitle("flow")).toBe("Flow");
-    expect(modelTitle("nope")).toBeUndefined();
     expect(KITCHEN_TITLE).toMatch(/Kover/i);
   });
 
@@ -66,7 +64,7 @@ describe("the names of the pages built from the demo dataset", () => {
   });
 
   it("never contain the placeholder marker", () => {
-    const names = [categoryTitle("tiles"), brandTitle("florim"), collectionTitle("kore"), modelTitle("highline"), KITCHEN_TITLE, sanitarySubTitle("wc"), sanitarySubTitle("baths")];
+    const names = [categoryTitle("tiles"), brandTitle("florim"), collectionTitle("kore"), KITCHEN_TITLE, sanitarySubTitle("wc"), sanitarySubTitle("baths")];
     for (const name of names) expect(name).not.toContain("[PLACEHOLDER]");
   });
 });

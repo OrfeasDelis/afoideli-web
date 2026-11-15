@@ -22,7 +22,7 @@ import "@/styles/floor-bath/pages.css";
 import "@/styles/floor-bath/detail.css";
 // Round 13, task B: the one compact collection template for every product family.
 import "@/styles/floor-bath/collection.css";
-// Round 13, task C: the draft of an alternative product page layout, at /draft/products/<slug>, and its review line.
+// Round 13, task C: the product sheet, every product's page since round 14, task E.
 import "@/styles/floor-bath/product.css";
 
 // Every tab reads «<page name> · <company name>» and Home the company name alone; the company name is the site record's.

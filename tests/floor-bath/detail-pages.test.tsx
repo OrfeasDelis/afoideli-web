@@ -1,15 +1,13 @@
 // @vitest-environment jsdom
-// Round 13, task 5: the collection, product and kitchen pages on the Floor + Bath page structure. The pieces (fact rail, section
-// nav, section, readout), the breadcrumb trails of the detail pages, and what each rebuilt view states: one h1, the trail from
-// Home, a fact rail that holds only what the record states, and the sections a record has.
+// Round 13, task 5: the kitchen page on the Floor + Bath page structure, and the pieces the detail pages share (fact rail,
+// section nav, section, readout), with the breadcrumb trails of the detail pages: one h1, the trail from Home, a fact rail
+// that holds only what the record states, and the sections a record has. The product pages are the one sheet since round
+// 14, task E (tests/floor-bath/product-sheet.test.tsx).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { ConfigReadout, FactRail, LabSection, SectionNav } from "@/components/floor-bath/detail";
-import { DecorView } from "@/components/prototype/DecorView";
 import { KitchenView } from "@/components/prototype/KitchenView";
-import { HighlineView } from "@/components/prototype/ModelViews";
-import { ThinModelView } from "@/components/prototype/ThinModelView";
 import { detailTrail, productTrail } from "@/components/prototype/trails";
 import { renderClient } from "../behaviour/render-client.tsx";
 
@@ -102,30 +100,6 @@ describe("the trails", () => {
     expect(labels(productTrail({ href: real.href, label: "Nostromo" }, real))).toEqual(["Αρχική", "Nostromo"]);
     expect(labels(productTrail(back, { slug: "zucchetti-octo-x", name: "Octo X", href: "/collections/zucchetti-octo-x" }))).toEqual(["Αρχική", "Μπαταρίες"]);
     expect(labels(productTrail(back, null))).toEqual(["Αρχική", "Μπαταρίες"]);
-  });
-});
-
-describe("the product pages", () => {
-  it("open the Highline page with one h1, the trail through the furniture category and a rail of its type", () => {
-    const { container } = renderClient(<HighlineView />);
-    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    expect(trailOf(container).slice(0, 2)).toEqual(["Αρχική", "Έπιπλα μπάνιου"]);
-    expect(railOf(container)).toHaveLength(1);
-    expect(container.querySelector("#finishes")).not.toBeNull();
-  });
-
-  it("show a thin model's one stated type, and the notice for the rest", () => {
-    const { container } = renderClient(<ThinModelView id="flow" backHref="/categories/sanitary" backLabel="Είδη υγιεινής" />);
-    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    expect(trailOf(container)).toEqual(["Αρχική", "Είδη υγιεινής", "Flow"]);
-    expect(railOf(container)).toHaveLength(1);
-    expect(screen.getByText("Δεν αναφέρονται στην πηγή")).toBeInTheDocument();
-  });
-
-  it("put a decor under its collection in the trail, and show only the size, thickness and codes in the rail", () => {
-    const { container } = renderClient(<DecorView id="pv-vestige" />);
-    expect(trailOf(container)).toEqual(["Αρχική", "Πλακάκια", "Pierre Vive", "Vestige"]);
-    expect(railOf(container).map((fact) => fact[0])).toEqual(["Μέγεθος", "Πάχος", "Κωδικοί"]);
   });
 });
 

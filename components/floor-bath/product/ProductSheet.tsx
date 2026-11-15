@@ -1,15 +1,18 @@
-// The draft of an alternative product page layout (round 13, task C), a "sheet": one template for every product,
-// generated from the content layer's ProductView alone. The review line; the title row across the page; then, from
-// 1050px, the photograph stage beside one column of compact blocks (facts, options, the one action), the stage staying
-// in view while the column scrolls where the window is tall enough; then, full width, the technical data in one closed
-// disclosure beside the files, the related products as one row of cards, and the enquiry band. On phones the same order
-// stacks. A block or section shows only when the record has data for it (model.ts); nothing branches on a slug or a
-// brand. The stage and the finishes share one selection, as on the current page (SITE_PLAN.md 3.6, item 13).
+// The product page (round 13, task C, as a draft; every product's page since round 14, task E), a "sheet": one template
+// for every product, generated from the content layer's ProductView alone, plus one optional typed slot, the configurator
+// (the one per-product piece, given by the route's small registry, as the collection page's). The title row across the
+// page; then, from 1050px, the photograph stage beside one column of compact blocks (facts, options, the one action), the
+// stage staying in view while the column scrolls where the window is tall enough; then, full width, the configurator, the
+// technical data in one closed disclosure beside the files, the related products as one row of cards, and the enquiry
+// band. On phones the same order stacks. A block or section shows only when the record has data for it, or the slot is
+// filled (model.ts); nothing branches on a slug or a brand. The stage and the finishes share one selection (SITE_PLAN.md
+// 3.6, item 13).
 import type { ReactElement } from "react";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
-import { LayoutDraftLine } from "@/components/prototype/LayoutDraftLine";
 import { FinishLinkProvider } from "@/components/site/FinishLink";
 import type { ProductView } from "@/lib/content";
+import { CollectionSection } from "../collection/CollectionSection";
+import type { ConfiguratorSlot } from "../collection/CollectionPage";
 import { DocumentsSection } from "../collection/DocumentsSection";
 import { sheetPlan, sheetRequest, stagePictures, type SheetSection } from "./model";
 import { RelatedSection } from "./RelatedSection";
@@ -19,10 +22,24 @@ import { SheetTitle } from "./SheetTitle";
 
 export interface ProductSheetProps {
   readonly product: ProductView;
+  /** A configurator for the product's choices (Octo X's), shown after the sheet under its own heading. */
+  readonly configurator?: ConfiguratorSlot;
 }
 
-function Section({ id, view }: { readonly id: SheetSection; readonly view: ProductView }): ReactElement {
+interface SectionProps {
+  readonly id: SheetSection;
+  readonly view: ProductView;
+  readonly configurator?: ConfiguratorSlot;
+}
+
+function Section({ id, view, configurator }: SectionProps): ReactElement | null {
   switch (id) {
+    case "configurator":
+      return configurator === undefined ? null : (
+        <CollectionSection id="configurator" kicker="Διαμόρφωση" title={configurator.title}>
+          {configurator.content}
+        </CollectionSection>
+      );
     case "documents":
       return <DocumentsSection view={view} />;
     case "related":
@@ -30,13 +47,12 @@ function Section({ id, view }: { readonly id: SheetSection; readonly view: Produ
   }
 }
 
-export function ProductSheet({ product: view }: ProductSheetProps): ReactElement {
-  const plan = sheetPlan(view);
+export function ProductSheet({ product: view, configurator }: ProductSheetProps): ReactElement {
+  const plan = sheetPlan(view, { configurator: configurator !== undefined });
   const pictures = stagePictures(view);
   const request = sheetRequest(view);
   return (
     <main id="main" className="site-main fb-product">
-      <LayoutDraftLine slug={view.slug} href={view.href} on="draft" />
       <SheetTitle view={view} />
       <FinishLinkProvider finishes={pictures.finishes}>
         <div className="shell fb-product-sheet" data-block="sheet">
@@ -48,7 +64,7 @@ export function ProductSheet({ product: view }: ProductSheetProps): ReactElement
         </div>
       </FinishLinkProvider>
       {plan.sections.map((section) => (
-        <Section key={section} id={section} view={view} />
+        <Section key={section} id={section} view={view} configurator={configurator} />
       ))}
       <EnquirySection name={view.name} type={request} />
     </main>

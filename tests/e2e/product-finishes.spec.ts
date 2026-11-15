@@ -1,9 +1,11 @@
-// SITE_PLAN.md 3.6, item 13, in Chromium, Firefox and WebKit against the production build: on a product page built from a
-// content record, a finish chosen shows its photograph, a thumbnail chosen selects its finish, and a finish with no
-// photograph says so and leaves the stage as it is. The pages are the installed Zucchetti ZOX564, whose six finishes each
-// have a photograph, and the Ceramica Cielo Itaca oval washbasin, whose finishes mostly have none. The prototype is Greek
-// only, so the pages are Greek. No page logs a console error or a page error, and none scrolls sideways. The words come
-// from the site's messages. No colour or font literal appears in this file: npm run verify scans it.
+// SITE_PLAN.md 3.6, item 13, in Chromium, Firefox and WebKit against the production build: on the product sheet (every
+// product's page since round 14, task E) built from a content record, a finish chosen shows its photograph, a thumbnail
+// chosen selects its finish, and a finish with no photograph says so and leaves the stage as it is. The pages are the
+// installed Zucchetti ZOX564, whose six finishes each have a photograph, and the Ceramica Cielo Itaca oval washbasin, whose
+// finishes mostly have none. The gallery steps with the arrow keys. On Octo X, whose choices are its configurator's in the
+// sheet's slot, a «Στη φωτογραφία» row sets the configurator through the address, and the address restores it. The
+// prototype is Greek only, so the pages are Greek. No page logs a console error or a page error, and none scrolls
+// sideways. The words come from the site's messages. No colour or font literal appears in this file: npm run verify scans it.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { expect, test, type Page } from "@playwright/test";
@@ -19,6 +21,7 @@ const none = (finish: string): string => words.none.replace("{finish}", finish);
 
 const ZUCCHETTI = "/products/zucchetti-zox564";
 const CIELO = "/products/ceramica-cielo-itaca-oval-washbasin";
+const OCTO_X = "/products/zucchetti-octo-x";
 
 /** The page's console errors and page errors from now on. */
 function errorsOf(page: Page): readonly string[] {
@@ -36,8 +39,8 @@ async function stageFile(page: Page): Promise<string> {
   return decodeURIComponent(src);
 }
 
-/** The finish group's status line; the site's search drawer has a status line of its own. */
-const status = (page: Page) => page.locator("#finishes p[role=status]");
+/** The finishes' status line, in the sheet's options block; the site's search field has a status line of its own. */
+const status = (page: Page) => page.locator("[data-block=options] p[role=status]");
 
 test.describe("a product page's finishes and photographs", () => {
   test("show a finish's photograph when it is chosen, and say which finish it shows", async ({ page }) => {
@@ -65,6 +68,17 @@ test.describe("a product page's finishes and photographs", () => {
     await expect.poll(() => stageFile(page)).toContain("zox564-xp21.webp");
   });
 
+  test("step through the photographs with the arrow keys once the gallery has focus, and select the finish shown", async ({ page }) => {
+    await openHydrated(page, ZUCCHETTI);
+    const thumbs = page.locator(".ad-gallery__thumb");
+    await thumbs.first().focus();
+    await page.keyboard.press("ArrowRight");
+    await expect(thumbs.nth(1)).toHaveAttribute("aria-current", "true");
+    await expect(thumbs.first()).toHaveAttribute("aria-current", "false");
+    await expect.poll(() => stageFile(page)).toContain("zox564-xp21.webp");
+    await expect(page.getByRole("radio", { name: /PVD Brushed Chocolate/ })).toHaveAttribute("aria-checked", "true");
+  });
+
   test("say that a finish has no photograph, and leave the stage as it is", async ({ page }) => {
     const errors = errorsOf(page);
     await openHydrated(page, CIELO);
@@ -85,4 +99,22 @@ test.describe("a product page's finishes and photographs", () => {
       expect(overflow).toBeLessThanOrEqual(0);
     });
   }
+});
+
+test.describe("the Octo X page's configurator, in the sheet's slot", () => {
+  /** The model the configurator's summary names. */
+  const model = (page: Page) => page.locator("#configurator .site-config__id .type-h2");
+
+  test("follows a «Στη φωτογραφία» row into the address, and restores the choice from the address", async ({ page }) => {
+    const errors = errorsOf(page);
+    await openHydrated(page, OCTO_X);
+    await page.locator(".fb-product-stage .ad-shown a", { hasText: "ZOX5516" }).click();
+    await expect(page).toHaveURL(/[?&]m=ZOX5516&f=xp41/u);
+    await expect(model(page)).toHaveText("ZOX5516");
+    const address = new URL(page.url());
+    await openHydrated(page, `${address.pathname}${address.search}`);
+    await expect(model(page)).toHaveText("ZOX5516");
+    await expect(page.locator("#configurator").getByRole("radio", { name: /PVD Brushed Gold/ })).toHaveAttribute("aria-checked", "true");
+    expect(errors).toEqual([]);
+  });
 });

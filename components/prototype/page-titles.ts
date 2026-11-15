@@ -1,8 +1,9 @@
 // The document titles of the prototype's pages (round 11, task 1). A tab reads «<page name> · <company name>», and Home reads
 // the company name alone: the layout sets the template (siteTitle), every page file gives only its name (titleMeta), so the
 // page files stay thin. A page's name is the string its h1 shows, found in the same data the view reads: the demo dataset
-// for the pages built from it, the content record (read by the page file, cleaned here) for the others. A title never
-// carries the literal [PLACEHOLDER] marker of seed copy. No descriptions: there is no approved copy for them.
+// for the pages built from it, the view (read by the page file, cleaned here) for the others, every product page among them
+// since round 14, task E. A title never carries the literal [PLACEHOLDER] marker of seed copy. No descriptions: there is no
+// approved copy for them.
 import type { Metadata } from "next";
 import { demo } from "@/components/ds-preview/demo/data";
 import { categoryLabel, CATEGORY_IDS, cleanLabel, SANITARY_SUBS } from "./nav";
@@ -26,12 +27,6 @@ export function titleMeta(name: string | null | undefined): Metadata {
   return title === undefined ? {} : { title };
 }
 
-/** The draft product page's name (round 13, task C): the product's, marked as the draft, so its tab tells apart from the current page's. */
-export function draftTitle(name: string | null | undefined): string | undefined {
-  const title = cleanTitle(name);
-  return title === undefined ? undefined : `${title} (πρόχειρο)`;
-}
-
 export function categoryTitle(id: string): string | undefined {
   return (CATEGORY_IDS as readonly string[]).includes(id) ? categoryLabel(id) : undefined;
 }
@@ -44,15 +39,6 @@ export function brandTitle(id: string): string | undefined {
 
 export function collectionTitle(id: string): string | undefined {
   return demo.collections.find((collection) => collection.id === id)?.name;
-}
-
-export function modelTitle(id: string): string | undefined {
-  return demo.models.find((model) => model.id === id)?.name;
-}
-
-/** A decor's name (Vestige, Trace Mix), as its page's h1 shows it. */
-export function decorTitle(id: string): string | undefined {
-  return demo.collections.flatMap((collection) => collection.decors ?? []).find((decor) => decor.id === id)?.name;
 }
 
 /** The kitchen programme's name, as its page's h1 shows it. */

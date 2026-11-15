@@ -1,6 +1,7 @@
-// The head of a collection page as the design's collection pages draw it (Collection SensiTerre, I Catini, Otis: .lab-hero,
+// The head of a detail page as the design's collection pages draw it (Collection SensiTerre, I Catini, Otis: .lab-hero,
 // .lab-head in floor-bath.css): the breadcrumb, then the manufacturer block, the page's name as the one h1, and a deck, with
-// the photograph and the fact rail after it as children. The h1 is the page's one h1.
+// the photograph and the fact rail after it as children. The h1 is the page's one h1. The kitchen page uses it; the
+// collection and product pages have their own compact templates since round 14.
 import Link from "next/link";
 import type { ReactElement, ReactNode } from "react";
 import { Breadcrumb } from "../Breadcrumb";
@@ -43,49 +44,6 @@ export function LabHead({ trail, current, brand, note, title, deck, actions, chi
           )}
         </div>
         {children}
-      </div>
-    </section>
-  );
-}
-
-export interface ProductHeadProps {
-  readonly trail: Trail;
-  /** The current page's name in the breadcrumb. */
-  readonly current: string;
-  /** The kicker line: the manufacturer, the collection and the type, with links where the site has a page. */
-  readonly kicker: ReactNode;
-  readonly title: string;
-  readonly lead?: string;
-  /** The fact rail. */
-  readonly facts?: ReactNode;
-  /** The actions after the facts. */
-  readonly actions?: ReactNode;
-  /** A line under the actions: what the source does not give. */
-  readonly note?: string;
-  /** The gallery or the photograph beside the text. */
-  readonly media: ReactNode;
-}
-
-/**
- * The head of a product page as the design's Product and Otis Product pages draw it (.product-hero): the breadcrumb, then
- * two columns, the text (kicker line, the name as the one h1, a lead, the fact rail, the actions) beside the media.
- */
-export function ProductHead({ trail, current, kicker, title, lead, facts, actions, note, media }: ProductHeadProps): ReactElement {
-  return (
-    <section className="product-hero fb-product-head fb-detail-head">
-      <div className="shell">
-        <Breadcrumb items={trail} current={current} />
-        <div className="fb-product-head__grid">
-          <div className="fb-product-head__text">
-            <p className="kicker">{kicker}</p>
-            <h1>{title}</h1>
-            {lead === undefined ? null : <p className="fb-product-head__lead">{lead}</p>}
-            {facts}
-            {actions === undefined ? null : <div className="fb-actions">{actions}</div>}
-            {note === undefined ? null : <p className="fb-product-head__note">{note}</p>}
-          </div>
-          <div className="fb-product-head__media">{media}</div>
-        </div>
       </div>
     </section>
   );
