@@ -34,6 +34,11 @@ html {
   .header-cluster {
     gap: 6px;
   }
+  /* The search button steps aside so the wordmark shows whole beside «Λίστα» and «Μενού»; the menu panel carries its own search
+     field on small screens. An open field keeps its button (the one that closes it). */
+  .header-in:not(:has(.header-search-field)) .hbtn--search {
+    display: none;
+  }
   .header-in {
     position: relative;
   }

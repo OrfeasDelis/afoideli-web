@@ -28,28 +28,6 @@
 /* A column of .ad-cols that narrows below its content, so that a wide table inside scrolls in its own region. */
 .site-col { min-width: var(--space-0); }
 
-/* ---------- M-1 Opener figure: to the window's edge, its caption row inside the page width ---------- */
-.site-main > .site-bleed:first-child { margin-top: calc(var(--space-0) - var(--space-8)); }
-.site-bleed__caption {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: var(--space-2) var(--space-6);
-  padding-top: var(--space-3);
-}
-
-/* ---------- M-2 Statement: one centred block ---------- */
-.site-statement {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--space-6);
-  text-align: center;
-}
-.site-statement__actions { justify-content: center; }
-.site-statement--home { padding-block: var(--space-section-sm); }
-
 /* ---------- M-3 Section header with a link or a count ---------- */
 .site-headrow {
   display: flex;
@@ -143,26 +121,14 @@
   .site-main > * + *,
   .site-listing > * + * { margin-top: var(--space-section); }
   .site-editorial { --site-editorial-margin: var(--layout-margin-md); row-gap: var(--space-section); }
-  .site-statement--home { padding-block: var(--space-section); }
 }
 
 /* ---------- From 1024px ---------- */
 @container page (min-width: 1024px) {
   .site-editorial { --site-editorial-margin: var(--layout-margin-lg); }
   .site-editorial__item--full > .ad-media { aspect-ratio: var(--aspect-wide); }
-  .site-statement { grid-column: 4 / span 6; }
-  .site-statement--home { padding-block: var(--space-32); }
-  .site-grid--five { --ad-cols: 5; }
   .site-gallery--wide .ad-gallery__stage { aspect-ratio: var(--aspect-wide); }
 }
-
-/* ---------- M-2 Statement, placed: columns 4 to 9 from 1024px; the Home statement's padding stands in for the section gap ---------- */
-@container page (min-width: 1024px) { .site-statement { grid-column: 4 / span 6; } }
-@container page (min-width: 600px) { .site-statement--home { padding-block: var(--space-section); } }
-@container page (min-width: 1024px) { .site-statement--home { padding-block: var(--space-32); } }
-
-/* ---------- M-5 Five entry tiles across from 1024px (deviation 2): the system grid's own column count ---------- */
-@container page (min-width: 1024px) { .site-grid--five { --ad-cols: 5; } }
 
 /* The request areas (contact, every enquiry band) stand on the site's one clay surface, a surface only: the form's inputs,
    selects and choice cards keep the system's paper ground and control borders, so their boundaries stay above 3:1. */
@@ -271,68 +237,10 @@
 .ad-mega__group[data-active="true"] > .ad-mega__title { text-decoration: underline; text-underline-offset: 4px; }
 .site-fade-in { animation: site-config-fade var(--duration-base) var(--easing-standard); }
 
-/* ---------- Home opener (DECISIONS.md, round 7): photographs that follow one another, the introduction on a solid band ---------- */
-.site-hero__stage { position: relative; }
-.site-hero__slides { display: grid; }
-.site-hero__slide {
-  grid-area: 1 / 1;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity calc(var(--duration-slow) * 2) var(--easing-standard), visibility 0s linear calc(var(--duration-slow) * 2);
-}
-.site-hero__slide[data-active="true"] { opacity: 1; visibility: visible; transition-delay: 0s; }
-.site-hero__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-6); padding-top: var(--space-3); }
-.site-hero__caption { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-6); }
-.site-hero__controls { display: flex; align-items: center; gap: var(--space-4); }
-.site-hero__dots { display: flex; }
-.site-hero__dot { position: relative; width: var(--size-touch); height: var(--size-touch); padding: var(--space-0); border: 0; background: none; cursor: pointer; }
-.site-hero__dot::after { content: ""; position: absolute; inset-inline: var(--space-2); top: 50%; height: var(--border-rule); background: var(--color-border-control); }
-.site-hero__dot[aria-current="true"]::after { height: calc(var(--border-rule) * 2); margin-top: calc(var(--border-rule) / -2); background: var(--color-text-primary); }
-
+/* The Home showrooms' photograph, from 1024px (the showroom views keep it). */
 @container page (min-width: 1024px) {
   .site-showroom .ad-media--3x2 { aspect-ratio: var(--aspect-wide); }
 }
-
-/* Round 12: the opener's photograph fills the window under the header, less the caption row (its padding-top and the dots' size-touch), at every width.
-   A departure the user's instruction covers: the frame is the window's height, not an aspect token. The minimum keeps a very short window from crushing it. */
-.site-hero .ad-media--wide {
-  width: 100%;
-  aspect-ratio: auto;
-  height: calc(100svh - var(--layout-header-height-sm) - var(--space-3) - var(--size-touch));
-  min-height: calc(var(--space-32) * 3);
-}
-
-/* ---------- Centred section head (round 12), the choice under it and the one centred action under a rail ---------- */
-.site-centrehead { display: grid; justify-items: center; gap: var(--space-3); margin-bottom: var(--space-6); text-align: center; }
-.site-browse__choice { display: flex; justify-content: center; margin-bottom: var(--space-6); }
-.site-centreaction { display: flex; justify-content: center; margin-top: var(--space-8); }
-
-/* ---------- Rail (round 12): one row that scrolls sideways with snapping. A tile rail shows 1.5, 2.5 and 4.5 items, a card rail 1.25, 2.25 and 3.25;
-   an item is the row's width less the gaps it shows, over the count. The row's padding leaves room for a card's focus ring; its negative margin takes it back. ---------- */
-.site-rail { --site-rail-gap: var(--layout-gutter-sm); }
-.site-rail__nav { display: flex; justify-content: center; gap: var(--space-2); margin-bottom: var(--space-4); }
-.site-rail__row { overflow-x: auto; scroll-snap-type: x; scroll-padding-inline: var(--space-2); padding: var(--space-2); margin-inline: calc(-1 * var(--space-2)); }
-.site-rail__list { display: flex; gap: var(--site-rail-gap); padding: var(--space-0); list-style: none; }
-.site-rail__item { flex: 0 0 auto; min-width: 0; scroll-snap-align: start; }
-.site-rail--tile .site-rail__item { flex-basis: calc((100% - var(--site-rail-gap)) / 1.5); }
-.site-rail--card .site-rail__item { flex-basis: calc((100% - var(--site-rail-gap)) / 1.25); }
-
-/* ---------- The photograph between sections (round 12): the wide feature's photograph runs to the window's edges, its words stay inside the page width ---------- */
-.site-pause__body { margin-top: var(--space-8); }
-
-@container page (min-width: 600px) {
-  .site-rail { --site-rail-gap: var(--layout-gutter-lg); }
-  .site-rail--tile .site-rail__item { flex-basis: calc((100% - 2 * var(--site-rail-gap)) / 2.5); }
-  .site-rail--card .site-rail__item { flex-basis: calc((100% - 2 * var(--site-rail-gap)) / 2.25); }
-}
-
-@container page (min-width: 1024px) {
-  .site-rail--tile .site-rail__item { flex-basis: calc((100% - 4 * var(--site-rail-gap)) / 4.5); }
-  .site-rail--card .site-rail__item { flex-basis: calc((100% - 3 * var(--site-rail-gap)) / 3.25); }
-  .site-pause .ad-media--3x2 { aspect-ratio: var(--aspect-wide); }
-  .site-hero .ad-media--wide { height: calc(100svh - var(--layout-header-height) - var(--space-3) - var(--size-touch)); }
-}
-
 /* ---------- Home categories: one large row each, the photograph of the one in hand beside the list ---------- */
 .site-index { align-items: start; }
 .site-index__list { display: grid; border-top: var(--border-hairline) solid var(--color-border-subtle); }
@@ -368,30 +276,6 @@
   .site-index__preview { display: block; position: sticky; top: var(--space-6); }
 }
 
-/* ---------- Home brand band: the brands drift past on the footer's dark ground, in beige ---------- */
-.site-marquee { padding-block: var(--space-12); background: var(--footer-bg); color: var(--color-text-inverse); }
-.site-marquee a,
-.site-marquee .ad-btn,
-.site-marquee .ad-arrowlink { color: var(--color-text-inverse); }
-.site-marquee__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-10); }
-.site-marquee__tools { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6); }
-.site-marquee__viewport { overflow: hidden; }
-.site-marquee__track { display: flex; width: max-content; animation: site-marquee calc(var(--duration-slow) * 125) linear infinite; }
-.site-marquee__line { display: flex; flex: none; align-items: center; gap: var(--space-16); padding-inline-end: var(--space-16); }
-.site-marquee__brand { display: flex; align-items: center; min-height: var(--size-touch); color: var(--color-text-inverse-secondary); text-decoration: none; transition: color var(--duration-fast) var(--easing-standard); }
-.site-marquee .site-marquee__brand { color: var(--color-text-inverse-secondary); }
-.site-marquee .site-marquee__brand:hover { color: var(--color-text-inverse); }
-.site-marquee__logo { display: block; width: calc(var(--space-16) * 2); height: var(--space-10); background: currentcolor; mask: var(--logo) center / contain no-repeat; -webkit-mask: var(--logo) center / contain no-repeat; }
-.site-marquee[data-paused="true"] .site-marquee__track,
-.site-marquee__viewport:hover .site-marquee__track,
-.site-marquee__viewport:focus-within .site-marquee__track { animation-play-state: paused; }
-.site-marquee[data-motion="reduce"] .site-marquee__track { width: auto; animation: none; }
-.site-marquee[data-motion="reduce"] .site-marquee__line { flex-wrap: wrap; row-gap: var(--space-6); }
-.site-marquee[data-motion="reduce"] .site-marquee__line[aria-hidden="true"] { display: none; }
-@keyframes site-marquee {
-  to { transform: translateX(-50%); }
-}
-
 /* ---------- Home showrooms: the photograph, its name on a solid band, and the system's card under it ---------- */
 .site-showroom { display: grid; gap: var(--space-6); align-content: start; }
 .site-showroom__media { position: relative; overflow: hidden; }
@@ -415,15 +299,6 @@
 
 /* ---------- Dimension-line options (DECISIONS.md, round 8): no box; the options on one hairline, the chosen one standing on a short ink bar ---------- */
 .site-frame { display: contents; }
-
-/* ---------- The header over the Home opener (round 12; round 13): the Floor + Bath header is the transparent one there (components/floor-bath/Header, variant over-image; styles/floor-bath).
-   SiteFrame sets data-header="over" on Home only, and the header leaves the flow and lies over the top of the page, so the opener starts at the top of the window. ---------- */
-/* The opener starts at the top of the window: its frame is the window's height less the caption row only. */
-/* Below 600px the caption and the controls stand on two rows, so two rows are left under the photograph. */
-.site-frame[data-header="over"] .site-hero .ad-media--wide { height: calc(100svh - var(--space-3) - var(--space-2) - 2 * var(--size-touch)); }
-@container page (min-width: 600px) {
-  .site-frame[data-header="over"] .site-hero .ad-media--wide { height: calc(100svh - var(--space-3) - var(--size-touch)); }
-}
 
 .site-frame .ad-segmented { display: flex; align-items: flex-start; gap: 0 var(--space-6); padding: 0; border: 0; border-bottom: var(--border-hairline) solid var(--color-border-subtle); border-radius: var(--radius-none); }
 .site-frame .ad-segmented button {

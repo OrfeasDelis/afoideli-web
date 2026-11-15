@@ -11,6 +11,7 @@ import { getSite } from "@/lib/content";
 import "@/design-system/floor-bath/generated/floor-bath.css";
 import "@/styles/floor-bath/bridge.css";
 import "@/styles/floor-bath/shell.css";
+import "@/styles/floor-bath/home.css";
 
 // Every tab reads «<page name> · <company name>» and Home the company name alone; the company name is the site record's.
 // The review stage (SITE_PLAN.md 1.3) keeps every page out of search engines: noindex, nofollow here, and robots.ts.

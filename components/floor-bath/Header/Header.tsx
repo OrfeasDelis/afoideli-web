@@ -83,7 +83,7 @@ export function Header({ variant = "sticky", light, homeHref, menuOpen, onMenuTo
           <button
             ref={searchButton}
             type="button"
-            className="hbtn"
+            className="hbtn hbtn--search"
             aria-expanded={searchOpen}
             aria-controls={SEARCH_FIELD_ID}
             onClick={() => (searchOpen ? closeSearch() : setSearchOpen(true))}
