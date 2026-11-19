@@ -76,7 +76,9 @@ const PERMISSIONS = [
   .map((feature) => `${feature}=()`)
   .join(", ");
 
-const HSTS = { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" };
+// No includeSubDomains and no preload: they would pin every subdomain of the owner's domain to HTTPS for two years the
+// first time the site is seen over HTTPS; the owner adds them at the edge once every subdomain is on HTTPS.
+const HSTS = { key: "Strict-Transport-Security", value: "max-age=63072000" };
 
 /** The headers of every response but HSTS, in production and under next dev alike. */
 const SHARED_HEADERS = [

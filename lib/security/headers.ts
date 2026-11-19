@@ -132,11 +132,12 @@ export function contentSecurityPolicy(mode: RuntimeMode, nonce: string): string 
 
 /**
  * The headers of every response. HSTS only in production: browsers ignore it over plain http anyway, and next dev with
- * --experimental-https would otherwise pin localhost to https for two years.
+ * --experimental-https would otherwise pin localhost to https for two years. No includeSubDomains and no preload: they
+ * would pin every subdomain of the owner's domain the first time the site is seen over HTTPS; the owner adds them at the
+ * edge once every subdomain is on HTTPS (docs/agent-api.md).
  */
 export function commonSecurityHeaders(mode: RuntimeMode): readonly HeaderEntry[] {
-  const hsts: readonly HeaderEntry[] =
-    mode === "production" ? [{ key: "Strict-Transport-Security", value: `max-age=${HSTS_MAX_AGE_SECONDS}; includeSubDomains` }] : [];
+  const hsts: readonly HeaderEntry[] = mode === "production" ? [{ key: "Strict-Transport-Security", value: `max-age=${HSTS_MAX_AGE_SECONDS}` }] : [];
   return [
     ...hsts,
     { key: "X-Content-Type-Options", value: "nosniff" },
