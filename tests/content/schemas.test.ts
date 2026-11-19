@@ -183,4 +183,22 @@ describe("schemas", () => {
       { file: "taxonomy/categories.json", path: "[0].subs[0].el", rule: "schema" },
     ]);
   });
+
+  // A redirect's target is an address the browser follows: one that a URL parser reads as another host (a second slash,
+  // a backslash, which it reads as a slash, or a tab or newline, which it drops) would make the site an open redirect.
+  it.each([
+    ["a protocol-relative address", "//example.com/x"],
+    ["a backslash as the second slash", "/\\example.com/x"],
+    ["a tab between the slashes", "/\t/example.com/x"],
+    ["a newline between the slashes", "/\n/example.com/x"],
+    ["another site", "https://example.com/x"],
+    ["a script address", "javascript:alert(1)"],
+  ])("refuse a redirect whose target is %s", (_label, to) => {
+    const files = withFile(contentFiles(), "site/redirects.json", [{ from: "/old-page", to }]);
+    expect(problemsOf(files)).toEqual([{ file: "site/redirects.json", path: "[0].to", rule: "schema" }]);
+  });
+
+  it("accept a redirect between two paths on this site", () => {
+    expect(problemsOf(withFile(contentFiles(), "site/redirects.json", [{ from: "/old-page", to: "/brands#list" }]))).toEqual([]);
+  });
 });

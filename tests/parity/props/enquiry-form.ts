@@ -6,6 +6,14 @@
 import { EnquiryFormArgs } from "@/components/ds-preview/demo/props/enquiry-form";
 import { mountSystemPage, type BundleWindow, type SystemPrepare } from "../component-parity.ts";
 
+/**
+ * The site's one change to the system's <form> element (the hardening of 2026-11-19): it posts. The system's form names
+ * no method, so a submit made before the page's scripts run, or without them, would send the visitor's name, email and
+ * phone as a query: into the address bar, the history and the server's access log. Posted, they go in the request body,
+ * and the page answers as it would a visit. Every comparison with the system's form adds it to the system's side.
+ */
+export const SITE_FORM_METHOD = "post";
+
 /** An enquiry action as the system's templates write it: its request type, the product it attaches, its showroom. */
 export interface SystemEnquiryAction {
   readonly type: string;
@@ -98,6 +106,7 @@ export async function systemEnquiry(args: readonly unknown[], steps: readonly Sy
   try {
     const form = page.find("form");
     if (!(form instanceof page.window.HTMLFormElement)) throw new Error("tpl.enquiryForm rendered no form");
+    form.setAttribute("method", SITE_FORM_METHOD);
     for (const step of steps) apply(form, page.root, step);
     if (waitMs > 0) await sleep(waitMs);
     const { activeElement, body } = page.window.document;

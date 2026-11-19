@@ -6,7 +6,10 @@
 // message; the consent box; the submit row; the demo result, hidden until a valid submit has waited. The form never
 // sends: it says so beside its button and, after a valid submit, says what would have been sent. The Server Action is
 // step 8's. The props give the first state; an enquiry action changes it later through prefillEnquiry (prefill.ts).
-// The page's band carries #enquiry, so the form's markup stays the system's.
+// The page's band carries #enquiry, so the form's markup stays the system's, with one change to the <form> element: it
+// posts. The system's form names no method, so a submit made before the page's scripts run, or without them, would send
+// the visitor's name, email and phone as a query, into the address bar, the history and the server's access log; posted,
+// they go in the request body and the page answers as it does a visit (the hardening of 2026-11-19).
 import { useTranslations } from "next-intl";
 import { useId, useRef, type ReactElement } from "react";
 import { ConsentField } from "./ConsentField";
@@ -48,7 +51,7 @@ export function EnquiryForm(props: EnquiryFormProps): ReactElement {
   const { state } = form;
   const id = (part: string): string => partId(formId, part);
   return (
-    <form className="ad-form" noValidate aria-labelledby={id("title")} onSubmit={form.submit}>
+    <form className="ad-form" method="post" noValidate aria-labelledby={id("title")} onSubmit={form.submit}>
       <FormErrorSummary links={state.summary} shown={state.summaryShown} summaryRef={summaryRef} fieldId={id} onFollow={form.follow} />
       <h2 className="ad-h2" id={id("title")} tabIndex={-1} ref={titleRef}>
         {title ?? t("defaultTitle")}

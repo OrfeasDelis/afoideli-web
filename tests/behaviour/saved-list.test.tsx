@@ -203,6 +203,12 @@ describe("the saved-list store", () => {
       "an image with a backslash as its second slash",
       JSON.stringify([{ ...PIERRE_VIVE, image: "/\\example.com/x.jpg" }]),
     ],
+    // The list shows an image through the image optimizer, which serves its folders only (lib/security/images.ts): an
+    // image outside them would be a broken thumbnail, and a request the optimizer refuses.
+    ["an image outside the folders the image optimizer serves", JSON.stringify([{ ...PIERRE_VIVE, image: "/api/photo.jpg" }])],
+    ["an image that climbs out of its folder", JSON.stringify([{ ...PIERRE_VIVE, image: "/media/../api/photo.jpg" }])],
+    ["an image that climbs out with encoded dots", JSON.stringify([{ ...PIERRE_VIVE, image: "/media/%2e%2e/api/photo.jpg" }])],
+    ["an image with a query", JSON.stringify([{ ...PIERRE_VIVE, image: "/media/photo.jpg?w=1" }])],
   ])("ignores %s", (_label, text) => {
     window.localStorage.setItem(SAVED_LIST_KEY, text);
     const store = createSavedListStore();

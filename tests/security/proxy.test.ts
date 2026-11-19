@@ -51,4 +51,27 @@ describe("proxy.ts", () => {
   it("runs, as before, on every path but Next.js's own files and files with an extension", () => {
     expect(config.matcher).toBe("/((?!_next|_vercel|.*\\..*).*)");
   });
+
+  // next-intl decodes the path (decodeURI) before it rewrites or redirects: "%25" becomes a lone "%", and the address it
+  // then hands on is one Next.js answers with 500 (/x%25y), or one it redirects the visitor to (/el/x%25y). A path that
+  // cannot be decoded at all (an escape that is no UTF-8) ended in 500 too. Such a path is the visitor's error: 400.
+  it.each([
+    ["an escaped percent sign, which decoding turns into a broken escape", "/x%25y"],
+    ["the same under the Greek prefix, which next-intl would redirect to the broken address", "/el/x%25y"],
+    ["an escape that is no UTF-8", "/collections/%C0%AF"],
+    ["a lone percent sign", "/collections/%"],
+  ])("answers 400 to a path with %s, before any routing, with the page policy", (_label, path) => {
+    const response = call(path);
+    expect(response.status).toBe(400);
+    expect(response.headers.get("x-middleware-rewrite")).toBeNull();
+    expect(response.headers.get("location")).toBeNull();
+    expect(nonceOf(response)).toBeDefined();
+  });
+
+  it.each([
+    ["an escaped letter", "/collections/kr%6Fnos-kore", `${ORIGIN}/el/collections/kronos-kore`],
+    ["an escaped space", "/x%20y", `${ORIGIN}/el/x%20y`],
+  ])("routes a path with %s as before", (_label, path, rewrite) => {
+    expect(call(path).headers.get("x-middleware-rewrite")).toBe(rewrite);
+  });
 });

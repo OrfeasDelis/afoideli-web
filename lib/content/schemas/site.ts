@@ -26,7 +26,11 @@ export const SiteNavigationSchema = z.strictObject({
   footer: z.array(z.strictObject({ title: Localized, items: z.array(NavItem) })),
 });
 
-const SitePath = z.string().regex(/^\/[^\s]*$/, { error: "must be a path on this site, beginning with /" });
+/**
+ * A path on this site: one leading slash and not two, no backslash, whitespace or control character. A URL parser reads
+ * "//host", "/\host" and "/<tab>/host" as another host, so a redirect to any of them would leave the site.
+ */
+const SitePath = z.string().regex(/^\/(?![/\\])[^\s\\\p{Cc}]*$/u, { error: "must be a path on this site, beginning with one / and holding no \\ or space" });
 
 export const RedirectSchema = z.strictObject({ from: SitePath, to: SitePath });
 export const RedirectsSchema = z.array(RedirectSchema);

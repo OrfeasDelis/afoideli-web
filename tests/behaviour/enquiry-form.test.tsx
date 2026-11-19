@@ -28,7 +28,7 @@ import {
   withWaitMarkedAria,
 } from "../parity/component-parity.ts";
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
-import { systemEnquiry, type SystemStep } from "../parity/props/enquiry-form.ts";
+import { SITE_FORM_METHOD, systemEnquiry, type SystemStep } from "../parity/props/enquiry-form.ts";
 import { TestIntlProvider } from "../parity/render-react.tsx";
 import {
   applyToPort,
@@ -121,10 +121,18 @@ describe("the EnquiryForm preview", () => {
   it("has its error state: an empty name, an email without a domain and no consent", async () => {
     const preview = JSDOM.fragment(renderPreview("EnquiryForm")).querySelector("#err form");
     expect(preview).not.toBeNull();
+    preview?.setAttribute("method", SITE_FORM_METHOD);
     await renderPage(<EnquiryForm {...enquiryFormProps([{ lang: "el", type: "info", title: "Αίτημα" }])} />);
 
     await applyToPort(userEvent.setup(), [{ fill: "email", value: "orfeas@" }, { submit: true }]);
     expectComponentParity(preview?.outerHTML ?? "", theForm().outerHTML, previewWording("el"));
+  });
+});
+
+describe("the form's method", () => {
+  it("is post, so that a submit made before the page's scripts run never writes the visitor's details into the address", async () => {
+    await renderPage(<EnquiryForm {...enquiryFormProps([{ lang: "el", type: "info" }])} />);
+    expect(theForm()).toHaveAttribute("method", "post");
   });
 });
 

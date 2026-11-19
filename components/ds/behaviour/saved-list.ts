@@ -3,8 +3,10 @@
 // Here: one storage key holds the system's SavedItem plus the item's address; storage is read once, after the page
 // loads (load(), from an effect), never while rendering; every access is guarded, and when storage is blocked or full
 // the list carries on in memory for the page's lifetime. What storage returns is validated, since another script or
-// an older version may have written it; an address or image that is not a path on this site is refused.
+// an older version may have written it: an address that is not a path on this site is refused, and so is an image that
+// is not a file the image optimizer serves (lib/security/images.ts), which is how the list shows it.
 import * as z from "zod/mini";
+import { isOptimizableImagePath } from "@/lib/security/images";
 
 /** The one storage key; the version changes if the stored shape ever does. */
 export const SAVED_LIST_KEY = "afoideli:saved-list:v1";
@@ -48,12 +50,15 @@ export interface SavedListStore {
  */
 const sitePath = z.string().check(z.regex(/^\/(?!\/)[^\\\p{Cc}]*$/u));
 
+/** A file under one of the image optimizer's folders, each segment a plain name: no query, no dot segment, no escape. */
+const optimizableImage = z.string().check(z.refine(isOptimizableImagePath));
+
 const savedItemSchema = z.object({
   id: z.string().check(z.minLength(1)),
   kind: z.enum(["collection", "selection", "model", "programme"]),
   name: z.string().check(z.minLength(1)),
   brand: z.string(),
-  image: z.optional(sitePath),
+  image: z.optional(optimizableImage),
   sel: z.optional(z.string()),
   href: sitePath,
 });
