@@ -12,8 +12,11 @@ playwright-report/
 blob-report/
 screenshots/
 
-# Local settings
-.env*.local
+# Local settings and secrets: no environment file is ever committed (keys and tokens stay out of the repository). A
+# future .env.example, which names the variables and holds no value, may be.
+.env
+.env.*
+!.env.example
 .DS_Store
 
 # Reference images: evidence of patterns only, publication rights unknown (CLAUDE.md, section 1)
