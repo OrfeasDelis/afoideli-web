@@ -51,7 +51,8 @@ function services(store?: AgentStore): ApiServices {
   return store === undefined ? harness.deps.services : { ...harness.deps.services, store };
 }
 
-describe("publishChangeset", () => {
+/** Each test makes changesets and publishes through the API on disk: room for a machine busy with the whole suite. */
+describe("publishChangeset", { timeout: 20_000 }, () => {
   it("applies every file, backs up what it replaces, records the publish and moves the marker on", async () => {
     const id = await submittedChangeset();
     const storyBefore = text("content", "moodboard", "story-2.json");

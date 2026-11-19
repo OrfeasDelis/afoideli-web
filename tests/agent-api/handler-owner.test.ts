@@ -17,6 +17,8 @@ afterEach(() => harness.cleanup());
 
 const HERO = "media/brand-z/brand-z-collection-1/hero.png";
 const fileOf = (...parts: string[]): string => join(harness.root, ...parts);
+/** Each test makes and publishes changesets through the API on disk: room for a machine busy with the whole suite. */
+const HEAVY = { timeout: 20_000 };
 
 async function submitted(): Promise<string> {
   const id = await newChangesetIn(harness, "A test collection");
@@ -29,7 +31,7 @@ async function submitted(): Promise<string> {
   return id;
 }
 
-describe("the agent key on the owner's endpoints", () => {
+describe("the agent key on the owner's endpoints", HEAVY, () => {
   it("is refused with 403 on publish, reject, the list of publishes and revert, and each refusal of a change is logged", async () => {
     const id = await submitted();
     const replies = [
@@ -49,7 +51,7 @@ describe("the agent key on the owner's endpoints", () => {
   });
 });
 
-describe("publishing", () => {
+describe("publishing", HEAVY, () => {
   it("lands the files, moves the marker on and lists the publish; a replay is refused", async () => {
     const id = await submitted();
     const reply = await harness.call("POST", `${API}/changesets/${id}/publish`, { key: harness.ownerKey });
@@ -75,7 +77,7 @@ describe("publishing", () => {
   });
 });
 
-describe("rejecting", () => {
+describe("rejecting", HEAVY, () => {
   it("gives the agent the owner's reason", async () => {
     const id = await submitted();
     const reply = await harness.call("POST", `${API}/changesets/${id}/reject`, { key: harness.ownerKey, json: { reason: "The photographs are not cleared yet." } });
@@ -92,7 +94,7 @@ describe("rejecting", () => {
   });
 });
 
-describe("reverting", () => {
+describe("reverting", HEAVY, () => {
   it("takes a publish's files away again and records the revert", async () => {
     const id = await submitted();
     const publish = (await harness.call("POST", `${API}/changesets/${id}/publish`, { key: harness.ownerKey })).body?.data.publish;

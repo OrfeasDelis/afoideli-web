@@ -42,7 +42,10 @@ async function publishOf(note: string, files: Readonly<Record<string, unknown>>,
 const story = (title: string) => setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], `[PLACEHOLDER] ${title}`)["moodboard/story-2.json"];
 const collection = () => placeholderCollection("brand-z-collection-1", "brand-z", { src: `/${HERO}`, width: 64, height: 48 });
 
-describe("revertPublish", () => {
+/** Each test makes several publishes through the API on disk: room for a machine busy with the whole suite. */
+const HEAVY = { timeout: 20_000 };
+
+describe("revertPublish", HEAVY, () => {
   it("removes what a publish added and puts back what it replaced or deleted", async () => {
     const storyBefore = text("content", "moodboard", "story-2.json");
     const storyOne = text("content", "moodboard", "story-1.json");
@@ -97,7 +100,7 @@ describe("revertPublish", () => {
   });
 });
 
-describe("rollBackAfter", () => {
+describe("rollBackAfter", HEAVY, () => {
   it("undoes every publish after a sequence number, newest first, and rejects their changesets with the reason", async () => {
     const storyBefore = text("content", "moodboard", "story-2.json");
     const first = await publishOf("first", { "brands/brand-z.json": placeholderBrand("brand-z") });

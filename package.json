@@ -34,6 +34,11 @@
     "verify": "node scripts/verify.ts",
     "e2e": "playwright test",
     "audit": "npm audit --audit-level=high",
+    "agent:keygen": "node scripts/agent-keygen.ts",
+    "agent:review": "node scripts/agent-owner.ts review",
+    "agent:publish": "node scripts/agent-owner.ts publish",
+    "agent:reject": "node scripts/agent-owner.ts reject",
+    "agent:revert": "node scripts/agent-owner.ts revert",
     "check": "npm run audit && npm run lint && npm run typecheck && npm run test && npm run content:check && npm run ds:verify && npm run build && npm run e2e",
     "fetch:category-photos": "node scripts/fetch-category-photos.ts"
   },
