@@ -141,7 +141,8 @@ async function acquire(lockFile: string, options: LockOptions): Promise<string> 
       // undefined: the lock file could not be read just now, which counts as busy.
       const held = await inspect(lockFile).catch(() => undefined);
       const gone = held === null || (held !== undefined && isStale(held, options.staleMs) && (await breakStale(lockFile, held, options.staleMs)));
-      if (gone && Date.now() < deadline) continue;
+      // A lock just let go or broken is tried for at once, however long breaking it took.
+      if (gone && (await tryCreate(lockFile, token))) return token;
       if (Date.now() >= deadline) throw new LockBusyError();
       await sleep(options.retryMs ?? RETRY_MS);
     }
