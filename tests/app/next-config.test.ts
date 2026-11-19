@@ -13,6 +13,7 @@
 // run verify scans this file too.
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { securityHeaderRules } from "@/lib/security/headers";
+import { IMAGE_DEVICE_SIZES, IMAGE_SIZES, imageLocalPatterns } from "@/lib/security/images";
 import nextConfig from "../../next.config.ts";
 
 /** next.config.ts evaluated anew, in the environment the test has set. */
@@ -62,5 +63,33 @@ describe("next.config.ts's security headers", () => {
   it("gives every response next dev's set under next dev, which leaves HSTS out", async () => {
     vi.stubEnv("NODE_ENV", "development");
     expect(await (await freshConfig()).headers?.()).toEqual(securityHeaderRules("development"));
+  });
+});
+
+// The image optimizer serves only the site's own images, at the widths and the one quality the pages ask for
+// (lib/security/images.ts, tests/security/images.test.ts): no remote image, no SVG through it, and an optimized file
+// opened on its own is a download, never a page.
+describe("next.config.ts's image optimizer", () => {
+  const images = nextConfig.images ?? {};
+
+  it("fetches no remote image and passes no SVG through", () => {
+    expect(images.remotePatterns).toEqual([]);
+    expect(images.dangerouslyAllowSVG).toBe(false);
+    expect(images.contentDispositionType).toBe("attachment");
+  });
+
+  it("fetches only the site's own image folders, without a query", () => {
+    expect(images.localPatterns).toEqual(imageLocalPatterns());
+  });
+
+  it("makes only the widths, the quality and the format the pages ask for", () => {
+    expect(images.deviceSizes).toEqual([...IMAGE_DEVICE_SIZES]);
+    expect(images.imageSizes).toEqual([...IMAGE_SIZES]);
+    expect(images.qualities).toEqual([75]);
+    expect(images.formats).toEqual(["image/webp"]);
+  });
+
+  it("keeps its disk cache within 500 MB rather than half the disk", () => {
+    expect(images.maximumDiskCacheSize).toBe(500_000_000);
   });
 });

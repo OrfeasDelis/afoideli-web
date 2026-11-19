@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
 import { runtimeMode, securityHeaderRules } from "./lib/security/headers.ts";
+import { IMAGE_DEVICE_SIZES, IMAGE_SIZES, imageLocalPatterns } from "./lib/security/images.ts";
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
@@ -22,6 +23,21 @@ const nextConfig: NextConfig = {
   // (lib/security/headers.ts). Each page's Content-Security-Policy is proxy.ts's, since it carries that response's nonce.
   async headers() {
     return securityHeaderRules(runtimeMode(process.env.NODE_ENV));
+  },
+  // The image optimizer serves the site's own images only (lib/security/images.ts): from its photograph and logo folders,
+  // never from another site, never an SVG (an SVG can carry script), at the widths and the one quality the pages ask for,
+  // and an optimized file opened on its own is a download, not a page. Its disk cache is bounded (Next.js would otherwise
+  // take half the free disk); the site's whole cache is under 30 MB.
+  images: {
+    remotePatterns: [],
+    localPatterns: imageLocalPatterns(),
+    dangerouslyAllowSVG: false,
+    contentDispositionType: "attachment",
+    deviceSizes: [...IMAGE_DEVICE_SIZES],
+    imageSizes: [...IMAGE_SIZES],
+    qualities: [75],
+    formats: ["image/webp"],
+    maximumDiskCacheSize: 500_000_000,
   },
 };
 
