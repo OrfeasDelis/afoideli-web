@@ -31,6 +31,8 @@ export interface SupervisorDeps {
   readonly route: (port: number | null) => void;
   /** Resolves when the front proxy has no request in flight to `port`, or after the drain time. */
   readonly drained: (port: number) => Promise<void>;
+  /** Puts back a publish a server process left half applied when it ended (lib/agent-api/recover.ts). */
+  readonly recover: () => Promise<void>;
   readonly log: (line: string) => void;
   readonly now: () => number;
 }
@@ -75,6 +77,8 @@ export function createSupervisor(deps: SupervisorDeps, options: SupervisorOption
     if (stopping || serving !== dead) return;
     deps.route(null);
     try {
+      // The API runs inside the server process: one that ended in the middle of a publish left it half applied.
+      await deps.recover().catch((error: unknown) => deps.log(`putting back a publish left half applied failed: ${messageOf(error)}`));
       const fresh = await deps.startBackend(otherPort());
       serving = fresh;
       deps.route(fresh.port);
@@ -156,6 +160,8 @@ export function createSupervisor(deps: SupervisorDeps, options: SupervisorOption
       stopping = true;
       await busy;
       deps.route(null);
+      // The requests in flight (a publish among them) finish first, within the drain time.
+      if (serving !== null) await deps.drained(serving.port);
       await serving?.stop();
       serving = null;
     },

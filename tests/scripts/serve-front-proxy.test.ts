@@ -67,8 +67,8 @@ function rawStatus(port: number, text: string): Promise<string> {
   });
 }
 
-async function front(target: { port: number | null }): Promise<{ proxy: FrontProxy; port: number }> {
-  const proxy = createFrontProxy({ upstream: () => target.port, port: 8080, upstreamHost: "127.0.0.1" });
+async function front(target: { port: number | null }, tunnel = false): Promise<{ proxy: FrontProxy; port: number }> {
+  const proxy = createFrontProxy({ upstream: () => target.port, port: 8080, upstreamHost: "127.0.0.1", tunnel });
   return { proxy, port: await listen(proxy.server) };
 }
 
@@ -109,6 +109,80 @@ describe("the front proxy", () => {
     const { port } = await front(target);
     expect(await rawStatus(port, "GET /media/a/b/c.webp HTTP/1.0\r\n\r\n")).toBe("HTTP/1.1 400 Bad Request");
     expect(await rawStatus(port, "GET /media/a/b/c.webp HTTP/1.0\r\nHost: site.example.test\r\n\r\n")).toBe("HTTP/1.1 201 Created");
+  });
+
+  // A body the front would pass on unframed is read by the upstream as a second request: one without Host, with an
+  // X-Forwarded-For of the sender's choosing. Each of these must reach the upstream as one request, or not at all.
+  async function recordingUpstream(): Promise<{ port: number; seen: { method: string; url: string; host: string | undefined; xff: string | undefined; body: string }[] }> {
+    const seen: { method: string; url: string; host: string | undefined; xff: string | undefined; body: string }[] = [];
+    const port = await listen(
+      createServer((request, response) => {
+        const chunks: Buffer[] = [];
+        request.on("data", (chunk: Buffer) => chunks.push(chunk));
+        request.on("end", () => {
+          seen.push({ method: request.method ?? "", url: request.url ?? "", host: request.headers.host, xff: request.headers["x-forwarded-for"] as string | undefined, body: Buffer.concat(chunks).toString() });
+          response.end("ok");
+        });
+      }),
+    );
+    return { port, seen };
+  }
+
+  const SMUGGLED = "GET /media/a/b/c.webp HTTP/1.0\r\nX-Forwarded-For: 198.51.100.7\r\n\r\n";
+
+  it("refuses a chunked body on a GET, which would reach the upstream as a second request", async () => {
+    const upstreamServer = await recordingUpstream();
+    const { port } = await front({ port: upstreamServer.port });
+    const chunk = `${SMUGGLED.length.toString(16)}\r\n${SMUGGLED}\r\n0\r\n\r\n`;
+    expect(await rawStatus(port, `GET / HTTP/1.1\r\nHost: a\r\nTransfer-Encoding: chunked\r\nConnection: close\r\n\r\n${chunk}`)).toBe("HTTP/1.1 400 Bad Request");
+    await new Promise((done) => setTimeout(done, 100));
+    expect(upstreamServer.seen).toEqual([]);
+  });
+
+  it("keeps Host and Content-Length even when Connection names them, and refuses a DELETE that carries a body", async () => {
+    const upstreamServer = await recordingUpstream();
+    const { port } = await front({ port: upstreamServer.port });
+    const body = SMUGGLED;
+    expect(await rawStatus(port, `DELETE /x HTTP/1.1\r\nHost: a\r\nConnection: content-length, host\r\nContent-Length: ${body.length}\r\n\r\n${body}`)).toBe("HTTP/1.1 400 Bad Request");
+    expect(await rawStatus(port, `GET /y HTTP/1.1\r\nHost: a\r\nConnection: host, close\r\n\r\n`)).toBe("HTTP/1.1 200 OK");
+    await new Promise((done) => setTimeout(done, 100));
+    expect(upstreamServer.seen).toEqual([{ method: "GET", url: "/y", host: "a", xff: "127.0.0.1", body: "" }]);
+  });
+
+  it("passes a chunked POST body on as one framed request, and refuses another transfer coding", async () => {
+    const upstreamServer = await recordingUpstream();
+    const { port } = await front({ port: upstreamServer.port });
+    const chunk = `${SMUGGLED.length.toString(16)}\r\n${SMUGGLED}\r\n0\r\n\r\n`;
+    expect(await rawStatus(port, `POST /p HTTP/1.1\r\nHost: a\r\nTransfer-Encoding: chunked\r\nConnection: close\r\n\r\n${chunk}`)).toBe("HTTP/1.1 200 OK");
+    expect(await rawStatus(port, `POST /q HTTP/1.1\r\nHost: a\r\nTransfer-Encoding: gzip, chunked\r\nConnection: close\r\n\r\n0\r\n\r\n`)).toBe("HTTP/1.1 400 Bad Request");
+    await new Promise((done) => setTimeout(done, 100));
+    expect(upstreamServer.seen).toEqual([{ method: "POST", url: "/p", host: "a", xff: "127.0.0.1", body: SMUGGLED }]);
+  });
+
+  it("behind a tunnel on this machine, takes the visitor's address from the last X-Forwarded-For entry, and only then", async () => {
+    const upstreamServer = await recordingUpstream();
+    const tunnelled = await front({ port: upstreamServer.port }, true);
+    const plainFront = await front({ port: upstreamServer.port });
+    const ask = (port: number): Promise<string> => rawStatus(port, `GET /t HTTP/1.1\r\nHost: a\r\nX-Forwarded-For: 10.0.0.1, 203.0.113.9\r\nConnection: close\r\n\r\n`);
+    expect(await ask(tunnelled.port)).toBe("HTTP/1.1 200 OK");
+    expect(await ask(plainFront.port)).toBe("HTTP/1.1 200 OK");
+    expect(await rawStatus(tunnelled.port, `GET /u HTTP/1.1\r\nHost: a\r\nConnection: close\r\n\r\n`)).toBe("HTTP/1.1 200 OK");
+    await new Promise((done) => setTimeout(done, 100));
+    expect(upstreamServer.seen.map((one) => one.xff)).toEqual(["203.0.113.9", "127.0.0.1", "127.0.0.1"]);
+  });
+
+  it("passes a chunked body on without any Content-Length beside it", async () => {
+    const lengths: (string | undefined)[] = [];
+    const port = await listen(
+      createServer((request, response) => {
+        lengths.push(request.headers["content-length"]);
+        request.resume();
+        request.on("end", () => response.end("ok"));
+      }),
+    );
+    const { port: frontPort } = await front({ port });
+    expect(await rawStatus(frontPort, `POST /p HTTP/1.1\r\nHost: a\r\nTransfer-Encoding: chunked\r\nConnection: close\r\n\r\n3\r\nabc\r\n0\r\n\r\n`)).toBe("HTTP/1.1 200 OK");
+    expect(lengths).toEqual([undefined]);
   });
 
   it("answers 503 while no server process is ready, and 502 when the one it hands to is gone", async () => {

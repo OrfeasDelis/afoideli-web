@@ -90,18 +90,42 @@ describe("authentication", () => {
     expect((await harness.call("GET", `${API}/status`, { key: harness.ownerKey })).status).toBe(200);
   });
 
-  it("locks an address out after ten failures, for a growing time, while another address and the right key elsewhere still pass", async () => {
+  it("locks an address out after ten failures, for a growing time, and lets the right key through even from it", async () => {
     harness = await createHarness();
     for (let i = 0; i < 10; i += 1) expect((await harness.call("GET", `${API}/status`, { key: null })).status).toBe(401);
-    const locked = await harness.call("GET", `${API}/status`);
+    const locked = await harness.call("GET", `${API}/status`, { key: null });
     expect(locked.status).toBe(429);
     expect(locked.body?.error?.code).toBe("rate_limited");
     expect(Number(locked.headers.get("retry-after"))).toBe(60);
-    expect((await harness.call("GET", `${API}/status`, { address: "198.51.100.7" })).status).toBe(200);
-    harness.clock.advance(60_000);
+    // A key is 32 random bytes: no lock-out keeps the agent out, so no one else can lock it out.
     expect((await harness.call("GET", `${API}/status`)).status).toBe(200);
+    expect((await harness.call("GET", `${API}/status`, { key: null, address: "198.51.100.7" })).status).toBe(401);
+    harness.clock.advance(60_000);
     for (let i = 0; i < 10; i += 1) await harness.call("GET", `${API}/status`, { key: null });
-    expect(Number((await harness.call("GET", `${API}/status`)).headers.get("retry-after"))).toBe(120);
+    expect(Number((await harness.call("GET", `${API}/status`, { key: null })).headers.get("retry-after"))).toBe(120);
+  });
+
+  it("writes no audit line for a request it refuses as locked out, so that a flood cannot fill the log", async () => {
+    harness = await createHarness();
+    for (let i = 0; i < 25; i += 1) await harness.call("GET", `${API}/status`, { key: null });
+    expect(auditLines()).toHaveLength(10);
+  });
+
+  it("lets the right key through after a flood of wrong ones from many addresses", async () => {
+    harness = await createHarness();
+    for (let i = 0; i < 150; i += 1) await harness.call("GET", `${API}/status`, { key: null, address: `198.51.${Math.floor(i / 100)}.${i % 100}` });
+    expect((await harness.call("GET", `${API}/status`, { address: "192.0.2.9" })).status).toBe(200);
+    expect((await harness.call("GET", `${API}/status`, { key: harness.ownerKey, address: "198.51.0.1" })).status).toBe(200);
+    // The 100 failures up to the alert are in the log; the 50 after it are counted but not written.
+    expect(auditLines()).toHaveLength(100);
+  });
+
+  it("counts an IPv6 address by its /64 for the lock-out, and keeps the whole address in the audit log", async () => {
+    harness = await createHarness();
+    for (let i = 0; i < 10; i += 1) await harness.call("GET", `${API}/status`, { key: null, address: `2001:db8:5:6::${i + 1}` });
+    expect((await harness.call("GET", `${API}/status`, { key: null, address: "2001:db8:5:6::abcd" })).status).toBe(429);
+    expect((await harness.call("GET", `${API}/status`, { key: null, address: "2001:db8:5:7::1" })).status).toBe(401);
+    expect(auditLines().map((line) => line.address)).toContain("2001:db8:5:6::1");
   });
 
   it("writes each failed authentication to the audit log, with no key", async () => {

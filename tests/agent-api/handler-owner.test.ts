@@ -91,6 +91,9 @@ describe("rejecting", HEAVY, () => {
     const id = await submitted();
     expect((await harness.call("POST", `${API}/changesets/${id}/reject`, { key: harness.ownerKey, json: {} })).body?.error?.code).toBe("bad_request");
     expect((await harness.call("POST", `${API}/changesets/${id}/reject`, { key: harness.ownerKey, json: { reason: "x".repeat(2001) } })).body?.error?.code).toBe("bad_request");
+    for (const reason of ["two\nlines", "a\u001b[2Jb", "a\u009bb", "a\u{202e}b", "a\tb"]) {
+      expect((await harness.call("POST", `${API}/changesets/${id}/reject`, { key: harness.ownerKey, json: { reason } })).body?.error?.code).toBe("bad_request");
+    }
   });
 });
 

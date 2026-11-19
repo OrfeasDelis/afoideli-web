@@ -55,7 +55,7 @@ describe("checkRecord", () => {
 
 describe("parseJson and readRecord", () => {
   it("reads JSON, dropping a byte-order mark as the site's reader does", () => {
-    expect(parseJson('﻿{"a":1}')).toEqual({ ok: true, value: { a: 1 } });
+    expect(parseJson('\u{feff}{"a":1}')).toEqual({ ok: true, value: { a: 1 } });
     expect(readRecord(serializeRecord({ a: [1, "β"] }))).toEqual({ a: [1, "β"] });
   });
 

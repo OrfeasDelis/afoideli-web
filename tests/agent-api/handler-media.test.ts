@@ -7,7 +7,7 @@ import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { MAX_IMAGE_BYTES } from "@/lib/agent-api/limits";
 import { API, createHarness, EXISTING_PHOTO, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "./harness";
-import { cut, htmlFile, jpegFile, pdfFile, pngFile, svgFile } from "./media-files";
+import { avifFile, cut, htmlFile, jpegFile, pdfFile, pngFile, svgFile } from "./media-files";
 
 let harness: Harness;
 let id = "";
@@ -45,6 +45,8 @@ describe("PUT media/<path>", () => {
     ["a PNG named .jpg", "media/a/b/photo.jpg", pngFile(4, 3), "image/jpeg"],
     ["a truncated PNG", "media/a/b/photo.png", cut(pngFile(40, 30), -6), "image/png"],
     ["a JPEG cut before its end", "media/a/b/photo.jpg", cut(jpegFile(40, 30), -2), "image/jpeg"],
+    // Its boxes are complete, but it holds no image the optimizer's library can open (lib/agent-api/decode.ts).
+    ["an AVIF with no image in it", "media/a/b/photo.avif", avifFile(40, 30), "image/avif"],
   ])("refuses %s on its bytes", async (_label, path, bytes, type) => {
     const reply = await harness.call("PUT", media(path), { body: bytes, type });
     expect(reply.status).toBe(422);

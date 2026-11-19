@@ -2,7 +2,8 @@
 //   PUT    content/<path>  a record, checked with the site's own schema for its place before it is kept;
 //   DELETE content/<path>  drops the draft's put on the path, or records the deletion of a published file (never a
 //                          required one);
-//   PUT    media/<path>    a photograph or a document, checked on its bytes; a file public/ already holds is refused;
+//   PUT    media/<path>    a photograph or a document, checked on its bytes, a photograph read again by the image
+//                          optimizer's own library (lib/agent-api/decode.ts); a file public/ already holds is refused;
 //   DELETE media/<path>    drops the draft's upload.
 // Each operation records the digest of the published file it was made against. The body is read before the lock is
 // taken; the changeset is read, changed and saved under it.
@@ -11,6 +12,8 @@ import { withOperation, withoutOperation } from "../changeset-model.ts";
 import type { Operation } from "../changeset-model.ts";
 import { digestIn, digestOf } from "../digests.ts";
 import { AgentApiError } from "../errors.ts";
+import { checkDecodable } from "../decode.ts";
+import { MAX_IMAGE_PIXELS } from "../limits.ts";
 import { checkMedia } from "../media.ts";
 import { checkRecord } from "../records.ts";
 import { REQUIRED_FILES } from "../../content/sources/load.ts";
@@ -66,6 +69,8 @@ export const putMedia: Action = async (context) => {
   const bytes = await readMedia(context.request, media.format);
   const checked = checkMedia(bytes, media.format);
   if (!checked.ok) throw new AgentApiError("invalid_media", `${media.path} is refused: ${checked.reason}`);
+  const decodable = await checkDecodable(bytes, checked.facts, MAX_IMAGE_PIXELS);
+  if (!decodable.ok) throw new AgentApiError("invalid_media", `${media.path} is refused: ${decodable.reason}`);
   return context.services.store.withLock(async () => {
     if ((await context.services.store.media.size(media.path)) !== null) {
       throw new AgentApiError("media_exists", `public/ already holds ${media.path}, and a published file is never replaced: upload it under a new name`);

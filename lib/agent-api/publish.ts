@@ -7,6 +7,7 @@
 //     the site would pass its content check afterwards; the revert is a publish of its own, which can be reverted too.
 //   roll back: npm run serve's own undo of the publishes a new server process could not serve, newest first, from their
 //     backups, without asking whether anything changed since; their changesets are rejected with the reason.
+// Each first puts back a publish an ended process left half applied (lib/agent-api/recover.ts).
 import type { Stage } from "../content/constants.ts";
 import type { Problem } from "../content/problems.ts";
 import { checkContent } from "../content/sources/load.ts";
@@ -20,6 +21,7 @@ import { newPublishId } from "./paths.ts";
 import { planPublish, planRevert, plannedContent, plannedPublicFiles, summaryOf } from "./plan.ts";
 import type { PlannedFile } from "./plan.ts";
 import type { PublishRecord, PublishRepo } from "./publish-record.ts";
+import { recoverUnderLock } from "./recover.ts";
 import type { AgentStore } from "./store/types.ts";
 import { validateChangeset } from "./validation.ts";
 
@@ -74,6 +76,7 @@ async function requireChangeset(changesets: ChangesetRepo, id: string): Promise<
 export async function publishChangeset(services: PublishServices, id: string, by: Actor): Promise<{ readonly record: PublishRecord; readonly changeset: Changeset }> {
   const { store, changesets, stage } = services;
   return store.withLock(async () => {
+    await recoverUnderLock(services);
     const changeset = await requireChangeset(changesets, id);
     assertPublishable(changeset);
     const at = services.now().toISOString();
@@ -106,6 +109,7 @@ export async function publishChangeset(services: PublishServices, id: string, by
 export async function revertPublish(services: PublishServices, publishId: string, by: Actor): Promise<PublishRecord> {
   const { store, publishes, stage } = services;
   return store.withLock(async () => {
+    await recoverUnderLock(services);
     const original = await publishes.get(publishId);
     if (original === null) throw new AgentApiError("not_found", `there is no publish ${publishId}`);
     if (original.state !== "applied") throw new AgentApiError("conflict", `publish ${publishId} is ${original.state}: only an applied publish can be reverted`);
@@ -147,6 +151,7 @@ async function undo(services: PublishServices, record: PublishRecord): Promise<b
 export async function rollBackAfter(services: PublishServices, sequence: number, reason: string): Promise<readonly PublishRecord[]> {
   const { store, publishes, changesets } = services;
   return store.withLock(async () => {
+    await recoverUnderLock(services);
     const newer = (await publishes.list()).filter((record) => record.state === "applied" && (record.sequence ?? 0) > sequence).reverse();
     const done: PublishRecord[] = [];
     for (const record of newer) {

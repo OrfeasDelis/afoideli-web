@@ -6,7 +6,9 @@
 // serve is rolled back from its backup while the old process goes on serving. Build first (npm run build); stop with
 // Ctrl+C, which stops the server processes too.
 //
-// Usage: npm run serve [-- --port=3000] [--host=<address to listen on>] [--backends=3001,3002] [--poll=1000]
+// Usage: npm run serve [-- --port=3000] [--host=<address to listen on>] [--backends=3001,3002] [--poll=1000] [--tunnel]
+// --tunnel: the site is reached through a tunnel running on this machine (cloudflared, ngrok), which adds the visitor's
+// address as the last X-Forwarded-For entry: the front takes that entry, for requests from this machine only.
 import { existsSync } from "node:fs";
 import { rm } from "node:fs/promises";
 import nextEnv from "@next/env";
@@ -18,6 +20,8 @@ import { createServices } from "../lib/agent-api/index.ts";
 import { readMarker } from "../lib/agent-api/marker.ts";
 import type { PublishRecord } from "../lib/agent-api/publish-record.ts";
 import { checkSite, rollBackAfter } from "../lib/agent-api/publish.ts";
+import { recoverInterrupted } from "../lib/agent-api/recover.ts";
+import { terminalSafe } from "./lib/agent/terminal.ts";
 import { readRecord } from "../lib/agent-api/records.ts";
 import { parseEnv } from "../lib/env.ts";
 import { randomSecret, sha256Hex } from "../lib/security/secrets.ts";
@@ -38,9 +42,10 @@ export interface ServeOptions {
   readonly host: string | undefined;
   readonly backends: readonly [number, number];
   readonly pollMs: number;
+  readonly tunnel: boolean;
 }
 
-const USAGE = "usage: npm run serve [-- --port=3000] [--host=<address>] [--backends=3001,3002] [--poll=1000]";
+const USAGE = "usage: npm run serve [-- --port=3000] [--host=<address>] [--backends=3001,3002] [--poll=1000] [--tunnel]";
 
 function portOf(text: string, name: string): number {
   const port = Number(text);
@@ -50,7 +55,8 @@ function portOf(text: string, name: string): number {
 
 export function parseArgs(argv: readonly string[], env: Readonly<Record<string, string | undefined>>): ServeOptions {
   const values = new Map<string, string>();
-  for (const arg of argv) {
+  const tunnel = argv.includes("--tunnel");
+  for (const arg of argv.filter((one) => one !== "--tunnel")) {
     const match = /^--(port|host|backends|poll)=(.+)$/u.exec(arg);
     if (!match) throw new Error(`unknown argument ${arg}`);
     values.set(match[1] ?? "", match[2] ?? "");
@@ -63,7 +69,7 @@ export function parseArgs(argv: readonly string[], env: Readonly<Record<string, 
   }
   const pollMs = Number(values.get("poll") ?? "1000");
   if (!Number.isInteger(pollMs) || pollMs < 100) throw new Error("--poll must be a number of milliseconds, 100 at least");
-  return { port, host: values.get("host"), backends: [first, second], pollMs };
+  return { port, host: values.get("host"), backends: [first, second], pollMs, tunnel };
 }
 
 const sleep = (ms: number): Promise<void> => new Promise((done) => setTimeout(done, ms));
@@ -100,12 +106,17 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
   const gated = parsed.SITE_ACCESS_PASSWORD_SHA256 !== null;
   const authorization = gated ? `Basic ${Buffer.from(`serve:${secret}`).toString("base64")}` : null;
   const backendEnv = { ...env, ...(gated ? { SITE_ACCESS_SUPERVISOR_SHA256: sha256Hex(secret) } : {}) };
+  // The server processes' output and the notes of publishes reach the terminal with their controls escaped.
   const log = (line: string): void => {
-    process.stdout.write(`serve: ${line}\n`);
+    process.stdout.write(`serve: ${terminalSafe(line)}\n`);
+  };
+
+  const recover = async (): Promise<void> => {
+    for (const record of await recoverInterrupted(publishServices(services))) log(`put back ${record.kind} ${record.id}: ${record.note ?? ""}`);
   };
 
   let target: number | null = null;
-  const front = createFrontProxy({ upstream: () => target, port: options.port });
+  const front = createFrontProxy({ upstream: () => target, port: options.port, tunnel: options.tunnel });
   const probe = async (port: number): Promise<number | null> => {
     try {
       const headers: Record<string, string> = authorization === null ? {} : { authorization };
@@ -155,14 +166,31 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
         const deadline = Date.now() + DRAIN_MS;
         while (front.inFlight(port) > 0 && Date.now() < deadline) await sleep(100);
       },
+      recover,
       log,
       now: Date.now,
     },
     { ports: options.backends },
   );
 
+  // A publish that a process left half applied when it ended is put back before the site is served (lib/agent-api/recover.ts).
+  await recover();
   await supervisor.start();
-  await new Promise<void>((done) => front.server.listen(options.port, options.host, () => done()));
+  const listening = await new Promise<boolean>((done) => {
+    const refused = (error: Error): void => {
+      process.stderr.write(`serve: the site cannot listen on port ${options.port}: ${error.message} (is another server running there?)\n`);
+      done(false);
+    };
+    front.server.once("error", refused);
+    front.server.listen(options.port, options.host, () => {
+      front.server.off("error", refused);
+      done(true);
+    });
+  });
+  if (!listening) {
+    await supervisor.stop();
+    return 1;
+  }
   log(`the site is on port ${options.port}${options.host === undefined ? "" : ` of ${options.host}`}; server processes on ${BACKEND_HOST}:${options.backends.join(" and ")}`);
   let running = true;
   const shutdown = (): void => {

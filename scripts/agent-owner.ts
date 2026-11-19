@@ -25,6 +25,7 @@ import { publishChangeset, revertPublish } from "../lib/agent-api/publish.ts";
 import { formatProblems } from "../lib/content/problems.ts";
 import { parseEnv } from "../lib/env.ts";
 import { reviewChangeset, reviewList } from "./lib/agent/review.ts";
+import { terminalSafe } from "./lib/agent/terminal.ts";
 
 export const ROOT = join(import.meta.dirname, "..");
 
@@ -126,18 +127,20 @@ async function run(command: string, args: readonly string[], services: ApiServic
 
 export async function main(argv: readonly string[] = process.argv.slice(2), env: Readonly<Record<string, string | undefined>> = process.env, io: Io = STDIO, root: string = ROOT): Promise<number> {
   const [command = "", ...args] = argv;
+  // Whatever the commands print can hold text from a changeset: it reaches the terminal with its controls escaped.
+  const shown: Io = { out: (text) => io.out(terminalSafe(text)), err: (text) => io.err(terminalSafe(text)) };
   let services: ApiServices | null = null;
   try {
     services = await servicesFor(env, root);
-    await run(command, args, services, io);
+    await run(command, args, services, shown);
     return 0;
   } catch (error) {
     if (error instanceof UsageError) {
-      io.err(`agent:${command || "review"}: ${error.message}\n${USAGE}`);
+      shown.err(`agent:${command || "review"}: ${error.message}\n${USAGE}`);
       return 1;
     }
     if (isAgentApiError(error)) {
-      io.err(`agent:${command}: ${error.message}${error.problems === null ? "" : `\n${formatProblems(error.problems)}`}`);
+      shown.err(`agent:${command}: ${error.message}${error.problems === null ? "" : `\n${formatProblems(error.problems)}`}`);
       if (services !== null && command !== "review") await audit(services, command, args[0] ?? "", error.code, error.status, {});
       return 1;
     }

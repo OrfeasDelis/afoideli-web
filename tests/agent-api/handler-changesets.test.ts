@@ -34,6 +34,12 @@ describe("POST /changesets", () => {
     ["an empty note", { note: "  " }],
     ["a note that is not text", { note: 3 }],
     ["a note too long", { note: "x".repeat(501) }],
+    ["a note of two lines", { note: "one\ntwo" }],
+    ["a note of nothing but a zero-width space", { note: "\u{200b}" }],
+    ["a note with a line separator", { note: "one\u{2028}two" }],
+    ["a note with an escape sequence", { note: "a\u001b[2Jb" }],
+    ["a note with a C1 control", { note: "a\u009bb" }],
+    ["a note with a right-to-left override", { note: "a\u{202e}b" }],
     ["an unknown field", { note: "ok", state: "submitted" }],
     ["a list", ["note"]],
   ])("refuses %s", async (_label, json) => {

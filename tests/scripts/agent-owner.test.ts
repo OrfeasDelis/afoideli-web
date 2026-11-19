@@ -62,6 +62,17 @@ describe("npm run agent:review", HEAVY, () => {
     expect(text).toMatch(/Validation against the site as it is now: \d+ problems?/u);
   });
 
+  it("shows a record's control characters as escapes, never as what a terminal would act on", async () => {
+    const id = await newChangesetIn(harness, "A test collection");
+    const story = setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] \u001b[2J\u009b31m\u{202e}forged")["moodboard/story-2.json"];
+    await harness.call("PUT", `${API}/changesets/${id}/content/moodboard/story-2.json`, { json: story });
+    expect(await run("review", id)).toBe(0);
+    const text = out.join("\n");
+    // JSON already writes the escape character as \u001b; the C1 control and the override are escaped on the way out.
+    expect(text).toContain("[PLACEHOLDER] \\u001b[2J\\u{9b}31m\\u{202e}forged");
+    expect(text).not.toMatch(/[\u001b\u009b\u{202e}]/u);
+  });
+
   it("refuses an id of another form", async () => {
     expect(await run("review", "cs-1")).toBe(1);
     expect(err.join("\n")).toMatch(/changeset's id/u);

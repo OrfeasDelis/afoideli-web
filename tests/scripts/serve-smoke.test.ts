@@ -99,8 +99,9 @@ describe("runSmoke", () => {
 
 describe("npm run serve's arguments", () => {
   it("defaults to port 3000 and server processes on the next two", () => {
-    expect(parseArgs([], {})).toEqual({ port: 3000, host: undefined, backends: [3001, 3002], pollMs: 1000 });
-    expect(parseArgs(["--port=3200", "--host=127.0.0.1", "--poll=500"], {})).toEqual({ port: 3200, host: "127.0.0.1", backends: [3201, 3202], pollMs: 500 });
+    expect(parseArgs([], {})).toEqual({ port: 3000, host: undefined, backends: [3001, 3002], pollMs: 1000, tunnel: false });
+    expect(parseArgs(["--port=3200", "--host=127.0.0.1", "--poll=500"], {})).toEqual({ port: 3200, host: "127.0.0.1", backends: [3201, 3202], pollMs: 500, tunnel: false });
+    expect(parseArgs(["--tunnel", "--port=3200"], {})).toMatchObject({ port: 3200, tunnel: true });
     expect(parseArgs([], { PORT: "8080" }).port).toBe(8080);
   });
 

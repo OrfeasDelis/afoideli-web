@@ -3,14 +3,16 @@
 //   1. With the API off, and for any /api path outside /api/agent/v1, a bare 404, the same for every path and method.
 //   2. A query is refused (no address takes one, so no key can travel in an address); a method other than GET, POST,
 //      PUT and DELETE answers 405.
-//   3. An address locked out for failed authentication answers 429; a missing or wrong key answers 401, the same for
-//      every way of being wrong, counts as a failure for the address, and is written to the audit log.
+//   3. A right key passes. A missing or wrong key answers 429 from an address locked out for failed authentication (or,
+//      while the failure guard is on alert, from one with no recent success), and otherwise 401, the same for every way
+//      of being wrong; it counts as a failure for the address and is written to the audit log. An IPv6 address counts by
+//      its /64 (limitKeyOf).
 //   4. The rate limits per key and per address (uploads separately) answer 429.
 //   5. The route: 404 for no address, 405 for a method the address does not take, 403 for the agent key on an owner one.
 //   6. The action; every request that changes anything (POST, PUT, DELETE) is written to the audit log with its outcome.
 // An error that is not the API's own answers 500 with a message that names nothing of the server; its details go to the
 // server's log only.
-import { clientAddress } from "../security/client-address.ts";
+import { clientAddress, limitKeyOf } from "../security/client-address.ts";
 import { createFailureGuard, createWindowLimiter } from "../security/rate-limit.ts";
 import type { Clock, FailureGuard, WindowLimiter } from "../security/rate-limit.ts";
 import type { Action, ApiServices } from "./actions/context.ts";
@@ -120,23 +122,29 @@ function auditor(request: Request, deps: ApiDeps, address: string, path: string)
   };
 }
 
-async function authenticated(request: Request, deps: ApiDeps, address: string, audit: Audit): Promise<Caller> {
+/**
+ * The caller of a right key. A key is 32 random bytes, which no number of guesses finds: it is checked first, and a right
+ * one passes whatever the lock-outs, so that no flood of wrong ones can keep the agent or the owner out. Only a wrong
+ * attempt is refused for a lock-out (written nowhere), or counted and written to the audit log; on alert, an address
+ * with no recent success is refused, so a flood from ever new addresses adds at most the ceiling's lines to the log.
+ */
+async function authenticated(request: Request, deps: ApiDeps, limitKey: string, audit: Audit): Promise<Caller> {
   const { failures } = deps.limiters;
-  const locked = failures.lockedFor(address);
-  if (locked > 0) throw new AgentApiError("rate_limited", "too many failed attempts: try again later", { headers: retryAfter(locked) });
   const result = authenticate(request.headers.get("authorization"), deps.services.config.keys);
   if (result.ok) {
-    failures.succeed(address);
+    failures.succeed(limitKey);
     return result.caller;
   }
-  failures.fail(address);
+  const locked = failures.lockedFor(limitKey);
+  if (locked > 0) throw new AgentApiError("rate_limited", "too many failed attempts: try again later", { headers: retryAfter(locked) });
+  failures.fail(limitKey);
   await audit("unauthorized", 401, null, null);
   throw new AgentApiError("unauthorized", "a valid key is required: send Authorization: Bearer <key>", { headers: { "WWW-Authenticate": WWW_AUTHENTICATE } });
 }
 
-function limit(caller: Caller, method: string, address: string, limiters: ApiLimiters): void {
-  const waits = [limiters.requestsPerKey.hit(caller.digest), limiters.requestsPerAddress.hit(address)];
-  if (method === "PUT") waits.push(limiters.uploadsPerKey.hit(caller.digest), limiters.uploadsPerAddress.hit(address));
+function limit(caller: Caller, method: string, limitKey: string, limiters: ApiLimiters): void {
+  const waits = [limiters.requestsPerKey.hit(caller.digest), limiters.requestsPerAddress.hit(limitKey)];
+  if (method === "PUT") waits.push(limiters.uploadsPerKey.hit(caller.digest), limiters.uploadsPerAddress.hit(limitKey));
   const wait = Math.max(...waits);
   if (wait > 0) throw new AgentApiError("rate_limited", "too many requests: slow down and try again", { headers: retryAfter(wait) });
 }
@@ -148,6 +156,7 @@ export async function handleRequest(request: Request, deps: ApiDeps | null): Pro
   if (deps === null || segments === null) return absent();
   const method = request.method.toUpperCase();
   const address = clientAddress(request.headers);
+  const limitKey = limitKeyOf(address);
   const audit = auditor(request, deps, address, url.pathname);
   let caller: Caller | null = null;
   let id: string | null = null;
@@ -156,8 +165,8 @@ export async function handleRequest(request: Request, deps: ApiDeps | null): Pro
     if (!(METHODS as readonly string[]).includes(method)) {
       throw new AgentApiError("method_not_allowed", `the API answers ${METHODS.join(", ")} only`, { headers: { Allow: METHODS.join(", ") } });
     }
-    caller = await authenticated(request, deps, address, audit);
-    limit(caller, method, address, deps.limiters);
+    caller = await authenticated(request, deps, limitKey, audit);
+    limit(caller, method, limitKey, deps.limiters);
     const found = matchRoute(method, segments);
     if (found.kind === "none") throw new AgentApiError("not_found", "the API has no such address: GET /api/agent/v1/schema and docs/agent-api.md list them");
     if (found.kind === "method") throw new AgentApiError("method_not_allowed", `this address answers ${found.allow.join(", ")}`, { headers: { Allow: found.allow.join(", ") } });

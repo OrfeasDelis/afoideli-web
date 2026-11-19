@@ -84,11 +84,19 @@ export function fieldsOf(body: unknown, keys: readonly string[]): Readonly<Recor
   return body as Readonly<Record<string, unknown>>;
 }
 
-/** A text field of a body: a string with something visible in it, `max` characters at most, trimmed. */
+/**
+ * Control characters (line breaks included), format characters (bidirectional controls, zero-width characters) and the
+ * line and paragraph separators: a note or a reason is one line of plain text, and the owner reads it in a terminal
+ * (scripts/lib/agent/terminal.ts).
+ */
+const CONTROLS = /[\p{Cc}\p{Cf}\p{Zl}\p{Zp}]/u;
+
+/** A text field of a body: one line of text with something visible in it, `max` characters at most, trimmed. */
 export function textField(fields: Readonly<Record<string, unknown>>, key: string, max: number): string {
   const value = fields[key];
   if (typeof value !== "string" || value.trim() === "") throw new AgentApiError("bad_request", `${key} is required: a short text`);
   const text = value.trim();
   if (text.length > max) throw new AgentApiError("bad_request", `${key} is at most ${max} characters`);
+  if (CONTROLS.test(text)) throw new AgentApiError("bad_request", `${key} is one line of text: no line breaks, tabs or other control characters`);
   return text;
 }

@@ -15,11 +15,11 @@
 // front proxy of npm run serve refuses every request without Host (scripts/lib/serve/front-proxy.ts), which closes even
 // that.
 import type { Env } from "../env.ts";
-import { clientAddress } from "./client-address.ts";
+import { clientAddress, limitKeyOf } from "./client-address.ts";
 import { isOptimizableImagePath } from "./images.ts";
 import { createFailureGuard, FAILED_AUTHENTICATION } from "./rate-limit.ts";
 import type { Clock } from "./rate-limit.ts";
-import { matchDigest } from "./secrets.ts";
+import { matchDigest, sameDigest, sha256Hex } from "./secrets.ts";
 
 export interface GateRequest {
   readonly method: string;
@@ -33,6 +33,11 @@ export type GateDecision = { readonly kind: "pass" } | { readonly kind: "challen
 export interface SiteGateOptions {
   /** The digests a password may match; none leaves the site open. */
   readonly digests: readonly string[];
+  /**
+   * npm run serve's one-time digest (SITE_ACCESS_SUPERVISOR_SHA256), for its checks of a new server process: it passes
+   * before the failure guard, so that no lock-out can make a publish's check fail; its password is 32 random bytes.
+   */
+  readonly supervisorDigest?: string | null;
   readonly now?: Clock;
   readonly grantMs?: number;
 }
@@ -104,20 +109,26 @@ export function createSiteGate(options: SiteGateOptions): SiteGate {
     return true;
   };
 
+  /** An authenticated request passes; an optimizer request also lets the optimizer's own fetch of its photograph through. */
+  const passed = (request: GateRequest): GateDecision => {
+    if (request.pathname === "/_next/image") grant(request.searchParams.get("url"));
+    return PASS;
+  };
+
   return {
     enabled: digests.length > 0,
     check(request) {
       if (digests.length === 0) return PASS;
       if (request.headers.get("host") === null) return request.method === "GET" && take(request.pathname) ? PASS : CHALLENGE;
-      const address = clientAddress(request.headers);
+      const password = basicPassword(request.headers.get("authorization"));
+      if (password !== null && password !== "" && options.supervisorDigest && sameDigest(sha256Hex(password), options.supervisorDigest)) return passed(request);
+      const address = limitKeyOf(clientAddress(request.headers));
       const locked = guard.lockedFor(address);
       if (locked > 0) return lockedOut(locked);
-      const password = basicPassword(request.headers.get("authorization"));
       if (password === null) return CHALLENGE;
       if (password !== "" && matchDigest(password, digests) !== -1) {
         guard.succeed(address);
-        if (request.pathname === "/_next/image") grant(request.searchParams.get("url"));
-        return PASS;
+        return passed(request);
       }
       const after = guard.fail(address);
       return after > 0 ? lockedOut(after) : CHALLENGE;
@@ -128,5 +139,5 @@ export function createSiteGate(options: SiteGateOptions): SiteGate {
 /** The gate the environment sets: on only with SITE_ACCESS_PASSWORD_SHA256, npm run serve's own digest beside it. */
 export function siteGateFromEnv(env: Pick<Env, "SITE_ACCESS_PASSWORD_SHA256" | "SITE_ACCESS_SUPERVISOR_SHA256">): SiteGate {
   if (env.SITE_ACCESS_PASSWORD_SHA256 === null) return createSiteGate({ digests: [] });
-  return createSiteGate({ digests: [env.SITE_ACCESS_PASSWORD_SHA256, ...(env.SITE_ACCESS_SUPERVISOR_SHA256 === null ? [] : [env.SITE_ACCESS_SUPERVISOR_SHA256])] });
+  return createSiteGate({ digests: [env.SITE_ACCESS_PASSWORD_SHA256], supervisorDigest: env.SITE_ACCESS_SUPERVISOR_SHA256 });
 }

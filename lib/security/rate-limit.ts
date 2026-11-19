@@ -1,9 +1,10 @@
 // In-memory limits for the site password (proxy.ts) and the agent API (lib/agent-api/limits.ts): a fixed-window counter
-// for request rates, and a guard for failed authentication that locks a key (a client address) out for a growing time
-// and, past a ceiling of failures across all keys, stops accepting attempts from anyone for a while, so that naming a
-// new address for every guess gains nothing. Every map is bounded: when it is full, the key touched longest ago is
-// dropped. A limit kept in memory covers one server process; a second process or a restart starts from zero, so a
-// hosted copy also needs a limit at its edge (docs/agent-api.md). The clock is injectable for tests.
+// for request rates, and a guard for failed authentication that locks a key (a client address) out for a growing time.
+// Past a ceiling of failures across all keys the guard goes on alert for a while: then only keys that succeeded lately
+// may try, and every other key is refused without its attempt being checked, so that no number of addresses buys more
+// than the ceiling's guesses, while no one can shut out those already in. Every map is bounded: when it is full, the key
+// touched longest ago is dropped. A limit kept in memory covers one server process; a second process or a restart starts
+// from zero, so a hosted copy also needs a limit at its edge (docs/agent-api.md). The clock is injectable for tests.
 
 export type Clock = () => number;
 
@@ -30,21 +31,25 @@ export interface LockoutPolicy {
 export interface FailureGuardOptions {
   /** Failures of one key in a window that lock it out. */
   readonly perKey: WindowLimit;
-  /** Failures across all keys in a window that lock everyone out, for globalLockMs. */
+  /** Failures across all keys in a window that put the guard on alert, for alertMs: only keys good lately may try then. */
   readonly global: WindowLimit;
-  readonly globalLockMs: number;
+  readonly alertMs: number;
+  /** How long a success keeps a key good: free to try while the guard is on alert. */
+  readonly goodForMs: number;
   readonly lockout: LockoutPolicy;
   readonly maxKeys?: number;
   readonly now?: Clock;
 }
 
 export interface FailureGuard {
-  /** The milliseconds until `key` may try again (its own lock-out or the global one, the longer), else 0. */
+  /** The milliseconds until `key` may try again (its own lock-out, or the alert for a key not good lately), else 0. */
   lockedFor(key: string): number;
   /** Records a failed attempt by `key`; returns lockedFor(key) after it. */
   fail(key: string): number;
   /** A successful attempt: the key's failures in the window are forgiven (its lock-out history is not). */
   succeed(key: string): void;
+  /** Whether failures across all keys reached the ceiling lately. */
+  alerted(): boolean;
 }
 
 /** Keys a limiter keeps before it drops the one touched longest ago. */
@@ -55,14 +60,16 @@ const DAY = 24 * 60 * MINUTE;
 
 /**
  * Failed authentication, for the site password and the agent API alike: 10 failures from one address in 15 minutes lock
- * it out for a minute, each further lock-out doubles (to a day at most, forgotten after a day without one), and 100
- * failures across all addresses in 15 minutes stop every attempt for 15 minutes. A request that brings no credentials is
- * not a failure: a browser asks for the password that way.
+ * it out for a minute, each further lock-out doubles (to a day at most, forgotten after a day without one); after 100
+ * failures across all addresses in 15 minutes, for the next 15 minutes only an address that authenticated in the last
+ * day may try. A request that brings no credentials is not a failure for the site password: a browser asks for the
+ * password that way.
  */
 export const FAILED_AUTHENTICATION: Omit<FailureGuardOptions, "now" | "maxKeys"> = {
   perKey: { limit: 10, windowMs: 15 * MINUTE },
   global: { limit: 100, windowMs: 15 * MINUTE },
-  globalLockMs: 15 * MINUTE,
+  alertMs: 15 * MINUTE,
+  goodForMs: DAY,
   lockout: { baseMs: MINUTE, maxMs: DAY, forgetMs: DAY },
 };
 
@@ -131,28 +138,35 @@ export function createFailureGuard(options: FailureGuardOptions): FailureGuard {
   const now = options.now ?? Date.now;
   const maxKeys = options.maxKeys ?? DEFAULT_MAX_KEYS;
   const states = new Map<string, KeyState>();
+  /** When each key last succeeded. */
+  const good = new Map<string, number>();
   let global: Window | undefined;
-  let globalLockedUntil = 0;
+  let alertUntil = 0;
 
+  const alerted = (): boolean => now() < alertUntil;
+  const isGood = (key: string): boolean => now() - (good.get(key) ?? Number.NEGATIVE_INFINITY) <= options.goodForMs;
   const lockedFor = (key: string): number => {
     const time = now();
     const own = (states.get(key)?.lockedUntil ?? 0) - time;
-    return Math.max(own, globalLockedUntil - time, 0);
+    const alert = alerted() && !isGood(key) ? alertUntil - time : 0;
+    return Math.max(own, alert, 0);
   };
 
   return {
     lockedFor,
+    alerted,
     fail(key) {
       const time = now();
       touch(states, key, failed(states.get(key) ?? FRESH, time, options), maxKeys);
       global = counted(global, time, options.global.windowMs);
       if (global.count >= options.global.limit) {
-        globalLockedUntil = time + options.globalLockMs;
+        alertUntil = time + options.alertMs;
         global = undefined;
       }
       return lockedFor(key);
     },
     succeed(key) {
+      touch(good, key, now(), maxKeys);
       const state = states.get(key);
       if (state !== undefined) touch(states, key, { ...state, failures: { start: 0, count: 0 } }, maxKeys);
     },

@@ -51,7 +51,8 @@ describe("createWindowLimiter", () => {
 const OPTIONS: Omit<FailureGuardOptions, "now"> = {
   perKey: { limit: 3, windowMs: 60_000 },
   global: { limit: 10, windowMs: 60_000 },
-  globalLockMs: 30_000,
+  alertMs: 30_000,
+  goodForMs: 100_000,
   lockout: { baseMs: 1000, maxMs: 5000, forgetMs: 100_000 },
 };
 
@@ -109,20 +110,36 @@ describe("createFailureGuard", () => {
     expect(guard.fail("a")).toBe(0);
   });
 
-  it("locks every key out once failures across all keys reach the ceiling, whatever address they name", () => {
-    const { guard, time } = guarded();
+  it("goes on alert once failures across all keys reach the ceiling: a key with no recent success is then refused", () => {
+    const { guard } = guarded();
     for (let i = 0; i < 10; i += 1) guard.fail(`address-${i}`);
-    expect(guard.lockedFor("someone-else")).toBe(30_000);
-    time.advance(30_000);
-    expect(guard.lockedFor("someone-else")).toBe(0);
+    expect(guard.alerted()).toBe(true);
+    expect(guard.lockedFor("new-address")).toBe(30_000);
   });
 
-  it("gives the longer of a key's own lock-out and the global one", () => {
-    const { guard } = guarded({ globalLockMs: 500 });
-    for (let i = 0; i < 3; i += 1) guard.fail("a");
-    for (let i = 0; i < 7; i += 1) guard.fail(`other-${i}`);
-    expect(guard.lockedFor("a")).toBe(1000);
-    expect(guard.lockedFor("b")).toBe(500);
+  it("keeps letting a key that succeeded lately try, whatever others did: no one can shut out those already in", () => {
+    const { guard, time } = guarded();
+    guard.succeed("known");
+    time.advance(60_000);
+    for (let i = 0; i < 50; i += 1) guard.fail(`address-${i}`);
+    expect(guard.lockedFor("known")).toBe(0);
+    expect(guard.fail("known")).toBe(0);
+  });
+
+  it("forgets a success after its time, and then treats the key as any other on alert", () => {
+    const { guard, time } = guarded({ goodForMs: 10_000 });
+    guard.succeed("known");
+    time.advance(10_001);
+    for (let i = 0; i < 10; i += 1) guard.fail(`address-${i}`);
+    expect(guard.lockedFor("known")).toBe(30_000);
+  });
+
+  it("ends the alert after its time", () => {
+    const { guard, time } = guarded();
+    for (let i = 0; i < 10; i += 1) guard.fail(`address-${i}`);
+    time.advance(30_000);
+    expect(guard.alerted()).toBe(false);
+    expect(guard.lockedFor("new-address")).toBe(0);
   });
 
   it("keeps a bounded number of keys", () => {

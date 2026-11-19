@@ -13,7 +13,7 @@ export type JsonParse = { readonly ok: true; readonly value: unknown } | { reado
 /** The JSON value of a text, or the parser's message; a leading byte-order mark is dropped, as the site's reader drops it. */
 export function parseJson(text: string): JsonParse {
   try {
-    return { ok: true, value: JSON.parse(text.replace(/^﻿/u, "")) as unknown };
+    return { ok: true, value: JSON.parse(text.replace(/^\u{feff}/u, "")) as unknown };
   } catch (error) {
     return { ok: false, message: error instanceof Error ? error.message : "the text is not JSON" };
   }

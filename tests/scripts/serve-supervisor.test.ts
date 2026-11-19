@@ -61,6 +61,9 @@ function setup(overrides: Partial<SupervisorDeps> = {}) {
     drained: async (port) => {
       events.push(`drained ${port}`);
     },
+    recover: async () => {
+      events.push("recover");
+    },
     log: () => undefined,
     now: () => 0,
     ...overrides,
@@ -167,12 +170,12 @@ describe("the supervisor", () => {
     expect(events.filter((event) => event.startsWith("start"))).toEqual(["start 3001", "start 3002"]);
   });
 
-  it("replaces a server process that ends by itself", async () => {
+  it("replaces a server process that ends by itself, putting back first a publish it may have left half applied", async () => {
     const { supervisor, events, started } = setup();
     await supervisor.start();
     started[0]?.crash(1);
     for (let i = 0; i < 20 && supervisor.active() !== 3002; i += 1) await sleep(5);
-    expect(events).toEqual(["start 3001", "route 3001", "route null", "start 3002", "route 3002"]);
+    expect(events).toEqual(["start 3001", "route 3001", "route null", "recover", "start 3002", "route 3002"]);
   });
 
   it("stops the process it serves from, and starts nothing after", async () => {
@@ -183,5 +186,17 @@ describe("the supervisor", () => {
     publish();
     await supervisor.tick();
     expect(started).toHaveLength(1);
+  });
+
+  it("lets the requests in flight finish before it stops the process, so that no publish is cut short", async () => {
+    const { supervisor, started, events } = setup({
+      drained: async (port) => {
+        events.push(`drained ${port}, stopped: ${String(started[0]?.stopped())}`);
+      },
+    });
+    await supervisor.start();
+    await supervisor.stop();
+    expect(events.slice(-2)).toEqual(["route null", "drained 3001, stopped: false"]);
+    expect(started[0]?.stopped()).toBe(true);
   });
 });

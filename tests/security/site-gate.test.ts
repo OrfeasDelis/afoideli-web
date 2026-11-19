@@ -74,9 +74,18 @@ describe("a gated site", () => {
     expect(gate.check(request("/", { authorization: basic("user", "a:b:c").replace("Basic", "basic") }))).toEqual({ kind: "pass" });
   });
 
-  it("takes npm run serve's one-time digest beside the password", () => {
-    const gate = createSiteGate({ digests: [sha256Hex(PASSWORD), sha256Hex(SUPERVISOR)] });
+  it("takes npm run serve's one-time password beside the site's, even from a locked-out address and on alert", () => {
+    const { gate } = gated({ supervisorDigest: sha256Hex(SUPERVISOR) });
     expect(gate.check(request("/", { authorization: basic("serve", SUPERVISOR) }))).toEqual({ kind: "pass" });
+    for (let i = 0; i < 100; i += 1) gate.check(request("/", { authorization: basic("x", `guess ${i}`), "x-forwarded-for": `198.51.${i % 3}.${i}` }));
+    for (let i = 0; i < 10; i += 1) gate.check(request("/", { authorization: basic("x", "guess") }));
+    expect(gate.check(request("/", { authorization: basic("x", "guess") })).kind).toBe("locked");
+    expect(gate.check(request("/", { authorization: basic("serve", SUPERVISOR) }))).toEqual({ kind: "pass" });
+  });
+
+  it("does not take the one-time digest as the site password when none is set", () => {
+    const gate = siteGateFromEnv({ SITE_ACCESS_PASSWORD_SHA256: sha256Hex(PASSWORD), SITE_ACCESS_SUPERVISOR_SHA256: null });
+    expect(gate.check(request("/", { authorization: basic("serve", SUPERVISOR) }))).toEqual({ kind: "challenge" });
   });
 
   it("locks an address out after ten wrong passwords, for a growing time; another address still passes", () => {
@@ -102,10 +111,21 @@ describe("a gated site", () => {
     expect(gate.check(request("/", { authorization }))).toEqual({ kind: "locked", retryAfterSeconds: 60 });
   });
 
-  it("stops every attempt once wrong passwords across all addresses reach the ceiling", () => {
+  it("on alert after 100 wrong passwords across addresses, lets only addresses that gave the password lately try", () => {
     const { gate } = gated();
+    expect(gate.check(request("/", { authorization: basic("x", PASSWORD), "x-forwarded-for": "192.0.2.50" }))).toEqual({ kind: "pass" });
     for (let i = 0; i < 100; i += 1) gate.check(request("/", { authorization: basic("x", `guess ${i}`), "x-forwarded-for": `198.51.${Math.floor(i / 200)}.${i % 200}` }));
+    expect(gate.check(request("/", { authorization: basic("x", PASSWORD), "x-forwarded-for": "192.0.2.50" }))).toEqual({ kind: "pass" });
+    // An address never seen with the password is refused without its attempt being checked, for the alert's 15 minutes.
     expect(gate.check(request("/", { authorization: basic("x", PASSWORD), "x-forwarded-for": "192.0.2.77" }))).toEqual({ kind: "locked", retryAfterSeconds: 900 });
+    expect(gate.check(request("/", { authorization: basic("x", "one more guess"), "x-forwarded-for": "192.0.2.78" }))).toEqual({ kind: "locked", retryAfterSeconds: 900 });
+  });
+
+  it("counts an IPv6 address by its /64: a new address in the same /64 is still locked out", () => {
+    const { gate } = gated();
+    for (let i = 0; i < 10; i += 1) gate.check(request("/", { authorization: basic("x", "guess"), "x-forwarded-for": `2001:db8:1:2::${i + 1}` }));
+    expect(gate.check(request("/", { authorization: basic("x", "guess"), "x-forwarded-for": "2001:db8:1:2::ffff" })).kind).toBe("locked");
+    expect(gate.check(request("/", { authorization: basic("x", PASSWORD), "x-forwarded-for": "2001:db8:1:3::1" }))).toEqual({ kind: "pass" });
   });
 });
 
@@ -119,6 +139,13 @@ describe("the image optimizer's own fetch", () => {
     expect(gate.check(request(OPTIMIZED, { authorization: basic("x", PASSWORD) }))).toEqual({ kind: "pass" });
     expect(gate.check(internalFetch("/media/kronos/kore/other.webp"))).toEqual({ kind: "challenge" });
     expect(gate.check(internalFetch(PHOTO))).toEqual({ kind: "pass" });
+  });
+
+  it("follows an optimizer request npm run serve made with its one-time password, as one made with the site's", () => {
+    const { gate } = gated({ supervisorDigest: sha256Hex(SUPERVISOR) });
+    expect(gate.check(request(OPTIMIZED, { authorization: basic("serve", SUPERVISOR) }))).toEqual({ kind: "pass" });
+    expect(gate.check(internalFetch(PHOTO))).toEqual({ kind: "pass" });
+    expect(gate.check(internalFetch(PHOTO))).toEqual({ kind: "challenge" });
   });
 
   it("passes once per authenticated optimizer request", () => {
