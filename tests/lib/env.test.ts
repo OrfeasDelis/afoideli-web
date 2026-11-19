@@ -1,5 +1,7 @@
 // lib/env.ts (SITE_PLAN.md 4.3): SITE_URL, SITE_STAGE (review by default), CONTENT_SOURCE (json) and DS_PREVIEW (on in
-// review builds), validated with Zod, with one clear error that lists every invalid variable.
+// review builds), validated with Zod, with one clear error that lists every invalid variable. Beside them, the agent
+// API's and the site password's settings: SHA-256 digests only, never a key or a password, and the data folder.
+import { createHash } from "node:crypto";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { EnvError, getEnv, parseEnv } from "@/lib/env";
 
@@ -7,9 +9,21 @@ afterEach(() => {
   vi.unstubAllEnvs();
 });
 
+/** The settings of the agent API and of the site password, none set: the API is off and the site is open. */
+const ACCESS_UNSET = {
+  AGENT_API_KEY_SHA256: null,
+  OWNER_API_KEY_SHA256: null,
+  SITE_ACCESS_PASSWORD_SHA256: null,
+  SITE_ACCESS_SUPERVISOR_SHA256: null,
+  AGENT_DATA_DIR: null,
+} as const;
+
+/** A digest the test computes, of a value that is no real key. */
+const digestOf = (text: string): string => createHash("sha256").update(text).digest("hex");
+
 describe("parseEnv", () => {
   it("defaults to the review stage, the JSON adapter and the preview route on", () => {
-    expect(parseEnv({})).toEqual({ SITE_URL: null, SITE_STAGE: "review", CONTENT_SOURCE: "json", DS_PREVIEW: true });
+    expect(parseEnv({})).toEqual({ SITE_URL: null, SITE_STAGE: "review", CONTENT_SOURCE: "json", DS_PREVIEW: true, ...ACCESS_UNSET });
     expect(parseEnv({ SITE_STAGE: " ", SITE_URL: "", DS_PREVIEW: "" })).toEqual(parseEnv({}));
   });
 
@@ -24,7 +38,7 @@ describe("parseEnv", () => {
     expect(parseEnv({ DS_PREVIEW: "0" }).DS_PREVIEW).toBe(false);
     expect(parseEnv({ DS_PREVIEW: "true" }).DS_PREVIEW).toBe(true);
     const production = parseEnv({ SITE_STAGE: "production", SITE_URL: "https://www.example.test" });
-    expect(production).toEqual({ SITE_URL: "https://www.example.test", SITE_STAGE: "production", CONTENT_SOURCE: "json", DS_PREVIEW: false });
+    expect(production).toEqual({ SITE_URL: "https://www.example.test", SITE_STAGE: "production", CONTENT_SOURCE: "json", DS_PREVIEW: false, ...ACCESS_UNSET });
   });
 
   it("fails once, naming every invalid variable and what it must be", () => {
@@ -54,6 +68,40 @@ describe("parseEnv", () => {
     expect(() => parseEnv({ SITE_STAGE: "production", SITE_URL: "https://www.example.test", DS_PREVIEW: "on" })).toThrow(
       /DS_PREVIEW: must be off in the production stage/,
     );
+  });
+});
+
+describe("the agent API's and the site password's settings", () => {
+  const DIGEST_NAMES = ["AGENT_API_KEY_SHA256", "OWNER_API_KEY_SHA256", "SITE_ACCESS_PASSWORD_SHA256", "SITE_ACCESS_SUPERVISOR_SHA256"] as const;
+
+  it.each(DIGEST_NAMES)("reads %s as a SHA-256 digest, in lowercase and trimmed", (name) => {
+    const digest = digestOf(name);
+    expect(parseEnv({ [name]: digest })[name]).toBe(digest);
+    expect(parseEnv({ [name]: ` ${digest.toUpperCase()}\n` })[name]).toBe(digest);
+    expect(parseEnv({ [name]: "  " })[name]).toBeNull();
+  });
+
+  it.each(DIGEST_NAMES)("refuses %s when it is not a digest, and never repeats the value it was given", (name) => {
+    // The mistake this guards against: the key or password itself pasted where its digest belongs.
+    const pasted = "dGhpcy1pcy1ub3QtYS1yZWFsLWtleS1qdXN0LWEtdGVzdA";
+    let message = "";
+    try {
+      parseEnv({ [name]: pasted });
+    } catch (error) {
+      message = (error as EnvError).message;
+    }
+    expect(message).toContain(`${name}: must be a SHA-256 digest`);
+    expect(message).not.toContain(pasted);
+  });
+
+  it("refuses the same digest for the agent key and the owner key: one key cannot hold both roles", () => {
+    const digest = digestOf("one key");
+    expect(() => parseEnv({ AGENT_API_KEY_SHA256: digest, OWNER_API_KEY_SHA256: digest })).toThrow(/OWNER_API_KEY_SHA256: must differ from AGENT_API_KEY_SHA256/u);
+  });
+
+  it("keeps the data folder as given, trimmed, or null", () => {
+    expect(parseEnv({ AGENT_DATA_DIR: " D:\\agent-data " }).AGENT_DATA_DIR).toBe("D:\\agent-data");
+    expect(parseEnv({ AGENT_DATA_DIR: "" }).AGENT_DATA_DIR).toBeNull();
   });
 });
 

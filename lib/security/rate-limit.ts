@@ -1,0 +1,144 @@
+// In-memory limits for the site password (proxy.ts) and the agent API (lib/agent-api/limits.ts): a fixed-window counter
+// for request rates, and a guard for failed authentication that locks a key (a client address) out for a growing time
+// and, past a ceiling of failures across all keys, stops accepting attempts from anyone for a while, so that naming a
+// new address for every guess gains nothing. Every map is bounded: when it is full, the key touched longest ago is
+// dropped. A limit kept in memory covers one server process; a second process or a restart starts from zero, so a
+// hosted copy also needs a limit at its edge (docs/agent-api.md). The clock is injectable for tests.
+
+export type Clock = () => number;
+
+export interface WindowLimit {
+  /** Hits allowed in one window. */
+  readonly limit: number;
+  readonly windowMs: number;
+}
+
+export interface WindowLimiter {
+  /** Counts a hit for `key`: 0 when it is within the limit, else the milliseconds left in its window. */
+  hit(key: string): number;
+}
+
+export interface LockoutPolicy {
+  /** The first lock-out; each further one doubles it. */
+  readonly baseMs: number;
+  /** The longest lock-out. */
+  readonly maxMs: number;
+  /** A key with no lock-out for this long starts again from the first. */
+  readonly forgetMs: number;
+}
+
+export interface FailureGuardOptions {
+  /** Failures of one key in a window that lock it out. */
+  readonly perKey: WindowLimit;
+  /** Failures across all keys in a window that lock everyone out, for globalLockMs. */
+  readonly global: WindowLimit;
+  readonly globalLockMs: number;
+  readonly lockout: LockoutPolicy;
+  readonly maxKeys?: number;
+  readonly now?: Clock;
+}
+
+export interface FailureGuard {
+  /** The milliseconds until `key` may try again (its own lock-out or the global one, the longer), else 0. */
+  lockedFor(key: string): number;
+  /** Records a failed attempt by `key`; returns lockedFor(key) after it. */
+  fail(key: string): number;
+  /** A successful attempt: the key's failures in the window are forgiven (its lock-out history is not). */
+  succeed(key: string): void;
+}
+
+/** Keys a limiter keeps before it drops the one touched longest ago. */
+export const DEFAULT_MAX_KEYS = 10_000;
+
+interface Window {
+  readonly start: number;
+  readonly count: number;
+}
+
+interface KeyState {
+  readonly failures: Window;
+  readonly lockedUntil: number;
+  readonly lockouts: number;
+  readonly lastLockout: number;
+}
+
+function assertLimit(limit: WindowLimit): void {
+  if (!Number.isInteger(limit.limit) || limit.limit < 1) throw new RangeError("rate-limit: a limit is a positive whole number");
+  if (!(limit.windowMs > 0)) throw new RangeError("rate-limit: a window is a positive number of milliseconds");
+}
+
+/** Sets `key` as the most recently touched, dropping the oldest key once the map holds more than `maxKeys`. */
+function touch<V>(map: Map<string, V>, key: string, value: V, maxKeys: number): void {
+  map.delete(key);
+  map.set(key, value);
+  if (map.size > maxKeys) {
+    const oldest = map.keys().next().value;
+    if (oldest !== undefined) map.delete(oldest);
+  }
+}
+
+/** The window `now` falls in, counting one more hit: a new window when the old one has passed. */
+function counted(window: Window | undefined, now: number, windowMs: number): Window {
+  return window === undefined || now - window.start >= windowMs ? { start: now, count: 1 } : { start: window.start, count: window.count + 1 };
+}
+
+export function createWindowLimiter(limit: WindowLimit, options: { readonly now?: Clock; readonly maxKeys?: number } = {}): WindowLimiter {
+  assertLimit(limit);
+  const now = options.now ?? Date.now;
+  const maxKeys = options.maxKeys ?? DEFAULT_MAX_KEYS;
+  const windows = new Map<string, Window>();
+  return {
+    hit(key) {
+      const time = now();
+      const window = counted(windows.get(key), time, limit.windowMs);
+      touch(windows, key, window, maxKeys);
+      return window.count <= limit.limit ? 0 : window.start + limit.windowMs - time;
+    },
+  };
+}
+
+const FRESH: KeyState = { failures: { start: 0, count: 0 }, lockedUntil: 0, lockouts: 0, lastLockout: 0 };
+
+/** The state after one more failure: a lock-out, doubled for each recent one, once the window holds the limit. */
+function failed(state: KeyState, time: number, options: FailureGuardOptions): KeyState {
+  const failures = counted(state.failures.count === 0 ? undefined : state.failures, time, options.perKey.windowMs);
+  if (failures.count < options.perKey.limit) return { ...state, failures };
+  const { baseMs, maxMs, forgetMs } = options.lockout;
+  const lockouts = (time - state.lastLockout > forgetMs ? 0 : state.lockouts) + 1;
+  const length = Math.min(baseMs * 2 ** (lockouts - 1), maxMs);
+  return { failures: { start: time, count: 0 }, lockedUntil: time + length, lockouts, lastLockout: time };
+}
+
+export function createFailureGuard(options: FailureGuardOptions): FailureGuard {
+  assertLimit(options.perKey);
+  assertLimit(options.global);
+  const now = options.now ?? Date.now;
+  const maxKeys = options.maxKeys ?? DEFAULT_MAX_KEYS;
+  const states = new Map<string, KeyState>();
+  let global: Window | undefined;
+  let globalLockedUntil = 0;
+
+  const lockedFor = (key: string): number => {
+    const time = now();
+    const own = (states.get(key)?.lockedUntil ?? 0) - time;
+    return Math.max(own, globalLockedUntil - time, 0);
+  };
+
+  return {
+    lockedFor,
+    fail(key) {
+      const time = now();
+      touch(states, key, failed(states.get(key) ?? FRESH, time, options), maxKeys);
+      global = counted(global, time, options.global.windowMs);
+      if (global.count >= options.global.limit) {
+        globalLockedUntil = time + options.globalLockMs;
+        global = undefined;
+      }
+      return lockedFor(key);
+    },
+    succeed(key) {
+      const state = states.get(key);
+      if (state !== undefined) touch(states, key, { ...state, failures: { start: 0, count: 0 } }, maxKeys);
+    },
+  };
+}

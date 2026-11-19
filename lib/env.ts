@@ -2,16 +2,39 @@
 // production for absolute canonical, hreflang and sitemap addresses; SITE_STAGE is review by default (2.8); CONTENT_SOURCE
 // names the adapter (json is the only one in this iteration); DS_PREVIEW turns the preview route on, by default in the
 // review stage only, and never in production, where the route would show review-only supplier imagery.
+//
+// The agent API (lib/agent-api, docs/agent-api.md) and the site password (proxy.ts) are set by SHA-256 digests only, never
+// by a key or a password: AGENT_API_KEY_SHA256 and OWNER_API_KEY_SHA256 (with neither, the API answers 404),
+// SITE_ACCESS_PASSWORD_SHA256 (unset, the site is open) and SITE_ACCESS_SUPERVISOR_SHA256, which npm run serve sets for its
+// own checks of a new server process and nobody else should. AGENT_DATA_DIR moves the API's data folder (by default
+// <project>/.agent-data). An invalid digest is reported without the value it was given: the usual mistake is to paste
+// the key or the password itself, which must not reach a log.
 import { z } from "zod";
 import { STAGES } from "./content/constants.ts";
 import type { Stage } from "./content/constants.ts";
+import { SHA256_HEX_PATTERN } from "./security/secrets.ts";
 
 export interface Env {
   readonly SITE_URL: string | null;
   readonly SITE_STAGE: Stage;
   readonly CONTENT_SOURCE: "json";
   readonly DS_PREVIEW: boolean;
+  readonly AGENT_API_KEY_SHA256: string | null;
+  readonly OWNER_API_KEY_SHA256: string | null;
+  readonly SITE_ACCESS_PASSWORD_SHA256: string | null;
+  readonly SITE_ACCESS_SUPERVISOR_SHA256: string | null;
+  readonly AGENT_DATA_DIR: string | null;
 }
+
+/** The variables that hold a digest; an error never repeats their value. */
+const DIGESTS = ["AGENT_API_KEY_SHA256", "OWNER_API_KEY_SHA256", "SITE_ACCESS_PASSWORD_SHA256", "SITE_ACCESS_SUPERVISOR_SHA256"] as const;
+const UNECHOED: ReadonlySet<string> = new Set(DIGESTS);
+
+const digest = () =>
+  z.preprocess(
+    (value) => (typeof value === "string" && value.trim() !== "" ? value.trim().toLowerCase() : undefined),
+    z.string().regex(SHA256_HEX_PATTERN, { error: "must be a SHA-256 digest: 64 hexadecimal digits, as npm run agent:keygen prints them" }).optional(),
+  );
 
 const FLAGS: Readonly<Record<string, boolean>> = { on: true, true: true, "1": true, off: false, false: false, "0": false };
 
@@ -42,6 +65,16 @@ const EnvSchema = z
       (value) => (typeof blankToUndefined(value) === "string" ? String(value).trim().toLowerCase() : undefined),
       z.string().refine((value) => value in FLAGS, { error: "must be on or off (true/false and 1/0 are read too)" }).optional(),
     ),
+    AGENT_API_KEY_SHA256: digest(),
+    OWNER_API_KEY_SHA256: digest(),
+    SITE_ACCESS_PASSWORD_SHA256: digest(),
+    SITE_ACCESS_SUPERVISOR_SHA256: digest(),
+    AGENT_DATA_DIR: z.preprocess((value) => (typeof value === "string" && value.trim() !== "" ? value.trim() : undefined), z.string().optional()),
+  })
+  .superRefine((env, ctx) => {
+    if (env.AGENT_API_KEY_SHA256 !== undefined && env.AGENT_API_KEY_SHA256 === env.OWNER_API_KEY_SHA256) {
+      ctx.addIssue({ code: "custom", path: ["OWNER_API_KEY_SHA256"], message: "must differ from AGENT_API_KEY_SHA256: one key cannot hold both roles" });
+    }
   })
   .superRefine((env, ctx) => {
     if (env.SITE_STAGE !== "production") return;
@@ -71,16 +104,22 @@ export function parseEnv(source: Readonly<Record<string, string | undefined>>): 
       result.error.issues.map((issue) => {
         const name = String(issue.path[0] ?? "environment");
         const given = source[name];
-        return `${name}: ${issue.message}${given === undefined || given.trim() === "" ? "" : ` (got "${given}")`}`;
+        const echo = given === undefined || given.trim() === "" || UNECHOED.has(name) ? "" : ` (got "${given}")`;
+        return `${name}: ${issue.message}${echo}`;
       }),
     );
   }
-  const { SITE_URL, SITE_STAGE, CONTENT_SOURCE, DS_PREVIEW } = result.data;
+  const { SITE_URL, SITE_STAGE, CONTENT_SOURCE, DS_PREVIEW, AGENT_DATA_DIR } = result.data;
   return {
     SITE_URL: SITE_URL === undefined ? null : new URL(SITE_URL).origin,
     SITE_STAGE,
     CONTENT_SOURCE,
     DS_PREVIEW: DS_PREVIEW === undefined ? SITE_STAGE === "review" : FLAGS[DS_PREVIEW] === true,
+    AGENT_API_KEY_SHA256: result.data.AGENT_API_KEY_SHA256 ?? null,
+    OWNER_API_KEY_SHA256: result.data.OWNER_API_KEY_SHA256 ?? null,
+    SITE_ACCESS_PASSWORD_SHA256: result.data.SITE_ACCESS_PASSWORD_SHA256 ?? null,
+    SITE_ACCESS_SUPERVISOR_SHA256: result.data.SITE_ACCESS_SUPERVISOR_SHA256 ?? null,
+    AGENT_DATA_DIR: AGENT_DATA_DIR ?? null,
   };
 }
 
