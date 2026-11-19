@@ -45,8 +45,9 @@ no API.
 | `SITE_ACCESS_PASSWORD_SHA256` | the digest of the site password (see "The site password") | the site is open |
 | `SITE_ACCESS_SUPERVISOR_SHA256` | set by `npm run serve` for its own checks; never set it yourself | |
 
-A variable that is not a 64-digit hexadecimal digest stops the server with a message that names the variable but never
-repeats its value (the usual mistake is pasting the key itself).
+A variable that is not a 64-digit hexadecimal digest fails closed: the server stays up, and every request it answers
+(pages, files and the API alike) answers `500`, while its log names the variable but never repeats its value (the usual
+mistake is pasting the key itself). Fix the setting and restart.
 
 ## Requests and answers
 
@@ -56,17 +57,23 @@ repeats its value (the usual mistake is pasting the key itself).
 - **Bodies:** JSON as `Content-Type: application/json` (UTF-8), 1 MB at most. A photograph or a document is sent as the
   raw bytes with the type its extension names (`image/jpeg`, `image/png`, `image/webp`, `image/avif`,
   `application/pdf`). A request that takes no input carries no body (or `{}`).
-- **Methods:** `GET`, `POST`, `PUT`, `DELETE`; any other answers `405` with `Allow`.
+- **First the key.** With the API on, a request without a right key answers `401` (or `429`, see "Limits"), whatever
+  its method, query or address: it learns nothing else. With the API off (no digest set), every `/api` address answers
+  a bare `404`, as if there were no API.
+- **Methods:** `GET`, `POST`, `PUT`, `DELETE`. With a right key, `HEAD`, `OPTIONS`, `PATCH` and methods such as
+  `PROPFIND` answer `405` with `Allow`. Some methods never reach the API: Next.js itself answers `TRACE` with a bare
+  `500`, and `CONNECT` with nothing (the connection is closed).
 - **Answers** are JSON, never cached (`Cache-Control: no-store`), with `Content-Security-Policy: default-src 'none';
   frame-ancestors 'none'` and no CORS header (the API is for server-side callers):
 
   ```json
   { "success": true, "data": { … } }
-  { "success": false, "error": { "code": "invalid_record", "message": "…", "problems": [ … ] } }
+  { "success": false, "error": { "code": "invalid_record", "message": "…", "problems": [ … ], "problemCount": 3 } }
   ```
 
   A problem is `{ "file", "path", "rule", "message" }`, as `npm run content:check` reports it: `"file":
-  "collections/zz-demo-alba.json", "path": "media.card.src", "rule": "rule-4"`.
+  "collections/zz-demo-alba.json", "path": "media.card.src", "rule": "rule-4"`. An answer, or a stored validation,
+  carries the first 100 problems, each message cut to 500 characters, with `problemCount` saying how many there were.
 
 ## Uploading a collection, step by step
 
@@ -299,7 +306,11 @@ The image optimizer fetches the photograph it shrinks with a request of its own 
 Such a request (no `Host` header) is let through for a photograph only once per authenticated optimizer request for it,
 within 5 seconds. `npm run serve`'s front proxy refuses every request without `Host`, so this cannot be used from
 outside; on a bare `npm start`, an HTTP/1.0 client could fetch a photograph in those seconds, but only by its exact
-address, just after someone with the password asked for it.
+address, just after someone with the password asked for it. This cannot be narrowed further there: Next.js gives the
+optimizer's own request the visitor's connection, so the one thing that tells it apart from an outside request is the
+address in its `X-Forwarded-For`, and on a bare `npm start` any client can name any address there
+(`next/dist/server/base-server.js` keeps one a client sends). The optimizer refuses, `400`, every address that is not a
+photograph of the site's image folders, before it reads or logs it.
 
 ## Limits
 
@@ -308,9 +319,12 @@ address, just after someone with the password asked for it.
 | JSON body | 1 MB (1,048,576 bytes) |
 | Photograph (JPEG, PNG, WebP, AVIF) | 15 MB; 10,000 pixels a side; 50 million pixels |
 | Document (PDF) | 40 MB |
+| A record's shape, checked before its schema | lists of 2,000 items, objects of 200 keys, 16 levels, 25,000 values in all (the site's largest record has 155, 25, 7 and 1,844); beyond them `422 invalid_record` with one problem |
 | Operations in a changeset | 500 |
-| Bytes of the files of a changeset | 250 MB |
+| Bytes of the files of a changeset | 250 MB, of which the records at most 8 MB (all of `content/` is 1.8 MB) |
 | Open changesets (drafts and submitted) | 10 |
+| Problems in an answer or a stored validation | 100, each message 500 characters at most, with `problemCount` beside them |
+| Requests with a body, and whole-site checks, one server process takes at once | 4 and 2; beyond them `503 busy` with `Retry-After` |
 | Note / reason | 500 / 2,000 characters |
 | Requests | 600 a minute per key, 1,200 per address |
 | Uploads (every `PUT`) | 120 a minute per key, 240 per address |
@@ -362,11 +376,12 @@ which no guard limits anyway.
 | `invalid_media` | 422 | the file is not what its name says, incomplete, or over a pixel limit |
 | `required_file` | 422 | a required file cannot be deleted |
 | `invalid_changeset` | 422 | the changeset (or a revert) would bring problems to the site (`problems`) |
-| `limit_exceeded` | 422 | too many operations, bytes or open changesets |
+| `limit_exceeded` | 422 | too many operations, bytes, record bytes or open changesets |
+| `pdf_actions` | 422 | the changeset holds a PDF with blocking action tokens: publish with `--accept-pdf-actions` or `{"acceptPdfActions": true}` |
 | `rate_limited` | 429 | too many requests or failed attempts (see `Retry-After`) |
 | `internal_error` | 500 | something failed inside; the message names nothing of the server, its log has the details |
 | `publish_failed` | 500 | a publish or revert failed and its files were put back |
-| `busy` | 503 | another change holds the data folder (see `Retry-After`) |
+| `busy` | 503 | another change holds the data folder, or the process takes as many uploads or whole-site checks as it can at once (see `Retry-After`) |
 
 ## What each key can do, and what is kept where
 
@@ -377,12 +392,16 @@ which no guard limits anyway.
 - **The owner key** can do everything the agent key can, and publish, reject and revert; someone holding it can change
   the site's content (within what the checks accept) and undo publishes. Keep it off the agent's machine. Both keys go
   over the network on every request: anywhere but this machine or a trusted local network, serve the site over HTTPS.
+  The site sends `Strict-Transport-Security: max-age=63072000` (two years) in production, without `includeSubDomains`
+  and without `preload`: those would hold every subdomain of the owner's domain to HTTPS from the first visit. Add them
+  at the edge once every subdomain is served over HTTPS.
 - **The data folder** holds the changesets, the backups of every publish, the audit log (`audit.jsonl`: one line per
-  change and per failed authentication, with time, role, key name, address, method, path, ids and outcome; never a key
-  or a body) and the publish marker. If it is lost, the published site is unaffected, but drafts, the history and the
-  backups go with it: no publish can then be reverted. Back it up with the project. The audit log is never rotated or
-  cut: it grows by one line per change and per failed attempt (not while the failure guard is on alert), and nothing but
-  the owner reads it; move it aside when it grows large.
+  API change, per counted wrong API key and per owner command, with time, role, key name, address, method, path, ids
+  and outcome; never a key or a body; wrong site passwords are not in it) and the publish marker. If it is lost, the
+  published site is unaffected, but drafts, the history and the backups go with it: no publish can then be reverted.
+  Back it up with the project. The audit log is never rotated or cut, and nothing but the owner reads it. To move it
+  aside safely, stop `npm run serve` (or the server) so that nothing appends to it, rename `audit.jsonl` (for instance to
+  `audit-2026-11.jsonl`) and start again: a new `audit.jsonl` begins with the next line.
 
 ## What is not covered
 
