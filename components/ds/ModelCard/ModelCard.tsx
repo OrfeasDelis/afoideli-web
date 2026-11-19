@@ -35,6 +35,11 @@ export interface ModelCardProps {
   readonly image: ImageView;
   readonly imageMode: ImageMode;
   readonly state?: PreviewState;
+  /**
+   * A prototype addition (round 15): the level of the name's heading, where the cards stand under a heading of their own
+   * (the fittings page's groups, h3, put their products at h4). The system's h3 by default.
+   */
+  readonly headingLevel?: 3 | 4;
 }
 
 /** The image with the model's name as its alt text when it has none, as the template names it: never decorative. */
@@ -54,7 +59,9 @@ export function ModelCard({
   image,
   imageMode,
   state,
+  headingLevel = 3,
 }: ModelCardProps): ReactElement {
+  const Name = headingLevel === 4 ? "h4" : "h3";
   return (
     <article className={cx("ad-card", "ad-card--model", state)}>
       <div className="ad-card__media">
@@ -63,9 +70,9 @@ export function ModelCard({
       </div>
       <div className="ad-card__body">
         <p className="ad-card__brand">{collection ? `${brand} · ${collection}` : brand}</p>
-        <h3 className="ad-card__name">
+        <Name className="ad-card__name">
           <Link href={href}>{name}</Link>
-        </h3>
+        </Name>
         <p className="ad-card__type">{type}</p>
         <Facts facts={facts} />
         {status ? (

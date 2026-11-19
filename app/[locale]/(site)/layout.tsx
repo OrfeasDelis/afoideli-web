@@ -26,8 +26,9 @@ import "@/styles/floor-bath/collection.css";
 import "@/styles/floor-bath/collection-tile.css";
 import "@/styles/floor-bath/collection-tile-opener.css";
 import "@/styles/floor-bath/collection-tile-range.css";
-// Round 15: the fittings layout, a taps record's collection page after the reference page the user chose.
+// Round 15: the fittings layout, a taps record's collection page after the reference page the user chose, and its products.
 import "@/styles/floor-bath/collection-fittings.css";
+import "@/styles/floor-bath/collection-fittings-products.css";
 // Round 13, task C: the product sheet, every product's page since round 14, task E.
 import "@/styles/floor-bath/product.css";
 

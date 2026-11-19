@@ -7,7 +7,7 @@
 // leaves to the fact list, the catalogue the head offers, the finishes a cell shows, and the page index. A part renders
 // only when the record has data for it; nothing branches on a slug or a brand.
 import type { Application, CardFinishView, CollectionView, DownloadView, ImageView, ProductCard, SpecRowView } from "@/lib/content";
-import { documentsLabel, familyOf, headStatements, productUnits, stageImages, type HeadStatements } from "../model";
+import { documentsLabel, familyOf, headStatements, optionsWord, productUnits, stageImages, type HeadStatements } from "../model";
 import { SIMILAR_TITLE } from "../shared/model";
 
 /** A text without its accents, in lower case and with one sigma, so that «ΜΠΑΤΑΡΙΑ ΝΙΠΤΗΡΑ» reads as «μπαταρία νιπτήρα» does. */
@@ -63,6 +63,14 @@ export function groupAnchor(id: UseGroupId): string {
 
 // ---------------------------------------------------------------- the photographs
 
+/** The system's editorial frame, 3:2, which the opener takes below 1051px. */
+const EDITORIAL_RATIO = 3 / 2;
+
+/** Whether the hero is wider than that frame: it then keeps its own shape there, so nothing at its sides is cut. */
+export function heroKeepsShape(image: Pick<ImageView, "width" | "height">): boolean {
+  return image.width > image.height * EDITORIAL_RATIO;
+}
+
 /** Where each of the record's photographs goes on the fittings page; each file once. */
 export interface FittingsPhotos {
   /** The hero, to the window's edges; null when the record has none. */
@@ -101,20 +109,33 @@ export interface FittingsStatements extends HeadStatements {
   readonly designer?: SpecRowView;
 }
 
-/** The head's statements (headStatements), with the designer taken out of the facts to stand under the name. */
+/**
+ * The head's statements (headStatements): the designer taken out of the facts to stand under the name, and the count of
+ * finishes left to the finish list, which names each of them right under the facts.
+ */
 export function fittingsStatements(view: CollectionView, appLabel: (application: Application) => string): FittingsStatements {
   const { facts, notes } = headStatements(view, appLabel);
   const designer = designerOf(view);
-  if (designer === undefined) return { facts, notes };
-  return { designer, facts: facts.filter((fact) => plain(fact.label) !== plain(designer.label)), notes };
+  const listed = view.colours.length > 0 ? plain(optionsWord(view, familyOf(view.category))) : undefined;
+  const kept = facts.filter((fact) => plain(fact.label) !== listed && (designer === undefined || plain(fact.label) !== plain(designer.label)));
+  return designer === undefined ? { facts: kept, notes } : { designer, facts: kept, notes };
 }
 
 /** A catalogue as the record names its document, in Greek or as the source writes it. */
 const CATALOGUE = /καταλογ|catalog/u;
 
-/** The record's catalogue: the first document it names one, for the head's action; undefined when it has none. */
+/** The record's catalogue: the first document it names one; undefined when it has none. */
 export function catalogueOf(downloads: readonly DownloadView[]): DownloadView | undefined {
   return downloads.find((download) => CATALOGUE.test(plain(download.label)));
+}
+
+/**
+ * The catalogue the head offers: only one that is a file to open. One the source sends on request is asked for through
+ * the enquiry form, as the primary action is, so the head leaves it to the files list.
+ */
+export function headCatalogue(downloads: readonly DownloadView[]): DownloadView | undefined {
+  const catalogue = catalogueOf(downloads);
+  return catalogue !== undefined && catalogue.status === "available" && catalogue.url !== "" ? catalogue : undefined;
 }
 
 // ---------------------------------------------------------------- a cell's finishes

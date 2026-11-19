@@ -13,6 +13,8 @@ import {
   fittingsStatements,
   groupAnchor,
   hasSizeRows,
+  headCatalogue,
+  heroKeepsShape,
   productGroups,
   useGroupOf,
 } from "@/components/floor-bath/collection/fittings/model";
@@ -139,6 +141,32 @@ describe("the head's statements", () => {
 
     expect(statements.designer).toBeUndefined();
     expect(statements.facts.map((fact) => fact.label)).toEqual(["Υλικό", "Πάχος"]);
+  });
+
+  it("leaves the finishes' count to the finish list that shows them under it, and keeps it when there is no list", () => {
+    const counted = { ...FITTINGS, keyFacts: [...FITTINGS.keyFacts, { label: "Φινιρίσματα", value: "3" }] };
+
+    expect(fittingsStatements(counted, appLabel).facts.map((fact) => fact.label)).toEqual(["Προϊόντα"]);
+    expect(fittingsStatements({ ...counted, colours: [] }, appLabel).facts.map((fact) => fact.label)).toEqual(["Φινιρίσματα", "Προϊόντα"]);
+  });
+});
+
+describe("headCatalogue", () => {
+  it("offers the head a catalogue only as a file to open: one sent on request is the files list's to ask for", () => {
+    const hosted = download("Κατάλογος", { status: "available", url: "/downloads/test/catalogue.pdf" });
+
+    expect(headCatalogue([download("Τεχνικό εγχειρίδιο"), hosted])).toEqual(hosted);
+    expect(headCatalogue([download("Κατάλογος")])).toBeUndefined();
+    expect(headCatalogue([download("Κατάλογος", { status: "available", url: "" })])).toBeUndefined();
+    expect(headCatalogue([download("Τεχνικό εγχειρίδιο", { status: "available", url: "/downloads/test/manual.pdf" })])).toBeUndefined();
+  });
+});
+
+describe("heroKeepsShape", () => {
+  it("keeps a hero wider than the system's 3:2 in its own shape, so nothing at its sides is cut", () => {
+    expect(heroKeepsShape(photo("h", { width: 1200, height: 600 }))).toBe(true);
+    expect(heroKeepsShape(photo("h", { width: 1200, height: 800 }))).toBe(false);
+    expect(heroKeepsShape(photo("h", { width: 800, height: 1000 }))).toBe(false);
   });
 });
 

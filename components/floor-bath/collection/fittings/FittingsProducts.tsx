@@ -4,7 +4,8 @@
 // sharing hairlines, four across from 1051px, three from 761px, two below (collection-fittings.css). A cell is the
 // system's model card (the product's image contained on the card ground with the system's inset, its code as the one
 // link stretched over the cell, its type line, its save toggle) with the finishes its record documents over its corner.
-// The page states the brand once, so the cells leave it out.
+// The page states the brand once, so the cells leave it out. Headings: the section's h2, each group's h3, each product's
+// h4 under its group.
 import type { ReactElement } from "react";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { countLabel } from "@/components/prototype/trails";
@@ -51,6 +52,7 @@ function Cell({ card }: { readonly card: ProductCard }): ReactElement {
         facts={card.facts ?? []}
         image={card.image}
         imageMode={card.imageMode}
+        headingLevel={4}
       />
       <FinishDots finishes={card.finishes ?? []} />
     </li>

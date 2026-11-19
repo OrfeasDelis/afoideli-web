@@ -55,14 +55,17 @@ describe("Fantini Nostromo", () => {
     expect(container.querySelectorAll("#products .fb-fit-cell")).toHaveLength(42);
   });
 
-  it("states its designer once, under the name, its eleven finishes once, and asks for its catalogue through the form", async () => {
+  it("states its designer once, under the name, its eleven finishes once and uncounted, and asks for its catalogue in its files", async () => {
     const container = await page("fantini-nostromo");
     const head = container.querySelector(".fb-fit-head") as HTMLElement;
 
     expect(head.querySelector(".fb-fit-head__designer")).toHaveTextContent("Matteo Thun & Antonio Rodriguez");
     expect(screen.getAllByText(/Matteo Thun & Antonio Rodriguez/u)).toHaveLength(1);
     expect(head.querySelectorAll(".fb-fit-finishes li")).toHaveLength(11);
-    expect(within(head).getByRole("link", { name: /Ζητήστε τον κατάλογο/u })).toHaveAttribute("href", "#enquiry");
+    expect([...head.querySelectorAll(".fb-collection-facts dt")].map((term) => term.textContent)).toEqual(["Προϊόντα", "Υλικό"]);
+    // The catalogue is sent on request: the files list asks for it, the head does not say it again.
+    expect(within(head).queryByRole("link", { name: /κατάλογο/u })).toBeNull();
+    expect(container.querySelector("#documents .ad-downloads")).toHaveTextContent("Κατάλογος");
     expect(container.querySelector(".fb-fit-opener img")?.getAttribute("alt")).toMatch(/^Μπάνιο με τοίχους/u);
     expect(head.querySelector(".fb-fit-head__figure img")?.getAttribute("alt")).toMatch(/^Μπαταρία νιπτήρα Nostromo/u);
   });
@@ -97,6 +100,7 @@ describe("Zucchetti Octo X", () => {
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(head.querySelector(".fb-fit-head__designer")).toHaveTextContent("David Lopez Quincoces");
     expect(head.querySelectorAll(".fb-fit-finishes li")).toHaveLength(6);
+    expect([...head.querySelectorAll(".fb-collection-facts dt")].map((term) => term.textContent)).toEqual(["Προϊόντα", "Υλικό"]);
     expect(within(head).queryByRole("link", { name: /κατάλογο/u })).toBeNull();
     expect(container.querySelector(".fb-fit-opener figcaption")).toHaveTextContent("ZOX5515 σε PVD Brushed British Gold");
     expect([...container.querySelectorAll("a")].map((link) => link.getAttribute("href")).filter((href) => href === "#" || href === "/soon")).toEqual([]);

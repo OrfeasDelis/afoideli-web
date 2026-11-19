@@ -106,6 +106,14 @@ describe("the opener", () => {
     expect(opener.querySelector("figcaption")).toHaveTextContent("Λεζάντα δοκιμής");
   });
 
+  it("gives a hero wider than 3:2 a frame of its own shape where the frame is 3:2, and a 3:2 or narrower one none", () => {
+    const wide = render(PAGE).container.querySelector(".fb-fit-opener__media") as HTMLElement;
+    expect(wide.style.getPropertyValue("--fb-hero-ratio")).toBe("1200 / 600");
+    cleanup();
+    const editorial = render({ ...PAGE, media: { ...PAGE.media, hero: photo("hero") } }).container.querySelector(".fb-fit-opener__media") as HTMLElement;
+    expect(editorial).not.toHaveAttribute("style");
+  });
+
   it("is left out for a record without a hero, whose card photograph stands in the head", () => {
     const { container } = render({ ...PAGE, media: { hero: null, card: photo("card") } });
 
@@ -137,14 +145,24 @@ describe("the head", () => {
     expect(head(container).querySelector(".fb-fit-head__figure img")).toHaveAttribute("alt", "Φωτογραφία δοκιμής card");
   });
 
-  it("offers the one primary action, the save toggle and the catalogue, asked for through the form when it is sent on request", () => {
+  it("offers the one primary action and the save toggle; a catalogue sent on request is asked for in the files, not twice", () => {
     const { container } = render(PAGE);
     const actions = head(container).querySelector(".fb-actions") as HTMLElement;
 
     expect(actions.querySelectorAll(".ad-btn--primary")).toHaveLength(1);
     expect(actions.querySelector(".ad-btn--primary")).toHaveTextContent("Ζητήστε πληροφορίες για Σειρά δοκιμής");
     expect(within(actions).getByRole("button", { pressed: false })).toBeInTheDocument();
-    expect(within(actions).getByRole("link", { name: "Ζητήστε τον κατάλογο: Κατάλογος" })).toHaveAttribute("href", "#enquiry");
+    expect(within(head(container)).queryByRole("link", { name: /κατάλογο/u })).toBeNull();
+    expect(container.querySelector("#documents .ad-downloads")).toHaveTextContent("Κατάλογος");
+  });
+
+  it("leaves the count of finishes to the finish list under the facts", () => {
+    const counted = { ...PAGE, keyFacts: [...PAGE.keyFacts, { label: "Φινιρίσματα", value: "3" }] };
+    const facts = (view: CollectionView): (string | null)[] => [...head(render(view).container).querySelectorAll(".fb-collection-facts dt")].map((term) => term.textContent);
+
+    expect(facts(counted)).toEqual(["Προϊόντα"]);
+    cleanup();
+    expect(facts({ ...counted, colours: [] })).toEqual(["Φινιρίσματα", "Προϊόντα"]);
   });
 
   it("downloads a hosted catalogue, and offers none when the record has no catalogue", () => {
@@ -221,6 +239,15 @@ describe("the products", () => {
 
     expect(cell(container, "B-002").querySelector(".fb-fit-dot.ad-media--empty")).not.toBeNull();
     expect(within(cell(container, "O-001")).queryByRole("list", { name: "Φινιρίσματα" })).toBeNull();
+  });
+
+  it("names the groups at the level under the section's heading, and their products under the groups", () => {
+    const { container } = render(PAGE);
+    const products = container.querySelector("#products") as HTMLElement;
+
+    expect(within(products).getByRole("heading", { level: 2 })).toHaveTextContent("Προϊόντα");
+    expect(within(products).getAllByRole("heading", { level: 3 }).map((heading) => heading.textContent)).toEqual(["Νιπτήρας", "Ντους", "Άλλα είδη"]);
+    expect(within(products).getAllByRole("heading", { level: 4 }).map((heading) => heading.textContent)).toEqual(["B-001", "B-002", "S-001", "O-001"]);
   });
 
   it("shows one group without an index", () => {

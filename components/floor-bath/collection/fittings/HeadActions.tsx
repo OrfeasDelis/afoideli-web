@@ -1,32 +1,20 @@
 // The head's actions (round 15): the page's one primary action, the request the page makes; the save toggle; and, after
-// the reference's «Catalogue», the record's catalogue when its downloads name one (catalogueOf). A hosted catalogue is
-// downloaded; one the source sends on request is asked for through the page's enquiry form, as the files list's «Αίτημα»
-// does. Each says what it does with a verb; the catalogue's own title completes its name for assistive technology.
+// the reference's «Catalogue», the record's catalogue when it is a file to open (headCatalogue). A catalogue the source
+// sends on request is asked for through the same enquiry form as the primary action, so the head does not offer it
+// twice: the files list beside the showrooms carries its «Αίτημα». Each says what it does with a verb; the catalogue's
+// own title completes its name for assistive technology.
 import type { ReactElement } from "react";
 import { Button, EnquiryAction } from "@/components/ds/Button";
 import { SaveToggle } from "@/components/ds/SaveButton";
 import type { CollectionView, DownloadView, EnquiryType } from "@/lib/content";
 import { useActionLabel } from "../HeadParts";
-import { catalogueOf } from "./model";
+import { headCatalogue } from "./model";
 
-interface CatalogueActionProps {
-  readonly file: DownloadView;
-  /** The enquiry form's address, for a catalogue sent on request. */
-  readonly enquiryHref: string;
-}
-
-function CatalogueAction({ file, enquiryHref }: CatalogueActionProps): ReactElement {
-  if (file.status === "available" && file.url !== "") {
-    return (
-      <Button variant="secondary" href={file.url} download icon="download" srSuffix={`: ${file.label}, ${file.type} ${file.size}`}>
-        Κατεβάστε τον κατάλογο
-      </Button>
-    );
-  }
+function CatalogueAction({ file }: { readonly file: DownloadView }): ReactElement {
   return (
-    <EnquiryAction variant="secondary" enquiryHref={enquiryHref} srSuffix={`: ${file.label}`}>
-      Ζητήστε τον κατάλογο
-    </EnquiryAction>
+    <Button variant="secondary" href={file.url} download icon="download" srSuffix={`: ${file.label}, ${file.type} ${file.size}`}>
+      Κατεβάστε τον κατάλογο
+    </Button>
   );
 }
 
@@ -38,7 +26,7 @@ export interface HeadActionsProps {
 export function HeadActions({ view, request }: HeadActionsProps): ReactElement {
   const action = useActionLabel(request, view.name);
   const cover = view.media.hero ?? view.media.card;
-  const catalogue = catalogueOf(view.downloads);
+  const catalogue = headCatalogue(view.downloads);
   return (
     <div className="fb-actions">
       <EnquiryAction variant="primary" enquiryHref={view.enquiry.href}>
@@ -48,7 +36,7 @@ export function HeadActions({ view, request }: HeadActionsProps): ReactElement {
         variant="secondary"
         item={{ id: view.id, kind: "collection", name: view.name, brand: view.brand.name, href: view.href, ...(cover === null ? {} : { image: cover.src }) }}
       />
-      {catalogue === undefined ? null : <CatalogueAction file={catalogue} enquiryHref={view.enquiry.href} />}
+      {catalogue === undefined ? null : <CatalogueAction file={catalogue} />}
     </div>
   );
 }
