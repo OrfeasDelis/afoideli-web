@@ -43,7 +43,8 @@ describe("allCollectionRefs", () => {
 describe("loadCollectionEntries", () => {
   it("has a card for each of the ten, each leading to a real page and never to the shared page", async () => {
     const entries = await loadCollectionEntries();
-    const real = [HREF.itaca, HREF.octoX, HREF.nostromo, HREF.kitchen, HREF.poetica, "/collections/pierre-vive", "/collections/sensiterre", "/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"];
+    // Octo X's card leads to its collection page (round 15 review), no longer to the configurator's product page.
+    const real = [HREF.itaca, "/collections/zucchetti-octo-x", HREF.nostromo, HREF.kitchen, HREF.poetica, "/collections/pierre-vive", "/collections/sensiterre", "/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"];
 
     expect(entries).toHaveLength(10);
     expect(entries.map((entry) => entry.card.props.href).sort()).toEqual([...real].sort());

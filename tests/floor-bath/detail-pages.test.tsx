@@ -98,7 +98,9 @@ describe("the trails", () => {
     const real = { slug: "fantini-nostromo", name: "Nostromo", href: "/collections/fantini-nostromo" };
     expect(labels(productTrail(back, real))).toEqual(["Αρχική", "Μπαταρίες", "Nostromo"]);
     expect(labels(productTrail({ href: real.href, label: "Nostromo" }, real))).toEqual(["Αρχική", "Nostromo"]);
-    expect(labels(productTrail(back, { slug: "zucchetti-octo-x", name: "Octo X", href: "/collections/zucchetti-octo-x" }))).toEqual(["Αρχική", "Μπαταρίες"]);
+    // Octo X has its collection page since the round 15 review; an old demo address, whose page stands elsewhere, has none.
+    expect(labels(productTrail(back, { slug: "zucchetti-octo-x", name: "Octo X", href: "/collections/zucchetti-octo-x" }))).toEqual(["Αρχική", "Μπαταρίες", "Octo X"]);
+    expect(labels(productTrail(back, { slug: "kore", name: "Kore", href: "/collections/kore" }))).toEqual(["Αρχική", "Μπαταρίες"]);
     expect(labels(productTrail(back, null))).toEqual(["Αρχική", "Μπαταρίες"]);
   });
 });

@@ -1,5 +1,5 @@
-// Μπαταρίες: the Zucchetti products from the supplier data. The collections come first (Octo X, which has a page with
-// its configurator, and Fantini Nostromo), then every faucet as a card that leads with its function and installation, then
+// Μπαταρίες: the Zucchetti products from the supplier data. The collections come first (Octo X and Fantini Nostromo, each
+// leading to its collection page), then every faucet as a card that leads with its function and installation, then
 // its code, with filters only for the fields the data holds. A companion series (Helm) has no page, so it has no collection
 // card: its products stay in the listing below, with their series label.
 import { createElement, type ReactElement } from "react";
@@ -9,7 +9,7 @@ import { ModelCard } from "@/components/ds/ModelCard";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { getCollection } from "@/lib/content";
 import { BRAND_NAMES, facetsFor, imageView, productHref, valuesOf, ZUCCHETTI_ITEMS, type CatalogueItem } from "./catalogue";
-import { HREF } from "./nav";
+import { collectionPageHref, HREF } from "./nav";
 import { countLabel } from "./trails";
 import { recordCollectionCard } from "./record-collection-card";
 
@@ -39,7 +39,7 @@ export function faucetCard(item: CatalogueItem): ReactElement {
   });
 }
 
-/** The Octo X collection's card, also on the space pages. */
+/** The Octo X collection's card, also on the space pages and the Collections index: it leads to the collection's page. */
 export function octoCollectionCard(octo: NonNullable<Awaited<ReturnType<typeof getCollection>>>, eager = true): ReactElement {
   const octoCount = ZUCCHETTI_ITEMS.filter((item) => item.series === "Octo X").length;
   return createElement(CollectionCard, {
@@ -47,7 +47,7 @@ export function octoCollectionCard(octo: NonNullable<Awaited<ReturnType<typeof g
     id: octo.id,
     brand: BRAND_NAMES.zucchetti,
     name: octo.name,
-    href: HREF.octoX,
+    href: collectionPageHref(octo.slug),
     summary: octo.summary,
     facts: [`${octoCount} προϊόντα`, finishCount(6)],
     colours: [],

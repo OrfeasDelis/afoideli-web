@@ -31,6 +31,7 @@ vi.mock("@/lib/content/sources/json", async () => {
 });
 
 import CollectionRoute, { generateMetadata, generateStaticParams } from "@/app/[locale]/(site)/collections/[collection]/page";
+import { collectionElsewhere } from "@/components/prototype/collection-pages";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
@@ -56,7 +57,6 @@ describe("the collection route", () => {
       "brand-b-collection-1",
       "brand-b-new-collection",
       // The addresses whose page stands elsewhere are built too, so that each answers with its redirect.
-      "zucchetti-octo-x",
       "kore",
       "giant",
       "crush",
@@ -113,7 +113,8 @@ describe("the collection route", () => {
     await expect(CollectionRoute(params("no-such-collection"))).rejects.toThrow(/404/);
   });
 
-  it("leads a collection whose page stands elsewhere to that page", async () => {
-    await expect(CollectionRoute(params("zucchetti-octo-x"))).rejects.toThrow("NEXT_REDIRECT;/products/zucchetti-octo-x");
+  it("leads only the old demo addresses elsewhere: Octo X's collection address is its record's own page (round 15 review)", () => {
+    expect(collectionElsewhere("zucchetti-octo-x")).toBeUndefined();
+    expect(["kore", "giant", "crush"].map(collectionElsewhere)).toEqual(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"]);
   });
 });

@@ -94,14 +94,15 @@ export const BRAND_IDS = ["kronos", "florim"] as const;
 export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini", "scavolini"] as const;
 
 /**
- * The collection addresses whose one canonical page stands elsewhere (CLAUDE.md: one canonical page per collection): Octo X
- * is its configurator's product page, and Kore, Giant and Crush, once demo pages, are their records' pages. Their
- * /collections/<slug> address leads there with a permanent redirect.
+ * The collection addresses whose one canonical page stands elsewhere (CLAUDE.md: one canonical page per collection): Kore,
+ * Giant and Crush, once demo pages, are their records' pages. Their /collections/<slug> address leads there with a
+ * permanent redirect. Octo X's collection address is its record's own page again since the round 15 review (the user's
+ * reference for the faucets page is Octo X's collection page); its configurator's product page, HREF.octoX, is served as
+ * before.
  */
-export const COLLECTION_PAGES_ELSEWHERE: Readonly<Record<string, string>> = {
-  "zucchetti-octo-x": HREF.octoX,
-  ...Object.fromEntries(Object.entries(DEMO_COLLECTIONS_NOW_RECORDS).map(([id, slug]) => [id, `/collections/${slug}`])),
-};
+export const COLLECTION_PAGES_ELSEWHERE: Readonly<Record<string, string>> = Object.fromEntries(
+  Object.entries(DEMO_COLLECTIONS_NOW_RECORDS).map(([id, slug]) => [id, `/collections/${slug}`]),
+);
 
 /** A collection's page: /collections/<slug>, or the page that stands for it. */
 export function collectionPageHref(slug: string): string {

@@ -1,0 +1,81 @@
+// @vitest-environment jsdom
+// Octo X's collection page (round 15, review): the user's reference for the faucets page is Octo X's own collection page,
+// so on this draft branch /collections/zucchetti-octo-x is served from its record through the fittings layout, no longer
+// redirected to the configurator's product page. Every card that stands for the collection leads there (the Collections
+// index, the Μπαταρίες listing and the space pages share octoCollectionCard; the Zucchetti brand page), and its
+// products' pages name it in their trail and title. The configurator's page, /products/zucchetti-octo-x, is served as
+// before (tests/prototype/product-routing.test.tsx). The content layer reads the real records.
+import "@testing-library/jest-dom/vitest";
+import { cleanup, screen, within } from "@testing-library/react";
+import type { ReactElement } from "react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+
+vi.mock("server-only", () => ({}));
+const navigation = vi.hoisted(() => ({
+  notFound: vi.fn((): never => {
+    throw new Error("NEXT_HTTP_ERROR_FALLBACK;404");
+  }),
+  permanentRedirect: vi.fn((to: string): never => {
+    throw new Error(`NEXT_REDIRECT;${to}`);
+  }),
+}));
+vi.mock("next/navigation", () => navigation);
+vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
+
+import CollectionRoute from "@/app/[locale]/(site)/collections/[collection]/page";
+import { ProductSheet } from "@/components/floor-bath/product";
+import { BrandRecordView } from "@/components/prototype/BrandRecordView";
+import { collectionPageHref, hasCollectionPage } from "@/components/prototype/nav";
+import { loadProductPage } from "@/components/prototype/product-pages";
+import { octoCollectionCard } from "@/components/prototype/TapsListing";
+import { getCollection } from "@/lib/content";
+import { renderClient } from "../behaviour/render-client.tsx";
+
+/** The section nav and the configurator's selection bar watch the page with an IntersectionObserver, which jsdom lacks. */
+class QuietObserver {
+  observe(): void {}
+  unobserve(): void {}
+  disconnect(): void {}
+}
+
+beforeEach(() => {
+  vi.stubGlobal("IntersectionObserver", QuietObserver);
+});
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
+
+const SLUG = "zucchetti-octo-x";
+const PAGE = `/collections/${SLUG}`;
+
+describe("Octo X's collection page", () => {
+  it("is served at its own address through the fittings layout, with no redirect", async () => {
+    const page = (await CollectionRoute({ params: Promise.resolve({ locale: "el", collection: SLUG }) })) as ReactElement;
+    const { container } = renderClient(page);
+
+    expect(navigation.permanentRedirect).not.toHaveBeenCalled();
+    expect(container.querySelector("main.fb-collection--fittings")).not.toBeNull();
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Octo X");
+    expect(collectionPageHref(SLUG)).toBe(PAGE);
+    expect(hasCollectionPage(SLUG)).toBe(true);
+  });
+
+  it("is where the collection's card leads, in the listings and on the brand page", async () => {
+    const record = await getCollection("el", SLUG);
+    if (record === null) throw new Error("no Octo X record");
+    expect((octoCollectionCard(record) as ReactElement<{ readonly href: string }>).props.href).toBe(PAGE);
+
+    const { container } = renderClient((await BrandRecordView({ id: "zucchetti" })) as ReactElement);
+    expect(within(container).getByRole("link", { name: "Octo X" })).toHaveAttribute("href", PAGE);
+  });
+
+  it("is named, with its link, in the trail and the title of its products' pages", async () => {
+    const page = await loadProductPage("zucchetti-zox564");
+    if (page === null) throw new Error("no ZOX564 page");
+    const { container } = renderClient(<ProductSheet product={page.view} configurator={page.slots.configurator} />);
+
+    expect([...container.querySelectorAll(".crumb a")].map((link) => [link.textContent, link.getAttribute("href")])).toContainEqual(["Octo X", PAGE]);
+    expect(container.querySelector(`main a[href="${PAGE}"]`)).not.toBeNull();
+  });
+});

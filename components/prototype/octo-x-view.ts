@@ -1,6 +1,7 @@
 // Zucchetti Octo X's page on the one product sheet (round 14, task E), as the content layer's ProductView: the name the
 // configurator's data gives (prototype-data/octo-x.json), the brand, summary, opening photograph and request types of the
-// collection record (content/collections/zucchetti-octo-x.json, whose own address leads here), and, as its facts, how many
+// collection record (content/collections/zucchetti-octo-x.json, whose own page is /collections/zucchetti-octo-x again since
+// the round 15 review; this page is the configurator's and stays as it was), and, as its facts, how many
 // models and finishes the configurator holds. The choice of function, model and finish is the configurator's, in the
 // sheet's slot (product-slots.tsx), so the sheet lists no finish of its own: two selectors would not agree. The opening
 // photograph names the exact products it shows (ZOX5515 in PVD Brushed British Gold, ZOX5516 in PVD Brushed Gold, as the

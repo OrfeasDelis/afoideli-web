@@ -14,7 +14,7 @@ import { brandFacts, brandKicker, COLLECTIONS } from "./BrandViews";
 import { CIELO_ITEMS, ZUCCHETTI_ITEMS } from "./catalogue";
 import { EnquirySection } from "./EnquirySection";
 import { BRANDS_TRAIL, countLabel } from "./trails";
-import { HREF, compositionHref, isCompositionCollection, type RECORD_BRAND_IDS } from "./nav";
+import { HREF, collectionPageHref, compositionHref, isCompositionCollection, type RECORD_BRAND_IDS } from "./nav";
 import { sanitaryCard } from "./SanitaryListing";
 import { faucetCard } from "./TapsListing";
 
@@ -26,7 +26,7 @@ const SHOWN_PRODUCTS = 6;
 
 /** Where each brand's collections live in the prototype; a collection with no page of its own is left off. */
 const COLLECTION_PAGES: Readonly<Record<string, string>> = {
-  "zucchetti-octo-x": HREF.octoX,
+  "zucchetti-octo-x": collectionPageHref("zucchetti-octo-x"),
   "ceramica-cielo-itaca": HREF.itaca,
   "fantini-nostromo": HREF.nostromo,
   "scavolini-poetica": HREF.poetica,
