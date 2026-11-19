@@ -158,7 +158,10 @@ curl -X PUT -H "Authorization: Bearer $AGENT_KEY" -H "Content-Type: image/webp" 
 A media path is `media/<brand>/<collection or product>/<name>.<jpg|jpeg|png|webp|avif|pdf>`, lowercase letters, digits
 and hyphens, so the address holds `media/` twice. The file is checked on its bytes, never on its name or declared type:
 an SVG, an HTML page or anything else named `.jpg` is refused, as is a truncated file, an image whose pixel size cannot
-be read, one over 10,000 pixels a side or 50 million pixels, an image over 15 MB and a PDF over 40 MB. **A file the
+be read, one over 10,000 pixels a side or 50 million pixels, an image over 15 MB and a PDF over 40 MB. A photograph is
+then read a second time by the image optimizer's own library (sharp, a dependency of the site): it must read the same
+format and the same pixel size, and a file it cannot open is refused, since the optimizer could not show it either. Without
+sharp installed, no photograph is accepted. **A file the
 site already holds is never replaced** (`409 media_exists`): browsers and the image optimizer keep a photograph for
 hours, so a changed photograph gets a new name and the records point to it. `DELETE` drops the draft's upload; a
 published file is never deleted through the API.
@@ -196,6 +199,17 @@ changeset is published once; a second publish answers `409 not_submitted`. A **r
 its backup, only when none of them changed since and the site would still pass its checks; it is a publish of its own
 and can be reverted in turn. `GET /publishes` lists publishes and reverts, newest first.
 
+A process that ends in the middle of a publish (a crash, a power cut) leaves its record saying `applying`. The next
+publish, revert or roll back, and `npm run serve` when it starts or replaces a server process that ended, first put it
+back file by file, judged by digest: a
+file as the publish left it is put back from the backup or removed, a file it had not reached is left, and a file in
+neither state is left and named in the record's note. The record then says `failed`, and its changeset stays submitted.
+One change runs at a time: the data folder's lock file is refreshed while a change runs (for 10 minutes at most, after
+which a change still running is taken for hung), so that a long publish keeps it, and a lock left by an ended process is
+broken by one process at a time. A process that is alive but stalled for more than 2 minutes, a clock set forward by
+more than 2 minutes, or two machines or containers sharing one data folder can still lose a running change its lock: keep
+the data folder on one machine, used by one system.
+
 ## The owner's review from the command line
 
 The owner's four decisions need no HTTP call; they work on this machine's folders and write the same audit log
@@ -206,6 +220,10 @@ The owner's four decisions need no HTTP call; they work on this machine's folder
   (`~ title.en: "…" -> "…"`), records deleted, photographs and documents with format, pixel size and size, and the
   validation against the site as it is now.
 - `npm run agent:publish -- <id>`, `npm run agent:reject -- <id> <reason>`, `npm run agent:revert -- <publish id>`.
+
+What these commands print can hold text the agent wrote. Every control character in it (an escape sequence, a carriage
+return, a bidirectional override) is shown as an escape such as `\u{1b}`, so that it cannot move the cursor, rewrite a
+line or make a line read other than it is. The API refuses control characters in a note and in a reason.
 
 ## How a publish reaches the site
 
@@ -227,7 +245,13 @@ Measured on this machine: a publish was visible 4.2 to 4.6 seconds after the pub
 second; checking, starting and asking the new process took 2 seconds), a revert was gone 2.9 to 3.1 seconds after, and a
 client asking for Home every 50 ms during two switches got 93 answers, all `200`. A visitor sees the old content until the
 switch and the new content after it, and never an error page in between. A process that ends by itself is replaced
-(about a second of `503`). Stop `npm run serve` with Ctrl+C, which stops its server processes too.
+(about a second of `503`). Stop `npm run serve` with Ctrl+C: it lets the requests in flight finish (a publish among them,
+within the drain time), then stops its server processes.
+
+The front proxy passes on only requests it can frame as one: it refuses a request without `Host`, a body on `GET`,
+`HEAD`, `DELETE` or `OPTIONS`, and a transfer coding other than `chunked` (each `400`). It keeps `Host` and
+`Content-Length` even when a `Connection` header names them, so that no body can reach a server process as a second
+request.
 
 Without `npm run serve` (plain `npm start`), a publish lands on disk but the site shows it only after a restart; delete
 `.next/cache/images` before restarting when a publish took a photograph away.
@@ -261,12 +285,27 @@ address, just after someone with the password asked for it.
 | Requests | 600 a minute per key, 1,200 per address |
 | Uploads (every `PUT`) | 120 a minute per key, 240 per address |
 | Requests that check the whole site (`GET /content`, validate, submit, publish, revert) | 30 a minute per key |
-| Failed authentication (API and site password alike) | 10 per address in 15 minutes lock it out for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 across all addresses in 15 minutes stop every attempt for 15 minutes |
+| Failed authentication (API and site password alike) | 10 per address in 15 minutes lock it out for 1 minute, doubling each time to a day (forgotten after a quiet day); after 100 across all addresses in 15 minutes, for the next 15 minutes only an address that authenticated in the last day may try; an IPv6 address counts by its /64 |
 | A change waiting for another to finish | 15 seconds, then `503 busy` |
 
+A right API key always passes, even from a locked-out address: a key is 32 random bytes, which no number of guesses
+finds, so no flood of wrong ones can keep the agent or the owner out. The site password does not pass from a locked-out
+address, since a password may be guessed. While the guard is on alert, an address that has not authenticated in the last
+day is refused without its attempt being checked: no number of addresses buys more than 100 guesses in 15 minutes, while
+visitors already in, whose browsers send the password with every request, go on as before; someone new waits for the
+alert to end. `npm run serve`'s own checks of a new server process use a one-time password that skips the guard, so a
+flood of wrong passwords cannot make a publish fail its checks. A refused attempt is written nowhere; a counted one goes
+to the audit log, so a flood adds at most the ceiling's lines.
+
 These limits are kept in memory: they cover one server process, and a restart starts them from zero. A copy hosted on the
-internet also needs a limit at its edge (its proxy or CDN). Behind `npm run serve` an address is the visitor's own; on a
-bare `npm start` a client can name any address in `X-Forwarded-For`, which only the ceiling across all addresses stops.
+internet also needs a limit at its edge (its proxy or CDN). Behind `npm run serve` an address is the visitor's own. Behind
+a tunnel that connects to `npm run serve` from this machine (cloudflared, ngrok), start it with `npm run serve --
+--tunnel`: the front then takes the visitor's address from the last `X-Forwarded-For` entry, which the tunnel adds, for
+requests from this machine only. Without it every visitor of the tunnel comes from this machine's address, and one
+visitor's wrong passwords lock all of them out. On a bare `npm start` a client can name any address in
+`X-Forwarded-For` and so dodge every per-address limit, one guess per address it names. What protects the keys and the
+site password in every case is their length: 32 and 18 random bytes from `npm run agent:keygen`. A site password chosen
+by hand needs the same length.
 
 ## Error codes
 
@@ -311,7 +350,9 @@ bare `npm start` a client can name any address in `X-Forwarded-For`, which only 
 - **The data folder** holds the changesets, the backups of every publish, the audit log (`audit.jsonl`: one line per
   change and per failed authentication, with time, role, key name, address, method, path, ids and outcome; never a key
   or a body) and the publish marker. If it is lost, the published site is unaffected, but drafts, the history and the
-  backups go with it: no publish can then be reverted. Back it up with the project.
+  backups go with it: no publish can then be reverted. Back it up with the project. The audit log is never rotated or
+  cut: it grows by one line per change and per failed attempt (not while the failure guard is on alert), and nothing but
+  the owner reads it; move it aside when it grows large.
 
 ## What is not covered
 
@@ -319,6 +360,14 @@ bare `npm start` a client can name any address in `X-Forwarded-For`, which only 
 - No deleting of published photographs or documents (they stay in `public/media/` when their records go), and no
   changing of the record schemas, templates or code: the API writes `content/` and `public/media/` only.
 - No sending of enquiries, no database, no hosting set-up (TLS, tunnel, firewall).
+- No scan of a PDF's contents. A document is checked to be a whole PDF of at most 40 MB, and visitors' browsers download
+  it rather than open it (`Content-Disposition: attachment`) under a policy that runs nothing (`sandbox`); but a PDF can
+  carry scripts or actions that some desktop readers run. The owner should open the documents of a changeset in a
+  reader that runs no scripts, or in the browser, before publishing.
+- No shared cache in front of a copy with the site password. Next.js marks static files and optimized photographs
+  `Cache-Control: public`, which allows a shared cache (a CDN, a company proxy) to keep a response to a visitor who gave
+  the password and hand it to someone who did not. Put no such cache in front of a password-protected copy, or set it to
+  cache nothing there.
 - One store only, on this machine's disk (`lib/agent-api/store/fs-store.ts`). For a host that keeps no files written at
   run time (Vercel), a Git-backed store would implement the same interface (`lib/agent-api/store/types.ts`) over a
   repository: read `content/` and `public/` from the deployed commit, write a publish as one commit for the host to
