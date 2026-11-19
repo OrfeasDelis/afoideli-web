@@ -65,10 +65,18 @@ describe("the sheet, one order for every product", () => {
 
     expect(kicker).toHaveTextContent("Brand Test · Σειρά δοκιμής");
     expect(within(kicker).getByRole("link", { name: "Σειρά δοκιμής" })).toHaveAttribute("href", "/collections/series-test");
-    // A brand the prototype has no page for is named, never linked to the shared «not built» page.
-    expect(within(kicker).queryByRole("link", { name: "Brand Test" })).toBeNull();
+    // Round 18: the brand is linked at the view's own address for it; every brand record has its page.
+    expect(within(kicker).getByRole("link", { name: "Brand Test" })).toHaveAttribute("href", "/brands/brand-test");
     expect(title).toHaveTextContent("Μίκτης δοκιμής με μία λαβή.");
     expect(title.compareDocumentPosition(sheet(container)) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
+  it("names a brand that has no page, and never links it to the shared «not built» page", () => {
+    const { container } = render({ ...RICH, brand: { ...RICH.brand, href: "/soon" } });
+    const kicker = container.querySelector("[data-block=title] .kicker") as HTMLElement;
+
+    expect(kicker).toHaveTextContent("Brand Test");
+    expect(within(kicker).queryByRole("link", { name: "Brand Test" })).toBeNull();
   });
 
   it("has one primary action beside the product, which leads to the enquiry, with the save toggle", () => {
