@@ -127,3 +127,18 @@ export function parseEnv(source: Readonly<Record<string, string | undefined>>): 
 export function getEnv(): Env {
   return parseEnv(process.env);
 }
+
+export type SiteAccessEnv = Pick<Env, "SITE_ACCESS_PASSWORD_SHA256" | "SITE_ACCESS_SUPERVISOR_SHA256">;
+
+const SiteAccessSchema = z.object({ SITE_ACCESS_PASSWORD_SHA256: digest(), SITE_ACCESS_SUPERVISOR_SHA256: digest() });
+
+/**
+ * The site password's two settings alone, for proxy.ts, which runs for every request: a setting of them that is not a
+ * digest fails closed (EnvError, every request answers 500), but a wrong setting the password does not use (SITE_URL in
+ * the production stage, say) does not take every page down with it, as it would through parseEnv.
+ */
+export function parseSiteAccessEnv(source: Readonly<Record<string, string | undefined>>): SiteAccessEnv {
+  const result = SiteAccessSchema.safeParse(source);
+  if (!result.success) throw new EnvError(result.error.issues.map((issue) => `${String(issue.path[0] ?? "environment")}: ${issue.message}`));
+  return { SITE_ACCESS_PASSWORD_SHA256: result.data.SITE_ACCESS_PASSWORD_SHA256 ?? null, SITE_ACCESS_SUPERVISOR_SHA256: result.data.SITE_ACCESS_SUPERVISOR_SHA256 ?? null };
+}

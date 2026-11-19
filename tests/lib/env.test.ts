@@ -3,7 +3,7 @@
 // API's and the site password's settings: SHA-256 digests only, never a key or a password, and the data folder.
 import { createHash } from "node:crypto";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { EnvError, getEnv, parseEnv } from "@/lib/env";
+import { EnvError, getEnv, parseEnv, parseSiteAccessEnv } from "@/lib/env";
 
 afterEach(() => {
   vi.unstubAllEnvs();
@@ -102,6 +102,20 @@ describe("the agent API's and the site password's settings", () => {
   it("keeps the data folder as given, trimmed, or null", () => {
     expect(parseEnv({ AGENT_DATA_DIR: " D:\\agent-data " }).AGENT_DATA_DIR).toBe("D:\\agent-data");
     expect(parseEnv({ AGENT_DATA_DIR: "" }).AGENT_DATA_DIR).toBeNull();
+  });
+});
+
+describe("parseSiteAccessEnv", () => {
+  const digest = createHash("sha256").update("a password made by agent:keygen").digest("hex");
+
+  it("reads the site password's two settings alone, whatever else of the environment is wrong", () => {
+    expect(parseSiteAccessEnv({ SITE_STAGE: "production", SITE_ACCESS_PASSWORD_SHA256: digest.toUpperCase() })).toEqual({ SITE_ACCESS_PASSWORD_SHA256: digest, SITE_ACCESS_SUPERVISOR_SHA256: null });
+    expect(parseSiteAccessEnv({ SITE_STAGE: "production", SITE_URL: "not a url" })).toEqual({ SITE_ACCESS_PASSWORD_SHA256: null, SITE_ACCESS_SUPERVISOR_SHA256: null });
+  });
+
+  it("fails closed on a password setting that is not a digest, naming it but never its value", () => {
+    expect(() => parseSiteAccessEnv({ SITE_ACCESS_PASSWORD_SHA256: "the password itself" })).toThrow(EnvError);
+    expect(() => parseSiteAccessEnv({ SITE_ACCESS_PASSWORD_SHA256: "the password itself" })).not.toThrow(/the password itself/u);
   });
 });
 

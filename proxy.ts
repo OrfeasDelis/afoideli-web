@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import createMiddleware from "next-intl/middleware";
 import { routing } from "./i18n/routing";
-import { getEnv } from "./lib/env";
+import { parseSiteAccessEnv } from "./lib/env";
 import { API_CONTENT_SECURITY_POLICY, CONTENT_SECURITY_POLICY, contentSecurityPolicy, createNonce, runtimeMode } from "./lib/security/headers";
 import { isOptimizableImagePath } from "./lib/security/images";
 import { isApiPath, isFilePath, isReadablePath } from "./lib/security/paths";
@@ -21,12 +21,12 @@ const CHALLENGE = 'Basic realm="Site", charset="UTF-8"';
 let gate: SiteGate | null = null;
 
 /**
- * The site password (lib/security/site-gate.ts), read from the validated environment once per server process: with
- * SITE_ACCESS_PASSWORD_SHA256 set, every path this runs for (all but /api) needs it. An invalid setting fails every
- * request rather than leave the site open.
+ * The site password (lib/security/site-gate.ts), read from its own two settings once per server process: with
+ * SITE_ACCESS_PASSWORD_SHA256 set, every path this runs for (all but /api) needs it. An invalid setting of them fails
+ * every request rather than leave the site open; another setting of the environment is not this one's to judge.
  */
 function siteGate(): SiteGate {
-  gate ??= siteGateFromEnv(getEnv());
+  gate ??= siteGateFromEnv(parseSiteAccessEnv(process.env));
   return gate;
 }
 
