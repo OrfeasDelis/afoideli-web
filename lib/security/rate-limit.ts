@@ -50,6 +50,22 @@ export interface FailureGuard {
 /** Keys a limiter keeps before it drops the one touched longest ago. */
 export const DEFAULT_MAX_KEYS = 10_000;
 
+const MINUTE = 60_000;
+const DAY = 24 * 60 * MINUTE;
+
+/**
+ * Failed authentication, for the site password and the agent API alike: 10 failures from one address in 15 minutes lock
+ * it out for a minute, each further lock-out doubles (to a day at most, forgotten after a day without one), and 100
+ * failures across all addresses in 15 minutes stop every attempt for 15 minutes. A request that brings no credentials is
+ * not a failure: a browser asks for the password that way.
+ */
+export const FAILED_AUTHENTICATION: Omit<FailureGuardOptions, "now" | "maxKeys"> = {
+  perKey: { limit: 10, windowMs: 15 * MINUTE },
+  global: { limit: 100, windowMs: 15 * MINUTE },
+  globalLockMs: 15 * MINUTE,
+  lockout: { baseMs: MINUTE, maxMs: DAY, forgetMs: DAY },
+};
+
 interface Window {
   readonly start: number;
   readonly count: number;

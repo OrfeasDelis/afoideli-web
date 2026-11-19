@@ -1,0 +1,43 @@
+// The agent API's storage, behind one interface (docs/agent-api.md): three areas of files named by relative POSIX paths,
+// and the data folder's lock. fs-store.ts implements it on this machine's disk. A Git-backed implementation, for a host
+// that keeps no files written at run time (Vercel), would implement the same areas over a repository: content and media
+// read from the deployed commit, a publish written as one commit (which the host then builds and deploys), changesets
+// and the audit log kept in a branch or another store, the lock taken as a ref update that fails when the ref moved.
+import type { PublicFiles } from "../../content/integrity/files.ts";
+import type { ContentFiles } from "../../content/sources/load.ts";
+
+export interface FileArea {
+  /** The file's bytes, or null when there is none. */
+  read(path: string): Promise<Uint8Array | null>;
+  /** Writes the file whole: a temporary file beside it, renamed into place; its folders are created. */
+  write(path: string, bytes: Uint8Array): Promise<void>;
+  /** Removes the file; nothing happens when there is none. */
+  remove(path: string): Promise<void>;
+  /** The file's size in bytes, or null when there is none. */
+  size(path: string): Promise<number | null>;
+  /** Every file under a folder ("" for the whole area), by its path in the area, sorted; links and hidden files are left out. */
+  list(folder: string): Promise<readonly string[]>;
+  /** Removes a folder and everything in it (never the area itself). */
+  removeFolder(folder: string): Promise<void>;
+}
+
+/** content/: the published records. */
+export interface ContentArea extends FileArea {
+  /** Every file, parsed as the site reads it (readContentDir in lib/content/sources/files.ts). */
+  snapshot(): Promise<ContentFiles>;
+}
+
+/** public/: read whole, written only under public/media/. */
+export interface MediaArea extends FileArea {
+  /** public/ as integrity rule 4 reads it (diskPublicFiles in lib/content/sources/files.ts). */
+  publicFiles(): PublicFiles;
+}
+
+export interface AgentStore {
+  readonly content: ContentArea;
+  readonly media: MediaArea;
+  /** The data folder: changesets, backups, the audit log and the publish marker. */
+  readonly data: FileArea;
+  /** Runs `task` holding the data folder's lock, which every change takes; another process's change waits for it. */
+  withLock<T>(task: () => Promise<T>): Promise<T>;
+}
