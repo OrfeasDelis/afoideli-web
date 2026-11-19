@@ -26,6 +26,7 @@ export const ERROR_STATUS = {
   required_file: 422,
   invalid_changeset: 422,
   limit_exceeded: 422,
+  pdf_actions: 422,
   rate_limited: 429,
   internal_error: 500,
   publish_failed: 500,

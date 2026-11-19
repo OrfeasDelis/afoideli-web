@@ -1,7 +1,14 @@
 // scripts/lib/agent/terminal.ts: text from a changeset reaches the owner's terminal only with its control characters
 // shown as escapes, so that it cannot move the cursor, rewrite a line, change the terminal or read other than it is.
 import { describe, expect, it } from "vitest";
-import { terminalSafe } from "../../scripts/lib/agent/terminal";
+import { terminalSafe, terminalValue } from "../../scripts/lib/agent/terminal";
+
+describe("terminalValue", () => {
+  it("escapes a value's own line breaks too, so that it cannot forge a line of the output", () => {
+    expect(terminalValue("ok\nValidation against the site as it is now: no problems.")).toBe("ok\\u{a}Validation against the site as it is now: no problems.");
+    expect(terminalValue("a\r\n\u{1b}[2J")).toBe("a\\u{d}\\u{a}\\u{1b}[2J");
+  });
+});
 
 describe("terminalSafe", () => {
   it("keeps ordinary text, Greek included, and the line breaks the command writes", () => {

@@ -4,7 +4,7 @@
 // every file. Each change is written to the audit log as the owner's, with key "cli" and address "local".
 //
 // Usage: npm run agent:review [-- <changeset id>]
-//        npm run agent:publish -- <changeset id>
+//        npm run agent:publish -- <changeset id> [--accept-pdf-actions]
 //        npm run agent:reject -- <changeset id> <reason>
 //        npm run agent:revert -- <publish id>
 import { join } from "node:path";
@@ -22,16 +22,18 @@ import { MAX_REASON_LENGTH } from "../lib/agent-api/limits.ts";
 import { isChangesetId, isPublishId } from "../lib/agent-api/paths.ts";
 import type { PublishRecord } from "../lib/agent-api/publish-record.ts";
 import { publishChangeset, revertPublish } from "../lib/agent-api/publish.ts";
-import { formatProblems } from "../lib/content/problems.ts";
 import { parseEnv } from "../lib/env.ts";
-import { reviewChangeset, reviewList } from "./lib/agent/review.ts";
-import { terminalSafe } from "./lib/agent/terminal.ts";
+import { problemLines, reviewChangeset, reviewList } from "./lib/agent/review.ts";
+import { terminalSafe, terminalValue } from "./lib/agent/terminal.ts";
 
 export const ROOT = join(import.meta.dirname, "..");
 
+/** The owner opened the changeset's PDFs that carry blocking action tokens, and publishes them knowingly. */
+const ACCEPT_PDF_ACTIONS = "--accept-pdf-actions";
+
 const USAGE = [
   "usage: npm run agent:review [-- <changeset id>]",
-  "       npm run agent:publish -- <changeset id>",
+  `       npm run agent:publish -- <changeset id> [${ACCEPT_PDF_ACTIONS}]`,
   "       npm run agent:reject -- <changeset id> <reason>",
   "       npm run agent:revert -- <publish id>",
 ].join("\n");
@@ -97,7 +99,9 @@ async function run(command: string, args: readonly string[], services: ApiServic
   }
   if (command === "publish") {
     const id = changesetArg(args[0]);
-    const { record } = await publishChangeset(publishServices(services), id, CLI);
+    const flags = args.slice(1);
+    if (flags.some((flag) => flag !== ACCEPT_PDF_ACTIONS)) throw new UsageError(`agent:publish takes the changeset's id and, at most, ${ACCEPT_PDF_ACTIONS}`);
+    const { record } = await publishChangeset(publishServices(services), id, CLI, { acceptPdfActions: flags.includes(ACCEPT_PDF_ACTIONS) });
     await audit(services, command, id, "ok", 200, { changeset: id, publish: record.id });
     io.out([`Published ${id} as ${record.id} (marker ${record.sequence ?? "?"}):`, ...fileLines(record), AFTER].join("\n"));
     return;
@@ -112,7 +116,7 @@ async function run(command: string, args: readonly string[], services: ApiServic
       await services.changesets.save(rejected(changeset, reason, CLI, services.now().toISOString()));
     });
     await audit(services, command, id, "ok", 200, { changeset: id });
-    io.out(`Rejected ${id}: ${reason}`);
+    io.out(`Rejected ${id}: ${terminalValue(reason)}`);
     return;
   }
   if (command === "revert") {
@@ -140,7 +144,7 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
       return 1;
     }
     if (isAgentApiError(error)) {
-      shown.err(`agent:${command}: ${error.message}${error.problems === null ? "" : `\n${formatProblems(error.problems)}`}`);
+      shown.err(`agent:${command}: ${terminalValue(error.message)}${error.problems === null ? "" : `\n${problemLines(error.problems)}`}`);
       if (services !== null && command !== "review") await audit(services, command, args[0] ?? "", error.code, error.status, {});
       return 1;
     }

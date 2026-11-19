@@ -10,7 +10,18 @@
  */
 const UNSAFE = /[\p{Cc}\p{Cf}\p{Zl}\p{Zp}]/gu;
 
-/** `text` with every character a terminal would act on, hide, or read in another direction shown as an escape. */
+const escaped = (char: string): string => `\\u{${(char.codePointAt(0) ?? 0).toString(16)}}`;
+
+/**
+ * Output as the commands write it: every character a terminal would act on, hide, or read in another direction shown as
+ * an escape, but the line breaks between the commands' own lines. A value from a changeset is put in a line through
+ * terminalValue first, so that a line break of its own cannot forge a line.
+ */
 export function terminalSafe(text: string): string {
-  return text.replace(UNSAFE, (char) => (char === "\n" ? char : `\\u{${(char.codePointAt(0) ?? 0).toString(16)}}`));
+  return text.replace(UNSAFE, (char) => (char === "\n" ? char : escaped(char)));
+}
+
+/** A value from a changeset (a note, a reason, a message, an address), with every such character escaped, line breaks too. */
+export function terminalValue(text: string): string {
+  return text.replace(UNSAFE, escaped);
 }

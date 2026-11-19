@@ -18,6 +18,7 @@ import type { ChangesetRepo } from "./changeset-repo.ts";
 import { AgentApiError, isAgentApiError } from "./errors.ts";
 import { nextSequence, writeMarker } from "./marker.ts";
 import { newPublishId } from "./paths.ts";
+import { blockingActions } from "./pdf-actions.ts";
 import { planPublish, planRevert, plannedContent, plannedPublicFiles, summaryOf } from "./plan.ts";
 import type { PlannedFile } from "./plan.ts";
 import type { PublishRecord, PublishRepo } from "./publish-record.ts";
@@ -73,12 +74,33 @@ async function requireChangeset(changesets: ChangesetRepo, id: string): Promise<
   return changeset;
 }
 
-export async function publishChangeset(services: PublishServices, id: string, by: Actor): Promise<{ readonly record: PublishRecord; readonly changeset: Changeset }> {
+export interface PublishOptions {
+  /** The owner opened the changeset's PDFs that carry blocking action tokens and publishes them knowingly. */
+  readonly acceptPdfActions?: boolean;
+}
+
+/** Refuses a changeset holding a PDF with blocking action tokens, unless the owner said they were seen. */
+function assertPdfActionsAccepted(changeset: Changeset, options: PublishOptions): void {
+  if (options.acceptPdfActions === true) return;
+  const flagged = changeset.operations.flatMap((operation) => {
+    if (operation.kind !== "put-media") return [];
+    const tokens = blockingActions(operation.actions);
+    return tokens.length === 0 ? [] : [`${operation.path} (${tokens.map((token) => `/${token}`).join(", ")})`];
+  });
+  if (flagged.length === 0) return;
+  throw new AgentApiError(
+    "pdf_actions",
+    `changeset ${changeset.id} holds PDFs with actions a reader may run: ${flagged.join("; ")}. Open them first; publish with npm run agent:publish -- ${changeset.id} --accept-pdf-actions, or with {"acceptPdfActions": true}`,
+  );
+}
+
+export async function publishChangeset(services: PublishServices, id: string, by: Actor, options: PublishOptions = {}): Promise<{ readonly record: PublishRecord; readonly changeset: Changeset }> {
   const { store, changesets, stage } = services;
   return store.withLock(async () => {
     await recoverUnderLock(services);
     const changeset = await requireChangeset(changesets, id);
     assertPublishable(changeset);
+    assertPdfActionsAccepted(changeset, options);
     const at = services.now().toISOString();
     const problems = await validateChangeset({ store, changesets, stage }, changeset);
     if (problems.length > 0) {

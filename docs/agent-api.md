@@ -212,18 +212,36 @@ the data folder on one machine, used by one system.
 
 ## The owner's review from the command line
 
-The owner's four decisions need no HTTP call; they work on this machine's folders and write the same audit log
-(key `cli`, address `local`):
+**The review is `npm run agent:review -- <id>`, and only there does the owner see what a publish will put on the
+site.** Publishing with the owner key over HTTP without it is publishing unseen: the API's answers show the changeset's
+operations, not their content. The owner's four decisions need no HTTP call; they work on this machine's folders and
+write the same audit log (key `cli`, address `local`):
 
-- `npm run agent:review` lists the changesets not yet decided and the latest publishes; `npm run agent:review -- <id>`
-  shows a changeset file by file: records added, records changed as a difference of their JSON by field path
-  (`~ title.en: "…" -> "…"`), records deleted, photographs and documents with format, pixel size and size, and the
-  validation against the site as it is now.
-- `npm run agent:publish -- <id>`, `npm run agent:reject -- <id> <reason>`, `npm run agent:revert -- <publish id>`.
+- `npm run agent:review` lists the changesets not yet decided and the latest publishes. `npm run agent:review -- <id>`
+  shows one changeset in full, nothing cut (a long value is wrapped over lines):
+  - every record it adds, with every field (`+ website: "https://…"`); every record it changes, each value as it was
+    and as it will be (`~ title.en`, `was "…"`, `now "…"`); every record it deletes, with every field that goes;
+  - every file it uploads: format, pixel size, size and SHA-256; for a PDF, the count of each action token written in
+    it (`/JS`, `/JavaScript`, `/OpenAction`, `/AA`, `/Launch`, `/URI`, `/EmbeddedFile`, `/SubmitForm`, `/GoToR`,
+    `/RichMedia`);
+  - **Links and addresses**: every value of its records that is or becomes an address a visitor can follow or a
+    browser loads (links out, websites, maps, social links, the company's web address, emails and phones, photographs
+    and documents, link targets, addresses written inside texts), the hosts outside the site first, then the site's own
+    paths;
+  - its validation against the site as it is now, the same check a publish runs first.
+- `npm run agent:publish -- <id> [--accept-pdf-actions]`, `npm run agent:reject -- <id> <reason>`,
+  `npm run agent:revert -- <publish id>`.
+
+**A PDF with `/JS`, `/JavaScript`, `/Launch`, `/EmbeddedFile`, `/SubmitForm` or `/RichMedia`** is published only with
+an explicit acknowledgement: `npm run agent:publish -- <id> --accept-pdf-actions`, or over HTTP the body
+`{"acceptPdfActions": true}`. Without it the publish is refused, `422 pdf_actions`, naming each file and its tokens. Open
+such a PDF first in a reader that runs nothing. The count reads tokens written uncompressed only: a token inside a
+compressed object stream, or a name written with `#xx` escapes, is not seen, so a PDF without hits is not proved safe.
 
 What these commands print can hold text the agent wrote. Every control character in it (an escape sequence, a carriage
-return, a bidirectional override) is shown as an escape such as `\u{1b}`, so that it cannot move the cursor, rewrite a
-line or make a line read other than it is. The API refuses control characters in a note and in a reason.
+return, a line break, a bidirectional override, a zero-width character) is shown as an escape such as `\u{1b}`, so that
+it cannot move the cursor, rewrite or forge a line, or make a line read other than it is; the only real line breaks are
+the commands' own. The API refuses such characters in a note and in a reason.
 
 ## How a publish reaches the site
 

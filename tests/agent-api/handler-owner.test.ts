@@ -51,6 +51,24 @@ describe("the agent key on the owner's endpoints", HEAVY, () => {
   });
 });
 
+describe("publishing a changeset with a PDF that carries action tokens", HEAVY, () => {
+  it("is refused with pdf_actions naming the file, unless the owner sends acceptPdfActions", async () => {
+    const id = await newChangesetIn(harness, "A document");
+    const sheet = "media/brand-z/brand-z-collection-1/sheet.pdf";
+    const bytes = new TextEncoder().encode("%PDF-1.4\n1 0 obj << /Type /Catalog /OpenAction << /S /Launch /F (x.exe) >> >> endobj\ntrailer << /Root 1 0 R >>\n%%EOF\n");
+    const put = await harness.call("PUT", `${API}/changesets/${id}/media/${sheet}`, { body: bytes, type: "application/pdf" });
+    expect(put.body?.data.operation.actions).toEqual({ OpenAction: 1, Launch: 1 });
+    expect((await harness.call("POST", `${API}/changesets/${id}/submit`)).status).toBe(200);
+    const refused = await harness.call("POST", `${API}/changesets/${id}/publish`, { key: harness.ownerKey });
+    expect([refused.status, refused.body?.error?.code]).toEqual([422, "pdf_actions"]);
+    expect(refused.body?.error?.message).toContain(`${sheet} (/Launch)`);
+    expect(existsSync(fileOf("public", ...sheet.split("/")))).toBe(false);
+    const accepted = await harness.call("POST", `${API}/changesets/${id}/publish`, { key: harness.ownerKey, json: { acceptPdfActions: true } });
+    expect(accepted.status).toBe(200);
+    expect(existsSync(fileOf("public", ...sheet.split("/")))).toBe(true);
+  });
+});
+
 describe("publishing", HEAVY, () => {
   it("lands the files, moves the marker on and lists the publish; a replay is refused", async () => {
     const id = await submitted();
@@ -90,6 +108,8 @@ describe("rejecting", HEAVY, () => {
   it("needs a reason", async () => {
     const id = await submitted();
     expect((await harness.call("POST", `${API}/changesets/${id}/reject`, { key: harness.ownerKey, json: {} })).body?.error?.code).toBe("bad_request");
+    expect((await harness.call("POST", `${API}/changesets/${id}/publish`, { key: harness.ownerKey, json: { acceptPdfActions: "yes" } })).body?.error?.code).toBe("bad_request");
+    expect((await harness.call("POST", `${API}/changesets/${id}/publish`, { key: harness.ownerKey, json: { other: true } })).body?.error?.code).toBe("bad_request");
     expect((await harness.call("POST", `${API}/changesets/${id}/reject`, { key: harness.ownerKey, json: { reason: "x".repeat(2001) } })).body?.error?.code).toBe("bad_request");
     for (const reason of ["two\nlines", "a\u001b[2Jb", "a\u009bb", "a\u{202e}b", "a\tb"]) {
       expect((await harness.call("POST", `${API}/changesets/${id}/reject`, { key: harness.ownerKey, json: { reason } })).body?.error?.code).toBe("bad_request");

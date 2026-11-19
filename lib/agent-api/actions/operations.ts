@@ -15,6 +15,7 @@ import { AgentApiError } from "../errors.ts";
 import { checkDecodable } from "../decode.ts";
 import { MAX_IMAGE_PIXELS } from "../limits.ts";
 import { checkMedia } from "../media.ts";
+import { countPdfActions } from "../pdf-actions.ts";
 import { checkRecord } from "../records.ts";
 import { REQUIRED_FILES } from "../../content/sources/load.ts";
 import { changesetIdOf, contentPathOf, loadChangeset, mediaPathOf, nowIso } from "./context.ts";
@@ -71,6 +72,8 @@ export const putMedia: Action = async (context) => {
   if (!checked.ok) throw new AgentApiError("invalid_media", `${media.path} is refused: ${checked.reason}`);
   const decodable = await checkDecodable(bytes, checked.facts, MAX_IMAGE_PIXELS);
   if (!decodable.ok) throw new AgentApiError("invalid_media", `${media.path} is refused: ${decodable.reason}`);
+  // A PDF's action tokens, for the owner's review and for the acknowledgement a publish may need.
+  const actions = checked.facts.format === "pdf" ? countPdfActions(bytes) : null;
   return context.services.store.withLock(async () => {
     if ((await context.services.store.media.size(media.path)) !== null) {
       throw new AgentApiError("media_exists", `public/ already holds ${media.path}, and a published file is never replaced: upload it under a new name`);
@@ -86,6 +89,7 @@ export const putMedia: Action = async (context) => {
       height: facts.height,
       base: null,
       at: nowIso(context.services),
+      ...(actions === null ? {} : { actions }),
     };
     return recorded(context, id, operation, bytes);
   });

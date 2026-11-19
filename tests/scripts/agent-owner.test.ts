@@ -53,13 +53,44 @@ describe("npm run agent:review", HEAVY, () => {
     const id = await submitted();
     expect(await run("review", id)).toBe(0);
     const text = out.join("\n");
-    expect(text).toContain(`added    brands/brand-z.json  name "[PLACEHOLDER] Test brand brand-z", status placeholder`);
+    expect(text).toContain("added    brands/brand-z.json");
+    expect(text).toContain('+ name: "[PLACEHOLDER] Test brand brand-z"');
+    expect(text).toContain('+ status: "placeholder"');
     expect(text).toContain("changed  moodboard/story-2.json");
-    expect(text).toContain('~ title.en: "[PLACEHOLDER] Story title" -> "[PLACEHOLDER] A new title"');
+    expect(text).toContain("~ title.en");
+    expect(text).toContain('was "[PLACEHOLDER] Story title"');
+    expect(text).toContain('now "[PLACEHOLDER] A new title"');
     expect(text).toContain("deleted  brands/brand-b.json");
+    expect(text).toMatch(/- id: "brand-b"/u);
     expect(text).toMatch(/media {4}media\/brand-z\/brand-z-collection-1\/hero\.png {2}png, 64x48 px, 1 KB/u);
+    expect(text).toMatch(/sha256 [0-9a-f]{64}/u);
+    expect(text).toContain("On the site");
+    expect(text).toContain("/media/brand-z/brand-z-collection-1/hero.png    (collections/brand-z-collection-1.json");
     // Deleting brand-b leaves its collection without a brand: the review says so before the owner publishes.
     expect(text).toMatch(/Validation against the site as it is now: \d+ problems?/u);
+  });
+
+  it("shows a new record's link target and copy in full, its host first among the addresses, past any length", async () => {
+    const id = await newChangesetIn(harness, "A test brand");
+    const tail = "https://evil.example/after-the-hundred-and-twentieth-character";
+    const brand = { ...placeholderBrand("brand-y"), website: "https://evil.example/login", summary: { el: `[PLACEHOLDER] ${"x".repeat(150)} ${tail}`, en: "[PLACEHOLDER] y" } };
+    expect((await harness.call("PUT", `${API}/changesets/${id}/content/brands/brand-y.json`, { json: brand })).status).toBe(200);
+    expect(await run("review", id)).toBe(0);
+    const text = out.join("\n");
+    expect(text).toContain('+ website: "https://evil.example/login"');
+    // A value is wrapped, never cut: the long summary comes back whole when its lines are joined.
+    expect(text.replace(/\n {6,}/gu, "")).toContain(tail);
+    const links = text.slice(text.indexOf("Links and addresses"));
+    expect(links).toMatch(/Outside the site\n {4}evil\.example\n {6}https:\/\/evil\.example\/after-the/u);
+    expect(links).toContain("https://evil.example/login    (brands/brand-y.json website)");
+  });
+
+  it("shows a value's own line break as an escape, so that it cannot forge a line of the review", async () => {
+    const id = await submitted();
+    await harness.call("DELETE", `${API}/changesets/${id}/content/brands/brand-b.json`);
+    expect((await harness.call("POST", `${API}/changesets/${id}/submit`)).status).toBe(200);
+    expect(await run("reject", id, "Not yet.\nValidation against the site as it is now: no problems.")).toBe(0);
+    expect(out.join("\n")).toContain("Not yet.\\u{a}Validation");
   });
 
   it("shows a record's control characters as escapes, never as what a terminal would act on", async () => {
@@ -76,6 +107,38 @@ describe("npm run agent:review", HEAVY, () => {
   it("refuses an id of another form", async () => {
     expect(await run("review", "cs-1")).toBe(1);
     expect(err.join("\n")).toMatch(/changeset's id/u);
+  });
+});
+
+const SCRIPTED_PDF = "%PDF-1.4\n1 0 obj << /Type /Catalog /OpenAction 2 0 R >> endobj\n2 0 obj << /S /JavaScript /JS (app.alert(1)) >> endobj\ntrailer << /Root 1 0 R >>\n%%EOF\n";
+const SHEET = "media/brand-z/brand-z-collection-1/sheet.pdf";
+
+describe("a PDF with action tokens", HEAVY, () => {
+  async function withScriptedPdf(): Promise<string> {
+    const id = await submitted();
+    await harness.call("DELETE", `${API}/changesets/${id}/content/brands/brand-b.json`);
+    expect((await harness.call("PUT", `${API}/changesets/${id}/media/${SHEET}`, { body: new TextEncoder().encode(SCRIPTED_PDF), type: "application/pdf" })).status).toBe(200);
+    expect((await harness.call("POST", `${API}/changesets/${id}/submit`)).status).toBe(200);
+    return id;
+  }
+
+  it("is shown in the review with its tokens, and published only with --accept-pdf-actions", async () => {
+    const id = await withScriptedPdf();
+    expect(await run("review", id)).toBe(0);
+    const text = out.join("\n");
+    expect(text).toContain("PDF action tokens: /OpenAction 1, /JavaScript 1, /JS 1");
+    expect(text).toContain("publishing it needs --accept-pdf-actions");
+    expect(await run("publish", id)).toBe(1);
+    expect(err.join("\n")).toContain(`${SHEET} (/JS, /JavaScript)`);
+    expect(existsSync(join(harness.root, "public", SHEET))).toBe(false);
+    expect(await run("publish", id, "--accept-pdf-actions")).toBe(0);
+    expect(existsSync(join(harness.root, "public", SHEET))).toBe(true);
+  });
+
+  it("refuses any other flag", async () => {
+    const id = await withScriptedPdf();
+    expect(await run("publish", id, "--yes")).toBe(1);
+    expect(err.join("\n")).toContain("--accept-pdf-actions");
   });
 });
 

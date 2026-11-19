@@ -13,6 +13,8 @@ import { AgentApiError } from "./errors.ts";
 import { MAX_CHANGESET_BYTES, MAX_NOTE_LENGTH, MAX_OPERATIONS, MAX_REASON_LENGTH } from "./limits.ts";
 import type { MediaFormat } from "./paths.ts";
 import { checkContentPath, checkMediaPath, isChangesetId, isPublishId } from "./paths.ts";
+import { PDF_ACTION_TOKENS } from "./pdf-actions.ts";
+import type { PdfActions } from "./pdf-actions.ts";
 
 export const ROLES = ["agent", "owner"] as const;
 export type Role = (typeof ROLES)[number];
@@ -58,6 +60,8 @@ export interface PutMedia {
   readonly height: number | null;
   readonly base: null;
   readonly at: string;
+  /** A PDF's action tokens as counted at upload (lib/agent-api/pdf-actions.ts); absent for a photograph. */
+  readonly actions?: PdfActions;
 }
 
 export type Operation = PutContent | DeleteContent | PutMedia;
@@ -112,6 +116,7 @@ const OperationSchema = z.discriminatedUnion("kind", [
     height: Pixels,
     base: z.null(),
     at: Iso,
+    actions: z.partialRecord(z.enum(PDF_ACTION_TOKENS), z.number().int().positive()).optional(),
   }),
 ]);
 
