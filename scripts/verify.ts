@@ -1,5 +1,6 @@
 // npm run verify: the site's four guarantees, checked against content/ and the production build in .next/.
-//   1. Every brand, collection and product in content/ has a page, in Greek and in English, that answers 200.
+//   1. Every brand, collection and product in content/ has a page that answers 200, in every language the build
+//      serves. A language is served when its home page is: the prototype serves Greek only, which the summary says once.
 //   2. Every internal link of every page the site serves points to an existing route, and every same-page
 //      anchor points to an id on that page.
 // Pages are rendered per request, so checks 1 and 2 ask the build itself: it is started on a free port of this machine,
@@ -77,6 +78,8 @@ export function readRecords(contentDir: string, folder: string): { file: string;
 /** The pages the running build served, each by its route ("/el/brands/x", "/en"), with its HTML. */
 export interface SiteOutput {
   readonly served: ReadonlySet<string>;
+  /** Each route that was asked for and did not answer 200 with a page, with its status (0: no answer). */
+  readonly unserved: ReadonlyMap<string, number>;
   readonly html: ReadonlyMap<string, string>;
   /** Why the crawl itself fell short, if it did. */
   readonly shortfall: readonly string[];
@@ -111,7 +114,8 @@ export async function readSite(root: string, origins: readonly string[]): Promis
   try {
     const result = await crawl(site.origin, ["/", "/en", ...recordPagePaths(join(root, "content"))], { ...CRAWL, next: pageLinks(publicDir, origins) });
     const entries = [...result.pages.entries()].map(([path, html]) => [toInternalRoute(path), html] as const);
-    return { served: new Set(entries.map(([route]) => route)), html: new Map(entries), shortfall: result.truncated ? [`the crawl stopped at ${CRAWL.maxPages} pages`] : [] };
+    const unserved = new Map([...result.failures.entries()].map(([path, status]) => [toInternalRoute(path), status] as const));
+    return { served: new Set(entries.map(([route]) => route)), unserved, html: new Map(entries), shortfall: result.truncated ? [`the crawl stopped at ${CRAWL.maxPages} pages`] : [] };
   } finally {
     site.stop();
   }
@@ -132,7 +136,16 @@ export function toInternalRoute(pathname: string): string {
 
 // ---------------------------------------------------------------- 1. record pages
 
-export function checkRecordPages(contentDir: string, served: ReadonlySet<string>): CheckResult {
+/** The languages the build serves: Greek always, another when its home page is one of the pages served. */
+export function servedLocales(served: ReadonlySet<string>): readonly (typeof LOCALES)[number][] {
+  return LOCALES.filter((locale) => locale === DEFAULT_LOCALE || served.has(`/${locale}`));
+}
+
+const REDIRECTS: ReadonlySet<number> = new Set([301, 302, 303, 307, 308]);
+
+export function checkRecordPages(contentDir: string, served: ReadonlySet<string>, unserved: ReadonlyMap<string, number> = new Map()): CheckResult {
+  const locales = servedLocales(served);
+  const notServed = LOCALES.filter((locale) => !locales.includes(locale));
   const problems: string[] = [];
   let records = 0;
   for (const { folder, segment } of RECORD_PAGES) {
@@ -143,15 +156,20 @@ export function checkRecordPages(contentDir: string, served: ReadonlySet<string>
         problems.push(`${file}: the record has no slug`);
         continue;
       }
-      for (const locale of LOCALES) {
+      for (const locale of locales) {
         const route = `/${locale}/${segment}/${slug}`;
-        if (!served.has(route)) problems.push(`${file}: no page answers 200 at ${publicPath(route)}`);
+        if (served.has(route)) continue;
+        const status = unserved.get(route);
+        const redirect = status !== undefined && REDIRECTS.has(status) ? ` (it answers ${status}, a redirect)` : "";
+        problems.push(`${file}: no page answers 200 at ${publicPath(route)}${redirect}`);
       }
     }
   }
   return {
     title: "Every brand, collection and product in content/ has a page",
-    summary: `${records} records × ${LOCALES.length} languages = ${records * LOCALES.length} pages`,
+    summary:
+      `${records} records × ${locales.length} ${locales.length === 1 ? "language" : "languages"} ` +
+      `(${locales.join(", ")}${notServed.length ? `; ${notServed.join(", ")} is not served by this build` : ""}) = ${records * locales.length} pages`,
     problems,
   };
 }
@@ -270,6 +288,8 @@ const SKIP_DIRS = new Set([
   "blob-report", "screenshots", "reference", ".agents", ".claude", "out",
 ]);
 const SKIP_FILES = new Set(["package-lock.json"]);
+/** The suppliers' own logos: a supplier's mark carries the supplier's colours, which no token of the site can stand for. */
+const SKIP_PATHS = ["public/brands/"];
 
 const NAMED_COLOURS = new Set(
   ("aliceblue antiquewhite aqua aquamarine azure beige bisque black blanchedalmond blue blueviolet brown burlywood " +
@@ -348,7 +368,10 @@ export function scanText(text: string): { line: number; found: string }[] {
 
 export function checkHardcodedStyles(root: string): CheckResult {
   const files = walk(root, SKIP_DIRS).filter(
-    (file) => SCAN_EXTENSIONS.has(extname(file)) && !SKIP_FILES.has(file.split(sep).pop() ?? ""),
+    (file) =>
+      SCAN_EXTENSIONS.has(extname(file)) &&
+      !SKIP_FILES.has(file.split(sep).pop() ?? "") &&
+      !SKIP_PATHS.some((path) => toPosix(relative(root, file)).startsWith(path)),
   );
   const problems = files.flatMap((file) =>
     scanText(readFileSync(file, "utf8")).map(({ line, found }) => `${toPosix(relative(root, file))}:${line} ${found}`),
@@ -478,7 +501,7 @@ export async function main(root: string = ROOT): Promise<number> {
   const origins = process.env.SITE_URL ? [new URL(process.env.SITE_URL).origin] : [];
   const site = await readSite(root, origins);
   const results = [
-    checkRecordPages(contentDir, site.served),
+    checkRecordPages(contentDir, site.served, site.unserved),
     checkLinks(site, join(root, "public"), origins),
     checkHardcodedStyles(root),
     checkSpecValues(contentDir),

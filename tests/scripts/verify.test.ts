@@ -3,6 +3,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import {
+  checkHardcodedStyles,
   checkLinks,
   checkRecordPages,
   checkSpecValues,
@@ -13,6 +14,7 @@ import {
   newerThan,
   publicPath,
   scanText,
+  servedLocales,
   specValues,
   toInternalRoute,
 } from "../../scripts/verify.ts";
@@ -73,11 +75,40 @@ describe("check 1: record pages", () => {
     const content = tempDir();
     writeRecord(content, "brands", { id: "brand-a", slug: "brand-a" });
     writeRecord(content, "products", { id: "brand-a-product-1", slug: "brand-a-product-1" });
-    const all = new Set(["/el/brands/brand-a", "/en/brands/brand-a", "/el/products/brand-a-product-1", "/en/products/brand-a-product-1"]);
+    const all = new Set(["/el", "/en", "/el/brands/brand-a", "/en/brands/brand-a", "/el/products/brand-a-product-1", "/en/products/brand-a-product-1"]);
     expect(checkRecordPages(content, all).problems).toEqual([]);
+    expect(checkRecordPages(content, all).summary).toBe("2 records × 2 languages (el, en) = 4 pages");
     all.delete("/en/products/brand-a-product-1");
     expect(checkRecordPages(content, all).problems).toEqual([
       expect.stringContaining("no page answers 200 at /en/products/brand-a-product-1"),
+    ]);
+  });
+
+  // The prototype serves Greek only: the site layout answers Not found under /en. A language the build does not serve is
+  // one decision, named once in the summary, not a missing page for every record.
+  it("asks for pages only in the languages the build serves, and says which it left out", () => {
+    const content = tempDir();
+    writeRecord(content, "brands", { id: "brand-a", slug: "brand-a" });
+    writeRecord(content, "products", { id: "brand-a-product-1", slug: "brand-a-product-1" });
+    const result = checkRecordPages(content, new Set(["/el", "/el/brands/brand-a"]));
+    expect(result.problems).toEqual([expect.stringContaining("no page answers 200 at /products/brand-a-product-1")]);
+    expect(result.summary).toBe("2 records × 1 language (el; en is not served by this build) = 2 pages");
+  });
+
+  it("names the languages the build serves by their home pages, Greek always", () => {
+    expect(servedLocales(new Set(["/el", "/en"]))).toEqual(["el", "en"]);
+    expect(servedLocales(new Set(["/el"]))).toEqual(["el"]);
+    expect(servedLocales(new Set())).toEqual(["el"]);
+  });
+
+  it("says when a record's address answers with a redirect instead of a page", () => {
+    const content = tempDir();
+    writeRecord(content, "products", { id: "brand-a-product-1", slug: "brand-a-product-1" });
+    writeRecord(content, "products", { id: "brand-a-product-2", slug: "brand-a-product-2" });
+    const result = checkRecordPages(content, new Set(["/el"]), new Map([["/el/products/brand-a-product-1", 308]]));
+    expect(result.problems).toEqual([
+      expect.stringMatching(/no page answers 200 at \/products\/brand-a-product-1 \(it answers 308, a redirect\)$/),
+      expect.stringMatching(/no page answers 200 at \/products\/brand-a-product-2$/),
     ]);
   });
 });
@@ -86,6 +117,7 @@ describe("check 2: internal links", () => {
   const page = (body: string): string => `<html><body>${body}</body></html>`;
   const build = (pages: Record<string, string>, shortfall: readonly string[] = []): SiteOutput => ({
     served: new Set([...Object.keys(pages), "/sitemap.xml"]),
+    unserved: new Map(),
     html: new Map(Object.entries(pages)),
     shortfall,
   });
@@ -146,6 +178,23 @@ describe("check 3: hardcoded colours and fonts", () => {
       'const link = <a href="#main">skip</a>; const ref = "PV#001";',
     ].join("\n");
     expect(scanText(ok)).toEqual([]);
+  });
+});
+
+describe("check 3: what is scanned", () => {
+  it("scans the site's sources and public files, and leaves the suppliers' own logos alone", () => {
+    const root = tempDir();
+    const write = (path: string, text: string): void => {
+      mkdirSync(dirname(join(root, path)), { recursive: true });
+      writeFileSync(join(root, path), text);
+    };
+    const coloured = `<svg><path fill="${HASH}c00d0d"/></svg>`;
+    write("styles/site.css", `.a { color: ${HASH}fff; }`);
+    write("public/icon.svg", coloured);
+    write("public/brands/supplier.svg", coloured);
+    write("design-system/vendor/bundle.css", `.b { color: ${HASH}000; }`);
+    const result = checkHardcodedStyles(root);
+    expect(result.problems.map((problem) => problem.split(":")[0]).sort()).toEqual(["public/icon.svg", "styles/site.css"]);
   });
 });
 

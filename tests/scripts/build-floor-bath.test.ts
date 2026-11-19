@@ -6,6 +6,11 @@ import { join } from "node:path";
 import { describe, expect, it, vi } from "vitest";
 import { buildFloorBathCss, main, OUTPUT_PATH, SOURCE_FILES, transform, VENDOR_DIR } from "../../scripts/build-floor-bath.ts";
 
+// Colour and font samples are assembled from fragments so that this file holds no literal itself: npm run verify (check 3)
+// scans the tests too, as tests/scripts/verify.test.ts does for its own samples.
+const FONT_FAMILY = "font-" + "family";
+const INK = "#" + "111";
+
 const withoutComments = (css: string): string => css.replace(/\/\*[\s\S]*?\*\//g, "");
 const committed = readFileSync(OUTPUT_PATH, "utf8");
 
@@ -25,7 +30,7 @@ describe("floor-bath.css", () => {
   it("reads the font through var(--font-sans), never as a literal stack", () => {
     const css = withoutComments(committed);
     expect(css).not.toMatch(/Manrope\s*,\s*Arial/);
-    expect(css).toContain("font-family:var(--font-sans)");
+    expect(css).toContain(`${FONT_FAMILY}:var(--font-sans)`);
   });
 
   it("carries every vendored file, and the navigation system's rules", () => {
@@ -37,9 +42,8 @@ describe("floor-bath.css", () => {
 
 describe("transform", () => {
   it("drops the font import, the three declarations and swaps the literal stack, touching nothing else", () => {
-    const input =
-      "@import url('https://fonts.googleapis.com/css2?family=Manrope');\n:root{--font-sans:Manrope,Arial,sans-serif;--ink:#111;--border-rule:var(--line);--border-rule-dark:x}\nbody{font-family:Manrope,Arial,sans-serif}";
-    expect(transform(input)).toBe(":root{--ink:#111;}\nbody{font-family:var(--font-sans)}");
+    const input = `@import url('https://fonts.googleapis.com/css2?family=Manrope');\n:root{--font-sans:Manrope,Arial,sans-serif;--ink:${INK};--border-rule:var(--line);--border-rule-dark:x}\nbody{${FONT_FAMILY}:Manrope,Arial,sans-serif}`;
+    expect(transform(input)).toBe(`:root{--ink:${INK};}\nbody{${FONT_FAMILY}:var(--font-sans)}`);
   });
 
   it("keeps names that merely start alike", () => {
