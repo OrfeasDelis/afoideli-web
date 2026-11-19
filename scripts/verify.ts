@@ -1,6 +1,7 @@
 // npm run verify: the site's four guarantees, checked against content/ and the production build in .next/.
 //   1. Every brand, collection and product in content/ has a page that answers 200, in every language the build
 //      serves. A language is served when its home page is: the prototype serves Greek only, which the summary says once.
+//      A record whose page stands elsewhere may answer with a permanent redirect to it: the summary counts those.
 //   2. Every internal link of every page the site serves points to an existing route, and every same-page
 //      anchor points to an id on that page.
 // Pages are rendered per request, so checks 1 and 2 ask the build itself: it is started on a free port of this machine,
@@ -141,13 +142,16 @@ export function servedLocales(served: ReadonlySet<string>): readonly (typeof LOC
   return LOCALES.filter((locale) => locale === DEFAULT_LOCALE || served.has(`/${locale}`));
 }
 
-const REDIRECTS: ReadonlySet<number> = new Set([301, 302, 303, 307, 308]);
+/** A record's address may lead to its page for good (a kitchen composition leads to its collection page, round 14). */
+const PERMANENT_REDIRECTS: ReadonlySet<number> = new Set([301, 308]);
+const TEMPORARY_REDIRECTS: ReadonlySet<number> = new Set([302, 303, 307]);
 
 export function checkRecordPages(contentDir: string, served: ReadonlySet<string>, unserved: ReadonlyMap<string, number> = new Map()): CheckResult {
   const locales = servedLocales(served);
   const notServed = LOCALES.filter((locale) => !locales.includes(locale));
   const problems: string[] = [];
   let records = 0;
+  let redirects = 0;
   for (const { folder, segment } of RECORD_PAGES) {
     for (const { file, record } of readRecords(contentDir, folder)) {
       records += 1;
@@ -160,8 +164,12 @@ export function checkRecordPages(contentDir: string, served: ReadonlySet<string>
         const route = `/${locale}/${segment}/${slug}`;
         if (served.has(route)) continue;
         const status = unserved.get(route);
-        const redirect = status !== undefined && REDIRECTS.has(status) ? ` (it answers ${status}, a redirect)` : "";
-        problems.push(`${file}: no page answers 200 at ${publicPath(route)}${redirect}`);
+        if (status !== undefined && PERMANENT_REDIRECTS.has(status)) {
+          redirects += 1;
+          continue;
+        }
+        const temporary = status !== undefined && TEMPORARY_REDIRECTS.has(status) ? ` (it answers ${status}, a temporary redirect)` : "";
+        problems.push(`${file}: no page answers 200 at ${publicPath(route)}${temporary}`);
       }
     }
   }
@@ -169,7 +177,8 @@ export function checkRecordPages(contentDir: string, served: ReadonlySet<string>
     title: "Every brand, collection and product in content/ has a page",
     summary:
       `${records} records × ${locales.length} ${locales.length === 1 ? "language" : "languages"} ` +
-      `(${locales.join(", ")}${notServed.length ? `; ${notServed.join(", ")} is not served by this build` : ""}) = ${records * locales.length} pages`,
+      `(${locales.join(", ")}${notServed.length ? `; ${notServed.join(", ")} is not served by this build` : ""}) = ${records * locales.length} pages` +
+      (redirects === 0 ? "" : `, ${redirects} of them ${redirects === 1 ? "a permanent redirect to its page" : "permanent redirects to their pages"}`),
     problems,
   };
 }

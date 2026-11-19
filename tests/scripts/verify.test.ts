@@ -101,15 +101,24 @@ describe("check 1: record pages", () => {
     expect(servedLocales(new Set())).toEqual(["el"]);
   });
 
-  it("says when a record's address answers with a redirect instead of a page", () => {
+  // A record whose one page stands elsewhere answers at its own address with a permanent redirect (round 14: a kitchen
+  // composition leads to its place on the collection page). That is an address that works, by decision, so it passes
+  // and the summary counts it; a temporary redirect promises nothing and is still listed.
+  it("accepts a record whose address leads to its page for good, and counts it", () => {
     const content = tempDir();
     writeRecord(content, "products", { id: "brand-a-product-1", slug: "brand-a-product-1" });
     writeRecord(content, "products", { id: "brand-a-product-2", slug: "brand-a-product-2" });
-    const result = checkRecordPages(content, new Set(["/el"]), new Map([["/el/products/brand-a-product-1", 308]]));
-    expect(result.problems).toEqual([
-      expect.stringMatching(/no page answers 200 at \/products\/brand-a-product-1 \(it answers 308, a redirect\)$/),
-      expect.stringMatching(/no page answers 200 at \/products\/brand-a-product-2$/),
-    ]);
+    writeRecord(content, "products", { id: "brand-a-product-3", slug: "brand-a-product-3" });
+    const result = checkRecordPages(
+      content,
+      new Set(["/el", "/el/products/brand-a-product-3"]),
+      new Map([
+        ["/el/products/brand-a-product-1", 308],
+        ["/el/products/brand-a-product-2", 307],
+      ]),
+    );
+    expect(result.problems).toEqual([expect.stringMatching(/no page answers 200 at \/products\/brand-a-product-2 \(it answers 307, a temporary redirect\)$/)]);
+    expect(result.summary).toBe("3 records × 1 language (el; en is not served by this build) = 3 pages, 1 of them a permanent redirect to its page");
   });
 });
 
