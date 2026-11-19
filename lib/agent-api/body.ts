@@ -47,27 +47,35 @@ function concat(chunks: readonly Uint8Array[], total: number): Uint8Array {
   return out;
 }
 
-/** The body's bytes, `maxBytes` at most, refused as soon as it is known to be longer. */
+/**
+ * The body's bytes, `maxBytes` at most, refused as soon as it is known to be longer. A body whose length is declared is
+ * read straight into one buffer of that length, so it is held once; a chunked one is gathered and joined once at its end.
+ */
 export async function readBody(request: Request, maxBytes: number): Promise<Uint8Array> {
   const declared = request.headers.get("content-length");
+  let expected: number | null = null;
   if (declared !== null) {
     if (!LENGTH.test(declared.trim())) throw new AgentApiError("bad_request", "Content-Length is not a number of bytes");
-    if (Number(declared.trim()) > maxBytes) throw tooLarge(maxBytes);
+    expected = Number(declared.trim());
+    if (expected > maxBytes) throw tooLarge(maxBytes);
   }
   if (request.body === null) return new Uint8Array(0);
   const reader = request.body.getReader();
+  const into = expected === null ? null : new Uint8Array(expected);
   const chunks: Uint8Array[] = [];
   let total = 0;
   for (;;) {
     const { done, value } = await reader.read();
     if (done) break;
-    total += value.byteLength;
-    if (total > maxBytes) {
+    if (total + value.byteLength > (into?.byteLength ?? maxBytes)) {
       await reader.cancel().catch(() => undefined);
-      throw tooLarge(maxBytes);
+      throw into === null ? tooLarge(maxBytes) : new AgentApiError("bad_request", "the body is longer than its Content-Length");
     }
-    chunks.push(value);
+    if (into === null) chunks.push(value);
+    else into.set(value, total);
+    total += value.byteLength;
   }
+  if (into !== null) return total === into.byteLength ? into : into.subarray(0, total);
   return concat(chunks, total);
 }
 

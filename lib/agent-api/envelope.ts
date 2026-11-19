@@ -23,7 +23,7 @@ export function success(data: unknown, status = 200): Response {
 export function failure(error: AgentApiError): Response {
   const body = {
     success: false,
-    error: { code: error.code, message: error.message, ...(error.problems === null ? {} : { problems: error.problems }) },
+    error: { code: error.code, message: error.message, ...(error.problems === null ? {} : { problems: error.problems, problemCount: error.problemCount }) },
   };
   return new Response(JSON.stringify(body), { status: error.status, headers: headersOf(JSON_TYPE, error.headers) });
 }

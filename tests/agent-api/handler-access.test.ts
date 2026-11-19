@@ -7,7 +7,9 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { handleRequest } from "@/lib/agent-api/handler";
+import { MAX_BODIES_IN_FLIGHT, MAX_PROBLEMS } from "@/lib/agent-api/limits";
 import { API, createHarness, newChangesetIn, ORIGIN, type Harness } from "./harness";
+import { pngFile } from "./media-files";
 
 let harness: Harness | undefined;
 
@@ -179,6 +181,45 @@ describe("rate limits", () => {
     for (let i = 0; i < 120; i += 1) await harness.call("PUT", `${API}/changesets/${id}/content/brands/brand-z.json`, { json: {} });
     expect((await harness.call("PUT", `${API}/changesets/${id}/content/brands/brand-z.json`, { json: {} })).status).toBe(429);
     expect((await harness.call("GET", `${API}/changesets/${id}`)).status).toBe(200);
+  });
+});
+
+describe("what one process takes at once", () => {
+  it("answers 503 busy beyond the requests with a body it handles at once, and takes them again once they end", async () => {
+    harness = await createHarness();
+    const id = await newChangesetIn(harness, "Busy");
+    const controllers: ReadableStreamDefaultController<Uint8Array>[] = [];
+    const pending = Array.from({ length: MAX_BODIES_IN_FLIGHT }, (_, index) =>
+      harness?.call("PUT", `${API}/changesets/${id}/media/media/a/b/p${index}.png`, {
+        type: "image/png",
+        body: new ReadableStream<Uint8Array>({ start: (controller) => void controllers.push(controller) }),
+      }),
+    );
+    await new Promise((done) => setTimeout(done, 20));
+    const refused = await harness.call("PUT", `${API}/changesets/${id}/media/media/a/b/extra.png`, { body: pngFile(4, 3), type: "image/png" });
+    expect([refused.status, refused.body?.error?.code, refused.headers.get("retry-after")]).toEqual([503, "busy", "5"]);
+    for (const controller of controllers) controller.close();
+    await Promise.all(pending);
+    expect((await harness.call("PUT", `${API}/changesets/${id}/media/media/a/b/extra.png`, { body: pngFile(4, 3), type: "image/png" })).status).toBe(200);
+  });
+
+  it("refuses the reviewer's two record shapes with one problem each, quickly and in a small answer", async () => {
+    harness = await createHarness();
+    const id = await newChangesetIn(harness, "Shapes");
+    for (const json of [{ facts: new Array(524_000).fill(0) }, { formats: { _: new Array(524_000).fill(0) } }]) {
+      const reply = await harness.call("PUT", `${API}/changesets/${id}/content/collections/x.json`, { json });
+      expect([reply.status, reply.body?.error?.code, reply.body?.error?.problems?.length]).toEqual([422, "invalid_record", 1]);
+      expect(reply.text.length).toBeLessThan(2000);
+    }
+  });
+
+  it("returns at most a hundred problems, each message cut, with how many there were", async () => {
+    harness = await createHarness();
+    const id = await newChangesetIn(harness, "Many problems");
+    const json = { facts: Array.from({ length: 1500 }, () => 0) };
+    const reply = await harness.call("PUT", `${API}/changesets/${id}/content/collections/x.json`, { json });
+    expect(reply.body?.error?.problems?.length).toBeLessThanOrEqual(MAX_PROBLEMS);
+    expect(reply.body?.error?.problemCount).toBeGreaterThan(MAX_PROBLEMS);
   });
 });
 

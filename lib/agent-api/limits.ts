@@ -26,6 +26,26 @@ export const MAX_OPEN_CHANGESETS = 10;
 export const MAX_NOTE_LENGTH = 500;
 export const MAX_REASON_LENGTH = 2000;
 
+/**
+ * The shape of one record, checked before its schema (lib/agent-api/structure.ts), so that no record makes the schema's
+ * checks, or the problems they find, cost more than a record of the site does. Measured on 2026-11-19, content/ holds
+ * at most a list of 155 items, an object of 25 keys, 7 levels and 1,844 values in one record (and 72,895 bytes).
+ */
+export const RECORD_LIMITS = { arrayLength: 2000, objectKeys: 200, depth: 16, nodes: 25_000 } as const;
+/** Problems an answer or a stored validation carries (the total count goes beside them), and the characters of each message. */
+export const MAX_PROBLEMS = 100;
+export const MAX_PROBLEM_MESSAGE = 500;
+/**
+ * The bytes of the records one changeset puts: content/ holds 1.8 MB in all, so a changeset may replace every record of
+ * the site four times over. It bounds what a validation parses and the problems it can find (one at most per value):
+ * measured at this cap (500 operations, 8 MB of records finding 254,250 problems, 234 MB of photographs), one validation
+ * took a process from 122 MB to a peak of 263 MB, in 0.8 s; validations run one at a time (the data folder's lock).
+ */
+export const MAX_CHANGESET_CONTENT_BYTES = 8 * MB;
+/** Requests with a body one server process handles at once (each holds one copy of its body), and whole-site checks. */
+export const MAX_BODIES_IN_FLIGHT = 4;
+export const MAX_CHECKS_IN_FLIGHT = 2;
+
 /** Requests of any kind, per key and per client address. */
 export const REQUESTS_PER_KEY: WindowLimit = { limit: 600, windowMs: MINUTE };
 export const REQUESTS_PER_ADDRESS: WindowLimit = { limit: 1200, windowMs: MINUTE };

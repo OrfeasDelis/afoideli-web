@@ -25,7 +25,7 @@ export interface Reply {
   readonly headers: Headers;
   readonly text: string;
   /** The parsed envelope, or null when the body is not JSON. */
-  readonly body: { success: boolean; data?: Parsed; error?: { code: string; message: string; problems?: Parsed[] } } | null;
+  readonly body: { success: boolean; data?: Parsed; error?: { code: string; message: string; problems?: Parsed[]; problemCount?: number } } | null;
 }
 
 export interface CallOptions {

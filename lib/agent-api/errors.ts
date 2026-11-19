@@ -2,6 +2,7 @@
 // into the envelope's `error` (lib/agent-api/envelope.ts). A message is written for the caller: it says what was wrong
 // and how to put it right, and never holds a file-system path, a stack trace or anything of a key.
 import type { Problem } from "../content/problems.ts";
+import { MAX_PROBLEM_MESSAGE, MAX_PROBLEMS } from "./limits.ts";
 
 export const ERROR_STATUS = {
   bad_request: 400,
@@ -40,10 +41,19 @@ export interface ErrorExtras {
   readonly headers?: Readonly<Record<string, string>>;
 }
 
+/** At most MAX_PROBLEMS problems, each message cut to MAX_PROBLEM_MESSAGE characters: no answer grows with its input. */
+export function capProblems(problems: readonly Problem[]): readonly Problem[] {
+  return problems
+    .slice(0, MAX_PROBLEMS)
+    .map((one) => (one.message.length > MAX_PROBLEM_MESSAGE ? { ...one, message: `${one.message.slice(0, MAX_PROBLEM_MESSAGE - 1)}…` } : one));
+}
+
 export class AgentApiError extends Error {
   readonly code: ErrorCode;
   readonly status: number;
+  /** The first MAX_PROBLEMS problems (capProblems); problemCount says how many there were. */
   readonly problems: readonly Problem[] | null;
+  readonly problemCount: number;
   readonly headers: Readonly<Record<string, string>>;
 
   constructor(code: ErrorCode, message: string, extras: ErrorExtras = {}) {
@@ -51,7 +61,8 @@ export class AgentApiError extends Error {
     this.name = "AgentApiError";
     this.code = code;
     this.status = ERROR_STATUS[code];
-    this.problems = extras.problems ?? null;
+    this.problems = extras.problems === undefined ? null : capProblems(extras.problems);
+    this.problemCount = extras.problems?.length ?? 0;
     this.headers = extras.headers ?? {};
   }
 }

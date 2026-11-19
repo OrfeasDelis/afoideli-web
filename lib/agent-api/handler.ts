@@ -25,12 +25,42 @@ import { authenticate } from "./auth.ts";
 import type { Caller } from "./auth.ts";
 import { absent, failure, success } from "./envelope.ts";
 import { AgentApiError, isAgentApiError } from "./errors.ts";
-import { FAILED_AUTHENTICATION, HEAVY_REQUESTS_PER_KEY, REQUESTS_PER_ADDRESS, REQUESTS_PER_KEY, UPLOADS_PER_ADDRESS, UPLOADS_PER_KEY } from "./limits.ts";
+import {
+  FAILED_AUTHENTICATION,
+  HEAVY_REQUESTS_PER_KEY,
+  MAX_BODIES_IN_FLIGHT,
+  MAX_CHECKS_IN_FLIGHT,
+  REQUESTS_PER_ADDRESS,
+  REQUESTS_PER_KEY,
+  UPLOADS_PER_ADDRESS,
+  UPLOADS_PER_KEY,
+} from "./limits.ts";
 import { isChangesetId, isPublishId } from "./paths.ts";
 import { apiSegments, matchRoute, METHODS } from "./routes.ts";
 import type { ActionName } from "./routes.ts";
 import { LockBusyError } from "./store/lock.ts";
 import { UnsafePathError } from "./store/safe-path.ts";
+
+/** A count of requests of one kind in progress in this process, with a ceiling. */
+export interface Gate {
+  /** Counts one more in; false, counting nothing, when the ceiling is reached. */
+  enter(): boolean;
+  leave(): void;
+}
+
+export function createGate(limit: number): Gate {
+  let inside = 0;
+  return {
+    enter() {
+      if (inside >= limit) return false;
+      inside += 1;
+      return true;
+    },
+    leave() {
+      inside = Math.max(0, inside - 1);
+    },
+  };
+}
 
 export interface ApiLimiters {
   readonly failures: FailureGuard;
@@ -39,6 +69,9 @@ export interface ApiLimiters {
   readonly uploadsPerKey: WindowLimiter;
   readonly uploadsPerAddress: WindowLimiter;
   readonly heavyPerKey: WindowLimiter;
+  /** Requests with a body in progress (MAX_BODIES_IN_FLIGHT), and whole-site checks (MAX_CHECKS_IN_FLIGHT). */
+  readonly bodies: Gate;
+  readonly checks: Gate;
 }
 
 export interface ApiDeps {
@@ -55,7 +88,30 @@ export function createLimiters(now?: Clock): ApiLimiters {
     uploadsPerKey: createWindowLimiter(UPLOADS_PER_KEY, options),
     uploadsPerAddress: createWindowLimiter(UPLOADS_PER_ADDRESS, options),
     heavyPerKey: createWindowLimiter(HEAVY_REQUESTS_PER_KEY, options),
+    bodies: createGate(MAX_BODIES_IN_FLIGHT),
+    checks: createGate(MAX_CHECKS_IN_FLIGHT),
   };
+}
+
+/** The methods that may carry a body: every request of them holds a place among the bodies, whether it brings one or not. */
+const WITH_BODY: ReadonlySet<string> = new Set(["PUT", "POST"]);
+
+/**
+ * Runs `task` holding a place in each gate the request needs; with one full, 503 busy at once. So the memory a process
+ * gives bodies and whole-site checks has a ceiling, whatever many requests come together.
+ */
+async function withGates<T>(request: Request, action: ActionName, limiters: ApiLimiters, task: () => Promise<T>): Promise<T> {
+  const needed = [...(WITH_BODY.has(request.method.toUpperCase()) ? [limiters.bodies] : []), ...(HEAVY.has(action) ? [limiters.checks] : [])];
+  const entered: Gate[] = [];
+  try {
+    for (const gate of needed) {
+      if (!gate.enter()) throw new AgentApiError("busy", "the server is taking as many uploads or whole-site checks as it can at once: try again in a few seconds", { headers: retryAfter(BUSY_RETRY_MS) });
+      entered.push(gate);
+    }
+    return await task();
+  } finally {
+    for (const gate of entered) gate.leave();
+  }
 }
 
 /** The actions that read the whole content folder (HEAVY_REQUESTS_PER_KEY). */
@@ -178,7 +234,8 @@ export async function handleRequest(request: Request, deps: ApiDeps | null): Pro
       const wait = deps.limiters.heavyPerKey.hit(caller.digest);
       if (wait > 0) throw new AgentApiError("rate_limited", "too many checks of the whole site: wait and try again", { headers: retryAfter(wait) });
     }
-    const outcome = await ACTIONS[route.action]({ services: deps.services, caller, request, id, rest });
+    const context = { services: deps.services, caller, request, id, rest };
+    const outcome = await withGates(request, route.action, deps.limiters, () => ACTIONS[route.action](context));
     if (MUTATING.has(method)) await audit("ok", outcome.status, caller, outcome.changeset ?? id, outcome.publish);
     return success(outcome.data, outcome.status);
   } catch (error) {

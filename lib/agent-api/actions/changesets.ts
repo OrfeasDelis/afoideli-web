@@ -69,7 +69,12 @@ export const validate: Action = async (context) => {
   return context.services.store.withLock(async () => {
     const changeset = await validated(context.services, await loadChangeset(context.services, id));
     if (changeset.state === "draft") await context.services.changesets.save(changeset);
-    return { status: 200, data: { ok: changeset.validation?.ok ?? false, problems: changeset.validation?.problems ?? [], changeset }, changeset: id };
+    const validation = changeset.validation;
+    return {
+      status: 200,
+      data: { ok: validation?.ok ?? false, problems: validation?.problems ?? [], problemCount: validation?.problemCount ?? validation?.problems.length ?? 0, changeset },
+      changeset: id,
+    };
   });
 };
 

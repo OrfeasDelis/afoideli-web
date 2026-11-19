@@ -2,9 +2,11 @@
 // site's own schema for its place (validateFile, lib/content/schemas/index.ts, the kind classifyFile gave the path), and
 // written as content/'s files are written: two-space indentation, LF line ends, a final newline. The record is kept as
 // the caller sent it, key order included; the schema only decides whether it may be kept.
+import { problem } from "../content/problems.ts";
 import type { Problem } from "../content/problems.ts";
 import { validateFile } from "../content/schemas/index.ts";
 import type { ContentPath } from "./paths.ts";
+import { structureProblem } from "./structure.ts";
 
 export type RecordCheck = { readonly ok: true; readonly bytes: Uint8Array } | { readonly ok: false; readonly problems: readonly Problem[] };
 
@@ -24,8 +26,13 @@ export function serializeRecord(value: unknown): Uint8Array {
   return Buffer.from(`${JSON.stringify(value, null, 2)}\n`, "utf8");
 }
 
-/** The record's bytes when it passes its schema, else every problem with its field path. */
+/**
+ * The record's bytes when it passes its schema, else every problem with its field path. A record over the shape limits
+ * (lib/agent-api/structure.ts) is refused with that one problem before the schema sees it.
+ */
 export function checkRecord(path: ContentPath, value: unknown): RecordCheck {
+  const tooLarge = structureProblem(value);
+  if (tooLarge !== null) return { ok: false, problems: [problem(path.path, [], "schema", tooLarge)] };
   const validation = validateFile(path.path, path.kind, value);
   return validation.ok ? { ok: true, bytes: serializeRecord(value) } : { ok: false, problems: validation.problems };
 }

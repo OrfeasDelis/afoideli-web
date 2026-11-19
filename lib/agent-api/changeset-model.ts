@@ -9,8 +9,8 @@
 // the rules do not allow.
 import { z } from "zod";
 import type { Problem } from "../content/problems.ts";
-import { AgentApiError } from "./errors.ts";
-import { MAX_CHANGESET_BYTES, MAX_NOTE_LENGTH, MAX_OPERATIONS, MAX_REASON_LENGTH } from "./limits.ts";
+import { AgentApiError, capProblems } from "./errors.ts";
+import { MAX_CHANGESET_BYTES, MAX_CHANGESET_CONTENT_BYTES, MAX_NOTE_LENGTH, MAX_OPERATIONS, MAX_PROBLEMS, MAX_REASON_LENGTH } from "./limits.ts";
 import type { MediaFormat } from "./paths.ts";
 import { checkContentPath, checkMediaPath, isChangesetId, isPublishId } from "./paths.ts";
 import { PDF_ACTION_TOKENS } from "./pdf-actions.ts";
@@ -69,7 +69,10 @@ export type Operation = PutContent | DeleteContent | PutMedia;
 export interface Validation {
   readonly at: string;
   readonly ok: boolean;
+  /** The first MAX_PROBLEMS problems. */
   readonly problems: readonly Problem[];
+  /** How many problems the validation found. */
+  readonly problemCount?: number;
 }
 
 export interface Decision {
@@ -130,7 +133,7 @@ export const ChangesetSchema = z.strictObject({
   updatedAt: Iso,
   createdBy: ActorSchema,
   operations: z.array(OperationSchema).max(MAX_OPERATIONS),
-  validation: z.strictObject({ at: Iso, ok: z.boolean(), problems: z.array(ProblemSchema) }).nullable(),
+  validation: z.strictObject({ at: Iso, ok: z.boolean(), problems: z.array(ProblemSchema).max(MAX_PROBLEMS), problemCount: z.number().int().nonnegative().optional() }).nullable(),
   submittedAt: Iso.nullable(),
   decision: z
     .strictObject({
@@ -190,6 +193,10 @@ export function withOperation(changeset: Changeset, operation: Operation): Chang
   if (changesetBytes(next) > MAX_CHANGESET_BYTES) {
     throw new AgentApiError("limit_exceeded", `the files of a changeset come to at most ${MAX_CHANGESET_BYTES} bytes: submit this one and start another`);
   }
+  const recordBytes = operations.reduce((sum, one) => (one.kind === "put-content" ? sum + one.bytes : sum), 0);
+  if (recordBytes > MAX_CHANGESET_CONTENT_BYTES) {
+    throw new AgentApiError("limit_exceeded", `the records of a changeset come to at most ${MAX_CHANGESET_CONTENT_BYTES} bytes: submit this one and start another`);
+  }
   return next;
 }
 
@@ -200,8 +207,9 @@ export function withoutOperation(changeset: Changeset, path: string, at: string)
   return { ...changeset, operations: changeset.operations.filter((operation) => operation.path !== path), validation: null, updatedAt: at };
 }
 
+/** The changeset with its validation now: the first MAX_PROBLEMS problems kept, with how many there were. */
 export function withValidation(changeset: Changeset, problems: readonly Problem[], at: string): Changeset {
-  return { ...changeset, validation: { at, ok: problems.length === 0, problems } };
+  return { ...changeset, validation: { at, ok: problems.length === 0, problems: capProblems(problems), problemCount: problems.length } };
 }
 
 /** The draft submitted: it must hold an operation and pass its validation; it is read-only for the agent from then on. */

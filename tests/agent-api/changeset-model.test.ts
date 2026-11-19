@@ -17,7 +17,7 @@ import {
   type Operation,
 } from "@/lib/agent-api/changeset-model";
 import { AgentApiError } from "@/lib/agent-api/errors";
-import { MAX_CHANGESET_BYTES, MAX_OPERATIONS } from "@/lib/agent-api/limits";
+import { MAX_CHANGESET_BYTES, MAX_CHANGESET_CONTENT_BYTES, MAX_OPERATIONS, MAX_PROBLEM_MESSAGE, MAX_PROBLEMS } from "@/lib/agent-api/limits";
 
 const AGENT: Actor = { role: "agent", key: "0123abcd" };
 const OWNER: Actor = { role: "owner", key: "cli" };
@@ -68,9 +68,24 @@ describe("a draft", () => {
     expect(twice.updatedAt).toBe(LATER);
   });
 
+  it("holds records of at most MAX_CHANGESET_CONTENT_BYTES in all, so that a validation parses a bounded amount", () => {
+    const one = withOperation(draft(), put("brands/a.json", MAX_CHANGESET_CONTENT_BYTES - 10));
+    expect(code(() => withOperation(one, put("brands/b.json", 11)))).toBe("limit_exceeded");
+    expect(withOperation(one, put("brands/b.json", 10)).operations).toHaveLength(2);
+    expect(withOperation(one, media("media/a/b/big.png", 10 * MAX_CHANGESET_CONTENT_BYTES)).operations).toHaveLength(2);
+  });
+
+  it("keeps at most MAX_PROBLEMS problems of a validation, each message cut, with how many there were", () => {
+    const many = Array.from({ length: 150 }, (_, i) => ({ ...PROBLEM, path: `facts[${i}]`, message: "m".repeat(2000) }));
+    const validation = withValidation(draft(), many, LATER).validation;
+    expect(validation?.problems).toHaveLength(MAX_PROBLEMS);
+    expect(validation?.problemCount).toBe(150);
+    expect(validation?.problems[0]?.message).toHaveLength(MAX_PROBLEM_MESSAGE);
+  });
+
   it("forgets its last validation whenever it changes", () => {
     const validated = withValidation(withOperation(draft(), put("brands/x.json")), [], LATER);
-    expect(validated.validation).toEqual({ at: LATER, ok: true, problems: [] });
+    expect(validated.validation).toEqual({ at: LATER, ok: true, problems: [], problemCount: 0 });
     expect(withOperation(validated, put("brands/y.json")).validation).toBeNull();
     expect(withoutOperation(validated, "brands/x.json", LATER).validation).toBeNull();
   });
