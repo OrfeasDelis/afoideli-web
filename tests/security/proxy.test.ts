@@ -9,6 +9,7 @@ import { getMiddlewareRouteMatcher } from "next/dist/shared/lib/router/utils/mid
 import { NextRequest } from "next/server";
 import { describe, expect, it } from "vitest";
 import { contentSecurityPolicy } from "@/lib/security/headers";
+import { isPagePath } from "@/lib/security/paths";
 import proxy, { config } from "../../proxy.ts";
 
 const ORIGIN = "http://localhost:3000";
@@ -55,16 +56,19 @@ describe("proxy.ts", () => {
     expect(nonces.size).toBe(20);
   });
 
-  it("runs, as before, on every path but the agent API, Next.js's own files and files with an extension", () => {
-    expect(config.matcher).toBe("/((?!api(?:/|$)|_next|_vercel|.*\\..*).*)");
+  it("runs on every path but the agent API's", () => {
+    expect(config.matcher).toBe("/((?!api(?:/|$)).*)");
   });
 
-  // Next.js compiles the matcher and tests a request's path, and its decoded form, against it (resolve-routes.js); the
-  // same functions answer here which paths reach proxy.ts at all.
-  const runsOn = (path: string): boolean => {
-    const matches = getMiddlewareRouteMatcher(getMiddlewareMatchers(config.matcher, {}));
-    return matches(path, { headers: {} } as never, {});
+  // Next.js compiles a matcher and tests a request's path, and its decoded form, against it (resolve-routes.js); the same
+  // functions answer here which paths reach proxy.ts at all, and which reached it before it also ran for files.
+  const matcherOf = (matcher: string) => {
+    const matches = getMiddlewareRouteMatcher(getMiddlewareMatchers(matcher, {}));
+    return (path: string): boolean => matches(path, { headers: {} } as never, {});
   };
+  const runsOn = matcherOf(config.matcher);
+  /** The matcher before the proxy ran for files, which chose the paths that get the language handling and the page policy. */
+  const ranOnBefore = matcherOf("/((?!_next|_vercel|.*\\..*).*)");
 
   it.each(["/api", "/api/", "/api/agent/v1/status", "/api/agent/v1/changesets/cs-0123456789abcdef01234567/content/brands/x.json", "/api/anything"])(
     "leaves %s to the agent API: no language handling, no page policy",
@@ -73,12 +77,58 @@ describe("proxy.ts", () => {
     },
   );
 
-  it.each(["/", "/collections/kronos-kore", "/apix", "/api-docs", "/el/contact", "/en"])("still runs on %s", (path) => {
+  const PATHS = [
+    "/",
+    "/collections/kronos-kore",
+    "/el/contact",
+    "/en",
+    "/apix",
+    "/api-docs",
+    "/brands",
+    "/brands/kronos",
+    "/categories/tiles/stone",
+    "/x%20y",
+    "/collections/kr%6Fnos-kore",
+    "/media/kronos/kore/kore-p4-1.webp",
+    "/brands/fantini.svg",
+    "/_next/static/chunks/a.js",
+    "/_next/image",
+    "/_nextish",
+    "/_vercel/insights",
+    "/robots.txt",
+    "/favicon.ico",
+    "/a.b/c",
+  ];
+
+  it.each(PATHS)("runs on %s, a page or a file", (path) => {
     expect(runsOn(path)).toBe(true);
   });
 
-  it.each(["/media/kronos/kore/kore-p4-1.webp", "/_next/static/chunks/a.js", "/_next/image", "/robots.txt"])("still leaves %s alone", (path) => {
-    expect(runsOn(path)).toBe(false);
+  it.each(PATHS)("gives %s the language handling and the page policy exactly when the matcher before did", (path) => {
+    const response = call(path);
+    const handled = nonceOf(response) !== undefined;
+    expect(handled).toBe(ranOnBefore(path));
+    expect(isPagePath(path)).toBe(ranOnBefore(path));
+    if (!handled) {
+      expect(response.headers.get("x-middleware-next")).toBe("1");
+      expect(response.headers.get("x-middleware-rewrite")).toBeNull();
+    }
+  });
+
+  it.each([
+    ["an escaped letter in a folder's name", "/%6Dedia/kronos/kore/kore-p4-1.webp"],
+    ["an escaped slash", "/media%2Fkronos/kore/kore-p4-1.webp"],
+    ["an escaped dot", "/media/kronos/kore/kore-p4-1%2Ewebp.x"],
+    ["an escape in a script's address", "/_next/static/chunks/%61.js"],
+  ])("answers 400 to a file's path with %s, which would reach the file without its folder's header rule", (_label, path) => {
+    const response = call(path);
+    expect(response.status).toBe(400);
+    expect(response.headers.get("x-middleware-next")).toBeNull();
+  });
+
+  it("answers 400 to an escaped address of the API, which is reached by its plain address only", () => {
+    expect(call("/%61pi/agent/v1/status").status).toBe(400);
+    expect(call("/%61pi").status).toBe(400);
   });
 
   // next-intl decodes the path (decodeURI) before it rewrites or redirects: "%25" becomes a lone "%", and the address it

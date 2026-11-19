@@ -197,7 +197,8 @@ describe("the headers of every response", () => {
 });
 
 describe("next.config.ts's header rules", () => {
-  it.each(MODES)("give every path the common headers, and /api its own policy and no-store, in %s", (mode) => {
+  it.each(MODES)("give every path the common headers, /api its own policy, the media folders' files theirs, and every PDF a download, in %s", (mode) => {
+    const file = [{ key: "Content-Security-Policy", value: "default-src 'none'; frame-ancestors 'none'; sandbox" }];
     expect(securityHeaderRules(mode)).toEqual([
       { source: "/:path*", headers: commonSecurityHeaders(mode) },
       {
@@ -207,7 +208,42 @@ describe("next.config.ts's header rules", () => {
           { key: "Cache-Control", value: "no-store" },
         ],
       },
+      { source: "/media/:file*.:extension", headers: file },
+      { source: "/categories/:file*.:extension", headers: file },
+      { source: "/showrooms/:file*.:extension", headers: file },
+      { source: "/floor-bath/:file*.:extension", headers: file },
+      { source: "/brands/:file*.:extension", headers: file },
+      { source: "/_next/static/media/:file*.:extension", headers: file },
+      { source: "/:path*.pdf", headers: [{ key: "Content-Disposition", value: "attachment" }] },
     ]);
+  });
+
+  /** Whether Next.js would give a path the rule of a source. */
+  const matches = (source: string, path: string): boolean => getPathMatch(source, { removeUnnamedParams: true, strict: true })(path) !== false;
+
+  it.each([
+    "/media/kronos/kore/kore-p4-1.webp",
+    "/media/a/b/datasheet.pdf",
+    "/brands/fantini.svg",
+    "/categories/tiles/stone.webp",
+    "/showrooms/peristeri/hero.jpg",
+    "/floor-bath/logo-black.png",
+    "/_next/static/media/logo.0a1b2c.svg",
+  ])("give the file %s the file policy", (path) => {
+    expect(securityHeaderRules("production").some((rule) => rule.headers.some((header) => header.value.includes("sandbox")) && matches(rule.source, path))).toBe(true);
+  });
+
+  it.each(["/brands", "/brands/kronos", "/categories/tiles", "/categories/tiles/stone", "/showrooms", "/showrooms/peristeri", "/media", "/collections/kronos-kore"])(
+    "never give the page %s the file policy: its folder's name is also the address of pages",
+    (path) => {
+      expect(securityHeaderRules("production").some((rule) => rule.headers.some((header) => header.value.includes("sandbox")) && matches(rule.source, path))).toBe(false);
+    },
+  );
+
+  it("make every PDF a download, wherever it is served from, and nothing else", () => {
+    const pdf = securityHeaderRules("production").find((rule) => rule.headers.some((header) => header.key === "Content-Disposition"));
+    for (const path of ["/media/a/b/sheet.pdf", "/_next/static/media/KoreMore.0a1b2c.pdf", "/x.PDF"]) expect(matches(pdf?.source ?? "", path)).toBe(true);
+    for (const path of ["/media/a/b/photo.webp", "/collections/kronos-kore", "/a/pdf"]) expect(matches(pdf?.source ?? "", path)).toBe(false);
   });
 
   it("put the API's rule on every /api path and on no other, as Next.js matches a rule's source", () => {

@@ -15,3 +15,20 @@ export function isReadablePath(pathname: string): boolean {
     return false;
   }
 }
+
+/** The agent API's paths (app/api, lib/agent-api): /api and everything under it. */
+export function isApiPath(pathname: string): boolean {
+  return pathname === "/api" || pathname.startsWith("/api/");
+}
+
+/**
+ * Whether a path is a page's: what proxy.ts's matcher selected before it also ran for files, "/((?!_next|_vercel|.*\..*).*)",
+ * less the agent API. A file (an extension) and Next.js's own addresses (_next, _vercel) are not pages; next-intl's
+ * routing and the page policy apply to pages only. tests/security/proxy.test.ts holds this to Next.js's own reading of that
+ * matcher.
+ */
+export function isPagePath(pathname: string): boolean {
+  if (!pathname.startsWith("/") || isApiPath(pathname)) return false;
+  const rest = pathname.slice(1);
+  return !rest.startsWith("_next") && !rest.startsWith("_vercel") && !rest.includes(".");
+}

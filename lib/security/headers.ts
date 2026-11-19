@@ -13,6 +13,8 @@
 // experimental SRI adds integrity attributes to the <script src> tags only, so under script-src 'self' the inline payload
 // is still blocked and React never hydrates (tried on Next.js 16.4.6, 2026-11-19). Hence a nonce per request.
 
+import { IMAGE_FOLDERS } from "./images.ts";
+
 export type RuntimeMode = "production" | "development";
 
 export interface HeaderEntry {
@@ -162,15 +164,39 @@ export const API_HEADERS: readonly HeaderEntry[] = [
   { key: "Cache-Control", value: "no-store" },
 ];
 
+/**
+ * The policy of every file in public/'s folders of photographs, logos and documents (which the agent API can add to), and
+ * of the build's own media: opened on its own, such a file is a document that may load nothing and run nothing (an SVG
+ * can carry script), in a sandbox. Shown as a picture in a page it is no document, and the page's policy alone applies.
+ * Paths with an extension never pass through proxy.ts, which is why these files had no policy of their own.
+ */
+export const FILE_CONTENT_SECURITY_POLICY = "default-src 'none'; frame-ancestors 'none'; sandbox";
+export const FILE_HEADERS: readonly HeaderEntry[] = [{ key: CONTENT_SECURITY_POLICY, value: FILE_CONTENT_SECURITY_POLICY }];
+
+/** Every PDF is a download, never a document the browser shows in a tab. */
+export const DOWNLOAD_HEADERS: readonly HeaderEntry[] = [{ key: "Content-Disposition", value: "attachment" }];
+
+/**
+ * A rule's source for the files of a folder: every path under it whose last segment has an extension. /brands/,
+ * /categories/ and /showrooms/ are also the addresses of pages (/brands/kronos), which have none, so the file policy never
+ * reaches a page. Next.js matches a source against the path as written, so proxy.ts refuses a file's path that holds an
+ * escape (/%6Dedia/…), which would reach the file without this rule.
+ */
+export function fileSource(folder: string): string {
+  return `${folder}:file*.:extension`;
+}
+
 const copied = (headers: readonly HeaderEntry[]): HeaderEntry[] => headers.map((header) => ({ ...header }));
 
 /**
- * next.config.ts's headers(): the common headers on every path, and the API's own on /api. The page policy is proxy.ts's,
- * since it needs a nonce.
+ * next.config.ts's headers(): the common headers on every path, the API's own on /api, the file policy on the files of
+ * the media folders, and the download header on every PDF. The page policy is proxy.ts's, since it needs a nonce.
  */
 export function securityHeaderRules(mode: RuntimeMode): HeaderRule[] {
   return [
     { source: "/:path*", headers: copied(commonSecurityHeaders(mode)) },
     { source: "/api/:path*", headers: copied(API_HEADERS) },
+    ...IMAGE_FOLDERS.map((folder) => ({ source: fileSource(folder), headers: copied(FILE_HEADERS) })),
+    { source: "/:path*.pdf", headers: copied(DOWNLOAD_HEADERS) },
   ];
 }
