@@ -7,7 +7,7 @@ import { checkMedia } from "@/lib/agent-api/media";
 import type { MediaFacts } from "@/lib/agent-api/media";
 import { avifFile, webpFile } from "./media-files";
 
-const PIXELS = 50_000_000;
+const PIXELS = 12_000_000;
 
 async function made(format: "png" | "jpeg" | "webp" | "avif", width: number, height: number): Promise<Uint8Array> {
   const image = sharp({ create: { width, height, channels: 3, background: { r: 200, g: 190, b: 180 } } });

@@ -165,7 +165,7 @@ curl -X PUT -H "Authorization: Bearer $AGENT_KEY" -H "Content-Type: image/webp" 
 A media path is `media/<brand>/<collection or product>/<name>.<jpg|jpeg|png|webp|avif|pdf>`, lowercase letters, digits
 and hyphens, so the address holds `media/` twice. The file is checked on its bytes, never on its name or declared type:
 an SVG, an HTML page or anything else named `.jpg` is refused, as is a truncated file, an image whose pixel size cannot
-be read, one over 10,000 pixels a side or 50 million pixels, an image over 15 MB and a PDF over 40 MB. A photograph is
+be read, one over 6,000 pixels a side or 12 million pixels, an image over 15 MB and a PDF over 40 MB. A photograph is
 then read a second time by the image optimizer's own library (sharp, a dependency of the site): it must read the same
 format and the same pixel size, and a file it cannot open is refused, since the optimizer could not show it either. Without
 sharp installed, no photograph is accepted. **A file the
@@ -317,7 +317,7 @@ photograph of the site's image folders, before it reads or logs it.
 | What | Limit |
 | --- | --- |
 | JSON body | 1 MB (1,048,576 bytes) |
-| Photograph (JPEG, PNG, WebP, AVIF) | 15 MB; 10,000 pixels a side; 50 million pixels |
+| Photograph (JPEG, PNG, WebP, AVIF) | 15 MB; 6,000 pixels a side; 12 million pixels (the site's largest photograph has 5,320,000; the optimizer decoding a 50-million-pixel AVIF took a server process from 156 MB to 892 MB, and four at once to 1,392 MB) |
 | Document (PDF) | 40 MB |
 | A record's shape, checked before its schema | lists of 2,000 items, objects of 200 keys, 16 levels, 25,000 values in all (the site's largest record has 155, 25, 7 and 1,844); beyond them `422 invalid_record` with one problem |
 | Operations in a changeset | 500 |

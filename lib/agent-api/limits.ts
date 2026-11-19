@@ -13,9 +13,14 @@ export const MAX_JSON_BODY_BYTES = 1 * MB;
 export const MAX_IMAGE_BYTES = 15 * MB;
 /** One document: PDF. */
 export const MAX_PDF_BYTES = 40 * MB;
-/** The longest side of a photograph, and its pixels: the image optimizer decodes the whole grid before it scales it. */
-export const MAX_IMAGE_SIDE = 10_000;
-export const MAX_IMAGE_PIXELS = 50_000_000;
+/**
+ * The longest side of a photograph, and its pixels: the image optimizer decodes the whole grid before it scales it, and
+ * an AVIF costs it most. Measured on the build of 2026-11-19 at w=1920, a 50-million-pixel AVIF took a server process
+ * from 156 MB to 892 MB, and four at once to 1,392 MB; at 12 million pixels, 243 MB and 395 MB. The site's largest
+ * photograph has 5,320,000 pixels (1900 by 2800, media/ceramica-cielo/itaca/card.webp) and its longest side is 2,800.
+ */
+export const MAX_IMAGE_SIDE = 6000;
+export const MAX_IMAGE_PIXELS = 12_000_000;
 
 /** Operations (files put or deleted) in one changeset, and the bytes of all the files it puts. */
 export const MAX_OPERATIONS = 500;

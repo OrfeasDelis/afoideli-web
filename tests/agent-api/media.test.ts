@@ -86,12 +86,13 @@ describe("checkMedia", () => {
   });
 
   it("refuses a photograph wider or taller than the longest side", () => {
-    expect(refusal(pngHeaderOnly(MAX_IMAGE_SIDE + 1, 10), "png")).toMatch(/at most 10000 pixels/u);
-    expect(refusal(pngHeaderOnly(10, MAX_IMAGE_SIDE + 1), "png")).toMatch(/at most 10000 pixels/u);
+    expect(refusal(pngHeaderOnly(MAX_IMAGE_SIDE + 1, 10), "png")).toMatch(/at most 6000 pixels/u);
+    expect(refusal(pngHeaderOnly(10, MAX_IMAGE_SIDE + 1), "png")).toMatch(/at most 6000 pixels/u);
   });
 
   it("refuses a photograph of more pixels than the optimizer is asked to decode", () => {
-    expect(refusal(pngHeaderOnly(9000, 9000), "png")).toMatch(/at most 50000000 pixels/u);
+    expect(refusal(pngHeaderOnly(4000, 3001), "png")).toMatch(/at most 12000000 pixels/u);
+    expect(checkMedia(pngFile(4000, 3000), "png").ok).toBe(true);
   });
 
   it("refuses a photograph over its size limit, and a PDF over its own", () => {
