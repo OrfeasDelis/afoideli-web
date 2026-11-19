@@ -22,8 +22,10 @@ export function generateStaticParams() {
 // inline payload blocked (lib/security/headers.ts). Measured on the production server on this machine (2026-11-19): time
 // to first byte went from 3 to 5 ms to 8 to 18 ms (median of 40) on Home, two collection pages and two product pages, and
 // pages are no longer cacheable (Cache-Control: private, no-store). Next.js enforces dynamicParams = false only for routes
-// it prerendered, so an unlisted slug now reaches its page, and each page's own lookup answers Not found (every dynamic
-// route was tried with unknown and Object.prototype names, tests/prototype/collection-routing.test.tsx among them).
+// it prerendered, so an unlisted slug reaches its page, and each page's own lookup answers Not found (every dynamic
+// route was tried with unknown and Object.prototype names, tests/prototype/collection-routing.test.tsx among them). The
+// pages therefore no longer export dynamicParams (round 18): it decided nothing. generateStaticParams stays as each
+// route's list of the slugs it knows, which the tests read; it prebuilds nothing while this is set.
 export const dynamic = "force-dynamic";
 
 export default async function LocaleLayout({

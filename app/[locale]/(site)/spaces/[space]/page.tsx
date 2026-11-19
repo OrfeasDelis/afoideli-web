@@ -9,8 +9,6 @@ export function generateStaticParams() {
   return SPACE_IDS.map((space) => ({ space }));
 }
 
-export const dynamicParams = false;
-
 type SpaceProps = { params: Promise<{ locale: string; space: string }> };
 
 export async function generateMetadata({ params }: SpaceProps): Promise<Metadata> {

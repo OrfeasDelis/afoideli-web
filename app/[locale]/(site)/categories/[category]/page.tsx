@@ -9,8 +9,6 @@ export function generateStaticParams() {
   return CATEGORY_IDS.map((category) => ({ category }));
 }
 
-export const dynamicParams = false;
-
 export async function generateMetadata({ params }: { params: Promise<{ category: string }> }): Promise<Metadata> {
   const { category } = await params;
   return titleMeta(categoryTitle(category));
