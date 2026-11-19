@@ -3,14 +3,13 @@
 // their cards count. Every value is a test value, not a fact of any product.
 import { describe, expect, it } from "vitest";
 import { familyOf, headStatements } from "@/components/floor-bath/collection/model";
+import { rowEdges, similarCollections } from "@/components/floor-bath/collection/shared/model";
 import {
   aboutText,
   BAND_MIN_RATIO,
   rangeHeading,
   rangeTabs,
-  rowEdges,
   showsAbout,
-  similarCollections,
   slabOptions,
   suitsBand,
   tabKeyTarget,

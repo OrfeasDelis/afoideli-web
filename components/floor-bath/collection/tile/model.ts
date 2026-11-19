@@ -2,18 +2,19 @@
 // follows the order of the reference collection page the user chose (product-pages-drafts/tile-schema.html), drawn in this
 // site's own design: an opener on the hero photograph, the about split, a wide band, a row of photographs, the range band,
 // files and showrooms, similar collections. These rules decide which photograph goes where (each file once), what the
-// about split says, which tabs the range band has and what its slabs show, the page index, and which other collections
-// the page offers. A part renders only when the record has data for it; nothing branches on a slug or a brand.
+// about split says, which tabs the range band has and what its slabs show, and the page index (the row of photographs'
+// edges and the similar collections are the shared parts' rules, ../shared/model.ts). A part renders only when the
+// record has data for it; nothing branches on a slug or a brand.
 import type { SwatchOption } from "@/components/ds/Swatch";
 import type { CollectionView, ImageView, LinkView } from "@/lib/content";
 import { documentsLabel, familyOf, optionsWord, productUnits, rangeTitle, showsExplorer, showsSizes, type Family, type HeadStatements } from "../model";
+import { SIMILAR_TITLE } from "../shared/model";
 
 const ABOUT_TITLE = "Η συλλογή";
 const PHOTOS_TITLE = "Φωτογραφίες";
 const SURFACES_TITLE = "Επιφάνειες";
 const SIZES_TITLE = "Μεγέθη και πάχη";
 const CONFIGURATOR_TITLE = "Διαμόρφωση";
-export const SIMILAR_TITLE = "Παρόμοιες συλλογές";
 
 // ---------------------------------------------------------------- the photographs
 
@@ -145,33 +146,6 @@ export function tabKeyTarget(key: string, index: number, count: number): number 
   return null;
 }
 
-// ---------------------------------------------------------------- the row of photographs
-
-/** What the row reports of itself. */
-export interface RowMeasure {
-  readonly scrollLeft: number;
-  readonly clientWidth: number;
-  readonly scrollWidth: number;
-}
-
-/** Whether the row overflows, and whether it stands at its start or its end. */
-export interface RowEdges {
-  readonly overflows: boolean;
-  readonly atStart: boolean;
-  readonly atEnd: boolean;
-}
-
-/** The browser's scroll positions are fractional: a pixel either way still counts as the end. */
-const EDGE_TOLERANCE = 1;
-
-export function rowEdges({ scrollLeft, clientWidth, scrollWidth }: RowMeasure): RowEdges {
-  return {
-    overflows: scrollWidth > clientWidth + EDGE_TOLERANCE,
-    atStart: scrollLeft <= EDGE_TOLERANCE,
-    atEnd: scrollLeft + clientWidth >= scrollWidth - EDGE_TOLERANCE,
-  };
-}
-
 // ---------------------------------------------------------------- the page index
 
 export type TileSectionId = "about" | "photos" | "range" | "products" | "configurator" | "documents" | "similar";
@@ -209,17 +183,4 @@ export function tileSections(view: CollectionView, presence: TilePresence): read
     const label = labels[id];
     return label === null ? [] : [{ id, label }];
   });
-}
-
-// ---------------------------------------------------------------- similar collections
-
-/** How many other collections the page offers at most. */
-export const SIMILAR_LIMIT = 4;
-
-/** Up to `limit` other collections of the record's category, those of its own sub-category first, each in the given order. */
-export function similarCollections(view: CollectionView, candidates: readonly CollectionView[], limit: number = SIMILAR_LIMIT): readonly CollectionView[] {
-  if (view.category === null) return [];
-  const others = candidates.filter((candidate) => candidate.category === view.category && candidate.slug !== view.slug);
-  const same = view.sub === null ? [] : others.filter((candidate) => candidate.sub === view.sub);
-  return [...same, ...others.filter((candidate) => !same.includes(candidate))].slice(0, limit);
 }

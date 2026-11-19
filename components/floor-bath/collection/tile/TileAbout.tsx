@@ -9,8 +9,8 @@ import { SIZES_THIRD } from "@/components/ds/Media";
 import type { CollectionView, ImageView } from "@/lib/content";
 import { FactList, NoteList } from "../HeadParts";
 import type { HeadStatements } from "../model";
+import { CollectionFigure } from "../shared/CollectionFigure";
 import { aboutText } from "./model";
-import { TileFigure } from "./TileFigure";
 
 /** Each of a pair takes half the split's photograph column: a quarter of the page from 1051px, half of it below. */
 const PAIR_SIZES = "(min-width: 1440px) 340px, (min-width: 1051px) 24vw, 50vw";
@@ -34,7 +34,7 @@ export function TileAbout({ view, photos, statements, note }: TileAboutProps): R
           {photos.length === 0 ? null : (
             <div className={pair ? "fb-tile-about__media fb-tile-about__media--pair" : "fb-tile-about__media"}>
               {photos.map((image) => (
-                <TileFigure key={image.src} image={image} ratio="4x5" sizes={pair ? PAIR_SIZES : SIZES_THIRD} />
+                <CollectionFigure key={image.src} image={image} ratio="4x5" sizes={pair ? PAIR_SIZES : SIZES_THIRD} />
               ))}
             </div>
           )}

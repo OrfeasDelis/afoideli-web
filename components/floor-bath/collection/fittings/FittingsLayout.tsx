@@ -4,8 +4,8 @@
 // (the name and the designer beside the lead, the facts, the actions and the finishes); the page index; the open issues;
 // the row of photographs; the products grouped by use; the sizes; the configurator slot; the editorial; files beside the
 // showrooms; similar collections; the enquiry. Each part shows only when the record has data for it (fittings/model.ts);
-// nothing branches on a slug or a brand. The trail, the row of photographs and the foot are the tile layout's own parts,
-// so that the two layouts read as one site.
+// nothing branches on a slug or a brand. The trail, the row of photographs and the foot are the parts it shares with the
+// tile layout (../shared), so that the two layouts read as one site.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
@@ -15,9 +15,9 @@ import { collectionTrail } from "@/components/prototype/trails";
 import { familyOf, missingNote, primaryRequest } from "../model";
 import type { CollectionPageProps } from "../props";
 import { EditorialSection, SizesSection } from "../RecordSections";
+import { FilesAndShowrooms, SimilarSection } from "../shared/CollectionFoot";
+import { PhotoRow } from "../shared/PhotoRow";
 import { ConfiguratorSection, OpenIssues } from "../SlotSections";
-import { TileHelp, TileSimilar } from "../tile/TileFoot";
-import { TilePhotos } from "../tile/TilePhotos";
 import { FittingsHead } from "./FittingsHead";
 import { FittingsOpener } from "./FittingsOpener";
 import { FittingsProducts } from "./FittingsProducts";
@@ -41,13 +41,13 @@ export function FittingsLayout({ collection: view, configurator, openIssues = []
       <FittingsHead view={view} place={place} request={request} statements={statements} note={missingNote(view)} photo={photos.head} />
       <SectionNav sections={sections} />
       <OpenIssues issues={openIssues} />
-      {photos.row.length === 0 ? null : <TilePhotos images={photos.row} />}
+      {photos.row.length === 0 ? null : <PhotoRow images={photos.row} />}
       {groups.length === 0 ? null : <FittingsProducts view={view} family={family} groups={groups} />}
       {hasSizeRows(view) ? <SizesSection view={view} /> : null}
       {configurator === undefined ? null : <ConfiguratorSection slot={configurator} />}
       {view.editorial === undefined ? null : <EditorialSection editorial={view.editorial} />}
-      <TileHelp view={view} />
-      {similar.length === 0 ? null : <TileSimilar collections={similar} />}
+      <FilesAndShowrooms view={view} />
+      {similar.length === 0 ? null : <SimilarSection collections={similar} />}
       <EnquirySection name={view.name} type={request} />
     </main>
   );

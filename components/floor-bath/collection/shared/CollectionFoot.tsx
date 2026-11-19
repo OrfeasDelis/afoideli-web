@@ -1,4 +1,5 @@
-// The tile page's foot (round 15), after the reference's three columns and its «Similar collections». The files: the
+// A collection page's foot (round 15), after the tile reference's three columns and its «Similar collections», shared by
+// the tile and fittings layouts (its styles are collection-tile.css's .fb-tile-help and .fb-tile-similar). The files: the
 // record's downloads with its technical data in the one closed disclosure beside them, on the page's light ground (the
 // client's decision of 2026-10-03), when the record has either. The showrooms: the Home visit band's own words and a link
 // to the showrooms' index, promising nothing (no response time, no stock, no price). The reference's third column, the
@@ -41,7 +42,7 @@ function Showrooms(): ReactElement {
 }
 
 /** The files (when the record has them) beside the showrooms. */
-export function TileHelp({ view }: { readonly view: CollectionView }): ReactElement {
+export function FilesAndShowrooms({ view }: { readonly view: CollectionView }): ReactElement {
   const files = hasFiles(view);
   return (
     <div className={files ? "fb-tile-help fb-tile-help--files" : "fb-tile-help"}>
@@ -54,7 +55,7 @@ export function TileHelp({ view }: { readonly view: CollectionView }): ReactElem
 }
 
 /** Up to four other collections of the record's category (the route chooses them), four across from 1051px. */
-export function TileSimilar({ collections }: { readonly collections: readonly CollectionView[] }): ReactElement {
+export function SimilarSection({ collections }: { readonly collections: readonly CollectionView[] }): ReactElement {
   return (
     <CollectionSection id="similar" kicker="Δείτε επίσης" title={SIMILAR_TITLE} className="fb-tile-similar">
       <div className="fb-tile-similar__grid">{collections.map((record) => countedCollectionCard(record))}</div>

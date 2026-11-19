@@ -8,7 +8,7 @@ import type { ReactElement } from "react";
 import { SIZES_THIRD } from "@/components/ds/Media";
 import type { CollectionView, EnquiryType, ImageView } from "@/lib/content";
 import { BrandKicker, FactList, NoteList } from "../HeadParts";
-import { TileFigure } from "../tile/TileFigure";
+import { CollectionFigure } from "../shared/CollectionFigure";
 import { FinishList } from "./FinishList";
 import { HeadActions } from "./HeadActions";
 import type { FittingsStatements } from "./model";
@@ -51,7 +51,7 @@ export function FittingsHead({ view, place, request, statements, note, photo }: 
           {note === undefined ? null : <p className="fb-fit-head__note">{note}</p>}
           <FinishList view={view} />
         </div>
-        {photo === null ? null : <TileFigure image={photo} ratio="3x2" sizes={SIZES_THIRD} className="fb-fit-head__figure" />}
+        {photo === null ? null : <CollectionFigure image={photo} ratio="3x2" sizes={SIZES_THIRD} className="fb-fit-head__figure" />}
       </div>
     </section>
   );

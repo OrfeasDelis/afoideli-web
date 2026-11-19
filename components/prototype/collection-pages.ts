@@ -3,7 +3,7 @@
 // canonical page stands elsewhere (nav.ts, COLLECTION_PAGES_ELSEWHERE) is listed too, so that its address answers with a
 // permanent redirect there; any other slug is Not found. The prototype is Greek only (the (site) layout answers Not found
 // under /en), so records are read in Greek and the redirect targets are the Greek addresses.
-import { similarCollections } from "@/components/floor-bath/collection/tile/model";
+import { similarCollections } from "@/components/floor-bath/collection/shared/model";
 import { getCollection, listSlugs, type CollectionView } from "@/lib/content";
 import { collectionSlots, type CollectionSlots } from "./collection-slots";
 import { DEMO_COLLECTION_IDS, demoCollectionPage } from "./demo-collection-view";

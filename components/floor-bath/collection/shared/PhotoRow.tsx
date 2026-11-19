@@ -1,6 +1,7 @@
 "use client";
-// The tile page's photographs (round 15), after the reference's «Gallery»: the photographs no other part of the page
-// holds (tilePhotos), as one sideways row or as a grid, at the visitor's choice. The choice is the system's segmented
+// A collection page's photographs (round 15), after the tile reference's «Gallery»: the photographs no other part of the
+// page holds (the tile layout's tilePhotos, the fittings layout's fittingsPhotos), as one sideways row or as a grid, at
+// the visitor's choice; its styles are collection-tile.css's .fb-tile-photos. The choice is the system's segmented
 // control, a radio group with a roving tabindex (the arrow keys move and choose); the chosen view is filled in ink, a cue
 // of shape, not of colour alone. The row is a labelled region the keyboard can scroll (tabindex 0), with scroll snapping
 // and two buttons that step by most of its visible width, marked unavailable at either end and left out while nothing
@@ -13,8 +14,8 @@ import { useMediaQuery } from "@/components/floor-bath/useMediaQuery";
 import { countLabel } from "@/components/prototype/trails";
 import type { ImageView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
+import { CollectionFigure } from "./CollectionFigure";
 import { rowEdges, type RowEdges } from "./model";
-import { TileFigure } from "./TileFigure";
 
 type PhotoView = "row" | "grid";
 
@@ -73,7 +74,7 @@ function StepButtons({ edges, onStep }: StepButtonsProps): ReactElement {
   );
 }
 
-export function TilePhotos({ images }: { readonly images: readonly ImageView[] }): ReactElement {
+export function PhotoRow({ images }: { readonly images: readonly ImageView[] }): ReactElement {
   const [view, setView] = useState<PhotoView>("row");
   const choice = useRovingRadioGroup({
     options: VIEWS.map((entry) => ({ value: entry.id })),
@@ -108,7 +109,7 @@ export function TilePhotos({ images }: { readonly images: readonly ImageView[] }
         <ul className="fb-tile-photos__list">
           {images.map((image) => (
             <li key={image.src} className="fb-tile-photos__item">
-              <TileFigure image={image} ratio="4x5" sizes={PHOTO_SIZES} />
+              <CollectionFigure image={image} ratio="4x5" sizes={PHOTO_SIZES} />
             </li>
           ))}
         </ul>

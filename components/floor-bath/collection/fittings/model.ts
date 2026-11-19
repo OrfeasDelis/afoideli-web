@@ -8,7 +8,7 @@
 // only when the record has data for it; nothing branches on a slug or a brand.
 import type { Application, CardFinishView, CollectionView, DownloadView, ImageView, ProductCard, SpecRowView } from "@/lib/content";
 import { documentsLabel, familyOf, headStatements, productUnits, stageImages, type HeadStatements } from "../model";
-import { SIMILAR_TITLE } from "../tile/model";
+import { SIMILAR_TITLE } from "../shared/model";
 
 /** A text without its accents, in lower case and with one sigma, so that «ΜΠΑΤΑΡΙΑ ΝΙΠΤΗΡΑ» reads as «μπαταρία νιπτήρα» does. */
 const plain = (text: string): string => text.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("el").replace(/ς/gu, "σ");

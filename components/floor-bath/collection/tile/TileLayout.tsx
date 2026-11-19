@@ -13,13 +13,13 @@ import { collectionTrail } from "@/components/prototype/trails";
 import { familyOf, headStatements, missingNote, primaryRequest } from "../model";
 import { ProductsSection } from "../ProductsSection";
 import type { CollectionPageProps } from "../props";
+import { FilesAndShowrooms, SimilarSection } from "../shared/CollectionFoot";
+import { PhotoRow } from "../shared/PhotoRow";
 import { ConfiguratorSection, OpenIssues } from "../SlotSections";
 import { rangeTabs, showsAbout, tilePhotos, tileSections } from "./model";
 import { TileAbout } from "./TileAbout";
-import { TileBand } from "./TileFigure";
-import { TileHelp, TileSimilar } from "./TileFoot";
+import { TileBand } from "./TileBand";
 import { TileOpener } from "./TileOpener";
-import { TilePhotos } from "./TilePhotos";
 import { TileRange } from "./TileRange";
 
 export function TileLayout({ collection: view, configurator, openIssues = [], similar = [] }: CollectionPageProps): ReactElement {
@@ -43,12 +43,12 @@ export function TileLayout({ collection: view, configurator, openIssues = [], si
       <OpenIssues issues={openIssues} />
       {about ? <TileAbout view={view} photos={photos.about} statements={statements} note={note} /> : null}
       {photos.band === null ? null : <TileBand image={photos.band} />}
-      {photos.gallery.length === 0 ? null : <TilePhotos images={photos.gallery} />}
+      {photos.gallery.length === 0 ? null : <PhotoRow images={photos.gallery} />}
       {tabs.length === 0 ? null : <TileRange view={view} family={family} tabs={tabs} />}
       {view.products.items.length === 0 ? null : <ProductsSection view={view} family={family} />}
       {configurator === undefined ? null : <ConfiguratorSection slot={configurator} />}
-      <TileHelp view={view} />
-      {similar.length === 0 ? null : <TileSimilar collections={similar} />}
+      <FilesAndShowrooms view={view} />
+      {similar.length === 0 ? null : <SimilarSection collections={similar} />}
       <EnquirySection name={view.name} type={request} />
     </main>
   );
