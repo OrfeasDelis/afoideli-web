@@ -28,6 +28,7 @@ export default function proxy(request: NextRequest): NextResponse {
 }
 
 export const config = {
-  // Every path except Next internals and files with an extension (sitemap.xml, robots.txt, media).
-  matcher: "/((?!_next|_vercel|.*\\..*).*)",
+  // Every path except the agent API (/api, which answers JSON with its own keys and policy, lib/agent-api), Next
+  // internals and files with an extension (sitemap.xml, robots.txt, media).
+  matcher: "/((?!api(?:/|$)|_next|_vercel|.*\\..*).*)",
 };

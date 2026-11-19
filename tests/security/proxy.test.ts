@@ -3,13 +3,20 @@
 // hands request headers on as x-middleware-request-<name>. next-intl's routing is unchanged: an unprefixed path is
 // rewritten to the Greek page, /el/… redirects to the unprefixed path. Under Vitest NODE_ENV is "test", which is
 // production for the policy. No colour or font literal appears here: npm run verify scans this file too.
+import * as pageStaticInfo from "next/dist/build/analysis/get-page-static-info";
 import { getScriptNonceFromHeader } from "next/dist/server/app-render/get-script-nonce-from-header";
+import { getMiddlewareRouteMatcher } from "next/dist/shared/lib/router/utils/middleware-route-matcher";
 import { NextRequest } from "next/server";
 import { describe, expect, it } from "vitest";
 import { contentSecurityPolicy } from "@/lib/security/headers";
 import proxy, { config } from "../../proxy.ts";
 
 const ORIGIN = "http://localhost:3000";
+
+/** Next.js's own compiler of a proxy's matcher, which its type declarations leave out. */
+const { getMiddlewareMatchers } = pageStaticInfo as unknown as {
+  getMiddlewareMatchers: (matcher: string, nextConfig: object) => Parameters<typeof getMiddlewareRouteMatcher>[0];
+};
 /** The request header the renderer receives, as NextResponse encodes it. */
 const HANDED_ON_POLICY = "x-middleware-request-content-security-policy";
 
@@ -48,8 +55,30 @@ describe("proxy.ts", () => {
     expect(nonces.size).toBe(20);
   });
 
-  it("runs, as before, on every path but Next.js's own files and files with an extension", () => {
-    expect(config.matcher).toBe("/((?!_next|_vercel|.*\\..*).*)");
+  it("runs, as before, on every path but the agent API, Next.js's own files and files with an extension", () => {
+    expect(config.matcher).toBe("/((?!api(?:/|$)|_next|_vercel|.*\\..*).*)");
+  });
+
+  // Next.js compiles the matcher and tests a request's path, and its decoded form, against it (resolve-routes.js); the
+  // same functions answer here which paths reach proxy.ts at all.
+  const runsOn = (path: string): boolean => {
+    const matches = getMiddlewareRouteMatcher(getMiddlewareMatchers(config.matcher, {}));
+    return matches(path, { headers: {} } as never, {});
+  };
+
+  it.each(["/api", "/api/", "/api/agent/v1/status", "/api/agent/v1/changesets/cs-0123456789abcdef01234567/content/brands/x.json", "/api/anything"])(
+    "leaves %s to the agent API: no language handling, no page policy",
+    (path) => {
+      expect(runsOn(path)).toBe(false);
+    },
+  );
+
+  it.each(["/", "/collections/kronos-kore", "/apix", "/api-docs", "/el/contact", "/en"])("still runs on %s", (path) => {
+    expect(runsOn(path)).toBe(true);
+  });
+
+  it.each(["/media/kronos/kore/kore-p4-1.webp", "/_next/static/chunks/a.js", "/_next/image", "/robots.txt"])("still leaves %s alone", (path) => {
+    expect(runsOn(path)).toBe(false);
   });
 
   // next-intl decodes the path (decodeURI) before it rewrites or redirects: "%25" becomes a lone "%", and the address it

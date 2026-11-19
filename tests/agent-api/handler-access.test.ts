@@ -1,0 +1,216 @@
+// lib/agent-api/handler.ts, who may call and how often: with no key digest the API answers a bare 404 to everything; a
+// missing or wrong key answers 401 the same way every time, and counts towards a growing lock-out; a query, an unknown
+// method and an unknown address are refused; every response carries the API's headers and no CORS header; every change
+// and every failed authentication is written to the audit log, never with a key or a body. Real Request objects, a
+// temporary project, keys generated for the run.
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { afterEach, describe, expect, it } from "vitest";
+import { handleRequest } from "@/lib/agent-api/handler";
+import { API, createHarness, newChangesetIn, ORIGIN, type Harness } from "./harness";
+
+let harness: Harness | undefined;
+
+afterEach(() => {
+  harness?.cleanup();
+  harness = undefined;
+});
+
+function auditLines(): Record<string, unknown>[] {
+  if (harness === undefined) throw new Error("no harness");
+  try {
+    return readFileSync(join(harness.root, "data", "audit.jsonl"), "utf8")
+      .split("\n")
+      .filter((line) => line !== "")
+      .map((line) => JSON.parse(line) as Record<string, unknown>);
+  } catch {
+    return [];
+  }
+}
+
+describe("an API that is off", () => {
+  it.each([
+    ["GET", "/api/agent/v1/status"],
+    ["POST", "/api/agent/v1/changesets"],
+    ["DELETE", "/api/agent/v1/changesets/cs-0123456789abcdef01234567"],
+    ["OPTIONS", "/api/agent/v1/status"],
+    ["GET", "/api"],
+    ["GET", "/api/anything"],
+  ])("answers %s %s with the same bare 404, as if nothing were there", async (method, path) => {
+    const response = await handleRequest(new Request(`${ORIGIN}${path}`, { method, headers: { authorization: "Bearer x" } }), null);
+    expect(response.status).toBe(404);
+    expect(await response.text()).toBe("Not Found");
+    expect(response.headers.get("www-authenticate")).toBeNull();
+  });
+});
+
+describe("authentication", () => {
+  it("lets a valid agent key through, and says what it may do", async () => {
+    harness = await createHarness();
+    const reply = await harness.call("GET", `${API}/status`);
+    expect(reply.status).toBe(200);
+    expect(reply.body?.data).toMatchObject({ api: "agent/v1", role: "agent", stage: "review" });
+    expect(reply.body?.data.can).not.toContain("publish and reject changesets");
+  });
+
+  it("tells the owner key from the agent key", async () => {
+    harness = await createHarness();
+    const reply = await harness.call("GET", `${API}/status`, { key: harness.ownerKey });
+    expect(reply.body?.data.role).toBe("owner");
+    expect(reply.body?.data.can).toContain("publish and reject changesets");
+  });
+
+  it("answers every missing or wrong key with the same 401, which names no part of what was wrong", async () => {
+    harness = await createHarness();
+    const replies = await Promise.all([
+      harness.call("GET", `${API}/status`, { key: null }),
+      harness.call("GET", `${API}/status`, { key: `${harness.agentKey.slice(0, -1)}${harness.agentKey.endsWith("A") ? "B" : "A"}` }),
+      harness.call("GET", `${API}/status`, { authorization: `Basic ${Buffer.from(`x:${harness.agentKey}`).toString("base64")}` }),
+      harness.call("GET", `${API}/status`, { authorization: `Bearer ${harness.agentKey} extra` }),
+      harness.call("GET", `${API}/status`, { authorization: "Bearer short" }),
+      harness.call("GET", `${API}/status`, { key: null, headers: { cookie: `key=${harness.agentKey}` } }),
+    ]);
+    for (const reply of replies) {
+      expect(reply.status).toBe(401);
+      expect(reply.headers.get("www-authenticate")).toBe('Bearer realm="agent-api"');
+      expect(reply.body).toEqual(replies[0]?.body);
+    }
+  });
+
+  it("never reads a key from the address: a query is refused", async () => {
+    harness = await createHarness();
+    const reply = await harness.call("GET", `${API}/status?key=${harness.agentKey}`, { key: null });
+    expect(reply.status).toBe(400);
+    expect(reply.body?.error?.code).toBe("query_not_allowed");
+  });
+
+  it("serves one role only when only one digest is set", async () => {
+    harness = await createHarness({ agent: false });
+    expect((await harness.call("GET", `${API}/status`)).status).toBe(401);
+    expect((await harness.call("GET", `${API}/status`, { key: harness.ownerKey })).status).toBe(200);
+  });
+
+  it("locks an address out after ten failures, for a growing time, while another address and the right key elsewhere still pass", async () => {
+    harness = await createHarness();
+    for (let i = 0; i < 10; i += 1) expect((await harness.call("GET", `${API}/status`, { key: null })).status).toBe(401);
+    const locked = await harness.call("GET", `${API}/status`);
+    expect(locked.status).toBe(429);
+    expect(locked.body?.error?.code).toBe("rate_limited");
+    expect(Number(locked.headers.get("retry-after"))).toBe(60);
+    expect((await harness.call("GET", `${API}/status`, { address: "198.51.100.7" })).status).toBe(200);
+    harness.clock.advance(60_000);
+    expect((await harness.call("GET", `${API}/status`)).status).toBe(200);
+    for (let i = 0; i < 10; i += 1) await harness.call("GET", `${API}/status`, { key: null });
+    expect(Number((await harness.call("GET", `${API}/status`)).headers.get("retry-after"))).toBe(120);
+  });
+
+  it("writes each failed authentication to the audit log, with no key", async () => {
+    harness = await createHarness();
+    await harness.call("GET", `${API}/status`, { key: "A".repeat(43) });
+    const lines = auditLines();
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toMatchObject({ role: null, key: null, address: "203.0.113.10", method: "GET", path: `${API}/status`, outcome: "unauthorized", status: 401 });
+    expect(JSON.stringify(lines)).not.toContain("A".repeat(43));
+  });
+});
+
+describe("rate limits", () => {
+  it("limit requests per key", async () => {
+    harness = await createHarness();
+    for (let i = 0; i < 600; i += 1) await harness.call("GET", `${API}/status`, { address: `198.51.100.${i % 200}` });
+    const reply = await harness.call("GET", `${API}/status`, { address: "192.0.2.1" });
+    expect(reply.status).toBe(429);
+    expect(Number(reply.headers.get("retry-after"))).toBeGreaterThan(0);
+    expect((await harness.call("GET", `${API}/status`, { key: harness.ownerKey, address: "192.0.2.1" })).status).toBe(200);
+  });
+
+  it("limit uploads per key apart from other requests", async () => {
+    harness = await createHarness();
+    const id = await newChangesetIn(harness);
+    for (let i = 0; i < 120; i += 1) await harness.call("PUT", `${API}/changesets/${id}/content/brands/brand-z.json`, { json: {} });
+    expect((await harness.call("PUT", `${API}/changesets/${id}/content/brands/brand-z.json`, { json: {} })).status).toBe(429);
+    expect((await harness.call("GET", `${API}/changesets/${id}`)).status).toBe(200);
+  });
+});
+
+describe("methods and addresses", () => {
+  it("answers 405 to a method the API never takes, with the ones it does", async () => {
+    harness = await createHarness();
+    for (const method of ["PATCH", "OPTIONS", "HEAD", "PROPFIND"]) {
+      const reply = await harness.call(method, `${API}/status`);
+      expect(reply.status).toBe(405);
+      expect(reply.headers.get("allow")).toBe("GET, POST, PUT, DELETE");
+    }
+  });
+
+  it("answers 405 to a method an address does not take, naming those it does", async () => {
+    harness = await createHarness();
+    const reply = await harness.call("DELETE", `${API}/status`);
+    expect(reply.status).toBe(405);
+    expect(reply.headers.get("allow")).toBe("GET");
+  });
+
+  it.each([`${API}/nothing`, `${API}/status/`, `${API}/`, `${API}/changesets/a/b`, "/api/agent/v2/status"])("answers 404 to %s", async (path) => {
+    harness = await createHarness();
+    const reply = await harness.call("GET", path);
+    expect(reply.status).toBe(404);
+  });
+
+  it("answers every /api address outside /api/agent/v1 with the bare 404, whatever the key", async () => {
+    harness = await createHarness();
+    const reply = await harness.call("GET", "/api/other");
+    expect(reply.text).toBe("Not Found");
+  });
+});
+
+describe("every response", () => {
+  it("is JSON, never cached, loads and frames nothing, and carries no CORS header, even for a cross-site request", async () => {
+    harness = await createHarness();
+    const replies = [
+      await harness.call("GET", `${API}/status`, { headers: { origin: "https://evil.example" } }),
+      await harness.call("GET", `${API}/status`, { key: null, headers: { origin: "https://evil.example" } }),
+      await harness.call("GET", `${API}/nothing`),
+    ];
+    for (const reply of replies) {
+      expect(reply.headers.get("content-type")).toBe("application/json; charset=utf-8");
+      expect(reply.headers.get("cache-control")).toBe("no-store");
+      expect(reply.headers.get("x-content-type-options")).toBe("nosniff");
+      expect(reply.headers.get("content-security-policy")).toBe("default-src 'none'; frame-ancestors 'none'");
+      expect([...reply.headers.keys()].filter((name) => name.startsWith("access-control-"))).toEqual([]);
+      expect(reply.headers.get("set-cookie")).toBeNull();
+    }
+  });
+
+  it("names no file-system path and no stack in an error, even an unexpected one", async () => {
+    harness = await createHarness();
+    const id = await newChangesetIn(harness);
+    // A changeset.json damaged by hand: the request fails inside the API.
+    const { writeFileSync } = await import("node:fs");
+    writeFileSync(join(harness.root, "data", "changesets", id, "changeset.json"), "{}");
+    const reply = await harness.call("GET", `${API}/changesets/${id}`);
+    expect(reply.status).toBe(500);
+    expect(reply.body?.error?.code).toBe("internal_error");
+    expect(reply.text).not.toContain(harness.root);
+    expect(reply.text).not.toMatch(/\bat\s|\.ts:|[A-Za-z]:\\/u);
+  });
+});
+
+describe("the audit log", () => {
+  it("has a line for every request that changes anything, with the key's name and no body", async () => {
+    harness = await createHarness();
+    const id = await newChangesetIn(harness, "A note that is not logged");
+    await harness.call("GET", `${API}/changesets/${id}`);
+    await harness.call("PUT", `${API}/changesets/${id}/content/brands/brand-z.json`, { json: { secret: "never logged" } });
+    const lines = auditLines();
+    expect(lines.map((line) => [line.method, line.outcome, line.status])).toEqual([
+      ["POST", "ok", 201],
+      ["PUT", "invalid_record", 422],
+    ]);
+    expect(lines[0]).toMatchObject({ role: "agent", changeset: id, publish: null, address: "203.0.113.10" });
+    expect(lines[0]?.key).toMatch(/^[0-9a-f]{8}$/u);
+    const text = JSON.stringify(lines);
+    expect(text).not.toContain(harness.agentKey);
+    expect(text).not.toContain("never logged");
+    expect(text).not.toContain("A note that is not logged");
+  });
+});

@@ -8,8 +8,10 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { getScriptNonceFromHeader } from "next/dist/server/app-render/get-script-nonce-from-header";
+import { getPathMatch } from "next/dist/shared/lib/router/utils/path-match";
 import { describe, expect, it } from "vitest";
 import {
+  API_HEADERS,
   commonSecurityHeaders,
   CONTENT_SECURITY_POLICY,
   contentSecurityPolicy,
@@ -195,8 +197,29 @@ describe("the headers of every response", () => {
 });
 
 describe("next.config.ts's header rules", () => {
-  it.each(MODES)("give every path the common headers, in %s", (mode) => {
-    expect(securityHeaderRules(mode)).toEqual([{ source: "/:path*", headers: commonSecurityHeaders(mode) }]);
+  it.each(MODES)("give every path the common headers, and /api its own policy and no-store, in %s", (mode) => {
+    expect(securityHeaderRules(mode)).toEqual([
+      { source: "/:path*", headers: commonSecurityHeaders(mode) },
+      {
+        source: "/api/:path*",
+        headers: [
+          { key: "Content-Security-Policy", value: "default-src 'none'; frame-ancestors 'none'" },
+          { key: "Cache-Control", value: "no-store" },
+        ],
+      },
+    ]);
+  });
+
+  it("put the API's rule on every /api path and on no other, as Next.js matches a rule's source", () => {
+    const api = getPathMatch("/api/:path*", { removeUnnamedParams: true, strict: true });
+    for (const path of ["/api", "/api/agent/v1/status", "/api/agent/v1/changesets/cs-0123456789abcdef01234567/media/media/a/b/c.png"]) expect(api(path)).not.toBe(false);
+    for (const path of ["/", "/apix", "/collections/kronos-kore", "/media/a/b/c.png"]) expect(api(path)).toBe(false);
+  });
+
+  it("give /api the very headers the API's own responses set, so that the two never disagree", async () => {
+    const { success } = await import("@/lib/agent-api/envelope");
+    const response = success({});
+    for (const { key, value } of API_HEADERS) expect(response.headers.get(key)).toBe(value);
   });
 
   it("are new objects on every call, so that no caller can change another's", () => {

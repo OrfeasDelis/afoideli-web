@@ -1,9 +1,10 @@
 // The site's security headers, in one place: the Content-Security-Policy that proxy.ts gives every page with that
 // response's own nonce, and the headers next.config.ts gives every response (pages, files, /_next/*, the image optimizer,
-// errors). Pure: no Next.js import and no environment read; the caller says whether it runs under next dev. A later route
-// under app/api/ answers JSON and needs no page policy: it would take commonSecurityHeaders, a policy of its own
-// (default-src 'none'; frame-ancestors 'none') and Cache-Control: no-store, and proxy.ts would leave its paths out of
-// next-intl's routing and of the page policy.
+// errors). Pure: no Next.js import and no environment read; the caller says whether it runs under next dev. The agent
+// API (app/api/, lib/agent-api) answers JSON and needs no page policy: every /api response takes commonSecurityHeaders and
+// API_HEADERS (a policy of its own, default-src 'none'; frame-ancestors 'none', and Cache-Control: no-store), given by
+// next.config.ts's rule for /api and set again by the API's own responses with the same values, and proxy.ts leaves its
+// paths out of next-intl's routing and of the page policy.
 //
 // Why a nonce, and why every page is rendered for its request (app/[locale]/layout.tsx). Each page carries its React
 // payload in inline scripts (self.__next_f.push). A script-src without 'unsafe-inline' blocks them unless each carries
@@ -148,7 +149,28 @@ export function commonSecurityHeaders(mode: RuntimeMode): readonly HeaderEntry[]
   ];
 }
 
-/** next.config.ts's headers(): the common headers on every path. The page policy is proxy.ts's, since it needs a nonce. */
+/** The policy of every API response: JSON for server-side callers, nothing in it may load anything or be framed. */
+export const API_CONTENT_SECURITY_POLICY = "default-src 'none'; frame-ancestors 'none'";
+
+/**
+ * The headers an /api response carries besides the common ones. next.config.ts's rule puts them on every /api response
+ * before the route handler runs, and Next.js then keeps a header already set over the handler's own (send-response.js),
+ * so the handler (lib/agent-api/envelope.ts) sets these same values: the two never disagree.
+ */
+export const API_HEADERS: readonly HeaderEntry[] = [
+  { key: CONTENT_SECURITY_POLICY, value: API_CONTENT_SECURITY_POLICY },
+  { key: "Cache-Control", value: "no-store" },
+];
+
+const copied = (headers: readonly HeaderEntry[]): HeaderEntry[] => headers.map((header) => ({ ...header }));
+
+/**
+ * next.config.ts's headers(): the common headers on every path, and the API's own on /api. The page policy is proxy.ts's,
+ * since it needs a nonce.
+ */
 export function securityHeaderRules(mode: RuntimeMode): HeaderRule[] {
-  return [{ source: "/:path*", headers: commonSecurityHeaders(mode).map((header) => ({ ...header })) }];
+  return [
+    { source: "/:path*", headers: copied(commonSecurityHeaders(mode)) },
+    { source: "/api/:path*", headers: copied(API_HEADERS) },
+  ];
 }

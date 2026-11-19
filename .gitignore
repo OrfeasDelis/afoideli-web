@@ -19,6 +19,10 @@ screenshots/
 !.env.example
 .DS_Store
 
+# The agent API's data folder (lib/agent-api, docs/agent-api.md): changesets, backups, the audit log and the publish
+# marker. Uploads waiting for approval and copies of replaced files are never committed.
+.agent-data/
+
 # Reference images: evidence of patterns only, publication rights unknown (CLAUDE.md, section 1)
 reference/
 

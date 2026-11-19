@@ -11,6 +11,8 @@ export interface FileArea {
   read(path: string): Promise<Uint8Array | null>;
   /** Writes the file whole: a temporary file beside it, renamed into place; its folders are created. */
   write(path: string, bytes: Uint8Array): Promise<void>;
+  /** Appends to the file (the audit log), creating it and its folders; one append is one write. */
+  append(path: string, bytes: Uint8Array): Promise<void>;
   /** Removes the file; nothing happens when there is none. */
   remove(path: string): Promise<void>;
   /** The file's size in bytes, or null when there is none. */

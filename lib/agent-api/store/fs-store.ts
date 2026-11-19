@@ -3,7 +3,7 @@
 // renamed into place, so a reader sees the old file or the new one and never a half-written one (the site's reader skips
 // hidden files). public/ is written under public/media/ only. The data folder must lie outside content/ and public/.
 import { randomBytes } from "node:crypto";
-import { lstat, mkdir, open, readdir, readFile, realpath, rename, rm, rmdir } from "node:fs/promises";
+import { appendFile, lstat, mkdir, open, readdir, readFile, realpath, rename, rm, rmdir } from "node:fs/promises";
 import { basename, dirname, join, relative, sep } from "node:path";
 import { diskPublicFiles, readContentDir } from "../../content/sources/files.ts";
 import { LOCK_STALE_MS, LOCK_WAIT_MS } from "../limits.ts";
@@ -97,6 +97,13 @@ function fileArea(root: string, canWrite: (path: string) => boolean = () => true
       // The folders just made are checked again, so that none of them was a link put there meanwhile.
       await resolveInside(root, path);
       await writeAtomic(file, bytes);
+    },
+    async append(path, bytes) {
+      writable(path);
+      const file = await resolveInside(root, path);
+      await mkdir(dirname(file), { recursive: true });
+      await resolveInside(root, path);
+      await appendFile(file, bytes);
     },
     async remove(path) {
       writable(path);

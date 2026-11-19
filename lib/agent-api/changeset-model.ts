@@ -22,9 +22,15 @@ export type ChangesetState = (typeof CHANGESET_STATES)[number];
 
 export interface Actor {
   readonly role: Role;
-  /** The first eight hexadecimal digits of the key's digest, or "cli" for the owner's command line. */
+  /**
+   * The first eight hexadecimal digits of the key's digest; "cli" for the owner's command line; "supervisor" for
+   * npm run serve, when it rolls back a publish the new server process could not serve.
+   */
   readonly key: string;
 }
+
+/** The supervisor, as the actor of a rollback. */
+export const SUPERVISOR: Actor = { role: "owner", key: "supervisor" };
 
 export interface PutContent {
   readonly kind: "put-content";
@@ -91,7 +97,7 @@ const Size = z.number().int().nonnegative();
 const Pixels = z.number().int().positive().nullable();
 const ContentPathText = z.string().refine((path) => checkContentPath(path).ok);
 const MediaPathText = z.string().refine((path) => checkMediaPath(path).ok);
-const ActorSchema = z.strictObject({ role: z.enum(ROLES), key: z.string().regex(/^(?:[0-9a-f]{8}|cli)$/u) });
+export const ActorSchema = z.strictObject({ role: z.enum(ROLES), key: z.string().regex(/^(?:[0-9a-f]{8}|cli|supervisor)$/u) });
 
 const OperationSchema = z.discriminatedUnion("kind", [
   z.strictObject({ kind: z.literal("put-content"), path: ContentPathText, sha256: Digest, bytes: Size, base: Digest.nullable(), at: Iso }),
@@ -217,4 +223,10 @@ export function published(changeset: Changeset, publish: string, by: Actor, at: 
 /** Throws unless the changeset may be published now (submitted, not yet published). */
 export function assertPublishable(changeset: Changeset): void {
   requireSubmitted(changeset);
+}
+
+/** A published changeset whose publish was rolled back because the site could not be served with it: rejected. */
+export function rolledBack(changeset: Changeset, reason: string, at: string): Changeset {
+  if (changeset.state !== "published") return changeset;
+  return { ...changeset, state: "rejected", updatedAt: at, decision: { kind: "rejected", at, by: SUPERVISOR, reason, publish: changeset.decision?.publish ?? null } };
 }
