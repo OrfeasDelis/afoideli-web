@@ -76,6 +76,23 @@ describe("the collection route", () => {
     expect((await generateMetadata(params("brand-b-new-collection"))).title).toBe("New Collection");
   });
 
+  it("gives a tiles page the other tile collections, read from the records and the demo dataset, its own left out", async () => {
+    const page = (await CollectionRoute(params("sensiterre"))) as ReactElement;
+    const { container } = renderClient(page);
+    const hrefs = [...container.querySelectorAll("#similar .ad-card__name a")].map((link) => link.getAttribute("href"));
+
+    expect(container.querySelector("main.fb-collection--tile")).not.toBeNull();
+    expect(hrefs).toEqual(["/collections/pierre-vive", "/collections/brand-a-collection-1", "/collections/brand-b-new-collection"]);
+  });
+
+  it("opens a tiles record without a hero photograph on the page's ground", async () => {
+    const page = (await CollectionRoute(params("brand-b-new-collection"))) as ReactElement;
+    const { container } = renderClient(page);
+
+    expect(container.querySelector(".fb-tile-opener--plain")).not.toBeNull();
+    expect(container.querySelector(".fb-tile-opener__media")).toBeNull();
+  });
+
   it("renders a demo collection through the same template", async () => {
     const page = (await CollectionRoute(params("sensiterre"))) as ReactElement;
     const { container } = renderClient(page);

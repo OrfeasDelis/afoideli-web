@@ -13,10 +13,12 @@ export interface CollectionSectionProps {
   readonly note?: string;
   /** The body draws its own columns to the window's edges (the compositions' sequence): only the head sits in the shell. */
   readonly bleed?: boolean;
+  /** A class of the layout the section belongs to (round 15: the tile layout's bands), after the section's own. */
+  readonly className?: string;
   readonly children: ReactNode;
 }
 
-export function CollectionSection({ id, kicker, title, label, note, bleed = false, children }: CollectionSectionProps): ReactElement {
+export function CollectionSection({ id, kicker, title, label, note, bleed = false, className, children }: CollectionSectionProps): ReactElement {
   const head =
     title === undefined ? null : (
       <div className="fb-collection-section__head">
@@ -26,7 +28,11 @@ export function CollectionSection({ id, kicker, title, label, note, bleed = fals
       </div>
     );
   return (
-    <section className="fb-collection-section" id={id} {...(title === undefined ? { "aria-label": label } : { "aria-labelledby": `${id}-title` })}>
+    <section
+      className={className === undefined ? "fb-collection-section" : `fb-collection-section ${className}`}
+      id={id}
+      {...(title === undefined ? { "aria-label": label } : { "aria-labelledby": `${id}-title` })}
+    >
       {bleed ? (
         <>
           <div className="shell">{head}</div>

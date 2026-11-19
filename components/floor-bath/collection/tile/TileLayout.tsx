@@ -1,0 +1,55 @@
+// The tile layout (round 15): a tiles record's collection page in the order of the reference collection page the user
+// chose (product-pages-drafts/tile-schema.html), drawn in this site's own Floor + Bath design and fed by the content
+// layer's CollectionView alone, as the standard template is. Order: the trail; the opener on the hero photograph; the page
+// index; the open issues; the about split; a landscape band; the row of photographs; the range band; the products; the
+// configurator slot; files and showrooms; similar collections; the enquiry. Each part shows only when the record has
+// data for it (tile/model.ts); nothing branches on a slug or a brand.
+import { useTranslations } from "next-intl";
+import type { ReactElement } from "react";
+import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
+import { SectionNav } from "@/components/floor-bath/detail";
+import { EnquirySection } from "@/components/prototype/EnquirySection";
+import { collectionTrail } from "@/components/prototype/trails";
+import { familyOf, headStatements, missingNote, primaryRequest } from "../model";
+import { ProductsSection } from "../ProductsSection";
+import type { CollectionPageProps } from "../props";
+import { ConfiguratorSection, OpenIssues } from "../SlotSections";
+import { rangeTabs, showsAbout, tilePhotos, tileSections } from "./model";
+import { TileAbout } from "./TileAbout";
+import { TileBand } from "./TileFigure";
+import { TileHelp, TileSimilar } from "./TileFoot";
+import { TileOpener } from "./TileOpener";
+import { TilePhotos } from "./TilePhotos";
+import { TileRange } from "./TileRange";
+
+export function TileLayout({ collection: view, configurator, openIssues = [], similar = [] }: CollectionPageProps): ReactElement {
+  const ds = useTranslations("ds");
+  const family = familyOf(view.category);
+  const { trail, place } = collectionTrail(view.category, view.sub);
+  const request = primaryRequest(view.enquiry.types, family);
+  const statements = headStatements(view, (application) => ds(`apps.${application}`));
+  const note = missingNote(view);
+  const photos = tilePhotos(view);
+  const tabs = rangeTabs(view, family);
+  const about = showsAbout(view, photos, statements, note);
+  const sections = tileSections(view, { about, photos: photos.gallery.length > 0, configurator: configurator !== undefined, similar: similar.length > 0 });
+  return (
+    <main id="main" className="site-main fb-collection fb-collection--tile">
+      <div className="shell fb-tile-crumb">
+        <Breadcrumb items={trail} current={view.name} />
+      </div>
+      <TileOpener view={view} place={place} request={request} image={photos.opener} />
+      <SectionNav sections={sections} />
+      <OpenIssues issues={openIssues} />
+      {about ? <TileAbout view={view} photos={photos.about} statements={statements} note={note} /> : null}
+      {photos.band === null ? null : <TileBand image={photos.band} />}
+      {photos.gallery.length === 0 ? null : <TilePhotos images={photos.gallery} />}
+      {tabs.length === 0 ? null : <TileRange view={view} family={family} tabs={tabs} />}
+      {view.products.items.length === 0 ? null : <ProductsSection view={view} family={family} />}
+      {configurator === undefined ? null : <ConfiguratorSection slot={configurator} />}
+      <TileHelp view={view} />
+      {similar.length === 0 ? null : <TileSimilar collections={similar} />}
+      <EnquirySection name={view.name} type={request} />
+    </main>
+  );
+}

@@ -10,8 +10,16 @@ import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView
 
 // ---------------------------------------------------------------- families
 
+/**
+ * Which page a family's collections take (round 15): the one template, or a family's own layout (CollectionPage.tsx
+ * holds the registry). A new layout is a new member here, a family naming it in FAMILIES, and its entry in the registry.
+ */
+export type CollectionLayout = "standard" | "tile";
+
 /** How a family shows what the record holds: everything else is the same for every family. */
 export interface Family {
+  /** The page the family's collections take. */
+  readonly layout: CollectionLayout;
   /** The products as cards, or as the compositions' photographs in sequence (kitchens are made to measure). */
   readonly products: "cards" | "compositions";
   /** What the record's options are on the page: a tile's colours, a fitting's finishes, a kitchen's door types (no picking). */
@@ -22,13 +30,14 @@ export interface Family {
   readonly sentences: boolean;
 }
 
-const DEFAULT_FAMILY: Family = { products: "cards", options: "finishes", prefers: "info", sentences: true };
+const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true };
 
 /** The families that differ from the default, by the record's category. */
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
-  tiles: { ...DEFAULT_FAMILY, options: "colours", prefers: "samples" },
+  // Round 15: tiles take their own layout, after the reference collection page the user chose (components/floor-bath/collection/tile).
+  tiles: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples" },
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
-  kitchens: { products: "compositions", options: "door-types", prefers: "showroom", sentences: false },
+  kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false },
 };
 
 export function familyOf(category: string | null): Family {
@@ -123,7 +132,8 @@ export function documentsTitle(view: Omit<DocumentsView, "enquiry">): string {
   return files ? "Τεχνικά στοιχεία και αρχεία" : "Τεχνικά στοιχεία";
 }
 
-function documentsLabel(view: Omit<DocumentsView, "enquiry">): string {
+/** The page index's word for technical data and files, or the one of the two the record has. */
+export function documentsLabel(view: Omit<DocumentsView, "enquiry">): string {
   if (view.technical === undefined) return "Αρχεία";
   return view.downloads.length > 0 ? "Τεχνικά και αρχεία" : "Τεχνικά";
 }

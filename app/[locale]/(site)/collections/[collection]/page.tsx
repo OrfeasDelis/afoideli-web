@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { CollectionPage as Template } from "@/components/floor-bath/collection";
-import { collectionElsewhere, collectionPageSlugs, loadCollectionPage } from "@/components/prototype/collection-pages";
+import { collectionElsewhere, collectionPageSlugs, loadCollectionPage, loadSimilarCollections } from "@/components/prototype/collection-pages";
 import { titleMeta } from "@/components/prototype/page-titles";
 
 // Every collection page is the one template: each served collection record and each demo collection, so adding a record
 // adds a page with no code (round 13, task B). A record whose page stands elsewhere redirects there; any other slug is Not found.
+// Round 15: the page also receives the other collections of its category, which the tile layout offers at its foot.
 export async function generateStaticParams() {
   return (await collectionPageSlugs()).map((collection) => ({ collection }));
 }
@@ -25,5 +26,6 @@ export default async function CollectionPage({ params }: { params: Promise<{ loc
   if (elsewhere !== undefined) permanentRedirect(elsewhere);
   const page = await loadCollectionPage(collection);
   if (page === null) notFound();
-  return <Template collection={page.view} configurator={page.slots.configurator} openIssues={page.openIssues} />;
+  const similar = await loadSimilarCollections(page.view);
+  return <Template collection={page.view} configurator={page.slots.configurator} openIssues={page.openIssues} similar={similar} />;
 }

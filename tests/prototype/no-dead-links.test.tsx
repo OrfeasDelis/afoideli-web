@@ -87,7 +87,8 @@ describe("the consent line", () => {
 describe("the «Στη φωτογραφία» rows", () => {
   it("lead a colour of Pierre Vive to the range of the collection page it stands on", () => {
     const { container } = renderClient(<PierreVive />);
-    const editorial = [...container.querySelectorAll("#editorial .ad-shown a")].map((link) => link.getAttribute("href"));
+    // The tile layout (round 15) shows the editorial and its photograph in the about split.
+    const editorial = [...container.querySelectorAll("#about .ad-shown a")].map((link) => link.getAttribute("href"));
     expect(editorial).toEqual(["#range", "#range"]);
     expect(container.querySelector("#range")).not.toBeNull();
   });

@@ -1,0 +1,163 @@
+/* The tile layout's range band (round 15, components/floor-bath/collection/tile/TileRange, TileTabs, TileColours): what the
+   record offers to choose from, on the system's light ground (the client's decision of 2026-10-03; no new ink band). A row
+   of tabs, one panel at a time; the colours as large 4:5 slabs of each colour's material image; under chosen slabs the
+   explorer's surface control beside the sizes with the chosen pair's codes. The page's rhythm and breakpoints are the
+   collection page's (collection.css). Tokens only; sentence case; motion on colour only, none under reduced motion. */
+
+/* ---------- The band and its tabs ---------- */
+.fb-collection-section.fb-tile-range {
+  margin-top: var(--fb-c-space);
+  padding-block: var(--fb-c-space);
+  background: var(--color-surface-subtle);
+}
+.fb-tile-tabs__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--gap);
+  margin-bottom: var(--fb-c-gap);
+  border-bottom: 1px solid var(--line);
+}
+.fb-tile-tab {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-touch);
+  margin-bottom: -1px;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: var(--fb-c-read);
+  font-weight: var(--weight-medium);
+  cursor: pointer;
+  transition:
+    color var(--duration-fast) var(--easing-standard),
+    border-color var(--duration-fast) var(--easing-standard);
+}
+.fb-tile-tab:hover {
+  color: var(--ink);
+}
+/* The chosen tab: ink on a 2px rule and a heavier weight, never colour alone. */
+.fb-tile-tab[aria-selected="true"] {
+  border-bottom-color: var(--ink);
+  color: var(--ink);
+  font-weight: var(--weight-semibold);
+}
+.fb-tile-tab:focus-visible,
+.fb-tile-tabs__panel:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+/* The surfaces' panel is named by its tab: the list's own small heading would say it twice. */
+.fb-tile-range .fb-collection-surfaces .fb-collection-subhead {
+  display: none;
+}
+
+/* ---------- The slabs ----------
+   Each colour's material image, large and 4:5, with its name under it; a row from the column's start, as the page's
+   headings stand. Chosen by the system's swatch group (the chosen one keeps the system's ink outline and check), or only
+   shown (a list). */
+.fb-tile-slabs .ad-swatches,
+.fb-tile-slabs--show {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-row) var(--fb-c-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-frame .fb-tile-slabs .ad-swatch,
+.fb-tile-slabs--show .fb-tile-slab {
+  flex: 1 1 9rem;
+  width: auto;
+  min-width: 0;
+  max-width: 13.5rem;
+}
+.site-frame .fb-tile-slabs .ad-swatch {
+  gap: 10px;
+}
+.site-frame .fb-tile-slabs .ad-swatch__chip {
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--aspect-gallery);
+}
+.site-frame .fb-tile-slabs :is(.ad-swatch__name, .fb-tile-slab__name) {
+  margin: 0;
+  font-size: var(--fb-c-small);
+  font-weight: var(--weight-medium);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.fb-tile-slabs--show .fb-tile-slab {
+  display: grid;
+  gap: 10px;
+}
+.fb-tile-slab__note {
+  display: block;
+  font-size: var(--fb-c-least);
+  font-weight: var(--weight-regular);
+  color: var(--color-text-secondary);
+}
+/* Unavailable: dimmed, the name struck through and the words «Μη διαθέσιμο»; unknown: a dashed outline and «Κατόπιν
+   ερωτήματος». */
+.fb-tile-slab--unavailable .ad-media > img {
+  opacity: 0.55;
+}
+.fb-tile-slab--unavailable .fb-tile-slab__name {
+  text-decoration: line-through;
+}
+.fb-tile-slab--unknown .ad-media {
+  outline: 1px dashed var(--color-border-control);
+  outline-offset: 2px;
+}
+/* No colour has an image: the names alone, as the system lists them. */
+.fb-tile-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.fb-tile-names .fb-tile-slab {
+  padding: 9px 14px;
+  border: 1px solid var(--line);
+}
+.fb-tile-names .fb-tile-slab__name {
+  margin: 0;
+  font-size: var(--fb-c-small);
+}
+
+/* ---------- Under chosen slabs: the surface control beside the sizes with the chosen pair's codes ---------- */
+.fb-tile-colours {
+  display: grid;
+  gap: var(--s-block);
+}
+.fb-tile-colours__detail {
+  display: grid;
+  gap: var(--fb-c-gap) var(--gap);
+  align-items: start;
+  padding-top: var(--fb-c-gap);
+  border-top: 1px solid var(--line);
+}
+.fb-tile-colours__detail > *,
+.fb-tile-colours__sizes {
+  min-width: 0;
+}
+.fb-tile-colours__sizes {
+  display: grid;
+  gap: var(--fb-c-gap);
+}
+
+@media (min-width: 1051px) {
+  .fb-tile-colours__detail {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fb-tile-tab {
+    transition: none;
+  }
+}

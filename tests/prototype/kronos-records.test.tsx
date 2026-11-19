@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 // Kore, Giant and Crush as content records made by the digest step from the Kronos journal (round 13, task D), through
-// the one collection template: Kore's range in both surfaces with the size and the code of each pair, Giant's textures
-// under the journal's word and its one size, Crush's head, photographs and enquiry only, each with the one line on what
+// the tile layout since round 15: Kore's range in both surfaces with the size and the code of each pair, Giant's textures
+// under the journal's word and its one size, Crush's opener, photographs and enquiry only, each with the one line on what
 // the source does not give. Then the places that list them: the Kronos brand page and Πλακάκια.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
@@ -41,17 +41,20 @@ async function record(slug: string): Promise<CollectionView> {
 }
 
 const render = async (slug: string) => renderClient(<CollectionPage collection={await record(slug)} />);
-const sectionIds = (container: HTMLElement): string[] => [...container.querySelectorAll("section.fb-collection-section")].map((section) => section.id);
+/** The page's sections in document order, the enquiry band last. */
+const sectionIds = (container: HTMLElement): string[] => [...container.querySelectorAll("main section[id]")].map((section) => section.id);
 const headFacts = (container: HTMLElement): string[][] =>
   [...container.querySelectorAll(".fb-collection-facts > div")].map((fact) => [fact.querySelector("dt")?.textContent ?? "", fact.querySelector("dd")?.textContent ?? ""]);
-const note = (container: HTMLElement): string | null | undefined => container.querySelector(".fb-collection-head__note")?.textContent;
+const note = (container: HTMLElement): string | null | undefined => container.querySelector(".fb-tile-about__note")?.textContent;
+/** The range band's panel on show. */
+const shownPanel = (range: HTMLElement): HTMLElement => within(range).getByRole("tabpanel");
 
 describe("Kore", () => {
   it("states the printed size, counts, thickness and uses, the decors as printed, and asks for samples", async () => {
     const { container } = await render("kronos-kore");
 
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Kore");
-    expect(container.querySelector(".fb-collection-head .kicker a")).toHaveAttribute("href", "/brands/kronos");
+    expect(container.querySelector(".fb-tile-opener .kicker a")).toHaveAttribute("href", "/brands/kronos");
     expect([...container.querySelectorAll(".crumb a")].map((link) => link.textContent)).toEqual(["Αρχική", "Πλακάκια", "Bricklane"]);
     expect(headFacts(container)).toEqual([
       ["Μέγεθος", `5x30${NB}cm - 2”x12”`],
@@ -60,23 +63,23 @@ describe("Kore", () => {
       ["Πάχος", `8${NB}mm`],
       ["Χρήση", "Δάπεδα · Τοίχοι · Πισίνες · Εξωτερικοί χώροι"],
     ]);
-    expect(container.querySelector(".fb-collection-notes")).toHaveTextContent("Διακοσμητικά Kurinuki και Rake");
-    expect(container.querySelector(".fb-collection-head .ad-btn--primary")).toHaveTextContent("Ζητήστε δείγματα");
+    expect(container.querySelector("#about .fb-collection-notes")).toHaveTextContent("Διακοσμητικά Kurinuki και Rake");
+    expect(container.querySelector(".fb-tile-opener .ad-btn--primary")).toHaveTextContent("Ζητήστε δείγματα");
   });
 
   it("shows the range in both surfaces, each colour's code for the chosen pair, and the size table", async () => {
     const { container } = await render("kronos-kore");
     const range = container.querySelector("#range") as HTMLElement;
 
-    expect(sectionIds(container)).toEqual(["range", "sizes"]);
-    expect(range.querySelector(".ad-explorer")).not.toBeNull();
-    expect(within(range).getAllByRole("radio").map((radio) => radio.textContent?.trim() || radio.getAttribute("aria-label"))).toEqual(
-      expect.arrayContaining(["Natural finish", "GROOVE"]),
+    expect(sectionIds(container)).toEqual(["about", "photos", "range", "showrooms", "enquiry"]);
+    expect(within(shownPanel(range)).getAllByRole("radio").map((radio) => radio.textContent?.trim())).toEqual(
+      expect.arrayContaining(["Kaolin", "Forest", "Natural finish", "GROOVE"]),
     );
     expect(range.querySelector(".ad-formatlist")).toHaveTextContent("KO001");
     fireEvent.click(within(range).getByRole("radio", { name: /GROOVE/ }));
     expect(range.querySelector(".ad-formatlist")).toHaveTextContent("KO007");
-    const sizes = container.querySelector("#sizes") as HTMLElement;
+    fireEvent.click(within(range).getByRole("tab", { name: "Μεγέθη και πάχη" }));
+    const sizes = shownPanel(range);
     expect([...sizes.querySelectorAll("thead th")].map((cell) => cell.textContent)).toEqual(expect.arrayContaining(["Natural finish", "GROOVE"]));
     expect(sizes).toHaveTextContent("5x30 cm - 2”x12”");
   });
@@ -94,9 +97,10 @@ describe("Giant", () => {
     const { container } = await render("kronos-giant");
     const range = container.querySelector("#range") as HTMLElement;
 
-    expect(sectionIds(container)).toEqual(["range", "sizes"]);
+    expect(sectionIds(container)).toEqual(["about", "range", "showrooms", "enquiry"]);
     expect(range.querySelector("h2")).toHaveTextContent("Υφές");
-    expect(within(range).getAllByRole("radio")).toHaveLength(8);
+    expect(within(range).getAllByRole("tab").map((tab) => tab.textContent)).toEqual(["Υφές", "Μεγέθη και πάχη"]);
+    expect(shownPanel(range).querySelectorAll(".fb-tile-slab img")).toHaveLength(8);
     expect(range).toHaveTextContent("NATIVA AURUM VENA");
     expect(range).toHaveTextContent("PIERRE VIVE LOIRE NOBLE");
     expect(headFacts(container)).toEqual([
@@ -105,20 +109,21 @@ describe("Giant", () => {
       ["Πάχος", `12${NB}mm`],
       ["Χρήση", "Πάγκοι και έπιπλα"],
     ]);
-    expect(container.querySelector("#sizes")).toHaveTextContent("160x320 cm");
+    fireEvent.click(within(range).getByRole("tab", { name: "Μεγέθη και πάχη" }));
+    expect(shownPanel(range)).toHaveTextContent("160x320 cm");
     expect(note(container)).toBe("Κωδικοί, τεχνικά στοιχεία και αρχεία δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.");
   });
 });
 
 describe("Crush", () => {
-  it("is its head, its three photographs and the enquiry, with the line on what the source does not give", async () => {
+  it("is its opener, its three photographs and the enquiry, with the line on what the source does not give", async () => {
     const { container } = await render("kronos-crush");
 
-    expect(sectionIds(container)).toEqual([]);
-    expect([...container.querySelectorAll("main > section")].map((section) => section.id || "head")).toEqual(["head", "enquiry"]);
-    expect(container.querySelectorAll(".fb-collection-gallery .ad-gallery__thumb")).toHaveLength(3);
+    expect(sectionIds(container)).toEqual(["about", "showrooms", "enquiry"]);
+    expect(container.querySelector("#range")).toBeNull();
+    expect(container.querySelectorAll(".fb-tile-opener__media img, #about img")).toHaveLength(3);
     expect(headFacts(container)).toEqual([["Χρήση", "Δάπεδα"]]);
-    expect(container).toHaveTextContent("CRUSH Nativa Aurum");
+    expect(container.querySelector(".fb-tile-opener")).toHaveTextContent("CRUSH Nativa Aurum");
     expect(note(container)).toBe("Χρώματα, μεγέθη, κωδικοί, τεχνικά στοιχεία και αρχεία δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.");
   });
 });

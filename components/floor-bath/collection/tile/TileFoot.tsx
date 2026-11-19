@@ -1,0 +1,63 @@
+// The tile page's foot (round 15), after the reference's three columns and its «Similar collections». The files: the
+// record's downloads with its technical data in the one closed disclosure beside them, on the page's light ground (the
+// client's decision of 2026-10-03), when the record has either. The showrooms: the Home visit band's own words and a link
+// to the showrooms' index, promising nothing (no response time, no stock, no price). The reference's third column, the
+// enquiry, is the form that closes the page (EnquirySection), which the opener's action leads to: the page states the
+// enquiry once. Then up to four similar collections, each the collection card with what its own record counts.
+import type { ReactElement } from "react";
+import { ArrowLink } from "@/components/ds/Button";
+import { Downloads } from "@/components/ds/Downloads";
+import { HREF } from "@/components/prototype/nav";
+import { countedCollectionCard } from "@/components/prototype/record-collection-card";
+import type { CollectionView } from "@/lib/content";
+import { CollectionSection } from "../CollectionSection";
+import { documentsTitle } from "../model";
+import { TechDisclosure } from "../TechDisclosure";
+import { SIMILAR_TITLE } from "./model";
+
+/** Whether the record has files or technical data for the files column. */
+const hasFiles = (view: CollectionView): boolean => view.downloads.length > 0 || view.technical !== undefined;
+
+function Files({ view }: { readonly view: CollectionView }): ReactElement {
+  const technical = view.technical;
+  return (
+    <section id="documents" className="fb-tile-help__col fb-tile-help__col--files" aria-labelledby="documents-title">
+      <p className="kicker">{technical === undefined ? "Αρχεία" : "Τεχνικά"}</p>
+      <h2 id="documents-title">{documentsTitle(view)}</h2>
+      {view.downloads.length > 0 ? <Downloads items={view.downloads} enquiryHref={view.enquiry.href} /> : null}
+      {technical === undefined ? null : <TechDisclosure title="Τεχνικά χαρακτηριστικά" table={technical} />}
+    </section>
+  );
+}
+
+function Showrooms(): ReactElement {
+  return (
+    <section id="showrooms" className="fb-tile-help__col fb-tile-help__col--showrooms" aria-labelledby="showrooms-title">
+      <p className="kicker">Δύο προορισμοί στην Αθήνα</p>
+      <h2 id="showrooms-title">Showrooms</h2>
+      <ArrowLink href={HREF.showrooms}>Προγραμματίστε επίσκεψη</ArrowLink>
+    </section>
+  );
+}
+
+/** The files (when the record has them) beside the showrooms. */
+export function TileHelp({ view }: { readonly view: CollectionView }): ReactElement {
+  const files = hasFiles(view);
+  return (
+    <div className={files ? "fb-tile-help fb-tile-help--files" : "fb-tile-help"}>
+      <div className="shell fb-tile-help__grid">
+        {files ? <Files view={view} /> : null}
+        <Showrooms />
+      </div>
+    </div>
+  );
+}
+
+/** Up to four other collections of the record's category (the route chooses them), four across from 1051px. */
+export function TileSimilar({ collections }: { readonly collections: readonly CollectionView[] }): ReactElement {
+  return (
+    <CollectionSection id="similar" kicker="Δείτε επίσης" title={SIMILAR_TITLE} className="fb-tile-similar">
+      <div className="fb-tile-similar__grid">{collections.map((record) => countedCollectionCard(record))}</div>
+    </CollectionSection>
+  );
+}

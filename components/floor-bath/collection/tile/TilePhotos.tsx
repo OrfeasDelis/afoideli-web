@@ -1,0 +1,118 @@
+"use client";
+// The tile page's photographs (round 15), after the reference's «Gallery»: the photographs no other part of the page
+// holds (tilePhotos), as one sideways row or as a grid, at the visitor's choice. The choice is the system's segmented
+// control, a radio group with a roving tabindex (the arrow keys move and choose); the chosen view is filled in ink, a cue
+// of shape, not of colour alone. The row is a labelled region the keyboard can scroll (tabindex 0), with scroll snapping
+// and two buttons that step by most of its visible width, marked unavailable at either end and left out while nothing
+// overflows; scrolling is smooth only without reduced motion. Each photograph names what it shows. No autoplay, no drag
+// and no zoom: the site has no lightbox. (components/site/Rail, which Home used in round 12, was removed in round 13.)
+import { useEffect, useRef, useState, type ReactElement, type RefObject, type UIEvent } from "react";
+import { useRovingRadioGroup } from "@/components/ds/behaviour";
+import { IconButton } from "@/components/ds/Button";
+import { useMediaQuery } from "@/components/floor-bath/useMediaQuery";
+import { countLabel } from "@/components/prototype/trails";
+import type { ImageView } from "@/lib/content";
+import { CollectionSection } from "../CollectionSection";
+import { rowEdges, type RowEdges } from "./model";
+import { TileFigure } from "./TileFigure";
+
+type PhotoView = "row" | "grid";
+
+const VIEWS: readonly { readonly id: PhotoView; readonly label: string }[] = [
+  { id: "row", label: "Σειρά" },
+  { id: "grid", label: "Πλέγμα" },
+];
+const TITLE = "Φωτογραφίες";
+/** The row's own name: the section is already the region «Φωτογραφίες», named by its heading. */
+const ROW_LABEL = "Σειρά φωτογραφιών";
+const UNITS = { one: "φωτογραφία", other: "φωτογραφίες" } as const;
+const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
+/** A photograph's slot: about a third of the window from 1051px, nearly half to 760px, most of a phone's width. */
+const PHOTO_SIZES = "(min-width: 1051px) 34vw, (min-width: 761px) 46vw, 80vw";
+/** A button steps by most of the row's visible width, so the photograph cut at the edge stays in sight. */
+const STEP = 0.85;
+const STILL: RowEdges = { overflows: false, atStart: true, atEnd: true };
+
+const isView = (value: string): value is PhotoView => VIEWS.some((view) => view.id === value);
+const sameEdges = (a: RowEdges, b: RowEdges): boolean => a.overflows === b.overflows && a.atStart === b.atStart && a.atEnd === b.atEnd;
+
+/** The state update that reads the row's edges now: the same state when nothing changed, so nothing renders again. */
+const edgesOf =
+  (element: HTMLElement) =>
+  (now: RowEdges): RowEdges => {
+    const next = rowEdges(element);
+    return sameEdges(now, next) ? now : next;
+  };
+
+/** The row's edges, read when it is resized (the observer reports once on start) and when it scrolls. */
+function useRowEdges(row: RefObject<HTMLDivElement | null>): { readonly edges: RowEdges; readonly onScroll: (event: UIEvent<HTMLDivElement>) => void } {
+  const [edges, setEdges] = useState<RowEdges>(STILL);
+  useEffect(() => {
+    const element = row.current;
+    if (element === null || typeof ResizeObserver === "undefined") return undefined;
+    const observer = new ResizeObserver(() => setEdges(edgesOf(element)));
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [row]);
+  return { edges, onScroll: (event) => setEdges(edgesOf(event.currentTarget)) };
+}
+
+interface StepButtonsProps {
+  readonly edges: RowEdges;
+  readonly onStep: (direction: 1 | -1) => void;
+}
+
+/** «Προηγούμενες» and «Επόμενες»: at an end the button stays focusable and says it is unavailable (aria-disabled). */
+function StepButtons({ edges, onStep }: StepButtonsProps): ReactElement {
+  const unavailable = (atEnd: boolean) => (atEnd ? { "aria-disabled": "true" as const } : {});
+  return (
+    <div className="fb-tile-photos__nav">
+      <IconButton icon="chevron-left" label="Προηγούμενες φωτογραφίες" behaviour={{ onClick: () => onStep(-1), ...unavailable(edges.atStart) }} />
+      <IconButton icon="chevron-right" label="Επόμενες φωτογραφίες" behaviour={{ onClick: () => onStep(1), ...unavailable(edges.atEnd) }} />
+    </div>
+  );
+}
+
+export function TilePhotos({ images }: { readonly images: readonly ImageView[] }): ReactElement {
+  const [view, setView] = useState<PhotoView>("row");
+  const choice = useRovingRadioGroup({
+    options: VIEWS.map((entry) => ({ value: entry.id })),
+    value: view,
+    onValueChange: (value) => {
+      if (isView(value)) setView(value);
+    },
+  });
+  const row = useRef<HTMLDivElement>(null);
+  const { edges, onScroll } = useRowEdges(row);
+  const reduced = useMediaQuery(REDUCED_MOTION);
+  const grid = view === "grid";
+  const step = (direction: 1 | -1): void => {
+    const element = row.current;
+    if (element === null || typeof element.scrollBy !== "function" || (direction < 0 ? edges.atStart : edges.atEnd)) return;
+    element.scrollBy({ left: direction * element.clientWidth * STEP, behavior: reduced ? "auto" : "smooth" });
+  };
+  return (
+    <CollectionSection id="photos" kicker={countLabel(images.length, UNITS)} title={TITLE} className={grid ? "fb-tile-photos fb-tile-photos--grid" : "fb-tile-photos"} bleed>
+      <div className="shell fb-tile-photos__tools">
+        <div className="ad-segmented" aria-label="Προβολή φωτογραφιών" {...choice.groupProps}>
+          {VIEWS.map((entry) => (
+            <button key={entry.id} type="button" {...choice.radioProps(entry.id)}>
+              {entry.label}
+            </button>
+          ))}
+        </div>
+        {grid || !edges.overflows ? null : <StepButtons edges={edges} onStep={step} />}
+      </div>
+      {/* A region the keyboard can scroll while it is a row; as a grid it is a plain list in the section. */}
+      <div ref={row} className="fb-tile-photos__viewport" {...(grid ? {} : { role: "region", "aria-label": ROW_LABEL, tabIndex: 0 })} onScroll={onScroll}>
+        <ul className="fb-tile-photos__list">
+          {images.map((image) => (
+            <li key={image.src} className="fb-tile-photos__item">
+              <TileFigure image={image} ratio="4x5" sizes={PHOTO_SIZES} />
+            </li>
+          ))}
+        </ul>
+      </div>
+    </CollectionSection>
+  );
+}

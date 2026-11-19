@@ -3,8 +3,6 @@
 // step, the record's introduction in ink at the body size, its fact sentences, the facts it states as a label-and-value
 // list, the one primary action and the save toggle; on the right the photographs the record has as one stage (the
 // system's gallery with its thumbnails), or the one photograph with its caption, or the system's placeholder.
-import Link from "next/link";
-import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { EnquiryAction } from "@/components/ds/Button";
 import { Media, SIZES_HALF } from "@/components/ds/Media";
@@ -12,9 +10,9 @@ import { SaveToggle } from "@/components/ds/SaveButton";
 import { Shown } from "@/components/ds/Shown";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
 import type { Trail } from "@/components/floor-bath/PageHero";
-import { brandHref, HREF } from "@/components/prototype/nav";
 import type { CollectionView, EnquiryType, ImageView } from "@/lib/content";
 import { HeadGallery, type StageImage } from "./HeadGallery";
+import { BrandKicker, FactList, NoteList, useActionLabel } from "./HeadParts";
 import type { HeadStatements } from "./model";
 
 export interface CollectionHeadProps {
@@ -62,16 +60,6 @@ function Stage({ images }: { readonly images: readonly ImageView[] }): ReactElem
   );
 }
 
-/** The one action's words: the system's, for the request the page makes. */
-function useActionLabel(request: EnquiryType, name: string): string {
-  const ds = useTranslations("ds");
-  const panel = useTranslations("tpl.infoPanel");
-  if (request === "samples") return ds("requestSamples");
-  if (request === "showroom") return ds("book");
-  if (request === "project") return ds("discussProject");
-  return panel("askAbout", { name });
-}
-
 export function CollectionHead({ view, trail, place, statements, request, images, note }: CollectionHeadProps): ReactElement {
   const action = useActionLabel(request, view.name);
   const lead = view.intro === "" ? view.summary : view.intro;
@@ -82,11 +70,7 @@ export function CollectionHead({ view, trail, place, statements, request, images
         <Breadcrumb items={trail} current={view.name} />
         <div className="fb-collection-head__grid">
           <div className="fb-collection-head__title">
-            <p className="kicker">
-              {/* A brand the prototype has no page for is named, never linked to the shared «not built» page. */}
-              {brandHref(view.brand.slug) === HREF.soon ? view.brand.name : <Link href={brandHref(view.brand.slug)}>{view.brand.name}</Link>}
-              {place === undefined ? null : <span>{` · ${place}`}</span>}
-            </p>
+            <BrandKicker brand={view.brand} place={place} />
             <h1>{view.name}</h1>
           </div>
           <div className="fb-collection-head__media">
@@ -94,23 +78,8 @@ export function CollectionHead({ view, trail, place, statements, request, images
           </div>
           <div className="fb-collection-head__body">
             {lead === "" ? null : <p className="fb-collection-head__lead">{lead}</p>}
-            {statements.notes.length === 0 ? null : (
-              <ul className="fb-collection-notes">
-                {statements.notes.map((line, position) => (
-                  <li key={`${position} ${line}`}>{line}</li>
-                ))}
-              </ul>
-            )}
-            {statements.facts.length === 0 ? null : (
-              <dl className="fb-collection-facts">
-                {statements.facts.map((fact) => (
-                  <div key={fact.label} className={fact.wide ? "fb-collection-facts__wide" : undefined}>
-                    <dt>{fact.label}</dt>
-                    <dd>{fact.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            )}
+            <NoteList notes={statements.notes} />
+            <FactList facts={statements.facts} />
             <div className="fb-actions">
               <EnquiryAction variant="primary" enquiryHref={view.enquiry.href}>
                 {action}

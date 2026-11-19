@@ -2,14 +2,17 @@
 // The one collection template (round 13, task B), rendered from fixture views of three product families and a minimal
 // record: the sections always come in the one order, an absent section is simply missing, the head states only what the
 // record states, there is one h1, the stage's gallery steps with the keyboard, the technical data opens from its one
-// disclosure, and a configurator arrives through its slot.
+// disclosure, and a configurator arrives through its slot. Since round 15 tiles take their own layout
+// (tests/floor-bath/collection-tile.test.tsx): the template's range, sizes, gallery and documents are tested on RANGED,
+// the tile fixture's data under no category; the invariants every layout keeps (one h1, the trail, no dead link) still
+// run on TILE too.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { CollectionPage, SECTION_ORDER } from "@/components/floor-bath/collection";
 import type { CollectionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
-import { FITTINGS, KITCHEN, MINIMAL, TILE } from "./collection-fixtures";
+import { FITTINGS, KITCHEN, MINIMAL, RANGED, TILE } from "./collection-fixtures";
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
 class QuietObserver {
@@ -36,7 +39,7 @@ const blocks = (container: HTMLElement): string[] => [...container.querySelector
 
 describe("the collection template, one order for every family", () => {
   it.each([
-    ["a tile collection", TILE, ["range", "sizes", "documents"]],
+    ["a record with colours on surfaces, sizes and files", RANGED, ["range", "sizes", "documents"]],
     ["a product family", FITTINGS, ["range", "products"]],
     ["a kitchen", KITCHEN, ["range", "products", "documents"]],
     ["a minimal record", MINIMAL, []],
@@ -49,7 +52,7 @@ describe("the collection template, one order for every family", () => {
     expect(blocks(container)).toEqual(["head", ...expected, "enquiry"]);
   });
 
-  it.each([TILE, FITTINGS, KITCHEN, MINIMAL])("gives $name one h1, its name, and the trail from Home", (view) => {
+  it.each([TILE, RANGED, FITTINGS, KITCHEN, MINIMAL])("gives $name one h1, its name, and the trail from Home", (view) => {
     const { container } = render(view);
 
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
@@ -58,7 +61,7 @@ describe("the collection template, one order for every family", () => {
   });
 
   it("links the section nav to each section, and leaves it out when fewer than two sections exist", () => {
-    expect(navLinks(render(TILE).container)).toEqual(["#range", "#sizes", "#documents"]);
+    expect(navLinks(render(RANGED).container)).toEqual(["#range", "#sizes", "#documents"]);
     cleanup();
     expect(navLinks(render(MINIMAL).container)).toEqual([]);
   });
@@ -72,7 +75,7 @@ describe("the collection template, one order for every family", () => {
   });
 
   it("shows the open issues of a source under the section nav, as a notice", () => {
-    render(TILE, { openIssues: ["Ο κωδικός T-002 τυπώνεται δύο φορές."] });
+    render(RANGED, { openIssues: ["Ο κωδικός T-002 τυπώνεται δύο φορές."] });
 
     expect(screen.getByText("Σε έλεγχο με τον κατασκευαστή")).toBeInTheDocument();
     expect(screen.getByText("Ο κωδικός T-002 τυπώνεται δύο φορές.")).toBeInTheDocument();
@@ -80,8 +83,8 @@ describe("the collection template, one order for every family", () => {
 });
 
 describe("the head", () => {
-  it("states a tile record's counts, thickness and use, and asks for samples", () => {
-    const { container } = render(TILE);
+  it("states a record's counts, thickness and use, and asks for samples where it offers them", () => {
+    const { container } = render(RANGED);
 
     expect(headFacts(container)).toEqual([
       ["Χρώματα", "2"],
@@ -122,7 +125,7 @@ describe("the head", () => {
   });
 
   it("shows the photographs as one gallery whose thumbnails, arrow keys and caption follow the choice", () => {
-    const { container } = render(TILE);
+    const { container } = render(RANGED);
     const gallery = container.querySelector(".fb-collection-gallery") as HTMLElement;
     const thumbs = (): (string | null)[] => [...gallery.querySelectorAll(".ad-gallery__thumb")].map((thumb) => thumb.getAttribute("aria-current"));
 
@@ -137,8 +140,8 @@ describe("the head", () => {
 });
 
 describe("the sections", () => {
-  it("draws a tile range as the range explorer, with the chosen pair's sizes, codes and the record's legend", () => {
-    const { container } = render(TILE);
+  it("draws colours on surfaces with material images as the range explorer, with the chosen pair's sizes, codes and the record's legend", () => {
+    const { container } = render(RANGED);
     const range = container.querySelector("#range") as HTMLElement;
 
     expect(range.querySelector(".ad-explorer")).not.toBeNull();
@@ -176,7 +179,7 @@ describe("the sections", () => {
   });
 
   it("keeps the technical data in one closed disclosure beside the files", () => {
-    const { container } = render(TILE);
+    const { container } = render(RANGED);
     const documents = container.querySelector("#documents") as HTMLElement;
     const toggle = within(documents).getByRole("button", { name: "Τεχνικά χαρακτηριστικά" });
 
@@ -190,7 +193,7 @@ describe("the sections", () => {
   });
 
   it("leads no link to \"#\" or to the shared «not built» page", () => {
-    for (const view of [TILE, FITTINGS, KITCHEN, MINIMAL]) {
+    for (const view of [TILE, RANGED, FITTINGS, KITCHEN, MINIMAL]) {
       const { container } = render(view);
       const hrefs = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href"));
       expect(hrefs.filter((href) => href === "#" || href === "/soon")).toEqual([]);

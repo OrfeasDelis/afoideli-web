@@ -95,6 +95,12 @@ export const TILE = collection({
   enquiry: { types: ["samples", "info"], href: "#enquiry" },
 });
 
+/**
+ * TILE's data filed under no category: the standard template's range explorer, sizes, gallery and documents, which every
+ * family without a layout of its own still takes (tiles take the tile layout since round 15).
+ */
+export const RANGED: CollectionView = { ...TILE, name: "Γκάμα δοκιμής", category: null, sub: null };
+
 /** A product family's record: finishes as colours, products, key facts and a fact sentence. */
 export const FITTINGS = collection({
   name: "Σειρά δοκιμής",

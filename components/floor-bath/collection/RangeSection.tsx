@@ -15,7 +15,8 @@ import { doorTypes, explorerProps, optionsWord, rangeTitle, showsExplorer, swatc
 /** Said where the range is a family's finishes and each product has a page of its own. */
 const FINISHES_NOTE = "Τα φινιρίσματα που αναγράφονται για κάθε είδος βρίσκονται στη σελίδα του.";
 
-function Surfaces({ surfaces }: { readonly surfaces: readonly SurfaceView[] }): ReactElement {
+/** The surfaces with their descriptions and thicknesses as recorded (also the tile layout's surfaces tab, round 15). */
+export function Surfaces({ surfaces }: { readonly surfaces: readonly SurfaceView[] }): ReactElement {
   return (
     <div className="fb-collection-surfaces">
       <h3 className="fb-collection-subhead">Επιφάνειες</h3>

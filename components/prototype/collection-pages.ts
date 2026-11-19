@@ -3,6 +3,7 @@
 // canonical page stands elsewhere (nav.ts, COLLECTION_PAGES_ELSEWHERE) is listed too, so that its address answers with a
 // permanent redirect there; any other slug is Not found. The prototype is Greek only (the (site) layout answers Not found
 // under /en), so records are read in Greek and the redirect targets are the Greek addresses.
+import { similarCollections } from "@/components/floor-bath/collection/tile/model";
 import { getCollection, listSlugs, type CollectionView } from "@/lib/content";
 import { collectionSlots, type CollectionSlots } from "./collection-slots";
 import { DEMO_COLLECTION_IDS, demoCollectionPage } from "./demo-collection-view";
@@ -33,4 +34,19 @@ export async function loadCollectionPage(slug: string): Promise<CollectionPageDa
   if (demoPage !== null) return { ...demoPage, slots: collectionSlots(slug) };
   const view = await getCollection("el", slug);
   return view === null ? null : { view, openIssues: [], slots: collectionSlots(slug) };
+}
+
+/** Every collection the template serves a page for, as its view, in the route's order; none whose page stands elsewhere. */
+async function servedCollectionViews(): Promise<readonly CollectionView[]> {
+  const slugs = (await collectionPageSlugs()).filter((slug) => collectionElsewhere(slug) === undefined);
+  const views = await Promise.all(slugs.map(async (slug) => demoCollectionPage(slug)?.view ?? (await getCollection("el", slug))));
+  return views.filter((view): view is CollectionView => view !== null);
+}
+
+/**
+ * The other collections a collection's page offers (round 15: the tile layout's «Παρόμοιες συλλογές»): up to four of its
+ * category, those of its sub-category first, read from the records so that a new record joins them with no code.
+ */
+export async function loadSimilarCollections(view: CollectionView): Promise<readonly CollectionView[]> {
+  return similarCollections(view, await servedCollectionViews());
 }
