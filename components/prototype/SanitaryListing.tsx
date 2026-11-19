@@ -8,8 +8,9 @@ import { Notice } from "@/components/ds/Feedback";
 import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ds/FilterBar";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
-import { getCollection } from "@/lib/content";
+import type { getCollection } from "@/lib/content";
 import { BRAND_NAMES, CIELO_ITEMS, facetsFor, imageView, productHref, valuesOf, type CatalogueItem } from "./catalogue";
+import { categoryCollectionCards } from "./category-collections";
 import { HREF, type SanitarySub } from "./nav";
 import { countLabel } from "./trails";
 
@@ -81,14 +82,17 @@ export function itacaCollectionCard(record: NonNullable<Awaited<ReturnType<typeo
   });
 }
 
-async function ItacaCard(): Promise<ReactElement | null> {
-  const record = await getCollection("el", "ceramica-cielo-itaca");
-  if (record === null) return null;
-  const card = itacaCollectionCard(record);
+/** The collection that draws its own card: it counts the catalogue's products. */
+const ITACA = "ceramica-cielo-itaca";
+
+/** The sanitary collections, read from the records (round 18): Itaca with its own card, any other record with the record's. */
+async function CollectionsRow(): Promise<ReactElement | null> {
+  const cards = await categoryCollectionCards("sanitary", { cards: { [ITACA]: itacaCollectionCard } });
+  if (cards.length === 0) return null;
   return (
     <section aria-labelledby="sanitary-collections">
-      <SectionHeading id="sanitary-collections" title="Συλλογές" kicker={countLabel(1, COLLECTIONS)} />
-      <div className="ad-grid ad-grid--collections">{card}</div>
+      <SectionHeading id="sanitary-collections" title="Συλλογές" kicker={countLabel(cards.length, COLLECTIONS)} />
+      <div className="ad-grid ad-grid--collections">{cards}</div>
     </section>
   );
 }
@@ -130,7 +134,7 @@ export async function SanitaryListing({ sub, extra }: SanitaryListingProps): Pro
   const facets = [...brandFacet(shown, others), ...facetsFor(shown, false)];
   return (
     <div className="site-listing">
-      {await ItacaCard()}
+      {await CollectionsRow()}
       <section aria-labelledby="sanitary-products">
         <SectionHeading id="sanitary-products" title="Προϊόντα" kicker={countLabel(items.length, COUNT)} />
         <FilterBar facets={facets} items={items} grid="models" countUnit={COUNT} emptyTitle="Κανένα προϊόν δεν ταιριάζει με αυτά τα φίλτρα." visitHref={HREF.contact} groupNav />
