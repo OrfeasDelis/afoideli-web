@@ -33,16 +33,17 @@
     "demo-assets:build": "node scripts/build-demo-assets.ts",
     "verify": "node scripts/verify.ts",
     "e2e": "playwright test",
-    "check": "npm run lint && npm run typecheck && npm run test && npm run content:check && npm run ds:verify && npm run build && npm run e2e",
+    "audit": "npm audit --audit-level=high",
+    "check": "npm run audit && npm run lint && npm run typecheck && npm run test && npm run content:check && npm run ds:verify && npm run build && npm run e2e",
     "fetch:category-photos": "node scripts/fetch-category-photos.ts"
   },
   "dependencies": {
-    "next": "16.3.8",
+    "next": "16.4.6",
     "next-intl": "4.14.9",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "server-only": "0.0.1",
-    "zod": "4.6.5"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",
@@ -57,11 +58,11 @@
     "@vitejs/plugin-react": "6.1.1",
     "@vitest/coverage-v8": "5.0.3",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.3.8",
+    "eslint-config-next": "16.4.6",
     "jsdom": "29.1.1",
     "stylelint": "17.16.0",
     "typescript": "5.9.3",
-    "vite": "8.3.2",
+    "vite": "8.3.8",
     "vitest": "5.0.3"
   }
 }
