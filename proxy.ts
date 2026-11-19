@@ -1,8 +1,10 @@
 import { NextResponse, type NextRequest } from "next/server";
 import createMiddleware from "next-intl/middleware";
 import { routing } from "./i18n/routing";
-import { CONTENT_SECURITY_POLICY, contentSecurityPolicy, createNonce, runtimeMode } from "./lib/security/headers";
+import { getEnv } from "./lib/env";
+import { API_CONTENT_SECURITY_POLICY, CONTENT_SECURITY_POLICY, contentSecurityPolicy, createNonce, runtimeMode } from "./lib/security/headers";
 import { isApiPath, isPagePath, isReadablePath } from "./lib/security/paths";
+import { siteGateFromEnv, type GateDecision, type SiteGate } from "./lib/security/site-gate";
 
 // Rewrites unprefixed paths to the Greek pages and redirects /el/… to the unprefixed path.
 const handleI18nRouting = createMiddleware(routing);
@@ -11,6 +13,30 @@ const handleI18nRouting = createMiddleware(routing);
 const MODE = runtimeMode(process.env.NODE_ENV);
 
 const TEXT = { "Content-Type": "text/plain; charset=utf-8" } as const;
+
+/** A neutral realm: the challenge names nothing of the site. */
+const CHALLENGE = 'Basic realm="Site", charset="UTF-8"';
+
+let gate: SiteGate | null = null;
+
+/**
+ * The site password (lib/security/site-gate.ts), read from the validated environment once per server process: with
+ * SITE_ACCESS_PASSWORD_SHA256 set, every path this runs for (all but /api) needs it. An invalid setting fails every
+ * request rather than leave the site open.
+ */
+function siteGate(): SiteGate {
+  gate ??= siteGateFromEnv(getEnv());
+  return gate;
+}
+
+/** 401 with the Basic challenge, or 429 for an address locked out: plain text, never cached, loading nothing. */
+function refused(decision: Exclude<GateDecision, { kind: "pass" }>): NextResponse {
+  const headers = { ...TEXT, "Cache-Control": "no-store", [CONTENT_SECURITY_POLICY]: API_CONTENT_SECURITY_POLICY };
+  if (decision.kind === "locked") {
+    return new NextResponse("Too many attempts: try again later", { status: 429, headers: { ...headers, "Retry-After": String(decision.retryAfterSeconds) } });
+  }
+  return new NextResponse("Authentication required", { status: 401, headers: { ...headers, "WWW-Authenticate": CHALLENGE } });
+}
 
 /**
  * A file of public/ or of the build (a path with an extension, or under /_next): passed on untouched, with no page policy
@@ -37,7 +63,9 @@ function isEscapedApiPath(pathname: string): boolean {
  * request's headers on to the page it rewrites to, so the policy is set before next-intl runs.
  */
 export default function proxy(request: NextRequest): NextResponse {
-  const { pathname } = request.nextUrl;
+  const { pathname, searchParams } = request.nextUrl;
+  const decision = siteGate().check({ method: request.method, pathname, searchParams, headers: request.headers });
+  if (decision.kind !== "pass") return refused(decision);
   if (!isPagePath(pathname)) return passFile(pathname);
   const policy = contentSecurityPolicy(MODE, createNonce());
   // A path next-intl would decode into a broken address answers 400 here, rather than 500 further on (lib/security/paths.ts).
@@ -51,7 +79,8 @@ export default function proxy(request: NextRequest): NextResponse {
 }
 
 export const config = {
-  // Every path but the agent API's (/api, which answers JSON with its own keys and policy, lib/agent-api). Pages go
-  // through next-intl and take the page policy; files pass untouched (isPagePath).
+  // Every path but the agent API's (/api, which answers JSON with its own keys and policy, lib/agent-api): the site
+  // password covers pages, photographs, the image optimizer and Next.js's own files alike. Pages then go through next-intl
+  // and take the page policy; files pass untouched (isPagePath).
   matcher: "/((?!api(?:/|$)).*)",
 };

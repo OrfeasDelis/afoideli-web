@@ -7,9 +7,10 @@ import * as pageStaticInfo from "next/dist/build/analysis/get-page-static-info";
 import { getScriptNonceFromHeader } from "next/dist/server/app-render/get-script-nonce-from-header";
 import { getMiddlewareRouteMatcher } from "next/dist/shared/lib/router/utils/middleware-route-matcher";
 import { NextRequest } from "next/server";
-import { describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { contentSecurityPolicy } from "@/lib/security/headers";
 import { isPagePath } from "@/lib/security/paths";
+import { sha256Hex } from "@/lib/security/secrets";
 import proxy, { config } from "../../proxy.ts";
 
 const ORIGIN = "http://localhost:3000";
@@ -152,5 +153,74 @@ describe("proxy.ts", () => {
     ["an escaped space", "/x%20y", `${ORIGIN}/el/x%20y`],
   ])("routes a path with %s as before", (_label, path, rewrite) => {
     expect(call(path).headers.get("x-middleware-rewrite")).toBe(rewrite);
+  });
+});
+
+// With SITE_ACCESS_PASSWORD_SHA256 set (lib/security/site-gate.ts): every path the proxy runs for needs the password;
+// with it, everything goes on exactly as without the setting. The password is this test run's own.
+describe("proxy.ts with the site password", () => {
+  const PASSWORD = "a password of this test run only";
+  const authorization = `Basic ${btoa(`visitor:${PASSWORD}`)}`;
+  let gated: (request: NextRequest) => Response;
+
+  beforeEach(async () => {
+    vi.resetModules();
+    vi.stubEnv("SITE_ACCESS_PASSWORD_SHA256", sha256Hex(PASSWORD));
+    gated = (await import("../../proxy.ts")).default;
+  });
+
+  afterEach(() => {
+    vi.unstubAllEnvs();
+    vi.resetModules();
+  });
+
+  const send = (path: string, headers: Record<string, string> = {}): Response =>
+    gated(new NextRequest(new URL(path, ORIGIN), { headers: { host: "localhost:3000", "x-forwarded-for": "203.0.113.10", ...headers } }));
+
+  it.each([
+    "/",
+    "/collections/kronos-kore",
+    "/media/kronos/kore/kore-p4-1.webp",
+    "/brands/fantini.svg",
+    "/_next/image?url=%2Fmedia%2Fkronos%2Fkore%2Fkore-p4-1.webp&w=640&q=75",
+    "/_next/static/chunks/a.js",
+    "/robots.txt",
+    "/x%25y",
+  ])("answers 401 to %s without the password, with the Basic challenge, never cached", (path) => {
+    const response = send(path);
+    expect(response.status).toBe(401);
+    expect(response.headers.get("www-authenticate")).toBe('Basic realm="Site", charset="UTF-8"');
+    expect(response.headers.get("cache-control")).toBe("no-store");
+    expect(response.headers.get("content-security-policy")).toBe("default-src 'none'; frame-ancestors 'none'");
+    expect(response.headers.get("x-middleware-rewrite")).toBeNull();
+    expect(response.headers.get("x-middleware-next")).toBeNull();
+  });
+
+  it("serves a page with the password exactly as without the setting: rewritten, with its own nonce policy", () => {
+    const response = send("/collections/kronos-kore", { authorization });
+    expect(response.headers.get("x-middleware-rewrite")).toBe(`${ORIGIN}/el/collections/kronos-kore`);
+    expect(nonceOf(response)).toMatch(/^[A-Za-z0-9+/]{22}==$/u);
+  });
+
+  it("passes a photograph and the optimizer with the password, untouched", () => {
+    for (const path of ["/media/kronos/kore/kore-p4-1.webp", "/_next/image?url=%2Fmedia%2Fkronos%2Fkore%2Fkore-p4-1.webp&w=640&q=75"]) {
+      expect(send(path, { authorization }).headers.get("x-middleware-next")).toBe("1");
+    }
+  });
+
+  it("lets the optimizer's own header-less fetch of the photograph through after an authenticated optimizer request", () => {
+    const internal = () => gated(new NextRequest(new URL("/media/kronos/kore/kore-p4-1.webp", ORIGIN)));
+    expect(internal().status).toBe(401);
+    send("/_next/image?url=%2Fmedia%2Fkronos%2Fkore%2Fkore-p4-1.webp&w=640&q=75", { authorization });
+    expect(internal().headers.get("x-middleware-next")).toBe("1");
+    expect(internal().status).toBe(401);
+  });
+
+  it("answers 429 with the time to wait once an address is locked out", () => {
+    for (let i = 0; i < 9; i += 1) expect(send("/", { authorization: `Basic ${btoa("visitor:wrong")}` }).status).toBe(401);
+    const locked = send("/", { authorization: `Basic ${btoa("visitor:wrong")}` });
+    expect(locked.status).toBe(429);
+    expect(locked.headers.get("retry-after")).toBe("60");
+    expect(send("/", { authorization }).status).toBe(429);
   });
 });
