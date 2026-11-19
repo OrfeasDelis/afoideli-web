@@ -12,6 +12,7 @@
 // the built route against a server whose environment says the opposite. No colour or font literal appears here: npm
 // run verify scans this file too.
 import { afterEach, describe, expect, it, vi } from "vitest";
+import { securityHeaderRules } from "@/lib/security/headers";
 import nextConfig from "../../next.config.ts";
 
 /** next.config.ts evaluated anew, in the environment the test has set. */
@@ -43,5 +44,23 @@ describe("next.config.ts", () => {
     vi.stubEnv("DS_PREVIEW", undefined);
     vi.stubEnv("SITE_STAGE", undefined);
     expect((await freshConfig()).env).toEqual({ DS_PREVIEW: "", SITE_STAGE: "" });
+  });
+});
+
+// The hardening of 2026-11-19: every response carries the site's security headers (lib/security/headers.ts); the page
+// policy is proxy.ts's, since each page response needs a nonce of its own (tests/security/proxy.test.ts).
+describe("next.config.ts's security headers", () => {
+  it("names no framework in its responses", () => {
+    expect(nextConfig.poweredByHeader).toBe(false);
+  });
+
+  it("gives every response the security headers of production, outside next dev", async () => {
+    vi.stubEnv("NODE_ENV", "production");
+    expect(await (await freshConfig()).headers?.()).toEqual(securityHeaderRules("production"));
+  });
+
+  it("gives every response next dev's set under next dev, which leaves HSTS out", async () => {
+    vi.stubEnv("NODE_ENV", "development");
+    expect(await (await freshConfig()).headers?.()).toEqual(securityHeaderRules("development"));
   });
 });

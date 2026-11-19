@@ -17,6 +17,14 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
+// Every page is rendered for its request, so that it can carry its response's nonce: Next.js puts the nonce from
+// proxy.ts's policy on every script while it renders, and a page prerendered at build time would be sent without it, its
+// inline payload blocked (lib/security/headers.ts). Measured on the production server on this machine (2026-11-19): time
+// to first byte went from 3 to 5 ms to 8 to 18 ms (median of 40) on Home, two collection pages and two product pages, and
+// pages are no longer cacheable (Cache-Control: private, no-store). Routing is unchanged: generateStaticParams with
+// dynamicParams = false still answers Not found for any other slug, and the redirects stay as they were.
+export const dynamic = "force-dynamic";
+
 export default async function LocaleLayout({
   children,
   params,

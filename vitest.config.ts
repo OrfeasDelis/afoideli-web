@@ -17,6 +17,10 @@ export default defineConfig({
     maxWorkers: "50%",
     include: ["**/*.test.{ts,tsx}"],
     exclude: ["node_modules/**", ".next/**", "tests/e2e/**", "design-system/vendor/**", ".agents/**"],
+    // next-intl's middleware (proxy.ts, tests/security/proxy.test.ts) imports "next/server" with no file extension, which
+    // Node's own ESM loader cannot resolve, since next has no exports map; Next.js's bundler and Vite resolve it. Only those
+    // files go through Vite; the rest of next-intl loads as before.
+    server: { deps: { inline: [/next-intl[\\/]dist[\\/]esm[\\/].*middleware/u] } },
     coverage: {
       provider: "v8",
       include: ["lib/**", "components/**", "scripts/**", "i18n/**"],

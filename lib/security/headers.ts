@@ -1,0 +1,154 @@
+// The site's security headers, in one place: the Content-Security-Policy that proxy.ts gives every page with that
+// response's own nonce, and the headers next.config.ts gives every response (pages, files, /_next/*, the image optimizer,
+// errors). Pure: no Next.js import and no environment read; the caller says whether it runs under next dev. A later route
+// under app/api/ answers JSON and needs no page policy: it would take commonSecurityHeaders, a policy of its own
+// (default-src 'none'; frame-ancestors 'none') and Cache-Control: no-store, and proxy.ts would leave its paths out of
+// next-intl's routing and of the page policy.
+//
+// Why a nonce, and why every page is rendered for its request (app/[locale]/layout.tsx). Each page carries its React
+// payload in inline scripts (self.__next_f.push). A script-src without 'unsafe-inline' blocks them unless each carries
+// the response's nonce or its hash. Next.js puts the nonce on every script it renders when the request's policy names
+// one, but only while it renders: a page prerendered at build time is sent as it was built, without it. Next's
+// experimental SRI adds integrity attributes to the <script src> tags only, so under script-src 'self' the inline payload
+// is still blocked and React never hydrates (tried on Next.js 16.4.6, 2026-11-19). Hence a nonce per request.
+
+export type RuntimeMode = "production" | "development";
+
+export interface HeaderEntry {
+  readonly key: string;
+  readonly value: string;
+}
+
+/** A rule of next.config.ts's headers(), in Next.js's own shape: fresh arrays the caller may keep. */
+export interface HeaderRule {
+  source: string;
+  headers: HeaderEntry[];
+}
+
+export const CONTENT_SECURITY_POLICY = "Content-Security-Policy";
+
+/**
+ * The one inline stylesheet the policy admits: Next.js's own 404 page (an address under /en, which the Greek-only
+ * prototype leaves to Next.js, DECISIONS.md round 11) writes it from the client, where it can carry no nonce. The hash
+ * is of the stylesheet in next/dist/client/components/http-access-fallback/error-fallback.js; tests/security/headers.test.ts
+ * recomputes it from the installed Next.js, so an upgrade that changes the stylesheet fails there, not in a browser.
+ */
+export const NEXT_NOT_FOUND_STYLE_HASH = "'sha256-Z5XTK23DFuEMs0PwnyZDO9SWxemQ5HxcpVaBNuUJyWY='";
+
+const SELF = "'self'";
+const NONE = "'none'";
+const UNSAFE_INLINE = "'unsafe-inline'";
+
+const NONCE_BYTES = 16;
+/** Base64, as createNonce writes it: nothing that could end the nonce's source or its directive. */
+const NONCE_PATTERN = /^[A-Za-z0-9+/]+={0,2}$/u;
+
+/** Two years, the length the browsers' preload list asks for. Joining that list is the site owner's decision. */
+const HSTS_MAX_AGE_SECONDS = 63_072_000;
+
+/**
+ * The powerful browser features the site never uses, each turned off for its pages and anything they could embed. Only
+ * names Chromium recognises (document.featurePolicy.features() in Chromium 153), since it reports any other as an error.
+ */
+const UNUSED_FEATURES: readonly string[] = [
+  "accelerometer", "autoplay", "bluetooth", "browsing-topics", "camera", "captured-surface-control", "clipboard-read",
+  "clipboard-write", "compute-pressure", "digital-credentials-get", "display-capture", "encrypted-media", "fullscreen",
+  "gamepad", "geolocation", "gyroscope", "hid", "identity-credentials-get", "idle-detection", "keyboard-map", "local-fonts",
+  "magnetometer", "microphone", "midi", "otp-credentials", "payment", "picture-in-picture", "publickey-credentials-create",
+  "publickey-credentials-get", "screen-wake-lock", "serial", "storage-access", "usb", "window-management", "xr-spatial-tracking",
+];
+
+/** The mode a NODE_ENV value stands for: only next dev ("development") relaxes anything; every other value is production. */
+export function runtimeMode(nodeEnv: string | undefined): RuntimeMode {
+  return nodeEnv === "development" ? "development" : "production";
+}
+
+/** Fills the array it is given with random bytes and returns it. */
+export type RandomFill = (bytes: Uint8Array) => Uint8Array;
+
+const cryptoFill: RandomFill = (bytes) => crypto.getRandomValues(bytes);
+
+/** A response's nonce: sixteen random bytes in base64, new for every response. */
+export function createNonce(fill: RandomFill = cryptoFill): string {
+  const bytes = fill(new Uint8Array(NONCE_BYTES));
+  return btoa(String.fromCharCode(...bytes));
+}
+
+type Directive = readonly [name: string, sources: readonly string[]];
+
+function directives(mode: RuntimeMode, nonce: string): readonly Directive[] {
+  const dev = mode === "development";
+  return [
+    // Whatever no directive below names: this origin only.
+    ["default-src", [SELF]],
+    // Scripts only with this response's nonce, which Next.js puts on every script it renders; the chunks those scripts
+    // load are trusted through 'strict-dynamic', under which browsers ignore 'self' (kept for any that do not know it).
+    // An injected script, inline or from this origin, does not run. next dev adds 'unsafe-eval': React's development
+    // build evaluates code to rebuild server error stacks (Next.js's CSP guide); its production build never does.
+    ["script-src", [SELF, `'nonce-${nonce}'`, "'strict-dynamic'", ...(dev ? ["'unsafe-eval'"] : [])]],
+    // Stylesheets from this origin; the browsers the site supports read the two directives below in its place.
+    ["style-src", [SELF]],
+    // <style> elements: the site writes none. Next.js's own 404 stylesheet is admitted by its hash. next dev's overlay
+    // writes its own, so there the hash gives way to 'unsafe-inline' (beside a hash, browsers ignore 'unsafe-inline').
+    ["style-src-elem", dev ? [SELF, UNSAFE_INLINE] : [SELF, NEXT_NOT_FOUND_STYLE_HASH]],
+    // style="…" attributes: next/image writes them on every image (color:transparent, and a fill image's box), and a few
+    // components set a position or a custom property. An attribute cannot carry a nonce, and a hash per attribute value
+    // would need 'unsafe-hashes' and a list of every value. CSS cannot run script, so this is the one relaxation.
+    ["style-src-attr", [UNSAFE_INLINE]],
+    // Images from this origin, and the data: images of the design system's check marks (bundle.css, .ad-check).
+    ["img-src", [SELF, "data:"]],
+    // Manrope, self-hosted through next/font/local.
+    ["font-src", [SELF]],
+    // Next.js's own fetches of page payloads; under next dev also its HMR socket, which 'self' covers.
+    ["connect-src", [SELF]],
+    // Nothing the site shows needs these: no video or sound, no plugin, no frame, no worker, no web app manifest.
+    ["media-src", [NONE]],
+    ["object-src", [NONE]],
+    ["frame-src", [NONE]],
+    ["worker-src", [NONE]],
+    ["manifest-src", [NONE]],
+    // No <base> may move the page's relative addresses elsewhere; forms post only here; no site may frame a page.
+    ["base-uri", [SELF]],
+    ["form-action", [SELF]],
+    ["frame-ancestors", [NONE]],
+  ];
+}
+
+/**
+ * The policy of one page response, with its nonce. upgrade-insecure-requests is left out: the demo is served over plain
+ * http, on localhost and on the machine's address in the local network, and on the latter Chromium upgrades every image
+ * and script request to https, which nothing answers (tried 2026-11-19). It belongs to an HTTPS host, where the site's
+ * same-origin addresses gain nothing from it.
+ */
+export function contentSecurityPolicy(mode: RuntimeMode, nonce: string): string {
+  if (!NONCE_PATTERN.test(nonce)) throw new Error("contentSecurityPolicy: the nonce must be base64, as createNonce writes it");
+  return directives(mode, nonce)
+    .map(([name, sources]) => `${name} ${sources.join(" ")}`)
+    .join("; ");
+}
+
+/**
+ * The headers of every response. HSTS only in production: browsers ignore it over plain http anyway, and next dev with
+ * --experimental-https would otherwise pin localhost to https for two years.
+ */
+export function commonSecurityHeaders(mode: RuntimeMode): readonly HeaderEntry[] {
+  const hsts: readonly HeaderEntry[] =
+    mode === "production" ? [{ key: "Strict-Transport-Security", value: `max-age=${HSTS_MAX_AGE_SECONDS}; includeSubDomains` }] : [];
+  return [
+    ...hsts,
+    { key: "X-Content-Type-Options", value: "nosniff" },
+    { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+    // frame-ancestors says the same to browsers that read CSP; this is for those that do not.
+    { key: "X-Frame-Options", value: "DENY" },
+    { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
+    // No other site may embed the site's files, among them the suppliers' photographs, whose rights are unconfirmed.
+    { key: "Cross-Origin-Resource-Policy", value: "same-origin" },
+    { key: "Permissions-Policy", value: UNUSED_FEATURES.map((feature) => `${feature}=()`).join(", ") },
+    { key: "X-DNS-Prefetch-Control", value: "off" },
+  ];
+}
+
+/** next.config.ts's headers(): the common headers on every path. The page policy is proxy.ts's, since it needs a nonce. */
+export function securityHeaderRules(mode: RuntimeMode): HeaderRule[] {
+  return [{ source: "/:path*", headers: commonSecurityHeaders(mode).map((header) => ({ ...header })) }];
+}

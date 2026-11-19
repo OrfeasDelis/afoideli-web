@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { runtimeMode, securityHeaderRules } from "./lib/security/headers.ts";
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
@@ -17,6 +18,11 @@ const nextConfig: NextConfig = {
   // what was built. A variable that is not set is passed as "", which the switch reads as unset: an undefined value
   // would not be written in, and the server's environment would decide again.
   env: { DS_PREVIEW: process.env.DS_PREVIEW ?? "", SITE_STAGE: process.env.SITE_STAGE ?? "" },
+  // The security headers of every response: pages, files in public/, /_next/*, the image optimizer and errors
+  // (lib/security/headers.ts). Each page's Content-Security-Policy is proxy.ts's, since it carries that response's nonce.
+  async headers() {
+    return securityHeaderRules(runtimeMode(process.env.NODE_ENV));
+  },
 };
 
 export default withNextIntl(nextConfig);

@@ -1,0 +1,207 @@
+// The site's security headers (lib/security/headers.ts): the Content-Security-Policy that proxy.ts gives every page,
+// with that response's own nonce, and the headers next.config.ts gives every response. The production policy is pinned
+// whole, so that any relaxation shows as a change to this file: no production policy holds 'unsafe-eval', and no inline
+// script runs without the nonce. Next.js reads the nonce from the request's policy and puts it on every script it
+// renders (its CSP guide, "How nonces work in Next.js"), so the test asks Next's own parser to find it. No colour or font
+// literal appears here: npm run verify scans this file too.
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { getScriptNonceFromHeader } from "next/dist/server/app-render/get-script-nonce-from-header";
+import { describe, expect, it } from "vitest";
+import {
+  commonSecurityHeaders,
+  CONTENT_SECURITY_POLICY,
+  contentSecurityPolicy,
+  createNonce,
+  NEXT_NOT_FOUND_STYLE_HASH,
+  runtimeMode,
+  securityHeaderRules,
+  type RuntimeMode,
+} from "@/lib/security/headers";
+
+/** Sixteen bytes 0 to 15 in base64: a nonce the test can write out. */
+const NONCE = "AAECAwQFBgcICQoLDA0ODw==";
+
+/** The production policy, directive by directive; lib/security/headers.ts gives the reason for every source. */
+const PRODUCTION_POLICY = [
+  "default-src 'self'",
+  `script-src 'self' 'nonce-${NONCE}' 'strict-dynamic'`,
+  "style-src 'self'",
+  "style-src-elem 'self' 'sha256-Z5XTK23DFuEMs0PwnyZDO9SWxemQ5HxcpVaBNuUJyWY='",
+  "style-src-attr 'unsafe-inline'",
+  "img-src 'self' data:",
+  "font-src 'self'",
+  "connect-src 'self'",
+  "media-src 'none'",
+  "object-src 'none'",
+  "frame-src 'none'",
+  "worker-src 'none'",
+  "manifest-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'none'",
+].join("; ");
+
+/** next dev's policy: React's development build evaluates code, and the dev overlay writes <style> elements of its own. */
+const DEVELOPMENT_POLICY = [
+  "default-src 'self'",
+  `script-src 'self' 'nonce-${NONCE}' 'strict-dynamic' 'unsafe-eval'`,
+  "style-src 'self'",
+  "style-src-elem 'self' 'unsafe-inline'",
+  "style-src-attr 'unsafe-inline'",
+  "img-src 'self' data:",
+  "font-src 'self'",
+  "connect-src 'self'",
+  "media-src 'none'",
+  "object-src 'none'",
+  "frame-src 'none'",
+  "worker-src 'none'",
+  "manifest-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'none'",
+].join("; ");
+
+/** The browser features the site never uses, each turned off for the page and for anything it could embed. */
+const PERMISSIONS = [
+  "accelerometer", "autoplay", "bluetooth", "browsing-topics", "camera", "captured-surface-control", "clipboard-read",
+  "clipboard-write", "compute-pressure", "digital-credentials-get", "display-capture", "encrypted-media", "fullscreen",
+  "gamepad", "geolocation", "gyroscope", "hid", "identity-credentials-get", "idle-detection", "keyboard-map", "local-fonts",
+  "magnetometer", "microphone", "midi", "otp-credentials", "payment", "picture-in-picture", "publickey-credentials-create",
+  "publickey-credentials-get", "screen-wake-lock", "serial", "storage-access", "usb", "window-management", "xr-spatial-tracking",
+]
+  .map((feature) => `${feature}=()`)
+  .join(", ");
+
+const HSTS = { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" };
+
+/** The headers of every response but HSTS, in production and under next dev alike. */
+const SHARED_HEADERS = [
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  { key: "X-Frame-Options", value: "DENY" },
+  { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
+  { key: "Cross-Origin-Resource-Policy", value: "same-origin" },
+  { key: "Permissions-Policy", value: PERMISSIONS },
+  { key: "X-DNS-Prefetch-Control", value: "off" },
+];
+
+const MODES: readonly RuntimeMode[] = ["production", "development"];
+
+const directivesOf = (policy: string): readonly string[] =>
+  policy
+    .split(";")
+    .map((directive) => directive.trim())
+    .filter((directive) => directive !== "");
+
+describe("the page policy", () => {
+  it("is, in production, exactly the pinned policy", () => {
+    expect(contentSecurityPolicy("production", NONCE)).toBe(PRODUCTION_POLICY);
+  });
+
+  it("adds, under next dev, only what next dev needs", () => {
+    expect(contentSecurityPolicy("development", NONCE)).toBe(DEVELOPMENT_POLICY);
+  });
+
+  it("never holds 'unsafe-eval' in production, and lets no script run that does not carry the response's nonce", () => {
+    const policy = contentSecurityPolicy("production", createNonce());
+    expect(policy).not.toContain("unsafe-eval");
+    const script = directivesOf(policy).filter((directive) => directive.startsWith("script-src"));
+    expect(script).toHaveLength(1);
+    expect(script[0]).not.toMatch(/unsafe-inline|unsafe-hashes|\*|https?:|data:|blob:/u);
+    expect(script[0]).toContain("'strict-dynamic'");
+    // The one 'unsafe-inline' left is the style attributes' (next/image and a few components write style="…").
+    expect(directivesOf(policy).filter((directive) => directive.includes("'unsafe-inline'"))).toEqual(["style-src-attr 'unsafe-inline'"]);
+  });
+
+  it("names each directive once, and no wildcard source", () => {
+    for (const mode of MODES) {
+      const names = directivesOf(contentSecurityPolicy(mode, NONCE)).map((directive) => directive.split(" ")[0]);
+      expect(new Set(names).size).toBe(names.length);
+      expect(contentSecurityPolicy(mode, NONCE)).not.toMatch(/\s\*|https?:|blob:/u);
+    }
+  });
+
+  it.each(MODES)("holds the nonce where Next.js reads it, in %s", (mode) => {
+    expect(getScriptNonceFromHeader(contentSecurityPolicy(mode, NONCE))).toBe(NONCE);
+  });
+
+  it("refuses a nonce that is not base64, which could otherwise close the directive and open another", () => {
+    expect(() => contentSecurityPolicy("production", "abc'; script-src *")).toThrow(/nonce/u);
+    expect(() => contentSecurityPolicy("production", "")).toThrow(/nonce/u);
+  });
+
+  it("admits of inline <style> elements only Next.js's own 404 stylesheet, by its hash", () => {
+    // The 404 Next.js renders itself (an address under /en, round 11) writes this one stylesheet from the client.
+    const fallback = fileURLToPath(new URL("../../node_modules/next/dist/client/components/http-access-fallback/error-fallback.js", import.meta.url));
+    const css = /__html: `([^`]*)`/u.exec(readFileSync(fallback, "utf8"))?.[1];
+    expect(css).toBeDefined();
+    expect(NEXT_NOT_FOUND_STYLE_HASH).toBe(`'sha256-${createHash("sha256").update(css ?? "").digest("base64")}'`);
+  });
+
+  it("is sent under the standard header name", () => {
+    expect(CONTENT_SECURITY_POLICY).toBe("Content-Security-Policy");
+  });
+});
+
+describe("a nonce", () => {
+  it("is sixteen random bytes in base64", () => {
+    expect(createNonce((bytes) => bytes.map((_, index) => index))).toBe(NONCE);
+  });
+
+  it("is new for every response", () => {
+    const nonces = new Set(Array.from({ length: 64 }, () => createNonce()));
+    expect(nonces.size).toBe(64);
+    for (const nonce of nonces) expect(nonce).toMatch(/^[A-Za-z0-9+/]{22}==$/u);
+  });
+});
+
+describe("the mode", () => {
+  it.each([
+    ["development", "development"],
+    ["production", "production"],
+    ["test", "production"],
+    [undefined, "production"],
+    ["", "production"],
+  ] as const)("reads NODE_ENV %s as %s: only next dev relaxes anything", (nodeEnv, mode) => {
+    expect(runtimeMode(nodeEnv)).toBe(mode);
+  });
+});
+
+describe("the headers of every response", () => {
+  it("are, in production, exactly these", () => {
+    expect(commonSecurityHeaders("production")).toEqual([HSTS, ...SHARED_HEADERS]);
+  });
+
+  it("leave HSTS out under next dev, which serves plain http", () => {
+    expect(commonSecurityHeaders("development")).toEqual(SHARED_HEADERS);
+  });
+
+  it("pin HTTPS for two years with subdomains, and never ask for the browsers' preload list: that is the owner's call", () => {
+    expect(HSTS.value).not.toContain("preload");
+    expect(commonSecurityHeaders("production").find((header) => header.key === HSTS.key)?.value).toBe(HSTS.value);
+  });
+
+  it("turn off the powerful features the site does not use, each once", () => {
+    const value = commonSecurityHeaders("production").find((header) => header.key === "Permissions-Policy")?.value ?? "";
+    const features = value.split(", ");
+    for (const feature of features) expect(feature).toMatch(/^[a-z-]+=\(\)$/u);
+    expect(new Set(features).size).toBe(features.length);
+    for (const name of ["camera", "microphone", "geolocation", "payment", "usb", "serial", "hid", "bluetooth", "display-capture"]) {
+      expect(features).toContain(`${name}=()`);
+    }
+  });
+});
+
+describe("next.config.ts's header rules", () => {
+  it.each(MODES)("give every path the common headers, in %s", (mode) => {
+    expect(securityHeaderRules(mode)).toEqual([{ source: "/:path*", headers: commonSecurityHeaders(mode) }]);
+  });
+
+  it("are new objects on every call, so that no caller can change another's", () => {
+    const first = securityHeaderRules("production");
+    first[0]?.headers.splice(0);
+    expect(securityHeaderRules("production")[0]?.headers).toEqual(commonSecurityHeaders("production"));
+  });
+});
