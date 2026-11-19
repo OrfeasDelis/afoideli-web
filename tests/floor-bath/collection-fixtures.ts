@@ -113,6 +113,12 @@ export const FITTINGS = collection({
   enquiry: { types: ["info", "showroom"], href: "#enquiry" },
 });
 
+/**
+ * FITTINGS' data filed under sanitary ware: a product family that still takes the standard template (taps take the
+ * fittings layout since round 15).
+ */
+export const SANITARY: CollectionView = { ...FITTINGS, category: "sanitary" };
+
 /** A kitchen's record: door types as finish groups, compositions as products. */
 export const KITCHEN = collection({
   name: "Κουζίνα δοκιμής",

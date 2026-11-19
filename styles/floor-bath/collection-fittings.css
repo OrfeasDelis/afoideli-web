@@ -1,0 +1,393 @@
+/* The fittings layout (round 15, components/floor-bath/collection/fittings): a taps record's collection page in the order
+   of the reference collection page the user chose, drawn in the Floor + Bath design. It stands on the collection page's
+   rhythm (collection.css: --fb-c-space between sections, --fb-c-gap inside them, the names' and reading sizes) and on
+   its breakpoints, 761px and 1051px; its trail, row of photographs and foot are the tile layout's (collection-tile.css).
+   Tokens only, no colour literal; the system's ratios for every frame; no new ink band; no uppercase beyond the system's
+   own kicker; motion on colour only, none under reduced motion. The swatches are round, as the reference draws them. */
+
+/* ---------- The opener: the hero across the window, no word on it, what it shows under it ----------
+   The editorial frame (3:2), the system's wide frame (21:9) from 1051px: a landscape hero keeps the products it shows. */
+.fb-fit-opener {
+  margin: 0;
+}
+.fb-fit-opener__media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: var(--aspect-editorial);
+  background: var(--img-contain-bg);
+}
+.fb-fit-opener__media img {
+  object-fit: cover;
+}
+.fb-fit-opener__shown {
+  display: grid;
+  gap: 8px;
+  padding-top: var(--fb-c-gap);
+}
+.site-frame .fb-fit-opener__shown :is(.fb-collection-caption, .ad-shown) {
+  max-width: 60ch;
+  margin-top: 0;
+}
+
+/* ---------- The head: the name and the designer beside the lead, the facts, the actions and the finishes ----------
+   One column to 1050px: the name, the words, then the photograph left over. From 1051px the name stands at five columns
+   with the photograph under it, the words at seven beside them. */
+.fb-fit-head {
+  padding-top: var(--s-row);
+}
+.fb-fit-head__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--fb-c-gap) var(--gap);
+}
+.fb-fit-head__title,
+.fb-fit-head__body {
+  display: grid;
+  align-content: start;
+  min-width: 0;
+}
+.fb-fit-head__title {
+  gap: 8px;
+}
+.fb-fit-head__body {
+  gap: var(--fb-c-gap);
+  justify-items: start;
+}
+.fb-fit-head__title > *,
+.fb-fit-head__body > * {
+  max-width: 100%;
+  margin: 0;
+}
+.fb-fit-head__body > :is(.fb-collection-facts, .fb-fit-finishes) {
+  justify-self: stretch;
+}
+/* The one action, the save toggle and the catalogue on one row where the column allows it. */
+.fb-fit-head .fb-actions {
+  column-gap: var(--fb-c-gap);
+}
+.fb-fit-head__title .kicker {
+  color: var(--color-text-secondary);
+}
+.fb-fit-head__title .kicker a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.fb-fit-head__title .kicker a:hover {
+  text-decoration: underline;
+}
+.site-frame .fb-fit-head h1 {
+  font-size: var(--fb-c-name);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+/* The designer, in the muted ink at the card step, as the reference sets it under the name. */
+.fb-fit-head__designer {
+  font-size: var(--t-card);
+  font-weight: var(--weight-regular);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--color-text-secondary);
+}
+.fb-fit-head__lead {
+  max-width: 60ch;
+  font-size: var(--fb-c-read);
+  line-height: var(--leading-body);
+  color: var(--ink);
+}
+.fb-fit-head__note {
+  max-width: 60ch;
+  font-size: var(--fb-c-small);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+.fb-fit-head__figure {
+  align-self: start;
+  min-width: 0;
+}
+
+/* ---------- The finishes: round swatches of the material images with their names, in two columns ---------- */
+.fb-fit-finishes {
+  display: grid;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.site-frame .fb-fit-finishes__title {
+  margin: 0;
+  font-size: var(--t-lead);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+.fb-fit-finishes__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px var(--gap-tight);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.fb-fit-finish {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  font-size: var(--fb-c-small);
+  line-height: 1.3;
+}
+.fb-fit-finish__chip {
+  flex: none;
+  width: calc(var(--size-swatch-sm) + 4px);
+  height: calc(var(--size-swatch-sm) + 4px);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background-color: var(--img-contain-bg);
+}
+.fb-fit-finish__chip img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fb-fit-finish__text {
+  display: grid;
+  min-width: 0;
+}
+.fb-fit-finish__name {
+  overflow-wrap: anywhere;
+}
+.fb-fit-finish__note {
+  font-size: var(--fb-c-least);
+  color: var(--color-text-secondary);
+}
+/* Unavailable: the image dimmed and the name struck through, beside «Μη διαθέσιμο»; unknown: a dashed ring beside
+   «Κατόπιν ερωτήματος». Neither rests on colour alone. */
+.fb-fit-finish--unavailable .fb-fit-finish__chip img {
+  opacity: 0.55;
+}
+.fb-fit-finish--unavailable .fb-fit-finish__name {
+  text-decoration: line-through;
+}
+.fb-fit-finish--unknown .fb-fit-finish__chip {
+  border-style: dashed;
+  border-color: var(--color-border-control);
+}
+
+/* ---------- The products: an index of the groups, then each group's band and its grid of cells ---------- */
+.fb-fit-index {
+  margin-bottom: var(--fb-c-gap);
+}
+.fb-fit-index ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* Each jump is the group's name, underlined, and its count in the muted ink. */
+.fb-fit-index a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  min-height: var(--size-touch);
+  padding-top: 12px;
+  color: var(--ink);
+  font-size: var(--fb-c-read);
+  font-weight: var(--weight-medium);
+  text-decoration: none;
+}
+.fb-fit-index__name {
+  text-decoration: underline;
+  text-decoration-color: var(--color-text-secondary);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: text-decoration-color var(--duration-fast) var(--easing-standard);
+}
+.fb-fit-index a:hover .fb-fit-index__name {
+  text-decoration-color: currentcolor;
+}
+.fb-fit-index__count {
+  font-size: var(--fb-c-small);
+  font-weight: var(--weight-regular);
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+.fb-fit-groups {
+  display: grid;
+  gap: var(--s-row);
+}
+.fb-fit-group {
+  scroll-margin-top: calc(var(--header-h) + 44px);
+}
+/* The band: the system's light surface, framed by the grid's own hairlines. */
+.fb-fit-group__band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px var(--fb-c-gap);
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  background: var(--color-surface-subtle);
+}
+.site-frame .fb-fit-group__band h3 {
+  margin: 0;
+  font-size: var(--t-lead);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+.fb-fit-group__count {
+  margin: 0;
+  font-size: var(--fb-c-small);
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The grid: cells sharing hairlines (the grid draws the top and left ones, each cell its right and bottom), each a tile
+   of the card ground on which the product is contained with the system's inset. Two across, three from 761px, four from
+   1051px; a last row that does not fill stays the page's ground. */
+.fb-fit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.fb-fit-cell {
+  position: relative;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-width: 0;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--card-media-bg);
+}
+/* The cell is the card: the card's one link covers the whole cell, finishes included, and its focus ring rings the cell
+   at the system's offset, the focused cell raised over its neighbours so that none covers the ring. */
+.site-frame .fb-fit-cell .ad-card {
+  position: static;
+  padding-top: 0;
+  border-top: 0;
+}
+.site-frame .fb-fit-cell .ad-card:has(.ad-card__name a:focus-visible) {
+  outline: none;
+}
+.fb-fit-cell:has(.ad-card__name a:focus-visible) {
+  z-index: 1;
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+.site-frame .fb-fit-cell .ad-card__brand {
+  display: none;
+}
+.site-frame .fb-fit-cell .ad-card__body {
+  padding: 0 14px 12px;
+}
+.site-frame .fb-fit-cell .ad-card__name {
+  margin-top: 0;
+  font-size: var(--fb-c-read);
+  font-weight: var(--weight-medium);
+  letter-spacing: 0;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.site-frame .fb-fit-cell .ad-card__type {
+  margin-top: 2px;
+  font-size: var(--fb-c-least);
+  line-height: 1.4;
+}
+.site-frame .fb-fit-cell .ad-savebtn {
+  top: 8px;
+  right: 8px;
+}
+
+/* The finishes under the code to 760px, where a cell is too narrow for them beside the save toggle; from 761px over the
+   cell's corner, level with the save toggle (below). They choose nothing, so the cell's link lies over them. */
+.fb-fit-dots {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0 14px 14px;
+  list-style: none;
+}
+.fb-fit-dot {
+  width: var(--size-swatch-sm);
+  height: var(--size-swatch-sm);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+.fb-fit-dot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fb-fit-dots__more {
+  margin-left: 2px;
+  font-size: var(--fb-c-least);
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- From 761px: three cells across, the finishes over each cell's corner ---------- */
+@media (min-width: 761px) {
+  .fb-fit-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .fb-fit-dots {
+    position: absolute;
+    top: 20px;
+    left: 14px;
+    padding: 0;
+  }
+  .site-frame .fb-fit-cell .ad-card__body {
+    padding-bottom: 14px;
+  }
+}
+
+/* ---------- From 1051px: the wide opener, the head's two columns, four cells across ---------- */
+@media (min-width: 1051px) {
+  .fb-fit-opener__media {
+    aspect-ratio: var(--aspect-wide);
+  }
+  .fb-fit-head__grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "title body"
+      "figure body";
+    column-gap: var(--gap);
+  }
+  .fb-fit-head__title {
+    grid-area: title;
+  }
+  .fb-fit-head__body {
+    grid-area: body;
+  }
+  .fb-fit-head__figure {
+    grid-area: figure;
+  }
+  .fb-fit-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Reduced motion: the index's rule changes at once ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .fb-fit-index__name {
+    transition: none;
+  }
+}

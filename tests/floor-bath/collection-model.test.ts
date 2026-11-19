@@ -24,7 +24,8 @@ describe("familyOf", () => {
   it("reads the family from the record's category, the default for any other or none", () => {
     expect(familyOf("tiles")).toMatchObject({ options: "colours", products: "cards", prefers: "samples" });
     expect(familyOf("kitchens")).toMatchObject({ options: "door-types", products: "compositions", prefers: "showroom", sentences: false });
-    expect(familyOf("taps")).toEqual(familyOf(null));
+    // Round 15: taps keep the default's words and take the fittings layout.
+    expect(familyOf("taps")).toEqual({ ...familyOf(null), layout: "fittings" });
     expect(familyOf("radiators")).toMatchObject({ options: "finishes", products: "cards", prefers: "info", sentences: true });
   });
 });

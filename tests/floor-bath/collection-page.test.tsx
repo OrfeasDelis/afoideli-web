@@ -5,14 +5,16 @@
 // disclosure, and a configurator arrives through its slot. Since round 15 tiles take their own layout
 // (tests/floor-bath/collection-tile.test.tsx): the template's range, sizes, gallery and documents are tested on RANGED,
 // the tile fixture's data under no category; the invariants every layout keeps (one h1, the trail, no dead link) still
-// run on TILE too.
+// run on TILE too. Taps take the fittings layout since round 15 (tests/floor-bath/collection-fittings.test.tsx): the
+// template's product family is tested on SANITARY, the fittings fixture's data under sanitary ware, and the invariants
+// still run on FITTINGS.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { CollectionPage, SECTION_ORDER } from "@/components/floor-bath/collection";
 import type { CollectionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
-import { FITTINGS, KITCHEN, MINIMAL, RANGED, TILE } from "./collection-fixtures";
+import { FITTINGS, KITCHEN, MINIMAL, RANGED, SANITARY, TILE } from "./collection-fixtures";
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
 class QuietObserver {
@@ -40,7 +42,7 @@ const blocks = (container: HTMLElement): string[] => [...container.querySelector
 describe("the collection template, one order for every family", () => {
   it.each([
     ["a record with colours on surfaces, sizes and files", RANGED, ["range", "sizes", "documents"]],
-    ["a product family", FITTINGS, ["range", "products"]],
+    ["a product family", SANITARY, ["range", "products"]],
     ["a kitchen", KITCHEN, ["range", "products", "documents"]],
     ["a minimal record", MINIMAL, []],
   ] as const)("renders %s with only the sections its record has data for, in the one order", (_, view, expected) => {
@@ -67,7 +69,7 @@ describe("the collection template, one order for every family", () => {
   });
 
   it("puts the configurator slot after the products and before the editorial split", () => {
-    const view: CollectionView = { ...FITTINGS, editorial: { title: "Η σειρά δοκιμής", body: "Κείμενο δοκιμής.", image: null } };
+    const view: CollectionView = { ...SANITARY, editorial: { title: "Η σειρά δοκιμής", body: "Κείμενο δοκιμής.", image: null } };
     const { container } = render(view, { configurator: { title: "Διαμορφώστε τη σειρά", content: <p>Διαμορφωτής δοκιμής</p> } });
 
     expect(sectionIds(container)).toEqual(["range", "products", "configurator", "editorial"]);
@@ -97,7 +99,7 @@ describe("the head", () => {
   });
 
   it("states a product family's key facts, its fact sentences and how many products it holds, and asks for information", () => {
-    const { container } = render(FITTINGS);
+    const { container } = render(SANITARY);
 
     expect(headFacts(container)).toEqual([
       ["Σχεδιαστής", "Designer Test"],
@@ -118,7 +120,7 @@ describe("the head", () => {
   });
 
   it("keeps the save toggle beside the one action", () => {
-    const { container } = render(FITTINGS);
+    const { container } = render(SANITARY);
 
     expect(container.querySelectorAll(".fb-collection-head .ad-btn--primary")).toHaveLength(1);
     expect(within(container.querySelector(".fb-collection-head") as HTMLElement).getByRole("button", { pressed: false })).toBeInTheDocument();
@@ -150,7 +152,7 @@ describe("the sections", () => {
   });
 
   it("draws finishes without surfaces as the swatch group, with the three option states", () => {
-    const { container } = render(FITTINGS);
+    const { container } = render(SANITARY);
     const range = container.querySelector("#range") as HTMLElement;
 
     expect(range.querySelector(".ad-explorer")).toBeNull();
@@ -171,7 +173,7 @@ describe("the sections", () => {
   });
 
   it("lists the products as model cards, each linked by its name", () => {
-    const { container } = render(FITTINGS);
+    const { container } = render(SANITARY);
     const cards = container.querySelectorAll("#products article");
 
     expect(cards).toHaveLength(2);

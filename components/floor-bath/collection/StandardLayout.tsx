@@ -7,29 +7,17 @@
 // differences come from the record's category. Content arrives only through the view.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { EditorialSplit } from "@/components/ds/EditorialSplit";
-import { FormatMatrix } from "@/components/ds/FormatMatrix";
 import { SectionNav } from "@/components/floor-bath/detail";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
 import { collectionTrail } from "@/components/prototype/trails";
 import type { CollectionView } from "@/lib/content";
 import { CollectionHead } from "./CollectionHead";
-import { CollectionSection } from "./CollectionSection";
 import { DocumentsSection } from "./DocumentsSection";
-import {
-  collectionSections,
-  familyOf,
-  headStatements,
-  matrixProps,
-  missingNote,
-  primaryRequest,
-  stageImages,
-  type Family,
-  type SectionId,
-} from "./model";
+import { collectionSections, familyOf, headStatements, missingNote, primaryRequest, stageImages, type Family, type SectionId } from "./model";
 import { ProductsSection } from "./ProductsSection";
 import type { CollectionPageProps, ConfiguratorSlot } from "./props";
 import { RangeSection } from "./RangeSection";
+import { EditorialSection, SizesSection } from "./RecordSections";
 import { ConfiguratorSection, OpenIssues } from "./SlotSections";
 
 interface SectionProps {
@@ -44,28 +32,13 @@ function Section({ id, view, family, configurator }: SectionProps): ReactElement
     case "range":
       return <RangeSection view={view} family={family} />;
     case "sizes":
-      return (
-        <CollectionSection id="sizes" kicker="Μεγέθη" title={view.surfaces.length > 0 ? "Μεγέθη ανά επιφάνεια και πάχος" : "Μεγέθη και πάχη"}>
-          <FormatMatrix {...matrixProps(view)} />
-        </CollectionSection>
-      );
+      return <SizesSection view={view} />;
     case "products":
       return <ProductsSection view={view} family={family} />;
     case "configurator":
       return configurator === undefined ? null : <ConfiguratorSection slot={configurator} />;
     case "editorial":
-      return view.editorial === undefined ? null : (
-        <CollectionSection id="editorial" label={view.editorial.title}>
-          <EditorialSplit
-            image={view.editorial.image}
-            eyebrow={view.editorial.eyebrow}
-            title={view.editorial.title}
-            body={view.editorial.body}
-            shown={view.editorial.image?.shown ?? []}
-            link={view.editorial.link}
-          />
-        </CollectionSection>
-      );
+      return view.editorial === undefined ? null : <EditorialSection editorial={view.editorial} />;
     case "documents":
       return <DocumentsSection view={view} />;
   }

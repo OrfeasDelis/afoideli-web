@@ -14,7 +14,7 @@ import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView
  * Which page a family's collections take (round 15): the one template, or a family's own layout (CollectionPage.tsx
  * holds the registry). A new layout is a new member here, a family naming it in FAMILIES, and its entry in the registry.
  */
-export type CollectionLayout = "standard" | "tile";
+export type CollectionLayout = "standard" | "tile" | "fittings";
 
 /** How a family shows what the record holds: everything else is the same for every family. */
 export interface Family {
@@ -36,6 +36,8 @@ const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options:
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // Round 15: tiles take their own layout, after the reference collection page the user chose (components/floor-bath/collection/tile).
   tiles: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples" },
+  // Round 15: taps take their own layout, after the reference collection page the user chose (components/floor-bath/collection/fittings).
+  taps: { ...DEFAULT_FAMILY, layout: "fittings" },
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
   kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false },
 };

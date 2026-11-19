@@ -1,0 +1,176 @@
+// The fittings layout's rules (round 15), pure and tested (tests/floor-bath/collection-fittings-model.test.ts). The
+// fittings page follows the order of the reference collection page the user chose (product-pages-drafts/faucets-schema.html),
+// drawn in this site's own design: the hero to the window's edges, the head in two columns (the name and the designer
+// beside the lead, the facts, the actions and the finishes), a row of photographs, the products grouped by use, files
+// and showrooms, similar collections. These rules decide which group a product joins (read from its own type line: the
+// records hold no group), which photograph goes where (each file once), what the head states under the name and what it
+// leaves to the fact list, the catalogue the head offers, the finishes a cell shows, and the page index. A part renders
+// only when the record has data for it; nothing branches on a slug or a brand.
+import type { Application, CardFinishView, CollectionView, DownloadView, ImageView, ProductCard, SpecRowView } from "@/lib/content";
+import { documentsLabel, familyOf, headStatements, productUnits, stageImages, type HeadStatements } from "../model";
+import { SIMILAR_TITLE } from "../tile/model";
+
+/** A text without its accents, in lower case and with one sigma, so that «ΜΠΑΤΑΡΙΑ ΝΙΠΤΗΡΑ» reads as «μπαταρία νιπτήρα» does. */
+const plain = (text: string): string => text.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("el").replace(/ς/gu, "σ");
+
+// ---------------------------------------------------------------- the products by use
+
+/** The uses a type line can name, in the page's fixed order, then the group of the types that name none. */
+export type UseGroupId = "basin" | "bidet" | "shower" | "bath" | "kitchen" | "other";
+
+interface UseRule {
+  readonly id: Exclude<UseGroupId, "other">;
+  readonly title: string;
+  /** The use's word as a plain type line writes it: «νιπτήρα», «μπιντέ», «ντους» or «ντουζ-», «μπανιέρας», «κουζίνας». */
+  readonly word: RegExp;
+}
+
+/** The order of the reference page's groups. «Μπάνιου-ντους» is a shower; «μπάνιου» alone names no use. */
+const USE_RULES: readonly UseRule[] = [
+  { id: "basin", title: "Νιπτήρας", word: /νιπτηρ/u },
+  { id: "bidet", title: "Μπιντέ", word: /μπιντε/u },
+  { id: "shower", title: "Ντους", word: /ντου[σζ]/u },
+  { id: "bath", title: "Μπανιέρα", word: /μπανιερ/u },
+  { id: "kitchen", title: "Κουζίνα", word: /κουζιν/u },
+];
+
+const OTHER = { id: "other", title: "Άλλα είδη" } as const;
+
+/** The use a product's type line names: the first of the fixed order it names, else «other». */
+export function useGroupOf(type: string): UseGroupId {
+  const text = plain(type);
+  return USE_RULES.find((rule) => rule.word.test(text))?.id ?? OTHER.id;
+}
+
+export interface ProductGroup {
+  readonly id: UseGroupId;
+  readonly title: string;
+  readonly items: readonly ProductCard[];
+}
+
+/** The products by the use their type names, in the fixed order with the rest last; each group keeps the record's order, and a use no product names has none. */
+export function productGroups(items: readonly ProductCard[]): readonly ProductGroup[] {
+  return [...USE_RULES, OTHER].flatMap(({ id, title }) => {
+    const members = items.filter((item) => useGroupOf(item.type) === id);
+    return members.length === 0 ? [] : [{ id, title, items: members }];
+  });
+}
+
+/** A group's place on the page, which its jump link leads to. */
+export function groupAnchor(id: UseGroupId): string {
+  return `products-${id}`;
+}
+
+// ---------------------------------------------------------------- the photographs
+
+/** Where each of the record's photographs goes on the fittings page; each file once. */
+export interface FittingsPhotos {
+  /** The hero, to the window's edges; null when the record has none. */
+  readonly opener: ImageView | null;
+  /** One photograph left over: the head shows it under the name. */
+  readonly head: ImageView | null;
+  /** None, or two and more left over: the row. */
+  readonly row: readonly ImageView[];
+}
+
+/**
+ * The hero opens the page. The record's other photographs, each once and without the editorial's own (its section
+ * shows it): one alone stands under the name in the head, two and more form the row. No photograph is lost.
+ */
+export function fittingsPhotos(view: CollectionView): FittingsPhotos {
+  const opener = view.media.hero;
+  const editorial = view.editorial?.image ?? null;
+  const rest = stageImages(view).filter((image) => image.src !== opener?.src && image.src !== editorial?.src);
+  const [only] = rest;
+  return rest.length === 1 && only !== undefined ? { opener, head: only, row: [] } : { opener, head: null, row: rest };
+}
+
+// ---------------------------------------------------------------- the head
+
+/** The labels of a designer's key fact, plain. */
+const DESIGNER_LABELS: readonly string[] = ["σχεδιαστησ", "σχεδιαστεσ", "σχεδιασμοσ"];
+
+/** The record's designer, from its key facts, or undefined. */
+export function designerOf(view: Pick<CollectionView, "keyFacts">): SpecRowView | undefined {
+  return view.keyFacts.find((fact) => DESIGNER_LABELS.includes(plain(fact.label)));
+}
+
+/** What the head states: the designer under the name, the facts and the fact sentences beside it. */
+export interface FittingsStatements extends HeadStatements {
+  /** Stated once, under the name, so the fact list leaves it out. */
+  readonly designer?: SpecRowView;
+}
+
+/** The head's statements (headStatements), with the designer taken out of the facts to stand under the name. */
+export function fittingsStatements(view: CollectionView, appLabel: (application: Application) => string): FittingsStatements {
+  const { facts, notes } = headStatements(view, appLabel);
+  const designer = designerOf(view);
+  if (designer === undefined) return { facts, notes };
+  return { designer, facts: facts.filter((fact) => plain(fact.label) !== plain(designer.label)), notes };
+}
+
+/** A catalogue as the record names its document, in Greek or as the source writes it. */
+const CATALOGUE = /καταλογ|catalog/u;
+
+/** The record's catalogue: the first document it names one, for the head's action; undefined when it has none. */
+export function catalogueOf(downloads: readonly DownloadView[]): DownloadView | undefined {
+  return downloads.find((download) => CATALOGUE.test(plain(download.label)));
+}
+
+// ---------------------------------------------------------------- a cell's finishes
+
+/** A cell shows four finishes, then counts the rest, as the reference does. */
+export const FINISH_DOTS = 4;
+
+export interface FinishDots {
+  readonly shown: readonly CardFinishView[];
+  /** How many more the product has, «+N». */
+  readonly rest: number;
+}
+
+export function finishDots(finishes: readonly CardFinishView[], max: number = FINISH_DOTS): FinishDots {
+  if (!Number.isInteger(max) || max < 1) throw new RangeError(`A cell shows a positive whole number of finishes, not ${max}`);
+  const shown = finishes.slice(0, max);
+  return { shown, rest: finishes.length - shown.length };
+}
+
+// ---------------------------------------------------------------- the sizes and the page index
+
+/** Whether the record states a size row, on a surface or without one: the page shows them in a section of their own. */
+export function hasSizeRows(view: Pick<CollectionView, "formats">): boolean {
+  return Object.values(view.formats).some((rows) => rows.length > 0);
+}
+
+export type FittingsSectionId = "photos" | "products" | "sizes" | "configurator" | "editorial" | "documents" | "similar";
+
+/** The fittings page's sections, in its one order, after the head and before the enquiry band. */
+export const FITTINGS_SECTION_ORDER: readonly FittingsSectionId[] = ["photos", "products", "sizes", "configurator", "editorial", "documents", "similar"];
+
+export interface FittingsSectionEntry {
+  readonly id: FittingsSectionId;
+  readonly label: string;
+}
+
+/** What the page shows that the record alone does not decide: the row of photographs and the slots' parts. */
+export interface FittingsPresence {
+  readonly photos: boolean;
+  readonly configurator: boolean;
+  readonly similar: boolean;
+}
+
+/** The sections the page shows, in the one order, with the page index's labels. */
+export function fittingsSections(view: CollectionView, presence: FittingsPresence): readonly FittingsSectionEntry[] {
+  const labels: Readonly<Record<FittingsSectionId, string | null>> = {
+    photos: presence.photos ? "Φωτογραφίες" : null,
+    products: view.products.items.length > 0 ? productUnits(familyOf(view.category)).title : null,
+    sizes: hasSizeRows(view) ? "Μεγέθη" : null,
+    configurator: presence.configurator ? "Διαμόρφωση" : null,
+    editorial: view.editorial === undefined ? null : "Η συλλογή",
+    documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view) : null,
+    similar: presence.similar ? SIMILAR_TITLE : null,
+  };
+  return FITTINGS_SECTION_ORDER.flatMap((id) => {
+    const label = labels[id];
+    return label === null ? [] : [{ id, label }];
+  });
+}

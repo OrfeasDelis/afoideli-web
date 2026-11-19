@@ -2,8 +2,8 @@
 // a name, one specific line and two or three facts, with its own href.
 import { pathFor } from "../routes.ts";
 import type { Brand, Collection, Product } from "../schemas/index.ts";
-import type { BrandCard, CollectionCard, List, ProductCard } from "../views.ts";
-import { imageView, optionView, texts } from "./common.ts";
+import type { BrandCard, CardFinishView, CollectionCard, List, ProductCard } from "../views.ts";
+import { imageView, optionView, text, texts } from "./common.ts";
 import { recommended, refView } from "./context.ts";
 import type { Context } from "./context.ts";
 
@@ -46,6 +46,21 @@ export function productCard(ctx: Context, product: Product): ProductCard {
     imageMode: product.imageMode,
     href: pathFor("product", product.slug, ctx.locale),
   };
+}
+
+/** The finishes a product's own record documents, in its order, each with the manufacturer's material image or null. */
+function documentedFinishes(ctx: Context, product: Product): readonly CardFinishView[] {
+  return product.finishes.filter((finish) => finish.status === "documented").map((finish) => ({ name: text(ctx, finish.name), swatch: finish.swatch }));
+}
+
+/**
+ * A product's card on its collection's page (round 15, the fittings layout's cells): the card, with the finishes its
+ * record documents when it documents any. Every other card (listings, brand pages, related products) stays as it was.
+ */
+export function collectionProductCard(ctx: Context, product: Product): ProductCard {
+  const card = productCard(ctx, product);
+  const finishes = documentedFinishes(ctx, product);
+  return finishes.length === 0 ? card : { ...card, finishes };
 }
 
 export function listOf<T>(items: readonly T[]): List<T> {

@@ -237,6 +237,28 @@ describe("collections", () => {
   it("returns null for a slug that names no collection", async () => {
     expect(await review().getCollection("el", "brand-a")).toBeNull();
   });
+
+  it("gives the cards on a collection's page the finishes their sources document, with the material images, and no other card", async () => {
+    const swatch = "/media/products/brand-a-product-1/finish-1.webp";
+    const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["finishes"], [
+      { id: "finish-1", name: "Finish one", swatch, status: "documented" },
+      { id: "finish-2", name: { el: "Φινίρισμα δύο", en: "Finish two" }, swatch: null, status: "documented" },
+      { id: "finish-3", name: "Finish three", swatch: null, status: "unknown" },
+    ]);
+    const api = createContentApi(createMemorySource(files, { publicFiles: memoryPublicFiles({ [swatch]: { size: 1 } }) }), { stage: "review" });
+
+    expect((await api.getCollection("el", "brand-a-collection-1"))?.products.items[0]?.finishes).toEqual([
+      { name: "Finish one", swatch },
+      { name: "Φινίρισμα δύο", swatch: null },
+    ]);
+    expect((await api.getCollection("en", "brand-a-collection-1"))?.products.items[0]?.finishes?.[1]).toEqual({ name: "Finish two", swatch: null });
+    expect((await api.listProducts("el", { collection: "brand-a-collection-1" })).items[0]).not.toHaveProperty("finishes");
+    expect((await api.getBrand("el", "brand-a"))?.products.items[0]).not.toHaveProperty("finishes");
+  });
+
+  it("leaves the finishes out of a collection's card whose source documents none", async () => {
+    expect((await review().getCollection("el", "brand-a-collection-1"))?.products.items[0]).not.toHaveProperty("finishes");
+  });
 });
 
 describe("products", () => {

@@ -207,6 +207,12 @@ export interface CollectionCard {
   readonly href: string;
 }
 
+/** A product's finish as its card shows it on its collection's page (round 15): its name, and the manufacturer's material image or null. */
+export interface CardFinishView {
+  readonly name: string;
+  readonly swatch: string | null;
+}
+
 /** The system's ModelCard data. `imageMode` is the system's Model.media: isolated images are contained, never cropped. */
 export interface ProductCard {
   readonly id: string;
@@ -219,6 +225,11 @@ export interface ProductCard {
   readonly summary: string;
   /** The facts that tell the product apart, as a source states them; the content records give none yet. */
   readonly facts?: readonly string[];
+  /**
+   * On its collection's page only (round 15, the fittings layout's cells): the finishes the product's own record
+   * documents, in its order; left out when it documents none, and on every other card.
+   */
+  readonly finishes?: readonly CardFinishView[];
   readonly image: ImageView | null;
   readonly imageMode: ImageMode;
   readonly href: string;

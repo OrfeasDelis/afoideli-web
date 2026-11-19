@@ -10,7 +10,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { CollectionPage } from "@/components/floor-bath/collection";
 import type { CollectionView, ImageView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
-import { collection, FITTINGS, KITCHEN, MINIMAL, photo, TILE } from "./collection-fixtures";
+import { collection, KITCHEN, MINIMAL, photo, SANITARY, TILE } from "./collection-fixtures";
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
 class QuietObserver {
@@ -55,7 +55,7 @@ describe("which layout a record takes", () => {
   it("gives a tiles record the tile layout and every other family the standard template, by the record's category", () => {
     expect(render(PAGE).container.querySelector("main.fb-collection.fb-collection--tile")).not.toBeNull();
     cleanup();
-    for (const view of [FITTINGS, KITCHEN, MINIMAL]) {
+    for (const view of [SANITARY, KITCHEN, MINIMAL]) {
       const { container } = render(view);
       expect(container.querySelector(".fb-collection--tile")).toBeNull();
       expect(container.querySelector(".fb-collection-head")).not.toBeNull();
