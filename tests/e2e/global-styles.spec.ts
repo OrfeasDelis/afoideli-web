@@ -10,14 +10,21 @@ import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 import { FONT_VARIABLE } from "../../scripts/build-tokens.ts";
 import { openHydrated, ROUTE_ANNOUNCER } from "./hydration.ts";
+import { previewRouteBuilt } from "./preview-build.ts";
 
 /** Prints the overlay markup. It runs as a separate Node process: jsdom cannot load in a Playwright worker (see there). */
 const OVERLAY_FIXTURE = fileURLToPath(new URL("../fixtures/overlay-fixture.ts", import.meta.url));
 
+// The shell and the container rules are the first design system's (bundle.css). Since round 13 the site's own pages
+// load the Floor + Bath layer over it, which remaps its layout tokens, and since the prototype they are served in Greek
+// only. The system stands as it was written on the preview route, in both languages, so its shell is read there. The
+// font test below still reads Home: the face is the site's.
+const SHELL = "/ds-preview";
 const PAGES = [
-  { lang: "el", path: "/" },
-  { lang: "en", path: "/en" },
+  { lang: "el", path: SHELL },
+  { lang: "en", path: `/en${SHELL}` },
 ] as const;
+const SHELL_NEEDS_PREVIEW = "The design system's shell is read on the preview route: a build made with DS_PREVIEW off has none";
 
 // Next.js places its own elements in <body> beside the layout's .ad-page: scripts and an empty <div hidden> (its
 // metadata boundary), neither displayed, and its route announcer (ROUTE_ANNOUNCER, hydration.ts). Nothing else may be
@@ -94,6 +101,7 @@ async function measureOverlays(page: Page): Promise<OverlayLayout> {
 
 for (const { lang, path } of PAGES) {
   test(`${lang}: body has no margin, and div.ad-page is its direct child and holds the page`, async ({ page }) => {
+    test.skip(previewRouteBuilt() !== "on", SHELL_NEEDS_PREVIEW);
     await openHydrated(page, path);
     const shell = await page.evaluate(() => {
       const body = getComputedStyle(document.body);
@@ -120,7 +128,8 @@ for (const { lang, path } of PAGES) {
 }
 
 test("container rules switch at 600 and 1024px: .ad-wrap takes the layout margin tokens", async ({ page }) => {
-  await openHydrated(page, "/");
+  test.skip(previewRouteBuilt() !== "on", SHELL_NEEDS_PREVIEW);
+  await openHydrated(page, SHELL);
   const breakpoints = await page.evaluate(() => {
     const root = getComputedStyle(document.documentElement);
     return [root.getPropertyValue("--layout-bp-md").trim(), root.getPropertyValue("--layout-bp-lg").trim()];
@@ -207,7 +216,8 @@ test("Greek and Latin text in .ad-page renders in the next/font Manrope face at 
 });
 
 test("the system's drawers and toast stay fixed to the window when the page scrolls", async ({ page }) => {
-  await openHydrated(page, "/");
+  test.skip(previewRouteBuilt() !== "on", SHELL_NEEDS_PREVIEW);
+  await openHydrated(page, SHELL);
   await page.evaluate(
     ({ html, spacerHeight }) => {
       const host = document.querySelector("body > div.ad-page");
