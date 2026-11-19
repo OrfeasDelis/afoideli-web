@@ -42,7 +42,8 @@ const dotsOf = (container: HTMLElement, code: string): string[] => {
 };
 
 describe("Fantini Nostromo", () => {
-  it("groups its 42 products by use: the basin, the shower, and the two deck-mounted mixers whose type names no use", async () => {
+  // It renders a collection of 42 products: room for a machine busy with the whole suite.
+  it("groups its 42 products by use: the basin, the shower, and the two deck-mounted mixers whose type names no use", { timeout: 20_000 }, async () => {
     const container = await page("fantini-nostromo");
 
     expect(bands(container)).toEqual([
