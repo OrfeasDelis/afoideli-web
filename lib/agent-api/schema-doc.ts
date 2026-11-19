@@ -89,6 +89,7 @@ function build(): Readonly<Record<string, unknown>> {
       requestsPerAddress: limits.REQUESTS_PER_ADDRESS,
       uploadsPerKey: limits.UPLOADS_PER_KEY,
       uploadsPerAddress: limits.UPLOADS_PER_ADDRESS,
+      heavyRequestsPerKey: limits.HEAVY_REQUESTS_PER_KEY,
     },
     fieldGuide: "scraping/README.md, 'What the collection page shows from a record', says which record field feeds which page section",
   };

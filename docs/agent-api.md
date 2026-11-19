@@ -260,6 +260,7 @@ address, just after someone with the password asked for it.
 | Note / reason | 500 / 2,000 characters |
 | Requests | 600 a minute per key, 1,200 per address |
 | Uploads (every `PUT`) | 120 a minute per key, 240 per address |
+| Requests that check the whole site (`GET /content`, validate, submit, publish, revert) | 30 a minute per key |
 | Failed authentication (API and site password alike) | 10 per address in 15 minutes lock it out for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 across all addresses in 15 minutes stop every attempt for 15 minutes |
 | A change waiting for another to finish | 15 seconds, then `503 busy` |
 

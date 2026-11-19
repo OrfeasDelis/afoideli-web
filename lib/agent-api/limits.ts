@@ -32,6 +32,11 @@ export const REQUESTS_PER_ADDRESS: WindowLimit = { limit: 1200, windowMs: MINUTE
 /** Uploads (every PUT), per key and per client address. */
 export const UPLOADS_PER_KEY: WindowLimit = { limit: 120, windowMs: MINUTE };
 export const UPLOADS_PER_ADDRESS: WindowLimit = { limit: 240, windowMs: MINUTE };
+/**
+ * Requests that read the whole content folder and public/'s image headers (the content list, validate, submit, publish,
+ * revert), per key: each costs a few hundred milliseconds, so the general limit alone would let one key keep a core busy.
+ */
+export const HEAVY_REQUESTS_PER_KEY: WindowLimit = { limit: 30, windowMs: MINUTE };
 
 /** Failed authentication: the same policy as the site password's (lib/security/rate-limit.ts). */
 export { FAILED_AUTHENTICATION };

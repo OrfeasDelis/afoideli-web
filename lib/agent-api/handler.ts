@@ -23,7 +23,7 @@ import { authenticate } from "./auth.ts";
 import type { Caller } from "./auth.ts";
 import { absent, failure, success } from "./envelope.ts";
 import { AgentApiError, isAgentApiError } from "./errors.ts";
-import { FAILED_AUTHENTICATION, REQUESTS_PER_ADDRESS, REQUESTS_PER_KEY, UPLOADS_PER_ADDRESS, UPLOADS_PER_KEY } from "./limits.ts";
+import { FAILED_AUTHENTICATION, HEAVY_REQUESTS_PER_KEY, REQUESTS_PER_ADDRESS, REQUESTS_PER_KEY, UPLOADS_PER_ADDRESS, UPLOADS_PER_KEY } from "./limits.ts";
 import { isChangesetId, isPublishId } from "./paths.ts";
 import { apiSegments, matchRoute, METHODS } from "./routes.ts";
 import type { ActionName } from "./routes.ts";
@@ -36,6 +36,7 @@ export interface ApiLimiters {
   readonly requestsPerAddress: WindowLimiter;
   readonly uploadsPerKey: WindowLimiter;
   readonly uploadsPerAddress: WindowLimiter;
+  readonly heavyPerKey: WindowLimiter;
 }
 
 export interface ApiDeps {
@@ -51,8 +52,12 @@ export function createLimiters(now?: Clock): ApiLimiters {
     requestsPerAddress: createWindowLimiter(REQUESTS_PER_ADDRESS, options),
     uploadsPerKey: createWindowLimiter(UPLOADS_PER_KEY, options),
     uploadsPerAddress: createWindowLimiter(UPLOADS_PER_ADDRESS, options),
+    heavyPerKey: createWindowLimiter(HEAVY_REQUESTS_PER_KEY, options),
   };
 }
+
+/** The actions that read the whole content folder (HEAVY_REQUESTS_PER_KEY). */
+const HEAVY: ReadonlySet<ActionName> = new Set(["listContent", "validate", "submit", "publish", "revert"]);
 
 const ACTIONS: Readonly<Record<ActionName, Action>> = {
   status: read.status,
@@ -159,6 +164,10 @@ export async function handleRequest(request: Request, deps: ApiDeps | null): Pro
     const { route, rest } = found.match;
     id = found.match.id;
     if (route.owner && caller.role !== "owner") throw new AgentApiError("forbidden", "only the owner key may do this");
+    if (HEAVY.has(route.action)) {
+      const wait = deps.limiters.heavyPerKey.hit(caller.digest);
+      if (wait > 0) throw new AgentApiError("rate_limited", "too many checks of the whole site: wait and try again", { headers: retryAfter(wait) });
+    }
     const outcome = await ACTIONS[route.action]({ services: deps.services, caller, request, id, rest });
     if (MUTATING.has(method)) await audit("ok", outcome.status, caller, outcome.changeset ?? id, outcome.publish);
     return success(outcome.data, outcome.status);

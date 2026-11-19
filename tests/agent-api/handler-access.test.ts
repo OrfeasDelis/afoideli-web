@@ -124,6 +124,21 @@ describe("rate limits", () => {
     expect((await harness.call("GET", `${API}/status`, { key: harness.ownerKey, address: "192.0.2.1" })).status).toBe(200);
   });
 
+  it("limit the requests that read the whole site (list, validate, submit, publish, revert) more strictly", async () => {
+    harness = await createHarness();
+    const id = await newChangesetIn(harness);
+    for (let i = 0; i < 15; i += 1) {
+      expect((await harness.call("GET", `${API}/content`)).status).toBe(200);
+      expect((await harness.call("POST", `${API}/changesets/${id}/validate`)).status).toBe(200);
+    }
+    const limited = await harness.call("POST", `${API}/changesets/${id}/validate`);
+    expect(limited.status).toBe(429);
+    expect(limited.body?.error?.code).toBe("rate_limited");
+    expect((await harness.call("GET", `${API}/changesets/${id}`)).status).toBe(200);
+    harness.clock.advance(60_000);
+    expect((await harness.call("GET", `${API}/content`)).status).toBe(200);
+  });
+
   it("limit uploads per key apart from other requests", async () => {
     harness = await createHarness();
     const id = await newChangesetIn(harness);
