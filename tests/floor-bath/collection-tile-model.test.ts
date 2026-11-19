@@ -7,6 +7,8 @@ import { rowEdges, similarCollections } from "@/components/floor-bath/collection
 import {
   aboutText,
   BAND_MIN_RATIO,
+  OPENER_MIN_RATIO,
+  openerShape,
   rangeHeading,
   rangeTabs,
   showsAbout,
@@ -28,12 +30,24 @@ const TILES = familyOf("tiles");
 const appLabel = (application: Application): string => application;
 
 describe("suitsBand", () => {
-  it("takes a photograph for the wide band only when it is landscape enough for a 21:9 crop", () => {
-    expect(BAND_MIN_RATIO).toBeGreaterThan(1);
+  it("takes a photograph for the wide band only when a 21:9 crop keeps at least three quarters of its height", () => {
+    expect(BAND_MIN_RATIO / (21 / 9)).toBeGreaterThanOrEqual(0.75);
     expect(suitsBand(landscape("w"))).toBe(true);
-    expect(suitsBand(photo("p", { width: 1300, height: 1000 }))).toBe(true);
-    expect(suitsBand(photo("p", { width: 1200, height: 1000 }))).toBe(false);
+    expect(suitsBand(photo("p", { width: 1750, height: 1000 }))).toBe(true);
+    expect(suitsBand(photo("p", { width: 1700, height: 1000 }))).toBe(false);
+    expect(suitsBand(photo("p", { width: 1300, height: 1000 }))).toBe(false);
     expect(suitsBand(tall("t"))).toBe(false);
+  });
+});
+
+describe("openerShape", () => {
+  it("opens a hero at least 4:3 wide across the window, and a portrait or square one as a split", () => {
+    expect(OPENER_MIN_RATIO).toBeCloseTo(4 / 3);
+    expect(openerShape(photo("h", { width: 1600, height: 1140 }))).toBe("wide");
+    expect(openerShape(photo("h", { width: 1200, height: 900 }))).toBe("wide");
+    expect(openerShape(photo("h", { width: 1199, height: 900 }))).toBe("split");
+    expect(openerShape(photo("h", { width: 1000, height: 1000 }))).toBe("split");
+    expect(openerShape(photo("h", { width: 658, height: 980 }))).toBe("split");
   });
 });
 
@@ -75,6 +89,18 @@ describe("tilePhotos", () => {
 
     expect(srcs(photos.about)).toEqual(["ed"]);
     expect(srcs(photos.gallery)).toEqual(["p1", "p2", "p3"]);
+  });
+
+  it("keeps the editorial's own caption and rows when its file also fills another slot", () => {
+    const own = tall("ed", { caption: "Λεζάντα του κειμένου", shown: [{ role: "floor", product: "Πλακάκι δοκιμής c1", size: null, href: "#range" }] });
+    const view = collection({
+      media: { hero: tall("hero"), card: tall("hero"), portraits: [tall("ed"), tall("p2")] },
+      editorial: { title: "Τίτλος δοκιμής", body: "Κείμενο δοκιμής.", image: own },
+    });
+    const photos = tilePhotos(view);
+
+    expect(photos.about[0]).toEqual(own);
+    expect(srcs(photos.about)).toEqual(["ed", "p2"]);
   });
 
   it("pairs the last two photographs in the about split rather than leave one alone in a row", () => {
@@ -167,7 +193,8 @@ describe("the range band", () => {
 });
 
 describe("slabOptions", () => {
-  const slab = (src: string) => ({ src, width: 960, height: 1200, alt: "" });
+  // The slab's own frame (13.5rem at 4:5), the largest it is drawn: the record gives no pixel size for a material image.
+  const slab = (src: string) => ({ src, width: 216, height: 270, alt: "" });
 
   it("shows each colour's material image on the chosen surface, and nothing in place of a pair without one", () => {
     expect(slabOptions(TILE, "s1")).toEqual([

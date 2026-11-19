@@ -1,14 +1,18 @@
 // @vitest-environment jsdom
 // The tile layout (round 15): a tiles record's collection page in the order of the reference collection page the user
-// chose, in this site's own design. The opener on the hero with the one h1 and the one action on a solid panel; the about
-// split with what the head stated; a landscape band; the other photographs as a row or a grid by the visitor's choice; the
-// range band on a light ground, its tabs and slabs working with the keyboard; files beside the showrooms; similar
-// collections with what each counts; the enquiry once. Every other family keeps the standard template.
+// chose, in this site's own design. The opener by its hero's shape, with the one h1 and the one action on a solid panel;
+// the about split with what the head stated; a landscape band; the other photographs as a row or a grid by the visitor's
+// choice; files beside the showrooms; similar collections with what each counts; the enquiry once. Every other family
+// keeps the standard template. The range band's tests are in collection-tile-range.test.tsx.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { CollectionPage } from "@/components/floor-bath/collection";
+import { SIMILAR_SIZES } from "@/components/floor-bath/collection/shared/model";
+import { OPENER_SIZES } from "@/components/floor-bath/collection/tile/model";
+import { ShowroomsSection } from "@/components/floor-bath/home/ShowroomsSection";
 import type { CollectionView, ImageView } from "@/lib/content";
+import elMessages from "../../messages/el.json";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { collection, KITCHEN, MINIMAL, photo, SANITARY, TILE } from "./collection-fixtures";
 
@@ -49,7 +53,6 @@ const render = (view: CollectionView, extra: Partial<Parameters<typeof Collectio
 const sectionIds = (container: HTMLElement): string[] => [...container.querySelectorAll("main section[id]")].map((section) => section.id);
 const factsOf = (scope: Element): string[][] =>
   [...scope.querySelectorAll(".fb-collection-facts > div")].map((fact) => [fact.querySelector("dt")?.textContent ?? "", fact.querySelector("dd")?.textContent ?? ""]);
-const rangePanel = (container: HTMLElement): HTMLElement => within(container.querySelector("#range") as HTMLElement).getByRole("tabpanel");
 
 describe("which layout a record takes", () => {
   it("gives a tiles record the tile layout and every other family the standard template, by the record's category", () => {
@@ -109,13 +112,30 @@ describe("the opener", () => {
     expect(within(opener).getByRole("button", { pressed: false })).toBeInTheDocument();
   });
 
-  it("lays the hero to the window's edges under the panel, and names what it shows below it", () => {
+  it("opens a portrait hero as a split: the panel beside the photograph in the system's 4:5 frame, what it shows below", () => {
     const { container } = render(PAGE);
     const opener = container.querySelector(".fb-tile-opener") as HTMLElement;
+    const media = opener.querySelector(".fb-tile-opener__media") as HTMLElement;
 
-    expect(opener.querySelector(".fb-tile-opener__media img")).toHaveAttribute("alt", PAGE.media.hero?.alt);
+    expect(opener).toHaveClass("fb-tile-opener--split");
+    expect(opener).not.toHaveClass("fb-tile-opener--wide");
+    expect(media.querySelector("img")).toHaveAttribute("alt", PAGE.media.hero?.alt);
+    expect(media.querySelector("img")).toHaveAttribute("sizes", OPENER_SIZES.split);
+    // The split's frame is the system's ratio, set by the stylesheet: no shape of its own on the element.
+    expect(media).not.toHaveAttribute("style");
     expect(opener.querySelector(".fb-tile-opener__panel img")).toBeNull();
     expect(opener.querySelector(".fb-tile-opener__shown")).toHaveTextContent("Πλακάκι δοκιμής c1");
+  });
+
+  it("opens a landscape hero across the window, in a frame of the photograph's own shape", () => {
+    const { container } = render({ ...PAGE, media: { ...PAGE.media, hero: landscape("hero") } });
+    const opener = container.querySelector(".fb-tile-opener") as HTMLElement;
+    const media = opener.querySelector(".fb-tile-opener__media") as HTMLElement;
+
+    expect(opener).toHaveClass("fb-tile-opener--wide");
+    expect(media.style.getPropertyValue("--fb-hero-ratio")).toBe("2100 / 900");
+    expect(media.querySelector("img")).toHaveAttribute("sizes", OPENER_SIZES.wide);
+    expect(within(opener).getByRole("heading", { level: 1 })).toHaveTextContent(PAGE.name);
   });
 
   it("opens on the page's ground, with no photograph and no placeholder, for a record without a hero", () => {
@@ -215,92 +235,6 @@ describe("the band and the photographs", () => {
   });
 });
 
-describe("the range band", () => {
-  it("is a light band whose tabs name what the record has, one panel shown at a time", () => {
-    const { container } = render(PAGE);
-    const range = container.querySelector("#range") as HTMLElement;
-    const tabs = within(range).getAllByRole("tab");
-
-    expect(range).toHaveClass("fb-tile-range");
-    expect(within(range).getByRole("tablist")).toHaveAccessibleName("Χρώματα και επιφάνειες");
-    expect(tabs.map((tab) => tab.textContent)).toEqual(["Χρώματα", "Μεγέθη και πάχη"]);
-    expect(tabs.map((tab) => tab.getAttribute("aria-selected"))).toEqual(["true", "false"]);
-    expect(within(range).getAllByRole("tabpanel")).toHaveLength(1);
-    expect(rangePanel(container)).toHaveAccessibleName("Χρώματα");
-  });
-
-  it("moves between tabs with the arrow keys, Home and End, the tab stop following the choice", () => {
-    const { container } = render(PAGE);
-    const range = container.querySelector("#range") as HTMLElement;
-    const [colours, sizes] = within(range).getAllByRole("tab") as [HTMLElement, HTMLElement];
-
-    colours.focus();
-    fireEvent.keyDown(colours, { key: "ArrowRight" });
-    expect(sizes).toHaveAttribute("aria-selected", "true");
-    expect(sizes).toHaveFocus();
-    expect([colours.tabIndex, sizes.tabIndex]).toEqual([-1, 0]);
-    expect(rangePanel(container).querySelector("table")).toHaveTextContent("Surface Two");
-    fireEvent.keyDown(sizes, { key: "ArrowRight" });
-    expect(colours).toHaveAttribute("aria-selected", "true");
-    fireEvent.keyDown(colours, { key: "End" });
-    expect(sizes).toHaveFocus();
-    fireEvent.keyDown(sizes, { key: "Home" });
-    expect(colours).toHaveFocus();
-  });
-
-  it("chooses a colour by its slab and shows that colour's sizes and codes on the chosen surface", () => {
-    const { container } = render(PAGE);
-    const panel = rangePanel(container);
-    const slabs = within(panel).getByRole("radiogroup", { name: /Χρώμα/ });
-
-    expect(within(slabs).getByRole("radio", { name: /Option c1/ })).toHaveAttribute("aria-checked", "true");
-    expect(panel.querySelector(".ad-formatlist")).toHaveTextContent("T-001");
-    fireEvent.click(within(slabs).getByRole("radio", { name: /Option c2/ }));
-    expect(panel.querySelector(".ad-formatlist")).toHaveTextContent("T-002");
-    expect(slabs).toHaveTextContent("Κατόπιν ερωτήματος");
-  });
-
-  it("shows each slab in the chosen surface's material image, and none for a pair without one", () => {
-    const { container } = render(PAGE);
-    const panel = rangePanel(container);
-    const images = (): (string | null)[] => [...panel.querySelectorAll(".ad-swatch")].map((swatch) => swatch.querySelector("img")?.getAttribute("src") ?? null);
-
-    expect(images().map((src) => src?.includes("m-c1-s1") || src?.includes("m-c2-s1"))).toEqual([true, true]);
-    fireEvent.click(within(panel).getByRole("radio", { name: "Surface Two" }));
-    expect(images()[0]).toContain("m-c1-s2");
-    expect(images()[1]).toBeNull();
-    expect(panel.querySelector(".ad-formatlist")).toHaveTextContent("T-003");
-  });
-
-  it("shows the colours as plain slabs and the surfaces in their own tab when no material image ties them", () => {
-    const { container } = render({ ...PAGE, material: {}, formats: {} });
-    const range = container.querySelector("#range") as HTMLElement;
-
-    expect(within(range).getAllByRole("tab").map((tab) => tab.textContent)).toEqual(["Χρώματα", "Επιφάνειες"]);
-    expect(within(rangePanel(container)).queryAllByRole("radio")).toEqual([]);
-    expect(rangePanel(container).querySelectorAll(".fb-tile-slab img")).toHaveLength(2);
-    fireEvent.click(within(range).getByRole("tab", { name: "Επιφάνειες" }));
-    expect(rangePanel(container)).toHaveTextContent("Ανάγλυφη επιφάνεια");
-  });
-
-  it("shows the system's placeholder for a colour without an image, and the colours by name when none has one", () => {
-    const one: CollectionView = { ...PAGE, material: {}, formats: {}, colours: TILE.colours.map((colour, index) => (index === 1 ? { ...colour, swatch: null } : colour)) };
-    const { container } = render(one);
-    expect(rangePanel(container).querySelectorAll(".ad-media--empty")).toHaveLength(1);
-    cleanup();
-    const none = { ...one, colours: one.colours.map((colour) => ({ ...colour, swatch: null })) };
-    const names = render(none).container;
-    expect(rangePanel(names).querySelector(".ad-media--empty")).toBeNull();
-    expect(rangePanel(names)).toHaveTextContent("Option c1");
-  });
-
-  it("is left out with no tabs for a record with no range data", () => {
-    const { container } = render({ ...MINIMAL, category: "tiles" });
-    expect(container.querySelector("#range")).toBeNull();
-    expect(container.querySelector('[role="tablist"]')).toBeNull();
-  });
-});
-
 describe("files, showrooms, similar collections and the enquiry", () => {
   it("keeps the files with the technical data in one closed disclosure, beside the showrooms", () => {
     const { container } = render(PAGE);
@@ -327,6 +261,22 @@ describe("files, showrooms, similar collections and the enquiry", () => {
     expect(within(similar).getByRole("heading", { level: 2 })).toHaveTextContent("Παρόμοιες συλλογές");
     expect([...similar.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual(["/collections/a", "/collections/b"]);
     expect([...(similar.querySelector(".ad-facts")?.querySelectorAll("li") ?? [])].map((item) => item.textContent)).toEqual(["2 χρώματα", "2 πάχη"]);
+    // Four across from 1051px: each card's image is fetched for a quarter of the page, not a third.
+    for (const image of similar.querySelectorAll("img")) expect(image).toHaveAttribute("sizes", SIMILAR_SIZES);
+  });
+
+  it("states the showrooms in the words Home states them, read from the one place both read", () => {
+    const words = elMessages.site.showrooms;
+    const { container } = render(PAGE);
+    const showrooms = container.querySelector("#showrooms") as HTMLElement;
+
+    expect(showrooms.querySelector(".kicker")).toHaveTextContent(words.destinations);
+    expect(within(showrooms).getByRole("link")).toHaveTextContent(words.planVisit);
+    cleanup();
+    const room = { id: "room", name: "Showroom δοκιμής", address: ["Οδός 1"], href: "/showrooms/room", photo: null };
+    const home = renderClient(<ShowroomsSection showrooms={[room]} />).container;
+    expect(home.querySelector(".kicker")).toHaveTextContent(words.destinations);
+    expect(home.querySelector("a")).toHaveTextContent(words.planVisit);
   });
 
   it("states the enquiry once, as the form at the end of the page", () => {

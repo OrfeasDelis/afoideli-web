@@ -2,8 +2,8 @@
    reference collection page the user chose, drawn in the Floor + Bath design. It stands on the collection page's rhythm
    (collection.css: --fb-c-space between sections, --fb-c-gap inside them, the names' and reading sizes) and on its
    breakpoints, 761px and 1051px. Tokens only, no colour literal; the system's ratios for every frame; no new ink band; no
-   uppercase beyond the system's own kicker; motion on colour only, none under reduced motion. The range band is in
-   collection-tile-range.css. */
+   uppercase beyond the system's own kicker; motion on colour only, none under reduced motion. The opener is in
+   collection-tile-opener.css, the range band in collection-tile-range.css. */
 
 /* ---------- The trail ---------- */
 .fb-tile-crumb {
@@ -13,69 +13,7 @@
   margin-bottom: var(--fb-c-gap);
 }
 
-/* ---------- The opener: the hero to the window's edges, the name on a panel of the page's own ground ----------
-   Below 761px the photograph (4:5) comes first and the panel follows it. From 761px the photograph is as tall as the
-   window under the header and the trail, and the panel sits at its foot, centred; the hero's caption follows under it. */
-.fb-tile-opener {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-}
-.fb-tile-opener__media {
-  position: relative;
-  overflow: hidden;
-  aspect-ratio: var(--aspect-gallery);
-  background: var(--img-contain-bg);
-}
-.fb-tile-opener__media img {
-  object-fit: cover;
-}
-.fb-tile-opener__panel {
-  position: relative;
-  display: grid;
-  justify-items: center;
-  gap: var(--fb-c-gap);
-  padding: var(--s-row) var(--g) 0;
-  background: var(--paper);
-  text-align: center;
-}
-.fb-tile-opener__panel > * {
-  max-width: 100%;
-  margin: 0;
-}
-.fb-tile-opener__panel .kicker {
-  color: var(--color-text-secondary);
-}
-.fb-tile-opener__panel .kicker a {
-  color: var(--ink);
-  text-decoration: none;
-}
-.fb-tile-opener__panel .kicker a:hover {
-  text-decoration: underline;
-}
-.site-frame .fb-tile-opener h1 {
-  font-size: var(--fb-c-name);
-  font-weight: var(--weight-medium);
-  letter-spacing: -0.035em;
-  line-height: 1.02;
-  overflow-wrap: anywhere;
-  hyphens: auto;
-}
-.fb-tile-opener__lead {
-  max-width: 60ch;
-  font-size: var(--fb-c-read);
-  line-height: var(--leading-body);
-  color: var(--ink);
-}
-.fb-tile-opener__panel .fb-actions {
-  justify-content: center;
-}
-.fb-tile-opener__shown {
-  padding-top: var(--fb-c-gap);
-}
-.site-frame .fb-tile-opener__shown :is(.fb-collection-caption, .ad-shown) {
-  max-width: 60ch;
-  margin-top: 0;
-}
+/* ---------- The opener: in collection-tile-opener.css, loaded right after this file ---------- */
 
 /* ---------- Photographs: a frame of the system's ratio, what it shows under it ---------- */
 .fb-tile-figure {
@@ -289,29 +227,10 @@
   min-width: 0;
 }
 
-/* ---------- From 761px: the panel on the photograph's foot, the about split side by side, two across ---------- */
+/* ---------- From 761px: the about split side by side, two across ---------- */
 @media (min-width: 761px) {
   .fb-tile-photos {
     --fb-tile-photo: 46vw;
-  }
-  .fb-tile-opener {
-    grid-template-rows: minmax(0, 1fr) auto auto;
-  }
-  /* As tall as the window under the header and the trail (two steps and the trail's own 28px). */
-  .fb-tile-opener__media {
-    grid-area: 1 / 1 / 3 / 2;
-    min-height: calc(100svh - var(--header-h) - 2 * var(--fb-c-gap) - 28px);
-    aspect-ratio: auto;
-  }
-  .fb-tile-opener__panel {
-    grid-area: 2 / 1 / 3 / 2;
-    align-self: end;
-    justify-self: center;
-    width: min(100% - 2 * var(--g), 46rem);
-    padding: var(--s-row) var(--gap);
-  }
-  .fb-tile-opener__shown {
-    grid-area: 3 / 1 / 4 / 2;
   }
   .fb-tile-about__grid,
   .fb-tile-photos--grid .fb-tile-photos__list,

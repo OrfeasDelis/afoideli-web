@@ -18,12 +18,31 @@ const CONFIGURATOR_TITLE = "Διαμόρφωση";
 
 // ---------------------------------------------------------------- the photographs
 
-/** A photograph at least this much wider than tall suits the wide band: a 21:9 crop keeps most of it. */
-export const BAND_MIN_RATIO = 1.3;
+/** A photograph at least this much wider than tall suits the wide band: a 21:9 crop keeps three quarters of its height. */
+export const BAND_MIN_RATIO = 1.75;
 
 export function suitsBand(image: ImageView): boolean {
   return image.width >= image.height * BAND_MIN_RATIO;
 }
+
+/** A hero at least this much wider than tall (4:3) runs to the window's edges; a narrower one stands beside the panel. */
+export const OPENER_MIN_RATIO = 4 / 3;
+
+/** How the opener lays out its hero: across the window in the photograph's own shape, or as a split in the system's 4:5. */
+export type OpenerShape = "wide" | "split";
+
+export function openerShape(image: ImageView): OpenerShape {
+  return image.width >= image.height * OPENER_MIN_RATIO ? "wide" : "split";
+}
+
+/**
+ * The hero's slot, for next/image: the window's width across it; in the split, the 4:5 frame beside the panel, at most
+ * 40vw and 38.4rem wide from 761px, the window's width on a phone (collection-tile.css, the opener).
+ */
+export const OPENER_SIZES: Readonly<Record<OpenerShape, string>> = {
+  wide: "100vw",
+  split: "(min-width: 1536px) 615px, (min-width: 761px) 40vw, 100vw",
+};
 
 /** Where each of the record's photographs goes on the tile page; each file once. */
 export interface TilePhotos {
@@ -47,11 +66,14 @@ const without = (images: readonly ImageView[], ...taken: readonly (ImageView | n
  * The hero opens the page. The about split takes the editorial's own photograph when the record has an editorial, else
  * the first portrait-shaped photograph; the band takes the wide photograph, else another, only when it is landscape
  * (suitsBand); the rest form the row. One photograph left over joins the about split as a pair rather than stand alone.
+ * Where the editorial's file also fills another slot, the editorial's view of it is kept: its caption and its rows name
+ * what that photograph shows beside the editorial's words.
  */
 export function tilePhotos(view: CollectionView): TilePhotos {
   const opener = view.media.hero;
   const editorial = view.editorial?.image ?? null;
-  const pool = without(unique([...(view.media.portraits ?? []), view.media.wide, view.media.card, editorial]), opener);
+  const own = (image: ImageView): ImageView => (editorial !== null && image.src === editorial.src ? editorial : image);
+  const pool = without(unique([...(view.media.portraits ?? []), view.media.wide, view.media.card, editorial]), opener).map(own);
   const chosen = pool.find((image) => image.src === editorial?.src) ?? pool.find((image) => !suitsBand(image));
   const band = without(unique([view.media.wide, ...pool]), opener, chosen).find(suitsBand) ?? null;
   const lead = chosen ?? without(pool, band)[0];
@@ -115,8 +137,14 @@ export function rangeHeading(view: CollectionView, family: Family): string {
   return view.surfaces.length > 0 ? SURFACES_TITLE : SIZES_TITLE;
 }
 
-/** A slab's image size for next/image: the frame (CSS, 4:5) sizes it, the file keeps its own pixels. */
-const SLAB = { width: 960, height: 1200 } as const;
+/**
+ * A slab's frame for next/image: the largest a slab is drawn, 13.5rem at 4:5 (collection-tile-range.css). The record
+ * gives no pixel size for a material image, and the frame covers it, so the frame's own size is the honest one.
+ */
+const SLAB = { width: 216, height: 270 } as const;
+
+/** A slab's slot: two to a row on a phone, at most 13.5rem (216px) anywhere else. Slabs lie far below the fold: lazy. */
+export const SLAB_SIZES = "(max-width: 480px) 50vw, 216px";
 
 /**
  * The colours as slabs: on a chosen surface, each colour's material image for that pair (the close-up, else the pair's

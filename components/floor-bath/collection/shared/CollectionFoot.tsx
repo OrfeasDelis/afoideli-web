@@ -5,6 +5,7 @@
 // to the showrooms' index, promising nothing (no response time, no stock, no price). The reference's third column, the
 // enquiry, is the form that closes the page (EnquirySection), which the opener's action leads to: the page states the
 // enquiry once. Then up to four similar collections, each the collection card with what its own record counts.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ds/Button";
 import { Downloads } from "@/components/ds/Downloads";
@@ -14,7 +15,7 @@ import type { CollectionView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { documentsTitle } from "../model";
 import { TechDisclosure } from "../TechDisclosure";
-import { SIMILAR_TITLE } from "./model";
+import { SIMILAR_SIZES, SIMILAR_TITLE } from "./model";
 
 /** Whether the record has files or technical data for the files column. */
 const hasFiles = (view: CollectionView): boolean => view.downloads.length > 0 || view.technical !== undefined;
@@ -31,12 +32,14 @@ function Files({ view }: { readonly view: CollectionView }): ReactElement {
   );
 }
 
+/** The showrooms in Home's own words (messages, site.showrooms), with the link to their index. */
 function Showrooms(): ReactElement {
+  const t = useTranslations("site.showrooms");
   return (
     <section id="showrooms" className="fb-tile-help__col fb-tile-help__col--showrooms" aria-labelledby="showrooms-title">
-      <p className="kicker">Δύο προορισμοί στην Αθήνα</p>
+      <p className="kicker">{t("destinations")}</p>
       <h2 id="showrooms-title">Showrooms</h2>
-      <ArrowLink href={HREF.showrooms}>Προγραμματίστε επίσκεψη</ArrowLink>
+      <ArrowLink href={HREF.showrooms}>{t("planVisit")}</ArrowLink>
     </section>
   );
 }
@@ -58,7 +61,7 @@ export function FilesAndShowrooms({ view }: { readonly view: CollectionView }): 
 export function SimilarSection({ collections }: { readonly collections: readonly CollectionView[] }): ReactElement {
   return (
     <CollectionSection id="similar" kicker="Δείτε επίσης" title={SIMILAR_TITLE} className="fb-tile-similar">
-      <div className="fb-tile-similar__grid">{collections.map((record) => countedCollectionCard(record))}</div>
+      <div className="fb-tile-similar__grid">{collections.map((record) => countedCollectionCard(record, false, SIMILAR_SIZES))}</div>
     </CollectionSection>
   );
 }

@@ -15,12 +15,9 @@ import type { CollectionView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { explorerProps, matrixProps, optionsWord, showsExplorer, type Family } from "../model";
 import { Surfaces } from "../RangeSection";
-import { rangeHeading, slabOptions, type RangeTab, type RangeTabId } from "./model";
+import { rangeHeading, SLAB_SIZES, slabOptions, type RangeTab, type RangeTabId } from "./model";
 import { TileColours } from "./TileColours";
 import { TileTabs } from "./TileTabs";
-
-/** A slab's slot: about 220px wide from 1051px, about half the column on a phone. */
-const SLAB_SIZES = "(min-width: 1051px) 240px, (min-width: 761px) 30vw, 50vw";
 
 /** The colours shown, not chosen: a slab each, or their names when no colour has an image. */
 function SlabList({ options }: { readonly options: readonly SwatchOption[] }): ReactElement {

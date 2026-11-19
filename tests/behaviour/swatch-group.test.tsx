@@ -230,6 +230,23 @@ describe("SwatchGroup", () => {
     expect(changes.mock.calls).toEqual([[morvan.id], [pierreVive.colours[3].id]]);
   });
 
+  it("loads its chips at once and at their own width, as the system does, and lazily at a slot's width when given one", () => {
+    const own = renderClient(<SwatchGroup {...swatchGroupProps(colours("el"))} />).container.querySelectorAll(".ad-swatch img");
+    expect(own.length).toBeGreaterThan(0);
+    for (const image of own) {
+      expect(image).toHaveAttribute("loading", "eager");
+      expect(image).not.toHaveAttribute("sizes");
+    }
+    cleanup();
+    const slot = "(max-width: 480px) 50vw, 216px";
+    const lazy = renderClient(<SwatchGroup {...swatchGroupProps(colours("el"))} imageSizes={slot} />).container.querySelectorAll(".ad-swatch img");
+    expect(lazy.length).toBe(own.length);
+    for (const image of lazy) {
+      expect(image).toHaveAttribute("loading", "lazy");
+      expect(image).toHaveAttribute("sizes", slot);
+    }
+  });
+
   it("lists options without material images by name, in the system's segmented control, with their notes", async () => {
     const user = userEvent.setup();
     const { ds, tpl } = MESSAGES.el;

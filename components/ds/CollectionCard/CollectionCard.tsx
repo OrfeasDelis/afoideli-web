@@ -33,6 +33,8 @@ export interface CollectionCardProps {
   /** Loads the image at once: the cards in the first view. */
   readonly eager?: boolean;
   readonly state?: PreviewState;
+  /** A prototype addition (round 15): next/image's `sizes` for a grid that is not three across; the three-across slot by default. */
+  readonly sizes?: string;
 }
 
 export function CollectionCard({
@@ -46,11 +48,12 @@ export function CollectionCard({
   image,
   eager,
   state,
+  sizes = SIZES_CARD_THREE,
 }: CollectionCardProps): ReactElement {
   return (
     <article className={cx("ad-card", "ad-card--collection", state)}>
       <div className="ad-card__media">
-        <Media image={image} ratio="4x5" eager={eager} sizes={SIZES_CARD_THREE} />
+        <Media image={image} ratio="4x5" eager={eager} sizes={sizes} />
         <SaveToggle item={cardItem("collection", { id, name, brand, href, image })} />
       </div>
       <div className="ad-card__body">

@@ -37,6 +37,12 @@ export function rowEdges({ scrollLeft, clientWidth, scrollWidth }: RowMeasure): 
 /** How many other collections the page offers at most. */
 export const SIMILAR_LIMIT = 4;
 
+/**
+ * A similar collection's card image, for next/image: four across from 1051px, two from 761px, one below
+ * (collection-tile.css), in the page's column (the margins 3vw, the gaps 1.4vw) and at most 351px in the widest column.
+ */
+export const SIMILAR_SIZES = "(min-width: 1560px) 351px, (min-width: 1051px) 23vw, (min-width: 761px) 47vw, calc(100vw - 36px)";
+
 /** Up to `limit` other collections of the record's category, those of its own sub-category first, each in the given order. */
 export function similarCollections(view: CollectionView, candidates: readonly CollectionView[], limit: number = SIMILAR_LIMIT): readonly CollectionView[] {
   if (view.category === null) return [];

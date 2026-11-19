@@ -15,6 +15,7 @@ import { choiceOf } from "@/components/ds/RangeExplorer/selection";
 import { SaveToggle } from "@/components/ds/SaveButton";
 import { SwatchGroup, type SwatchOption } from "@/components/ds/Swatch";
 import { firstChoice } from "@/components/ds/Swatch/options";
+import { SLAB_SIZES } from "./model";
 
 export interface TileColoursProps {
   /** The explorer's data (explorerProps): colours, surfaces with descriptions, size rows with codes, material, legend. */
@@ -39,7 +40,7 @@ export function TileColours({ explorer, slabs, legend, enquiryHref }: TileColour
   return (
     <div className="fb-tile-colours">
       <div className="fb-tile-slabs fb-tile-slabs--choose">
-        <SwatchGroup legend={legend} options={options} size="lg" max={Math.max(options.length, 1)} value={colourId} onValueChange={setColourId} />
+        <SwatchGroup legend={legend} options={options} size="lg" max={Math.max(options.length, 1)} value={colourId} onValueChange={setColourId} imageSizes={SLAB_SIZES} />
       </div>
       <div className="fb-tile-colours__detail">
         <SurfaceControl legend={ds("surface")} description={choice.surface.description} surfaces={explorer.surfaces} group={surfaces} />

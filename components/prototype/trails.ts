@@ -17,10 +17,8 @@ export function categoryTrail(id: string): Trail {
   return [...HOME_TRAIL, { href: categoryHref(id), label: categoryLabel(id) }];
 }
 
-/** «3 συλλογές»: a real count with its unit. */
-export function countLabel(value: number, unit: { readonly one: string; readonly other: string }): string {
-  return `${value} ${value === 1 ? unit.one : unit.other}`;
-}
+/** «3 συλλογές»: a real count with its unit (count-label.ts, which imports nothing, so client components can use it). */
+export { countLabel } from "./count-label";
 
 /** Home, the category page, then any ancestors between it and the page: the trail of a collection or product page. */
 export function detailTrail(category: { readonly href: string; readonly label: string }, ...between: Trail): Trail {

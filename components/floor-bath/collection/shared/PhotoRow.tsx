@@ -11,7 +11,7 @@ import { useEffect, useRef, useState, type ReactElement, type RefObject, type UI
 import { useRovingRadioGroup } from "@/components/ds/behaviour";
 import { IconButton } from "@/components/ds/Button";
 import { useMediaQuery } from "@/components/floor-bath/useMediaQuery";
-import { countLabel } from "@/components/prototype/trails";
+import { countLabel } from "@/components/prototype/count-label";
 import type { ImageView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { CollectionFigure } from "./CollectionFigure";

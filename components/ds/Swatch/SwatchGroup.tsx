@@ -35,6 +35,8 @@ export interface SwatchGroupFields {
   readonly max?: number;
   /** The option chosen first, or null for none; left out, the first option that can be chosen. */
   readonly defaultValue?: string | null;
+  /** A prototype addition (round 15): the chips' slot for next/image, which then loads them lazily (Swatch). */
+  readonly imageSizes?: string;
 }
 
 export interface SwatchGroupProps extends SwatchGroupFields {
@@ -77,7 +79,7 @@ function SwatchRest({ count, children }: SwatchRestProps): ReactElement {
   );
 }
 
-export function SwatchGroup({ legend, options, size, max, defaultValue, value, onValueChange }: SwatchGroupProps): ReactElement | null {
+export function SwatchGroup({ legend, options, size, max, defaultValue, value, onValueChange, imageSizes }: SwatchGroupProps): ReactElement | null {
   const ds = useTranslations("ds");
   const legendId = useId();
   const group = useRovingRadioGroup({
@@ -90,7 +92,7 @@ export function SwatchGroup({ legend, options, size, max, defaultValue, value, o
   if (options.length === 0) return null;
   const groupProps = { ...group.groupProps, onKeyDown: fromRadios(group.groupProps.onKeyDown), "aria-labelledby": legendId };
   const swatch = (option: SwatchOption): ReactElement => (
-    <Swatch key={option.value} option={option} size={size} radio={group.radioProps(option.value)} />
+    <Swatch key={option.value} option={option} size={size} radio={group.radioProps(option.value)} imageSizes={imageSizes} />
   );
   const choice = options.find((option) => option.value === group.value)?.name ?? "";
   return (

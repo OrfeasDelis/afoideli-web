@@ -1,9 +1,11 @@
 // Home's showrooms (section.home-showrooms of the design's Home page): a compact heading and two cards, one for each showroom,
 // each linking to the showroom's page. The card's small paragraph is the showroom's real address (the design's descriptive
 // sentences are not facts the site holds). A showroom whose photograph has not been supplied shows the system's pending frame.
-// Copy: the design's, in Greek, a draft for the client.
+// Copy: the design's, in Greek, a draft for the client. The kicker and the link's words are messages (site.showrooms), which
+// the collection pages' foot reads too (round 15).
 import Image from "next/image";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Plus } from "@/components/floor-bath/Plus";
 
@@ -16,12 +18,13 @@ export interface ShowroomCard {
 }
 
 export function ShowroomsSection({ showrooms }: { readonly showrooms: readonly ShowroomCard[] }): ReactElement {
+  const t = useTranslations("site.showrooms");
   return (
     <section className="home-showrooms rule fb-home-showrooms" aria-labelledby="home-showrooms-title">
       <div className="shell">
         <div className="compact-heading">
           <div>
-            <p className="kicker">Δύο προορισμοί στην Αθήνα</p>
+            <p className="kicker">{t("destinations")}</p>
             <h2 id="home-showrooms-title">Δείτε το υλικό σε πραγματική κλίμακα.</h2>
           </div>
           <p>Και τα δύο showrooms προσφέρουν συμβουλευτική, δείγματα και άμεση πρόσβαση σε ολόκληρη τη βιβλιοθήκη προϊόντων.</p>
@@ -43,7 +46,8 @@ export function ShowroomsSection({ showrooms }: { readonly showrooms: readonly S
                 <h3>{room.name}</h3>
                 <p className="fb-home-showroom__address">{room.address.join(", ")}</p>
                 <b>
-                  Προγραμματίστε επίσκεψη <Plus />
+                  {`${t("planVisit")} `}
+                  <Plus />
                 </b>
               </div>
             </Link>

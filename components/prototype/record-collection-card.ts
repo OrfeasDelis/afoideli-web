@@ -48,8 +48,11 @@ export function countedFacts(record: CollectionView): readonly string[] {
   ];
 }
 
-/** A collection record's card with what it counts of itself, at its page's address (the tile page's similar collections). */
-export function countedCollectionCard(record: CollectionView, eager = false): ReactElement {
+/**
+ * A collection record's card with what it counts of itself, at its page's address (the similar collections at a
+ * collection page's foot), its image fetched for the grid's slot when `sizes` names one.
+ */
+export function countedCollectionCard(record: CollectionView, eager = false, sizes?: string): ReactElement {
   return createElement(CollectionCard, {
     key: record.id,
     id: record.id,
@@ -61,6 +64,7 @@ export function countedCollectionCard(record: CollectionView, eager = false): Re
     colours: [],
     image: record.media.card,
     eager,
+    ...(sizes === undefined ? {} : { sizes }),
   });
 }
 

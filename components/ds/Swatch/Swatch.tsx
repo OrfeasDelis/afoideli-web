@@ -24,15 +24,30 @@ export interface SwatchProps {
   /** What the group's radio hook gives the option (step 1.8): its state, tab stop, ref and click, spread last. */
   readonly radio?: RadioProps;
   readonly state?: PreviewState;
+  /**
+   * A prototype addition (round 15): next/image's `sizes` for a chip drawn larger than the system's, far below the fold
+   * (the tile page's slabs). Given, the image loads lazily at that slot's width; left out, it loads at once at its own
+   * width, as tpl.swatch's chips do.
+   */
+  readonly imageSizes?: string;
+}
+
+interface ChipProps {
+  readonly swatch: ImageView;
+  readonly status: SwatchStatus;
+  readonly imageSizes?: string;
 }
 
 /** The chip's content: the material image, decorative; else the plus of an unknown option; else nothing. */
-function Chip({ swatch, status }: { readonly swatch: ImageView; readonly status: SwatchStatus }): ReactElement | null {
-  if (swatch?.src) return <Image src={swatch.src} alt="" width={swatch.width} height={swatch.height} loading="eager" />;
+function Chip({ swatch, status, imageSizes }: ChipProps): ReactElement | null {
+  if (swatch?.src) {
+    const loading = imageSizes === undefined ? ({ loading: "eager" } as const) : ({ loading: "lazy", sizes: imageSizes } as const);
+    return <Image src={swatch.src} alt="" width={swatch.width} height={swatch.height} {...loading} />;
+  }
   return status === "unknown" ? <Icon name="plus" className="ad-icon--sm" /> : null;
 }
 
-export function Swatch({ option, size, checked = false, radio, state }: SwatchProps): ReactElement {
+export function Swatch({ option, size, checked = false, radio, state, imageSizes }: SwatchProps): ReactElement {
   const note = useOptionNote()(option);
   const status = option.status ?? "documented";
   const unavailable = status === "unavailable";
@@ -53,7 +68,7 @@ export function Swatch({ option, size, checked = false, radio, state }: SwatchPr
       {...radio}
     >
       <span className="ad-swatch__chip">
-        <Chip swatch={option.swatch} status={status} />
+        <Chip swatch={option.swatch} status={status} imageSizes={imageSizes} />
       </span>
       <span className="ad-swatch__name">
         {option.name}

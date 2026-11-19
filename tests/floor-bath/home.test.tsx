@@ -10,6 +10,7 @@ import { CategoriesSection, type CategoryTile } from "@/components/floor-bath/ho
 import { CompanyBand } from "@/components/floor-bath/home/CompanyBand";
 import { Hero, type HeroWorld } from "@/components/floor-bath/home/Hero";
 import { ShowroomsSection } from "@/components/floor-bath/home/ShowroomsSection";
+import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
 
@@ -248,7 +249,7 @@ describe("ShowroomsSection", () => {
   ] as const;
 
   it("shows a card for each showroom with its number, name, real address and a link to its page", () => {
-    render(<ShowroomsSection showrooms={ROOMS} />);
+    renderClient(<ShowroomsSection showrooms={ROOMS} />);
     const first = screen.getByRole("link", { name: /Περιστέρι/ });
     expect(first).toHaveAttribute("href", "/showrooms/peristeri");
     expect(first).toHaveTextContent("Showroom 01");
@@ -260,7 +261,7 @@ describe("ShowroomsSection", () => {
   });
 
   it("shows the photograph when there is one and the labelled pending frame when there is not", () => {
-    render(<ShowroomsSection showrooms={ROOMS} />);
+    renderClient(<ShowroomsSection showrooms={ROOMS} />);
     expect(screen.getByAltText("Το showroom στο Περιστέρι")).toBeInTheDocument();
     expect(screen.getAllByRole("img", { name: "Εικόνα σε αναμονή" })).toHaveLength(1);
   });
