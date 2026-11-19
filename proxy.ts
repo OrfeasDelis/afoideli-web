@@ -3,7 +3,8 @@ import createMiddleware from "next-intl/middleware";
 import { routing } from "./i18n/routing";
 import { getEnv } from "./lib/env";
 import { API_CONTENT_SECURITY_POLICY, CONTENT_SECURITY_POLICY, contentSecurityPolicy, createNonce, runtimeMode } from "./lib/security/headers";
-import { isApiPath, isPagePath, isReadablePath } from "./lib/security/paths";
+import { isOptimizableImagePath } from "./lib/security/images";
+import { isApiPath, isFilePath, isReadablePath } from "./lib/security/paths";
 import { siteGateFromEnv, type GateDecision, type SiteGate } from "./lib/security/site-gate";
 
 // Rewrites unprefixed paths to the Greek pages and redirects /el/… to the unprefixed path.
@@ -39,13 +40,26 @@ function refused(decision: Exclude<GateDecision, { kind: "pass" }>): NextRespons
 }
 
 /**
- * A file of public/ or of the build (a path with an extension, or under /_next): passed on untouched, with no page policy
- * and no language handling, as before the proxy ran for files at all; only a path written with an escape answers 400. No
- * file's address needs one, and Next.js would resolve /%6Dedia/… to /media/… while matching next.config.ts's header rules
- * against the address as written, so the file would go out without its folder's policy (lib/security/headers.ts).
+ * A file of public/ or of the build (lib/security/paths.ts, isFilePath): passed on untouched, with no page policy and no
+ * language handling; only a path written with an escape answers 400. No file's address needs one, and Next.js would
+ * resolve /%6Dedia/… to /media/… while matching next.config.ts's header rules against the address as written, so the
+ * file would go out without its folder's policy (lib/security/headers.ts). The image optimizer answers 400 here to an
+ * address it does not serve (lib/security/images.ts), before Next.js reads it, logs it or fetches it: an address with
+ * an escape sequence would otherwise reach the server's log as it is.
  */
-function passFile(pathname: string): NextResponse {
-  return pathname.includes("%") ? new NextResponse("Bad Request", { status: 400, headers: TEXT }) : NextResponse.next();
+function passFile(pathname: string, searchParams: URLSearchParams): NextResponse {
+  if (pathname.includes("%")) return new NextResponse("Bad Request", { status: 400, headers: TEXT });
+  if (pathname === "/_next/image" && !isOptimizableImagePath(searchParams.get("url") ?? "")) return new NextResponse("Bad Request", { status: 400, headers: TEXT });
+  return NextResponse.next();
+}
+
+/** The path decoded as Next.js would read it, or as it is when it cannot be decoded. */
+function decodedOrSame(pathname: string): string {
+  try {
+    return decodeURIComponent(pathname);
+  } catch {
+    return pathname;
+  }
 }
 
 /** Whether decoding the path gives an API path: the API is reached by its plain address only, never an escaped one. */
@@ -66,7 +80,8 @@ export default function proxy(request: NextRequest): NextResponse {
   const { pathname, searchParams } = request.nextUrl;
   const decision = siteGate().check({ method: request.method, pathname, searchParams, headers: request.headers });
   if (decision.kind !== "pass") return refused(decision);
-  if (!isPagePath(pathname)) return passFile(pathname);
+  // A file's path written with escapes (/%6Dedia/…) is a file's path too, and answers 400 in passFile.
+  if (isFilePath(pathname) || isFilePath(decodedOrSame(pathname))) return passFile(pathname, searchParams);
   const policy = contentSecurityPolicy(MODE, createNonce());
   // A path next-intl would decode into a broken address answers 400 here, rather than 500 further on (lib/security/paths.ts).
   if (!isReadablePath(pathname) || isEscapedApiPath(pathname)) {
@@ -81,6 +96,6 @@ export default function proxy(request: NextRequest): NextResponse {
 export const config = {
   // Every path but the agent API's (/api, which answers JSON with its own keys and policy, lib/agent-api): the site
   // password covers pages, photographs, the image optimizer and Next.js's own files alike. Pages then go through next-intl
-  // and take the page policy; files pass untouched (isPagePath).
+  // and take the page policy; files pass untouched (isFilePath).
   matcher: "/((?!api(?:/|$)).*)",
 };

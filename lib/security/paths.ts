@@ -3,6 +3,7 @@
 // address it then hands on is one Next.js answers with 500 (or, after the redirect, sends the visitor to). A path that
 // cannot be decoded at all (an escape that is no UTF-8) ends in 500 as well. The site's own addresses are plain ASCII
 // slugs, so no page is lost by answering such a path 400.
+import { IMAGE_FOLDERS } from "./images.ts";
 
 /** A "%" that does not begin an escape of two hexadecimal digits. */
 const BROKEN_ESCAPE = /%(?![0-9A-Fa-f]{2})/u;
@@ -21,14 +22,19 @@ export function isApiPath(pathname: string): boolean {
   return pathname === "/api" || pathname.startsWith("/api/");
 }
 
+/** The dotted addresses a route of app/ answers, served as files are: app/robots.ts. */
+export const ROUTE_FILES: readonly string[] = ["/robots.txt"];
+
 /**
- * Whether a path is a page's: what proxy.ts's matcher selected before it also ran for files, "/((?!_next|_vercel|.*\..*).*)",
- * less the agent API. A file (an extension) and Next.js's own addresses (_next, _vercel) are not pages; next-intl's
- * routing and the page policy apply to pages only. tests/security/proxy.test.ts holds this to Next.js's own reading of that
- * matcher.
+ * Whether a path is a file's, which passes the proxy untouched (no page policy, no language handling): Next.js's own
+ * (/_next/, /_vercel/), a dotted path under an image folder (public/ holds files there only, and next.config.ts's
+ * header rules give each of those paths its strict policy, even when no file is there), or a route of ROUTE_FILES.
+ * Every other path is a page's, a dotted one included: Next.js answers it with the Not found page, which takes the page
+ * policy and its nonce like every page. tests/security/proxy.test.ts fails when public/ gains a file elsewhere, or app/
+ * a route for a dotted address.
  */
-export function isPagePath(pathname: string): boolean {
-  if (!pathname.startsWith("/") || isApiPath(pathname)) return false;
-  const rest = pathname.slice(1);
-  return !rest.startsWith("_next") && !rest.startsWith("_vercel") && !rest.includes(".");
+export function isFilePath(pathname: string): boolean {
+  if (pathname.startsWith("/_next/") || pathname.startsWith("/_vercel/")) return true;
+  if (!pathname.includes(".")) return false;
+  return ROUTE_FILES.includes(pathname) || IMAGE_FOLDERS.some((folder) => pathname.startsWith(folder));
 }

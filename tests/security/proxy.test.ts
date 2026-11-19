@@ -3,13 +3,15 @@
 // hands request headers on as x-middleware-request-<name>. next-intl's routing is unchanged: an unprefixed path is
 // rewritten to the Greek page, /el/… redirects to the unprefixed path. Under Vitest NODE_ENV is "test", which is
 // production for the policy. No colour or font literal appears here: npm run verify scans this file too.
+import { readdirSync } from "node:fs";
+import { join, relative, sep } from "node:path";
 import * as pageStaticInfo from "next/dist/build/analysis/get-page-static-info";
 import { getScriptNonceFromHeader } from "next/dist/server/app-render/get-script-nonce-from-header";
 import { getMiddlewareRouteMatcher } from "next/dist/shared/lib/router/utils/middleware-route-matcher";
 import { NextRequest } from "next/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { contentSecurityPolicy } from "@/lib/security/headers";
-import { isPagePath } from "@/lib/security/paths";
+import { isFilePath } from "@/lib/security/paths";
 import { sha256Hex } from "@/lib/security/secrets";
 import proxy, { config } from "../../proxy.ts";
 
@@ -105,15 +107,49 @@ describe("proxy.ts", () => {
     expect(runsOn(path)).toBe(true);
   });
 
-  it.each(PATHS)("gives %s the language handling and the page policy exactly when the matcher before did", (path) => {
+  /** The paths among PATHS that are files: Next.js's own, an image folder's, or a route's (app/robots.ts). */
+  const FILES = new Set(["/media/kronos/kore/kore-p4-1.webp", "/brands/fantini.svg", "/_next/static/chunks/a.js", "/_next/image", "/_vercel/insights", "/robots.txt"]);
+
+  it.each(PATHS)("gives %s the language handling and the page policy unless it is a file", (path) => {
     const response = call(path);
     const handled = nonceOf(response) !== undefined;
-    expect(handled).toBe(ranOnBefore(path));
-    expect(isPagePath(path)).toBe(ranOnBefore(path));
-    if (!handled) {
+    expect(isFilePath(path)).toBe(FILES.has(path));
+    expect(handled).toBe(!FILES.has(path));
+    // The image optimizer without the address of an image it serves answers 400 (below).
+    if (path === "/_next/image") expect(response.status).toBe(400);
+    else if (!handled) {
       expect(response.headers.get("x-middleware-next")).toBe("1");
       expect(response.headers.get("x-middleware-rewrite")).toBeNull();
     }
+  });
+
+  it("gives every page the old matcher handled the page policy still, and now the Not found page of a dotted path too", () => {
+    for (const path of PATHS) if (ranOnBefore(path)) expect(isFilePath(path)).toBe(false);
+    for (const path of ["/nope.html", "/products/a.b", "/favicon.ico", "/x.js"]) expect(nonceOf(call(path))).toBeDefined();
+  });
+
+  it("finds every file of public/ under an image folder, whose header rule gives its policy even when it is missing", () => {
+    const files = readdirSync("public", { recursive: true, withFileTypes: true }).filter((entry) => entry.isFile());
+    expect(files.length).toBeGreaterThan(100);
+    for (const entry of files) expect(isFilePath(`/${relative("public", join(entry.parentPath, entry.name)).split(sep).join("/")}`)).toBe(true);
+  });
+
+  it("knows every route of app/ that answers a dotted address", () => {
+    const routes = readdirSync("app", { recursive: true }).map(String).filter((file) => /(?:^|[\\/])(?:robots|sitemap|manifest|icon|apple-icon|opengraph-image|twitter-image|favicon)\.[a-z]+$/u.test(file));
+    expect(routes.map((file) => file.split(sep).join("/"))).toEqual(["robots.ts"]);
+    expect(isFilePath("/robots.txt")).toBe(true);
+  });
+
+  it.each([
+    ["a photograph of an image folder", "/_next/image?url=%2Fmedia%2Fkronos%2Fkore%2Fkore-p4-1.webp&w=640&q=75", "pass"],
+    ["an escape sequence in the address", "/_next/image?url=%2Fmedia%2F%1B%5B31mx.webp&w=640&q=75", 400],
+    ["a page's address", "/_next/image?url=%2Fcollections%2Fkronos-kore&w=640&q=75", 400],
+    ["no address", "/_next/image?w=640&q=75", 400],
+    ["another site", "/_next/image?url=https%3A%2F%2Fevil.example%2Fa.png&w=640&q=75", 400],
+  ])("answers the image optimizer for %s as it should", (_label, path, expected) => {
+    const response = call(path);
+    if (expected === "pass") expect(response.headers.get("x-middleware-next")).toBe("1");
+    else expect(response.status).toBe(expected);
   });
 
   it.each([
