@@ -88,17 +88,20 @@ describe("a gated site", () => {
     expect(gate.check(request("/", { authorization: basic("serve", SUPERVISOR) }))).toEqual({ kind: "challenge" });
   });
 
-  it("locks an address out after ten wrong passwords, for a growing time; another address still passes", () => {
+  it("answers wrong passwords from an address 429 after ten, for a growing time; the right one always passes", () => {
     const { gate, time } = gated();
     const wrong = (): ReturnType<typeof gate.check> => gate.check(request("/", { authorization: basic("x", "guess") }));
     for (let i = 0; i < 9; i += 1) expect(wrong()).toEqual({ kind: "challenge" });
     expect(wrong()).toEqual({ kind: "locked", retryAfterSeconds: 60 });
-    expect(gate.check(request("/", { authorization: basic("x", PASSWORD) }))).toEqual({ kind: "locked", retryAfterSeconds: 60 });
-    expect(gate.check(request("/", { authorization: basic("x", PASSWORD), "x-forwarded-for": "198.51.100.1" }))).toEqual({ kind: "pass" });
-    time.advance(60_000);
+    expect(wrong()).toEqual({ kind: "locked", retryAfterSeconds: 60 });
+    // Whoever names the owner's address cannot keep the owner out: a right password is never refused.
     expect(gate.check(request("/", { authorization: basic("x", PASSWORD) }))).toEqual({ kind: "pass" });
+    // A request without credentials is the browser asking for the prompt: always the challenge, never a 429.
+    expect(gate.check(request("/"))).toEqual({ kind: "challenge" });
+    time.advance(60_000);
     for (let i = 0; i < 10; i += 1) wrong();
-    expect(gate.check(request("/"))).toEqual({ kind: "locked", retryAfterSeconds: 120 });
+    expect(wrong()).toEqual({ kind: "locked", retryAfterSeconds: 120 });
+    expect(gate.check(request("/", { authorization: basic("x", PASSWORD) }))).toEqual({ kind: "pass" });
   });
 
   it.each([
@@ -111,14 +114,19 @@ describe("a gated site", () => {
     expect(gate.check(request("/", { authorization }))).toEqual({ kind: "locked", retryAfterSeconds: 60 });
   });
 
-  it("on alert after 100 wrong passwords across addresses, lets only addresses that gave the password lately try", () => {
+  it("on alert after 100 wrong passwords across addresses, answers a new address's wrong one 429, and its right one passes", () => {
     const { gate } = gated();
-    expect(gate.check(request("/", { authorization: basic("x", PASSWORD), "x-forwarded-for": "192.0.2.50" }))).toEqual({ kind: "pass" });
     for (let i = 0; i < 100; i += 1) gate.check(request("/", { authorization: basic("x", `guess ${i}`), "x-forwarded-for": `198.51.${Math.floor(i / 200)}.${i % 200}` }));
-    expect(gate.check(request("/", { authorization: basic("x", PASSWORD), "x-forwarded-for": "192.0.2.50" }))).toEqual({ kind: "pass" });
-    // An address never seen with the password is refused without its attempt being checked, for the alert's 15 minutes.
-    expect(gate.check(request("/", { authorization: basic("x", PASSWORD), "x-forwarded-for": "192.0.2.77" }))).toEqual({ kind: "locked", retryAfterSeconds: 900 });
+    expect(gate.check(request("/", { authorization: basic("x", PASSWORD), "x-forwarded-for": "192.0.2.77" }))).toEqual({ kind: "pass" });
     expect(gate.check(request("/", { authorization: basic("x", "one more guess"), "x-forwarded-for": "192.0.2.78" }))).toEqual({ kind: "locked", retryAfterSeconds: 900 });
+    expect(gate.check(request("/", { "x-forwarded-for": "192.0.2.79" }))).toEqual({ kind: "challenge" });
+  });
+
+  it("answers a wrong password the same, 401 or 429, whatever it is; the guard does not slow a right one", () => {
+    const { gate } = gated();
+    for (let i = 0; i < 10; i += 1) gate.check(request("/", { authorization: basic("x", "guess") }));
+    expect(gate.check(request("/", { authorization: basic("x", "a very different guess") }))).toEqual({ kind: "locked", retryAfterSeconds: 60 });
+    expect(gate.check(request("/", { authorization: "Basic !!!" }))).toEqual({ kind: "locked", retryAfterSeconds: 60 });
   });
 
   it("counts an IPv6 address by its /64: a new address in the same /64 is still locked out", () => {

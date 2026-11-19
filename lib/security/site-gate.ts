@@ -3,9 +3,11 @@
 // image optimizer, scripts and styles): proxy.ts runs this for every path but /api, which has its own keys. HTTP Basic
 // authentication: any user name, the password's SHA-256 compared in constant time with the configured digest (and with
 // the one-time digest npm run serve sets for its own checks of a new server process, SITE_ACCESS_SUPERVISOR_SHA256); a
-// neutral realm; no login page, no cookie, no session. A wrong password counts towards the same growing lock-out as a
-// wrong API key (FAILED_AUTHENTICATION); a request without credentials is a challenge, never a failure, since a browser
-// asks for the password that way.
+// neutral realm; no login page, no cookie, no session. A right password always passes. A wrong one counts towards a
+// growing lock-out with the same policy as the API's (FAILED_AUTHENTICATION, a guard of its own), which only turns the
+// answer to a wrong password from 401 into 429: it limits no guessing, so the password must be one npm run agent:keygen
+// made. A request without credentials is always a challenge, never a failure, since a browser asks for the password that
+// way.
 //
 // The image optimizer fetches the photograph it optimizes through the server's own router with a request of no headers at
 // all (next/dist/server/image-optimizer.js, fetchInternalImage), which cannot carry the visitor's password. So a GET with
@@ -121,15 +123,21 @@ export function createSiteGate(options: SiteGateOptions): SiteGate {
       if (digests.length === 0) return PASS;
       if (request.headers.get("host") === null) return request.method === "GET" && take(request.pathname) ? PASS : CHALLENGE;
       const password = basicPassword(request.headers.get("authorization"));
-      if (password !== null && password !== "" && options.supervisorDigest && sameDigest(sha256Hex(password), options.supervisorDigest)) return passed(request);
       const address = limitKeyOf(clientAddress(request.headers));
+      // A right password always passes, from any address and during any lock-out or alert: no one else's wrong attempts,
+      // and no X-Forwarded-For someone names, can keep out a visitor who has it.
+      if (password !== null && password !== "") {
+        if (options.supervisorDigest && sameDigest(sha256Hex(password), options.supervisorDigest)) return passed(request);
+        if (matchDigest(password, digests) !== -1) {
+          guard.succeed(address);
+          return passed(request);
+        }
+      }
+      // No credentials is a browser asking for the prompt: always the challenge, never counted, never a 429.
+      if (password === null) return CHALLENGE;
+      // A wrong password: 429 while its address is locked out (not counted), else counted, and 401 or, at the limit, 429.
       const locked = guard.lockedFor(address);
       if (locked > 0) return lockedOut(locked);
-      if (password === null) return CHALLENGE;
-      if (password !== "" && matchDigest(password, digests) !== -1) {
-        guard.succeed(address);
-        return passed(request);
-      }
       const after = guard.fail(address);
       return after > 0 ? lockedOut(after) : CHALLENGE;
     },

@@ -258,12 +258,24 @@ Without `npm run serve` (plain `npm start`), a publish lands on disk but the sit
 
 ## The site password
 
-One setting turns it on: `SITE_ACCESS_PASSWORD_SHA256`, the SHA-256 of a password (`npm run agent:keygen --
---site-password` makes a random one and prints both). Unset, the site is open. Set, every response of the site asks for
-it, pages and files alike: photographs, logos, the image optimizer, scripts, `robots.txt`. The browser asks once (HTTP
-Basic: any user name, the password) and remembers it; there is no login page, cookie or session. `/api` is not behind it:
-it has its own keys. Ten wrong passwords from one address lock it out (see "Limits"); a request without a password is not
-counted.
+One setting turns it on: `SITE_ACCESS_PASSWORD_SHA256`, the SHA-256 of a password that `npm run agent:keygen --
+--site-password` makes (18 random bytes) and prints with its digest. **Make it no other way**: the site holds only the
+digest and cannot tell a strong password from a weak one, and nothing limits how many passwords someone may try (see
+below), so a password chosen by hand is not protected against guessing. Unset, the site is open. Set, the site shows
+nothing without it, pages and files alike: photographs, logos, the image optimizer, scripts, `robots.txt`. The browser
+asks once (HTTP Basic: any user name, the password) and remembers it; there is no login page, cookie or session. `/api`
+is not behind it: it has its own keys. Next.js itself answers a few addresses before the password is asked: a doubled
+or trailing slash or a backslash (`//x`, `/x/`, `\x`) gets a `308` redirect to the cleaned address, which carries no
+content and leads to the password like any other.
+
+**A right password always passes**, from any address and whatever anyone else did. A wrong one counts against its
+address: after 10 in 15 minutes, that address's wrong passwords are answered `429` instead of `401`, for a minute that
+doubles each time up to a day; after 100 wrong passwords across all addresses in 15 minutes, for the next 15 minutes the
+wrong passwords of every address that has not given the right one in the last day are answered `429` and not counted. A
+request without a password is always answered `401`, the challenge that makes the browser ask for it, and is never
+counted. So this guard slows no one who has the password, and it limits no guessing either: every password is checked,
+and the answer says whether it was right. Failed site passwords are not written to the audit log, which holds the API's
+requests only.
 
 The image optimizer fetches the photograph it shrinks with a request of its own that carries no headers, so no password.
 Such a request (no `Host` header) is let through for a photograph only once per authenticated optimizer request for it,
@@ -285,27 +297,27 @@ address, just after someone with the password asked for it.
 | Requests | 600 a minute per key, 1,200 per address |
 | Uploads (every `PUT`) | 120 a minute per key, 240 per address |
 | Requests that check the whole site (`GET /content`, validate, submit, publish, revert) | 30 a minute per key |
-| Failed authentication (API and site password alike) | 10 per address in 15 minutes lock it out for 1 minute, doubling each time to a day (forgotten after a quiet day); after 100 across all addresses in 15 minutes, for the next 15 minutes only an address that authenticated in the last day may try; an IPv6 address counts by its /64 |
+| Wrong API keys and wrong site passwords (two guards, one policy) | 10 wrong in 15 minutes from one address: its wrong attempts are answered `429` for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 wrong across all addresses in 15 minutes: for 15 minutes the wrong attempts of addresses that did not authenticate in the last day are answered `429` and not counted; an IPv6 address counts by its /64. A right key or password always passes |
 | A change waiting for another to finish | 15 seconds, then `503 busy` |
 
-A right API key always passes, even from a locked-out address: a key is 32 random bytes, which no number of guesses
-finds, so no flood of wrong ones can keep the agent or the owner out. The site password does not pass from a locked-out
-address, since a password may be guessed. While the guard is on alert, an address that has not authenticated in the last
-day is refused without its attempt being checked: no number of addresses buys more than 100 guesses in 15 minutes, while
-visitors already in, whose browsers send the password with every request, go on as before; someone new waits for the
-alert to end. `npm run serve`'s own checks of a new server process use a one-time password that skips the guard, so a
-flood of wrong passwords cannot make a publish fail its checks. A refused attempt is written nowhere; a counted one goes
-to the audit log, so a flood adds at most the ceiling's lines.
+The two guards, one for the site password (in `proxy.ts`) and one for the API (in its handler), are separate, with the
+same policy. Neither refuses a right key or password, so neither can be used to keep anyone out; and neither limits
+guessing. What protects the keys and the site password is their length, 32 and 18 random bytes from `npm run
+agent:keygen`; `npm run serve`'s own checks of a new server process use a one-time password of 32 random bytes. A wrong
+API key that is counted goes to the audit log; one answered `429` is written nowhere, so a flood adds at most the
+ceiling's lines.
 
-These limits are kept in memory: they cover one server process, and a restart starts them from zero. A copy hosted on the
-internet also needs a limit at its edge (its proxy or CDN). Behind `npm run serve` an address is the visitor's own. Behind
-a tunnel that connects to `npm run serve` from this machine (cloudflared, ngrok), start it with `npm run serve --
---tunnel`: the front then takes the visitor's address from the last `X-Forwarded-For` entry, which the tunnel adds, for
-requests from this machine only. Without it every visitor of the tunnel comes from this machine's address, and one
-visitor's wrong passwords lock all of them out. On a bare `npm start` a client can name any address in
-`X-Forwarded-For` and so dodge every per-address limit, one guess per address it names. What protects the keys and the
-site password in every case is their length: 32 and 18 random bytes from `npm run agent:keygen`. A site password chosen
-by hand needs the same length.
+These limits are kept in memory: they cover one server process, and a restart, or a switch to a new server process,
+starts them from zero. A copy hosted on the internet also needs a limit at its edge (its proxy or CDN), which is the only
+thing that can slow guessing. Behind `npm run serve` an address is the visitor's own. Behind an HTTP tunnel that connects
+to `npm run serve` from this machine (cloudflared, `ngrok http`), start it with `npm run serve -- --tunnel`: the front
+then takes the visitor's address from the last `X-Forwarded-For` entry, which the tunnel adds, for requests from this
+machine only. Without it every visitor of the tunnel comes from this machine's address and shares one lock-out.
+**`--tunnel` is for HTTP tunnels only**: a TCP tunnel (`ngrok tcp`, `ssh -R`) adds no header, so with `--tunnel` any
+visitor could name any address. On a bare `npm start` a client can name any address in `X-Forwarded-For`: it can spread
+its wrong attempts over invented addresses, or charge them to someone else's address so that that address's wrong
+passwords are answered `429`; it cannot keep out anyone who has the password, and it gains nothing towards guessing,
+which no guard limits anyway.
 
 ## Error codes
 

@@ -1,13 +1,13 @@
 // The agent API's one entry (docs/agent-api.md), given every /api request by app/api/[[...path]]/route.ts through
 // lib/agent-api/index.ts. In order:
 //   1. With the API off, and for any /api path outside /api/agent/v1, a bare 404, the same for every path and method.
-//   2. A query is refused (no address takes one, so no key can travel in an address); a method other than GET, POST,
-//      PUT and DELETE answers 405.
-//   3. A right key passes. A missing or wrong key answers 429 from an address locked out for failed authentication (or,
+//   2. A right key passes. A missing or wrong key answers 429 from an address locked out for failed authentication (or,
 //      while the failure guard is on alert, from one with no recent success), and otherwise 401, the same for every way
-//      of being wrong; it counts as a failure for the address and is written to the audit log. An IPv6 address counts by
-//      its /64 (limitKeyOf).
-//   4. The rate limits per key and per address (uploads separately) answer 429.
+//      of being wrong, whatever the method, query or address; it counts as a failure for the address and is written to
+//      the audit log. An IPv6 address counts by its /64 (limitKeyOf).
+//   3. The rate limits per key and per address (uploads separately) answer 429.
+//   4. A query is refused (no address takes one, so no key can travel in an address); a method other than GET, POST,
+//      PUT and DELETE answers 405.
 //   5. The route: 404 for no address, 405 for a method the address does not take, 403 for the agent key on an owner one.
 //   6. The action; every request that changes anything (POST, PUT, DELETE) is written to the audit log with its outcome.
 // An error that is not the API's own answers 500 with a message that names nothing of the server; its details go to the
@@ -161,12 +161,13 @@ export async function handleRequest(request: Request, deps: ApiDeps | null): Pro
   let caller: Caller | null = null;
   let id: string | null = null;
   try {
+    // A caller without a right key learns nothing but 401: not whether its query, method or address would do.
+    caller = await authenticated(request, deps, limitKey, audit);
+    limit(caller, method, limitKey, deps.limiters);
     if (url.search !== "") throw new AgentApiError("query_not_allowed", "no address of the API takes a query: the key goes in the Authorization header, data in the body");
     if (!(METHODS as readonly string[]).includes(method)) {
       throw new AgentApiError("method_not_allowed", `the API answers ${METHODS.join(", ")} only`, { headers: { Allow: METHODS.join(", ") } });
     }
-    caller = await authenticated(request, deps, limitKey, audit);
-    limit(caller, method, limitKey, deps.limiters);
     const found = matchRoute(method, segments);
     if (found.kind === "none") throw new AgentApiError("not_found", "the API has no such address: GET /api/agent/v1/schema and docs/agent-api.md list them");
     if (found.kind === "method") throw new AgentApiError("method_not_allowed", `this address answers ${found.allow.join(", ")}`, { headers: { Allow: found.allow.join(", ") } });

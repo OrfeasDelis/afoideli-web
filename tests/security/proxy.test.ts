@@ -216,11 +216,12 @@ describe("proxy.ts with the site password", () => {
     expect(internal().status).toBe(401);
   });
 
-  it("answers 429 with the time to wait once an address is locked out", () => {
+  it("answers a wrong password 429 with the time to wait once an address is locked out, and lets the right one through", () => {
     for (let i = 0; i < 9; i += 1) expect(send("/", { authorization: `Basic ${btoa("visitor:wrong")}` }).status).toBe(401);
     const locked = send("/", { authorization: `Basic ${btoa("visitor:wrong")}` });
     expect(locked.status).toBe(429);
     expect(locked.headers.get("retry-after")).toBe("60");
-    expect(send("/", { authorization }).status).toBe(429);
+    expect(send("/", { authorization }).status).toBe(200);
+    expect(send("/").status).toBe(401);
   });
 });

@@ -77,11 +77,21 @@ describe("authentication", () => {
     }
   });
 
-  it("never reads a key from the address: a query is refused", async () => {
+  it("never reads a key from the address: a query is refused, to a caller with a key", async () => {
     harness = await createHarness();
-    const reply = await harness.call("GET", `${API}/status?key=${harness.agentKey}`, { key: null });
+    expect((await harness.call("GET", `${API}/status?key=${harness.agentKey}`, { key: null })).status).toBe(401);
+    const reply = await harness.call("GET", `${API}/status?x`);
     expect(reply.status).toBe(400);
     expect(reply.body?.error?.code).toBe("query_not_allowed");
+  });
+
+  it("tells a caller without a key nothing but 401: not its query, method or address", async () => {
+    harness = await createHarness();
+    for (const [method, path] of [["GET", `${API}/status?x`], ["PATCH", `${API}/status`], ["OPTIONS", `${API}/status`], ["HEAD", `${API}/status`], ["GET", `${API}/nowhere`], ["DELETE", `${API}/schema`]] as const) {
+      const reply = await harness.call(method, path, { key: null });
+      expect(reply.status).toBe(401);
+      expect(reply.headers.get("allow")).toBeNull();
+    }
   });
 
   it("serves one role only when only one digest is set", async () => {
@@ -173,7 +183,7 @@ describe("rate limits", () => {
 });
 
 describe("methods and addresses", () => {
-  it("answers 405 to a method the API never takes, with the ones it does", async () => {
+  it("answers 405 to a method the API never takes, with the ones it does, to a caller with a key", async () => {
     harness = await createHarness();
     for (const method of ["PATCH", "OPTIONS", "HEAD", "PROPFIND"]) {
       const reply = await harness.call(method, `${API}/status`);
