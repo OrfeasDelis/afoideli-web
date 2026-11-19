@@ -1,17 +1,18 @@
 // The prototype's frame around every page: the Floor + Bath header and menu panel, the sitemap footer, and the saved list's
 // drawer (round 13, task 1; the system's _ds_nav.js, ported in components/floor-bath). The menu's categories, library and
 // showrooms, and the footer's columns, come from the site's navigation lists and the seed content through @/lib/content; the
-// search index is the demo dataset's, with every result leading to a prototype page. The old header, footer, mobile navigation
+// search index is the demo dataset's entries and every served record's (search-index.ts, round 18), each result leading to
+// its page. The old header, footer, mobile navigation
 // and search drawer stay in components/ds for the design-system preview.
 import { getTranslations } from "next-intl/server";
 import type { ReactElement, ReactNode } from "react";
-import { demoSearchIndex } from "@/components/ds-preview/demo/search";
 import { SaveMarkProvider } from "@/components/ds/SaveButton";
 import { Shortlist } from "@/components/ds/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
 import { getSite, listShowrooms } from "@/lib/content";
 import { FrameNav } from "./FrameNav";
-import { categoryNavLinks, HREF, productsPanelColumns, searchHref, spaceHref } from "./nav";
+import { categoryNavLinks, HREF, productsPanelColumns, spaceHref } from "./nav";
+import { siteSearchIndex } from "./search-index";
 import { footerColumns, menuData, type ShellLabels } from "./shell-data";
 import { SiteFrame } from "./SiteFrame";
 import { SPACES } from "./spaces";
@@ -45,11 +46,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
   };
   const rooms = showrooms.items.map((room) => ({ id: room.id, name: room.name, address: room.address }));
   const spaces = SPACES.map((space) => ({ href: spaceHref(space.id), label: space.label }));
-  // A result whose page the prototype has not built is left out: none leads to the shared page.
-  const index = demoSearchIndex("el").flatMap((entry) => {
-    const href = searchHref(entry.name);
-    return href === undefined ? [] : [{ ...entry, href }];
-  });
+  const index = await siteSearchIndex();
 
   return (
     <SaveMarkProvider mark="plus">
