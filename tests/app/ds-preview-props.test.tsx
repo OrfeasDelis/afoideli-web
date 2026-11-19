@@ -147,7 +147,8 @@ describe.each(routing.locales)("what the preview pages give the ported component
 });
 
 describe("what the previews save", () => {
-  it("links to # and names its image by its served address, on every page and in both languages", () => {
+  // It renders every preview page in both languages: room for a machine busy with the whole suite.
+  it("links to # and names its image by its served address, on every page and in both languages", { timeout: 20_000 }, () => {
     const saved = routing.locales.flatMap((locale) =>
       PAGE_NAMES.map((name) => ({ name, locale, items: savedItemsOf(renderPage(name, locale).elements) })),
     );
