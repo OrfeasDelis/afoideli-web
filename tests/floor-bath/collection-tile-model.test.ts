@@ -3,12 +3,10 @@
 // their cards count. Every value is a test value, not a fact of any product.
 import { describe, expect, it } from "vitest";
 import { familyOf, headStatements } from "@/components/floor-bath/collection/model";
-import { rowEdges, similarCollections } from "@/components/floor-bath/collection/shared/model";
+import { OPENER_MIN_RATIO, OPENER_MIN_WIDTH, openerShape, rowEdges, similarCollections } from "@/components/floor-bath/collection/shared/model";
 import {
   aboutText,
   BAND_MIN_RATIO,
-  OPENER_MIN_RATIO,
-  openerShape,
   rangeHeading,
   rangeTabs,
   showsAbout,
@@ -48,6 +46,14 @@ describe("openerShape", () => {
     expect(openerShape(photo("h", { width: 1199, height: 900 }))).toBe("split");
     expect(openerShape(photo("h", { width: 1000, height: 1000 }))).toBe("split");
     expect(openerShape(photo("h", { width: 658, height: 980 }))).toBe("split");
+  });
+
+  it("opens a landscape hero narrower than the least width as a split, so that a small file is never stretched across the window", () => {
+    expect(OPENER_MIN_WIDTH).toBe(1200);
+    expect(openerShape(photo("h", { width: 1200, height: 600 }))).toBe("wide");
+    expect(openerShape(photo("h", { width: 1600, height: 1140 }))).toBe("wide");
+    expect(openerShape(photo("h", { width: 1199, height: 600 }))).toBe("split");
+    expect(openerShape(photo("h", { width: 900, height: 450 }))).toBe("split");
   });
 });
 

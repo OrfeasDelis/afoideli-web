@@ -3,15 +3,15 @@
 // states one (stated here once: the fact list leaves it out). On the right the lead (the introduction, else the summary),
 // the record's fact sentences, the other facts as a label-and-value list, the actions, the line on what the source does
 // not give, and the finishes. One photograph the rest of the page does not hold stands under the name from 1051px and
-// after the finishes below it (collection-fittings.css), so that no photograph the record holds is lost.
+// after the finishes below it (collection-fittings.css), so that no photograph the record holds is lost: in the head's
+// 3:2 frame, or in the system's 4:5 when it is square or portrait (headFrame).
 import type { ReactElement } from "react";
-import { SIZES_THIRD } from "@/components/ds/Media";
 import type { CollectionView, EnquiryType, ImageView } from "@/lib/content";
 import { BrandKicker, FactList, NoteList } from "../HeadParts";
 import { CollectionFigure } from "../shared/CollectionFigure";
 import { FinishList } from "./FinishList";
 import { HeadActions } from "./HeadActions";
-import type { FittingsStatements } from "./model";
+import { HEAD_PHOTO_SIZES, headFrame, type FittingsStatements } from "./model";
 
 export interface FittingsHeadProps {
   readonly view: CollectionView;
@@ -21,13 +21,15 @@ export interface FittingsHeadProps {
   readonly statements: FittingsStatements;
   /** What the source does not give (missingNote). */
   readonly note?: string;
-  /** One photograph left over (fittingsPhotos), or null. */
+  /** The one photograph the rest of the page does not hold (fittingsPhotos): one left over, or a hero that opens nothing; or null. */
   readonly photo: ImageView | null;
+  /** The head opens the page, with no photograph above it: its own loads at once. */
+  readonly first?: boolean;
 }
 
 const TITLE_ID = "collection-title";
 
-export function FittingsHead({ view, place, request, statements, note, photo }: FittingsHeadProps): ReactElement {
+export function FittingsHead({ view, place, request, statements, note, photo, first = false }: FittingsHeadProps): ReactElement {
   const lead = view.intro === "" ? view.summary : view.intro;
   const designer = statements.designer;
   return (
@@ -51,7 +53,7 @@ export function FittingsHead({ view, place, request, statements, note, photo }: 
           {note === undefined ? null : <p className="fb-fit-head__note">{note}</p>}
           <FinishList view={view} />
         </div>
-        {photo === null ? null : <CollectionFigure image={photo} ratio="3x2" sizes={SIZES_THIRD} className="fb-fit-head__figure" />}
+        {photo === null ? null : <CollectionFigure image={photo} ratio={headFrame(photo)} sizes={HEAD_PHOTO_SIZES} className="fb-fit-head__figure" eager={first} />}
       </div>
     </section>
   );

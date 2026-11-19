@@ -7,7 +7,9 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { SIZES_CARD_MODEL } from "@/components/ds/Media";
 import { CollectionPage } from "@/components/floor-bath/collection";
+import { CELL_SIZES, HEAD_PHOTO_SIZES } from "@/components/floor-bath/collection/fittings/model";
 import type { CardFinishView, CollectionView, DownloadView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { card, collection, FITTINGS, KITCHEN, MINIMAL, photo, SANITARY, TILE } from "./collection-fixtures";
@@ -120,6 +122,37 @@ describe("the opener", () => {
     expect(container.querySelector(".fb-fit-opener")).toBeNull();
     expect(head(container).querySelector("figure img")).toHaveAttribute("alt", "Φωτογραφία δοκιμής card");
   });
+
+  it("is left out for a portrait hero, which stands in the head in the system's 4:5 frame, once", () => {
+    const hero = photo("hero", { width: 1123, height: 1600 });
+    const { container } = render({ ...PAGE, media: { hero, card: hero } });
+    const figure = head(container).querySelector(".fb-fit-head__figure") as HTMLElement;
+
+    expect(container.querySelector(".fb-fit-opener")).toBeNull();
+    expect(figure.querySelector(".ad-media")).toHaveClass("ad-media--4x5");
+    expect(figure.querySelector("img")).toHaveAttribute("alt", hero.alt);
+    expect(container.querySelectorAll(`img[alt="${hero.alt}"]`)).toHaveLength(1);
+    // With no opener above it, the head's photograph is the first view's: it loads at once.
+    expect(figure.querySelector("img")?.getAttribute("loading")).toBe("eager");
+  });
+
+  it("is left out for a portrait hero that leads the row of photographs when the record has others, the head then without one", () => {
+    const hero = photo("hero", { width: 1123, height: 1600 });
+    const { container } = render({ ...PAGE, media: { hero, card: photo("card") } });
+    const row = within(container.querySelector("#photos") as HTMLElement).getByRole("region", { name: "Σειρά φωτογραφιών" });
+
+    expect(container.querySelector(".fb-fit-opener")).toBeNull();
+    expect([...row.querySelectorAll("img")].map((image) => image.getAttribute("alt"))).toEqual([hero.alt, "Φωτογραφία δοκιμής card"]);
+    expect(head(container).querySelector("figure")).toBeNull();
+  });
+
+  it("is left out for a landscape hero too small for the window, which stands in the head's own 3:2 frame", () => {
+    const hero = photo("hero", { width: 900, height: 450 });
+    const { container } = render({ ...PAGE, media: { hero, card: hero } });
+
+    expect(container.querySelector(".fb-fit-opener")).toBeNull();
+    expect(head(container).querySelector(".fb-fit-head__figure .ad-media")).toHaveClass("ad-media--3x2");
+  });
 });
 
 describe("the head", () => {
@@ -143,6 +176,15 @@ describe("the head", () => {
     expect([...body.querySelectorAll(".fb-collection-notes li")].map((item) => item.textContent)).toEqual(["Όλα τα είδη της σειράς δοκιμής έχουν περιοριστή παροχής"]);
     expect([...body.querySelectorAll(".fb-collection-facts > div")].map((fact) => fact.textContent)).toEqual(["Προϊόντα4"]);
     expect(head(container).querySelector(".fb-fit-head__figure img")).toHaveAttribute("alt", "Φωτογραφία δοκιμής card");
+  });
+
+  it("declares the photograph under the name at the head's own slot: the column to 1050px, five twelfths of it from 1051px", () => {
+    const { container } = render(PAGE);
+    const image = head(container).querySelector(".fb-fit-head__figure img");
+
+    expect(image?.getAttribute("sizes")).toBe(HEAD_PHOTO_SIZES);
+    // Under the opener it lies below the first view: it loads lazily, as before.
+    expect(image?.getAttribute("loading")).toBe("lazy");
   });
 
   it("offers the one primary action and the save toggle; a catalogue sent on request is asked for in the files, not twice", () => {
@@ -256,6 +298,17 @@ describe("the products", () => {
     expect(container.querySelector(".fb-fit-index")).toBeNull();
     expect(container.querySelectorAll(".fb-fit-group")).toHaveLength(1);
   });
+
+  it("declares each cell's image at the grid's own slot, two, three and four across, and leaves other grids' cards at theirs", () => {
+    const cells = [...render(PAGE).container.querySelectorAll("#products .fb-fit-cell .ad-card__media img")];
+    expect(cells).toHaveLength(4);
+    expect(cells.map((image) => image.getAttribute("sizes"))).toEqual(cells.map(() => CELL_SIZES));
+    expect(CELL_SIZES).not.toBe(SIZES_CARD_MODEL);
+    cleanup();
+    const cards = [...render(SANITARY).container.querySelectorAll("#products .ad-card__media img")];
+    expect(cards).toHaveLength(2);
+    expect(cards.map((image) => image.getAttribute("sizes"))).toEqual([SIZES_CARD_MODEL, SIZES_CARD_MODEL]);
+  });
 });
 
 describe("the other parts", () => {
@@ -277,6 +330,22 @@ describe("the other parts", () => {
     expect(container.querySelector("#sizes table")).toHaveTextContent("30×60");
     expect(container.querySelector("#editorial")).toHaveTextContent("Κείμενο δοκιμής.");
     expect(sectionIds(container)).toEqual(["products", "sizes", "editorial", "documents", "showrooms", "enquiry"]);
+  });
+
+  it("shows the hero once when the editorial repeats it: the opener keeps it, the editorial's words stand under their own heading", () => {
+    const hero = PAGE.media.hero;
+    const link = { label: "Σύνδεσμος δοκιμής", href: "/collections/test", external: false };
+    const { container } = render({ ...PAGE, editorial: { eyebrow: "Σε ένα μπάνιο", title: "Η σειρά δοκιμής", body: "Κείμενο δοκιμής.", image: hero, link } });
+    const editorial = container.querySelector("#editorial") as HTMLElement;
+
+    expect(container.querySelectorAll(`img[alt="${hero?.alt}"]`)).toHaveLength(1);
+    expect(container.querySelector(".fb-fit-opener img")).toHaveAttribute("alt", hero?.alt);
+    expect(editorial.querySelector("img, .ad-media")).toBeNull();
+    expect(within(editorial).getByRole("heading", { level: 2 })).toHaveTextContent("Η σειρά δοκιμής");
+    expect(editorial).toHaveTextContent("Σε ένα μπάνιο");
+    expect(editorial).toHaveTextContent("Κείμενο δοκιμής.");
+    expect(within(editorial).getByRole("link")).toHaveAttribute("href", "/collections/test");
+    expect([...container.querySelectorAll(".section-nav a")].map((anchor) => anchor.getAttribute("href"))).toContain("#editorial");
   });
 
   it("keeps the files beside the showrooms, and offers the similar collections with what each counts", () => {

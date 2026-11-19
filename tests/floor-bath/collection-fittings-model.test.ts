@@ -5,7 +5,9 @@
 import { describe, expect, it } from "vitest";
 import {
   catalogueOf,
+  CELL_SIZES,
   designerOf,
+  editorialShowsPhoto,
   FINISH_DOTS,
   finishDots,
   fittingsPhotos,
@@ -13,12 +15,14 @@ import {
   fittingsStatements,
   groupAnchor,
   hasSizeRows,
+  HEAD_PHOTO_SIZES,
   headCatalogue,
+  headFrame,
   heroKeepsShape,
   productGroups,
   useGroupOf,
 } from "@/components/floor-bath/collection/fittings/model";
-import type { Application, CardFinishView, CollectionView, DownloadView, ImageView } from "@/lib/content";
+import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView } from "@/lib/content";
 import { card, collection, FITTINGS, MINIMAL, photo } from "./collection-fixtures";
 
 const NB = " ";
@@ -26,6 +30,27 @@ const appLabel = (application: Application): string => application;
 const srcs = (images: readonly ImageView[]): string[] => images.map((image) => image.src.replace("/media/test/", "").replace(".webp", ""));
 const download = (label: string, extra: Partial<DownloadView> = {}): DownloadView => ({ label, type: "PDF", size: "—", lang: "—", source: "Brand Test", status: "request", url: "", ...extra });
 const finish = (id: string): CardFinishView => ({ name: `Finish ${id}`, swatch: `/media/test/${id}.webp` });
+/** A hero the window-wide frame does not suit: taller than wide. */
+const portrait = (name: string): ImageView => photo(name, { width: 1123, height: 1600 });
+
+/** A length of a `sizes` value at a window this wide, in px: «366px», «24vw» or «calc(50vw - 19px)». */
+function lengthAt(value: string, windowWidth: number): number {
+  const calc = /^calc\((\S+) - (\S+)\)$/u.exec(value);
+  if (calc !== null) return lengthAt(calc[1] ?? "", windowWidth) - lengthAt(calc[2] ?? "", windowWidth);
+  if (value.endsWith("vw")) return (Number.parseFloat(value) * windowWidth) / 100;
+  if (value.endsWith("px")) return Number.parseFloat(value);
+  throw new Error(`no length in «${value}»`);
+}
+
+/** The slot a `sizes` value gives at a window this wide, in px: its first entry whose min-width the window meets. */
+function slotAt(sizes: string, windowWidth: number): number {
+  for (const entry of sizes.split(", ")) {
+    const condition = /^\(min-width: (\d+)px\) (.+)$/u.exec(entry);
+    if (condition === null) return lengthAt(entry, windowWidth);
+    if (windowWidth >= Number(condition[1])) return lengthAt(condition[2] ?? "", windowWidth);
+  }
+  throw new Error(`«${sizes}» gives no slot at ${windowWidth}px`);
+}
 
 describe("useGroupOf", () => {
   it.each([
@@ -118,6 +143,85 @@ describe("fittingsPhotos", () => {
     expect(photos.opener).toBeNull();
     expect(photos.head?.src).toBe("/media/test/card.webp");
   });
+
+  it("opens with a 2:1 hero of 1200 pixels across the window, as before", () => {
+    const hero = photo("hero", { width: 1200, height: 600 });
+    expect(fittingsPhotos(collection({ media: { hero, card: photo("card") } }))).toEqual({ opener: hero, head: photo("card"), row: [] });
+  });
+
+  it("opens with no photograph for a hero the window-wide frame does not suit, which stands alone in the head", () => {
+    const hero = portrait("hero");
+    expect(fittingsPhotos(collection({ media: { hero, card: hero } }))).toEqual({ opener: null, head: hero, row: [] });
+  });
+
+  it("leads the row with such a hero when the record has other photographs, so that none stands alone and each shows once", () => {
+    const photos = fittingsPhotos(collection({ media: { hero: portrait("hero"), card: photo("card") } }));
+
+    expect(photos.opener).toBeNull();
+    expect(photos.head).toBeNull();
+    expect(srcs(photos.row)).toEqual(["hero", "card"]);
+  });
+
+  it("keeps a landscape hero too small for the window out of the opener", () => {
+    const hero = photo("hero", { width: 900, height: 450 });
+    expect(fittingsPhotos(collection({ media: { hero, card: hero } }))).toEqual({ opener: null, head: hero, row: [] });
+  });
+
+  it("leaves such a hero to the editorial's section when it is the editorial's own photograph", () => {
+    const hero = portrait("ed");
+    const view = collection({ media: { hero, card: photo("card") }, editorial: { title: "Τ", body: "Κ", image: hero } });
+    expect(fittingsPhotos(view)).toEqual({ opener: null, head: photo("card"), row: [] });
+  });
+});
+
+describe("headFrame", () => {
+  it("frames a landscape photograph in the head's 3:2 and a square or portrait one in the system's 4:5", () => {
+    expect(headFrame(photo("p", { width: 1200, height: 1000 }))).toBe("3x2");
+    expect(headFrame(photo("p", { width: 1000, height: 1000 }))).toBe("4x5");
+    expect(headFrame(portrait("p"))).toBe("4x5");
+  });
+});
+
+describe("editorialShowsPhoto", () => {
+  const editorial = (image: ImageView | null): EditorialView => ({ title: "Τ", body: "Κ", image });
+
+  it("leaves the editorial's photograph out when the opener shows the same file, so that the page shows it once", () => {
+    const hero = photo("hero", { width: 1200, height: 600 });
+    const view = collection({ media: { hero, card: photo("card") }, editorial: editorial(hero) });
+
+    expect(editorialShowsPhoto(editorial(hero), fittingsPhotos(view))).toBe(false);
+  });
+
+  it("shows it anywhere else, and keeps the frame's placeholder for an editorial without one, as before", () => {
+    const wide = { opener: photo("hero", { width: 1200, height: 600 }) };
+
+    expect(editorialShowsPhoto(editorial(photo("card")), wide)).toBe(true);
+    expect(editorialShowsPhoto(editorial(null), wide)).toBe(true);
+    expect(editorialShowsPhoto(editorial(portrait("hero")), { opener: null })).toBe(true);
+  });
+});
+
+describe("the images' slots", () => {
+  // The widths Chromium draws, floored to a tenth of a pixel, by window width, with no scrollbar (a phone's, or an
+  // overlay one; a classic scrollbar makes each a little narrower): a product cell is a half, a third or a quarter of the
+  // page's column less the grid's hairlines; the head's photograph is the column to 1050px, five twelfths of it beside
+  // the words from 1051px.
+  const CELLS = [[390, 175.5], [760, 355.7], [761, 237.1], [800, 249.3], [1050, 327.6], [1051, 245.7], [1440, 337.1], [1560, 365.3], [1920, 363.7]] as const;
+  const HEADS = [[390, 354], [600, 564], [1030, 968.2], [1050, 987], [1051, 398.5], [1440, 546], [1560, 591.5], [1920, 587.5]] as const;
+
+  it.each(CELLS)("declares a product cell's image at a %ipx window at least as wide as it is drawn, %fpx, and not much wider", (windowWidth, drawn) => {
+    const slot = slotAt(CELL_SIZES, windowWidth);
+
+    expect(slot).toBeGreaterThanOrEqual(drawn);
+    expect(slot).toBeLessThan(drawn * 1.05);
+  });
+
+  it.each(HEADS)("declares the head's photograph at a %ipx window at least as wide as it is drawn, %fpx, and not much wider", (windowWidth, drawn) => {
+    const slot = slotAt(HEAD_PHOTO_SIZES, windowWidth);
+
+    expect(slot).toBeGreaterThanOrEqual(drawn);
+    expect(slot).toBeLessThan(drawn * 1.05);
+  });
 });
 
 describe("the head's statements", () => {
@@ -160,6 +264,11 @@ describe("headCatalogue", () => {
     expect(headCatalogue([download("Κατάλογος", { status: "available", url: "" })])).toBeUndefined();
     expect(headCatalogue([download("Τεχνικό εγχειρίδιο", { status: "available", url: "/downloads/test/manual.pdf" })])).toBeUndefined();
   });
+
+  it("never offers a hosted price list or list of spare parts as the catalogue", () => {
+    expect(headCatalogue([download("Τιμοκατάλογος 2025", { status: "available", url: "/downloads/test/prices.pdf" })])).toBeUndefined();
+    expect(headCatalogue([download("Κατάλογος ανταλλακτικών", { status: "available", url: "/downloads/test/parts.pdf" })])).toBeUndefined();
+  });
 });
 
 describe("heroKeepsShape", () => {
@@ -181,6 +290,14 @@ describe("catalogueOf", () => {
   it("finds none among documents that are not a catalogue", () => {
     expect(catalogueOf([download("Τεχνικό εγχειρίδιο"), download("Φύλλο δεδομένων")])).toBeUndefined();
     expect(catalogueOf([])).toBeUndefined();
+  });
+
+  it("takes neither a price list nor a list of spare parts for the catalogue, though their names hold the word", () => {
+    expect(catalogueOf([download("Τιμοκατάλογος 2025")])).toBeUndefined();
+    expect(catalogueOf([download("Κατάλογος ανταλλακτικών")])).toBeUndefined();
+    expect(catalogueOf([download("Κατάλογος τιμών")])).toBeUndefined();
+    expect(catalogueOf([download("Spare parts catalogue")])).toBeUndefined();
+    expect(catalogueOf([download("Τιμοκατάλογος 2025"), download("Κατάλογος ανταλλακτικών"), download("Κατάλογος 2025")])?.label).toBe("Κατάλογος 2025");
   });
 });
 

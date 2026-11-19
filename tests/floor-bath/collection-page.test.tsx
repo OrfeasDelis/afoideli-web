@@ -9,6 +9,8 @@
 // template's product family is tested on SANITARY, the fittings fixture's data under sanitary ware, and the invariants
 // still run on FITTINGS.
 import "@testing-library/jest-dom/vitest";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { CollectionPage, SECTION_ORDER } from "@/components/floor-bath/collection";
@@ -38,6 +40,15 @@ const headFacts = (container: HTMLElement): string[][] =>
   [...container.querySelectorAll(".fb-collection-facts > div")].map((fact) => [fact.querySelector("dt")?.textContent ?? "", fact.querySelector("dd")?.textContent ?? ""]);
 /** The page's blocks in document order: the head, each section, the enquiry band. */
 const blocks = (container: HTMLElement): string[] => [...container.querySelectorAll("main > section")].map((section) => section.id || "head");
+
+/** The declarations of a Floor + Bath stylesheet's first rule for exactly this selector, as written: a style the markup cannot show. */
+function ruleOf(file: string, selector: string): string {
+  const css = readFileSync(join(import.meta.dirname, "..", "..", "styles", "floor-bath", file), "utf8");
+  const escaped = selector.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
+  const block = new RegExp(`(?:^|\\n)${escaped} \\{([^}]*)\\}`, "u").exec(css)?.[1];
+  if (block === undefined) throw new Error(`${file} has no rule for ${selector}`);
+  return block;
+}
 
 describe("the collection template, one order for every family", () => {
   it.each([
@@ -201,5 +212,18 @@ describe("the sections", () => {
       expect(hrefs.filter((href) => href === "#" || href === "/soon")).toEqual([]);
       cleanup();
     }
+  });
+});
+
+describe("the brand's link in the head's kicker", () => {
+  it.each([
+    ["the standard template", "collection.css", ".fb-collection-head__title .kicker a"],
+    ["the tile layout", "collection-tile-opener.css", ".fb-tile-opener__panel .kicker a"],
+    ["the fittings layout", "collection-fittings.css", ".fb-fit-head__title .kicker a"],
+  ] as const)("is underlined on %s, so that it is never told from the place beside it by its colour alone", (_, file, selector) => {
+    const rule = ruleOf(file, selector);
+
+    expect(rule).toMatch(/text-decoration:\s*underline/u);
+    expect(rule).not.toMatch(/text-decoration:\s*none/u);
   });
 });

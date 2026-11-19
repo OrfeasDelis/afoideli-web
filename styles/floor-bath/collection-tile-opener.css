@@ -1,12 +1,12 @@
 /* The tile layout's opener (round 15, components/floor-bath/collection/tile/TileOpener.tsx), loaded right after
-   collection-tile.css: the hero in its own shape, the name on a panel of the page's own ground. The hero's shape decides
-   (tile/model.ts, openerShape). One at least 4:3 wide runs to the window's edges in a frame of its own shape
-   (--fb-hero-ratio, from the file); from 761px it is never taller than four fifths of the window under the trail, so that
-   the panel's name shows in the first view, nor lower than the floor, and the panel straddles its foot by one step: the
-   panel covers a strip of the photograph, never a quarter of it. A portrait or square hero stands beside the panel in the
-   system's 4:5 frame, fitted to the window under the trail and never wider than 40vw or 38.4rem, so that no small file is
-   stretched across the window. Below 761px the photograph comes first, the panel follows it. Tokens only, no colour
-   literal; the page's rhythm and breakpoints are the collection page's (collection.css). */
+   collection-tile.css: the hero in its own shape, the name on a panel of the page's own ground. The hero's shape and size
+   decide (shared/model.ts, openerShape). One at least 4:3 wide and 1200px wide runs to the window's edges in a frame of
+   its own shape (--fb-hero-ratio, from the file); from 761px it is never taller than four fifths of the window under the
+   trail, so that the panel's name shows in the first view, nor lower than the floor, and the panel straddles its foot by
+   one step: the panel covers a strip of the photograph, never a quarter of it. A portrait, square or smaller hero stands
+   beside the panel in the system's 4:5 frame, fitted to the window under the trail and never wider than 40vw or 38.4rem,
+   so that no small file is stretched across the window. Below 761px the photograph comes first, the panel follows it.
+   Tokens only, no colour literal; the page's rhythm and breakpoints are the collection page's (collection.css). */
 .fb-tile-opener {
   /* The window under the header and the trail (two steps and the trail's own 28px). */
   --fb-tile-room: calc(100svh - var(--header-h) - 2 * var(--fb-c-gap) - 28px);
@@ -45,12 +45,16 @@
 .fb-tile-opener__panel .kicker {
   color: var(--color-text-secondary);
 }
+/* The brand is a link, underlined as the Floor + Bath layer underlines inline links (restyle.css, .ad-link): never told
+   from the place beside it by its colour alone. */
 .fb-tile-opener__panel .kicker a {
   color: var(--ink);
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 .fb-tile-opener__panel .kicker a:hover {
-  text-decoration: underline;
+  color: var(--muted);
 }
 .site-frame .fb-tile-opener h1 {
   font-size: var(--fb-c-name);

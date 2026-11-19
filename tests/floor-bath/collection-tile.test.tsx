@@ -138,6 +138,16 @@ describe("the opener", () => {
     expect(within(opener).getByRole("heading", { level: 1 })).toHaveTextContent(PAGE.name);
   });
 
+  it("opens a landscape hero too small for the window as a split, in the page's column, never stretched across the window", () => {
+    const { container } = render({ ...PAGE, media: { ...PAGE.media, hero: photo("hero", { width: 1000, height: 600 }) } });
+    const opener = container.querySelector(".fb-tile-opener") as HTMLElement;
+    const media = opener.querySelector(".fb-tile-opener__media") as HTMLElement;
+
+    expect(opener).toHaveClass("fb-tile-opener--split");
+    expect(media).not.toHaveAttribute("style");
+    expect(media.querySelector("img")).toHaveAttribute("sizes", OPENER_SIZES.split);
+  });
+
   it("opens on the page's ground, with no photograph and no placeholder, for a record without a hero", () => {
     const { container } = render({ ...PAGE, media: { ...PAGE.media, hero: null } });
 

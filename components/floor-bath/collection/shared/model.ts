@@ -1,9 +1,33 @@
 // The rules of the parts the tile and fittings layouts share (round 15), pure and tested
-// (tests/floor-bath/collection-tile-model.test.ts): where the row of photographs stands while it scrolls, and which other
-// collections a page offers at its foot. Nothing branches on a slug or a brand.
-import type { CollectionView } from "@/lib/content";
+// (tests/floor-bath/collection-tile-model.test.ts): whether a hero opens the page across the window, where the row of
+// photographs stands while it scrolls, and which other collections a page offers at its foot. Nothing branches on a slug
+// or a brand.
+import type { CollectionView, ImageView } from "@/lib/content";
 
 export const SIMILAR_TITLE = "Παρόμοιες συλλογές";
+
+// ---------------------------------------------------------------- the opener's shape
+
+/** A hero at least this much wider than tall (4:3) can run to the window's edges. */
+export const OPENER_MIN_RATIO = 4 / 3;
+
+/**
+ * A hero at least this many pixels wide can run to the window's edges (round 15, review). The window-wide frame draws
+ * the file at the window's width, whatever its own: a 1200px file is drawn at its own size or less on any window up to
+ * 1200px, and at 1.3 times on a 1560px window, the page's widest column (--max), more on a wider one. 1200px is the
+ * narrowest hero the two layouts drew across the window when this rule came, both taps records' (1200 × 600), which keep
+ * their opener; Kore's (1600px) keeps its too. A narrower file stands in the page's column instead: in the tile layout's
+ * split, beside the panel and at most 38.4rem by 48rem from 761px; in the fittings layout's head or row.
+ */
+export const OPENER_MIN_WIDTH = 1200;
+
+/** How a layout opens on its hero: across the window, or in the page's column beside the words. */
+export type OpenerShape = "wide" | "split";
+
+/** Across the window only for a hero landscape enough for that frame and a file wide enough not to be stretched there. */
+export function openerShape(image: Pick<ImageView, "width" | "height">): OpenerShape {
+  return image.width >= OPENER_MIN_WIDTH && image.width >= image.height * OPENER_MIN_RATIO ? "wide" : "split";
+}
 
 // ---------------------------------------------------------------- the row of photographs
 

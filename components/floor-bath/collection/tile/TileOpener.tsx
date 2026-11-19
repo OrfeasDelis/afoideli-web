@@ -1,12 +1,13 @@
 // The tile page's opener (round 15), after the reference's first view: the record's hero photograph and a panel on the
 // page's own ground holding the brand and the place, the collection's name as the page's one h1, the lead (the
-// introduction, else the summary), and the one primary action with the save toggle. The hero's shape decides the layout
-// (openerShape): a landscape hero runs to the window's edges in a frame of its own shape and the panel straddles its
-// foot; a portrait or square one stands beside the panel in the system's 4:5 frame, so that no narrow slice of it is
-// stretched across the window (collection-tile.css). No word lies on the photograph: the panel is the page's paper, so it
-// reads at the page's own contrast (CLAUDE.md, Imagery: text over a photograph sits on a solid band). Below 761px the
-// photograph comes first. A record without a hero opens on the page's ground with the panel alone: the system's
-// placeholder is for a frame, not for a window. What the hero shows, by role, is named under it.
+// introduction, else the summary), and the one primary action with the save toggle. The hero's shape and size decide the
+// layout (openerShape, ../shared/model.ts): a landscape hero wide enough runs to the window's edges in a frame of its own
+// shape and the panel straddles its foot; a portrait, square or small one stands beside the panel in the system's 4:5
+// frame, so that no narrow slice or small file of it is stretched across the window (collection-tile-opener.css). No
+// word lies on the photograph: the panel is the page's paper, so it reads at the page's own contrast (CLAUDE.md,
+// Imagery: text over a photograph sits on a solid band). Below 761px the photograph comes first. A record without a
+// hero opens on the page's ground with the panel alone: the system's placeholder is for a frame, not for a window. What
+// the hero shows, by role, is named under it.
 import Image from "next/image";
 import type { ReactElement } from "react";
 import { EnquiryAction } from "@/components/ds/Button";
@@ -15,7 +16,8 @@ import { Shown } from "@/components/ds/Shown";
 import type { CollectionView, EnquiryType, ImageView } from "@/lib/content";
 import { BrandKicker, useActionLabel } from "../HeadParts";
 import { heroRatio } from "../shared/hero-ratio";
-import { OPENER_SIZES, openerShape, type OpenerShape } from "./model";
+import { openerShape, type OpenerShape } from "../shared/model";
+import { OPENER_SIZES } from "./model";
 
 export interface TileOpenerProps {
   readonly view: CollectionView;

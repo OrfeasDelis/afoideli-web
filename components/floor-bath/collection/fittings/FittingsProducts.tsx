@@ -1,7 +1,8 @@
 // The fittings page's products (round 15), after the reference's product list: every product of the record, none held
 // back, grouped by the use its own type line names (productGroups), with a jump to each group when there are two or
 // more. Each group has a quiet band on the system's subtle surface with its name and count, then a dense grid of cells
-// sharing hairlines, four across from 1051px, three from 761px, two below (collection-fittings.css). A cell is the
+// sharing hairlines, four across from 1051px, three from 761px, two below (collection-fittings-products.css), each image
+// fetched for that slot (CELL_SIZES). A cell is the
 // system's model card (the product's image contained on the card ground with the system's inset, its code as the one
 // link stretched over the cell, its type line, its save toggle) with the finishes its record documents over its corner.
 // The page states the brand once, so the cells leave it out. Headings: the section's h2, each group's h3, each product's
@@ -13,7 +14,7 @@ import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { productUnits, type Family } from "../model";
 import { FinishDots } from "./FinishDots";
-import { groupAnchor, type ProductGroup } from "./model";
+import { CELL_SIZES, groupAnchor, type ProductGroup } from "./model";
 
 type Units = ReturnType<typeof productUnits>;
 
@@ -53,6 +54,7 @@ function Cell({ card }: { readonly card: ProductCard }): ReactElement {
         image={card.image}
         imageMode={card.imageMode}
         headingLevel={4}
+        sizes={CELL_SIZES}
       />
       <FinishDots finishes={card.finishes ?? []} />
     </li>

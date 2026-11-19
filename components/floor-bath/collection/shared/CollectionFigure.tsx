@@ -13,13 +13,15 @@ export interface CollectionFigureProps {
   /** next/image's `sizes`: the slot's width. */
   readonly sizes: string;
   readonly className?: string;
+  /** Loads the photograph at once, as the system's Media does for the first view; lazily otherwise. */
+  readonly eager?: boolean;
 }
 
-export function CollectionFigure({ image, ratio, sizes, className }: CollectionFigureProps): ReactElement {
+export function CollectionFigure({ image, ratio, sizes, className, eager }: CollectionFigureProps): ReactElement {
   const shown = image.shown ?? [];
   return (
     <figure className={className === undefined ? "fb-tile-figure" : `fb-tile-figure ${className}`}>
-      <Media image={image} ratio={ratio} sizes={sizes} />
+      <Media image={image} ratio={ratio} sizes={sizes} eager={eager} />
       {image.caption === undefined && shown.length === 0 ? null : (
         <figcaption className="fb-tile-figure__caption">
           {image.caption === undefined ? null : <p className="fb-collection-caption">{image.caption}</p>}

@@ -40,6 +40,8 @@ export interface ModelCardProps {
    * (the fittings page's groups, h3, put their products at h4). The system's h3 by default.
    */
   readonly headingLevel?: 3 | 4;
+  /** A prototype addition (round 15, review): next/image's `sizes` for a grid that is not the system's; the model card's slot by default. */
+  readonly sizes?: string;
 }
 
 /** The image with the model's name as its alt text when it has none, as the template names it: never decorative. */
@@ -60,12 +62,13 @@ export function ModelCard({
   imageMode,
   state,
   headingLevel = 3,
+  sizes = SIZES_CARD_MODEL,
 }: ModelCardProps): ReactElement {
   const Name = headingLevel === 4 ? "h4" : "h3";
   return (
     <article className={cx("ad-card", "ad-card--model", state)}>
       <div className="ad-card__media">
-        <Media image={namedImage(image, name)} ratio="1x1" contain={imageMode === "isolated"} sizes={SIZES_CARD_MODEL} />
+        <Media image={namedImage(image, name)} ratio="1x1" contain={imageMode === "isolated"} sizes={sizes} />
         <SaveToggle item={cardItem("model", { id, name, brand, href, image })} />
       </div>
       <div className="ad-card__body">

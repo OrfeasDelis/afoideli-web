@@ -2,13 +2,13 @@
 // follows the order of the reference collection page the user chose (product-pages-drafts/tile-schema.html), drawn in this
 // site's own design: an opener on the hero photograph, the about split, a wide band, a row of photographs, the range band,
 // files and showrooms, similar collections. These rules decide which photograph goes where (each file once), what the
-// about split says, which tabs the range band has and what its slabs show, and the page index (the row of photographs'
-// edges and the similar collections are the shared parts' rules, ../shared/model.ts). A part renders only when the
-// record has data for it; nothing branches on a slug or a brand.
+// about split says, which tabs the range band has and what its slabs show, and the page index (the opener's shape, the
+// row of photographs' edges and the similar collections are the shared parts' rules, ../shared/model.ts). A part renders
+// only when the record has data for it; nothing branches on a slug or a brand.
 import type { SwatchOption } from "@/components/ds/Swatch";
 import type { CollectionView, ImageView, LinkView } from "@/lib/content";
 import { documentsLabel, familyOf, optionsWord, productUnits, rangeTitle, showsExplorer, showsSizes, type Family, type HeadStatements } from "../model";
-import { SIMILAR_TITLE } from "../shared/model";
+import { SIMILAR_TITLE, type OpenerShape } from "../shared/model";
 
 const ABOUT_TITLE = "Η συλλογή";
 const PHOTOS_TITLE = "Φωτογραφίες";
@@ -25,19 +25,10 @@ export function suitsBand(image: ImageView): boolean {
   return image.width >= image.height * BAND_MIN_RATIO;
 }
 
-/** A hero at least this much wider than tall (4:3) runs to the window's edges; a narrower one stands beside the panel. */
-export const OPENER_MIN_RATIO = 4 / 3;
-
-/** How the opener lays out its hero: across the window in the photograph's own shape, or as a split in the system's 4:5. */
-export type OpenerShape = "wide" | "split";
-
-export function openerShape(image: ImageView): OpenerShape {
-  return image.width >= image.height * OPENER_MIN_RATIO ? "wide" : "split";
-}
-
 /**
- * The hero's slot, for next/image: the window's width across it; in the split, the 4:5 frame beside the panel, at most
- * 40vw and 38.4rem wide from 761px, the window's width on a phone (collection-tile.css, the opener).
+ * The hero's slot, for next/image, by the opener's shape (openerShape, ../shared/model.ts): the window's width across it,
+ * in the photograph's own shape; in the split, the 4:5 frame beside the panel, at most 40vw and 38.4rem wide from 761px,
+ * the window's width on a phone (collection-tile-opener.css).
  */
 export const OPENER_SIZES: Readonly<Record<OpenerShape, string>> = {
   wide: "100vw",

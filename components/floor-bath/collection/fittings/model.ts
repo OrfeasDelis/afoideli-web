@@ -3,12 +3,12 @@
 // drawn in this site's own design: the hero to the window's edges, the head in two columns (the name and the designer
 // beside the lead, the facts, the actions and the finishes), a row of photographs, the products grouped by use, files
 // and showrooms, similar collections. These rules decide which group a product joins (read from its own type line: the
-// records hold no group), which photograph goes where (each file once), what the head states under the name and what it
-// leaves to the fact list, the catalogue the head offers, the finishes a cell shows, and the page index. A part renders
-// only when the record has data for it; nothing branches on a slug or a brand.
-import type { Application, CardFinishView, CollectionView, DownloadView, ImageView, ProductCard, SpecRowView } from "@/lib/content";
+// records hold no group), which photograph goes where (each file once) and in which frame and slot, what the head states
+// under the name and what it leaves to the fact list, the catalogue the head offers, the finishes a cell shows, and the
+// page index. A part renders only when the record has data for it; nothing branches on a slug or a brand.
+import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView, ProductCard, SpecRowView } from "@/lib/content";
 import { documentsLabel, familyOf, headStatements, optionsWord, productUnits, stageImages, type HeadStatements } from "../model";
-import { SIMILAR_TITLE } from "../shared/model";
+import { openerShape, SIMILAR_TITLE } from "../shared/model";
 
 /** A text without its accents, in lower case and with one sigma, so that «ΜΠΑΤΑΡΙΑ ΝΙΠΤΗΡΑ» reads as «μπαταρία νιπτήρα» does. */
 const plain = (text: string): string => text.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("el").replace(/ς/gu, "σ");
@@ -61,6 +61,13 @@ export function groupAnchor(id: UseGroupId): string {
   return `products-${id}`;
 }
 
+/**
+ * A product cell's image slot, for next/image: the page's column (the shell's margins: 18px each below 600px, 3vw from
+ * it) shared by two cells to 760px, three from 761px and four from 1051px (collection-fittings-products.css), less the
+ * grid's hairlines; at most 366px, four across in the widest column (1560px). The widths Chromium draws, rounded up.
+ */
+export const CELL_SIZES = "(min-width: 1560px) 366px, (min-width: 1051px) 24vw, (min-width: 761px) 32vw, calc(50vw - 19px)";
+
 // ---------------------------------------------------------------- the photographs
 
 /** The system's editorial frame, 3:2, which the opener takes below 1051px. */
@@ -73,7 +80,7 @@ export function heroKeepsShape(image: Pick<ImageView, "width" | "height">): bool
 
 /** Where each of the record's photographs goes on the fittings page; each file once. */
 export interface FittingsPhotos {
-  /** The hero, to the window's edges; null when the record has none. */
+  /** The hero, to the window's edges; null when the record has none or that frame does not suit it. */
   readonly opener: ImageView | null;
   /** One photograph left over: the head shows it under the name. */
   readonly head: ImageView | null;
@@ -82,15 +89,42 @@ export interface FittingsPhotos {
 }
 
 /**
- * The hero opens the page. The record's other photographs, each once and without the editorial's own (its section
- * shows it): one alone stands under the name in the head, two and more form the row. No photograph is lost.
+ * The hero opens the page when the window-wide frame suits it (openerShape, the tile layout's rule too); one it does
+ * not suit, a portrait, a square or a small file, opens nothing and is the first of the record's other photographs. Those,
+ * each once and without the editorial's own (its section shows it): one alone stands under the name in the head, two and
+ * more form the row. No photograph is lost.
  */
 export function fittingsPhotos(view: CollectionView): FittingsPhotos {
-  const opener = view.media.hero;
+  const hero = view.media.hero;
+  const opener = hero !== null && openerShape(hero) === "wide" ? hero : null;
   const editorial = view.editorial?.image ?? null;
   const rest = stageImages(view).filter((image) => image.src !== opener?.src && image.src !== editorial?.src);
   const [only] = rest;
   return rest.length === 1 && only !== undefined ? { opener, head: only, row: [] } : { opener, head: null, row: rest };
+}
+
+/**
+ * The frame of the head's photograph: the head's own 3:2 for a landscape one; the system's 4:5 for a square or portrait
+ * one, such as a hero that does not open the page, so that it is not cut to a strip of its middle.
+ */
+export function headFrame(image: Pick<ImageView, "width" | "height">): "3x2" | "4x5" {
+  return image.width > image.height ? "3x2" : "4x5";
+}
+
+/**
+ * The head's photograph slot, for next/image: the page's column (as a product cell's) while the head is one column, to
+ * 1050px; from 1051px five of its twelve columns, less a gap, beside the words (collection-fittings.css); at most 592px,
+ * in the widest column (1560px). The widths Chromium draws, rounded up.
+ */
+export const HEAD_PHOTO_SIZES = "(min-width: 1560px) 592px, (min-width: 1051px) 38vw, (min-width: 600px) 94vw, calc(100vw - 36px)";
+
+/**
+ * Whether the editorial's section shows its own photograph: not when the opener shows the same file, which keeps its
+ * place at the top (as the tile layout's opener keeps a file its about split would repeat); the editorial's words then
+ * stand alone, so that the page shows each file once. An editorial without a photograph keeps its frame, as before.
+ */
+export function editorialShowsPhoto(editorial: Pick<EditorialView, "image">, photos: Pick<FittingsPhotos, "opener">): boolean {
+  return editorial.image === null || editorial.image.src !== photos.opener?.src;
 }
 
 // ---------------------------------------------------------------- the head
@@ -121,12 +155,20 @@ export function fittingsStatements(view: CollectionView, appLabel: (application:
   return designer === undefined ? { facts: kept, notes } : { designer, facts: kept, notes };
 }
 
-/** A catalogue as the record names its document, in Greek or as the source writes it. */
-const CATALOGUE = /καταλογ|catalog/u;
+/**
+ * A catalogue as the record names its document, in Greek or as the source writes it: the word, at the start of a word,
+ * so that a «τιμοκατάλογος», a price list, is none.
+ */
+const CATALOGUE = /(?:^|[^\p{L}])(?:καταλογ|catalog)/u;
+/** A document that names itself a catalogue of prices or of spare parts is not the collection's catalogue. */
+const PRICES_OR_PARTS = /(?:^|[^\p{L}])(?:τιμ|ανταλλακτικ|price|spare)/u;
 
-/** The record's catalogue: the first document it names one; undefined when it has none. */
+/** The record's catalogue: the first document it names one, not a list of prices or of spare parts; undefined when it has none. */
 export function catalogueOf(downloads: readonly DownloadView[]): DownloadView | undefined {
-  return downloads.find((download) => CATALOGUE.test(plain(download.label)));
+  return downloads.find((download) => {
+    const label = plain(download.label);
+    return CATALOGUE.test(label) && !PRICES_OR_PARTS.test(label);
+  });
 }
 
 /**

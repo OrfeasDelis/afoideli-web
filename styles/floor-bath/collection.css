@@ -52,12 +52,16 @@
 .fb-collection-head__title .kicker {
   color: var(--color-text-secondary);
 }
+/* The brand is a link, underlined as the Floor + Bath layer underlines inline links (restyle.css, .ad-link): never told
+   from the place beside it by its colour alone. */
 .fb-collection-head__title .kicker a {
   color: var(--ink);
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 .fb-collection-head__title .kicker a:hover {
-  text-decoration: underline;
+  color: var(--muted);
 }
 .site-frame .fb-collection-head h1 {
   font-size: var(--fb-c-name);
