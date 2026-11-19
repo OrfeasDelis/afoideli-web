@@ -113,6 +113,14 @@ describe("the collection route", () => {
     await expect(CollectionRoute(params("no-such-collection"))).rejects.toThrow(/404/);
   });
 
+  // Every page is rendered for its request since the hardening of 2026-11-19 (app/[locale]/layout.tsx), and Next.js
+  // enforces dynamicParams = false only for routes it prerendered: an unlisted slug reaches the page, whose lookups must
+  // not read a property every object has (it led /collections/toString to a redirect to "function toString() …").
+  it.each(["toString", "constructor", "__proto__", "hasOwnProperty", "valueOf"])("answers Not found for the slug %s, a name every object has", async (slug) => {
+    expect(collectionElsewhere(slug)).toBeUndefined();
+    await expect(CollectionRoute(params(slug))).rejects.toThrow(/404/);
+  });
+
   it("leads only the old demo addresses elsewhere: Octo X's collection address is its record's own page (round 15 review)", () => {
     expect(collectionElsewhere("zucchetti-octo-x")).toBeUndefined();
     expect(["kore", "giant", "crush"].map(collectionElsewhere)).toEqual(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"]);

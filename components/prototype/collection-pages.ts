@@ -23,9 +23,13 @@ export async function collectionPageSlugs(): Promise<readonly string[]> {
   return [...new Set([...DEMO_COLLECTION_IDS, ...(await listSlugs("collection")), ...Object.keys(COLLECTION_PAGES_ELSEWHERE)])];
 }
 
-/** Where a slug's page stands when it is not the collection template, or undefined. */
+/**
+ * Where a slug's page stands when it is not the collection template, or undefined. Own entries only: the slug comes from
+ * the address, and a name every object has (toString, constructor) is no entry. Next.js no longer stops an unlisted slug
+ * before the page since every page is rendered for its request (app/[locale]/layout.tsx).
+ */
 export function collectionElsewhere(slug: string): string | undefined {
-  return COLLECTION_PAGES_ELSEWHERE[slug];
+  return Object.hasOwn(COLLECTION_PAGES_ELSEWHERE, slug) ? COLLECTION_PAGES_ELSEWHERE[slug] : undefined;
 }
 
 /** The page of a slug: a demo collection through its adapter, else a served record; null for any other slug. */
