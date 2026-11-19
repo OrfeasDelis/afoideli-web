@@ -1,0 +1,325 @@
+# The agent API and the site password
+
+This is for two readers: the **agent** that uploads collections and changes the site's content through the API, and the
+**owner**, who approves what the agent prepared and runs the site. Everything an agent sends is a draft until the owner
+publishes it; nothing reaches visitors before that.
+
+```
+agent key ──▶ changeset (a draft: records, photographs, documents) ──▶ validate ──▶ submit
+owner key ──▶ review ──▶ publish (or reject with a reason) ──▶ npm run serve shows it ──▶ revert, if need be
+```
+
+What each record field means, and which part of a page it feeds, is in `scraping/README.md` ("What the collection page
+shows from a record"); this document does not repeat it.
+
+## Turning it on
+
+1. **Make the keys.** `npm run agent:keygen` prints two new keys, once, and the lines for `.env.local`:
+
+   ```
+   Agent key (give it to the agent; it is shown once and never stored):
+     <43 characters>
+   Owner key (keep it yourself: it publishes, rejects and reverts):
+     <43 characters>
+
+   Put these lines in .env.local (they hold digests, not the keys), then restart the server:
+     AGENT_API_KEY_SHA256=<64 hexadecimal digits>
+     OWNER_API_KEY_SHA256=<64 hexadecimal digits>
+   ```
+
+   A key is 32 random bytes. The site never stores a key, only its SHA-256 digest; a lost key cannot be recovered, only
+   replaced (run the command again, put the new lines in `.env.local`, restart).
+2. **Put the two lines in `.env.local`** in the project folder. Git ignores it (`.gitignore`); `.env.example` names every
+   variable with an empty value.
+3. **Build once and serve:** `npm run build`, then `npm run serve` (not `npm start`: see "How a publish reaches the site").
+4. **Check:** `curl -H "Authorization: Bearer $AGENT_KEY" http://localhost:3000/api/agent/v1/status`.
+
+To turn the API off, remove the two lines and restart: every `/api` address then answers a bare `404`, as if there were
+no API.
+
+| Variable | What it holds | When unset |
+| --- | --- | --- |
+| `AGENT_API_KEY_SHA256` | the digest of the agent key | the agent key opens nothing |
+| `OWNER_API_KEY_SHA256` | the digest of the owner key (must differ from the agent's) | the owner key opens nothing |
+| `AGENT_DATA_DIR` | where changesets, backups, the audit log and the publish marker live; outside `content/` and `public/` | `.agent-data/` in the project (git-ignored) |
+| `SITE_ACCESS_PASSWORD_SHA256` | the digest of the site password (see "The site password") | the site is open |
+| `SITE_ACCESS_SUPERVISOR_SHA256` | set by `npm run serve` for its own checks; never set it yourself | |
+
+A variable that is not a 64-digit hexadecimal digest stops the server with a message that names the variable but never
+repeats its value (the usual mistake is pasting the key itself).
+
+## Requests and answers
+
+- **Address:** `http(s)://<site>/api/agent/v1/…`. No address takes a query: a request with `?…` is refused, so a key can
+  never travel in an address.
+- **Key:** `Authorization: Bearer <key>` on every request. Never a cookie, never a query.
+- **Bodies:** JSON as `Content-Type: application/json` (UTF-8), 1 MB at most. A photograph or a document is sent as the
+  raw bytes with the type its extension names (`image/jpeg`, `image/png`, `image/webp`, `image/avif`,
+  `application/pdf`). A request that takes no input carries no body (or `{}`).
+- **Methods:** `GET`, `POST`, `PUT`, `DELETE`; any other answers `405` with `Allow`.
+- **Answers** are JSON, never cached (`Cache-Control: no-store`), with `Content-Security-Policy: default-src 'none';
+  frame-ancestors 'none'` and no CORS header (the API is for server-side callers):
+
+  ```json
+  { "success": true, "data": { … } }
+  { "success": false, "error": { "code": "invalid_record", "message": "…", "problems": [ … ] } }
+  ```
+
+  A problem is `{ "file", "path", "rule", "message" }`, as `npm run content:check` reports it: `"file":
+  "collections/zz-demo-alba.json", "path": "media.card.src", "rule": "rule-4"`.
+
+## Uploading a collection, step by step
+
+The example uses a made-up brand `zz-demo` and collection `zz-demo-alba`; `$AGENT_KEY` stands for the agent key.
+
+1. Read the schema once: `GET /schema` gives the accepted paths, the JSON Schema of every record type, the media rules
+   and the limits. Read what is there with `GET /content` and `GET /content/<path>`.
+2. Make a changeset: `POST /changesets` with `{ "note": "Upload Alba by Demo" }`. Keep its `id` (`cs-` and 24
+   hexadecimal digits).
+3. If the brand is new, put its record: `PUT /changesets/<id>/content/brands/zz-demo.json`.
+4. Upload the photographs and documents: `PUT /changesets/<id>/media/media/zz-demo/zz-demo-alba/hero.webp`, the body the
+   file's bytes, `Content-Type: image/webp`. The answer gives the pixel size the records must state.
+5. Put the collection record, `PUT /changesets/<id>/content/collections/zz-demo-alba.json`, naming each photograph by
+   its address (`/media/zz-demo/zz-demo-alba/hero.webp`) with that width and height. Put each product the same way under
+   `products/`.
+6. `POST /changesets/<id>/validate`: the site's own checks on the site as it would be. Fix and put again until `"ok":
+   true`.
+7. `POST /changesets/<id>/submit`. From then on the changeset is read-only for the agent; the owner decides.
+8. The owner reviews (`npm run agent:review -- <id>`) and publishes (`npm run agent:publish -- <id>`) or rejects with a
+   reason (`npm run agent:reject -- <id> <reason>`), which the agent reads in `GET /changesets/<id>`.
+9. `npm run serve` sees the publish and shows it within a few seconds. A publish can be undone with
+   `npm run agent:revert -- <publish id>`.
+
+A record of a collection that is not yet sourced is written as the content rules ask: `[PLACEHOLDER]` copy, status
+`placeholder`, unknown values `null` (`CLAUDE.md`, section 4).
+
+## Endpoints
+
+`$API` is `http://localhost:3000/api/agent/v1`. Ids, digests and keys below are made up.
+
+### `GET /status` (either key)
+
+```
+curl -H "Authorization: Bearer $AGENT_KEY" $API/status
+{"success":true,"data":{"api":"agent/v1","role":"agent","key":"0a1b2c3d","can":["read content","make, change, validate, submit and discard changesets"],"stage":"review"}}
+```
+
+`key` is the first eight digits of the key's digest, the name the audit log and changesets give it.
+
+### `GET /schema` (either key)
+
+```
+curl -H "Authorization: Bearer $AGENT_KEY" $API/schema
+{"success":true,"data":{"contentPaths":{"forms":"site/settings.json, …","required":["site/settings.json",…],"recordOf":{"collections/<id>.json":"collection",…}},"records":{"collection":{"type":"object","required":["id","slug",…],…},…},"media":{"types":{"jpg":"image/jpeg",…},"maxImageBytes":15728640,…},"limits":{…},"fieldGuide":"scraping/README.md, …"}}
+```
+
+### `GET /content` and `GET /content/<path>` (either key)
+
+```
+curl -H "Authorization: Bearer $AGENT_KEY" $API/content
+{"success":true,"data":{"files":[{"path":"brands/kronos.json","kind":"entity","type":"brand","id":"kronos","slug":"kronos","status":"review"},…]}}
+
+curl -H "Authorization: Bearer $AGENT_KEY" $API/content/collections/kronos-kore.json
+{"success":true,"data":{"path":"collections/kronos-kore.json","kind":{"kind":"entity","type":"collection","id":"kronos-kore"},"sha256":"5c1e…","record":{…}}}
+```
+
+### `POST /changesets`, `GET /changesets`, `GET /changesets/<id>` (either key)
+
+```
+curl -X POST -H "Authorization: Bearer $AGENT_KEY" -H "Content-Type: application/json" -d '{"note":"Upload Alba by Demo"}' $API/changesets
+201 {"success":true,"data":{"changeset":{"id":"cs-0123456789abcdef01234567","note":"Upload Alba by Demo","state":"draft","operations":[],"validation":null,…}}}
+
+curl -H "Authorization: Bearer $AGENT_KEY" $API/changesets
+{"success":true,"data":{"changesets":[{"id":"cs-0123456789abcdef01234567","state":"draft","operations":3,"validation":{"ok":true,…},"decision":null,…}]}}
+```
+
+`GET /changesets/<id>` gives the whole changeset: its operations, state, last validation and the owner's decision.
+
+### `PUT` and `DELETE /changesets/<id>/content/<path>` (either key, draft only)
+
+```
+curl -X PUT -H "Authorization: Bearer $AGENT_KEY" -H "Content-Type: application/json" --data @zz-demo-alba.json $API/changesets/cs-0123456789abcdef01234567/content/collections/zz-demo-alba.json
+{"success":true,"data":{"operation":{"kind":"put-content","path":"collections/zz-demo-alba.json","sha256":"…","bytes":2104,"base":null,"at":"2026-11-19T15:00:00.000Z"},"changeset":{…}}}
+```
+
+The record is checked with the site's schema for its place before it is kept (`422 invalid_record` with every problem
+otherwise). `base` is the digest of the published file the operation was made against (`null` for a new file): if
+another publish changes that file first, this changeset can no longer be published, rather than overwrite it.
+`DELETE` on a path drops the draft's put on it, or, when the draft holds none, records the deletion of the published
+file (never a required one: `site/settings.json`, `site/navigation.json` and the eight `pages/` files).
+
+### `PUT` and `DELETE /changesets/<id>/media/<media path>` (either key, draft only)
+
+```
+curl -X PUT -H "Authorization: Bearer $AGENT_KEY" -H "Content-Type: image/webp" --data-binary @hero.webp $API/changesets/cs-0123456789abcdef01234567/media/media/zz-demo/zz-demo-alba/hero.webp
+{"success":true,"data":{"operation":{"kind":"put-media","path":"media/zz-demo/zz-demo-alba/hero.webp","format":"webp","width":1600,"height":1067,"bytes":184213,…},"changeset":{…}}}
+```
+
+A media path is `media/<brand>/<collection or product>/<name>.<jpg|jpeg|png|webp|avif|pdf>`, lowercase letters, digits
+and hyphens, so the address holds `media/` twice. The file is checked on its bytes, never on its name or declared type:
+an SVG, an HTML page or anything else named `.jpg` is refused, as is a truncated file, an image whose pixel size cannot
+be read, one over 10,000 pixels a side or 50 million pixels, an image over 15 MB and a PDF over 40 MB. **A file the
+site already holds is never replaced** (`409 media_exists`): browsers and the image optimizer keep a photograph for
+hours, so a changed photograph gets a new name and the records point to it. `DELETE` drops the draft's upload; a
+published file is never deleted through the API.
+
+### `POST /changesets/<id>/validate`, `POST /changesets/<id>/submit`, `DELETE /changesets/<id>` (either key)
+
+```
+curl -X POST -H "Authorization: Bearer $AGENT_KEY" $API/changesets/cs-0123456789abcdef01234567/validate
+{"success":true,"data":{"ok":false,"problems":[{"file":"collections/zz-demo-alba.json","path":"media.card.src","rule":"rule-4","message":"/media/zz-demo/zz-demo-alba/card.webp is not a file under public/"}],"changeset":{…}}}
+```
+
+Validation is the site's own: content as it is now with the changeset laid over it goes through `npm run content:check`'s
+checks (schemas, references between records, images that exist with the stated size, placeholders, the gates of the
+stage), plus what no schema sees (a required file deleted, a published file replaced, a file changed since the
+operation was made). `submit` validates again and refuses a changeset with problems (`422 invalid_changeset`, the
+problems listed). `DELETE /changesets/<id>` discards a draft and its files.
+
+### Owner only: `POST /changesets/<id>/publish`, `POST /changesets/<id>/reject`, `GET /publishes`, `POST /publishes/<id>/revert`
+
+```
+curl -X POST -H "Authorization: Bearer $OWNER_KEY" $API/changesets/cs-0123456789abcdef01234567/publish
+{"success":true,"data":{"publish":{"id":"pub-89abcdef0123456789abcdef","kind":"publish","state":"applied","sequence":7,"files":[{"area":"media","path":"media/zz-demo/zz-demo-alba/hero.webp","change":"added",…},…]},"changeset":{"state":"published",…}}}
+
+curl -X POST -H "Authorization: Bearer $OWNER_KEY" -H "Content-Type: application/json" -d '{"reason":"The photographs are not cleared yet."}' $API/changesets/cs-0123456789abcdef01234567/reject
+{"success":true,"data":{"changeset":{"state":"rejected","decision":{"kind":"rejected","reason":"The photographs are not cleared yet.",…}}}}
+
+curl -X POST -H "Authorization: Bearer $OWNER_KEY" $API/publishes/pub-89abcdef0123456789abcdef/revert
+{"success":true,"data":{"publish":{"id":"pub-fedcba9876543210fedcba98","kind":"revert","reverts":"pub-89abcdef0123456789abcdef","state":"applied",…}}}
+```
+
+The agent key on any of these answers `403 forbidden`. A **publish** validates once more against the site as it is now,
+copies every file it will replace or delete into a backup, writes each file whole (a temporary file renamed into place),
+runs the content check on the result and, if anything fails, puts every file back and records the publish as failed. A
+changeset is published once; a second publish answers `409 not_submitted`. A **revert** puts a publish's files back from
+its backup, only when none of them changed since and the site would still pass its checks; it is a publish of its own
+and can be reverted in turn. `GET /publishes` lists publishes and reverts, newest first.
+
+## The owner's review from the command line
+
+The owner's four decisions need no HTTP call; they work on this machine's folders and write the same audit log
+(key `cli`, address `local`):
+
+- `npm run agent:review` lists the changesets not yet decided and the latest publishes; `npm run agent:review -- <id>`
+  shows a changeset file by file: records added, records changed as a difference of their JSON by field path
+  (`~ title.en: "…" -> "…"`), records deleted, photographs and documents with format, pixel size and size, and the
+  validation against the site as it is now.
+- `npm run agent:publish -- <id>`, `npm run agent:reject -- <id> <reason>`, `npm run agent:revert -- <publish id>`.
+
+## How a publish reaches the site
+
+Every page is rendered when it is asked for, but each server process reads `content/` once and lists `public/` once, when
+it starts. A publish is therefore shown by a new server process; nothing is rebuilt. `npm run serve` does it:
+
+- A front proxy holds the public port (3000 by default) and hands every request to one `next start` on `localhost`
+  (ports 3001 and 3002 by default; `--port`, `--backends`, `--host`, `--poll`).
+- About once a second it reads the publish marker. When the number changes it runs the content check, starts a second
+  `next start` on the other port, asks it for Home, a fixed sample of pages and every address the publish touched (a
+  photograph added must be served, one taken away must not, also through the image optimizer), switches the proxy to it
+  between two requests, lets the old process finish what it was answering, and stops it.
+- If the check fails, the new process does not start or answers a page with an error, the publish is **rolled back** from
+  its backup, its changeset is rejected with the reason (`GET /changesets/<id>` shows it), and the old process, which never
+  stopped, goes on serving.
+- When a publish took a photograph away, the image optimizer's cache is emptied first, since it would go on serving it.
+
+Measured on this machine: a publish was visible 4.2 to 4.6 seconds after the publish call (the marker is read every
+second; checking, starting and asking the new process took 2 seconds), a revert was gone 2.9 to 3.1 seconds after, and a
+client asking for Home every 50 ms during two switches got 93 answers, all `200`. A visitor sees the old content until the
+switch and the new content after it, and never an error page in between. A process that ends by itself is replaced
+(about a second of `503`). Stop `npm run serve` with Ctrl+C, which stops its server processes too.
+
+Without `npm run serve` (plain `npm start`), a publish lands on disk but the site shows it only after a restart; delete
+`.next/cache/images` before restarting when a publish took a photograph away.
+
+## The site password
+
+One setting turns it on: `SITE_ACCESS_PASSWORD_SHA256`, the SHA-256 of a password (`npm run agent:keygen --
+--site-password` makes a random one and prints both). Unset, the site is open. Set, every response of the site asks for
+it, pages and files alike: photographs, logos, the image optimizer, scripts, `robots.txt`. The browser asks once (HTTP
+Basic: any user name, the password) and remembers it; there is no login page, cookie or session. `/api` is not behind it:
+it has its own keys. Ten wrong passwords from one address lock it out (see "Limits"); a request without a password is not
+counted.
+
+The image optimizer fetches the photograph it shrinks with a request of its own that carries no headers, so no password.
+Such a request (no `Host` header) is let through for a photograph only once per authenticated optimizer request for it,
+within 5 seconds. `npm run serve`'s front proxy refuses every request without `Host`, so this cannot be used from
+outside; on a bare `npm start`, an HTTP/1.0 client could fetch a photograph in those seconds, but only by its exact
+address, just after someone with the password asked for it.
+
+## Limits
+
+| What | Limit |
+| --- | --- |
+| JSON body | 1 MB (1,048,576 bytes) |
+| Photograph (JPEG, PNG, WebP, AVIF) | 15 MB; 10,000 pixels a side; 50 million pixels |
+| Document (PDF) | 40 MB |
+| Operations in a changeset | 500 |
+| Bytes of the files of a changeset | 250 MB |
+| Open changesets (drafts and submitted) | 10 |
+| Note / reason | 500 / 2,000 characters |
+| Requests | 600 a minute per key, 1,200 per address |
+| Uploads (every `PUT`) | 120 a minute per key, 240 per address |
+| Failed authentication (API and site password alike) | 10 per address in 15 minutes lock it out for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 across all addresses in 15 minutes stop every attempt for 15 minutes |
+| A change waiting for another to finish | 15 seconds, then `503 busy` |
+
+These limits are kept in memory: they cover one server process, and a restart starts them from zero. A copy hosted on the
+internet also needs a limit at its edge (its proxy or CDN). Behind `npm run serve` an address is the visitor's own; on a
+bare `npm start` a client can name any address in `X-Forwarded-For`, which only the ceiling across all addresses stops.
+
+## Error codes
+
+| Code | Status | Meaning |
+| --- | --- | --- |
+| `bad_request` | 400 | the body is not the object the address takes, or a header is malformed |
+| `invalid_path` | 400 | a content or media path outside the rules |
+| `invalid_id` | 400 | an id that is not the generated form (`cs-…`, `pub-…`) |
+| `invalid_json` | 400 | the body is not JSON, or not UTF-8 |
+| `query_not_allowed` | 400 | the address has a query |
+| `unexpected_body` | 400 | a body sent to an address that takes none |
+| `unauthorized` | 401 | no key, or a wrong one (the same answer for every way of being wrong) |
+| `forbidden` | 403 | the agent key on an owner address |
+| `not_found` | 404 | no such address, changeset, publish or file |
+| `method_not_allowed` | 405 | a method the address does not take (see `Allow`) |
+| `conflict` | 409 | a publish that is not applied cannot be reverted |
+| `media_exists` | 409 | the site already holds that file |
+| `not_draft` | 409 | only a draft can be changed, submitted or discarded |
+| `not_submitted` | 409 | only a submitted changeset can be published or rejected, once |
+| `changed_since` | 409 | a file changed after the operation (or publish) was made against it |
+| `payload_too_large` | 413 | the body is over its limit |
+| `unsupported_media_type` | 415 | a wrong or missing `Content-Type` |
+| `invalid_record` | 422 | the record fails its schema (`problems` lists each field) |
+| `invalid_media` | 422 | the file is not what its name says, incomplete, or over a pixel limit |
+| `required_file` | 422 | a required file cannot be deleted |
+| `invalid_changeset` | 422 | the changeset (or a revert) would bring problems to the site (`problems`) |
+| `limit_exceeded` | 422 | too many operations, bytes or open changesets |
+| `rate_limited` | 429 | too many requests or failed attempts (see `Retry-After`) |
+| `internal_error` | 500 | something failed inside; the message names nothing of the server, its log has the details |
+| `publish_failed` | 500 | a publish or revert failed and its files were put back |
+| `busy` | 503 | another change holds the data folder (see `Retry-After`) |
+
+## What each key can do, and what is kept where
+
+- **The agent key** reads everything in `content/`, and makes, changes, validates, submits and discards changesets. It
+  cannot publish, reject or revert, cannot write a file outside its changeset folder, cannot replace or delete a
+  published photograph, and nothing it sends reaches visitors without the owner. Someone holding it can fill the data
+  folder up to the limits above, read the site's content and propose any change that passes the site's checks.
+- **The owner key** can do everything the agent key can, and publish, reject and revert; someone holding it can change
+  the site's content (within what the checks accept) and undo publishes. Keep it off the agent's machine. Both keys go
+  over the network on every request: anywhere but this machine or a trusted local network, serve the site over HTTPS.
+- **The data folder** holds the changesets, the backups of every publish, the audit log (`audit.jsonl`: one line per
+  change and per failed authentication, with time, role, key name, address, method, path, ids and outcome; never a key
+  or a body) and the publish marker. If it is lost, the published site is unaffected, but drafts, the history and the
+  backups go with it: no publish can then be reverted. Back it up with the project.
+
+## What is not covered
+
+- No browser screen for the API: the owner decides from the command line or with the owner key.
+- No deleting of published photographs or documents (they stay in `public/media/` when their records go), and no
+  changing of the record schemas, templates or code: the API writes `content/` and `public/media/` only.
+- No sending of enquiries, no database, no hosting set-up (TLS, tunnel, firewall).
+- One store only, on this machine's disk (`lib/agent-api/store/fs-store.ts`). For a host that keeps no files written at
+  run time (Vercel), a Git-backed store would implement the same interface (`lib/agent-api/store/types.ts`) over a
+  repository: read `content/` and `public/` from the deployed commit, write a publish as one commit for the host to
+  build and deploy, keep changesets and the audit log in a branch or another store, and take the lock as a ref update
+  that fails when the ref has moved.

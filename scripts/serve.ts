@@ -9,6 +9,7 @@
 // Usage: npm run serve [-- --port=3000] [--host=<address to listen on>] [--backends=3001,3002] [--poll=1000]
 import { existsSync } from "node:fs";
 import { rm } from "node:fs/promises";
+import nextEnv from "@next/env";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { publishServices } from "../lib/agent-api/actions/context.ts";
@@ -181,5 +182,8 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  // The settings in .env.local and its siblings, read as next start reads them (Next.js's own loader), so that this
+  // process sees the same data folder and the same site password as its server processes.
+  nextEnv.loadEnvConfig(ROOT, false, { info: () => undefined, error: (...args: unknown[]) => process.stderr.write(`serve: ${args.join(" ")}\n`) });
   process.exitCode = await main();
 }

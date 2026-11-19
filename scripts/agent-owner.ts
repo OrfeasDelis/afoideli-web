@@ -9,6 +9,7 @@
 //        npm run agent:revert -- <publish id>
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+import nextEnv from "@next/env";
 import type { ApiServices } from "../lib/agent-api/actions/context.ts";
 import { publishServices } from "../lib/agent-api/actions/context.ts";
 import { appendAudit } from "../lib/agent-api/audit.ts";
@@ -145,5 +146,8 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  // The settings in .env.local and its siblings, read as next start reads them, so that the command line finds the data
+  // folder the server uses (AGENT_DATA_DIR) and checks with the same stage.
+  nextEnv.loadEnvConfig(ROOT, false, { info: () => undefined, error: (...args: unknown[]) => process.stderr.write(`agent: ${args.join(" ")}\n`) });
   process.exitCode = await main();
 }
