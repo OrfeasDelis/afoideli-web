@@ -1,32 +1,32 @@
 # Afoi Deli website — project rules
 
-This repository will hold the Afoi Deli website: a catalogue-and-enquiry site for a retailer with showrooms in Peristeri and Kolonaki, built with Next.js, App Router and TypeScript, in Greek and English. The design system's brand book describes the business; facts about it enter the site only through content records with a named source.
+This repository holds the Afoi Deli website: a catalogue-and-enquiry site for a retailer with showrooms in Peristeri and Kolonaki, built with Next.js, App Router and TypeScript. The brand book of the first design system describes the business; facts about it enter the site only through content records with a named source.
 
-**Stage: planning. No code exists yet.** `SITE_PLAN.md` holds the sitemap, schema, component mapping and build checklist. Nothing in that checklist starts until the client approves it.
+**Stage: a working prototype, in review (rewritten 2026-11-20, round 18).** The site is built and browsable in Greek, from content records, with an agent API for uploads and a site password for a hosted copy. Nothing is published: supplier imagery is review material, the repository is private and the demo runs on the owner's machine. `DECISIONS.md` records every decision by round, in order, and is the place to look before changing anything a round decided. `SITE_PLAN.md` is the first iteration's plan, kept as the record of what was planned; its 4.6 says what replaced the checklist.
 
 ## 1. Sources, in order of authority
 
-1. **The brief** (`AFOI-DELI-First-Iteration-Brief.md`) and **the client's answers** recorded in `SITE_PLAN.md` 0.3.
-2. **The design system**, for every colour, typeface, spacing value and component. It is the artifact `https://claude.ai/artifact/5tF3ffSAT6ZmbkqmSmoJtb`: read `project/README.md` (the brand book) and `project/tokens.json` first. After step 1.1 of the checklist its files are in `design-system/vendor/`.
-3. **The layout reference**, `https://claude.ai/artifact/4LoB54HMpCL67SZKFTuHYG`: the artboards the client picked and the sections the client ticked decide page structure and section order (`SITE_PLAN.md` 3.2 and 3.3). Where a ticked section uses a value the system lacks, the value is replaced by a token or the piece is specified in `SITE_PLAN.md` 3.5. It is never improvised.
-4. **`SITE_PLAN.md`**.
+1. **The client's word**, as each round of `DECISIONS.md` records it, the latest first. Where an entry says a choice awaits the client's word, it is not decided.
+2. **The Floor + Bath design system**, for how every page of the site looks: its grounds, type, rules, header, menu, footer and page compositions. It is the Claude Design project "MAIN WEBSITE LAYOUTS", vendored unchanged in `design-system/floor-bath/vendor/` (its pages in `design-system/floor-bath/source/`, reference only) and built into `design-system/floor-bath/generated/floor-bath.css` by `npm run floor-bath:build`. The client gave it on 2026-11-15 and asked for it on every page (round 13); naming it the authority here is round 18's reading of that, to be confirmed.
+3. **The first design system**, for the components the pages are still built from (`components/ds`, ported from `design-system/vendor/`): their elements, classes, ARIA and behaviour. It is the artifact `https://claude.ai/artifact/5tF3ffSAT6ZmbkqmSmoJtb`. On the site its components are drawn as Floor + Bath through `styles/floor-bath/`; on the preview route (`/ds-preview`) it stands as it was written.
+4. **The brief** (`AFOI-DELI-First-Iteration-Brief.md`) and **`SITE_PLAN.md`**, where no later round says otherwise.
 
-The generic design skills installed under `.agents/skills` (taste, hallmark, minimalist, brutalist and the rest) never supply a colour, typeface, spacing value, layout or component for this project. Where a skill and the design system differ, the design system wins.
+The generic design skills installed under `.agents/skills` (taste, hallmark, minimalist, brutalist and the rest) never supply a colour, typeface, spacing value, layout or component for this project. Where a skill and the design systems differ, the design systems win.
 
-Files in `reference/` are evidence of patterns the client likes. They are never used as assets: their publication rights are unknown, and the logo comes from the design system.
+Files in `reference/` and `product-pages-drafts/` are evidence of patterns the client likes. They are never used as assets: their publication rights are unknown, and from a reference page come the order and kind of sections only.
 
 ## 2. Working rules
 
-- **Missing means list it, then stop.** If a page needs a colour, type style, spacing value, ratio, component or behaviour the design system does not have, add it to `SITE_PLAN.md` (3.5 or 3.6) and ask. Do not improvise it.
-- **A missing piece is built only from its approved specification** in `SITE_PLAN.md` 3.5, as a site-level component with class prefix `site-`, using existing tokens and existing `.ad-*` and `.type-*` classes only.
-- **Deviations from the design system's design rules are the ones listed in `SITE_PLAN.md` 3.8 and no others.** (The schema's differences from the system's types are listed in `SITE_PLAN.md` 2.7.) They are: (1) `.ad-display` names in the Collection and Product title rows; (2) five entry tiles across on Home; (3) the title row and photograph before the collection range; (4) six header items and no products panel; (5) one centred statement on Home and on Product; (6) the Home opener running to the window edge; (7) the wide product image stage; (8) the 4:5 detail split, and editorial splits on Brand and About; (9) the accordion as a page-level disclosure; (10) fonts through `next/font/local`; (11) the range selector in place of `RangeExplorer`. Each applies only while the client has not refused it. Do not extend one to a page it does not name.
+- **Missing means list it, then ask.** If a page needs a colour, type style, spacing value, ratio, component or behaviour that neither design system has, say so, record it in `DECISIONS.md` and ask. Do not improvise it. A change a visitor would see is the client's to approve.
+- **A new piece is built from what exists**: Floor + Bath's classes and tokens under the prefix `fb-` (`components/floor-bath`, `styles/floor-bath/`), or a site-level piece under `site-` using existing tokens.
+- **The site departs from section 3 only where the list at its end says so.** Each departure names the round that took it. Do not extend one to a page it does not name, and do not add one without the client's word.
 - **Never invent a specification** (section 4 below).
-- **Stop for review where the brief says so.** The planning iteration ends with `SITE_PLAN.md` and `CLAUDE.md`.
+- **Every round ends in `DECISIONS.md`**: the request in the client's words, what changed by commit, what was checked and not checked, and what is left open.
 - The client's standing engineering rules apply unchanged: tests first, 80% coverage, immutable data, small focused files, validation at boundaries, no secrets in code, code review and security review before commits, conventional commit messages.
 
 ## 3. Design rules
 
-Each rule comes from the design system's brand book, its accessibility document or its decision register, except where it is marked as the client's decision. Where a rule below meets one of the eleven deviations listed in section 2, the deviation applies on the pages it names and the rule applies everywhere else.
+Each rule comes from the first design system's brand book, its accessibility document or its decision register, except where it is marked as the client's decision. The rules still hold on the preview route and wherever the list of departures at the end of this section is silent. Where a departure names a page or a component, the departure applies there and the rule applies everywhere else.
 
 **Character.** Layouts are editorial and image-led, in the spirit of Mutina, Cedit, Quadrodesign and Sant'Agostino: photographs lead and text is short. One quiet system: ink, paper, warm stone, one typeface, square geometry. Colour in the interface comes from the products' photographs.
 
@@ -88,9 +88,23 @@ Each rule comes from the design system's brand book, its accessibility document 
 - Never redraw, recolour, stretch or animate the logo, never separate its rule, and never typeset the name as a substitute. There is no favicon or compact mark; do not derive one.
 - Use the system's icon set, inline so icons take the text colour, at `size-icon`, and `size-icon-sm` inside chips and captions. Pair icons with words; an icon-only button has an `aria-label`. No emoji, no decorative icons.
 
+**Departures in use on the site.** Each follows from the client's instruction in the round named; `DECISIONS.md` has the wording, and says which the client has still to confirm in so many words.
+
+- One clay tone behind the request areas, a surface only (round 8).
+- Home opens with a photograph at the window's height, a two-column statement, sideways-scrolling rows, and a second photograph to the window's edges (round 12).
+- The header is sticky, and on Home it lies over the photograph on a scrim (rounds 12 and 13). Breadcrumbs stand in place of the single back link (round 13).
+- Kickers, labels and text buttons are uppercase; with `lang="el"` Greek capitals are set without accents (round 13).
+- Floor + Bath's own values: its paper grounds and near-black ink, `clamp()` sizes, viewport media queries, large tight headings at line height 1.0, pills and circles where it draws them (round 13).
+- Text over photographs on gradients, on the Home opener and the category tiles; an ink band for the company on Home (round 13).
+- Text buttons with «↗» and «+» in place of filled buttons and icons; the logo as the design's image wordmark (round 13).
+- The brand line on Home slides by itself; it pauses under the pointer, on focus and by a button, and stands still under reduced motion (round 14).
+- Collection pages by family: a photograph to the window's edges as the opener, 4:5 colour slabs, round finish swatches, four across for similar collections and product cells, the editorial split before the range, a sideways photo row (round 15).
+
+Kept against Floor + Bath: Greek only for now; `--muted` and secondary text darkened to pass AA; technical data on a light ground (the client's decision of 2026-10-03); a third header button for the saved list.
+
 ## 4. Content rules
 
-- **Greek first.** English carries the same content, not a summary. Every copy field has both languages.
+- **Greek first.** English carries the same content, not a summary. Every copy field of a record has both languages. The site itself serves Greek only for now: the site layout answers Not found under `/en`, and the interface copy of the prototype's pages is written in Greek in the views (section 7, Deferred).
 - **Names** of manufacturers, collections and models are written exactly as the manufacturer writes them.
 - **Never invent specifications.** Publish only what a source document states: codes, sizes, thicknesses, finishes, combinations. Separate lists of colours and sizes do not prove that every combination exists. Do not invent certifications, company claims, designer quotations or image credits either.
 - **Unknown facts stay off the page.** They go to the record's `unknown` list. Where a source contradicts itself, record the conflict in the record's `flags`; a record with `flags` is not published until the conflict is resolved. This is stricter than the design system, which shows the majority value marked for checking in drafts (`SITE_PLAN.md` 2.7 item 18, 2.8).
@@ -111,13 +125,17 @@ Each rule comes from the design system's brand book, its accessibility document 
 ## 5. Architecture rules
 
 - Next.js App Router and TypeScript. No Tailwind, no CSS Modules.
-- **All content is local JSON behind one data layer, `lib/content`.** Templates import `@/lib/content` and nothing else for content. No template reads a JSON file, a stored type or a file path.
-- **One template per page type**, generated from the content files. Brand, collection and product pages are never written by hand: adding a JSON file adds a page.
-- Every address is built by `lib/content/routes.ts`. No component assembles a path.
-- Files under `app/` export only the page component, `generateStaticParams` and `generateMetadata`, so the content source can change later without touching templates.
-- **The vendored design system is never edited.** `tokens.css` is generated from `tokens.json`. Ported components keep the system's elements, classes and ARIA; state is carried by `hidden`, `aria-*` and `data-count`, as the stylesheet expects.
-- Site-level styles live in one stylesheet, `styles/site.css`: every colour, spacing, radius, border, shadow, duration and ratio value is a `var(--token)` or a `calc()` of tokens; no type declarations, no colour literals, no `clamp()`; only `@container page` at the system's two widths.
-- Greek is served at the root and English under `/en`. Slugs are stored in content, never derived.
+- **Content is JSON records in `content/` behind one data layer, `lib/content`.** A template reads a record only through `@/lib/content`; no template reads a JSON file of `content/`, a stored type or a file path (the lint boundary in `eslint.site.config.mjs` enforces it).
+- **Two older sources are still read and are to be retired, never extended**: the first system's demo dataset, through the adapters in `components/ds-preview/demo` and `components/prototype/demo-*.ts` (Pierre Vive, SensiTerre, Highline, Backwall, Flow, Kover Kitchen Outdoor, the Kronos and Florim brand pages), and `prototype-data/*.json`, the Zucchetti and Cielo supplier catalogue behind the taps and sanitary product listings and the two configurators. New work reads records.
+- **One template per page type, fed by the record alone.** Collections: `components/floor-bath/collection`, the layout chosen by the record's `category`. Products: `components/floor-bath/product`. Brands: `components/prototype/BrandRecordView.tsx`. Adding a JSON record adds its page, its card on its category's page, on the Collections index and on its brand's page, its brand's place in the Brands index, and its entry in the search (round 18). No slug or brand is named in code to make a page appear.
+- `components/floor-bath` holds the templates and the shell; `components/prototype` holds the page wiring, the listings and the adapters; `components/ds` the ported components. The first two still import each other; new code keeps templates free of `components/prototype`.
+- Addresses of records are built by `lib/content/routes.ts`; the prototype's own pages (categories, spaces, the kitchen programme, the demo pages) by `components/prototype/nav.ts`. No other file assembles a path.
+- **Every page is rendered for its request** (`dynamic = "force-dynamic"` on the locale layout), so that it carries the nonce of its Content-Security-Policy; nothing is prebuilt. `proxy.ts` sets the policy, the security headers and the site password; `lib/security` describes them.
+- Files under `app/` export the page component, `generateMetadata` and `generateStaticParams` (the route's list of the slugs it knows, read by tests; it prebuilds nothing). The exceptions are the locale layout's `dynamic` and the one route handler of the agent API, `app/api/[[...path]]/route.ts`.
+- **The agent API** (`/api/agent/v1`, `lib/agent-api`, `docs/agent-api.md`) lets an agent draft records and media as changesets; nothing reaches `content/` or `public/media/` until the owner publishes it from the command line. It validates with the site's own schemas.
+- **The vendored design systems are never edited** (`design-system/vendor/`, `design-system/floor-bath/vendor/`). `tokens.css` and `floor-bath.css` are script output.
+- Styles: the first system's `tokens.css` and `bundle.css` and the site's `styles/site.css` on every page; on the site's pages, after them, `floor-bath.css`, `design-system/site/floor-bath-tokens.css` and the hand-written layer in `styles/floor-bath/`. **No hand-written stylesheet holds a colour literal or a font family**: a value the systems do not name is a token in `design-system/site/` (`npm run verify`, check 3). `styles/site.css` keeps the first system's stricter rule (tokens only, no `clamp()`, only `@container page`); `styles/floor-bath/` may use Floor + Bath's `clamp()` sizes and viewport queries.
+- Greek is served at the root. English under `/en` is deferred. Slugs are stored in content, never derived.
 
 ## 6. Accessibility rules
 
@@ -149,16 +167,28 @@ Target WCAG 2.2 AA, as part of each component, not a later pass.
 - Pieces the design system lacks are approved through `SITE_PLAN.md`; the design-system artifact stays unchanged.
 - **The Material Atelier is ignored for now**: no page, no navigation entry, no link.
 
-Readings that await the client's confirmation (`SITE_PLAN.md` section 5). They are the plan's defaults; do not treat them as decided:
+Decided since, each in the round of `DECISIONS.md` named:
 
-- The logo carries the Home item; there is no text item for it.
-- `/collections` and `/products` are new index pages.
-- Moodboard is the brief's "Inspiration / projects" page: one page at `/moodboard`.
-- About is linked from the footer only.
+- The demo stays local and the repository private, since the suppliers' photographs are not cleared for publication (rounds 11 and 14).
+- Category photographs come from the brands' own collections, with a credits page (round 12).
+- The Floor + Bath design on every page (round 13). The product page is the sheet; a kitchen composition has no page of its own and its address leads to its collection page (round 14).
+- Tile and tap collection pages follow two reference pages, by the record's family (round 15).
+- An agent API whose uploads go live only after the owner's approval, and a password for a hosted copy (round 16).
+
+Readings that still await the client's confirmation; do not treat them as decided:
+
+- Floor + Bath is the authority for how pages look (section 1), and the departures of rounds 13 and 15 listed in section 3.
+- The logo carries the Home item; there is no text item for it. About is linked from the footer only.
 - Showroom and company values are shown as recorded from afoideli.gr with status `review`, not as `[PLACEHOLDER]`.
+- Where the Octo X configurator lives, and the black or light ground of the tile colours band (round 15).
+- Where the site is hosted (round 16).
 
-Deferred, in `SITE_PLAN.md` section 6: The Material Atelier, category pages and the products panel, kitchen composition pages and the `Programme` type, Moodboard story pages, pagination, an A to Z brand index, sending enquiries (with a booking date picker), the WordPress adapter and on-demand revalidation, structured data, the cookie banner and the Privacy and Cookies pages, redirects, deployment. Not supplied, in section 7: a favicon. None ships; do not derive one.
+Deferred; none ships, and a link to a page not yet built leads to `/soon`: English; The Material Atelier; the `/products` index, Moodboard and About; pagination of long listings; sending enquiries (the form states that nothing was sent); the WordPress adapter; structured data and the sitemap; the cookie banner and the Privacy and Cookies pages; deployment. Not supplied: a favicon; do not derive one.
 
 ## 8. Commands
 
-None exist yet. The checklist adds them as it goes: step 1.2 adds `npm run check` and the design-system sync and manifest scripts; step 3 adds `npm run content:check`. By step 11 `npm run check` runs lint, type check, unit tests, the content check, the manifest check, the end-to-end tests and the production build.
+- `npm run dev`: the development server. `npm run proto`: the production build served at port 3000, the local demo. `npm run serve`: the build behind a front proxy that shows a publish of the agent API without a restart.
+- **`npm run check` is the gate before a merge.** It runs, in order: `audit` (needs the network), `lint` (ESLint with the content boundary, and Stylelint), `typecheck`, `test` (Vitest), `content:check` (every record against the schemas and the integrity rules), `ds:verify` (the vendored first system against its manifest), `build`, `e2e` (Playwright on Chromium, Firefox and WebKit against the build) and `verify`.
+- `npm run verify`, after a build: every record has a page or a permanent redirect to one; every internal link leads somewhere; no colour or font family is hardcoded outside `design-system/`; every spec value is a placeholder or belongs to a sourced record.
+- Content in: `npm run digest -- scraping/<BRAND>/<COLLECTION>` turns a collected folder into records (`scraping/README.md`); `import:scraped` and `import:configurators` are the older importers of Nostromo, Poetica and the Zucchetti and Cielo catalogue; the agent API is the route for an agent (`docs/agent-api.md`), with `agent:keygen`, `agent:review`, `agent:publish`, `agent:reject` and `agent:revert` for the owner.
+- Design systems: `ds:sync` and `tokens:build` for the first, `floor-bath:build` for Floor + Bath, `demo-assets:build` for the preview route's images.
