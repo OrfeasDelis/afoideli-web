@@ -1,7 +1,10 @@
 // npm run verify: the site's four guarantees, checked against content/ and the production build in .next/.
-//   1. Every brand, collection and product in content/ has a prerendered page, in Greek and in English.
-//   2. Every internal link in the prerendered pages points to an existing route, and every same-page
+//   1. Every brand, collection and product in content/ has a page, in Greek and in English, that answers 200.
+//   2. Every internal link of every page the site serves points to an existing route, and every same-page
 //      anchor points to an id on that page.
+// Pages are rendered per request, so checks 1 and 2 ask the build itself: it is started on a free port of this machine,
+// with the site password and the agent API off, and every page reached from the home pages and the record pages is
+// asked for as a browser asks for it (scripts/lib/verify/site.ts).
 //   3. No colour value or font family is hardcoded outside the design-system token files (design-system/).
 //   4. Every spec value in content/ is "[PLACEHOLDER]" (a null value renders as [PLACEHOLDER]) or belongs
 //      to a record that names a source.
@@ -9,6 +12,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { extname, join, relative, sep } from "node:path";
 import { pathToFileURL } from "node:url";
+import { crawl, startSite } from "./lib/verify/site.ts";
 
 export const ROOT = join(import.meta.dirname, "..");
 const DEFAULT_LOCALE = "el";
@@ -68,23 +72,49 @@ export function readRecords(contentDir: string, folder: string): { file: string;
     });
 }
 
-// ---------------------------------------------------------------- build output
+// ---------------------------------------------------------------- the pages the site serves
 
-export interface BuildOutput {
-  readonly prerendered: ReadonlySet<string>;
+/** The pages the running build served, each by its route ("/el/brands/x", "/en"), with its HTML. */
+export interface SiteOutput {
+  readonly served: ReadonlySet<string>;
   readonly html: ReadonlyMap<string, string>;
-  readonly builtAt: number;
+  /** Why the crawl itself fell short, if it did. */
+  readonly shortfall: readonly string[];
 }
 
-export function readBuild(nextDir: string): BuildOutput {
-  const manifest = JSON.parse(readFileSync(join(nextDir, "prerender-manifest.json"), "utf8")) as { routes?: Record<string, unknown> };
-  const prerendered = new Set(Object.keys(manifest.routes ?? {}));
-  const html = new Map<string, string>();
-  for (const route of prerendered) {
-    const file = join(nextDir, "server", "app", `${route === "/" ? "/index" : route}.html`);
-    if (existsSync(file)) html.set(route, readFileSync(file, "utf8"));
+/** Pages asked for at once, and the most asked for in one run (the site serves about 700). */
+const CRAWL = { concurrency: 6, maxPages: 5000 } as const;
+
+/** The paths of the site's pages a page links to: internal links, less files, Next.js's own and /el-prefixed ones. */
+function pageLinks(publicDir: string, origins: readonly string[]): (html: string) => string[] {
+  return (html) =>
+    extractHrefs(html).flatMap((href) => {
+      const target = classifyHref(href, origins);
+      if (target.kind !== "internal") return [];
+      const path = target.pathname.length > 1 ? target.pathname.replace(/\/+$/u, "") : target.pathname;
+      if (path.startsWith("/_next/") || path === `/${DEFAULT_LOCALE}` || path.startsWith(`/${DEFAULT_LOCALE}/`) || publicFileExists(publicDir, path)) return [];
+      return [path];
+    });
+}
+
+/** The record pages, by the address a visitor asks for, in both languages. */
+function recordPagePaths(contentDir: string): string[] {
+  return RECORD_PAGES.flatMap(({ folder, segment }) =>
+    readRecords(contentDir, folder).flatMap(({ record }) => (typeof record.slug === "string" ? LOCALES.map((locale) => publicPath(`/${locale}/${segment}/${record.slug}`)) : [])),
+  );
+}
+
+/** Starts the build, asks for every page reached from the home pages and the record pages, and stops it. */
+export async function readSite(root: string, origins: readonly string[]): Promise<SiteOutput> {
+  const publicDir = join(root, "public");
+  const site = await startSite(root);
+  try {
+    const result = await crawl(site.origin, ["/", "/en", ...recordPagePaths(join(root, "content"))], { ...CRAWL, next: pageLinks(publicDir, origins) });
+    const entries = [...result.pages.entries()].map(([path, html]) => [toInternalRoute(path), html] as const);
+    return { served: new Set(entries.map(([route]) => route)), html: new Map(entries), shortfall: result.truncated ? [`the crawl stopped at ${CRAWL.maxPages} pages`] : [] };
+  } finally {
+    site.stop();
   }
-  return { prerendered, html, builtAt: statSync(join(nextDir, "BUILD_ID")).mtimeMs };
 }
 
 /** "/el/x" -> "/x", "/el" -> "/", anything else unchanged: the address a visitor sees. */
@@ -102,7 +132,7 @@ export function toInternalRoute(pathname: string): string {
 
 // ---------------------------------------------------------------- 1. record pages
 
-export function checkRecordPages(contentDir: string, prerendered: ReadonlySet<string>): CheckResult {
+export function checkRecordPages(contentDir: string, served: ReadonlySet<string>): CheckResult {
   const problems: string[] = [];
   let records = 0;
   for (const { folder, segment } of RECORD_PAGES) {
@@ -115,12 +145,12 @@ export function checkRecordPages(contentDir: string, prerendered: ReadonlySet<st
       }
       for (const locale of LOCALES) {
         const route = `/${locale}/${segment}/${slug}`;
-        if (!prerendered.has(route)) problems.push(`${file}: no prerendered page at ${publicPath(route)}`);
+        if (!served.has(route)) problems.push(`${file}: no page answers 200 at ${publicPath(route)}`);
       }
     }
   }
   return {
-    title: "Every brand, collection and product in content/ has a prerendered page",
+    title: "Every brand, collection and product in content/ has a page",
     summary: `${records} records × ${LOCALES.length} languages = ${records * LOCALES.length} pages`,
     problems,
   };
@@ -188,8 +218,8 @@ function publicFileExists(publicDir: string, pathname: string): boolean {
   return existsSync(file) && statSync(file).isFile();
 }
 
-export function checkLinks(build: BuildOutput, publicDir: string, origins: readonly string[]): CheckResult {
-  const problems: string[] = [];
+export function checkLinks(build: SiteOutput, publicDir: string, origins: readonly string[]): CheckResult {
+  const problems: string[] = [...build.shortfall];
   let links = 0;
   for (const [route, html] of build.html) {
     const page = publicPath(route);
@@ -208,7 +238,7 @@ export function checkLinks(build: BuildOutput, publicDir: string, origins: reado
   }
   return {
     title: "Every internal link points to an existing route",
-    summary: `${links} links on ${build.html.size} prerendered pages`,
+    summary: `${links} links on ${build.html.size} served pages`,
     problems,
   };
 }
@@ -217,7 +247,7 @@ function checkInternal(
   page: string,
   href: string,
   target: { pathname: string; id: string },
-  build: BuildOutput,
+  build: SiteOutput,
   publicDir: string,
 ): string[] {
   const { pathname, id } = target;
@@ -225,8 +255,8 @@ function checkInternal(
     return [`${page}: ${href} uses the /${DEFAULT_LOCALE} prefix, which only redirects; link the unprefixed path`];
   }
   if (pathname.startsWith("/_next/") || publicFileExists(publicDir, pathname)) return [];
-  const route = build.prerendered.has(pathname) ? pathname : toInternalRoute(pathname);
-  if (!build.prerendered.has(route)) return [`${page}: ${href} points to no route`];
+  const route = build.served.has(pathname) ? pathname : toInternalRoute(pathname);
+  if (!build.served.has(route)) return [`${page}: ${href} points to no route`];
   const targetHtml = build.html.get(route);
   if (id && targetHtml !== undefined && !hasId(targetHtml, id)) return [`${page}: ${href} names no element on ${pathname}`];
   return [];
@@ -432,27 +462,28 @@ function report(index: number, result: CheckResult): void {
   if (result.problems.length > MAX_LISTED) console.log(`       … and ${result.problems.length - MAX_LISTED} more`);
 }
 
-export function main(root: string = ROOT): number {
+export async function main(root: string = ROOT): Promise<number> {
   const nextDir = join(root, ".next");
-  if (!existsSync(join(nextDir, "BUILD_ID")) || !existsSync(join(nextDir, "prerender-manifest.json"))) {
+  if (!existsSync(join(nextDir, "BUILD_ID"))) {
     console.error("verify: no production build in .next; run `npm run build` first.");
     return 1;
   }
-  const build = readBuild(nextDir);
-  const stale = newerThan(root, build.builtAt);
+  const builtAt = statSync(join(nextDir, "BUILD_ID")).mtimeMs;
+  const stale = newerThan(root, builtAt);
   if (stale.length) {
     console.error(`verify: the build is older than ${stale.length} source file(s), e.g. ${stale.slice(0, 5).join(", ")}; run \`npm run build\` first.`);
     return 1;
   }
   const contentDir = join(root, "content");
   const origins = process.env.SITE_URL ? [new URL(process.env.SITE_URL).origin] : [];
+  const site = await readSite(root, origins);
   const results = [
-    checkRecordPages(contentDir, build.prerendered),
-    checkLinks(build, join(root, "public"), origins),
+    checkRecordPages(contentDir, site.served),
+    checkLinks(site, join(root, "public"), origins),
     checkHardcodedStyles(root),
     checkSpecValues(contentDir),
   ];
-  console.log(`verify: build of ${new Date(build.builtAt).toISOString()}, ${build.prerendered.size} prerendered routes`);
+  console.log(`verify: build of ${new Date(builtAt).toISOString()}, ${site.served.size} pages served`);
   results.forEach((result, i) => report(i + 1, result));
   const failed = results.filter((r) => r.problems.length).length;
   console.log(failed ? `verify: ${failed} of ${results.length} checks failed` : `verify: all ${results.length} checks passed`);
@@ -460,5 +491,5 @@ export function main(root: string = ROOT): number {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  process.exitCode = main();
+  process.exitCode = await main();
 }

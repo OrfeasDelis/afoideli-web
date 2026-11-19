@@ -16,7 +16,7 @@ import {
   specValues,
   toInternalRoute,
 } from "../../scripts/verify.ts";
-import type { BuildOutput, JsonObject } from "../../scripts/verify.ts";
+import type { JsonObject, SiteOutput } from "../../scripts/verify.ts";
 
 // Colour and font samples are assembled from fragments so that this file holds no literal itself.
 const HASH = "#";
@@ -77,17 +77,21 @@ describe("check 1: record pages", () => {
     expect(checkRecordPages(content, all).problems).toEqual([]);
     all.delete("/en/products/brand-a-product-1");
     expect(checkRecordPages(content, all).problems).toEqual([
-      expect.stringContaining("no prerendered page at /en/products/brand-a-product-1"),
+      expect.stringContaining("no page answers 200 at /en/products/brand-a-product-1"),
     ]);
   });
 });
 
 describe("check 2: internal links", () => {
   const page = (body: string): string => `<html><body>${body}</body></html>`;
-  const build = (pages: Record<string, string>): BuildOutput => ({
-    prerendered: new Set([...Object.keys(pages), "/sitemap.xml"]),
+  const build = (pages: Record<string, string>, shortfall: readonly string[] = []): SiteOutput => ({
+    served: new Set([...Object.keys(pages), "/sitemap.xml"]),
     html: new Map(Object.entries(pages)),
-    builtAt: 0,
+    shortfall,
+  });
+
+  it("fails when the crawl stopped short", () => {
+    expect(checkLinks(build({}, ["the crawl stopped at 5000 pages"]), tempDir(), []).problems).toEqual(["the crawl stopped at 5000 pages"]);
   });
 
   it("accepts links to prerendered routes, public files and ids on the page", () => {
