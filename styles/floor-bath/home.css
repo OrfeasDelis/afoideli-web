@@ -1,7 +1,7 @@
 /* Home, as the Floor + Bath design's Home page has it (round 13, task 2). The design styled this page inline and in its own <style>
    block (design-system/floor-bath/source/pages/1. Home Page.dc.html); the values are the same, moved here under fb-home- classes.
-   The design's colours that are not in its tokens (the photograph ground #2b2a27, the paper-on-photograph tones) are kept as the
-   design writes them. The generated stylesheet carries .home-categories, .compact-heading, .company-band, .home-showroom-grid. */
+   The design's colours that are not in its tokens (the photograph ground, the paper-on-photograph tones, ink at an alpha) are the
+   design's own values, named once in design-system/site/floor-bath-tokens.css (round 18) and read here as --site-fb-* tokens. The generated stylesheet carries .home-categories, .compact-heading, .company-band, .home-showroom-grid. */
 
 @keyframes catFadeUp {
   from {
@@ -37,7 +37,7 @@
   display: flex;
   align-items: center;
   overflow: hidden;
-  background: #2b2a27;
+  background: var(--site-fb-photo-ground);
 }
 .fb-home-hero__image {
   position: absolute;
@@ -55,8 +55,8 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(29, 28, 25, 0.78) 0%, rgba(29, 28, 25, 0.42) 52%, rgba(29, 28, 25, 0.1) 100%),
-    linear-gradient(180deg, rgba(29, 28, 25, 0.55) 0%, transparent 28%);
+    linear-gradient(90deg, var(--site-fb-ink-a78) 0%, var(--site-fb-ink-a42) 52%, var(--site-fb-ink-a10) 100%),
+    linear-gradient(180deg, var(--site-fb-ink-a55) 0%, transparent 28%);
   pointer-events: none;
 }
 .fb-home-hero__content {
@@ -64,7 +64,7 @@
   width: 100%;
   padding-top: calc(var(--header-h) + var(--s-hero));
   padding-bottom: 64px;
-  color: #f5f0e6;
+  color: var(--site-fb-on-photo);
 }
 .fb-home-worlds {
   display: flex;
@@ -80,7 +80,7 @@
   line-height: 1.06;
   font-weight: 600;
   letter-spacing: -0.01em;
-  color: rgba(245, 240, 230, 0.42);
+  color: var(--site-fb-on-photo-a42);
   transition:
     color 0.4s ease,
     transform 0.5s cubic-bezier(0.2, 0.6, 0.2, 1);
@@ -88,7 +88,7 @@
   animation-delay: calc(0.08s + var(--world-i) * 0.07s);
 }
 .fb-home-world[data-active="true"] {
-  color: #f5f0e6;
+  color: var(--site-fb-on-photo);
 }
 .fb-home-world:hover {
   transform: translateX(14px);
@@ -109,24 +109,24 @@
   padding-bottom: 5px;
 }
 .fb-home-hero__link--first {
-  color: #f5f0e6;
-  border-bottom: 1px solid rgba(245, 240, 230, 0.5);
+  color: var(--site-fb-on-photo);
+  border-bottom: 1px solid var(--site-fb-on-photo-a50);
 }
 .fb-home-hero__link--first:hover {
-  border-bottom-color: #fff;
+  border-bottom-color: var(--site-fb-on-photo-strong);
 }
 .fb-home-hero__link--second {
-  color: rgba(245, 240, 230, 0.75);
-  border-bottom: 1px solid rgba(245, 240, 230, 0.28);
+  color: var(--site-fb-on-photo-a75);
+  border-bottom: 1px solid var(--site-fb-on-photo-a28);
 }
 .fb-home-hero__link--second:hover {
-  color: #f5f0e6;
-  border-bottom-color: rgba(245, 240, 230, 0.6);
+  color: var(--site-fb-on-photo);
+  border-bottom-color: var(--site-fb-on-photo-a60);
 }
 /* Keyboard focus over the photograph: the paper ring. */
 .fb-home-world:focus-visible,
 .fb-home-hero__link:focus-visible {
-  outline: 2px solid #f5f0e6;
+  outline: 2px solid var(--site-fb-on-photo);
   outline-offset: 4px;
 }
 
@@ -141,7 +141,7 @@
   align-items: end;
   padding-bottom: 22px;
   margin-bottom: 28px;
-  border-bottom: 1px solid rgba(29, 28, 25, 0.16);
+  border-bottom: 1px solid var(--site-fb-ink-a16);
 }
 .fb-home-categories__head h2 {
   margin: 10px 0 0;
@@ -161,7 +161,7 @@
   letter-spacing: 0.11em;
   text-transform: uppercase;
   text-decoration: none;
-  border-bottom: 1px solid rgba(29, 28, 25, 0.4);
+  border-bottom: 1px solid var(--site-fb-ink-a40);
   padding-bottom: 5px;
 }
 .fb-home-categories__head a:hover {
@@ -176,7 +176,7 @@
   position: relative;
   display: block;
   overflow: hidden;
-  background: #2b2a27;
+  background: var(--site-fb-photo-ground);
   animation: catFadeUp 0.7s cubic-bezier(0.2, 0.6, 0.2, 1) both;
   animation-delay: calc(var(--tile-i) * 0.05s);
 }
@@ -206,7 +206,7 @@
 .fb-home-tile__veil {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(29, 28, 25, 0.04) 38%, rgba(29, 28, 25, 0.66));
+  background: linear-gradient(180deg, var(--site-fb-ink-a04) 38%, var(--site-fb-ink-a66));
   pointer-events: none;
 }
 .fb-home-tile__number {
@@ -215,7 +215,7 @@
   left: 18px;
   font-size: 12px;
   letter-spacing: 0.14em;
-  color: rgba(245, 240, 230, 0.85);
+  color: var(--site-fb-on-photo-a85);
   pointer-events: none;
 }
 .fb-home-tile__plus {
@@ -223,7 +223,7 @@
   top: 16px;
   right: 18px;
   font-size: 14px;
-  color: rgba(245, 240, 230, 0.85);
+  color: var(--site-fb-on-photo-a85);
   pointer-events: none;
 }
 .fb-home-tile__text {
@@ -238,17 +238,17 @@
   font-size: clamp(22px, 2vw, 30px);
   font-weight: 600;
   line-height: 1.08;
-  color: #f5f0e6;
+  color: var(--site-fb-on-photo);
 }
 .fb-home-tile__text i {
   display: block;
   font-style: normal;
   font-size: 12.5px;
   margin-top: 6px;
-  color: rgba(245, 240, 230, 0.78);
+  color: var(--site-fb-on-photo-a78);
 }
 .fb-home-tile:focus-visible {
-  outline: 2px solid #f5f0e6;
+  outline: 2px solid var(--site-fb-on-photo);
   outline-offset: -6px;
 }
 
@@ -369,7 +369,7 @@ a.fb-home-brand__cell:focus-visible {
   gap: 14px;
   align-items: baseline;
   padding: 10px 0;
-  border-top: 1px solid rgba(29, 28, 25, 0.16);
+  border-top: 1px solid var(--site-fb-ink-a16);
 }
 .fb-home-services article > span {
   font-size: 11px;

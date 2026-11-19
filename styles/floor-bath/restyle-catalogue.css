@@ -342,7 +342,7 @@
   content: none;
 }
 .site-frame .site-optionlist__row:hover {
-  background: rgb(29 28 25 / 3.5%);
+  background: var(--site-fb-ink-a035);
 }
 .site-frame .site-optionlist__row[aria-checked="true"] {
   background: var(--paper2);

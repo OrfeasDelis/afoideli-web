@@ -8,8 +8,6 @@ export function generateStaticParams() {
   return tileSubs().map(({ id }) => ({ sub: id }));
 }
 
-export const dynamicParams = false;
-
 export async function generateMetadata({ params }: { params: Promise<{ sub: string }> }): Promise<Metadata> {
   const { sub } = await params;
   return titleMeta(tileSubTitle(sub));

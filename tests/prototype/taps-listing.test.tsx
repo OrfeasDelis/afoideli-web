@@ -20,6 +20,8 @@ describe("TapsListing", () => {
 
     expect(row?.querySelectorAll("article")).toHaveLength(2);
     expect(row).toHaveTextContent("2 συλλογές");
+    // Round 18: the row is read from the taps records; Octo X still leads it, as the listing asks.
+    expect([...(row?.querySelectorAll(".ad-card__name a") ?? [])].map((link) => link.getAttribute("href"))).toEqual(["/collections/zucchetti-octo-x", "/collections/fantini-nostromo"]);
     expect(row).not.toHaveTextContent("Helm");
     expect(row).not.toHaveTextContent("Sablier");
   });

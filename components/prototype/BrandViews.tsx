@@ -16,6 +16,7 @@ import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { brandLogos } from "@/lib/brand-logos";
 import { getCollection, getSite, listCollections, type CollectionView } from "@/lib/content";
+import { recordDirectoryBrands } from "./brand-directory";
 import { BRANDS, brandCategoryLine } from "./brands";
 import { modelCardFor } from "./cards";
 import { BRAND_IDS, COLLECTION_IDS, collectionHref, collectionPageHref, hasCollectionPage, HREF, modelHref } from "./nav";
@@ -52,16 +53,18 @@ export function brandKicker(id: string): string {
 export async function BrandsIndexView(): Promise<ReactElement> {
   const site = await getSite("el");
   const logos = brandLogos();
-  const brands: readonly DirectoryBrand[] = BRANDS.map((brand) => ({
+  const listed: readonly DirectoryBrand[] = BRANDS.map((brand) => ({
     id: brand.id,
     name: brand.name,
     line: brandCategoryLine(brand),
     ...(logos[brand.id] === undefined ? {} : { logo: logos[brand.id] }),
     ...(brand.href === undefined ? {} : { href: brand.href }),
   }));
+  // Round 18: a brand record the list does not name joins it once one of its collections is listed (brand-directory.ts).
+  const brands = [...listed, ...(await recordDirectoryBrands(BRANDS.map((brand) => brand.id)))];
   return (
     <SiteMain>
-      <PageHero trail={HOME_TRAIL} kicker={`${BRANDS.length} brands`} title="Brands" deck={BRANDS_DECK} />
+      <PageHero trail={HOME_TRAIL} kicker={`${brands.length} brands`} title="Brands" deck={BRANDS_DECK} />
       <BrandDirectory brands={brands} />
       <div className="ad-wrap">
         <Assist title={site.assist.title} body={site.assist.body} visitHref={HREF.contact} />

@@ -5,18 +5,19 @@
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
-import { brandHref, hasCollectionPage, HREF } from "@/components/prototype/nav";
+import { hasCollectionPage, HREF } from "@/components/prototype/nav";
 import { productTrail } from "@/components/prototype/trails";
 import type { ProductView } from "@/lib/content";
 import { sheetBack } from "./model";
 
 /** The brand, linked where the prototype has its page, and the collection, linked to its page. */
 function Kicker({ view }: { readonly view: ProductView }): ReactElement {
-  const brand = brandHref(view.brand.slug);
+  // The view's own address for its brand (round 18), as on the collection page's kicker (collection/HeadParts.tsx).
+  const brand = view.brand.href;
   const { collection } = view;
   return (
     <p className="kicker">
-      {/* A brand the prototype has no page for is named, never linked to the shared «not built» page. */}
+      {/* A brand with no page is named, never linked to the shared «not built» page. */}
       {brand === HREF.soon ? view.brand.name : <Link href={brand}>{view.brand.name}</Link>}
       {collection === null ? null : (
         <>

@@ -31,6 +31,7 @@ import { recordCollectionCard } from "./record-collection-card";
 import { SanitaryListing } from "./SanitaryListing";
 import { TapsListing } from "./TapsListing";
 import { CIELO_ITEMS, ZUCCHETTI_ITEMS } from "./catalogue";
+import { categoryCollectionCards } from "./category-collections";
 import {
   categoryLabel,
   cleanLabel,
@@ -201,11 +202,13 @@ export function TapsView(): ReactElement {
   );
 }
 
-export function FurnitureView(): ReactElement {
+export async function FurnitureView(): Promise<ReactElement> {
   const items = modelItems("furniture");
+  const collections = await categoryCollectionCards("furniture");
   return (
     <Page title={categoryLabel("furniture")} kicker={countLabel(items.length, COUNT_MODELS)}>
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
+        <CollectionsSection cards={collections} />
         <FilterBar facets={[]} items={items} grid="models" countUnit={COUNT_MODELS} emptyTitle={EMPTY_TITLE} visitHref={HREF.contact} />
         <Notice>Το σύνολο δεδομένων έχει δύο εγγραφές στην κατηγορία, και οι δύο του ίδιου brand· τα φίλτρα εμφανίζονται όταν υπάρχουν τουλάχιστον δύο τιμές.</Notice>
       </div>
@@ -221,25 +224,50 @@ export function kitchenCard(eager = true): ReactElement {
   return <CollectionCard id={kitchen.id} brand={demo.brands.kronos.name} name={kitchen.name} href={HREF.kitchen} summary={localize(kitchen.summary, "el")} facts={facts} colours={[]} image={image} eager={eager} />;
 }
 
-/** The kitchens are programmes sold as compositions, so the listing is one card per programme, never a product grid. */
+/**
+ * The kitchens are programmes sold as compositions, so the listing is one card per programme, never a product grid: the
+ * demo's programme, then every kitchens record the content layer serves (round 18; Poetica today).
+ */
 export async function KitchensView(): Promise<ReactElement> {
-  const poetica = await getCollection("el", "scavolini-poetica");
+  const records = await categoryCollectionCards("kitchens");
   return (
-    <Page title={categoryLabel("kitchens")} kicker={countLabel(1 + (poetica === null ? 0 : 1), COUNT_COLLECTIONS)}>
+    <Page title={categoryLabel("kitchens")} kicker={countLabel(1 + records.length, COUNT_COLLECTIONS)}>
       <div className="ad-grid ad-grid--collections">
         {kitchenCard()}
-        {poetica === null ? null : recordCollectionCard(poetica, HREF.poetica)}
+        {records}
       </div>
     </Page>
   );
 }
 
-/** A category with no records: its photograph and brands, an honest line, a human route and the sibling categories. */
+/** A category's collection records as a section of their own, under the page's own listing; nothing when no record names it. */
+function CollectionsSection({ cards }: { readonly cards: readonly ReactElement[] }): ReactElement | null {
+  if (cards.length === 0) return null;
+  return (
+    <section aria-labelledby="category-collections">
+      <SectionHeading id="category-collections" title="Συλλογές" kicker={countLabel(cards.length, COUNT_COLLECTIONS)} />
+      <div className="ad-grid ad-grid--collections">{cards}</div>
+    </section>
+  );
+}
+
+/**
+ * A category with no listing of its own. With collection records (round 18) it lists them, one card each under the
+ * page's count, as Κουζίνες does. With none: its photograph and brands, an honest line, a human route and the sibling categories.
+ */
 export async function EmptyCategoryView({ id }: { readonly id: string }): Promise<ReactElement> {
+  const collections = await categoryCollectionCards(id);
+  const label = categoryLabel(id);
+  if (collections.length > 0) {
+    return (
+      <Page title={label} kicker={countLabel(collections.length, COUNT_COLLECTIONS)}>
+        <div className="ad-grid ad-grid--collections">{collections}</div>
+      </Page>
+    );
+  }
   const entries = await categoryEntries();
   const entry = entries.find((candidate) => candidate.id === id);
   const credit = photoCredit(id);
-  const label = categoryLabel(id);
   return (
     <Page
       title={label}

@@ -20,8 +20,6 @@ export async function generateStaticParams() {
   return [KOVER, ...(await compositionSlugs())].map((kitchen) => ({ kitchen }));
 }
 
-export const dynamicParams = false;
-
 export async function generateMetadata({ params }: { params: Promise<{ kitchen: string }> }): Promise<Metadata> {
   const { kitchen } = await params;
   // A composition address redirects to the collection page, which names itself.

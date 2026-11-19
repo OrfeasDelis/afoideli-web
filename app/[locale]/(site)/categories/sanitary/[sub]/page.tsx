@@ -9,8 +9,6 @@ export function generateStaticParams() {
   return SANITARY_SUBS.map((sub) => ({ sub }));
 }
 
-export const dynamicParams = false;
-
 function isSub(value: string): value is SanitarySub {
   return (SANITARY_SUBS as readonly string[]).includes(value);
 }

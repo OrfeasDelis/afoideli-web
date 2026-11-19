@@ -13,8 +13,6 @@ export async function generateStaticParams() {
   return (await productPageSlugs()).map((product) => ({ product }));
 }
 
-export const dynamicParams = false;
-
 export async function generateMetadata({ params }: { params: Promise<{ product: string }> }): Promise<Metadata> {
   const { product } = await params;
   return titleMeta((await loadProductPage(product))?.view.name);

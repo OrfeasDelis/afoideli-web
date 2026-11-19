@@ -102,9 +102,9 @@ describe("the opener", () => {
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(within(opener).getByRole("heading", { level: 1 })).toHaveTextContent(PAGE.name);
     expect(container.querySelector(".crumb a")).toHaveTextContent("Αρχική");
-    // A brand the prototype has no page for is named, never linked to the shared «not built» page.
+    // Round 18: the brand is linked at the view's own address for it; every brand record has its page.
     expect(opener.querySelector(".fb-tile-opener__panel .kicker")).toHaveTextContent("Brand Test");
-    expect(opener.querySelector(".fb-tile-opener__panel .kicker a")).toBeNull();
+    expect(opener.querySelector(".fb-tile-opener__panel .kicker a")).toHaveAttribute("href", "/brands/brand-test");
     expect(opener.querySelector(".fb-tile-opener__lead")).toHaveTextContent(PAGE.intro);
     expect(opener.querySelectorAll(".ad-btn--primary")).toHaveLength(1);
     expect(opener.querySelector(".ad-btn--primary")).toHaveTextContent("Ζητήστε δείγματα");

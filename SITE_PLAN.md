@@ -742,6 +742,8 @@ Each is a place where the plan knowingly departs from a rule in the system. Say 
 
 ## 4. Build checklist
 
+> **State on 2026-11-20 (round 18).** This section is the plan of 2026-10-03, kept as the record of what was planned. The checklist ran to step 1.10 and steps 3 and 4; on 2026-10-04 the client replaced the rest with a prototype built in rounds, which `DECISIONS.md` records. Where this section and the site differ, the site is described by `CLAUDE.md` 5 and 8: Next.js is 16.4.6 (4.1 names 16.3.8), every page is rendered for its request and none is prebuilt (4.1, Caching and Hosting; step 6's "prerenders"), the site's pages carry the Floor + Bath layer after the three global stylesheets (4.1, Styling), the layout of 4.2 gained `components/floor-bath`, `components/prototype`, `styles/floor-bath/`, `lib/agent-api`, `lib/security`, `prototype-data/` and `scraping/`, and `lib/enquiry`, `lib/seo.ts`, `app/sitemap.ts` and `error.tsx` were never written.
+
 Nothing below starts until this plan is approved (0.1).
 
 ### 4.1 Decisions the checklist assumes
@@ -879,6 +881,8 @@ Before the first commit: `git status` currently prints warnings for 23 links und
 
 One box per checklist item, ticked in the commit that completes it. The decisions taken along the way are in `DECISIONS.md`.
 
+Steps 3 and 4 were merged on 2026-10-04 and are ticked here since round 18. Step 2 was parked on a branch and steps 5 to 12 were not run as written: from 2026-10-04 the site was built as a prototype in rounds (`DECISIONS.md`, "Prototype" onwards), which covers most of what steps 5 to 9 describe by other means and leaves English, sending enquiries, the sitemap and the three-browser accessibility pass open.
+
 - [x] 1.1 Fetch the artifact
 - [x] 1.2 Minimum scaffold
 - [x] 1.3 Tokens
@@ -890,8 +894,8 @@ One box per checklist item, ticked in the commit that completes it. The decision
 - [x] 1.9 Interactive components
 - [x] 1.10 Preview route
 - [ ] 2. Build the approved missing pieces.
-- [ ] 3. Content schema and data layer.
-- [ ] 4. Seed content.
+- [x] 3. Content schema and data layer.
+- [x] 4. Seed content.
 - [ ] 5. Languages and app shell.
 - [ ] 6. Catalogue templates.
 - [ ] 7. Editorial pages.

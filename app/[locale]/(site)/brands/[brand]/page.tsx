@@ -3,30 +3,32 @@ import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
 import { BrandView } from "@/components/prototype/BrandViews";
-import { BRAND_IDS, RECORD_BRAND_IDS } from "@/components/prototype/nav";
+import { BRAND_IDS } from "@/components/prototype/nav";
 import { brandTitle, titleMeta } from "@/components/prototype/page-titles";
-import { getBrand } from "@/lib/content";
+import { getBrand, listSlugs } from "@/lib/content";
 
-export function generateStaticParams() {
-  return [...BRAND_IDS, ...RECORD_BRAND_IDS].map((brand) => ({ brand }));
+// Every brand has its page (round 18): the demo dataset's two (Kronos, Florim), then every brand record the content layer
+// serves, each through the one record view, so adding a record adds a page with no code. Any other slug is Not found.
+// The prototype is Greek only (the site layout answers Not found for any other language), so records are read in Greek.
+export async function generateStaticParams() {
+  return [...new Set([...BRAND_IDS, ...(await listSlugs("brand"))])].map((brand) => ({ brand }));
 }
-
-export const dynamicParams = false;
 
 type BrandProps = { params: Promise<{ locale: string; brand: string }> };
 
+const demoBrand = (slug: string) => BRAND_IDS.find((candidate) => candidate === slug);
+
 export async function generateMetadata({ params }: BrandProps): Promise<Metadata> {
   const { brand } = await params;
-  if ((RECORD_BRAND_IDS as readonly string[]).includes(brand)) return titleMeta((await getBrand("el", brand))?.name);
-  return titleMeta(brandTitle(brand));
+  return titleMeta(demoBrand(brand) === undefined ? (await getBrand("el", brand))?.name : brandTitle(brand));
 }
 
-export default async function BrandPage({ params }: { params: Promise<{ locale: string; brand: string }> }) {
+export default async function BrandPage({ params }: BrandProps) {
   const { locale, brand } = await params;
   setRequestLocale(locale);
-  const id = BRAND_IDS.find((candidate) => candidate === brand);
+  const id = demoBrand(brand);
   if (id !== undefined) return <BrandView id={id} />;
-  const recordId = RECORD_BRAND_IDS.find((candidate) => candidate === brand);
-  if (recordId === undefined) notFound();
-  return <BrandRecordView id={recordId} />;
+  const record = await getBrand("el", brand);
+  if (record === null) notFound();
+  return <BrandRecordView id={record.slug} />;
 }

@@ -90,7 +90,11 @@ export function modelHref(id: string): string {
 /** The brands whose page is built from the demo dataset (the address is /brands/<id>). */
 export const BRAND_IDS = ["kronos", "florim"] as const;
 
-/** The brands whose page is built from a content record (Zucchetti, Ceramica Cielo, Fantini, Scavolini). */
+/**
+ * The record brands the hand-kept lists link to (the Brands index's seventeen, the demo adapters, Octo X's view). Every
+ * brand record has a page since round 18 (app/[locale]/(site)/brands/[brand]), and a record's own views carry its brand's
+ * address from the content layer: this list only tells brandHref, which has a name and no record, which names have one.
+ */
 export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini", "scavolini"] as const;
 
 /**
