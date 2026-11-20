@@ -341,6 +341,29 @@ describe("decors printed with codes", () => {
     });
   });
 
+  it("give a row printed in two or three of the collection's colours, with one code, one finish named by them as printed", () => {
+    const collected = edited(DECOR_COLLECTED, (c) => {
+      (c.collection.decors as object[]).push(
+        { name: "Groove Alba-Notte - Rigata", size: "60x120", thickness: "9 mm", surface: "RIGATA", code: "TG03", image: null, family: "Groove", sourceUrl: "Journal.pdf#page=6" },
+        { name: "Groove Notte-Alba - Rigata", size: "60x120", thickness: "9 mm", surface: "RIGATA", code: "TG04", image: null, family: "Groove", sourceUrl: "Journal.pdf#page=6" },
+      );
+    });
+    const [groove] = tile(collected, DECOR_SIDECAR).products;
+
+    expect(() => ProductSchema.parse(groove)).not.toThrow();
+    expect(groove?.finishes.slice(2)).toEqual([
+      { id: "alba-notte", name: "Alba-Notte", swatch: null, status: "documented", note: { el: "TG03", en: "TG03" } },
+      { id: "notte-alba", name: "Notte-Alba", swatch: null, status: "documented", note: { el: "TG04", en: "TG04" } },
+    ]);
+    expect(groove?.formats[0]?.codes).toEqual({ alba: "TG01", notte: "TG02", "alba-notte": "TG03", "notte-alba": "TG04" });
+  });
+
+  it("refuse a row whose colours are not printed together, one beside the other", () => {
+    const collected = edited(DECOR_COLLECTED, (c) => Object.assign((c.collection.decors as object[])[0]!, { name: "Groove Alba Rigata Notte" }));
+
+    expect(() => tile(collected, DECOR_SIDECAR)).toThrow(/collected\.json: collection\.decors\[0\]\.name: "Groove Alba Rigata Notte" names two colours \(Alba, Notte\) of the collection apart/);
+  });
+
   it.each([
     ["a row that names no colour of the collection", edited(DECOR_COLLECTED, (c) => Object.assign((c.collection.decors as object[])[0]!, { name: "Groove Rosa - Rigata" })), DECOR_SIDECAR, /collected\.json: collection\.decors\[0\]\.name: "Groove Rosa - Rigata" names no colour of the collection/],
     ["a row with no code", edited(DECOR_COLLECTED, (c) => Object.assign((c.collection.decors as object[])[1]!, { code: null })), DECOR_SIDECAR, /collected\.json: collection\.decors\[1\]\.code: a decor product's row prints a code/],

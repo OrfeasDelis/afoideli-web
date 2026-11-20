@@ -2,7 +2,8 @@
 // page of its own; a colour of it never does). The decor rows are grouped by the key the sidecar names (`by`, a family such
 // as Groove or Step); each group is one product record. Each row is one finish of it: the collection's colour whose name
 // the row prints, grouped by surface when the family prints more than one, coded as printed in the one size row of its
-// size and thickness, its photograph the row's own. Nothing is combined that the rows do not print. A family whose rows all
+// size and thickness, its photograph the row's own. A row printed in two or three colours with one code is one finish,
+// named by them as printed («Amaranto-Rosato»). Nothing is combined that the rows do not print. A family whose rows all
 // print one drawing of the piece (the sidecar's `shared`, with the reason) shows it as the product's picture, tied to no finish.
 import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
@@ -36,10 +37,22 @@ function readRow(ctx: Context, by: string, colours: readonly string[], decor: Co
   if (code === null || Object.keys(decor.codes).length > 0) refuse(ctx.files.collected, `${field}.code`, "a decor product's row prints a code, one, in code");
   const named = colours.filter((colour) => decor.name.includes(colour));
   const longest = named.filter((colour) => !named.some((other) => other !== colour && other.includes(colour)));
-  if (longest.length !== 1) {
-    refuse(ctx.files.collected, `${field}.name`, `"${decor.name}" names ${longest.length === 0 ? "no colour" : `two colours (${listed(longest)})`} of the collection`);
-  }
-  return { index, decor, group, colour: longest[0] ?? "", code };
+  if (longest.length === 0) refuse(ctx.files.collected, `${field}.name`, `"${decor.name}" names no colour of the collection`);
+  return { index, decor, group, colour: printedColours(ctx, field, decor.name, longest), code };
+}
+
+/**
+ * The colour a row's name prints: one of the collection's, or two or three of them printed together, joined by a hyphen
+ * («Amaranto-Rosato», «Cotone-Rosato-Mattone»), which is one finish with the row's one code, named as printed (round 17,
+ * SensiTerre's multi-colour decors). Colours the name prints apart are refused.
+ */
+function printedColours(ctx: Context, field: string, name: string, colours: readonly string[]): string {
+  const [only] = colours;
+  if (colours.length === 1 && only !== undefined) return only;
+  const ordered = [...colours].sort((a, b) => name.indexOf(a) - name.indexOf(b));
+  const together = ordered.join("-");
+  if (!name.includes(together)) refuse(ctx.files.collected, `${field}.name`, `"${name}" names ${colours.length === 2 ? "two" : colours.length} colours (${listed(ordered)}) of the collection apart`);
+  return together;
 }
 
 const unique = <T>(values: readonly T[]): readonly T[] => [...new Set(values)];
