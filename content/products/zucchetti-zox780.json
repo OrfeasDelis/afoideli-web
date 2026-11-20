@@ -28,6 +28,9 @@
     "el": "Χωνευτή μπαταρία ντους με μία λαβή",
     "en": "Built-in single lever shower mixer"
   },
+  "use": [
+    "shower"
+  ],
   "summary": {
     "el": "Χωνευτή μπαταρία ντους με μία λαβή από ανοξείδωτο ατσάλι AISI 316L.",
     "en": "Built-in single lever shower mixer in AISI 316L stainless steel."

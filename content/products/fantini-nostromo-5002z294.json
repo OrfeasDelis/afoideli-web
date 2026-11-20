@@ -38,6 +38,9 @@
     "el": "Επίτοιχο στόμιο νιπτήρα",
     "en": "Wall-mount washbasin spout"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Επίτοιχο στόμιο νιπτήρα, προβολή στομίου 15 cm.",
     "en": "Wall-mount washbasin spout, spout projection 15 cm."

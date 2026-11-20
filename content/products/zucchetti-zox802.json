@@ -28,6 +28,9 @@
     "el": "Χωνευτή θερμοστατική μπαταρία ντους με 2 διακόπτες ροής",
     "en": "Built-in thermostatic shower mixer with 2 stop valves"
   },
+  "use": [
+    "shower"
+  ],
   "summary": {
     "el": "Χωνευτή θερμοστατική μπαταρία ντους 3/4\" από ανοξείδωτο ατσάλι AISI 316L, με 2 διακόπτες ροής.",
     "en": "3/4\" built-in thermostatic shower mixer in AISI 316L stainless steel, with 2 stop valves."

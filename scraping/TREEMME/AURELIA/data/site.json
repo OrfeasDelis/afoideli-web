@@ -77,6 +77,30 @@
           "The page's heading and its file names print the article code RWIT 2C03 CC 50; its meta description prints RWIT 2C03 CC 01. Confirm the code before publishing."
         ]
       }
+    },
+    "uses": {
+      "Washbasin": [
+        "basin"
+      ],
+      "Built-in washbasin": [
+        "basin"
+      ],
+      "Bidet": [
+        "bidet"
+      ],
+      "Washbasin, Bathtub": [
+        "basin",
+        "bath"
+      ],
+      "Bathtub": [
+        "bath"
+      ],
+      "Shower heads": [
+        "shower"
+      ],
+      "Shower": [
+        "shower"
+      ]
     }
   },
   "leftOut": {},

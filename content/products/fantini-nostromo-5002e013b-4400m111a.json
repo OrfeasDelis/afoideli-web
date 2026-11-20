@@ -45,6 +45,9 @@
     "el": "Επίτοιχη μπαταρία νιπτήρα",
     "en": "Wall-mount washbasin mixer"
   },
+  "use": [
+    "basin"
+  ],
   "summary": null,
   "features": [
     {

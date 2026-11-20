@@ -21,6 +21,7 @@ import type {
   ImageMode,
   OptionStatus,
   PageKey,
+  ProductUse,
   RoutedType,
 } from "./constants.ts";
 import type { Alternates } from "./routes.ts";
@@ -225,6 +226,8 @@ export interface ProductCard {
   readonly summary: string;
   /** The facts that tell the product apart, as a source states them; the content records give none yet. */
   readonly facts?: readonly string[];
+  /** The uses the product's record lists (S-04), in its order; left out when it lists none. */
+  readonly uses?: readonly ProductUse[];
   /**
    * On its collection's page only (round 15, the fittings layout's cells): the finishes the product's own record
    * documents, in its order; left out when it documents none, and on every other card.

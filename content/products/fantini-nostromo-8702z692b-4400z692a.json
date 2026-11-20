@@ -36,6 +36,9 @@
     "el": "Ηλεκτρονικό επίτοιχο στόμιο νιπτήρα",
     "en": "Electronic wall-mounted washbasin spout"
   },
+  "use": [
+    "basin"
+  ],
   "summary": null,
   "features": [
     {

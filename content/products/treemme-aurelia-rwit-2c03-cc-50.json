@@ -27,6 +27,9 @@
     "en": "Bathtub"
   },
   "summary": null,
+  "use": [
+    "bath"
+  ],
   "formats": [],
   "formatLegend": [],
   "finishes": [],

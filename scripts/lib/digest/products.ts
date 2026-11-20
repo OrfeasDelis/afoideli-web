@@ -9,6 +9,7 @@
 // on the page: it is left out, and the record's `unknown` says so.
 import type { z } from "zod";
 import { DOWNLOAD_TYPES } from "../../../lib/content/constants.ts";
+import type { ProductUse } from "../../../lib/content/constants.ts";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside, lowerFirst, nbsp, slugify } from "../scraped/translate.ts";
 import { greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
@@ -39,7 +40,12 @@ export function requestDownload(ctx: Context, document: CollectedDocumentEntry, 
 const isWeb = (address: string | null | undefined): address is string => /^https?:\/\//.test(address ?? "");
 
 /** The sidecar's entry for a product: by its printed code, else its name. */
-function itemOf(ctx: Context, product: CollectedProductEntry): { readonly key: string; readonly item: ProductItemSidecar | undefined } {
+interface ItemMatch {
+  readonly key: string;
+  readonly item: ProductItemSidecar | undefined;
+}
+
+function itemOf(ctx: Context, product: CollectedProductEntry): ItemMatch {
   const items = ctx.site.products?.items ?? {};
   const key = product.code != null && items[product.code] !== undefined ? product.code : product.name;
   return { key, item: items[key] };
@@ -117,6 +123,25 @@ function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, 
   return typeset({ el, en: description });
 }
 
+/** The words of the printed English that name each use (S-04): a use the sidecar lists must be one its type line names. */
+const USE_WORDS: Readonly<Record<ProductUse, RegExp>> = {
+  basin: /basin/iu,
+  bidet: /bidet/iu,
+  shower: /shower|hydrobrush|slide rail/iu,
+  bath: /\bbath(?!room)/iu,
+  kitchen: /kitchen|\bsink/iu,
+};
+
+/** The uses a product lists: its item's own, else its printed type line's; each a use that line names. */
+function usesOf(ctx: Context, product: CollectedProductEntry, item: ItemMatch): readonly ProductUse[] | undefined {
+  const own = item.item?.use;
+  const uses = own ?? ctx.site.products?.uses[product.type];
+  const field = own === undefined ? `products.uses["${product.type}"]` : `products.items["${item.key}"].use`;
+  const unnamed = uses?.find((use) => !USE_WORDS[use].test(product.type));
+  if (unnamed !== undefined) refuse(ctx.files.site, field, `the printed type "${product.type}" names no ${unnamed}`);
+  return uses;
+}
+
 function mapProduct(ctx: Context, product: CollectedProductEntry, index: number, sources: readonly Source[]): { readonly record: SiteProduct; readonly jobs: readonly PictureJob[] } {
   const field = `products[${index}]`;
   const products = ctx.site.products ?? refuse(ctx.files.site, "products", "give products.imageMode");
@@ -147,6 +172,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     ...(ctx.site.copy.greek === "translated" ? [REVIEW] : []),
   ];
   const flags = item.item?.flags ?? [];
+  const uses = usesOf(ctx, product, item);
   const record: SiteProduct = {
     id: slug,
     slug,
@@ -159,6 +185,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     collection: ctx.site.slug,
     category: ctx.site.category,
     type,
+    ...(uses === undefined ? {} : { use: [...uses] }),
     summary: summaryOf(ctx, product, index, item),
     formats: [],
     formatLegend: [],
@@ -200,6 +227,9 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   const titles = new Set(products.flatMap((product) => product.documents.map((document) => document.title)));
   const strayTitle = Object.keys(ctx.site.products.documentTitles).find((title) => !titles.has(title));
   if (strayTitle !== undefined) refuse(ctx.files.site, `products.documentTitles["${strayTitle}"]`, "no product file of collected.json has this title");
+  const types = new Set(products.map((product) => product.type));
+  const strayType = Object.keys(ctx.site.products.uses).find((type) => !types.has(type));
+  if (strayType !== undefined) refuse(ctx.files.site, `products.uses["${strayType}"]`, `no product of collected.json prints the type "${strayType}"`);
   const mapped = products.map((product, index) => mapProduct(ctx, product, index, sources));
   const slugs = mapped.map(({ record }) => record.slug);
   const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);

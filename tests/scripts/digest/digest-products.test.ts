@@ -3,7 +3,7 @@
 import { describe, expect, it } from "vitest";
 import { CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
-import { FAMILY_BRAND_SIDECAR, FAMILY_COLLECTED, FAMILY_SIDECAR, input, NBSP } from "./fixtures.ts";
+import { edited, FAMILY_BRAND_SIDECAR, FAMILY_COLLECTED, FAMILY_SIDECAR, input, NBSP } from "./fixtures.ts";
 
 const FOLDER = "scraping/TAP-TEST/RIVO";
 const family = (collected: unknown = FAMILY_COLLECTED, site: unknown = FAMILY_SIDECAR) => digestCollection(input(collected, site, FAMILY_BRAND_SIDECAR, FOLDER));
@@ -65,6 +65,27 @@ describe("a product family", () => {
       "/media/tap-test/rivo/swatch-chrome.webp",
       "/media/tap-test/tap-test-rivo-rv-100/rv100.webp",
     ]);
+  });
+
+  it("lists a product's uses from its printed type line, an item's own list first, and none when the sidecar gives none (S-04)", () => {
+    const collected = edited(FAMILY_COLLECTED, (copy) => Object.assign(copy.products[1] ?? {}, { type: "Basin and bath spout" }));
+    const site = edited(FAMILY_SIDECAR, (copy) => {
+      Object.assign(copy.glossary, { "Basin and bath spout": "Στόμιο νιπτήρα και μπανιέρας" });
+      Object.assign(copy.products, { uses: { "Basin mixer": ["basin"], "Basin and bath spout": ["basin"] }, items: { "Rivo spout": { use: ["basin", "bath"] } } });
+    });
+    const [mixer, spout] = family(collected, site).products;
+
+    expect(mixer?.use).toEqual(["basin"]);
+    expect(spout?.use).toEqual(["basin", "bath"]);
+    for (const product of family().products) expect(product.use).toBeUndefined();
+  });
+
+  it("refuses a use whose word the printed type line does not hold, and a type line no product prints (S-04)", () => {
+    const wrong = edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { uses: { "Basin mixer": ["basin", "shower"] } }));
+    const stray = edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { uses: { "Bath mixer": ["bath"] } }));
+
+    expect(() => family(FAMILY_COLLECTED, wrong)).toThrow(/site\.json: products\.uses\["Basin mixer"\]: the printed type "Basin mixer" names no shower/);
+    expect(() => family(FAMILY_COLLECTED, stray)).toThrow(/site\.json: products\.uses\["Bath mixer"\]: no product of collected\.json prints the type "Bath mixer"/);
   });
 
   it("refuses a product type with no Greek, naming it", () => {

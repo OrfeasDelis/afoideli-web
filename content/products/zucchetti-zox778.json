@@ -28,6 +28,10 @@
     "el": "Χωνευτή μπαταρία μπάνιου-ντους με μία λαβή",
     "en": "Built-in single lever bath-shower mixer"
   },
+  "use": [
+    "shower",
+    "bath"
+  ],
   "summary": {
     "el": "Χωνευτή μπαταρία μπάνιου-ντους με μία λαβή από ανοξείδωτο ατσάλι AISI 316L, με περιστροφικό διακόπτη εκτροπής 2 οδών.",
     "en": "Built-in single lever bath-shower mixer in AISI 316L stainless steel, with 2 way rotation diverter."

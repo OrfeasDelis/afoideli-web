@@ -36,6 +36,9 @@
     "el": "Ψηλή μπαταρία νιπτήρα μίας οπής",
     "en": "Single-hole high washbasin mixer"
   },
+  "use": [
+    "basin"
+  ],
   "summary": null,
   "features": [
     {

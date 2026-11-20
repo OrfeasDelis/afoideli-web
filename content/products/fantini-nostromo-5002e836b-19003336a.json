@@ -44,6 +44,9 @@
     "el": "Μπαταρία νιπτήρα δαπέδου",
     "en": "Floor-mount washbasin mixer"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Μπαταρία νιπτήρα δαπέδου, προβολή στομίου 19 cm.",
     "en": "Floor-mount washbasin mixer, spout projection 19 cm."

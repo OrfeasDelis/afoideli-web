@@ -38,6 +38,9 @@
     "el": "Στόμιο νιπτήρα δαπέδου",
     "en": "Floor-mount washbasin spout"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Στόμιο νιπτήρα δαπέδου, προβολή στομίου 24 cm.",
     "en": "Floor-mount washbasin spout, spout projection 24 cm."

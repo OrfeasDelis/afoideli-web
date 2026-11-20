@@ -40,6 +40,9 @@
     "el": "Επίτοιχο στόμιο νιπτήρα",
     "en": "Wall-mount washbasin spout"
   },
+  "use": [
+    "basin"
+  ],
   "summary": null,
   "features": [
     {

@@ -24,6 +24,9 @@
     "en": "Bidet"
   },
   "summary": null,
+  "use": [
+    "bidet"
+  ],
   "formats": [],
   "formatLegend": [],
   "finishes": [],

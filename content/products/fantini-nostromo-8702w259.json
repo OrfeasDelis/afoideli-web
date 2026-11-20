@@ -40,6 +40,9 @@
     "el": "Στόμιο νιπτήρα οροφής",
     "en": "Ceiling-mount washbasin spout"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Στόμιο νιπτήρα οροφής, μήκος στομίου: 140 cm.",
     "en": "Ceiling-mounted washbasin spout, spout length: 140 cm."

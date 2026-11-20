@@ -114,6 +114,20 @@ describe("productGroups", () => {
     expect(productGroups([], t)).toEqual([]);
   });
 
+  it("puts a product whose record lists its uses in each of them, and reads the type line only when it lists none (S-04)", () => {
+    const listed = [
+      card("p", { type: "Νιπτήρας, μπανιέρα", uses: ["basin", "bath"] }),
+      card("q", { type: "Χωνευτή μπαταρία μπάνιου-ντους", uses: ["bath", "shower"] }),
+      card("r", { type: "Μπαταρία νιπτήρα" }),
+    ];
+
+    expect(productGroups(listed, t).map((group) => [group.id, group.items.map((item) => item.id)])).toEqual([
+      ["basin", ["p", "r"]],
+      ["shower", ["q"]],
+      ["bath", ["p", "q"]],
+    ]);
+  });
+
   it("anchors each group under the products section", () => {
     expect(groupAnchor("basin")).toBe("products-basin");
   });

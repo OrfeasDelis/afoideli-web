@@ -42,6 +42,7 @@ export function productCard(ctx: Context, product: Product): ProductCard {
     collection: product.collection === null ? null : refView(ctx, "collection", product.collection),
     type: product.type[ctx.locale],
     summary: product.summary?.[ctx.locale] ?? "",
+    ...(product.use === undefined ? {} : { uses: [...product.use] }),
     image: imageView(ctx, product.media.card),
     imageMode: product.imageMode,
     href: pathFor("product", product.slug, ctx.locale),

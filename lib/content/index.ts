@@ -29,7 +29,7 @@ import type {
 } from "./views.ts";
 
 export type * from "./views.ts";
-export type { Application, EnquiryType, EntityType, ImageMode, Locale, OptionStatus, PageKey, RoutedType } from "./constants.ts";
+export type { Application, EnquiryType, EntityType, ImageMode, Locale, OptionStatus, PageKey, ProductUse, RoutedType } from "./constants.ts";
 
 let api: ContentApi | null = null;
 

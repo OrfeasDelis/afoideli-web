@@ -40,6 +40,9 @@
     "el": "Στόμιο νιπτήρα",
     "en": "Washbasin spout"
   },
+  "use": [
+    "basin"
+  ],
   "summary": null,
   "features": [
     {

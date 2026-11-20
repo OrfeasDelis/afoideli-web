@@ -24,6 +24,9 @@
     "en": "Built-in washbasin"
   },
   "summary": null,
+  "use": [
+    "basin"
+  ],
   "formats": [],
   "formatLegend": [],
   "finishes": [],

@@ -69,3 +69,10 @@ export const NO_SURFACE = "_";
 export function isLocale(value: unknown): value is Locale {
   return typeof value === "string" && (LOCALES as readonly string[]).includes(value);
 }
+
+/**
+ * The uses a fitting's record may list (S-04), in the fittings page's order: what the maker's type line names, so that a
+ * mixer for washbasin and bathtub stands in both groups. A record that lists none is grouped by its type line's words.
+ */
+export const PRODUCT_USES = ["basin", "bidet", "shower", "bath", "kitchen"] as const;
+export type ProductUse = (typeof PRODUCT_USES)[number];

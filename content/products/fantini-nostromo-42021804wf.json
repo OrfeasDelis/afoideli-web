@@ -43,6 +43,9 @@
     "el": "Μπαταρία νιπτήρα μίας οπής",
     "en": "Single-hole washbasin mixer"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Μπαταρία νιπτήρα μίας οπής, προβολή στομίου 13 cm.",
     "en": "Single-hole washbasin mixer, spout projection 13 cm."

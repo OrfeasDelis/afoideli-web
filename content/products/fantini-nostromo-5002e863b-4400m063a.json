@@ -46,6 +46,9 @@
     "el": "Εντοιχιζόμενη μπαταρία ντους",
     "en": "Built-in shower mixer"
   },
+  "use": [
+    "shower"
+  ],
   "summary": null,
   "features": [
     {

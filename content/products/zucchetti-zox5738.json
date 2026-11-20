@@ -28,6 +28,9 @@
     "el": "Χωνευτή μπαταρία ντους",
     "en": "Built-in shower mixer"
   },
+  "use": [
+    "shower"
+  ],
   "summary": {
     "el": "Χωνευτή μπαταρία ντους από ανοξείδωτο ατσάλι AISI 316L, με στρόφιγγες ζεστού και κρύου νερού.",
     "en": "Built-in shower mixer in AISI 316L stainless steel, with hot and cold taps."

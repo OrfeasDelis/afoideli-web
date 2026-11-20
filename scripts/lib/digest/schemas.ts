@@ -5,7 +5,7 @@
 //   <BRAND>/brand.json   the brand's own values, once per brand folder
 // A value of the wrong form stops the digest with "<file>: <field>: <problem>", every problem on its own line.
 import { z } from "zod";
-import { APPLICATIONS, ENQUIRY_TYPES, FORMAT_GROUPS, IMAGE_MODES, SLUG_PATTERN, STATUSES } from "../../../lib/content/constants.ts";
+import { APPLICATIONS, ENQUIRY_TYPES, FORMAT_GROUPS, IMAGE_MODES, PRODUCT_USES, SLUG_PATTERN, STATUSES } from "../../../lib/content/constants.ts";
 import { HttpUrl, NonEmpty } from "../../../lib/content/schemas/shared.ts";
 
 export class DigestError extends Error {
@@ -166,8 +166,16 @@ const DecorProducts = z.strictObject({
 /** Where one printed label of a product's specs goes: a field of the family (with the label shown, if not the field's), or nowhere, with the reason. */
 const SpecTarget = z.union([z.strictObject({ key: NonEmpty, label: Copy.optional() }), z.strictObject({ leaveOut: NonEmpty })]);
 
+/** The uses a printed type line names (S-04), each once. */
+const Uses = z
+  .array(z.enum(PRODUCT_USES))
+  .min(1, { error: "lists at least one use" })
+  .refine((uses) => new Set(uses).size === uses.length, { error: "lists each use once" });
+
 /** What the sidecar says of one product, found by its printed code, else its name. */
 const ProductItem = z.strictObject({
+  /** The uses its printed type line names, when they differ from the list `products.uses` gives that line (S-04). */
+  use: Uses.optional(),
   /** The printed type line to show, when the collected one carries more than the source prints: part of it. */
   type: NonEmpty.optional(),
   /** The summary: whole sentences of the printed description in English, and their Greek. */
@@ -237,6 +245,11 @@ export const SiteSidecarSchema = z.strictObject({
       /** Every printed label of the products' specs: the family's field it goes to, or left out with the reason. */
       specs: z.record(z.string(), SpecTarget).default({}),
       items: z.record(z.string(), ProductItem).default({}),
+      /**
+       * The uses each printed type line names (S-04), by the line as collected.json prints it: a product of that line lists
+       * them; a line not given here lists none, and the page groups it by its words.
+       */
+      uses: z.record(z.string(), Uses).default({}),
       /** A file's collected title that carries the collector's remark, and the part of it the source prints, which the file is offered under. */
       documentTitles: z.record(z.string(), NonEmpty).default({}),
     })

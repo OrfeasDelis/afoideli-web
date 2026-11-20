@@ -43,6 +43,9 @@
     "el": "Επίτοιχη μπαταρία νιπτήρα",
     "en": "Wall-mount washbasin mixer"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Επίτοιχη μπαταρία νιπτήρα, προβολή στομίου 15 cm.",
     "en": "Wall-mount washbasin mixer, spout projection 15 cm."

@@ -24,6 +24,10 @@
     "en": "Washbasin, Bathtub"
   },
   "summary": null,
+  "use": [
+    "basin",
+    "bath"
+  ],
   "formats": [],
   "formatLegend": [],
   "finishes": [],

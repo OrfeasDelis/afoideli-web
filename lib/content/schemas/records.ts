@@ -1,6 +1,6 @@
 // The record types of SITE_PLAN.md 2.3 to 2.6: one file per record, both languages inside.
 import { z } from "zod";
-import { APPLICATIONS, FORMAT_GROUPS, IMAGE_MODES } from "../constants.ts";
+import { APPLICATIONS, FORMAT_GROUPS, IMAGE_MODES, PRODUCT_USES } from "../constants.ts";
 import {
   Download,
   EditorialBlock,
@@ -77,6 +77,12 @@ export const ProductSchema = z.strictObject({
   type: Localized,
   /** One sentence the maker prints; null when it prints none, and the record's `unknown` says so (S-03). */
   summary: Localized.nullable(),
+  /** The uses the maker's type line names (S-04), each once; absent when the record lists none. */
+  use: z
+    .array(z.enum(PRODUCT_USES))
+    .min(1, { error: "lists at least one use, or is left out" })
+    .refine((uses) => new Set(uses).size === uses.length, { error: "lists each use once" })
+    .optional(),
   features: z.array(Localized).optional(),
   formats: z.array(FormatRow),
   formatLegend: z.array(FormatLegend),

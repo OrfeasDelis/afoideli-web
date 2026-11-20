@@ -28,6 +28,9 @@
     "el": "Χωνευτή μπαταρία μπιντέ με στόμιο στο πλάι του πάγκου",
     "en": "Built-in bidet mixer with deck-mounted spout"
   },
+  "use": [
+    "bidet"
+  ],
   "summary": {
     "el": "Χωνευτή μπαταρία μπιντέ με στόμιο στερεωμένο στον πάγκο, από ανοξείδωτο ατσάλι AISI 316L, χωρίς βαλβίδα εκκένωσης.",
     "en": "Built-in bidet mixer with deck-mounted spout in AISI 316L stainless steel, without pop-up waste."
