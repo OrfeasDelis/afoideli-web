@@ -1,0 +1,82 @@
+{
+ "retrieved": "2026-11-20",
+ "robots": "kronosceramiche.com/robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php». The event page, the journal under /src/uploads/ and /wp-json/ are allowed.",
+ "brand": {
+  "name": "Kronos Ceramiche",
+  "site": "https://kronosceramiche.com",
+  "about": null,
+  "sourceUrl": "https://kronosceramiche.com/kore-more/"
+ },
+ "collection": {
+  "name": "Flow",
+  "category": "sanitary",
+  "pageUrl": null,
+  "designer": null,
+  "intro": [
+   {
+    "lang": "it",
+    "text": "Flow supera i confini della superficie e porta l’identità grafica di Kronos in una nuova dimensione, dando vita a curve e volumi dal segno distintivo.",
+    "sourceUrl": "KoreMore.pdf#page=20"
+   },
+   {
+    "lang": "en",
+    "text": "Flow transcends the boundaries of the surface and takes Kronos’s graphic identity into a new dimension, giving rise to distinctive curves and volumes.",
+    "sourceUrl": "KoreMore.pdf#page=20"
+   },
+   {
+    "lang": "en",
+    "text": "Research takes shape in the new 160×320 12 mm Giant format and in the innovative curved geometries of the Flow washbasins.",
+    "sourceUrl": "https://kronosceramiche.com/kore-more/"
+   }
+  ],
+  "features": [
+   {
+    "lang": "it",
+    "text": "Tradizione manifatturiera e tecnologie digitali evolute si fondono per creare elementi personalizzati di assoluta naturalezza estetica. Nuovi lavabi e piatti doccia nascono dalla stessa grafica delle collezioni, conservandone colore, profondità ed identità. Ogni elemento dialoga con le superfici a catalogo, dando vita a un progetto d’arredo coordinato e coerente. Non semplici elementi abbinati, ma un’unica espressione della materia, in una continuità estetica totale.",
+    "sourceUrl": "KoreMore.pdf#page=20"
+   },
+   {
+    "lang": "en",
+    "text": "Manufacturing tradition and advanced digital technologies come together to create bespoke elements with an exceptionally natural aesthetic. New washbasins and shower trays draw on the same design language as the collections, maintaining their colour, depth and identity. Each element complements the surfaces featured in the catalogue, creating a harmonious and cohesive interior design project. Not merely coordinated elements, but a unified expression of material, characterised by seamless aesthetic continuity.",
+    "sourceUrl": "KoreMore.pdf#page=20"
+   }
+  ],
+  "colours": [],
+  "finishes": [],
+  "surfaces": [],
+  "sizes": [],
+  "decors": [],
+  "technical": [],
+  "applications": [],
+  "images": [],
+  "documents": [
+   {
+    "file": "documents/KoreMore.pdf",
+    "url": "https://kronosceramiche.com/src/uploads/sites/3/2026/09/KoreMore.pdf",
+    "title": "Kore & More, The Art of Making (2026)",
+    "kind": "journal",
+    "pages": 23,
+    "textFile": null,
+    "label": "Download Journal",
+    "sourceUrl": "https://kronosceramiche.com/kore-more/"
+   }
+  ],
+  "photographCaption": {
+   "page": 20,
+   "text": "SHOWER WALL: PIERRE VIVE Loire Noble 120x280 - 48”x112” / PIERRE VIVE Loire Collage A/B 60x120 - 24”x48” / FLOOR: PIERRE VIVE Loire Noble 120x120 - 48”x48”"
+  }
+ },
+ "products": [],
+ "notes": [
+  "Sources read on 2026-11-20 with live fetches: the Kore & More event page on kronosceramiche.com (modified 2026-09-30 per its metadata), which links the journal «Download Journal», and the journal itself (KoreMore.pdf, 23 PDF pages) through Firecrawl's PDF parser. Nothing came from the design system's demo data.",
+  "The website has no page of its own for these products: a search of the site and of its media library (wp-json/wp/v2/media for «kover», «highline», «backwall», «flow») found none, and the K-LAB pages «Bespoke bathroom furniture» and «Bespoke washbasins» print other Dave pieces (Dave, Dave Freestanding, Dave Surface-Mounted, Draining Dave …) but neither Highline, Backwall nor Flow. The event page prints the names Kover and Flow in its text; the journal prints the products.",
+  "Pages: PDF page numbers were counted from the parser's page separators (23 parts for 23 pages). The Kore collector's notes put Kover on PDF pages 11 to 18 and Flow on 19 to 20; this reading has Kover on 11 to 19 (Kitchen Outdoor on 18 and 19) and the Flow text on 20. Check on the downloaded journal before citing a page.",
+  "The journal's parse carries OCR noise on photograph pages (words such as «MARBLE», «TREADED MARBLE», «EWE», «MATRONALI», «LON», a garbled Kitchen Outdoor caption «PETRRE VIVE Marran Noce», and a table of hexadecimal colours for Takta that the journal does not print); none of it is recorded.",
+  "Photographs: the products' photographs exist only inside the journal (PDF pages 13 to 16 for Kover Bathroom, 20 for Flow). They were not extracted, so images[] is empty: the next collector extracts them from the downloaded journal, as the Kore collector did, with their pixel sizes. The event page's 34 gallery photographs carry only file names (Kore-More_1 … Kore-More_14-collection) in the page and in the media library, so none is tied to these products and none is listed.",
+  "The journal file: it is the same journal the Kore, Giant and Crush collections cite (23 pages; Kronos 2 ceramiche S.p.A. on its back cover). brand.json keeps its one copy at KRONOS/CRUSH/documents/KoreMore.pdf, and the download list targets that path (the fetch script keeps a file that is already there).",
+  "Not printed for these products: codes, dimensions, materials beyond «stoneware», finishes or colours offered, weights, prices or delivery. No prices, stock or delivery data are collected.",
+  "Found as named: Flow is printed as a section of the journal (contents «Flow 38»; PDF page 20) and named on the event page («the innovative curved geometries of the Flow washbasins»). The journal says it is «new washbasins and shower trays» made from the graphics of the Kronos collections.",
+  "No model is named: neither source names an individual washbasin or shower tray, prints a size, a code or the collections it is offered in, so products[] is empty. The photograph caption on PDF page 20 names the shower wall and the floor (Pierre Vive Loire Noble and Loire Collage A/B), not the Flow piece in the photograph.",
+  "Family: the journal calls Flow washbasins and shower trays, so the collection is recorded as sanitary ware."
+ ]
+}
