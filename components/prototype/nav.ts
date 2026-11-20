@@ -90,7 +90,11 @@ export function modelHref(id: string): string {
 /** The brands whose page is built from the demo dataset (the address is /brands/<id>). */
 export const BRAND_IDS = ["kronos", "florim"] as const;
 
-/** The brands whose page is built from a content record (Zucchetti, Ceramica Cielo, Fantini, Scavolini). */
+/**
+ * The brand records the synchronous links (brandHref) know of: the demo adapters' brands and the Brands list's. Since
+ * round 17 the brand route serves every brand record (brand-pages.ts) and the list links them from the records
+ * (brands.ts linkedBrands); this list no longer decides which brand has a page.
+ */
 export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini", "scavolini"] as const;
 
 /**
@@ -125,7 +129,7 @@ export function brandHref(id: string): string {
   return (BRAND_IDS as readonly string[]).includes(id) || (RECORD_BRAND_IDS as readonly string[]).includes(id) ? `${HREF.brands}/${id}` : HREF.soon;
 }
 
-/** The eleven categories, in the system's order; each has a page in the prototype (an empty one where the data has no record). */
+/** The eleven categories, in the system's order; each has a page in the prototype (its records, or an empty one where the data has none). */
 export const CATEGORY_IDS = ["tiles", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "shading", "kitchens", "parquet"] as const;
 export type CategoryId = (typeof CATEGORY_IDS)[number];
 

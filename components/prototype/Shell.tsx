@@ -9,9 +9,10 @@ import { demoSearchIndex } from "@/components/ds-preview/demo/search";
 import { SaveMarkProvider } from "@/components/ds/SaveButton";
 import { Shortlist } from "@/components/ds/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
-import { getSite, listShowrooms } from "@/lib/content";
+import { getSearchIndex, getSite, listShowrooms } from "@/lib/content";
 import { FrameNav } from "./FrameNav";
 import { categoryNavLinks, HREF, productsPanelColumns, searchHref, spaceHref } from "./nav";
+import { mergeSearchIndex } from "./search-index";
 import { footerColumns, menuData, type ShellLabels } from "./shell-data";
 import { SiteFrame } from "./SiteFrame";
 import { SPACES } from "./spaces";
@@ -25,7 +26,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
   const nav = await getTranslations("site.nav");
   const shell = await getTranslations("site.shell");
   const header = await getTranslations("tpl.header");
-  const [site, showrooms] = await Promise.all([getSite("el"), listShowrooms("el")]);
+  const [site, showrooms, records] = await Promise.all([getSite("el"), listShowrooms("el"), getSearchIndex("el")]);
   const labels: ShellLabels = {
     allProducts: ds("allProducts"),
     allCollections: nav("allCollections"),
@@ -45,11 +46,13 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
   };
   const rooms = showrooms.items.map((room) => ({ id: room.id, name: room.name, address: room.address }));
   const spaces = SPACES.map((space) => ({ href: spaceHref(space.id), label: space.label }));
-  // A result whose page the prototype has not built is left out: none leads to the shared page.
-  const index = demoSearchIndex("el").flatMap((entry) => {
+  // A result whose page the prototype has not built is left out: none leads to the shared page. Round 17: the content
+  // layer's records follow, each page once, so a new record is found with no code.
+  const demoIndex = demoSearchIndex("el").flatMap((entry) => {
     const href = searchHref(entry.name);
     return href === undefined ? [] : [{ ...entry, href }];
   });
+  const index = mergeSearchIndex(demoIndex, records);
 
   return (
     <SaveMarkProvider mark="plus">

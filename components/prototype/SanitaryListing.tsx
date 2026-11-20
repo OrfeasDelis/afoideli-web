@@ -10,6 +10,7 @@ import { ModelCard } from "@/components/ds/ModelCard";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { getCollection } from "@/lib/content";
 import { BRAND_NAMES, CIELO_ITEMS, facetsFor, imageView, productHref, valuesOf, type CatalogueItem } from "./catalogue";
+import { categoryRecordCards } from "./category-records";
 import { HREF, type SanitarySub } from "./nav";
 import { countLabel } from "./trails";
 
@@ -81,14 +82,16 @@ export function itacaCollectionCard(record: NonNullable<Awaited<ReturnType<typeo
   });
 }
 
+/** Itaca's card, then the cards of the other sanitary ware records (round 17: a new record joins the page with no code). */
 async function ItacaCard(): Promise<ReactElement | null> {
   const record = await getCollection("el", "ceramica-cielo-itaca");
-  if (record === null) return null;
-  const card = itacaCollectionCard(record);
+  const lead = record === null ? [] : [itacaCollectionCard(record)];
+  const cards = [...lead, ...(await categoryRecordCards("sanitary", ["ceramica-cielo-itaca"], lead.length))];
+  if (cards.length === 0) return null;
   return (
     <section aria-labelledby="sanitary-collections">
-      <SectionHeading id="sanitary-collections" title="Συλλογές" kicker={countLabel(1, COLLECTIONS)} />
-      <div className="ad-grid ad-grid--collections">{card}</div>
+      <SectionHeading id="sanitary-collections" title="Συλλογές" kicker={countLabel(cards.length, COLLECTIONS)} />
+      <div className="ad-grid ad-grid--collections">{cards}</div>
     </section>
   );
 }

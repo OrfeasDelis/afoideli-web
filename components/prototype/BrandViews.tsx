@@ -16,7 +16,7 @@ import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { brandLogos } from "@/lib/brand-logos";
 import { getCollection, getSite, listCollections, type CollectionView } from "@/lib/content";
-import { BRANDS, brandCategoryLine } from "./brands";
+import { BRANDS, brandCategoryLine, linkedBrands } from "./brands";
 import { modelCardFor } from "./cards";
 import { BRAND_IDS, COLLECTION_IDS, collectionHref, collectionPageHref, hasCollectionPage, HREF, modelHref } from "./nav";
 import { recordCollectionCard } from "./record-collection-card";
@@ -52,7 +52,7 @@ export function brandKicker(id: string): string {
 export async function BrandsIndexView(): Promise<ReactElement> {
   const site = await getSite("el");
   const logos = brandLogos();
-  const brands: readonly DirectoryBrand[] = BRANDS.map((brand) => ({
+  const brands: readonly DirectoryBrand[] = (await linkedBrands()).map((brand) => ({
     id: brand.id,
     name: brand.name,
     line: brandCategoryLine(brand),

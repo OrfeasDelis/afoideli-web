@@ -4,7 +4,7 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { brandHref, HREF } from "@/components/prototype/nav";
+import { HREF } from "@/components/prototype/nav";
 import type { EnquiryType, RefView } from "@/lib/content";
 import type { HeadFact } from "./model";
 
@@ -15,7 +15,8 @@ export interface BrandKickerProps {
 }
 
 export function BrandKicker({ brand, place }: BrandKickerProps): ReactElement {
-  const href = brandHref(brand.slug);
+  // The view's own address: every brand record has its page since round 17; a demo view's brand without one reads HREF.soon.
+  const href = brand.href;
   return (
     <p className="kicker">
       {/* A brand the prototype has no page for is named, never linked to the shared «not built» page. */}

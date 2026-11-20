@@ -5,7 +5,7 @@
 // client, kept in the section files. Templates read content only through @/lib/content and the prototype's own lists.
 import type { ReactElement } from "react";
 import { SiteMain } from "@/components/site/Rhythm";
-import { BRANDS } from "@/components/prototype/brands";
+import { BRANDS, linkedBrands, type BrandEntry } from "@/components/prototype/brands";
 import { categoryEntries, type CategoryEntry } from "@/components/prototype/categories";
 import { HREF, showroomHref } from "@/components/prototype/nav";
 import { brandLogos } from "@/lib/brand-logos";
@@ -42,16 +42,16 @@ function heroWorlds(entries: readonly CategoryEntry[]): readonly HeroWorld[] {
 const NOT_DRAWABLE_ON_INK: ReadonlySet<string> = new Set(["scavolini"]);
 
 /** Every brand, in the list's order: with its logo where the band can draw one, otherwise to be written by name. */
-function bandBrands(): readonly BandBrand[] {
+function bandBrands(brands: readonly BrandEntry[]): readonly BandBrand[] {
   const logos = brandLogos();
-  return BRANDS.map(({ id, name, href }) => {
+  return brands.map(({ id, name, href }) => {
     const logo = NOT_DRAWABLE_ON_INK.has(id) ? undefined : logos[id];
     return { id, name, ...(href === undefined ? {} : { href }), ...(logo === undefined ? {} : { logo }) };
   });
 }
 
 export async function HomePage(): Promise<ReactElement> {
-  const [entries, site, showrooms] = await Promise.all([categoryEntries(), getSite("el"), listShowrooms("el")]);
+  const [entries, site, showrooms, brands] = await Promise.all([categoryEntries(), getSite("el"), listShowrooms("el"), linkedBrands()]);
   return (
     <SiteMain>
       <Hero
@@ -67,7 +67,7 @@ export async function HomePage(): Promise<ReactElement> {
         showroomCount={showrooms.items.length}
         categoryCount={entries.length}
         brandCount={BRANDS.length}
-        brands={bandBrands()}
+        brands={bandBrands(brands)}
         partnersHref={HREF.brands}
       />
       <ServicesSection />

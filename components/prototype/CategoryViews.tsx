@@ -23,6 +23,7 @@ import { PageHero, type Trail } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { getCollection, getSite, listCollections, type CollectionView } from "@/lib/content";
 import { modelCardFor } from "./cards";
+import { categoryRecordCards } from "./category-records";
 import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { categoryEntries, photoCredit } from "./categories";
@@ -230,6 +231,20 @@ export async function KitchensView(): Promise<ReactElement> {
         {kitchenCard()}
         {poetica === null ? null : recordCollectionCard(poetica, HREF.poetica)}
       </div>
+    </Page>
+  );
+}
+
+/**
+ * A category with no view of its own (round 17): its collection records as cards, read from the records so that a new
+ * record joins its page with no code, as the kitchens' page lists Poetica; none, and it is EmptyCategoryView.
+ */
+export async function RecordsCategoryView({ id }: { readonly id: string }): Promise<ReactElement> {
+  const cards = await categoryRecordCards(id);
+  if (cards.length === 0) return EmptyCategoryView({ id });
+  return (
+    <Page title={categoryLabel(id)} kicker={countLabel(cards.length, COUNT_COLLECTIONS)}>
+      <div className="ad-grid ad-grid--collections">{cards}</div>
     </Page>
   );
 }

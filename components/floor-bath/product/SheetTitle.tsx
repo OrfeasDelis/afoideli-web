@@ -5,14 +5,15 @@
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
-import { brandHref, hasCollectionPage, HREF } from "@/components/prototype/nav";
+import { hasCollectionPage, HREF } from "@/components/prototype/nav";
 import { productTrail } from "@/components/prototype/trails";
 import type { ProductView } from "@/lib/content";
 import { sheetBack } from "./model";
 
 /** The brand, linked where the prototype has its page, and the collection, linked to its page. */
 function Kicker({ view }: { readonly view: ProductView }): ReactElement {
-  const brand = brandHref(view.brand.slug);
+  // The view's own address: every brand record has its page since round 17; a demo view's brand without one reads HREF.soon.
+  const brand = view.brand.href;
   const { collection } = view;
   return (
     <p className="kicker">
