@@ -337,6 +337,18 @@
   padding-block: var(--fb-c-space);
 }
 
+/* ---------- Finish swatches in even columns (A-18): each name wraps inside its column, so a long one no longer widens it.
+   The tile page's slabs keep their own row (collection-tile-range.css). ---------- */
+.site-frame :is(.fb-product, .fb-collection) .ad-swatches:not(.fb-tile-slabs .ad-swatches) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+  gap: var(--fb-c-gap) 12px;
+}
+.site-frame :is(.fb-product, .fb-collection) .ad-swatches:not(.fb-tile-slabs .ad-swatches) .ad-swatch {
+  width: auto;
+  max-width: none;
+}
+
 /* ---------- Readable sizes for what a visitor reads inside the system's pieces ---------- */
 .site-frame :is(.fb-collection, .fb-product) :is(.ad-swatch__name, .ad-swatch__note, .ad-facts, .ad-table__norm, .ad-download__meta) {
   font-size: var(--fb-c-least);
@@ -345,15 +357,38 @@
   font-size: 11px;
 }
 
-/* ---------- From 761px: three products across ---------- */
+/* ---------- A kitchen's compositions two across from 761px, the first across both columns, each with its caption under
+   its photograph in the 3:2 frame (A-08): the editorial sequence kept, at half its height. ---------- */
 @media (min-width: 761px) {
-  :is(.fb-collection-grid, .fb-product-related) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .site-frame .fb-collection .fb-collection-sequence {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s-block) var(--gap);
+    width: min(100%, var(--max));
+    margin-inline: auto;
+    padding-inline: var(--g);
+  }
+  .site-frame .fb-collection .fb-collection-sequence > .site-editorial__item {
+    grid-column: auto;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+  }
+  .site-frame .fb-collection .fb-collection-sequence > .site-editorial__item:first-child {
+    grid-column: 1 / -1;
+  }
+  .site-frame .fb-collection .fb-collection-sequence > .site-editorial__item > :is(.ad-media, .site-editorial__caption) {
+    grid-column: 1 / -1;
+  }
+  .site-frame .fb-collection .fb-collection-sequence > .site-editorial__item > .ad-media {
+    aspect-ratio: var(--aspect-editorial);
+  }
+  .site-frame .fb-collection .fb-collection-sequence .site-editorial__caption {
+    max-width: 60ch;
   }
 }
 
-/* ---------- From 1051px: the head's two columns, four products across, the range and the documents side by side ---------- */
-@media (min-width: 1051px) {
+/* ---------- From 761px: three products across; the head's two columns (A-03: from the design's 761px step, so a 1024px
+   window holds the name, the facts and the action beside the photographs) ---------- */
+@media (min-width: 761px) {
   .fb-collection-head__grid {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     grid-template-rows: auto 1fr;
@@ -372,6 +407,13 @@
     grid-area: body;
   }
   :is(.fb-collection-grid, .fb-product-related) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ---------- From 1051px: four products across, the range and the documents side by side ---------- */
+@media (min-width: 1051px) {
+  :is(.fb-collection-grid, .fb-product-related) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
   .site-frame .fb-collection .ad-explorer {
@@ -384,8 +426,8 @@
   .fb-collection-docs--two {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   }
-  /* The sequence's page-wide photographs take the wide frame, as its window-wide ones do: a kitchen scene in a strip. */
-  .site-frame .fb-collection-sequence .site-editorial__item--wide > .ad-media {
+  /* The sequence's first composition takes the wide frame across both columns: a kitchen scene in a strip. */
+  .site-frame .fb-collection .fb-collection-sequence > .site-editorial__item:first-child > .ad-media {
     aspect-ratio: var(--aspect-wide);
   }
 }

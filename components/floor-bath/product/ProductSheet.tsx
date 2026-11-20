@@ -1,7 +1,7 @@
 // The product page (round 13, task C, as a draft; every product's page since round 14, task E), a "sheet": one template
 // for every product, generated from the content layer's ProductView alone, plus one optional typed slot, the configurator
 // (the one per-product piece, given by the route's small registry, as the collection page's). The title row across the
-// page; then, from 1050px, the photograph stage beside one column of compact blocks (facts, options, the one action), the
+// page; then, from 761px, the photograph stage beside one column of compact blocks (facts, the one action, options), the
 // stage staying in view while the column scrolls where the window is tall enough; then, full width, the configurator, the
 // technical data in one closed disclosure beside the files, the related products as one row of cards, and the enquiry
 // band. On phones the same order stacks. A block or section shows only when the record has data for it, or the slot is

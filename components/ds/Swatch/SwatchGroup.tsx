@@ -15,7 +15,7 @@ import { useTranslations } from "next-intl";
 import { useId, type KeyboardEvent, type ReactElement, type ReactNode } from "react";
 import { useDisclosure, useRovingRadioGroup } from "@/components/ds/behaviour";
 import { Button } from "@/components/ds/Button";
-import { NameOption } from "./NameOption";
+import { NameOption, UnavailableNotes } from "./NameOption";
 import { OptionGroup } from "./OptionGroup";
 import { firstChoice, listsNamesOnly, radioOptions, splitAtMax, type SwatchOption } from "./options";
 import { Swatch, type SwatchSize } from "./Swatch";
@@ -98,11 +98,14 @@ export function SwatchGroup({ legend, options, size, max, defaultValue, value, o
   return (
     <OptionGroup legendId={legendId} legend={legend || ds("colour")} choice={choice}>
       {listsNamesOnly(options) ? (
-        <div className="ad-segmented" {...groupProps}>
-          {options.map((option) => (
-            <NameOption key={option.value} option={option} radio={group.radioProps(option.value)} />
-          ))}
-        </div>
+        <>
+          <div className="ad-segmented" {...groupProps}>
+            {options.map((option) => (
+              <NameOption key={option.value} option={option} radio={group.radioProps(option.value)} />
+            ))}
+          </div>
+          <UnavailableNotes options={options} />
+        </>
       ) : (
         <div className="ad-swatches" {...groupProps}>
           {shown.map(swatch)}

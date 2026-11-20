@@ -53,14 +53,14 @@ describe("the panel's content", () => {
     expect(dialog()).toHaveAttribute("aria-modal", "true");
     expect(document.body).toHaveClass("panel-open");
     const panel = within(dialog());
-    expect(panel.getByRole("link", { name: "Όλα τα προϊόντα ↗" })).toHaveAttribute("href", "/#categories");
+    expect(panel.getByRole("link", { name: "Όλα τα προϊόντα" })).toHaveAttribute("href", "/#categories");
     expect(panel.getByText("2 κατηγορίες")).toBeInTheDocument();
     expect(panel.getByRole("link", { name: "Πλακάκια" })).toHaveAttribute("href", "/categories/tiles");
     expect(panel.getByRole("link", { name: "Terrazzo" })).toHaveAttribute("href", "/categories/tiles/terrazzo");
     expect(panel.getByRole("link", { name: "Συλλογές" })).toHaveAttribute("href", "/collections");
     expect(panel.getByText("Χώροι")).toBeInTheDocument();
-    expect(panel.getByRole("link", { name: "Περιστέρι ↗" })).toHaveAttribute("href", "/showrooms/peristeri");
-    expect(panel.getByRole("link", { name: "Στείλτε αίτημα ↗" })).toHaveAttribute("href", "/contact#enquiry");
+    expect(panel.getByRole("link", { name: "Περιστέρι" })).toHaveAttribute("href", "/showrooms/peristeri");
+    expect(panel.getByRole("link", { name: "Στείλτε αίτημα" })).toHaveAttribute("href", "/contact#enquiry");
   });
 
   it("shows no count beside a row, for the site holds no real number", () => {
@@ -88,7 +88,7 @@ describe("focus", () => {
     const user = userEvent.setup();
     renderClient(<MenuPanel {...props()} />);
     expect(dialog()).toContainElement(document.activeElement as HTMLElement);
-    const last = screen.getByRole("link", { name: "Στείλτε αίτημα ↗" });
+    const last = screen.getByRole("link", { name: "Στείλτε αίτημα" });
     last.focus();
     await user.tab();
     expect(dialog()).toContainElement(document.activeElement as HTMLElement);
@@ -156,7 +156,7 @@ describe("below 1050px", () => {
     renderClient(<MenuPanel {...props()} />);
     const [tiles, taps] = Array.from(dialog().querySelectorAll("details"));
     expect(tiles.open).toBe(false);
-    expect(within(tiles).getByRole("link", { name: "Άνοιγμα: Πλακάκια ↗", hidden: true })).toHaveAttribute("href", "/categories/tiles");
+    expect(within(tiles).getByRole("link", { name: "Άνοιγμα: Πλακάκια", hidden: true })).toHaveAttribute("href", "/categories/tiles");
     await user.click(tiles.querySelector("summary") as HTMLElement);
     expect(tiles.open).toBe(true);
     expect(taps.open).toBe(false);

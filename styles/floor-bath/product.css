@@ -43,12 +43,16 @@
 .fb-product-title .kicker {
   color: var(--color-text-secondary);
 }
+/* The brand and collection are links, underlined as on the collection page's head (A-19): never told from the words beside
+   them by colour alone. */
 .fb-product-title .kicker a {
   color: var(--ink);
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 .fb-product-title .kicker a:hover {
-  text-decoration: underline;
+  color: var(--muted);
 }
 .site-frame .fb-product-title h1 {
   font-size: var(--fb-p-name);
@@ -124,8 +128,9 @@
   color: var(--color-text-secondary);
 }
 
-/* ---------- From 1051px: the summary beside the name, the stage beside the column ---------- */
-@media (min-width: 1051px) {
+/* ---------- From 761px: the summary beside the name, the stage beside the column (A-03: the design's 761px step, so that a
+   1024px window shows the photograph, the facts and the action together; the stage holds only from 1051px, below) ---------- */
+@media (min-width: 761px) {
   .fb-product-title__grid,
   .fb-product-sheet {
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
@@ -135,21 +140,6 @@
   }
   .fb-product-sheet {
     align-items: start;
-  }
-  /* The action stays the column's last block; while the column runs past the window's foot (a record rich in facts and
-     finishes), it holds at the foot, on the page's ground under a hairline, so the first screen always carries it. */
-  .fb-product-action {
-    position: sticky;
-    bottom: 0;
-    /* Above the chosen swatch's outline, which the system draws outside its chip and so past the column's edges: the
-       ground reaches a step past both edges, under the hairline's length. */
-    z-index: 1;
-    padding-block: 12px;
-    border-top: 1px solid var(--line);
-    background: var(--surface-page);
-    box-shadow:
-      calc(-1 * var(--fb-c-gap)) 0 0 var(--surface-page),
-      var(--fb-c-gap) 0 0 var(--surface-page);
   }
 }
 

@@ -97,13 +97,14 @@ describe("BrandDirectory", () => {
     expect(screen.getByRole("region", { name: "Brands" })).toBeInTheDocument();
   });
 
-  it("numbers the cells, shows the logo where a file exists and the name in type where none does", () => {
+  it("numbers the cells, shows the logo where a file exists and no empty well where none does (A-10)", () => {
     const { container } = renderClient(<BrandDirectory brands={brands} />);
     const cells = [...container.querySelectorAll(".brand-card")];
     expect(cells[0]?.querySelector(".brand-card-meta")).toHaveTextContent("01 / 02Μπαταρίες");
     expect(cells[0]?.querySelector("img")).toHaveAttribute("src", "/brands/zucchetti.svg");
     expect(cells[1]?.querySelector("img")).toBeNull();
-    expect(cells[1]?.querySelector(".fb-brand-logo__name")).toHaveTextContent("Fima");
+    expect(cells[1]?.querySelector(".brand-card-logo")).toBeNull();
+    expect(cells[1]?.textContent?.match(/Fima/g)).toHaveLength(1);
     expect(within(cells[1] as HTMLElement).getByRole("heading", { level: 2, name: "Fima" })).toBeInTheDocument();
   });
 });

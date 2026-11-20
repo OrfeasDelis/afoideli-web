@@ -7,8 +7,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Plus } from "@/components/floor-bath/Plus";
 import { showroomNumber } from "@/components/prototype/ShowroomEntry";
+import { Go } from "@/components/floor-bath/Mark";
 
 export interface ShowroomCard {
   readonly id: string;
@@ -57,8 +57,7 @@ export function ShowroomsSection({ showrooms }: { readonly showrooms: readonly S
                 <h3>{room.name}</h3>
                 <p className="fb-home-showroom__address">{room.address.join(", ")}</p>
                 <b>
-                  {`${t("planVisit")} `}
-                  <Plus />
+                  {t("planVisit")} <Go />
                 </b>
               </div>
             </Link>

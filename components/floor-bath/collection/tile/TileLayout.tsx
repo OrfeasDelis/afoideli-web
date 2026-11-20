@@ -20,7 +20,7 @@ import { ConfiguratorSection, OpenIssues } from "../SlotSections";
 import { rangeTabs, showsAbout, tilePhotos, tileSections } from "./model";
 import { TileAbout } from "./TileAbout";
 import { TileBand } from "./TileBand";
-import { TileOpener } from "./TileOpener";
+import { splitStatements, TileOpener } from "./TileOpener";
 import { TileRange } from "./TileRange";
 
 export function TileLayout({ collection: view, configurator, openIssues = [], similar = [] }: CollectionPageProps): ReactElement {
@@ -35,17 +35,21 @@ export function TileLayout({ collection: view, configurator, openIssues = [], si
   const note = missingNote(view, t, common);
   const photos = tilePhotos(view);
   const tabs = rangeTabs(view, family, { t, common });
-  const about = showsAbout(view, photos, statements, note);
+  // A split opener carries the statements (A-09): the about split then shows only for a photograph or the editorial.
+  const inOpener = splitStatements(photos.opener);
+  const aboutStatements = inOpener ? { notes: [], facts: [] } : statements;
+  const aboutNote = inOpener ? undefined : note;
+  const about = showsAbout(view, photos, aboutStatements, aboutNote);
   const sections = tileSections(view, { about, photos: photos.gallery.length > 0, configurator: configurator !== undefined, similar: similar.length > 0 }, { t, common });
   return (
     <main id="main" className="site-main fb-collection fb-collection--tile">
       <div className="shell fb-tile-crumb">
         <Breadcrumb items={trail} current={view.name} />
       </div>
-      <TileOpener view={view} place={place} request={request} image={photos.opener} />
+      <TileOpener view={view} place={place} request={request} image={photos.opener} statements={statements} {...(note === undefined ? {} : { note })} />
       <SectionNav sections={sections} />
       <OpenIssues issues={openIssues} />
-      {about ? <TileAbout view={view} photos={photos.about} statements={statements} note={note} /> : null}
+      {about ? <TileAbout view={view} photos={photos.about} statements={aboutStatements} {...(aboutNote === undefined ? {} : { note: aboutNote })} /> : null}
       {photos.band === null ? null : <TileBand image={photos.band} />}
       {photos.gallery.length === 0 ? null : <PhotoRow images={photos.gallery} />}
       {tabs.length === 0 ? null : <TileRange view={view} family={family} tabs={tabs} />}

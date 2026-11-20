@@ -45,7 +45,8 @@ const render = async (slug: string) => renderClient(<CollectionPage collection={
 const sectionIds = (container: HTMLElement): string[] => [...container.querySelectorAll("main section[id]")].map((section) => section.id);
 const headFacts = (container: HTMLElement): string[][] =>
   [...container.querySelectorAll(".fb-collection-facts > div")].map((fact) => [fact.querySelector("dt")?.textContent ?? "", fact.querySelector("dd")?.textContent ?? ""]);
-const note = (container: HTMLElement): string | null | undefined => container.querySelector(".fb-tile-about__note")?.textContent;
+/** The line on what the source omits: in the about split, or in a split opener's panel (A-09). */
+const note = (container: HTMLElement): string | null | undefined => container.querySelector(".fb-tile-about__note, .fb-tile-opener__note")?.textContent;
 /** The range band's panel on show. */
 const shownPanel = (range: HTMLElement): HTMLElement => within(range).getByRole("tabpanel");
 
@@ -97,7 +98,8 @@ describe("Giant", () => {
     const { container } = await render("kronos-giant");
     const range = container.querySelector("#range") as HTMLElement;
 
-    expect(sectionIds(container)).toEqual(["about", "range", "showrooms", "enquiry"]);
+    // A split opener carries the facts (A-09): with no photograph left for it, Giant's about split is not drawn.
+    expect(sectionIds(container)).toEqual(["range", "showrooms", "enquiry"]);
     expect(range.querySelector("h2")).toHaveTextContent("Υφές");
     expect(within(range).getAllByRole("tab").map((tab) => tab.textContent)).toEqual(["Υφές", "Μεγέθη και πάχη"]);
     expect(shownPanel(range).querySelectorAll(".fb-tile-slab img")).toHaveLength(8);

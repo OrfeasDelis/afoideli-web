@@ -326,10 +326,21 @@
   color: var(--paper);
   font-weight: var(--weight-semibold);
 }
+/* An unavailable option (A-14): its name in the secondary text, which reads at 5.3:1 on paper (the disabled grey at 0.6
+   measured 3.35:1), struck through inside a dashed border, two cues besides colour; the reason is stated once under the
+   group (.ad-optiongroup__note). */
 .site-frame .ad-segmented button[aria-disabled="true"] {
-  color: var(--color-text-disabled);
+  border-style: dashed;
+  border-color: var(--color-border-control);
+  color: var(--color-text-secondary);
   text-decoration: line-through;
-  opacity: 0.6;
+}
+.site-frame .ad-optiongroup__note {
+  margin: 8px 0 0;
+  max-width: 56ch;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
 }
 .site-frame .site-optionlist {
   border-top: 1px solid var(--line);
@@ -353,6 +364,17 @@
 }
 .site-frame .ad-swatch__chip {
   box-shadow: inset 0 0 0 1px var(--line);
+}
+/* A cut-out on a plain ground (components/ds/Swatch/ChipImage.tsx) lies on the page's own ground (D-14, A-18): no fill, no
+   frame, its white multiplied away. A full-bleed material picture keeps the system's chip and its own colours. */
+.site-frame .ad-swatch__chip[data-cutout],
+.site-frame .ad-swatches:has(.ad-swatch__chip[data-cutout]) .ad-swatch__chip[data-ground] {
+  background: transparent;
+  box-shadow: none;
+}
+.site-frame .ad-swatch__chip[data-cutout] img,
+.site-frame .ad-swatches:has(.ad-swatch__chip[data-cutout]) .ad-swatch__chip[data-ground] img {
+  mix-blend-mode: multiply;
 }
 .site-frame .ad-swatch__name {
   font-size: var(--label-size);

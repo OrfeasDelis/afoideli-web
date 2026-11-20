@@ -163,8 +163,8 @@ describe("the opener", () => {
 });
 
 describe("the about split", () => {
-  it("says what the head stated: the facts, the photograph beside them with its caption", () => {
-    const { container } = render(PAGE);
+  it("says what the head stated beside a wide opener: the facts, the photograph beside them with its caption", () => {
+    const { container } = render({ ...PAGE, media: { ...PAGE.media, hero: landscape("hero") } });
     const about = container.querySelector("#about") as HTMLElement;
 
     expect(within(about).getByRole("heading", { level: 2 })).toHaveTextContent("Η συλλογή");
@@ -175,6 +175,26 @@ describe("the about split", () => {
     ]);
     expect(about.querySelectorAll("figure img")).toHaveLength(1);
     expect(about.querySelector("figcaption")).toHaveTextContent("Λεζάντα δοκιμής");
+  });
+
+  it("moves the facts into a split opener's panel, so they stand in the first view, and keeps the photograph in the split (A-09)", () => {
+    const { container } = render(PAGE);
+    const panel = container.querySelector(".fb-tile-opener--split .fb-tile-opener__panel") as HTMLElement;
+    const about = container.querySelector("#about") as HTMLElement;
+
+    expect(factsOf(panel)).toEqual([
+      ["Χρώματα", "2"],
+      ["Πάχος", `6 / 9${NB}mm`],
+      ["Χρήση", "Δάπεδα"],
+    ]);
+    expect(about.querySelector(".fb-collection-facts")).toBeNull();
+    expect(about.querySelectorAll("figure img")).toHaveLength(1);
+  });
+
+  it("leaves the about split out when a split opener took its facts and it has no photograph or editorial (A-09)", () => {
+    const { container } = render({ ...PAGE, media: { hero: tall("hero"), card: tall("hero") } });
+    expect(container.querySelector("#about")).toBeNull();
+    expect(factsOf(container.querySelector(".fb-tile-opener__panel") as HTMLElement)).toHaveLength(3);
   });
 
   it("takes the editorial's title, text and photograph, and leaves no separate editorial section", () => {
@@ -190,9 +210,9 @@ describe("the about split", () => {
     expect(container.querySelector("#editorial")).toBeNull();
   });
 
-  it("lists the record's fact sentences when it has no editorial", () => {
+  it("lists the record's fact sentences when it has no editorial, in the split opener's panel", () => {
     const { container } = render({ ...PAGE, facts: [...PAGE.facts, "Χειροποίητες ακμές"] });
-    expect([...container.querySelectorAll("#about .fb-collection-notes li")].map((item) => item.textContent)).toEqual(["Χειροποίητες ακμές"]);
+    expect([...container.querySelectorAll(".fb-tile-opener__panel .fb-collection-notes li")].map((item) => item.textContent)).toEqual(["Χειροποίητες ακμές"]);
   });
 });
 
@@ -271,7 +291,15 @@ describe("files, showrooms, similar collections and the enquiry", () => {
     expect(within(similar).getByRole("heading", { level: 2 })).toHaveTextContent("Παρόμοιες συλλογές");
     expect([...similar.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual(["/collections/a", "/collections/b"]);
     expect([...(similar.querySelector(".ad-facts")?.querySelectorAll("li") ?? [])].map((item) => item.textContent)).toEqual(["2 χρώματα", "2 πάχη"]);
-    // Four across from 1051px: each card's image is fetched for a quarter of the page, not a third.
+    // Two collections stand as horizontal cards (A-21): each photograph fetched for its 160px column.
+    expect(similar.querySelector(".fb-tile-similar__grid--few")).not.toBeNull();
+    for (const image of similar.querySelectorAll("img")) expect(image).toHaveAttribute("sizes", "(min-width: 761px) 160px, calc(100vw - 36px)");
+  });
+
+  it("lays three or more similar collections four across, each image fetched for a quarter of the page (A-21)", () => {
+    const { container } = render(PAGE, { similar: [other("a", "stone"), other("b", null), other("c", null)] });
+    const similar = container.querySelector("#similar") as HTMLElement;
+    expect(similar.querySelector(".fb-tile-similar__grid--few")).toBeNull();
     for (const image of similar.querySelectorAll("img")) expect(image).toHaveAttribute("sizes", SIMILAR_SIZES);
   });
 

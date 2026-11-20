@@ -185,6 +185,11 @@
 .site-frame .site-section--request {
   background: var(--paper2);
 }
+/* The request's heading at the card step on every page, as on the collection and product pages (A-12). */
+.site-frame :is(.site-section--request, .ad-form) .ad-h2 {
+  font-size: var(--t-card);
+  line-height: 1.1;
+}
 .site-frame .site-contactgroup {
   gap: 4px;
 }

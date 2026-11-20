@@ -99,9 +99,10 @@
 /* ---------- M-10 Photograph set ---------- */
 .site-photoset { display: grid; gap: var(--space-6); }
 
-/* ---------- M-13 Wide image stage: an isolated product contained on card-media-bg, never cropped ---------- */
-.site-gallery--contain .ad-gallery__stage img { object-fit: contain; padding: var(--space-8); }
-.site-gallery--contain .ad-gallery__thumb img { object-fit: contain; }
+/* ---------- M-13 Wide image stage: an isolated product contained on card-media-bg, never cropped; multiplied onto the ground,
+   as the system's contained media are (bundle.css, .ad-media--contain), so a packshot on white shows no white square (A-04) ---------- */
+.site-gallery--contain .ad-gallery__stage img { object-fit: contain; padding: var(--space-8); mix-blend-mode: multiply; }
+.site-gallery--contain .ad-gallery__thumb img { object-fit: contain; mix-blend-mode: multiply; }
 
 /* ---------- From 600px ---------- */
 @container page (min-width: 600px) {

@@ -8,6 +8,7 @@ import { useTranslations } from "next-intl";
 import type { MouseEvent, ReactElement } from "react";
 import { Plus } from "@/components/floor-bath/Plus";
 import type { MenuGroup } from "@/components/floor-bath/types";
+import { withGo } from "@/components/floor-bath/Mark";
 
 export interface MenuGroupViewProps {
   readonly group: MenuGroup;
@@ -42,7 +43,7 @@ export function MenuGroupView({ group, mobile, open, onToggle, currentHref }: Me
       {mobile ? (
         <div className="menu-row">
           <Link href={group.title.href}>
-            <span>{t("openCategory", { name: group.title.label })}</span>
+            <span>{withGo(t("openCategory", { name: group.title.label }))}</span>
           </Link>
         </div>
       ) : null}

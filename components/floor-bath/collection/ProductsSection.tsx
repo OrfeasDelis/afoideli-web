@@ -2,7 +2,8 @@
 // photograph, the name as its one link, one line and the facts its source states, with the save toggle; the brand line
 // is left to the page, which states it once. A made-to-measure family's products are compositions: the same section
 // shows them as the editorial sequence (DECISIONS.md 2026-10-08), each photograph with its caption and door line, its
-// id the composition's slug, which the old composition addresses lead to.
+// id the composition's slug, which the old composition addresses lead to. From 761px two across, the first composition
+// across both columns (A-08, collection.css), so each photograph is drawn at half the page from the second on.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Media, SIZES_FULL, SIZES_HALF } from "@/components/ds/Media";
@@ -21,7 +22,7 @@ function Composition({ card, index }: { readonly card: ProductCard; readonly ind
   const line = doorLine(card.summary, card.type);
   return (
     <figure id={card.slug} className={`site-editorial__item site-editorial__item--${width}`}>
-      <Media image={card.image === null ? null : { ...card.image, position: SCENE_POSITION }} ratio="3x2" sizes={width === "content" ? SIZES_HALF : SIZES_FULL} />
+      <Media image={card.image === null ? null : { ...card.image, position: SCENE_POSITION }} ratio="3x2" sizes={index === 0 ? SIZES_FULL : SIZES_HALF} />
       <figcaption className="site-editorial__caption">
         <p className="ad-caption">{compositionCaption(card.name, card.type)}</p>
         {line === null ? null : <p className="ad-body">{line}</p>}

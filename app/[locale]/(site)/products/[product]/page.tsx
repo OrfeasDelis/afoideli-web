@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { ProductSheet } from "@/components/floor-bath/product";
-import { compositionHref } from "@/components/prototype/nav";
+import { collectionPageHref, compositionHref } from "@/components/prototype/nav";
+import { OCTO_X_SLUG } from "@/components/prototype/octo-x-view";
 import { pageLocale } from "@/components/prototype/page-locale";
 import { pageMeta } from "@/components/prototype/page-titles";
 import { isComposition, loadProductPage, productPageSlugs } from "@/components/prototype/product-pages";
@@ -32,6 +33,8 @@ export default async function ProductPage({ params }: ProductProps) {
   const locale = pageLocale((await params).locale);
   setRequestLocale(locale);
   if (await isComposition(product)) permanentRedirect(compositionHref(product, locale));
+  // Octo X's configurator stands on its collection page (D-09): the product address leads to that section.
+  if (product === OCTO_X_SLUG) permanentRedirect(`${collectionPageHref(OCTO_X_SLUG, locale)}#configurator`);
   const page = await loadProductPage(product, locale);
   if (page === null) notFound();
   return <ProductSheet product={page.view} configurator={page.slots.configurator} />;

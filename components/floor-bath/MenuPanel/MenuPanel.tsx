@@ -16,6 +16,7 @@ import { SearchPicks } from "@/components/floor-bath/SearchPicks";
 import type { MenuData } from "@/components/floor-bath/types";
 import { useMediaQuery } from "@/components/floor-bath/useMediaQuery";
 import { MenuGroupView } from "./MenuGroupView";
+import { Go, withGo } from "@/components/floor-bath/Mark";
 
 /** The design's break between the open columns and the accordions (--bp-nav-collapse). */
 const COLLAPSE_QUERY = "(max-width: 1050px)";
@@ -93,7 +94,7 @@ function OpenMenuPanel({ onClose, data, searchIndex, currentHref, returnFocusTo 
           </div>
           <div className="menu-top">
             <Link className="editorial-link" href={data.allProducts.href}>
-              {data.allProducts.label} ↗
+              {data.allProducts.label} <Go />
             </Link>
             <span className="kicker">{t("categoriesCount", { count: categoryCount })}</span>
             <button type="button" className="hbtn" onClick={onClose}>
@@ -128,7 +129,7 @@ function OpenMenuPanel({ onClose, data, searchIndex, currentHref, returnFocusTo 
                   <p className="kicker">{data.spaces.title}</p>
                   {data.spaces.links.map((link) => (
                     <Link key={link.href} href={link.href} aria-current={link.href === currentHref ? "page" : undefined}>
-                      {link.label}
+                      {withGo(link.label)}
                     </Link>
                   ))}
                 </div>
@@ -137,12 +138,12 @@ function OpenMenuPanel({ onClose, data, searchIndex, currentHref, returnFocusTo 
                 <p className="kicker">{data.showrooms.title}</p>
                 {data.showrooms.links.map((link) => (
                   <Link key={link.href} href={link.href} aria-current={link.href === currentHref ? "page" : undefined}>
-                    {link.label}
+                    {withGo(link.label)}
                   </Link>
                 ))}
               </div>
               <div className="sub">
-                <Link href={data.enquiry.href}>{data.enquiry.label}</Link>
+                <Link href={data.enquiry.href}>{withGo(data.enquiry.label)}</Link>
               </div>
             </div>
           </div>
