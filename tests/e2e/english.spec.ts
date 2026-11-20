@@ -1,5 +1,6 @@
 // The English site (round 17), against the production build: every page type answers under /en in English, with
-// lang="en", one h1, its canonical address and both language versions; its links stay in English; the footer's switch
+// lang="en", one h1, its canonical address and both language versions; its links stay in English (the import of round 17
+// included: its collections, products, brands and families); the footer's switch
 // leads to the same page in the other language and back; the header's search finds an English label and opens its
 // English page; the saved list and the enquiry form work in English; and no English page scrolls sideways at a desktop
 // or a phone width. The words are read from messages/en.json. The two demo collection pages, Pierre Vive and SensiTerre,
@@ -46,6 +47,31 @@ const PAGES = [
   "/en/contact",
   "/en/credits",
   "/en/soon",
+  // The import of round 17: the eight collections, a product of each that has products, the new brands and families.
+  "/en/collections/effe-yoku",
+  "/en/collections/tubes-terre",
+  "/en/collections/decor-walther-accessories",
+  "/en/collections/ceramica-cielo-enjoy",
+  "/en/collections/ceramica-flaminia-app",
+  "/en/collections/treemme-aurelia",
+  "/en/collections/florim-glam-luxe",
+  "/en/collections/mutina-din",
+  "/en/products/effe-yoku-h",
+  "/en/products/tubes-terre-bathroom-electric-h140-coloured-towel-rail",
+  "/en/products/decor-walther-accessories-brownie-sbg",
+  "/en/products/ceramica-cielo-enjoy-ejbs",
+  "/en/products/ceramica-flaminia-app-ap117rg",
+  "/en/products/treemme-aurelia-it-2c11-cc-au-zz",
+  "/en/products/florim-glam-luxe-groove",
+  "/en/brands/effe",
+  "/en/brands/tubes",
+  "/en/brands/decor-walther",
+  "/en/brands/ceramica-flaminia",
+  "/en/brands/treemme",
+  "/en/brands/mutina",
+  "/en/categories/accessories",
+  "/en/categories/radiators",
+  "/en/categories/wellness",
 ] as const;
 
 const GREEK = /[Ͱ-Ͽἀ-῿]/u;
@@ -114,6 +140,17 @@ test("the header's search finds an English category word and opens the English p
   await field.press("Enter");
   await expect(page).toHaveURL(/\/en\/collections\/[a-z-]+$/u);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
+});
+
+test("the header's search finds an imported record by an English word of its text and opens its English page", async ({ page }) => {
+  await openHydrated(page, "/en/contact");
+  await page.getByRole("button", { name: EN.ds.search }).click();
+  const field = page.getByRole("combobox", { name: EN.ds.searchLabel });
+  await field.fill("sauna");
+  await expect(page.getByRole("option").first()).toBeVisible();
+  await field.press("Enter");
+  // The first pick is Effe's brand page, whose text names the sauna; its collection and products follow it.
+  await expect(page).toHaveURL(/\/en\/(?:brands\/effe|collections\/effe-yoku|products\/effe-yoku-[a-z-]+)$/u);
 });
 
 test("the saved list holds a product saved on an English page and leads to the English enquiry form", async ({ page }) => {
