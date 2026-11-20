@@ -1,9 +1,10 @@
-// The three category pages of the prototype: Πλακάκια (the demo's two tile collections that keep a demo page and the tile
-// records of the content layer, with the system's filters), Είδη υγιεινής (with its three sub-categories) and Μπαταρίες.
-// Everything shown is a record of the vendored demo dataset or of content/ (review material from supplier catalogues,
-// with sources); where neither has a record the page says so instead of showing one. FilterBar leaves out any facet the
-// listing holds fewer than two values for, which is why a listing of one record (sanitary ware) or none (faucets) shows
-// no filters.
+// The category pages of the prototype: Πλακάκια (the demo's two tile collections that keep a demo page and the tile records
+// of the content layer, with the system's filters), Είδη υγιεινής (with its three sub-categories), Μπαταρίες, Έπιπλα μπάνιου,
+// Κουζίνες and the categories with no record. Everything shown is a record of the vendored demo dataset or of content/
+// (review material from supplier catalogues, with sources); where neither has a record the page says so instead of showing
+// one. FilterBar leaves out any facet the listing holds fewer than two values for, which is why a listing of one record
+// (sanitary ware) or none (faucets) shows no filters. Round 17: every page in the language it is asked for, its words from
+// messages (site.listing, site.common, site.units) and its addresses from nav.ts.
 import { createElement, type ReactElement } from "react";
 import { demoFacets } from "@/components/ds-preview/demo/props/filter-bar";
 import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
@@ -21,13 +22,16 @@ import { Media, SIZES_HALF } from "@/components/ds/Media";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { PageHero, type Trail } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
+import { unitOf } from "@/components/site/i18n";
 import { getCollection, getSite, listCollections, type CollectionView } from "@/lib/content";
+import type { Locale } from "@/lib/content/constants";
 import { modelCardFor } from "./cards";
 import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { categoryEntries, photoCredit } from "./categories";
-import { categoryTrail, countLabel, HOME_TRAIL } from "./trails";
-import { recordCollectionCard } from "./record-collection-card";
+import { siteTranslator } from "./messages";
+import { categoryTrail, countLabel, homeTrail } from "./trails";
+import { recordCollectionCard, type CardWords } from "./record-collection-card";
 import { SanitaryListing } from "./SanitaryListing";
 import { TapsListing } from "./TapsListing";
 import { CIELO_ITEMS, ZUCCHETTI_ITEMS } from "./catalogue";
@@ -37,44 +41,51 @@ import {
   COLLECTION_IDS,
   collectionHref,
   collectionPageHref,
-  HREF,
-  modelHref,
   labelInSentence,
+  modelHref,
+  pageHref,
   SANITARY_SUBS,
   sanitarySubHref,
+  subCategoryLabel,
   tileSubHref,
   type SanitarySub,
 } from "./nav";
 
-const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
-const COUNT_MODELS = { one: "προϊόν", other: "προϊόντα" } as const;
-/** What a category with no records says: plainly, with no claim about stock or the showrooms. */
-const NOT_LISTED = "Τα προϊόντα αυτής της κατηγορίας δεν έχουν καταχωριστεί ακόμη στον ιστότοπο.";
-const EMPTY_TITLE = "Καμία εγγραφή δεν ταιριάζει με αυτά τα φίλτρα.";
+/** The words a listing's cards count with, in the page's language. */
+export function cardWords(locale: Locale): CardWords {
+  return { collection: siteTranslator(locale, "site.collection"), units: siteTranslator(locale, "site.units") };
+}
 
-/** The kicker of a category or sub-category with nothing listed under it. */
-const NO_LISTED_PRODUCTS = "Χωρίς καταχωρισμένα προϊόντα";
+interface PageProps {
+  readonly locale: Locale;
+  readonly title: string;
+  readonly kicker: string;
+  readonly trail?: Trail;
+  readonly current?: string;
+  readonly children: ReactElement | readonly ReactElement[];
+  readonly more?: ReactElement;
+}
 
 /** The listing page's frame (SITE_PLAN.md 3.3, drawn as the design's Material Category): the hero with its breadcrumb, the listing, then the assist block. */
-async function Page({ title, kicker, trail, current, children, more }: { readonly title: string; readonly kicker: string; readonly trail?: Trail; readonly current?: string; readonly children: ReactElement | readonly ReactElement[]; readonly more?: ReactElement }): Promise<ReactElement> {
-  const site = await getSite("el");
+async function Page({ locale, title, kicker, trail, current, children, more }: PageProps): Promise<ReactElement> {
+  const site = await getSite(locale);
   return (
     <SiteMain>
-      <PageHero variant="split" size="display" trail={trail ?? HOME_TRAIL} {...(current === undefined ? {} : { current })} kicker={kicker} title={title} />
+      <PageHero variant="split" size="display" trail={trail ?? homeTrail(locale, siteTranslator(locale, "site.common"))} {...(current === undefined ? {} : { current })} kicker={kicker} title={title} />
       <div className="ad-wrap">{children}</div>
       {more}
       <div className="ad-wrap">
-        <Assist title={site.assist.title} body={site.assist.body} visitHref={HREF.contact} />
+        <Assist title={site.assist.title} body={site.assist.body} visitHref={pageHref("contact", locale)} />
       </div>
     </SiteMain>
   );
 }
 
-/** The tile looks (sub-categories) in the system's order, with their Greek labels. */
-export function tileSubs(): readonly { readonly id: string; readonly label: string }[] {
+/** The tile looks (sub-categories) in the system's order, with their labels in the page's language. */
+export function tileSubs(locale: Locale): readonly { readonly id: string; readonly label: string }[] {
   const tiles = demo.categories.find((category) => category.id === "tiles");
   if (tiles === undefined) throw new Error("The demo dataset has no category tiles");
-  return tiles.subs.map((sub) => ({ id: sub.id, label: cleanLabel(sub.el) }));
+  return tiles.subs.map((sub) => ({ id: sub.id, label: cleanLabel(sub[locale]) }));
 }
 
 /** What the listing's filters read of a tile record, in the demo facets' option ids (brand, look, use, format, thickness). */
@@ -84,61 +95,66 @@ export function recordFacetValues(view: CollectionView): FacetValues {
     look: view.sub === null ? [] : [view.sub],
     app: [...view.applications],
     group: [...view.formatGroups],
-    thk: view.thickness.map((value) => value.replace(/[\s ]*mm$/u, "").replace(",", ".")),
+    thk: view.thickness.map((value) => value.replace(/[\s ]*mm$/u, "").replace(",", ".")),
   };
 }
 
 /** The tile records of the content layer, in its recommended order, with their whole views (a sub-category keeps its own). */
-async function tileRecords(sub: string | undefined): Promise<readonly CollectionView[]> {
-  const cards = (await listCollections("el", { category: "tiles" })).items;
-  const views = await Promise.all(cards.map((card) => getCollection("el", card.slug)));
+async function tileRecords(sub: string | undefined, locale: Locale): Promise<readonly CollectionView[]> {
+  const cards = (await listCollections(locale, { category: "tiles" })).items;
+  const views = await Promise.all(cards.map((card) => getCollection(locale, card.slug)));
   return views.filter((view): view is CollectionView => view !== null && (sub === undefined || view.sub === sub));
 }
 
 /** Πλακάκια's items: the demo collections that keep a demo page, then the tile records (Kore, Giant and Crush since round 13, task D). */
-export async function tileItems(sub?: string): Promise<readonly FilterItem[]> {
+export async function tileItems(locale: Locale, sub?: string): Promise<readonly FilterItem[]> {
   const demoShown = demo.collections.filter((collection) => (COLLECTION_IDS as readonly string[]).includes(collection.id) && (sub === undefined || collection.sub === sub));
-  const records = await tileRecords(sub);
+  const records = await tileRecords(sub, locale);
+  const words = cardWords(locale);
   return [
     ...demoShown.map((collection, index) => ({
       id: collection.id,
       name: collection.name,
       values: demoFacetValues(collection),
-      card: createElement(CollectionCard, collectionCardProps([collection, { lang: "el", href: collectionHref(collection.id), eager: index < 3 }])),
+      card: createElement(CollectionCard, collectionCardProps([collection, { lang: locale, href: collectionHref(collection.id, locale), eager: index < 3 }])),
     })),
     ...records.map((view, index) => ({
       id: view.id,
       name: view.name,
       values: recordFacetValues(view),
-      card: recordCollectionCard(view, collectionPageHref(view.slug), demoShown.length + index < 3),
+      card: recordCollectionCard(view, collectionPageHref(view.slug, locale), words, demoShown.length + index < 3),
     })),
   ];
 }
 
-export async function TilesView({ sub }: { readonly sub?: string }): Promise<ReactElement> {
-  const subs = tileSubs();
-  const items = await tileItems(sub);
+export async function TilesView({ sub, locale }: { readonly sub?: string; readonly locale: Locale }): Promise<ReactElement> {
+  const t = siteTranslator(locale, "site.listing");
+  const common = siteTranslator(locale, "site.common");
+  const collections = unitOf(siteTranslator(locale, "site.units"), "collections");
+  const subs = tileSubs(locale);
+  const items = await tileItems(locale, sub);
   return (
     <Page
-      title={categoryLabel("tiles")}
-      kicker={items.length === 0 ? NO_LISTED_PRODUCTS : countLabel(items.length, COUNT_COLLECTIONS)}
-      {...(sub === undefined ? {} : { trail: categoryTrail("tiles"), current: subs.find((entry) => entry.id === sub)?.label ?? sub })}
+      locale={locale}
+      title={categoryLabel("tiles", locale)}
+      kicker={items.length === 0 ? t("nothingListed") : countLabel(items.length, collections)}
+      {...(sub === undefined ? {} : { trail: categoryTrail("tiles", locale, common), current: subs.find((entry) => entry.id === sub)?.label ?? sub })}
     >
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
         <CategoryTabs
-          items={[{ id: "all", label: "Όλα", href: HREF.tiles }, ...subs.map((entry) => ({ ...entry, href: tileSubHref(entry.id) }))]}
+          items={[{ id: "all", label: common("all"), href: pageHref("tiles", locale) }, ...subs.map((entry) => ({ ...entry, href: tileSubHref(entry.id, locale) }))]}
           current={sub ?? "all"}
-          label="Είδη πλακιδίων"
+          label={t("tileTypes")}
         />
         {items.length === 0 ? (
           <div className="ad-stack">
-            <p className="ad-body ad-measure">{NOT_LISTED}</p>
+            <p className="ad-body ad-measure">{t("notListed")}</p>
             <div className="ad-btnrow">
-              <ArrowLink href={HREF.tiles}>Όλα τα πλακάκια</ArrowLink>
+              <ArrowLink href={pageHref("tiles", locale)}>{t("allTiles")}</ArrowLink>
             </div>
           </div>
         ) : (
-          <FilterBar facets={demoFacets("el")} items={items} grid="collections" countUnit={COUNT_COLLECTIONS} emptyTitle={EMPTY_TITLE} visitHref={HREF.contact} />
+          <FilterBar facets={demoFacets(locale)} items={items} grid="collections" countUnit={collections} emptyTitle={t("noEntriesMatch")} visitHref={pageHref("contact", locale)} />
         )}
       </div>
     </Page>
@@ -146,107 +162,119 @@ export async function TilesView({ sub }: { readonly sub?: string }): Promise<Rea
 }
 
 /** The sanitary ware's tabs: all, then the three sub-categories (Λεκάνες – Μπιντέ, Νιπτήρες, Μπανιέρες). */
-function SanitaryTabs({ current }: { readonly current: string }): ReactElement {
-  const sanitary = demo.categories.find((category) => category.id === "sanitary");
-  if (sanitary === undefined) throw new Error("The demo dataset has no category sanitary");
-  const subs = SANITARY_SUBS.map((id) => ({ id, label: sanitary.subs.find((sub) => sub.id === id)?.el ?? id }));
-  const hrefs: Readonly<Record<string, string>> = { all: HREF.sanitary, ...Object.fromEntries(SANITARY_SUBS.map((id) => [id, sanitarySubHref(id)])) };
+function SanitaryTabs({ current, locale }: { readonly current: string; readonly locale: Locale }): ReactElement {
+  const subs = SANITARY_SUBS.map((id) => ({ id, label: subCategoryLabel("sanitary", id, locale) ?? id, href: sanitarySubHref(id, locale) }));
   return (
     <CategoryTabs
-      items={[{ id: "all", label: "Όλα", href: HREF.sanitary }, ...subs.map((sub) => ({ ...sub, href: hrefs[sub.id] ?? HREF.soon }))]}
+      items={[{ id: "all", label: siteTranslator(locale, "site.common")("all"), href: pageHref("sanitary", locale) }, ...subs]}
       current={current}
-      label="Είδη υγιεινής"
+      label={categoryLabel("sanitary", locale)}
     />
   );
 }
 
 /** The models the dataset files under a category (the data gives none a sub-category). */
-function modelItems(categoryId: string): readonly FilterItem[] {
+function modelItems(categoryId: string, locale: Locale): readonly FilterItem[] {
   return demo.models
     .filter((model) => model.category === categoryId)
     .map((model) => ({
       id: model.id,
       name: model.name,
       values: { brand: [model.brand] },
-      card: createElement(ModelCard, modelCardFor(model, modelHref(model.id))),
+      card: createElement(ModelCard, modelCardFor(model, modelHref(model.id, locale), locale)),
     }));
 }
 
-/** The label of a sanitary sub-category, as its tab reads. */
-function sanitarySubLabel(sub: SanitarySub): string {
-  return demo.categories.find((category) => category.id === "sanitary")?.subs.find((entry) => entry.id === sub)?.el ?? sub;
-}
-
-export function SanitaryView({ sub }: { readonly sub?: SanitarySub }): ReactElement {
-  const count = CIELO_ITEMS.filter((item) => sub === undefined || item.sub === sub).length + (sub === undefined ? modelItems("sanitary").length : 0);
+export function SanitaryView({ sub, locale }: { readonly sub?: SanitarySub; readonly locale: Locale }): ReactElement {
+  const products = unitOf(siteTranslator(locale, "site.units"), "products");
+  const count = CIELO_ITEMS.filter((item) => sub === undefined || item.sub === sub).length + (sub === undefined ? modelItems("sanitary", locale).length : 0);
   return (
     <Page
-      title={categoryLabel("sanitary")}
-      kicker={countLabel(count, COUNT_MODELS)}
-      {...(sub === undefined ? {} : { trail: categoryTrail("sanitary"), current: cleanLabel(sanitarySubLabel(sub)) })}
+      locale={locale}
+      title={categoryLabel("sanitary", locale)}
+      kicker={countLabel(count, products)}
+      {...(sub === undefined ? {} : { trail: categoryTrail("sanitary", locale, siteTranslator(locale, "site.common")), current: subCategoryLabel("sanitary", sub, locale) ?? sub })}
     >
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
-        <SanitaryTabs current={sub ?? "all"} />
-        <SanitaryListing sub={sub} extra={modelItems("sanitary")} />
+        <SanitaryTabs current={sub ?? "all"} locale={locale} />
+        <SanitaryListing sub={sub} extra={modelItems("sanitary", locale)} locale={locale} />
       </div>
     </Page>
   );
 }
 
-export function TapsView(): ReactElement {
+export function TapsView({ locale }: { readonly locale: Locale }): ReactElement {
   return (
-    <Page title={categoryLabel("taps")} kicker={countLabel(ZUCCHETTI_ITEMS.length, COUNT_MODELS)}>
-      <TapsListing />
+    <Page locale={locale} title={categoryLabel("taps", locale)} kicker={countLabel(ZUCCHETTI_ITEMS.length, unitOf(siteTranslator(locale, "site.units"), "products"))}>
+      <TapsListing locale={locale} />
     </Page>
   );
 }
 
-export function FurnitureView(): ReactElement {
-  const items = modelItems("furniture");
+export function FurnitureView({ locale }: { readonly locale: Locale }): ReactElement {
+  const t = siteTranslator(locale, "site.listing");
+  const products = unitOf(siteTranslator(locale, "site.units"), "products");
+  const items = modelItems("furniture", locale);
   return (
-    <Page title={categoryLabel("furniture")} kicker={countLabel(items.length, COUNT_MODELS)}>
+    <Page locale={locale} title={categoryLabel("furniture", locale)} kicker={countLabel(items.length, products)}>
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
-        <FilterBar facets={[]} items={items} grid="models" countUnit={COUNT_MODELS} emptyTitle={EMPTY_TITLE} visitHref={HREF.contact} />
-        <Notice>Το σύνολο δεδομένων έχει δύο εγγραφές στην κατηγορία, και οι δύο του ίδιου brand· τα φίλτρα εμφανίζονται όταν υπάρχουν τουλάχιστον δύο τιμές.</Notice>
+        <FilterBar facets={[]} items={items} grid="models" countUnit={products} emptyTitle={t("noEntriesMatch")} visitHref={pageHref("contact", locale)} />
+        <Notice>{t("furnitureNote")}</Notice>
       </div>
     </Page>
   );
 }
 
-/** The kitchen programme's card, also on the space pages. */
-export function kitchenCard(eager = true): ReactElement {
+/** The kitchen programme's card, also on the space pages, in the page's language. */
+export function kitchenCard(locale: Locale, eager = true): ReactElement {
   const kitchen = demo.kitchen;
-  const image = demoImage(kitchen.media.hero.src, localize(kitchen.media.hero.alt, "el"), "50% 62%");
-  const facts = kitchen.facts.slice(1).map((fact) => localize(fact.value, "el"));
-  return <CollectionCard id={kitchen.id} brand={demo.brands.kronos.name} name={kitchen.name} href={HREF.kitchen} summary={localize(kitchen.summary, "el")} facts={facts} colours={[]} image={image} eager={eager} />;
+  const image = demoImage(kitchen.media.hero.src, localize(kitchen.media.hero.alt, locale), "50% 62%");
+  const facts = kitchen.facts.slice(1).map((fact) => localize(fact.value, locale));
+  return (
+    <CollectionCard
+      id={kitchen.id}
+      brand={demo.brands.kronos.name}
+      name={kitchen.name}
+      href={pageHref("kitchen", locale)}
+      summary={localize(kitchen.summary, locale)}
+      facts={facts}
+      colours={[]}
+      image={image}
+      eager={eager}
+    />
+  );
 }
 
 /** The kitchens are programmes sold as compositions, so the listing is one card per programme, never a product grid. */
-export async function KitchensView(): Promise<ReactElement> {
-  const poetica = await getCollection("el", "scavolini-poetica");
+export async function KitchensView({ locale }: { readonly locale: Locale }): Promise<ReactElement> {
+  const poetica = await getCollection(locale, "scavolini-poetica");
+  const collections = unitOf(siteTranslator(locale, "site.units"), "collections");
   return (
-    <Page title={categoryLabel("kitchens")} kicker={countLabel(1 + (poetica === null ? 0 : 1), COUNT_COLLECTIONS)}>
+    <Page locale={locale} title={categoryLabel("kitchens", locale)} kicker={countLabel(1 + (poetica === null ? 0 : 1), collections)}>
       <div className="ad-grid ad-grid--collections">
-        {kitchenCard()}
-        {poetica === null ? null : recordCollectionCard(poetica, HREF.poetica)}
+        {kitchenCard(locale)}
+        {poetica === null ? null : recordCollectionCard(poetica, pageHref("poetica", locale), cardWords(locale))}
       </div>
     </Page>
   );
 }
 
 /** A category with no records: its photograph and brands, an honest line, a human route and the sibling categories. */
-export async function EmptyCategoryView({ id }: { readonly id: string }): Promise<ReactElement> {
-  const entries = await categoryEntries();
+export async function EmptyCategoryView({ id, locale }: { readonly id: string; readonly locale: Locale }): Promise<ReactElement> {
+  const t = siteTranslator(locale, "site.listing");
+  const common = siteTranslator(locale, "site.common");
+  const entries = await categoryEntries(locale);
   const entry = entries.find((candidate) => candidate.id === id);
   const credit = photoCredit(id);
-  const label = categoryLabel(id);
+  const label = categoryLabel(id, locale);
   return (
     <Page
+      locale={locale}
       title={label}
-      kicker={NO_LISTED_PRODUCTS}
+      kicker={t("nothingListed")}
       more={
         <section className="ad-wrap" aria-labelledby="also-see">
-          <SectionHeading id="also-see" title="Δείτε επίσης" />
+          <SectionHeading id="also-see" title={common("seeAlso")} />
           <CategoryTiles categories={entries.filter((candidate) => candidate.id !== id)} />
         </section>
       }
@@ -258,9 +286,9 @@ export async function EmptyCategoryView({ id }: { readonly id: string }): Promis
             {credit === null ? null : (
               <figcaption className="ad-figcaption">
                 <p className="ad-caption">
-                  {`Φωτογραφία: ${credit.brand}, ${credit.collection} · `}
+                  {t("photoCredit", { brand: credit.brand, collection: credit.collection })}
                   <a href={credit.href} target="_blank" rel="noopener">
-                    Πηγή
+                    {common("source")}
                   </a>
                 </p>
               </figcaption>
@@ -268,10 +296,10 @@ export async function EmptyCategoryView({ id }: { readonly id: string }): Promis
           </figure>
           <div className="ad-span-5 ad-stack">
             {entry === undefined || entry.line === "" ? null : <p className="ad-brand-label">{entry.line}</p>}
-            <p className="ad-body ad-measure">{NOT_LISTED}</p>
+            <p className="ad-body ad-measure">{t("notListed")}</p>
             <div className="ad-btnrow">
-              <Button href={HREF.enquiry} variant="secondary">
-                {`Ρωτήστε μας για ${labelInSentence(label)}`}
+              <Button href={pageHref("enquiry", locale)} variant="secondary">
+                {t("askUs", { label: labelInSentence(label, locale) })}
               </Button>
             </div>
           </div>

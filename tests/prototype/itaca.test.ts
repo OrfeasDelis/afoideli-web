@@ -2,9 +2,11 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, test } from "vitest";
 import { itacaData } from "@/components/prototype/configurator/itaca-data";
-import { chooseItaca, itacaHref, itacaSteps, itacaSummary, resolveItaca, selectionQuery } from "@/components/prototype/configurator/itaca";
+import { chooseItaca, ITACA_PATH, itacaHref, itacaSteps, itacaSummary, resolveItaca, selectionQuery } from "@/components/prototype/configurator/itaca";
+import { siteTranslator } from "@/components/prototype/messages";
 
-const data = itacaData();
+const data = itacaData("el");
+const text = { t: siteTranslator("el", "site.configurator"), onRequest: siteTranslator("el", "ds")("onRequest") };
 const RAW = join(process.cwd(), "product configurators", "data", "cielo-itaca.json");
 
 interface RawProduct {
@@ -31,7 +33,7 @@ describe("Itaca configurations", () => {
   test.each(THREE)("$name resolves to a product of the data", ({ query, product, code }) => {
     const resolved = resolveItaca(data, query);
     expect(resolved.product.id).toBe(product);
-    expect(itacaSummary(data, resolved).code).toBe(code);
+    expect(itacaSummary(data, resolved, text, ITACA_PATH).code).toBe(code);
   });
 
   test.skipIf(!existsSync(RAW)).each(THREE)("$name is a product of the raw supplier data with those finishes", ({ query }) => {
@@ -66,21 +68,21 @@ describe("Itaca configurations", () => {
   });
 
   test("the address carries the choices the product has and nothing else", () => {
-    const keys = (query: Record<string, string>) => [...new URL(itacaHref(resolveItaca(data, query)), "http://localhost").searchParams.keys()];
+    const keys = (query: Record<string, string>) => [...new URL(itacaHref(resolveItaca(data, query), ITACA_PATH), "http://localhost").searchParams.keys()];
     expect(keys({ t: "pedestal" })).toEqual(["t", "cc", "a"]);
     expect(keys(THREE[1].query)).toEqual(["t", "c", "w", "cc", "cf", "a"]);
   });
 
   test("the address carries the choices and resolves back to the same product", () => {
     const resolved = resolveItaca(data, THREE[1].query);
-    const url = new URL(itacaHref(resolved), "http://localhost");
+    const url = new URL(itacaHref(resolved, ITACA_PATH), "http://localhost");
     expect(resolveItaca(data, Object.fromEntries(url.searchParams)).product.id).toBe("353");
   });
 });
 
 describe("Itaca steps", () => {
   test("a type without a cabinet keeps the cabinet and width options, unavailable, with the reason", () => {
-    const steps = itacaSteps(data, resolveItaca(data, { t: "pedestal" }));
+    const steps = itacaSteps(data, resolveItaca(data, { t: "pedestal" }), text);
     for (const value of ["floor", "suspended", "central", "symmetrical"]) {
       expect(optionOf(steps, "c", value)).toMatchObject({ status: "unavailable", note: "Δεν διατίθεται με την επιλογή «Νιπτήρας με κολώνα»" });
     }
@@ -89,39 +91,39 @@ describe("Itaca steps", () => {
   });
 
   test("a cabinet with one width keeps the widths, unavailable, with the cabinet as the reason", () => {
-    const steps = itacaSteps(data, resolveItaca(data, { t: "cabinet", c: "central" }));
+    const steps = itacaSteps(data, resolveItaca(data, { t: "cabinet", c: "central" }), text);
     expect(optionOf(steps, "w", "128")).toMatchObject({ status: "unavailable", note: "Δεν διατίθεται με την επιλογή «Κεντρικό επιδαπέδιο»" });
     expect(optionOf(steps, "c", "central")?.status).toBeUndefined();
   });
 
   test("floor and suspended cabinets offer both widths", () => {
-    const steps = itacaSteps(data, resolveItaca(data, { t: "cabinet", c: "suspended" }));
+    const steps = itacaSteps(data, resolveItaca(data, { t: "cabinet", c: "suspended" }), text);
     expect(optionOf(steps, "w", "90")?.status).toBeUndefined();
     expect(optionOf(steps, "w", "128")?.status).toBeUndefined();
   });
 
   test("a ceramic colour the product does not list stays visible and unavailable", () => {
-    const steps = itacaSteps(data, resolveItaca(data, { t: "on-top" }));
+    const steps = itacaSteps(data, resolveItaca(data, { t: "on-top" }), text);
     expect(optionOf(steps, "cc", "ceramic-ol")?.status).toBe("unavailable");
     expect(optionOf(steps, "cc", "ceramic-bl")?.status).toBeUndefined();
     expect(optionOf(steps, "cc", "ceramic-bl")?.swatch?.width).toBeGreaterThan(0);
   });
 
   test("the overflow step belongs to the oval washbasin and the cabinet finish to cabinets", () => {
-    const ids = (query: Record<string, string>) => itacaSteps(data, resolveItaca(data, query)).map((step) => step.id);
+    const ids = (query: Record<string, string>) => itacaSteps(data, resolveItaca(data, query), text).map((step) => step.id);
     expect(ids({ t: "on-top" })).toEqual(["t", "c", "w", "cc", "o", "a"]);
     expect(ids({ t: "round" })).toEqual(["t", "c", "w", "cc", "a"]);
     expect(ids({ t: "cabinet" })).toEqual(["t", "c", "w", "cc", "cf", "a"]);
   });
 
   test("the fitting is documented for the oval washbasin, and unknown for the others", () => {
-    expect(optionOf(itacaSteps(data, resolveItaca(data, { t: "on-top" })), "a", "fit")?.status).toBeUndefined();
-    expect(optionOf(itacaSteps(data, resolveItaca(data, { t: "round" })), "a", "ask")?.status).toBe("unknown");
+    expect(optionOf(itacaSteps(data, resolveItaca(data, { t: "on-top" }), text), "a", "fit")?.status).toBeUndefined();
+    expect(optionOf(itacaSteps(data, resolveItaca(data, { t: "round" }), text), "a", "ask")?.status).toBe("unknown");
   });
 
   test("choosing the fitting adds its finishes", () => {
     const next = chooseItaca(data, { t: "on-top" }, "a", "fit");
-    const steps = itacaSteps(data, resolveItaca(data, selectionQuery(next)));
+    const steps = itacaSteps(data, resolveItaca(data, selectionQuery(next)), text);
     expect(steps.at(-1)?.id).toBe("af");
     expect(steps.at(-1)?.options.map((option) => option.note)).toContain("NM");
   });
@@ -134,36 +136,36 @@ describe("Itaca steps", () => {
 
 describe("Itaca summary", () => {
   test("the oval washbasin's code is the printed one for the overflow chosen", () => {
-    expect(itacaSummary(data, resolveItaca(data, { t: "on-top" })).code).toBe("ITLAO");
-    expect(itacaSummary(data, resolveItaca(data, { t: "on-top", o: "with" })).code).toBe("ITLAOTR");
+    expect(itacaSummary(data, resolveItaca(data, { t: "on-top" }), text, ITACA_PATH).code).toBe("ITLAO");
+    expect(itacaSummary(data, resolveItaca(data, { t: "on-top", o: "with" }), text, ITACA_PATH).code).toBe("ITLAOTR");
   });
 
   test("a washbasin the source prints no code for says so, and does not invent one", () => {
-    const summary = itacaSummary(data, resolveItaca(data, { t: "pedestal" }));
+    const summary = itacaSummary(data, resolveItaca(data, { t: "pedestal" }), text, ITACA_PATH);
     expect(summary.code).toBeNull();
     expect(summary.notes[0]).toContain("Κωδικός: Κατόπιν ερωτήματος.");
   });
 
   test("the symmetrical cabinet lists its six printed codes without mapping them", () => {
-    const summary = itacaSummary(data, resolveItaca(data, { t: "cabinet", c: "symmetrical" }));
+    const summary = itacaSummary(data, resolveItaca(data, { t: "cabinet", c: "symmetrical" }), text, ITACA_PATH);
     expect(summary.code).toBeNull();
     for (const code of data.symmetricalCodes) expect(summary.notes[0]).toContain(code);
     expect(data.symmetricalCodes).toHaveLength(6);
   });
 
   test("a colour with no photograph keeps the product's photograph and says so", () => {
-    const summary = itacaSummary(data, resolveItaca(data, { t: "pedestal", cc: "ceramic-n" }));
+    const summary = itacaSummary(data, resolveItaca(data, { t: "pedestal", cc: "ceramic-n" }), text, ITACA_PATH);
     expect(summary.image).not.toBeNull();
     expect(summary.caption).toContain("Η πηγή δεν έχει φωτογραφία σε αυτό το φινίρισμα");
   });
 
   test("a colour with its own photograph shows it", () => {
-    const summary = itacaSummary(data, resolveItaca(data, { t: "on-top", cc: "ceramic-bl" }));
+    const summary = itacaSummary(data, resolveItaca(data, { t: "on-top", cc: "ceramic-bl" }), text, ITACA_PATH);
     expect(summary.image?.src).toContain("20240930-7573");
   });
 
   test("the saved selection and the enquiry carry every choice", () => {
-    const summary = itacaSummary(data, resolveItaca(data, THREE[1].query));
+    const summary = itacaSummary(data, resolveItaca(data, THREE[1].query), text, ITACA_PATH);
     expect(summary.save.kind).toBe("selection");
     for (const part of ["Κρεμαστό", "128", "Μαύρο γυαλιστερό", "Rovere nero"]) {
       expect(summary.save.sel).toContain(part);
@@ -173,7 +175,33 @@ describe("Itaca summary", () => {
   });
 
   test("no price or availability word reaches the summary", () => {
-    const text = JSON.stringify(itacaSummary(data, resolveItaca(data, THREE[0].query)));
-    expect(text).not.toMatch(/τιμή|€|διαθέσιμο|απόθεμα|παράδοση/i);
+    const json = JSON.stringify(itacaSummary(data, resolveItaca(data, THREE[0].query), text, ITACA_PATH));
+    expect(json).not.toMatch(/τιμή|€|διαθέσιμο|απόθεμα|παράδοση/i);
+  });
+});
+
+describe("Itaca in English (round 17)", () => {
+  const en = itacaData("en");
+  const enText = { t: siteTranslator("en", "site.configurator"), onRequest: siteTranslator("en", "ds")("onRequest") };
+
+  test("the same choices resolve to the same products and codes in both languages", () => {
+    for (const { query } of THREE) {
+      const el = itacaSummary(data, resolveItaca(data, query), text, ITACA_PATH);
+      const english = itacaSummary(en, resolveItaca(en, query), enText, `/en${ITACA_PATH}`);
+      expect(english.code).toBe(el.code);
+      expect(english.save.href).toBe(`/en${el.save.href}`);
+    }
+  });
+
+  test("the steps give their reasons in English", () => {
+    const steps = itacaSteps(en, resolveItaca(en, { t: "pedestal" }), enText);
+    expect(optionOf(steps, "c", "floor")).toMatchObject({ status: "unavailable", note: "Not available with “Pedestal washbasin”" });
+    expect(steps.map((step) => step.legend)).not.toContain(undefined);
+  });
+
+  test("a code the source does not print is on request, in English", () => {
+    const summary = itacaSummary(en, resolveItaca(en, { t: "pedestal" }), enText, `/en${ITACA_PATH}`);
+    expect(summary.notes[0]).toContain("Code: On request.");
+    expect(JSON.stringify(summary)).not.toMatch(/\p{Script=Greek}/u);
   });
 });

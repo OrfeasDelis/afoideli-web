@@ -1,5 +1,6 @@
 // Two sections of a record that more than one layout states the same way (round 15, moved out of StandardLayout for the
 // fittings layout): the sizes and thicknesses as the system's format matrix, and the editorial split, named by its title.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ds/Button";
 import { EditorialSplit } from "@/components/ds/EditorialSplit";
@@ -10,8 +11,9 @@ import { matrixProps } from "./model";
 
 /** The sizes by surface and thickness, or the sizes and thicknesses of a record that names no surface. */
 export function SizesSection({ view }: { readonly view: CollectionView }): ReactElement {
+  const t = useTranslations("site.collection");
   return (
-    <CollectionSection id="sizes" kicker="Μεγέθη" title={view.surfaces.length > 0 ? "Μεγέθη ανά επιφάνεια και πάχος" : "Μεγέθη και πάχη"}>
+    <CollectionSection id="sizes" kicker={t("sizes")} title={view.surfaces.length > 0 ? t("sizesBySurface") : t("sizesAndThicknesses")}>
       <FormatMatrix {...matrixProps(view)} />
     </CollectionSection>
   );

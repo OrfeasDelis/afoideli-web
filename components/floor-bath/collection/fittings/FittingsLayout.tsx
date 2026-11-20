@@ -13,6 +13,7 @@ import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
 import { SectionNav } from "@/components/floor-bath/detail";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
 import { collectionTrail } from "@/components/prototype/trails";
+import { useSiteLocale } from "@/components/site/i18n";
 import { familyOf, missingNote, primaryRequest } from "../model";
 import type { CollectionPageProps } from "../props";
 import { EditorialSection, SizesSection } from "../RecordSections";
@@ -26,20 +27,23 @@ import { editorialShowsPhoto, fittingsPhotos, fittingsSections, fittingsStatemen
 
 export function FittingsLayout({ collection: view, configurator, openIssues = [], similar = [] }: CollectionPageProps): ReactElement {
   const ds = useTranslations("ds");
+  const t = useTranslations("site.collection");
+  const common = useTranslations("site.common");
+  const locale = useSiteLocale();
   const family = familyOf(view.category);
-  const { trail, place } = collectionTrail(view.category, view.sub);
+  const { trail, place } = collectionTrail(view.category, view.sub, locale, common);
   const request = primaryRequest(view.enquiry.types, family);
-  const statements = fittingsStatements(view, (application) => ds(`apps.${application}`));
+  const statements = fittingsStatements(view, (application) => ds(`apps.${application}`), t);
   const photos = fittingsPhotos(view);
-  const groups = productGroups(view.products.items);
-  const sections = fittingsSections(view, { photos: photos.row.length > 0, configurator: configurator !== undefined, similar: similar.length > 0 });
+  const groups = productGroups(view.products.items, t);
+  const sections = fittingsSections(view, { photos: photos.row.length > 0, configurator: configurator !== undefined, similar: similar.length > 0 }, t, common);
   return (
     <main id="main" className="site-main fb-collection fb-collection--fittings">
       <div className="shell fb-tile-crumb">
         <Breadcrumb items={trail} current={view.name} />
       </div>
       {photos.opener === null ? null : <FittingsOpener image={photos.opener} />}
-      <FittingsHead view={view} place={place} request={request} statements={statements} note={missingNote(view)} photo={photos.head} first={photos.opener === null} />
+      <FittingsHead view={view} place={place} request={request} statements={statements} note={missingNote(view, t, common)} photo={photos.head} first={photos.opener === null} />
       <SectionNav sections={sections} />
       <OpenIssues issues={openIssues} />
       {photos.row.length === 0 ? null : <PhotoRow images={photos.row} />}

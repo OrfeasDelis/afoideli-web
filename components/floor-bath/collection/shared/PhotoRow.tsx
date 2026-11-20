@@ -7,11 +7,13 @@
 // and two buttons that step by most of its visible width, marked unavailable at either end and left out while nothing
 // overflows; scrolling is smooth only without reduced motion. Each photograph names what it shows. No autoplay, no drag
 // and no zoom: the site has no lightbox. (components/site/Rail, which Home used in round 12, was removed in round 13.)
+import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState, type ReactElement, type RefObject, type UIEvent } from "react";
 import { useRovingRadioGroup } from "@/components/ds/behaviour";
 import { IconButton } from "@/components/ds/Button";
 import { useMediaQuery } from "@/components/floor-bath/useMediaQuery";
 import { countLabel } from "@/components/prototype/count-label";
+import { unitOf } from "@/components/site/i18n";
 import type { ImageView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { CollectionFigure } from "./CollectionFigure";
@@ -19,14 +21,11 @@ import { rowEdges, type RowEdges } from "./model";
 
 type PhotoView = "row" | "grid";
 
-const VIEWS: readonly { readonly id: PhotoView; readonly label: string }[] = [
-  { id: "row", label: "Σειρά" },
-  { id: "grid", label: "Πλέγμα" },
+/** The two views, each named by its key in site.collection.photoRow. */
+const VIEWS: readonly { readonly id: PhotoView; readonly key: string }[] = [
+  { id: "row", key: "row" },
+  { id: "grid", key: "grid" },
 ];
-const TITLE = "Φωτογραφίες";
-/** The row's own name: the section is already the region «Φωτογραφίες», named by its heading. */
-const ROW_LABEL = "Σειρά φωτογραφιών";
-const UNITS = { one: "φωτογραφία", other: "φωτογραφίες" } as const;
 const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
 /** A photograph's slot: about a third of the window from 1051px, nearly half to 760px, most of a phone's width. */
 const PHOTO_SIZES = "(min-width: 1051px) 34vw, (min-width: 761px) 46vw, 80vw";
@@ -65,16 +64,20 @@ interface StepButtonsProps {
 
 /** «Προηγούμενες» and «Επόμενες»: at an end the button stays focusable and says it is unavailable (aria-disabled). */
 function StepButtons({ edges, onStep }: StepButtonsProps): ReactElement {
+  const t = useTranslations("site.collection.photoRow");
   const unavailable = (atEnd: boolean) => (atEnd ? { "aria-disabled": "true" as const } : {});
   return (
     <div className="fb-tile-photos__nav">
-      <IconButton icon="chevron-left" label="Προηγούμενες φωτογραφίες" behaviour={{ onClick: () => onStep(-1), ...unavailable(edges.atStart) }} />
-      <IconButton icon="chevron-right" label="Επόμενες φωτογραφίες" behaviour={{ onClick: () => onStep(1), ...unavailable(edges.atEnd) }} />
+      <IconButton icon="chevron-left" label={t("previous")} behaviour={{ onClick: () => onStep(-1), ...unavailable(edges.atStart) }} />
+      <IconButton icon="chevron-right" label={t("next")} behaviour={{ onClick: () => onStep(1), ...unavailable(edges.atEnd) }} />
     </div>
   );
 }
 
 export function PhotoRow({ images }: { readonly images: readonly ImageView[] }): ReactElement {
+  const t = useTranslations("site.collection.photoRow");
+  const common = useTranslations("site.common");
+  const units = useTranslations("site.units");
   const [view, setView] = useState<PhotoView>("row");
   const choice = useRovingRadioGroup({
     options: VIEWS.map((entry) => ({ value: entry.id })),
@@ -93,19 +96,26 @@ export function PhotoRow({ images }: { readonly images: readonly ImageView[] }):
     element.scrollBy({ left: direction * element.clientWidth * STEP, behavior: reduced ? "auto" : "smooth" });
   };
   return (
-    <CollectionSection id="photos" kicker={countLabel(images.length, UNITS)} title={TITLE} className={grid ? "fb-tile-photos fb-tile-photos--grid" : "fb-tile-photos"} bleed>
+    <CollectionSection
+      id="photos"
+      kicker={countLabel(images.length, unitOf(units, "photos"))}
+      title={common("photos")}
+      className={grid ? "fb-tile-photos fb-tile-photos--grid" : "fb-tile-photos"}
+      bleed
+    >
       <div className="shell fb-tile-photos__tools">
-        <div className="ad-segmented" aria-label="Προβολή φωτογραφιών" {...choice.groupProps}>
+        <div className="ad-segmented" aria-label={t("view")} {...choice.groupProps}>
           {VIEWS.map((entry) => (
             <button key={entry.id} type="button" {...choice.radioProps(entry.id)}>
-              {entry.label}
+              {t(entry.key)}
             </button>
           ))}
         </div>
         {grid || !edges.overflows ? null : <StepButtons edges={edges} onStep={step} />}
       </div>
-      {/* A region the keyboard can scroll while it is a row; as a grid it is a plain list in the section. */}
-      <div ref={row} className="fb-tile-photos__viewport" {...(grid ? {} : { role: "region", "aria-label": ROW_LABEL, tabIndex: 0 })} onScroll={onScroll}>
+      {/* A region the keyboard can scroll while it is a row; as a grid it is a plain list in the section, which its heading
+          already names «Φωτογραφίες»: the row has a name of its own. */}
+      <div ref={row} className="fb-tile-photos__viewport" {...(grid ? {} : { role: "region", "aria-label": t("label"), tabIndex: 0 })} onScroll={onScroll}>
         <ul className="fb-tile-photos__list">
           {images.map((image) => (
             <li key={image.src} className="fb-tile-photos__item">

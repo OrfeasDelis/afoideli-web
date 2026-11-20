@@ -2,10 +2,11 @@
 // Home's opener, as the design's Home page has it (design-system/floor-bath/source/pages/1. Home Page.dc.html): a window-tall
 // section of stacked photographs that cross-fade, two gradient veils, and the product worlds as very large links. Hovering or
 // focusing a link brings its photograph forward and dims the others. The design's hero has no heading, so the page's one h1 is
-// visually hidden here. The copy is the design's, in Greek: a draft for the client. Reduced motion: no fade-up, no transitions
-// (home.css).
+// visually hidden here. The copy is the design's, in the page's language (messages, site.home): a draft for the client.
+// Reduced motion: no fade-up, no transitions (home.css).
 import Image from "next/image";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 import { useState, type CSSProperties, type ReactElement } from "react";
 
 export interface HeroWorld {
@@ -14,7 +15,7 @@ export interface HeroWorld {
   readonly href: string;
   /** The photograph's address; null leaves the dark ground. */
   readonly src: string | null;
-  /** The scene, in Greek. */
+  /** The scene, in the page's language. */
   readonly alt: string;
   /** CSS object-position of the crop. */
   readonly position?: string;
@@ -34,6 +35,7 @@ export interface HeroProps {
 }
 
 export function Hero({ title, worlds, links }: HeroProps): ReactElement {
+  const t = useTranslations("site.nav");
   const [active, setActive] = useState(0);
   const [first, second] = links;
   return (
@@ -58,7 +60,7 @@ export function Hero({ title, worlds, links }: HeroProps): ReactElement {
       <span className="fb-home-hero__veil" aria-hidden="true" />
       <div className="shell fb-home-hero__content">
         <h1 className="sr-only">{title}</h1>
-        <nav aria-label="Κόσμοι προϊόντων" className="fb-home-worlds">
+        <nav aria-label={t("worlds")} className="fb-home-worlds">
           {worlds.map((world, index) => (
             <Link
               key={world.id}

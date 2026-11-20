@@ -2,10 +2,11 @@
 // the old header's Products panel (nav.ts productsPanelColumns), the library items the old header carried, the two showrooms
 // from the content records, the spaces and the category list. Pure: Shell resolves the words and passes them in, so the
 // arrangement is tested without a page. Nothing here is the design system's demo data, and no count is shown, because the
-// site holds no real number for a category's rows.
+// site holds no real number for a category's rows. Every address is in the page's language (round 17).
 import type { ProductsPanelGroup } from "@/components/ds/SiteHeader";
 import type { FooterColumn, MenuData, NavLink } from "@/components/floor-bath/types";
-import { HREF, showroomHref } from "./nav";
+import type { Locale } from "@/lib/content/constants";
+import { pageHref, showroomHref } from "./nav";
 
 /** The words the menu and footer list, in the page's language. */
 export interface ShellLabels {
@@ -36,13 +37,13 @@ export interface ShellShowroom {
 const link = (href: string, label: string): NavLink => ({ href, label });
 
 /** The library: the collections, the brands, the moodboard, the showrooms' index and the contact page, as the old header listed them. */
-function libraryLinks(labels: ShellLabels): readonly NavLink[] {
+function libraryLinks(labels: ShellLabels, locale: Locale): readonly NavLink[] {
   return [
-    link(HREF.collections, labels.collections),
-    link(HREF.brands, labels.brands),
-    link(HREF.soon, labels.moodboard),
-    link(HREF.showrooms, labels.showrooms),
-    link(HREF.contact, labels.contact),
+    link(pageHref("collections", locale), labels.collections),
+    link(pageHref("brands", locale), labels.brands),
+    link(pageHref("soon", locale), labels.moodboard),
+    link(pageHref("showrooms", locale), labels.showrooms),
+    link(pageHref("contact", locale), labels.contact),
   ];
 }
 
@@ -51,9 +52,10 @@ export function menuData(
   columns: readonly (readonly ProductsPanelGroup[])[],
   spaces: readonly NavLink[],
   showrooms: readonly ShellShowroom[],
+  locale: Locale,
 ): MenuData {
   return {
-    allProducts: link(HREF.categories, labels.allProducts),
+    allProducts: link(pageHref("categories", locale), labels.allProducts),
     columns: columns.map((column) =>
       column.map((group) => ({
         id: group.id ?? group.title.href,
@@ -61,10 +63,10 @@ export function menuData(
         links: group.links.map((entry) => link(entry.href, entry.label)),
       })),
     ),
-    library: { title: labels.library, links: libraryLinks(labels) },
+    library: { title: labels.library, links: libraryLinks(labels, locale) },
     spaces: { title: labels.spaces, links: spaces },
-    showrooms: { title: labels.showrooms, links: showrooms.map((room) => link(showroomHref(room.id), `${room.name} ↗`)) },
-    enquiry: link(HREF.enquiry, labels.startEnquiry),
+    showrooms: { title: labels.showrooms, links: showrooms.map((room) => link(showroomHref(room.id, locale), `${room.name} ↗`)) },
+    enquiry: link(pageHref("enquiry", locale), labels.startEnquiry),
   };
 }
 
@@ -74,23 +76,24 @@ export function footerColumns(
   categories: readonly NavLink[],
   showrooms: readonly ShellShowroom[],
   web: string,
+  locale: Locale,
 ): readonly FooterColumn[] {
   return [
-    { title: labels.products, links: [...categories, link(HREF.categories, labels.allProducts)] },
+    { title: labels.products, links: [...categories, link(pageHref("categories", locale), labels.allProducts)] },
     {
       title: labels.library,
-      links: [link(HREF.collections, labels.allCollections), link(HREF.brands, labels.brands), link(HREF.soon, labels.moodboard)],
+      links: [link(pageHref("collections", locale), labels.allCollections), link(pageHref("brands", locale), labels.brands), link(pageHref("soon", locale), labels.moodboard)],
     },
     {
       title: labels.visit,
       links: [
-        ...showrooms.map((room) => ({ href: showroomHref(room.id), label: room.name, meta: room.address.join(", ") })),
-        link(HREF.contact, labels.planVisit),
+        ...showrooms.map((room) => ({ href: showroomHref(room.id, locale), label: room.name, meta: room.address.join(", ") })),
+        link(pageHref("contact", locale), labels.planVisit),
       ],
     },
     {
       title: labels.contact,
-      links: [link(HREF.contact, labels.contactLink), { href: `https://${web}`, label: web, external: true }, link(HREF.credits, labels.credits)],
+      links: [link(pageHref("contact", locale), labels.contactLink), { href: `https://${web}`, label: web, external: true }, link(pageHref("credits", locale), labels.credits)],
     },
   ];
 }

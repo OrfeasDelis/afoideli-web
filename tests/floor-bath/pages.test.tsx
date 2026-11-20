@@ -5,8 +5,14 @@ import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { BrandDirectory } from "@/components/floor-bath/pages/BrandDirectory";
 import { PageHero } from "@/components/floor-bath/PageHero";
-import { BRANDS_TRAIL, categoryTrail, countLabel, HOME_TRAIL, SHOWROOMS_TRAIL } from "@/components/prototype/trails";
+import { siteTranslator } from "@/components/prototype/messages";
+import { brandsTrail, categoryTrail, countLabel, homeTrail, showroomsTrail } from "@/components/prototype/trails";
 import { renderClient } from "../behaviour/render-client.tsx";
+
+const common = siteTranslator("el", "site.common");
+const BRANDS_TRAIL = brandsTrail("el", common);
+const HOME_TRAIL = homeTrail("el", common);
+const SHOWROOMS_TRAIL = showroomsTrail("el", common);
 
 afterEach(cleanup);
 
@@ -43,7 +49,21 @@ describe("the trails", () => {
     expect(HOME_TRAIL).toEqual([{ href: "/", label: "Αρχική" }]);
     expect(BRANDS_TRAIL.map((link) => link.href)).toEqual(["/", "/brands"]);
     expect(SHOWROOMS_TRAIL.map((link) => link.href)).toEqual(["/", "/showrooms"]);
-    expect(categoryTrail("tiles").map((link) => link.href)).toEqual(["/", "/categories/tiles"]);
+    expect(categoryTrail("tiles", "el", common).map((link) => link.href)).toEqual(["/", "/categories/tiles"]);
+  });
+
+  it("are in English on English pages, every ancestor at its English address (round 17)", () => {
+    const english = siteTranslator("en", "site.common");
+    expect(homeTrail("en", english)).toEqual([{ href: "/en", label: "Home" }]);
+    expect(brandsTrail("en", english)).toEqual([
+      { href: "/en", label: "Home" },
+      { href: "/en/brands", label: "Brands" },
+    ]);
+    expect(showroomsTrail("en", english).map((link) => link.href)).toEqual(["/en", "/en/showrooms"]);
+    expect(categoryTrail("tiles", "en", english)).toEqual([
+      { href: "/en", label: "Home" },
+      { href: "/en/categories/tiles", label: "Tiles" },
+    ]);
   });
 
   it("writes a real count with its unit", () => {
@@ -51,6 +71,7 @@ describe("the trails", () => {
     expect(countLabel(1, unit)).toBe("1 συλλογή");
     expect(countLabel(0, unit)).toBe("0 συλλογές");
     expect(countLabel(10, unit)).toBe("10 συλλογές");
+    expect(countLabel(1, { one: "collection", other: "collections" })).toBe("1 collection");
   });
 });
 
@@ -68,6 +89,12 @@ describe("BrandDirectory", () => {
     expect(plain).toHaveTextContent("Fima");
     expect(plain?.querySelector("a")).toBeNull();
     expect(plain).not.toHaveTextContent("Δείτε τη σελίδα");
+  });
+
+  it("words its link and names its list in English on English pages (round 17)", () => {
+    const { container } = renderClient(<BrandDirectory brands={[{ ...brands[0], href: "/en/brands/zucchetti", line: "Taps" }]} />, { locale: "en" });
+    expect(container.querySelector(".brand-card-link")).toHaveTextContent("See the page");
+    expect(screen.getByRole("region", { name: "Brands" })).toBeInTheDocument();
   });
 
   it("numbers the cells, shows the logo where a file exists and the name in type where none does", () => {

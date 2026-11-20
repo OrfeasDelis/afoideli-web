@@ -1,10 +1,15 @@
 // The Floor + Bath wordmark (Wordmark in the system's _ds_nav.js, mark="image"): the supplied logo image, black on paper and
 // white over a photograph or ink (`light`), placed unchanged. It is the link home, named by the link (aria-label), so its
-// image is decorative (alt="").
+// image is decorative (alt=""). Greek pages show the design's own files (public/floor-bath/logo-*.png, the Greek lockup);
+// English pages the supplied Latin lockup (design-system/vendor/assets/Logos, afoideli-logo-en-*.svg: ink on paper, paper
+// over a photograph), never redrawn or typeset (round 17; CLAUDE.md 3, Logo). The Latin files are cut to their artwork, the
+// design's files carry a margin of their own: .logo--latin (shell.css) gives the same margin, so the two lockups stand at one size.
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
+import { lockupFor } from "@/components/ds/Logo/lockups";
+import { useSiteLocale } from "@/components/site/i18n";
 
 /** The logo files' intrinsic size; .logo img in floor-bath.css sets the displayed height. */
 const LOGO_SIZE = { width: 1600, height: 396 } as const;
@@ -20,9 +25,11 @@ export interface WordmarkProps {
 
 export function Wordmark({ href, light = false }: WordmarkProps): ReactElement {
   const t = useTranslations("site.shell");
+  const locale = useSiteLocale();
+  const classes = ["logo", light ? "logo--light" : "", locale === "el" ? "" : "logo--latin"].filter(Boolean).join(" ");
   return (
-    <Link className={light ? "logo logo--light" : "logo"} href={href} aria-label={t("logoLabel")}>
-      <Image src={light ? LOGO_WHITE : LOGO_BLACK} alt="" {...LOGO_SIZE} priority />
+    <Link className={classes} href={href} aria-label={t("logoLabel")}>
+      {locale === "el" ? <Image src={light ? LOGO_WHITE : LOGO_BLACK} alt="" {...LOGO_SIZE} priority /> : <Image src={lockupFor(locale, light ? "ink" : "light")} alt="" priority />}
     </Link>
   );
 }

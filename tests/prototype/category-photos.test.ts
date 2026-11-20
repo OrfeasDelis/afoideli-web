@@ -78,13 +78,13 @@ describe("credits.json", () => {
 
 describe("categoryEntries", () => {
   it("gives all twelve categories an image", async () => {
-    const entries = await categoryEntries();
+    const entries = await categoryEntries("el");
     expect(entries).toHaveLength(12);
     for (const entry of entries) expect(entry.image, entry.id).not.toBeNull();
   });
 
   it("shows the seven brand photographs with their alternative text and crop position", async () => {
-    const entries = await categoryEntries();
+    const entries = await categoryEntries("el");
     for (const id of WEB_IDS) {
       const entry = entries.find((candidate) => candidate.id === id);
       const credit = credits.find((candidate) => candidate.id === id);
@@ -94,21 +94,21 @@ describe("categoryEntries", () => {
 
   it("takes tiles from SensiTerre's configurations, with the data's own alternative text", async () => {
     const configurations = demo.collections.find((entry) => entry.id === "sensiterre")?.media.configurations;
-    const entry = (await categoryEntries()).find((candidate) => candidate.id === "tiles");
+    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "tiles");
     expect(configurations).toBeDefined();
     expect(entry?.image).toMatchObject({ src: demoImage(configurations?.src ?? "", "")?.src, alt: localize(configurations?.alt ?? { el: "", en: "" }, "el") });
   });
 
   it("takes sanitary from the first gallery photograph of the round freestanding washbasin", async () => {
     const product = await getProduct("el", "ceramica-cielo-itaca-round-freestanding-washbasin");
-    const entry = (await categoryEntries()).find((candidate) => candidate.id === "sanitary");
+    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "sanitary");
     expect(product?.gallery[0]).not.toBeNull();
     expect(entry?.image).toMatchObject({ src: product?.gallery[0]?.src, alt: product?.gallery[0]?.alt });
   });
 
   it("takes taps from the Fantini Nostromo card image", async () => {
     const collection = await getCollection("el", "fantini-nostromo");
-    const entry = (await categoryEntries()).find((candidate) => candidate.id === "taps");
+    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "taps");
     expect(collection?.media.card).not.toBeNull();
     expect(entry?.image).toMatchObject({ src: collection?.media.card?.src, alt: collection?.media.card?.alt });
   });
@@ -116,14 +116,14 @@ describe("categoryEntries", () => {
   it("takes furniture from Highline's gallery photograph at index 3, the vanity with open shelves", async () => {
     const highline = demo.models.find((entry) => entry.id === "highline" && "gallery" in entry);
     const photo = highline !== undefined && "gallery" in highline ? highline.gallery?.[3] : undefined;
-    const entry = (await categoryEntries()).find((candidate) => candidate.id === "furniture");
+    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "furniture");
     expect(photo?.alt.el).toBe("Μετωπική όψη με ανοιχτά ράφια");
     expect(entry?.image).toMatchObject({ src: demoImage(photo?.src ?? "", "")?.src, alt: "Μετωπική όψη με ανοιχτά ράφια" });
   });
 
   it("takes kitchens from the first gallery photograph of Poetica 6", async () => {
     const product = await getProduct("el", "scavolini-poetica-6");
-    const entry = (await categoryEntries()).find((candidate) => candidate.id === "kitchens");
+    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "kitchens");
     expect(product?.gallery[0]).not.toBeNull();
     expect(entry?.image).toMatchObject({ src: product?.gallery[0]?.src, alt: product?.gallery[0]?.alt });
   });
@@ -141,7 +141,7 @@ describe("the brands of the new categories", () => {
     for (const name of ["Inda", "Tubes", "Ceràmica Ferrés"]) {
       const brand = BRANDS.find((entry) => entry.name === name);
       expect(brand, name).toBeDefined();
-      expect(brand?.href).toBeUndefined();
+      expect(brand?.hasPage).toBe(false);
     }
     expect(BRANDS.find((entry) => entry.name === "Antonio Lupi")?.categories).toEqual(["mirrors"]);
     expect(BRANDS.find((entry) => entry.name === "Inda")?.categories).toEqual(["enclosures"]);
@@ -159,10 +159,10 @@ describe("photoCredit", () => {
 });
 
 /** Renders the empty category page: its frame is an async component, resolved here as the server would. */
-async function renderEmpty(id: string): Promise<ReturnType<typeof renderClient>> {
-  const element = (await EmptyCategoryView({ id })) as ReactElement<Record<string, unknown>>;
+async function renderEmpty(id: string, locale: "el" | "en" = "el"): Promise<ReturnType<typeof renderClient>> {
+  const element = (await EmptyCategoryView({ id, locale })) as ReactElement<Record<string, unknown>>;
   const frame = element.type as (props: Record<string, unknown>) => Promise<ReactElement>;
-  return renderClient(await frame(element.props));
+  return renderClient(await frame(element.props), { locale });
 }
 
 describe("the empty category page's credit", () => {
@@ -180,5 +180,23 @@ describe("the empty category page's credit", () => {
     const { container } = await renderEmpty("mirrors");
     expect(screen.getAllByAltText(ALT.mirrors).length).toBeGreaterThan(0);
     expect(container).toHaveTextContent("Antonio Lupi");
+  });
+});
+
+describe("in English (round 17)", () => {
+  it("gives every category its English name and its photograph's English alternative text, at the English address", async () => {
+    const entries = await categoryEntries("en");
+    expect(entries.map((entry) => entry.id)).toEqual((await categoryEntries("el")).map((entry) => entry.id));
+    for (const entry of entries) {
+      expect(entry.href === "/en" || entry.href.startsWith("/en/"), entry.id).toBe(true);
+      expect(entry.image?.alt ?? "", entry.id).not.toMatch(/\p{Script=Greek}/u);
+    }
+    expect(entries.find((entry) => entry.id === "radiators")?.image?.alt).toBe("Tubes Terre vertical radiator in a terracotta shade, on a sand-coloured wall");
+  });
+
+  it("credits the photograph in English on the empty category page", async () => {
+    await renderEmpty("radiators", "en");
+    expect(screen.getByText(/Photograph:/)).toHaveTextContent("Photograph: Tubes, Terre · Source");
+    expect(screen.getByRole("link", { name: "Source" })).toHaveAttribute("href", "https://www.tubesradiatori.com/en/products/terre/");
   });
 });

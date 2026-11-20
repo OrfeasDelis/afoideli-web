@@ -7,6 +7,7 @@
 // hovered or focused, with the brands the business carries there and a link to it, and the category's title is underlined
 // while it shows. The photograph changes with a short fade. Given none, the panel is the system's, with no image.
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 import { useState, type ReactElement, type Ref } from "react";
 import { ArrowLink } from "@/components/ds/Button";
 import { Media } from "@/components/ds/Media";
@@ -49,6 +50,7 @@ function PanelGroup({ group, active, onActivate }: PanelGroupProps): ReactElemen
 }
 
 function PanelPreview({ previews, active }: { readonly previews: readonly ProductsPanelPreview[]; readonly active: string }): ReactElement | null {
+  const t = useTranslations("site.nav");
   const preview = previews.find((entry) => entry.id === active) ?? previews[0];
   if (preview === undefined) return null;
   return (
@@ -59,7 +61,7 @@ function PanelPreview({ previews, active }: { readonly previews: readonly Produc
       <figcaption className="site-mega__caption">
         {preview.line === "" ? null : <p className="ad-brand-label">{preview.line}</p>}
         <p className="ad-h3">{preview.label}</p>
-        <ArrowLink href={preview.href}>Δείτε την κατηγορία</ArrowLink>
+        <ArrowLink href={preview.href}>{t("seeCategory")}</ArrowLink>
       </figcaption>
     </figure>
   );

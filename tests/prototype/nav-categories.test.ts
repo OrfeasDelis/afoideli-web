@@ -1,56 +1,88 @@
 // The one category list (round 9): the menu's panel, the mobile navigation, the footer and Home read the same ids in the
-// same order from nav.ts, and no category link in them leads to the shared «not in the prototype yet» page.
+// same order from nav.ts, and no category link in them leads to the shared «not in the prototype yet» page. Round 17: the
+// list is given in the page's language, its labels the demo dataset's in that language and every address in it.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { categoryEntries } from "@/components/prototype/categories";
-import { categoryNavLinks, HREF, labelInSentence, navCategories, productsPanelColumns } from "@/components/prototype/nav";
+import { categoryLabel, categoryNavLinks, isSoon, labelInSentence, navCategories, productsPanelColumns, subCategoryLabel } from "@/components/prototype/nav";
+import { LOCALES } from "@/lib/content/constants";
 
-const homeIds = async (): Promise<readonly string[]> => (await categoryEntries()).map((entry) => entry.id);
+const homeIds = async (): Promise<readonly string[]> => (await categoryEntries("el")).map((entry) => entry.id);
 
 describe("the category list", () => {
   it("has the same ids in the same order for the navigation and for Home", async () => {
-    expect(navCategories().map((entry) => entry.id)).toEqual(await homeIds());
+    expect(navCategories("el").map((entry) => entry.id)).toEqual(await homeIds());
+    expect(navCategories("en").map((entry) => entry.id)).toEqual(await homeIds());
   });
 
-  it("gives the mobile navigation and the footer the same labels and addresses, in that order", async () => {
-    const entries = await categoryEntries();
-    expect(categoryNavLinks()).toEqual(entries.map(({ label, href }) => ({ label, href })));
+  it.each(LOCALES)("gives the mobile navigation and the footer the same labels and addresses as Home, in that order, in %s", async (locale) => {
+    const entries = await categoryEntries(locale);
+    expect(categoryNavLinks(locale)).toEqual(entries.map(({ label, href }) => ({ label, href })));
   });
 
-  it("lists Terrazzo as an entry of its own, at the tile look's page", () => {
-    expect(navCategories().find((entry) => entry.id === "terrazzo")).toEqual({ id: "terrazzo", label: "Terrazzo", href: "/categories/tiles/terrazzo" });
+  it("lists Terrazzo as an entry of its own, at the tile look's page, in both languages", () => {
+    expect(navCategories("el").find((entry) => entry.id === "terrazzo")).toEqual({ id: "terrazzo", label: "Terrazzo", href: "/categories/tiles/terrazzo" });
+    expect(navCategories("en").find((entry) => entry.id === "terrazzo")).toEqual({ id: "terrazzo", label: "Terrazzo", href: "/en/categories/tiles/terrazzo" });
+  });
+
+  it("names the categories in the page's language", () => {
+    expect(navCategories("el").slice(0, 4).map((entry) => entry.label)).toEqual(["Πλακάκια", "Terrazzo", "Είδη υγιεινής", "Μπαταρίες"]);
+    expect(navCategories("en").slice(0, 4).map((entry) => entry.label)).toEqual(["Tiles", "Terrazzo", "Sanitary ware", "Taps"]);
+    expect(categoryLabel("shading", "el")).toBe("Σκίαστρα");
+    expect(categoryLabel("shading", "en")).toBe("Celosias");
+    expect(subCategoryLabel("tiles", "terrazzo", "el")).toBe("Όψη terrazzo");
+    expect(subCategoryLabel("tiles", "terrazzo", "en")).toBe("Terrazzo look");
+    expect(subCategoryLabel("sanitary", "wc", "en")).toBe("Toilets and bidets");
   });
 
   it("gives the menu's panel every category once as a title, in its columns", async () => {
-    const titles = productsPanelColumns().flatMap((column) => column.map((group) => group.id));
+    const titles = productsPanelColumns("el").flatMap((column) => column.map((group) => group.id));
     expect([...titles].sort()).toEqual([...(await homeIds())].sort());
   });
 
-  it("has no link in the panel or the category list that leads to the shared page", () => {
-    const hrefs = [...categoryNavLinks().map((link) => link.href), ...productsPanelColumns().flatMap((column) => column.flatMap((group) => [group.title.href, ...group.links.map((link) => link.href)]))];
-    expect(hrefs.filter((href) => href === HREF.soon)).toEqual([]);
+  it.each(LOCALES)("has no link in the panel or the category list that leads to the shared page, in %s", (locale) => {
+    const hrefs = [
+      ...categoryNavLinks(locale).map((link) => link.href),
+      ...productsPanelColumns(locale).flatMap((column) => column.flatMap((group) => [group.title.href, ...group.links.map((link) => link.href)])),
+    ];
+    expect(hrefs.filter(isSoon)).toEqual([]);
   });
 
-  it("keeps «Όψη terrazzo» under Πλακάκια", () => {
-    const tiles = productsPanelColumns().flat().find((group) => group.id === "tiles");
-    expect(tiles?.links.map((link) => link.label)).toContain("Όψη terrazzo");
+  it("puts every English link of the panel and the list under /en", () => {
+    const hrefs = [
+      ...categoryNavLinks("en").map((link) => link.href),
+      ...productsPanelColumns("en").flatMap((column) => column.flatMap((group) => [group.title.href, ...group.links.map((link) => link.href)])),
+    ];
+    expect(hrefs.filter((href) => !href.startsWith("/en/"))).toEqual([]);
+  });
+
+  it("keeps «Όψη terrazzo» under Πλακάκια, and «Terrazzo look» in English", () => {
+    const tiles = (locale: "el" | "en") => productsPanelColumns(locale).flat().find((group) => group.id === "tiles");
+    expect(tiles("el")?.links.map((link) => link.label)).toContain("Όψη terrazzo");
+    expect(tiles("en")?.links.map((link) => link.label)).toContain("Terrazzo look");
   });
 
   it("puts Terrazzo first in the column of the floors, above Παρκέ", () => {
-    const column = productsPanelColumns().find((entries) => entries.some((group) => group.id === "parquet"));
+    const column = productsPanelColumns("el").find((entries) => entries.some((group) => group.id === "parquet"));
     expect(column?.slice(0, 2).map((group) => group.id)).toEqual(["terrazzo", "parquet"]);
   });
 
   it("writes a label in lower case after «για», keeping names that start in Latin letters", () => {
-    expect(labelInSentence("Καθρέπτες")).toBe("καθρέπτες");
-    expect(labelInSentence("Έπιπλα μπάνιου")).toBe("έπιπλα μπάνιου");
-    expect(labelInSentence("Terrazzo")).toBe("Terrazzo");
-    expect(labelInSentence("Wellness")).toBe("Wellness");
+    expect(labelInSentence("Καθρέπτες", "el")).toBe("καθρέπτες");
+    expect(labelInSentence("Έπιπλα μπάνιου", "el")).toBe("έπιπλα μπάνιου");
+    expect(labelInSentence("Terrazzo", "el")).toBe("Terrazzo");
+    expect(labelInSentence("Wellness", "el")).toBe("Wellness");
+  });
+
+  it("writes an English label in lower case after «about», every category being a common noun there", () => {
+    expect(labelInSentence("Mirrors", "en")).toBe("mirrors");
+    expect(labelInSentence("Shower enclosures", "en")).toBe("shower enclosures");
+    expect(labelInSentence("Wellness", "en")).toBe("wellness");
   });
 
   it("leaves the faucet brands and uses off the panel", () => {
-    const taps = productsPanelColumns().flat().find((group) => group.id === "taps");
+    const taps = productsPanelColumns("el").flat().find((group) => group.id === "taps");
     expect(taps?.links).toEqual([]);
   });
 });

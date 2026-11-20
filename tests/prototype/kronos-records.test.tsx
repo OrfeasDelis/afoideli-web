@@ -130,7 +130,7 @@ describe("Crush", () => {
 
 describe("the pages that list them", () => {
   it("puts the three records on the Kronos brand page after Pierre Vive, each card at its record's address", async () => {
-    const { container } = renderClient((await BrandView({ id: "kronos" })) as ReactElement);
+    const { container } = renderClient((await BrandView({ id: "kronos", locale: "el" })) as ReactElement);
     const section = container.querySelector('[aria-labelledby="brand-collections"]') as HTMLElement;
 
     expect([...section.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual([
@@ -144,7 +144,7 @@ describe("the pages that list them", () => {
   });
 
   it("lists them on Πλακάκια with the listing's filter values, and no card leads to an old demo address", async () => {
-    const items = await tileItems();
+    const items = await tileItems("el");
 
     expect(items.map(cardHref)).toEqual(["/collections/pierre-vive", "/collections/sensiterre", "/collections/kronos-crush", "/collections/kronos-giant", "/collections/kronos-kore"]);
     expect(items.find((item) => item.id === "kronos-kore")?.values).toEqual({ brand: ["kronos"], look: ["bricklane"], app: ["floor", "wall", "pool", "outdoor"], group: ["brick"], thk: ["8"] });
@@ -152,6 +152,15 @@ describe("the pages that list them", () => {
   });
 
   it("keeps Kore on its sub-category, Bricklane", async () => {
-    expect((await tileItems("bricklane")).map(cardHref)).toEqual(["/collections/kronos-kore"]);
+    expect((await tileItems("el", "bricklane")).map(cardHref)).toEqual(["/collections/kronos-kore"]);
+  });
+
+  it("lists them in English at their English addresses, with the same filter values and counts in English (round 17)", async () => {
+    const items = await tileItems("en");
+    expect(items.map(cardHref)).toEqual(["/en/collections/pierre-vive", "/en/collections/sensiterre", "/en/collections/kronos-crush", "/en/collections/kronos-giant", "/en/collections/kronos-kore"]);
+    expect(items.map((item) => item.values)).toEqual((await tileItems("el")).map((item) => item.values));
+    const { container } = renderClient((await BrandView({ id: "kronos", locale: "en" })) as ReactElement, { locale: "en" });
+    const section = container.querySelector('[aria-labelledby="brand-collections"]') as HTMLElement;
+    expect(section).toHaveTextContent("6 colours");
   });
 });

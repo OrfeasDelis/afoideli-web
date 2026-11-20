@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { titleMeta } from "@/components/prototype/page-titles";
+import { showroomHref } from "@/components/prototype/nav";
+import { pageLocale } from "@/components/prototype/page-locale";
+import { pageMeta } from "@/components/prototype/page-titles";
 import { ShowroomPageView } from "@/components/prototype/ShowroomViews";
 import { getShowroom, listShowrooms } from "@/lib/content";
 
@@ -16,13 +18,16 @@ type ShowroomProps = { params: Promise<{ locale: string; showroom: string }> };
 
 export async function generateMetadata({ params }: ShowroomProps): Promise<Metadata> {
   const { showroom } = await params;
-  return titleMeta((await getShowroom("el", showroom))?.name);
+  const locale = pageLocale((await params).locale);
+  const room = await getShowroom(locale, showroom);
+  return room === null ? {} : pageMeta(room.name, showroomHref(room.slug, "el"), locale);
 }
 
 export default async function ShowroomPage({ params }: ShowroomProps) {
-  const { locale, showroom } = await params;
+  const { showroom } = await params;
+  const locale = pageLocale((await params).locale);
   setRequestLocale(locale);
-  const [room, all] = await Promise.all([getShowroom("el", showroom), listShowrooms("el")]);
+  const [room, all] = await Promise.all([getShowroom(locale, showroom), listShowrooms(locale)]);
   if (room === null) notFound();
   const other = all.items.find((entry) => entry.id !== room.id) ?? null;
   return <ShowroomPageView room={room} other={other} showrooms={all.items} />;

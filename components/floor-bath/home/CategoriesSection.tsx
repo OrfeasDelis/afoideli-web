@@ -1,9 +1,10 @@
 // Home's «Προϊόντα και κατηγορίες» (section.home-categories of the design's Home page): a heading row, then the six-column
 // editorial grid of tiles, one for each category, in the list's order. Each tile is its number, a + mark, the photograph, the
 // category's name and the brands the business carries in it (omitted when none is named). A category without a photograph is the
-// design's dark ground with the title only. Copy: the design's, in Greek, a draft for the client.
+// design's dark ground with the title only. Copy: the design's, in the page's language (messages, site.home), a draft for the client.
 import Image from "next/image";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 import type { CSSProperties, ReactElement } from "react";
 import type { ImageView } from "@/components/ds/types";
 import { Plus } from "@/components/floor-bath/Plus";
@@ -25,21 +26,19 @@ export interface CategoriesSectionProps {
 const pad2 = (n: number): string => String(n).padStart(2, "0");
 
 export function CategoriesSection({ categories, allHref }: CategoriesSectionProps): ReactElement {
+  const t = useTranslations("site.home");
   return (
     <section className="home-categories rule fb-home-categories" id="categories" aria-labelledby="home-categories-title">
       <div className="shell">
         <div className="fb-home-categories__head">
           <div>
-            <p className="kicker">Προϊόντα και κατηγορίες</p>
-            <h2 id="home-categories-title">Ξεκινήστε από αυτό που χρειάζεστε.</h2>
+            <p className="kicker">{t("categoriesKicker")}</p>
+            <h2 id="home-categories-title">{t("categoriesTitle")}</h2>
           </div>
           <div>
-            <p>
-              Μια βιβλιοθήκη υλικών, όχι ένα μενού. Κάθε κατηγορία συγκεντρώνει τις συλλογές που προδιαγράφουμε στην πράξη: πρώτα η επιφάνεια, μετά το νερό,
-              μετά τα συστήματα που ολοκληρώνουν τον χώρο, ώστε μια παλέτα να στήνεται όπως σχεδιάζεται ένα εσωτερικό.
-            </p>
+            <p>{t("categoriesText")}</p>
             <Link href={allHref}>
-              Όλες οι συλλογές <Plus />
+              {t("categoriesAll")} <Plus />
             </Link>
           </div>
         </div>

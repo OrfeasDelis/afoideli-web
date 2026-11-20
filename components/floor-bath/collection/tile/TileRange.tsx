@@ -13,7 +13,7 @@ import type { SwatchOption } from "@/components/ds/Swatch";
 import { useOptionNote } from "@/components/ds/Swatch/useOptionNote";
 import type { CollectionView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
-import { explorerProps, matrixProps, optionsWord, showsExplorer, type Family } from "../model";
+import { explorerProps, familyWord, matrixProps, optionsWord, showsExplorer, type Family } from "../model";
 import { Surfaces } from "../RangeSection";
 import { rangeHeading, SLAB_SIZES, slabOptions, type RangeTab, type RangeTabId } from "./model";
 import { TileColours } from "./TileColours";
@@ -77,11 +77,13 @@ export interface TileRangeProps {
 
 export function TileRange({ view, family, tabs }: TileRangeProps): ReactElement {
   const ds = useTranslations("ds");
+  const t = useTranslations("site.collection");
+  const common = useTranslations("site.common");
   // The source's own word for its options when the record gives one (Giant's «Υφές»), else the system's «Χρώμα».
-  const own = optionsWord(view, family);
-  const legend = own === optionsWord({ colours: [] }, family) ? ds("colour") : own;
+  const own = optionsWord(view, family, t);
+  const legend = own === familyWord(family, t) ? ds("colour") : own;
   return (
-    <CollectionSection id="range" kicker="Γκάμα" title={rangeHeading(view, family)} className="fb-tile-range">
+    <CollectionSection id="range" kicker={t("range")} title={rangeHeading(view, family, { t, common })} className="fb-tile-range">
       <TileTabs labelledBy="range-title" tabs={tabs.map((tab) => ({ id: tab.id, label: tab.label, panel: <RangePanel id={tab.id} view={view} family={family} legend={legend} /> }))} />
     </CollectionSection>
   );

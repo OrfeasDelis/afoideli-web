@@ -6,7 +6,7 @@ import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { NotFoundView } from "@/components/prototype/NotFoundView";
 import { NotYetView } from "@/components/prototype/NotYetView";
-import { HREF } from "@/components/prototype/nav";
+import { pageHref } from "@/components/prototype/nav";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
@@ -26,9 +26,9 @@ describe("NotFoundView", () => {
     renderClient(<NotFoundView assist={assist} />);
     const home = screen.getByRole("link", { name: "Αρχική" });
     const products = screen.getByRole("link", { name: "Προϊόντα" });
-    expect(home).toHaveAttribute("href", HREF.home);
+    expect(home).toHaveAttribute("href", pageHref("home", "el"));
     expect(home).toHaveClass("ad-btn--primary");
-    expect(products).toHaveAttribute("href", HREF.categories);
+    expect(products).toHaveAttribute("href", pageHref("categories", "el"));
     expect(products).toHaveClass("ad-btn--secondary");
   });
 
@@ -50,8 +50,8 @@ describe("NotYetView", () => {
 
   it("leads its secondary button to the categories, as Not found does", () => {
     renderClient(<NotYetView />);
-    expect(screen.getByRole("link", { name: "Προϊόντα" })).toHaveAttribute("href", HREF.categories);
-    expect(screen.getAllByRole("link", { name: "Αρχική" }).every((link) => link.getAttribute("href") === HREF.home)).toBe(true);
+    expect(screen.getByRole("link", { name: "Προϊόντα" })).toHaveAttribute("href", pageHref("categories", "el"));
+    expect(screen.getAllByRole("link", { name: "Αρχική" }).every((link) => link.getAttribute("href") === pageHref("home", "el"))).toBe(true);
   });
 
   it("opens with the breadcrumb Αρχική, then the page as text", () => {
@@ -59,5 +59,21 @@ describe("NotYetView", () => {
     const crumb = screen.getByRole("navigation", { name: "Διαδρομή πλοήγησης" });
     expect(crumb.querySelector('a[href="/"]')).not.toBeNull();
     expect(crumb.querySelector('[aria-current="page"]')).toHaveTextContent("Η σελίδα ετοιμάζεται");
+  });
+});
+
+describe("in English (round 17)", () => {
+  it("Not found has one English h1 and its buttons lead to the English Home and categories", () => {
+    renderClient(<NotFoundView assist={assist} />, { locale: "en" });
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Page not found");
+    expect(screen.getByRole("link", { name: "Home" })).toHaveAttribute("href", "/en");
+    expect(screen.getByRole("link", { name: "Products" })).toHaveAttribute("href", "/en#categories");
+  });
+
+  it("the «not built yet» page has one English h1 and the English trail", () => {
+    renderClient(<NotYetView />, { locale: "en" });
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("This page is being prepared");
+    const crumb = screen.getByRole("navigation", { name: "Breadcrumb" });
+    expect(crumb.querySelector('a[href="/en"]')).toHaveTextContent("Home");
   });
 });

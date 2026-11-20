@@ -1,11 +1,14 @@
 // The collection page's model (round 13, task B): one template for every product family, so these rules are its whole
 // logic, pure and tested (tests/floor-bath/collection-page.test.tsx). A section renders only when the record declares
 // data for it, in one fixed order; the head states only what the record states; the stage shows the photographs the
-// record has. Family differences come from the record's category through FAMILIES, never from a slug or a brand.
+// record has. Family differences come from the record's category through FAMILIES, never from a slug or a brand. The page's
+// own words are messages (site.collection), passed in as a translator (`t`) in the page's language (round 17); what the
+// rules read of a record's own wording (a count's noun, a key fact's label) they read in Greek and in English alike.
 import type { ExplorerFormatRow, RangeExplorerProps } from "@/components/ds/RangeExplorer";
 import type { FormatMatrixProps } from "@/components/ds/FormatMatrix";
 import type { SwatchOption } from "@/components/ds/Swatch";
 import { doorTypeNames } from "@/components/prototype/poetica-editorial";
+import type { CountUnit, Translate } from "@/components/site/i18n";
 import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView, OptionView, SpecRowView } from "@/lib/content";
 
 // ---------------------------------------------------------------- families
@@ -99,57 +102,63 @@ export function showsRange(view: CollectionView, family: Family): boolean {
   return view.colours.length > 0 || view.surfaces.length > 0;
 }
 
-const OPTION_WORDS: Readonly<Record<Family["options"], string>> = { colours: "Χρώματα", finishes: "Φινιρίσματα", "door-types": "Πόρτες και υλικά" };
+/** Each family's word for its options: its key in site.collection.options. */
+const OPTION_KEYS: Readonly<Record<Family["options"], string>> = { colours: "options.colours", finishes: "options.finishes", "door-types": "options.doorTypes" };
+
+/** The family's own word for its options («Χρώματα», «Φινιρίσματα», «Πόρτες και υλικά»), from the site.collection messages. */
+export function familyWord(family: Family, t: Translate): string {
+  return t(OPTION_KEYS[family.options]);
+}
 
 /**
  * The options' word: the group every option of the record shares, when they share one (the source's own term, Giant's
  * «Υφές», round 13 task D), else the family's. A kitchen's groups name several door types, so it keeps its family's word.
  */
-export function optionsWord(view: Pick<CollectionView, "colours">, family: Family): string {
+export function optionsWord(view: Pick<CollectionView, "colours">, family: Family, t: Translate): string {
   const groups = new Set(view.colours.map((colour) => colour.group ?? ""));
   const [shared] = groups;
-  return family.options !== "door-types" && groups.size === 1 && shared !== undefined && shared !== "" ? shared : OPTION_WORDS[family.options];
+  return family.options !== "door-types" && groups.size === 1 && shared !== undefined && shared !== "" ? shared : familyWord(family, t);
 }
 
 /** The range section's heading: the options' word, «και επιφάνειες» when the record names surfaces. */
-export function rangeTitle(view: CollectionView, family: Family): string {
-  const word = optionsWord(view, family);
-  return family.options !== "door-types" && view.surfaces.length > 0 ? `${word} και επιφάνειες` : word;
+export function rangeTitle(view: CollectionView, family: Family, t: Translate): string {
+  const word = optionsWord(view, family, t);
+  return family.options !== "door-types" && view.surfaces.length > 0 ? t("withSurfaces", { word }) : word;
 }
 
-/** The products' unit and heading, by family. */
-export function productUnits(family: Family): { readonly one: string; readonly other: string; readonly title: string } {
+/** The products' unit and heading, by family; `units` is the site.units messages. */
+export function productUnits(family: Family, t: Translate, units: Translate): CountUnit & { readonly title: string } {
   return family.products === "compositions"
-    ? { one: "σύνθεση", other: "συνθέσεις", title: "Συνθέσεις" }
-    : { one: "προϊόν", other: "προϊόντα", title: "Προϊόντα" };
+    ? { one: units("compositions.one"), other: units("compositions.other"), title: t("compositions") }
+    : { one: units("products.one"), other: units("products.other"), title: t("products") };
 }
 
 /** What the technical data and files section reads of a record: a collection's, or a product's (round 13, task C). */
 export type DocumentsView = Pick<CollectionView, "downloads" | "technical" | "enquiry">;
 
 /** «Τεχνικά στοιχεία και αρχεία», or the one of the two the record has. */
-export function documentsTitle(view: Omit<DocumentsView, "enquiry">): string {
+export function documentsTitle(view: Omit<DocumentsView, "enquiry">, t: Translate): string {
   const files = view.downloads.length > 0;
-  if (view.technical === undefined) return "Αρχεία";
-  return files ? "Τεχνικά στοιχεία και αρχεία" : "Τεχνικά στοιχεία";
+  if (view.technical === undefined) return t("files");
+  return files ? t("technicalDataAndFiles") : t("technicalData");
 }
 
 /** The page index's word for technical data and files, or the one of the two the record has. */
-export function documentsLabel(view: Omit<DocumentsView, "enquiry">): string {
-  if (view.technical === undefined) return "Αρχεία";
-  return view.downloads.length > 0 ? "Τεχνικά και αρχεία" : "Τεχνικά";
+export function documentsLabel(view: Omit<DocumentsView, "enquiry">, t: Translate): string {
+  if (view.technical === undefined) return t("files");
+  return view.downloads.length > 0 ? t("technicalAndFiles") : t("technical");
 }
 
-/** The sections the record has data for, in the one order, with the section nav's labels. */
-export function collectionSections(view: CollectionView, slots: PageSlots): readonly SectionEntry[] {
+/** The sections the record has data for, in the one order, with the section nav's labels (`common`: the site.common messages). */
+export function collectionSections(view: CollectionView, slots: PageSlots, t: Translate, common: Translate): readonly SectionEntry[] {
   const family = familyOf(view.category);
   const present: Readonly<Record<SectionId, string | null>> = {
-    range: showsRange(view, family) ? optionsWord(view, family) : null,
-    sizes: showsSizes(view, family) ? "Μεγέθη" : null,
-    products: view.products.items.length > 0 ? productUnits(family).title : null,
-    configurator: slots.configurator ? "Διαμόρφωση" : null,
-    editorial: view.editorial === undefined ? null : "Η συλλογή",
-    documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view) : null,
+    range: showsRange(view, family) ? optionsWord(view, family, t) : null,
+    sizes: showsSizes(view, family) ? t("sizes") : null,
+    products: view.products.items.length > 0 ? (family.products === "compositions" ? t("compositions") : t("products")) : null,
+    configurator: slots.configurator ? common("configuration") : null,
+    editorial: view.editorial === undefined ? null : common("theCollection"),
+    documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view, t) : null,
   };
   return SECTION_ORDER.flatMap((id) => {
     const label = present[id];
@@ -185,10 +194,13 @@ const SIZE = /^[\d.,\s×x/]+cm$/u;
 const capitalised = (word: string): string => word.charAt(0).toLocaleUpperCase("el") + word.slice(1);
 const keyOf = (label: string): string => label.toLocaleLowerCase("el");
 
-/** A fact line as label and value when it is a measure or a count; null when it is a sentence. A measure is read first, so «20 mm» is a thickness, never a count of «mm». */
-function lineFact(line: string): { readonly label: string; readonly value: string } | null {
-  if (THICKNESS.test(line)) return { label: "Πάχος", value: line };
-  if (SIZE.test(line)) return { label: "Μέγεθος", value: line };
+/**
+ * A fact line as label and value when it is a measure or a count; null when it is a sentence. A measure is read first, so
+ * «20 mm» is a thickness, never a count of «mm». The measures' labels are the site.collection messages.
+ */
+function lineFact(line: string, t: Translate): { readonly label: string; readonly value: string } | null {
+  if (THICKNESS.test(line)) return { label: t("thickness"), value: line };
+  if (SIZE.test(line)) return { label: t("size"), value: line };
   const counted = COUNTED.exec(line);
   if (counted?.[1] !== undefined && counted[2] !== undefined) return { label: capitalised(counted[2]), value: counted[1] };
   return null;
@@ -221,16 +233,16 @@ export function arrangeFacts(candidates: readonly SpecRowView[]): readonly HeadF
  * gives them; its applications; and how many products it holds. Each label once, the first given wins. The other fact
  * lines are the notes, unless the family keeps them off the page.
  */
-export function headStatements(view: CollectionView, appLabel: (application: Application) => string): HeadStatements {
+export function headStatements(view: CollectionView, appLabel: (application: Application) => string, t: Translate): HeadStatements {
   const family = familyOf(view.category);
-  const lines = view.facts.map((line) => ({ line, fact: lineFact(line) }));
+  const lines = view.facts.map((line) => ({ line, fact: lineFact(line, t) }));
   const total = view.products.total;
   const candidates: readonly SpecRowView[] = [
     ...view.keyFacts,
     ...lines.flatMap(({ fact }) => (fact === null ? [] : [fact])),
-    ...(view.thickness.length > 0 ? [{ label: "Πάχος", value: thicknessValue(view.thickness) }] : []),
-    ...(view.applications.length > 0 ? [{ label: "Χρήση", value: view.applications.map(appLabel).join(" · ") }] : []),
-    ...(total > 0 ? [{ label: productUnits(family).title, value: String(total) }] : []),
+    ...(view.thickness.length > 0 ? [{ label: t("thickness"), value: thicknessValue(view.thickness) }] : []),
+    ...(view.applications.length > 0 ? [{ label: t("use"), value: view.applications.map(appLabel).join(" · ") }] : []),
+    ...(total > 0 ? [{ label: family.products === "compositions" ? t("compositions") : t("products"), value: String(total) }] : []),
   ];
   const facts = arrangeFacts(candidates);
   const stated = new Set([...facts.map((fact) => keyOf(fact.value)), ...view.applications.map((application) => keyOf(appLabel(application)))]);
@@ -239,16 +251,17 @@ export function headStatements(view: CollectionView, appLabel: (application: App
 }
 
 /** The labels the head states a fact under, lower case: its key facts and its fact lines that are measures or counts. */
-function statedLabels(view: CollectionView): ReadonlySet<string> {
+function statedLabels(view: CollectionView, t: Translate): ReadonlySet<string> {
   const lines = view.facts.flatMap((line) => {
-    const fact = lineFact(line);
+    const fact = lineFact(line, t);
     return fact === null ? [] : [fact.label];
   });
   return new Set([...view.keyFacts.map((fact) => fact.label), ...lines].map(keyOf));
 }
 
-const SIZE_LABELS: readonly string[] = ["μέγεθος", "μεγέθη"];
-const CODE_LABELS: readonly string[] = ["κωδικός", "κωδικοί"];
+/** A record's labels for its sizes and for its codes, as Greek and English records write them. */
+const SIZE_LABELS: readonly string[] = ["μέγεθος", "μεγέθη", "size", "sizes"];
+const CODE_LABELS: readonly string[] = ["κωδικός", "κωδικοί", "code", "codes"];
 /** The view writes a code the source does not give as this marker (lib/content, formatRowView). */
 const NO_CODE = "[PLACEHOLDER]";
 
@@ -257,29 +270,30 @@ function hasCodes(view: CollectionView): boolean {
 }
 
 /** What the line names, in its order, each with whether the page shows it. */
-function shownKinds(view: CollectionView, family: Family): readonly (readonly [string, boolean])[] {
-  const labels = statedLabels(view);
+function shownKinds(view: CollectionView, family: Family, t: Translate): readonly (readonly [string, boolean])[] {
+  const labels = statedLabels(view, t);
   const options: readonly (readonly [string, boolean])[] =
-    family.options === "door-types" ? [] : [[optionsWord(view, family).toLocaleLowerCase("el"), view.colours.length > 0 || view.surfaces.length > 0]];
+    family.options === "door-types" ? [] : [[optionsWord(view, family, t).toLocaleLowerCase("el"), view.colours.length > 0 || view.surfaces.length > 0]];
   return [
     ...options,
-    ["μεγέθη", sizedSurfaces(view) > 0 || SIZE_LABELS.some((label) => labels.has(label))],
-    ["κωδικοί", hasCodes(view) || CODE_LABELS.some((label) => labels.has(label))],
-    ["τεχνικά στοιχεία", view.technical !== undefined],
-    ["αρχεία", view.downloads.length > 0],
+    [t("missing.sizes"), sizedSurfaces(view) > 0 || SIZE_LABELS.some((label) => labels.has(label))],
+    [t("missing.codes"), hasCodes(view) || CODE_LABELS.some((label) => labels.has(label))],
+    [t("missing.technical"), view.technical !== undefined],
+    [t("missing.files"), view.downloads.length > 0],
   ];
 }
 
 /**
  * Said under the actions: the kinds of data the page does not show because the source does not give them, by name, and
  * nothing when it shows every kind. A record whose products hold their own sizes, codes and files says nothing either.
+ * `common` is the site.common messages, which give the word that joins the last two.
  */
-export function missingNote(view: CollectionView): string | undefined {
+export function missingNote(view: CollectionView, t: Translate, common: Translate): string | undefined {
   if (view.products.total > 0) return undefined;
-  const absent = shownKinds(view, familyOf(view.category)).flatMap(([name, shown]) => (shown ? [] : [name]));
+  const absent = shownKinds(view, familyOf(view.category), t).flatMap(([name, shown]) => (shown ? [] : [name]));
   if (absent.length === 0) return undefined;
-  const list = absent.length === 1 ? (absent[0] ?? "") : `${absent.slice(0, -1).join(", ")} και ${absent[absent.length - 1]}`;
-  return `${capitalised(list)} δεν δίνονται στην πηγή για αυτή τη συλλογή και δεν εμφανίζονται.`;
+  const list = absent.length === 1 ? (absent[0] ?? "") : `${absent.slice(0, -1).join(", ")} ${common("and")} ${absent[absent.length - 1]}`;
+  return t("missingNote", { list: capitalised(list) });
 }
 
 /** The request the page's one action makes: samples where offered, else the family's preference, else information. */

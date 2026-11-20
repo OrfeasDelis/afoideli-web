@@ -4,7 +4,8 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { brandHref, HREF } from "@/components/prototype/nav";
+import { brandHref, isSoon } from "@/components/prototype/nav";
+import { useSiteLocale } from "@/components/site/i18n";
 import type { EnquiryType, RefView } from "@/lib/content";
 import type { HeadFact } from "./model";
 
@@ -15,11 +16,11 @@ export interface BrandKickerProps {
 }
 
 export function BrandKicker({ brand, place }: BrandKickerProps): ReactElement {
-  const href = brandHref(brand.slug);
+  const href = brandHref(brand.slug, useSiteLocale());
   return (
     <p className="kicker">
       {/* A brand the prototype has no page for is named, never linked to the shared «not built» page. */}
-      {href === HREF.soon ? brand.name : <Link href={href}>{brand.name}</Link>}
+      {isSoon(href) ? brand.name : <Link href={href}>{brand.name}</Link>}
       {place === undefined ? null : <span>{` · ${place}`}</span>}
     </p>
   );

@@ -5,6 +5,7 @@
 // link back up to the summary. It floats, so it carries the system's overlay shadow; it is hidden from 1024px, where the
 // summary is beside the steps, and nothing in it moves. A prototype piece (DECISIONS.md, round 6).
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { useEffect, useState, type ReactElement } from "react";
 import { Button } from "@/components/ds/Button";
 import { SUMMARY_ID, type SummaryView } from "./types";
@@ -38,10 +39,11 @@ function useBarVisible(containerId: string): boolean {
 }
 
 export function SelectionBar({ summary, containerId }: SelectionBarProps): ReactElement {
+  const t = useTranslations("site.configurator");
   const visible = useBarVisible(containerId);
   const { image } = summary;
   return (
-    <div className="site-selectionbar" role="region" aria-label="Η επιλογή σας" hidden={!visible}>
+    <div className="site-selectionbar" role="region" aria-label={t("yourSelection")} hidden={!visible}>
       <div className="site-selectionbar__thumb">
         {image === null ? null : <Image src={image.src} alt="" width={image.width} height={image.height} />}
       </div>
@@ -50,7 +52,7 @@ export function SelectionBar({ summary, containerId }: SelectionBarProps): React
         <p className="ad-tech">{summary.code ?? summary.kind}</p>
       </div>
       <Button variant="secondary" href={`#${SUMMARY_ID}`}>
-        Δείτε την επιλογή
+        {t("seeSelection")}
       </Button>
     </div>
   );

@@ -3,6 +3,7 @@
 // else the collection's own heading; then its fact sentences, the facts the head states as label and value, and the line
 // on what the source does not give. The lead stays in the opener, so the split never repeats it. No tabs: a record has
 // one text at most besides its fact sentences, and both show, so nothing the record states waits behind a control.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ds/Button";
 import { SIZES_THIRD } from "@/components/ds/Media";
@@ -25,7 +26,7 @@ export interface TileAboutProps {
 }
 
 export function TileAbout({ view, photos, statements, note }: TileAboutProps): ReactElement {
-  const text = aboutText(view);
+  const text = aboutText(view, { t: useTranslations("site.collection"), common: useTranslations("site.common") });
   const pair = photos.length > 1;
   return (
     <section id="about" className="fb-tile-about" aria-labelledby="about-title">

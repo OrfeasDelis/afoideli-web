@@ -4,17 +4,19 @@
 // files and showrooms, similar collections. These rules decide which photograph goes where (each file once), what the
 // about split says, which tabs the range band has and what its slabs show, and the page index (the opener's shape, the
 // row of photographs' edges and the similar collections are the shared parts' rules, ../shared/model.ts). A part renders
-// only when the record has data for it; nothing branches on a slug or a brand.
+// only when the record has data for it; nothing branches on a slug or a brand. The page's words are messages, given in the
+// page's language (TileWords, round 17).
 import type { SwatchOption } from "@/components/ds/Swatch";
+import type { Translate } from "@/components/site/i18n";
 import type { CollectionView, ImageView, LinkView } from "@/lib/content";
-import { documentsLabel, familyOf, optionsWord, productUnits, rangeTitle, showsExplorer, showsSizes, type Family, type HeadStatements } from "../model";
-import { SIMILAR_TITLE, type OpenerShape } from "../shared/model";
+import { documentsLabel, familyOf, optionsWord, rangeTitle, showsExplorer, showsSizes, type Family, type HeadStatements } from "../model";
+import type { OpenerShape } from "../shared/model";
 
-const ABOUT_TITLE = "Η συλλογή";
-const PHOTOS_TITLE = "Φωτογραφίες";
-const SURFACES_TITLE = "Επιφάνειες";
-const SIZES_TITLE = "Μεγέθη και πάχη";
-const CONFIGURATOR_TITLE = "Διαμόρφωση";
+/** The tile page's words in the page's language: the site.collection and the site.common messages. */
+export interface TileWords {
+  readonly t: Translate;
+  readonly common: Translate;
+}
 
 // ---------------------------------------------------------------- the photographs
 
@@ -83,9 +85,9 @@ export interface AboutText {
   readonly link?: LinkView;
 }
 
-export function aboutText(view: CollectionView): AboutText {
+export function aboutText(view: CollectionView, words: TileWords): AboutText {
   const editorial = view.editorial;
-  if (editorial === undefined) return { title: ABOUT_TITLE };
+  if (editorial === undefined) return { title: words.common("theCollection") };
   return {
     ...(editorial.eyebrow === undefined || editorial.eyebrow === "" ? {} : { kicker: editorial.eyebrow }),
     title: editorial.title,
@@ -113,19 +115,21 @@ export interface RangeTab {
  * chosen pair when material images tie colours to surfaces, as the range explorer does); its surfaces, when no such
  * detail names them; and the sizes and thicknesses by surface (the format matrix, by the standard template's rule).
  */
-export function rangeTabs(view: CollectionView, family: Family): readonly RangeTab[] {
+export function rangeTabs(view: CollectionView, family: Family, words: TileWords): readonly RangeTab[] {
+  const { t } = words;
   const tabs: readonly (RangeTab | null)[] = [
-    view.colours.length > 0 ? { id: "colours", label: optionsWord(view, family) } : null,
-    view.surfaces.length > 0 && !showsExplorer(view, family) ? { id: "surfaces", label: SURFACES_TITLE } : null,
-    showsSizes(view, family) ? { id: "sizes", label: SIZES_TITLE } : null,
+    view.colours.length > 0 ? { id: "colours", label: optionsWord(view, family, t) } : null,
+    view.surfaces.length > 0 && !showsExplorer(view, family) ? { id: "surfaces", label: t("surfaces") } : null,
+    showsSizes(view, family) ? { id: "sizes", label: t("sizesAndThicknesses") } : null,
   ];
   return tabs.filter((tab): tab is RangeTab => tab !== null);
 }
 
 /** The band's heading: the options' (and surfaces') title, else the surfaces' or the sizes' own. */
-export function rangeHeading(view: CollectionView, family: Family): string {
-  if (view.colours.length > 0) return rangeTitle(view, family);
-  return view.surfaces.length > 0 ? SURFACES_TITLE : SIZES_TITLE;
+export function rangeHeading(view: CollectionView, family: Family, words: TileWords): string {
+  const { t } = words;
+  if (view.colours.length > 0) return rangeTitle(view, family, t);
+  return view.surfaces.length > 0 ? t("surfaces") : t("sizesAndThicknesses");
 }
 
 /**
@@ -186,17 +190,18 @@ export interface TilePresence {
 }
 
 /** The sections the page shows, in the one order, with the page index's labels. */
-export function tileSections(view: CollectionView, presence: TilePresence): readonly TileSectionEntry[] {
+export function tileSections(view: CollectionView, presence: TilePresence, words: TileWords): readonly TileSectionEntry[] {
+  const { t, common } = words;
   const family = familyOf(view.category);
-  const [range] = rangeTabs(view, family);
+  const [range] = rangeTabs(view, family, words);
   const labels: Readonly<Record<TileSectionId, string | null>> = {
-    about: presence.about ? ABOUT_TITLE : null,
-    photos: presence.photos ? PHOTOS_TITLE : null,
+    about: presence.about ? common("theCollection") : null,
+    photos: presence.photos ? common("photos") : null,
     range: range === undefined ? null : range.label,
-    products: view.products.items.length > 0 ? productUnits(family).title : null,
-    configurator: presence.configurator ? CONFIGURATOR_TITLE : null,
-    documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view) : null,
-    similar: presence.similar ? SIMILAR_TITLE : null,
+    products: view.products.items.length > 0 ? (family.products === "compositions" ? t("compositions") : t("products")) : null,
+    configurator: presence.configurator ? common("configuration") : null,
+    documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view, t) : null,
+    similar: presence.similar ? t("similar") : null,
   };
   return TILE_SECTION_ORDER.flatMap((id) => {
     const label = labels[id];

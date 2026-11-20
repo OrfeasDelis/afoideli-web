@@ -3,21 +3,21 @@
 // block. The cards are the listings' own (CollectionCards.tsx, by the references spaces.ts gathers), so the index holds what
 // the category pages hold and no list of its own. A facet's options come from the cards' brand and category; the system offers
 // a facet only when the listing holds at least two values for it. The hero (round 13, task 4) counts what the index holds.
+// Round 17: in the page's language, its words from messages.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Assist } from "@/components/ds/Assist";
 import type { CollectionCardProps } from "@/components/ds/CollectionCard";
 import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ds/FilterBar";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
+import { unitOf, useSiteLocale } from "@/components/site/i18n";
 import { getSite } from "@/lib/content";
+import type { Locale } from "@/lib/content/constants";
 import { cardOf, loadRecordCollectionRefs } from "./CollectionCards";
-import { categoryLabel, HREF } from "./nav";
-import { HOME_TRAIL } from "./trails";
+import { categoryLabel, pageHref } from "./nav";
+import { countLabel, homeTrail } from "./trails";
 import { allCollectionRefs, collectionCategoryId, type SpaceCollectionRef } from "./spaces";
-
-const COUNT_COLLECTIONS = { one: "συλλογή", other: "συλλογές" } as const;
-const DECK = "Κάθε συλλογή ανήκει σε ένα brand και σε μία κύρια κατηγορία. Φιλτράρετε ανά brand ή κατηγορία.";
-const EMPTY_TITLE = "Καμία συλλογή δεν ταιριάζει με αυτά τα φίλτρα.";
 
 /** One collection of the index: its reference, its card as the listings draw it, and what the facets read of it. */
 export interface CollectionEntry {
@@ -28,10 +28,10 @@ export interface CollectionEntry {
   readonly categoryId: string;
 }
 
-/** Every collection the spaces hold, with its card; one the data lacks is left out. */
-export async function loadCollectionEntries(): Promise<readonly CollectionEntry[]> {
+/** Every collection the spaces hold, with its card in the page's language; one the data lacks is left out. */
+export async function loadCollectionEntries(locale: Locale): Promise<readonly CollectionEntry[]> {
   const refs = allCollectionRefs(await loadRecordCollectionRefs());
-  const cards = await Promise.all(refs.map((ref, index) => cardOf(ref, index)));
+  const cards = await Promise.all(refs.map((ref, index) => cardOf(ref, index, locale)));
   return cards.flatMap((card, index) => {
     const ref = refs[index];
     return card === null || ref === undefined ? [] : [{ ref, card, name: card.props.name, brand: card.props.brand, categoryId: collectionCategoryId(ref) }];
@@ -47,15 +47,21 @@ function facetOf(id: string, label: string, options: readonly { readonly id: str
   return distinct.length < 2 ? [] : [{ id, label, options: distinct }];
 }
 
-/** The facets «Brand» and «Κατηγορία», built from the cards' own data. */
-export function collectionFacets(entries: readonly CollectionEntry[]): readonly FilterFacet[] {
+/** The facets «Brand» and «Κατηγορία», built from the cards' own data, named by the site.listing messages given. */
+export function collectionFacets(entries: readonly CollectionEntry[], locale: Locale, labels: { readonly brand: string; readonly category: string }): readonly FilterFacet[] {
   return [
-    ...facetOf("brand", "Brand", entries.map(({ brand }) => ({ id: optionId(brand), label: brand }))),
-    ...facetOf("category", "Κατηγορία", entries.map(({ categoryId }) => ({ id: categoryId, label: categoryLabel(categoryId) }))),
+    ...facetOf("brand", labels.brand, entries.map(({ brand }) => ({ id: optionId(brand), label: brand }))),
+    ...facetOf("category", labels.category, entries.map(({ categoryId }) => ({ id: categoryId, label: categoryLabel(categoryId, locale) }))),
   ];
 }
 
 export function CollectionsView({ entries, assist }: { readonly entries: readonly CollectionEntry[]; readonly assist: { readonly title: string; readonly body: string } }): ReactElement {
+  const t = useTranslations("site.collectionsPage");
+  const listing = useTranslations("site.listing");
+  const common = useTranslations("site.common");
+  const ds = useTranslations("ds");
+  const collections = unitOf(useTranslations("site.units"), "collections");
+  const locale = useSiteLocale();
   const items: readonly FilterItem[] = entries.map(({ ref, card, name, brand, categoryId }) => ({
     id: `${ref.kind}-${ref.id}`,
     name,
@@ -66,23 +72,30 @@ export function CollectionsView({ entries, assist }: { readonly entries: readonl
     <SiteMain>
       <PageHero
         variant="split"
-        trail={HOME_TRAIL}
-        kicker={`${entries.length} ${entries.length === 1 ? COUNT_COLLECTIONS.one : COUNT_COLLECTIONS.other} · ${new Set(entries.map(({ brand }) => brand)).size} brands`}
-        title="Συλλογές"
-        deck={DECK}
+        trail={homeTrail(locale, common)}
+        kicker={t("kicker", { collections: countLabel(entries.length, collections), brands: new Set(entries.map(({ brand }) => brand)).size })}
+        title={common("collections")}
+        deck={t("deck")}
       />
       <div className="ad-wrap">
-        <FilterBar facets={collectionFacets(entries)} items={items} grid="collections" countUnit={COUNT_COLLECTIONS} emptyTitle={EMPTY_TITLE} visitHref={HREF.contact} />
+        <FilterBar
+          facets={collectionFacets(entries, locale, { brand: listing("facets.brand"), category: listing("facets.category") })}
+          items={items}
+          grid="collections"
+          countUnit={collections}
+          emptyTitle={ds("emptyTitle")}
+          visitHref={pageHref("contact", locale)}
+        />
       </div>
       <div className="ad-wrap">
-        <Assist title={assist.title} body={assist.body} visitHref={HREF.contact} />
+        <Assist title={assist.title} body={assist.body} visitHref={pageHref("contact", locale)} />
       </div>
     </SiteMain>
   );
 }
 
 /** The page: the entries and the site's assist block, read here so the page file stays thin. */
-export async function CollectionsPage(): Promise<ReactElement> {
-  const [site, entries] = await Promise.all([getSite("el"), loadCollectionEntries()]);
+export async function CollectionsPage({ locale }: { readonly locale: Locale }): Promise<ReactElement> {
+  const [site, entries] = await Promise.all([getSite(locale), loadCollectionEntries(locale)]);
   return <CollectionsView entries={entries} assist={site.assist} />;
 }

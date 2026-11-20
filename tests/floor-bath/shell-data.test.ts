@@ -26,10 +26,10 @@ const ROOMS: readonly ShellShowroom[] = [
 ];
 
 describe("menuData", () => {
-  const menu = menuData(LABELS, productsPanelColumns(), [{ href: "/spaces/bathroom", label: "Μπάνιο" }], ROOMS);
+  const menu = menuData(LABELS, productsPanelColumns("el"), [{ href: "/spaces/bathroom", label: "Μπάνιο" }], ROOMS, "el");
 
   it("carries the old Products panel's columns and categories, with their links", () => {
-    const source = productsPanelColumns();
+    const source = productsPanelColumns("el");
     expect(menu.columns).toHaveLength(source.length);
     expect(menu.columns.map((column) => column.map((group) => group.title.label))).toEqual(source.map((column) => column.map((group) => group.title.label)));
     expect(menu.columns.flat().every((group) => group.id !== "")).toBe(true);
@@ -52,7 +52,7 @@ describe("menuData", () => {
 });
 
 describe("footerColumns", () => {
-  const columns = footerColumns(LABELS, categoryNavLinks(), ROOMS, "afoideli.example");
+  const columns = footerColumns(LABELS, categoryNavLinks("el"), ROOMS, "afoideli.example", "el");
 
   it("has the four columns: products, library, visit, contact", () => {
     expect(columns.map((column) => column.title)).toEqual(["Προϊόντα", "Βιβλιοθήκη", "Επίσκεψη", "Επικοινωνία"]);
@@ -60,7 +60,7 @@ describe("footerColumns", () => {
 
   it("lists every category and then all products", () => {
     const links = columns[0].links;
-    expect(links.slice(0, -1)).toEqual(categoryNavLinks());
+    expect(links.slice(0, -1)).toEqual(categoryNavLinks("el"));
     expect(links.at(-1)).toEqual({ href: "/#categories", label: "Όλα τα προϊόντα" });
   });
 
@@ -78,5 +78,20 @@ describe("footerColumns", () => {
       { href: "https://afoideli.example", label: "afoideli.example", external: true },
       { href: "/credits", label: "Πηγές φωτογραφιών" },
     ]);
+  });
+});
+
+describe("in English (round 17)", () => {
+  const menu = menuData(LABELS, productsPanelColumns("en"), [{ href: "/en/spaces/bathroom", label: "Bathroom" }], ROOMS, "en");
+  const columns = footerColumns(LABELS, categoryNavLinks("en"), ROOMS, "afoideli.example", "en");
+
+  it("leads every menu and footer link to the English page", () => {
+    expect(menu.library.links.map((link) => link.href)).toEqual(["/en/collections", "/en/brands", "/en/soon", "/en/showrooms", "/en/contact"]);
+    expect(menu.showrooms.links.map((link) => link.href)).toEqual(["/en/showrooms/peristeri", "/en/showrooms/kolonaki"]);
+    expect(menu.enquiry.href).toBe("/en/contact#enquiry");
+    expect(menu.allProducts.href).toBe("/en#categories");
+    const internal = columns.flatMap((column) => column.links).filter((link) => !("external" in link && link.external));
+    expect(internal.every((link) => link.href === "/en" || /^\/en[/#]/u.test(link.href))).toBe(true);
+    expect(columns[0].links.slice(0, -1)).toEqual(categoryNavLinks("en"));
   });
 });

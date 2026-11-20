@@ -5,6 +5,7 @@
 // names stand alone. The three option states keep a cue that is not colour: an unavailable finish is dimmed and struck
 // through with «Μη διαθέσιμο», an unknown one is ringed with a dashed line and reads «Κατόπιν ερωτήματος».
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { listsNamesOnly } from "@/components/ds/Swatch/options";
 import { useOptionNote } from "@/components/ds/Swatch/useOptionNote";
@@ -22,13 +23,14 @@ function FinishChip({ src }: { readonly src: string | null }): ReactElement {
 }
 
 export function FinishList({ view }: { readonly view: CollectionView }): ReactElement | null {
+  const t = useTranslations("site.collection");
   const noteOf = useOptionNote();
   if (view.colours.length === 0) return null;
   const options = view.colours.map(swatchOption);
   const named = listsNamesOnly(options);
   return (
     <div className="fb-fit-finishes">
-      <h2 className="fb-fit-finishes__title">{optionsWord(view, familyOf(view.category))}</h2>
+      <h2 className="fb-fit-finishes__title">{optionsWord(view, familyOf(view.category), t)}</h2>
       <ul className={named ? "fb-fit-finishes__list fb-fit-finishes__list--names" : "fb-fit-finishes__list"}>
         {options.map((option) => {
           const note = noteOf(option);

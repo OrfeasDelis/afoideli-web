@@ -9,25 +9,27 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ds/Button";
 import { Downloads } from "@/components/ds/Downloads";
-import { HREF } from "@/components/prototype/nav";
+import { pageHref } from "@/components/prototype/nav";
 import { countedCollectionCard } from "@/components/prototype/record-collection-card";
+import { useSiteLocale } from "@/components/site/i18n";
 import type { CollectionView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { documentsTitle } from "../model";
 import { TechDisclosure } from "../TechDisclosure";
-import { SIMILAR_SIZES, SIMILAR_TITLE } from "./model";
+import { SIMILAR_SIZES } from "./model";
 
 /** Whether the record has files or technical data for the files column. */
 const hasFiles = (view: CollectionView): boolean => view.downloads.length > 0 || view.technical !== undefined;
 
 function Files({ view }: { readonly view: CollectionView }): ReactElement {
+  const t = useTranslations("site.collection");
   const technical = view.technical;
   return (
     <section id="documents" className="fb-tile-help__col fb-tile-help__col--files" aria-labelledby="documents-title">
-      <p className="kicker">{technical === undefined ? "Αρχεία" : "Τεχνικά"}</p>
-      <h2 id="documents-title">{documentsTitle(view)}</h2>
+      <p className="kicker">{technical === undefined ? t("files") : t("technical")}</p>
+      <h2 id="documents-title">{documentsTitle(view, t)}</h2>
       {view.downloads.length > 0 ? <Downloads items={view.downloads} enquiryHref={view.enquiry.href} /> : null}
-      {technical === undefined ? null : <TechDisclosure title="Τεχνικά χαρακτηριστικά" table={technical} />}
+      {technical === undefined ? null : <TechDisclosure title={t("technicalSpecifications")} table={technical} />}
     </section>
   );
 }
@@ -35,11 +37,12 @@ function Files({ view }: { readonly view: CollectionView }): ReactElement {
 /** The showrooms in Home's own words (messages, site.showrooms), with the link to their index. */
 function Showrooms(): ReactElement {
   const t = useTranslations("site.showrooms");
+  const common = useTranslations("site.common");
   return (
     <section id="showrooms" className="fb-tile-help__col fb-tile-help__col--showrooms" aria-labelledby="showrooms-title">
       <p className="kicker">{t("destinations")}</p>
-      <h2 id="showrooms-title">Showrooms</h2>
-      <ArrowLink href={HREF.showrooms}>{t("planVisit")}</ArrowLink>
+      <h2 id="showrooms-title">{common("showrooms")}</h2>
+      <ArrowLink href={pageHref("showrooms", useSiteLocale())}>{t("planVisit")}</ArrowLink>
     </section>
   );
 }
@@ -59,9 +62,13 @@ export function FilesAndShowrooms({ view }: { readonly view: CollectionView }): 
 
 /** Up to four other collections of the record's category (the route chooses them), four across from 1051px. */
 export function SimilarSection({ collections }: { readonly collections: readonly CollectionView[] }): ReactElement {
+  const t = useTranslations("site.collection");
+  const common = useTranslations("site.common");
+  const words = { collection: t, units: useTranslations("site.units") };
+  const locale = useSiteLocale();
   return (
-    <CollectionSection id="similar" kicker="Δείτε επίσης" title={SIMILAR_TITLE} className="fb-tile-similar">
-      <div className="fb-tile-similar__grid">{collections.map((record) => countedCollectionCard(record, false, SIMILAR_SIZES))}</div>
+    <CollectionSection id="similar" kicker={common("seeAlso")} title={t("similar")} className="fb-tile-similar">
+      <div className="fb-tile-similar__grid">{collections.map((record) => countedCollectionCard(record, locale, words, false, SIMILAR_SIZES))}</div>
     </CollectionSection>
   );
 }

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
+import { pageLocale } from "@/components/prototype/page-locale";
 import { Shell } from "@/components/prototype/Shell";
 import { siteTitle } from "@/components/prototype/page-titles";
 import { getSite } from "@/lib/content";
+import { getEnv } from "@/lib/env";
 // The prototype's pages sit on the Floor + Bath system (round 13): its generated stylesheet, the bridge that maps the old
 // tokens onto it, then the shell's own rules. Imported here and not in the locale layout, so the design-system preview
 // pages keep the old system untouched. They come after the locale layout's stylesheets.
@@ -32,14 +33,19 @@ import "@/styles/floor-bath/collection-fittings-products.css";
 // Round 13, task C: the product sheet, every product's page since round 14, task E.
 import "@/styles/floor-bath/product.css";
 
-// Every tab reads «<page name> · <company name>» and Home the company name alone; the company name is the site record's.
-// The review stage (SITE_PLAN.md 1.3) keeps every page out of search engines: noindex, nofollow here, and robots.ts.
-export async function generateMetadata(): Promise<Metadata> {
-  const site = await getSite("el");
-  return { title: siteTitle(site.company.name), robots: { index: false, follow: false } };
+// Every tab reads «<page name> · <company name>» and Home the company name alone; the company name is the site record's, in
+// the page's language. The review stage (SITE_PLAN.md 1.3) keeps every page out of search engines: noindex, nofollow here,
+// and robots.ts. Each page names its canonical address and its language versions (page-titles.ts, pageMeta): relative
+// addresses, made absolute against SITE_URL once the site has one (required in the production stage, lib/env.ts).
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const locale = pageLocale((await params).locale);
+  const site = await getSite(locale);
+  const { SITE_URL } = getEnv();
+  return { title: siteTitle(site.company.name), robots: { index: false, follow: false }, ...(SITE_URL === null ? {} : { metadataBase: new URL(SITE_URL) }) };
 }
 
-// The prototype is Greek only: the English addresses answer Not found rather than showing Greek copy under /en.
+// Round 17: the site is Greek and English, Greek at the root and English under /en (i18n/routing.ts). Any other language
+// segment is Not found, as the locale layout already answers.
 export default async function SiteLayout({
   children,
   params,
@@ -47,8 +53,7 @@ export default async function SiteLayout({
   children: ReactNode;
   params: Promise<{ locale: string }>;
 }) {
-  const { locale } = await params;
-  if (locale !== "el") notFound();
+  const locale = pageLocale((await params).locale);
   setRequestLocale(locale);
-  return <Shell>{children}</Shell>;
+  return <Shell locale={locale}>{children}</Shell>;
 }

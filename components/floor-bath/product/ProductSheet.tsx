@@ -7,6 +7,7 @@
 // band. On phones the same order stacks. A block or section shows only when the record has data for it, or the slot is
 // filled (model.ts); nothing branches on a slug or a brand. The stage and the finishes share one selection (SITE_PLAN.md
 // 3.6, item 13).
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
 import { FinishLinkProvider } from "@/components/site/FinishLink";
@@ -33,10 +34,11 @@ interface SectionProps {
 }
 
 function Section({ id, view, configurator }: SectionProps): ReactElement | null {
+  const t = useTranslations("site.common");
   switch (id) {
     case "configurator":
       return configurator === undefined ? null : (
-        <CollectionSection id="configurator" kicker="Διαμόρφωση" title={configurator.title}>
+        <CollectionSection id="configurator" kicker={t("configuration")} title={configurator.title}>
           {configurator.content}
         </CollectionSection>
       );
@@ -48,7 +50,9 @@ function Section({ id, view, configurator }: SectionProps): ReactElement | null 
 }
 
 export function ProductSheet({ product: view, configurator }: ProductSheetProps): ReactElement {
-  const plan = sheetPlan(view, { configurator: configurator !== undefined });
+  const t = useTranslations("site.product");
+  const common = useTranslations("site.common");
+  const plan = sheetPlan(view, t, { configurator: configurator !== undefined });
   const pictures = stagePictures(view);
   const request = sheetRequest(view);
   return (
@@ -57,7 +61,7 @@ export function ProductSheet({ product: view, configurator }: ProductSheetProps)
       <FinishLinkProvider finishes={pictures.finishes}>
         <div className="shell fb-product-sheet" data-block="sheet">
           <div className="fb-product-stage">
-            {plan.stage === "pending" ? null : <h2 className="ad-sr">Φωτογραφίες</h2>}
+            {plan.stage === "pending" ? null : <h2 className="ad-sr">{common("photos")}</h2>}
             <SheetStage pictures={pictures.images} contain={view.imageMode === "isolated"} />
           </div>
           <SheetPanel view={view} blocks={plan.panel} request={request} />

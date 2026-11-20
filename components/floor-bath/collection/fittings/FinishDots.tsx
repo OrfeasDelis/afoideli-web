@@ -5,18 +5,18 @@
 // never a tinted circle. It chooses nothing: the cell's one link is the product's code, and the product's page lists
 // every finish with its code.
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import type { CardFinishView } from "@/lib/content";
 import { SWATCH_PIXELS } from "../model";
 import { finishDots } from "./model";
 
-const LABEL = "Φινιρίσματα";
-
 export function FinishDots({ finishes }: { readonly finishes: readonly CardFinishView[] }): ReactElement | null {
+  const t = useTranslations("site.collection");
   if (finishes.length === 0) return null;
   const { shown, rest } = finishDots(finishes);
   return (
-    <ul className="fb-fit-dots" aria-label={LABEL}>
+    <ul className="fb-fit-dots" aria-label={t("options.finishes")}>
       {shown.map((finish, index) => (
         <li key={`${index} ${finish.name}`} className={finish.swatch === null ? "fb-fit-dot ad-media--empty" : "fb-fit-dot"}>
           {finish.swatch === null ? null : <Image src={finish.swatch} alt="" width={SWATCH_PIXELS} height={SWATCH_PIXELS} loading="lazy" />}
@@ -26,7 +26,7 @@ export function FinishDots({ finishes }: { readonly finishes: readonly CardFinis
       {rest > 0 ? (
         <li className="fb-fit-dots__more">
           <span aria-hidden="true">{`+${rest}`}</span>
-          <span className="ad-sr">{`και ${rest} ακόμη`}</span>
+          <span className="ad-sr">{t("finishesMore", { count: rest })}</span>
         </li>
       ) : null}
     </ul>

@@ -22,8 +22,12 @@ import {
   productGroups,
   useGroupOf,
 } from "@/components/floor-bath/collection/fittings/model";
+import { siteTranslator } from "@/components/prototype/messages";
 import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView } from "@/lib/content";
 import { card, collection, FITTINGS, MINIMAL, photo } from "./collection-fixtures";
+
+const t = siteTranslator("el", "site.collection");
+const common = siteTranslator("el", "site.common");
 
 const NB = " ";
 const appLabel = (application: Application): string => application;
@@ -95,7 +99,7 @@ describe("productGroups", () => {
   ];
 
   it("groups the products by use in the fixed order, the rest last, each keeping the record's order", () => {
-    const groups = productGroups(items);
+    const groups = productGroups(items, t);
 
     expect(groups.map((group) => [group.id, group.title, group.items.map((item) => item.id)])).toEqual([
       ["basin", "Νιπτήρας", ["c", "e"]],
@@ -106,8 +110,8 @@ describe("productGroups", () => {
   });
 
   it("leaves out a use no product names, and gives no group for no products", () => {
-    expect(productGroups([card("x", { type: "Μπαταρία μπιντέ" })]).map((group) => group.id)).toEqual(["bidet"]);
-    expect(productGroups([])).toEqual([]);
+    expect(productGroups([card("x", { type: "Μπαταρία μπιντέ" })], t).map((group) => group.id)).toEqual(["bidet"]);
+    expect(productGroups([], t)).toEqual([]);
   });
 
   it("anchors each group under the products section", () => {
@@ -226,7 +230,7 @@ describe("the images' slots", () => {
 
 describe("the head's statements", () => {
   it("takes the designer from the key facts, to state once under the name, and leaves the rest for the list", () => {
-    const statements = fittingsStatements(FITTINGS, appLabel);
+    const statements = fittingsStatements(FITTINGS, appLabel, t);
 
     expect(statements.designer).toEqual({ label: "Σχεδιαστής", value: "Designer Test" });
     expect(statements.facts.map((fact) => [fact.label, fact.value])).toEqual([["Προϊόντα", "2"]]);
@@ -241,7 +245,7 @@ describe("the head's statements", () => {
 
   it("states every fact in the list when the record names no designer", () => {
     const view = collection({ keyFacts: [{ label: "Υλικό", value: "Ορείχαλκος" }], thickness: [`6${NB}mm`] });
-    const statements = fittingsStatements(view, appLabel);
+    const statements = fittingsStatements(view, appLabel, t);
 
     expect(statements.designer).toBeUndefined();
     expect(statements.facts.map((fact) => fact.label)).toEqual(["Υλικό", "Πάχος"]);
@@ -250,8 +254,8 @@ describe("the head's statements", () => {
   it("leaves the finishes' count to the finish list that shows them under it, and keeps it when there is no list", () => {
     const counted = { ...FITTINGS, keyFacts: [...FITTINGS.keyFacts, { label: "Φινιρίσματα", value: "3" }] };
 
-    expect(fittingsStatements(counted, appLabel).facts.map((fact) => fact.label)).toEqual(["Προϊόντα"]);
-    expect(fittingsStatements({ ...counted, colours: [] }, appLabel).facts.map((fact) => fact.label)).toEqual(["Φινιρίσματα", "Προϊόντα"]);
+    expect(fittingsStatements(counted, appLabel, t).facts.map((fact) => fact.label)).toEqual(["Προϊόντα"]);
+    expect(fittingsStatements({ ...counted, colours: [] }, appLabel, t).facts.map((fact) => fact.label)).toEqual(["Φινιρίσματα", "Προϊόντα"]);
   });
 });
 
@@ -343,7 +347,7 @@ describe("fittingsSections", () => {
       downloads: [download("Κατάλογος")],
     };
 
-    expect(fittingsSections(view, all)).toEqual([
+    expect(fittingsSections(view, all, t, common)).toEqual([
       { id: "photos", label: "Φωτογραφίες" },
       { id: "products", label: "Προϊόντα" },
       { id: "sizes", label: "Μεγέθη" },
@@ -355,7 +359,45 @@ describe("fittingsSections", () => {
   });
 
   it("lists only what the record and the page have", () => {
-    expect(fittingsSections(FITTINGS, { photos: false, configurator: false, similar: false })).toEqual([{ id: "products", label: "Προϊόντα" }]);
-    expect(fittingsSections(MINIMAL, { photos: false, configurator: false, similar: false })).toEqual([]);
+    expect(fittingsSections(FITTINGS, { photos: false, configurator: false, similar: false }, t, common)).toEqual([{ id: "products", label: "Προϊόντα" }]);
+    expect(fittingsSections(MINIMAL, { photos: false, configurator: false, similar: false }, t, common)).toEqual([]);
+  });
+});
+
+describe("in English (round 17)", () => {
+  const en = siteTranslator("en", "site.collection");
+  const enCommon = siteTranslator("en", "site.common");
+
+  it("groups English type lines by the same uses, titled in English", () => {
+    const items = [
+      card("a", { type: "Deck-mounted mixer" }),
+      card("b", { type: "Built-in shower mixer" }),
+      card("c", { type: "Single-hole basin mixer" }),
+      card("d", { type: "Five-hole bath mixer" }),
+      card("e", { type: "Basin spout" }),
+      card("f", { type: "Bidet mixer" }),
+      card("g", { type: "Sink mixer" }),
+      card("h", { type: "Bathroom accessory" }),
+    ];
+    expect(productGroups(items, en).map((group) => [group.id, group.title, group.items.map((item) => item.id)])).toEqual([
+      ["basin", "Washbasin", ["c", "e"]],
+      ["bidet", "Bidet", ["f"]],
+      ["shower", "Shower", ["b"]],
+      ["bath", "Bath", ["d"]],
+      ["kitchen", "Kitchen", ["g"]],
+      ["other", "Other items", ["a", "h"]],
+    ]);
+  });
+
+  it("knows the designer by an English label too, and labels the page index in English", () => {
+    expect(designerOf(collection({ keyFacts: [{ label: "Designers", value: "Two Designers" }] }))?.value).toBe("Two Designers");
+    expect(designerOf(collection({ keyFacts: [{ label: "Design", value: "Studio Test" }] }))?.value).toBe("Studio Test");
+    expect(fittingsStatements(FITTINGS, appLabel, en).facts.map((fact) => fact.label)).toEqual(["Products"]);
+    expect(fittingsSections(FITTINGS, { photos: true, configurator: true, similar: true }, en, enCommon).map((entry) => entry.label)).toEqual([
+      "Photographs",
+      "Products",
+      "Configuration",
+      "Similar collections",
+    ]);
   });
 });

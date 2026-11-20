@@ -57,25 +57,48 @@ describe("Octo X's collection page", () => {
     expect(navigation.permanentRedirect).not.toHaveBeenCalled();
     expect(container.querySelector("main.fb-collection--fittings")).not.toBeNull();
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Octo X");
-    expect(collectionPageHref(SLUG)).toBe(PAGE);
+    expect(collectionPageHref(SLUG, "el")).toBe(PAGE);
+    expect(collectionPageHref(SLUG, "en")).toBe(`/en${PAGE}`);
     expect(hasCollectionPage(SLUG)).toBe(true);
   });
 
   it("is where the collection's card leads, in the listings and on the brand page", async () => {
     const record = await getCollection("el", SLUG);
     if (record === null) throw new Error("no Octo X record");
-    expect((octoCollectionCard(record) as ReactElement<{ readonly href: string }>).props.href).toBe(PAGE);
+    expect((octoCollectionCard(record, "el") as ReactElement<{ readonly href: string }>).props.href).toBe(PAGE);
 
-    const { container } = renderClient((await BrandRecordView({ id: "zucchetti" })) as ReactElement);
+    const { container } = renderClient((await BrandRecordView({ id: "zucchetti", locale: "el" })) as ReactElement);
     expect(within(container).getByRole("link", { name: "Octo X" })).toHaveAttribute("href", PAGE);
   });
 
   it("is named, with its link, in the trail and the title of its products' pages", async () => {
-    const page = await loadProductPage("zucchetti-zox564");
+    const page = await loadProductPage("zucchetti-zox564", "el");
     if (page === null) throw new Error("no ZOX564 page");
     const { container } = renderClient(<ProductSheet product={page.view} configurator={page.slots.configurator} />);
 
     expect([...container.querySelectorAll(".crumb a")].map((link) => [link.textContent, link.getAttribute("href")])).toContainEqual(["Octo X", PAGE]);
     expect(container.querySelector(`main a[href="${PAGE}"]`)).not.toBeNull();
+  });
+});
+
+describe("Octo X's collection page in English (round 17)", () => {
+  it("is served at its English address, in English, its cards and its products' trails leading to it", async () => {
+    const page = (await CollectionRoute({ params: Promise.resolve({ locale: "en", collection: SLUG }) })) as ReactElement;
+    const { container } = renderClient(page, { locale: "en" });
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Octo X");
+    expect(container.querySelector(".crumb a")).toHaveTextContent("Home");
+    cleanup();
+
+    const record = await getCollection("en", SLUG);
+    if (record === null) throw new Error("no Octo X record");
+    expect((octoCollectionCard(record, "en") as ReactElement<{ readonly href: string }>).props.href).toBe(`/en${PAGE}`);
+    const brand = renderClient((await BrandRecordView({ id: "zucchetti", locale: "en" })) as ReactElement, { locale: "en" });
+    expect(within(brand.container).getByRole("link", { name: "Octo X" })).toHaveAttribute("href", `/en${PAGE}`);
+    cleanup();
+
+    const product = await loadProductPage("zucchetti-zox564", "en");
+    if (product === null) throw new Error("no ZOX564 page");
+    const sheet = renderClient(<ProductSheet product={product.view} configurator={product.slots.configurator} />, { locale: "en" });
+    expect([...sheet.container.querySelectorAll(".crumb a")].map((link) => [link.textContent, link.getAttribute("href")])).toContainEqual(["Octo X", `/en${PAGE}`]);
   });
 });

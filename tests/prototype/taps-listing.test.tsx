@@ -14,7 +14,7 @@ afterEach(cleanup);
 
 describe("TapsListing", () => {
   it("has one card in the collections row for each collection that has a page, and the count says so", async () => {
-    const { container } = renderClient(await TapsListing());
+    const { container } = renderClient(await TapsListing({ locale: "el" }));
 
     const row = container.querySelector('section[aria-labelledby="taps-collections"]');
 
@@ -25,10 +25,19 @@ describe("TapsListing", () => {
   });
 
   it("links to no shared page and no \"#\" anywhere in the listing", async () => {
-    const { container } = renderClient(await TapsListing());
+    const { container } = renderClient(await TapsListing({ locale: "el" }));
 
     const hrefs = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href"));
 
     expect(hrefs.filter((href) => href === "#" || href === "/soon")).toEqual([]);
+  });
+
+  it("is the same listing in English: the two cards, the count in English and every link to an English page (round 17)", async () => {
+    const { container } = renderClient(await TapsListing({ locale: "en" }), { locale: "en" });
+    const row = container.querySelector('section[aria-labelledby="taps-collections"]');
+    expect(row?.querySelectorAll("article")).toHaveLength(2);
+    expect(row).toHaveTextContent("2 collections");
+    const hrefs = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href") ?? "");
+    expect(hrefs.filter((href) => href.startsWith("/") && href !== "/en" && !/^\/en[/?#]/u.test(href) && !/\.[a-z0-9]{2,5}$/iu.test(href))).toEqual([]);
   });
 });

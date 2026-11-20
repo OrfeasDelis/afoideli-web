@@ -16,9 +16,14 @@ import {
   tilePhotos,
   tileSections,
 } from "@/components/floor-bath/collection/tile/model";
+import { siteTranslator } from "@/components/prototype/messages";
 import { countedFacts } from "@/components/prototype/record-collection-card";
 import type { Application, CollectionView, ImageView } from "@/lib/content";
 import { collection, FITTINGS, MINIMAL, photo, TILE } from "./collection-fixtures";
+
+const collectionWords = siteTranslator("el", "site.collection");
+const words = { t: collectionWords, common: siteTranslator("el", "site.common") };
+const cardWords = { collection: collectionWords, units: siteTranslator("el", "site.units") };
 
 const NB = " ";
 const tall = (name: string, extra: Partial<ImageView> = {}): ImageView => photo(name, { width: 800, height: 1000, ...extra });
@@ -139,35 +144,35 @@ describe("tilePhotos", () => {
 describe("the about split", () => {
   it("is titled by the editorial when the record has one, else «Η συλλογή»", () => {
     const editorial = { eyebrow: "Στο σπίτι", title: "Τίτλος δοκιμής", body: "Κείμενο δοκιμής.", image: null, link: { label: "Σύνδεσμος", href: "/x", external: false } };
-    expect(aboutText(collection({ editorial }))).toEqual({ kicker: "Στο σπίτι", title: "Τίτλος δοκιμής", body: "Κείμενο δοκιμής.", link: editorial.link });
-    expect(aboutText(TILE)).toEqual({ title: "Η συλλογή" });
+    expect(aboutText(collection({ editorial }), words)).toEqual({ kicker: "Στο σπίτι", title: "Τίτλος δοκιμής", body: "Κείμενο δοκιμής.", link: editorial.link });
+    expect(aboutText(TILE, words)).toEqual({ title: "Η συλλογή" });
   });
 
   it("shows when the record has a photograph, a text, a fact or a line on what is missing for it, and not otherwise", () => {
     const none = { opener: null, about: [], band: null, gallery: [] };
     const bare = collection({ summary: "Μόνο περίληψη." });
-    const statements = headStatements(bare, appLabel);
+    const statements = headStatements(bare, appLabel, collectionWords);
 
     expect(showsAbout(bare, none, statements, undefined)).toBe(false);
     expect(showsAbout(bare, { ...none, about: [tall("p1")] }, statements, undefined)).toBe(true);
     expect(showsAbout(bare, none, statements, "Λείπουν στοιχεία.")).toBe(true);
-    expect(showsAbout(TILE, none, headStatements(TILE, appLabel), undefined)).toBe(true);
+    expect(showsAbout(TILE, none, headStatements(TILE, appLabel, collectionWords), undefined)).toBe(true);
     expect(showsAbout(collection({ editorial: { title: "Τ", body: "Κ", image: null } }), none, statements, undefined)).toBe(true);
   });
 });
 
 describe("the range band", () => {
   it("chooses colours with the explorer's detail, then sizes, for colours on surfaces with material images", () => {
-    expect(rangeTabs(TILE, TILES)).toEqual([
+    expect(rangeTabs(TILE, TILES, words)).toEqual([
       { id: "colours", label: "Χρώματα" },
       { id: "sizes", label: "Μεγέθη και πάχη" },
     ]);
-    expect(rangeHeading(TILE, TILES)).toBe("Χρώματα και επιφάνειες");
+    expect(rangeHeading(TILE, TILES, words)).toBe("Χρώματα και επιφάνειες");
   });
 
   it("lists the surfaces in a tab of their own when no material image ties them to the colours", () => {
     const view = { ...TILE, material: {}, formats: {} };
-    expect(rangeTabs(view, TILES).map((tab) => tab.id)).toEqual(["colours", "surfaces"]);
+    expect(rangeTabs(view, TILES, words).map((tab) => tab.id)).toEqual(["colours", "surfaces"]);
   });
 
   it("names the options in the source's own word, and shows the sizes of a record without surfaces", () => {
@@ -179,22 +184,22 @@ describe("the range band", () => {
       ],
       formats: { _: [{ format: "160x320 cm", thickness: `12${NB}mm`, codes: {} }] },
     });
-    expect(rangeTabs(textures, TILES)).toEqual([
+    expect(rangeTabs(textures, TILES, words)).toEqual([
       { id: "colours", label: "Υφές" },
       { id: "sizes", label: "Μεγέθη και πάχη" },
     ]);
-    expect(rangeHeading(textures, TILES)).toBe("Υφές");
+    expect(rangeHeading(textures, TILES, words)).toBe("Υφές");
   });
 
   it("has a heading for surfaces alone or sizes alone, and no tab for a record without range data", () => {
     const surfaces = collection({ category: "tiles", surfaces: [{ id: "s1", name: "Surface One", thickness: [] }] });
     const sizes = collection({ category: "tiles", formats: { _: [{ format: "30×60", thickness: `8${NB}mm`, codes: {} }] } });
 
-    expect(rangeTabs(surfaces, TILES)).toEqual([{ id: "surfaces", label: "Επιφάνειες" }]);
-    expect(rangeHeading(surfaces, TILES)).toBe("Επιφάνειες");
-    expect(rangeTabs(sizes, TILES)).toEqual([{ id: "sizes", label: "Μεγέθη και πάχη" }]);
-    expect(rangeHeading(sizes, TILES)).toBe("Μεγέθη και πάχη");
-    expect(rangeTabs(MINIMAL, TILES)).toEqual([]);
+    expect(rangeTabs(surfaces, TILES, words)).toEqual([{ id: "surfaces", label: "Επιφάνειες" }]);
+    expect(rangeHeading(surfaces, TILES, words)).toBe("Επιφάνειες");
+    expect(rangeTabs(sizes, TILES, words)).toEqual([{ id: "sizes", label: "Μεγέθη και πάχη" }]);
+    expect(rangeHeading(sizes, TILES, words)).toBe("Μεγέθη και πάχη");
+    expect(rangeTabs(MINIMAL, TILES, words)).toEqual([]);
   });
 });
 
@@ -243,7 +248,7 @@ describe("rowEdges", () => {
 describe("tileSections", () => {
   it("lists the sections the page shows, in the layout's order, with the page index's labels", () => {
     const all = { about: true, photos: true, configurator: true, similar: true };
-    expect(tileSections(TILE, all)).toEqual([
+    expect(tileSections(TILE, all, words)).toEqual([
       { id: "about", label: "Η συλλογή" },
       { id: "photos", label: "Φωτογραφίες" },
       { id: "range", label: "Χρώματα" },
@@ -251,8 +256,8 @@ describe("tileSections", () => {
       { id: "documents", label: "Τεχνικά και αρχεία" },
       { id: "similar", label: "Παρόμοιες συλλογές" },
     ]);
-    expect(tileSections({ ...FITTINGS, category: "tiles" }, { ...all, photos: false, configurator: false }).map((entry) => entry.id)).toEqual(["about", "range", "products", "similar"]);
-    expect(tileSections(MINIMAL, { about: false, photos: false, configurator: false, similar: false })).toEqual([]);
+    expect(tileSections({ ...FITTINGS, category: "tiles" }, { ...all, photos: false, configurator: false }, words).map((entry) => entry.id)).toEqual(["about", "range", "products", "similar"]);
+    expect(tileSections(MINIMAL, { about: false, photos: false, configurator: false, similar: false }, words)).toEqual([]);
   });
 });
 
@@ -273,20 +278,48 @@ describe("similarCollections", () => {
 
 describe("countedFacts", () => {
   it("counts the record's colours, sizes, surfaces and thicknesses, leaving out what it has none of", () => {
-    expect(countedFacts(TILE)).toEqual(["2 χρώματα", "2 μεγέθη", "2 επιφάνειες", "2 πάχη"]);
+    expect(countedFacts(TILE, cardWords)).toEqual(["2 χρώματα", "2 μεγέθη", "2 επιφάνειες", "2 πάχη"]);
     const one = collection({
       category: "tiles",
       colours: [{ id: "c", name: "C", swatch: null, status: "documented" }],
       formats: { _: [{ format: "30×60", thickness: `8${NB}mm`, codes: {} }, { format: "30×60", thickness: `8${NB}mm`, codes: {}, grip: true }] },
       thickness: [`8${NB}mm`],
     });
-    expect(countedFacts(one)).toEqual(["1 χρώμα", "1 μέγεθος", "1 πάχος"]);
-    expect(countedFacts(MINIMAL)).toEqual([]);
+    expect(countedFacts(one, cardWords)).toEqual(["1 χρώμα", "1 μέγεθος", "1 πάχος"]);
+    expect(countedFacts(MINIMAL, cardWords)).toEqual([]);
   });
 
   it("counts the options in the source's own word", () => {
     const texture = (id: string) => ({ id, name: id, swatch: null, status: "documented" as const, group: "Υφές" });
     const textures = collection({ category: "tiles", colours: [texture("t1"), texture("t2")] });
-    expect(countedFacts(textures)).toEqual(["2 υφές"]);
+    expect(countedFacts(textures, cardWords)).toEqual(["2 υφές"]);
+  });
+});
+
+describe("in English (round 17)", () => {
+  const en = { t: siteTranslator("en", "site.collection"), common: siteTranslator("en", "site.common") };
+  const enCards = { collection: en.t, units: siteTranslator("en", "site.units") };
+
+  it("titles the about split, the range band and the page index in English", () => {
+    expect(aboutText(TILE, en)).toEqual({ title: "The collection" });
+    expect(rangeTabs(TILE, TILES, en)).toEqual([
+      { id: "colours", label: "Colours" },
+      { id: "sizes", label: "Sizes and thicknesses" },
+    ]);
+    expect(rangeHeading(TILE, TILES, en)).toBe("Colours and surfaces");
+    expect(tileSections(TILE, { about: true, photos: true, configurator: true, similar: true }, en).map((entry) => entry.label)).toEqual([
+      "The collection",
+      "Photographs",
+      "Colours",
+      "Configuration",
+      "Technical and files",
+      "Similar collections",
+    ]);
+  });
+
+  it("counts a card's facts with the English units, one and many", () => {
+    expect(countedFacts(TILE, enCards)).toEqual(["2 colours", "2 sizes", "2 surfaces", "2 thicknesses"]);
+    const one = collection({ category: "tiles", colours: [{ id: "c", name: "C", swatch: null, status: "documented" }], thickness: [`8${NB}mm`] });
+    expect(countedFacts(one, enCards)).toEqual(["1 colour", "1 thickness"]);
   });
 });

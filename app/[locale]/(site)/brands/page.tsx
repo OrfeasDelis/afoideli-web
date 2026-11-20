@@ -1,14 +1,20 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { BrandsIndexView } from "@/components/prototype/BrandViews";
-import { titleMeta } from "@/components/prototype/page-titles";
+import { siteTranslator } from "@/components/prototype/messages";
+import { pageHref } from "@/components/prototype/nav";
+import { pageLocale } from "@/components/prototype/page-locale";
+import { pageMeta } from "@/components/prototype/page-titles";
 
-export function generateMetadata(): Metadata {
-  return titleMeta("Brands");
+type BrandsProps = { params: Promise<{ locale: string }> };
+
+export async function generateMetadata({ params }: BrandsProps): Promise<Metadata> {
+  const locale = pageLocale((await params).locale);
+  return pageMeta(siteTranslator(locale, "site.common")("brands"), pageHref("brands", "el"), locale);
 }
 
-export default async function BrandsPage({ params }: { params: Promise<{ locale: string }> }) {
-  const { locale } = await params;
+export default async function BrandsPage({ params }: BrandsProps) {
+  const locale = pageLocale((await params).locale);
   setRequestLocale(locale);
-  return <BrandsIndexView />;
+  return <BrandsIndexView locale={locale} />;
 }

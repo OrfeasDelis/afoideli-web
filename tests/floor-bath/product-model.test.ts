@@ -19,7 +19,10 @@ import {
   sizeRows,
   stagePictures,
 } from "@/components/floor-bath/product/model";
+import { siteTranslator } from "@/components/prototype/messages";
 import { GROUPED, MINIMAL, NB, option, product, RICH, SINGLE } from "./product-fixtures";
+
+const t = siteTranslator("el", "site.product");
 
 describe("which blocks and sections a product's sheet shows", () => {
   it.each([
@@ -28,7 +31,7 @@ describe("which blocks and sections a product's sheet shows", () => {
     ["a product with a single photograph and few facts", SINGLE, { stage: "single", panel: ["facts", "options", "action"], sections: ["documents", "related"] }],
     ["a minimal record", MINIMAL, { stage: "pending", panel: ["facts", "action"], sections: [] }],
   ] as const)("plans %s from its record alone, in the one order", (_, view, expected) => {
-    const plan = sheetPlan(view);
+    const plan = sheetPlan(view, t);
 
     expect(plan).toEqual(expected);
     expect(plan.panel).toEqual(PANEL_ORDER.filter((block) => plan.panel.includes(block)));
@@ -36,29 +39,29 @@ describe("which blocks and sections a product's sheet shows", () => {
   });
 
   it("keeps the facts block off a record whose summary already names its type and that states nothing else", () => {
-    expect(sheetPlan(product({ type: "Νιπτήρας", summary: "Νιπτήρας της σειράς δοκιμής.", gallery: [] })).panel).toEqual(["action"]);
+    expect(sheetPlan(product({ type: "Νιπτήρας", summary: "Νιπτήρας της σειράς δοκιμής.", gallery: [] }), t).panel).toEqual(["action"]);
   });
 
   it("shows the technical data and the files as one section, either alone", () => {
-    expect(sheetPlan(product({ technical: RICH.technical })).sections).toEqual(["documents"]);
-    expect(sheetPlan(product({ downloads: SINGLE.downloads })).sections).toEqual(["documents"]);
+    expect(sheetPlan(product({ technical: RICH.technical }), t).sections).toEqual(["documents"]);
+    expect(sheetPlan(product({ downloads: SINGLE.downloads }), t).sections).toEqual(["documents"]);
   });
 
   it("shows sizes as options even when the record lists no finish", () => {
-    expect(sheetPlan(product({ formats: RICH.formats })).panel).toContain("options");
+    expect(sheetPlan(product({ formats: RICH.formats }), t).panel).toContain("options");
   });
 
   it("places a configurator the page gives first among the sections, and none when it gives none", () => {
-    expect(sheetPlan(RICH, { configurator: true }).sections).toEqual(["configurator", "documents", "related"]);
-    expect(sheetPlan(MINIMAL, { configurator: true }).sections).toEqual(["configurator"]);
-    expect(sheetPlan(RICH, { configurator: false }).sections).toEqual(sheetPlan(RICH).sections);
+    expect(sheetPlan(RICH, t, { configurator: true }).sections).toEqual(["configurator", "documents", "related"]);
+    expect(sheetPlan(MINIMAL, t, { configurator: true }).sections).toEqual(["configurator"]);
+    expect(sheetPlan(RICH, t, { configurator: false }).sections).toEqual(sheetPlan(RICH, t).sections);
     expect(SHEET_SECTION_ORDER).toEqual(["configurator", "documents", "related"]);
   });
 });
 
 describe("the facts", () => {
   it("states the type, then the short key facts, then the long ones on rows of their own", () => {
-    expect(sheetFacts(RICH).facts).toEqual([
+    expect(sheetFacts(RICH, t).facts).toEqual([
       { label: "Τύπος", value: "Μπαταρία δοκιμής", wide: false },
       { label: "Τοποθέτηση", value: "Επιτραπέζια", wide: false },
       { label: "Ύψος", value: `28${NB}cm`, wide: false },
@@ -67,23 +70,23 @@ describe("the facts", () => {
   });
 
   it("leaves out the type when the summary already says it", () => {
-    expect(sheetFacts(GROUPED).facts.map((fact) => fact.label)).toEqual(["Διαστάσεις επίπλου"]);
+    expect(sheetFacts(GROUPED, t).facts.map((fact) => fact.label)).toEqual(["Διαστάσεις επίπλου"]);
   });
 
   it("lists the features as notes, without one that repeats a fact or the summary", () => {
-    expect(sheetFacts(RICH).notes).toEqual(["Ενσωματωμένο αερατέρ δοκιμής"]);
-    expect(sheetFacts(product({ summary: "Με πλάκα.", features: ["με πλάκα.", "Αερατέρ"] })).notes).toEqual(["Αερατέρ"]);
+    expect(sheetFacts(RICH, t).notes).toEqual(["Ενσωματωμένο αερατέρ δοκιμής"]);
+    expect(sheetFacts(product({ summary: "Με πλάκα.", features: ["με πλάκα.", "Αερατέρ"] }), t).notes).toEqual(["Αερατέρ"]);
   });
 
   it("keeps a set's scope, and drops an empty one", () => {
-    expect(sheetFacts(RICH).scope?.included).toEqual(["Εξωτερικό τμήμα: R-100"]);
-    expect(sheetFacts(product({ scope: { included: [], separate: [], shown: [] } })).scope).toBeUndefined();
+    expect(sheetFacts(RICH, t).scope?.included).toEqual(["Εξωτερικό τμήμα: R-100"]);
+    expect(sheetFacts(product({ scope: { included: [], separate: [], shown: [] } }), t).scope).toBeUndefined();
   });
 });
 
 describe("the options", () => {
   it("lists ungrouped finishes as one group, each with its code under its name and its state", () => {
-    const groups = finishGroups(RICH.finishes);
+    const groups = finishGroups(RICH.finishes, t);
 
     expect(groups.map((group) => group.legend)).toEqual(["Φινίρισμα"]);
     expect(groups[0]?.options.map((entry) => [entry.value, entry.note, entry.status])).toEqual([
@@ -95,7 +98,7 @@ describe("the options", () => {
   });
 
   it("groups finishes whose shared note names the part they finish, and says that name once, as the group's legend", () => {
-    const groups = finishGroups(GROUPED.finishes);
+    const groups = finishGroups(GROUPED.finishes, t);
 
     expect(groups.map((group) => [group.legend, group.options.map((entry) => entry.value)])).toEqual([
       ["Φινιρίσματα κεραμικού", ["c1", "c2"]],
@@ -105,13 +108,13 @@ describe("the options", () => {
   });
 
   it("never makes a code a group's name, even when two finishes share it", () => {
-    const groups = finishGroups([option("a", { note: "R 02 100" }), option("b", { note: "R 02 100" })]);
+    const groups = finishGroups([option("a", { note: "R 02 100" }), option("b", { note: "R 02 100" })], t);
 
     expect(groups.map((group) => [group.legend, group.options.map((entry) => entry.note)])).toEqual([["Φινίρισμα", ["R 02 100", "R 02 100"]]]);
   });
 
   it("groups by the record's own group field first", () => {
-    const groups = finishGroups([option("a", { group: "Πόρτα" }), option("b", { group: "Σκελετός" }), option("c", { group: "Πόρτα", note: "Κ-3" })]);
+    const groups = finishGroups([option("a", { group: "Πόρτα" }), option("b", { group: "Σκελετός" }), option("c", { group: "Πόρτα", note: "Κ-3" })], t);
 
     expect(groups.map((group) => [group.legend, group.options.map((entry) => [entry.value, entry.note])])).toEqual([
       ["Πόρτα", [["a", undefined], ["c", "Κ-3"]]],
@@ -120,7 +123,7 @@ describe("the options", () => {
   });
 
   it("gives no group for a record with no finishes", () => {
-    expect(finishGroups([])).toEqual([]);
+    expect(finishGroups([], t)).toEqual([]);
   });
 
   it("keeps one group as the system draws it, and shows several on the small chip, four each, so the action stays on the first screen", () => {
@@ -176,13 +179,29 @@ describe("the request, the way back and the related products", () => {
   });
 
   it("leads back to the brand's category page, or to the record's own way back when the prototype has none", () => {
-    expect(sheetBack(product({ brand: { slug: "fantini", name: "Fantini", href: "/brands/fantini" } }))).toEqual({ href: "/categories/taps", label: "Μπαταρίες" });
-    expect(sheetBack(RICH)).toEqual({ href: "/collections/series-test", label: "Σειρά δοκιμής" });
+    expect(sheetBack(product({ brand: { slug: "fantini", name: "Fantini", href: "/brands/fantini" } }), "el")).toEqual({ href: "/categories/taps", label: "Μπαταρίες" });
+    expect(sheetBack(RICH, "el")).toEqual({ href: "/collections/series-test", label: "Σειρά δοκιμής" });
   });
 
   it("names the related products as the collection's when they all share it", () => {
-    expect(relatedTitle(RICH)).toBe("Από τη συλλογή Σειρά δοκιμής");
-    expect(relatedTitle(GROUPED)).toBe("Σχετικά προϊόντα");
-    expect(relatedTitle(SINGLE)).toBe("Σχετικά προϊόντα");
+    expect(relatedTitle(RICH, t)).toBe("Από τη συλλογή Σειρά δοκιμής");
+    expect(relatedTitle(GROUPED, t)).toBe("Σχετικά προϊόντα");
+    expect(relatedTitle(SINGLE, t)).toBe("Σχετικά προϊόντα");
+  });
+});
+
+describe("in English (round 17)", () => {
+  const en = siteTranslator("en", "site.product");
+
+  it("labels the facts and the finishes' group in English and plans the same blocks", () => {
+    expect(sheetFacts(RICH, en).facts[0]).toEqual({ label: "Type", value: "Μπαταρία δοκιμής", wide: false });
+    expect(finishGroups(RICH.finishes, en).map((group) => group.legend)).toEqual(["Finish"]);
+    expect(sheetPlan(RICH, en)).toEqual(sheetPlan(RICH, t));
+  });
+
+  it("leads back to the English category page and names the related products in English", () => {
+    expect(sheetBack(product({ brand: { slug: "fantini", name: "Fantini", href: "/en/brands/fantini" } }), "en")).toEqual({ href: "/en/categories/taps", label: "Taps" });
+    expect(relatedTitle(RICH, en)).toBe("From the Σειρά δοκιμής collection");
+    expect(relatedTitle(GROUPED, en)).toBe("Related products");
   });
 });

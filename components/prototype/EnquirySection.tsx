@@ -1,9 +1,11 @@
 // The demo enquiry band every detail page ends with: the system's form (it never sends and says so) with the page's
 // product attached, on the clay request band, at #enquiry. A showroom's page gives its own heading and preset instead
 // (round 11, task 3): `title`, `showroom` and `showrooms`, with no product attached.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { EnquiryForm } from "@/components/ds/EnquiryForm";
 import { SectionHead } from "@/components/ds/SectionHead";
+import { useSiteLocale } from "@/components/site/i18n";
 import { prototypeEnquiryFormProps } from "./enquiry-consent";
 
 interface EnquirySectionProps {
@@ -18,13 +20,14 @@ interface EnquirySectionProps {
 }
 
 export function EnquirySection({ name, type = "info", title, showroom, showrooms }: EnquirySectionProps): ReactElement {
-  const form = prototypeEnquiryFormProps([{ lang: "el", type, ...(name === undefined ? {} : { context: [name] }), title: "Το αίτημά σας" }]);
+  const t = useTranslations("site.common");
+  const form = prototypeEnquiryFormProps([{ lang: useSiteLocale(), type, ...(name === undefined ? {} : { context: [name] }), title: t("yourEnquiry") }]);
   return (
     <section className="ad-section site-section--request" id="enquiry">
       <div className="ad-wrap">
         <div className="ad-enquiry">
           <div className="ad-stack">
-            <SectionHead className="site-sechead" eyebrow="Αίτημα" title={title ?? `Ρωτήστε για το ${name ?? ""}`} />
+            <SectionHead className="site-sechead" eyebrow={t("enquiry")} title={title ?? t("askAbout", { name: name ?? "" })} />
           </div>
           <EnquiryForm {...form} {...(showroom === undefined ? {} : { showroom })} {...(showrooms === undefined ? {} : { showrooms })} />
         </div>

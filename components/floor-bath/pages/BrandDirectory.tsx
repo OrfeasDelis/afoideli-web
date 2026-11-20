@@ -2,13 +2,14 @@
 // across, with the logo in the contained well (or the name set in type where no logo file exists), the number, the categories the
 // business carries it in, and the name. A cell is a link only where the brand has a page; the others are plain cells.
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Plus } from "@/components/floor-bath/Plus";
 
 export interface DirectoryBrand {
   readonly id: string;
   readonly name: string;
-  /** The categories line, «Πλακάκια · Terrazzo», or "". */
+  /** The categories line in the page's language, «Πλακάκια · Terrazzo», or "". */
   readonly line: string;
   /** The logo file's address, when one is supplied. */
   readonly logo?: string;
@@ -19,6 +20,7 @@ export interface DirectoryBrand {
 const pad2 = (n: number): string => String(n).padStart(2, "0");
 
 function Cell({ brand, index, total }: { readonly brand: DirectoryBrand; readonly index: number; readonly total: number }): ReactElement {
+  const t = useTranslations("site.common");
   return (
     <>
       <div className="brand-card-logo fb-brand-logo" aria-hidden="true">
@@ -38,7 +40,7 @@ function Cell({ brand, index, total }: { readonly brand: DirectoryBrand; readonl
         <h2>{brand.name}</h2>
         {brand.href === undefined ? null : (
           <span className="brand-card-link">
-            Δείτε τη σελίδα{" "}
+            {t("viewPage")}{" "}
             <b>
               <Plus />
             </b>
@@ -50,8 +52,9 @@ function Cell({ brand, index, total }: { readonly brand: DirectoryBrand; readonl
 }
 
 export function BrandDirectory({ brands }: { readonly brands: readonly DirectoryBrand[] }): ReactElement {
+  const t = useTranslations("site.common");
   return (
-    <section className="shell brand-directory fb-brand-directory" aria-label="Brands">
+    <section className="shell brand-directory fb-brand-directory" aria-label={t("brands")}>
       {brands.map((brand, index) =>
         brand.href === undefined ? (
           <div key={brand.id} className="brand-card fb-brand-card fb-brand-card--static">

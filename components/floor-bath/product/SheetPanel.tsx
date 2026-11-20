@@ -12,11 +12,12 @@ import { finishGroups, sheetFacts, sizeLegend, sizeRows, type PanelBlock, type S
 import { SheetOptions } from "./SheetOptions";
 
 function FactsBlock({ view }: { readonly view: ProductView }): ReactElement {
-  const { facts, notes, scope } = sheetFacts(view);
+  const t = useTranslations("site.product");
+  const { facts, notes, scope } = sheetFacts(view, t);
   return (
     <section className="fb-product-block" data-block="facts" aria-labelledby="sheet-facts-title">
       <h2 id="sheet-facts-title" className="fb-product-subhead">
-        Στοιχεία
+        {t("details")}
       </h2>
       {facts.length === 0 ? null : (
         <dl className="fb-product-facts">
@@ -42,15 +43,16 @@ function FactsBlock({ view }: { readonly view: ProductView }): ReactElement {
 
 function SizesTable({ rows, legend }: { readonly rows: readonly SizeRow[]; readonly legend: string | undefined }): ReactElement {
   const ds = useTranslations("ds");
+  const t = useTranslations("site.product");
   return (
     <div className="fb-product-sizes">
-      <div className="ad-tablewrap" tabIndex={0} role="region" aria-label="Μεγέθη">
+      <div className="ad-tablewrap" tabIndex={0} role="region" aria-label={t("sizes")}>
         <table className="ad-table">
           <thead>
             <tr>
               <th scope="col">{`${ds("format")} (cm)`}</th>
-              <th scope="col">Πάχος</th>
-              <th scope="col">Κωδικοί</th>
+              <th scope="col">{t("thickness")}</th>
+              <th scope="col">{t("codes")}</th>
             </tr>
           </thead>
           <tbody>
@@ -77,13 +79,14 @@ function SizesTable({ rows, legend }: { readonly rows: readonly SizeRow[]; reado
 }
 
 function OptionsBlock({ view }: { readonly view: ProductView }): ReactElement {
+  const t = useTranslations("site.product");
   const rows = sizeRows(view);
   return (
     <section className="fb-product-block" data-block="options" aria-labelledby="sheet-options-title">
       <h2 id="sheet-options-title" className="fb-product-subhead">
-        Επιλογές
+        {t("options")}
       </h2>
-      <SheetOptions groups={finishGroups(view.finishes)} />
+      <SheetOptions groups={finishGroups(view.finishes, t)} />
       {rows.length === 0 ? null : <SizesTable rows={rows} legend={sizeLegend(view)} />}
     </section>
   );

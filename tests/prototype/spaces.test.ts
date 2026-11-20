@@ -3,7 +3,8 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { spaceCollectionRefs, SPACES, type RecordCollectionRef } from "@/components/prototype/spaces";
+import { siteTranslator } from "@/components/prototype/messages";
+import { spaceCollectionRefs, spaceLabel, SPACES, type RecordCollectionRef } from "@/components/prototype/spaces";
 import { NAV_CATEGORY_IDS, spaceHref } from "@/components/prototype/nav";
 
 const space = (id: string) => {
@@ -13,13 +14,16 @@ const space = (id: string) => {
 };
 
 describe("the spaces", () => {
-  it("are four, in the user's order, with their Greek labels", () => {
-    expect(SPACES.map((entry) => [entry.id, entry.label])).toEqual([
+  it("are four, in the user's order, with their Greek labels and their English ones (round 17)", () => {
+    const el = siteTranslator("el", "site.spaces");
+    const en = siteTranslator("en", "site.spaces");
+    expect(SPACES.map((entry) => [entry.id, spaceLabel(entry, el)])).toEqual([
       ["bathroom", "Μπάνιο"],
       ["kitchen", "Κουζίνα"],
       ["floors-walls", "Δάπεδα και τοίχοι"],
       ["outdoor", "Εξωτερικοί χώροι"],
     ]);
+    expect(SPACES.map((entry) => spaceLabel(entry, en))).toEqual(["Bathroom", "Kitchen", "Floors and walls", "Outdoors"]);
   });
 
   it("name only categories of the one category list", () => {
@@ -40,7 +44,8 @@ describe("the spaces", () => {
   });
 
   it("have an address under /spaces built by nav.ts", () => {
-    expect(SPACES.map((entry) => spaceHref(entry.id))).toEqual(["/spaces/bathroom", "/spaces/kitchen", "/spaces/floors-walls", "/spaces/outdoor"]);
+    expect(SPACES.map((entry) => spaceHref(entry.id, "el"))).toEqual(["/spaces/bathroom", "/spaces/kitchen", "/spaces/floors-walls", "/spaces/outdoor"]);
+    expect(SPACES.map((entry) => spaceHref(entry.id, "en"))).toEqual(["/en/spaces/bathroom", "/en/spaces/kitchen", "/en/spaces/floors-walls", "/en/spaces/outdoor"]);
   });
 });
 

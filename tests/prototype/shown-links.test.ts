@@ -8,19 +8,19 @@ import { productPageHref, withPageLinks } from "@/components/prototype/shown-lin
 
 describe("productPageHref", () => {
   it("leads a colour and surface of a collection to the collection's page", () => {
-    expect(productPageHref("Pierre Vive Morvan Noble")).toBe("/collections/pierre-vive");
-    expect(productPageHref("Pierre Vive Morvan Noble 2.0")).toBe("/collections/pierre-vive");
+    expect(productPageHref("Pierre Vive Morvan Noble", "el")).toBe("/collections/pierre-vive");
+    expect(productPageHref("Pierre Vive Morvan Noble 2.0", "el")).toBe("/collections/pierre-vive");
   });
 
   it("matches the whole name of a collection, not a longer word that starts with it, leading Kore and Crush to their records' pages", () => {
-    expect(productPageHref("Kore Umber · Umber Groove")).toBe("/collections/kronos-kore");
-    expect(productPageHref("Crush · Nativa Aurum")).toBe("/collections/kronos-crush");
-    expect(productPageHref("Koreana Umber")).toBeUndefined();
+    expect(productPageHref("Kore Umber · Umber Groove", "el")).toBe("/collections/kronos-kore");
+    expect(productPageHref("Crush · Nativa Aurum", "el")).toBe("/collections/kronos-crush");
+    expect(productPageHref("Koreana Umber", "el")).toBeUndefined();
   });
 
   it("has no page for a row that names no collection of the prototype", () => {
-    expect(productPageHref("Dave Cabinet Highline Basin")).toBeUndefined();
-    expect(productPageHref("")).toBeUndefined();
+    expect(productPageHref("Dave Cabinet Highline Basin", "el")).toBeUndefined();
+    expect(productPageHref("", "el")).toBeUndefined();
   });
 });
 
@@ -31,7 +31,7 @@ describe("withPageLinks", () => {
       ["bench", "Some Other Product", ""],
     ]);
 
-    const linked = withPageLinks(rows);
+    const linked = withPageLinks(rows, "el");
 
     expect(linked[0]).toEqual({ role: "wall", product: "Pierre Vive Loire Noble", size: "120×280", href: "/collections/pierre-vive" });
     expect(linked[1]).not.toHaveProperty("href");
@@ -41,7 +41,7 @@ describe("withPageLinks", () => {
   it("leaves no \"#\" or shared-page link in the kitchen composition's rows", () => {
     const programme = compositionProps([demo.kitchen, { lang: "el" }]);
 
-    const hrefs = withPageLinks(programme.shown ?? []).map((item) => item.href);
+    const hrefs = withPageLinks(programme.shown ?? [], "el").map((item) => item.href);
 
     expect(hrefs.length).toBeGreaterThan(0);
     expect(hrefs.filter((href) => href === "#" || href === "/soon")).toEqual([]);
@@ -53,7 +53,7 @@ describe("withPageLinks", () => {
       ["floor", "Kore Umber", ""],
     ]);
 
-    const linked = withPageLinks(rows, { href: "/collections/pierre-vive", anchor: "#range" });
+    const linked = withPageLinks(rows, "el", { href: "/collections/pierre-vive", anchor: "#range" });
 
     expect(linked.map((row) => row.href)).toEqual(["#range", "/collections/kronos-kore"]);
   });
@@ -61,8 +61,20 @@ describe("withPageLinks", () => {
   it("does not change the rows it is given", () => {
     const rows = shownItems([["wall", "Pierre Vive Loire Noble", ""]]);
 
-    withPageLinks(rows);
+    withPageLinks(rows, "el");
 
     expect(rows[0]?.href).toBe("#");
+  });
+});
+
+describe("in English (round 17)", () => {
+  it("leads a row to the collection's English page, and the page's own collection to its range", () => {
+    expect(productPageHref("Pierre Vive Morvan Noble", "en")).toBe("/en/collections/pierre-vive");
+    expect(productPageHref("Crush · Nativa Aurum", "en")).toBe("/en/collections/kronos-crush");
+    const rows = shownItems([
+      ["wall", "Pierre Vive Loire Noble", ""],
+      ["floor", "Kore Umber", ""],
+    ]);
+    expect(withPageLinks(rows, "en", { href: "/en/collections/pierre-vive", anchor: "#range" }).map((row) => row.href)).toEqual(["#range", "/en/collections/kronos-kore"]);
   });
 });

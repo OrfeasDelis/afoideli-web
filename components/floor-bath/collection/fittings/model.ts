@@ -5,10 +5,13 @@
 // and showrooms, similar collections. These rules decide which group a product joins (read from its own type line: the
 // records hold no group), which photograph goes where (each file once) and in which frame and slot, what the head states
 // under the name and what it leaves to the fact list, the catalogue the head offers, the finishes a cell shows, and the
-// page index. A part renders only when the record has data for it; nothing branches on a slug or a brand.
+// page index. A part renders only when the record has data for it; nothing branches on a slug or a brand. Round 17: a type
+// line, a key fact's label and a document's name are read in Greek and in English alike, so a product joins the same
+// group on both pages; the page's own words are messages, given in the page's language.
+import type { Translate } from "@/components/site/i18n";
 import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView, ProductCard, SpecRowView } from "@/lib/content";
-import { documentsLabel, familyOf, headStatements, optionsWord, productUnits, stageImages, type HeadStatements } from "../model";
-import { openerShape, SIMILAR_TITLE } from "../shared/model";
+import { documentsLabel, familyOf, headStatements, optionsWord, stageImages, type HeadStatements } from "../model";
+import { openerShape } from "../shared/model";
 
 /** A text without its accents, in lower case and with one sigma, so that «ΜΠΑΤΑΡΙΑ ΝΙΠΤΗΡΑ» reads as «μπαταρία νιπτήρα» does. */
 const plain = (text: string): string => text.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("el").replace(/ς/gu, "σ");
@@ -20,21 +23,29 @@ export type UseGroupId = "basin" | "bidet" | "shower" | "bath" | "kitchen" | "ot
 
 interface UseRule {
   readonly id: Exclude<UseGroupId, "other">;
-  readonly title: string;
-  /** The use's word as a plain type line writes it: «νιπτήρα», «μπιντέ», «ντους» or «ντουζ-», «μπανιέρας», «κουζίνας». */
+  /**
+   * The use's word as a plain type line writes it, in Greek or in English: «νιπτήρα» or basin (and washbasin), «μπιντέ» or
+   * bidet, «ντους» or «ντουζ-» or shower, «μπανιέρας» or bath (not bathroom), «κουζίνας» or kitchen and sink. The supplier's
+   * English leaves the shower out of two lines whose Greek names it: «Ράγα ντους» is a slide rail and «Ντουζ υγιεινής WC»
+   * a WC hydrobrush, so those words stand for it, and both languages group every product alike
+   * (tests/site/fittings-groups-languages.test.ts).
+   */
   readonly word: RegExp;
 }
 
-/** The order of the reference page's groups. «Μπάνιου-ντους» is a shower; «μπάνιου» alone names no use. */
+/**
+ * The order of the reference page's groups. «Μπάνιου-ντους», bath-shower, is a shower; «μπάνιου» alone names no use. A use's
+ * title is its key in site.collection.uses.
+ */
 const USE_RULES: readonly UseRule[] = [
-  { id: "basin", title: "Νιπτήρας", word: /νιπτηρ/u },
-  { id: "bidet", title: "Μπιντέ", word: /μπιντε/u },
-  { id: "shower", title: "Ντους", word: /ντου[σζ]/u },
-  { id: "bath", title: "Μπανιέρα", word: /μπανιερ/u },
-  { id: "kitchen", title: "Κουζίνα", word: /κουζιν/u },
+  { id: "basin", word: /νιπτηρ|basin/u },
+  { id: "bidet", word: /μπιντε|bidet/u },
+  { id: "shower", word: /ντου[σζ]|shower|slide rail|hydrobrush/u },
+  { id: "bath", word: /μπανιερ|\bbath(?!room)/u },
+  { id: "kitchen", word: /κουζιν|kitchen|\bsink/u },
 ];
 
-const OTHER = { id: "other", title: "Άλλα είδη" } as const;
+const OTHER = { id: "other" } as const;
 
 /** The use a product's type line names: the first of the fixed order it names, else «other». */
 export function useGroupOf(type: string): UseGroupId {
@@ -48,11 +59,14 @@ export interface ProductGroup {
   readonly items: readonly ProductCard[];
 }
 
-/** The products by the use their type names, in the fixed order with the rest last; each group keeps the record's order, and a use no product names has none. */
-export function productGroups(items: readonly ProductCard[]): readonly ProductGroup[] {
-  return [...USE_RULES, OTHER].flatMap(({ id, title }) => {
+/**
+ * The products by the use their type names, in the fixed order with the rest last; each group keeps the record's order, and
+ * a use no product names has none. `t` is the site.collection messages, which title the groups.
+ */
+export function productGroups(items: readonly ProductCard[], t: Translate): readonly ProductGroup[] {
+  return [...USE_RULES, OTHER].flatMap(({ id }) => {
     const members = items.filter((item) => useGroupOf(item.type) === id);
-    return members.length === 0 ? [] : [{ id, title, items: members }];
+    return members.length === 0 ? [] : [{ id, title: t(`uses.${id}`), items: members }];
   });
 }
 
@@ -129,8 +143,8 @@ export function editorialShowsPhoto(editorial: Pick<EditorialView, "image">, pho
 
 // ---------------------------------------------------------------- the head
 
-/** The labels of a designer's key fact, plain. */
-const DESIGNER_LABELS: readonly string[] = ["σχεδιαστησ", "σχεδιαστεσ", "σχεδιασμοσ"];
+/** The labels of a designer's key fact, plain, as Greek and English records write them. */
+const DESIGNER_LABELS: readonly string[] = ["σχεδιαστησ", "σχεδιαστεσ", "σχεδιασμοσ", "designer", "designers", "design"];
 
 /** The record's designer, from its key facts, or undefined. */
 export function designerOf(view: Pick<CollectionView, "keyFacts">): SpecRowView | undefined {
@@ -147,17 +161,17 @@ export interface FittingsStatements extends HeadStatements {
  * The head's statements (headStatements): the designer taken out of the facts to stand under the name, and the count of
  * finishes left to the finish list, which names each of them right under the facts.
  */
-export function fittingsStatements(view: CollectionView, appLabel: (application: Application) => string): FittingsStatements {
-  const { facts, notes } = headStatements(view, appLabel);
+export function fittingsStatements(view: CollectionView, appLabel: (application: Application) => string, t: Translate): FittingsStatements {
+  const { facts, notes } = headStatements(view, appLabel, t);
   const designer = designerOf(view);
-  const listed = view.colours.length > 0 ? plain(optionsWord(view, familyOf(view.category))) : undefined;
+  const listed = view.colours.length > 0 ? plain(optionsWord(view, familyOf(view.category), t)) : undefined;
   const kept = facts.filter((fact) => plain(fact.label) !== listed && (designer === undefined || plain(fact.label) !== plain(designer.label)));
   return designer === undefined ? { facts: kept, notes } : { designer, facts: kept, notes };
 }
 
 /**
- * A catalogue as the record names its document, in Greek or as the source writes it: the word, at the start of a word,
- * so that a «τιμοκατάλογος», a price list, is none.
+ * A catalogue as the record names its document, in Greek or as the source writes it (and so in English): the word, at the
+ * start of a word, so that a «τιμοκατάλογος», a price list, is none.
  */
 const CATALOGUE = /(?:^|[^\p{L}])(?:καταλογ|catalog)/u;
 /** A document that names itself a catalogue of prices or of spare parts is not the collection's catalogue. */
@@ -221,16 +235,17 @@ export interface FittingsPresence {
   readonly similar: boolean;
 }
 
-/** The sections the page shows, in the one order, with the page index's labels. */
-export function fittingsSections(view: CollectionView, presence: FittingsPresence): readonly FittingsSectionEntry[] {
+/** The sections the page shows, in the one order, with the page index's labels (site.collection and site.common messages). */
+export function fittingsSections(view: CollectionView, presence: FittingsPresence, t: Translate, common: Translate): readonly FittingsSectionEntry[] {
+  const compositions = familyOf(view.category).products === "compositions";
   const labels: Readonly<Record<FittingsSectionId, string | null>> = {
-    photos: presence.photos ? "Φωτογραφίες" : null,
-    products: view.products.items.length > 0 ? productUnits(familyOf(view.category)).title : null,
-    sizes: hasSizeRows(view) ? "Μεγέθη" : null,
-    configurator: presence.configurator ? "Διαμόρφωση" : null,
-    editorial: view.editorial === undefined ? null : "Η συλλογή",
-    documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view) : null,
-    similar: presence.similar ? SIMILAR_TITLE : null,
+    photos: presence.photos ? common("photos") : null,
+    products: view.products.items.length > 0 ? (compositions ? t("compositions") : t("products")) : null,
+    sizes: hasSizeRows(view) ? t("sizes") : null,
+    configurator: presence.configurator ? common("configuration") : null,
+    editorial: view.editorial === undefined ? null : common("theCollection"),
+    documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view, t) : null,
+    similar: presence.similar ? t("similar") : null,
   };
   return FITTINGS_SECTION_ORDER.flatMap((id) => {
     const label = labels[id];

@@ -1,8 +1,9 @@
 // The prototype's frame around every page: the Floor + Bath header and menu panel, the sitemap footer, and the saved list's
 // drawer (round 13, task 1; the system's _ds_nav.js, ported in components/floor-bath). The menu's categories, library and
 // showrooms, and the footer's columns, come from the site's navigation lists and the seed content through @/lib/content; the
-// search index is the demo dataset's, with every result leading to a prototype page. The old header, footer, mobile navigation
-// and search drawer stay in components/ds for the design-system preview.
+// search index is the demo dataset's, with every result leading to a prototype page. Everything is in the page's language
+// (round 17): its words from messages, its addresses from nav.ts. The old header, footer, mobile navigation and search drawer
+// stay in components/ds for the design-system preview.
 import { getTranslations } from "next-intl/server";
 import type { ReactElement, ReactNode } from "react";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
@@ -10,22 +11,22 @@ import { SaveMarkProvider } from "@/components/ds/SaveButton";
 import { Shortlist } from "@/components/ds/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
 import { getSite, listShowrooms } from "@/lib/content";
+import type { Locale } from "@/lib/content/constants";
 import { FrameNav } from "./FrameNav";
-import { categoryNavLinks, HREF, productsPanelColumns, searchHref, spaceHref } from "./nav";
+import { categoryNavLinks, pageHref, productsPanelColumns, searchHref, spaceHref } from "./nav";
 import { footerColumns, menuData, type ShellLabels } from "./shell-data";
 import { SiteFrame } from "./SiteFrame";
-import { SPACES } from "./spaces";
+import { spaceLabel, SPACES } from "./spaces";
 
 const LIST_ID = "list-drawer";
-/** The spaces' group in the menu (round 9). */
-const SPACES_TITLE = "Χώροι";
 
-export async function Shell({ children }: { readonly children: ReactNode }): Promise<ReactElement> {
-  const ds = await getTranslations("ds");
-  const nav = await getTranslations("site.nav");
-  const shell = await getTranslations("site.shell");
-  const header = await getTranslations("tpl.header");
-  const [site, showrooms] = await Promise.all([getSite("el"), listShowrooms("el")]);
+export async function Shell({ locale, children }: { readonly locale: Locale; readonly children: ReactNode }): Promise<ReactElement> {
+  const ds = await getTranslations({ locale, namespace: "ds" });
+  const nav = await getTranslations({ locale, namespace: "site.nav" });
+  const shell = await getTranslations({ locale, namespace: "site.shell" });
+  const header = await getTranslations({ locale, namespace: "tpl.header" });
+  const spaces = await getTranslations({ locale, namespace: "site.spaces" });
+  const [site, showrooms] = await Promise.all([getSite(locale), listShowrooms(locale)]);
   const labels: ShellLabels = {
     allProducts: ds("allProducts"),
     allCollections: nav("allCollections"),
@@ -35,7 +36,7 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
     showrooms: ds("showrooms"),
     contact: ds("contact"),
     library: shell("library"),
-    spaces: SPACES_TITLE,
+    spaces: nav("spaces"),
     startEnquiry: shell("startEnquiry"),
     products: shell("footerProducts"),
     visit: shell("footerVisit"),
@@ -44,10 +45,10 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
     credits: nav("credits"),
   };
   const rooms = showrooms.items.map((room) => ({ id: room.id, name: room.name, address: room.address }));
-  const spaces = SPACES.map((space) => ({ href: spaceHref(space.id), label: space.label }));
+  const spaceLinks = SPACES.map((space) => ({ href: spaceHref(space.id, locale), label: spaceLabel(space, spaces) }));
   // A result whose page the prototype has not built is left out: none leads to the shared page.
-  const index = demoSearchIndex("el").flatMap((entry) => {
-    const href = searchHref(entry.name);
+  const index = demoSearchIndex(locale).flatMap((entry) => {
+    const href = searchHref(entry.name, locale);
     return href === undefined ? [] : [{ ...entry, href }];
   });
 
@@ -58,14 +59,14 @@ export async function Shell({ children }: { readonly children: ReactNode }): Pro
         <a className="ad-skip" href="#main">
           {header("skipLink")}
         </a>
-        <FrameNav homeHref={HREF.home} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(), spaces, rooms)} searchIndex={index} />
+        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale), spaceLinks, rooms, locale)} searchIndex={index} />
         {children}
         <Footer
-          columns={footerColumns(labels, categoryNavLinks(), rooms, site.company.web)}
+          columns={footerColumns(labels, categoryNavLinks(locale), rooms, site.company.web, locale)}
           year={new Date().getFullYear()}
           company={site.company.name}
         />
-        <Shortlist id={LIST_ID} enquiryHref={HREF.enquiry} />
+        <Shortlist id={LIST_ID} enquiryHref={pageHref("enquiry", locale)} />
       </SiteFrame>
     </SaveMarkProvider>
   );

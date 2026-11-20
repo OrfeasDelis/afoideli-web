@@ -1,7 +1,7 @@
 import { describe, expect, test } from "vitest";
-import { BRANDS, brandCategoryLine } from "@/components/prototype/brands";
+import { BRANDS, brandCategoryLine, brandPageHref } from "@/components/prototype/brands";
 import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
-import { brandHref, HREF } from "@/components/prototype/nav";
+import { brandHref, isSoon } from "@/components/prototype/nav";
 
 const WITH_PAGE = ["kronos", "florim", "zucchetti", "ceramica-cielo", "fantini", "scavolini"];
 
@@ -14,10 +14,13 @@ describe("the brand list", () => {
     expect(new Set(BRANDS.map((brand) => brand.id)).size).toBe(BRANDS.length);
   });
 
-  test("has an address exactly for the six brands with a page", () => {
-    expect(BRANDS.filter((brand) => brand.href !== undefined).map((brand) => brand.id).sort()).toEqual([...WITH_PAGE].sort());
-    for (const brand of BRANDS) expect(brand.href).toBe(WITH_PAGE.includes(brand.id) ? brandHref(brand.id) : undefined);
-    expect(BRANDS.every((brand) => brand.href !== HREF.soon)).toBe(true);
+  test("has an address exactly for the six brands with a page, in each language", () => {
+    expect(BRANDS.filter((brand) => brand.hasPage).map((brand) => brand.id).sort()).toEqual([...WITH_PAGE].sort());
+    for (const locale of ["el", "en"] as const) {
+      for (const brand of BRANDS) expect(brandPageHref(brand, locale)).toBe(WITH_PAGE.includes(brand.id) ? brandHref(brand.id, locale) : undefined);
+      expect(BRANDS.every((brand) => !isSoon(brandPageHref(brand, locale) ?? ""))).toBe(true);
+    }
+    expect(brandPageHref(BRANDS.find((brand) => brand.id === "kronos")!, "en")).toBe("/en/brands/kronos");
   });
 
   test("files a brand only under the categories the mapping names it in", () => {
@@ -31,9 +34,11 @@ describe("the brand list", () => {
   });
 
   test("writes the categories as a line, empty for none", () => {
-    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "euval")!)).toBe("Terrazzo");
-    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fantini")!)).toBe("Μπαταρίες");
-    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fima")!)).toBe("");
+    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "euval")!, "el")).toBe("Terrazzo");
+    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fantini")!, "el")).toBe("Μπαταρίες");
+    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fima")!, "el")).toBe("");
+    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fantini")!, "en")).toBe("Taps");
+    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "euval")!, "en")).toBe("Terrazzo");
   });
 
   test("never lists the placeholder seed brands", () => {

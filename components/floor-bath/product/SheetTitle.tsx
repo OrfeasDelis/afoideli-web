@@ -3,21 +3,23 @@
 // name as the page's one h1 at a compact step, and the record's one-line summary beside it from 1050px. The record has
 // no code apart from its name (an article's name is its code); a finish's code stands under the finish.
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
-import { brandHref, hasCollectionPage, HREF } from "@/components/prototype/nav";
+import { brandHref, hasCollectionPage, isSoon } from "@/components/prototype/nav";
 import { productTrail } from "@/components/prototype/trails";
+import { useSiteLocale } from "@/components/site/i18n";
 import type { ProductView } from "@/lib/content";
 import { sheetBack } from "./model";
 
 /** The brand, linked where the prototype has its page, and the collection, linked to its page. */
 function Kicker({ view }: { readonly view: ProductView }): ReactElement {
-  const brand = brandHref(view.brand.slug);
+  const brand = brandHref(view.brand.slug, useSiteLocale());
   const { collection } = view;
   return (
     <p className="kicker">
       {/* A brand the prototype has no page for is named, never linked to the shared «not built» page. */}
-      {brand === HREF.soon ? view.brand.name : <Link href={brand}>{view.brand.name}</Link>}
+      {isSoon(brand) ? view.brand.name : <Link href={brand}>{view.brand.name}</Link>}
       {collection === null ? null : (
         <>
           {" · "}
@@ -29,10 +31,12 @@ function Kicker({ view }: { readonly view: ProductView }): ReactElement {
 }
 
 export function SheetTitle({ view }: { readonly view: ProductView }): ReactElement {
+  const locale = useSiteLocale();
+  const t = useTranslations("site.common");
   return (
     <div className="fb-product-title" data-block="title">
       <div className="shell">
-        <Breadcrumb items={productTrail(sheetBack(view), view.collection)} current={view.name} />
+        <Breadcrumb items={productTrail(sheetBack(view, locale), view.collection, locale, t)} current={view.name} />
         <div className="fb-product-title__grid">
           <div className="fb-product-title__name">
             <Kicker view={view} />

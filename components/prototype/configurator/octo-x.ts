@@ -6,8 +6,9 @@
 import type { DownloadView } from "@/components/ds/Downloads";
 import type { ImageView } from "@/components/ds/types";
 import type { Query } from "./query";
-import type { StepView, SummaryList, SummaryView } from "./types";
+import type { ConfiguratorText, StepView, SummaryList, SummaryView } from "./types";
 
+/** The product page the configurator stands on, at its Greek address (pageHref("octoX") gives it in a language). */
 export const OCTO_PATH = "/products/zucchetti-octo-x";
 export const OCTO_KEYS = ["fn", "g", "m", "f"] as const;
 export type OctoKey = (typeof OCTO_KEYS)[number];
@@ -108,36 +109,37 @@ export function chooseOcto(data: OctoData, query: Query, key: OctoKey, value: st
   return { fn: next.fn, g: next.g, m: next.m, f: next.f };
 }
 
-/** The address of a selection: the page's path with all four choices. */
-export function octoHref(selection: OctoSelection): string {
+/** The address of a selection: the page's path in the page's language (`path`) with all four choices. */
+export function octoHref(selection: OctoSelection, path: string): string {
   const { fn, g, m, f } = selection;
-  return `${OCTO_PATH}?${new URLSearchParams({ fn, g, m, f }).toString()}`;
+  return `${path}?${new URLSearchParams({ fn, g, m, f }).toString()}`;
 }
 
-export function octoSteps(data: OctoData, resolved: OctoResolved): readonly StepView[] {
+export function octoSteps(data: OctoData, resolved: OctoResolved, text: ConfiguratorText): readonly StepView[] {
+  const { t } = text;
   return [
     {
       id: "fn",
-      legend: "Λειτουργία",
+      legend: t("octo.function"),
       value: resolved.fn,
       options: data.functions.map((entry) => ({ value: entry.id, name: entry.label, swatch: null })),
     },
     {
       id: "g",
-      legend: "Τοποθέτηση και τύπος",
+      legend: t("octo.installationType"),
       display: "list",
       value: resolved.g,
       options: resolved.groups.map((group) => ({ value: group.id, name: group.label, swatch: null })),
     },
     {
       id: "m",
-      legend: "Μοντέλο",
+      legend: t("octo.model"),
       value: resolved.m,
       options: resolved.group.models.map((model) => ({ value: model.code, name: model.code, swatch: null })),
     },
     {
       id: "f",
-      legend: "Φινίρισμα",
+      legend: t("finish"),
       size: "lg",
       value: resolved.f,
       options: resolved.model.variants.flatMap((variant) => {
@@ -153,25 +155,25 @@ export function octoSteps(data: OctoData, resolved: OctoResolved): readonly Step
 const BUILT_IN = "built-in";
 
 /** What the source does not say, said once: never filled in. */
-function silences(resolved: OctoResolved): readonly string[] {
+function silences(resolved: OctoResolved, text: ConfiguratorText): readonly string[] {
   const { model, group } = resolved;
-  if (group.installations.some((entry) => entry.id === BUILT_IN) && model.separate.length === 0) {
-    return ["Χωνευτό σώμα ή άλλο εξάρτημα εντοιχισμού: Κατόπιν ερωτήματος."];
-  }
+  if (group.installations.some((entry) => entry.id === BUILT_IN) && model.separate.length === 0) return [text.t("octo.builtIn")];
   const states = model.included.length + model.separate.length + model.combine.length;
-  return states === 0 ? ["Τι περιλαμβάνεται στη συσκευασία: Κατόπιν ερωτήματος."] : [];
+  return states === 0 ? [text.t("octo.package")] : [];
 }
 
-function listsOf(model: OctoModel): readonly SummaryList[] {
+function listsOf(model: OctoModel, text: ConfiguratorText): readonly SummaryList[] {
   const lists: SummaryList[] = [
-    { id: "included", title: "Περιλαμβάνεται", items: model.included },
-    { id: "separate", title: "Πωλείται χωριστά", items: model.separate },
-    { id: "combine", title: "Συνδυασμός", items: model.combine },
+    { id: "included", title: text.t("octo.included"), items: model.included },
+    { id: "separate", title: text.t("octo.separate"), items: model.separate },
+    { id: "combine", title: text.t("octo.combine"), items: model.combine },
   ];
   return lists.filter((list) => list.items.length > 0);
 }
 
-export function octoSummary(data: OctoData, resolved: OctoResolved): SummaryView {
+/** The summary of a choice; its saved item leads to the configurator's page in the page's language (`path`). */
+export function octoSummary(data: OctoData, resolved: OctoResolved, text: ConfiguratorText, path: string): SummaryView {
+  const { t } = text;
   const { model, variant, finish, group } = resolved;
   const fnLabel = data.functions.find((entry) => entry.id === resolved.fn)?.label ?? "";
   const installation = group.installations.map((entry) => entry.label).join(" · ");
@@ -187,14 +189,14 @@ export function octoSummary(data: OctoData, resolved: OctoResolved): SummaryView
     imageMode: "isolated",
     caption: variant.image?.alt ?? "",
     rows: [
-      { label: "Λειτουργία", value: fnLabel },
-      { label: "Τύπος", value: group.label },
-      ...(installation === "" ? [] : [{ label: "Τοποθέτηση", value: installation }]),
-      { label: "Μοντέλο", value: model.code },
-      { label: "Φινίρισμα", value: `${finish.name} · ${finish.code}` },
+      { label: t("octo.function"), value: fnLabel },
+      { label: t("type"), value: group.label },
+      ...(installation === "" ? [] : [{ label: t("octo.installation"), value: installation }]),
+      { label: t("octo.model"), value: model.code },
+      { label: t("finish"), value: `${finish.name} · ${finish.code}` },
     ],
-    lists: listsOf(model),
-    notes: silences(resolved),
+    lists: listsOf(model, text),
+    notes: silences(resolved, text),
     downloads: model.downloads,
     selection,
     save: {
@@ -204,7 +206,7 @@ export function octoSummary(data: OctoData, resolved: OctoResolved): SummaryView
       brand: "Zucchetti",
       ...(variant.image === null ? {} : { image: variant.image.src }),
       sel: selection,
-      href: octoHref({ fn: resolved.fn, g: resolved.g, m: resolved.m, f: resolved.f }),
+      href: octoHref({ fn: resolved.fn, g: resolved.g, m: resolved.m, f: resolved.f }, path),
     },
     enquiry: { id, label: `${data.name} · ${model.code} · ${selection}` },
     sourceUrl: model.sourceUrl,

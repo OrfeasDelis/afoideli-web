@@ -10,6 +10,7 @@ import type { ReactElement } from "react";
 import { SectionNav } from "@/components/floor-bath/detail";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
 import { collectionTrail } from "@/components/prototype/trails";
+import { useSiteLocale } from "@/components/site/i18n";
 import type { CollectionView } from "@/lib/content";
 import { CollectionHead } from "./CollectionHead";
 import { DocumentsSection } from "./DocumentsSection";
@@ -46,9 +47,12 @@ function Section({ id, view, family, configurator }: SectionProps): ReactElement
 
 export function StandardLayout({ collection: view, configurator, openIssues = [] }: CollectionPageProps): ReactElement {
   const ds = useTranslations("ds");
+  const t = useTranslations("site.collection");
+  const common = useTranslations("site.common");
+  const locale = useSiteLocale();
   const family = familyOf(view.category);
-  const sections = collectionSections(view, { configurator: configurator !== undefined });
-  const { trail, place } = collectionTrail(view.category, view.sub);
+  const sections = collectionSections(view, { configurator: configurator !== undefined }, t, common);
+  const { trail, place } = collectionTrail(view.category, view.sub, locale, common);
   const request = primaryRequest(view.enquiry.types, family);
   return (
     <main id="main" className="site-main fb-collection">
@@ -56,10 +60,10 @@ export function StandardLayout({ collection: view, configurator, openIssues = []
         view={view}
         trail={trail}
         place={place}
-        statements={headStatements(view, (application) => ds(`apps.${application}`))}
+        statements={headStatements(view, (application) => ds(`apps.${application}`), t)}
         request={request}
         images={stageImages(view)}
-        note={missingNote(view)}
+        note={missingNote(view, t, common)}
       />
       <SectionNav sections={sections} />
       <OpenIssues issues={openIssues} />

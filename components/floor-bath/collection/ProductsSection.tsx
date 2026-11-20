@@ -3,11 +3,12 @@
 // is left to the page, which states it once. A made-to-measure family's products are compositions: the same section
 // shows them as the editorial sequence (DECISIONS.md 2026-10-08), each photograph with its caption and door line, its
 // id the composition's slug, which the old composition addresses lead to.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Media, SIZES_FULL, SIZES_HALF } from "@/components/ds/Media";
 import { ModelCard } from "@/components/ds/ModelCard";
+import { countLabel } from "@/components/prototype/count-label";
 import { compositionCaption, doorLine, photoWidth } from "@/components/prototype/poetica-editorial";
-import { countLabel } from "@/components/prototype/trails";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";
 import { productUnits, type Family } from "./model";
@@ -30,7 +31,7 @@ function Composition({ card, index }: { readonly card: ProductCard; readonly ind
 }
 
 export function ProductsSection({ view, family }: { readonly view: CollectionView; readonly family: Family }): ReactElement {
-  const units = productUnits(family);
+  const units = productUnits(family, useTranslations("site.collection"), useTranslations("site.units"));
   const kicker = countLabel(view.products.total, units);
   if (family.products === "compositions") {
     return (

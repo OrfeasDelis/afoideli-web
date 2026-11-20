@@ -6,16 +6,17 @@
 // source page in credits.json. These are supplier photographs, review material until their publication rights are confirmed
 // (CLAUDE.md 3); they stand in until the client's own photographs replace them. Terrazzo is the system's tile look «Όψη
 // terrazzo», shown as an entry of its own because the business carries it as a category (Euval). The alternative text and the
-// crop position of the seven brand photographs are kept here, in one place, beside the file each names.
+// crop position of the seven brand photographs are kept here, in one place, beside the file each names, the alternative
+// text in Greek and in English (round 17: a photograph's description, which names the product it shows, is content, not
+// interface; no record holds it yet, and credits.json is written whole by the fetch script).
 import { demoImage } from "@/components/ds-preview/demo/assets";
 import { demo, localize } from "@/components/ds-preview/demo/data";
 import type { ImageView } from "@/components/ds/types";
 import { getCollection, getProduct } from "@/lib/content";
+import type { Locale } from "@/lib/content/constants";
 import credits from "@/public/categories/credits.json";
 import { CATEGORY_BRAND_LINES } from "./category-brands";
 import { navCategories, type NavCategoryId } from "./nav";
-
-const LANG = "el";
 
 export interface CategoryEntry {
   readonly id: string;
@@ -30,76 +31,113 @@ export interface CategoryEntry {
 /** The entries are nav.ts's category list (the menu, the mobile navigation, the footer and Home read the same one). */
 export type CategoryId = NavCategoryId;
 
-/** What each brand photograph shows, for its alternative text, and where its crop sits in a frame. */
-const WEB_PHOTOS: Readonly<Partial<Record<CategoryId, { readonly alt: string; readonly position: string }>>> = {
-  mirrors: { alt: "Στρογγυλός καθρέπτης Circus της Antonio Lupi με περιμετρικό φωτισμό, πίσω από επιδαπέδιο νιπτήρα", position: "50% 50%" },
-  enclosures: { alt: "Διαχωριστικό ντους Indissima Walk In της Inda από διάφανο γυαλί, σε ντους με επένδυση όψης terrazzo", position: "60% 50%" },
-  radiators: { alt: "Κάθετο θερμαντικό σώμα Terre της Tubes σε απόχρωση τερακότα, σε τοίχο στο χρώμα της άμμου", position: "60% 42%" },
-  shading: { alt: "Κεραμικά στοιχεία celosía Medes της Ceràmica Ferrés σε κόκκινο και ανοιχτό πηλό, σε γκρι φόντο", position: "45% 50%" },
-  terrazzo: { alt: "Πλάκα terrazzo 83.10 Koren της συλλογής Matheria της Euval, με δείγματα υφάσματος και πέτρας", position: "60% 50%" },
-  wellness: { alt: "Σάουνα και χαμάμ Yoku SH της Effe: ξύλινη καμπίνα με γυάλινη πρόσοψη", position: "55% 60%" },
-  parquet: { alt: "Ξύλινο δάπεδο Foyles της Original Parquet, με γυάλινη καράφα και ποτήρι", position: "35% 35%" },
+/** What each brand photograph shows, for its alternative text in each language, and where its crop sits in a frame. */
+const WEB_PHOTOS: Readonly<Partial<Record<CategoryId, { readonly alt: Readonly<Record<Locale, string>>; readonly position: string }>>> = {
+  mirrors: {
+    alt: {
+      el: "Στρογγυλός καθρέπτης Circus της Antonio Lupi με περιμετρικό φωτισμό, πίσω από επιδαπέδιο νιπτήρα",
+      en: "Antonio Lupi Circus round mirror with lighting around its edge, behind a floor-standing washbasin",
+    },
+    position: "50% 50%",
+  },
+  enclosures: {
+    alt: {
+      el: "Διαχωριστικό ντους Indissima Walk In της Inda από διάφανο γυαλί, σε ντους με επένδυση όψης terrazzo",
+      en: "Inda Indissima Walk In shower screen in clear glass, in a shower clad in a terrazzo look",
+    },
+    position: "60% 50%",
+  },
+  radiators: {
+    alt: {
+      el: "Κάθετο θερμαντικό σώμα Terre της Tubes σε απόχρωση τερακότα, σε τοίχο στο χρώμα της άμμου",
+      en: "Tubes Terre vertical radiator in a terracotta shade, on a sand-coloured wall",
+    },
+    position: "60% 42%",
+  },
+  shading: {
+    alt: {
+      el: "Κεραμικά στοιχεία celosía Medes της Ceràmica Ferrés σε κόκκινο και ανοιχτό πηλό, σε γκρι φόντο",
+      en: "Ceràmica Ferrés Medes ceramic celosía blocks in red and light clay, on a grey ground",
+    },
+    position: "45% 50%",
+  },
+  terrazzo: {
+    alt: {
+      el: "Πλάκα terrazzo 83.10 Koren της συλλογής Matheria της Euval, με δείγματα υφάσματος και πέτρας",
+      en: "Euval Matheria collection terrazzo slab 83.10 Koren, with fabric and stone samples",
+    },
+    position: "60% 50%",
+  },
+  wellness: {
+    alt: { el: "Σάουνα και χαμάμ Yoku SH της Effe: ξύλινη καμπίνα με γυάλινη πρόσοψη", en: "Effe Yoku SH sauna and hammam: a timber cabin with a glass front" },
+    position: "55% 60%",
+  },
+  parquet: {
+    alt: { el: "Ξύλινο δάπεδο Foyles της Original Parquet, με γυάλινη καράφα και ποτήρι", en: "Original Parquet Foyles wooden floor, with a glass carafe and a glass" },
+    position: "35% 35%",
+  },
 };
 
-/** A brand photograph of credits.json; null (the pending frame) when the category has no entry or no alternative text. */
-function webImage(id: CategoryId): ImageView {
+/** A brand photograph of credits.json in a language; null (the pending frame) when the category has no entry or no alternative text. */
+function webImage(id: CategoryId, locale: Locale): ImageView {
   const credit = credits.find((entry) => entry.id === id);
   const photo = WEB_PHOTOS[id];
   if (credit === undefined || photo === undefined) return null;
-  return { src: `/categories/${credit.file}`, width: credit.width, height: credit.height, alt: photo.alt, position: photo.position };
+  return { src: `/categories/${credit.file}`, width: credit.width, height: credit.height, alt: photo.alt[locale], position: photo.position };
 }
 
-function demoPhoto(photo: { readonly src: string; readonly alt: { readonly el: string; readonly en: string } }, position?: string): ImageView {
-  return demoImage(photo.src, localize(photo.alt, LANG), position);
+function demoPhoto(photo: { readonly src: string; readonly alt: { readonly el: string; readonly en: string } }, locale: Locale, position?: string): ImageView {
+  return demoImage(photo.src, localize(photo.alt, locale), position);
 }
 
-async function recordHero(slug: string): Promise<ImageView> {
-  return (await getCollection(LANG, slug))?.media.hero ?? null;
+async function recordHero(slug: string, locale: Locale): Promise<ImageView> {
+  return (await getCollection(locale, slug))?.media.hero ?? null;
 }
 
 /** The first photograph of a product record's gallery, or null when the record or the file is missing. */
-async function productFirstPhoto(slug: string): Promise<ImageView> {
-  return (await getProduct(LANG, slug))?.gallery[0] ?? null;
+async function productFirstPhoto(slug: string, locale: Locale): Promise<ImageView> {
+  return (await getProduct(locale, slug))?.gallery[0] ?? null;
 }
 
 /** The photograph of the demo model Highline at a position of its gallery, or null. */
-function highlinePhoto(index: number): ImageView {
+function highlinePhoto(index: number, locale: Locale): ImageView {
   const model = demo.models.find((entry) => entry.id === "highline" && "gallery" in entry);
   const photo = model !== undefined && "gallery" in model ? model.gallery?.[index] : undefined;
-  return photo === undefined ? null : demoPhoto(photo);
+  return photo === undefined ? null : demoPhoto(photo, locale);
 }
 
 /** Each of the five data-backed photographs is read from its record; where the record lacks it, the category shows its earlier photograph. */
-async function photographOf(id: CategoryId): Promise<ImageView> {
+async function photographOf(id: CategoryId, locale: Locale): Promise<ImageView> {
   switch (id) {
     case "tiles": {
       const sensiTerre = demo.collections.find((entry) => entry.id === "sensiterre")?.media.configurations;
       const hero = demo.collections.find((entry) => entry.id === "pierre-vive")?.media.hero;
-      if (sensiTerre !== undefined) return demoPhoto(sensiTerre);
-      return hero === undefined || hero === null ? null : demoPhoto(hero, "50% 62%");
+      if (sensiTerre !== undefined) return demoPhoto(sensiTerre, locale);
+      return hero === undefined || hero === null ? null : demoPhoto(hero, locale, "50% 62%");
     }
     case "sanitary":
-      return (await productFirstPhoto("ceramica-cielo-itaca-round-freestanding-washbasin")) ?? recordHero("ceramica-cielo-itaca");
+      return (await productFirstPhoto("ceramica-cielo-itaca-round-freestanding-washbasin", locale)) ?? recordHero("ceramica-cielo-itaca", locale);
     case "taps":
-      return (await getCollection(LANG, "fantini-nostromo"))?.media.card ?? recordHero("zucchetti-octo-x");
+      return (await getCollection(locale, "fantini-nostromo"))?.media.card ?? recordHero("zucchetti-octo-x", locale);
     case "furniture":
-      return highlinePhoto(3) ?? highlinePhoto(0);
+      return highlinePhoto(3, locale) ?? highlinePhoto(0, locale);
     case "kitchens":
-      return (await productFirstPhoto("scavolini-poetica-6")) ?? demoPhoto(demo.kitchen.media.hero, "50% 62%");
+      return (await productFirstPhoto("scavolini-poetica-6", locale)) ?? demoPhoto(demo.kitchen.media.hero, locale, "50% 62%");
     default:
-      return webImage(id);
+      return webImage(id, locale);
   }
 }
 
-export async function categoryEntries(): Promise<readonly CategoryEntry[]> {
+/** The category list with each category's brands and photograph, in the page's language. */
+export async function categoryEntries(locale: Locale): Promise<readonly CategoryEntry[]> {
   return Promise.all(
-    navCategories().map(async ({ id, label, href }) => ({ id, label, href, line: CATEGORY_BRAND_LINES[id] ?? "", image: await photographOf(id) })),
+    navCategories(locale).map(async ({ id, label, href }) => ({ id, label, href, line: CATEGORY_BRAND_LINES[id] ?? "", image: await photographOf(id, locale) })),
   );
 }
 
 /** One category's entry, with its photograph and brands; undefined for an id the list lacks. */
-export async function categoryEntry(id: string): Promise<CategoryEntry | undefined> {
-  return (await categoryEntries()).find((entry) => entry.id === id);
+export async function categoryEntry(id: string, locale: Locale): Promise<CategoryEntry | undefined> {
+  return (await categoryEntries(locale)).find((entry) => entry.id === id);
 }
 
 export interface PhotoCredit {
@@ -129,10 +167,10 @@ export interface PhotoSource {
 }
 
 /** The photographs of credits.json, in the order of the category list (the credits page prints one entry for each). */
-export function photoSources(): readonly PhotoSource[] {
-  return navCategories().flatMap(({ id, label, href }) => {
+export function photoSources(locale: Locale): readonly PhotoSource[] {
+  return navCategories(locale).flatMap(({ id, label, href }) => {
     const credit = credits.find((entry) => entry.id === id);
     if (credit === undefined) return [];
-    return [{ id, label, href, image: webImage(id), brand: credit.brand, collection: credit.collection, sourceUrl: credit.sourceUrl }];
+    return [{ id, label, href, image: webImage(id, locale), brand: credit.brand, collection: credit.collection, sourceUrl: credit.sourceUrl }];
   });
 }

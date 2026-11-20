@@ -4,9 +4,10 @@
 // Bath). Every brand in order, as its logo where the band can draw one (paper on ink, home.css) and otherwise as its name; a
 // link only when the brand has a page. The line is written twice for a seamless loop: the copy is hidden from assistive
 // technology and left out of the tab order, so each brand is named once. The movement can be stopped (WCAG 2.2.2): it pauses
-// under the pointer and with focus inside it, and has a «Παύση» button; a brand that takes focus is brought whole into view.
-// Under reduced motion it stands still as a grid (home.css) and the button is left out.
+// under the pointer and with focus inside it, and has a «Παύση» button (site.common.pause); a brand that takes focus is brought
+// whole into view. Under reduced motion it stands still as a grid (home.css) and the button is left out.
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 import { useState, type CSSProperties, type FocusEvent, type ReactElement } from "react";
 import { useMediaQuery } from "@/components/floor-bath/useMediaQuery";
 import { offsetToShow } from "./brand-line";
@@ -28,8 +29,6 @@ export interface BrandLineProps {
 const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
 const TITLE_ID = "home-brands-title";
 const LINE_ID = "home-brands-line";
-export const PAUSE_LABEL = "Παύση";
-export const PLAY_LABEL = "Αναπαραγωγή";
 
 interface ItemProps {
   readonly brand: LineBrand;
@@ -78,6 +77,7 @@ function showFocused(event: FocusEvent<HTMLDivElement>): void {
 }
 
 export function BrandLine({ brands }: BrandLineProps): ReactElement | null {
+  const t = useTranslations("site.common");
   const reduced = useMediaQuery(REDUCED_MOTION);
   const [paused, setPaused] = useState(false);
   if (brands.length === 0) return null;
@@ -85,11 +85,11 @@ export function BrandLine({ brands }: BrandLineProps): ReactElement | null {
     <div className="fb-home-brands" data-paused={paused ? "true" : undefined}>
       <div className="shell fb-home-brands__head">
         <p className="kicker" id={TITLE_ID}>
-          Brands
+          {t("brands")}
         </p>
         {reduced ? null : (
           <button type="button" className="hbtn fb-home-brands__toggle" aria-controls={LINE_ID} onClick={() => setPaused((now) => !now)}>
-            {paused ? PLAY_LABEL : PAUSE_LABEL}
+            {paused ? t("play") : t("pause")}
           </button>
         )}
       </div>

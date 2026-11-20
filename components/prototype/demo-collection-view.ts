@@ -9,18 +9,19 @@
 // The photograph slots are assigned by the entry's order: the hero (else the card), the card (else the hero), the next
 // two photographs as the portraits and a third as the wide one (one alone is the wide one), the editorial photograph in
 // the editorial block. Sizes, thicknesses and codes are the entry's, the thickness formatted as the site formats it.
+// Round 17: in the page's language, read from the entry's own English where it has it; a value the entry gives in Greek
+// alone (Pierre Vive's technical values, its source line and its open issues) is shown as the entry gives it.
 import * as z from "zod";
 import { demoFile, demoImage } from "@/components/ds-preview/demo/assets";
 import { brandName, demo, localize } from "@/components/ds-preview/demo/data";
-import { millimetres, PIERRE_VIVE_LEGEND } from "@/components/ds-preview/demo/props/format-matrix";
-import { APPLICATIONS, DOWNLOAD_TYPES, FORMAT_GROUPS } from "@/lib/content/constants";
+import { PIERRE_VIVE_LEGEND } from "@/components/ds-preview/demo/props/format-matrix";
+import { APPLICATIONS, DOWNLOAD_TYPES, FORMAT_GROUPS, type Locale } from "@/lib/content/constants";
 import type { CollectionView, FormatLegendView, ImageView, ProductCard, RefView, ShownView } from "@/lib/content";
 import { alternatesFor } from "@/lib/content/routes";
+import { formatMeasure, withUnit } from "@/lib/format";
+import { siteTranslator } from "./messages";
 import { brandHref, collectionHref, COLLECTION_IDS, DECOR_PAGES, modelHref } from "./nav";
 import { withPageLinks } from "./shown-links";
-
-const LANG = "el";
-const NBSP = " ";
 
 const Localized = z.union([z.string(), z.object({ el: z.string().optional(), en: z.string().optional() })]);
 type Localized = z.infer<typeof Localized>;
@@ -49,7 +50,7 @@ const DemoCollection = z.object({
   sub: z.string().nullable(),
   summary: Localized,
   intro: Localized.optional(),
-  facts: z.object({ el: z.array(z.string()) }),
+  facts: z.object({ el: z.array(z.string()), en: z.array(z.string()).optional() }),
   colours: z.array(z.object({ id: z.string(), name: z.string(), swatch: z.string() })).optional(),
   surfaces: z.array(z.object({ id: z.string(), name: z.string(), desc: Localized.optional(), thickness: z.array(z.number()).optional(), image: z.string().optional() })).optional(),
   material: z.record(z.string(), z.record(z.string(), z.object({ src: z.string(), swatch: z.string() }))).optional(),
@@ -109,8 +110,8 @@ export interface DemoCollectionPage {
   readonly openIssues: readonly string[];
 }
 
-/** Pierre Vive's legend, as its record would hold it (DECISIONS.md 1.6); the other entries have no size rows. */
-const LEGENDS: Readonly<Record<string, readonly { readonly badge?: string; readonly meaning: string }[]>> = { "pierre-vive": PIERRE_VIVE_LEGEND.el };
+/** Pierre Vive's legend, as its record would hold it (DECISIONS.md 1.6), in each language; the other entries have no size rows. */
+const LEGENDS: Readonly<Record<string, typeof PIERRE_VIVE_LEGEND>> = { "pierre-vive": PIERRE_VIVE_LEGEND };
 
 /** Where a photograph is held in its frame, as Pierre Vive's page held it. */
 const POSITIONS: Readonly<Record<string, Readonly<Record<string, string>>>> = { "pierre-vive": { hero: "50% 62%", editorial: "50% 55%" } };
@@ -118,25 +119,31 @@ const POSITIONS: Readonly<Record<string, Readonly<Record<string, string>>>> = { 
 /** The media keys that are not application photographs. */
 const RESERVED_MEDIA: ReadonlySet<string> = new Set(["hero", "card", "editorial"]);
 
-const text = (value: Localized | undefined): string => localize(value ?? "", LANG);
+/** A value of the entry in the page's language: its own text there, else its Greek. */
+const textIn =
+  (locale: Locale) =>
+  (value: Localized | undefined): string =>
+    localize(value ?? "", locale);
 
-function photo(entry: DemoCollection, key: string): ImageView | null | undefined {
+const millimetres = (value: number, locale: Locale): string => formatMeasure(value, "mm", locale);
+
+function photo(entry: DemoCollection, key: string, locale: Locale): ImageView | null | undefined {
   const source = entry.media[key];
   if (source === undefined) return undefined;
-  const base = demoImage(source.src, text(source.alt), POSITIONS[entry.id]?.[key]);
+  const base = demoImage(source.src, textIn(locale)(source.alt), POSITIONS[entry.id]?.[key]);
   if (base === null) return null;
-  const own = { href: collectionHref(entry.id), anchor: "#range" };
-  const rows = withPageLinks((source.shown ?? []).map(([role, product, size]) => ({ role, product, size })), own);
+  const own = { href: collectionHref(entry.id, locale), anchor: "#range" };
+  const rows = withPageLinks((source.shown ?? []).map(([role, product, size]) => ({ role, product, size })), locale, own);
   const shown: readonly ShownView[] = rows.map((row) => ({ role: row.role, product: row.product, size: row.size || null, ...(row.href === undefined ? {} : { href: row.href }) }));
   return shown.length === 0 ? base : { ...base, shown };
 }
 
-function media(entry: DemoCollection): CollectionView["media"] {
-  const hero = photo(entry, "hero") ?? photo(entry, "card") ?? null;
-  const card = photo(entry, "card") ?? hero;
+function media(entry: DemoCollection, locale: Locale): CollectionView["media"] {
+  const hero = photo(entry, "hero", locale) ?? photo(entry, "card", locale) ?? null;
+  const card = photo(entry, "card", locale) ?? hero;
   const rest = Object.keys(entry.media)
     .filter((key: string) => !RESERVED_MEDIA.has(key))
-    .map((key) => photo(entry, key) ?? null);
+    .map((key) => photo(entry, key, locale) ?? null);
   const [first, second, third] = rest;
   if (first !== undefined && second !== undefined) {
     return { card, hero, portraits: [first, second], ...(third === undefined ? {} : { wide: third }) };
@@ -144,12 +151,13 @@ function media(entry: DemoCollection): CollectionView["media"] {
   return { card, hero, ...(first === undefined ? {} : { wide: first }) };
 }
 
-/** What the entry states in a line of its own besides its facts: the sizes, the codes, the decoratives. */
-function keyFacts(entry: DemoCollection): CollectionView["keyFacts"] {
+/** What the entry states in a line of its own besides its facts: the sizes, the codes, the decoratives (site.demo labels). */
+function keyFacts(entry: DemoCollection, locale: Locale): CollectionView["keyFacts"] {
+  const t = siteTranslator(locale, "site.demo");
   return [
-    ...(entry.formatsText === undefined ? [] : [{ label: "Μεγέθη", value: entry.formatsText }]),
-    ...(entry.codes === undefined ? [] : [{ label: "Κωδικοί", value: entry.codes }]),
-    ...(entry.decoratives === undefined ? [] : [{ label: "Διακοσμητικά", value: entry.decoratives }]),
+    ...(entry.formatsText === undefined ? [] : [{ label: t("sizes"), value: entry.formatsText }]),
+    ...(entry.codes === undefined ? [] : [{ label: t("codes"), value: entry.codes }]),
+    ...(entry.decoratives === undefined ? [] : [{ label: t("decoratives"), value: entry.decoratives }]),
   ];
 }
 
@@ -166,13 +174,13 @@ function material(entry: DemoCollection): CollectionView["material"] {
   );
 }
 
-function formats(entry: DemoCollection): CollectionView["formats"] {
+function formats(entry: DemoCollection, locale: Locale): CollectionView["formats"] {
   return Object.fromEntries(
     Object.entries(entry.formats ?? {}).map(([surface, rows]) => [
       surface,
       rows.map((row) => ({
         format: row.format,
-        thickness: millimetres(row.thickness, LANG),
+        thickness: millimetres(row.thickness, locale),
         codes: row.codes,
         ...(row.grip === true ? { grip: true } : {}),
         ...(row.label === undefined ? {} : { label: row.label }),
@@ -181,37 +189,38 @@ function formats(entry: DemoCollection): CollectionView["formats"] {
   );
 }
 
-function legend(entry: DemoCollection): readonly FormatLegendView[] {
-  return (LEGENDS[entry.id] ?? []).map((item) => ({ badge: item.badge ?? "", meaning: item.meaning }));
+function legend(entry: DemoCollection, locale: Locale): readonly FormatLegendView[] {
+  return (LEGENDS[entry.id]?.[locale] ?? []).map((item) => ({ badge: item.badge ?? "", meaning: item.meaning }));
 }
 
 /** The decors as the collection's products: each has its own page; a decor whose thickness the source prints two ways shows its size only. */
-function products(entry: DemoCollection, brand: RefView, self: RefView): readonly ProductCard[] {
+function products(entry: DemoCollection, brand: RefView, self: RefView, locale: Locale): readonly ProductCard[] {
   return (entry.decors ?? []).map((decor) => ({
     id: decor.id,
     slug: DECOR_PAGES.find((page) => page.id === decor.id)?.slug ?? decor.id,
     name: decor.name,
     brand,
     collection: self,
-    type: text(decor.type),
+    type: textIn(locale)(decor.type),
     summary: "",
-    facts: decor.flag === true ? [`${decor.format}${NBSP}cm`] : [`${decor.format}${NBSP}cm`, millimetres(decor.thickness, LANG)],
+    facts: decor.flag === true ? [withUnit(decor.format, "cm")] : [withUnit(decor.format, "cm"), millimetres(decor.thickness, locale)],
     image: demoImage(decor.image, ""),
     imageMode: decor.media,
-    href: modelHref(decor.id),
+    href: modelHref(decor.id, locale),
   }));
 }
 
-function view(entry: DemoCollection): CollectionView {
-  const href = collectionHref(entry.id);
-  const brand: RefView = { slug: entry.brand, name: brandName(entry.brand), href: brandHref(entry.brand) };
+function view(entry: DemoCollection, locale: Locale): CollectionView {
+  const text = textIn(locale);
+  const href = collectionHref(entry.id, locale);
+  const brand: RefView = { slug: entry.brand, name: brandName(entry.brand), href: brandHref(entry.brand, locale) };
   const self: RefView = { slug: entry.id, name: entry.name, href };
   const summary = text(entry.summary);
-  const items = products(entry, brand, self);
-  const editorialPhoto = photo(entry, "editorial");
+  const items = products(entry, brand, self, locale);
+  const editorialPhoto = photo(entry, "editorial", locale);
   return {
     href,
-    alternates: alternatesFor(href),
+    alternates: alternatesFor(collectionHref(entry.id, "el")),
     seo: { title: entry.name, description: summary },
     id: entry.id,
     slug: entry.id,
@@ -222,22 +231,22 @@ function view(entry: DemoCollection): CollectionView {
     sub: entry.sub,
     summary,
     intro: text(entry.intro),
-    facts: entry.facts.el,
-    keyFacts: keyFacts(entry),
+    facts: entry.facts[locale] ?? entry.facts.el,
+    keyFacts: keyFacts(entry, locale),
     colours: (entry.colours ?? []).map((colour) => ({ id: colour.id, name: colour.name, swatch: demoImage(colour.swatch, "")?.src ?? null, status: "documented" as const })),
     surfaces: (entry.surfaces ?? []).map((surface) => ({
       id: surface.id,
       name: surface.name,
       ...(surface.desc === undefined ? {} : { desc: text(surface.desc) }),
-      thickness: (surface.thickness ?? []).map((value) => millimetres(value, LANG)),
+      thickness: (surface.thickness ?? []).map((value) => millimetres(value, locale)),
     })),
-    formats: formats(entry),
-    formatLegend: legend(entry),
+    formats: formats(entry, locale),
+    formatLegend: legend(entry, locale),
     material: material(entry),
     applications: entry.applications ?? [],
-    thickness: (entry.thickness ?? []).map((value) => millimetres(value, LANG)),
+    thickness: (entry.thickness ?? []).map((value) => millimetres(value, locale)),
     formatGroups: entry.formatGroups ?? [],
-    media: media(entry),
+    media: media(entry, locale),
     ...(entry.editorial === undefined
       ? {}
       : { editorial: { eyebrow: text(entry.editorial.eyebrow), title: text(entry.editorial.title), body: text(entry.editorial.body), image: editorialPhoto ?? null } }),
@@ -257,11 +266,11 @@ function view(entry: DemoCollection): CollectionView {
   };
 }
 
-/** The page of a demo collection by its id, or null when the dataset has no collection with a page by that id. */
-export function demoCollectionPage(id: string): DemoCollectionPage | null {
+/** The page of a demo collection by its id, in a language, or null when the dataset has no collection with a page by that id. */
+export function demoCollectionPage(id: string, locale: Locale): DemoCollectionPage | null {
   if (!DEMO_COLLECTION_IDS.includes(id)) return null;
   const found = demo.collections.find((entry) => entry.id === id);
   if (found === undefined) return null;
   const entry = DemoCollection.parse(found);
-  return { view: view(entry), openIssues: entry.flags ?? [] };
+  return { view: view(entry, locale), openIssues: entry.flags ?? [] };
 }

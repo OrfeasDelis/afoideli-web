@@ -1,33 +1,33 @@
 // A collection record's card in a listing (moved from RecordCollectionView, round 13 task B): the record's summary and
 // card photograph, with how many products it holds and how many options, both counted from the record. What the options
 // are called follows the record's category, as on its page: colours, finishes, or a kitchen's door types. Round 15: the
-// tile page's similar collections take the same card with what each record counts of itself (countedFacts).
+// tile page's similar collections take the same card with what each record counts of itself (countedFacts). Round 17: the
+// counts' words are messages, given in the page's language (CardWords).
 import { createElement, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ds/CollectionCard";
-import { doorTypes, familyOf, optionsWord, productUnits } from "@/components/floor-bath/collection/model";
+import { doorTypes, familyOf, familyWord, optionsWord, productUnits } from "@/components/floor-bath/collection/model";
+import { unitOf, type Translate } from "@/components/site/i18n";
 import type { CollectionView } from "@/lib/content";
+import type { Locale } from "@/lib/content/constants";
+import { countLabel } from "./count-label";
 import { collectionPageHref } from "./nav";
-import { countLabel } from "./trails";
 
-const OPTION_UNITS = {
-  colours: { one: "χρώμα", other: "χρώματα" },
-  finishes: { one: "φινίρισμα", other: "φινιρίσματα" },
-  "door-types": { one: "τύπος πόρτας", other: "τύποι πόρτας" },
-} as const;
+/** A card's words in the page's language: the site.collection and the site.units messages. */
+export interface CardWords {
+  readonly collection: Translate;
+  readonly units: Translate;
+}
 
-const COUNTED_UNITS = {
-  sizes: { one: "μέγεθος", other: "μεγέθη" },
-  surfaces: { one: "επιφάνεια", other: "επιφάνειες" },
-  thicknesses: { one: "πάχος", other: "πάχη" },
-} as const;
+/** Each family's unit for its options, by its key in site.units. */
+const OPTION_UNITS = { colours: "colours", finishes: "finishes", "door-types": "doorTypes" } as const;
 
 /** The options as a card counts them, «6 χρώματα», or in the source's own word when the record gives one, «8 υφές»; null for none. */
-export function optionCount(record: CollectionView): string | null {
+export function optionCount(record: CollectionView, words: CardWords): string | null {
   const family = familyOf(record.category);
   const options = family.options === "door-types" ? doorTypes(record).length : record.colours.length;
   if (options === 0) return null;
-  const own = optionsWord(record, family);
-  return own === optionsWord({ colours: [] }, family) ? countLabel(options, OPTION_UNITS[family.options]) : `${options} ${own.toLocaleLowerCase("el")}`;
+  const own = optionsWord(record, family, words.collection);
+  return own === familyWord(family, words.collection) ? countLabel(options, unitOf(words.units, OPTION_UNITS[family.options])) : `${options} ${own.toLocaleLowerCase("el")}`;
 }
 
 /** A count and its noun, or nothing for none. */
@@ -37,30 +37,30 @@ const counted = (value: number, unit: { readonly one: string; readonly other: st
  * What a record counts of itself, as the similar collections' cards state it: its options, its sizes (each size its rows
  * print once, across the surfaces), its surfaces and its thicknesses; a kind it has none of is left out.
  */
-export function countedFacts(record: CollectionView): readonly string[] {
-  const options = optionCount(record);
+export function countedFacts(record: CollectionView, words: CardWords): readonly string[] {
+  const options = optionCount(record, words);
   const sizes = new Set(Object.values(record.formats).flatMap((rows) => rows.map((row) => row.format))).size;
   return [
     ...(options === null ? [] : [options]),
-    ...counted(sizes, COUNTED_UNITS.sizes),
-    ...counted(record.surfaces.length, COUNTED_UNITS.surfaces),
-    ...counted(new Set(record.thickness).size, COUNTED_UNITS.thicknesses),
+    ...counted(sizes, unitOf(words.units, "sizes")),
+    ...counted(record.surfaces.length, unitOf(words.units, "surfaces")),
+    ...counted(new Set(record.thickness).size, unitOf(words.units, "thicknesses")),
   ];
 }
 
 /**
- * A collection record's card with what it counts of itself, at its page's address (the similar collections at a
- * collection page's foot), its image fetched for the grid's slot when `sizes` names one.
+ * A collection record's card with what it counts of itself, at its page's address in the page's language (the similar
+ * collections at a collection page's foot), its image fetched for the grid's slot when `sizes` names one.
  */
-export function countedCollectionCard(record: CollectionView, eager = false, sizes?: string): ReactElement {
+export function countedCollectionCard(record: CollectionView, locale: Locale, words: CardWords, eager = false, sizes?: string): ReactElement {
   return createElement(CollectionCard, {
     key: record.id,
     id: record.id,
     brand: record.brand.name,
     name: record.name,
-    href: collectionPageHref(record.slug),
+    href: collectionPageHref(record.slug, locale),
     summary: record.summary,
-    facts: countedFacts(record),
+    facts: countedFacts(record, words),
     colours: [],
     image: record.media.card,
     eager,
@@ -68,10 +68,11 @@ export function countedCollectionCard(record: CollectionView, eager = false, siz
   });
 }
 
-export function recordCollectionCard(record: CollectionView, href: string, eager = true): ReactElement {
+/** A collection record's card in a listing, at `href`, with how many products it holds and how many options. */
+export function recordCollectionCard(record: CollectionView, href: string, words: CardWords, eager = true): ReactElement {
   const family = familyOf(record.category);
-  const options = optionCount(record);
-  const facts = [...(record.products.total > 0 ? [countLabel(record.products.total, productUnits(family))] : []), ...(options === null ? [] : [options])];
+  const options = optionCount(record, words);
+  const facts = [...(record.products.total > 0 ? [countLabel(record.products.total, productUnits(family, words.collection, words.units))] : []), ...(options === null ? [] : [options])];
   return createElement(CollectionCard, {
     key: record.id,
     id: record.id,

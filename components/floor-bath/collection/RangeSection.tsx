@@ -10,16 +10,14 @@ import { SwatchGroup } from "@/components/ds/Swatch";
 import { materialsText } from "@/components/prototype/poetica-editorial";
 import type { CollectionView, SurfaceView } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";
-import { doorTypes, explorerProps, optionsWord, rangeTitle, showsExplorer, swatchOption, type Family } from "./model";
-
-/** Said where the range is a family's finishes and each product has a page of its own. */
-const FINISHES_NOTE = "Τα φινιρίσματα που αναγράφονται για κάθε είδος βρίσκονται στη σελίδα του.";
+import { doorTypes, explorerProps, familyWord, optionsWord, rangeTitle, showsExplorer, swatchOption, type Family } from "./model";
 
 /** The surfaces with their descriptions and thicknesses as recorded (also the tile layout's surfaces tab, round 15). */
 export function Surfaces({ surfaces }: { readonly surfaces: readonly SurfaceView[] }): ReactElement {
+  const t = useTranslations("site.collection");
   return (
     <div className="fb-collection-surfaces">
-      <h3 className="fb-collection-subhead">Επιφάνειες</h3>
+      <h3 className="fb-collection-subhead">{t("surfaces")}</h3>
       <dl>
         {surfaces.map((surface) => {
           const details = [surface.desc, surface.thickness.join(" / ")].filter((part) => part !== undefined && part !== "");
@@ -37,27 +35,29 @@ export function Surfaces({ surfaces }: { readonly surfaces: readonly SurfaceView
 
 export function RangeSection({ view, family }: { readonly view: CollectionView; readonly family: Family }): ReactElement {
   const ds = useTranslations("ds");
-  const title = rangeTitle(view, family);
+  const t = useTranslations("site.collection");
+  const title = rangeTitle(view, family, t);
   if (family.options === "door-types") {
     return (
-      <CollectionSection id="range" kicker="Υλικά" title={title}>
-        <p className="fb-collection-text">{materialsText(view.name, doorTypes(view))}</p>
+      <CollectionSection id="range" kicker={t("materials")} title={title}>
+        <p className="fb-collection-text">{materialsText(view.name, doorTypes(view), t)}</p>
       </CollectionSection>
     );
   }
-  const note = family.options === "finishes" && view.products.total > 0 ? FINISHES_NOTE : undefined;
+  // Said where the range is a family's finishes and each product has a page of its own.
+  const note = family.options === "finishes" && view.products.total > 0 ? t("finishesNote") : undefined;
   if (showsExplorer(view, family)) {
     return (
-      <CollectionSection id="range" kicker="Γκάμα" title={title} note={note}>
+      <CollectionSection id="range" kicker={t("range")} title={title} note={note}>
         <RangeExplorer {...explorerProps(view)} enquiryHref={view.enquiry.href} />
       </CollectionSection>
     );
   }
   // The source's own word for its options when the record gives one (Giant's «Υφές»), else the family's singular.
-  const own = optionsWord(view, family);
-  const legend = own !== optionsWord({ colours: [] }, family) ? own : family.options === "colours" ? ds("colour") : "Φινίρισμα";
+  const own = optionsWord(view, family, t);
+  const legend = own !== familyWord(family, t) ? own : family.options === "colours" ? ds("colour") : t("finish");
   return (
-    <CollectionSection id="range" kicker="Γκάμα" title={title} note={note}>
+    <CollectionSection id="range" kicker={t("range")} title={title} note={note}>
       <div className={view.colours.length > 0 && view.surfaces.length > 0 ? "fb-collection-range fb-collection-range--two" : "fb-collection-range"}>
         {view.colours.length > 0 ? <SwatchGroup legend={legend} options={view.colours.map(swatchOption)} size="lg" /> : null}
         {view.surfaces.length > 0 ? <Surfaces surfaces={view.surfaces} /> : null}

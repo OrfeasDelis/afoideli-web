@@ -4,6 +4,7 @@
 // recorded from afoideli.gr (status review). The form never sends and says so. The design's map embeds are external frames and
 // are not used; the directions link stays on the showrooms' cards.
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { EnquiryForm } from "@/components/ds/EnquiryForm";
@@ -11,29 +12,33 @@ import { Icon } from "@/components/ds/Icon";
 import { Plus } from "@/components/floor-bath/Plus";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
+import { useSiteLocale } from "@/components/site/i18n";
 import type { ShowroomView } from "@/lib/content";
 import { prototypeEnquiryFormProps } from "./enquiry-consent";
 import { showroomHref } from "./nav";
-import { HOME_TRAIL } from "./trails";
+import { showroomNumber } from "./ShowroomEntry";
+import { homeTrail } from "./trails";
 
 interface ContactViewProps {
   readonly showrooms: readonly ShowroomView[];
   readonly company: { readonly email: string; readonly web: string };
 }
 
-const DECK = "Στείλτε μας το αίτημά σας ή επισκεφθείτε ένα από τα showrooms.";
-
 export function ContactView({ showrooms, company }: ContactViewProps): ReactElement {
-  const form = prototypeEnquiryFormProps([{ lang: "el", type: "info", title: "Το αίτημά σας" }]);
+  const t = useTranslations("site.contactPage");
+  const common = useTranslations("site.common");
+  const ds = useTranslations("ds");
+  const locale = useSiteLocale();
+  const form = prototypeEnquiryFormProps([{ lang: locale, type: "info", title: common("yourEnquiry") }]);
   const email = emailLink(company.email);
   return (
     <SiteMain>
-      <PageHero variant="stack" trail={HOME_TRAIL} kicker="Ξεκινήστε από το αίτημά σας" title="Επικοινωνία" deck={DECK} />
+      <PageHero variant="stack" trail={homeTrail(locale, common)} kicker={t("kicker")} title={ds("contact")} deck={t("deck")} />
       <section className="contact-studio fb-contact-studio" id="enquiry" aria-labelledby="contact-details">
         <div className="shell contact-studio-grid">
           <aside>
-            <p className="kicker">Αίτημα</p>
-            <h2 id="contact-details">Στοιχεία επικοινωνίας</h2>
+            <p className="kicker">{common("enquiry")}</p>
+            <h2 id="contact-details">{t("details")}</h2>
             <div className="ad-contactlist site-contactlist">
               <a href={email.href}>
                 <Icon name="mail" className="ad-icon--sm" />
@@ -59,10 +64,10 @@ export function ContactView({ showrooms, company }: ContactViewProps): ReactElem
             ))}
             <div className="contact-location-list" id="showrooms">
               {showrooms.map((room, index) => (
-                <Link key={room.id} href={showroomHref(room.id)}>
+                <Link key={room.id} href={showroomHref(room.id, locale)}>
                   <span>{`${room.name} · ${room.address.join(", ")}`}</span>
                   <b>
-                    {`Showroom ${String(index + 1).padStart(2, "0")}`} <Plus />
+                    {common("showroomNumber", { number: showroomNumber(index) })} <Plus />
                   </b>
                 </Link>
               ))}

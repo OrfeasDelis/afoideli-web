@@ -3,14 +3,16 @@
 // fixed order: the title row, the photographs beside one column of blocks (the facts, the options, the action), then the
 // configurator when the page gives one in its slot, the technical data with the files, the related products and the
 // enquiry band. A block or section appears only when the record declares data for it; the facts state only what the
-// record states, each once; nothing branches on a slug or a brand. Content arrives only through the view.
+// record states, each once; nothing branches on a slug or a brand. Content arrives only through the view; the sheet's own
+// words are messages (site.product), given in the page's language by the component (round 17).
 import type { GalleryImage } from "@/components/ds/Gallery/types";
 import type { SwatchOption } from "@/components/ds/Swatch";
-import { HREF } from "@/components/prototype/nav";
 import { recordBack, type RecordBack } from "@/components/prototype/record-back";
 import type { FinishChoice } from "@/components/site/finish-link";
+import type { Translate } from "@/components/site/i18n";
 import { productPictures } from "@/components/site/product-pictures";
 import type { EnquiryType, OptionView, ProductView, SetScopeView } from "@/lib/content";
+import type { Locale } from "@/lib/content/constants";
 import { arrangeFacts, familyOf, gripName, legendLine, primaryRequest, swatchOption, type HeadFact } from "../collection/model";
 
 // ---------------------------------------------------------------- which blocks and sections
@@ -53,8 +55,6 @@ export interface SheetFacts {
   readonly scope?: SetScopeView;
 }
 
-const TYPE_LABEL = "Τύπος";
-
 function statesType(view: ProductView): boolean {
   return view.type.trim() !== "" && !keyOf(view.summary).includes(keyOf(view.type));
 }
@@ -63,8 +63,9 @@ function hasScope(scope: SetScopeView): boolean {
   return scope.included.length > 0 || scope.separate.length > 0 || scope.shown.length > 0;
 }
 
-export function sheetFacts(view: ProductView): SheetFacts {
-  const facts = arrangeFacts([...(statesType(view) ? [{ label: TYPE_LABEL, value: view.type }] : []), ...view.keyFacts]);
+/** The facts, the notes and the scope; `t` is the site.product messages, which name the type's label. */
+export function sheetFacts(view: ProductView, t: Translate): SheetFacts {
+  const facts = arrangeFacts([...(statesType(view) ? [{ label: t("factType"), value: view.type }] : []), ...view.keyFacts]);
   const stated = new Set([keyOf(view.summary), ...facts.flatMap((fact) => [keyOf(fact.value), keyOf(`${fact.label} ${fact.value}`)])]);
   const notes = view.features.filter((line) => !stated.has(keyOf(line)));
   const scope = view.scope !== undefined && hasScope(view.scope) ? view.scope : undefined;
@@ -78,8 +79,6 @@ export interface FinishGroup {
   readonly legend: string;
   readonly options: readonly SwatchOption[];
 }
-
-const FINISH_LEGEND = "Φινίρισμα";
 
 /** An option without its note, when the note is said once, as its group's legend. */
 function withoutNote({ value, name, swatch, status }: SwatchOption): SwatchOption {
@@ -109,11 +108,12 @@ function notesNameGroups(finishes: readonly OptionView[]): boolean {
  * supplier's groups, so the group's name is said once, as the legend, and not under every option; else one group, each
  * option with its note (its code) under its name. The three states stay the system's swatch's.
  */
-export function finishGroups(finishes: readonly OptionView[]): readonly FinishGroup[] {
+export function finishGroups(finishes: readonly OptionView[], t: Translate): readonly FinishGroup[] {
   if (finishes.length === 0) return [];
-  if (finishes.some((finish) => finish.group !== undefined)) return grouped(finishes, (finish) => finish.group ?? FINISH_LEGEND, true);
+  const legend = t("finish");
+  if (finishes.some((finish) => finish.group !== undefined)) return grouped(finishes, (finish) => finish.group ?? legend, true);
   if (notesNameGroups(finishes)) return grouped(finishes, (finish) => finish.note ?? "", false);
-  return [{ legend: FINISH_LEGEND, options: finishes.map(swatchOption) }];
+  return [{ legend, options: finishes.map(swatchOption) }];
 }
 
 /** How many options each of several groups shows before «Εμφάνιση όλων (n)». */
@@ -207,8 +207,8 @@ function stageMode(view: ProductView): StageMode {
 
 // ---------------------------------------------------------------- the plan
 
-export function sheetPlan(view: ProductView, slots: SheetSlots = NO_SLOTS): SheetPlan {
-  const facts = sheetFacts(view);
+export function sheetPlan(view: ProductView, t: Translate, slots: SheetSlots = NO_SLOTS): SheetPlan {
+  const facts = sheetFacts(view, t);
   const panel: Readonly<Record<PanelBlock, boolean>> = {
     facts: facts.facts.length > 0 || facts.notes.length > 0 || facts.scope !== undefined,
     options: view.finishes.length > 0 || view.formats.length > 0,
@@ -234,14 +234,13 @@ export function sheetRequest(view: ProductView): EnquiryType {
 }
 
 /** Where the trail leads back to: the brand's category page, else the view's own way back (a demo product's category page). */
-export function sheetBack(view: ProductView): RecordBack {
-  const back = recordBack(view.brand.slug);
-  return back.href === HREF.soon ? { href: view.back.href, label: view.back.label } : back;
+export function sheetBack(view: ProductView, locale: Locale): RecordBack {
+  return recordBack(view.brand.slug, locale) ?? { href: view.back.href, label: view.back.label };
 }
 
 /** The related products' heading: the collection's, when every one of them belongs to the product's collection. */
-export function relatedTitle(view: ProductView): string {
+export function relatedTitle(view: ProductView, t: Translate): string {
   const { collection } = view;
-  if (collection === null) return "Σχετικά προϊόντα";
-  return view.related.every((card) => card.collection?.slug === collection.slug) ? `Από τη συλλογή ${collection.name}` : "Σχετικά προϊόντα";
+  if (collection === null) return t("relatedTitle");
+  return view.related.every((card) => card.collection?.slug === collection.slug) ? t("fromCollection", { name: collection.name }) : t("relatedTitle");
 }

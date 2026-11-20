@@ -14,45 +14,51 @@ import { SaveToggle } from "@/components/ds/SaveButton";
 import { Shown } from "@/components/ds/Shown";
 import { FactRail, HeroMedia, LabHead, LabSection } from "@/components/floor-bath/detail";
 import { SiteMain } from "@/components/site/Rhythm";
+import type { Locale } from "@/lib/content/constants";
 import { EnquirySection } from "./EnquirySection";
-import { brandHref, categoryHref, categoryLabel, HREF } from "./nav";
+import { brandHref, categoryHref, categoryLabel, pageHref } from "./nav";
 import { withPageLinks } from "./shown-links";
 import { detailTrail } from "./trails";
 
-const LANG = "el";
 const kitchen = byId([demo.kitchen], "kover-kitchen-outdoor", "kitchen programme");
 
-export function KitchenView(): ReactElement {
+export function KitchenView({ locale }: { readonly locale: Locale }): ReactElement {
   const t = useTranslations("tpl.composition");
-  const composition = compositionProps([kitchen, { lang: LANG }]);
+  const ds = useTranslations("ds");
+  const common = useTranslations("site.common");
+  const page = useTranslations("site.kitchen");
+  const composition = compositionProps([kitchen, { lang: locale }]);
   const { drawing } = composition.media;
   return (
     <SiteMain>
       <LabHead
-        trail={detailTrail({ href: categoryHref("kitchens"), label: categoryLabel("kitchens") })}
+        trail={detailTrail(locale, common, { href: categoryHref("kitchens", locale), label: categoryLabel("kitchens", locale) })}
         current={composition.name}
-        brand={{ name: composition.brand, href: brandHref(kitchen.brand) }}
+        brand={{ name: composition.brand, href: brandHref(kitchen.brand, locale) }}
         note={t("eyebrow")}
         title={composition.name}
         deck={composition.summary}
         actions={
           <div className="fb-actions">
             <Button variant="primary" href="#enquiry">
-              Συζητήστε το έργο σας
+              {ds("discussProject")}
             </Button>
-            <SaveToggle variant="secondary" item={{ id: kitchen.id, kind: "model", name: composition.name, brand: composition.brand, href: HREF.kitchen, ...(composition.media.hero ? { image: composition.media.hero.src } : {}) }} />
+            <SaveToggle
+              variant="secondary"
+              item={{ id: kitchen.id, kind: "model", name: composition.name, brand: composition.brand, href: pageHref("kitchen", locale), ...(composition.media.hero ? { image: composition.media.hero.src } : {}) }}
+            />
           </div>
         }
       >
         <HeroMedia image={composition.media.hero} />
         <FactRail facts={composition.facts} />
       </LabHead>
-      <LabSection id="composition" kicker={t("eyebrow")} title="Σύνθεση και όψη">
+      <LabSection id="composition" kicker={t("eyebrow")} title={page("compositionTitle")}>
         <div className="fb-columns fb-columns--composition">
           <div className="fb-config-aside">
             <div>
               <h3 className="fb-columns__title">{t("inPhotograph")}</h3>
-              <Shown items={withPageLinks(composition.shown ?? [])} />
+              <Shown items={withPageLinks(composition.shown ?? [], locale)} />
             </div>
             <div>
               <h3 className="fb-columns__title">{t("integrates")}</h3>

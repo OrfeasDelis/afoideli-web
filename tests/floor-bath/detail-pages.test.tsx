@@ -8,8 +8,11 @@ import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { ConfigReadout, FactRail, LabSection, SectionNav } from "@/components/floor-bath/detail";
 import { KitchenView } from "@/components/prototype/KitchenView";
+import { siteTranslator } from "@/components/prototype/messages";
 import { detailTrail, productTrail } from "@/components/prototype/trails";
 import { renderClient } from "../behaviour/render-client.tsx";
+
+const common = siteTranslator("el", "site.common");
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
 class QuietObserver {
@@ -91,26 +94,40 @@ describe("the trails", () => {
   const labels = (trail: readonly { readonly label: string }[]): string[] => trail.map((item) => item.label);
 
   it("start at Home, then the category, then what lies between", () => {
-    expect(labels(detailTrail(back, { href: "/x", label: "Χ" }))).toEqual(["Αρχική", "Μπαταρίες", "Χ"]);
+    expect(labels(detailTrail("el", common, back, { href: "/x", label: "Χ" }))).toEqual(["Αρχική", "Μπαταρίες", "Χ"]);
+    const english = detailTrail("en", siteTranslator("en", "site.common"), { href: "/en/categories/taps", label: "Taps" });
+    expect(english).toEqual([
+      { href: "/en", label: "Home" },
+      { href: "/en/categories/taps", label: "Taps" },
+    ]);
   });
 
   it("add a product's collection only where the prototype has its page, and not twice", () => {
     const real = { slug: "fantini-nostromo", name: "Nostromo", href: "/collections/fantini-nostromo" };
-    expect(labels(productTrail(back, real))).toEqual(["Αρχική", "Μπαταρίες", "Nostromo"]);
-    expect(labels(productTrail({ href: real.href, label: "Nostromo" }, real))).toEqual(["Αρχική", "Nostromo"]);
+    expect(labels(productTrail(back, real, "el", common))).toEqual(["Αρχική", "Μπαταρίες", "Nostromo"]);
+    expect(labels(productTrail({ href: real.href, label: "Nostromo" }, real, "el", common))).toEqual(["Αρχική", "Nostromo"]);
     // Octo X has its collection page since the round 15 review; an old demo address, whose page stands elsewhere, has none.
-    expect(labels(productTrail(back, { slug: "zucchetti-octo-x", name: "Octo X", href: "/collections/zucchetti-octo-x" }))).toEqual(["Αρχική", "Μπαταρίες", "Octo X"]);
-    expect(labels(productTrail(back, { slug: "kore", name: "Kore", href: "/collections/kore" }))).toEqual(["Αρχική", "Μπαταρίες"]);
-    expect(labels(productTrail(back, null))).toEqual(["Αρχική", "Μπαταρίες"]);
+    expect(labels(productTrail(back, { slug: "zucchetti-octo-x", name: "Octo X", href: "/collections/zucchetti-octo-x" }, "el", common))).toEqual(["Αρχική", "Μπαταρίες", "Octo X"]);
+    expect(labels(productTrail(back, { slug: "kore", name: "Kore", href: "/collections/kore" }, "el", common))).toEqual(["Αρχική", "Μπαταρίες"]);
+    expect(labels(productTrail(back, null, "el", common))).toEqual(["Αρχική", "Μπαταρίες"]);
   });
 });
 
 describe("the kitchen page", () => {
   it("opens with one h1, the trail through the kitchens category, and the programme's own facts", () => {
-    const { container } = renderClient(<KitchenView />);
+    const { container } = renderClient(<KitchenView locale="el" />);
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(trailOf(container).slice(0, 2)).toEqual(["Αρχική", "Κουζίνες"]);
     expect(railOf(container).length).toBeGreaterThan(0);
     expect(container.querySelector("#composition")).not.toBeNull();
+  });
+
+  it("is the same page in English: the English trail, the section's English title and the action in English (round 17)", () => {
+    const { container } = renderClient(<KitchenView locale="en" />, { locale: "en" });
+    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
+    expect(trailOf(container).slice(0, 2)).toEqual(["Home", "Kitchens"]);
+    expect(screen.getByRole("heading", { level: 2, name: "Composition and elevation" })).toBeInTheDocument();
+    expect(screen.getAllByRole("link", { name: "Discuss your project" }).length).toBeGreaterThan(0);
+    expect(railOf(container).length).toBe(railOf(renderClient(<KitchenView locale="el" />).container).length);
   });
 });

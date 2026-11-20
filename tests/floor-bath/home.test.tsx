@@ -2,17 +2,24 @@
 // Round 13, task 2: Home's sections (components/floor-bath/home): the opener, the category tiles, the company band with its
 // sliding line of brands (the review of round 13), and the showroom cards.
 import "@testing-library/jest-dom/vitest";
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { BrandLine, PAUSE_LABEL, PLAY_LABEL, type LineBrand } from "@/components/floor-bath/home/BrandLine";
+import { BrandLine, type LineBrand } from "@/components/floor-bath/home/BrandLine";
 import { offsetToShow } from "@/components/floor-bath/home/brand-line";
 import { CategoriesSection, type CategoryTile } from "@/components/floor-bath/home/CategoriesSection";
 import { CompanyBand } from "@/components/floor-bath/home/CompanyBand";
 import { Hero, type HeroWorld } from "@/components/floor-bath/home/Hero";
 import { ShowroomsSection } from "@/components/floor-bath/home/ShowroomsSection";
+import { ServicesSection } from "@/components/floor-bath/home/ServicesSection";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
+
+/** The brand line's button, in the Greek messages (site.common.pause and play). */
+const PAUSE_LABEL = "Παύση";
+const PLAY_LABEL = "Αναπαραγωγή";
+/** Home's sections read their words from the messages, so each renders inside the page's language (Greek unless named). */
+const render = renderClient;
 
 const WORLDS: readonly HeroWorld[] = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Κουζίνες", "Wellness"].map((label, i) => ({
   id: `world-${i}`,
@@ -264,5 +271,34 @@ describe("ShowroomsSection", () => {
     renderClient(<ShowroomsSection showrooms={ROOMS} />);
     expect(screen.getByAltText("Το showroom στο Περιστέρι")).toBeInTheDocument();
     expect(screen.getAllByRole("img", { name: "Εικόνα σε αναμονή" })).toHaveLength(1);
+  });
+});
+
+describe("Home's sections in English (round 17)", () => {
+  const en = { locale: "en" } as const;
+
+  it("names the worlds' navigation, the categories, the company band and the services in English", () => {
+    renderClient(<Hero title="Afoi Deli: tiles" worlds={WORLDS} links={heroLinks} />, en);
+    expect(screen.getByRole("navigation", { name: "Product worlds" })).toBeInTheDocument();
+    cleanup();
+    renderClient(<CategoriesSection categories={TILES} allHref="/en/collections" />, en);
+    expect(screen.getByRole("heading", { level: 2, name: "Start with what you need." })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /All collections/ })).toHaveAttribute("href", "/en/collections");
+    cleanup();
+    renderClient(<CompanyBand showroomCount={2} categoryCount={12} brandCount={7} brands={LINE_BRANDS} partnersHref="/en/brands" />, en);
+    expect(screen.getAllByRole("definition").map((detail) => detail.textContent)).toEqual(["Athens showrooms", "Product categories", "Brands"]);
+    expect(screen.getByRole("link", { name: "Meet our partners" })).toHaveAttribute("href", "/en/brands");
+    expect(screen.getByRole("button", { name: "Pause" })).toBeInTheDocument();
+    cleanup();
+    const { container } = renderClient(<ServicesSection />, en);
+    expect([...container.querySelectorAll("h3")].map((heading) => heading.textContent)).toEqual(["Material edit", "Samples & comparison", "Specification support", "Project coordination"]);
+  });
+
+  it("words the showroom cards in English, the pending frame included", () => {
+    renderClient(<ShowroomsSection showrooms={[{ id: "kolonaki", name: "Kolonaki", address: ["Street 2"], href: "/en/showrooms/kolonaki", photo: null }]} />, en);
+    const card = screen.getByRole("link", { name: /Kolonaki/ });
+    expect(card).toHaveTextContent("Showroom 01");
+    expect(card).toHaveTextContent("Plan a visit");
+    expect(screen.getAllByRole("img", { name: "Image pending" })).toHaveLength(1);
   });
 });

@@ -90,7 +90,7 @@ const FLAGGED = { ...DECOR, id: "tv-mosaic", name: "Test Mosaic", flag: true };
 const facts = (view: ProductView): string[][] => view.keyFacts.map((fact) => [fact.label, fact.value]);
 
 describe("demoProductView, a furniture model with sizes", () => {
-  const view = demoProductView(FURNITURE, place("test-cabinet"));
+  const view = demoProductView(FURNITURE, place("test-cabinet"), "el");
 
   it("names the model, its brand and its way back, at its own address", () => {
     expect(view.id).toBe("test-cabinet");
@@ -155,7 +155,7 @@ describe("demoProductView, a furniture model with sizes", () => {
 });
 
 describe("demoProductView, a thin model", () => {
-  const view = demoProductView(THIN, place("test-basin", { back: { href: "/categories/sanitary", label: "Είδη υγιεινής" } }));
+  const view = demoProductView(THIN, place("test-basin", { back: { href: "/categories/sanitary", label: "Είδη υγιεινής" } }), "el");
 
   it("shows its one photograph with the line on its finish as the caption", () => {
     expect(view.gallery).toEqual([{ src: expect.stringMatching(/^\/_next\/static\/media\//), width: expect.any(Number), height: expect.any(Number), alt: "Νιπτήρας δοκιμής σε χώρο", caption: "Στη φωτογραφία: χρώμα δοκιμής" }]);
@@ -175,7 +175,7 @@ describe("demoProductView, a thin model", () => {
 });
 
 describe("demoProductView, a decor", () => {
-  const view = demoProductView(DECOR, place("pierre-vive-decor", { back: { href: "/categories/tiles", label: "Πλακάκια" }, collection: PIERRE_VIVE }));
+  const view = demoProductView(DECOR, place("pierre-vive-decor", { back: { href: "/categories/tiles", label: "Πλακάκια" }, collection: PIERRE_VIVE }), "el");
 
   it("belongs to its collection and states its size, thickness and codes as printed", () => {
     expect(view.collection).toEqual(PIERRE_VIVE);
@@ -193,7 +193,7 @@ describe("demoProductView, a decor", () => {
   });
 
   it("shows no thickness for a decor whose thickness the source prints two ways", () => {
-    const flagged = demoProductView(FLAGGED, place("pierre-vive-mosaic", { collection: PIERRE_VIVE }));
+    const flagged = demoProductView(FLAGGED, place("pierre-vive-mosaic", { collection: PIERRE_VIVE }), "el");
     expect(facts(flagged)).toEqual([
       ["Μέγεθος", `60×120${NB}cm`],
       ["Κωδικοί", "TV001–TV004"],
@@ -203,14 +203,14 @@ describe("demoProductView, a decor", () => {
 
 describe("demoProductView, at its boundary", () => {
   it("refuses an entry of another shape, naming the field", () => {
-    expect(() => demoProductView({ id: "x", brand: "kronos", type: "Τύπος" }, place("x"))).toThrow(/name/);
-    expect(() => demoProductView({ ...THIN, finishes: [{ id: "a", name: "A", swatch: null, status: "maybe" }] }, place("x"))).toThrow(/status/);
+    expect(() => demoProductView({ id: "x", brand: "kronos", type: "Τύπος" }, place("x"), "el")).toThrow(/name/);
+    expect(() => demoProductView({ ...THIN, finishes: [{ id: "a", name: "A", swatch: null, status: "maybe" }] }, place("x"), "el")).toThrow(/status/);
   });
 });
 
 describe("the dataset's products", () => {
   const page = (slug: string): ProductView => {
-    const view = demoProductPage(slug);
+    const view = demoProductPage(slug, "el");
     if (view === null) throw new Error(`no demo product ${slug}`);
     return view;
   };
@@ -218,13 +218,13 @@ describe("the dataset's products", () => {
   it("are the three models with a page and the six Pierre Vive decors, each at the address the listings link to", () => {
     expect(DEMO_PRODUCT_SLUGS).toEqual(["dave-cabinet-highline", "dave-cabinet-backwall", "flow", ...DECOR_PAGES.map((decor) => decor.slug)]);
     expect(DEMO_PRODUCT_SLUGS).toHaveLength(9);
-    for (const id of ["highline", "backwall", "flow"]) expect(DEMO_PRODUCT_SLUGS.map((slug) => page(slug).href)).toContain(modelHref(id));
-    for (const decor of DECOR_PAGES) expect(page(decor.slug).href).toBe(modelHref(decor.id));
+    for (const id of ["highline", "backwall", "flow"]) expect(DEMO_PRODUCT_SLUGS.map((slug) => page(slug).href)).toContain(modelHref(id, "el"));
+    for (const decor of DECOR_PAGES) expect(page(decor.slug).href).toBe(modelHref(decor.id, "el"));
   });
 
   it("answer nothing for a slug no demo product has", () => {
-    expect(demoProductPage("no-such")).toBeNull();
-    expect(demoProductPage("zucchetti-zox564")).toBeNull();
+    expect(demoProductPage("no-such", "el")).toBeNull();
+    expect(demoProductPage("zucchetti-zox564", "el")).toBeNull();
   });
 
   it("give Highline its five photographs, its finish tied to the photograph that names it, its facts, scope and files", () => {
@@ -266,7 +266,30 @@ describe("the dataset's products", () => {
       ["Πάχος", `9${NB}mm`],
       ["Κωδικοί", "PV136–PV139"],
     ]);
-    expect(view.related.map((card) => card.href)).toEqual(DECOR_PAGES.filter((decor) => decor.id !== "pv-vestige").map((decor) => decor.href));
+    expect(view.related.map((card) => card.href)).toEqual(DECOR_PAGES.filter((decor) => decor.id !== "pv-vestige").map((decor) => modelHref(decor.id, "el")));
     expect(facts(page("pierre-vive-mosaico-3x3")).map(([label]) => label)).toEqual(["Μέγεθος", "Κωδικοί"]);
+  });
+});
+
+describe("the demo products in English (round 17)", () => {
+  it("give the same product at its English address, with the English text the entry holds and the English labels", () => {
+    const view = demoProductView(DECOR, place("pierre-vive-decor", { collection: PIERRE_VIVE }), "en");
+    expect(view.type).toBe("Test decor");
+    expect(facts(view)).toEqual([
+      ["Size", `60×120${NB}cm`],
+      ["Thickness", `9${NB}mm`],
+      ["Codes", "TV001–TV004"],
+    ]);
+    expect(view.gallery.map((image) => image?.alt)).toEqual(["Test Decor, Test decor (Pierre Vive)"]);
+  });
+
+  it("link the dataset's products in English: the way back, the collection and the related products", () => {
+    const view = demoProductPage("pierre-vive-vestige", "en");
+    expect(view?.href).toBe("/en/products/pierre-vive-vestige");
+    expect(view?.back).toEqual({ href: "/en/categories/tiles", label: "Tiles", external: false });
+    expect(view?.collection?.href).toBe("/en/collections/pierre-vive");
+    expect(view?.related.every((card) => card.href.startsWith("/en/products/"))).toBe(true);
+    expect(view?.keyFacts.map((fact) => fact.label)).toEqual(["Size", "Thickness", "Codes"]);
+    expect(demoProductPage("no-such", "en")).toBeNull();
   });
 });

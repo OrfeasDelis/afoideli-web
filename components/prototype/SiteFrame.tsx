@@ -4,8 +4,8 @@
 // used to carry on Home: nothing in the styles reads it, and the header's variant comes from FrameNav through isHomePath below.
 import type { ReactElement, ReactNode } from "react";
 
-/** The addresses at which Home is served: the root, and the rewrite the middleware makes of it. */
-const HOME_PATHS: readonly string[] = ["/", "/el"];
+/** The addresses at which Home is served: the root, the rewrite the middleware makes of it, and English Home (round 17). */
+const HOME_PATHS: readonly string[] = ["/", "/el", "/en"];
 
 /** Whether the path is Home: the page whose opener photograph the header lies over (FrameNav reads it for the header's variant). */
 export function isHomePath(pathname: string): boolean {

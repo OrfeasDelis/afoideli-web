@@ -6,6 +6,16 @@ import type { DownloadView } from "@/components/ds/Downloads";
 import type { EnquiryContextItem } from "@/components/ds/EnquiryForm";
 import type { SwatchOption } from "@/components/ds/Swatch";
 import type { ImageView } from "@/components/ds/types";
+import type { Translate } from "@/components/site/i18n";
+
+/**
+ * A configurator's words in the page's language (round 17): the site.configurator messages, and the system's word for what
+ * the source does not state («Κατόπιν ερωτήματος», ds.onRequest). The component reads them and hands them to the logic.
+ */
+export interface ConfiguratorText {
+  readonly t: Translate;
+  readonly onRequest: string;
+}
 
 /** The summary's id: the selection bar on a phone leads back to it. */
 export const SUMMARY_ID = "site-config-summary";

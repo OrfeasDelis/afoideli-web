@@ -109,6 +109,10 @@ describe("the collection route", () => {
     await expect(CollectionRoute(params(old))).rejects.toThrow(`NEXT_REDIRECT;${address}`);
   });
 
+  it("leads the old demo address under /en to its record's English page (round 17)", async () => {
+    await expect(CollectionRoute({ params: Promise.resolve({ locale: "en", collection: "kore" }) })).rejects.toThrow("NEXT_REDIRECT;/en/collections/kronos-kore");
+  });
+
   it("answers Not found for a slug that names no served collection", async () => {
     await expect(CollectionRoute(params("no-such-collection"))).rejects.toThrow(/404/);
   });
@@ -117,12 +121,14 @@ describe("the collection route", () => {
   // enforces dynamicParams = false only for routes it prerendered: an unlisted slug reaches the page, whose lookups must
   // not read a property every object has (it led /collections/toString to a redirect to "function toString() …").
   it.each(["toString", "constructor", "__proto__", "hasOwnProperty", "valueOf"])("answers Not found for the slug %s, a name every object has", async (slug) => {
-    expect(collectionElsewhere(slug)).toBeUndefined();
+    expect(collectionElsewhere(slug, "el")).toBeUndefined();
+    expect(collectionElsewhere(slug, "en")).toBeUndefined();
     await expect(CollectionRoute(params(slug))).rejects.toThrow(/404/);
   });
 
   it("leads only the old demo addresses elsewhere: Octo X's collection address is its record's own page (round 15 review)", () => {
-    expect(collectionElsewhere("zucchetti-octo-x")).toBeUndefined();
-    expect(["kore", "giant", "crush"].map(collectionElsewhere)).toEqual(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"]);
+    expect(collectionElsewhere("zucchetti-octo-x", "el")).toBeUndefined();
+    expect(["kore", "giant", "crush"].map((slug) => collectionElsewhere(slug, "el"))).toEqual(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"]);
+    expect(["kore", "giant", "crush"].map((slug) => collectionElsewhere(slug, "en"))).toEqual(["/en/collections/kronos-kore", "/en/collections/kronos-giant", "/en/collections/kronos-crush"]);
   });
 });

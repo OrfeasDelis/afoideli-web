@@ -7,9 +7,10 @@
 // link stretched over the cell, its type line, its save toggle) with the finishes its record documents over its corner.
 // The page states the brand once, so the cells leave it out. Headings: the section's h2, each group's h3, each product's
 // h4 under its group.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { countLabel } from "@/components/prototype/trails";
+import { countLabel } from "@/components/prototype/count-label";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { productUnits, type Family } from "../model";
@@ -18,12 +19,11 @@ import { CELL_SIZES, groupAnchor, type ProductGroup } from "./model";
 
 type Units = ReturnType<typeof productUnits>;
 
-/** The jump links' own name: the page index above names the page's sections. */
-const INDEX_LABEL = "Προϊόντα ανά χρήση";
-
 function GroupIndex({ groups, units }: { readonly groups: readonly ProductGroup[]; readonly units: Units }): ReactElement {
+  const t = useTranslations("site.collection");
   return (
-    <nav className="fb-fit-index" aria-label={INDEX_LABEL}>
+    /* The jump links' own name: the page index above names the page's sections. */
+    <nav className="fb-fit-index" aria-label={t("productsByUse")}>
       <ul>
         {groups.map((group) => (
           <li key={group.id}>
@@ -86,7 +86,7 @@ export interface FittingsProductsProps {
 }
 
 export function FittingsProducts({ view, family, groups }: FittingsProductsProps): ReactElement {
-  const units = productUnits(family);
+  const units = productUnits(family, useTranslations("site.collection"), useTranslations("site.units"));
   return (
     <CollectionSection id="products" kicker={countLabel(view.products.total, units)} title={units.title} className="fb-fit-products">
       {groups.length > 1 ? <GroupIndex groups={groups} units={units} /> : null}

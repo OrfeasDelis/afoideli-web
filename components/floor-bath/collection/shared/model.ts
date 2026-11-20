@@ -4,8 +4,6 @@
 // or a brand.
 import type { CollectionView, ImageView } from "@/lib/content";
 
-export const SIMILAR_TITLE = "Παρόμοιες συλλογές";
-
 // ---------------------------------------------------------------- the opener's shape
 
 /** A hero at least this much wider than tall (4:3) can run to the window's edges. */

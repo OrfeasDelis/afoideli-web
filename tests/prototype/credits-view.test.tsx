@@ -19,12 +19,12 @@ describe("photoSources", () => {
   it("lists the seven photographs in the order of the category list", () => {
     const order = NAV_CATEGORY_IDS.filter((id) => credits.some((entry) => entry.id === id));
 
-    expect(photoSources().map((source) => source.id)).toEqual(order);
-    expect(photoSources()).toHaveLength(7);
+    expect(photoSources("el").map((source) => source.id)).toEqual(order);
+    expect(photoSources("el")).toHaveLength(7);
   });
 
   it("carries the brand, the collection and the source page of the record", () => {
-    for (const source of photoSources()) {
+    for (const source of photoSources("el")) {
       const entry = credits.find((candidate) => candidate.id === source.id);
       expect({ brand: source.brand, collection: source.collection, sourceUrl: source.sourceUrl }).toEqual({ brand: entry?.brand, collection: entry?.collection, sourceUrl: entry?.sourceUrl });
     }
@@ -49,7 +49,7 @@ describe("CreditsView", () => {
 
     expect(entries).toHaveLength(7);
     for (const entry of entries) {
-      const source = photoSources().find((candidate) => candidate.id === entry.id);
+      const source = photoSources("el").find((candidate) => candidate.id === entry.id);
       expect(entry).toHaveTextContent(`${source?.brand} · ${source?.collection}`);
       const link = within(entry as HTMLElement).getByRole("link", { name: "Πηγή" });
       expect(link).toHaveAttribute("href", source?.sourceUrl);
@@ -74,5 +74,18 @@ describe("CreditsView", () => {
 
     expect(container.querySelector('figure#shading a[href="/categories/shading"]')).not.toBeNull();
     expect(hrefs.filter((href) => href === "#" || href === "/soon")).toEqual([]);
+  });
+});
+
+describe("CreditsView in English (round 17)", () => {
+  it("has the same seven entries, the page's words in English and each category's English page", () => {
+    const { container } = renderClient(<CreditsView />, { locale: "en" });
+
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Photograph credits");
+    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent("7 photographs");
+    expect(container.querySelectorAll("figure")).toHaveLength(7);
+    expect(within(container.querySelector("figure#shading") as HTMLElement).getByRole("link", { name: "Source" })).toHaveAttribute("target", "_blank");
+    expect(container.querySelector('figure#shading a[href="/en/categories/shading"]')).not.toBeNull();
+    expect(container.querySelector("main")?.textContent ?? "").not.toMatch(/\p{Script=Greek}/u);
   });
 });

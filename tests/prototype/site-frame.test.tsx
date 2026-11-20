@@ -34,11 +34,11 @@ describe("SiteFrame", () => {
     expect(frameAt("/")).toHaveTextContent("content");
   });
 
-  it.each(["/", "/el"])("isHomePath names %s as Home", (path) => {
+  it.each(["/", "/el", "/en"])("isHomePath names %s as Home (English Home since round 17)", (path) => {
     expect(isHomePath(path)).toBe(true);
   });
 
-  it.each(["/contact", "/el/contact", "/elsewhere", "/en"])("isHomePath leaves %s out", (path) => {
+  it.each(["/contact", "/el/contact", "/elsewhere", "/en/contact", "/english"])("isHomePath leaves %s out", (path) => {
     expect(isHomePath(path)).toBe(false);
   });
 });

@@ -1,30 +1,37 @@
 // The four spaces the catalogue can be browsed by as well as by type (the user's round 8 decision, built in round 9): a space
-// is a Greek label and the categories of nav.ts's one list it gathers. Every category sits in a space; none fits nowhere.
+// is a name (messages, site.spaces, in the page's language) and the categories of nav.ts's one list it gathers. Every category sits in a space; none fits nowhere.
 // A space's collections follow the categories (a category's records are its collections), except Εξωτερικοί χώροι, whose
 // categories are only Σκίαστρα (no records): its collections are those whose source data states outdoor use, by the
 // `applications` (floor, wall, outdoor, pool, worktop) of the demo dataset and of the content records and, for the
 // kitchen, its summary («κουζίνα εξωτερικού χώρου»). Nothing is added by assumption: Μπαταρίες holds no kitchen faucet
 // today, so the kitchen has none.
 import { demo, localize } from "@/components/ds-preview/demo/data";
+import type { Translate } from "@/components/site/i18n";
 import { COLLECTION_IDS, NAV_CATEGORY_IDS, type NavCategoryId, type SpaceId } from "./nav";
 
 export interface Space {
   readonly id: SpaceId;
-  readonly label: string;
+  /** The space's name: its key in the site.spaces messages. */
+  readonly nameKey: string;
   readonly categoryIds: readonly NavCategoryId[];
   /** True when the space gathers the collections whose data states outdoor use, instead of those of its categories. */
   readonly outdoorUse?: true;
 }
 
 export const SPACES: readonly Space[] = [
-  { id: "bathroom", label: "Μπάνιο", categoryIds: ["sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators"] },
-  { id: "kitchen", label: "Κουζίνα", categoryIds: ["kitchens"] },
-  { id: "floors-walls", label: "Δάπεδα και τοίχοι", categoryIds: ["tiles", "terrazzo", "parquet"] },
-  { id: "outdoor", label: "Εξωτερικοί χώροι", categoryIds: ["shading"], outdoorUse: true },
+  { id: "bathroom", nameKey: "bathroom", categoryIds: ["sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators"] },
+  { id: "kitchen", nameKey: "kitchen", categoryIds: ["kitchens"] },
+  { id: "floors-walls", nameKey: "floorsWalls", categoryIds: ["tiles", "terrazzo", "parquet"] },
+  { id: "outdoor", nameKey: "outdoor", categoryIds: ["shading"], outdoorUse: true },
 ];
 
 export function spaceById(id: string): Space | undefined {
   return SPACES.find((space) => space.id === id);
+}
+
+/** A space's name in the page's language, from the site.spaces messages given. */
+export function spaceLabel(space: Space, t: Translate): string {
+  return t(space.nameKey);
 }
 
 /** A content record that is a collection, with the category its record names (CollectionCards.loadRecordCollectionRefs). */
@@ -43,7 +50,7 @@ export type SpaceCollectionRef =
   | { readonly kind: "tile" | "kitchen"; readonly id: string }
   | { readonly kind: "record"; readonly id: string; readonly category: NavCategoryId };
 
-/** The kitchen's summary states outdoor use in words; the programme has no `applications` field. */
+/** The kitchen's summary states outdoor use in words, in its Greek text; the programme has no `applications` field. */
 const kitchenStatesOutdoor = (): boolean => localize(demo.kitchen.summary, "el").includes("εξωτερικού χώρου");
 
 /** The records of one category, as space references. */
@@ -92,13 +99,4 @@ export function allCollectionRefs(records: readonly RecordCollectionRef[]): read
   });
   const rank = (ref: SpaceCollectionRef): number => NAV_CATEGORY_IDS.indexOf(collectionCategoryId(ref));
   return unique.map((ref, index) => ({ ref, index })).sort((a, b) => rank(a.ref) - rank(b.ref) || a.index - b.index).map(({ ref }) => ref);
-}
-
-/**
- * The one line of a space's tile on Home: how many categories it gathers («7 κατηγορίες»). The count is shorter than the
- * labels joined (seven names do not fit a tile four across) and cannot be cut mid-name; the names are on the space's page.
- */
-export function spaceTileLine(space: Space): string {
-  const count = space.categoryIds.length;
-  return `${count} ${count === 1 ? "κατηγορία" : "κατηγορίες"}`;
 }

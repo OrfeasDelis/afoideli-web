@@ -10,6 +10,7 @@ import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
 import { SectionNav } from "@/components/floor-bath/detail";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
 import { collectionTrail } from "@/components/prototype/trails";
+import { useSiteLocale } from "@/components/site/i18n";
 import { familyOf, headStatements, missingNote, primaryRequest } from "../model";
 import { ProductsSection } from "../ProductsSection";
 import type { CollectionPageProps } from "../props";
@@ -24,15 +25,18 @@ import { TileRange } from "./TileRange";
 
 export function TileLayout({ collection: view, configurator, openIssues = [], similar = [] }: CollectionPageProps): ReactElement {
   const ds = useTranslations("ds");
+  const t = useTranslations("site.collection");
+  const common = useTranslations("site.common");
+  const locale = useSiteLocale();
   const family = familyOf(view.category);
-  const { trail, place } = collectionTrail(view.category, view.sub);
+  const { trail, place } = collectionTrail(view.category, view.sub, locale, common);
   const request = primaryRequest(view.enquiry.types, family);
-  const statements = headStatements(view, (application) => ds(`apps.${application}`));
-  const note = missingNote(view);
+  const statements = headStatements(view, (application) => ds(`apps.${application}`), t);
+  const note = missingNote(view, t, common);
   const photos = tilePhotos(view);
-  const tabs = rangeTabs(view, family);
+  const tabs = rangeTabs(view, family, { t, common });
   const about = showsAbout(view, photos, statements, note);
-  const sections = tileSections(view, { about, photos: photos.gallery.length > 0, configurator: configurator !== undefined, similar: similar.length > 0 });
+  const sections = tileSections(view, { about, photos: photos.gallery.length > 0, configurator: configurator !== undefined, similar: similar.length > 0 }, { t, common });
   return (
     <main id="main" className="site-main fb-collection fb-collection--tile">
       <div className="shell fb-tile-crumb">

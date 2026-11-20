@@ -2,6 +2,7 @@
 // the records' (recorded from afoideli.gr, status review); the intro and the description are seed placeholders and are
 // shown with their [PLACEHOLDER] marker, as CLAUDE.md 4 says, so the client sees what copy is owed. No alt or caption is
 // taken from the record's media: it has no file, and a real photograph from public/showrooms/ takes the scene alt.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { Assist } from "@/components/ds/Assist";
@@ -12,30 +13,29 @@ import type { ImageView } from "@/components/ds/types";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { SiteMain } from "@/components/site/Rhythm";
+import { useSiteLocale } from "@/components/site/i18n";
 import type { ShowroomView } from "@/lib/content";
 import { showroomPhoto } from "@/lib/showroom-photos";
 import { EnquirySection } from "./EnquirySection";
-import { HREF, showroomHref } from "./nav";
-import { ShowroomEntry, showroomLinkLabel } from "./ShowroomEntry";
-import { HOME_TRAIL, SHOWROOMS_TRAIL } from "./trails";
+import { pageHref, showroomHref } from "./nav";
+import { ShowroomEntry } from "./ShowroomEntry";
+import { homeTrail, showroomsTrail } from "./trails";
 
 /** The index: the page intro with no sentence, both showrooms side by side, then the assist block. */
 export function ShowroomsView({ showrooms, assist }: { readonly showrooms: readonly ShowroomView[]; readonly assist: { readonly title: string; readonly body: string } }): ReactElement {
+  const t = useTranslations("site.showroomsPage");
+  const common = useTranslations("site.common");
+  const locale = useSiteLocale();
   return (
     <SiteMain>
-      <PageHero
-        trail={HOME_TRAIL}
-        kicker={`${showrooms.length} showrooms στην Αθήνα`}
-        title="Showrooms"
-        deck="Επιλέξτε showroom για τη διεύθυνση, τις ώρες λειτουργίας και το τηλέφωνό του."
-      />
-      <section className="shell showroom-grid showroom-grid-equal fb-showroom-grid" aria-label="Showrooms">
+      <PageHero trail={homeTrail(locale, common)} kicker={t("kicker", { count: showrooms.length })} title={common("showrooms")} deck={t("deck")} />
+      <section className="shell showroom-grid showroom-grid-equal fb-showroom-grid" aria-label={common("showrooms")}>
         {showrooms.map((room, index) => (
-          <ShowroomEntry key={room.id} room={room} index={index} enquiryHref={`${showroomHref(room.id)}#enquiry`} />
+          <ShowroomEntry key={room.id} room={room} index={index} enquiryHref={`${showroomHref(room.id, locale)}#enquiry`} />
         ))}
       </section>
       <div className="ad-wrap">
-        <Assist title={assist.title} body={assist.body} visitHref={HREF.contact} />
+        <Assist title={assist.title} body={assist.body} visitHref={pageHref("contact", locale)} />
       </div>
     </SiteMain>
   );
@@ -65,13 +65,17 @@ function card(room: ShowroomView, enquiryHref: string): ReactElement {
 
 /** A showroom's page: back link, title row, photograph, card beside the description, the form, the other showroom. */
 export function ShowroomPageView({ room, other, showrooms }: ShowroomPageViewProps): ReactElement {
+  const t = useTranslations("site.showroomsPage");
+  const common = useTranslations("site.common");
+  const ds = useTranslations("ds");
+  const locale = useSiteLocale();
   const photo = showroomPhoto(room.id);
-  const image: ImageView = photo === null ? null : { ...photo, alt: `Το showroom στο ${room.name}` };
+  const image: ImageView = photo === null ? null : { ...photo, alt: common("showroomAlt", { name: room.name }) };
   return (
     <SiteMain>
-      <PageHero trail={SHOWROOMS_TRAIL} kicker="Showroom" title={room.name} {...(room.intro === undefined || room.intro === "" ? {} : { deck: room.intro })}>
+      <PageHero trail={showroomsTrail(locale, common)} kicker={common("showroom")} title={room.name} {...(room.intro === undefined || room.intro === "" ? {} : { deck: room.intro })}>
         <a className="button" href="#enquiry">
-          Κλείστε ραντεβού
+          {ds("book")}
         </a>
       </PageHero>
       <div className="ad-wrap">
@@ -92,19 +96,14 @@ export function ShowroomPageView({ room, other, showrooms }: ShowroomPageViewPro
           </div>
         </div>
       </div>
-      <EnquirySection
-        type="showroom"
-        title={`Κλείστε ραντεβού στο ${room.name}`}
-        showroom={room.id}
-        showrooms={showrooms.map((entry) => ({ id: entry.id, name: entry.name }))}
-      />
+      <EnquirySection type="showroom" title={t("bookAt", { name: room.name })} showroom={room.id} showrooms={showrooms.map((entry) => ({ id: entry.id, name: entry.name }))} />
       {other === null ? null : (
         <section className="shell fb-showroom-other" aria-labelledby="showroom-other">
-          <SectionHeading id="showroom-other" kicker="Showrooms" title={`Επισκεφθείτε και το showroom στο ${other.name}`} />
+          <SectionHeading id="showroom-other" kicker={common("showrooms")} title={t("alsoVisit", { name: other.name })} />
           <div className="ad-cols">
             <div className="ad-span-6 ad-stack">
-              {card(other, `${showroomHref(other.id)}#enquiry`)}
-              <ArrowLink href={showroomHref(other.id)}>{showroomLinkLabel(other.name)}</ArrowLink>
+              {card(other, `${showroomHref(other.id, locale)}#enquiry`)}
+              <ArrowLink href={showroomHref(other.id, locale)}>{common("showroomLink", { name: other.name })}</ArrowLink>
             </div>
           </div>
         </section>

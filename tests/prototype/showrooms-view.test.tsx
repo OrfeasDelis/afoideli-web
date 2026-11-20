@@ -7,7 +7,7 @@ import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { ShowroomPageView, ShowroomsView } from "@/components/prototype/ShowroomViews";
-import { HREF, showroomHref } from "@/components/prototype/nav";
+import { pageHref, showroomHref } from "@/components/prototype/nav";
 import type { ShowroomView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 
@@ -37,8 +37,10 @@ const hrefs = (container: HTMLElement): (string | null)[] => [...container.query
 
 describe("nav addresses", () => {
   it("leads Showrooms to its index and each showroom to its page", () => {
-    expect(HREF.showrooms).toBe("/showrooms");
-    expect(showroomHref("kolonaki")).toBe("/showrooms/kolonaki");
+    expect(pageHref("showrooms", "el")).toBe("/showrooms");
+    expect(showroomHref("kolonaki", "el")).toBe("/showrooms/kolonaki");
+    expect(pageHref("showrooms", "en")).toBe("/en/showrooms");
+    expect(showroomHref("kolonaki", "en")).toBe("/en/showrooms/kolonaki");
   });
 });
 
@@ -108,5 +110,25 @@ describe("ShowroomPageView", () => {
     expect(screen.getByRole("heading", { level: 2, name: "Επισκεφθείτε και το showroom στο Κολωνάκι" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Δείτε το showroom στο Κολωνάκι" })).toHaveAttribute("href", "/showrooms/kolonaki");
     expect(hrefs(container).filter((href) => href === "#" || href === "/soon")).toEqual([]);
+  });
+});
+
+describe("the showroom pages in English (round 17)", () => {
+  it("word the index in English and lead to the English pages", () => {
+    const { container } = renderClient(<ShowroomsView showrooms={rooms} assist={assist} />, { locale: "en" });
+    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent("2 showrooms in Athens");
+    expect(container.querySelector('.crumb a[href="/en"]')).toHaveTextContent("Home");
+    expect(screen.getByRole("link", { name: "See the showroom in Κολωνάκι" })).toHaveAttribute("href", "/en/showrooms/kolonaki");
+    expect(hrefs(container)).toContain("/en/showrooms/peristeri#enquiry");
+    expect(hrefs(container).filter((href) => href?.startsWith("/") && href !== "/en" && !/^\/en[/?#]/u.test(href))).toEqual([]);
+  });
+
+  it("word a showroom's page in English, its form preset as in Greek", () => {
+    const { container } = renderClient(<ShowroomPageView room={peristeri} other={kolonaki} showrooms={rooms} />, { locale: "en" });
+    expect(screen.getByRole("link", { name: /Showrooms/ })).toHaveAttribute("href", "/en/showrooms");
+    expect(screen.getAllByRole("link", { name: "Book a visit" }).some((link) => link.getAttribute("href") === "#enquiry")).toBe(true);
+    expect(screen.getByText("Book a visit in Περιστέρι")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "Also visit the showroom in Κολωνάκι" })).toBeInTheDocument();
+    expect(container.querySelector<HTMLSelectElement>('select[name="showroom"]')?.value).toBe("peristeri");
   });
 });

@@ -4,6 +4,7 @@
 // selection to the list with every choice, and ask about it with every choice attached to the enquiry form. A polite
 // status line announces the configuration after each change. No price and no availability appear: the system's
 // availability line is the enquiry's.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button } from "@/components/ds/Button";
 import { Downloads } from "@/components/ds/Downloads";
@@ -30,6 +31,7 @@ function frameOf({ image, imageMode }: SummaryView): "4x5" | "3x2" {
 }
 
 export function Summary({ summary }: SummaryProps): ReactElement {
+  const t = useTranslations("site.configurator");
   const { title, code } = summary;
   const ask = (): void => {
     prefillEnquiry({ type: "info", context: [summary.enquiry], focus: true });
@@ -51,7 +53,8 @@ export function Summary({ summary }: SummaryProps): ReactElement {
         <p className="type-body">{summary.kind}</p>
         {code === null ? null : (
           <p className="site-config__code type-body">
-            Κωδικός <span className="ad-tech">{code}</span>
+            {`${t("code")} `}
+            <span className="ad-tech">{code}</span>
           </p>
         )}
       </div>
@@ -71,13 +74,13 @@ export function Summary({ summary }: SummaryProps): ReactElement {
       {summary.notes.map((note) => (
         <p key={note} className="site-config__note ad-caption">
           <Icon name="info" className="ad-icon--sm" />
-          <span>{`Δεν αναφέρεται στην πηγή. ${note}`}</span>
+          <span>{t("notInSource", { note })}</span>
         </p>
       ))}
       <div className="site-config__actions">
         <SaveToggle variant="secondary" block item={summary.save} />
         <Button variant="primary" size="lg" block behaviour={{ onClick: ask }}>
-          Ρωτήστε για αυτή τη διαμόρφωση
+          {t("askAbout")}
         </Button>
       </div>
     </div>
@@ -89,10 +92,11 @@ export function Summary({ summary }: SummaryProps): ReactElement {
  * steps and from 1024px they sit under the summary, in its column (styles/site.css).
  */
 export function Documents({ summary, enquiryHref }: DocumentsProps): ReactElement {
+  const t = useTranslations("site.configurator");
   return (
     <section className="site-config__documents" aria-labelledby="site-config-documents">
       <h3 id="site-config-documents" className="type-h3">
-        Έγγραφα
+        {t("documents")}
       </h3>
       <Downloads items={summary.downloads} enquiryHref={enquiryHref} />
     </section>

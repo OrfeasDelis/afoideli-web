@@ -2,11 +2,13 @@
 // name is the string its h1 shows, found in the same data; a title never carries the placeholder marker.
 import { describe, expect, it } from "vitest";
 import {
+  alternatesMeta,
   brandTitle,
   categoryTitle,
   cleanTitle,
   collectionTitle,
   KITCHEN_TITLE,
+  pageMeta,
   sanitarySubTitle,
   siteTitle,
   tileSubTitle,
@@ -47,8 +49,8 @@ describe("titleMeta", () => {
 describe("the names of the pages built from the demo dataset", () => {
   // A product page's name is its view's (tests/prototype/product-routing.test.tsx), for the demo products as for records.
   it("are the category, brand, collection and kitchen names the views show", () => {
-    expect(categoryTitle("sanitary")).toBe("Είδη υγιεινής");
-    expect(categoryTitle("not-a-category")).toBeUndefined();
+    expect(categoryTitle("sanitary", "el")).toBe("Είδη υγιεινής");
+    expect(categoryTitle("not-a-category", "el")).toBeUndefined();
     expect(brandTitle("kronos")).toBe("Kronos");
     expect(brandTitle("nope")).toBeUndefined();
     expect(collectionTitle("pierre-vive")).toBe("Pierre Vive");
@@ -57,14 +59,47 @@ describe("the names of the pages built from the demo dataset", () => {
   });
 
   it("name a sub page by its look or ware, then its category", () => {
-    expect(sanitarySubTitle("washbasins")).toBe("Νιπτήρες · Είδη υγιεινής");
-    expect(sanitarySubTitle("nope")).toBeUndefined();
-    expect(tileSubTitle("terrazzo")).toMatch(/ · Πλακάκια$/);
-    expect(tileSubTitle("nope")).toBeUndefined();
+    expect(sanitarySubTitle("washbasins", "el")).toBe("Νιπτήρες · Είδη υγιεινής");
+    expect(sanitarySubTitle("nope", "el")).toBeUndefined();
+    expect(tileSubTitle("terrazzo", "el")).toMatch(/ · Πλακάκια$/);
+    expect(tileSubTitle("nope", "el")).toBeUndefined();
   });
 
   it("never contain the placeholder marker", () => {
-    const names = [categoryTitle("tiles"), brandTitle("florim"), collectionTitle("kore"), KITCHEN_TITLE, sanitarySubTitle("wc"), sanitarySubTitle("baths")];
+    const names = [categoryTitle("tiles", "el"), brandTitle("florim"), collectionTitle("kore"), KITCHEN_TITLE, sanitarySubTitle("wc", "el"), sanitarySubTitle("baths", "el")];
     for (const name of names) expect(name).not.toContain("[PLACEHOLDER]");
+  });
+});
+
+describe("the names in English (round 17)", () => {
+  it("name the category and sub pages in English, the brand and collection as the manufacturer writes them", () => {
+    expect(categoryTitle("sanitary", "en")).toBe("Sanitary ware");
+    expect(sanitarySubTitle("washbasins", "en")).toBe("Washbasins · Sanitary ware");
+    expect(tileSubTitle("terrazzo", "en")).toMatch(/ · Tiles$/);
+    expect(categoryTitle("not-a-category", "en")).toBeUndefined();
+  });
+});
+
+describe("a page's language versions (round 17)", () => {
+  it("names the page's own address as canonical, both languages and the Greek page as x-default", () => {
+    expect(alternatesMeta("/brands/kronos", "el")).toEqual({
+      canonical: "/brands/kronos",
+      languages: { el: "/brands/kronos", en: "/en/brands/kronos", "x-default": "/brands/kronos" },
+    });
+    expect(alternatesMeta("/brands/kronos", "en")).toEqual({
+      canonical: "/en/brands/kronos",
+      languages: { el: "/brands/kronos", en: "/en/brands/kronos", "x-default": "/brands/kronos" },
+    });
+  });
+
+  it("gives Home its root and /en, and a named page its title beside its versions", () => {
+    expect(alternatesMeta("/", "en")).toEqual({ canonical: "/en", languages: { el: "/", en: "/en", "x-default": "/" } });
+    expect(pageMeta("Showrooms", "/showrooms", "en")).toEqual({
+      title: "Showrooms",
+      alternates: { canonical: "/en/showrooms", languages: { el: "/showrooms", en: "/en/showrooms", "x-default": "/showrooms" } },
+    });
+    expect(pageMeta("[PLACEHOLDER]", "/contact", "el")).toEqual({
+      alternates: { canonical: "/contact", languages: { el: "/contact", en: "/en/contact", "x-default": "/contact" } },
+    });
   });
 });

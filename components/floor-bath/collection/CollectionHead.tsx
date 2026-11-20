@@ -3,6 +3,7 @@
 // step, the record's introduction in ink at the body size, its fact sentences, the facts it states as a label-and-value
 // list, the one primary action and the save toggle; on the right the photographs the record has as one stage (the
 // system's gallery with its thumbnails), or the one photograph with its caption, or the system's placeholder.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { EnquiryAction } from "@/components/ds/Button";
 import { Media, SIZES_HALF } from "@/components/ds/Media";
@@ -36,12 +37,13 @@ function stageImage(image: ImageView): StageImage {
 }
 
 function Stage({ images }: { readonly images: readonly ImageView[] }): ReactElement {
+  const t = useTranslations("site.common");
   const [first] = images;
   if (first === undefined) return <Media image={null} ratio="3x2" />;
   if (images.length > 1) {
     return (
       <>
-        <h2 className="ad-sr">Φωτογραφίες</h2>
+        <h2 className="ad-sr">{t("photos")}</h2>
         <HeadGallery images={images.map(stageImage)} />
       </>
     );

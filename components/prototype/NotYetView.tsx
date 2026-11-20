@@ -1,25 +1,28 @@
 // The one page every link the prototype does not build leads to, composed like the plan's Not found page: a page intro
 // and a button row with a primary button to Home and a secondary one to the products (the categories on Home), as the Not found page does.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button } from "@/components/ds/Button";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
-import { HREF } from "./nav";
-import { HOME_TRAIL } from "./trails";
-
-export const NOT_YET_TITLE = "Η σελίδα ετοιμάζεται";
+import { useSiteLocale } from "@/components/site/i18n";
+import { pageHref } from "./nav";
+import { homeTrail } from "./trails";
 
 export function NotYetView(): ReactElement {
+  const t = useTranslations("site.notYet");
+  const common = useTranslations("site.common");
+  const locale = useSiteLocale();
   return (
     <SiteMain>
-      <PageHero trail={HOME_TRAIL} kicker="Πρωτότυπο" title={NOT_YET_TITLE} deck="Αυτή η σελίδα δεν είναι ακόμη στο πρωτότυπο." />
+      <PageHero trail={homeTrail(locale, common)} kicker={t("kicker")} title={t("title")} deck={t("deck")} />
       <div className="ad-wrap">
         <div className="ad-btnrow">
-          <Button href={HREF.home} variant="primary">
-            Αρχική
+          <Button href={pageHref("home", locale)} variant="primary">
+            {common("home")}
           </Button>
-          <Button href={HREF.categories} variant="secondary">
-            Προϊόντα
+          <Button href={pageHref("categories", locale)} variant="secondary">
+            {common("products")}
           </Button>
         </div>
       </div>

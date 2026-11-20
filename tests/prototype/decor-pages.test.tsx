@@ -12,7 +12,7 @@ import { demo } from "@/components/ds-preview/demo/data";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
 import { ProductSheet } from "@/components/floor-bath/product";
 import { demoProductPage } from "@/components/prototype/demo-product-view";
-import { DECOR_PAGES, decorPage, HREF, modelHref, searchHref } from "@/components/prototype/nav";
+import { DECOR_PAGES, decorPage, isSoon, modelHref, searchHref } from "@/components/prototype/nav";
 import type { ProductView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 
@@ -37,7 +37,7 @@ const NB = " ";
 
 function decorView(id: string): ProductView {
   const page = DECOR_PAGES.find((entry) => entry.id === id);
-  const view = page === undefined ? null : demoProductPage(page.slug);
+  const view = page === undefined ? null : demoProductPage(page.slug, "el");
   if (view === null) throw new Error(`no decor page ${id}`);
   return view;
 }
@@ -48,7 +48,7 @@ const factsOf = (container: HTMLElement): (string | null | undefined)[][] =>
 
 describe("the decor addresses", () => {
   it("gives each of the six Pierre Vive decors an address under /products", () => {
-    expect(DECOR_PAGES.map((page) => page.href)).toEqual([
+    expect(DECOR_PAGES.map((page) => modelHref(page.id, "el"))).toEqual([
       "/products/pierre-vive-vestige",
       "/products/pierre-vive-collage",
       "/products/pierre-vive-trace-mix",
@@ -61,8 +61,9 @@ describe("the decor addresses", () => {
   it("answers modelHref and decorPage for every decor of the dataset, never with the shared page", () => {
     expect(decors).toHaveLength(6);
     for (const decor of decors) {
-      expect(modelHref(decor.id)).not.toBe(HREF.soon);
-      expect(decorPage(modelHref(decor.id).replace("/products/", ""))?.id).toBe(decor.id);
+      expect(isSoon(modelHref(decor.id, "el"))).toBe(false);
+      expect(modelHref(decor.id, "en")).toBe(`/en${modelHref(decor.id, "el")}`);
+      expect(decorPage(modelHref(decor.id, "el").replace("/products/", ""))?.id).toBe(decor.id);
     }
   });
 
@@ -75,12 +76,12 @@ describe("the decor addresses", () => {
 
 describe("the search index", () => {
   it("leads every decor to its page", () => {
-    expect(searchHref("Pierre Vive Trace Mix")).toBe("/products/pierre-vive-trace-mix");
+    expect(searchHref("Pierre Vive Trace Mix", "el")).toBe("/products/pierre-vive-trace-mix");
   });
 
   it("has a page for every result that the prototype keeps, and none for a name it lacks", () => {
-    expect(searchHref("A name no page has")).toBeUndefined();
-    const kept = demoSearchIndex("el").filter((entry) => searchHref(entry.name) !== undefined);
+    expect(searchHref("A name no page has", "el")).toBeUndefined();
+    const kept = demoSearchIndex("el").filter((entry) => searchHref(entry.name, "el") !== undefined);
     expect(kept.some((entry) => entry.name === "Pierre Vive Vestige")).toBe(true);
   });
 });
@@ -122,7 +123,7 @@ describe("a decor's page", () => {
     const container = renderDecor("pv-papillon");
     const related = container.querySelector("#related") as HTMLElement;
 
-    expect([...related.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual(DECOR_PAGES.filter((page) => page.id !== "pv-papillon").map((page) => page.href));
+    expect([...related.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual(DECOR_PAGES.filter((page) => page.id !== "pv-papillon").map((page) => modelHref(page.id, "el")));
   });
 
   it.each(decors.map((decor) => decor.id))("has no link to \"#\" or the shared page on %s", (id) => {
@@ -131,5 +132,30 @@ describe("a decor's page", () => {
     const hrefs = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href"));
 
     expect(hrefs.filter((href) => href === "#" || href === "/soon")).toEqual([]);
+  });
+});
+
+describe("a decor's page in English (round 17)", () => {
+  const englishView = (id: string): ProductView => {
+    const page = DECOR_PAGES.find((entry) => entry.id === id);
+    const view = page === undefined ? null : demoProductPage(page.slug, "en");
+    if (view === null) throw new Error(`no decor page ${id}`);
+    return view;
+  };
+
+  it("labels its facts in English and goes back through the English pages", () => {
+    const { container } = renderClient(<ProductSheet product={englishView("pv-papillon")} />, { locale: "en" });
+    expect(factsOf(container).map(([label]) => label)).toEqual(["Type", "Size", "Thickness", "Codes"]);
+    expect([...container.querySelectorAll(".crumb a")].map((link) => [link.textContent, link.getAttribute("href")])).toEqual([
+      ["Home", "/en"],
+      ["Tiles", "/en/categories/tiles"],
+      ["Pierre Vive", "/en/collections/pierre-vive"],
+    ]);
+    const hrefs = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href") ?? "");
+    expect(hrefs.filter((href) => href.startsWith("/") && href !== "/en" && !href.startsWith("/en/"))).toEqual([]);
+  });
+
+  it("is found by search in English, at its English address", () => {
+    expect(searchHref("Pierre Vive Trace Mix", "en")).toBe("/en/products/pierre-vive-trace-mix");
   });
 });

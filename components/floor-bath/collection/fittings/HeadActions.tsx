@@ -3,6 +3,7 @@
 // sends on request is asked for through the same enquiry form as the primary action, so the head does not offer it
 // twice: the files list beside the showrooms carries its «Αίτημα». Each says what it does with a verb; the catalogue's
 // own title completes its name for assistive technology.
+import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button, EnquiryAction } from "@/components/ds/Button";
 import { SaveToggle } from "@/components/ds/SaveButton";
@@ -11,9 +12,10 @@ import { useActionLabel } from "../HeadParts";
 import { headCatalogue } from "./model";
 
 function CatalogueAction({ file }: { readonly file: DownloadView }): ReactElement {
+  const t = useTranslations("site.collection");
   return (
     <Button variant="secondary" href={file.url} download icon="download" srSuffix={`: ${file.label}, ${file.type} ${file.size}`}>
-      Κατεβάστε τον κατάλογο
+      {t("downloadCatalogue")}
     </Button>
   );
 }

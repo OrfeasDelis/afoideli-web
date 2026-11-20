@@ -73,6 +73,49 @@ html {
   }
 }
 
+/* Round 17, English pages: the wordmark is the supplied Latin lockup (Wordmark.tsx), an SVG cut to its artwork, where the design's
+   Greek PNG keeps a margin of its own (38 and 151 of its 396 pixels' height above and below, and at each side). The same margin,
+   as padding inside the image's height, draws the two lockups' lettering at one size. */
+.logo--latin img {
+  box-sizing: border-box;
+  padding: calc(38px * 38 / 396) calc(38px * 151 / 396);
+}
+@media (max-width: 760px) {
+  .header .logo--latin img {
+    padding: calc(28px * 38 / 396) calc(28px * 151 / 396);
+  }
+}
+
+/* Round 17: the language switch, «EL» and «EN», in the third of the footer's bottom row's places (FooterLanguages.tsx), in the
+   row's own small capitals; the page's language is underlined, as the system marks it (aria-current). Each link is a
+   size-touch target that overhangs the row above and below, so the row keeps its height. */
+.fb-footer-lang {
+  display: flex;
+  justify-content: flex-end;
+}
+.fb-footer-lang a {
+  display: inline-grid;
+  place-items: center;
+  min-width: var(--size-touch);
+  min-height: var(--size-touch);
+  margin-block: calc((1em * 1.55 - var(--size-touch)) / 2);
+  color: inherit;
+  text-decoration: none;
+}
+.fb-footer-lang a:hover,
+.fb-footer-lang a[aria-current="true"] {
+  color: var(--paper);
+}
+.fb-footer-lang a[aria-current="true"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 760px) {
+  .fb-footer-lang {
+    justify-content: flex-start;
+  }
+}
+
 /* A column of the menu panel stacks its categories; below 1050px they become the accordion's rows, as the design lays them out. */
 .fb-menu-stack {
   display: grid;

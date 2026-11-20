@@ -9,7 +9,7 @@ import { DEMO_COLLECTION_IDS, demoCollectionPage } from "@/components/prototype/
 const NB = " ";
 
 function page(id: string) {
-  const found = demoCollectionPage(id);
+  const found = demoCollectionPage(id, "el");
   if (found === null) throw new Error(`no demo collection ${id}`);
   return found;
 }
@@ -17,9 +17,9 @@ function page(id: string) {
 describe("demoCollectionPage", () => {
   it("serves the two demo collections that keep a demo page and nothing else: Kore, Giant and Crush are records now", () => {
     expect(DEMO_COLLECTION_IDS).toEqual(["pierre-vive", "sensiterre"]);
-    for (const moved of ["kore", "giant", "crush"]) expect(demoCollectionPage(moved)).toBeNull();
-    expect(demoCollectionPage("fantini-nostromo")).toBeNull();
-    expect(demoCollectionPage("no-such")).toBeNull();
+    for (const moved of ["kore", "giant", "crush"]) expect(demoCollectionPage(moved, "el")).toBeNull();
+    expect(demoCollectionPage("fantini-nostromo", "el")).toBeNull();
+    expect(demoCollectionPage("no-such", "el")).toBeNull();
   });
 
   it.each(DEMO_COLLECTION_IDS)("carries %s's own name, brand, category, facts and colour names, at its own address", (id) => {
@@ -97,5 +97,17 @@ describe("demoCollectionPage", () => {
     expect(sensiterre.surfaces.map((surface) => surface.desc)).toEqual([undefined, undefined, undefined, undefined]);
     expect(sensiterre.media.portraits).toHaveLength(2);
     expect(page("sensiterre").openIssues).toEqual([]);
+  });
+});
+
+describe("demoCollectionPage in English (round 17)", () => {
+  it.each(DEMO_COLLECTION_IDS)("serves %s at its English address with the entry's English facts and the same colours", (id) => {
+    const entry = demo.collections.find((candidate) => candidate.id === id);
+    const english = demoCollectionPage(id, "en");
+    expect(english?.view.href).toBe(`/en/collections/${id}`);
+    expect(english?.view.name).toBe(entry?.name);
+    expect(english?.view.facts).toEqual(entry?.facts.en);
+    expect(english?.view.colours.map((colour) => colour.id)).toEqual(page(id).view.colours.map((colour) => colour.id));
+    expect(demoCollectionPage("no-such", "en")).toBeNull();
   });
 });

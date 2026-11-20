@@ -1,15 +1,19 @@
 // Home, rebuilt as the Floor + Bath design's Home page (round 13, task 2): the opener with the product worlds, the category
 // tiles, the dark company band with its counts and the sliding line of brands, «Τι κάνουμε», and the two showrooms. The design's
 // «Moodboards & journal» section and its prototype notice are left out (the site has no Moodboard page). The data is the site's
-// own (categories, showrooms, brands); the editorial strings that carry no fact are the design's copy in Greek, a draft for the
-// client, kept in the section files. Templates read content only through @/lib/content and the prototype's own lists.
+// own (categories, showrooms, brands); the editorial strings that carry no fact are the design's copy, in Greek and in the
+// design's own English, a draft for the client, kept in messages (site.home). Templates read content only through @/lib/content
+// and the prototype's own lists.
 import type { ReactElement } from "react";
 import { SiteMain } from "@/components/site/Rhythm";
-import { BRANDS } from "@/components/prototype/brands";
+import type { Translate } from "@/components/site/i18n";
+import { BRANDS, brandPageHref } from "@/components/prototype/brands";
 import { categoryEntries, type CategoryEntry } from "@/components/prototype/categories";
-import { HREF, showroomHref } from "@/components/prototype/nav";
+import { siteTranslator } from "@/components/prototype/messages";
+import { pageHref, showroomHref } from "@/components/prototype/nav";
 import { brandLogos } from "@/lib/brand-logos";
 import { getSite, listShowrooms } from "@/lib/content";
+import type { Locale } from "@/lib/content/constants";
 import { showroomPhoto } from "@/lib/showroom-photos";
 import { CategoriesSection } from "./CategoriesSection";
 import { CompanyBand, type BandBrand } from "./CompanyBand";
@@ -18,22 +22,24 @@ import { ServicesSection } from "./ServicesSection";
 import { ShowroomsSection } from "./ShowroomsSection";
 
 /** The five product worlds of the opener, in order: the category each stands for and the photograph the design gives it
- * (the first four are the design's landing photographs, with their scene in Greek; wellness takes its category's own photograph). */
-const WORLDS: readonly { readonly id: string; readonly src: string | null; readonly alt: string }[] = [
-  { id: "tiles", src: "/floor-bath/landing-surfaces.jpg", alt: "Στοιβαγμένα στοιχεία από τερακότα με κάθετες και τετράγωνες οπές, σε γκριζοπράσινο φόντο" },
-  { id: "sanitary", src: "/floor-bath/landing-bath.jpg", alt: "Μπάνιο με ξύλινη επένδυση και μπλε κεραμικά: διπλός νιπτήρας, καθρέπτες, λεκάνη και μπιντέ" },
-  { id: "taps", src: "/floor-bath/landing-kitchens.jpg", alt: "Χειρολαβές και διακόπτες μπαταριών σε διαφορετικά φινιρίσματα μετάλλου, πάνω σε ανοιχτόχρωμη επιφάνεια" },
-  { id: "kitchens", src: "/floor-bath/landing-kitchen.jpg", alt: "Κουζίνα με ξύλινα ντουλάπια, νησίδα και χάλκινα κρεμαστά φωτιστικά, δίπλα σε μεγάλο τζάμι με ελιά" },
-  { id: "wellness", src: null, alt: "" },
+ * (the first four are the design's landing photographs, their scene in messages, site.home.worldAlt; wellness takes its
+ * category's own photograph). */
+const WORLDS: readonly { readonly id: string; readonly src: string | null }[] = [
+  { id: "tiles", src: "/floor-bath/landing-surfaces.jpg" },
+  { id: "sanitary", src: "/floor-bath/landing-bath.jpg" },
+  { id: "taps", src: "/floor-bath/landing-kitchens.jpg" },
+  { id: "kitchens", src: "/floor-bath/landing-kitchen.jpg" },
+  { id: "wellness", src: null },
 ];
 
-function heroWorlds(entries: readonly CategoryEntry[]): readonly HeroWorld[] {
+function heroWorlds(entries: readonly CategoryEntry[], t: Translate): readonly HeroWorld[] {
   return WORLDS.flatMap((world) => {
     const entry = entries.find((candidate) => candidate.id === world.id);
     if (entry === undefined) return [];
     const own = world.src === null ? entry.image : null;
     const src = world.src ?? own?.src ?? null;
-    return [{ id: world.id, label: entry.label, href: entry.href, src, alt: own?.alt ?? world.alt, ...(own?.position === undefined ? {} : { position: own.position }) }];
+    const alt = world.src === null ? (own?.alt ?? "") : t(`worldAlt.${world.id}`);
+    return [{ id: world.id, label: entry.label, href: entry.href, src, alt, ...(own?.position === undefined ? {} : { position: own.position }) }];
   });
 }
 
@@ -42,37 +48,39 @@ function heroWorlds(entries: readonly CategoryEntry[]): readonly HeroWorld[] {
 const NOT_DRAWABLE_ON_INK: ReadonlySet<string> = new Set(["scavolini"]);
 
 /** Every brand, in the list's order: with its logo where the band can draw one, otherwise to be written by name. */
-function bandBrands(): readonly BandBrand[] {
+function bandBrands(locale: Locale): readonly BandBrand[] {
   const logos = brandLogos();
-  return BRANDS.map(({ id, name, href }) => {
-    const logo = NOT_DRAWABLE_ON_INK.has(id) ? undefined : logos[id];
-    return { id, name, ...(href === undefined ? {} : { href }), ...(logo === undefined ? {} : { logo }) };
+  return BRANDS.map((brand) => {
+    const href = brandPageHref(brand, locale);
+    const logo = NOT_DRAWABLE_ON_INK.has(brand.id) ? undefined : logos[brand.id];
+    return { id: brand.id, name: brand.name, ...(href === undefined ? {} : { href }), ...(logo === undefined ? {} : { logo }) };
   });
 }
 
-export async function HomePage(): Promise<ReactElement> {
-  const [entries, site, showrooms] = await Promise.all([categoryEntries(), getSite("el"), listShowrooms("el")]);
+export async function HomePage({ locale }: { readonly locale: Locale }): Promise<ReactElement> {
+  const [entries, site, showrooms] = await Promise.all([categoryEntries(locale), getSite(locale), listShowrooms(locale)]);
+  const t = siteTranslator(locale, "site.home");
   return (
     <SiteMain>
       <Hero
-        title={`${site.company.name}: πλακάκια, είδη υγιεινής, κουζίνες και δάπεδα`}
-        worlds={heroWorlds(entries)}
+        title={t("title", { company: site.company.name })}
+        worlds={heroWorlds(entries, t)}
         links={[
-          { label: "Όλες οι συλλογές ↗", href: HREF.collections },
-          { label: "Δείτε τις κατηγορίες ↗", href: "#categories" },
+          { label: t("allCollections"), href: pageHref("collections", locale) },
+          { label: t("seeCategories"), href: "#categories" },
         ]}
       />
-      <CategoriesSection categories={entries} allHref={HREF.collections} />
+      <CategoriesSection categories={entries} allHref={pageHref("collections", locale)} />
       <CompanyBand
         showroomCount={showrooms.items.length}
         categoryCount={entries.length}
         brandCount={BRANDS.length}
-        brands={bandBrands()}
-        partnersHref={HREF.brands}
+        brands={bandBrands(locale)}
+        partnersHref={pageHref("brands", locale)}
       />
       <ServicesSection />
       <ShowroomsSection
-        showrooms={showrooms.items.map((room) => ({ id: room.id, name: room.name, address: room.address, href: showroomHref(room.id), photo: showroomPhoto(room.id) }))}
+        showrooms={showrooms.items.map((room) => ({ id: room.id, name: room.name, address: room.address, href: showroomHref(room.id, locale), photo: showroomPhoto(room.id) }))}
       />
     </SiteMain>
   );
