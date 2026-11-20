@@ -13,7 +13,7 @@ import type { ImageView } from "@/components/ds/types";
 import { getCollection, getProduct, listCollections } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import credits from "@/public/categories/credits.json";
-import { CATEGORY_BRAND_LINES } from "./category-brands";
+import { categoryBrandLine } from "./brands";
 import { demoCategoryPhoto } from "./demo-catalogue";
 import { navCategories, type NavCategoryId } from "./nav";
 
@@ -21,7 +21,7 @@ export interface CategoryEntry {
   readonly id: string;
   readonly label: string;
   readonly href: string;
-  /** The brands the business carries in the category, as the client names them; "" when none is named. */
+  /** The brands the business carries in the category, as the client names them, then those its records add; "" when none. */
   readonly line: string;
   /** What the category shows, or null for the system's missing-image placeholder. */
   readonly image: ImageView;
@@ -128,7 +128,7 @@ async function photographOf(id: CategoryId, locale: Locale): Promise<ImageView> 
 /** The category list with each category's brands and photograph, in the page's language. */
 export async function categoryEntries(locale: Locale): Promise<readonly CategoryEntry[]> {
   return Promise.all(
-    navCategories(locale).map(async ({ id, label, href }) => ({ id, label, href, line: CATEGORY_BRAND_LINES[id] ?? "", image: await photographOf(id, locale) })),
+    navCategories(locale).map(async ({ id, label, href }) => ({ id, label, href, line: await categoryBrandLine(id), image: await photographOf(id, locale) })),
   );
 }
 

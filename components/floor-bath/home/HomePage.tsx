@@ -7,7 +7,7 @@
 import type { ReactElement } from "react";
 import { SiteMain } from "@/components/site/Rhythm";
 import type { Translate } from "@/components/site/i18n";
-import { BRANDS, brandPageHref, linkedBrands, type BrandEntry } from "@/components/prototype/brands";
+import { brandPageHref, linkedBrands, type BrandEntry } from "@/components/prototype/brands";
 import { categoryEntries, type CategoryEntry } from "@/components/prototype/categories";
 import { siteTranslator } from "@/components/prototype/messages";
 import { pageHref, showroomHref } from "@/components/prototype/nav";
@@ -74,7 +74,7 @@ export async function HomePage({ locale }: { readonly locale: Locale }): Promise
       <CompanyBand
         showroomCount={showrooms.items.length}
         categoryCount={entries.length}
-        brandCount={BRANDS.length}
+        brandCount={brands.length}
         brands={bandBrands(brands, locale)}
         partnersHref={pageHref("brands", locale)}
       />

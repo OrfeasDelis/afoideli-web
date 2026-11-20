@@ -94,7 +94,8 @@ describe("the brand list's links", () => {
     const records = new Set(await brandPageSlugs());
     const linked = await linkedBrands();
 
-    expect(linked.map((brand) => brand.name)).toEqual(BRANDS.map((brand) => brand.name));
+    // The client's seventeen first, in his order; the brands with a record he did not list follow (S-02, round 17).
+    expect(linked.slice(0, BRANDS.length).map((brand) => brand.name)).toEqual(BRANDS.map((brand) => brand.name));
     for (const brand of linked) expect(brand.hasPage).toBe(records.has(brand.id));
     const page = (id: string, locale: "el" | "en") => {
       const brand = linked.find((entry) => entry.id === id);

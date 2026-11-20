@@ -19,7 +19,7 @@ import { unitOf } from "@/components/site/i18n";
 import { brandLogos } from "@/lib/brand-logos";
 import { getSite } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
-import { BRANDS, brandCategoryLine, brandPageHref, linkedBrands } from "./brands";
+import { brandCategoryLine, brandEntry, brandPageHref, linkedBrands, type BrandEntry } from "./brands";
 import { modelCardFor } from "./cards";
 import { allCollections } from "./catalogue-records";
 import { BRAND_IDS, COLLECTION_IDS, collectionHref, modelHref } from "./demo-addresses";
@@ -38,9 +38,8 @@ function brandOf(id: string): { readonly id: string; readonly name: string; read
 }
 
 /** The facts a brand's fact rail states, all from the page's own data: its categories and the counts of what the page lists. */
-export function brandFacts(id: string, collections: number, products: number | null, locale: Locale): readonly BrandFact[] {
+export function brandFacts(entry: BrandEntry | undefined, collections: number, products: number | null, locale: Locale): readonly BrandFact[] {
   const common = siteTranslator(locale, "site.common");
-  const entry = BRANDS.find((brand) => brand.id === id);
   const line = entry === undefined ? "" : brandCategoryLine(entry, locale);
   return [
     ...(line === "" ? [] : [{ label: common("categories"), value: line }]),
@@ -50,8 +49,7 @@ export function brandFacts(id: string, collections: number, products: number | n
 }
 
 /** The kicker over a brand's name: the categories line, or none. */
-export function brandKicker(id: string, locale: Locale): string {
-  const entry = BRANDS.find((brand) => brand.id === id);
+export function brandKicker(entry: BrandEntry | undefined, locale: Locale): string {
   return entry === undefined ? "" : brandCategoryLine(entry, locale);
 }
 
@@ -60,7 +58,8 @@ export async function BrandsIndexView({ locale }: { readonly locale: Locale }): 
   const common = siteTranslator(locale, "site.common");
   const site = await getSite(locale);
   const logos = brandLogos();
-  const brands: readonly DirectoryBrand[] = (await linkedBrands()).map((brand) => {
+  const listed = await linkedBrands();
+  const brands: readonly DirectoryBrand[] = listed.map((brand) => {
     const href = brandPageHref(brand, locale);
     return {
       id: brand.id,
@@ -72,7 +71,7 @@ export async function BrandsIndexView({ locale }: { readonly locale: Locale }): 
   });
   return (
     <SiteMain>
-      <PageHero trail={homeTrail(locale, common)} kicker={t("kicker", { count: BRANDS.length })} title={common("brands")} deck={t("deck")} />
+      <PageHero trail={homeTrail(locale, common)} kicker={t("kicker", { count: listed.length })} title={common("brands")} deck={t("deck")} />
       <BrandDirectory brands={brands} />
       <div className="ad-wrap">
         <Assist title={site.assist.title} body={site.assist.body} visitHref={pageHref("contact", locale)} />
@@ -92,6 +91,7 @@ export async function BrandView({ id, locale }: { readonly id: string; readonly 
   const common = siteTranslator(locale, "site.common");
   const units = siteTranslator(locale, "site.units");
   const brand = brandOf(id);
+  const entry = await brandEntry(id);
   const demoCollections = demo.collections.filter((collection) => collection.brand === id && (COLLECTION_IDS as readonly string[]).includes(collection.id));
   const demoCards = demoCollections.map((collection, index) =>
     createElement(CollectionCard, { key: collection.id, ...collectionCardProps([collection, { lang: locale, href: collectionHref(collection.id, locale), eager: index < 3 }]) }),
@@ -104,10 +104,10 @@ export async function BrandView({ id, locale }: { readonly id: string; readonly 
       <BrandProfileHero
         trail={brandsTrail(locale, common)}
         name={brand.name}
-        kicker={brandKicker(id, locale)}
+        kicker={brandKicker(entry, locale)}
         {...(brand.legal === undefined ? {} : { deck: brand.legal })}
         {...(logo === undefined ? {} : { logo })}
-        facts={brandFacts(id, collections.length, models.length, locale)}
+        facts={brandFacts(entry, collections.length, models.length, locale)}
       />
       {collections.length > 0 && (
         <section className="shell fb-brand-section" aria-labelledby="brand-collections">

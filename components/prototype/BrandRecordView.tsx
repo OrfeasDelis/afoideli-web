@@ -13,6 +13,7 @@ import { unitOf } from "@/components/site/i18n";
 import { brandLogos } from "@/lib/brand-logos";
 import { getBrand, type CollectionCard as CollectionCardView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
+import { brandEntry } from "./brands";
 import { brandFacts, brandKicker } from "./BrandViews";
 import { categoryProducts, type ListedProduct } from "./catalogue-records";
 import { EnquirySection } from "./EnquirySection";
@@ -82,20 +83,20 @@ export async function BrandRecordView({ id, locale }: { readonly id: string; rea
   if (brand === null) return null;
   const collections = brand.collections.items.filter((card) => collectionPage(card.slug, locale) !== undefined);
   const hero = brand.media.hero ?? collections[0]?.image ?? null;
-  const listing = await productListing(id, locale);
+  const [listing, entry] = await Promise.all([productListing(id, locale), brandEntry(id)]);
   const logo = brandLogos()[id];
   return (
     <SiteMain>
       <BrandProfileHero
         trail={brandsTrail(locale, common)}
         name={brand.name}
-        kicker={brandKicker(id, locale)}
+        kicker={brandKicker(entry, locale)}
         deck={brand.summary}
         {...(logo === undefined ? {} : { logo })}
         image={hero}
         facts={[
           ...(brand.legal === undefined || brand.legal === "" ? [] : [{ label: siteTranslator(locale, "site.brandsPage")("legalName"), value: brand.legal }]),
-          ...brandFacts(id, collections.length, null, locale),
+          ...brandFacts(entry, collections.length, null, locale),
         ]}
       >
         <a className="button" href="#enquiry">
