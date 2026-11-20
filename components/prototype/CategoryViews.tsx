@@ -8,8 +8,7 @@
 import { createElement, type ReactElement } from "react";
 import { demoFacets } from "@/components/ds-preview/demo/props/filter-bar";
 import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
-import { demoImage } from "@/components/ds-preview/demo/assets";
-import { demo, localize } from "@/components/ds-preview/demo/data";
+import { demo } from "@/components/ds-preview/demo/data";
 import { demoFacetValues } from "@/components/ds-preview/demo/facets";
 import { Assist } from "@/components/ds/Assist";
 import { ArrowLink, Button } from "@/components/ds/Button";
@@ -226,38 +225,12 @@ export function FurnitureView({ locale }: { readonly locale: Locale }): ReactEle
   );
 }
 
-/** The kitchen programme's card, also on the space pages, in the page's language. */
-export function kitchenCard(locale: Locale, eager = true): ReactElement {
-  const kitchen = demo.kitchen;
-  const image = demoImage(kitchen.media.hero.src, localize(kitchen.media.hero.alt, locale), "50% 62%");
-  const facts = kitchen.facts.slice(1).map((fact) => localize(fact.value, locale));
-  return (
-    <CollectionCard
-      id={kitchen.id}
-      brand={demo.brands.kronos.name}
-      name={kitchen.name}
-      href={pageHref("kitchen", locale)}
-      summary={localize(kitchen.summary, locale)}
-      facts={facts}
-      colours={[]}
-      image={image}
-      eager={eager}
-    />
-  );
-}
-
-/** The kitchens are programmes sold as compositions, so the listing is one card per programme, never a product grid. */
+/**
+ * The kitchens are programmes sold as compositions, so the listing is one card per programme, never a product grid: the
+ * kitchen records (Poetica). Kover Kitchen Outdoor, the demo's programme, is retired (round 17, A-22).
+ */
 export async function KitchensView({ locale }: { readonly locale: Locale }): Promise<ReactElement> {
-  const poetica = await getCollection(locale, "scavolini-poetica");
-  const collections = unitOf(siteTranslator(locale, "site.units"), "collections");
-  return (
-    <Page locale={locale} title={categoryLabel("kitchens", locale)} kicker={countLabel(1 + (poetica === null ? 0 : 1), collections)}>
-      <div className="ad-grid ad-grid--collections">
-        {kitchenCard(locale)}
-        {poetica === null ? null : recordCollectionCard(poetica, pageHref("poetica", locale), cardWords(locale))}
-      </div>
-    </Page>
-  );
+  return RecordsCategoryView({ id: "kitchens", locale });
 }
 
 /**

@@ -131,7 +131,7 @@ async function photographOf(id: CategoryId, locale: Locale): Promise<ImageView> 
     case "furniture":
       return highlinePhoto(3, locale) ?? highlinePhoto(0, locale);
     case "kitchens":
-      return (await productFirstPhoto("scavolini-poetica-6", locale)) ?? demoPhoto(demo.kitchen.media.hero, locale, "50% 62%");
+      return (await productFirstPhoto("scavolini-poetica-6", locale)) ?? recordHero("scavolini-poetica", locale);
     default:
       return webImage(id, locale) ?? firstRecordCard(id, locale);
   }

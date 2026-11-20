@@ -41,7 +41,7 @@ const PAGES = [
   "/en/products/zucchetti-zox564",
   "/en/products/zucchetti-octo-x",
   "/en/products/dave-cabinet-highline",
-  "/en/kitchens/kover-kitchen-outdoor",
+  "/en/categories/kitchens",
   "/en/showrooms",
   "/en/showrooms/kolonaki",
   "/en/contact",

@@ -29,7 +29,6 @@ describe("the prototype's pages", () => {
     expect(pageHref("enquiry", "el")).toBe("/contact#enquiry");
     expect(pageHref("enquiry", "en")).toBe("/en/contact#enquiry");
     expect(pageHref("categories", "en")).toBe("/en#categories");
-    expect(pageHref("kitchen", "en")).toBe("/en/kitchens/kover-kitchen-outdoor");
   });
 
   it("know the shared «not built» page in either language", () => {
@@ -86,7 +85,8 @@ describe("a search result's page", () => {
     expect(searchHref("Pierre Vive", "en")).toBe("/en/collections/pierre-vive");
     expect(searchHref("Kore", "en")).toBe("/en/collections/kronos-kore");
     expect(searchHref("Florim", "en")).toBe("/en/brands/florim");
-    expect(searchHref("Kover Kitchen Outdoor", "el")).toBe("/kitchens/kover-kitchen-outdoor");
+    // Kover Kitchen Outdoor is retired (round 17, A-22): no result leads to it.
+    expect(searchHref("Kover Kitchen Outdoor", "el")).toBeUndefined();
     expect(searchHref("Nowhere", "en")).toBeUndefined();
   });
 });

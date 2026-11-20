@@ -7,7 +7,6 @@ import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { ConfigReadout, FactRail, LabSection, SectionNav } from "@/components/floor-bath/detail";
-import { KitchenView } from "@/components/prototype/KitchenView";
 import { siteTranslator } from "@/components/prototype/messages";
 import { detailTrail, productTrail } from "@/components/prototype/trails";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -29,8 +28,6 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-const trailOf = (container: HTMLElement): string[] => [...container.querySelectorAll(".crumb li:not(.crumb-more)")].map((item) => item.textContent ?? "");
-const railOf = (container: HTMLElement): string[][] => [...container.querySelectorAll(".lab-facts > div")].map((fact) => [fact.querySelector("dt")?.textContent ?? "", fact.querySelector("dd")?.textContent ?? ""]);
 
 describe("the fact rail", () => {
   it("draws nothing when the record states no fact", () => {
@@ -113,21 +110,3 @@ describe("the trails", () => {
   });
 });
 
-describe("the kitchen page", () => {
-  it("opens with one h1, the trail through the kitchens category, and the programme's own facts", () => {
-    const { container } = renderClient(<KitchenView locale="el" />);
-    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    expect(trailOf(container).slice(0, 2)).toEqual(["Αρχική", "Κουζίνες"]);
-    expect(railOf(container).length).toBeGreaterThan(0);
-    expect(container.querySelector("#composition")).not.toBeNull();
-  });
-
-  it("is the same page in English: the English trail, the section's English title and the action in English (round 17)", () => {
-    const { container } = renderClient(<KitchenView locale="en" />, { locale: "en" });
-    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    expect(trailOf(container).slice(0, 2)).toEqual(["Home", "Kitchens"]);
-    expect(screen.getByRole("heading", { level: 2, name: "Composition and elevation" })).toBeInTheDocument();
-    expect(screen.getAllByRole("link", { name: "Discuss your project" }).length).toBeGreaterThan(0);
-    expect(railOf(container).length).toBe(railOf(renderClient(<KitchenView locale="el" />).container).length);
-  });
-});

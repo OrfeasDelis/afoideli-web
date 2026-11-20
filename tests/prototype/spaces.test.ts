@@ -63,9 +63,10 @@ describe("the collections of a space", () => {
   const ids = (id: string, records: readonly RecordCollectionRef[] = RECORDS) => spaceCollectionRefs(space(id), records).map((ref) => `${ref.kind}:${ref.id}`);
   const TILES = ["tile:pierre-vive", "tile:sensiterre", "record:kronos-crush", "record:kronos-giant", "record:kronos-kore"];
 
-  it("follow the categories: the bathroom has Itaca, Octo X and Nostromo, the kitchen the Kover kitchen and Poetica, floors and walls the tiles", () => {
+  it("follow the categories: the bathroom has Itaca, Octo X and Nostromo, the kitchen Poetica, floors and walls the tiles", () => {
     expect(ids("bathroom")).toEqual(["record:ceramica-cielo-itaca", "record:zucchetti-octo-x", "record:fantini-nostromo"]);
-    expect(ids("kitchen")).toEqual(["kitchen:kover-kitchen-outdoor", "record:scavolini-poetica"]);
+    // Kover Kitchen Outdoor, the demo's programme, is retired (round 17, A-22).
+    expect(ids("kitchen")).toEqual(["record:scavolini-poetica"]);
     // The demo collections that keep a demo page, then the tile records (Kore, Giant and Crush since round 13, task D).
     expect(ids("floors-walls")).toEqual(TILES);
   });
@@ -76,7 +77,7 @@ describe("the collections of a space", () => {
     expect(ids("bathroom", records)).not.toContain("record:new-tile-collection");
   });
 
-  it("are, outdoors, only those whose data states outdoor use (applications, or the kitchen's summary)", () => {
-    expect(ids("outdoor")).toEqual(["tile:pierre-vive", "tile:sensiterre", "record:kronos-kore", "kitchen:kover-kitchen-outdoor"]);
+  it("are, outdoors, only those whose data states outdoor use (applications)", () => {
+    expect(ids("outdoor")).toEqual(["tile:pierre-vive", "tile:sensiterre", "record:kronos-kore"]);
   });
 });

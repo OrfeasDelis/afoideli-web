@@ -38,7 +38,6 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["record:zucchetti-octo-x", "taps", "/collections/zucchetti-octo-x"],
   ["record:effe-yoku", "wellness", "/collections/effe-yoku"],
   ["record:tubes-terre", "radiators", "/collections/tubes-terre"],
-  ["kitchen:kover-kitchen-outdoor", "kitchens", pageHref("kitchen", "el")],
   ["record:scavolini-poetica", "kitchens", pageHref("poetica", "el")],
   ["record:decor-walther-accessories", "accessories", "/collections/decor-walther-accessories"],
 ];

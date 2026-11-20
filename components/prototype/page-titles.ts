@@ -59,9 +59,6 @@ export function collectionTitle(id: string): string | undefined {
   return demo.collections.find((collection) => collection.id === id)?.name;
 }
 
-/** The kitchen programme's name, as its page's h1 shows it. */
-export const KITCHEN_TITLE: string = demo.kitchen.name;
-
 /** A sub page is named by its look or ware first, then its category, so two tabs of one category tell apart. */
 function subTitle(categoryId: string, subId: string, locale: Locale): string | undefined {
   const label = subCategoryLabel(categoryId, subId, locale);

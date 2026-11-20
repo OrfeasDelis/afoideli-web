@@ -2,10 +2,10 @@
 // is a name (messages, site.spaces, in the page's language) and the categories of nav.ts's one list it gathers. Every category sits in a space; none fits nowhere.
 // A space's collections follow the categories (a category's records are its collections), except Εξωτερικοί χώροι, whose
 // categories are only Σκίαστρα (no records): its collections are those whose source data states outdoor use, by the
-// `applications` (floor, wall, outdoor, pool, worktop) of the demo dataset and of the content records and, for the
-// kitchen, its summary («κουζίνα εξωτερικού χώρου»). Nothing is added by assumption: Μπαταρίες holds no kitchen faucet
-// today, so the kitchen has none.
-import { demo, localize } from "@/components/ds-preview/demo/data";
+// `applications` (floor, wall, outdoor, pool, worktop) of the demo dataset and of the content records. Nothing is added by
+// assumption: Μπαταρίες holds no kitchen faucet today, so the kitchen has none. Round 17 (A-22): the demo's kitchen
+// programme, Kover Kitchen Outdoor, is retired; the kitchen space holds the kitchen records.
+import { demo } from "@/components/ds-preview/demo/data";
 import type { Translate } from "@/components/site/i18n";
 import { COLLECTION_IDS, NAV_CATEGORY_IDS, type NavCategoryId, type SpaceId } from "./nav";
 
@@ -45,13 +45,8 @@ export interface RecordCollectionRef {
 /** The demo dataset's collections that still have a demo page (nav.ts); the others are content records now. */
 const demoCollections = () => demo.collections.filter((collection) => (COLLECTION_IDS as readonly string[]).includes(collection.id));
 
-/** A collection of a space: a tile collection or the kitchen (the demo dataset), or a content record with its category. */
-export type SpaceCollectionRef =
-  | { readonly kind: "tile" | "kitchen"; readonly id: string }
-  | { readonly kind: "record"; readonly id: string; readonly category: NavCategoryId };
-
-/** The kitchen's summary states outdoor use in words, in its Greek text; the programme has no `applications` field. */
-const kitchenStatesOutdoor = (): boolean => localize(demo.kitchen.summary, "el").includes("εξωτερικού χώρου");
+/** A collection of a space: a tile collection (the demo dataset), or a content record with its category. */
+export type SpaceCollectionRef = { readonly kind: "tile"; readonly id: string } | { readonly kind: "record"; readonly id: string; readonly category: NavCategoryId };
 
 /** The records of one category, as space references. */
 function recordsOf(records: readonly RecordCollectionRef[], categoryId: NavCategoryId): readonly SpaceCollectionRef[] {
@@ -67,27 +62,23 @@ export function spaceCollectionRefs(space: Space, records: readonly RecordCollec
     return [
       ...demoCollections().filter((collection) => (collection.applications ?? []).includes("outdoor")).map((collection) => ({ kind: "tile" as const, id: collection.id })),
       ...records.filter((record) => record.outdoor === true).map((record) => ({ kind: "record" as const, id: record.id, category: record.category })),
-      ...(kitchenStatesOutdoor() ? [{ kind: "kitchen" as const, id: demo.kitchen.id }] : []),
     ];
   }
   return space.categoryIds.flatMap((categoryId): readonly SpaceCollectionRef[] => {
     if (categoryId === "tiles") return [...demoCollections().map((collection) => ({ kind: "tile" as const, id: collection.id })), ...recordsOf(records, categoryId)];
-    // The kitchens category lists the Kover programme (the demo dataset) first, then the content records (Poetica).
-    if (categoryId === "kitchens") return [{ kind: "kitchen", id: demo.kitchen.id }, ...recordsOf(records, categoryId)];
     return recordsOf(records, categoryId);
   });
 }
 
-/** The category a collection belongs to: tiles for a tile collection, kitchens for the programme, a record's own category. */
+/** The category a collection belongs to: tiles for a tile collection, a record's own category. */
 export function collectionCategoryId(ref: SpaceCollectionRef): NavCategoryId {
-  if (ref.kind === "record") return ref.category;
-  return ref.kind === "tile" ? "tiles" : "kitchens";
+  return ref.kind === "record" ? ref.category : "tiles";
 }
 
 /**
- * Every collection the spaces hold, once each (Kover is in two spaces, the outdoor tile collections in two), in the order of
- * the category list: the tile collections, then the records of each category, the kitchen programme before Poetica. The
- * Collections index lists these; there is no second list to drift from the spaces.
+ * Every collection the spaces hold, once each (the outdoor tile collections are in two spaces), in the order of the
+ * category list: the tile collections, then the records of each category. The Collections index lists these; there is no
+ * second list to drift from the spaces.
  */
 export function allCollectionRefs(records: readonly RecordCollectionRef[]): readonly SpaceCollectionRef[] {
   const seen = new Set<string>();

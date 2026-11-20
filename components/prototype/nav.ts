@@ -27,7 +27,6 @@ const PATHS = {
   itaca: "/collections/ceramica-cielo-itaca",
   nostromo: "/collections/fantini-nostromo",
   poetica: "/collections/scavolini-poetica",
-  kitchen: "/kitchens/kover-kitchen-outdoor",
   contact: "/contact",
   enquiry: "/contact#enquiry",
   showrooms: "/showrooms",
@@ -300,7 +299,6 @@ const SEARCH_TARGETS: Readonly<Record<string, string>> = {
   "Dave Cabinet Highline": PATHS.highline,
   "Dave Cabinet Backwall": PATHS.backwall,
   Flow: PATHS.flow,
-  "Kover Kitchen Outdoor": PATHS.kitchen,
   Kronos: `${PATHS.brands}/kronos`,
   Florim: `${PATHS.brands}/florim`,
 };

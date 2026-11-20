@@ -7,7 +7,7 @@ import { demo } from "@/components/ds-preview/demo/data";
 import { CollectionCard, type CollectionCardProps } from "@/components/ds/CollectionCard";
 import { getCollection, listCollections } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
-import { cardWords, kitchenCard } from "./CategoryViews";
+import { cardWords } from "./CategoryViews";
 import { collectionHref, collectionPageHref, NAV_CATEGORY_IDS } from "./nav";
 import { recordCollectionCard } from "./record-collection-card";
 import { itacaCollectionCard } from "./SanitaryListing";
@@ -28,7 +28,6 @@ export async function loadRecordCollectionRefs(): Promise<readonly RecordCollect
 /** A collection's card in the page's language, with the brand it shows (the Collections index filters by it); null when the data lacks the collection. */
 export async function cardOf(ref: SpaceCollectionRef, index: number, locale: Locale): Promise<ReactElement<CollectionCardProps> | null> {
   const eager = index < 3;
-  if (ref.kind === "kitchen") return kitchenCard(locale, eager) as ReactElement<CollectionCardProps>;
   if (ref.kind === "tile") {
     const collection = demo.collections.find((entry) => entry.id === ref.id);
     return collection === undefined ? null : createElement(CollectionCard, collectionCardProps([collection, { lang: locale, href: collectionHref(collection.id, locale), eager }]));
