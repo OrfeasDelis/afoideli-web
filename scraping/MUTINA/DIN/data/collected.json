@@ -1,0 +1,842 @@
+{
+ "retrieved": "2026-11-14",
+ "robots": "robots.txt at mutina.it returns 200 with an empty Disallow for all agents (everything allowed) and lists sitemaps.",
+ "brand": {
+  "name": "Mutina",
+  "site": "https://www.mutina.it",
+  "about": null,
+  "sourceUrl": "https://www.mutina.it/en/about-us"
+ },
+ "collection": {
+  "name": "DIN by Konstantin Grcic",
+  "category": "tiles",
+  "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+  "designer": "Konstantin Grcic",
+  "year": "2021",
+  "intro": [
+   {
+    "lang": "en",
+    "text": "DIN represents a complete new way of conceiving a modern mosaic. The collection is conceived in a strictly modular logic that allows to play with the elements and offers a wide scope of possible applications, from simple concepts to the most complex ones, demonstrating an almost unlimited flexibility.",
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   },
+   {
+    "lang": "it",
+    "text": "DIN costituisce una nuova interpretazione del mosaico moderno. La collezione è stata concepita secondo una specifica logica modulare, che permette di giocare con gli elementi e offre infinite possibilità di applicazione, passando dai concept più semplici a quelli più elaborati, dimostrando una versatilità pressoché illimitata.",
+    "sourceUrl": "https://www.mutina.it/it/collezioni/din-by-konstantin-grcic"
+   }
+  ],
+  "features": [
+   {
+    "text": "DIN respects the environment and it doesn’t contain V.O.C.",
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   },
+   {
+    "text": "DIN presents 4 elements in the sizes 15x15 cm, 7,4x15 cm, 7,4x7,4 cm and 3,6x7,4 cm, declined in a range of 8 colours and 2 finishes, matt and glossy, for a total of 64 ceramic tiles.",
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   },
+   {
+    "text": "The four sizes are modular, with a joint of 2 mm.",
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   },
+   {
+    "text": "DIN also develops into the third dimension, offering a range of 6 special pieces for angles and profiles.",
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   },
+   {
+    "text": "Glazed pressed and not rectified body",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "text": "All the tiles present a solid natural, slightly mottled effect typical of artisanal products.",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "text": "DIN tiles are available in glossy and matt finishes, which are freely combinable with each other.",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   }
+  ],
+  "colours": [
+   {
+    "name": "White Matt",
+    "code": "8328",
+    "swatch": "images/swatch-8328-6952_z_kgdm01_din_white_matt_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Black Matt",
+    "code": "8330",
+    "swatch": "images/swatch-8330-6954_z_kgdm02_din_black_matt_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Light Blue Matt",
+    "code": "8332",
+    "swatch": "images/swatch-8332-6956_z_kgdm04_din_light_blue_matt_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Dark Blue Matt",
+    "code": "8334",
+    "swatch": "images/swatch-8334-6958_z_6959_z_kgdg55a_din_dark_blue_glossy_rif_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Light Green Matt",
+    "code": "8336",
+    "swatch": "images/swatch-8336-6960_z_kgdm06_din_light_green_matt_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Dark Green Matt",
+    "code": "8340",
+    "swatch": "images/swatch-8340-6963_z_kgdm07_din_dark_green_matt_845_1.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Rose Matt",
+    "code": "8341",
+    "swatch": "images/swatch-8341-6965_z_kgdm08_din_rose_matt_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Red Matt",
+    "code": "8343",
+    "swatch": "images/swatch-8343-6967_z_kgdm09_din_red_matt_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "White Glossy",
+    "code": "8329",
+    "swatch": "images/swatch-8329-6953_z_kgdg51_din_white_glossy_rif_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Black Glossy",
+    "code": "8331",
+    "swatch": "images/swatch-8331-6955_z_kgdg52_din_black_glossy_rif_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Light Blue Glossy",
+    "code": "8333",
+    "swatch": "images/swatch-8333-6957_z_kgdg54_din_light_blue_glossy_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Dark Blue Glossy",
+    "code": "8335",
+    "swatch": "images/swatch-8335-6959_z_kgdg55_din_dark_blue_glossy_rif_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Light Green Glossy",
+    "code": "8337",
+    "swatch": "images/swatch-8337-6961_z_kgdg56_din_light_green_glossy_rif_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Dark Green Glossy",
+    "code": "8338",
+    "swatch": "images/swatch-8338-6962_z_kgdg57_din_dark_green_glossy_rif_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Rose Glossy",
+    "code": "8342",
+    "swatch": "images/swatch-8342-6966_z_kgdg58_din_rose_glossy_rif_2_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   },
+   {
+    "name": "Red Glossy",
+    "code": "8344",
+    "swatch": "images/swatch-8344-6968_z_kgdg59_din_red_glossy_rif_845.jpg",
+    "sourceUrl": "https://www.mutina.it/api/collection/8268/compositions?lg=2&state=1"
+   }
+  ],
+  "surfaces": [
+   {
+    "name": "Matt",
+    "description": null,
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   },
+   {
+    "name": "Glossy",
+    "description": null,
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   }
+  ],
+  "sizes": [
+   {
+    "size": "15·15 cm (6”·6”)",
+    "thickness": "9 mm",
+    "realSize": "151x151 mm +-0,9 mm",
+    "surfaces": [
+     "Matt",
+     "Glossy"
+    ],
+    "colours": [
+     "White",
+     "Black",
+     "Light Blue",
+     "Dark Blue",
+     "Light Green",
+     "Dark Green",
+     "Rose",
+     "Red"
+    ],
+    "codes": {},
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   },
+   {
+    "size": "7,4·15 cm (3”·6”)",
+    "thickness": "9 mm",
+    "realSize": "151x75 mm +-0,9 mm",
+    "surfaces": [
+     "Matt",
+     "Glossy"
+    ],
+    "colours": [
+     "White",
+     "Black",
+     "Light Blue",
+     "Dark Blue",
+     "Light Green",
+     "Dark Green",
+     "Rose",
+     "Red"
+    ],
+    "codes": {},
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   },
+   {
+    "size": "7,4·7,4 cm (3”·3”)",
+    "thickness": "9 mm",
+    "realSize": "Rete/net 304x304 mm +-0,9 mm (75x75mm)",
+    "surfaces": [
+     "Matt",
+     "Glossy"
+    ],
+    "colours": [
+     "White",
+     "Black",
+     "Light Blue",
+     "Dark Blue",
+     "Light Green",
+     "Dark Green",
+     "Rose",
+     "Red"
+    ],
+    "codes": {},
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   },
+   {
+    "size": "3,6·7,4 cm (1,5”·3”)",
+    "thickness": "9 mm",
+    "realSize": "Rete/net 304x304 mm +-0,9 mm (75x36,5mm)",
+    "surfaces": [
+     "Matt",
+     "Glossy"
+    ],
+    "colours": [
+     "White",
+     "Black",
+     "Light Blue",
+     "Dark Blue",
+     "Light Green",
+     "Dark Green",
+     "Rose",
+     "Red"
+    ],
+    "codes": {},
+    "sourceUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+   }
+  ],
+  "decors": [
+   {
+    "name": "A",
+    "size": "3,8x3,8x3,8 cm",
+    "thickness": null,
+    "realSize": "39x39x39 mm +-2 mm",
+    "image": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "name": "B",
+    "size": "4,5x4,5x4,5 cm",
+    "thickness": null,
+    "realSize": "45x45x45 mm +-2 mm",
+    "image": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "name": "C",
+    "size": "7,4x7,4x3,8 cm",
+    "thickness": null,
+    "realSize": "74x74x39 mm +-2 mm",
+    "image": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "name": "D",
+    "size": "7,4x7,4x4,5 cm",
+    "thickness": null,
+    "realSize": "74x74x45 mm +-2 mm",
+    "image": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "name": "E",
+    "size": "3,8x3,8x15 cm",
+    "thickness": null,
+    "realSize": "39x39x150,5 mm +-2 mm",
+    "image": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "name": "F",
+    "size": "4,5x4,5x15 cm",
+    "thickness": null,
+    "realSize": "45x45x150,5 mm +-2 mm",
+    "image": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   }
+  ],
+  "technical": [
+   {
+    "label": "water absorption",
+    "norm": "ISO 10545/3",
+    "value": "2,5%",
+    "required": "0,5<x<3%",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": "breaking strength",
+    "norm": "ISO 10545/4",
+    "value": "resistant",
+    "required": "Sp> 7,5 min 1100",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": "thermal shock resistance",
+    "norm": "ISO 10545/9",
+    "value": "resistant",
+    "required": "no visible alteration",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": "frost resistance",
+    "norm": "ISO 10545/12",
+    "value": "resistant",
+    "required": "no visible alteration",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": "resistance to chemical attacks",
+    "norm": "ISO 10545/13",
+    "value": "A",
+    "required": "min B",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": "stains resistance",
+    "norm": "ISO 10545/14",
+    "value": "class 5",
+    "required": "class 3",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": "slip resistance",
+    "norm": "DIN 51130-04",
+    "value": "R10 15x15 and 7,4x15 – Matt; R11 30,2x30,2 su rete / on net – Matt",
+    "required": "–",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": "slip resistance",
+    "norm": "DIN 51097",
+    "value": "B 15x15 and 7,4x15 – Matt; C 30,2x30,2 su rete / on net – Matt",
+    "required": "–",
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": null,
+    "norm": "DCOF",
+    "value": "> 0,77 matt",
+    "required": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": null,
+    "norm": "BS 7976-2",
+    "value": "53 asciutto/dry - Matt; 38 bagnato/wet - Matt",
+    "required": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": null,
+    "norm": "VOC Emission",
+    "value": "available upon request / disponibile su richiesta",
+    "required": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": null,
+    "norm": "Declaration of Contents",
+    "value": "available upon request / disponibile su richiesta",
+    "required": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": null,
+    "norm": "EPD",
+    "value": "available upon request / disponibile su richiesta",
+    "required": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": null,
+    "norm": "SDS",
+    "value": "available upon request / disponibile su richiesta",
+    "required": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": null,
+    "norm": "Red List Building Materials",
+    "value": "available upon request / disponibile su richiesta",
+    "required": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": null,
+    "norm": "BPD3",
+    "value": "available upon request / disponibile su richiesta",
+    "required": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   },
+   {
+    "label": null,
+    "norm": "HPD",
+    "value": "available upon request / disponibile su richiesta",
+    "required": null,
+    "sourceUrl": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf"
+   }
+  ],
+  "applications": [
+   "wall or floor"
+  ],
+  "images": [
+   {
+    "file": "images/swatch-8328-6952_z_kgdm01_din_white_matt_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6952_z_kgdm01_din_white_matt_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8330-6954_z_kgdm02_din_black_matt_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6954_z_kgdm02_din_black_matt_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8332-6956_z_kgdm04_din_light_blue_matt_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6956_z_kgdm04_din_light_blue_matt_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8334-6958_z_6959_z_kgdg55a_din_dark_blue_glossy_rif_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6958_z_6959_z_kgdg55a_din_dark_blue_glossy_rif_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8336-6960_z_kgdm06_din_light_green_matt_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6960_z_kgdm06_din_light_green_matt_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8340-6963_z_kgdm07_din_dark_green_matt_845_1.jpg",
+    "url": "https://www.mutina.it/media/immagini/6963_z_kgdm07_din_dark_green_matt_845_1.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8341-6965_z_kgdm08_din_rose_matt_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6965_z_kgdm08_din_rose_matt_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8343-6967_z_kgdm09_din_red_matt_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6967_z_kgdm09_din_red_matt_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8329-6953_z_kgdg51_din_white_glossy_rif_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6953_z_kgdg51_din_white_glossy_rif_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8331-6955_z_kgdg52_din_black_glossy_rif_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6955_z_kgdg52_din_black_glossy_rif_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8333-6957_z_kgdg54_din_light_blue_glossy_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6957_z_kgdg54_din_light_blue_glossy_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8335-6959_z_kgdg55_din_dark_blue_glossy_rif_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6959_z_kgdg55_din_dark_blue_glossy_rif_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8337-6961_z_kgdg56_din_light_green_glossy_rif_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6961_z_kgdg56_din_light_green_glossy_rif_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8338-6962_z_kgdg57_din_dark_green_glossy_rif_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6962_z_kgdg57_din_dark_green_glossy_rif_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8342-6966_z_kgdg58_din_rose_glossy_rif_2_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6966_z_kgdg58_din_rose_glossy_rif_2_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/swatch-8344-6968_z_kgdg59_din_red_glossy_rif_845.jpg",
+    "url": "https://www.mutina.it/media/immagini/6968_z_kgdg59_din_red_glossy_rif_845.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "swatch",
+    "caption": null,
+    "width": 845,
+    "height": 845
+   },
+   {
+    "file": "images/ambient-01-6867_z_240724_MUTINA_DIN_01_0098_2640.jpg",
+    "url": "https://www.mutina.it/media/immagini/6867_z_240724_MUTINA_DIN_01_0098_2640.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN by Konstantin Grcic",
+    "width": 2640,
+    "height": 1650
+   },
+   {
+    "file": "images/ambient-02-6869_z_01_Din_Dining_esterno_02_2640x1650.jpg",
+    "url": "https://www.mutina.it/media/immagini/6869_z_01_Din_Dining_esterno_02_2640x1650.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Light Green Matt, White Glossy, Red Matt, Dark Blue Matt – in different sizes, including special pieces. Accents Paints: Pearl Matt, Iron Matt.",
+    "width": 2640,
+    "height": 1650
+   },
+   {
+    "file": "images/ambient-03-6907_z_01_Din_Spa_2640x1650.jpg",
+    "url": "https://www.mutina.it/media/immagini/6907_z_01_Din_Spa_2640x1650.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Light Blue Matt, Dark Green Matt, Black Matt, Rose Matt – in different sizes, including special pieces. Accents Metal: L Profile Black.",
+    "width": 2640,
+    "height": 1650
+   },
+   {
+    "file": "images/ambient-04-6880_z_01_Din_Kitchen_2640x1650.jpg",
+    "url": "https://www.mutina.it/media/immagini/6880_z_01_Din_Kitchen_2640x1650.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Black Glossy, Light Green Matt, Black Matt – in different sizes.",
+    "width": 2640,
+    "height": 1650
+   },
+   {
+    "file": "images/ambient-05-6881_z_01_Din_Bagno_White_Black_2074x2640.jpg",
+    "url": "https://www.mutina.it/media/immagini/6881_z_01_Din_Bagno_White_Black_2074x2640.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: White Matt, Black Matt – in different sizes, including special pieces. Accents Paints: Coal Satin.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-06-6883_z_01_Din_Parete_Ingresso_2074x2640.jpg",
+    "url": "https://www.mutina.it/media/immagini/6883_z_01_Din_Parete_Ingresso_2074x2640.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Dark Blue Matt, Dark Blue Glossy – in different sizes. Accents Wood: Skirting S Dark Oak. Accents Paints: Earth Matt.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-07-6884_z_01_Din_Living_2074x2640.jpg",
+    "url": "https://www.mutina.it/media/immagini/6884_z_01_Din_Living_2074x2640.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Red Matt. Accents Paints: Sand Matt.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-08-6885_z_01_Din_Patio_2640x1650.jpg",
+    "url": "https://www.mutina.it/media/immagini/6885_z_01_Din_Patio_2640x1650.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Rose Glossy, Rose Matt. Accents Wood: Rectangular Skirting Dark Oak. Accents Paints: Chalk Satin.",
+    "width": 2640,
+    "height": 1650
+   },
+   {
+    "file": "images/ambient-09-6891_z_01_Din_Shop_White_2074x2640.jpg",
+    "url": "https://www.mutina.it/media/immagini/6891_z_01_Din_Shop_White_2074x2640.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: White Glossy in different sizes, including special pieces. Accents Wood: Rectangular Skirting Dark Oak. Accents Paints: Coal Matt.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-10-6900_z_01_Din_Bistrot_Green_mod_2074x2640.jpg",
+    "url": "https://www.mutina.it/media/immagini/6900_z_01_Din_Bistrot_Green_mod_2074x2640.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Light Green Matt, Light Green Glossy, Dark Green Matt – in different sizes, including special pieces.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-11-6903_z_01_Din_Entrance_2074x2640.jpg",
+    "url": "https://www.mutina.it/media/immagini/6903_z_01_Din_Entrance_2074x2640.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Black Matt in different sizes. Accents Wood: Skirting L Light Oak. Accents Paints: Limestone Matt.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-12-8693_z_6906_z_01_Din_Bedroom_2074x2040.jpeg",
+    "url": "https://www.mutina.it/media/immagini/8693_z_6906_z_01_Din_Bedroom_2074x2040.jpeg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Rose Matt, Red Glossy, Red Matt – in different sizes, including special pieces.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-13-6992_z_01_Din_Bagno_Dark_Blue_2640x1650.jpg",
+    "url": "https://www.mutina.it/media/immagini/6992_z_01_Din_Bagno_Dark_Blue_2640x1650.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Dark Blue Glossy, Light Blue Matt, Dark Blue Matt – in different sizes. Accents Paints: Yarn Satin.",
+    "width": 2640,
+    "height": 1650
+   },
+   {
+    "file": "images/ambient-14-9063_z_01_Margherita_Bagno_A_17_2074.jpg",
+    "url": "https://www.mutina.it/media/immagini/9063_z_01_Margherita_Bagno_A_17_2074.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "Wall: DIN White Glossy, DIN Black Glossy. Floor: Square Black.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-15-8711_z_din_sala-mostra-0001-2_2074.jpg",
+    "url": "https://www.mutina.it/media/immagini/8711_z_din_sala-mostra-0001-2_2074.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: White Glossy, Black Glossy – in different sizes, including special pieces.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-16-8712_z_din_sala-mostra-0029_2074.jpg",
+    "url": "https://www.mutina.it/media/immagini/8712_z_din_sala-mostra-0029_2074.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: Black Glossy, Black Matt, White Glossy – in different sizes, including special pieces.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-17-8713_z_din_sala-mostra-0056_2074.jpg",
+    "url": "https://www.mutina.it/media/immagini/8713_z_din_sala-mostra-0056_2074.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: White Glossy, Black Matt, Black Glossy – in different sizes, including special pieces.",
+    "width": 2074,
+    "height": 2639
+   },
+   {
+    "file": "images/ambient-18-8714_z_din_sala-mostra-0092_2074.jpg",
+    "url": "https://www.mutina.it/media/immagini/8714_z_din_sala-mostra-0092_2074.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: White Glossy, Black Glossy – in different sizes, including special pieces.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-19-8715_z_din_sala-mostra-0123_2074.jpg",
+    "url": "https://www.mutina.it/media/immagini/8715_z_din_sala-mostra-0123_2074.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: White Glossy, Black Glossy – in different sizes, including special pieces.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/ambient-20-8716_z_din_sala-mostra-0131_2074.jpg",
+    "url": "https://www.mutina.it/media/immagini/8716_z_din_sala-mostra-0131_2074.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "ambient",
+    "caption": "DIN: White Matt, Rose Matt – in different sizes, including special pieces.",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/detail-6927_z_Mutina-DIN_1_2074x2640.jpg",
+    "url": "https://www.mutina.it/media/immagini/6927_z_Mutina-DIN_1_2074x2640.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "detail",
+    "caption": "DIN: White Glossy 7,4x15 cm – 3,6x7,4 cm",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/detail-6928_z_Mutina-DIN_2_2074x2640.jpg",
+    "url": "https://www.mutina.it/media/immagini/6928_z_Mutina-DIN_2_2074x2640.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "detail",
+    "caption": "DIN: White Matt 15x15 cm – 7,4x7,4 cm – 3,6x7,4 cm – 7,4x15 cm",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/detail-6930_z_Mutina-DIN_4_2074x2640.jpg",
+    "url": "https://www.mutina.it/media/immagini/6930_z_Mutina-DIN_4_2074x2640.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "detail",
+    "caption": "DIN: White Matt 7,4x15 cm – 7,4x7,4 cm – 15x15 cm",
+    "width": 2074,
+    "height": 2640
+   },
+   {
+    "file": "images/detail-6942_z_Mutina-DIN_detail_1-variante_2640x1650.jpg",
+    "url": "https://www.mutina.it/media/immagini/6942_z_Mutina-DIN_detail_1-variante_2640x1650.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "detail",
+    "caption": "DIN: White Matt, White Glossy in different sizes",
+    "width": 2640,
+    "height": 1650
+   },
+   {
+    "file": "images/detail-6943_z_Mutina-DIN_detail_3_2640x1650.jpg",
+    "url": "https://www.mutina.it/media/immagini/6943_z_Mutina-DIN_detail_3_2640x1650.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "detail",
+    "caption": "Din by Konstantin Grcic 8 colours",
+    "width": 2640,
+    "height": 1650
+   },
+   {
+    "file": "images/detail-6944_z_Mutina-DIN_detail_4-variant_2640x1650.jpg",
+    "url": "https://www.mutina.it/media/immagini/6944_z_Mutina-DIN_detail_4-variant_2640x1650.jpg",
+    "pageUrl": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+    "kind": "detail",
+    "caption": "DIN: Din by Konstantin Grcic special pieces",
+    "width": 2640,
+    "height": 1650
+   }
+  ],
+  "documents": [
+   {
+    "file": "documents/Catalogue_DIN_2022.pdf",
+    "url": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf",
+    "title": "Catalogue",
+    "kind": "catalogue",
+    "pages": 47,
+    "textFile": "documents/text/Catalogue_DIN_2022.txt"
+   }
+  ]
+ },
+ "products": [],
+ "notes": [
+  "Collection found exactly: DIN by Konstantin Grcic (page title 'DIN by Konstantin Grcic | Design Tiles | Mutina'). Matches the requested 'DIn'.",
+  "Designer and year: the EN page prints 'He designed DIN in 2021'; the catalogue prints 'Konstantin Grcic, 2021'. Both agree.",
+  "Brand 'about': the site prints no company sentence on this page, so it is null.",
+  "Colours: names come from the catalogue 'Colours & Finishes' page (p.84). The compositions API (/api/collection/8268/compositions) gives 16 colour-finish items with codes and images; almost all item titles are blank (only 8328 carries 'White Matt'), so the names are taken from the catalogue order. Codes are from the API.",
+  "Conflict: API item 8334 sits in the MATT group, but its image file name says 'din_dark_blue_glossy'; item 8335 is the glossy dark blue (file 'din_dark_blue_glossy'). The swatch kept for 8334 needs checking.",
+  "Surfaces and colours per size: the pages print that all four sizes come in both finishes and in the 8 colours ('2 finishes', '8 colours'). No table gives a per-size combination, so each size carries the general statement only.",
+  "Special pieces: the EN page says '6 special pieces'; the catalogue lists A-F with sizes (stored in 'decors'). Catalogue material line for them: 'Artigianale / Artisanal'. Thickness is null because the size is three-dimensional.",
+  "Extra keys beyond the requested schema: 'realSize' (catalogue 'real sizes' rows), 'required' on technical rows (the catalogue's 'value required' column).",
+  "Sizes 7,4·7,4 cm and 3,6·7,4 cm are sold on a net of 30,2·30,2 cm (catalogue p.82); the real size shown is the net.",
+  "Italian intro: the IT page prints the sizes with a decimal point ('7.4x15 cm'); the EN page uses the decimal comma. Both recorded as printed. The designer sentence of the Italian page is cut in the source and is not recorded.",
+  "Gallery captions: some dash characters are invalid UTF-8 bytes in the HTML and appear as U+FFFD (e.g. 'DIN: Red Matt � in different sizes'). Copied as the page gives them; the dash is not guessed.",
+  "Technical table: read from the rendered catalogue page 88 (PDF page 45). Rows with no feature label (VOC Emission, DCOF, BS 7976-2 and others) have label null. 'available upon request / disponibile su richiesta' is recorded as one string.",
+  "Images: 16 swatches (the 845 px version of each API item), 20 ambient photographs (largest version, 2640 or 2074 px) and 6 detail photographs (the 'Mutina-DIN' detail set). Not downloaded: the designer portrait, the remaining gallery images (product layouts and showroom 'Pic' variants) and the 'Pic_220419' set, to respect the 20-photo cap. Swatch captions are null (no printed title).",
+  "Ambient photographs: the page labels scenes only by file name (Kitchen, Spa, Bagno, Living, Patio etc.); the captions are what the page prints.",
+  "Not downloaded (not PDFs): 'Technical features, Laying and maintenance tips' (zip, 1.72 MB), 'Product Certifications' (zip, 293 KB), 3D CAD library (zip), textures (zip), high-resolution images (zip, 258.91 MB) and high-resolution textures (zip).",
+  "Only one PDF exists on the collection page (the catalogue, 47 PDF pages, print pages 2-90 as spreads). No login was used.",
+  "Not recorded as DIN facts: 'Accents Paints', 'Accents Wood' and 'Accents Metal' products named in captions (Pearl Matt, Iron Matt, Coal Matt, Yarn Satin, Chalk Satin, Sand Matt, Limestone Matt, Earth Matt, Clay Matt, L Profile Black, Rectangular Skirting Dark Oak, Skirting L Light Oak, Skirting S Dark Oak); they belong to other collections.",
+  "API price, stock, isPurchasable and wishlist fields are present in the JSON and are not recorded. Packing figures (catalogue p.88) and the 'You may also like' product are not recorded.",
+  "Applications: the EN page says 'adapted to the dimension of a specific wall or floor'; recorded as one phrase, not a list of uses.",
+  "Certifications, VOC declaration, EPD and SDS are listed as 'available upon request'; no document was obtained."
+ ]
+}

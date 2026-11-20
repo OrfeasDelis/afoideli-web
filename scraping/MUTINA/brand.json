@@ -1,0 +1,22 @@
+{
+  "slug": "mutina",
+  "name": "Mutina",
+  "legal": "Mutina S.p.a.",
+  "website": "https://www.mutina.it",
+  "status": "review",
+  "summary": {
+    "el": "Κεραμικά πλακίδια της Mutina S.p.a.",
+    "en": "Ceramic tiles by Mutina S.p.a."
+  },
+  "sources": [
+    {
+      "label": "Mutina, website, DIN collection page: footer",
+      "url": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+      "page": "footer: © 2025 Mutina S.p.a. - VAT 00336880364"
+    }
+  ],
+  "unknown": [
+    "The brand's description is not collected: only the DIN page, its catalogue and the site's DIN data were read.",
+    "The client's brand list does not name Mutina: its page exists and its collection links it, but the Brands index does not list it."
+  ]
+}

@@ -24,6 +24,7 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["tile:pierre-vive", "tiles", "/collections/pierre-vive"],
   ["tile:sensiterre", "tiles", "/collections/sensiterre"],
   ["record:kronos-crush", "tiles", "/collections/kronos-crush"],
+  ["record:mutina-din", "tiles", "/collections/mutina-din"],
   ["record:kronos-giant", "tiles", "/collections/kronos-giant"],
   ["record:florim-glam-luxe", "tiles", "/collections/florim-glam-luxe"],
   ["record:kronos-kore", "tiles", "/collections/kronos-kore"],

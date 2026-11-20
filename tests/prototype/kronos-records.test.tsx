@@ -150,6 +150,7 @@ describe("the pages that list them", () => {
       "/collections/pierre-vive",
       "/collections/sensiterre",
       "/collections/kronos-crush",
+      "/collections/mutina-din",
       "/collections/kronos-giant",
       "/collections/florim-glam-luxe",
       "/collections/kronos-kore",
