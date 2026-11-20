@@ -84,6 +84,7 @@ Also uses: `technical` (norm table).
 **Basis:** Grounded in records already on the site or scraped from a supplier.
 
 - Ceramica Cielo Itaca records in content/products: dimensions as printed (cm 53 x 37 x 26 h), article codes, colour finishes with swatches, set scope, 2D/3D drawing ZIP
+- Ceramica Cielo Enjoy, collected 2026-11-14 (scraping/CERAMICA-CIELO/ENJOY): twelve washbasins, toilets and bidets whose pages print one unlabelled dimension line (cm 50 x 48 x 12,5 h), an article code, the category line as type, a sentence naming overflow and tap hole, the finishes with swatches, a technical sheet and instructions (PDF); no flush, drainage, tap-hole count or weight as a field
 
 Also uses: `scope` (what is included, sold separately, shown).
 

@@ -1,0 +1,216 @@
+{
+  "id": "ceramica-cielo-enjoy-ejlasiq",
+  "slug": "ceramica-cielo-enjoy-ejlasiq",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo, website",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/washbasins/semi-recessed+and+undercounter+washbasins/semi-recessed+square+washbasin/44",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Semi-recessed square washbasin",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-enjoy",
+  "category": "sanitary",
+  "type": {
+    "el": "Ημιεντοιχισμένοι νιπτήρες και νιπτήρες κάτω πάγκου",
+    "en": "semi-recessed and undercounter washbasins"
+  },
+  "summary": {
+    "el": "Ημιεντοιχισμένος νιπτήρας, χωρίς υπερχείλιση, σε διάφορα φινιρίσματα.",
+    "en": "Semi-recessed washbasin, without overflow, available in different finishes."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "gloss-white",
+      "name": "gloss white",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-gloss-white.webp",
+      "status": "documented"
+    },
+    {
+      "id": "talco",
+      "name": "talco",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-talco.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pomice",
+      "name": "pomice",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-pomice.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brina",
+      "name": "brina",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-brina.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-cemento.webp",
+      "status": "documented"
+    },
+    {
+      "id": "basalto",
+      "name": "basalto",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-basalto.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lavagna",
+      "name": "lavagna",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-lavagna.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fango",
+      "name": "fango",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-fango.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cacao",
+      "name": "cacao",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-cacao.webp",
+      "status": "documented"
+    },
+    {
+      "id": "arenaria",
+      "name": "arenaria",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-arenaria.webp",
+      "status": "documented"
+    },
+    {
+      "id": "avena",
+      "name": "avena",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-avena.webp",
+      "status": "documented"
+    },
+    {
+      "id": "muschio",
+      "name": "muschio",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-muschio.webp",
+      "status": "documented"
+    },
+    {
+      "id": "agave",
+      "name": "agave",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-agave.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lino",
+      "name": "lino",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-lino.webp",
+      "status": "documented"
+    },
+    {
+      "id": "canapa",
+      "name": "canapa",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-canapa.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cipria",
+      "name": "cipria",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-cipria.webp",
+      "status": "documented"
+    },
+    {
+      "id": "polvere",
+      "name": "polvere",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-polvere.webp",
+      "status": "documented"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "EJLASIQ"
+    },
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "cm 40 x 40 x 14 h"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Καθαρισμός και συντήρηση",
+        "en": "Cleaning and Maintenance"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejlasiq/20180601-1506-ejlasiq-top.webp",
+      "width": 1160,
+      "height": 638,
+      "alt": {
+        "el": "Semi-recessed square washbasin, ημιεντοιχισμένοι νιπτήρες και νιπτήρες κάτω πάγκου",
+        "en": "Semi-recessed square washbasin, semi-recessed and undercounter washbasins"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejlasiq/20180601-1507-ejlasiq-1.webp",
+      "width": 1039,
+      "height": 1500,
+      "alt": {
+        "el": "Semi-recessed square washbasin, ημιεντοιχισμένοι νιπτήρες και νιπτήρες κάτω πάγκου",
+        "en": "Semi-recessed square washbasin, semi-recessed and undercounter washbasins"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejlasiq/20180601-1506-ejlasiq-top.webp",
+      "width": 1160,
+      "height": 638,
+      "alt": {
+        "el": "Semi-recessed square washbasin, ημιεντοιχισμένοι νιπτήρες και νιπτήρες κάτω πάγκου",
+        "en": "Semi-recessed square washbasin, semi-recessed and undercounter washbasins"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context"
+}

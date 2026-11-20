@@ -1,0 +1,180 @@
+{
+  "id": "ceramica-cielo-enjoy-ejva",
+  "slug": "ceramica-cielo-enjoy-ejva",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo, website",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/toilets+and+bidets/floor+mounted+wc+%26+bidet/back+to+wall+toilet/50",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Back to wall toilet",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-enjoy",
+  "category": "sanitary",
+  "type": {
+    "el": "Λεκάνες και μπιντέ δαπέδου",
+    "en": "floor mounted wc & bidet"
+  },
+  "summary": {
+    "el": "Λεκάνη δαπέδου τοποθέτησης στον τοίχο, σε διάφορα φινιρίσματα.",
+    "en": "Back-to-wall toilet available in different finishes."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "gloss-white",
+      "name": "gloss white",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-gloss-white.webp",
+      "status": "documented"
+    },
+    {
+      "id": "talco",
+      "name": "talco",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-talco.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pomice",
+      "name": "pomice",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-pomice.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brina",
+      "name": "brina",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-brina.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lino",
+      "name": "lino",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-lino.webp",
+      "status": "documented"
+    },
+    {
+      "id": "avena",
+      "name": "avena",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-avena.webp",
+      "status": "documented"
+    },
+    {
+      "id": "arenaria",
+      "name": "arenaria",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-arenaria.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-cemento.webp",
+      "status": "documented"
+    },
+    {
+      "id": "basalto",
+      "name": "basalto",
+      "swatch": "/media/ceramica-cielo/enjoy/finish-basalto.webp",
+      "status": "documented"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "EJVA"
+    },
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "cm 35 x 53 x 42 h"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συντήρηση καθίσματος λεκάνης",
+        "en": "Toilet seat maintenance"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης",
+        "en": "assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejva/20180601-1518-ejva-top.webp",
+      "width": 1160,
+      "height": 638,
+      "alt": {
+        "el": "Back to wall toilet, λεκάνες και μπιντέ δαπέδου",
+        "en": "Back to wall toilet, floor mounted wc & bidet"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejva/20180601-1519-ejva-1.webp",
+      "width": 1039,
+      "height": 1500,
+      "alt": {
+        "el": "Back to wall toilet, λεκάνες και μπιντέ δαπέδου",
+        "en": "Back to wall toilet, floor mounted wc & bidet"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejva/20180601-1518-ejva-top.webp",
+      "width": 1160,
+      "height": 638,
+      "alt": {
+        "el": "Back to wall toilet, λεκάνες και μπιντέ δαπέδου",
+        "en": "Back to wall toilet, floor mounted wc & bidet"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context"
+}
