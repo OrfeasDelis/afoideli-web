@@ -1,0 +1,837 @@
+[
+ {
+  "id": "A-01",
+  "title": "Hide «[PLACEHOLDER]» copy from visitors on 64 pages",
+  "pages": [
+   "/products/fantini-nostromo-* (33 sheets)",
+   "/collections",
+   "/brands",
+   "/categories/* (11)",
+   "/categories/tiles/* (12)",
+   "/categories/sanitary/* (3)",
+   "/showrooms",
+   "/showrooms/kolonaki",
+   "/showrooms/peristeri"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "E",
+  "severity": "launch-blocking",
+  "tag": "NEEDS DECISION",
+  "effort": "M",
+  "finding": "64 of the 191 pages a visitor can reach show seed copy marked «[PLACEHOLDER]» (count of the server's HTML, scripts excluded). The worst is the first view of 33 Fantini sheets: «[PLACEHOLDER] Περιγραφή προϊόντος» sits directly under the h1 as the sheet's summary (y=204 at 1440, y=238 at 1024). Every listing page (/collections, /brands, 11 category pages, 15 sub-categories) ends with the assist block «[PLACEHOLDER] Τίτλος του πλαισίου βοήθειας…» (174px band at 1440). The showroom pages show a placeholder introduction and description.",
+  "proposal": "In the production stage (SITE_STAGE=production) a copy field that begins with «[PLACEHOLDER]» renders nothing, and a block left empty by it is not drawn: the sheet's summary line (fb-product-title__summary; the facts then follow the name, as on the Zucchetti sheets whose summary is real), the assist block (ad-assist) under listings, the showroom intro and description. In the review stage the markers stay, as CLAUDE.md 4 requires. The owner's copy replaces each when it arrives: 33 Fantini summaries (or one per product family), the assist block's title and one or two sentences, two showroom texts.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a01-placeholder-summary-tap-1440.png",
+   "/home/claude/round17/shots/audit/crops/a01-placeholder-assist-collections-1440.png",
+   "/home/claude/round17/shots/audit/crops/a01-placeholder-showroom-kolonaki-1440.png",
+   "/home/claude/round17/shots/audit/crops/a01-placeholder-showroom-intro-1440.png",
+   "/home/claude/round17/shots/audit/full/prod-tap-1440.png",
+   "/home/claude/round17/shots/audit/full/collections-1440.png",
+   "/home/claude/round17/shots/audit/full/showroom-kolonaki-1440.png",
+   "/home/claude/round17/shots/audit/placeholder-pages.txt"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-02",
+  "title": "Empty categories and sub-categories are dead ends from Home and menu",
+  "pages": [
+   "/",
+   "/categories/tiles/terrazzo",
+   "/categories/mirrors",
+   "/categories/enclosures",
+   "/categories/parquet",
+   "/categories/shading",
+   "/categories/wellness",
+   "/categories/radiators",
+   "/categories/tiles/* (9 empty)",
+   "/categories/sanitary/baths"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "C",
+  "severity": "high",
+  "tag": "NEEDS DECISION",
+  "effort": "M",
+  "finding": "7 of Home's 12 category tiles open a page that reads «Τα προϊόντα αυτής της κατηγορίας δεν έχουν καταχωριστεί ακόμη στον ιστότοπο» (Terrazzo, Καθρέπτες, Καμπίνες, Wellness, Καλοριφέρ, Παρκέ, Σκίαστρα). The menu panel lists 12 tile sub-categories: 9 hold no collection (wood, concrete, marble, metal, wallpaper, artistic, decorative, patterned, terrazzo) and 3 hold one each; /categories/sanitary/baths is empty. After this round's import Wellness and Καλοριφέρ fill; five top-level categories and ten sub-categories stay empty at launch by the owner's decision of 2026-11-20.",
+  "proposal": "(1) A sub-category with no collection is left out of the menu panel, the tile and sanitary tabs and the footer; it appears by itself when its first record arrives (the count already exists in the listings). (2) The five empty top-level categories keep their photographed tiles on Home (the owner chose those photographs in round 12) but move to the end of the grid, after the categories with products, and each tile's link opens the enquiry preset for that category («Ρωτήστε μας για Καθρέπτες ↗», /contact?type=info) instead of an empty listing. Alternative: hide them too until their first record.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a05-menu-tile-subcategories-1440.png",
+   "/home/claude/round17/shots/audit/states/zero-subcategory-1440.png",
+   "/home/claude/round17/shots/audit/full/cat-wellness-1440.png",
+   "/home/claude/round17/shots/audit/full/home-1440.png",
+   "/home/claude/round17/shots/audit/states/menu-open-1440.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-03",
+  "title": "Two columns from 761px on product sheets and standard collection heads",
+  "pages": [
+   "/products/* (131)",
+   "/collections/ceramica-cielo-itaca",
+   "/collections/scavolini-poetica",
+   "/collections/pierre-vive",
+   "/collections/brand-a-collection-1"
+  ],
+  "widths": [
+   1024
+  ],
+  "lens": "B",
+  "severity": "high",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "The sheet (.fb-product-title__grid, .fb-product-sheet in product.css) and the standard collection head (.fb-collection-head__grid in collection.css) become two columns only from 1051px. At 1024×768, a common tablet and small-laptop window, the photograph fills the 962px column (642px tall) and the primary action falls at y=1,120 (Octo X sheet), 1,342 (tap), 1,530 (Itaca cabinet), 1,814 (Highline), 1,269 (Itaca collection) and 1,161 (Poetica): 1.5 to 2.4 screens down. The first view is the name and a photograph of a single spout.",
+  "proposal": "Start these grids at the system's 761px step: from 761px .fb-product-title__grid and .fb-product-sheet take minmax(0,7fr) minmax(0,5fr) and .fb-collection-head__grid takes minmax(0,5fr) minmax(0,7fr) with the existing title/media/body areas; column gap var(--gap). The stage stays sticky only from 1051px wide and 800px tall, as now. Mock at 1024: the action moves from y=1,342 to 868 on the tap sheet and from 1,269 to 567 on Itaca; photograph, facts and finishes share the first view (with item 5's action placement it is in view).",
+  "evidence": [
+   "/home/claude/round17/shots/audit/mocks/cmp-m13-1024-prod-tap.png",
+   "/home/claude/round17/shots/audit/mocks/cmp-m13-1024-col-itaca.png",
+   "/home/claude/round17/shots/audit/crops/a04-tap-sheet-first-view-1024.png",
+   "/home/claude/round17/shots/audit/full/prod-tap-1024.png",
+   "/home/claude/round17/shots/audit/full/col-itaca-1024.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-04",
+  "title": "Zucchetti product photographs show as white squares on 60 sheets",
+  "pages": [
+   "/products/zucchetti-* (60 sheets)"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "A",
+  "severity": "high",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "Zucchetti's product photographs are 1200×1200 files on a pure white ground. On all 60 Zucchetti sheets the gallery draws them as a white square (255,255,255) inside the stone stage (228,222,212), and the six thumbnails as white tiles. The same files blend into the ground on the Octo X collection page's cells, because the system's contained media carry mix-blend-mode: multiply (.ad-media--contain > img in bundle.css) and the sheet's gallery (.site-gallery--contain, styles/site.css lines 103 and 104) does not.",
+  "proposal": "Add mix-blend-mode: multiply to .site-gallery--contain .ad-gallery__stage img and .site-gallery--contain .ad-gallery__thumb img (styles/site.css 103 and 104), the system's own rule for contained images. Fantini's isolated shots, already on the stone ground, are unchanged. The same rule serves the white-ground packshots of the next families (Flaminia, Decor Walther if supplied on white).",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/prod-zucchetti-stage-1440.png",
+   "/home/claude/round17/shots/audit/mocks/cmp-m6-stage.png",
+   "/home/claude/round17/shots/audit/full/prod-zucchetti-1440.png",
+   "/home/claude/round17/shots/audit/crops/octox-cells-1440.png",
+   "/home/claude/round17/shots/audit/gallery-contain-pages.txt"
+  ],
+  "families": [
+   "taps",
+   "sanitary",
+   "accessories"
+  ]
+ },
+ {
+  "id": "A-05",
+  "title": "The held action bar covers finishes on 26 product sheets",
+  "pages": [
+   "/products/dave-cabinet-highline",
+   "/products/fantini-nostromo-* (25 sheets)"
+  ],
+  "widths": [
+   1440
+  ],
+  "lens": "A",
+  "severity": "high",
+  "tag": "NEEDS DECISION",
+  "effort": "S",
+  "finding": "From 1051px the sheet's action row is position: sticky; bottom: 0 (product.css lines 140 to 153), held at the window's foot while the column is longer than the window. At 1440×900 it is drawn over the options on 26 of 131 product pages, by 6 to 189px: on Nostromo 8702Z692B it cuts the finish chips in half; on Highline the chips are hidden and their labels («Όπως στη φωτογραφία», «Κατόπιν ερωτήματος») show under the bar.",
+  "proposal": "Drop the hold (position: static) and place the action row (.fb-product-action) in the panel directly after the facts and notes, before «Επιλογές»: the first view then always carries it, which was the reason for holding it (round 14), and nothing is covered. Mock m10. Alternative: keep it as the column's last block without holding it.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a05-held-action-worst-8702z692b-1440.png",
+   "/home/claude/round17/shots/audit/crops/prod-demo-options-overlap-1440.png",
+   "/home/claude/round17/shots/audit/mocks/cmp-m10-action.png",
+   "/home/claude/round17/shots/audit/fold/prod-nostromo-8702z692b-1440.png",
+   "/home/claude/round17/shots/audit/full/prod-demo-1440.png",
+   "/home/claude/round17/shots/audit/held.txt"
+  ],
+  "families": [
+   "taps",
+   "sanitary",
+   "furniture"
+  ]
+ },
+ {
+  "id": "A-06",
+  "title": "The enquiry band takes a third of every product page",
+  "pages": [
+   "/collections/* (13)",
+   "/products/* (131)",
+   "/kitchens/kover-kitchen-outdoor"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "A",
+  "severity": "high",
+  "tag": "NEEDS DECISION",
+  "effort": "M",
+  "finding": "The request band at the foot of every collection and product page is 1,020px tall at 1440 (1,087 at 1024, 1,498 at 390): 33% of a tap sheet's 3,049px page at 1440 and 33% of its 4,538px at 390. Its left column holds only the kicker and «Ρωτήστε για το 24028436» and is empty for the next 887px. The reference pages the owner chose close with a short strip (Lunaris: «Do you need more information?» in one 286px row) or no form at all (Octo X).",
+  "proposal": "On collection and product pages the band opens compact: the kicker and heading on the left (4 columns); on the right the related chip and the four request types (the existing .ad-choice cards) in one row. Choosing a type reveals the fields beneath it (the field group's hidden attribute; focus moves to the first field); the head's «Ζητήστε πληροφορίες» link still lands here with «Πληροφορίες» chosen and the fields open. Closed height about 300px at 1440. /contact keeps the full open form. Alternative: a one-line strip whose four types link to /contact with the type and the product preset.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a20-enquiry-band-tap-1440.png",
+   "/home/claude/round17/shots/audit/full/prod-tap-1440.png",
+   "/home/claude/round17/shots/audit/full/prod-tap-390.png",
+   "/home/claude/round17/shots/audit/refs/tile-schema-1440-s04.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-07",
+  "title": "Category listings: four product cards across, as on collection pages",
+  "pages": [
+   "/categories/taps",
+   "/categories/sanitary",
+   "/categories/sanitary/washbasins",
+   "/categories/sanitary/wc",
+   "/brands/fantini",
+   "/brands/zucchetti"
+  ],
+  "widths": [
+   1440
+  ],
+  "lens": "A",
+  "severity": "high",
+  "tag": "NEEDS DECISION",
+  "effort": "S",
+  "finding": "/categories/taps is 15,914px tall at 1440, the longest page on the site: 62 product cards three across at 422×422 (ad-grid--models, --ad-cols: 3 from 1024px in bundle.css). The collection pages draw the same products four across in 337px cells (round 15). A visitor scrolls 21 rows.",
+  "proposal": "From 1051px the listing's .ad-grid--models takes four columns (--ad-cols: 4 under .site-frame), three from 761px as now. Mock: /categories/taps 15,914 → 11,605px (−4,309). This extends round 15's four-across departure from collection pages to listings. Optional, also a decision: on category pages each collection's products show the first eight, then «Εμφάνιση όλων (42)» (round 11's open «show six, then all»).",
+  "evidence": [
+   "/home/claude/round17/shots/audit/mocks/m12-taps-four-across-after-1440.png",
+   "/home/claude/round17/shots/audit/half/cat-taps-1440-part1-h01.png",
+   "/home/claude/round17/shots/audit/full/cat-taps-1440-part1.png",
+   "/home/claude/round17/shots/audit/full/cat-taps-1440-part2.png"
+  ],
+  "families": [
+   "taps",
+   "sanitary"
+  ]
+ },
+ {
+  "id": "A-08",
+  "title": "Poetica: compositions two across, the sequence kept",
+  "pages": [
+   "/collections/scavolini-poetica"
+  ],
+  "widths": [
+   1024,
+   1440
+  ],
+  "lens": "A",
+  "severity": "high",
+  "tag": "NEEDS DECISION",
+  "effort": "S",
+  "finding": "The nine compositions take 6,037px of Poetica's 9,790px page at 1440 (62%), alternating window-wide frames and centred 622px frames, each with its caption. The owner asked on 2026-10-08 for an editorial sequence of photographs and on 2026-11-15 for «a more compact and organized approach for the showcase of photos» and «lower empty space».",
+  "proposal": "Keep the captioned sequence and lay .fb-collection-sequence two across from 761px (gap var(--s-block) var(--gap)), each figure in the 3:2 frame (--aspect-editorial) with its caption under it; the first composition spans both columns at 21:9 (--aspect-wide). One across below 761px as now. Mock: section 6,037 → 3,057px, page 9,790 → 6,811px at 1440.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/mocks/m11-poetica-two-across-after-1440-half.png",
+   "/home/claude/round17/shots/audit/full/col-poetica-1440.png",
+   "/home/claude/round17/shots/audit/view/col-poetica-1440-s02.png"
+  ],
+  "families": [
+   "kitchens"
+  ]
+ },
+ {
+  "id": "A-09",
+  "title": "Tile split openers: the facts in the first view",
+  "pages": [
+   "/collections/kronos-giant",
+   "/collections/kronos-crush",
+   "/collections/sensiterre",
+   "/collections/pierre-vive"
+  ],
+  "widths": [
+   1024,
+   1440
+  ],
+  "lens": "B",
+  "severity": "high",
+  "tag": "IN SYSTEM",
+  "effort": "M",
+  "finding": "The four split openers centre the name panel in a 576×720 frame, leaving 220 to 255px of bare paper above and below the panel's text at 1440×900 (round 15 open). The facts (size, thickness, colours, use) come one screen lower in «Η συλλογή»; on Giant that section has no photograph at all, only the facts and a note (239px).",
+  "proposal": "When the opener is a split (.fb-tile-opener--split), the about section's facts list (.fb-collection-facts) and note sit in the panel under the lead, before the actions, as in the standard head. An about section left with no photograph and no body text is not drawn, and its link leaves the section nav. Mock on Giant: page 4,319 → 4,080px and the facts in the first view.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/mocks/cmp-m4-giant.png",
+   "/home/claude/round17/shots/audit/crops/a12-giant-split-paper-1440.png",
+   "/home/claude/round17/shots/audit/full/col-giant-1440.png",
+   "/home/claude/round17/shots/audit/full/col-crush-1440.png"
+  ],
+  "families": [
+   "tiles"
+  ]
+ },
+ {
+  "id": "A-10",
+  "title": "Brands index: cards sized by content, no empty logo wells",
+  "pages": [
+   "/brands"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "A",
+  "severity": "high",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "/brands is 9,870px tall at 390 (580px per brand) and 4,053px at 1440. The design's .brand-card has min-height 550px (520px to 1050px) and, to 760px, .brand-card-copy min-height 285px, leaving about 180px of blank paper in every card between the name and «Δείτε τη σελίδα». 13 of 17 cards show a grey logo well holding only the brand's name typed small, then the name again under it.",
+  "proposal": "Under .fb-brand-directory (pages.css): .brand-card and .brand-card-copy take min-height: 0; .brand-card-link padding-top var(--s-row); a brand without a logo file has no well (name only); two cards across below 761px with 96px wells. Mock: 9,870 → 3,126px at 390, 4,053 → 2,983px at 1440. The 13 missing logo files are the owner's to supply (round 13 open).",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a07-brand-card-blank-390.png",
+   "/home/claude/round17/shots/audit/mocks/cmp-m8-brands-390.png",
+   "/home/claude/round17/shots/audit/mocks/cmp-m8-brands.png",
+   "/home/claude/round17/shots/audit/full/brands-390.png",
+   "/home/claude/round17/shots/audit/full/brands-1440.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-11",
+  "title": "Home: one section step between sections, not three",
+  "pages": [
+   "/"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "A",
+  "severity": "high",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "Home's sections carry the restyle layer's margin-top: var(--s-section) (restyle.css line 262, .site-main > * + *) on top of the design's own section paddings, so the painted gaps are 115, 218, 115 and 159px at 1440 (68, 126, 68 and 112 at 390). The company band starts 218px under the last category tile; every collection page steps 57.6px.",
+  "proposal": "On Home (main.fb-home) the sections take margin-top: 0 and keep their own padding of one --s-section step; the categories section's bottom padding becomes --s-section. Mock: 6,521 → 6,134px at 1440 (−387), 8,365 → 8,093px at 390 (−272), every gap one step.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a08-home-gap-218-1440.png",
+   "/home/claude/round17/shots/audit/mocks/cmp-m5-home.png",
+   "/home/claude/round17/shots/audit/full/home-1440.png",
+   "/home/claude/round17/shots/audit/rhythm.log"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-12",
+  "title": "Brand, listing, contact pages: the collection pages' heading scale",
+  "pages": [
+   "/brands/fantini",
+   "/brands/kronos",
+   "/categories/taps",
+   "/categories/sanitary/washbasins",
+   "/spaces/bathroom",
+   "/contact",
+   "/showrooms/kolonaki",
+   "/showrooms"
+  ],
+  "widths": [
+   390,
+   1440
+  ],
+  "lens": "A",
+  "severity": "high",
+  "tag": "IN SYSTEM",
+  "effort": "M",
+  "finding": "Section headings on brand, category, space, contact and showroom pages are 66px (--t-section, weight 600): «Συλλογές», «Προϊόντα», «Το αίτημά σας». The same headings on collection and product pages are 29px (--t-card, weight 500), since round 14. The brand pages' sections stand 230 to 244px apart at 1440 (136 to 149 at 390); the showrooms index 244; collection pages 57.6. The enquiry heading «Το αίτημά σας» is 66px on Contact and showroom pages and 29px on product pages.",
+  "proposal": "Section heads on these pages use the collection page's head row (.fb-collection-section__head: kicker and h2 at --t-card, weight 500, line-height 1.1, a 1px ink rule above), and their sections stand var(--s-block) apart (.site-tight). Page names keep their size (--t-page on index pages). Mock of the heading part on Fantini: 5,736 → 5,644px; with the rhythm about 350px more.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a09-brand-gap-244-1440.png",
+   "/home/claude/round17/shots/audit/mocks/cmp-m9-brand.png",
+   "/home/claude/round17/shots/audit/full/brand-fantini-1440.png",
+   "/home/claude/round17/shots/audit/full/contact-1440.png",
+   "/home/claude/round17/shots/audit/rhythm.log",
+   "/home/claude/round17/shots/audit/rhythm2.log"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-13",
+  "title": "Link the Octo X configurator from the collection head",
+  "pages": [
+   "/collections/zucchetti-octo-x",
+   "/products/zucchetti-octo-x"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "C",
+  "severity": "high",
+  "tag": "NEEDS DECISION",
+  "effort": "S",
+  "finding": "The Octo X configurator (/products/zucchetti-octo-x: function, type, model, finish, with the chosen model's photograph and readout) is linked from no page: a crawl of the 193 reachable addresses finds no link to it since round 15 gave Octo X its own collection page. Round 15 left where it lives to the owner.",
+  "proposal": "Add a secondary action «Διαμορφώστε το Octo X» (ad-btn ad-btn--secondary, a link) to the collection head's action row, after «Ζητήστε πληροφορίες για Octo X» and before the save toggle (mock m2). The configurator keeps its page; the collection page stays the canonical Octo X page.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/mocks/cmp-m2-octox.png",
+   "/home/claude/round17/shots/audit/full/col-octox-1440.png",
+   "/home/claude/round17/shots/audit/full/prod-octox-1440.png",
+   "/home/claude/round17/shots/audit/crawl.tsv"
+  ],
+  "families": [
+   "taps"
+  ]
+ },
+ {
+  "id": "A-14",
+  "title": "Itaca configurator: unavailable options fail contrast and repeat reasons",
+  "pages": [
+   "/collections/ceramica-cielo-itaca"
+  ],
+  "widths": [
+   390,
+   1440
+  ],
+  "lens": "F",
+  "severity": "high",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "With «Επικαθήμενος νιπτήρας» chosen, six unavailable options (Επιδαπέδιο, Κρεμαστό, Κεντρικό επιδαπέδιο, Συμμετρικό, 90, 128) are drawn as full-width struck-through boxes in 11px #857d72 on paper: 3.35:1, under the 4.5:1 AA minimum for text. Each repeats «· Δεν διατίθεται με την επιλογή «Επικαθήμενος νιπτήρας»», six times across two groups.",
+  "proposal": "An unavailable option shows its name only, in --color-text-secondary (#625e57, 5.3:1), struck through and in a dashed 1px border (the non-colour cue); the reason is stated once under its group in the section note style (13px, --color-text-secondary): «Δεν διατίθενται με τον επικαθήμενο νιπτήρα.»",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a16-itaca-unavailable-options-1440.png",
+   "/home/claude/round17/shots/audit/full/col-itaca-1440.png",
+   "/home/claude/round17/shots/audit/lensf.log"
+  ],
+  "families": [
+   "sanitary"
+  ]
+ },
+ {
+  "id": "A-15",
+  "title": "Soft 1200×600 tap heroes stretched across the window",
+  "pages": [
+   "/collections/fantini-nostromo",
+   "/collections/zucchetti-octo-x",
+   "/collections/kronos-kore"
+  ],
+  "widths": [
+   1440
+  ],
+  "lens": "A",
+  "severity": "high",
+  "tag": "NEEDS OWNER INPUT",
+  "effort": "S",
+  "finding": "Nostromo's and Octo X's heroes are 1200×600 files drawn 1440×617 at 1440 (1.2×) and 1920 wide on a 1920 window (1.6×); the optimizer serves the 1200px file for the 1920w request. At 100% the Nostromo hero shows softness and JPEG blocking around the towel and the stems. Kore's 1600px hero is 1.2× on a 1920 window. These are the first image of the two flagship tap pages.",
+  "proposal": "Ask Fantini and Zucchetti for the hero photographs at 2400px wide or more (owner input). Until they arrive, a window-wide opener is drawn no wider than its file: .fb-fit-opener__media and .fb-tile-opener--wide .fb-tile-opener__media take max-width equal to the file's width, centred on the page ground (mock m3: the photograph 1200px wide, sharp, 103px less tall).",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a13-nostromo-hero-detail-100pct-1440.png",
+   "/home/claude/round17/shots/audit/mocks/cmp-m3-hero.png",
+   "/home/claude/round17/shots/audit/full/col-nostromo-1440.png"
+  ],
+  "families": [
+   "taps",
+   "tiles"
+  ]
+ },
+ {
+  "id": "A-16",
+  "title": "Itaca's 18 product cards show only 8 different pictures",
+  "pages": [
+   "/collections/ceramica-cielo-itaca",
+   "/categories/sanitary",
+   "/categories/sanitary/washbasins",
+   "/categories/sanitary/wc"
+  ],
+  "widths": [
+   1440
+  ],
+  "lens": "C",
+  "severity": "high",
+  "tag": "NEEDS OWNER INPUT",
+  "effort": "M",
+  "finding": "Itaca's 18 product cards are crops of context photographs; a perceptual comparison of the drawn cards finds 8 distinct pictures among the 18, one scene (the floor-standing WC and bidet) on five cards. A visitor cannot tell the bidet fitting, the WC fitting and the floor-standing bidet apart by their pictures.",
+  "proposal": "Collect Ceramica Cielo's product images (cut-outs or line drawings, one per article) and use them as the cards' contained images on the stone ground (ad-media--contain, multiply), as the tap cells do; the context photographs stay in the gallery. The owner confirms the source; the collector fetches them.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a28-itaca-cards-repeat-1440.png",
+   "/home/claude/round17/shots/audit/full/col-itaca-1440.png"
+  ],
+  "families": [
+   "sanitary"
+  ]
+ },
+ {
+  "id": "A-17",
+  "title": "Browsing by space has no entry outside the menu",
+  "pages": [
+   "/",
+   "/spaces/bathroom",
+   "/spaces/kitchen",
+   "/spaces/floors-walls",
+   "/spaces/outdoor"
+  ],
+  "widths": [
+   390,
+   1440
+  ],
+  "lens": "C",
+  "severity": "high",
+  "tag": "NEEDS DECISION",
+  "effort": "M",
+  "finding": "The four space pages (Μπάνιο, Κουζίνα, Δάπεδα και τοίχοι, Εξωτερικοί χώροι) are linked only from the menu panel's «Χώροι» group; no page links to them (crawl of 193 addresses). Round 8 decided on browsing by space and by type; round 12 put «Ανά είδος / Ανά χώρο» on Home; round 13's Home dropped it.",
+  "proposal": "Home's categories head gets the system's segmented choice back («Ανά είδος» / «Ανά χώρο», .ad-segmented): «Ανά χώρο» shows the four space tiles in the same tile grid (fb-home-grid) with the space pages' photographs. No new piece.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a30-menu-spaces-only-entry-1440.png",
+   "/home/claude/round17/shots/audit/full/space-bathroom-1440.png",
+   "/home/claude/round17/shots/audit/full/home-1440.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-18",
+  "title": "Finish swatches: white chip corners and ragged columns",
+  "pages": [
+   "/products/fantini-nostromo-* (42)",
+   "/products/ceramica-cielo-itaca-* (18)",
+   "/collections/ceramica-cielo-itaca"
+  ],
+  "widths": [
+   390,
+   1440
+  ],
+  "lens": "A",
+  "severity": "polish",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "Fantini's round finish chips and Cielo's ceramic balls are photographed on white squares, so each sits in a white box (254,254,254) inside the stone chip (228,222,212). Swatches are width: max-content, so a long name widens its column: gaps between chips run from 18 to 64px in one row (Chrome, Matt Black, … Matt British Gold PVD).",
+  "proposal": "mix-blend-mode: multiply on .ad-swatch__chip img inside .fb-product and .fb-collection (the system's contained-image rule), and .ad-swatches as a grid of repeat(auto-fill, minmax(88px, 1fr)) with gap var(--fb-c-gap) 12px and .ad-swatch width auto, so chips align in columns and names wrap within them (mock m7).",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/prod-tap-swatches-1440-x2.png",
+   "/home/claude/round17/shots/audit/mocks/cmp-m7-swatches.png",
+   "/home/claude/round17/shots/audit/full/prod-tap-1440.png"
+  ],
+  "families": [
+   "taps",
+   "sanitary"
+  ]
+ },
+ {
+  "id": "A-19",
+  "title": "Underline the brand and collection links in product sheet kickers",
+  "pages": [
+   "/products/* (131)"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "F",
+  "severity": "high",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "The sheet's kicker «Fantini · Nostromo» is two links drawn as plain 10px uppercase text, no underline and no colour difference; round 15 underlined the same links on collection pages and left the sheet (its own open item). CLAUDE.md 6: links are underlined.",
+  "proposal": "Give .fb-product-title .kicker a the rule .fb-collection-head__title .kicker a already has: color var(--ink), text-decoration underline, thickness 1px, offset 4px, hover var(--muted).",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a31-sheet-kicker-links-no-underline-1440.png",
+   "/home/claude/round17/shots/audit/full/prod-tap-1440.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-20",
+  "title": "No favicon: a blank tab icon and a 404",
+  "pages": [
+   "all"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "F",
+  "severity": "high",
+  "tag": "NEEDS OWNER INPUT",
+  "effort": "S",
+  "finding": "Every first page load logs «Failed to load resource: 404» for /favicon.ico, and the browser tab shows its default icon. CLAUDE.md forbids deriving one; the Floor + Bath readme names assets/favicon.svg, which was not vendored.",
+  "proposal": "The owner supplies the mark (the Floor + Bath project's favicon.svg or his choice); it is served as /favicon.ico (32px) and as an SVG icon link from the root layout.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/metrics/home-390.json",
+   "/home/claude/round17/shots/audit/fold/home-1440.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-21",
+  "title": "Similar collections: a lone card in a four-column row",
+  "pages": [
+   "/collections/fantini-nostromo",
+   "/collections/zucchetti-octo-x"
+  ],
+  "widths": [
+   1440
+  ],
+  "lens": "A",
+  "severity": "polish",
+  "tag": "NEEDS DECISION",
+  "effort": "M",
+  "finding": "On the two tap pages «Παρόμοιες συλλογές» holds one card each (Octo X, Nostromo) in a four-across grid: a 323px card beside 1,031px of empty row, the whole section 631px tall for one link.",
+  "proposal": "With one or two similar collections, each is drawn as a horizontal card (the card's 4:5 image at 160px wide beside its brand, name and facts) in a two-column row, about 220px tall; with three or more, the four-across cards as now.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a14-nostromo-similar-lone-card-1440.png",
+   "/home/claude/round17/shots/audit/full/col-nostromo-1440.png"
+  ],
+  "families": [
+   "taps"
+  ]
+ },
+ {
+  "id": "A-22",
+  "title": "Move the Kover kitchen page onto the product sheet",
+  "pages": [
+   "/kitchens/kover-kitchen-outdoor"
+  ],
+  "widths": [
+   390,
+   1440
+  ],
+  "lens": "A",
+  "severity": "polish",
+  "tag": "NEEDS DECISION",
+  "effort": "M",
+  "finding": "The Kover Kitchen Outdoor page is the only product-level page still on round 13's lab layout: a 121px h1, a three-column hero, a 66px «Σύνθεση και όψη», the enquiry heading at 66px. Every other product page has used the sheet (48px name, 29px sections) since the owner's «this is the layout» (round 14). It is demo data (Kronos).",
+  "proposal": "Serve it through the sheet, as Highline, Backwall and Flow were moved in round 14: the photograph and the manufacturer's drawing in the stage, «Ενσωματώνει» as the notes, the units' widths as facts. Or retire it if the Kronos kitchen is not to launch.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a23-kover-display-scale-1440.png",
+   "/home/claude/round17/shots/audit/full/prod-kitchen-1440.png"
+  ],
+  "families": [
+   "kitchens"
+  ]
+ },
+ {
+  "id": "A-23",
+  "title": "«+» on links, «↗» on buttons, against the system's rule",
+  "pages": [
+   "/",
+   "/brands",
+   "/contact",
+   "/products/*",
+   "/collections/*"
+  ],
+  "widths": [
+   390,
+   1440
+  ],
+  "lens": "A",
+  "severity": "polish",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "Floor + Bath: «+ opens or closes in place and rotates to × while open; ↗ navigates; no third device». Home's 11 category tiles («01 +»), «Όλες οι συλλογές +», the brand cards' «Δείτε τη σελίδα +» and Contact's «Showroom 01 +» rows are links. The save toggle «Προσθήκη στη λίστα επιλογών ↗», «Εμφάνιση όλων (11) ↗» (opens in place) and «Ρωτήστε για αυτή τη διαμόρφωση ↗» are buttons.",
+  "proposal": "Links that navigate end with ↗; buttons that open in place end with + (turning to ×); the save toggle carries neither, its bookmark icon and aria-pressed state already say what it does.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a18-home-tile-plus-on-link-1440.png",
+   "/home/claude/round17/shots/audit/crops/a18-save-toggle-arrow-1440.png",
+   "/home/claude/round17/shots/audit/full/home-1440.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-24",
+  "title": "No visible text under 10px",
+  "pages": [
+   "/collections/ceramica-cielo-itaca",
+   "/products/zucchetti-octo-x",
+   "/brands",
+   "/showrooms",
+   "/"
+  ],
+  "widths": [
+   390,
+   1440
+  ],
+  "lens": "F",
+  "severity": "polish",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "Visible text at 8px: the configurators' readout labels (Τύπος, Χρώμα κεραμικού, Υπερχείλιση, Αξεσουάρ, Διαστάσεις), the brand cards' meta («01 / 17», the category), the showroom labels («Showroom 01», the postcode). At 9px: «Δείτε τη σελίδα», the footer's © line, Home's section labels. collection.css sets 12px as the floor for what a visitor reads; these pieces are outside it.",
+  "proposal": "Every visible label takes at least --kicker-size (10px): the readout labels (ConfigReadout dt) and brand card meta from 8px, «Δείτε τη σελίδα» and the footer line from 9px; values a visitor reads (the readout's dd) at --fb-c-least (12px).",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a17-itaca-readout-8px-labels-1440.png",
+   "/home/claude/round17/shots/audit/crops/a17-brand-card-8px-meta-1440.png",
+   "/home/claude/round17/shots/audit/lensf.log"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-25",
+  "title": "Two hairlines 20px apart above every breadcrumb",
+  "pages": [
+   "all but /"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "A",
+  "severity": "polish",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "The sticky header's bottom border (y=75 at 1440) and the breadcrumb's own top border (.crumb, border-top 1px, y=95) draw two parallel rules 20px apart on every page but Home; at 390 they are 10px apart (y=67 and 77).",
+  "proposal": "Under the site header .crumb takes border-top: 0 and keeps its padding; the header's line is the page's top edge.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a19-double-hairline-1440.png",
+   "/home/claude/round17/shots/audit/crops/a19-double-hairline-390.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-26",
+  "title": "Footer statement leaves «την» alone on a line",
+  "pages": [
+   "all"
+  ],
+  "widths": [
+   1440
+  ],
+  "lens": "A",
+  "severity": "polish",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "The footer's 66px statement breaks «Ξεκινήστε από / το υλικό. Χτίστε / την / ατμόσφαιρα.», a one-word line, on every page at 1440.",
+  "proposal": "text-wrap: balance on the footer statement and on Home's company band statement, as the site's headings already have since the Poetica round.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a24-footer-statement-widow-1440.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-27",
+  "title": "Contact: the showrooms listed twice in one column",
+  "pages": [
+   "/contact"
+  ],
+  "widths": [
+   390,
+   1440
+  ],
+  "lens": "A",
+  "severity": "polish",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "Contact's left column lists each showroom's phones under its name, then repeats both showrooms with their addresses in two rows («Περιστέρι · Θηβών 196… SHOWROOM 01 +»).",
+  "proposal": "One block per showroom: its name as the link to its page (↗), the address, the phones, in the order the brand book shows; the email and web lines stay above.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a21-contact-showrooms-twice-1440.png",
+   "/home/claude/round17/shots/audit/full/contact-1440.png"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-28",
+  "title": "Phones download 1920px showroom photographs and raw logos",
+  "pages": [
+   "/showrooms",
+   "/showrooms/kolonaki",
+   "/showrooms/peristeri",
+   "/brands"
+  ],
+  "widths": [
+   390
+  ],
+  "lens": "F",
+  "severity": "polish",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "The showroom photographs have no sizes attribute, so a 390px phone downloads the 1920w file (Περιστέρι 120KB) for a 354px frame. Brand logos are served as their raw files (florim.png 2048×584, 64KB) for a 282×101 well.",
+  "proposal": "sizes on the showroom images ((min-width: 1051px) 94vw, 100vw); brand logos through next/image with sizes 300px.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/metrics/showrooms-390.json",
+   "/home/claude/round17/shots/audit/metrics/brands-390.json"
+  ],
+  "families": [
+   "all"
+  ]
+ },
+ {
+  "id": "A-29",
+  "title": "Short tile pages need photographs only Kronos can give",
+  "pages": [
+   "/collections/kronos-crush",
+   "/collections/kronos-giant"
+  ],
+  "widths": [
+   1440
+  ],
+  "lens": "E",
+  "severity": "polish",
+  "tag": "NEEDS OWNER INPUT",
+  "effort": "S",
+  "finding": "Crush has three photographs and one caption; Giant has one close-up and eight texture swatches. Their pages are 4,076 and 4,319px at 1440, of which the enquiry band and footer are 1,700. Round 15 left this open: better source photographs fix it, not code.",
+  "proposal": "Ask Kronos for the press photographs of Crush and Giant (ambience, installed slabs). Until then the pages stay short and honest (no repeats, no stock) and gain item 9's facts in the first view.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/crops/a29-crush-short-page-1440.png",
+   "/home/claude/round17/shots/audit/full/col-giant-1440.png"
+  ],
+  "families": [
+   "tiles"
+  ]
+ },
+ {
+  "id": "A-30",
+  "title": "Console warning on every page: Permissions-Policy 'bluetooth'",
+  "pages": [
+   "all"
+  ],
+  "widths": [
+   390,
+   1024,
+   1440
+  ],
+  "lens": "F",
+  "severity": "polish",
+  "tag": "IN SYSTEM",
+  "effort": "S",
+  "finding": "Chrome 153 logs «Error with Permissions-Policy header: Unrecognized feature: 'bluetooth'» on every page (the header is built in lib/security/headers.ts). No page error or layout shift was found on any of the 114 runs.",
+  "proposal": "Leave 'bluetooth' out of the Permissions-Policy list; the other 34 features stay.",
+  "evidence": [
+   "/home/claude/round17/shots/audit/metrics/home-1440.json",
+   "/home/claude/round17/shots/audit/summary.json"
+  ],
+  "families": [
+   "all"
+  ]
+ }
+]

@@ -1,0 +1,1089 @@
+[
+  {
+    "id": "R-01",
+    "area": "content",
+    "title": "Written permission to publish the manufacturers' photographs and logos",
+    "what": "Every image in content/ has rights \"review\": 912 image references (Zucchetti 740 references to 659 files, Fantini 86/44, Ceramica Cielo 55/37, Scavolini 21/12, Kronos 10/8). The production stage serves only published records, and a published record must have rights \"cleared\" on every image with a file (SITE_PLAN.md 2.8). Also review material: the 7 category photographs in public/categories (Antonio Lupi, Inda, Tubes, Ceràmica Ferrés, Euval, Effe, Original Parquet), the 4 brand logo files (Antonio Lupi, Fantini, Florim, Scavolini), the design system's demo images (Kronos, Florim) and whatever this round's import adds. \"Cleared\" means: a written confirmation (an email is enough) from each manufacturer or its Greek agent that Afoi Deli may show its product photographs and logo on its website, filed with its date; only then are the records' rights set to cleared. Ask in the same message for full-resolution files: Kore's close-up is a 225x315 px strip, both tap heroes are 1200x600, Crush and Giant have few photographs. Blocks launch: without it the site either publishes images whose rights are unconfirmed (CLAUDE.md 3) or shows placeholder frames on almost every page.",
+    "evidence": [
+      "content/**: 912 image references with rights \"review\" (python count by brand, 2026-11-20)",
+      "SITE_PLAN.md 2.8 Gates: a published record has rights \"cleared\" on every image with a file",
+      "public/categories/credits.json: 7 entries, rights \"review\"",
+      "public/brands/: antonio-lupi.svg, fantini.svg, florim.png, scavolini.svg",
+      "DECISIONS.md round 12 (Category photographs) and round 15 Open (soft tap heroes, Kore close-up, few photographs)"
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "Send one standard request to every brand now, since it is the longest lead time of the launch.",
+    "size": "L",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-02",
+    "area": "content",
+    "title": "Origin of the Home, showroom and wordmark images",
+    "what": "Round 13 brought in the Floor + Bath design's four Home opener photographs (public/floor-bath/landing-surfaces.jpg, landing-bath.jpg, landing-kitchen.jpg, landing-kitchens.jpg), its two showroom photographs (public/showrooms/peristeri.webp, kolonaki.webp) and the logo as an image wordmark (public/floor-bath/logo-black.png, logo-white.png). No source or rights are recorded for any of them. The owner must say whether the showroom photographs are the business's own, where the four Home photographs come from, and whether the PNG wordmark is the official logo (and supply it as vector files; CLAUDE.md 3 asks for the supplied logo files unchanged). Blocks launch: these appear on Home, every header and the showroom pages.",
+    "evidence": [
+      "public/floor-bath/ (4 photographs, 2 logo PNGs); public/showrooms/ (2 photographs)",
+      "DECISIONS.md round 13 (ecc60b3; departures: \"the logo as the design's image wordmark\")",
+      "components/floor-bath/home/HomePage.tsx (alternative texts of the four photographs)"
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-03",
+    "area": "content",
+    "title": "Confirm showroom and company facts; supply founding year, VAT, GEMI",
+    "what": "The two showroom records and the site record have status review; their source is the design system's demo data as recorded from afoideli.gr on 2026-10-03: addresses, phones, hours, email, company name (Αφοί Δελή Ε.Ε. / Afoi Deli Co.). Missing: founding year, VAT number (ΑΦΜ) and trade-register number (ΓΕΜΗ), all null, and each showroom's introduction and description, shown as [PLACEHOLDER] on /showrooms/peristeri and /showrooms/kolonaki. SITE_PLAN.md 5 makes these \"to be confirmed before launch\". Greek rules for business websites (Π.Δ. 131/2003) ask the VAT and trade-register numbers and the registered office to be easy to find; the owner's accountant or lawyer should confirm what must appear. Blocks launch: the production stage refuses review records, and the showrooms are the business's point of sale.",
+    "evidence": [
+      "content/site/settings.json:2 (status review), :15 (since null), :18 (vat null), :19 (gemi null)",
+      "content/showrooms/peristeri.json, kolonaki.json: status review, introduction and description [PLACEHOLDER]",
+      "crawl of :3400: «[PLACEHOLDER] Εισαγωγή του showroom» on /showrooms/peristeri and /showrooms/kolonaki",
+      "SITE_PLAN.md 5 rows \"Showroom addresses, phones, hours\" and \"Company name, email, founding year and footer line\""
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-04",
+    "area": "content",
+    "title": "Write the site-wide texts that still show [PLACEHOLDER]",
+    "what": "Visible today: the help block under listings (title and text) on 29 pages, including Not found, every category, brand, space and collection listing. Needed but not yet shown: the site description for search engines and its title template (site.seo), the footer line, and, for any page the owner keeps, its page record (the 8 page records and 4 Moodboard stories are seed placeholders). Each in Greek and English. Blocks launch: a public page may not show [PLACEHOLDER], and the production stage refuses a record that holds one.",
+    "evidence": [
+      "crawl of :3400: «[PLACEHOLDER] Τίτλος του πλαισίου βοήθειας…» visible on 29 of 182 pages",
+      "content/site/settings.json (footer.line, assist, seo: [PLACEHOLDER])",
+      "content/pages/*.json (8, status placeholder), content/moodboard/*.json (4, status placeholder)"
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-05",
+    "area": "content",
+    "title": "Approve or rewrite Home's draft copy and the service promises",
+    "what": "Home's copy is the round 13 design's English translated as a draft and is written into components, in Greek only: the company band («Ένας οίκος υλικών στην Αθήνα…», «…συντονίζει την παραγγελία»), the services («Δείγματα και σύγκριση», «Συντονισμός έργου: Παραγγελία και παράδοση μαζί με την ομάδα του έργου»), the showrooms band («Και τα δύο showrooms προσφέρουν συμβουλευτική, δείγματα και άμεση πρόσβαση σε ολόκληρη τη βιβλιοθήκη προϊόντων»), the categories introduction, the h1 line, the footer headline and the Contact deck. Several are claims or promises the business has not confirmed (CLAUDE.md 4: no unconfirmed promises such as sample delivery or shipping). The same question covers «Ζητήστε δείγματα», which every tile collection offers by the family default (Giant's 160x320 cm slabs included). Blocks launch: unconfirmed promises on the front page.",
+    "evidence": [
+      "components/floor-bath/home/CompanyBand.tsx:31",
+      "components/floor-bath/home/ServicesSection.tsx:9",
+      "components/floor-bath/home/ShowroomsSection.tsx:30",
+      "components/floor-bath/home/CategoriesSection.tsx:38",
+      "components/floor-bath/home/HomePage.tsx:58",
+      "messages/el.json:251 (footerHeadline)",
+      "components/prototype/ContactView.tsx:24",
+      "DECISIONS.md round 13 Kept against the design (\"translated, as a draft for the client\"); round 14 Open (Giant offers samples by default)"
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-06",
+    "area": "content",
+    "title": "Review the Greek that agents translated from supplier text",
+    "what": "Several records' Greek is an agent's translation, marked in their unknown lists as awaiting the owner's review: the three Kronos collections (from the KoreMore journal), parts of Scavolini Poetica (second introduction paragraph, door descriptions, colour names, specification text) and its nine composition captions, and the Zucchetti and Ceramica Cielo drafts (\"the Greek is for review\", 2026-10-04); this round's import adds more. Blocks launch: Greek is the primary language, and these records themselves say their wording is unreviewed.",
+    "evidence": [
+      "content/collections/kronos-kore.json, kronos-giant.json, kronos-crush.json: unknown («…awaits the owner's review»)",
+      "content/collections/scavolini-poetica.json and content/products/scavolini-poetica-*.json: unknown (no supplier Greek)",
+      "DECISIONS.md Product records and finish-linked photographs (Installed content: \"the Greek is for review\")"
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "A Greek-speaking member of staff can do the first pass; the owner decides on the doubtful terms.",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-07",
+    "area": "content",
+    "title": "Move facts and copy out of components into content",
+    "what": "CLAUDE.md 4: a string that carries a fact is content, with a source, in both languages. Today in code, Greek only: Home's company band, services, showrooms band, categories introduction and h1 line; «Δύο προορισμοί στην Αθήνα» (round 15); the 17 brand names and the brands per category (brands.ts, category-brands.ts) unless R-11 derives them from records; the alternative texts of the category photographs (categories.ts); the Contact deck. Overall 321 Greek string literals sit in 60 site component files (interface words among them, which belong in messages). The structure can be built now; the wording waits for R-05. Blocks launch: Greek-only text in code cannot appear on English pages and escapes the content checks.",
+    "evidence": [
+      "python scan of components/ and app/ (outside ds and ds-preview): 321 Greek literals in 60 files",
+      "components/prototype/brands.ts:18 (NAMES)",
+      "components/prototype/category-brands.ts",
+      "components/prototype/categories.ts (WEB_PHOTOS)",
+      "DECISIONS.md round 15 Smaller calls (\"a fact and by CLAUDE.md 4 belongs in content\")"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "Hold Home's texts in pages/home.json and the brand list in brand records, so R-17's page records become real.",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-05"
+    ]
+  },
+  {
+    "id": "R-08",
+    "area": "content",
+    "title": "What launches if some brands' permissions arrive late",
+    "what": "Permissions (R-01) will come brand by brand, and some may not come. The launch needs a rule for a brand without one.",
+    "evidence": [
+      "SITE_PLAN.md 2.8 Gates",
+      "content/**: 912 image references with rights \"review\""
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Launch with only the brands whose permission is filed; the others stay unpublished and their files are not deployed.",
+      "B. Wait until every brand in the catalogue has answered.",
+      "C. Launch every brand, with placeholder frames where permission is missing (most product pages would show empty frames)."
+    ],
+    "recommendation": "A, keeping the site password on until at least one brand per launch family is cleared.",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-01"
+    ]
+  },
+  {
+    "id": "R-09",
+    "area": "catalogue-data",
+    "title": "Resolve the two records whose sources contradict themselves",
+    "what": "ZOX379 (listed as a bidet mixer, described by the supplier as a single-lever basin mixer) and Ceramica Cielo product 347 (title: floor-standing WC rimless; description: bidet) carry flags, and a flagged record cannot be published. Not blocking: both can stay unpublished.",
+    "evidence": [
+      "content/products/zucchetti-zox379.json flags",
+      "content/products/ceramica-cielo-itaca-floor-standing-wc-rimless.json flags",
+      "DECISIONS.md Product records and finish-linked photographs (two records carry flags)"
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": []
+  },
+  {
+    "id": "R-10",
+    "area": "catalogue-data",
+    "title": "Keep or drop the products that exist only as design-system demo data",
+    "what": "Eleven pages are built from the design system's vendored demo dataset, not from records: collections Pierre Vive and SensiTerre; products Dave Cabinet Highline, Backwall and Flow and the six Pierre Vive decors; the kitchen Kover Kitchen Outdoor; and the brand pages of Kronos (demo-built, with the Kore, Giant and Crush records added) and Florim. They also fill Πλακάκια, Είδη υγιεινής (Flow), Έπιπλα μπάνιου (only Highline and Backwall), Κουζίνες (Kover), the spaces, the Collections index, two of Home's category photographs and most of the search. SITE_PLAN.md 2.10 made the demo review material that no page reads; the adapters drop the demo entries' sources and unknown lists (round 14). They bypass the production stage: served with SITE_STAGE=production, /collections/pierre-vive and /products/dave-cabinet-highline still answer 200 with supplier photographs. Blocks launch: unsourced pages for products whose sale through Afoi Deli nobody has confirmed.",
+    "evidence": [
+      "components/prototype/nav.ts:38 (COLLECTION_IDS), :91 (BRAND_IDS)",
+      "components/prototype/demo-collection-view.ts; demo-product-view.ts",
+      "components/prototype/KitchenView.tsx; BrandViews.tsx; CategoryViews.tsx:218",
+      "SITE_PLAN.md 2.10",
+      "DECISIONS.md round 14 (\"The adapters do not carry the demo entries' unknown lists and sources\")",
+      "production-stage server on :3400 (overlay copy of content/): /collections/pierre-vive 200 with 18 images"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Drop them: remove the pages, their cards and their search entries; the addresses answer 404 (they were never public).",
+      "B. Keep the lines the business sells, re-made as sourced records through the digest pipeline from the manufacturers' current documents.",
+      "C. Keep them as they are (not recommended: no source on the page, rights unconfirmed, outside the production gate)."
+    ],
+    "recommendation": "A now, then B for any line the business actually sells, through the same pipeline as every other collection.",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-11",
+    "area": "catalogue-data",
+    "title": "Build category pages, brand pages and listings from records",
+    "what": "Only Πλακάκια lists records by category. Μπαταρίες shows 62 Zucchetti cards from prototype-data/catalogue.json (Fantini's 42 products are not listed); Είδη υγιεινής reads prototype-data and the demo Flow; Κουζίνες names Poetica in code; Wellness, Καλοριφέρ, Καθρέπτες, Καμπίνες, Σκίαστρα and Παρκέ always render the empty-category view, so this round's Effe and Tubes records will not appear on them. Brand pages exist only for six ids typed in nav.ts; the Brands index, Home's brand line and its \"17 Brands\" come from names typed in brands.ts; 19 Zucchetti accessories (no category, no collection) are reachable by address only; a record whose category is not in nav.ts's list (accessories) joins no space and no index. Πλακάκια's filters use the demo's fixed options (brands Kronos and Florim, looks stone and terracotta, thicknesses 6 to 20 mm), so a tile of another brand, look or thickness from this round's import cannot be filtered. These code lists ignore the stage: served at the production stage, /categories/taps showed 62 cards whose 62 links answered 404. Needed: every listing, brand page and count read through lib/content (by category, brand, collection), so a published record appears and a hidden one disappears with no code; brand records for the brands the owner named if the index should keep them; the configurators' data (prototype-data/octo-x.json, itaca.json) checked against the records. The length of long listings (104 taps; round 11's \"show six, then all\") is the designer's. Blocks launch: listings must match what is published.",
+    "evidence": [
+      "app/[locale]/(site)/categories/[category]/page.tsx:22-27",
+      "components/prototype/catalogue.ts:4",
+      "components/prototype/CategoryViews.tsx:226",
+      "components/prototype/CategoryViews.tsx:81-89 (recordFacetValues) and components/ds-preview/demo/facets.ts (BRANDS, LOOKS, THICKNESSES fixed)",
+      "components/prototype/nav.ts:91-94",
+      "components/prototype/brands.ts:18",
+      "DECISIONS.md round 14 (\"Still named in code, not picked up from records\"); round 11 Left as they are",
+      "production-stage server on :3400: /categories/taps 62 product links, 62 answer 404"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "L",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-10",
+      "R-16"
+    ]
+  },
+  {
+    "id": "R-12",
+    "area": "catalogue-data",
+    "title": "Feed the header and menu search from the records",
+    "what": "The search index is the design system's demo index, kept only for the demo names nav.ts maps (Pierre Vive, SensiTerre, the decors, Highline, Backwall, Flow, Kover, Kronos, Florim) plus Kore, Giant and Crush with the demo's meta lines. Typed in Chrome: Zucchetti, Octo, Nostromo, Itaca, Poetica, Fantini, Scavolini, ZOX5515 and «μπαταρία» find nothing; «νιπτήρας» finds only the three demo models. lib/content's getSearchIndex (brands, collections, products) exists and nothing calls it. Blocks launch: the search finds none of the 150 product records.",
+    "evidence": [
+      "components/prototype/Shell.tsx:8, :49-50",
+      "components/prototype/nav.ts:238 (SEARCH_TARGETS)",
+      "lib/content/api.ts (getSearchIndex, unused)",
+      "Chrome probe on :3400 (readiness probe.mjs): zero results for the record names above",
+      "DECISIONS.md round 14 Open (\"The search index still holds the demo's entries\"); round 15 Open"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-10"
+    ]
+  },
+  {
+    "id": "R-13",
+    "area": "catalogue-data",
+    "title": "Make the Fantini Nostromo records publishable",
+    "what": "17 Nostromo products show «[PLACEHOLDER] Περιγραφή προϊόντος» as their summary, and 26 product pages show a bare [PLACEHOLDER] in the flow-rate table (a null cell, e.g. the 0,5 bar column of «Παροχή (l/min) ανά πίεση (bar)»). The published gate refuses both. Needed: the supplier's own text where the source prints one, otherwise no summary rather than an invented one; the table written as printed instead of a null. This round's taps family schema work may cover it; check its report first. Blocks launch: Nostromo is one of the two tap collections and cannot be published as it is.",
+    "evidence": [
+      "crawl of :3400: «[PLACEHOLDER] Περιγραφή προϊόντος» on 17 /products/fantini-nostromo-* pages, a bare [PLACEHOLDER] on 26",
+      "/products/fantini-nostromo-24028436: «Παροχή (l/min) ανά πίεση (bar) | [PLACEHOLDER] | 2,34 | 3,81 …»",
+      "DECISIONS.md round 11 Left as they are (17 Fantini summaries)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-16"
+    ]
+  },
+  {
+    "id": "R-14",
+    "area": "catalogue-data",
+    "title": "Retire the placeholder seed from the live content",
+    "what": "3 brands, 6 collections and 18 products named «[PLACEHOLDER] Brand A…» are served by address in the review stage (/collections/brand-a-collection-1 and /products/brand-a-product-1 answer 200, though nothing links to them), and Home's page record points at five of them. Several test suites read them. Move them into test fixtures and remove them from content/, keeping content:check and the tests green. Not blocking by itself (the production stage hides placeholder records), but R-17 needs it.",
+    "evidence": [
+      "curl :3400/collections/brand-a-collection-1 → 200; /products/brand-a-product-1 → 200",
+      "tests/content/seed-files.ts:37 (readSeed); tests/content/seed.test.ts, seed-states.test.ts, api.test.ts, integrity.test.ts",
+      "production-stage server: pages/home.json gate-hidden ×5 (brand-*-collection-*)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "M",
+    "blocks_launch": false,
+    "depends_on": []
+  },
+  {
+    "id": "R-15",
+    "area": "catalogue-data",
+    "title": "Publish the cleared records; stop serving uncleared files",
+    "what": "No record is published. After R-01 and R-08: set rights cleared on the images the permissions cover, status published on the records that pass the gates (no [PLACEHOLDER], a source, no flags, no null in a declared row), and run content:check --stage=production. Files under public/media are served to anyone whatever the stage (a hidden record's photograph answers 200 by its address, and the image optimizer serves the same folders), so the files of uncleared brands must not be on the launch server, or the proxy must refuse them. Rewrite /credits, which says the product photographs are «για αξιολόγηση· τα δικαιώματα δημοσίευσης δεν έχουν επιβεβαιωθεί». Blocks launch.",
+    "evidence": [
+      "content/**: 0 records with status published (python count)",
+      "curl :3400/media/zucchetti/octo-x/card.webp → 200",
+      "lib/security/images.ts (the optimizer's folders)",
+      "components/prototype/CreditsView.tsx:14",
+      "SITE_PLAN.md 2.8 Gates"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-01",
+      "R-08",
+      "R-06",
+      "R-13",
+      "R-17"
+    ]
+  },
+  {
+    "id": "R-16",
+    "area": "catalogue-data",
+    "title": "Collection import and family schemas: in progress this round",
+    "what": "Another agent digests the eight collected collections and locks the family schemas (tiles, taps, sanitary ware, kitchens, wellness, radiators, accessories). Its records will have status review and rights review. As far as the brief tells, it does not clear rights or publish (R-01, R-15), make the category pages list the new records (R-11: wellness and radiators always show the empty view; accessories is not a category in nav.ts), add them to the search (R-12) or replace the demo pages (R-10).",
+    "evidence": [
+      "/home/claude/round17/BRIEF.md (owner decision 1)",
+      "DECISIONS.md round 14 Open (eight collections not digested; \"accessories\" is not a site category)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "L",
+    "blocks_launch": false,
+    "depends_on": []
+  },
+  {
+    "id": "R-17",
+    "area": "pages",
+    "title": "Make the production stage serve the site",
+    "what": "With SITE_STAGE=production every page answers 500 today: the site record is status review; with it published (tried on a copy of content/ in /tmp), navigation.json fails on the eight placeholder page records; with those published, pages/home.json fails on placeholder seed collections. Yet no page renders the page records, navigation.json or the stories: Home, menu and footer are built from code. A hidden record's brand page answers 200 with an empty main (/brands/zucchetti at the production stage). Needed: wire the page records to the pages that should read them (R-07) or remove those nothing renders, trim navigation.json to what is rendered, answer 404 for every hidden record, and an end-to-end test that serves the production stage. Blocks launch: the launch build is a production-stage build.",
+    "evidence": [
+      "npm run content:check -- --stage=production: \"1 problem in 1 file … site/settings.json … (gate-published)\"",
+      "production-stage server on :3400: 500 on every page (ContentError site/settings.json), then site/navigation.json gate-hidden ×13, then pages/home.json gate-hidden ×5",
+      "grep: no page calls getPage() or reads navigation.json or listStories",
+      "components/prototype/BrandRecordView.tsx:83 (return null for a hidden brand)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-03",
+      "R-04",
+      "R-07",
+      "R-14"
+    ]
+  },
+  {
+    "id": "R-18",
+    "area": "pages",
+    "title": "Moodboard at launch",
+    "what": "«Moodboard» in the menu's library and in the footer leads to /soon, linked once from each of the 182 pages crawled from Home. /soon reads «Πρωτότυπο — Αυτή η σελίδα δεν είναι ακόμη στο πρωτότυπο». The four story records are placeholders and nothing renders them. Blocks launch: a public site cannot link every page to a \"not in the prototype yet\" page.",
+    "evidence": [
+      "components/prototype/shell-data.ts:43, :82",
+      "components/prototype/NotYetView.tsx:15",
+      "crawl of :3400: one link to /soon on each of 182 pages",
+      "DECISIONS.md round 11 Left as they are; round 13 Open"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Remove the Moodboard links and the /soon page for launch; build Moodboard later from real projects.",
+      "B. Build Moodboard before launch: it needs projects, photographs with rights and copy in both languages.",
+      "C. Keep a link to a short \"coming soon\" page in both languages (not recommended)."
+    ],
+    "recommendation": "A: launch without Moodboard and add it when there are three or four real projects to show.",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-19",
+    "area": "pages",
+    "title": "About page and the Products index",
+    "what": "SITE_PLAN.md 1.1 lists /about (linked from the footer) and /products (an index). Both answer 404; About is linked from nowhere since round 13's footer, and «Όλα τα προϊόντα» leads to Home's categories (/#categories). Home's company band is the only company text.",
+    "evidence": [
+      "curl :3400/about → 404; /products → 404",
+      "SITE_PLAN.md 1.1",
+      "components/prototype/shell-data.ts (no About link)"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Launch without About; Home's company band (R-05) and the Showrooms pages carry the company; the categories stand in for /products.",
+      "B. Build About before launch from approved copy, the founding year and the business's own photographs.",
+      "C. Also build a /products index as SITE_PLAN.md 1.1 has it."
+    ],
+    "recommendation": "A, adding About when the owner has its text and photographs.",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": []
+  },
+  {
+    "id": "R-20",
+    "area": "pages",
+    "title": "Categories that have no collection yet",
+    "what": "Καθρέπτες, Καμπίνες, Σκίαστρα and Παρκέ (and Έπιπλα μπάνιου once the demo models go, R-10; Terrazzo, with only Euval's photograph) are pages with one manufacturer photograph (rights review), the brand line and «Ρωτήστε μας για …». The owner decided on 2026-11-20 that these families wait for their first real collection; what the site shows meanwhile is open. Open since round 12 as well: «Σκίαστρα» keeps the system's label although the owner calls the category celosías. Blocks launch: the menu, the footer and Home list these categories today.",
+    "evidence": [
+      "app/[locale]/(site)/categories/[category]/page.tsx:27 (EmptyCategoryView)",
+      "components/prototype/categories.ts (WEB_PHOTOS)",
+      "public/categories/credits.json",
+      "/home/claude/round17/BRIEF.md (owner decision 1)",
+      "DECISIONS.md round 12 Open"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Keep them as short \"ask us\" pages in the menus and on Home, without a photograph until one with rights exists.",
+      "B. Keep them with the manufacturer's photograph once its permission is filed (R-01).",
+      "C. Hide them from menus, footer and Home until a collection is published; their addresses answer 404."
+    ],
+    "recommendation": "A: the showrooms carry these lines and the site should say so, but without photographs whose rights are unconfirmed.",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-01"
+    ]
+  },
+  {
+    "id": "R-21",
+    "area": "pages",
+    "title": "Where the Octo X configurator lives",
+    "what": "Since round 15 /collections/zucchetti-octo-x is the collection page and /products/zucchetti-octo-x still serves the configurator, but no page links to it. Itaca's configurator is a slot on its collection page.",
+    "evidence": [
+      "DECISIONS.md round 15 (316422d) and Open (\"Where the Octo X configurator lives\")",
+      "curl :3400/products/zucchetti-octo-x → 200; crawl from Home: no link to it"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Put it in the collection page's configurator slot, as Itaca's is, and redirect /products/zucchetti-octo-x there.",
+      "B. Link from the collection page to the configurator's own page.",
+      "C. Drop the configurator."
+    ],
+    "recommendation": "A: one place per collection, the same pattern as Itaca.",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": []
+  },
+  {
+    "id": "R-22",
+    "area": "pages",
+    "title": "Error pages in both languages",
+    "what": "No error.tsx or global-error.tsx exists. A server error shows Next.js's bare English page (every page of the production-stage run answered html id=\"__next_error__\"), and until English lands an address under /en shows Next's unstyled English 404. SITE_PLAN.md 3.6 item 7 specifies the error page.",
+    "evidence": [
+      "find app: no error.tsx, no global-error.tsx",
+      "production-stage server on :3400: 500 bodies with id=\"__next_error__\"",
+      "/home/claude/round17/shots/readiness/en-1440.png",
+      "SITE_PLAN.md 3.6 item 7"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": [
+      "R-28"
+    ]
+  },
+  {
+    "id": "R-23",
+    "area": "pages",
+    "title": "Aesthetic audit: in progress this round",
+    "what": "A designer audits the pages and proposes a punch list; nothing visual changes until the owner approves it. It is where the visual departures of rounds 13 to 15 awaiting confirmation are settled (uppercase Greek kickers, sticky header, breadcrumbs, text on photographs, the colours band's ground, round finish swatches, four-across grids). It builds nothing this round; the approved punch list is a later wave, and the manual accessibility passes (R-37) should run after it.",
+    "evidence": [
+      "/home/claude/round17/BRIEF.md (owner decision 2)",
+      "DECISIONS.md round 13 Departures; round 15 Departures and Open"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "M",
+    "blocks_launch": false,
+    "depends_on": []
+  },
+  {
+    "id": "R-24",
+    "area": "forms",
+    "title": "How enquiries reach the business",
+    "what": "The forms never send. On submit the browser validates, waits 700 ms and shows «Δοκιμαστική λειτουργία: το αίτημα ΔΕΝ στάλθηκε»; the form says «Δοκιμαστική φόρμα: δεν αποστέλλεται τίποτα»; without JavaScript the POST returns the page (200) and nothing is processed; the form's props come from the design system's demo adapter. Contact and every collection, product and showroom page carry it. Blocks launch.",
+    "evidence": [
+      "components/ds/EnquiryForm/useEnquiryForm.ts:35, :112",
+      "messages/el.json:206-207",
+      "components/prototype/enquiry-consent.ts (enquiryFormProps from the preview adapter)",
+      "curl -X POST :3400/contact → 200",
+      "SITE_PLAN.md 6 (Sending enquiries) and 3.6 item 3"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Email each enquiry to the business's inbox through its mail provider; nothing stored on the server; a hidden field and a per-address limit against spam.",
+      "B. As A, and keep a copy on the server for a fixed time (needs a retention rule in the privacy notice and a backup).",
+      "C. Remove the form for launch and show the email address and phones only."
+    ],
+    "recommendation": "A: the smallest system that delivers, with no personal data kept on the server.",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-25",
+    "area": "forms",
+    "title": "Enquiry recipient and the mail account that sends",
+    "what": "For R-26: the address enquiries go to (one inbox, or one per showroom); the mail provider and an account the site may send from (SMTP host, port, user and password, or an API key); the sender address on the business's domain; and DNS access to add the provider's SPF and DKIM records, so that the messages are not marked as spam.",
+    "evidence": [
+      "SITE_PLAN.md 7 (\"the enquiry recipient\")",
+      "SITE_PLAN.md 6 (Sending enquiries: recipient, spam protection, consent wording)"
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-24"
+    ]
+  },
+  {
+    "id": "R-26",
+    "area": "forms",
+    "title": "Send enquiries",
+    "what": "A server action that validates the form with zod at the boundary (the rules of validation.ts), refuses bots (hidden field, minimum time) and floods (per-address limit), sends the message with the attached items, request type and showroom through R-25's provider, says honestly in both languages whether it was sent, logs no personal data, and works without JavaScript (the form already posts). The demo notes, the demo props and the 700 ms wait go; the consent line comes from R-34. Tests first, then a security review (SITE_PLAN.md step 8). Blocks launch.",
+    "evidence": [
+      "components/ds/EnquiryForm/EnquiryForm.tsx:54 (method=\"post\")",
+      "components/ds/EnquiryForm/validation.ts",
+      "SITE_PLAN.md 4.4 step 8"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-24",
+      "R-25",
+      "R-34"
+    ]
+  },
+  {
+    "id": "R-27",
+    "area": "forms",
+    "title": "Attach the saved list on Contact",
+    "what": "The saved list's primary action «Αίτημα για τις επιλογές» leads to /contact#enquiry, and its code says Contact reads the list; it does not. In Chrome: ZOX5515 saved, the drawer lists it, the link opens Contact, and the form says «Δεν έχουν επισυναφθεί προϊόντα». The list's empty state also tells visitors to use «το εικονίδιο σελιδοδείκτη» (a bookmark icon) while the site's toggles show a plus. Blocks launch: a control that does not do what it says (CLAUDE.md 4).",
+    "evidence": [
+      "components/ds/Shortlist/Shortlist.tsx:9",
+      "components/prototype/ContactView.tsx:27",
+      "messages/el.json:60 (listEmpty)",
+      "Chrome probe on :3400: drawer [ZucchettiZOX5515] → /contact#enquiry → «Δεν έχουν επισυναφθεί προϊόντα»"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-28",
+    "area": "languages",
+    "title": "English pages: in progress this round",
+    "what": "Another agent builds the English pages this round (today the (site) layout answers 404 for every /en address; verify check 1 counts 189 missing English record pages). As far as the brief tells, it covers the English routes and interface. It will likely not cover: English for texts the owner has not approved yet (R-04, R-05), moving facts out of code (R-07), hreflang and the sitemap (R-29, R-30), the error pages (R-22), and the tests that assume a Greek-only site (tests/crawl/crawl-links.mjs asserts no EN link; the en case of global-styles.spec.ts). Blocks launch: the owner decided Greek and English.",
+    "evidence": [
+      "app/[locale]/(site)/layout.tsx:51 (locale !== \"el\" → notFound)",
+      "npm run verify: FAIL 1 … 201 addresses, 189 of them /en/…",
+      "/home/claude/round17/BRIEF.md (owner decision 3)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "L",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-04",
+      "R-05"
+    ]
+  },
+  {
+    "id": "R-29",
+    "area": "seo",
+    "title": "Indexing switch by stage, robots and the sitemap",
+    "what": "robots.txt disallows everything and every page is noindex, nofollow whatever the stage; /sitemap.xml answers 404. lib/content's listRoutes covers record routes only: the category, space, credits and index pages are routes it does not know, and the space pages are linked only from the client-rendered menu, so crawlers find them only through a sitemap (a crawl of the server HTML from Home reaches none). Needed: at the production stage robots allows and names the sitemap; the sitemap lists every served page in both languages with alternates; review builds stay closed. Blocks launch.",
+    "evidence": [
+      "app/robots.ts:5",
+      "app/[locale]/(site)/layout.tsx:39",
+      "curl :3400/sitemap.xml → 404",
+      "crawl of :3400 from Home: 182 pages, no /spaces/*",
+      "SITE_PLAN.md 4.4 step 9"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-17",
+      "R-28"
+    ]
+  },
+  {
+    "id": "R-30",
+    "area": "seo",
+    "title": "Canonical, hreflang, descriptions and share images",
+    "what": "No page has a canonical link, hreflang alternates, a meta description, Open Graph or Twitter tags; metadataBase is not set, and SITE_URL, validated and required at the production stage, is read by nothing in the app. Titles exist, in Greek. Needed: metadataBase from SITE_URL; canonical and el, en, x-default alternates from alternatesFor; descriptions from each record's own summary (sourced text, no new copy) and from the site description (R-04) elsewhere; a share image from the page's hero only where its rights are cleared. Blocks launch: both languages must be indexed as one site in two languages.",
+    "evidence": [
+      "crawl of :3400: 0 of 182 pages with a description, canonical or og: tag",
+      "grep: no metadataBase in app/ or components/",
+      "lib/env.ts:80-83 (SITE_URL required in production, used nowhere else)",
+      "lib/content/routes.ts (alternatesFor)",
+      "SITE_PLAN.md 1.3"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-28",
+      "R-04",
+      "R-15"
+    ]
+  },
+  {
+    "id": "R-31",
+    "area": "seo",
+    "title": "Apply redirects from the current site's addresses",
+    "what": "content/site/redirects.json exists, is validated, is empty, and no code applies it at request time. If the new site replaces the current www.afoideli.gr, every indexed address and bookmark of the current site lands on Not found. Needed: the old address list (R-43), entries in redirects.json, and the catch-all route (or proxy.ts) answering 308 from it. Blocks launch if the new site takes over the current domain.",
+    "evidence": [
+      "content/site/redirects.json ([])",
+      "grep: redirects read only by lib/content/sources/load.ts:94 and integrity",
+      "app/[locale]/(site)/[...rest]/page.tsx (notFound only)",
+      "SITE_PLAN.md 1.3 Old addresses; 6"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-43"
+    ]
+  },
+  {
+    "id": "R-32",
+    "area": "seo",
+    "title": "Analytics and Search Console",
+    "what": "The site has no analytics and loads nothing from other hosts; it sets no cookie (the saved list stays in the visitor's localStorage), so it needs no consent banner today. A client-side analytics script would change that and the Content-Security-Policy.",
+    "evidence": [
+      "curl :3400 /, /contact, /collections/kronos-kore: no Set-Cookie",
+      "grep app components lib styles: no third-party host",
+      "components/ds/behaviour/saved-list.ts:100-102",
+      "SITE_PLAN.md 6 (cookie banner deferred)"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. No script: read visits from the reverse proxy's logs on the server; no banner, no policy change.",
+      "B. A cookieless, self-hosted analytics script (policy change; most likely no banner).",
+      "C. Google Analytics (needs a consent banner and policy changes)."
+    ],
+    "recommendation": "A at launch, plus Google Search Console, verified by a DNS record, to submit the sitemap.",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": []
+  },
+  {
+    "id": "R-33",
+    "area": "seo",
+    "title": "Structured data for the two showrooms",
+    "what": "SITE_PLAN.md 6 defers structured data until the showroom hours are confirmed. Store data (name, address, phone, opening hours) for Περιστέρι and Κολωνάκι helps local search; product data is not wanted, since the site has no prices.",
+    "evidence": [
+      "SITE_PLAN.md 6 (Structured data)",
+      "content/showrooms/*.json (hours, status review)"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Add it for the two showrooms once R-03 confirms the facts.",
+      "B. None for now."
+    ],
+    "recommendation": "A, since it only reuses the confirmed showroom records.",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": [
+      "R-03"
+    ]
+  },
+  {
+    "id": "R-34",
+    "area": "legal",
+    "title": "Privacy notice and the form's consent wording",
+    "what": "Once the form sends, the site collects names, emails and phones, and GDPR art. 13 needs a notice at collection: who processes, why, on what basis, recipients (the mail provider included), retention, rights, complaint to the Hellenic Data Protection Authority. The form's consent line is the design system's sentence, unconfirmed since step 1.6, and its privacy link was removed because no page exists. The notice should also say that the site sets no cookie and keeps the saved list only in the visitor's browser. The texts come from the owner (or his lawyer), in Greek and English. Blocks launch with R-26.",
+    "evidence": [
+      "curl :3400/privacy → 404",
+      "components/prototype/enquiry-consent.ts:1-4",
+      "DECISIONS.md 1.6 (consent line kept out of messages); round 11 task 2",
+      "SITE_PLAN.md 5 (Privacy and Cookies pages), 6, 7 (Legal texts)"
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-35",
+    "area": "legal",
+    "title": "Privacy page, footer links and the company's identification",
+    "what": "Build /privacy and /en/privacy from R-34 (with the cookie and local-storage statement, or a separate /cookies if the text is long; SITE_PLAN.md 1.3 reserves both addresses), link them from the footer and from the consent line, and show the company's identification from R-03 in the footer. Blocks launch with R-26.",
+    "evidence": [
+      "SITE_PLAN.md 1.3 (Reserved: /privacy, /cookies)",
+      "components/prototype/shell-data.ts (footer columns: no privacy link)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-34",
+      "R-03"
+    ]
+  },
+  {
+    "id": "R-36",
+    "area": "accessibility",
+    "title": "Fix the WCAG 2.2 AA failures the pages show",
+    "what": "(1) On product pages the kicker's brand link («Zucchetti», «Fantini») has no underline and differs from the text beside it by colour only, 2.6:1 (rgb 29,28,25 against 98,94,87); WCAG 1.4.1 asks 3:1 and a non-colour cue (collection pages were fixed in round 15). (2) The «Στη φωτογραφία» links on /products/zucchetti-octo-x are 17px tall (axe target-size, WCAG 2.5.8). (3) Round 15's review: on a tall product grid the sticky section links partly cover a focused cell (WCAG 2.4.11), not re-measured here. axe-core 4.13 (wcag2a, 2aa, 21a, 21aa, 22aa) found nothing else on 19 pages at 390 and 1440px. Blocks launch: CLAUDE.md 6 targets WCAG 2.2 AA.",
+    "evidence": [
+      "components/floor-bath/product/SheetTitle.tsx:20",
+      "Chrome computed style on :3400 (kicker.mjs): text-decoration none, colours above",
+      "axe-core 4.13 on :3400: target-size, 2 nodes, /products/zucchetti-octo-x at 1440",
+      "DECISIONS.md round 15 Open (second review: sticky links cover a focused cell; 17px caption links; kicker link on the product page)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-37",
+    "area": "accessibility",
+    "title": "Run the manual accessibility and cross-browser passes",
+    "what": "SITE_PLAN.md step 10 never ran on the site's pages: keyboard passes on every template, 400% zoom and 320px reflow, reduced motion beyond Home, screen readers on a product page and Contact, high-contrast mode. Firefox and WebKit were checked for Home only (round 14) and not at all after rounds 15 and 16; iOS Safari never. This machine has only Chrome, so the passes need another machine or real devices, on the final pages after the punch list. Also unverified since the Floor + Bath restyle: 1.10's two filter defects below 364px. Blocks launch: the AA target cannot be claimed without them.",
+    "evidence": [
+      "SITE_PLAN.md 4.4 step 10; 4.6 (step 10 unticked)",
+      "DECISIONS.md round 14 Open (Firefox and WebKit for Home only); round 16 Not verified; 1.10 Open",
+      "/home/claude/round17/BRIEF.md (Firefox and WebKit do not exist here)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-23",
+      "R-28",
+      "R-36"
+    ]
+  },
+  {
+    "id": "R-38",
+    "area": "performance",
+    "title": "Trim the demo chunk, the wordmark request and font preloads",
+    "what": "Product pages load a 44 KB client chunk holding demo data (SheetOptions → product/model.ts → nav.ts; round 15 Open, still there); the wordmark is requested at w=1920 for a logo drawn about 130px wide; all five Manrope weights are preloaded on every page (158 KB). Measured at 1440: Home transfers 1,005 KB of images, 158 KB of fonts, 196 KB of scripts; the largest source file, landing-surfaces.jpg, is 1.9 MB but served resized. Not blocking.",
+    "evidence": [
+      ".next/static/chunks/0k7h0yv111ys2.js (44,315 bytes, demo text; loaded by /products/zucchetti-zox5515)",
+      "Chrome transfer measurement (weight.mjs): /_next/image?url=/floor-bath/logo-black.png&w=1920",
+      "DECISIONS.md 1.4 (all five weights preloaded); round 15 Open"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": [
+      "R-10"
+    ]
+  },
+  {
+    "id": "R-39",
+    "area": "security",
+    "title": "Public launch, or the site password first",
+    "what": "Round 16 built a site password («Password when hosted», the owner's answer then); this round speaks of a public launch. Nothing is published yet (R-15), and HTTPS, the edge limits, backups and email delivery are untested on a real host (round 16 Not verified). Blocks launch: it decides the order of the last waves.",
+    "evidence": [
+      "DECISIONS.md round 16 (The request; The site password; Not verified)",
+      "docs/agent-api.md The site password"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Deploy to the real server behind the site password first (a staging period on the final domain), then remove it on launch day.",
+      "B. Open the site publicly from the first deployment.",
+      "C. Keep the password permanently (a private catalogue)."
+    ],
+    "recommendation": "A: it proves HTTPS, publishing, backups and email on the real host before anyone else sees the site.",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-40",
+    "area": "security",
+    "title": "Refuse to run when build and runtime stages differ",
+    "what": "The preview route's switch is fixed when the site is built (next.config.ts env), while the content layer reads SITE_STAGE when the server runs. Tried here: a build made without SITE_STAGE, served with SITE_STAGE=production, keeps /ds-preview on (200: the design system's demo with supplier imagery) while the content runs at the production stage. Add a start-up check, in npm run serve and the content layer, that the running SITE_STAGE and DS_PREVIEW equal the build's, failing closed. DECISIONS 1.10's open point on lib/env.ts, still open. Blocks launch: a service started with the right environment over a build made without it publishes the preview route.",
+    "evidence": [
+      "next.config.ts:21",
+      "lib/preview.ts:27, :39",
+      "lib/env.ts:127 (getEnv reads process.env at run time)",
+      "production-stage server on :3400 over the review build: /ds-preview → 200",
+      "DECISIONS.md 1.10 Open (lib/env.ts must keep reading literals)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-41",
+    "area": "security",
+    "title": "Agent API leftovers: audit-log rotation and per-file PDF consent",
+    "what": "Round 16 left: the audit log is never rotated or cut; one --accept-pdf-actions accepts every PDF of a changeset; wrong site passwords are not logged; a lock holder stalled over two minutes can lose its lock. Rotate audit.jsonl by month or size in code, and make the PDF acknowledgement name each file. Not blocking (R-49 gives a manual rotation).",
+    "evidence": [
+      "DECISIONS.md round 16 Open",
+      "docs/agent-api.md (What each key can do: the audit log is never rotated)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": []
+  },
+  {
+    "id": "R-42",
+    "area": "security",
+    "title": "Confirm the choices recorded as awaiting your word",
+    "what": "Recorded as awaiting the owner: round 16's per-request rendering and the route handler under app/api (both depart from CLAUDE.md 5), the front proxy and supervisor of npm run serve, HSTS without includeSubDomains and preload, \"a right site password always passes\", the 12-million-pixel cap and the PDF acknowledgement; round 14's template changes (Itaca's action «Ζητήστε πληροφορίες», Poetica's editorial split and «Κλείστε ραντεβού», Highline without its second button and availability notice, Octo X's top action); SITE_PLAN.md 7's confirmation of Manrope as the identity's typeface. The visual departures of rounds 13 to 15 belong to the punch list (R-23).",
+    "evidence": [
+      "DECISIONS.md round 16 (Departures and my choices)",
+      "DECISIONS.md round 14 (\"Changed by the single template, to be confirmed\"; \"The user chose the draft\")",
+      "SITE_PLAN.md 7"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Accept them as built.",
+      "B. Review them one by one with the orchestrator."
+    ],
+    "recommendation": "A: each was a reasoned default and none changes what a visitor can rely on.",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": []
+  },
+  {
+    "id": "R-43",
+    "area": "hosting",
+    "title": "Server, domain, DNS, mail and old-site facts",
+    "what": "Needed to write the deployment files: the server's operating system and version, CPU, memory and free disk, what else runs on it (a web server on 80/443), who administers it and who gets SSH access; the domain (www.afoideli.gr and/or afoideli.gr), who manages its DNS, where the current site is hosted and whether the new site replaces it; the mail provider of info@afoideli.gr (its MX, SPF and DKIM records must survive any DNS change); the current site's address list (its sitemap, or Search Console access) for R-31; where backups go.",
+    "evidence": [
+      "SITE_PLAN.md 7 (\"the site's address\"); 1.3 Old addresses",
+      "docs/agent-api.md What is not covered (hosting set-up)",
+      "DECISIONS.md round 16 Open (outside the code)"
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-44",
+    "area": "hosting",
+    "title": "Where catalogue changes happen after launch",
+    "what": "content/ and public/media/ sit inside the code checkout (lib/content reads process.cwd()/content; the API writes there) and both are in git. Once the agent API publishes on the server, the server's copy and the repository diverge, and a code update by git pull or a fresh release would conflict with or overwrite published changes. Under A or B the owner approves each upload on the server's command line (npm run agent:review over SSH); round 16 left open whether a browser screen should replace that. Blocks launch: it decides the release layout (R-45) and the backups (R-49).",
+    "evidence": [
+      "lib/content/index.ts:37-40",
+      "lib/agent-api/config.ts (contentDir, publicDir)",
+      "docs/agent-api.md How a publish reaches the site",
+      "/home/claude/round17/BRIEF.md (owner decision 4: the on-disk agent store stays)"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. The server is the source: changes only through the agent API; each publish is committed on the server and pushed to the private repository; releases keep content/ and public/media/ in a shared folder outside each release.",
+      "B. The server is the source, without commits: releases never touch the shared content folders, and backups are the only history.",
+      "C. The repository is the source: the API stays off on the server; content is edited and committed elsewhere and deployed like code."
+    ],
+    "recommendation": "A: one history, an off-site copy in the private repository, and releases that cannot overwrite a publish.",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": []
+  },
+  {
+    "id": "R-45",
+    "area": "hosting",
+    "title": "Ship the deployment kit: unit, proxy template, release script, runbook",
+    "what": "What the repository can ship: a systemd unit for npm run serve (-- --port=3000 --host=127.0.0.1 --tunnel; Restart=on-failure; TimeoutStopSec above serve's 30 s drain; the production environment file); an nginx (or Caddy) site template with R-47's limits; a release script (fetch, npm ci, build with the production environment in a new release folder, content:check --stage=production, switch, restart); a backup script for content/, public/media/, the agent data folder and the environment file; a health check that needs no password and reads no content; docs/deploy.md, the runbook in order; and a staging checklist for what round 16 could not verify (a publish and a revert over HTTPS, a service restart during a publish, a restore from backup, a load test). Also correct docs/agent-api.md, which reserves --tunnel for HTTP tunnels: a reverse proxy on the same machine adds the visitor's address the same way, and without --tunnel every visitor shares the proxy's address for the password and API limits. Values (paths, domain, package commands) wait for R-43. Blocks launch.",
+    "evidence": [
+      "scripts/serve.ts:72, :185 (front listens on every interface unless --host)",
+      "scripts/lib/serve/front-proxy.ts:99-104 (--tunnel: last X-Forwarded-For from loopback), :116",
+      "docs/agent-api.md Limits (\"--tunnel is for HTTP tunnels only\")",
+      "npm run build: 4 Turbopack warnings, dynamic filesystem access traces the whole project (matters only for output: standalone)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "Prefer nginx over Caddy here: its request-rate limits are built in.",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-43",
+      "R-44",
+      "R-40"
+    ]
+  },
+  {
+    "id": "R-46",
+    "area": "hosting",
+    "title": "Provision the server: runtime, user, firewall, sizing",
+    "what": "Administrator only: Node 22 (package.json engines >=22.13 <23; Node 22's support ends in April 2027, so plan Node 24), git, an unprivileged service user, sharp's native library for the server's platform (installed by npm ci where a prebuilt binary exists), a firewall open on 22, 80 and 443 only (ports 3000 to 3002 never reachable from outside), clock synchronisation (the API's lock depends on it), automatic security updates. Sizing, measured here on 2 shared CPUs at 8 concurrent requests: Home 62 pages/s (p95 256 ms), a product page 58/s, Fantini Nostromo 29/s (p95 441 ms); one server process holds 380 to 410 MB and npm run serve runs two during a publish switch; node_modules 751 MB, .next 135 MB, the optimizer cache up to 500 MB. At least 2 vCPU, 4 GB of memory and 20 GB free disk; repeat the load test on the server during staging.",
+    "evidence": [
+      "package.json:6-7 (engines)",
+      "load.mjs on :3400 (three samples)",
+      "/proc/<pid>/status VmRSS 381,064 kB, VmHWM 413,576 kB",
+      "du: node_modules 751M, .next 135M",
+      "next.config.ts:40 (maximumDiskCacheSize)"
+    ],
+    "class": "HOSTING",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-43"
+    ]
+  },
+  {
+    "id": "R-47",
+    "area": "hosting",
+    "title": "Reverse proxy, HTTPS and rate limits at the edge",
+    "what": "Administrator only: nginx (or Caddy) on 80/443 with a Let's Encrypt certificate and its renewal; http to https and one canonical host; proxy to 127.0.0.1:3000, appending X-Forwarded-For (with npm run serve started with --tunnel); body limits (1 MB in general; 15 MB photographs and 40 MB PDFs only on /api/agent/v1/changesets/*/media); request-rate limits at the edge, a strict zone for /api and a looser one for pages, since the site password's and the API's guards limit no guessing; no shared cache in front while the password is on; HSTS includeSubDomains and preload only once every subdomain is on HTTPS. Blocks launch: round 16 makes HTTPS and an edge limit conditions of any hosted copy.",
+    "evidence": [
+      "docs/agent-api.md Limits (\"also needs a limit at its edge\"); What is not covered (no shared cache)",
+      "DECISIONS.md round 16 Open (\"HTTPS with a real certificate … a rate limit and request limits at the edge\")"
+    ],
+    "class": "HOSTING",
+    "options": [],
+    "recommendation": "",
+    "size": "M",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-43",
+      "R-45",
+      "R-46"
+    ]
+  },
+  {
+    "id": "R-48",
+    "area": "hosting",
+    "title": "Environment, keys and the site password on the server",
+    "what": "On the server only, mode 600, never in git: SITE_URL (the https origin), SITE_STAGE=production and DS_PREVIEW=off in the environment of both the build and the service, CONTENT_SOURCE=json, AGENT_DATA_DIR outside the release folder, AGENT_API_KEY_SHA256 and OWNER_API_KEY_SHA256 from npm run agent:keygen run on the server (the agent key to the agent, the owner key to the owner's password manager, never to the agent's machine), SITE_ACCESS_PASSWORD_SHA256 from npm run agent:keygen -- --site-password for the staging period, and R-25's mail settings. Blocks launch.",
+    "evidence": [
+      ".env.example",
+      "lib/env.ts (EnvSchema)",
+      "docs/agent-api.md Turning it on; The site password"
+    ],
+    "class": "HOSTING",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-45",
+      "R-46",
+      "R-25",
+      "R-39"
+    ]
+  },
+  {
+    "id": "R-49",
+    "area": "hosting",
+    "title": "Backups, log rotation and updates",
+    "what": "Administrator only: a daily off-site backup of content/, public/media/, the agent data folder (changesets, publish backups, audit.jsonl, the marker) and the environment file, with one restore tested, and a backup before every release; npm run serve's output in the system journal with its rotation, the reverse proxy's logs rotated, audit.jsonl rotated monthly by the documented stop, rename, start (or R-41); operating system updates, and npm audit plus Next.js patch releases at least monthly through the release script. Blocks launch: without backups a lost data folder takes every draft and every revert with it.",
+    "evidence": [
+      "docs/agent-api.md (the data folder; the audit log is never rotated)",
+      "DECISIONS.md round 16 Open (backups, access logs, a patched system)",
+      "npm run audit today: \"found 0 vulnerabilities\""
+    ],
+    "class": "HOSTING",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-44",
+      "R-45",
+      "R-46"
+    ]
+  },
+  {
+    "id": "R-50",
+    "area": "tests",
+    "title": "Make npm run check pass again",
+    "what": "npm run check (audit, lint, type check, unit tests, content:check, ds:verify, build, e2e) cannot pass: global-styles.spec.ts fails 3 tests in Chrome today (English has no .ad-page because /en is a 404; .ad-wrap's side padding is Floor + Bath's clamp(18px,3vw,50px), not the first system's token; the drawer and toast test waits for every animation to end on a page with a never-ending one and times out). Its config also runs Firefox and WebKit, which this machine lacks. Lint, type check, content:check, audit and build pass today. Blocks launch: the release script should gate on check.",
+    "evidence": [
+      "npx playwright test --config /tmp/readiness-pw/pw.config.mjs global-styles.spec.ts: 3 failed (:96 en, :122, :209), 2 passed",
+      "npm run lint, typecheck, content:check (207 files, no problems), build, audit (0 vulnerabilities): exit 0",
+      "playwright.config.ts (chromium, firefox, webkit projects)",
+      "DECISIONS.md round 16 Checks (three stale tests)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": true,
+    "depends_on": [
+      "R-28"
+    ]
+  },
+  {
+    "id": "R-51",
+    "area": "tests",
+    "title": "Bring npm run verify up to date",
+    "what": "Check 1 fails on 201 addresses: 189 English pages (R-28), the three placeholder brands (R-14) and the nine Poetica compositions, which redirect to their collection by the owner's choice. Check 3 fails on the Floor + Bath layer's colour literals (styles/floor-bath/bridge.css, home.css, restyle-catalogue.css, restyle-forms.css), public/brands/scavolini.svg and a test fixture. Count a redirecting record as served, move the layer's colours into a token file under design-system/ (or allow-list them) once the owner confirms that system, and leave logo files out. Not blocking (verify is not part of check).",
+    "evidence": [
+      "npm run verify: FAIL 1 (189 records × 2 languages = 378 pages; 201 failing), ok 2 (8,314 links on 225 pages), FAIL 3, ok 4 (1,517 spec values)",
+      "DECISIONS.md round 16 (95bb078: check 3 fails on files of rounds 13 and 14)"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": [
+      "R-28",
+      "R-14",
+      "R-53"
+    ]
+  },
+  {
+    "id": "R-52",
+    "area": "tests",
+    "title": "End-to-end tests for what visitors use",
+    "what": "The site's own pages have two e2e files, Home (5 tests) and one product page's finishes (8); the other specs test the preview route. Nothing end-to-end covers collections, listings and filters, search, the saved list to Contact, sending an enquiry, showrooms, Not found and errors, the language switch or the production stage. Write them with the builds they cover (R-12, R-17, R-26, R-27). Not blocking by itself.",
+    "evidence": [
+      "tests/e2e/: home.spec.ts, product-finishes.spec.ts (14 test and describe calls); 7 other files test /ds-preview or fixtures"
+    ],
+    "class": "BUILD",
+    "options": [],
+    "recommendation": "",
+    "size": "M",
+    "blocks_launch": false,
+    "depends_on": [
+      "R-12",
+      "R-17",
+      "R-26",
+      "R-27"
+    ]
+  },
+  {
+    "id": "R-53",
+    "area": "docs",
+    "title": "Which documents describe the site now",
+    "what": "CLAUDE.md names the first design system as the authority and says \"Stage: planning\"; it is never edited (S4). SITE_PLAN.md's boxes for steps 2 to 12 are empty though most of their substance exists in another form; its page list still has /products, /about and /moodboard; it does not describe Floor + Bath, the categories and spaces, the agent API or the own server. Round 13 asked whether both should name Floor + Bath as the authority; still open. Agents and any future maintainer read these first.",
+    "evidence": [
+      "CLAUDE.md (Stage: planning; section 1 order of authority)",
+      "SITE_PLAN.md 4.6; 1.1",
+      "DECISIONS.md S4; round 13 Open"
+    ],
+    "class": "OWNER DECISION",
+    "options": [
+      "A. Keep CLAUDE.md unedited; add a current-state section to SITE_PLAN.md after the punch list is approved.",
+      "B. Allow one rewrite of CLAUDE.md to the site as built, then freeze it again.",
+      "C. Leave both; DECISIONS.md and each round's brief carry the state."
+    ],
+    "recommendation": "B, once the punch list is approved: the rules file agents obey should describe the site they work on.",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": [
+      "R-23"
+    ]
+  },
+  {
+    "id": "R-54",
+    "area": "content",
+    "title": "A favicon, or launching without one",
+    "what": "No favicon or app icon exists (/favicon.ico answers 404, so every first visit logs one), and the logo rules forbid deriving one from the lockup (CLAUDE.md 3; SITE_PLAN.md 3.6 item 6 and 7). Only the owner can supply a square mark from the logo's designer. Not blocking: the plan allows launching without one.",
+    "evidence": [
+      "curl :3400/favicon.ico → 404; no icon file in app/ or public/",
+      "SITE_PLAN.md 7 (\"A favicon or compact mark\")",
+      "CLAUDE.md 3 Logo and icons"
+    ],
+    "class": "OWNER INPUT",
+    "options": [],
+    "recommendation": "Ask the logo's designer for a square mark (SVG, and PNG at 512 px); until then launch without one.",
+    "size": "S",
+    "blocks_launch": false,
+    "depends_on": []
+  }
+]

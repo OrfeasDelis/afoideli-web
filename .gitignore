@@ -40,6 +40,9 @@ product configurators/data/.*.log
 scraping/**/raw/
 scraping/**/images/
 scraping/**/documents/
+# Fetched by scraping/_fetch/fetch.py on the owner's computer: logos as served, and the run's log
+scraping/_logos/
+scraping/_fetch/results.jsonl
 
 # Installed agent skills: skills-lock.json pins them; .claude/skills holds links into .agents
 .agents/

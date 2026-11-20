@@ -7,6 +7,9 @@
 *.woff2 binary
 *.pdf binary
 
+# Windows batch files keep CRLF, or cmd misreads them.
+*.bat text eol=crlf
+
 # The vendored design system is an unmodified copy whose bytes are hashed in MANIFEST.json:
 # no line-ending conversion, ever.
 design-system/vendor/** -text
