@@ -109,10 +109,10 @@ test.describe("the Octo X configurator, on its collection page (D-09)", () => {
   test("is where the product address leads, keeps a choice in the address, and restores it from the address", async ({ page }) => {
     const errors = errorsOf(page);
     await openHydrated(page, "/products/zucchetti-octo-x");
-    await expect(page).toHaveURL(/\/collections\/zucchetti-octo-x#configurator$/u);
+    await expect(page).toHaveURL(new RegExp(`${OCTO_X}#configurator$`, "u"));
     // A choice in the configurator enters the collection page's address, and the address restores it.
     await page.locator("#configurator [role=radio]:not([aria-disabled=true])").nth(2).click();
-    await expect(page).toHaveURL(/\/collections\/zucchetti-octo-x\?.*m=[A-Z0-9]+/u);
+    await expect(page).toHaveURL(new RegExp(`${OCTO_X}\\?.*m=[A-Z0-9]+`, "u"));
     const chosen = await model(page).innerText();
     const address = new URL(page.url());
     await openHydrated(page, `${address.pathname}${address.search}`);
