@@ -61,6 +61,7 @@ carries `formats`, `technical` and `scope`.
 - Fantini Nostromo, scraped 2026-10-07 (scraping/FANTINI/NOSTROMO): spout projection, handle, flow restrictor, cartridge, waste, supply lines, mounting
 - Zucchetti Octo X records in content/products: material, flexible hose length, PVD finishes with codes, 2D and 3D drawings
 - Fantini Nostromo datasheets: a pressure and flow-rate table per article, which the technical block holds
+- Treemme Aurelia, collected 2026-11-14 (scraping/TREEMME/AURELIA): twelve mixers whose pages print the article code and the use as type, and their characteristics only as unlabelled icon values (spare part codes, flow rates such as 5 l/min, cartridge codes), so no field can be named from them; no finishes in the static pages
 
 Also uses: `technical` (norm table).
 
