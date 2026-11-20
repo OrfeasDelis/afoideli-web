@@ -291,7 +291,15 @@ describe("files, showrooms, similar collections and the enquiry", () => {
     expect(within(similar).getByRole("heading", { level: 2 })).toHaveTextContent("Παρόμοιες συλλογές");
     expect([...similar.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual(["/collections/a", "/collections/b"]);
     expect([...(similar.querySelector(".ad-facts")?.querySelectorAll("li") ?? [])].map((item) => item.textContent)).toEqual(["2 χρώματα", "2 πάχη"]);
-    // Four across from 1051px: each card's image is fetched for a quarter of the page, not a third.
+    // Two collections stand as horizontal cards (A-21): each photograph fetched for its 160px column.
+    expect(similar.querySelector(".fb-tile-similar__grid--few")).not.toBeNull();
+    for (const image of similar.querySelectorAll("img")) expect(image).toHaveAttribute("sizes", "(min-width: 761px) 160px, calc(100vw - 36px)");
+  });
+
+  it("lays three or more similar collections four across, each image fetched for a quarter of the page (A-21)", () => {
+    const { container } = render(PAGE, { similar: [other("a", "stone"), other("b", null), other("c", null)] });
+    const similar = container.querySelector("#similar") as HTMLElement;
+    expect(similar.querySelector(".fb-tile-similar__grid--few")).toBeNull();
     for (const image of similar.querySelectorAll("img")) expect(image).toHaveAttribute("sizes", SIMILAR_SIZES);
   });
 
