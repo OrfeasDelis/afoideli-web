@@ -337,6 +337,18 @@
   padding-block: var(--fb-c-space);
 }
 
+/* ---------- Finish swatches in even columns (A-18): each name wraps inside its column, so a long one no longer widens it.
+   The tile page's slabs keep their own row (collection-tile-range.css). ---------- */
+.site-frame :is(.fb-product, .fb-collection) .ad-swatches:not(.fb-tile-slabs .ad-swatches) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+  gap: var(--fb-c-gap) 12px;
+}
+.site-frame :is(.fb-product, .fb-collection) .ad-swatches:not(.fb-tile-slabs .ad-swatches) .ad-swatch {
+  width: auto;
+  max-width: none;
+}
+
 /* ---------- Readable sizes for what a visitor reads inside the system's pieces ---------- */
 .site-frame :is(.fb-collection, .fb-product) :is(.ad-swatch__name, .ad-swatch__note, .ad-facts, .ad-table__norm, .ad-download__meta) {
   font-size: var(--fb-c-least);

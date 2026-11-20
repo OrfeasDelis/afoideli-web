@@ -365,6 +365,17 @@
 .site-frame .ad-swatch__chip {
   box-shadow: inset 0 0 0 1px var(--line);
 }
+/* A cut-out on a plain ground (components/ds/Swatch/ChipImage.tsx) lies on the page's own ground (D-14, A-18): no fill, no
+   frame, its white multiplied away. A full-bleed material picture keeps the system's chip and its own colours. */
+.site-frame .ad-swatch__chip[data-cutout],
+.site-frame .ad-swatches:has(.ad-swatch__chip[data-cutout]) .ad-swatch__chip[data-ground] {
+  background: transparent;
+  box-shadow: none;
+}
+.site-frame .ad-swatch__chip[data-cutout] img,
+.site-frame .ad-swatches:has(.ad-swatch__chip[data-cutout]) .ad-swatch__chip[data-ground] img {
+  mix-blend-mode: multiply;
+}
 .site-frame .ad-swatch__name {
   font-size: var(--label-size);
   line-height: 1.25;
