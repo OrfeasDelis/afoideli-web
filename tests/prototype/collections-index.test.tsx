@@ -25,6 +25,7 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["tile:sensiterre", "tiles", "/collections/sensiterre"],
   ["record:kronos-crush", "tiles", "/collections/kronos-crush"],
   ["record:kronos-giant", "tiles", "/collections/kronos-giant"],
+  ["record:florim-glam-luxe", "tiles", "/collections/florim-glam-luxe"],
   ["record:kronos-kore", "tiles", "/collections/kronos-kore"],
   ["record:ceramica-flaminia-app", "sanitary", "/collections/ceramica-flaminia-app"],
   ["record:ceramica-cielo-enjoy", "sanitary", "/collections/ceramica-cielo-enjoy"],

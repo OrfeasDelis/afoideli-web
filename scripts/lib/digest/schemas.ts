@@ -159,6 +159,8 @@ const DecorProducts = z.strictObject({
   imageMode: z.enum(IMAGE_MODES),
   /** How each row's own photograph shows that row: the proof that ties a finish to its photograph. */
   proof: NonEmpty,
+  /** Families whose rows all print one drawing, which shows the piece and no colour: no finish is tied to it (the reason, in the product's unknown). */
+  shared: z.record(z.string(), NonEmpty).default({}),
 });
 
 /** Where one printed label of a product's specs goes: a field of the family (with the label shown, if not the field's), or nowhere, with the reason. */

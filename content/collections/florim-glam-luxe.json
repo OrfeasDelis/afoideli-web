@@ -1,0 +1,785 @@
+{
+  "id": "florim-glam-luxe",
+  "slug": "florim-glam-luxe",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Glam Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-catalogue-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/df8493a2-53ae-433e-9007-e248e3c94ee5/pdf/Glam-Luxe-cat-09-2026.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, GLAM LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-technical-features-en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, GLAM LUXE - Fiche technique, technical (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-fiche-technique-fr.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8cfe2658-cba8-4213-bf8c-d9b756259e6f/pdf/2611%20-%20FR%20-%20GLAM%20LUXE%20-%20Fiche%20technique.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/glam-luxe",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "No designer is printed.",
+    "The technical sheets print slip resistance (R10, R11, pendulum PTV > 36), dynamic friction, ramp tests, resistance to high concentrations of acids and to household chemicals, and the 9 mm frost and low-acid rows; they were not collected, so the table does not show them.",
+    "The sheets print the norms of bending strength (ISO 10545-4), deep abrasion (ISO 10545-6) and the dimensional rows (ISO 10545-2), which collected.json does not tie to its rows; the table shows them as unknown.",
+    "The collection sits under Florim's Luxury Design line, which the page prints; the record names the brand only.",
+    "No price, stock or delivery data is shown.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Glam Luxe collection page (en): the third and fifth paragraphs, shortened) and awaits the owner's review."
+  ],
+  "name": "Glam Luxe",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πορσελανάτο σε δώδεκα όψεις μαρμάρου, μπρέτσιας και διακοσμητικής πέτρας, πάχους 6 mm και 9 mm, από 60x120 έως 120x280 cm.",
+    "en": "Porcelain stoneware in twelve marble, breccia and decorative stone looks, 6 mm and 9 mm thick, from 60x120 to 120x280 cm."
+  },
+  "intro": {
+    "el": "Το Glam Luxe ερμηνεύει τα σύγχρονα μάρμαρα με επιφάνειες έντονου χαρακτήρα, βάθους υλικού και πλούσιας λεπτομέρειας. Δώδεκα όψεις, από μάρμαρα, μπρέτσιες και διακοσμητικές πέτρες, δίνουν συντονισμένες λύσεις για δάπεδα, τοίχους και έπιπλα.",
+    "en": "Glam Luxe interprets contemporary marbles through surfaces defined by strong aesthetic character, material depth and a wealth of detail. Twelve aesthetics spanning marbles, breccias and decorative stones offer coordinated solutions for floors, walls and furnishings."
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    },
+    {
+      "el": "6 mm και 9 mm",
+      "en": "6 mm and 9 mm"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "60x120 cm · 120x120 cm · 120x280 cm"
+    }
+  ],
+  "colours": [
+    {
+      "id": "apuano-oro",
+      "name": "Apuano Oro",
+      "swatch": "/media/florim/glam-luxe/swatch-apuano-oro.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mahal",
+      "name": "Mahal",
+      "swatch": "/media/florim/glam-luxe/swatch-mahal.webp",
+      "status": "documented"
+    },
+    {
+      "id": "orosei-crust",
+      "name": "Orosei Crust",
+      "swatch": "/media/florim/glam-luxe/swatch-orosei-crust.webp",
+      "status": "documented"
+    },
+    {
+      "id": "orobic-wave",
+      "name": "Orobic Wave",
+      "swatch": "/media/florim/glam-luxe/swatch-orobic-wave.webp",
+      "status": "documented"
+    },
+    {
+      "id": "muted-sand",
+      "name": "Muted Sand",
+      "swatch": "/media/florim/glam-luxe/swatch-muted-sand.webp",
+      "status": "documented"
+    },
+    {
+      "id": "coral-reef",
+      "name": "Coral Reef",
+      "swatch": "/media/florim/glam-luxe/swatch-coral-reef.webp",
+      "status": "documented"
+    },
+    {
+      "id": "saison-sauvage",
+      "name": "Saison Sauvage",
+      "swatch": "/media/florim/glam-luxe/swatch-saison-sauvage.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dusty-rose",
+      "name": "Dusty Rose",
+      "swatch": "/media/florim/glam-luxe/swatch-dusty-rose.webp",
+      "status": "documented"
+    },
+    {
+      "id": "calcarea-greige",
+      "name": "Calcarea Greige",
+      "swatch": "/media/florim/glam-luxe/swatch-calcarea-greige.webp",
+      "status": "documented"
+    },
+    {
+      "id": "persian-greige",
+      "name": "Persian Greige",
+      "swatch": "/media/florim/glam-luxe/swatch-persian-greige.webp",
+      "status": "documented"
+    },
+    {
+      "id": "forest-green",
+      "name": "Forest Green",
+      "swatch": "/media/florim/glam-luxe/swatch-forest-green.webp",
+      "status": "documented"
+    },
+    {
+      "id": "baroque-red",
+      "name": "Baroque Red",
+      "swatch": "/media/florim/glam-luxe/swatch-baroque-red.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        9,
+        6
+      ]
+    },
+    {
+      "id": "matte-silk",
+      "name": "Matte Silk",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "grip",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-leather",
+      "name": "Matte Leather - R10",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "apuano-oro": "793991",
+          "mahal": "793999",
+          "orosei-crust": "793995",
+          "orobic-wave": "793998",
+          "muted-sand": "793997",
+          "coral-reef": "794000",
+          "calcarea-greige": "793996",
+          "persian-greige": "793994",
+          "forest-green": "793993",
+          "baroque-red": "793992"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "apuano-oro": "793599",
+          "mahal": "793596",
+          "orosei-crust": "793832",
+          "orobic-wave": "793836",
+          "muted-sand": "793835",
+          "coral-reef": "793834",
+          "calcarea-greige": "793833",
+          "persian-greige": "793831",
+          "forest-green": "793603",
+          "baroque-red": "793601"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "apuano-oro": "793590",
+          "mahal": "793587",
+          "orosei-crust": "793826",
+          "orobic-wave": "793830",
+          "muted-sand": "793829",
+          "coral-reef": "793828",
+          "calcarea-greige": "793827",
+          "persian-greige": "793825",
+          "forest-green": "793593",
+          "baroque-red": "793592"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "apuano-oro": "793562",
+          "mahal": "793561",
+          "orosei-crust": "793726",
+          "orobic-wave": "793724",
+          "muted-sand": "793723",
+          "coral-reef": "793722",
+          "saison-sauvage": "793560",
+          "dusty-rose": "793559",
+          "calcarea-greige": "793725",
+          "persian-greige": "793727",
+          "forest-green": "793564",
+          "baroque-red": "793563"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "apuano-oro": "793980",
+          "mahal": "793989",
+          "orosei-crust": "793984",
+          "orobic-wave": "793988",
+          "muted-sand": "793986",
+          "coral-reef": "793990",
+          "calcarea-greige": "793985",
+          "persian-greige": "793983",
+          "forest-green": "793982",
+          "baroque-red": "793981"
+        }
+      }
+    ],
+    "matte-silk": [
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "apuano-oro": "793600",
+          "mahal": "793597",
+          "orosei-crust": "793842",
+          "muted-sand": "793845",
+          "coral-reef": "793844",
+          "calcarea-greige": "793843",
+          "forest-green": "793604"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "apuano-oro": "793591",
+          "mahal": "793588",
+          "orosei-crust": "793837",
+          "muted-sand": "793840",
+          "coral-reef": "793839",
+          "calcarea-greige": "793838",
+          "forest-green": "793595"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "apuano-oro": "793567",
+          "mahal": "793566",
+          "orosei-crust": "793732",
+          "muted-sand": "793729",
+          "coral-reef": "793728",
+          "saison-sauvage": "793565",
+          "calcarea-greige": "793731",
+          "forest-green": "793572"
+        }
+      }
+    ],
+    "grip": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "apuano-oro": "794001",
+          "mahal": "794009",
+          "orosei-crust": "794005",
+          "orobic-wave": "794008",
+          "muted-sand": "794007",
+          "coral-reef": "794010",
+          "calcarea-greige": "794006",
+          "persian-greige": "794004",
+          "forest-green": "794003",
+          "baroque-red": "794002"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "apuano-oro": "793743",
+          "mahal": "793751",
+          "orosei-crust": "793747",
+          "orobic-wave": "793750",
+          "muted-sand": "793749",
+          "coral-reef": "793752",
+          "calcarea-greige": "793748",
+          "persian-greige": "793746",
+          "forest-green": "793745",
+          "baroque-red": "793744"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "apuano-oro": "793693",
+          "mahal": "793701",
+          "orosei-crust": "793697",
+          "orobic-wave": "793700",
+          "muted-sand": "793699",
+          "coral-reef": "793702",
+          "calcarea-greige": "793698",
+          "persian-greige": "793696",
+          "forest-green": "793695",
+          "baroque-red": "793694"
+        }
+      }
+    ],
+    "matte-leather": [
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "mahal": "793598",
+          "orosei-crust": "793849",
+          "orobic-wave": "793851",
+          "coral-reef": "793850",
+          "calcarea-greige": "793602"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "mahal": "793589",
+          "orosei-crust": "793846",
+          "orobic-wave": "793848",
+          "coral-reef": "793847",
+          "calcarea-greige": "793594"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "mahal": "793570",
+          "orosei-crust": "793721",
+          "orobic-wave": "793730",
+          "coral-reef": "793801",
+          "saison-sauvage": "793569",
+          "dusty-rose": "793568",
+          "calcarea-greige": "793571"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "apuano-oro": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-apuano-oro.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-apuano-oro.webp"
+      }
+    },
+    "mahal": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-mahal.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-mahal.webp"
+      }
+    },
+    "orosei-crust": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-orosei-crust.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-orosei-crust.webp"
+      }
+    },
+    "orobic-wave": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-orobic-wave.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-orobic-wave.webp"
+      }
+    },
+    "muted-sand": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-muted-sand.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-muted-sand.webp"
+      }
+    },
+    "coral-reef": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-coral-reef.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-coral-reef.webp"
+      }
+    },
+    "saison-sauvage": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-saison-sauvage.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-saison-sauvage.webp"
+      }
+    },
+    "dusty-rose": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-dusty-rose.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-dusty-rose.webp"
+      }
+    },
+    "calcarea-greige": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-calcarea-greige.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-calcarea-greige.webp"
+      }
+    },
+    "persian-greige": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-persian-greige.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-persian-greige.webp"
+      }
+    },
+    "forest-green": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-forest-green.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-forest-green.webp"
+      }
+    },
+    "baroque-red": {
+      "glossy": {
+        "src": "/media/florim/glam-luxe/swatch-baroque-red.webp",
+        "swatch": "/media/florim/glam-luxe/swatch-baroque-red.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "worktop"
+  ],
+  "thickness": [
+    9,
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/glam-luxe/ambient-09.webp",
+      "width": 1083,
+      "height": 1600,
+      "alt": {
+        "el": "Τραπεζαρία σε Glam Luxe Orosei Crust και Baroque Red: ανοιχτόχρωμο δάπεδο όψης μαρμάρου, μακρύ τραπέζι με δερμάτινες καρέκλες και ορειχάλκινους σωλήνες",
+        "en": "A dining area in Glam Luxe Orosei Crust and Baroque Red: a pale marble-look floor, a long table with leather chairs and brass tubes"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/florim/glam-luxe/ambient-01.webp",
+      "width": 1600,
+      "height": 1014,
+      "alt": {
+        "el": "Καθιστικό σε Glam Luxe Calcarea Greige και Dusty Rose: ανοιχτόχρωμο δάπεδο όψης μαρμάρου, δύο μωβ πολυθρόνες και σκούρο τραπέζι μπροστά σε τζαμαρία",
+        "en": "A living room in Glam Luxe Calcarea Greige and Dusty Rose: a pale marble-look floor, two purple armchairs and a dark table before a glazed wall"
+      },
+      "rights": "review"
+    },
+    "portraits": [
+      {
+        "src": "/media/florim/glam-luxe/ambient-13.webp",
+        "width": 1077,
+        "height": 1600,
+        "alt": {
+          "el": "Μπάνιο σε Glam Luxe Mahal και Persian Greige: σκούρος νιπτήρας-κύβος και τοίχοι με νερά, ανοιχτόχρωμο δάπεδο και στρογγυλός καθρέπτης",
+          "en": "A bathroom in Glam Luxe Mahal and Persian Greige: a dark veined washbasin block and walls, a pale floor and a round mirror"
+        },
+        "rights": "review"
+      },
+      {
+        "src": "/media/florim/glam-luxe/ambient-20.webp",
+        "width": 1042,
+        "height": 1600,
+        "alt": {
+          "el": "Μπάνιο σε Glam Luxe Coral Reef και Mahal: τοίχος και δάπεδο όψης μαρμάρου σε ροζ-καφέ τόνους, ελεύθερη λευκή μπανιέρα και επιδαπέδια μπαταρία",
+          "en": "A bathroom in Glam Luxe Coral Reef and Mahal: a pink-brown marble-look wall and floor, a freestanding white bath and a floor-standing mixer"
+        },
+        "rights": "review"
+      }
+    ],
+    "wide": {
+      "src": "/media/florim/glam-luxe/ambient-16.webp",
+      "width": 1600,
+      "height": 1023,
+      "alt": {
+        "el": "Καθιστικό με δάπεδο Glam Luxe Muted Sand και σκούρο πράσινο τοίχο με νερά κάτω από φαρδύ παράθυρο, με δύο λευκές πολυθρόνες",
+        "en": "A living room with a Glam Luxe Muted Sand floor and a dark green veined wall below a wide window, with two white armchairs"
+      },
+      "rights": "review"
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm",
+      "9 mm"
+    ],
+    "source": {
+      "el": "Florim, GLAM LUXE – Technical Features (αγγλικά): σελίδα 1 για τα 6 mm, σελίδα 2 για τα 9 mm· τύπος παραγωγής και ρεκτιφιέ από τον πίνακα χρωμάτων της σελίδας της συλλογής",
+      "en": "Florim, GLAM LUXE – Technical Features (English): page 1 for 6 mm, page 2 for 9 mm; production type and rectification from the collection page's colour table"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Τύπος παραγωγής",
+          "en": "Production type"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "Λεπτό πορσελανάτο",
+            "en": "Fine porcelain stoneware"
+          },
+          {
+            "el": "Λεπτό πορσελανάτο",
+            "en": "Fine porcelain stoneware"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ρεκτιφιέ κοπή",
+          "en": "Rectification"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "Ρεκτιφιέ (ενιαίο καλιμπράρισμα)*",
+            "en": "Rectified (single caliber)*"
+          },
+          {
+            "el": "Ρεκτιφιέ (ενιαίο καλιμπράρισμα)*",
+            "en": "Rectified (single caliber)*"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "Τουλάχιστον το 95% των πλακιδίων χωρίς ορατά ελαττώματα",
+            "en": "A minimun of 95% of the tiles are to be free from visible defects"
+          },
+          {
+            "el": "Τουλάχιστον το 95% των πλακιδίων χωρίς ορατά ελαττώματα",
+            "en": "A minimun of 95% of the tiles are to be free from visible defects"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Συνιστώμενος αρμός",
+          "en": "Recommended joint"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm 1/12\" όταν τοποθετείται ένα μέγεθος και 3 mm 1/8\" όταν συνδυάζονται μεγέθη.",
+            "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+          },
+          {
+            "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm 1/12\" όταν τοποθετείται ένα μέγεθος και 3 mm 1/8\" όταν συνδυάζονται μεγέθη.",
+            "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "≤ 0,5% Μέση τιμή 0,08%",
+            "en": "≤ 0,5% Average value 0,08%"
+          },
+          {
+            "el": "≤ 0,5% Μέση τιμή 0,08%",
+            "en": "≤ 0,5% Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "≥ 700 Μέση τιμή 1350 N",
+            "en": "≥ 700 Average value 1350 N"
+          },
+          {
+            "el": "≥ 1300 Μέση τιμή 2200 N",
+            "en": "≥ 1300 Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "≥ 35 Μέση τιμή 52 N/mm2",
+            "en": "≥ 35 Average value 52 N/mm2"
+          },
+          {
+            "el": "≥ 35 Μέση τιμή 50 N/mm2",
+            "en": "≥ 35 Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
+            "en": "≤ 175 mm3 Average value 140 mm3"
+          },
+          {
+            "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
+            "en": "≤ 175 mm3 Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          null,
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Glam Luxe",
+        "en": "Glam Luxe catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB a socio unico",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Glam Luxe (αγγλικά)",
+        "en": "Glam Luxe technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB a socio unico",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Glam Luxe (γαλλικά)",
+        "en": "Glam Luxe technical features (French)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB a socio unico",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

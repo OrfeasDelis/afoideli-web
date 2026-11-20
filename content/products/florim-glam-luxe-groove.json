@@ -1,0 +1,315 @@
+{
+  "id": "florim-glam-luxe-groove",
+  "slug": "florim-glam-luxe-groove",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Glam Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-catalogue-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/df8493a2-53ae-433e-9007-e248e3c94ee5/pdf/Glam-Luxe-cat-09-2026.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, GLAM LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-technical-features-en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, GLAM LUXE - Fiche technique, technical (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-fiche-technique-fr.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8cfe2658-cba8-4213-bf8c-d9b756259e6f/pdf/2611%20-%20FR%20-%20GLAM%20LUXE%20-%20Fiche%20technique.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/glam-luxe",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Groove",
+  "brand": "florim",
+  "collection": "florim-glam-luxe",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
+    "en": "[PLACEHOLDER] Product description"
+  },
+  "formats": [
+    {
+      "format": "60x120",
+      "thickness": 9,
+      "codes": {
+        "apuano-oro": "794011",
+        "baroque-red": "794012",
+        "calcarea-greige": "794016",
+        "coral-reef": "794020",
+        "forest-green": "794013",
+        "mahal": "794019",
+        "muted-sand": "794017",
+        "orobic-wave": "794018",
+        "orosei-crust": "794015",
+        "persian-greige": "794014"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "apuano-oro",
+      "name": "Apuano Oro",
+      "swatch": "/media/florim/glam-luxe/swatch-apuano-oro.webp",
+      "status": "documented",
+      "note": {
+        "el": "794011",
+        "en": "794011"
+      },
+      "image": 0
+    },
+    {
+      "id": "baroque-red",
+      "name": "Baroque Red",
+      "swatch": "/media/florim/glam-luxe/swatch-baroque-red.webp",
+      "status": "documented",
+      "note": {
+        "el": "794012",
+        "en": "794012"
+      },
+      "image": 1
+    },
+    {
+      "id": "calcarea-greige",
+      "name": "Calcarea Greige",
+      "swatch": "/media/florim/glam-luxe/swatch-calcarea-greige.webp",
+      "status": "documented",
+      "note": {
+        "el": "794016",
+        "en": "794016"
+      },
+      "image": 2
+    },
+    {
+      "id": "coral-reef",
+      "name": "Coral Reef",
+      "swatch": "/media/florim/glam-luxe/swatch-coral-reef.webp",
+      "status": "documented",
+      "note": {
+        "el": "794020",
+        "en": "794020"
+      },
+      "image": 3
+    },
+    {
+      "id": "forest-green",
+      "name": "Forest Green",
+      "swatch": "/media/florim/glam-luxe/swatch-forest-green.webp",
+      "status": "documented",
+      "note": {
+        "el": "794013",
+        "en": "794013"
+      },
+      "image": 4
+    },
+    {
+      "id": "mahal",
+      "name": "Mahal",
+      "swatch": "/media/florim/glam-luxe/swatch-mahal.webp",
+      "status": "documented",
+      "note": {
+        "el": "794019",
+        "en": "794019"
+      },
+      "image": 5
+    },
+    {
+      "id": "muted-sand",
+      "name": "Muted Sand",
+      "swatch": "/media/florim/glam-luxe/swatch-muted-sand.webp",
+      "status": "documented",
+      "note": {
+        "el": "794017",
+        "en": "794017"
+      },
+      "image": 6
+    },
+    {
+      "id": "orobic-wave",
+      "name": "Orobic Wave",
+      "swatch": "/media/florim/glam-luxe/swatch-orobic-wave.webp",
+      "status": "documented",
+      "note": {
+        "el": "794018",
+        "en": "794018"
+      },
+      "image": 7
+    },
+    {
+      "id": "orosei-crust",
+      "name": "Orosei Crust",
+      "swatch": "/media/florim/glam-luxe/swatch-orosei-crust.webp",
+      "status": "documented",
+      "note": {
+        "el": "794015",
+        "en": "794015"
+      },
+      "image": 8
+    },
+    {
+      "id": "persian-greige",
+      "name": "Persian Greige",
+      "swatch": "/media/florim/glam-luxe/swatch-persian-greige.webp",
+      "status": "documented",
+      "note": {
+        "el": "794014",
+        "en": "794014"
+      },
+      "image": 9
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Canneté"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-apuano-oro-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Apuano Oro, διακοσμητικό",
+        "en": "Groove Apuano Oro, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-baroque-red-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Baroque Red, διακοσμητικό",
+        "en": "Groove Baroque Red, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-calcarea-greige-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Calcarea Greige, διακοσμητικό",
+        "en": "Groove Calcarea Greige, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-coral-reef-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Coral Reef, διακοσμητικό",
+        "en": "Groove Coral Reef, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-forest-green-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Forest Green, διακοσμητικό",
+        "en": "Groove Forest Green, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-mahal-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Mahal, διακοσμητικό",
+        "en": "Groove Mahal, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-muted-sand-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Muted Sand, διακοσμητικό",
+        "en": "Groove Muted Sand, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-orobic-wave-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Orobic Wave, διακοσμητικό",
+        "en": "Groove Orobic Wave, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-orosei-crust-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Orosei Crust, διακοσμητικό",
+        "en": "Groove Orosei Crust, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-persian-greige-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Persian Greige, διακοσμητικό",
+        "en": "Groove Persian Greige, decor"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-glam-luxe-groove/decor-groove-apuano-oro-cannet.webp",
+      "width": 1600,
+      "height": 795,
+      "alt": {
+        "el": "Groove Apuano Oro, διακοσμητικό",
+        "en": "Groove Apuano Oro, decor"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context"
+}

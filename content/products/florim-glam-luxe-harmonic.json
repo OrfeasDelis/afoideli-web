@@ -1,0 +1,161 @@
+{
+  "id": "florim-glam-luxe-harmonic",
+  "slug": "florim-glam-luxe-harmonic",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Glam Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-catalogue-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/df8493a2-53ae-433e-9007-e248e3c94ee5/pdf/Glam-Luxe-cat-09-2026.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, GLAM LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-technical-features-en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, GLAM LUXE - Fiche technique, technical (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-fiche-technique-fr.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8cfe2658-cba8-4213-bf8c-d9b756259e6f/pdf/2611%20-%20FR%20-%20GLAM%20LUXE%20-%20Fiche%20technique.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/glam-luxe",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Harmonic",
+  "brand": "florim",
+  "collection": "florim-glam-luxe",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
+    "en": "[PLACEHOLDER] Product description"
+  },
+  "formats": [
+    {
+      "format": "60x120",
+      "thickness": 9,
+      "codes": {
+        "apuano-oro": "794022",
+        "mahal": "794021",
+        "orosei-crust": "794023"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "apuano-oro",
+      "name": "Apuano Oro",
+      "swatch": "/media/florim/glam-luxe/swatch-apuano-oro.webp",
+      "status": "documented",
+      "note": {
+        "el": "794022",
+        "en": "794022"
+      },
+      "image": 0
+    },
+    {
+      "id": "mahal",
+      "name": "Mahal",
+      "swatch": "/media/florim/glam-luxe/swatch-mahal.webp",
+      "status": "documented",
+      "note": {
+        "el": "794021",
+        "en": "794021"
+      },
+      "image": 1
+    },
+    {
+      "id": "orosei-crust",
+      "name": "Orosei Crust",
+      "swatch": "/media/florim/glam-luxe/swatch-orosei-crust.webp",
+      "status": "documented",
+      "note": {
+        "el": "794023",
+        "en": "794023"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Canneté"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-glam-luxe-harmonic/decor-harmonic-apuano-oro-cannet.webp",
+      "width": 1600,
+      "height": 783,
+      "alt": {
+        "el": "Harmonic Apuano Oro, διακοσμητικό",
+        "en": "Harmonic Apuano Oro, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-harmonic/decor-harmonic-mahal-cannet.webp",
+      "width": 1600,
+      "height": 783,
+      "alt": {
+        "el": "Harmonic Mahal, διακοσμητικό",
+        "en": "Harmonic Mahal, decor"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/florim/florim-glam-luxe-harmonic/decor-harmonic-orosei-crust-cannet.webp",
+      "width": 1600,
+      "height": 783,
+      "alt": {
+        "el": "Harmonic Orosei Crust, διακοσμητικό",
+        "en": "Harmonic Orosei Crust, decor"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-glam-luxe-harmonic/decor-harmonic-apuano-oro-cannet.webp",
+      "width": 1600,
+      "height": 783,
+      "alt": {
+        "el": "Harmonic Apuano Oro, διακοσμητικό",
+        "en": "Harmonic Apuano Oro, decor"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context"
+}

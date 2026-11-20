@@ -33,9 +33,9 @@ describe("a category with no view of its own", () => {
     const { container } = await renderPage(RecordsCategoryView({ id: "tiles" }));
     const cards = [...container.querySelectorAll("article")];
 
-    expect(cards).toHaveLength(3);
-    expect(container).toHaveTextContent("3 συλλογές");
-    expect(hrefsIn(container)).toEqual(expect.arrayContaining(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"]));
+    expect(cards).toHaveLength(4);
+    expect(container).toHaveTextContent("4 συλλογές");
+    expect(hrefsIn(container)).toEqual(expect.arrayContaining(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush", "/collections/florim-glam-luxe"]));
   });
 
   it("says so plainly when it has none, as before", async () => {
@@ -50,7 +50,7 @@ describe("categoryRecordCards", () => {
   it("draws the category's records but those a listing draws itself, each at its page", async () => {
     const cards = await categoryRecordCards("tiles", ["kronos-giant"]);
 
-    expect(cards.map((card) => (card.props as { readonly href: string }).href).sort()).toEqual(["/collections/kronos-crush", "/collections/kronos-kore"]);
+    expect(cards.map((card) => (card.props as { readonly href: string }).href).sort()).toEqual(["/collections/florim-glam-luxe", "/collections/kronos-crush", "/collections/kronos-kore"]);
     const taps = await categoryRecordCards("taps", ["zucchetti-octo-x", "fantini-nostromo"]);
     expect(taps.map((card) => (card.props as { readonly href: string }).href)).toEqual(["/collections/treemme-aurelia"]);
   });

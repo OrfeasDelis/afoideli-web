@@ -2,7 +2,8 @@
 // page of its own; a colour of it never does). The decor rows are grouped by the key the sidecar names (`by`, a family such
 // as Groove or Step); each group is one product record. Each row is one finish of it: the collection's colour whose name
 // the row prints, grouped by surface when the family prints more than one, coded as printed in the one size row of its
-// size and thickness, its photograph the row's own. Nothing is combined that the rows do not print.
+// size and thickness, its photograph the row's own. Nothing is combined that the rows do not print. A family whose rows all
+// print one drawing of the piece (the sidecar's `shared`, with the reason) shows it as the product's picture, tied to no finish.
 import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside, lowerFirst, slugify } from "../scraped/translate.ts";
@@ -51,8 +52,14 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
   const surfaces = unique(rows.map((row) => row.decor.surface ?? ""));
   const several = surfaces.length > 1;
   const finishId = (row: DecorRow): string => slugify(several ? `${row.colour} ${row.decor.surface ?? ""}` : row.colour);
-  const images = unique(rows.flatMap((row) => (row.decor.image == null ? [] : [row.decor.image])));
+  const rowImages = unique(rows.flatMap((row) => (row.decor.image == null ? [] : [row.decor.image])));
+  const shared = spec.shared[name];
+  // One drawing may be collected once per row under different file names: the address it came from is the picture.
+  const pictures = unique(rowImages.map((file) => collectedImage(ctx, file, "decorProducts").url ?? file));
+  if (shared !== undefined && pictures.length > 1) refuse(ctx.files.site, `decorProducts.shared["${name}"]`, `its rows print ${pictures.length} different photographs; tie each by the proof`);
+  const images = shared === undefined ? rowImages : rowImages.slice(0, 1);
   const alt = (file: string) => {
+    if (shared !== undefined) return { el: `${name}, ${lowerFirst(type.el)}`, en: `${name}, ${lowerFirst(type.en)}` };
     const row = rows.find((candidate) => candidate.decor.image === file);
     const shown = row === undefined ? name : `${name} ${row.colour}${several && row.decor.surface ? ` ${row.decor.surface}` : ""}`;
     return { el: `${shown}, ${lowerFirst(type.el)}`, en: `${shown}, ${lowerFirst(type.en)}` };
@@ -76,7 +83,7 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
   });
   const finishes = rows.map((row) => {
     const swatch = provedImage(ctx, row.colour);
-    const image = row.decor.image == null ? -1 : images.indexOf(row.decor.image);
+    const image = row.decor.image == null || shared !== undefined ? -1 : images.indexOf(row.decor.image);
     const surface = row.decor.surface ?? null;
     return {
       id: finishId(row),
@@ -89,13 +96,17 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
     };
   });
   const sizeLabel = sizes.length === 1 ? { el: "Μέγεθος", en: "Size" } : { el: "Μεγέθη", en: "Sizes" };
+  const unknown = [
+    ...(shared === undefined ? [] : [shared]),
+    ...(ctx.site.copy.greek === "translated" ? [`The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review.`] : []),
+  ];
   const surface = surfaces.length === 1 && surfaces[0] !== "" ? (surfaces[0] ?? null) : null;
   const record: SiteProduct = {
     id: slug,
     slug,
     status: ctx.brand.status,
     sources: [...sources],
-    ...(ctx.site.copy.greek === "translated" ? { unknown: [`The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review.`] } : {}),
+    ...(unknown.length === 0 ? {} : { unknown }),
     name,
     brand: ctx.brand.slug,
     collection: ctx.site.slug,
@@ -132,6 +143,8 @@ export function mapDecorProducts(ctx: Context, sources: readonly Source[]): Deco
   const names = colours.map((colour) => colour.name);
   const rows = decors.map((decor, index) => readRow(ctx, spec.by, names, decor, index));
   const groups = unique(rows.map((row) => row.group));
+  const stray = Object.keys(spec.shared).find((family) => !groups.includes(family));
+  if (stray !== undefined) refuse(ctx.files.site, `decorProducts.shared["${stray}"]`, `no decor row prints this family (${listed(groups)})`);
   const built = groups.map((group) => decorProduct(ctx, group, rows.filter((row) => row.group === group), sources));
   return { products: built.map(({ record }) => record), jobs: built.flatMap(({ jobs }) => jobs) };
 }

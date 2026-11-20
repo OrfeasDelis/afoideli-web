@@ -146,7 +146,14 @@ describe("the pages that list them", () => {
   it("lists them on Πλακάκια with the listing's filter values, and no card leads to an old demo address", async () => {
     const items = await tileItems();
 
-    expect(items.map(cardHref)).toEqual(["/collections/pierre-vive", "/collections/sensiterre", "/collections/kronos-crush", "/collections/kronos-giant", "/collections/kronos-kore"]);
+    expect(items.map(cardHref)).toEqual([
+      "/collections/pierre-vive",
+      "/collections/sensiterre",
+      "/collections/kronos-crush",
+      "/collections/kronos-giant",
+      "/collections/florim-glam-luxe",
+      "/collections/kronos-kore",
+    ]);
     expect(items.find((item) => item.id === "kronos-kore")?.values).toEqual({ brand: ["kronos"], look: ["bricklane"], app: ["floor", "wall", "pool", "outdoor"], group: ["brick"], thk: ["8"] });
     expect(items.find((item) => item.id === "kronos-giant")?.values).toMatchObject({ app: ["worktop"], group: ["slab"], thk: ["12"] });
   });

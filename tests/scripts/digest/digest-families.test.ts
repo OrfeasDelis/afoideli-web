@@ -281,6 +281,44 @@ describe("decors printed with codes", () => {
     expect(step?.media.card.src).toBeNull();
   });
 
+  describe("a family whose rows all print one drawing", () => {
+    const DRAWING = { file: "images/step-drawing.png", url: null, pageUrl: null, sourceUrl: "Journal.pdf#page=6", kind: "detail", caption: "Stylised step", width: 570, height: 148 };
+    const collected = edited(DECOR_COLLECTED, (c) => {
+      for (const row of (c.collection.decors as unknown as { family: string; image: string | null }[]).filter((entry) => entry.family === "Step")) row.image = DRAWING.file;
+      c.collection.images.push(DRAWING as never);
+    });
+    const shared = (reasons: Readonly<Record<string, string>>) =>
+      edited(DECOR_SIDECAR, (s) => Object.assign((s as unknown as { decorProducts: object }).decorProducts, { shared: reasons }));
+    const REASON = "Every Step row prints the same stylised drawing: it shows the piece's shape, not its colour.";
+
+    it("shows the drawing as the product's picture, ties no finish to it and names no colour in its alt text", () => {
+      const step = tile(collected, shared({ Step: REASON })).products[1]!;
+
+      expect(step.gallery).toMatchObject([{ src: "/media/brand-test/brand-test-tessera-step/step-drawing.webp", alt: { el: "Step, σκαλοπάτι", en: "Step, step" } }]);
+      expect(step.finishes.every((finish) => !("image" in finish))).toBe(true);
+      expect(step.unknown).toContain(REASON);
+      expect(() => ProductSchema.parse(step)).not.toThrow();
+    });
+
+    it("counts files collected from one address as one drawing", () => {
+      const copies = edited(DECOR_COLLECTED, (c) => {
+        const steps = (c.collection.decors as unknown as { family: string; image: string | null }[]).filter((entry) => entry.family === "Step");
+        steps.forEach((row, at) => {
+          row.image = `images/step-${at}.png`;
+          c.collection.images.push({ ...DRAWING, file: row.image, url: "https://example.org/step.png" } as never);
+        });
+      });
+      const step = tile(copies, shared({ Step: REASON })).products[1]!;
+
+      expect(step.gallery.map((image) => image.src)).toEqual(["/media/brand-test/brand-test-tessera-step/step-0.webp"]);
+    });
+
+    it("refuses a family whose rows print different photographs, and a family no row prints", () => {
+      expect(() => tile(DECOR_COLLECTED, shared({ Groove: REASON }))).toThrow(/site\.json: decorProducts\.shared\["Groove"\]: its rows print 2 different photographs/);
+      expect(() => tile(collected, shared({ Plinth: REASON }))).toThrow(/site\.json: decorProducts\.shared\["Plinth"\]: no decor row prints this family \(Groove, Step\)/);
+    });
+  });
+
   it.each([
     ["a row that names no colour of the collection", edited(DECOR_COLLECTED, (c) => Object.assign((c.collection.decors as object[])[0]!, { name: "Groove Rosa - Rigata" })), DECOR_SIDECAR, /collected\.json: collection\.decors\[0\]\.name: "Groove Rosa - Rigata" names no colour of the collection/],
     ["a row with no code", edited(DECOR_COLLECTED, (c) => Object.assign((c.collection.decors as object[])[1]!, { code: null })), DECOR_SIDECAR, /collected\.json: collection\.decors\[1\]\.code: a decor product's row prints a code/],

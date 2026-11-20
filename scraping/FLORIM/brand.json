@@ -1,0 +1,28 @@
+{
+  "slug": "florim",
+  "name": "Florim",
+  "legal": "Florim S.p.A. SB a socio unico",
+  "website": "https://www.florim.com",
+  "status": "review",
+  "summary": {
+    "el": "Πλακίδια και πλάκες από πορσελανάτο της Florim S.p.A.",
+    "en": "Porcelain stoneware tiles and slabs by Florim S.p.A."
+  },
+  "sources": [
+    {
+      "label": "Florim, GLAM LUXE – Technical Features (PDF): footer",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf",
+      "page": "Copyright © 2025 Florim S.p.A. SB a socio unico. Sede Legale: Via Canaletto 24, 41042 Fiorano Modenese"
+    },
+    {
+      "label": "Florim, website, home page: description",
+      "url": "https://www.florim.com/en/",
+      "page": "porcelain stoneware and ceramic tiles and slabs"
+    }
+  ],
+  "unknown": [
+    "The brand's history is not collected: only the Glam Luxe page and its files were read.",
+    "The site writes FLORIM in capitals in its brand line; the client's brand list writes Florim, so the record's name is Florim.",
+    "The design system's demo dataset has its own Florim brand page: while the demo data is kept, /brands/florim is the demo's page, which lists this record's collections after its own."
+  ]
+}

@@ -109,6 +109,7 @@ Also uses: `scope` (what is included, sold separately, shown).
 **Basis:** Grounded in records already on the site or scraped from a supplier.
 
 - The site's Collection and Product shapes in lib/content/schemas/records.ts: colours, surfaces with thickness, formats with a code per colour, applications, format groups, technical table. The seeded records are placeholders; no supplier tile data has been uploaded yet
+- Florim Glam Luxe, collected 2026-11-14 (scraping/FLORIM/GLAM-LUXE): 12 colours with slab previews, 5 surfaces (two more printed only on decors and trims), 14 size rows of size, thickness and surface with an article code per colour, decors and trims printed with codes (Groove, Harmonic, Step, Skirting Board), a technical table in two sheets (6 mm and 9 mm) with norms, and applications from the catalogue's role captions
 
 Also uses: `formats` (size rows with a code per finish), `technical` (norm table).
 
