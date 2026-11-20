@@ -18,7 +18,9 @@ import * as productRoute from "@/app/[locale]/(site)/products/[product]/page";
 import * as showroomRoute from "@/app/[locale]/(site)/showrooms/[showroom]/page";
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
-import { getCollection, getSite } from "@/lib/content";
+import { renderToStaticMarkup } from "react-dom/server";
+import { ShowroomStructuredData } from "@/components/prototype/ShowroomStructuredData";
+import { getCollection, getShowroom, getSite } from "@/lib/content";
 import { publishedCopy } from "../fixtures/production-content";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -147,6 +149,23 @@ describe("the pages' metadata at the production stage", () => {
       const metadata = await (route.generateMetadata as (props: unknown) => Promise<{ description?: string }>)(params(values));
       expect(metadata.description, JSON.stringify(values)).toBeTruthy();
       expect(metadata.description).not.toContain("[PLACEHOLDER]");
+    }
+  });
+});
+
+describe("a published showroom's structured data (D-11)", () => {
+  it("is written on its page at the production stage, from the record's facts, in the page's language", async () => {
+    for (const locale of ["el", "en"] as const) {
+      const room = await getShowroom(locale, "peristeri");
+      expect(room).not.toBeNull();
+      const element = await ShowroomStructuredData({ room: room as NonNullable<typeof room>, locale });
+      expect(element).not.toBeNull();
+      const markup = renderToStaticMarkup(element as NonNullable<typeof element>);
+      const data = JSON.parse(markup.replace(/^<script type="application\/ld\+json">/u, "").replace(/<\/script>$/u, "")) as Record<string, unknown>;
+      expect(data["@type"]).toBe("Store");
+      expect(data.address).toBe(room?.address.join(", "));
+      expect(data.url).toBe(`${ORIGIN}${room?.href}`);
+      expect(data.name).toBe(`${(await getSite(locale)).company.name} · ${room?.name}`);
     }
   });
 });

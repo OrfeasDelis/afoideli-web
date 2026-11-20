@@ -4,6 +4,7 @@ import { setRequestLocale } from "next-intl/server";
 import { showroomHref } from "@/components/prototype/nav";
 import { pageLocale } from "@/components/prototype/page-locale";
 import { pageMeta } from "@/components/prototype/page-titles";
+import { ShowroomStructuredData } from "@/components/prototype/ShowroomStructuredData";
 import { ShowroomPageView } from "@/components/prototype/ShowroomViews";
 import { getShowroom, listShowrooms } from "@/lib/content";
 
@@ -30,5 +31,11 @@ export default async function ShowroomPage({ params }: ShowroomProps) {
   const [room, all] = await Promise.all([getShowroom(locale, showroom), listShowrooms(locale)]);
   if (room === null) notFound();
   const other = all.items.find((entry) => entry.id !== room.id) ?? null;
-  return <ShowroomPageView room={room} other={other} showrooms={all.items} />;
+  // Round 17 (D-11): the showroom's structured data, for a published record only (ShowroomStructuredData.tsx).
+  return (
+    <>
+      <ShowroomStructuredData room={room} locale={locale} />
+      <ShowroomPageView room={room} other={other} showrooms={all.items} />
+    </>
+  );
 }
