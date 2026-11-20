@@ -105,8 +105,8 @@ describe("in English", () => {
   it("lists a category's records at their English addresses, counted in English", async () => {
     const { container } = await renderPage(RecordsCategoryView({ id: "accessories", locale: "en" }), "en");
     expect(container.querySelector("h1")).toHaveTextContent("Accessories");
-    expect(container).toHaveTextContent("1 collection");
-    expect(hrefsIn(container)).toContain("/en/collections/decor-walther-accessories");
+    expect(container).toHaveTextContent("3 collections");
+    expect(hrefsIn(container)).toEqual(expect.arrayContaining(["/en/collections/decor-walther-brownie", "/en/collections/decor-walther-stone", "/en/collections/decor-walther-crystal"]));
     const taps = await categoryRecordCards("taps", "en", ["zucchetti-octo-x", "fantini-nostromo"]);
     expect(taps.map((card) => (card.props as { readonly href: string }).href)).toEqual(["/en/collections/treemme-aurelia"]);
   });

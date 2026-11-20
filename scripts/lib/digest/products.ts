@@ -123,7 +123,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   const codeLeftOut = item.item?.code?.leaveOut;
   if (codeLeftOut !== undefined && product.code == null) refuse(ctx.files.site, `products.items["${item.key}"].code`, "this product prints no code");
   const code = codeLeftOut === undefined ? (product.code ?? null) : null;
-  const slug = `${ctx.site.slug}-${item.item?.slug ?? slugify(code ?? product.name)}`;
+  const slug = `${products.slugPrefix ?? ctx.site.slug}-${item.item?.slug ?? slugify(code ?? product.name)}`;
   const typeEn = item.item?.type ?? product.type;
   if (!product.type.includes(typeEn)) refuse(ctx.files.site, `products.items["${item.key}"].type`, `"${typeEn}" is not in the printed type "${product.type}"`);
   const type = { el: greek(ctx, typeEn), en: typeEn };

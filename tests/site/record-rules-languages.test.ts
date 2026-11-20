@@ -37,7 +37,7 @@ function shape(view: CollectionView, locale: Locale) {
 describe("every collection record, in Greek and in English", () => {
   it("makes the same page: sections, facts, sentences, the designer and the product groups", async () => {
     const slugs = (await listSlugs("collection")).filter((slug) => !slug.startsWith("brand-"));
-    expect(slugs).toEqual(expect.arrayContaining(["treemme-aurelia", "effe-yoku", "tubes-terre", "decor-walther-accessories", "florim-glam-luxe", "mutina-din"]));
+    expect(slugs).toEqual(expect.arrayContaining(["treemme-aurelia", "effe-yoku", "tubes-terre", "decor-walther-brownie", "decor-walther-stone", "decor-walther-crystal", "florim-glam-luxe", "mutina-din"]));
     for (const slug of slugs) {
       const [el, en] = await Promise.all([getCollection("el", slug), getCollection("en", slug)]);
       if (el === null || en === null) throw new Error(`no record ${slug} in both languages`);

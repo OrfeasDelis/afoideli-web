@@ -50,7 +50,7 @@ const PAGES = [
   // The import of round 17: the eight collections, a product of each that has products, the new brands and families.
   "/en/collections/effe-yoku",
   "/en/collections/tubes-terre",
-  "/en/collections/decor-walther-accessories",
+  "/en/collections/decor-walther-brownie",
   "/en/collections/ceramica-cielo-enjoy",
   "/en/collections/ceramica-flaminia-app",
   "/en/collections/treemme-aurelia",

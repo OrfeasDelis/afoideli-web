@@ -1,0 +1,171 @@
+{
+  "slug": "decor-walther-crystal",
+  "category": "accessories",
+  "sub": null,
+  "name": {
+    "use": "CRYSTAL",
+    "note": "The series' name as Decor Walther's English series page heads it; the collected file holds the three series in one selection."
+  },
+  "copy": {
+    "summary": {
+      "el": "Αξεσουάρ μπάνιου από χυτό γυαλί, σε διάφανο και σε χρώματα.",
+      "en": "Bathroom accessories cast in glass, clear and in colours."
+    },
+    "intro": {
+      "el": "Η σειρά CRYSTAL είναι χυτή σε γυαλί, βαριά και εκφραστική, με το φως να διαθλάται μέσα της. Άλλοτε διάφανη, άλλοτε έντονη σε χρώμα.",
+      "en": "CRYSTAL is cast in glass, heavy and expressive, with light refracting within it. Sometimes clear, sometimes intense."
+    },
+    "source": "Decor Walther, CRYSTAL series page (en, written KRISTALL in its text), its description, shortened",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "Χυτό γυαλί",
+      "en": "Cast glass"
+    },
+    {
+      "el": "3 προϊόντα",
+      "en": "3 products"
+    }
+  ],
+  "glossary": {
+    "Soap dispenser": "Δοχείο κρεμοσάπουνου",
+    "Soap dish": "Σαπουνοθήκη",
+    "Toilet Brush Set": "Σετ πιγκάλ",
+    "Trash can": "Κάδος απορριμμάτων",
+    "Towel bar": "Κρεμάστρα πετσετών",
+    "Toothbrush cup": "Ποτήρι οδοντόβουρτσας",
+    "Towel rack with 3 shelves": "Πετσετοθήκη με 3 ράφια",
+    "Kleenex box": "Θήκη χαρτομάντιλων",
+    "Tray": "Δίσκος",
+    "Utensil container": "Δοχείο για μικροαντικείμενα",
+    "Stand": "Ελεύθερη τοποθέτηση",
+    "for screwing": "Βιδώνεται",
+    "optional acrylic inner container (Art.:0006089)": "προαιρετικό ακρυλικό εσωτερικό δοχείο (Art.:0006089)",
+    "Towel ladder, for screwing": "Σκάλα πετσετών, βιδώνεται",
+    "Manufacturer's certificate": "Πιστοποιητικό κατασκευαστή",
+    "Dimensional drawing": "Σχέδιο διαστάσεων",
+    "0940xxx Brownie SBG dimensional drawing": "Σχέδιο διαστάσεων 0940xxx Brownie SBG",
+    "0942xxx KR TAB Dimension drawing": "Σχέδιο διαστάσεων 0942xxx KR TAB",
+    "20220216 Brownie AWB": "20220216 Brownie AWB",
+    "20220216 Brownie AWB (002)": "20220216 Brownie AWB (002)"
+  },
+  "media": {
+    "card": {
+      "file": "images/kr-kb-09.jpg",
+      "alt": {
+        "el": "Κομμάτια της σειράς CRYSTAL από μωβ και ροζ κρύσταλλο, από κοντά, με πράσινα και κεχριμπαρένια κομμάτια πίσω τους",
+        "en": "Pieces of the CRYSTAL series in purple and pink crystal glass, close up, with green and amber pieces behind"
+      }
+    },
+    "hero": {
+      "file": "images/kr-tab-37.jpg",
+      "alt": {
+        "el": "Κομμάτια CRYSTAL από μπλε κρύσταλλο σε λευκό φόντο: δίσκος KR TAB με λαβές, κουτί με καπάκι, ποτήρι, δύο σαπουνοθήκες και επιτραπέζιος καθρέπτης σε κρυστάλλινη βάση, με λεμόνια και μανταρίνια",
+        "en": "CRYSTAL pieces in blue crystal glass on a white ground: a KR TAB tray with handles, a lidded box, a tumbler, two soap dishes and a standing mirror on a crystal base, with lemons and mandarins"
+      },
+      "position": "45% 60%"
+    }
+  },
+  "products": {
+    "imageMode": "isolated",
+    "imageKinds": [
+      "product"
+    ],
+    "specs": {
+      "Diameter (cm)": {
+        "key": "diameter"
+      },
+      "EAN": {
+        "leaveOut": "One finish's barcode only: each finish has its own EAN (collected.json notes)."
+      },
+      "Customs tariff number": {
+        "leaveOut": "A customs classification for trade, not a property of the piece."
+      },
+      "Width": {
+        "key": "width"
+      },
+      "Height": {
+        "key": "height"
+      },
+      "Depth": {
+        "key": "depth"
+      },
+      "Fill volume": {
+        "key": "capacity"
+      },
+      "Floor / Wall": {
+        "key": "placement"
+      },
+      "Fixing type": {
+        "key": "fixing"
+      },
+      "Other information": {
+        "key": "other"
+      }
+    },
+    "items": {
+      "KR KB": {
+        "type": "Kleenex box",
+        "summary": {
+          "en": "The paper towel dispenser from the Kristall series is round and features a lid with an opening for easy access to the paper towels.",
+          "el": "Η θήκη χαρτιού της σειράς Kristall είναι στρογγυλή και έχει καπάκι με άνοιγμα, για να βγαίνει εύκολα το χαρτί."
+        },
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "KR TAB": {
+        "type": "Tray",
+        "summary": {
+          "en": "Thanks to transparent rubber pads on the underside, it reliably protects delicate surfaces from scratches—ideal for marble, glass, or high-quality furniture.",
+          "el": "Χάρη στα διάφανα λαστιχένια πέλματα στην κάτω πλευρά, προστατεύει τις ευαίσθητες επιφάνειες από γρατζουνιές· ιδανικός για μάρμαρο, γυαλί ή καλά έπιπλα."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "KR BMD": {
+        "type": "Utensil container",
+        "summary": {
+          "en": "Utensil container, With lid",
+          "el": "Δοχείο για μικροαντικείμενα, με καπάκι"
+        },
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      }
+    },
+    "documentTitles": {
+      "Manufacturer's certificate (PDF)": "Manufacturer's certificate",
+      "Dimensional drawing (PDF)": "Dimensional drawing",
+      "0942xxx KR TAB Dimension drawing (PDF)": "0942xxx KR TAB Dimension drawing"
+    },
+    "slugPrefix": "decor-walther-accessories"
+  },
+  "leftOut": {
+    "collection.series": "Each series' description gives its own record's introduction; the other two series are records of their own.",
+    "products[].series": "Selects this record's products (select)."
+  },
+  "enquiry": [
+    "info"
+  ],
+  "unknown": [
+    "Decor Walther presents BROWNIE, STONE and CRYSTAL as series of its accessories; the collector gathered ten of their pieces in one file, and each series is a record of its own (S-01).",
+    "Each finish has its own article number and EAN; the EANs and the customs tariff numbers are not shown.",
+    "No price, stock or delivery data is shown.",
+    "Decor Walther's English series page heads the series CRYSTAL; its text, its address (/collections/kristall) and the product pages write KRISTALL or Kristall."
+  ],
+  "notes": [
+    "Photographs: the four collection photographs are the products' context photographs (kind ambient), none captioned; each alt text names the series by the photograph's file name on the supplier's server (EMO_BROWNIE…, EMO_STONE…, the KR KB and KR TAB pages). The products show their isolated photographs only (imageKinds), none tied to a finish: collected.json ties none.",
+    "Codes: each product's code in collected.json is its first finish's article number, so every item leaves it out (code.leaveOut).",
+    "Split from the one Accessories record in round 17, wave 2 (S-01): the products keep their addresses under decor-walther-accessories (products.slugPrefix)."
+  ],
+  "select": {
+    "by": "series",
+    "value": "CRYSTAL"
+  }
+}

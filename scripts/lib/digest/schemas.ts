@@ -188,6 +188,8 @@ export const SiteSidecarSchema = z.strictObject({
   slug: Slug,
   category: NonEmpty,
   sub: z.string().nullable().default(null),
+  /** The products this record takes, when one collected file holds several collections: those whose key `by` holds `value`. */
+  select: z.strictObject({ by: NonEmpty, value: NonEmpty }).optional(),
   /** The record's name when collected.json's carries a remark of the collector: a name collected.json prints. */
   name: z.strictObject({ use: NonEmpty, note: NonEmpty }).optional(),
   /** Which collected list is the record's options: its colours (with its surfaces), its surfaces alone, or its finishes. */
@@ -228,6 +230,8 @@ export const SiteSidecarSchema = z.strictObject({
   products: z
     .strictObject({
       imageMode: z.enum(IMAGE_MODES),
+      /** The slug the products' addresses start with, when not the collection's: kept when a collection is split (Decor Walther). */
+      slugPrefix: Slug.optional(),
       /** The collected kinds of photograph a product shows (all when absent). */
       imageKinds: z.array(NonEmpty).min(1).optional(),
       /** Every printed label of the products' specs: the family's field it goes to, or left out with the reason. */

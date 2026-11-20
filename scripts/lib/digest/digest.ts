@@ -48,7 +48,7 @@ function recordName(ctx: Context): string {
   const chosen = ctx.site.name;
   if (chosen === undefined) return ctx.collected.collection.name;
   const { collection } = ctx.collected;
-  const printed = [collection.name, ...collection.intro.map((text) => text.text), ...collection.features.map((text) => text.text)];
+  const printed = [collection.name, ...collection.intro.map((text) => text.text), ...collection.features.map((text) => text.text), ...(ctx.site.select === undefined ? [] : [ctx.site.select.value])];
   if (!printed.some((text) => text.includes(chosen.use))) refuse(ctx.files.site, "name.use", `"${chosen.use}" is not printed in collected.json (the collection's name, introduction or features)`);
   return chosen.use;
 }
@@ -153,8 +153,17 @@ function downloads(ctx: Context): SiteCollection["downloads"] {
   });
 }
 
+/** The collected products the sidecar selects, when it selects (one collected file, several collections); all of them otherwise. */
+function selected(input: DigestInput, collected: DigestInput["collected"]): DigestInput["collected"] {
+  const choice = input.site.select;
+  if (choice === undefined) return collected;
+  const products = collected.products.filter((product) => (product as Readonly<Record<string, unknown>>)[choice.by] === choice.value);
+  if (products.length === 0) refuse(`${input.folder}/data/${input.sidecar ?? "site.json"}`, "select", `no product of collected.json prints ${choice.by} "${choice.value}"`);
+  return { ...collected, products };
+}
+
 export function digestCollection(input: DigestInput): Digest {
-  const ctx = contextOf({ ...input, collected: relativePaths(input.collected, input.folder, `${input.folder}/data/collected.json`) });
+  const ctx = contextOf({ ...input, collected: selected(input, relativePaths(input.collected, input.folder, `${input.folder}/data/collected.json`)) });
   checkPlace(ctx);
   const name = recordName(ctx);
   const range = mapRange(ctx);

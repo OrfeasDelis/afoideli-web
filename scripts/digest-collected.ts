@@ -120,8 +120,19 @@ export interface DigestResult {
   readonly removed: readonly string[];
 }
 
+/**
+ * The sidecars of a collection folder's data/: site.json, or one site.<name>.json per record when one collected file holds
+ * several collections (Decor Walther's three series), in name order. Both kinds at once is refused.
+ */
+export function sidecarNames(files: readonly string[]): readonly string[] {
+  const single = files.includes("site.json");
+  const named = files.filter((name) => /^site\.[a-z0-9-]+\.json$/.test(name)).sort();
+  if (single && named.length > 0) throw new DigestError("a collection folder holds both data/site.json and data/site.<name>.json; keep one kind");
+  return single ? ["site.json"] : named;
+}
+
 /** Reads, maps and checks everything before anything is written; then writes, and removes this collection's stale files. */
-export async function digestFolder(argument: string): Promise<DigestResult> {
+export async function digestFolder(argument: string, sidecar = "site.json"): Promise<DigestResult> {
   const folder = collectionFolder(argument);
   const brandFolder = folder.split("/").slice(0, 2).join("/");
   const collected = parseCollected(readJson(`${folder}/data/collected.json`), `${folder}/data/collected.json`);
@@ -129,7 +140,8 @@ export async function digestFolder(argument: string): Promise<DigestResult> {
     folder,
     brandFolder,
     collected,
-    site: parseSiteSidecar(readJson(`${folder}/data/site.json`), `${folder}/data/site.json`),
+    sidecar,
+    site: parseSiteSidecar(readJson(`${folder}/data/${sidecar}`), `${folder}/data/${sidecar}`),
     brand: parseBrandSidecar(readJson(`${brandFolder}/brand.json`), `${brandFolder}/brand.json`),
     taxonomy: taxonomy(),
     families: families(),
@@ -165,9 +177,13 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     process.exitCode = 1;
   } else {
     try {
-      const result = await digestFolder(argument);
-      console.log(`digest ${argument}: content/collections/${result.collection}.json, ${result.products} products, ${result.pictures} pictures; brand record ${result.brandWritten ? "written" : "kept"}`);
-      if (result.removed.length > 0) console.log(`  removed, no longer produced: ${result.removed.join(", ")}`);
+      const data = join(ROOT, collectionFolder(argument), "data");
+      const names = existsSync(data) ? sidecarNames(readdirSync(data)) : ["site.json"];
+      for (const name of names.length === 0 ? ["site.json"] : names) {
+        const result = await digestFolder(argument, name);
+        console.log(`digest ${argument} (${name}): content/collections/${result.collection}.json, ${result.products} products, ${result.pictures} pictures; brand record ${result.brandWritten ? "written" : "kept"}`);
+        if (result.removed.length > 0) console.log(`  removed, no longer produced: ${result.removed.join(", ")}`);
+      }
       console.log("  next: npm run content:check");
     } catch (error) {
       console.error(error instanceof DigestError ? error.message : error);

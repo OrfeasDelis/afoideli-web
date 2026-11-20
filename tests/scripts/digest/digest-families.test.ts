@@ -545,3 +545,34 @@ describe("the collection's photographs", () => {
     expect(pictures.map((picture) => picture.to)).toContain("/media/tap-test/rivo/rv100.webp");
   });
 });
+
+// ---------------------------------------------------------------- one collected selection, several records
+
+describe("a sidecar that selects part of the collected products", () => {
+  const collected = edited(FAMILY_COLLECTED, (c) => {
+    const [first] = c.products as unknown as Record<string, unknown>[];
+    c.products.push({ ...(first as object), name: "Rivo bidet mixer", code: "RV 200" } as never);
+    const all = c.products as unknown as Record<string, unknown>[];
+    all.forEach((product, at) => Object.assign(product, { series: at === all.length - 1 ? "ONDA" : "RIVO" }));
+  });
+  const select = (value: string, extra: object = {}) =>
+    edited(FAMILY_SIDECAR, (s) => Object.assign(s, { select: { by: "series", value }, name: { use: value, note: "The series the products print." }, leftOut: { ...(s as { leftOut?: object }).leftOut, "products[].series": "Selects the record's products." } }, extra));
+
+  it("makes a record of the products whose key holds the value, named by it", () => {
+    const { collection, products } = tap(collected, select("ONDA"));
+
+    expect(collection.name).toBe("ONDA");
+    expect(products.map((product) => product.name)).toEqual(["Rivo bidet mixer"]);
+  });
+
+  it("keeps the products' addresses under another collection's slug when the sidecar names it", () => {
+    const site = select("RIVO", {});
+    Object.assign((site as unknown as { products: object }).products, { slugPrefix: "tap-test-old" });
+
+    expect(tap(collected, site).products[0]?.slug).toMatch(/^tap-test-old-/);
+  });
+
+  it("refuses a value no product prints", () => {
+    expect(() => tap(collected, select("NONE"))).toThrow(/site\.json: select: no product of collected\.json prints series "NONE"/);
+  });
+});

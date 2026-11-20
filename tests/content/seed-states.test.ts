@@ -120,9 +120,12 @@ function home(): HomePage {
 }
 
 describe("the seed's files", () => {
-  it("are those of SITE_PLAN.md 2.9, with the counts of 2.10 and no redirect", () => {
+  it("are those of SITE_PLAN.md 2.9, with the counts of 2.10, and the redirects of the one record split since (S-01)", () => {
     expect(Object.keys(seed.files).sort()).toEqual([...FILES].sort());
-    expect(seed.files["site/redirects.json"]).toEqual([]);
+    expect(seed.files["site/redirects.json"]).toEqual([
+      { from: "/collections/decor-walther-accessories", to: "/categories/accessories" },
+      { from: "/en/collections/decor-walther-accessories", to: "/en/categories/accessories" },
+    ]);
   });
 
   it("write each placeholder of a record in Greek and in English, so a page in the wrong language shows", () => {

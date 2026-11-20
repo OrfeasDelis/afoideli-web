@@ -24,6 +24,8 @@ export interface DigestInput {
   /** The brand folder that holds brand.json: scraping/<BRAND>. */
   readonly brandFolder: string;
   readonly collected: Collected;
+  /** The sidecar's file name in data/ (site.json, or site.<name>.json when one collected file makes several records). */
+  readonly sidecar?: string;
   readonly site: SiteSidecar;
   readonly brand: BrandSidecar;
   readonly taxonomy: readonly TaxonomyCategory[];
@@ -50,7 +52,7 @@ export function contextOf(input: DigestInput): Context {
     collected: input.collected,
     site: input.site,
     brand: input.brand,
-    files: { collected: `${input.folder}/data/collected.json`, site: `${input.folder}/data/site.json`, brand: `${input.brandFolder}/brand.json` },
+    files: { collected: `${input.folder}/data/collected.json`, site: `${input.folder}/data/${input.sidecar ?? "site.json"}`, brand: `${input.brandFolder}/brand.json` },
     short: collectionShort(input.brand.slug, input.site.slug),
   };
 }

@@ -1,0 +1,196 @@
+{
+  "slug": "decor-walther-brownie",
+  "category": "accessories",
+  "sub": null,
+  "name": {
+    "use": "BROWNIE",
+    "note": "The series' name as Decor Walther's English series page heads it; the collected file holds the three series in one selection."
+  },
+  "copy": {
+    "summary": {
+      "el": "Αξεσουάρ μπάνιου με επιφάνεια από συνθετικό δέρμα και ραφές στον ίδιο τόνο.",
+      "en": "Bathroom accessories faced in faux leather with a tone-on-tone stitching effect."
+    },
+    "intro": {
+      "el": "Η σειρά BROWNIE είναι αξεσουάρ και ταυτόχρονα αρθρωτή λύση αποθήκευσης· η επιφάνειά της είναι από συνθετικό δέρμα με ραφές στον ίδιο τόνο. Διατίθεται σε taupe, sand, μαύρο και λευκό.",
+      "en": "BROWNIE serves as both an accessory and a modular storage solution; the surface features faux leather with a tone-on-tone stitching effect. It is available in taupe and sand, as well as black and white."
+    },
+    "source": "Decor Walther, BROWNIE series page (en), its description, shortened",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "Συνθετικό δέρμα",
+      "en": "Faux leather"
+    },
+    {
+      "el": "4 προϊόντα",
+      "en": "4 products"
+    }
+  ],
+  "glossary": {
+    "Soap dispenser": "Δοχείο κρεμοσάπουνου",
+    "Soap dish": "Σαπουνοθήκη",
+    "Toilet Brush Set": "Σετ πιγκάλ",
+    "Trash can": "Κάδος απορριμμάτων",
+    "Towel bar": "Κρεμάστρα πετσετών",
+    "Toothbrush cup": "Ποτήρι οδοντόβουρτσας",
+    "Towel rack with 3 shelves": "Πετσετοθήκη με 3 ράφια",
+    "Kleenex box": "Θήκη χαρτομάντιλων",
+    "Tray": "Δίσκος",
+    "Utensil container": "Δοχείο για μικροαντικείμενα",
+    "Stand": "Ελεύθερη τοποθέτηση",
+    "for screwing": "Βιδώνεται",
+    "optional acrylic inner container (Art.:0006089)": "προαιρετικό ακρυλικό εσωτερικό δοχείο (Art.:0006089)",
+    "Towel ladder, for screwing": "Σκάλα πετσετών, βιδώνεται",
+    "Manufacturer's certificate": "Πιστοποιητικό κατασκευαστή",
+    "Dimensional drawing": "Σχέδιο διαστάσεων",
+    "0940xxx Brownie SBG dimensional drawing": "Σχέδιο διαστάσεων 0940xxx Brownie SBG",
+    "0942xxx KR TAB Dimension drawing": "Σχέδιο διαστάσεων 0942xxx KR TAB",
+    "20220216 Brownie AWB": "20220216 Brownie AWB",
+    "20220216 Brownie AWB (002)": "20220216 Brownie AWB (002)"
+  },
+  "media": {
+    "card": {
+      "file": "images/brownie-sbg-1-06.jpg",
+      "alt": {
+        "el": "Μαύρα αξεσουάρ BROWNIE από συνθετικό δέρμα σε λευκό φόντο: καλάθι, δοχείο κρεμοσάπουνου με λευκό πορσελάνινο ένθετο, σαπουνοθήκη, κουτιά, δίσκοι και θήκη χαρτομάντιλων, σε έναν δίσκο πράσινες πετσέτες",
+        "en": "Black BROWNIE accessories in faux leather on a white ground: a bin, a soap dispenser with a white porcelain insert, a soap dish, boxes, trays and a tissue box, green towels in one tray"
+      }
+    },
+    "hero": {
+      "file": "images/brownie-sbg-1-06.jpg",
+      "alt": {
+        "el": "Μαύρα αξεσουάρ BROWNIE από συνθετικό δέρμα σε λευκό φόντο: καλάθι, δοχείο κρεμοσάπουνου με λευκό πορσελάνινο ένθετο, σαπουνοθήκη, κουτιά, δίσκοι και θήκη χαρτομάντιλων, σε έναν δίσκο πράσινες πετσέτες",
+        "en": "Black BROWNIE accessories in faux leather on a white ground: a bin, a soap dispenser with a white porcelain insert, a soap dish, boxes, trays and a tissue box, green towels in one tray"
+      },
+      "position": "30% 60%"
+    }
+  },
+  "products": {
+    "imageMode": "isolated",
+    "imageKinds": [
+      "product"
+    ],
+    "specs": {
+      "Diameter (cm)": {
+        "key": "diameter"
+      },
+      "EAN": {
+        "leaveOut": "One finish's barcode only: each finish has its own EAN (collected.json notes)."
+      },
+      "Customs tariff number": {
+        "leaveOut": "A customs classification for trade, not a property of the piece."
+      },
+      "Width": {
+        "key": "width"
+      },
+      "Height": {
+        "key": "height"
+      },
+      "Depth": {
+        "key": "depth"
+      },
+      "Fill volume": {
+        "key": "capacity"
+      },
+      "Floor / Wall": {
+        "key": "placement"
+      },
+      "Fixing type": {
+        "key": "fixing"
+      },
+      "Other information": {
+        "key": "other"
+      }
+    },
+    "items": {
+      "BROWNIE SSP": {
+        "type": "Soap dispenser",
+        "summary": {
+          "en": "The low-maintenance material is ideal for the bathroom: it feels pleasantly soft, is washable, and water-repellent.",
+          "el": "Το υλικό θέλει ελάχιστη φροντίδα και είναι ιδανικό για το μπάνιο: είναι απαλό στην αφή, πλένεται και απωθεί το νερό."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "BROWNIE STS": {
+        "type": "Soap dish",
+        "summary": {
+          "en": "The low-maintenance material is ideal for the bathroom: it feels pleasantly soft, is washable, and water-repellent.",
+          "el": "Το υλικό θέλει ελάχιστη φροντίδα και είναι ιδανικό για το μπάνιο: είναι απαλό στην αφή, πλένεται και απωθεί το νερό."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "BROWNIE SBG": {
+        "type": "Toilet Brush Set",
+        "summary": {
+          "en": "Designed as a practical freestanding model, the set can be placed flexibly anywhere in the bathroom.",
+          "el": "Σχεδιασμένο ως πρακτικό επιδαπέδιο μοντέλο, το σετ τοποθετείται ελεύθερα οπουδήποτε στο μπάνιο."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "BROWNIE AWB": {
+        "type": "Trash can",
+        "summary": {
+          "en": "The Brownie storage bin lets you tidy up in a flash. The matching lid ensures that no one can see what’s inside.",
+          "el": "Ο κάδος Brownie σας βοηθά να τακτοποιείτε γρήγορα. Το ασορτί καπάκι κρύβει ό,τι υπάρχει μέσα."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "unknown": [
+          "The product offers two dimensional drawings dated 17 February 2022 that print different inner sizes (180 × 120 mm and 200 × 140 mm); which applies is not printed."
+        ],
+        "flags": [
+          "The page's colour list does not match its spec blocks, and its type line says «Available in three colors» while four finishes are listed (Sand, White, Black, Taupe); the collector matched each finish's name to its article number through the gallery's file names. Check the finishes against the page before publishing."
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      }
+    },
+    "documentTitles": {
+      "Manufacturer's certificate (PDF)": "Manufacturer's certificate",
+      "0940xxx Brownie SBG dimensional drawing (PDF)": "0940xxx Brownie SBG dimensional drawing",
+      "20220216 Brownie AWB (PDF)": "20220216 Brownie AWB",
+      "20220216 Brownie AWB (002) (PDF)": "20220216 Brownie AWB (002)"
+    },
+    "slugPrefix": "decor-walther-accessories"
+  },
+  "leftOut": {
+    "collection.series": "Each series' description gives its own record's introduction; the other two series are records of their own.",
+    "products[].series": "Selects this record's products (select)."
+  },
+  "enquiry": [
+    "info"
+  ],
+  "unknown": [
+    "Decor Walther presents BROWNIE, STONE and CRYSTAL as series of its accessories; the collector gathered ten of their pieces in one file, and each series is a record of its own (S-01).",
+    "Each finish has its own article number and EAN; the EANs and the customs tariff numbers are not shown.",
+    "No price, stock or delivery data is shown."
+  ],
+  "notes": [
+    "Photographs: the four collection photographs are the products' context photographs (kind ambient), none captioned; each alt text names the series by the photograph's file name on the supplier's server (EMO_BROWNIE…, EMO_STONE…, the KR KB and KR TAB pages). The products show their isolated photographs only (imageKinds), none tied to a finish: collected.json ties none.",
+    "Codes: each product's code in collected.json is its first finish's article number, so every item leaves it out (code.leaveOut).",
+    "Split from the one Accessories record in round 17, wave 2 (S-01): the products keep their addresses under decor-walther-accessories (products.slugPrefix)."
+  ],
+  "select": {
+    "by": "series",
+    "value": "BROWNIE"
+  }
+}

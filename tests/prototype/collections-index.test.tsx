@@ -40,7 +40,9 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["record:tubes-terre", "radiators", "/collections/tubes-terre"],
   ["kitchen:kover-kitchen-outdoor", "kitchens", pageHref("kitchen", "el")],
   ["record:scavolini-poetica", "kitchens", pageHref("poetica", "el")],
-  ["record:decor-walther-accessories", "accessories", "/collections/decor-walther-accessories"],
+  ["record:decor-walther-brownie", "accessories", "/collections/decor-walther-brownie"],
+  ["record:decor-walther-crystal", "accessories", "/collections/decor-walther-crystal"],
+  ["record:decor-walther-stone", "accessories", "/collections/decor-walther-stone"],
 ];
 const KEYS = COLLECTIONS.map(([key]) => key);
 const COUNT = COLLECTIONS.length;
