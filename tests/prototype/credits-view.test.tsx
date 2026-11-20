@@ -9,7 +9,7 @@ vi.mock("server-only", () => ({}));
 
 import { photoSources } from "@/components/prototype/categories";
 import { CreditsView } from "@/components/prototype/CreditsView";
-import { NAV_CATEGORY_IDS } from "@/components/prototype/nav";
+import { navCategoryIds } from "@/components/prototype/nav";
 import credits from "@/public/categories/credits.json";
 import { renderClient } from "../behaviour/render-client.tsx";
 
@@ -17,7 +17,7 @@ afterEach(cleanup);
 
 describe("photoSources", () => {
   it("lists the seven photographs in the order of the category list", () => {
-    const order = NAV_CATEGORY_IDS.filter((id) => credits.some((entry) => entry.id === id));
+    const order = navCategoryIds().filter((id) => credits.some((entry) => entry.id === id));
 
     expect(photoSources("el").map((source) => source.id)).toEqual(order);
     expect(photoSources("el")).toHaveLength(7);

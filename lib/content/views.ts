@@ -38,6 +38,8 @@ export interface ListQuery {
   readonly collection?: string;
   readonly category?: string;
   readonly sort?: "recommended" | "az";
+  /** Products only: each card with the finishes its record documents, as its collection's page lists them (round 17). */
+  readonly finishes?: boolean;
 }
 
 // ---------------------------------------------------------------- parts
@@ -298,6 +300,8 @@ export interface ProductView extends PageCommon {
   readonly collection: RefView | null;
   /** To the collection, or to the brand when the product has none. */
   readonly back: LinkView;
+  /** The taxonomy category the record names, or null (round 17: the sheet's trail leads through its page). */
+  readonly category?: string | null;
   readonly type: string;
   readonly summary: string;
   readonly features: readonly string[];

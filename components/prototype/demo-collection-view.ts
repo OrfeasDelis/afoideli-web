@@ -20,7 +20,7 @@ import type { CollectionView, FormatLegendView, ImageView, ProductCard, RefView,
 import { alternatesFor } from "@/lib/content/routes";
 import { formatMeasure, withUnit } from "@/lib/format";
 import { siteTranslator } from "./messages";
-import { brandHref, collectionHref, COLLECTION_IDS, DECOR_PAGES, modelHref } from "./nav";
+import { brandHref, collectionHref, COLLECTION_IDS, DECOR_PAGES, modelHref } from "./demo-addresses";
 import { withPageLinks } from "./shown-links";
 
 const Localized = z.union([z.string(), z.object({ el: z.string().optional(), en: z.string().optional() })]);

@@ -2,19 +2,15 @@
 // page's language, Greek at the root and English under /en, with lib/content/routes.ts. A link inside an English page
 // stays in English; a page the prototype has not built is the shared page in the same language.
 import { describe, expect, it } from "vitest";
+import { brandHref, collectionHref, DECOR_PAGES, modelHref, searchHref } from "@/components/prototype/demo-addresses";
 import {
-  brandHref,
   categoryHref,
   collectionElsewhere,
-  collectionHref,
   collectionPageHref,
   compositionHref,
-  DECOR_PAGES,
   isSoon,
-  modelHref,
   pageHref,
   sanitarySubHref,
-  searchHref,
   showroomHref,
   spaceHref,
   subCategoryHref,
@@ -49,7 +45,8 @@ describe("a record's or a listing's address", () => {
     expect(spaceHref("floors-walls", "en")).toBe("/en/spaces/floors-walls");
     expect(showroomHref("kolonaki", "en")).toBe("/en/showrooms/kolonaki");
     expect(brandHref("kronos", "en")).toBe("/en/brands/kronos");
-    expect(brandHref("zucchetti", "el")).toBe("/brands/zucchetti");
+    // A record brand's page is the record's (brands.ts, linkedBrands); the demo's links know only its own two (round 17).
+    expect(brandHref("zucchetti", "el")).toBe("/soon");
     expect(modelHref("flow", "en")).toBe("/en/products/flow");
     expect(collectionHref("pierre-vive", "en")).toBe("/en/collections/pierre-vive");
     expect(collectionPageHref("fantini-nostromo", "en")).toBe("/en/collections/fantini-nostromo");

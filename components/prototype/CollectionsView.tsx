@@ -1,9 +1,9 @@
 // The Collections index (/collections, round 11, task 4): every collection on one page, as SITE_PLAN.md 3.3 composes it: the
 // page intro, the FilterBar (facets brand and category; sort; count; chips; empty state), the CollectionCard grid, the assist
-// block. The cards are the listings' own (CollectionCards.tsx, by the references spaces.ts gathers), so the index holds what
-// the category pages hold and no list of its own. A facet's options come from the cards' brand and category; the system offers
-// a facet only when the listing holds at least two values for it. The hero (round 13, task 4) counts what the index holds.
-// Round 17: in the page's language, its words from messages.
+// block. The cards are the listings' own (catalogue-records.ts), so the index holds what the category pages hold and no list
+// of its own, in the category list's order. A facet's options come from the cards' brand and category; the system offers a
+// facet only when the listing holds at least two values for it. The hero (round 13, task 4) counts what the index holds.
+// Round 17: in the page's language, its words from messages; every collection record served at this stage (R-11).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Assist } from "@/components/ds/Assist";
@@ -14,28 +14,36 @@ import { SiteMain } from "@/components/site/Rhythm";
 import { unitOf, useSiteLocale } from "@/components/site/i18n";
 import { getSite } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
-import { cardOf, loadRecordCollectionRefs } from "./CollectionCards";
-import { categoryLabel, pageHref } from "./nav";
+import { allCollections } from "./catalogue-records";
+import { categoryLabel, navCategoryIds, pageHref } from "./nav";
 import { countLabel, homeTrail } from "./trails";
-import { allCollectionRefs, collectionCategoryId, type SpaceCollectionRef } from "./spaces";
 
-/** One collection of the index: its reference, its card as the listings draw it, and what the facets read of it. */
+/** One collection of the index: its id, its card as the listings draw it, and what the facets read of it. */
 export interface CollectionEntry {
-  readonly ref: SpaceCollectionRef;
+  readonly id: string;
   readonly card: ReactElement<CollectionCardProps>;
   readonly name: string;
   readonly brand: string;
   readonly categoryId: string;
 }
 
-/** Every collection the spaces hold, with its card in the page's language; one the data lacks is left out. */
+/**
+ * Every collection the catalogue lists under a category of the taxonomy, with its card in the page's language, in the
+ * category list's order, each category's in the catalogue's order.
+ */
 export async function loadCollectionEntries(locale: Locale): Promise<readonly CollectionEntry[]> {
-  const refs = allCollectionRefs(await loadRecordCollectionRefs());
-  const cards = await Promise.all(refs.map((ref, index) => cardOf(ref, index, locale)));
-  return cards.flatMap((card, index) => {
-    const ref = refs[index];
-    return card === null || ref === undefined ? [] : [{ ref, card, name: card.props.name, brand: card.props.brand, categoryId: collectionCategoryId(ref) }];
-  });
+  const order = navCategoryIds();
+  const rank = (category: string): number => order.indexOf(category);
+  const listed = (await allCollections(locale))
+    .flatMap((entry, index) => (entry.view.category !== null && order.includes(entry.view.category) ? [{ entry, index, category: entry.view.category }] : []))
+    .sort((a, b) => rank(a.category) - rank(b.category) || a.index - b.index);
+  return listed.map(({ entry: { view, card }, category }, index) => ({
+    id: view.id,
+    card: card(index < 3) as ReactElement<CollectionCardProps>,
+    name: view.name,
+    brand: view.brand.name,
+    categoryId: category,
+  }));
 }
 
 /** An option's id from its label: letters, digits and hyphens. */
@@ -62,8 +70,8 @@ export function CollectionsView({ entries, assist }: { readonly entries: readonl
   const ds = useTranslations("ds");
   const collections = unitOf(useTranslations("site.units"), "collections");
   const locale = useSiteLocale();
-  const items: readonly FilterItem[] = entries.map(({ ref, card, name, brand, categoryId }) => ({
-    id: `${ref.kind}-${ref.id}`,
+  const items: readonly FilterItem[] = entries.map(({ id, card, name, brand, categoryId }) => ({
+    id,
     name,
     values: { brand: [optionId(brand)], category: [categoryId] },
     card,

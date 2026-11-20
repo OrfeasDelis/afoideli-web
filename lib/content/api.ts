@@ -3,7 +3,7 @@
 // the layer. lib/content/index.ts binds these functions to the configured source for the app.
 import { LOCALES, PAGE_KEYS, ROUTED_TYPES, isLocale } from "./constants.ts";
 import type { Locale, PageKey, RoutedType, Stage } from "./constants.ts";
-import { brandCard, collectionCard, collectionsOf, listOf, productCard, productsOf } from "./resolve/cards.ts";
+import { brandCard, collectionCard, collectionProductCard, collectionsOf, listOf, productCard, productsOf } from "./resolve/cards.ts";
 import { alphabetical, isServed, loadCatalog, recommended } from "./resolve/context.ts";
 import type { Catalog, Context } from "./resolve/context.ts";
 import { routeList, searchIndex, slugsOf } from "./resolve/indexes.ts";
@@ -112,7 +112,8 @@ export function createContentApi(source: ContentSource, options: ContentApiOptio
           (query?.collection === undefined || item.collection === query.collection) &&
           (query?.category === undefined || item.category === query.category),
       );
-      return listOf([...items].sort(sorter(ctx, query)).map((item) => productCard(ctx, item)));
+      const card = query?.finishes === true ? collectionProductCard : productCard;
+      return listOf([...items].sort(sorter(ctx, query)).map((item) => card(ctx, item)));
     },
     async getProduct(locale, slug) {
       const ctx = await context(locale);

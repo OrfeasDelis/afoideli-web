@@ -178,8 +178,8 @@ describe("the request, the way back and the related products", () => {
     expect(sheetRequest(product({ enquiry: { types: ["showroom"], href: "#enquiry" } }))).toBe("showroom");
   });
 
-  it("leads back to the brand's category page, or to the record's own way back when the prototype has none", () => {
-    expect(sheetBack(product({ brand: { slug: "fantini", name: "Fantini", href: "/brands/fantini" } }), "el")).toEqual({ href: "/categories/taps", label: "Μπαταρίες" });
+  it("leads back to the page of the category its record names (round 17), or to the record's own way back when it names none", () => {
+    expect(sheetBack(product({ category: "taps" }), "el")).toEqual({ href: "/categories/taps", label: "Μπαταρίες" });
     expect(sheetBack(RICH, "el")).toEqual({ href: "/collections/series-test", label: "Σειρά δοκιμής" });
   });
 
@@ -200,7 +200,7 @@ describe("in English (round 17)", () => {
   });
 
   it("leads back to the English category page and names the related products in English", () => {
-    expect(sheetBack(product({ brand: { slug: "fantini", name: "Fantini", href: "/en/brands/fantini" } }), "en")).toEqual({ href: "/en/categories/taps", label: "Taps" });
+    expect(sheetBack(product({ category: "taps" }), "en")).toEqual({ href: "/en/categories/taps", label: "Taps" });
     expect(relatedTitle(RICH, en)).toBe("From the Σειρά δοκιμής collection");
     expect(relatedTitle(GROUPED, en)).toBe("Related products");
   });

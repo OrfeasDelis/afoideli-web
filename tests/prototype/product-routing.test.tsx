@@ -35,7 +35,13 @@ vi.mock("@/lib/content/sources/json", async () => {
   // A kitchen composition, as the importer writes Poetica's: a product record of the kitchens category.
   const kitchen = { ...template, id: "brand-b-kitchen-1", slug: "brand-b-kitchen-1", brand: "brand-b", category: "kitchens" };
   const withKitchens = withFile(files, "taxonomy/categories.json", [...taxonomy, { id: "kitchens", label: { el: "Κουζίνες", en: "Kitchens" }, subs: [] }]);
-  return { createJsonSource: () => createMemorySource(withFile(withKitchens, "products/brand-b-kitchen-1.json", kitchen)) };
+  // Octo X's configurator page stands on its collection record (round 17: none while the record is not served).
+  const collection = files["collections/brand-a-collection-1.json"] as Readonly<Record<string, unknown>>;
+  const brand = files["brands/brand-a.json"] as Readonly<Record<string, unknown>>;
+  const octo = { ...collection, id: "zucchetti-octo-x", slug: "zucchetti-octo-x", brand: "zucchetti", name: "Octo X" };
+  const withZucchetti = withFile(withKitchens, "brands/zucchetti.json", { ...brand, id: "zucchetti", slug: "zucchetti", name: "Zucchetti" });
+  const withOcto = withFile(withZucchetti, "collections/zucchetti-octo-x.json", octo);
+  return { createJsonSource: () => createMemorySource(withFile(withOcto, "products/brand-b-kitchen-1.json", kitchen)) };
 });
 
 import ProductRoute, { generateMetadata, generateStaticParams } from "@/app/[locale]/(site)/products/[product]/page";

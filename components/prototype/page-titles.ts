@@ -1,15 +1,14 @@
 // The document titles of the prototype's pages (round 11, task 1) and, since round 17, their language versions. A tab reads
 // «<page name> · <company name>», and Home reads the company name alone: the layout sets the template (siteTitle), every page
 // file gives only its name (titleMeta). A page's name is the string its h1 shows, found in the same data the view reads: the
-// demo dataset for the pages built from it, the view (read by the page file, cleaned here) for the others. A title never
+// taxonomy's labels for the category pages (round 17), the view (read by the page file, cleaned here) for the others. A title never
 // carries the literal [PLACEHOLDER] marker of seed copy. No descriptions: there is no approved copy for them. Every page that
 // exists names its canonical address in its own language and its Greek, English and x-default versions (pageMeta), from
 // lib/content/routes.ts; Not found names none.
 import type { Metadata } from "next";
-import { demo } from "@/components/ds-preview/demo/data";
 import type { Locale } from "@/lib/content/constants";
 import { alternatesFor } from "@/lib/content/routes";
-import { categoryLabel, CATEGORY_IDS, SANITARY_SUBS, subCategoryLabel } from "./nav";
+import { categoryLabel, isCategory, sanitarySubs, subCategoryLabel } from "./nav";
 
 const PLACEHOLDER = "[PLACEHOLDER]";
 
@@ -46,17 +45,7 @@ export function pageMeta(name: string | null | undefined, path: string, locale: 
 }
 
 export function categoryTitle(id: string, locale: Locale): string | undefined {
-  return (CATEGORY_IDS as readonly string[]).includes(id) ? categoryLabel(id, locale) : undefined;
-}
-
-/** A demo brand's name (Kronos, Florim); the brands of content records are read from their record. */
-export function brandTitle(id: string): string | undefined {
-  const brands: Readonly<Record<string, { readonly name: string } | undefined>> = demo.brands;
-  return brands[id]?.name;
-}
-
-export function collectionTitle(id: string): string | undefined {
-  return demo.collections.find((collection) => collection.id === id)?.name;
+  return isCategory(id) ? categoryLabel(id, locale) : undefined;
 }
 
 /** A sub page is named by its look or ware first, then its category, so two tabs of one category tell apart. */
@@ -70,5 +59,5 @@ export function tileSubTitle(subId: string, locale: Locale): string | undefined 
 }
 
 export function sanitarySubTitle(subId: string, locale: Locale): string | undefined {
-  return (SANITARY_SUBS as readonly string[]).includes(subId) ? subTitle("sanitary", subId, locale) : undefined;
+  return sanitarySubs().includes(subId) ? subTitle("sanitary", subId, locale) : undefined;
 }

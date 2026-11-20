@@ -2,7 +2,7 @@
 // as Home's category rows, then its collections as the listings' own cards, then the assist block. A space whose data gives no
 // collection shows no «Συλλογές» heading. Composition from existing pieces only (SITE_PLAN.md 3.3, the listing frame).
 // Round 17: in the page's language, its words from messages.
-import { Fragment, type ReactElement } from "react";
+import type { ReactElement } from "react";
 import { Assist } from "@/components/ds/Assist";
 import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
 import { PageHero } from "@/components/floor-bath/PageHero";
@@ -12,21 +12,22 @@ import { unitOf } from "@/components/site/i18n";
 import { getSite } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { categoryEntries } from "./categories";
-import { cardOf, loadRecordCollectionRefs } from "./CollectionCards";
+import { allCollections } from "./catalogue-records";
 import { siteTranslator } from "./messages";
 import { pageHref } from "./nav";
 import { countLabel, homeTrail } from "./trails";
-import { spaceCollectionRefs, spaceLabel, type Space } from "./spaces";
+import { spaceCollections, spaceLabel, type Space } from "./spaces";
 
 export async function SpaceView({ space, locale }: { readonly space: Space; readonly locale: Locale }): Promise<ReactElement> {
   const common = siteTranslator(locale, "site.common");
   const units = siteTranslator(locale, "site.units");
-  const [site, entries, records] = await Promise.all([getSite(locale), categoryEntries(locale), loadRecordCollectionRefs()]);
+  const [site, entries, listed] = await Promise.all([getSite(locale), categoryEntries(locale), allCollections(locale)]);
   const rows = space.categoryIds.flatMap((id) => entries.filter((entry) => entry.id === id));
-  const refs = spaceCollectionRefs(space, records);
-  const cards = (await Promise.all(refs.map((ref, index) => cardOf(ref, index, locale)))).flatMap((card, index) =>
-    card === null ? [] : [{ key: `${refs[index]?.kind}-${refs[index]?.id}`, card }],
+  const held = spaceCollections(
+    space,
+    listed.map(({ view, card }) => ({ id: view.id, category: view.category, outdoor: view.applications.includes("outdoor"), card })),
   );
+  const cards = held.map(({ card }, index) => card(index < 3));
   return (
     <SiteMain>
       <PageHero
@@ -45,11 +46,7 @@ export async function SpaceView({ space, locale }: { readonly space: Space; read
           {cards.length === 0 ? null : (
             <section aria-labelledby="space-collections">
               <SectionHeading id="space-collections" kicker={countLabel(cards.length, unitOf(units, "collections"))} title={common("collections")} />
-              <div className="ad-grid ad-grid--collections">
-                {cards.map(({ key, card }) => (
-                  <Fragment key={key}>{card}</Fragment>
-                ))}
-              </div>
+              <div className="ad-grid ad-grid--collections">{cards}</div>
             </section>
           )}
         </div>

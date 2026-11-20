@@ -2,8 +2,8 @@
 // the Kronos and Florim pages, as the Floor + Bath design's Brands and Brand Profile pages compose them (round 13, task 4): the
 // hero, then a section per kind (collections with their count, products with theirs), each card leading to its page. A brand with no products in the data shows no products
 // section. The two pages are the demo dataset's, with the brand's collection records after its demo collections (Kronos:
-// Kore, Giant and Crush, round 13 task D); the pages of Zucchetti, Ceramica Cielo, Fantini and Scavolini are BrandRecordView's.
-// Round 17: in the page's language, its words from messages.
+// Kore, Giant and Crush, round 13 task D), served in the review stage only (demo-catalogue.ts); every brand record's page is
+// BrandRecordView's. Round 17: in the page's language, its words from messages.
 import { createElement, type ReactElement } from "react";
 import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
 import { demo } from "@/components/ds-preview/demo/data";
@@ -17,19 +17,23 @@ import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { unitOf } from "@/components/site/i18n";
 import { brandLogos } from "@/lib/brand-logos";
-import { getCollection, getSite, listCollections, type CollectionView } from "@/lib/content";
+import { getSite } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { BRANDS, brandCategoryLine, brandPageHref, linkedBrands } from "./brands";
 import { modelCardFor } from "./cards";
-import { cardWords } from "./CategoryViews";
+import { allCollections } from "./catalogue-records";
+import { BRAND_IDS, COLLECTION_IDS, collectionHref, modelHref } from "./demo-addresses";
 import { siteTranslator } from "./messages";
-import { BRAND_IDS, COLLECTION_IDS, collectionHref, collectionPageHref, hasCollectionPage, modelHref, pageHref } from "./nav";
-import { recordCollectionCard } from "./record-collection-card";
+import { pageHref } from "./nav";
 import { brandsTrail, countLabel, homeTrail } from "./trails";
 
 type BrandId = (typeof BRAND_IDS)[number];
 
-function brandOf(id: BrandId): { readonly id: string; readonly name: string; readonly legal?: string } {
+const isDemoBrand = (id: string): id is BrandId => (BRAND_IDS as readonly string[]).includes(id);
+
+/** A demo brand's entry; throws, naming it, for a brand the demo has no page for. */
+function brandOf(id: string): { readonly id: string; readonly name: string; readonly legal?: string } {
+  if (!isDemoBrand(id)) throw new Error(`The demo dataset has no brand page for ${id}`);
   return demo.brands[id];
 }
 
@@ -79,15 +83,12 @@ export async function BrandsIndexView({ locale }: { readonly locale: Locale }): 
 
 /** The brand's collection records (Kronos: Kore, Giant, Crush since round 13, task D), as the listings draw their cards. */
 async function recordCollectionCards(id: string, from: number, locale: Locale): Promise<readonly ReactElement[]> {
-  const cards = (await listCollections(locale, { brand: id })).items;
-  const views = await Promise.all(cards.map((card) => getCollection(locale, card.slug)));
-  const words = cardWords(locale);
-  return views
-    .filter((view): view is CollectionView => view !== null && hasCollectionPage(view.slug))
-    .map((view, index) => recordCollectionCard(view, collectionPageHref(view.slug, locale), words, from + index < 3));
+  const demoIds: readonly string[] = COLLECTION_IDS;
+  const records = (await allCollections(locale)).filter(({ view }) => view.brand.slug === id && !demoIds.includes(view.id));
+  return records.map(({ card }, index) => card(from + index < 3));
 }
 
-export async function BrandView({ id, locale }: { readonly id: BrandId; readonly locale: Locale }): Promise<ReactElement> {
+export async function BrandView({ id, locale }: { readonly id: string; readonly locale: Locale }): Promise<ReactElement> {
   const common = siteTranslator(locale, "site.common");
   const units = siteTranslator(locale, "site.units");
   const brand = brandOf(id);

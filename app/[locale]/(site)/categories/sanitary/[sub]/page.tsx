@@ -2,18 +2,19 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { SanitaryView } from "@/components/prototype/CategoryViews";
-import { SANITARY_SUBS, sanitarySubHref, type SanitarySub } from "@/components/prototype/nav";
+import { sanitarySubHref, sanitarySubs, type SanitarySub } from "@/components/prototype/nav";
 import { pageLocale } from "@/components/prototype/page-locale";
 import { pageMeta, sanitarySubTitle } from "@/components/prototype/page-titles";
 
+// The sanitary ware's sub-categories of the taxonomy (round 17, R-11).
 export function generateStaticParams() {
-  return SANITARY_SUBS.map((sub) => ({ sub }));
+  return sanitarySubs().map((sub) => ({ sub }));
 }
 
 export const dynamicParams = false;
 
 function isSub(value: string): value is SanitarySub {
-  return (SANITARY_SUBS as readonly string[]).includes(value);
+  return sanitarySubs().includes(value);
 }
 
 type SanitarySubProps = { params: Promise<{ locale: string; sub: string }> };

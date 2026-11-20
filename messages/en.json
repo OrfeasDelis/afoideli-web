@@ -435,7 +435,9 @@
       "groups": {
         "washbasin": "Washbasins",
         "wc": "Toilets",
-        "bidet": "Bidets"
+        "bidet": "Bidets",
+        "bath": "Bathtubs",
+        "other": "Other items"
       },
       "noEntriesTitle": "No entries yet",
       "noEntriesText": "The manufacturer's data we hold has no products in this subcategory. We do not place products by guesswork.",
@@ -444,7 +446,8 @@
         "category": "Category",
         "function": "Function",
         "installation": "Installation",
-        "finish": "Finish"
+        "finish": "Finish",
+        "collection": "Collection"
       }
     },
     "brandsPage": {

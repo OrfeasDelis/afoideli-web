@@ -4,8 +4,8 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { siteTranslator } from "@/components/prototype/messages";
-import { spaceCollectionRefs, spaceLabel, SPACES, type RecordCollectionRef } from "@/components/prototype/spaces";
-import { NAV_CATEGORY_IDS, spaceHref } from "@/components/prototype/nav";
+import { spaceCollections, spaceLabel, SPACES, type SpaceCollection } from "@/components/prototype/spaces";
+import { navCategoryIds, spaceHref } from "@/components/prototype/nav";
 
 const space = (id: string) => {
   const found = SPACES.find((entry) => entry.id === id);
@@ -27,13 +27,13 @@ describe("the spaces", () => {
   });
 
   it("name only categories of the one category list", () => {
-    const known: readonly string[] = NAV_CATEGORY_IDS;
+    const known: readonly string[] = navCategoryIds();
     for (const entry of SPACES) for (const id of entry.categoryIds) expect(known).toContain(id);
   });
 
   it("hold every category in at least one space (none fits nowhere)", () => {
     const placed = new Set(SPACES.flatMap((entry) => entry.categoryIds));
-    expect(NAV_CATEGORY_IDS.filter((id) => !placed.has(id))).toEqual([]);
+    expect(navCategoryIds().filter((id) => !placed.has(id))).toEqual([]);
   });
 
   it("map the categories as the user approved", () => {
@@ -50,34 +50,41 @@ describe("the spaces", () => {
 });
 
 describe("the collections of a space", () => {
-  /** The collection records with the categories their records name, as CollectionCards.loadRecordCollectionRefs reads them. */
-  const RECORDS: readonly RecordCollectionRef[] = [
+  /** The catalogue's collections with the categories their records name, as catalogue-records.ts lists them (round 17). */
+  const COLLECTIONS: readonly SpaceCollection[] = [
+    { id: "pierre-vive", category: "tiles", outdoor: true },
+    { id: "sensiterre", category: "tiles", outdoor: true },
     { id: "kronos-crush", category: "tiles", outdoor: false },
     { id: "kronos-giant", category: "tiles", outdoor: false },
     { id: "kronos-kore", category: "tiles", outdoor: true },
-    { id: "ceramica-cielo-itaca", category: "sanitary" },
-    { id: "zucchetti-octo-x", category: "taps" },
-    { id: "fantini-nostromo", category: "taps" },
-    { id: "scavolini-poetica", category: "kitchens" },
+    { id: "ceramica-cielo-itaca", category: "sanitary", outdoor: false },
+    { id: "zucchetti-octo-x", category: "taps", outdoor: false },
+    { id: "fantini-nostromo", category: "taps", outdoor: false },
+    { id: "scavolini-poetica", category: "kitchens", outdoor: false },
   ];
-  const ids = (id: string, records: readonly RecordCollectionRef[] = RECORDS) => spaceCollectionRefs(space(id), records).map((ref) => `${ref.kind}:${ref.id}`);
-  const TILES = ["tile:pierre-vive", "tile:sensiterre", "record:kronos-crush", "record:kronos-giant", "record:kronos-kore"];
+  const ids = (id: string, collections: readonly SpaceCollection[] = COLLECTIONS) => spaceCollections(space(id), collections).map((entry) => entry.id);
+  const TILES = ["pierre-vive", "sensiterre", "kronos-crush", "kronos-giant", "kronos-kore"];
 
   it("follow the categories: the bathroom has Itaca, Octo X and Nostromo, the kitchen Poetica, floors and walls the tiles", () => {
-    expect(ids("bathroom")).toEqual(["record:ceramica-cielo-itaca", "record:zucchetti-octo-x", "record:fantini-nostromo"]);
+    expect(ids("bathroom")).toEqual(["ceramica-cielo-itaca", "zucchetti-octo-x", "fantini-nostromo"]);
     // Kover Kitchen Outdoor, the demo's programme, is retired (round 17, A-22).
-    expect(ids("kitchen")).toEqual(["record:scavolini-poetica"]);
-    // The demo collections that keep a demo page, then the tile records (Kore, Giant and Crush since round 13, task D).
+    expect(ids("kitchen")).toEqual(["scavolini-poetica"]);
     expect(ids("floors-walls")).toEqual(TILES);
   });
 
-  it("take in a new record by the category its record names, with no code", () => {
-    const records = [...RECORDS, { id: "new-tile-collection", category: "tiles" as const }];
-    expect(ids("floors-walls", records)).toEqual([...TILES, "record:new-tile-collection"]);
-    expect(ids("bathroom", records)).not.toContain("record:new-tile-collection");
+  it("take in a new collection by the category its record names, with no code", () => {
+    const collections = [...COLLECTIONS, { id: "new-tile-collection", category: "tiles", outdoor: false }];
+    expect(ids("floors-walls", collections)).toEqual([...TILES, "new-tile-collection"]);
+    expect(ids("bathroom", collections)).not.toContain("new-tile-collection");
   });
 
   it("are, outdoors, only those whose data states outdoor use (applications)", () => {
-    expect(ids("outdoor")).toEqual(["tile:pierre-vive", "tile:sensiterre", "record:kronos-kore"]);
+    expect(ids("outdoor")).toEqual(["pierre-vive", "sensiterre", "kronos-kore"]);
+  });
+
+  it("leave out a collection whose record names no category, but outdoors where it states outdoor use", () => {
+    const loose = [{ id: "loose", category: null, outdoor: true }];
+    expect(ids("bathroom", loose)).toEqual([]);
+    expect(ids("outdoor", loose)).toEqual(["loose"]);
   });
 });

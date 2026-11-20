@@ -1,12 +1,13 @@
-// The brands the business works with, one list for the Home band and the Brands index: the data's two, the faucet brands
-// the system's taxonomy lists, and those the client named. A brand is filed only under the categories that categories.ts
-// names it in (nothing is inferred), and has a page only where its page exists: the demo's and the listed records' (brandHref),
-// and since round 17 every brand record the content layer serves (linkedBrands). brandPageHref gives the page in a language.
-import { listBrands } from "@/lib/content";
+// The brands the business works with, one list for the Home band and the Brands index: the seventeen the client named, in
+// the client's order. A brand is filed under the categories that category-brands.ts names it in (nothing is inferred), and
+// has a page only where its page is served (round 17, R-11): a brand record the content layer serves at this stage, or in
+// the review stage a demo brand page (Kronos, Florim); a brand the publish gate holds back has none, and is written by name.
+// brandPageHref gives the page in a language.
 import type { Locale } from "@/lib/content/constants";
 import { pathFor } from "@/lib/content/routes";
+import { brandPageSlugs } from "./brand-pages";
 import { CATEGORY_BRAND_LINES } from "./category-brands";
-import { brandHref, isSoon, navCategories, type NavCategoryId } from "./nav";
+import { navCategories, type NavCategoryId } from "./nav";
 
 export interface BrandEntry {
   /** The brand's slug: its name in lower case, with hyphens. */
@@ -32,18 +33,16 @@ function categoriesOf(name: string): readonly NavCategoryId[] {
     .map(([id]) => id);
 }
 
-export const BRANDS: readonly BrandEntry[] = NAMES.map((name) => {
-  const id = slug(name);
-  return { id, name, categories: categoriesOf(name), hasPage: !isSoon(brandHref(id, "el")) };
-});
+/** The client's seventeen brands, in the client's order; none has a page until linkedBrands finds it served. */
+export const BRANDS: readonly BrandEntry[] = NAMES.map((name) => ({ id: slug(name), name, categories: categoriesOf(name), hasPage: false }));
 
 /**
- * The list with a page for each brand that has a content record (round 17): a new brand record is linked from the Brands
- * index and Home's band with no code. The list's names and order stay the client's.
+ * The list with a page for each brand whose page is served at this stage: a new brand record is linked from the Brands
+ * index and Home's band with no code, and a hidden one is not. The list's names and order stay the client's.
  */
 export async function linkedBrands(): Promise<readonly BrandEntry[]> {
-  const records = new Set((await listBrands("el")).items.map((card) => card.slug));
-  return BRANDS.map((brand) => (brand.hasPage || !records.has(brand.id) ? brand : { ...brand, hasPage: true }));
+  const pages = new Set(await brandPageSlugs());
+  return BRANDS.map((brand) => (pages.has(brand.id) ? { ...brand, hasPage: true } : brand));
 }
 
 /** A brand's page in the page's language (every brand page stands at /brands/<slug>), only when it has one. */
