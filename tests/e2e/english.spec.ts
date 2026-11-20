@@ -1,0 +1,151 @@
+// The English site (round 17), against the production build: every page type answers under /en in English, with
+// lang="en", one h1, its canonical address and both language versions; its links stay in English; the footer's switch
+// leads to the same page in the other language and back; the header's search finds an English label and opens its
+// English page; the saved list and the enquiry form work in English; and no English page scrolls sideways at a desktop
+// or a phone width. The words are read from messages/en.json. The two demo collection pages, Pierre Vive and SensiTerre,
+// are left out of the no-Greek check: their technical values and source notes exist in Greek only (the round's report).
+// No colour or font literal appears in this file: npm run verify scans it.
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { expect, test, type Page } from "@playwright/test";
+import * as z from "zod";
+import { openHydrated } from "./hydration.ts";
+
+const Messages = z.object({
+  ds: z.object({ search: z.string(), searchLabel: z.string(), save: z.string(), shortlist: z.string(), sendList: z.string() }),
+  tpl: z.object({
+    enquiryForm: z.object({ submit: z.string(), errorSummaryTitle: z.string(), name: z.string(), email: z.string(), demoResult: z.string() }),
+    header: z.object({ langNameEl: z.string(), langNameEn: z.string() }),
+  }),
+  site: z.object({ notFound: z.object({ title: z.string() }) }),
+});
+const EN = Messages.parse(JSON.parse(readFileSync(fileURLToPath(new URL("../../messages/en.json", import.meta.url)), "utf8")));
+
+/** One page of each type the Greek site serves, at its English address. */
+const PAGES = [
+  "/en",
+  "/en/brands",
+  "/en/brands/kronos",
+  "/en/brands/zucchetti",
+  "/en/collections",
+  "/en/collections/kronos-kore",
+  "/en/collections/fantini-nostromo",
+  "/en/collections/ceramica-cielo-itaca",
+  "/en/collections/scavolini-poetica",
+  "/en/categories/tiles",
+  "/en/categories/tiles/bricklane",
+  "/en/categories/sanitary/washbasins",
+  "/en/categories/mirrors",
+  "/en/spaces/bathroom",
+  "/en/products/zucchetti-zox564",
+  "/en/products/zucchetti-octo-x",
+  "/en/products/dave-cabinet-highline",
+  "/en/kitchens/kover-kitchen-outdoor",
+  "/en/showrooms",
+  "/en/showrooms/kolonaki",
+  "/en/contact",
+  "/en/credits",
+  "/en/soon",
+] as const;
+
+const GREEK = /[Ͱ-Ͽἀ-῿]/u;
+const WINDOWS = [
+  { name: "desktop", width: 1440, height: 900 },
+  { name: "phone", width: 390, height: 844 },
+] as const;
+
+/** The page's Greek address: /en/contact gives /contact, /en gives /. */
+const greekOf = (path: string): string => path.replace(/^\/en(?=\/|$)/u, "") || "/";
+
+/**
+ * The page's links to its own site that leave English, but for the language switch's own link to the Greek page (it
+ * names its language, hreflang): a file (a catalogue's PDF) has one address in both languages.
+ */
+async function linksOutOfEnglish(page: Page): Promise<string[]> {
+  const hrefs = await page.locator("a[href^='/']:not([hreflang])").evaluateAll((links) => links.map((link) => link.getAttribute("href") ?? ""));
+  return hrefs.filter((href) => {
+    const path = href.split(/[?#]/u, 1)[0] ?? "";
+    return !/\.[a-z0-9]{2,5}$/iu.test(path) && path !== "/en" && !path.startsWith("/en/");
+  });
+}
+
+for (const path of PAGES) {
+  test(`${path} answers in English, with its language versions, and links in English`, async ({ page }) => {
+    const response = await page.goto(path);
+    expect(response?.status()).toBe(200);
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    await expect(page.locator("h1")).toHaveCount(1);
+    await expect(page.locator("link[rel='canonical']")).toHaveAttribute("href", path);
+    await expect(page.locator("link[rel='alternate'][hreflang='en']")).toHaveAttribute("href", path);
+    await expect(page.locator("link[rel='alternate'][hreflang='el']")).toHaveAttribute("href", greekOf(path));
+    await expect(page.locator("link[rel='alternate'][hreflang='x-default']")).toHaveAttribute("href", greekOf(path));
+    expect(await linksOutOfEnglish(page)).toEqual([]);
+    const text = await page.locator("body").innerText();
+    expect(text.split("\n").filter((line) => GREEK.test(line))).toEqual([]);
+  });
+}
+
+test("an English address that names no page answers Not found, in English", async ({ page }) => {
+  const response = await page.goto("/en/no-such-page");
+  expect(response?.status()).toBe(404);
+  await expect(page.locator("html")).toHaveAttribute("lang", "en");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(EN.site.notFound.title);
+});
+
+test("the footer's switch leads to the same page in Greek and back to English", async ({ page }) => {
+  await openHydrated(page, "/en/collections/kronos-kore");
+  const footer = page.getByRole("contentinfo");
+  await expect(footer.getByRole("link", { name: EN.tpl.header.langNameEn })).toHaveAttribute("aria-current", "true");
+  await footer.getByRole("link", { name: EN.tpl.header.langNameEl }).click();
+  await expect(page).toHaveURL(/\/collections\/kronos-kore$/u);
+  await expect(page.locator("html")).toHaveAttribute("lang", "el");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Kore");
+  await page.getByRole("contentinfo").getByRole("link", { name: EN.tpl.header.langNameEn }).click();
+  await expect(page).toHaveURL(/\/en\/collections\/kronos-kore$/u);
+  await expect(page.locator("html")).toHaveAttribute("lang", "en");
+});
+
+test("the header's search finds an English category word and opens the English page", async ({ page }) => {
+  await openHydrated(page, "/en/contact");
+  await page.getByRole("button", { name: EN.ds.search }).click();
+  const field = page.getByRole("combobox", { name: EN.ds.searchLabel });
+  await field.fill("tiles");
+  await expect(page.getByRole("option").first()).toBeVisible();
+  await field.press("Enter");
+  await expect(page).toHaveURL(/\/en\/collections\/[a-z-]+$/u);
+  await expect(page.locator("html")).toHaveAttribute("lang", "en");
+});
+
+test("the saved list holds a product saved on an English page and leads to the English enquiry form", async ({ page }) => {
+  await openHydrated(page, "/en/products/dave-cabinet-highline");
+  await page.getByRole("button", { name: new RegExp(`^${EN.ds.save}`, "u") }).first().click();
+  await page.getByRole("button", { name: `${EN.ds.shortlist} (1)` }).click();
+  const list = page.getByRole("dialog", { name: EN.ds.shortlist });
+  await expect(list).toContainText("Highline");
+  await expect(list.getByRole("link", { name: EN.ds.sendList })).toHaveAttribute("href", "/en/contact#enquiry");
+});
+
+test("the enquiry form explains its errors in English and says, in English, that nothing was sent", async ({ page }) => {
+  await openHydrated(page, "/en/contact");
+  const form = page.locator("#enquiry form");
+  await form.getByRole("button", { name: EN.tpl.enquiryForm.submit }).click();
+  await expect(page.getByText(EN.tpl.enquiryForm.errorSummaryTitle)).toBeVisible();
+  await form.getByLabel(EN.tpl.enquiryForm.name).fill("Test Visitor");
+  await form.getByLabel(EN.tpl.enquiryForm.email, { exact: true }).fill("visitor@example.com");
+  await form.locator("input[name='consent']").check();
+  await form.getByRole("button", { name: EN.tpl.enquiryForm.submit }).click();
+  await expect(page.getByText(EN.tpl.enquiryForm.demoResult)).toBeVisible();
+});
+
+for (const size of WINDOWS) {
+  test(`no English page scrolls sideways (${size.name}, ${size.width}px)`, async ({ page }) => {
+    await page.setViewportSize({ width: size.width, height: size.height });
+    const wide: string[] = [];
+    for (const path of PAGES) {
+      await page.goto(path);
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      if (overflow > 0) wide.push(`${path}: ${overflow}px`);
+    }
+    expect(wide).toEqual([]);
+  });
+}
