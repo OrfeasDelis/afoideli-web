@@ -281,3 +281,22 @@ Also uses: `formats` (size rows with a code per finish), `technical` (norm table
 | `edge` | Edge | Ακμή | text | As printed: bevelled, square |
 | `installation` | Installation | Τοποθέτηση | text | As printed: glued, floating, nailed |
 | `underfloorHeating` | Underfloor heating | Ενδοδαπέδια θέρμανση | text | As printed |
+
+### Accessories (`accessories`)
+
+**Basis:** Grounded in records already on the site or scraped from a supplier.
+
+- Decor Walther, collected 2026-11-14 (scraping/DECOR-WALTHER/ACCESSORIES): ten bathroom accessories of the BROWNIE, STONE and CRYSTAL series. Each product page prints an article code per finish, width, height and depth with their unit, a diameter (0 cm on pieces that are not round), a fill volume for the soap dispenser, floor or wall placement or a fixing type on some pieces, a free line of other information, an EAN per finish and a customs tariff number; each offers a dimensional drawing and a manufacturer's certificate (PDF)
+
+No formats, technical table or scope.
+
+| Key | English label | Greek label | Value | As printed |
+|---|---|---|---|---|
+| `width` | Width | Πλάτος | text | As printed with its unit, e.g. 9.9 cm |
+| `height` | Height | Ύψος | text | As printed with its unit |
+| `depth` | Depth | Βάθος | text | As printed with its unit |
+| `diameter` | Diameter | Διάμετρος | text | As printed with its unit, for a round piece; a printed 0 cm states no diameter |
+| `capacity` | Fill volume | Χωρητικότητα | text | As printed with its unit, e.g. 430ml |
+| `placement` | Placement | Τοποθέτηση | text | As printed: floor, wall, stand |
+| `fixing` | Fixing type | Στερέωση | text | As printed, e.g. for screwing |
+| `other` | Other information | Άλλες πληροφορίες | text | As printed: what the page adds, such as an optional insert with its article number |

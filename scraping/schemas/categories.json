@@ -234,5 +234,26 @@
       { "key": "installation", "en": "Installation", "el": "Τοποθέτηση", "hint": "As printed: glued, floating, nailed" },
       { "key": "underfloorHeating", "en": "Underfloor heating", "el": "Ενδοδαπέδια θέρμανση", "hint": "As printed" }
     ]
+  },
+  {
+    "id": "accessories",
+    "label": { "el": "Αξεσουάρ", "en": "Accessories" },
+    "basis": "uploaded",
+    "evidence": [
+      "Decor Walther, collected 2026-11-14 (scraping/DECOR-WALTHER/ACCESSORIES): ten bathroom accessories of the BROWNIE, STONE and CRYSTAL series. Each product page prints an article code per finish, width, height and depth with their unit, a diameter (0 cm on pieces that are not round), a fill volume for the soap dispenser, floor or wall placement or a fixing type on some pieces, a free line of other information, an EAN per finish and a customs tariff number; each offers a dimensional drawing and a manufacturer's certificate (PDF)"
+    ],
+    "formats": false,
+    "technical": false,
+    "scope": false,
+    "specs": [
+      { "key": "width", "en": "Width", "el": "Πλάτος", "hint": "As printed with its unit, e.g. 9.9 cm" },
+      { "key": "height", "en": "Height", "el": "Ύψος", "hint": "As printed with its unit" },
+      { "key": "depth", "en": "Depth", "el": "Βάθος", "hint": "As printed with its unit" },
+      { "key": "diameter", "en": "Diameter", "el": "Διάμετρος", "hint": "As printed with its unit, for a round piece; a printed 0 cm states no diameter" },
+      { "key": "capacity", "en": "Fill volume", "el": "Χωρητικότητα", "hint": "As printed with its unit, e.g. 430ml" },
+      { "key": "placement", "en": "Placement", "el": "Τοποθέτηση", "hint": "As printed: floor, wall, stand" },
+      { "key": "fixing", "en": "Fixing type", "el": "Στερέωση", "hint": "As printed, e.g. for screwing" },
+      { "key": "other", "en": "Other information", "el": "Άλλες πληροφορίες", "hint": "As printed: what the page adds, such as an optional insert with its article number" }
+    ]
   }
 ]

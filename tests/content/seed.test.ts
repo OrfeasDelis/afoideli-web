@@ -98,6 +98,9 @@ const SYSTEM_CATEGORIES = demoData.categories.map((category) => ({
   subs: category.subs.map((sub) => ({ id: sub.id, ...systemLabel(sub.el, sub.en) })),
 }));
 
+/** The families the owner added after the design system's eleven (round 17: accessories, from the Decor Walther material). */
+const OWNER_CATEGORIES = [{ id: "accessories", label: { el: "Αξεσουάρ", en: "Accessories" }, subs: [] }];
+
 /** The footer template's short day names, which step 1.6 moved into content with each showroom (register.json). */
 const SHORT_DAYS: Readonly<Record<string, { readonly el: string; readonly en: string }>> = {
   "Δευτέρα – Παρασκευή": registerJson["template:footer:weekdaysShort"].text,
@@ -227,9 +230,9 @@ describe("strings without [PLACEHOLDER]", () => {
     expect([...new Set(found)].sort()).toEqual([...new Set(allowed)].sort());
   });
 
-  it("in taxonomy/categories.json are the design system's eleven categories with its own labels", () => {
+  it("in taxonomy/categories.json are the design system's eleven categories with its own labels, then the owner's", () => {
     expect(SYSTEM_CATEGORIES).toHaveLength(11);
-    expect(seed.files["taxonomy/categories.json"]).toEqual(SYSTEM_CATEGORIES);
+    expect(seed.files["taxonomy/categories.json"]).toEqual([...SYSTEM_CATEGORIES, ...OWNER_CATEGORIES]);
   });
 
   it("in site/navigation.json are the labels of SITE_PLAN.md 1.2, each item with its own id", () => {
