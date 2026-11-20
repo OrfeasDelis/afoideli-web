@@ -47,6 +47,17 @@ export const ContactPageSchema = z.strictObject({
   enquiry: z.strictObject({ defaultType: EnquiryType }),
 });
 
+/**
+ * The Privacy page (round 17, R-34 and R-35): the owner's privacy notice, as sections of a heading and paragraphs, in both
+ * languages. It shows, and the consent line and the footer link to it, only once it holds a section; until the owner
+ * supplies the notice it holds none.
+ */
+export const PrivacyPageSchema = z.strictObject({
+  key: z.literal("privacy"),
+  ...pageShape,
+  sections: z.array(z.strictObject({ title: Localized, paragraphs: z.array(Localized).min(1) })),
+});
+
 /** The pages whose record is PageBase alone: their items come from records (SITE_PLAN.md 2.6). */
 export const INDEX_PAGE_KEYS = ["brands", "collections", "products", "moodboard", "showrooms"] as const;
 

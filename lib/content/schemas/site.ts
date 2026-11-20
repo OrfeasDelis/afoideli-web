@@ -2,8 +2,20 @@
 // site/navigation.json holds `navigation`), beside the redirects (validated, unused in this iteration) and the
 // design system's categories (taxonomy/categories.json).
 import { z } from "zod";
-import { STATUSES } from "../constants.ts";
+import { PRIVACY_MARKER, STATUSES } from "../constants.ts";
 import { HttpUrl, ImageRef, LocalId, Localized, NavItem, NonEmpty, Source } from "./shared.ts";
+
+const occurrences = (text: string, part: string): number => text.split(part).length - 1;
+
+/**
+ * The enquiry forms' consent sentence, in both languages (round 17, R-34): content, since it states how the business
+ * uses a visitor's details. Each language writes PRIVACY_MARKER once, where the link to the Privacy page goes.
+ */
+const ConsentSentence = Localized.refine((line) => NonEmpty.safeParse(line.el).success && NonEmpty.safeParse(line.en).success, {
+  error: "must hold the consent sentence in both languages",
+}).refine((line) => occurrences(line.el, PRIVACY_MARKER) === 1 && occurrences(line.en, PRIVACY_MARKER) === 1, {
+  error: `must write ${PRIVACY_MARKER} once in each language, where the link to the Privacy page goes`,
+});
 
 export const SiteSettingsSchema = z.strictObject({
   status: z.enum(STATUSES),
@@ -18,6 +30,7 @@ export const SiteSettingsSchema = z.strictObject({
   }),
   footer: z.strictObject({ line: Localized, social: z.array(z.strictObject({ label: NonEmpty, url: HttpUrl })) }),
   assist: z.strictObject({ title: Localized, body: Localized }),
+  enquiry: z.strictObject({ consent: ConsentSentence }),
   seo: z.strictObject({ titleTemplate: Localized, description: Localized, image: ImageRef.nullable() }),
 });
 

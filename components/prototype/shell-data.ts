@@ -70,13 +70,17 @@ export function menuData(
   };
 }
 
-/** The footer's four columns: the categories, the library, the visit (the showrooms with their addresses) and the contact. */
+/**
+ * The footer's four columns: the categories, the library, the visit (the showrooms with their addresses) and the contact,
+ * which ends with the Privacy page once that page exists (round 17, R-35).
+ */
 export function footerColumns(
   labels: ShellLabels,
   categories: readonly NavLink[],
   showrooms: readonly ShellShowroom[],
   web: string,
   locale: Locale,
+  privacy: NavLink | null = null,
 ): readonly FooterColumn[] {
   return [
     { title: labels.products, links: [...categories, link(pageHref("categories", locale), labels.allProducts)] },
@@ -93,7 +97,12 @@ export function footerColumns(
     },
     {
       title: labels.contact,
-      links: [link(pageHref("contact", locale), labels.contactLink), { href: `https://${web}`, label: web, external: true }, link(pageHref("credits", locale), labels.credits)],
+      links: [
+        link(pageHref("contact", locale), labels.contactLink),
+        { href: `https://${web}`, label: web, external: true },
+        link(pageHref("credits", locale), labels.credits),
+        ...(privacy === null ? [] : [privacy]),
+      ],
     },
   ];
 }

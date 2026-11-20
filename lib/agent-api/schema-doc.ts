@@ -15,6 +15,7 @@ import {
   HomePageSchema,
   MoodboardStorySchema,
   PageBaseSchema,
+  PrivacyPageSchema,
   ProductSchema,
   RedirectsSchema,
   ShowroomSchema,
@@ -34,6 +35,7 @@ const RECORD_SCHEMAS: Readonly<Record<string, z.ZodType>> = {
   "page:home": HomePageSchema,
   "page:about": AboutPageSchema,
   "page:contact": ContactPageSchema,
+  "page:privacy": PrivacyPageSchema,
   "page:index": PageBaseSchema,
   settings: SiteSettingsSchema,
   navigation: SiteNavigationSchema,
@@ -41,7 +43,7 @@ const RECORD_SCHEMAS: Readonly<Record<string, z.ZodType>> = {
   categories: CategoriesSchema,
 };
 
-const PAGE_RECORD: Readonly<Record<string, string>> = { home: "page:home", about: "page:about", contact: "page:contact" };
+const PAGE_RECORD: Readonly<Record<string, string>> = { home: "page:home", about: "page:about", contact: "page:contact", privacy: "page:privacy" };
 
 function fileRecords(): Record<string, string> {
   return {

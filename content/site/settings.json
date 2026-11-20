@@ -35,6 +35,12 @@
       "en": "[PLACEHOLDER] Help block text, two sentences at most"
     }
   },
+  "enquiry": {
+    "consent": {
+      "el": "[PLACEHOLDER] Συμφωνώ να χρησιμοποιηθούν τα στοιχεία μου για την απάντηση στο αίτημα ({privacy}).",
+      "en": "[PLACEHOLDER] I agree that AFOI DELI may use these details to answer my enquiry ({privacy})."
+    }
+  },
   "seo": {
     "titleTemplate": {
       "el": "[PLACEHOLDER] %s · Όνομα του site μετά τον τίτλο της σελίδας",

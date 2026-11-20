@@ -29,8 +29,14 @@ export const ENTITY_FOLDERS: Readonly<Record<EntityType, string>> = {
   story: "moodboard",
 };
 
-export const PAGE_KEYS = ["home", "brands", "collections", "products", "moodboard", "showrooms", "about", "contact"] as const;
+export const PAGE_KEYS = ["home", "brands", "collections", "products", "moodboard", "showrooms", "about", "contact", "privacy"] as const;
 export type PageKey = (typeof PAGE_KEYS)[number];
+
+/**
+ * Page records content may leave out (round 17, R-35): the Privacy page, which shows only once the owner's notice is in
+ * its record. Every other page record is required.
+ */
+export const OPTIONAL_PAGE_KEYS: readonly PageKey[] = ["privacy"];
 
 export const ENQUIRY_TYPES = ["info", "samples", "project", "showroom"] as const;
 export type EnquiryType = (typeof ENQUIRY_TYPES)[number];
@@ -55,6 +61,9 @@ export type FormatGroup = (typeof FORMAT_GROUPS)[number];
 
 export const IMAGE_MODES = ["context", "isolated"] as const;
 export type ImageMode = (typeof IMAGE_MODES)[number];
+
+/** Where the enquiry forms' consent sentence (site/settings.json, enquiry.consent) links the Privacy page (round 17). */
+export const PRIVACY_MARKER = "{privacy}";
 
 /** The literal that marks copy which is not a confirmed fact (SITE_PLAN.md 2.8, Placeholders). */
 export const PLACEHOLDER = "[PLACEHOLDER]";

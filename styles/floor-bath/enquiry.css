@@ -36,3 +36,14 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* ---------- R-35: the Privacy page's notice, section after section, within the measure ---------- */
+.site-frame .site-privacy {
+  display: grid;
+  gap: var(--s-block);
+  padding-block: var(--s-block) var(--s-section);
+}
+.site-frame .site-privacy section {
+  display: grid;
+  gap: var(--gap-tight);
+}

@@ -194,9 +194,10 @@ describe("the seed of SITE_PLAN.md 2.10", () => {
     expect(seed.problems).toEqual([]);
   });
 
-  it("keeps the 3 brands, 6 collections, 18 products, 4 stories and 8 pages placeholders without a source", () => {
+  it("keeps the 3 brands, 6 collections, 18 products, 4 stories and 9 pages placeholders without a source", () => {
     const records = placeholderRecords();
-    expect(records).toHaveLength(3 + 6 + 18 + 4 + 8);
+    // Nine pages: the Privacy page (round 17) holds no section until the owner supplies the notice.
+    expect(records).toHaveLength(3 + 6 + 18 + 4 + 9);
     for (const [file, data] of records) expect(data, file).toMatchObject({ status: "placeholder", sources: [] });
   });
 });

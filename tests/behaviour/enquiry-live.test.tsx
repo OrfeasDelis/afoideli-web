@@ -270,3 +270,18 @@ describe("a submit", () => {
     expect(theForm().querySelector('input[name="lang"]')).toHaveValue("en");
   });
 });
+
+describe("the consent line", () => {
+  it("is the site's from content, linking the Privacy page where its sentence says, and replaces the props' line", async () => {
+    const props = enquiryFormProps([{ lang: "el", type: "info" }]);
+    const site: EnquirySite = { contacts: null, consent: ["[Δοκιμή] Συμφωνώ (", { href: "/privacy", label: "Πολιτική απορρήτου" }, ")."] };
+    await renderPage(
+      <EnquirySiteProvider value={site}>
+        <EnquiryForm {...props} live={{ action: async () => ({ outcome: "sent" }), token: "t", sending: true, lang: "el" }} />
+      </EnquirySiteProvider>,
+    );
+    const line = part<HTMLElement>(".ad-consent span");
+    expect(line).toHaveTextContent("[Δοκιμή] Συμφωνώ (Πολιτική απορρήτου).");
+    expect(within(line).getByRole("link", { name: "Πολιτική απορρήτου" })).toHaveAttribute("href", "/privacy");
+  });
+});

@@ -6,7 +6,7 @@ import type { EntityType, PageKey } from "../constants.ts";
 import type { DeepReadonly } from "../freeze.ts";
 import { problem } from "../problems.ts";
 import type { PathSegment, Problem } from "../problems.ts";
-import { AboutPageSchema, ContactPageSchema, HomePageSchema, PageBaseSchema } from "./pages.ts";
+import { AboutPageSchema, ContactPageSchema, HomePageSchema, PageBaseSchema, PrivacyPageSchema } from "./pages.ts";
 import { BrandSchema, CollectionSchema, MoodboardStorySchema, ProductSchema, ShowroomSchema } from "./records.ts";
 import type * as shared from "./shared.ts";
 import { CategoriesSchema, CategorySchema, RedirectSchema, RedirectsSchema, SiteNavigationSchema, SiteSettingsSchema } from "./site.ts";
@@ -50,9 +50,10 @@ export type MoodboardStory = Stored<typeof MoodboardStorySchema>;
 export type HomePage = Stored<typeof HomePageSchema>;
 export type AboutPage = Stored<typeof AboutPageSchema>;
 export type ContactPage = Stored<typeof ContactPageSchema>;
+export type PrivacyPage = Stored<typeof PrivacyPageSchema>;
 /** The record of an index page (brands, collections, products, moodboard, showrooms): PageBase alone. */
 export type PageBase = Stored<typeof PageBaseSchema>;
-export type PageRecord = HomePage | AboutPage | ContactPage | PageBase;
+export type PageRecord = HomePage | AboutPage | ContactPage | PrivacyPage | PageBase;
 
 export type SiteSettings = Stored<typeof SiteSettingsSchema>;
 export type SiteNavigation = Stored<typeof SiteNavigationSchema>;
@@ -80,6 +81,7 @@ export interface PageRecords {
   readonly showrooms: PageBase;
   readonly about: AboutPage;
   readonly contact: ContactPage;
+  readonly privacy: PrivacyPage;
 }
 
 // ---------------------------------------------------------------- files
@@ -133,6 +135,7 @@ const PAGE_SCHEMAS: Readonly<Partial<Record<PageKey, z.ZodType>>> = {
   home: HomePageSchema,
   about: AboutPageSchema,
   contact: ContactPageSchema,
+  privacy: PrivacyPageSchema,
 };
 
 function schemaFor(kind: FileKind): z.ZodType {

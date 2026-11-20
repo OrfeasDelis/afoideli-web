@@ -2,7 +2,7 @@
 // schema, require the files the site cannot do without, then run the integrity pass and the gates of the stage.
 // Problems are collected, never thrown one by one. loadContent fails once, with all of them, and deep-freezes the
 // result. `npm run content:check` calls checkContent directly.
-import { ENTITY_TYPES, PAGE_KEYS } from "../constants.ts";
+import { ENTITY_TYPES, OPTIONAL_PAGE_KEYS, PAGE_KEYS } from "../constants.ts";
 import type { EntityType, PageKey, Stage } from "../constants.ts";
 import { deepFreeze } from "../freeze.ts";
 import { NO_PUBLIC_FILES } from "../integrity/files.ts";
@@ -39,11 +39,11 @@ export interface CheckResult {
   readonly fileCount: number;
 }
 
-/** The files without which no page can render: the site and the eight page records (SITE_PLAN.md 2.9). */
+/** The files without which no page can render: the site and the eight page records (SITE_PLAN.md 2.9); not the optional ones. */
 export const REQUIRED_FILES: readonly string[] = [
   "site/settings.json",
   "site/navigation.json",
-  ...PAGE_KEYS.map((key) => `pages/${key}.json`),
+  ...PAGE_KEYS.filter((key) => !OPTIONAL_PAGE_KEYS.includes(key)).map((key) => `pages/${key}.json`),
 ];
 
 interface Parsed {

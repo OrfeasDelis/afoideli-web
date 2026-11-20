@@ -16,7 +16,8 @@ import { createEnquiryLimits, type EnquiryLimits } from "@/lib/mail/limits";
 import type { EnquiryResult } from "@/lib/mail/result";
 import { smtpTransport } from "@/lib/mail/transport";
 import { clientAddress } from "@/lib/security/client-address";
-import { consentSentence } from "./enquiry-consent";
+import { consentText, privacyLink } from "./enquiry-consent";
+import { siteTranslator } from "./messages";
 
 const LIMITS = Symbol.for("afoideli.enquiry.limits");
 
@@ -27,12 +28,15 @@ function processLimits(): EnquiryLimits {
 }
 
 async function enquirySite(): Promise<EnquirySite> {
-  const { getSite, listShowrooms } = await import("@/lib/content");
-  const [el, showrooms] = await Promise.all([getSite("el"), listShowrooms("el")]);
+  const { getPage, getSite, listShowrooms } = await import("@/lib/content");
+  const [el, en, showrooms, privacyEl, privacyEn] = await Promise.all([getSite("el"), getSite("en"), listShowrooms("el"), getPage("el", "privacy"), getPage("en", "privacy")]);
   return {
     url: getEnv().SITE_URL,
     showrooms: new Map(showrooms.items.map((room) => [room.id, room.name])),
-    consent: { el: consentSentence("el"), en: consentSentence("en") },
+    consent: {
+      el: consentText(el.enquiry.consent, privacyLink(privacyEl, siteTranslator("el", "ds")("privacy"))),
+      en: consentText(en.enquiry.consent, privacyLink(privacyEn, siteTranslator("en", "ds")("privacy"))),
+    },
     sender: `${MAIL_WORDS.sender} ${el.company.name}`,
   };
 }

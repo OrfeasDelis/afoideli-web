@@ -43,6 +43,7 @@ describe("page and record paths", () => {
       "/showrooms",
       "/about",
       "/contact",
+      "/privacy",
     ]);
   });
 

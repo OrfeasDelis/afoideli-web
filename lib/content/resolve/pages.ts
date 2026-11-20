@@ -2,7 +2,7 @@
 // collections as cards, its feature's lead and facts read from the subject record, and every page's alternates and seo.
 import type { PageKey } from "../constants.ts";
 import { alternatesFor, pagePath } from "../routes.ts";
-import type { AboutPage, ContactPage, HomePage, PageBase, PageRecords } from "../schemas/index.ts";
+import type { AboutPage, ContactPage, HomePage, PageBase, PageRecords, PrivacyPage } from "../schemas/index.ts";
 import type { FeatureView, HomePageView, PageView, PageViewBase, SiteView } from "../views.ts";
 import { collectionCard } from "./cards.ts";
 import { actionView, editorialView, imageView, navItemView, optionalImage, optionalLocalized, specRows } from "./common.ts";
@@ -26,6 +26,7 @@ export function siteView(ctx: Context): SiteView {
     },
     footer: { line: site.footer.line[ctx.locale], social: site.footer.social.map((link) => ({ label: link.label, url: link.url })) },
     assist: { title: site.assist.title[ctx.locale], body: site.assist.body[ctx.locale] },
+    enquiry: { consent: site.enquiry.consent[ctx.locale] },
     seo: {
       titleTemplate: site.seo.titleTemplate[ctx.locale],
       description: site.seo.description[ctx.locale],
@@ -34,7 +35,7 @@ export function siteView(ctx: Context): SiteView {
   };
 }
 
-function base<K extends PageKey>(ctx: Context, page: PageBase | HomePage | AboutPage | ContactPage, key: K): PageViewBase<K> {
+function base<K extends PageKey>(ctx: Context, page: PageBase | HomePage | AboutPage | ContactPage | PrivacyPage, key: K): PageViewBase<K> {
   return {
     key,
     title: page.title[ctx.locale],
@@ -110,6 +111,11 @@ export function pageView<K extends PageKey>(ctx: Context, key: K, page: PageReco
         };
       case "contact":
         return { ...base(ctx, page, "contact"), enquiry: { defaultType: page.enquiry.defaultType } };
+      case "privacy":
+        return {
+          ...base(ctx, page, "privacy"),
+          sections: page.sections.map((section) => ({ title: section.title[ctx.locale], paragraphs: section.paragraphs.map((paragraph) => paragraph[ctx.locale]) })),
+        };
       default:
         return base(ctx, page, page.key);
     }
