@@ -145,6 +145,12 @@ describe("enquiry links", () => {
     expect(() => contactPath("el", { type: "order" as never })).toThrow(RangeError);
     expect(() => contactPath("el", { showroom: "Kolonaki & co" })).toThrow(RangeError);
   });
+
+  it("name the category an enquiry is about, after the type and the showroom (round 17, D-07)", () => {
+    expect(contactPath("el", { type: "info", category: "mirrors" })).toBe("/contact?type=info&category=mirrors#enquiry");
+    expect(contactPath("en", { type: "showroom", showroom: "kolonaki", category: "parquet" })).toBe("/en/contact?type=showroom&showroom=kolonaki&category=parquet#enquiry");
+    expect(() => contactPath("el", { category: "Mirrors & co" })).toThrow(RangeError);
+  });
 });
 
 describe("alternates", () => {

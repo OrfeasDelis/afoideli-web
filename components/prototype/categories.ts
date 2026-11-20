@@ -12,10 +12,12 @@
 import type { ImageView } from "@/components/ds/types";
 import { getCollection, getProduct, listCollections } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
+import { contactPath } from "@/lib/content/routes";
 import credits from "@/public/categories/credits.json";
 import { categoryBrandLine } from "./brands";
+import { entryHolds } from "./catalogue-records";
 import { demoCategoryPhoto } from "./demo-catalogue";
-import { navCategories, type NavCategoryId } from "./nav";
+import { navCategories, promotedSubOf, type NavCategoryId, type SubShown } from "./nav";
 
 export interface CategoryEntry {
   readonly id: string;
@@ -27,7 +29,7 @@ export interface CategoryEntry {
   readonly image: ImageView;
 }
 
-/** The entries are nav.ts's category list (the menu, the mobile navigation, the footer and Home read the same one). */
+/** The entries are nav.ts's category list (the menu, the mobile navigation, the footer and Home read the same one; D-07 orders Home's). */
 export type CategoryId = NavCategoryId;
 
 /** What each brand photograph shows, for its alternative text in each language, and where its crop sits in a frame. */
@@ -125,10 +127,24 @@ async function photographOf(id: CategoryId, locale: Locale): Promise<ImageView> 
   }
 }
 
-/** The category list with each category's brands and photograph, in the page's language. */
+/**
+ * The category list with each category's brands and photograph, in the page's language, as Home, a space and an empty
+ * category's «see also» show it (round 17, D-07): the entries that hold something first, in the list's order, then those
+ * that hold nothing, each leading to the enquiry form preset for it. Terrazzo, a tile look that the list shows as an entry
+ * of its own and that the review of round 17 counted among the categories without a collection (R-20), is kept here as
+ * an empty main category is, while the menu and the footer leave it out as an empty sub-category (nav.ts).
+ */
 export async function categoryEntries(locale: Locale): Promise<readonly CategoryEntry[]> {
+  const listed = await Promise.all(navCategories(locale).map(async (entry) => ({ ...entry, held: await entryHolds(entry.id, locale) })));
+  const ordered = [...listed.filter((entry) => entry.held), ...listed.filter((entry) => !entry.held)];
   return Promise.all(
-    navCategories(locale).map(async ({ id, label, href }) => ({ id, label, href, line: await categoryBrandLine(id), image: await photographOf(id, locale) })),
+    ordered.map(async ({ id, label, href, held }) => ({
+      id,
+      label,
+      href: held ? href : contactPath(locale, { type: "info", category: id }),
+      line: await categoryBrandLine(id),
+      image: await photographOf(id, locale),
+    })),
   );
 }
 
@@ -163,11 +179,17 @@ export interface PhotoSource {
   readonly sourceUrl: string;
 }
 
-/** The photographs of credits.json, in the order of the category list (the credits page prints one entry for each). */
-export function photoSources(locale: Locale): readonly PhotoSource[] {
+/**
+ * The photographs of credits.json, in the order of the category list (the credits page prints one entry for each). An entry
+ * that is a sub-category the catalogue does not show (an empty Terrazzo, D-07) has no page, and links to the enquiry form
+ * preset for it, as Home's tile does.
+ */
+export function photoSources(locale: Locale, shown: SubShown = () => true): readonly PhotoSource[] {
   return navCategories(locale).flatMap(({ id, label, href }) => {
     const credit = credits.find((entry) => entry.id === id);
     if (credit === undefined) return [];
-    return [{ id, label, href, image: webImage(id, locale), brand: credit.brand, collection: credit.collection, sourceUrl: credit.sourceUrl }];
+    const promoted = promotedSubOf(id);
+    const page = promoted === undefined || shown(promoted.category, promoted.sub) ? href : contactPath(locale, { type: "info", category: id });
+    return [{ id, label, href: page, image: webImage(id, locale), brand: credit.brand, collection: credit.collection, sourceUrl: credit.sourceUrl }];
   });
 }

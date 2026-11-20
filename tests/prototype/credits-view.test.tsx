@@ -77,6 +77,15 @@ describe("CreditsView", () => {
   });
 });
 
+describe("CreditsView and an empty Terrazzo (round 17, D-07)", () => {
+  it("links Terrazzo to the enquiry form preset for it while its look holds nothing and has no page, as Home does", () => {
+    const { container } = renderClient(<CreditsView shown={(category, sub) => !(category === "tiles" && sub === "terrazzo")} />);
+    const terrazzo = [...container.querySelectorAll("figure#terrazzo a")].map((link) => link.getAttribute("href"));
+    expect(terrazzo).toContain("/contact?type=info&category=terrazzo#enquiry");
+    expect(container.querySelector('figure#shading a[href="/categories/shading"]')).not.toBeNull();
+  });
+});
+
 describe("CreditsView in English (round 17)", () => {
   it("has the same seven entries, the page's words in English and each category's English page", () => {
     const { container } = renderClient(<CreditsView />, { locale: "en" });

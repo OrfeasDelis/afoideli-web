@@ -12,6 +12,7 @@ import { Shortlist } from "@/components/ds/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
 import { getSearchIndex, getSite, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
+import { subShown } from "./catalogue-records";
 import { demoSearchEntries } from "./demo-catalogue";
 import { FrameNav } from "./FrameNav";
 import { categoryNavLinks, pageHref, productsPanelColumns, spaceHref } from "./nav";
@@ -28,7 +29,8 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
   const shell = await getTranslations({ locale, namespace: "site.shell" });
   const header = await getTranslations({ locale, namespace: "tpl.header" });
   const spaces = await getTranslations({ locale, namespace: "site.spaces" });
-  const [site, showrooms, records] = await Promise.all([getSite(locale), listShowrooms(locale), getSearchIndex(locale)]);
+  // Round 17 (D-07): the menu and the footer leave out a sub-category that holds nothing.
+  const [site, showrooms, records, shown] = await Promise.all([getSite(locale), listShowrooms(locale), getSearchIndex(locale), subShown(locale)]);
   const labels: ShellLabels = {
     allProducts: ds("allProducts"),
     allCollections: nav("allCollections"),
@@ -58,10 +60,10 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
         <a className="ad-skip" href="#main">
           {header("skipLink")}
         </a>
-        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale), spaceLinks, rooms, locale)} searchIndex={index} />
+        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, shown), spaceLinks, rooms, locale)} searchIndex={index} />
         {children}
         <Footer
-          columns={footerColumns(labels, categoryNavLinks(locale), rooms, site.company.web, locale)}
+          columns={footerColumns(labels, categoryNavLinks(locale, shown), rooms, site.company.web, locale)}
           year={new Date().getFullYear()}
           company={site.company.name}
         />

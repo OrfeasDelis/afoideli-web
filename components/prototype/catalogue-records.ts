@@ -11,7 +11,7 @@ import type { Locale } from "@/lib/content/constants";
 import { countLabel } from "./count-label";
 import { demoCollections, demoModels } from "./demo-catalogue";
 import { siteTranslator } from "./messages";
-import { categoryIds, collectionPageHref, hasCollectionPage } from "./nav";
+import { categoryIds, collectionPageHref, hasCollectionPage, promotedSubOf, type SubShown } from "./nav";
 import { recordCollectionCard, type CardWords } from "./record-collection-card";
 import { sanitarySubOf } from "./sanitary-kinds";
 
@@ -147,3 +147,19 @@ export const cataloguePresence = cache(async (locale: Locale): Promise<ReadonlyM
   );
   return new Map(entries.map((entry) => [entry.id, entry]));
 });
+
+/**
+ * Which sub-categories hold something (round 17, D-07): the menu panel, the footer and the listings' tabs show those alone,
+ * and a sub-category's page is served only while it does. A sub-category appears with its first record.
+ */
+export const subShown = cache(async (locale: Locale): Promise<SubShown> => {
+  const presence = await cataloguePresence(locale);
+  return (category, sub) => holds(presence.get(category), sub);
+});
+
+/** Whether an entry of the category list holds something: a category, or the sub-category an entry stands for (Terrazzo). */
+export async function entryHolds(id: string, locale: Locale): Promise<boolean> {
+  const presence = await cataloguePresence(locale);
+  const promoted = promotedSubOf(id);
+  return promoted === undefined ? holds(presence.get(id)) : holds(presence.get(promoted.category), promoted.sub);
+}

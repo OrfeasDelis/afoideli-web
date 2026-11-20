@@ -227,9 +227,25 @@ export function labelInSentence(label: string, locale: Locale): string {
   return /^[A-Za-z]/.test(label) ? label : label.toLocaleLowerCase("el");
 }
 
-/** The same list as plain links, for the mobile navigation and the footer. */
-export function categoryNavLinks(locale: Locale): readonly LinkView[] {
-  return navCategories(locale).map(({ label, href }) => ({ label, href }));
+/**
+ * Which sub-categories the menu and the footer show (round 17, D-07): those that hold something, which
+ * catalogue-records.ts's subShown reads from the catalogue. Every one when none is given.
+ */
+export type SubShown = (category: string, sub: string) => boolean;
+
+const EVERY_SUB: SubShown = () => true;
+
+/** Whether an entry of the list is shown: every category, and an entry that is a sub-category (Terrazzo) while it is. */
+function entryShown(entry: NavCategory, shown: SubShown): boolean {
+  const promoted = promotedSubOf(entry.id);
+  return promoted === undefined || shown(promoted.category, promoted.sub);
+}
+
+/** The same list as plain links, for the mobile navigation and the footer, without the empty sub-categories when told which are. */
+export function categoryNavLinks(locale: Locale, shown: SubShown = EVERY_SUB): readonly LinkView[] {
+  return navCategories(locale)
+    .filter((entry) => entryShown(entry, shown))
+    .map(({ label, href }) => ({ label, href }));
 }
 
 /**
@@ -246,16 +262,19 @@ const PANEL_COLUMNS: readonly (readonly NavCategoryId[])[] = [
 /** The sub-category whose photograph the panel shows while its link is hovered, as the preview of its own id (Terrazzo). */
 const SUB_PREVIEWS: ReadonlySet<string> = new Set(["terrazzo"]);
 
-/** A category's sub-links that have a page, in the taxonomy's order: the faucet brands and uses have none yet and are left off. */
-function panelLinks(id: NavCategoryId, locale: Locale): ProductsPanelGroup["links"] {
-  const subs = isPromotedSub(id) ? [] : (taxonomyCategory(id, locale)?.subs ?? []);
+/**
+ * A category's sub-links that have a page and are shown, in the taxonomy's order: the faucet brands and uses have no page
+ * yet and are left off, and so is a sub-category that holds nothing (D-07).
+ */
+function panelLinks(id: NavCategoryId, locale: Locale, shown: SubShown): ProductsPanelGroup["links"] {
+  const subs = isPromotedSub(id) ? [] : (taxonomyCategory(id, locale)?.subs ?? []).filter((sub) => shown(id, sub.id));
   return subs
     .map((sub) => ({ href: subCategoryHref(id, sub.id, locale), label: sub.label, ...(SUB_PREVIEWS.has(sub.id) ? { previewId: sub.id } : {}) }))
     .filter((link) => !isSoon(link.href));
 }
 
 /** The panel's columns of the given entries, in the system's layout, each entry once; an entry no column names joins the last. */
-export function panelColumnsOf(entries: readonly NavCategory[], locale: Locale): readonly (readonly ProductsPanelGroup[])[] {
+export function panelColumnsOf(entries: readonly NavCategory[], locale: Locale, shown: SubShown = EVERY_SUB): readonly (readonly ProductsPanelGroup[])[] {
   const byId = new Map(entries.map((entry) => [entry.id, entry]));
   const placed = new Set(PANEL_COLUMNS.flat());
   const extra = entries.map((entry) => entry.id).filter((id) => !placed.has(id));
@@ -263,13 +282,18 @@ export function panelColumnsOf(entries: readonly NavCategory[], locale: Locale):
   return columns.map((ids) =>
     ids.flatMap((id) => {
       const entry = byId.get(id);
-      return entry === undefined ? [] : [{ id, title: { href: entry.href, label: entry.label }, links: panelLinks(id, locale) }];
+      return entry === undefined ? [] : [{ id, title: { href: entry.href, label: entry.label }, links: panelLinks(id, locale, shown) }];
     }),
   );
 }
 
-export function productsPanelColumns(locale: Locale): readonly (readonly ProductsPanelGroup[])[] {
-  return panelColumnsOf(navCategories(locale), locale);
+/** The products panel's columns, without the empty sub-categories when told which are (D-07). */
+export function productsPanelColumns(locale: Locale, shown: SubShown = EVERY_SUB): readonly (readonly ProductsPanelGroup[])[] {
+  return panelColumnsOf(
+    navCategories(locale).filter((entry) => entryShown(entry, shown)),
+    locale,
+    shown,
+  );
 }
 
 /**

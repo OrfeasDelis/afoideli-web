@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
+import { subShown } from "@/components/prototype/catalogue-records";
 import { CreditsView } from "@/components/prototype/CreditsView";
 import { siteTranslator } from "@/components/prototype/messages";
 import { pageHref } from "@/components/prototype/nav";
@@ -16,5 +17,6 @@ export async function generateMetadata({ params }: CreditsProps): Promise<Metada
 export default async function CreditsPage({ params }: CreditsProps) {
   const locale = pageLocale((await params).locale);
   setRequestLocale(locale);
-  return <CreditsView />;
+  // Round 17 (D-07): a look that holds nothing has no page to link to.
+  return <CreditsView shown={await subShown(locale)} />;
 }

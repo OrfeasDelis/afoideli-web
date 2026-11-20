@@ -20,10 +20,10 @@ import { getSite, type CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { category as taxonomyCategory } from "@/lib/content/taxonomy";
 import { categoryEntries, photoCredit } from "./categories";
-import { categoryCollections } from "./catalogue-records";
+import { categoryCollections, subShown } from "./catalogue-records";
 import { facetsFrom, valuesFrom, type ItemOptions } from "./listing-facets";
 import { siteTranslator } from "./messages";
-import { categoryLabel, labelInSentence, pageHref, sanitarySubHref, sanitarySubs, subCategoryLabel, tileSubHref, type SanitarySub } from "./nav";
+import { categoryLabel, labelInSentence, pageHref, sanitarySubHref, sanitarySubs, subCategoryLabel, tileSubHref, type SanitarySub, type SubShown } from "./nav";
 import { ProductListing, productCount } from "./ProductListing";
 import { SiteAssist } from "./SiteAssist";
 import { categoryTrail, countLabel, homeTrail } from "./trails";
@@ -103,7 +103,9 @@ export async function TilesView({ sub, locale }: { readonly sub?: string; readon
   const ds = siteTranslator(locale, "ds");
   const common = siteTranslator(locale, "site.common");
   const collections = unitOf(siteTranslator(locale, "site.units"), "collections");
+  const shown = await subShown(locale);
   const subs = tileSubs(locale);
+  const tabs = subs.filter((entry) => shown("tiles", entry.id));
   const { items, options } = await tileListing(locale, sub);
   const facets = facetsFrom(
     TILE_FACETS.map((id) => ({ id, label: ds(`facets.${id}`) })),
@@ -118,7 +120,7 @@ export async function TilesView({ sub, locale }: { readonly sub?: string; readon
     >
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
         <CategoryTabs
-          items={[{ id: "all", label: common("all"), href: pageHref("tiles", locale) }, ...subs.map((entry) => ({ ...entry, href: tileSubHref(entry.id, locale) }))]}
+          items={[{ id: "all", label: common("all"), href: pageHref("tiles", locale) }, ...tabs.map((entry) => ({ ...entry, href: tileSubHref(entry.id, locale) }))]}
           current={sub ?? "all"}
           label={t("tileTypes")}
         />
@@ -144,9 +146,14 @@ export async function TilesView({ sub, locale }: { readonly sub?: string; readon
   );
 }
 
-/** The sanitary ware's tabs: all, then its sub-categories, in the taxonomy's order (Λεκάνες – Μπιντέ, Νιπτήρες, Μπανιέρες). */
-function SanitaryTabs({ current, locale }: { readonly current: string; readonly locale: Locale }): ReactElement {
-  const subs = sanitarySubs().map((id) => ({ id, label: subCategoryLabel("sanitary", id, locale) ?? id, href: sanitarySubHref(id, locale) }));
+/**
+ * The sanitary ware's tabs: all, then its sub-categories that hold something, in the taxonomy's order (Λεκάνες – Μπιντέ,
+ * Νιπτήρες, Μπανιέρες; round 17, D-07).
+ */
+function SanitaryTabs({ current, locale, shown }: { readonly current: string; readonly locale: Locale; readonly shown: SubShown }): ReactElement {
+  const subs = sanitarySubs()
+    .filter((id) => shown("sanitary", id))
+    .map((id) => ({ id, label: subCategoryLabel("sanitary", id, locale) ?? id, href: sanitarySubHref(id, locale) }));
   return (
     <CategoryTabs
       items={[{ id: "all", label: siteTranslator(locale, "site.common")("all"), href: pageHref("sanitary", locale) }, ...subs]}
@@ -170,7 +177,7 @@ export async function SanitaryView({ sub, locale }: { readonly sub?: SanitarySub
       {...(sub === undefined ? {} : { trail: categoryTrail("sanitary", locale, siteTranslator(locale, "site.common")), current: subCategoryLabel("sanitary", sub, locale) ?? sub })}
     >
       <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
-        <SanitaryTabs current={sub ?? "all"} locale={locale} />
+        <SanitaryTabs current={sub ?? "all"} locale={locale} shown={await subShown(locale)} />
         {sub !== undefined && count === 0 ? <Notice title={t("noEntriesTitle")}>{t("noEntriesText")}</Notice> : (listing ?? <></>)}
       </div>
     </Page>
