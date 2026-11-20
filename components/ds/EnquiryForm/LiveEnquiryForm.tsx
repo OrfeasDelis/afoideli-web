@@ -13,7 +13,7 @@
 // The consent line is the site's (EnquirySiteProvider) when content holds one, else the props'.
 import { useTranslations } from "next-intl";
 import { useId, useRef, type ReactElement } from "react";
-import { FIELD_LIMITS } from "@/lib/mail/rules";
+import { ATTACHMENT_LIMITS, FIELD_LIMITS } from "@/lib/mail/rules";
 import { CarriedFields } from "./CarriedFields";
 import { ConsentField } from "./ConsentField";
 import { ContextField } from "./ContextField";
@@ -58,7 +58,13 @@ export function LiveEnquiryForm(props: LiveEnquiryFormProps): ReactElement {
         {title ?? t("defaultTitle")}
       </h2>
       <RequestTypes chosen={state.type} onChoose={form.chooseType} firstId={id("type")} />
-      <ContextField items={state.context} emptied={state.emptied} listRef={contextRef} onRemove={form.remove} />
+      <ContextField
+        items={state.context}
+        emptied={state.emptied}
+        listRef={contextRef}
+        onRemove={form.remove}
+        {...(state.leftOut > 0 ? { note: words("itemsLeftOut", { max: ATTACHMENT_LIMITS.items, count: state.leftOut }) } : {})}
+      />
       <CarriedFields lang={live.lang} token={form.token} items={state.context} trapId={id("website")} />
       <SelectFields
         roomId={id("room")}

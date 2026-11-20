@@ -486,7 +486,9 @@
       "errorType": "Choose what you need.",
       "errorLong": "{field}: {max} characters at most. Shorten the text.",
       "errorCharacters": "{field}: holds a character that cannot be sent, such as a line break or a control character. Delete it or type the text again.",
-      "errorChoice": "{field}: choose from the list."
+      "errorChoice": "{field}: choose from the list.",
+      "itemsLeftOut": "One enquiry takes up to {max} items: {count, plural, one {# item of your shortlist was not attached} other {# items of your shortlist were not attached}}.",
+      "listEmpty": "Your shortlist is empty. Add collections or models with the “+” on their cards or with “Add to shortlist”, and send them together in one enquiry."
     },
     "creditsPage": {
       "intro": "Photographs of collections from the manufacturers' websites, for the categories with no listed products.",

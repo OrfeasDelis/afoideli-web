@@ -53,7 +53,7 @@ export const FIELD_LIMITS: Readonly<Record<TextField, number>> = {
 /** What travels with the request beside the visitor's words: the attached items and the page's address. */
 export const ATTACHMENT_LIMITS = {
   /** Items attached to one request: the page's record, the configurator's choices and the saved list together. */
-  items: 30,
+  items: 50,
   /** One attached item's words: «Itaca · Lavabo 60 · Bianco · 3150». */
   label: 300,
   /** An address on the site, an item's or the page's. */

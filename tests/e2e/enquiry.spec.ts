@@ -69,7 +69,9 @@ async function fill(page: Page, words: Messages, fields: { readonly name: string
   await form.getByLabel(words.tpl.enquiryForm.name ?? "", { exact: true }).fill(fields.name);
   await form.getByLabel(words.tpl.enquiryForm.email ?? "", { exact: true }).fill(fields.email);
   await form.locator("textarea[name='message']").fill(fields.message);
-  await form.locator("input[name='consent']").check();
+  const consent = form.locator("input[name='consent']");
+  await consent.scrollIntoViewIfNeeded();
+  await consent.check();
 }
 
 /** The last message the fake mail server received: its headers as written and its body as the owner reads it. */
@@ -165,5 +167,27 @@ test("without the page's scripts a refused field comes back named, with what the
   await expect(page.locator("#enquiry input[name='email']")).toHaveValue("jane@example.com");
   await expect(page.locator("#enquiry input[name='name']")).toHaveAttribute("aria-invalid", "true");
   expect(mail.received).toHaveLength(before);
+  await page.context().close();
+});
+
+test("the saved list reaches the request: Contact attaches each saved item, and the email lists it with its page (R-27)", async ({ browser }) => {
+  const page = await visitor(browser);
+  await open(page, "/products/ceramica-cielo-enjoy-ejbi");
+  await page.locator("[data-block='action']").getByRole("button", { name: /^Προσθήκη στη λίστα επιλογών/u }).click();
+  await page.getByRole("button", { name: /^Λίστα/u }).first().click();
+  const drawer = page.getByRole("dialog");
+  await drawer.getByRole("link", { name: "Αίτημα για τις επιλογές" }).click();
+  await page.waitForURL(/\/contact#enquiry$/u);
+  await page.locator(ROUTE_ANNOUNCER).waitFor({ state: "attached" });
+
+  const chip = page.locator("#enquiry .ad-chiprow").getByRole("button");
+  await expect(chip).toHaveCount(1);
+  await expect(chip).toContainText("Back to wall one hole bidet");
+  await fill(page, EL, { name: "Ελένη Λίστα", email: "list@example.com", message: "Για τη λίστα μου" });
+  await page.locator("#enquiry form").getByRole("button", { name: EL.tpl.enquiryForm.submit }).click();
+
+  await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(EL.site.enquiry.sentTitle ?? "", ANSWER);
+  const sent = lastMail();
+  expect(sent.body).toContain(`Από τη λίστα επιλογών:\r\n- Ceramica Cielo Back to wall one hole bidet (http://localhost:${PORT}/products/ceramica-cielo-enjoy-ejbi)\r\n`);
   await page.context().close();
 });

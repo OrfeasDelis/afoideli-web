@@ -330,7 +330,7 @@ describe("an enquiry that is refused", () => {
     ["an item with a key the form never writes", { item: [JSON.stringify({ kind: "page", label: "Kore", to: "x" })] }],
     ["an item whose address leaves the site", { item: [JSON.stringify({ kind: "saved", label: "Kore", href: "//evil.test/x" })] }],
     ["an item with a line break", { item: [JSON.stringify({ kind: "choice", label: "Kore\r\nBcc: x@y.test" })] }],
-    ["more items than the form attaches", { item: Array.from({ length: 31 }, (_, index) => JSON.stringify({ kind: "saved", label: `Item ${index}` })) }],
+    ["more items than the form attaches", { item: Array.from({ length: 51 }, (_, index) => JSON.stringify({ kind: "saved", label: `Item ${index}` })) }],
     ["an over-long item", { item: [JSON.stringify({ kind: "saved", label: "α".repeat(301) })] }],
     ["a page that is not a path of this site", { page: "https://evil.test/" }],
     ["a language the site does not have", { lang: "fr" }],

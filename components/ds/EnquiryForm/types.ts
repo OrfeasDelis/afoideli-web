@@ -78,4 +78,6 @@ export interface EnquiryLive {
   readonly sending: boolean;
   /** The page's language, sent with the request so that the email names it. */
   readonly lang: Locale;
+  /** Attaches the saved list's items, each a removable chip (Contact, R-27). */
+  readonly attachSaved?: boolean;
 }

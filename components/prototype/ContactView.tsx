@@ -74,7 +74,7 @@ export function ContactView({ showrooms, company }: ContactViewProps): ReactElem
               ))}
             </div>
           </aside>
-          <EnquiryForm {...form} showrooms={showrooms.map((room) => ({ id: room.id, name: room.name }))} live={liveEnquiry(locale)} />
+          <EnquiryForm {...form} showrooms={showrooms.map((room) => ({ id: room.id, name: room.name }))} live={{ ...liveEnquiry(locale), attachSaved: true }} />
         </div>
       </section>
     </SiteMain>

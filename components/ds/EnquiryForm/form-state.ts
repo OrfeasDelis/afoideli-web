@@ -6,7 +6,9 @@
 // short hint. An enquiry action's prefill chooses the type, attaches what is new and chooses an offered showroom.
 // The site's form that sends (step 8, D-04) uses the same state with every field it checks, a request type that may be
 // none yet (the compact band opens on a choice, A-06) and attached items that say what they are (lib/mail/rules.ts).
-import { ENQUIRY_FIELDS, type EnquiryField } from "@/lib/mail/rules";
+// On Contact it attaches the saved list (R-27): the list's items follow the list, but those the visitor removed from
+// the request, and as many as one request takes.
+import { ATTACHMENT_LIMITS, ENQUIRY_FIELDS, type EnquiryField } from "@/lib/mail/rules";
 import { isEnquiryType, type EnquiryContextItem, type EnquiryPrefill, type EnquiryShowroom, type EnquiryType } from "./types";
 import { REQUIRED_FIELDS } from "./validation";
 
@@ -42,8 +44,10 @@ export interface EnquiryFormState {
   readonly context: readonly EnquiryContextItem[];
   /** True once the visitor has removed the last attached product: the hint is then the short one. */
   readonly emptied: boolean;
-  /** Saved-list items the visitor removed from this request: the list attaches them again only if asked to. */
+  /** Saved-list items the visitor removed from this request, or sent: the list does not attach them again. */
   readonly detached: readonly string[];
+  /** Saved-list items left out because the request holds as many items as one request takes. */
+  readonly leftOut: number;
   /** The chosen showroom's id, or ANY_SHOWROOM. */
   readonly showroom: string;
   /** Each checked field: the system's form checks the name, the email address and the box; the site's, every field. */
@@ -69,6 +73,7 @@ export type EnquiryFormAction =
   | { readonly kind: "submit-started" }
   | { readonly kind: "submit-finished" }
   | { readonly kind: "send-finished" }
+  | { readonly kind: "saved"; readonly items: readonly EnquiryContextItem[] }
   | { readonly kind: "reset"; readonly init: EnquiryFormInit };
 
 /** The props that give the form its first state. */
@@ -112,6 +117,7 @@ export function initialEnquiryFormState({ type = "info", context = [], showroom,
     context: withItems([], context),
     emptied: false,
     detached: [],
+    leftOut: 0,
     showroom: offered(showroom, showrooms) ?? ANY_SHOWROOM,
     fields: unchecked(checked),
     summary: [],
@@ -140,6 +146,14 @@ function prefilled(state: EnquiryFormState, { prefill, showrooms }: Extract<Enqu
     context: withItems(state.context, more),
     showroom: offered(prefill.showroom, showrooms) ?? state.showroom,
   };
+}
+
+/** The saved list's items in the request: the list as it is now, but those removed or sent, up to the request's limit. */
+function withSaved(state: EnquiryFormState, items: readonly EnquiryContextItem[]): EnquiryFormState {
+  const others = state.context.filter((item) => item.kind !== "saved");
+  const wanted = items.filter((item) => !state.detached.includes(item.id));
+  const room = Math.max(0, ATTACHMENT_LIMITS.items - others.length);
+  return { ...state, context: withItems(others, wanted.slice(0, room)), leftOut: Math.max(0, wanted.length - room) };
 }
 
 function removed(state: EnquiryFormState, id: string): EnquiryFormState {
@@ -178,10 +192,14 @@ export function reduceEnquiryForm(state: EnquiryFormState, action: EnquiryFormAc
       return { ...state, busy: false, sent: { type: state.type ?? "info", context: state.context.map((item) => item.label) }, sentShown: true };
     case "send-finished":
       return { ...state, busy: false };
+    case "saved":
+      return withSaved(state, action.items);
     case "reset": {
-      // After a request was sent: the form starts again as the page gave it, the removed saved items still left out.
+      // After a request was sent: the form starts again as the page gave it; the saved items it sent stay in the list
+      // but are not attached again.
       const fresh = initialEnquiryFormState({ ...action.init, checked: Object.keys(state.fields) as EnquiryField[] });
-      return { ...fresh, detached: state.detached };
+      const sent = state.context.filter((item) => item.kind === "saved").map((item) => item.id);
+      return { ...fresh, detached: [...state.detached, ...sent.filter((id) => !state.detached.includes(id))] };
     }
   }
 }

@@ -10,7 +10,9 @@
 //     (the visitor's connection, a server error) reads as not sent.
 //   - Without scripts the form posts to the same Server Action (React's useActionState, through #enquiry so that the page
 //     that answers opens at the form), and the page rendered with the answer starts from it (startingState).
-// An enquiry action's prefill attaches what it carries as a choice made on the page and moves focus to the title.
+// An enquiry action's prefill attaches what it carries as a choice made on the page and moves focus to the title. On
+// Contact the form attaches the saved list (R-27) once the list is read from storage, and follows it while the page is
+// open; an item the visitor removes from the request stays in the list, and a request sent leaves the list as it is.
 import {
   useActionState,
   useEffect,
@@ -23,7 +25,7 @@ import {
   type MouseEvent,
   type RefObject,
 } from "react";
-import { buttonAt, useFocusAfterRender } from "@/components/ds/behaviour";
+import { buttonAt, useFocusAfterRender, useSavedList } from "@/components/ds/behaviour";
 import { IDLE, type EnquiryResult } from "@/lib/mail/result";
 import { CARRIED, MIN_FILL_MS, type EnquiryField } from "@/lib/mail/rules";
 import type { CheckedControl, FieldCheck } from "./field-check";
@@ -38,6 +40,7 @@ import {
 } from "./form-state";
 import { controlPart, controlProblem, liveProblems, problemMessages, useProblemWords, type ProblemWords } from "./live-checks";
 import { useEnquiryPrefill } from "./prefill";
+import { savedContextItem } from "./saved-items";
 import type { EnquiryContextItem, EnquiryLive, EnquiryType } from "./types";
 import { partId } from "./useEnquiryForm";
 
@@ -154,6 +157,12 @@ export function useLiveEnquiryForm(init: EnquiryFormInit, live: EnquiryLive, for
     shown.current = result;
     onAnswer(result);
   }, [result]);
+
+  const saved = useSavedList();
+  useEffect(() => {
+    if (live.attachSaved !== true) return;
+    dispatch({ kind: "saved", items: saved.items.flatMap((item) => savedContextItem(item) ?? []) });
+  }, [live.attachSaved, saved.items]);
 
   useEnquiryPrefill((request) => {
     dispatch({ kind: "prefill", prefill: { ...request, context: asKind(request.context, "choice") }, showrooms: init.showrooms });
