@@ -421,7 +421,10 @@
         }
       },
       "showroomsTitle": "See the material at full scale.",
-      "showroomsText": "Both showrooms offer consultation, samples and a direct route into the complete product library."
+      "showroomsText": "Both showrooms offer consultation, samples and a direct route into the complete product library.",
+      "browseLabel": "Browse the products",
+      "byType": "By type",
+      "bySpace": "By space"
     },
     "listing": {
       "notListed": "The products of this category are not listed on the site yet.",

@@ -489,3 +489,8 @@ a.fb-home-brand__cell:focus-visible {
   padding-top: var(--s-block);
   padding-bottom: 0;
 }
+
+/* «Ανά είδος» / «Ανά χώρο» over the tiles (A-17): the system's segmented control, a row step above the grid. */
+.site-frame .fb-home-browse {
+  margin-bottom: var(--s-row);
+}

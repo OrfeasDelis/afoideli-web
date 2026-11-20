@@ -7,8 +7,9 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { CSSProperties, ReactElement } from "react";
 import type { ImageView } from "@/components/ds/types";
-import { Plus } from "@/components/floor-bath/Plus";
+import { HomeBrowse } from "./HomeBrowse";
 import { tileSpan } from "./tile-span";
+import { Go } from "@/components/floor-bath/Mark";
 
 export interface CategoryTile {
   readonly id: string;
@@ -20,12 +21,14 @@ export interface CategoryTile {
 
 export interface CategoriesSectionProps {
   readonly categories: readonly CategoryTile[];
+  /** The spaces, as tiles of the same grid: given, the section offers «Ανά είδος» / «Ανά χώρο» over the tiles (A-17). */
+  readonly spaces?: readonly CategoryTile[];
   readonly allHref: string;
 }
 
 const pad2 = (n: number): string => String(n).padStart(2, "0");
 
-export function CategoriesSection({ categories, allHref }: CategoriesSectionProps): ReactElement {
+export function CategoriesSection({ categories, spaces, allHref }: CategoriesSectionProps): ReactElement {
   const t = useTranslations("site.home");
   return (
     <section className="home-categories rule fb-home-categories" id="categories" aria-labelledby="home-categories-title">
@@ -38,11 +41,11 @@ export function CategoriesSection({ categories, allHref }: CategoriesSectionProp
           <div>
             <p>{t("categoriesText")}</p>
             <Link href={allHref}>
-              {t("categoriesAll")} <Plus />
+              {t("categoriesAll")} <Go />
             </Link>
           </div>
         </div>
-        <CategoryTiles categories={categories} />
+        {spaces === undefined || spaces.length === 0 ? <CategoryTiles categories={categories} /> : <HomeBrowse categories={categories} spaces={spaces} />}
       </div>
     </section>
   );
@@ -83,7 +86,7 @@ function Tile({ category, index, count }: { readonly category: CategoryTile; rea
         {pad2(index + 1)}
       </span>
       <span className="fb-home-tile__plus" aria-hidden="true">
-        <Plus />
+        <Go />
       </span>
       <span className="fb-home-tile__text">
         <b>{category.label}</b>
