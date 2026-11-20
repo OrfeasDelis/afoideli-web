@@ -3,6 +3,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import {
+  checkHardcodedStyles,
   checkLinks,
   checkRecordPages,
   checkSpecValues,
@@ -79,6 +80,36 @@ describe("check 1: record pages", () => {
     expect(checkRecordPages(content, all).problems).toEqual([
       expect.stringContaining("no page answers 200 at /en/products/brand-a-product-1"),
     ]);
+  });
+
+  it("counts a record whose page leads with a permanent redirect to a page that answers 200, as a kitchen composition's does (round 17, R-51)", () => {
+    const content = tempDir();
+    writeRecord(content, "products", { id: "brand-a-composition-1", slug: "brand-a-composition-1" });
+    const served = new Set(["/el/collections/brand-a-kitchens", "/en/collections/brand-a-kitchens"]);
+    const redirects = new Map([
+      ["/el/products/brand-a-composition-1", "/el/collections/brand-a-kitchens"],
+      ["/en/products/brand-a-composition-1", "/en/collections/brand-a-kitchens"],
+    ]);
+    expect(checkRecordPages(content, served, redirects).problems).toEqual([]);
+    expect(checkRecordPages(content, served, new Map([["/el/products/brand-a-composition-1", "/el/nowhere"]])).problems).toEqual([
+      expect.stringContaining("no page answers 200 at /products/brand-a-composition-1"),
+      expect.stringContaining("no page answers 200 at /en/products/brand-a-composition-1"),
+    ]);
+  });
+});
+
+describe("check 3: where it does not look (round 17, R-51)", () => {
+  const write = (root: string, file: string, text: string): void => {
+    mkdirSync(dirname(join(root, file)), { recursive: true });
+    writeFileSync(join(root, file), text);
+  };
+
+  it("leaves out the documentation and the brands' own logo files, and still finds a literal in a stylesheet", () => {
+    const root = tempDir();
+    write(root, "docs/round-17/punch-list.json", JSON.stringify({ quoted: `${HASH}857d72` }));
+    write(root, "public/brands/maker.svg", `<svg><path fill="${HASH}c00d0d"/></svg>`);
+    write(root, "styles/site.css", `.a{color:${HASH}111111}`);
+    expect(checkHardcodedStyles(root).problems).toEqual([expect.stringMatching(/^styles\/site\.css:1 /u)]);
   });
 });
 

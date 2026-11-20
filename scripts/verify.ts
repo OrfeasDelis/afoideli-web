@@ -1,11 +1,13 @@
 // npm run verify: the site's four guarantees, checked against content/ and the production build in .next/.
-//   1. Every brand, collection and product in content/ has a page, in Greek and in English, that answers 200.
+//   1. Every brand, collection and product in content/ has a page, in Greek and in English, that answers 200, or
+//      leads with a permanent redirect to one that does (round 17: a kitchen composition's place on its collection).
 //   2. Every internal link of every page the site serves points to an existing route, and every same-page
 //      anchor points to an id on that page.
 // Pages are rendered per request, so checks 1 and 2 ask the build itself: it is started on a free port of this machine,
 // with the site password and the agent API off, and every page reached from the home pages and the record pages is
 // asked for as a browser asks for it (scripts/lib/verify/site.ts).
-//   3. No colour value or font family is hardcoded outside the design-system token files (design-system/).
+//   3. No colour value or font family is hardcoded outside the design-system token files (design-system/); the
+//      documentation (docs/) and the makers' logo files (public/brands/) are no source of styles and are not scanned.
 //   4. Every spec value in content/ is "[PLACEHOLDER]" (a null value renders as [PLACEHOLDER]) or belongs
 //      to a record that names a source.
 // Run it after `npm run build`. It exits 1 when a check fails or when the build is older than the source.
@@ -78,6 +80,8 @@ export function readRecords(contentDir: string, folder: string): { file: string;
 export interface SiteOutput {
   readonly served: ReadonlySet<string>;
   readonly html: ReadonlyMap<string, string>;
+  /** Each route that leads to another with a permanent redirect, by its route (round 17). */
+  readonly redirects?: ReadonlyMap<string, string>;
   /** Why the crawl itself fell short, if it did. */
   readonly shortfall: readonly string[];
 }
@@ -111,7 +115,8 @@ export async function readSite(root: string, origins: readonly string[]): Promis
   try {
     const result = await crawl(site.origin, ["/", "/en", ...recordPagePaths(join(root, "content"))], { ...CRAWL, next: pageLinks(publicDir, origins) });
     const entries = [...result.pages.entries()].map(([path, html]) => [toInternalRoute(path), html] as const);
-    return { served: new Set(entries.map(([route]) => route)), html: new Map(entries), shortfall: result.truncated ? [`the crawl stopped at ${CRAWL.maxPages} pages`] : [] };
+    const redirects = new Map([...result.redirects.entries()].map(([path, to]) => [toInternalRoute(path), toInternalRoute(to)] as const));
+    return { served: new Set(entries.map(([route]) => route)), html: new Map(entries), redirects, shortfall: result.truncated ? [`the crawl stopped at ${CRAWL.maxPages} pages`] : [] };
   } finally {
     site.stop();
   }
@@ -132,7 +137,11 @@ export function toInternalRoute(pathname: string): string {
 
 // ---------------------------------------------------------------- 1. record pages
 
-export function checkRecordPages(contentDir: string, served: ReadonlySet<string>): CheckResult {
+/**
+ * A record has its page when its address answers 200, or leads with a permanent redirect to a page that does: a kitchen
+ * composition's address leads to its place on its collection's page, by the owner's choice (round 17, R-51).
+ */
+export function checkRecordPages(contentDir: string, served: ReadonlySet<string>, redirects: ReadonlyMap<string, string> = new Map()): CheckResult {
   const problems: string[] = [];
   let records = 0;
   for (const { folder, segment } of RECORD_PAGES) {
@@ -145,7 +154,8 @@ export function checkRecordPages(contentDir: string, served: ReadonlySet<string>
       }
       for (const locale of LOCALES) {
         const route = `/${locale}/${segment}/${slug}`;
-        if (!served.has(route)) problems.push(`${file}: no page answers 200 at ${publicPath(route)}`);
+        const to = redirects.get(route);
+        if (!served.has(route) && (to === undefined || !served.has(to))) problems.push(`${file}: no page answers 200 at ${publicPath(route)}`);
       }
     }
   }
@@ -270,6 +280,11 @@ const SKIP_DIRS = new Set([
   "blob-report", "screenshots", "reference", ".agents", ".claude", "out",
 ]);
 const SKIP_FILES = new Set(["package-lock.json"]);
+/**
+ * Round 17 (R-51): folders that hold no source of the site's styles. docs/ is documentation, which may quote a colour (the
+ * designer's punch list does); public/brands/ holds the makers' logo files, used unchanged with their own colours.
+ */
+const SKIP_PATHS: readonly string[] = ["docs", "public/brands"];
 
 const NAMED_COLOURS = new Set(
   ("aliceblue antiquewhite aqua aquamarine azure beige bisque black blanchedalmond blue blueviolet brown burlywood " +
@@ -347,8 +362,9 @@ export function scanText(text: string): { line: number; found: string }[] {
 }
 
 export function checkHardcodedStyles(root: string): CheckResult {
+  const skipped = (file: string): boolean => SKIP_PATHS.some((path) => toPosix(relative(root, file)).startsWith(`${path}/`));
   const files = walk(root, SKIP_DIRS).filter(
-    (file) => SCAN_EXTENSIONS.has(extname(file)) && !SKIP_FILES.has(file.split(sep).pop() ?? ""),
+    (file) => SCAN_EXTENSIONS.has(extname(file)) && !SKIP_FILES.has(file.split(sep).pop() ?? "") && !skipped(file),
   );
   const problems = files.flatMap((file) =>
     scanText(readFileSync(file, "utf8")).map(({ line, found }) => `${toPosix(relative(root, file))}:${line} ${found}`),
@@ -478,7 +494,7 @@ export async function main(root: string = ROOT): Promise<number> {
   const origins = process.env.SITE_URL ? [new URL(process.env.SITE_URL).origin] : [];
   const site = await readSite(root, origins);
   const results = [
-    checkRecordPages(contentDir, site.served),
+    checkRecordPages(contentDir, site.served, site.redirects),
     checkLinks(site, join(root, "public"), origins),
     checkHardcodedStyles(root),
     checkSpecValues(contentDir),
