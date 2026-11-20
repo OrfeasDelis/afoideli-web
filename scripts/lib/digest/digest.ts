@@ -81,6 +81,15 @@ function pagesRead(ctx: Context): ReadonlyMap<string, readonly number[]> {
 const isWeb = (address: string | null | undefined): address is string => /^https?:\/\//.test(address ?? "");
 const extensionOf = (address: string): string => /\.([a-z0-9]+)$/i.exec(address)?.[1]?.toUpperCase() ?? "";
 
+/** Each withheld code is one a size or decor row prints. */
+function checkWithheld(ctx: Context): void {
+  const { sizes, decors } = ctx.collected.collection;
+  const printed = new Set([...sizes.flatMap((row) => Object.values(row.codes)), ...decors.flatMap((decor) => [decor.code, ...Object.values(decor.codes)])]);
+  ctx.site.withheld.forEach((entry, at) => {
+    if (!printed.has(entry.code)) refuse(ctx.files.site, `withheld[${at}].code`, `"${entry.code}" is printed in no size or decor row`);
+  });
+}
+
 /** « (PDF)» for a document whose address ends in a file extension, else nothing. */
 function documentExtension(document: { readonly file?: string | null; readonly url?: string | null }): string {
   const extension = extensionOf((document.file ?? document.url ?? "").split(/[?#]/)[0] ?? "");
@@ -180,7 +189,8 @@ export function digestCollection(input: DigestInput): Digest {
   const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);
   if (twice !== undefined) refuse(ctx.files.collected, "products", `two products would both be ${twice}: a product and a decor share a name`);
   const { site, collected } = ctx;
-  const unknown = [...site.unknown, ...copyNote(ctx)];
+  checkWithheld(ctx);
+  const unknown = [...site.unknown, ...ctx.site.withheld.map((entry) => entry.note), ...copyNote(ctx)];
   const designer = collected.collection.designer ?? null;
   const collection: SiteCollection = {
     id: site.slug,

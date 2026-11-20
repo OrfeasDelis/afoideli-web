@@ -155,7 +155,8 @@ export function mapDecorProducts(ctx: Context, sources: readonly Source[]): Deco
   const { decors, colours } = ctx.collected.collection;
   if (decors.length === 0) return refuse(ctx.files.site, "decorProducts", "collected.json prints no decors");
   const names = colours.map((colour) => colour.name);
-  const rows = decors.map((decor, index) => readRow(ctx, spec.by, names, decor, index));
+  const withheld = new Set(ctx.site.withheld.map((entry) => entry.code));
+  const rows = decors.flatMap((decor, index) => (decor.code != null && withheld.has(decor.code) ? [] : [readRow(ctx, spec.by, names, decor, index)]));
   const groups = unique(rows.map((row) => row.group));
   const stray = Object.keys(spec.shared).find((family) => !groups.includes(family));
   if (stray !== undefined) refuse(ctx.files.site, `decorProducts.shared["${stray}"]`, `no decor row prints this family (${listed(groups)})`);

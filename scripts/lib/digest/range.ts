@@ -193,6 +193,8 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
   if (stray !== undefined) refuse(ctx.files.collected, field, `"${stray}" is not an option of the collection (${listed([...optionIds.keys()])})`);
   const keys = mode === "colours" && surfaces.length > 0 ? row.surfaces : [null];
   const used = new Set<string>();
+  const withheld = new Set(ctx.site.withheld.map((entry) => entry.code));
+  const dropped = new Set<string | null>();
   const rows = keys.map((name) => {
     const surface = name === null ? undefined : surfaces.find((entry) => entry.name === name);
     if (name !== null && surface === undefined) refuse(ctx.files.collected, `${field}.surfaces`, `"${name}" is not a surface of the collection`);
@@ -203,15 +205,19 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
         const code = row.codes[key];
         if (code === undefined) return [];
         used.add(key);
+        if (code !== null && withheld.has(code)) return [];
         return [[optionIds.get(option) ?? option, code] as const];
       }),
     );
+    // A row whose every printed code is withheld is not shown at all.
+    const printed = options.some((option) => row.codes[template.replace("{colour}", option)] !== undefined);
+    if (printed && Object.keys(codes).length === 0) dropped.add(name);
     const note = row.realSize == null ? {} : { note: { el: `Πραγματικό μέγεθος ${row.realSize}`, en: `Real size ${row.realSize}` } };
     return [surface?.id ?? NO_SURFACE, { format: row.size, thickness, codes, ...note }] as const;
   });
   const unused = Object.keys(row.codes).find((key) => !used.has(key));
   if (unused !== undefined) refuse(ctx.files.collected, `${field}.codes`, `"${unused}" names no colour × surface; check the sidecar's codeKey`);
-  return rows;
+  return rows.filter((_, at) => !dropped.has(keys[at] ?? null));
 }
 
 /** The proved image of an option (its first proof), or none: an unproved tie stays untied. */

@@ -284,6 +284,12 @@ export const SiteSidecarSchema = z.strictObject({
     .optional(),
   /** Printed fields of collected.json the record does not show, by path ("collection.year", "products[].versions"), with the reason. */
   leftOut: z.record(z.string(), NonEmpty).default({}),
+  /**
+   * Printed codes the record does not show until a conflict between sources is settled (round 17: Pierre Vive's PV042
+   * and PV057, SensiTerre's brick), each with the conflict: its cell is left out, a size row or decor family left with no
+   * code is dropped, and the note goes to the record's unknown.
+   */
+  withheld: z.array(z.strictObject({ code: NonEmpty, note: NonEmpty })).default([]),
   enquiry: z.array(z.enum(ENQUIRY_TYPES)).min(1, { error: "names at least one request type" }),
   unknown: z.array(NonEmpty).default([]),
   flags: z.array(NonEmpty).default([]),

@@ -358,6 +358,13 @@ describe("decors printed with codes", () => {
     expect(groove?.formats[0]?.codes).toEqual({ alba: "TG01", notte: "TG02", "alba-notte": "TG03", "notte-alba": "TG04" });
   });
 
+  it("leave out a withheld code's row, and a family left with none", () => {
+    const site = (codes: readonly string[]) => edited(DECOR_SIDECAR, (s) => Object.assign(s, { withheld: codes.map((code) => ({ code, note: "Disputed." })) }));
+
+    expect(tile(DECOR_COLLECTED, site(["TG02"])).products[0]?.finishes.map((finish) => finish.id)).toEqual(["alba"]);
+    expect(tile(DECOR_COLLECTED, site(["TS11", "TS12"])).products.map((product) => product.name)).toEqual(["Groove"]);
+  });
+
   it("refuse a row whose colours are not printed together, one beside the other", () => {
     const collected = edited(DECOR_COLLECTED, (c) => Object.assign((c.collection.decors as object[])[0]!, { name: "Groove Alba Rigata Notte" }));
 

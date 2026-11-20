@@ -39,6 +39,18 @@ describe("a tile collection: colours × surfaces × codes", () => {
     });
   });
 
+  it("withholds a disputed code: its cell is left out, a row left with none is dropped, and the reason is in unknown", () => {
+    const withheld = (codes: readonly string[]) => ({ ...TILE_SIDECAR, withheld: codes.map((code) => ({ code, note: `${code}: the two sources print it under different colours.` })) });
+    const one = digestCollection(input(TILE_COLLECTED, withheld(["TS03"]))).collection;
+    const both = digestCollection(input(TILE_COLLECTED, withheld(["TS03", "TS04"]))).collection;
+
+    expect(one.formats.rigata).toEqual([{ format: "5x30 cm - 2”x12”", thickness: 8, codes: { notte: "TS04" } }]);
+    expect(one.unknown).toContain("TS03: the two sources print it under different colours.");
+    expect(both.formats).toEqual({ natural: [{ format: "5x30 cm - 2”x12”", thickness: 8, codes: { alba: "TS01", notte: "TS02" } }] });
+    expect(() => CollectionSchema.parse(both)).not.toThrow();
+    expect(() => digestCollection(input(TILE_COLLECTED, withheld(["TS99"])))).toThrow(/site\.json: withheld\[0\]\.code: "TS99" is printed in no size or decor row/);
+  });
+
   it("ties a material image only to the colour and surfaces the sidecar proves", () => {
     const image = { src: "/media/brand-test/tessera/t-p4-1.webp", swatch: "/media/brand-test/tessera/t-p4-1.webp" };
     expect(tile().collection.material).toEqual({ alba: { natural: image, rigata: image } });
