@@ -90,12 +90,10 @@
 .fb-brand-card .brand-card-logo {
   height: clamp(150px, 15vw, 210px);
 }
-.fb-brand-logo__name {
-  padding: 8px;
-  font-size: var(--t-lead);
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  text-align: center;
+/* Cards sized by their content (A-10): the design's 520 to 550px card and its 285px copy block left about 180px of bare
+   paper in every cell. */
+.fb-brand-directory .brand-card-copy {
+  min-height: 0;
 }
 .fb-brand-card h2 {
   overflow-wrap: break-word;
@@ -122,12 +120,29 @@
     border-left: 1px solid var(--line);
   }
 }
+/* Two across on phones too, with a lower well and the copy at the row step (A-10). */
 @media (max-width: 760px) {
   .fb-brand-directory {
-    grid-template-columns: minmax(0, 1fr);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .fb-brand-directory .brand-card:nth-child(n) {
-    border-left: 1px solid var(--line);
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .fb-brand-directory .brand-card:nth-child(2n + 1) {
+    border-right: 1px solid var(--line);
+  }
+  .fb-brand-card .brand-card-logo {
+    height: 96px;
+    margin: var(--gap-tight);
+  }
+  .fb-brand-directory .brand-card-copy {
+    padding: 0 var(--gap-tight) var(--gap-tight);
+  }
+  .fb-brand-card h2 {
+    margin-top: var(--gap-tight);
+    font-size: var(--t-lead);
   }
 }
 

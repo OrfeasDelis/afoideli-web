@@ -1,6 +1,7 @@
 // The brand directory of the Brands page (section.brand-directory of the design's Brands page): one cell for each brand, three
-// across, with the logo in the contained well (or the name set in type where no logo file exists), the number, the categories the
-// business carries it in, and the name. A cell is a link only where the brand has a page; the others are plain cells.
+// across, with the logo in the contained well, the number, the categories the business carries it in, and the name. A brand
+// without a logo file has no well (A-10): its name is stated once, as the cell's heading, never typed again in an empty well.
+// A cell is a link only where the brand has a page; the others are plain cells.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -23,15 +24,13 @@ function Cell({ brand, index, total }: { readonly brand: DirectoryBrand; readonl
   const t = useTranslations("site.common");
   return (
     <>
-      <div className="brand-card-logo fb-brand-logo" aria-hidden="true">
-        {brand.logo === undefined ? (
-          <span className="fb-brand-logo__name">{brand.name}</span>
-        ) : (
-          // A plain img: the logo files are SVG or PNG of unknown size, drawn contained in the well.
-          // eslint-disable-next-line @next/next/no-img-element
+      {brand.logo === undefined ? null : (
+        <div className="brand-card-logo fb-brand-logo" aria-hidden="true">
+          {/* A plain img: the logo files are SVG or PNG of unknown size, drawn contained in the well. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={brand.logo} alt="" loading="lazy" />
-        )}
-      </div>
+        </div>
+      )}
       <div className="brand-card-copy">
         <div className="brand-card-meta">
           <span>{`${pad2(index + 1)} / ${pad2(total)}`}</span>
