@@ -4,6 +4,7 @@
 // the link and the parentheses that held it: the words are the system's, nothing in them leads anywhere or names a page the site lacks. EnquirySection and ContactView use it.
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
 import type { ConsentPart, EnquiryFormProps } from "@/components/ds/EnquiryForm";
+import type { Locale } from "@/lib/content/constants";
 
 /** Where a link part stood, while the line is put together: a character no consent line holds. */
 const LINK = "\u0000";
@@ -18,4 +19,9 @@ export function consentWithoutLinks(consent: readonly ConsentPart[]): readonly [
 export function prototypeEnquiryFormProps(args: readonly unknown[]): EnquiryFormProps {
   const props = enquiryFormProps(args);
   return { ...props, consent: consentWithoutLinks(props.consent) };
+}
+
+/** The consent line as one sentence, as a form of the prototype shows it in that language: the email quotes it. */
+export function consentSentence(lang: Locale): string {
+  return consentWithoutLinks(enquiryFormProps([{ lang }]).consent).join("");
 }
