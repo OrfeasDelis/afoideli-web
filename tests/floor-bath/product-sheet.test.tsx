@@ -38,9 +38,9 @@ const sheet = (container: HTMLElement): HTMLElement => container.querySelector("
 
 describe("the sheet, one order for every product", () => {
   it.each([
-    ["a product rich in options and files", RICH, ["title", "sheet", "documents", "related", "enquiry"], ["facts", "options", "action"]],
-    ["a product with grouped finishes", GROUPED, ["title", "sheet", "documents", "related", "enquiry"], ["facts", "options", "action"]],
-    ["a product with a single photograph", SINGLE, ["title", "sheet", "documents", "related", "enquiry"], ["facts", "options", "action"]],
+    ["a product rich in options and files", RICH, ["title", "sheet", "documents", "related", "enquiry"], ["facts", "action", "options"]],
+    ["a product with grouped finishes", GROUPED, ["title", "sheet", "documents", "related", "enquiry"], ["facts", "action", "options"]],
+    ["a product with a single photograph", SINGLE, ["title", "sheet", "documents", "related", "enquiry"], ["facts", "action", "options"]],
     ["a minimal record", MINIMAL, ["title", "sheet", "enquiry"], ["facts", "action"]],
   ] as const)("renders %s with only the blocks its record has data for, in the one order", (_, view, page, blocksOfPanel) => {
     const { container } = render(view);

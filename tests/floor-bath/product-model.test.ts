@@ -26,9 +26,9 @@ const t = siteTranslator("el", "site.product");
 
 describe("which blocks and sections a product's sheet shows", () => {
   it.each([
-    ["a product rich in options and files", RICH, { stage: "gallery", panel: ["facts", "options", "action"], sections: ["documents", "related"] }],
-    ["a product with grouped finishes", GROUPED, { stage: "gallery", panel: ["facts", "options", "action"], sections: ["documents", "related"] }],
-    ["a product with a single photograph and few facts", SINGLE, { stage: "single", panel: ["facts", "options", "action"], sections: ["documents", "related"] }],
+    ["a product rich in options and files", RICH, { stage: "gallery", panel: ["facts", "action", "options"], sections: ["documents", "related"] }],
+    ["a product with grouped finishes", GROUPED, { stage: "gallery", panel: ["facts", "action", "options"], sections: ["documents", "related"] }],
+    ["a product with a single photograph and few facts", SINGLE, { stage: "single", panel: ["facts", "action", "options"], sections: ["documents", "related"] }],
     ["a minimal record", MINIMAL, { stage: "pending", panel: ["facts", "action"], sections: [] }],
   ] as const)("plans %s from its record alone, in the one order", (_, view, expected) => {
     const plan = sheetPlan(view, t);

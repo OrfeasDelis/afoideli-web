@@ -12,3 +12,16 @@ test("a packshot on a white ground is multiplied onto the sheet's stage, never d
   const thumb = page.locator(".site-gallery--contain .ad-gallery__thumb img").first();
   await expect(thumb).toHaveCSS("mix-blend-mode", "multiply");
 });
+
+test("the sheet's action stands under the facts, in the first view, and covers none of the finishes (A-05)", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  // The longest column of the Nostromo records: its held action once cut its finish chips in half.
+  await openHydrated(page, "/products/fantini-nostromo-8702z692b-4400z692a");
+  const action = page.locator(".fb-product-action");
+  await expect(action).toHaveCSS("position", "static");
+  const box = await action.boundingBox();
+  const options = await page.locator(".fb-product-options").boundingBox();
+  expect(box && options).toBeTruthy();
+  expect(box!.y + box!.height).toBeLessThanOrEqual(900);
+  expect(box!.y + box!.height).toBeLessThanOrEqual(options!.y);
+});

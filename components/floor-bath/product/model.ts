@@ -15,9 +15,10 @@ import { arrangeFacts, familyOf, gripName, legendLine, primaryRequest, swatchOpt
 
 // ---------------------------------------------------------------- which blocks and sections
 
-/** The blocks of the column beside the photographs, in their one order. */
+/** The blocks of the column beside the photographs, in their one order: the action under the facts, never held over the
+ * options at the window's foot (A-05), so the first view carries it and covers nothing. */
 export type PanelBlock = "facts" | "options" | "action";
-export const PANEL_ORDER: readonly PanelBlock[] = ["facts", "options", "action"];
+export const PANEL_ORDER: readonly PanelBlock[] = ["facts", "action", "options"];
 
 /** The sections under the sheet, in their one order, before the enquiry band. */
 export type SheetSection = "configurator" | "documents" | "related";

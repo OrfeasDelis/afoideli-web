@@ -139,24 +139,6 @@
   }
 }
 
-@media (min-width: 1051px) {
-  /* The action stays the column's last block; while the column runs past the window's foot (a record rich in facts and
-     finishes), it holds at the foot, on the page's ground under a hairline, so the first screen always carries it. */
-  .fb-product-action {
-    position: sticky;
-    bottom: 0;
-    /* Above the chosen swatch's outline, which the system draws outside its chip and so past the column's edges: the
-       ground reaches a step past both edges, under the hairline's length. */
-    z-index: 1;
-    padding-block: 12px;
-    border-top: 1px solid var(--line);
-    background: var(--surface-page);
-    box-shadow:
-      calc(-1 * var(--fb-c-gap)) 0 0 var(--surface-page),
-      var(--fb-c-gap) 0 0 var(--surface-page);
-  }
-}
-
 /* The stage stays in view while the column scrolls only where the window holds the whole stage under the header: at the
    widest page (1560px) the frame, its thumbnails and a two-line caption reach about 780px from the window's top. */
 @media (min-width: 1051px) and (min-height: 800px) {
