@@ -4,8 +4,9 @@
 // lands on a field of its family (scraping/schemas/categories.json, through the sidecar's products.specs), shown under the
 // field's label or the sidecar's, in the family's order, or is left out with the reason; a value keeps its printed form
 // unless the glossary gives its Greek exactly. The sidecar may shorten a type line to the part the source prints, select
-// whole sentences of the description as the summary, choose the slug and the card, and leave labels out per product. A spec
-// printed without a label cannot be named on the page: it is left out, and the record's `unknown` says so.
+// whole sentences of the description as the summary, choose the slug and the card, and leave labels out per product, or a
+// code the collector read short, with the reason in the product's `unknown`. A spec printed without a label cannot be named
+// on the page: it is left out, and the record's `unknown` says so.
 import type { z } from "zod";
 import { DOWNLOAD_TYPES } from "../../../lib/content/constants.ts";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
@@ -119,7 +120,10 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   const field = `products[${index}]`;
   const products = ctx.site.products ?? refuse(ctx.files.site, "products", "give products.imageMode");
   const item = itemOf(ctx, product);
-  const slug = `${ctx.site.slug}-${item.item?.slug ?? slugify(product.code ?? product.name)}`;
+  const codeLeftOut = item.item?.code?.leaveOut;
+  if (codeLeftOut !== undefined && product.code == null) refuse(ctx.files.site, `products.items["${item.key}"].code`, "this product prints no code");
+  const code = codeLeftOut === undefined ? (product.code ?? null) : null;
+  const slug = `${ctx.site.slug}-${item.item?.slug ?? slugify(code ?? product.name)}`;
   const typeEn = item.item?.type ?? product.type;
   if (!product.type.includes(typeEn)) refuse(ctx.files.site, `products.items["${item.key}"].type`, `"${typeEn}" is not in the printed type "${product.type}"`);
   const type = { el: greek(ctx, typeEn), en: typeEn };
@@ -136,6 +140,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   if (cardAt === -1) refuse(ctx.files.site, `products.items["${item.key}"].card`, `"${cardFile}" is not a photograph this product shows`);
   const unknown = [
     ...(unlabelled.length === 0 ? [] : [`${unlabelled.length} printed ${unlabelled.length === 1 ? "value has" : "values have"} no label and ${unlabelled.length === 1 ? "is" : "are"} not shown: ${unlabelled.join(", ")}`]),
+    ...(codeLeftOut === undefined ? [] : [codeLeftOut]),
     ...(item.item?.unknown ?? []),
     ...(ctx.site.copy.greek === "translated" ? [REVIEW] : []),
   ];
@@ -165,7 +170,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
         ...(finish.code == null ? {} : { note: { el: finish.code, en: finish.code } }),
       };
     }),
-    keyFacts: [...(product.code == null ? [] : [{ label: { ...CODE }, value: product.code }]), ...specFacts(ctx, product, index, item)],
+    keyFacts: [...(code === null ? [] : [{ label: { ...CODE }, value: code }]), ...specFacts(ctx, product, index, item)],
     downloads: product.documents.map((document, at) => {
       const title = documentTitle(ctx, document.title);
       return requestDownload(ctx, document, { el: greek(ctx, title), en: title }, `${field}.documents[${at}]`);

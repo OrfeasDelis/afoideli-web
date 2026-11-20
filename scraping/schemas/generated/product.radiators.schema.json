@@ -247,6 +247,36 @@
           "x-label-el": "Τροφοδοσία",
           "x-site": "keyFacts"
         },
+        "power": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Electrical power",
+          "description": "As printed with its unit: the heating element's rating of an electric radiator",
+          "x-label-el": "Ηλεκτρική ισχύς",
+          "x-site": "keyFacts"
+        },
+        "element": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Heating element",
+          "description": "As printed: an electric radiator's heating element, its voltage and its safety devices",
+          "x-label-el": "Θερμαντικό στοιχείο",
+          "x-site": "keyFacts"
+        },
         "connection": {
           "anyOf": [
             {
@@ -344,6 +374,8 @@
         "heatOutput",
         "centreDistance",
         "energy",
+        "power",
+        "element",
         "connection",
         "material",
         "weight",

@@ -1,0 +1,60 @@
+{
+  "id": "tubes-terre-towel-rail-coloured",
+  "slug": "tubes-terre-towel-rail-coloured",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Tubes Radiatori, website",
+      "file": null,
+      "url": "https://www.tubesradiatori.com/en/products/terre/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "TOWEL RAIL with HOOKS - COLOURED finish",
+  "brand": "tubes",
+  "collection": "tubes-terre",
+  "category": "radiators",
+  "type": {
+    "el": "Κρεμάστρα πετσετών με άγκιστρα",
+    "en": "Towel rail with hooks"
+  },
+  "summary": {
+    "el": "Κρεμάστρα πετσετών για το μοντέλο TERRE Electric, παρέχεται ως εξάρτημα",
+    "en": "TOWEL RAIL for TERRE Electric model supplied as an accessory"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "ZATEPS#P xxxx"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "TOWEL RAIL with HOOKS - COLOURED finish, κρεμάστρα πετσετών με άγκιστρα",
+        "en": "TOWEL RAIL with HOOKS - COLOURED finish, towel rail with hooks"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

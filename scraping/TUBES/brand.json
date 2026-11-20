@@ -1,0 +1,22 @@
+{
+  "slug": "tubes",
+  "name": "Tubes",
+  "legal": "Tubes Radiatori S.r.l.",
+  "website": "https://www.tubesradiatori.com",
+  "status": "review",
+  "summary": {
+    "el": "Θερμαντικά σώματα και θερμαινόμενες κρεμάστρες πετσετών της Tubes Radiatori.",
+    "en": "Radiators and heated towel rails by Tubes Radiatori."
+  },
+  "sources": [
+    {
+      "label": "Tubes Radiatori, website, TERRE page: menu and footer",
+      "url": "https://www.tubesradiatori.com/en/products/terre/",
+      "page": "menu: Products Radiators, Heated Towel rails, Plug&Play, Accessories, valves and thermostats; footer: Tubes Radiatori S.r.l."
+    }
+  ],
+  "unknown": [
+    "The brand's history and description are not collected: only the TERRE page and its files were read.",
+    "The site's footer reads «Tubes Radiatori S.r.l.»; the client's brand list writes Tubes, so the record's name is Tubes and the footer's name its legal name."
+  ]
+}

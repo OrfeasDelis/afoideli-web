@@ -1,0 +1,60 @@
+{
+  "id": "tubes-terre-shelf-marble-calacatta-carrara-white",
+  "slug": "tubes-terre-shelf-marble-calacatta-carrara-white",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Tubes Radiatori, website",
+      "file": null,
+      "url": "https://www.tubesradiatori.com/en/products/terre/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "SHELF - MARBLE finish Calacatta Carrara White",
+  "brand": "tubes",
+  "collection": "tubes-terre",
+  "category": "radiators",
+  "type": {
+    "el": "Ράφι",
+    "en": "Shelf"
+  },
+  "summary": {
+    "el": "Παρουσιάζεται εδώ ως εξάρτημα και παραγγέλνεται χωριστά.",
+    "en": "It is shown here as an accessory and must be ordered separately."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "ZATEM# BCO"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "SHELF - MARBLE finish Calacatta Carrara White, ράφι",
+        "en": "SHELF - MARBLE finish Calacatta Carrara White, shelf"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

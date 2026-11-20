@@ -174,6 +174,8 @@ const ProductItem = z.strictObject({
   slug: Slug.optional(),
   /** The photograph its card shows, one of its own. */
   card: NonEmpty.optional(),
+  /** A printed code the collector read short or wrong: not shown, and the reason goes to the product's unknown. */
+  code: z.strictObject({ leaveOut: NonEmpty }).optional(),
   /** Printed labels this product does not show (the reason is in notes). */
   leaveOut: z.array(NonEmpty).default([]),
   unknown: z.array(NonEmpty).default([]),

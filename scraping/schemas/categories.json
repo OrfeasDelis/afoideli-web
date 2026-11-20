@@ -158,8 +158,10 @@
   {
     "id": "radiators",
     "label": { "el": "Θερμαντικά σώματα", "en": "Radiators" },
-    "basis": "proposed",
-    "evidence": ["No supplier radiators have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "basis": "uploaded",
+    "evidence": [
+      "Tubes TERRE, collected 2026-11-14 (scraping/TUBES/TERRE): an electric radiator and its bathroom version, whose page and data sheet print the operation mode, height and width in centimetres (the bathroom width including the towel rail), the heating element's resistance in watts, the heating element and its safety thermostat, the weight and the connection cable, and the glazes with codes; its shelves, towel rails and thermostats are printed as accessories with codes and finishes. No heat output, centre distance, water content, pressure or temperature is printed for this electric model, so those fields stay unconfirmed"
+    ],
     "formats": true,
     "technical": false,
     "scope": false,
@@ -169,6 +171,8 @@
       { "key": "heatOutput", "en": "Heat output", "el": "Θερμική απόδοση", "hint": "As printed with its unit and the temperature difference it is stated for" },
       { "key": "centreDistance", "en": "Connection centre distance", "el": "Απόσταση συνδέσεων", "hint": "As printed with its unit" },
       { "key": "energy", "en": "Energy supply", "el": "Τροφοδοσία", "hint": "As printed: hydronic, electric, dual" },
+      { "key": "power", "en": "Electrical power", "el": "Ηλεκτρική ισχύς", "hint": "As printed with its unit: the heating element's rating of an electric radiator" },
+      { "key": "element", "en": "Heating element", "el": "Θερμαντικό στοιχείο", "hint": "As printed: an electric radiator's heating element, its voltage and its safety devices" },
       { "key": "connection", "en": "Connection", "el": "Σύνδεση", "hint": "As printed" },
       { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed" },
       { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" },

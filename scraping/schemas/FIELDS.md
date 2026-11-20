@@ -204,9 +204,9 @@ Also uses: `scope` (what is included, sold separately, shown).
 
 ### Radiators (`radiators`)
 
-**Basis:** Proposed from the category: no supplier data yet, so a first real record should confirm or change these fields.
+**Basis:** Grounded in records already on the site or scraped from a supplier.
 
-- No supplier radiators have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them
+- Tubes TERRE, collected 2026-11-14 (scraping/TUBES/TERRE): an electric radiator and its bathroom version, whose page and data sheet print the operation mode, height and width in centimetres (the bathroom width including the towel rail), the heating element's resistance in watts, the heating element and its safety thermostat, the weight and the connection cable, and the glazes with codes; its shelves, towel rails and thermostats are printed as accessories with codes and finishes. No heat output, centre distance, water content, pressure or temperature is printed for this electric model, so those fields stay unconfirmed
 
 Also uses: `formats` (size rows with a code per finish).
 
@@ -217,6 +217,8 @@ Also uses: `formats` (size rows with a code per finish).
 | `heatOutput` | Heat output | Θερμική απόδοση | text | As printed with its unit and the temperature difference it is stated for |
 | `centreDistance` | Connection centre distance | Απόσταση συνδέσεων | text | As printed with its unit |
 | `energy` | Energy supply | Τροφοδοσία | text | As printed: hydronic, electric, dual |
+| `power` | Electrical power | Ηλεκτρική ισχύς | text | As printed with its unit: the heating element's rating of an electric radiator |
+| `element` | Heating element | Θερμαντικό στοιχείο | text | As printed: an electric radiator's heating element, its voltage and its safety devices |
 | `connection` | Connection | Σύνδεση | text | As printed |
 | `material` | Material | Υλικό | text | As printed |
 | `weight` | Weight | Βάρος | text | As printed with its unit |

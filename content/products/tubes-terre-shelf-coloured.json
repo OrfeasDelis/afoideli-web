@@ -1,0 +1,101 @@
+{
+  "id": "tubes-terre-shelf-coloured",
+  "slug": "tubes-terre-shelf-coloured",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Tubes Radiatori, website",
+      "file": null,
+      "url": "https://www.tubesradiatori.com/en/products/terre/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "SHELF - COLOURED finish",
+  "brand": "tubes",
+  "collection": "tubes-terre",
+  "category": "radiators",
+  "type": {
+    "el": "Ράφι",
+    "en": "Shelf"
+  },
+  "summary": {
+    "el": "Παρουσιάζεται εδώ ως εξάρτημα και παραγγέλνεται χωριστά.",
+    "en": "It is shown here as an accessory and must be ordered separately."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "matt-shadow-grey",
+      "name": "Matt Shadow Grey",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "722P",
+        "en": "722P"
+      }
+    },
+    {
+      "id": "matt-grey-brown",
+      "name": "Matt Grey-Brown",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "819P",
+        "en": "819P"
+      }
+    },
+    {
+      "id": "matt-grey-white",
+      "name": "Matt Grey White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "902P",
+        "en": "902P"
+      }
+    },
+    {
+      "id": "matt-silk-grey",
+      "name": "Matt Silk Grey",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "704P",
+        "en": "704P"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "ZATEL# xxxx"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "SHELF - COLOURED finish, ράφι",
+        "en": "SHELF - COLOURED finish, shelf"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

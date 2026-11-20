@@ -1,0 +1,86 @@
+{
+  "id": "tubes-terre-bathroom-electric-h140-galvanic-towel-rail",
+  "slug": "tubes-terre-bathroom-electric-h140-galvanic-towel-rail",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Tubes Radiatori, website",
+      "file": null,
+      "url": "https://www.tubesradiatori.com/en/products/terre/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The code is not shown: collected.json holds «tttt yyy», which is the data sheet's text layer, while the sheet's printed table (page 3, TERRE BATHROOM ELECTRIC) reads «TEBG# 1400 tttt PS yyy». It awaits a check against the sheet.",
+    "Its glazes are printed only as «tttt colour code (see TERRE finishes page)» and its towel rail's colour or finish as a code (xxxx, yyy); collected.json lists no finish for it, so its page shows none.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail",
+  "brand": "tubes",
+  "collection": "tubes-terre",
+  "category": "radiators",
+  "type": {
+    "el": "Ηλεκτρικό θερμαντικό σώμα design από αλουμίνιο και τερακότα",
+    "en": "Electric DESIGN radiator in ALUMINIUM and TERRACOTTA"
+  },
+  "summary": {
+    "el": "Ηλεκτρικό θερμαντικό σώμα design από αλουμίνιο και τερακότα",
+    "en": "Electric DESIGN radiator in ALUMINIUM and TERRACOTTA"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις H (cm)",
+        "en": "Dimensions H (cm)"
+      },
+      "value": "140,0"
+    },
+    {
+      "label": {
+        "el": "Διαστάσεις L (cm), μαζί με την κρεμάστρα πετσετών",
+        "en": "Dimensions L (cm), including towel rail"
+      },
+      "value": "26,0"
+    },
+    {
+      "label": {
+        "el": "Ηλεκτρική αντίσταση (Watt)",
+        "en": "Electrical resistance (Watt)"
+      },
+      "value": "500 w"
+    },
+    {
+      "label": {
+        "el": "Βάρος",
+        "en": "Weight"
+      },
+      "value": {
+        "el": "περίπου 30 kg",
+        "en": "weighs about 30 kg"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail, ηλεκτρικό θερμαντικό σώμα design από αλουμίνιο και τερακότα",
+        "en": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail, electric DESIGN radiator in ALUMINIUM and TERRACOTTA"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

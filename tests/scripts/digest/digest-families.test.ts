@@ -452,6 +452,30 @@ describe("a product's printed labels", () => {
   });
 });
 
+describe("a product's code the collector read short", () => {
+  const REASON = "The sheet's text layer gives RV 100; its rendered table prints a longer code.";
+  const withCode = (code: object) => edited(SPEC_SIDECAR, (s) => Object.assign((s.products as unknown as { items: Record<string, object> }).items["RV 100"]!, { code }));
+
+  it("is left out of the key facts, and the product's unknown gives the reason", () => {
+    const product = tap(SPEC_COLLECTED, withCode({ leaveOut: REASON })).products[0]!;
+
+    expect(product.keyFacts.map((fact) => fact.label.en)).not.toContain("Code");
+    expect(product.unknown).toContain(REASON);
+    expect(() => ProductSchema.parse(product)).not.toThrow();
+  });
+
+  it("refuses a code entry for a product that prints none", () => {
+    const collected = edited(SPEC_COLLECTED, (c) => Object.assign(c.products[0]!, { code: null }));
+    const site = edited(withCode({ leaveOut: REASON }), (s) => {
+      const items = (s.products as unknown as { items: Record<string, object> }).items;
+      Object.assign(items, { [(collected.products[0] as { name: string }).name]: items["RV 100"] });
+      delete items["RV 100"];
+    });
+
+    expect(() => tap(collected, site)).toThrow(/site\.json: products\.items\[".+"\]\.code: this product prints no code/);
+  });
+});
+
 describe("a product's file whose collected title carries the collector's remark", () => {
   const collected = edited(FAMILY_COLLECTED, (c) => Object.assign(c.products[0]!.documents[0]!, { title: "Data sheet (same file as the catalogue)" }));
 
