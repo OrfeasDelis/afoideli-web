@@ -606,6 +606,11 @@
     },
     "categories": {
       "accessories": "Accessories"
+    },
+    "error": {
+      "title": "The page did not load",
+      "deck": "An error occurred while loading the page. Try again, or go back to the home page.",
+      "retry": "Try again"
     }
   }
 }
