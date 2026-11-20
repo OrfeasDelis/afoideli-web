@@ -55,6 +55,9 @@ async function visitor(browser: Browser, options: { readonly scripts?: boolean }
     baseURL: server.baseURL,
     javaScriptEnabled: options.scripts ?? true,
     extraHTTPHeaders: { "x-forwarded-for": `198.51.100.${address}` },
+    // The page scrolls smoothly (floor-bath.css), which keeps a control moving while Playwright scrolls to it again and
+    // again; the site turns smooth scrolling off for reduced motion.
+    reducedMotion: "reduce",
   });
   return context.newPage();
 }
@@ -66,12 +69,12 @@ async function open(page: Page, path: string, scripts = true): Promise<void> {
 
 async function fill(page: Page, words: Messages, fields: { readonly name: string; readonly email: string; readonly message: string }): Promise<void> {
   const form = page.locator("#enquiry form");
+  // A record's compact band (A-06) shows its fields once a request type is chosen.
+  if ((await form.locator(".site-enquiry__fields").isHidden()) === true) await form.locator(".ad-choice").first().click();
   await form.getByLabel(words.tpl.enquiryForm.name ?? "", { exact: true }).fill(fields.name);
   await form.getByLabel(words.tpl.enquiryForm.email ?? "", { exact: true }).fill(fields.email);
   await form.locator("textarea[name='message']").fill(fields.message);
-  const consent = form.locator("input[name='consent']");
-  await consent.scrollIntoViewIfNeeded();
-  await consent.check();
+  await form.locator("input[name='consent']").check();
 }
 
 /** The last message the fake mail server received: its headers as written and its body as the owner reads it. */
@@ -189,5 +192,33 @@ test("the saved list reaches the request: Contact attaches each saved item, and 
   await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(EL.site.enquiry.sentTitle ?? "", ANSWER);
   const sent = lastMail();
   expect(sent.body).toContain(`Από τη λίστα επιλογών:\r\n- Ceramica Cielo Back to wall one hole bidet (http://localhost:${PORT}/products/ceramica-cielo-enjoy-ejbi)\r\n`);
+  await page.context().close();
+});
+
+test("a record's band is compact: closed, it is what the request is about and the four types; the head's link lands on it open (A-06)", async ({ browser }) => {
+  const page = await visitor(browser);
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await open(page, "/products/fantini-nostromo-24028436");
+  const band = page.locator("#enquiry");
+  await expect(band.locator(".site-enquiry__fields")).toBeHidden();
+  await expect(band.locator(".ad-choice")).toHaveCount(4);
+  const closed = await band.boundingBox();
+  expect(closed?.height ?? 0).toBeLessThan(340);
+
+  await page.locator("main a[href='#enquiry']").first().click();
+  await expect(band.locator("input[name='type'][value='info']")).toBeChecked();
+  await expect(band.locator("input[name='type'][value='info']")).toBeFocused();
+  await expect(band.locator(".site-enquiry__fields")).toBeVisible();
+  await expect(band.getByLabel(EL.tpl.enquiryForm.name ?? "", { exact: true })).toBeVisible();
+  await page.context().close();
+});
+
+test("without the page's scripts the compact band opens on a request type chosen", async ({ browser }) => {
+  const page = await visitor(browser, { scripts: false });
+  await open(page, "/collections/kronos-kore", false);
+  const band = page.locator("#enquiry");
+  await expect(band.locator(".site-enquiry__fields")).toBeHidden();
+  await band.locator(".ad-choice").nth(1).click();
+  await expect(band.locator(".site-enquiry__fields")).toBeVisible();
   await page.context().close();
 });

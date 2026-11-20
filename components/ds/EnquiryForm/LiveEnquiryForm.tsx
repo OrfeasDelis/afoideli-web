@@ -10,7 +10,10 @@
 //     their ids;
 //   - the caption beside the button says that nothing is sent only where the site has no mail settings;
 //   - the demonstration's result is replaced by the answer's notice (ResultNotice), which tells the truth.
-// The consent line is the site's (EnquirySiteProvider) when content holds one, else the props'.
+// The consent line is the site's (EnquirySiteProvider) when content holds one, else the props'. The compact band of a
+// record's page (A-06) puts what the request is about before the request types, keeps its title for assistive technology
+// only (the band's heading stands beside it), and holds every field after the types in one group, which its stylesheet
+// shows once a type is chosen.
 import { useTranslations } from "next-intl";
 import { useId, useRef, type ReactElement } from "react";
 import { ATTACHMENT_LIMITS, FIELD_LIMITS } from "@/lib/mail/rules";
@@ -51,59 +54,75 @@ export function LiveEnquiryForm(props: LiveEnquiryFormProps): ReactElement {
   const { state, result } = form;
   const values = result.values;
   const id = (part: string): string => partId(formId, part);
+  const compact = live.compact === true;
+  const types = <RequestTypes chosen={state.type} onChoose={form.chooseType} firstId={id("type")} />;
+  const context = (
+    <ContextField
+      items={state.context}
+      emptied={state.emptied}
+      listRef={contextRef}
+      onRemove={form.remove}
+      {...(state.leftOut > 0 ? { note: words("itemsLeftOut", { max: ATTACHMENT_LIMITS.items, count: state.leftOut }) } : {})}
+      {...(compact ? { className: "site-enquiry__about" } : {})}
+    />
+  );
   return (
-    <form className="ad-form" action={form.formAction} noValidate aria-labelledby={id("title")} onSubmit={form.submit} ref={formRef}>
+    <form
+      className={compact ? "ad-form site-enquiry--compact" : "ad-form"}
+      action={form.formAction}
+      noValidate
+      aria-labelledby={id("title")}
+      onSubmit={form.submit}
+      ref={formRef}
+    >
       <FormErrorSummary links={state.summary} shown={state.summaryShown} summaryRef={summaryRef} fieldId={(field) => id(controlPart(field))} onFollow={form.follow} />
-      <h2 className="ad-h2" id={id("title")} tabIndex={-1} ref={titleRef}>
+      <h2 className={compact ? "ad-sr" : "ad-h2"} id={id("title")} tabIndex={-1} ref={titleRef}>
         {title ?? t("defaultTitle")}
       </h2>
-      <RequestTypes chosen={state.type} onChoose={form.chooseType} firstId={id("type")} />
-      <ContextField
-        items={state.context}
-        emptied={state.emptied}
-        listRef={contextRef}
-        onRemove={form.remove}
-        {...(state.leftOut > 0 ? { note: words("itemsLeftOut", { max: ATTACHMENT_LIMITS.items, count: state.leftOut }) } : {})}
-      />
+      {compact ? context : types}
+      {compact ? types : context}
       <CarriedFields lang={live.lang} token={form.token} items={state.context} trapId={id("website")} />
-      <SelectFields
-        roomId={id("room")}
-        roleId={id("role")}
-        showrooms={showrooms}
-        showroom={state.showroom}
-        onShowroomChange={form.chooseShowroom}
-        live={{ role: values?.role ?? "", showroomState: fieldState(state, "showroom"), roleState: fieldState(state, "role") }}
-      />
-      <div className="ad-form__row ad-form__row--2">
-        <TextField id={id("name")} name="name" label={t("name")} autoComplete="name" maxLength={FIELD_LIMITS.name} defaultValue={values?.name ?? ""} check={form.check("name")} />
-        <TextField
-          id={id("email")}
-          name="email"
-          type="email"
-          label={t("email")}
-          hint={t("emailHint")}
-          autoComplete="email"
-          maxLength={FIELD_LIMITS.email}
-          defaultValue={values?.email ?? ""}
-          check={form.check("email")}
+      {/* The fields: in the compact band, shown once a request type is chosen (styles/floor-bath/enquiry.css). */}
+      <div className="site-enquiry__fields">
+        <SelectFields
+          roomId={id("room")}
+          roleId={id("role")}
+          showrooms={showrooms}
+          showroom={state.showroom}
+          onShowroomChange={form.chooseShowroom}
+          live={{ role: values?.role ?? "", showroomState: fieldState(state, "showroom"), roleState: fieldState(state, "role") }}
         />
+        <div className="ad-form__row ad-form__row--2">
+          <TextField id={id("name")} name="name" label={t("name")} autoComplete="name" maxLength={FIELD_LIMITS.name} defaultValue={values?.name ?? ""} check={form.check("name")} />
+          <TextField
+            id={id("email")}
+            name="email"
+            type="email"
+            label={t("email")}
+            hint={t("emailHint")}
+            autoComplete="email"
+            maxLength={FIELD_LIMITS.email}
+            defaultValue={values?.email ?? ""}
+            check={form.check("email")}
+          />
+        </div>
+        <div className="ad-form__row ad-form__row--2">
+          <TextField id={id("phone")} name="phone" type="tel" label={t("phone")} autoComplete="tel" optional maxLength={FIELD_LIMITS.phone} defaultValue={values?.phone ?? ""} check={form.check("phone")} />
+          <TextField id={id("area")} name="area" label={t("area")} optional maxLength={FIELD_LIMITS.area} defaultValue={values?.area ?? ""} check={form.check("area")} />
+        </div>
+        <TextField
+          id={id("message")}
+          name="message"
+          label={t("message")}
+          multiline
+          optional
+          maxLength={FIELD_LIMITS.message}
+          defaultValue={values?.message ?? message ?? ""}
+          check={form.check("message")}
+        />
+        <ConsentField id={id("consent")} consent={consent} check={form.check("consent")} defaultChecked={values?.consent ?? false} />
+        <SubmitRow busy={state.busy} note={live.sending ? null : words("offNote")} />
       </div>
-      <div className="ad-form__row ad-form__row--2">
-        <TextField id={id("phone")} name="phone" type="tel" label={t("phone")} autoComplete="tel" optional maxLength={FIELD_LIMITS.phone} defaultValue={values?.phone ?? ""} check={form.check("phone")} />
-        <TextField id={id("area")} name="area" label={t("area")} optional maxLength={FIELD_LIMITS.area} defaultValue={values?.area ?? ""} check={form.check("area")} />
-      </div>
-      <TextField
-        id={id("message")}
-        name="message"
-        label={t("message")}
-        multiline
-        optional
-        maxLength={FIELD_LIMITS.message}
-        defaultValue={values?.message ?? message ?? ""}
-        check={form.check("message")}
-      />
-      <ConsentField id={id("consent")} consent={consent} check={form.check("consent")} defaultChecked={values?.consent ?? false} />
-      <SubmitRow busy={state.busy} note={live.sending ? null : words("offNote")} />
       <ResultNotice result={result} shown={form.noticeShown} noticeRef={noticeRef} />
     </form>
   );

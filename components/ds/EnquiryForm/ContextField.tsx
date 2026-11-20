@@ -17,12 +17,14 @@ export interface ContextFieldProps {
   readonly onRemove: (id: string, index: number) => void;
   /** A line under the chips; the system's form has none. */
   readonly note?: string;
+  /** A class beside the field's own, for the site's compact band, which sets the label beside the chips. */
+  readonly className?: string;
 }
 
-export function ContextField({ items, emptied, listRef, onRemove, note }: ContextFieldProps): ReactElement {
+export function ContextField({ items, emptied, listRef, onRemove, note, className }: ContextFieldProps): ReactElement {
   const t = useTranslations("tpl.enquiryForm");
   return (
-    <div className="ad-field">
+    <div className={className === undefined ? "ad-field" : `ad-field ${className}`}>
       <p className="ad-field__label">{t("about")}</p>
       <ul className="ad-chiprow" ref={listRef}>
         {items.length === 0 ? (

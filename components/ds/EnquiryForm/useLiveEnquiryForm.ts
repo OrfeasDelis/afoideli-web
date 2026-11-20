@@ -13,6 +13,11 @@
 // An enquiry action's prefill attaches what it carries as a choice made on the page and moves focus to the title. On
 // Contact the form attaches the saved list (R-27) once the list is read from storage, and follows it while the page is
 // open; an item the visitor removes from the request stays in the list, and a request sent leaves the list as it is.
+// The compact band (A-06) starts with no request type chosen, and its fields show once one is (styles/floor-bath/
+// enquiry.css, from the checked radio, so that it works without scripts too). Choosing a type moves no focus (WCAG 3.2.2:
+// arrow keys move through the types, and a change of focus on each would be a change of context). Following one of the
+// page's own enquiry links (#enquiry: the head's «Ζητήστε πληροφορίες», a document's «Αίτημα») chooses the page's type,
+// so the band lands open, and moves focus to the chosen type; a page opened at #enquiry opens the band too.
 import {
   useActionState,
   useEffect,
@@ -82,13 +87,14 @@ function asKind(items: readonly EnquiryContextItem[] | undefined, kind: NonNulla
 }
 
 /** The first state: the page's, or, on a page rendered after a submit made without scripts, the answer's. */
-function startingState(init: EnquiryFormInit, result: EnquiryResult, words: ProblemWords): EnquiryFormState {
+function startingState(init: EnquiryFormInit, result: EnquiryResult, words: ProblemWords, compact: boolean): EnquiryFormState {
   const values = result.values;
   const type = values !== undefined && (["info", "samples", "project", "showroom"] as const).find((one) => one === values.type);
   const first = initialEnquiryFormState({
     ...init,
     context: asKind(init.context, "page"),
     checked: LIVE_CHECKED,
+    ...(compact ? { type: null } : {}),
     ...(type ? { type } : {}),
     ...(values?.showroom ? { showroom: values.showroom } : {}),
   });
@@ -119,7 +125,8 @@ export function useLiveEnquiryForm(init: EnquiryFormInit, live: EnquiryLive, for
   // calls the action itself and keeps the answer below, so that a call that fails on the way reads as not sent.
   const [served, formAction] = useActionState(live.action, IDLE, LIVE_PERMALINK);
   const words = useProblemWords();
-  const [state, dispatch] = useReducer(reduceEnquiryForm, undefined, () => startingState(init, served, words));
+  const compact = live.compact === true;
+  const [state, dispatch] = useReducer(reduceEnquiryForm, undefined, () => startingState(init, served, words, compact));
   const [result, setResult] = useState<EnquiryResult>(served);
   const [token, setToken] = useState(served.token ?? live.token);
   /** When the token the form holds was received, in the browser's time. */
@@ -148,7 +155,7 @@ export function useLiveEnquiryForm(init: EnquiryFormInit, live: EnquiryLive, for
     }
     if (answer.outcome === "sent") {
       formRef.current?.reset();
-      dispatch({ kind: "reset", init: { ...init, context: asKind(init.context, "page") } });
+      dispatch({ kind: "reset", init: { ...init, context: asKind(init.context, "page"), ...(compact ? { type: null } : {}) } });
     }
     focusLater(() => noticeRef.current);
   });
@@ -164,10 +171,28 @@ export function useLiveEnquiryForm(init: EnquiryFormInit, live: EnquiryLive, for
     dispatch({ kind: "saved", items: saved.items.flatMap((item) => savedContextItem(item) ?? []) });
   }, [live.attachSaved, saved.items]);
 
+  /** The radio of the chosen request type, where focus goes when the compact band opens at a link. */
+  const chosenType = (): HTMLInputElement | null => formRef.current?.querySelector<HTMLInputElement>('input[name="type"]:checked') ?? null;
+
   useEnquiryPrefill((request) => {
     dispatch({ kind: "prefill", prefill: { ...request, context: asKind(request.context, "choice") }, showrooms: init.showrooms });
-    if (request.focus === true) focusLater(() => titleRef.current);
+    if (request.focus === true) focusLater(() => (compact ? chosenType() : titleRef.current));
   });
+
+  const pageType = init.type ?? "info";
+  const openAtLink = useEffectEvent((event: globalThis.MouseEvent) => {
+    const link = event.target instanceof Element ? event.target.closest("a[href]") : null;
+    if (!(link instanceof HTMLAnchorElement) || link.hash !== LIVE_PERMALINK || link.pathname !== window.location.pathname) return;
+    dispatch({ kind: "open", type: pageType });
+    focusLater(chosenType);
+  });
+  useEffect(() => {
+    if (!compact) return undefined;
+    if (window.location.hash === LIVE_PERMALINK) dispatch({ kind: "open", type: pageType });
+    const onClick = (event: globalThis.MouseEvent): void => openAtLink(event);
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, [compact, pageType]);
 
   const send = (data: FormData): void => {
     timer.current = null;

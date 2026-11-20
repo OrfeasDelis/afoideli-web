@@ -80,4 +80,9 @@ export interface EnquiryLive {
   readonly lang: Locale;
   /** Attaches the saved list's items, each a removable chip (Contact, R-27). */
   readonly attachSaved?: boolean;
+  /**
+   * The compact band of a record's page (A-06): what the request is about and the four request types first, none
+   * chosen; the fields show once a type is chosen, or the page's own type when one of its enquiry links is followed.
+   */
+  readonly compact?: boolean;
 }

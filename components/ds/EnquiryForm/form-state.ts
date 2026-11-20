@@ -65,6 +65,8 @@ export type FieldMessages = Readonly<Partial<Record<EnquiryField, string | null>
 
 export type EnquiryFormAction =
   | { readonly kind: "type"; readonly type: EnquiryType }
+  /** Chooses the type only when none is chosen yet: the compact band opening at its page's link. */
+  | { readonly kind: "open"; readonly type: EnquiryType }
   | { readonly kind: "showroom"; readonly showroom: string }
   | { readonly kind: "remove"; readonly id: string }
   | { readonly kind: "prefill"; readonly prefill: EnquiryPrefill; readonly showrooms: readonly EnquiryShowroom[] }
@@ -167,6 +169,8 @@ export function reduceEnquiryForm(state: EnquiryFormState, action: EnquiryFormAc
   switch (action.kind) {
     case "type":
       return { ...state, type: action.type };
+    case "open":
+      return state.type === null ? { ...state, type: action.type } : state;
     case "showroom":
       return { ...state, showroom: action.showroom };
     case "remove":
