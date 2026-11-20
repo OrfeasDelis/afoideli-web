@@ -134,3 +134,68 @@ The pages show the products in a 3D configurator and display no product photogra
 | treemme-aurelia-rwit-2ca5-cc-01.json | RWIT 2CA5 CC 01 | scraping/TREEMME/AURELIA/images/aurelia-rwit-2ca5-cc-01__6509c85d2e2b8.jpg | not stated (not displayed on the page) | not stated | JSON-LD «image» of the Product whose «sku» is «RWIT 2CA5 CC 01» on the record's source page. Drawing on disk: data-sheet-rwit-2ca5-cc-01.pdf («CODE ART. RWIT2CA5CC01_I01») |
 | treemme-aurelia-rwit-2cd7-cc-01.json | RWIT 2CD7 CC 01 | scraping/TREEMME/AURELIA/images/aurelia-rwit-2cd7-cc-01__650ab0f671e73.jpg | not stated (not displayed on the page) | not stated | JSON-LD «image» of the Product whose «sku» is «RWIT 2CD7 CC 01» on the record's source page. Drawing on disk: data-sheet-rwit-2cd7-cc-01.pdf («CODE ART. RWIT2CD7CC01_I01») |
 | treemme-aurelia-rwit-8a46-cc-03.json | RWIT 8A46 CC 03 | scraping/TREEMME/AURELIA/images/aurelia-rwit-8a46-cc-03__650ae1c5db5bf.jpg | not stated (not displayed on the page) | not stated | JSON-LD «image» of the Product whose «sku» is «RWIT 8A46 CC 03» on the record's source page. Drawing on disk: data-sheet-rwit-8a46-cc-03.pdf («CODE ART. RWIT8A46CC03_I01») |
+
+## 2. Opening photographs (A-15) and Kronos Crush and Giant (A-29)
+
+robots.txt for the hosts in this section: www.fantini.it closes only the `/…/account` paths; res.cloudinary.com (Fantini's file
+host) has no active rule; www.zucchettidesign.it allows everything; assets.zucchettidesign.it (Zucchetti's file host) has none
+(404, fetch.py allows); kronosceramiche.com closes only `/wp-admin/`.
+
+### Fantini Nostromo (needed: the opener at 2400 px or wider; found: its own source at 2560 px, and three alternatives)
+
+The current opener `public/media/fantini/nostromo/hero.webp` (1200×600) is not a small source: the import cut it from a 2560×1600 photograph at 1200×600 (`scripts/lib/scraped/fantini-nostromo.ts`, `hero.width`/`height`). That source is not on this machine, so it is listed again, under the earlier collector's own path, with the earlier download's size and checksum as the check. The listed addresses are the untransformed originals on Fantini's Cloudinary account (the pages show transformed copies: the concept page's srcset reaches w_2560, the gallery's w_650).
+
+| Role | Manifest target | Pixel size (earlier download) | Proof |
+|---|---|---|---|
+| the source of the site's current opener | scraping/FANTINI/NOSTROMO/images/series/concept-00-24299-FTI-CGS-NOSTROMO-N1-01-co-o_result.jpg | 2560×1600 | https://www.fantini.it/en-ww/serie/nostromo/concept; sha256 5430b4a9beee9769…, 704963 bytes |
+| an alternative landscape opener | scraping/FANTINI/NOSTROMO/images/series/gallery-34-NOSTROMO_APERTURA_02_8083_02_9231_02_G481BM585A_02_8051-_SANTI-CALECA_2017-aspect-ratio-3-2.jpg | 2560×1707 | https://www.fantini.it/en-ww/serie/nostromo/gallery; sha256 968943d07c758b1e…, 817002 bytes |
+| an alternative landscape opener | scraping/FANTINI/NOSTROMO/images/series/gallery-21-NOSTROMO_P5_P6_Q7_Q8_VANESSA_2021.jpg | 2560×1707 | https://www.fantini.it/en-ww/serie/nostromo/gallery; sha256 862e71e66942f59e…, 3311034 bytes |
+| an alternative landscape opener | scraping/FANTINI/NOSTROMO/images/series/gallery-14-NOSTROMO_02_13_29_E904WF_SANTI-CALECA-2017.jpg | 2560×1707 | https://www.fantini.it/en-ww/serie/nostromo/gallery; sha256 32297b7d56f3999c…, 3458495 bytes |
+
+### Zucchetti Octo X (needed: 2400 px or wider; found: the opener's photograph at 3000×1500, and one alternative)
+
+| Role | Manifest target | Pixel size (page data) | Proof |
+|---|---|---|---|
+| very probably the source of the site's current opener | scraping/ZUCCHETTI/OCTO-X/images/Zucchetti-OctoX-ZOX5515.XP31-ZOX5516.XP41.jpg | 3000×1500 | title in the page's image data: «Zucchetti Octo X ZOX5515 XP31 ZOX5516 XP41»; no alt or caption |
+| an alternative opener | scraping/ZUCCHETTI/OCTO-X/images/Zucchetti-OctoX.jpg | 3000×2500 | title in the page's image data: «Zucchetti Octo X»; no alt or caption |
+
+### Kronos Crush and Giant (A-29): what Kronos's own pages offer
+
+`scraping/KRONOS/*/images/` does not exist on this machine; the records were built from the «Kore & More» journal (`KoreMore.pdf`, collected, also linked from kronosceramiche.com). Kronos's website has **no Crush or Giant page**: the home page's links, the Large Slabs («maxi»), Crafted Edges (Heritage, Vintage, Spakko; not Crush) and Nativa pages never name them; Nativa shows the Aurum and Lapillo surfaces in other formats, which are not Crush or Giant. The «Kore & More» page names Giant once in its text and shows 34 uncaptioned photographs in two galleries. They are listed so that one matching a captioned journal photograph can be found; none is tied to Crush or Giant, and none may be used on those pages without that match.
+
+| Gallery | File | Manifest target | Proof |
+|---|---|---|---|
+| first gallery | Kore-More_18.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_18.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_19.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_19.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_20.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_20.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_1.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_1.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_2.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_2.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_3.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_3.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_4.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_4.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_5.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_5.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_6.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_6.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_7.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_7.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_8.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_8.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_9.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_9.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_10.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_10.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_11.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_11.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_12.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_12.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_13.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_13.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_14.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_14.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_15.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_15.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_16.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_16.webp | none: alt is the file name, no caption |
+| first gallery | Kore-More_17.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_17.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_12-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_12-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_13-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_13-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_14-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_14-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_1-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_1-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_2-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_2-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_3-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_3-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_4-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_4-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_5-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_5-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_6-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_6-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_7-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_7-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_8-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_8-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_9-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_9-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_10-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_10-collection.webp | none: alt is the file name, no caption |
+| second gallery | Kore-More_11-collection.webp | scraping/KRONOS/KORE-MORE/images/Kore-More_11-collection.webp | none: alt is the file name, no caption |
