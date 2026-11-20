@@ -62,6 +62,18 @@ describe("Octo X's collection page", () => {
     expect(hasCollectionPage(SLUG)).toBe(true);
   });
 
+  it("holds the configurator after the products, as Itaca's page does, in both languages (D-09)", async () => {
+    for (const [locale, title] of [["el", "Επιλέξτε μοντέλο και φινίρισμα"], ["en", null]] as const) {
+      const page = (await CollectionRoute({ params: Promise.resolve({ locale, collection: SLUG }) })) as ReactElement;
+      const { container } = renderClient(page, { locale });
+      const configurator = container.querySelector("#configurator") as HTMLElement;
+      expect(configurator.querySelector(".site-config")).not.toBeNull();
+      if (title !== null) expect(within(configurator).getByRole("heading", { level: 2, name: title })).toBeInTheDocument();
+      expect(container.querySelector("#products")?.compareDocumentPosition(configurator)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+      cleanup();
+    }
+  });
+
   it("is where the collection's card leads, in the listings and on the brand page", async () => {
     const record = await getCollection("el", SLUG);
     if (record === null) throw new Error("no Octo X record");
