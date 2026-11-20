@@ -116,8 +116,11 @@ The digest step turns a collection folder into the site's records with no code p
 - `data/site.json`, the sidecar, hand-written: only what the facts cannot give.
 - `<BRAND>/brand.json`, once per brand folder: the brand's slug, its name as the maker writes it, its legal name, web
   site, the `status` of every record of the brand (`review` until rights and copy are confirmed), its summary in both
-  languages, its sources, and `documents`: a document's file name and its one copy in the brand folder, for collections
-  that cite it without holding it (`"KoreMore.pdf": "CRUSH/documents/KoreMore.pdf"`).
+  languages, its sources (each may carry `retrieved`, the date it was read; a collection's digest dates an undated one by
+  its own retrieval), and `documents`: a document's file name and its one copy in the brand folder, for collections
+  that cite it without holding it (`"KoreMore.pdf": "CRUSH/documents/KoreMore.pdf"`). A collection's digest writes the
+  brand record only when there is none; after the brand file is rewritten, `npm run digest -- --brand scraping/<BRAND>`
+  rewrites the record from it alone (every source then carries `retrieved`).
 - `schemas/categories.json`: each family's fields, onto which a product's printed labels land (`products.specs` below).
 - The extracted text of each collected document (`textFile`): a correction of a technical value must be printed there or
   in `collected.json`.

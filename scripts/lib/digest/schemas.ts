@@ -293,7 +293,18 @@ export const BrandSidecarSchema = z.strictObject({
   summary: Copy,
   /** A document's file name and its one copy in the brand folder, for collections that cite it without holding it. */
   documents: z.record(z.string(), NonEmpty).default({}),
-  sources: z.array(z.strictObject({ label: NonEmpty, document: NonEmpty.optional(), url: HttpUrl.optional(), page: NonEmpty.optional() })).min(1, { error: "names at least one source" }),
+  sources: z
+    .array(
+      z.strictObject({
+        label: NonEmpty,
+        document: NonEmpty.optional(),
+        url: HttpUrl.optional(),
+        page: NonEmpty.optional(),
+        /** The date the source was read; a collection's digest dates an undated one by its own retrieval. */
+        retrieved: z.iso.date({ error: "must be a date written YYYY-MM-DD" }).optional(),
+      }),
+    )
+    .min(1, { error: "names at least one source" }),
   unknown: z.array(NonEmpty).default([]),
 });
 export type BrandSidecar = z.output<typeof BrandSidecarSchema>;

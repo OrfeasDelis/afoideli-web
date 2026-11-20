@@ -11,11 +11,14 @@
 // Nothing else is touched. Supplier pictures are review material: every record holds rights "review".
 //
 // Usage: node scripts/digest-collected.ts scraping/<BRAND>/<COLLECTION>   (npm run digest -- scraping/KRONOS/KORE)
+//        node scripts/digest-collected.ts --brand scraping/<BRAND>         rewrites content/brands/<brand>.json from the
+//        brand folder's brand.json alone (after the brand file is rewritten); every source must carry its date.
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import sharp from "sharp";
 import { BrandSchema, CollectionSchema, ProductSchema } from "../lib/content/schemas/records.ts";
+import { brandRecordOf } from "./lib/digest/brand.ts";
 import { digestCollection, type Digest, type FamilyField, type TaxonomyCategory } from "./lib/digest/digest.ts";
 import { MAX_SIDE, type PictureJob } from "./lib/digest/media.ts";
 import { relativePaths } from "./lib/digest/paths.ts";
@@ -28,6 +31,13 @@ const WEBP_QUALITY = 82;
 export function collectionFolder(argument: string): string {
   const folder = argument.replace(/\\/g, "/").replace(/^\.\//, "").replace(/\/+$/, "");
   if (!/^scraping\/[^/]+\/[^/]+$/.test(folder)) throw new DigestError(`${argument}: give a collection folder, scraping/<BRAND>/<COLLECTION>`);
+  return folder;
+}
+
+/** The brand folder an argument names: scraping/<BRAND>. */
+export function brandFolder(argument: string): string {
+  const folder = argument.replace(/\\/g, "/").replace(/^\.\//, "").replace(/\/+$/, "");
+  if (!/^scraping\/[^/]+$/.test(folder)) throw new DigestError(`${argument}: give a brand folder, scraping/<BRAND>`);
   return folder;
 }
 
@@ -170,7 +180,23 @@ export async function digestFolder(argument: string, sidecar = "site.json"): Pro
   return { collection: collection.slug, brandWritten, products: products.length, pictures: digest.pictures.length, removed: [...oldPictures, ...oldProducts] };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+/** Rewrites a brand's record from its brand.json alone, checked first; returns the file written. */
+export function digestBrand(argument: string): string {
+  const folder = brandFolder(argument);
+  const brand = BrandSchema.parse(brandRecordOf(parseBrandSidecar(readJson(`${folder}/brand.json`), `${folder}/brand.json`), folder, null));
+  const file = `content/brands/${brand.slug}.json`;
+  writeJson(file, brand);
+  return file;
+}
+
+if (process.argv[1] && process.argv[2] === "--brand" && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  try {
+    console.log(`digest --brand: ${digestBrand(process.argv[3] ?? "")} rewritten\n  next: npm run content:check`);
+  } catch (error) {
+    console.error(error instanceof DigestError ? error.message : error);
+    process.exitCode = 1;
+  }
+} else if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const argument = process.argv[2];
   if (argument === undefined) {
     console.error("usage: node scripts/digest-collected.ts scraping/<BRAND>/<COLLECTION>   (npm run digest -- scraping/<BRAND>/<COLLECTION>)");

@@ -6,6 +6,7 @@
 import type { z } from "zod";
 import type { BrandSchema, CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { contextOf, documentPath, listed, pageReference, type Context, type DigestInput } from "./context.ts";
+import { brandRecordOf } from "./brand.ts";
 import { mapDecorProducts } from "./decor-products.ts";
 import { checkLeftOut } from "./leftout.ts";
 import { mapMedia, uniqueJobs, type PictureJob } from "./media.ts";
@@ -104,28 +105,7 @@ function collectionSources(ctx: Context): readonly Source[] {
 }
 
 function brandRecord(ctx: Context): SiteBrand {
-  const { brand } = ctx;
-  return {
-    id: brand.slug,
-    slug: brand.slug,
-    status: brand.status,
-    sources: brand.sources.map((source, index) => {
-      const mapped = source.document === undefined ? null : brand.documents[source.document];
-      if (mapped === undefined) refuse(ctx.files.brand, `sources[${index}].document`, `"${source.document}" is not one of the brand's documents (${listed(Object.keys(brand.documents))})`);
-      return {
-        label: source.label,
-        file: mapped === null ? null : `${ctx.input.brandFolder}/${mapped}`,
-        ...(source.url === undefined ? {} : { url: source.url }),
-        ...(source.page === undefined ? {} : { page: source.page }),
-        retrieved: ctx.collected.retrieved,
-      };
-    }),
-    ...(brand.unknown.length === 0 ? {} : { unknown: [...brand.unknown] }),
-    name: brand.name,
-    ...(brand.legal === undefined ? {} : { legal: brand.legal }),
-    ...(brand.website === undefined ? {} : { website: brand.website }),
-    summary: brand.summary,
-  };
+  return brandRecordOf(ctx.brand, ctx.input.brandFolder, ctx.collected.retrieved);
 }
 
 /** The sidecar's words, checked: two sentences of introduction at most, no prestige, no measure the source does not print. */
