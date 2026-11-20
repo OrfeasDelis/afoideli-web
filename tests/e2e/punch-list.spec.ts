@@ -25,3 +25,24 @@ test("the sheet's action stands under the facts, in the first view, and covers n
   expect(box!.y + box!.height).toBeLessThanOrEqual(900);
   expect(box!.y + box!.height).toBeLessThanOrEqual(options!.y);
 });
+
+test("a size that prints its own unit is listed once with it, never «cm cm»", async ({ page }) => {
+  for (const path of ["/collections/florim-glam-luxe", "/en/collections/florim-glam-luxe", "/collections/kronos-kore"]) {
+    await openHydrated(page, path);
+    const text = await page.locator("main").innerText();
+    expect(text, path).not.toMatch(/cm\s+cm/u);
+  }
+});
+
+test("Kore's slabs, cut-outs on white, lie on the page's ground; DIN's full-bleed colours keep theirs (D-14)", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/kronos-kore");
+  const kore = page.locator("#range .ad-swatch__chip img").first();
+  await kore.scrollIntoViewIfNeeded();
+  await expect(kore).toHaveCSS("mix-blend-mode", "multiply");
+  await openHydrated(page, "/collections/mutina-din");
+  const din = page.locator("#range .ad-swatch__chip img").first();
+  await din.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(500);
+  await expect(din).toHaveCSS("mix-blend-mode", "normal");
+});

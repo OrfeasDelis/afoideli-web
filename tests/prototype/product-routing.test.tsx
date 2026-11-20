@@ -8,7 +8,7 @@
 import "@testing-library/jest-dom/vitest";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
-import { cleanup, screen, within } from "@testing-library/react";
+import { cleanup, screen } from "@testing-library/react";
 import type { ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 

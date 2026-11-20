@@ -39,7 +39,7 @@ const PAGES = [
   "/en/categories/mirrors",
   "/en/spaces/bathroom",
   "/en/products/zucchetti-zox564",
-  "/en/products/zucchetti-octo-x",
+  "/en/collections/zucchetti-octo-x",
   "/en/products/dave-cabinet-highline",
   "/en/kitchens/kover-kitchen-outdoor",
   "/en/showrooms",
