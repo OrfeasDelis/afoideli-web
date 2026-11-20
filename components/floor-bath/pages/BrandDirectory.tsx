@@ -6,7 +6,7 @@ import { getImageProps } from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Plus } from "@/components/floor-bath/Plus";
+import { Go } from "@/components/floor-bath/Mark";
 
 export interface DirectoryBrand {
   readonly id: string;
@@ -52,7 +52,7 @@ function Cell({ brand, index, total }: { readonly brand: DirectoryBrand; readonl
           <span className="brand-card-link">
             {t("viewPage")}{" "}
             <b>
-              <Plus />
+              <Go />
             </b>
           </span>
         )}

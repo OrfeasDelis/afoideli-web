@@ -128,13 +128,26 @@
     color var(--duration-fast, 0.15s) ease,
     background-size var(--duration-fast, 0.15s) ease;
 }
+/* The marks (A-23): a link ends with the site's mark for "leads elsewhere" (--fb-go-mark, shell.css); a button that opens
+   in place ends with «+», turned to × while open; any other button (the save toggle, a form's submit, a choice) has none. */
 .site-frame .ad-btn::after,
 .site-frame .ad-arrowlink::after {
-  content: "↗";
+  content: none;
   flex: none;
   transition: transform 0.2s;
 }
-.site-frame .ad-btn:hover::after,
+.site-frame a.ad-btn::after,
+.site-frame .ad-arrowlink::after,
+.site-frame a.button::after {
+  content: var(--fb-go-mark);
+}
+.site-frame button.ad-btn[aria-expanded]::after {
+  content: "+";
+}
+.site-frame button.ad-btn[aria-expanded="true"]::after {
+  transform: rotate(45deg);
+}
+.site-frame a.ad-btn:hover::after,
 .site-frame .ad-arrowlink:hover::after {
   transform: translate(3px, -3px);
 }

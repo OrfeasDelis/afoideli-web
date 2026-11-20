@@ -2,6 +2,7 @@
 // short line or a link on the right. The h2 carries the id the section is named by.
 import Link from "next/link";
 import type { ReactElement } from "react";
+import { Go } from "@/components/floor-bath/Mark";
 
 export interface SectionHeadingProps {
   readonly id: string;
@@ -21,7 +22,7 @@ export function SectionHeading({ id, title, kicker, note, link }: SectionHeading
       {note === undefined ? null : <p>{note}</p>}
       {link === undefined ? null : (
         <Link className="editorial-link fb-section-heading__link" href={link.href}>
-          {link.label} ↗
+          {link.label} <Go />
         </Link>
       )}
     </div>

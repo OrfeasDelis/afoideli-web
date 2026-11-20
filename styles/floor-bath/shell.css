@@ -164,3 +164,26 @@ html {
   ) {
   font-size: var(--kicker-size);
 }
+
+/* The site's one mark for "leads elsewhere" (A-23): every navigating link's mark reads this property (the Go component,
+   components/floor-bath/Mark, and the buttons' and arrow links' own marks, restyle.css), so it is swapped here for the
+   whole site. «+» stays the mark of what opens in place. */
+:root {
+  --fb-go-mark: "↗";
+}
+.fb-go {
+  display: inline-block;
+  font-style: normal;
+  transition: transform 0.2s;
+}
+.fb-go::before {
+  content: var(--fb-go-mark);
+}
+a:hover .fb-go {
+  transform: translate(2px, -2px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fb-go {
+    transition: none;
+  }
+}

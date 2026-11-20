@@ -47,8 +47,8 @@ describe("Hero", () => {
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Αφοί Δελή: πλακάκια");
     const worlds = within(screen.getByRole("navigation", { name: "Κόσμοι προϊόντων" })).getAllByRole("link");
     expect(worlds.map((link) => link.textContent)).toEqual(["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Κουζίνες", "Wellness"]);
-    expect(screen.getByRole("link", { name: "Όλες οι συλλογές ↗" })).toHaveAttribute("href", "/collections");
-    expect(screen.getByRole("link", { name: "Δείτε τις κατηγορίες ↗" })).toHaveAttribute("href", "#categories");
+    expect(screen.getByRole("link", { name: "Όλες οι συλλογές" })).toHaveAttribute("href", "/collections");
+    expect(screen.getByRole("link", { name: "Δείτε τις κατηγορίες" })).toHaveAttribute("href", "#categories");
   });
 
   it("shows the first photograph, then the one of the world hovered or focused", () => {
