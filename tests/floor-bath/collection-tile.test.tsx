@@ -163,8 +163,8 @@ describe("the opener", () => {
 });
 
 describe("the about split", () => {
-  it("says what the head stated: the facts, the photograph beside them with its caption", () => {
-    const { container } = render(PAGE);
+  it("says what the head stated beside a wide opener: the facts, the photograph beside them with its caption", () => {
+    const { container } = render({ ...PAGE, media: { ...PAGE.media, hero: landscape("hero") } });
     const about = container.querySelector("#about") as HTMLElement;
 
     expect(within(about).getByRole("heading", { level: 2 })).toHaveTextContent("Η συλλογή");
@@ -175,6 +175,26 @@ describe("the about split", () => {
     ]);
     expect(about.querySelectorAll("figure img")).toHaveLength(1);
     expect(about.querySelector("figcaption")).toHaveTextContent("Λεζάντα δοκιμής");
+  });
+
+  it("moves the facts into a split opener's panel, so they stand in the first view, and keeps the photograph in the split (A-09)", () => {
+    const { container } = render(PAGE);
+    const panel = container.querySelector(".fb-tile-opener--split .fb-tile-opener__panel") as HTMLElement;
+    const about = container.querySelector("#about") as HTMLElement;
+
+    expect(factsOf(panel)).toEqual([
+      ["Χρώματα", "2"],
+      ["Πάχος", `6 / 9${NB}mm`],
+      ["Χρήση", "Δάπεδα"],
+    ]);
+    expect(about.querySelector(".fb-collection-facts")).toBeNull();
+    expect(about.querySelectorAll("figure img")).toHaveLength(1);
+  });
+
+  it("leaves the about split out when a split opener took its facts and it has no photograph or editorial (A-09)", () => {
+    const { container } = render({ ...PAGE, media: { hero: tall("hero"), card: tall("hero") } });
+    expect(container.querySelector("#about")).toBeNull();
+    expect(factsOf(container.querySelector(".fb-tile-opener__panel") as HTMLElement)).toHaveLength(3);
   });
 
   it("takes the editorial's title, text and photograph, and leaves no separate editorial section", () => {
@@ -190,9 +210,9 @@ describe("the about split", () => {
     expect(container.querySelector("#editorial")).toBeNull();
   });
 
-  it("lists the record's fact sentences when it has no editorial", () => {
+  it("lists the record's fact sentences when it has no editorial, in the split opener's panel", () => {
     const { container } = render({ ...PAGE, facts: [...PAGE.facts, "Χειροποίητες ακμές"] });
-    expect([...container.querySelectorAll("#about .fb-collection-notes li")].map((item) => item.textContent)).toEqual(["Χειροποίητες ακμές"]);
+    expect([...container.querySelectorAll(".fb-tile-opener__panel .fb-collection-notes li")].map((item) => item.textContent)).toEqual(["Χειροποίητες ακμές"]);
   });
 });
 

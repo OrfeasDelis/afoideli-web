@@ -7,14 +7,17 @@
 // word lies on the photograph: the panel is the page's paper, so it reads at the page's own contrast (CLAUDE.md,
 // Imagery: text over a photograph sits on a solid band). Below 761px the photograph comes first. A record without a
 // hero opens on the page's ground with the panel alone: the system's placeholder is for a frame, not for a window. What
-// the hero shows, by role, is named under it.
+// the hero shows, by role, is named under it. Round 17 (A-09): a split opener's panel also carries the head's statements
+// (the fact sentences, the facts as label and value, the line on what the source does not give), so the first view
+// holds them beside the photograph, as the standard head does; the about split then keeps only what it still has.
 import Image from "next/image";
 import type { ReactElement } from "react";
 import { EnquiryAction } from "@/components/ds/Button";
 import { SaveToggle } from "@/components/ds/SaveButton";
 import { Shown } from "@/components/ds/Shown";
 import type { CollectionView, EnquiryType, ImageView } from "@/lib/content";
-import { BrandKicker, useActionLabel } from "../HeadParts";
+import { BrandKicker, FactList, NoteList, useActionLabel } from "../HeadParts";
+import type { HeadStatements } from "../model";
 import { heroRatio } from "../shared/hero-ratio";
 import { openerShape, type OpenerShape } from "../shared/model";
 import { OPENER_SIZES } from "./model";
@@ -26,6 +29,10 @@ export interface TileOpenerProps {
   readonly request: EnquiryType;
   /** The hero, or null for an opener without a photograph. */
   readonly image: ImageView | null;
+  /** The head's statements, drawn in the panel when the opener is a split (splitStatements). */
+  readonly statements?: HeadStatements;
+  /** The line on what the source does not give, with the statements. */
+  readonly note?: string;
 }
 
 const TITLE_ID = "collection-title";
@@ -64,9 +71,11 @@ interface OpenerPanelProps {
   readonly request: EnquiryType;
   /** The photograph the saved list shows for the collection. */
   readonly cover: ImageView | null;
+  readonly statements?: HeadStatements;
+  readonly note?: string;
 }
 
-function OpenerPanel({ view, place, request, cover }: OpenerPanelProps): ReactElement {
+function OpenerPanel({ view, place, request, cover, statements, note }: OpenerPanelProps): ReactElement {
   const action = useActionLabel(request, view.name);
   const lead = view.intro === "" ? view.summary : view.intro;
   return (
@@ -74,6 +83,9 @@ function OpenerPanel({ view, place, request, cover }: OpenerPanelProps): ReactEl
       <BrandKicker brand={view.brand} place={place} />
       <h1 id={TITLE_ID}>{view.name}</h1>
       {lead === "" ? null : <p className="fb-tile-opener__lead">{lead}</p>}
+      {statements === undefined ? null : <NoteList notes={statements.notes} />}
+      {statements === undefined ? null : <FactList facts={statements.facts} />}
+      {note === undefined ? null : <p className="fb-tile-opener__note">{note}</p>}
       <div className="fb-actions">
         <EnquiryAction variant="primary" enquiryHref={view.enquiry.href}>
           {action}
@@ -87,8 +99,23 @@ function OpenerPanel({ view, place, request, cover }: OpenerPanelProps): ReactEl
   );
 }
 
-export function TileOpener({ view, place, request, image }: TileOpenerProps): ReactElement {
-  const panel = <OpenerPanel view={view} place={place} request={request} cover={image ?? view.media.card} />;
+/** Whether the opener carries the head's statements: only a split, whose panel stands beside the photograph. */
+export function splitStatements(image: ImageView | null): boolean {
+  return image !== null && openerShape(image) === "split";
+}
+
+export function TileOpener({ view, place, request, image, statements, note }: TileOpenerProps): ReactElement {
+  const carries = splitStatements(image);
+  const panel = (
+    <OpenerPanel
+      view={view}
+      place={place}
+      request={request}
+      cover={image ?? view.media.card}
+      {...(carries && statements !== undefined ? { statements } : {})}
+      {...(carries && note !== undefined ? { note } : {})}
+    />
+  );
   if (image === null) {
     return (
       <section className="fb-tile-opener fb-tile-opener--plain" aria-labelledby={TITLE_ID}>

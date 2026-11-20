@@ -73,6 +73,18 @@
 .fb-tile-opener__panel .fb-actions {
   justify-content: center;
 }
+/* A split's panel carries the head's statements (A-09): the facts run the panel's width and read from the start, the
+   line on what the source does not give in the note's size, as in the standard head. */
+.fb-tile-opener__panel > :is(.fb-collection-notes, .fb-collection-facts, .fb-tile-opener__note) {
+  justify-self: stretch;
+  text-align: start;
+}
+.fb-tile-opener__note {
+  max-width: 60ch;
+  font-size: var(--fb-c-small);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
 .fb-tile-opener__shown {
   padding-top: var(--fb-c-gap);
 }
