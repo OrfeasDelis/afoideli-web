@@ -146,3 +146,21 @@ html {
 .site-frame .fb-home-band h2 {
   text-wrap: balance;
 }
+
+/* No visible text under the kicker size, 10px (A-24): the design set some labels at 8 and 9px (the configurators'
+   readout labels, the brand cards' and showroom cards' meta, the brand facts' labels, Home's company and showroom labels,
+   the footer's last row). */
+.site-frame :is(
+    .company-band-grid dl dd,
+    .home-showroom-grid a :is(span, b),
+    .footer-bottom,
+    .footer-bottom :is(span, a),
+    .brand-card-meta,
+    .brand-card-link,
+    .config-readout small,
+    .showroom-card-meta,
+    .contact-location-list b,
+    .brand-fact-rail dt
+  ) {
+  font-size: var(--kicker-size);
+}
