@@ -6,7 +6,6 @@
 // Round 17: in the page's language, its words from messages; every collection record served at this stage (R-11).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Assist } from "@/components/ds/Assist";
 import type { CollectionCardProps } from "@/components/ds/CollectionCard";
 import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ds/FilterBar";
 import { PageHero } from "@/components/floor-bath/PageHero";
@@ -16,6 +15,7 @@ import { getSite } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { allCollections } from "./catalogue-records";
 import { categoryLabel, navCategoryIds, pageHref } from "./nav";
+import { SiteAssist } from "./SiteAssist";
 import { countLabel, homeTrail } from "./trails";
 
 /** One collection of the index: its id, its card as the listings draw it, and what the facets read of it. */
@@ -95,9 +95,7 @@ export function CollectionsView({ entries, assist }: { readonly entries: readonl
           visitHref={pageHref("contact", locale)}
         />
       </div>
-      <div className="ad-wrap">
-        <Assist title={assist.title} body={assist.body} visitHref={pageHref("contact", locale)} />
-      </div>
+      <SiteAssist assist={assist} visitHref={pageHref("contact", locale)} />
     </SiteMain>
   );
 }

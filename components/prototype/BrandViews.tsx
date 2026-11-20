@@ -7,7 +7,6 @@
 import { createElement, type ReactElement } from "react";
 import { collectionCardProps } from "@/components/ds-preview/demo/props/collection-card";
 import { demo } from "@/components/ds-preview/demo/data";
-import { Assist } from "@/components/ds/Assist";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { BrandDirectory, type DirectoryBrand } from "@/components/floor-bath/pages/BrandDirectory";
@@ -25,6 +24,7 @@ import { allCollections } from "./catalogue-records";
 import { BRAND_IDS, COLLECTION_IDS, collectionHref, modelHref } from "./demo-addresses";
 import { siteTranslator } from "./messages";
 import { pageHref } from "./nav";
+import { SiteAssist } from "./SiteAssist";
 import { brandsTrail, countLabel, homeTrail } from "./trails";
 
 type BrandId = (typeof BRAND_IDS)[number];
@@ -73,9 +73,7 @@ export async function BrandsIndexView({ locale }: { readonly locale: Locale }): 
     <SiteMain>
       <PageHero trail={homeTrail(locale, common)} kicker={t("kicker", { count: listed.length })} title={common("brands")} deck={t("deck")} />
       <BrandDirectory brands={brands} />
-      <div className="ad-wrap">
-        <Assist title={site.assist.title} body={site.assist.body} visitHref={pageHref("contact", locale)} />
-      </div>
+      <SiteAssist assist={site.assist} visitHref={pageHref("contact", locale)} />
     </SiteMain>
   );
 }

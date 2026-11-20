@@ -1,11 +1,11 @@
 // The Showrooms index and a showroom's page (round 11, task 3; SITE_PLAN.md 3.3 «Pages without an artboard»). The values are
 // the records' (recorded from afoideli.gr, status review); the intro and the description are seed placeholders and are
-// shown with their [PLACEHOLDER] marker, as CLAUDE.md 4 says, so the client sees what copy is owed. No alt or caption is
+// shown with their [PLACEHOLDER] marker in the review stage, as CLAUDE.md 4 says, so the client sees what copy is owed; at
+// the production stage such copy is left out, and so are the deck and the paragraphs it leaves empty (A-01, round 17). No alt or caption is
 // taken from the record's media: it has no file, and a real photograph from public/showrooms/ takes the scene alt.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
-import { Assist } from "@/components/ds/Assist";
 import { ArrowLink } from "@/components/ds/Button";
 import { Media } from "@/components/ds/Media";
 import { ShowroomCard } from "@/components/ds/ShowroomCard";
@@ -19,6 +19,7 @@ import { showroomPhoto } from "@/lib/showroom-photos";
 import { EnquirySection } from "./EnquirySection";
 import { pageHref, showroomHref } from "./nav";
 import { ShowroomEntry } from "./ShowroomEntry";
+import { SiteAssist } from "./SiteAssist";
 import { homeTrail, showroomsTrail } from "./trails";
 
 /** The index: the page intro with no sentence, both showrooms side by side, then the assist block. */
@@ -34,9 +35,7 @@ export function ShowroomsView({ showrooms, assist }: { readonly showrooms: reado
           <ShowroomEntry key={room.id} room={room} index={index} enquiryHref={`${showroomHref(room.id, locale)}#enquiry`} />
         ))}
       </section>
-      <div className="ad-wrap">
-        <Assist title={assist.title} body={assist.body} visitHref={pageHref("contact", locale)} />
-      </div>
+      <SiteAssist assist={assist} visitHref={pageHref("contact", locale)} />
     </SiteMain>
   );
 }
@@ -88,7 +87,7 @@ export function ShowroomPageView({ room, other, showrooms }: ShowroomPageViewPro
         <div className="ad-cols">
           <div className="ad-span-5">{card(room, "#enquiry")}</div>
           <div className="ad-span-6 ad-stack">
-            {room.description.map((paragraph) => (
+            {room.description.filter((paragraph) => paragraph.trim() !== "").map((paragraph) => (
               <p key={paragraph} className="ad-body-lg">
                 {paragraph}
               </p>

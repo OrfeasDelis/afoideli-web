@@ -3,7 +3,6 @@
 // collection shows no «Συλλογές» heading. Composition from existing pieces only (SITE_PLAN.md 3.3, the listing frame).
 // Round 17: in the page's language, its words from messages.
 import type { ReactElement } from "react";
-import { Assist } from "@/components/ds/Assist";
 import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
@@ -15,6 +14,7 @@ import { categoryEntries } from "./categories";
 import { allCollections } from "./catalogue-records";
 import { siteTranslator } from "./messages";
 import { pageHref } from "./nav";
+import { SiteAssist } from "./SiteAssist";
 import { countLabel, homeTrail } from "./trails";
 import { spaceCollections, spaceLabel, type Space } from "./spaces";
 
@@ -51,9 +51,7 @@ export async function SpaceView({ space, locale }: { readonly space: Space; read
           )}
         </div>
       </div>
-      <div className="ad-wrap">
-        <Assist title={site.assist.title} body={site.assist.body} visitHref={pageHref("contact", locale)} />
-      </div>
+      <SiteAssist assist={site.assist} visitHref={pageHref("contact", locale)} />
     </SiteMain>
   );
 }

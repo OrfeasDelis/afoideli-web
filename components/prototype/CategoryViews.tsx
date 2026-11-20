@@ -6,7 +6,6 @@
 // for it (CLAUDE.md 4). Where nothing is listed the page says so instead of showing anything. Every page in the language it
 // is asked for, its words from messages (site.listing, site.common, site.units) and its addresses from nav.ts.
 import type { ReactElement } from "react";
-import { Assist } from "@/components/ds/Assist";
 import { ArrowLink, Button } from "@/components/ds/Button";
 import { CategoryTabs } from "@/components/ds/CategoryTabs";
 import { Notice } from "@/components/ds/Feedback";
@@ -26,6 +25,7 @@ import { facetsFrom, valuesFrom, type ItemOptions } from "./listing-facets";
 import { siteTranslator } from "./messages";
 import { categoryLabel, labelInSentence, pageHref, sanitarySubHref, sanitarySubs, subCategoryLabel, tileSubHref, type SanitarySub } from "./nav";
 import { ProductListing, productCount } from "./ProductListing";
+import { SiteAssist } from "./SiteAssist";
 import { categoryTrail, countLabel, homeTrail } from "./trails";
 
 export { cardWords } from "./catalogue-records";
@@ -48,9 +48,7 @@ async function Page({ locale, title, kicker, trail, current, children, more }: P
       <PageHero variant="split" size="display" trail={trail ?? homeTrail(locale, siteTranslator(locale, "site.common"))} {...(current === undefined ? {} : { current })} kicker={kicker} title={title} />
       <div className="ad-wrap">{children}</div>
       {more}
-      <div className="ad-wrap">
-        <Assist title={site.assist.title} body={site.assist.body} visitHref={pageHref("contact", locale)} />
-      </div>
+      <SiteAssist assist={site.assist} visitHref={pageHref("contact", locale)} />
     </SiteMain>
   );
 }

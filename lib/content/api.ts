@@ -1,7 +1,9 @@
 // The data layer's functions (SITE_PLAN.md 2.11) over any ContentSource: async, language first, null for a record that
 // does not exist or that the stage hides. The catalogue is read from the source once and kept: caching stays inside
-// the layer. lib/content/index.ts binds these functions to the configured source for the app.
+// the layer. lib/content/index.ts binds these functions to the configured source for the app. At the production stage
+// every view leaves out the copy that begins with «[PLACEHOLDER]» (A-01, placeholder-copy.ts).
 import { LOCALES, PAGE_KEYS, ROUTED_TYPES, isLocale } from "./constants.ts";
+import { withoutPlaceholders } from "./placeholder-copy.ts";
 import type { Locale, PageKey, RoutedType, Stage } from "./constants.ts";
 import { brandCard, collectionCard, collectionProductCard, collectionsOf, listOf, productCard, productsOf } from "./resolve/cards.ts";
 import { alphabetical, isServed, loadCatalog, recommended } from "./resolve/context.ts";
@@ -58,7 +60,36 @@ function sorter<T extends { readonly id: string; readonly order?: number; readon
   return query?.sort === "az" ? alphabetical<T>(ctx, (item) => item.name) : recommended<T>(ctx, (item) => item.name);
 }
 
+/** The functions' answers as the stage shows them: at the production stage without placeholder copy (A-01). */
+function shownAt(stage: Stage, api: ContentApi): ContentApi {
+  if (stage !== "production") return api;
+  const shown =
+    <A extends unknown[], R>(call: (...args: A) => Promise<R>) =>
+    async (...args: A): Promise<R> =>
+      withoutPlaceholders(await call(...args));
+  return {
+    getSite: shown(api.getSite),
+    getPage: shown(api.getPage) as ContentApi["getPage"],
+    listBrands: shown(api.listBrands),
+    getBrand: shown(api.getBrand),
+    listCollections: shown(api.listCollections),
+    getCollection: shown(api.getCollection),
+    listProducts: shown(api.listProducts),
+    getProduct: shown(api.getProduct),
+    listShowrooms: shown(api.listShowrooms),
+    getShowroom: shown(api.getShowroom),
+    listStories: shown(api.listStories),
+    getSearchIndex: shown(api.getSearchIndex),
+    listSlugs: api.listSlugs,
+    listRoutes: api.listRoutes,
+  };
+}
+
 export function createContentApi(source: ContentSource, options: ContentApiOptions): ContentApi {
+  return shownAt(options.stage, createStageApi(source, options));
+}
+
+function createStageApi(source: ContentSource, options: ContentApiOptions): ContentApi {
   let catalog: Promise<Catalog> | null = null;
   const context = async (locale: Locale): Promise<Context> => {
     const checked = checkLocale(locale);
