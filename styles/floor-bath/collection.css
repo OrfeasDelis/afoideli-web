@@ -345,6 +345,35 @@
   font-size: 11px;
 }
 
+/* ---------- A kitchen's compositions two across from 761px, the first across both columns, each with its caption under
+   its photograph in the 3:2 frame (A-08): the editorial sequence kept, at half its height. ---------- */
+@media (min-width: 761px) {
+  .site-frame .fb-collection .fb-collection-sequence {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s-block) var(--gap);
+    width: min(100%, var(--max));
+    margin-inline: auto;
+    padding-inline: var(--g);
+  }
+  .site-frame .fb-collection .fb-collection-sequence > .site-editorial__item {
+    grid-column: auto;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+  }
+  .site-frame .fb-collection .fb-collection-sequence > .site-editorial__item:first-child {
+    grid-column: 1 / -1;
+  }
+  .site-frame .fb-collection .fb-collection-sequence > .site-editorial__item > :is(.ad-media, .site-editorial__caption) {
+    grid-column: 1 / -1;
+  }
+  .site-frame .fb-collection .fb-collection-sequence > .site-editorial__item > .ad-media {
+    aspect-ratio: var(--aspect-editorial);
+  }
+  .site-frame .fb-collection .fb-collection-sequence .site-editorial__caption {
+    max-width: 60ch;
+  }
+}
+
 /* ---------- From 761px: three products across; the head's two columns (A-03: from the design's 761px step, so a 1024px
    window holds the name, the facts and the action beside the photographs) ---------- */
 @media (min-width: 761px) {
@@ -385,8 +414,8 @@
   .fb-collection-docs--two {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   }
-  /* The sequence's page-wide photographs take the wide frame, as its window-wide ones do: a kitchen scene in a strip. */
-  .site-frame .fb-collection-sequence .site-editorial__item--wide > .ad-media {
+  /* The sequence's first composition takes the wide frame across both columns: a kitchen scene in a strip. */
+  .site-frame .fb-collection .fb-collection-sequence > .site-editorial__item:first-child > .ad-media {
     aspect-ratio: var(--aspect-wide);
   }
 }
