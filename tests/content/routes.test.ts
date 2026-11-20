@@ -10,6 +10,8 @@ import {
   ENQUIRY_ANCHOR,
   alternatesFor,
   contactPath,
+  languageHrefs,
+  localizeHref,
   localizePath,
   pagePath,
   pathFor,
@@ -83,6 +85,50 @@ describe("switchLocalePath", () => {
     expect(switchLocalePath("/el/products", "el")).toBe("/products");
     expect(switchLocalePath("/el", "en")).toBe("/en");
     expect(switchLocalePath("/english", "en")).toBe("/en/english");
+  });
+});
+
+describe("localizeHref", () => {
+  it("puts an address of the site in a language, keeping its query and its hash", () => {
+    expect(localizeHref("/contact#enquiry", "en")).toBe("/en/contact#enquiry");
+    expect(localizeHref("/contact#enquiry", "el")).toBe("/contact#enquiry");
+    expect(localizeHref("/#categories", "en")).toBe("/en#categories");
+    expect(localizeHref("/#categories", "el")).toBe("/#categories");
+    expect(localizeHref("/collections/ceramica-cielo-itaca?t=on-top&c=floor#configurator", "en")).toBe(
+      "/en/collections/ceramica-cielo-itaca?t=on-top&c=floor#configurator",
+    );
+    expect(localizeHref("/", "en")).toBe("/en");
+    expect(localizeHref("/soon", "el")).toBe("/soon");
+  });
+
+  it("moves an address that already names a language, so it can be applied twice", () => {
+    expect(localizeHref("/en/brands#x", "en")).toBe("/en/brands#x");
+    expect(localizeHref("/en/brands#x", "el")).toBe("/brands#x");
+    expect(localizeHref("/el/brands", "el")).toBe("/brands");
+    expect(localizeHref(localizeHref("/products/flow", "en"), "en")).toBe("/en/products/flow");
+  });
+
+  it("leaves alone what is not a path of the site: a fragment, another site, mail and phone links", () => {
+    expect(localizeHref("#enquiry", "en")).toBe("#enquiry");
+    expect(localizeHref("https://www.example.test/x", "en")).toBe("https://www.example.test/x");
+    expect(localizeHref("//evil.example.test/x", "en")).toBe("//evil.example.test/x");
+    expect(localizeHref("mailto:info@example.test", "en")).toBe("mailto:info@example.test");
+    expect(localizeHref("tel:+302100000000", "en")).toBe("tel:+302100000000");
+  });
+});
+
+describe("languageHrefs", () => {
+  it("gives the same page in each language, from the path the page is served at", () => {
+    expect(languageHrefs("/collections/kronos-kore")).toEqual({ el: "/collections/kronos-kore", en: "/en/collections/kronos-kore" });
+    expect(languageHrefs("/en/collections/kronos-kore")).toEqual({ el: "/collections/kronos-kore", en: "/en/collections/kronos-kore" });
+    expect(languageHrefs("/el/brands")).toEqual({ el: "/brands", en: "/en/brands" });
+  });
+
+  it("leads Home to Home, never anywhere else, and drops the query and the hash", () => {
+    expect(languageHrefs("/")).toEqual({ el: "/", en: "/en" });
+    expect(languageHrefs("/en")).toEqual({ el: "/", en: "/en" });
+    expect(languageHrefs("/el")).toEqual({ el: "/", en: "/en" });
+    expect(languageHrefs("/contact?type=samples#enquiry")).toEqual({ el: "/contact", en: "/en/contact" });
   });
 });
 

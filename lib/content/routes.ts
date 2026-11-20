@@ -90,6 +90,25 @@ export function switchLocalePath(pathname: string, locale: Locale): string {
   return localizePath(stripLocale(normalize(pathname)), locale);
 }
 
+/**
+ * An address of the site in `locale`, its query and hash kept: the prototype's own addresses (/contact#enquiry,
+ * /#categories, a configurator's /collections/…?t=…) are written in Greek and put in the page's language here. An
+ * address that names a language already is moved to `locale`, so applying this twice changes nothing. Anything that
+ * is not a path of the site (a bare fragment, another site, mailto:, tel:, a protocol-relative //host) is returned as it is.
+ */
+export function localizeHref(href: string, locale: Locale): string {
+  if (!href.startsWith("/") || href.startsWith("//")) return href;
+  const cut = href.search(/[?#]/);
+  const path = cut === -1 ? href : href.slice(0, cut);
+  const rest = cut === -1 ? "" : href.slice(cut);
+  return `${switchLocalePath(path, locale)}${rest}`;
+}
+
+/** The page a visitor is on, in each language: the language switch's two addresses. Query and hash are dropped. */
+export function languageHrefs(pathname: string): Readonly<Record<Locale, string>> {
+  return { el: switchLocalePath(pathname, "el"), en: switchLocalePath(pathname, "en") };
+}
+
 /** The el, en and x-default addresses of a path without language prefix. */
 export function alternatesFor(path: string): Alternates {
   return { el: localizePath(path, "el"), en: localizePath(path, "en"), "x-default": localizePath(path, DEFAULT_LOCALE) };

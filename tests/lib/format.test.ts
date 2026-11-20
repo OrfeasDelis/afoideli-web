@@ -1,7 +1,7 @@
 // lib/format.ts (SITE_PLAN.md 2.11 and CLAUDE.md, Content rules): numbers formatted for the language, Greek with the
 // decimal comma and English with the point; units after a non-breaking space; supplier values never rounded.
 import { describe, expect, it } from "vitest";
-import { NBSP, formatDecimal, formatFileSize, formatMeasure, withUnit } from "@/lib/format";
+import { NBSP, formatDecimal, formatFileSize, formatFixed, formatMeasure, withUnit } from "@/lib/format";
 
 describe("formatDecimal", () => {
   it("writes the decimal comma in Greek and the point in English", () => {
@@ -21,6 +21,20 @@ describe("formatDecimal", () => {
   it("refuses what is not a finite number", () => {
     expect(() => formatDecimal(Number.NaN, "el")).toThrow(RangeError);
     expect(() => formatDecimal(Number.POSITIVE_INFINITY, "en")).toThrow(RangeError);
+  });
+});
+
+describe("formatFixed", () => {
+  it("writes a computed value with the digits asked for, in the language's notation", () => {
+    expect(formatFixed(1.25, 1, "el")).toBe("1,3");
+    expect(formatFixed(1.25, 1, "en")).toBe("1.3");
+    expect(formatFixed(2, 1, "el")).toBe("2,0");
+    expect(formatFixed(2, 1, "en")).toBe("2.0");
+    expect(formatFixed(0.04, 1, "en")).toBe("0.0");
+  });
+
+  it("refuses what is not a finite number", () => {
+    expect(() => formatFixed(Number.NaN, 1, "el")).toThrow(RangeError);
   });
 });
 

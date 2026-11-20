@@ -20,6 +20,15 @@ export function withUnit(value: string, unit: string): string {
   return `${value}${NBSP}${unit}`;
 }
 
+/**
+ * A value the site computes (never a supplier's), with a fixed number of decimals in the language's notation: 1.25 with
+ * one decimal is "1,3" in Greek, "1.3" in English. The configurators' file sizes, computed from bytes, are written so.
+ */
+export function formatFixed(value: number, digits: number, locale: Locale): string {
+  if (!Number.isFinite(value)) throw new RangeError(`format: ${value} is not a finite number`);
+  return value.toFixed(digits).replace(".", DECIMAL_MARK[locale]);
+}
+
 export function formatMeasure(value: number, unit: string, locale: Locale): string {
   return withUnit(formatDecimal(value, locale), unit);
 }
