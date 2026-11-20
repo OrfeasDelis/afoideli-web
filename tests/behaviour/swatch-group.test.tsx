@@ -260,6 +260,10 @@ describe("SwatchGroup", () => {
     expect(screen.getByRole("radiogroup")).toHaveClass("ad-segmented");
     expect(container.querySelector("img, .ad-swatch, .ad-swatch__chip")).toBeNull();
     expect(radio(`Matt British Gold PVD · ${tpl.swatch.unavailable}`)).toHaveAttribute("aria-disabled", "true");
+    // A-14: the unavailable option shows its name only; its reason is stated once under the group.
+    expect(radio(`Matt British Gold PVD · ${tpl.swatch.unavailable}`)).toHaveTextContent(/^Matt British Gold PVD$/);
+    expect(container.querySelectorAll(".ad-optiongroup__note")).toHaveLength(1);
+    expect(container.querySelector(".ad-optiongroup__note")).toHaveTextContent(tpl.swatch.unavailable);
     expect(chosen()).toEqual(["Black matt"]);
     radio("Black matt").focus();
     await user.keyboard("{ArrowRight}{ArrowRight}");

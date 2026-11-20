@@ -326,10 +326,21 @@
   color: var(--paper);
   font-weight: var(--weight-semibold);
 }
+/* An unavailable option (A-14): its name in the secondary text, which reads at 5.3:1 on paper (the disabled grey at 0.6
+   measured 3.35:1), struck through inside a dashed border, two cues besides colour; the reason is stated once under the
+   group (.ad-optiongroup__note). */
 .site-frame .ad-segmented button[aria-disabled="true"] {
-  color: var(--color-text-disabled);
+  border-style: dashed;
+  border-color: var(--color-border-control);
+  color: var(--color-text-secondary);
   text-decoration: line-through;
-  opacity: 0.6;
+}
+.site-frame .ad-optiongroup__note {
+  margin: 8px 0 0;
+  max-width: 56ch;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
 }
 .site-frame .site-optionlist {
   border-top: 1px solid var(--line);
