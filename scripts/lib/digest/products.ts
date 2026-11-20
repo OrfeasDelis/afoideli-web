@@ -23,7 +23,8 @@ type Download = SiteProduct["downloads"][number];
 type Source = SiteProduct["sources"][number];
 type KeyFact = SiteProduct["keyFacts"][number];
 
-const NO_DESCRIPTION = { el: "[PLACEHOLDER] Περιγραφή προϊόντος", en: "[PLACEHOLDER] Product description" } as const;
+/** The record's `unknown` sentence for a product whose maker prints no description: it has no summary line (S-03). */
+export const NO_DESCRIPTION = "The maker prints no description of this product, so it has no summary line (S-03).";
 const CODE = { el: "Κωδικός", en: "Code" } as const;
 const REVIEW =
   "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.";
@@ -106,7 +107,7 @@ function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, 
     return typeset(chosen);
   }
   const description = product.description ?? null;
-  if (description === null) return { ...NO_DESCRIPTION };
+  if (description === null) return null;
   const prestige = /\b(premium|luxury|luxurious|exclusive|exclusivity)\b/i.exec(description);
   if (prestige !== null) {
     refuse(ctx.files.collected, `products[${index}].description`, `"${prestige[0].toLowerCase()}" describes prestige; select a summary in products.items of data/site.json`);
@@ -139,6 +140,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   const cardAt = cardFile === undefined ? 0 : shown.findIndex((image) => image.file === cardFile);
   if (cardAt === -1) refuse(ctx.files.site, `products.items["${item.key}"].card`, `"${cardFile}" is not a photograph this product shows`);
   const unknown = [
+    ...(product.description == null && item.item?.summary === undefined ? [NO_DESCRIPTION] : []),
     ...(unlabelled.length === 0 ? [] : [`${unlabelled.length} printed ${unlabelled.length === 1 ? "value has" : "values have"} no label and ${unlabelled.length === 1 ? "is" : "are"} not shown: ${unlabelled.join(", ")}`]),
     ...(codeLeftOut === undefined ? [] : [codeLeftOut]),
     ...(item.item?.unknown ?? []),

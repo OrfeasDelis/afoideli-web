@@ -29,6 +29,7 @@
     }
   ],
   "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
     "Every Skirting Board row of the page's trim table prints the same stylised drawing (battiscopa.png, «Stilisiertes Bild von Fußleisten»): it shows the piece's shape, not its colour, so no finish is tied to it.",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
@@ -40,10 +41,7 @@
     "el": "Σοβατεπί",
     "en": "Skirting board"
   },
-  "summary": {
-    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
-    "en": "[PLACEHOLDER] Product description"
-  },
+  "summary": null,
   "formats": [
     {
       "format": "4,6x120",

@@ -54,7 +54,8 @@ describe("a product family", () => {
       "1 printed value has no label and is not shown: XX12",
       "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.",
     ]);
-    expect(spout?.summary).toEqual({ el: "[PLACEHOLDER] Περιγραφή προϊόντος", en: "[PLACEHOLDER] Product description" });
+    expect(spout?.summary).toBeNull();
+    expect(spout?.unknown).toContain("The maker prints no description of this product, so it has no summary line (S-03).");
     expect(spout?.media.card).toMatchObject({ src: null, width: null, height: null });
   });
 

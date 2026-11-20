@@ -11,6 +11,7 @@
     }
   ],
   "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
     "8 printed values have no label and are not shown: ITRTMT208ZZ, RWIT8A46__21, 2 IN - 2 OUT, RWIT8A72ZZ90, ITRTVT297ZZ, N° 13, 21 l/min, RWIT22A2__06",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
@@ -22,10 +23,7 @@
     "el": "Ντους",
     "en": "Shower"
   },
-  "summary": {
-    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
-    "en": "[PLACEHOLDER] Product description"
-  },
+  "summary": null,
   "formats": [],
   "formatLegend": [],
   "finishes": [],

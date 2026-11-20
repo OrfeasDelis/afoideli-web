@@ -9,6 +9,7 @@ import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside, lowerFirst, slugify } from "../scraped/translate.ts";
 import { collectedImage, greek, listed, picturePath, type Context } from "./context.ts";
 import { MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
+import { NO_DESCRIPTION } from "./products.ts";
 import { millimetres, provedImage } from "./range.ts";
 import type { CollectedDecorEntry } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
@@ -17,7 +18,6 @@ import { textValue, typeset } from "./text.ts";
 type SiteProduct = z.output<typeof ProductSchema>;
 type Source = SiteProduct["sources"][number];
 
-const NO_DESCRIPTION = { el: "[PLACEHOLDER] Περιγραφή προϊόντος", en: "[PLACEHOLDER] Product description" } as const;
 
 interface DecorRow {
   readonly index: number;
@@ -97,6 +97,7 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
   });
   const sizeLabel = sizes.length === 1 ? { el: "Μέγεθος", en: "Size" } : { el: "Μεγέθη", en: "Sizes" };
   const unknown = [
+    NO_DESCRIPTION,
     ...(shared === undefined ? [] : [shared]),
     ...(ctx.site.copy.greek === "translated" ? [`The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review.`] : []),
   ];
@@ -112,7 +113,7 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
     collection: ctx.site.slug,
     category: ctx.site.category,
     type: typeset(type),
-    summary: { ...NO_DESCRIPTION },
+    summary: null,
     formats,
     formatLegend: [],
     finishes,

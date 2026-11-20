@@ -220,9 +220,10 @@ describe("mapProduct", () => {
     expect(record.summary).toEqual({ el: `Μπαταρία νιπτήρα μίας οπής, προβολή στομίου 11,5${NBSP}cm.`, en: `Single-hole washbasin mixer, spout projection 11,5${NBSP}cm.` });
   });
 
-  it("writes a labelled placeholder when the supplier prints no description", () => {
+  it("writes no summary, and says why, when the supplier prints no description (S-03)", () => {
     const bare = mapProduct(product({ printedDescription: null }), context);
-    expect(bare.summary).toEqual({ el: "[PLACEHOLDER] Περιγραφή προϊόντος", en: "[PLACEHOLDER] Product description" });
+    expect(bare.summary).toBeNull();
+    expect(bare.unknown).toContain("The maker prints no description of this product, so it has no summary line (S-03).");
   });
 
   it("makes a key fact of the designer and of every spec the source states, and none for a null spec", () => {

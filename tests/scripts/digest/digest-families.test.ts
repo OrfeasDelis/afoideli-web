@@ -297,6 +297,7 @@ describe("decors printed with codes", () => {
       expect(step.gallery).toMatchObject([{ src: "/media/brand-test/brand-test-tessera-step/step-drawing.webp", alt: { el: "Step, σκαλοπάτι", en: "Step, step" } }]);
       expect(step.finishes.every((finish) => !("image" in finish))).toBe(true);
       expect(step.unknown).toContain(REASON);
+      expect(step.summary).toBeNull();
       expect(() => ProductSchema.parse(step)).not.toThrow();
     });
 

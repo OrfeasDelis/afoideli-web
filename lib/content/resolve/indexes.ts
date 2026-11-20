@@ -26,7 +26,7 @@ export function searchIndex(ctx: Context): SearchEntry[] {
       meta: [card.brand.name, card.type].join(LIST_SEPARATOR),
       href: card.href,
       image: card.image?.src ?? null,
-      extra: [card.collection?.name, product.summary[ctx.locale]].filter((part) => part !== undefined).join(" "),
+      extra: [card.collection?.name, product.summary?.[ctx.locale]].filter((part) => part !== undefined).join(" "),
     };
   });
   return [...brands, ...collections, ...products];

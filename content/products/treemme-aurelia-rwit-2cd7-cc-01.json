@@ -11,6 +11,7 @@
     }
   ],
   "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
     "13 printed values have no label and are not shown: ITRTVT254ZZ, ITRTAE123ZZ, ITRTAT114ZZ, 1,5 M PVC, METAL, 22 l/min, 8 l/min, 1,5 cm RWIT51A5ZZ80 x 2, 3 cm RWIT51A5ZZ85 x 2, RWIT51D7ZZ50, 1,5 CM --> RWIT51A5ZZ80 X 2, 3 CM --> RWIT51A5ZZ85 X 2, 5 CM --> RWIT51A5ZZ90 X 2",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
@@ -22,10 +23,7 @@
     "el": "Μπανιέρα",
     "en": "Bathtub"
   },
-  "summary": {
-    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
-    "en": "[PLACEHOLDER] Product description"
-  },
+  "summary": null,
   "formats": [],
   "formatLegend": [],
   "finishes": [],

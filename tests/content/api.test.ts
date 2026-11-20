@@ -309,6 +309,16 @@ describe("products", () => {
     expect(await api.getProduct("el", "brand-a-product-9")).toBeNull();
   });
 
+  it("gives a product whose maker prints no description an empty summary, and its type as the page's description (S-03)", async () => {
+    const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["summary"], null);
+    const api = createContentApi(createMemorySource(files), { stage: "review" });
+    const product = await api.getProduct("en", "brand-a-product-1");
+    expect(product?.summary).toBe("");
+    expect(product?.seo.description).toBe(`${P} Product function line`);
+    const cards = await api.listProducts("en", { collection: "brand-a-collection-1" });
+    expect(cards.items.find((card) => card.id === "brand-a-product-1")?.summary).toBe("");
+  });
+
   it("carries a finish's image position into the product page, and leaves a finish without one bare", async () => {
     const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["finishes", 1, "image"], 1);
     const product = await review(files).getProduct("el", "brand-a-product-1");

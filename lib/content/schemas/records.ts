@@ -75,7 +75,8 @@ export const ProductSchema = z.strictObject({
   collection: z.string().nullable(),
   category: z.string().nullable().optional(),
   type: Localized,
-  summary: Localized,
+  /** One sentence the maker prints; null when it prints none, and the record's `unknown` says so (S-03). */
+  summary: Localized.nullable(),
   features: z.array(Localized).optional(),
   formats: z.array(FormatRow),
   formatLegend: z.array(FormatLegend),

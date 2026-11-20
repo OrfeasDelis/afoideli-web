@@ -41,7 +41,7 @@ export function productCard(ctx: Context, product: Product): ProductCard {
     brand: refView(ctx, "brand", product.brand),
     collection: product.collection === null ? null : refView(ctx, "collection", product.collection),
     type: product.type[ctx.locale],
-    summary: product.summary[ctx.locale],
+    summary: product.summary?.[ctx.locale] ?? "",
     image: imageView(ctx, product.media.card),
     imageMode: product.imageMode,
     href: pathFor("product", product.slug, ctx.locale),
