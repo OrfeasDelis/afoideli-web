@@ -18,7 +18,7 @@ import { Shown } from "@/components/ds/Shown";
 import type { CollectionView, EnquiryType, ImageView } from "@/lib/content";
 import { BrandKicker, FactList, NoteList, useActionLabel } from "../HeadParts";
 import type { HeadStatements } from "../model";
-import { heroRatio } from "../shared/hero-ratio";
+import { heroRatio, heroWidth } from "../shared/hero-ratio";
 import { openerShape, type OpenerShape } from "../shared/model";
 import { OPENER_SIZES } from "./model";
 
@@ -40,7 +40,7 @@ const TITLE_ID = "collection-title";
 /** The hero in its frame: its own shape across the window, or the system's 4:5 beside the panel. */
 function OpenerMedia({ image, shape }: { readonly image: ImageView; readonly shape: OpenerShape }): ReactElement {
   return (
-    <div className="fb-tile-opener__media" style={shape === "wide" ? heroRatio(image) : undefined}>
+    <div className="fb-tile-opener__media" style={shape === "wide" ? { ...heroRatio(image), ...heroWidth(image) } : undefined}>
       <Image
         src={image.src}
         alt={image.alt}

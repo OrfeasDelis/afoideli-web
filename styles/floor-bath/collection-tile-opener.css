@@ -25,6 +25,9 @@
 .fb-tile-opener--wide .fb-tile-opener__media {
   width: 100%;
   aspect-ratio: var(--fb-hero-ratio, var(--aspect-editorial));
+  /* Never wider than the file (A-15): on a window wider than its pixels the photograph stands centred on the page. */
+  max-width: var(--fb-hero-max, none);
+  justify-self: center;
 }
 .fb-tile-opener__media img {
   object-fit: cover;

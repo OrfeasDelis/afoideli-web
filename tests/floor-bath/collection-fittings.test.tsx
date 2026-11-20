@@ -113,7 +113,12 @@ describe("the opener", () => {
     expect(wide.style.getPropertyValue("--fb-hero-ratio")).toBe("1200 / 600");
     cleanup();
     const editorial = render({ ...PAGE, media: { ...PAGE.media, hero: photo("hero") } }).container.querySelector(".fb-fit-opener__media") as HTMLElement;
-    expect(editorial).not.toHaveAttribute("style");
+    expect(editorial.style.getPropertyValue("--fb-hero-ratio")).toBe("");
+  });
+
+  it("states the file's width, so the opener is never drawn wider than the photograph (A-15)", () => {
+    const media = render(PAGE).container.querySelector(".fb-fit-opener__media") as HTMLElement;
+    expect(media.style.getPropertyValue("--fb-hero-max")).toBe("1200px");
   });
 
   it("is left out for a record without a hero, whose card photograph stands in the head", () => {

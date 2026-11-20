@@ -24,6 +24,11 @@
 .fb-fit-opener__media img {
   object-fit: cover;
 }
+/* Never wider than the file (A-15): on a window wider than the photograph's pixels it stands centred on the page's ground. */
+.fb-fit-opener__media {
+  max-width: var(--fb-hero-max, none);
+  margin-inline: auto;
+}
 .fb-fit-opener__shown {
   display: grid;
   gap: 8px;
