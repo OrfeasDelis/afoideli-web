@@ -1,7 +1,7 @@
 // Επικοινωνία, drawn as the Floor + Bath design's Contact page (round 13, task 4): the hero, then the studio band (paper2): on
 // the left the company's links, each showroom's phones and the list of showrooms (each a link to its page, with its address;
 // hours stand on the showroom pages); on the right the demo form. The values are the seed's records, which the design system
-// recorded from afoideli.gr (status review). The form never sends and says so. The design's map embeds are external frames and
+// recorded from afoideli.gr (status review). The form is the site's, which sends (step 8). The design's map embeds are external frames and
 // are not used; the directions link stays on the showrooms' cards.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -15,6 +15,7 @@ import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { ShowroomView } from "@/lib/content";
 import { prototypeEnquiryFormProps } from "./enquiry-consent";
+import { liveEnquiry } from "./enquiry-live";
 import { showroomHref } from "./nav";
 import { showroomNumber } from "./ShowroomEntry";
 import { homeTrail } from "./trails";
@@ -73,7 +74,7 @@ export function ContactView({ showrooms, company }: ContactViewProps): ReactElem
               ))}
             </div>
           </aside>
-          <EnquiryForm {...form} showrooms={showrooms.map((room) => ({ id: room.id, name: room.name }))} />
+          <EnquiryForm {...form} showrooms={showrooms.map((room) => ({ id: room.id, name: room.name }))} live={liveEnquiry(locale)} />
         </div>
       </section>
     </SiteMain>

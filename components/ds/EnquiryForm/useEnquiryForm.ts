@@ -6,19 +6,11 @@
 // again when the field is left. An enquiry action's prefill (prefill.ts) changes the form and, when it asks, moves focus
 // to the title. Removing an attached product hands focus on, where the system's chip leaves the page with focus on it.
 import { useLocale, useTranslations } from "next-intl";
-import {
-  useEffect,
-  useEffectEvent,
-  useReducer,
-  type ChangeEvent,
-  type Dispatch,
-  type FocusEvent,
-  type FormEvent,
-  type MouseEvent,
-  type RefObject,
-} from "react";
+import { useEffect, useEffectEvent, useReducer, type Dispatch, type FormEvent, type MouseEvent, type RefObject } from "react";
 import { buttonAt, useFocusAfterRender } from "@/components/ds/behaviour";
+import type { EnquiryField } from "@/lib/mail/rules";
 import {
+  fieldState,
   initialEnquiryFormState,
   reduceEnquiryForm,
   type EnquiryFormAction,
@@ -27,6 +19,7 @@ import {
   type FieldMessages,
   type FieldState,
 } from "./form-state";
+import type { FieldCheck } from "./field-check";
 import { useEnquiryPrefill } from "./prefill";
 import type { EnquiryType } from "./types";
 import { problemOf, readRequired, REQUIRED_FIELDS, valueOf, type Problem, type RequiredField, type RequiredValues } from "./validation";
@@ -34,12 +27,7 @@ import { problemOf, readRequired, REQUIRED_FIELDS, valueOf, type Problem, type R
 /** How long the demonstration waits before it says what would have been sent (bundle.js, bindForms). */
 export const DEMO_SEND_DELAY_MS = 700;
 
-/** A required field's check, for its input: its state, and the handlers that check it again. */
-export interface FieldCheck {
-  readonly state: FieldState;
-  readonly onChange: (event: ChangeEvent<HTMLInputElement>) => void;
-  readonly onBlur: (event: FocusEvent<HTMLInputElement>) => void;
-}
+export type { FieldCheck } from "./field-check";
 
 /** The parts of the form that take focus or hand it on, which the form renders: title, summary, result, attached list. */
 export interface EnquiryFormParts {
@@ -58,7 +46,7 @@ export interface EnquiryFormController {
   remove(id: string, index: number): void;
   check(field: RequiredField): FieldCheck;
   /** Follows an error summary link: focus moves to its field, and the page's address stays as it is. */
-  follow(event: MouseEvent<HTMLAnchorElement>, field: RequiredField): void;
+  follow(event: MouseEvent<HTMLAnchorElement>, field: EnquiryField): void;
 }
 
 /** The id of a part of the form, from the form's own id, as the template builds it (its uid, "-", the part's name). */
@@ -152,7 +140,7 @@ export function useEnquiryForm(init: EnquiryFormInit, formId: string, parts: Enq
       // With nothing left attached, focus moves on to the next control, the showroom.
       focusLater(() => buttonAt(contextRef.current, index) ?? document.getElementById(partId(formId, "room")));
     },
-    check: (field) => fieldCheck(field, state.fields[field], dispatch, messageOf),
+    check: (field) => fieldCheck(field, fieldState(state, field), dispatch, messageOf),
     follow: (event, field) => {
       event.preventDefault();
       event.currentTarget.ownerDocument.getElementById(partId(formId, field))?.focus();

@@ -10,6 +10,8 @@
 // posts. The system's form names no method, so a submit made before the page's scripts run, or without them, would send
 // the visitor's name, email and phone as a query, into the address bar, the history and the server's access log; posted,
 // they go in the request body and the page answers as it does a visit (the hardening of 2026-11-19).
+// Given `live`, the form is the site's, which sends (LiveEnquiryForm, step 8); without it, the demonstration, which the
+// design system's previews keep.
 import { useTranslations } from "next-intl";
 import { useId, useRef, type ReactElement } from "react";
 import { ConsentField } from "./ConsentField";
@@ -19,7 +21,8 @@ import { RequestTypes } from "./RequestTypes";
 import { SelectFields } from "./SelectFields";
 import { SubmitRow } from "./SubmitRow";
 import { TextField } from "./TextField";
-import type { ConsentPart, EnquiryContextItem, EnquiryShowroom, EnquiryType } from "./types";
+import { LiveEnquiryForm } from "./LiveEnquiryForm";
+import type { ConsentPart, EnquiryContextItem, EnquiryLive, EnquiryShowroom, EnquiryType } from "./types";
 import { partId, useEnquiryForm } from "./useEnquiryForm";
 
 export interface EnquiryFormProps {
@@ -37,9 +40,16 @@ export interface EnquiryFormProps {
   readonly message?: string;
   /** The consent line, from content: words, and the privacy page's link once one exists. */
   readonly consent: readonly [ConsentPart, ...ConsentPart[]];
+  /** The site's form, which sends; the system's demonstration when not given. */
+  readonly live?: EnquiryLive;
 }
 
 export function EnquiryForm(props: EnquiryFormProps): ReactElement {
+  return props.live === undefined ? <DemoEnquiryForm {...props} /> : <LiveEnquiryForm {...props} live={props.live} />;
+}
+
+/** The system's form, which never sends and says so. */
+function DemoEnquiryForm(props: EnquiryFormProps): ReactElement {
   const { title, showrooms, message, consent } = props;
   const t = useTranslations("tpl.enquiryForm");
   const formId = useId();

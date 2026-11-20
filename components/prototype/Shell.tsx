@@ -7,11 +7,13 @@
 import { getTranslations } from "next-intl/server";
 import type { ReactElement, ReactNode } from "react";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
+import { EnquirySiteProvider } from "@/components/ds/EnquiryForm";
 import { SaveMarkProvider } from "@/components/ds/SaveButton";
 import { Shortlist } from "@/components/ds/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
 import { getSearchIndex, getSite, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
+import { enquirySite } from "./enquiry-live";
 import { FrameNav } from "./FrameNav";
 import { categoryNavLinks, pageHref, productsPanelColumns, searchHref, spaceHref } from "./nav";
 import { mergeSearchIndex } from "./search-index";
@@ -63,7 +65,7 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
           {header("skipLink")}
         </a>
         <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale), spaceLinks, rooms, locale)} searchIndex={index} />
-        {children}
+        <EnquirySiteProvider value={enquirySite(site, showrooms.items)}>{children}</EnquirySiteProvider>
         <Footer
           columns={footerColumns(labels, categoryNavLinks(locale), rooms, site.company.web, locale)}
           year={new Date().getFullYear()}

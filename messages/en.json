@@ -467,6 +467,27 @@
       "deck": "Send us your enquiry or visit one of the showrooms.",
       "details": "Contact details"
     },
+    "enquiry": {
+      "trapLabel": "Leave this field empty",
+      "offNote": "Sending is not set up on this copy of the site: nothing is sent.",
+      "sentTitle": "Your enquiry was sent.",
+      "sentPlain": "We reply to the email address you gave.",
+      "sentType": "Request: {type}. We reply to the email address you gave.",
+      "sentAbout": "Request: {type}, about {items}. We reply to the email address you gave.",
+      "notSentTitle": "Your enquiry was not sent.",
+      "unconfigured": "Sending enquiries is not set up on this copy of the site, so nothing was sent.",
+      "failed": "The mail server did not accept it or did not answer. Try again in a moment.",
+      "refused": "We could not send it from this form.",
+      "limited": "Many enquiries were sent from this connection in a short time. Try again later.",
+      "busy": "The site is receiving many enquiries right now. Try again later.",
+      "early": "It was sent too quickly. Wait a few seconds and press “{submit}” again.",
+      "expired": "The form was open for a long time. Press “{submit}” again.",
+      "contactUs": "You can call or write to us:",
+      "errorType": "Choose what you need.",
+      "errorLong": "{field}: {max} characters at most. Shorten the text.",
+      "errorCharacters": "{field}: holds a character that cannot be sent, such as a line break or a control character. Delete it or type the text again.",
+      "errorChoice": "{field}: choose from the list."
+    },
     "creditsPage": {
       "intro": "Photographs of collections from the manufacturers' websites, for the categories with no listed products.",
       "rights": "Rights",
