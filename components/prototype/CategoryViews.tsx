@@ -26,6 +26,7 @@ import { unitOf } from "@/components/site/i18n";
 import { getCollection, getSite, listCollections, type CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { modelCardFor } from "./cards";
+import { categoryRecordCards } from "./category-records";
 import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { categoryEntries, photoCredit } from "./categories";
@@ -255,6 +256,20 @@ export async function KitchensView({ locale }: { readonly locale: Locale }): Pro
         {kitchenCard(locale)}
         {poetica === null ? null : recordCollectionCard(poetica, pageHref("poetica", locale), cardWords(locale))}
       </div>
+    </Page>
+  );
+}
+
+/**
+ * A category with no view of its own (round 17): its collection records as cards, read from the records so that a new
+ * record joins its page with no code, as the kitchens' page lists Poetica; none, and it is EmptyCategoryView.
+ */
+export async function RecordsCategoryView({ id, locale }: { readonly id: string; readonly locale: Locale }): Promise<ReactElement> {
+  const cards = await categoryRecordCards(id, locale);
+  if (cards.length === 0) return EmptyCategoryView({ id, locale });
+  return (
+    <Page locale={locale} title={categoryLabel(id, locale)} kicker={countLabel(cards.length, unitOf(siteTranslator(locale, "site.units"), "collections"))}>
+      <div className="ad-grid ad-grid--collections">{cards}</div>
     </Page>
   );
 }

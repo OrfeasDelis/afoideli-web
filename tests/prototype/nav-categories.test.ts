@@ -81,6 +81,18 @@ describe("the category list", () => {
     expect(labelInSentence("Wellness", "en")).toBe("wellness");
   });
 
+  it("lists Αξεσουάρ, the family the owner added (round 17), last, with its page, in the panel's bathroom column", () => {
+    expect(navCategories("el").at(-1)).toEqual({ id: "accessories", label: "Αξεσουάρ", href: "/categories/accessories" });
+    const column = productsPanelColumns("el").find((entries) => entries.some((group) => group.id === "sanitary"));
+    expect(column?.map((group) => group.id)).toEqual(["sanitary", "furniture", "mirrors", "enclosures", "accessories"]);
+  });
+
+  it("names Accessories in English, from the messages, at its English page", () => {
+    expect(navCategories("en").at(-1)).toEqual({ id: "accessories", label: "Accessories", href: "/en/categories/accessories" });
+    expect(categoryLabel("accessories", "en")).toBe("Accessories");
+    expect(categoryLabel("accessories", "el")).toBe("Αξεσουάρ");
+  });
+
   it("leaves the faucet brands and uses off the panel", () => {
     const taps = productsPanelColumns("el").flat().find((group) => group.id === "taps");
     expect(taps?.links).toEqual([]);

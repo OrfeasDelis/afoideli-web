@@ -4,8 +4,7 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { brandHref, isSoon } from "@/components/prototype/nav";
-import { useSiteLocale } from "@/components/site/i18n";
+import { isSoon } from "@/components/prototype/nav";
 import type { EnquiryType, RefView } from "@/lib/content";
 import type { HeadFact } from "./model";
 
@@ -16,7 +15,9 @@ export interface BrandKickerProps {
 }
 
 export function BrandKicker({ brand, place }: BrandKickerProps): ReactElement {
-  const href = brandHref(brand.slug, useSiteLocale());
+  // The view's own address, in the page's language: every brand record has its page since round 17; a demo view's brand
+  // without one reads the shared «not built» page, in either language.
+  const href = brand.href;
   return (
     <p className="kicker">
       {/* A brand the prototype has no page for is named, never linked to the shared «not built» page. */}

@@ -318,6 +318,36 @@
           "description": "As printed with its unit",
           "x-label-el": "Βάρος",
           "x-site": "keyFacts"
+        },
+        "standard": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Standard",
+          "description": "As printed: the European standard the piece is declared to, with its class, e.g. UNI EN 14688 - CL20",
+          "x-label-el": "Πρότυπο",
+          "x-site": "keyFacts"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Note",
+          "description": "As printed: the maker's installation or use note, e.g. what the piece must not be combined with",
+          "x-label-el": "Σημείωση",
+          "x-site": "keyFacts"
         }
       },
       "required": [
@@ -329,7 +359,9 @@
         "tapHoles",
         "overflow",
         "capacity",
-        "weight"
+        "weight",
+        "standard",
+        "note"
       ],
       "additionalProperties": false
     },

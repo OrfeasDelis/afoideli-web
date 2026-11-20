@@ -1,0 +1,255 @@
+{
+  "id": "tubes-terre",
+  "slug": "tubes-terre",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Tubes Radiatori, TERRE ELECTRIC, technical (PDF)",
+      "file": "scraping/TUBES/TERRE/documents/TUBES_TERRE_EN.pdf",
+      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Tubes Radiatori, TERRE, technical (PDF)",
+      "file": "scraping/TUBES/TERRE/documents/TUBES_TERRE_ITA.pdf",
+      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_ITA.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Tubes Radiatori, TABELLA COLORI - COLOUR CHART, other (PDF)",
+      "file": "scraping/TUBES/TERRE/documents/TUBES_TERRE_2026_COLOUR_CHART.pdf",
+      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_2026_COLOUR_CHART.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Tubes Radiatori, TERRE Manuale d’installazione/Installation Manual 03, instructions (PDF)",
+      "file": "scraping/TUBES/TERRE/documents/TUBES_INSTALLATION_MANUAL_TERRE_IT_EN.pdf",
+      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_INSTALLATION_MANUAL_TERRE_IT_EN.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Tubes Radiatori, website",
+      "file": null,
+      "url": "https://www.tubesradiatori.com/en/products/terre/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "No heat output, centre distance, water content, pressure or temperature is printed for this electric model.",
+    "The TERRE bathroom page (https://www.tubesradiatori.com/en/products/terre-bathroom/) was not collected; the bathroom version's values come from the data sheet.",
+    "The technical drawings download is a 3D archive (3D_TERRE.zip), not downloaded.",
+    "The codes are printed as patterns: # is the selected model, tttt the glaze's code, xxxx a colour's code and yyy a galvanic finish's code, as the data sheet's «How to compose and complete the model Code» explains.",
+    "No price, stock or delivery data is shown; the data sheet's price column and price category are left out.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Tubes, TERRE page (en), the first paragraph's first two sentences, shortened; the summary from the data sheet's type line and the page's five glazes) and awaits the owner's review."
+  ],
+  "name": "TERRE",
+  "brand": "tubes",
+  "category": "radiators",
+  "sub": null,
+  "summary": {
+    "el": "Ηλεκτρικό θερμαντικό σώμα από αλουμίνιο και τερακότα, σε πέντε υαλώματα.",
+    "en": "An electric radiator in aluminium and terracotta, in five glazes."
+  },
+  "intro": {
+    "el": "Το TERRE, σχεδιασμένο από τον Sebastian Herkner, είναι ένα ηλεκτρικό θερμαντικό σώμα design που συνδυάζει πρωτογενές υλικό και σύγχρονη τεχνολογία. Το σώμα του είναι από τερακότα από το λατομείο της Impruneta, στο Chianti της Τοσκάνης.",
+    "en": "TERRE, designed by Sebastian Herkner, is a designer electric radiator that combines elemental material and contemporary technology. The heating body is made of terracotta from the Impruneta quarry, in the Tuscan Chianti region."
+  },
+  "facts": [
+    {
+      "el": "Ηλεκτρικό",
+      "en": "Electric"
+    },
+    {
+      "el": "5 υαλώματα",
+      "en": "5 glazes"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Sebastian Herkner"
+    }
+  ],
+  "colours": [
+    {
+      "id": "vitreous-white",
+      "name": "Vitreous White",
+      "swatch": "/media/tubes/terre/terre-swatch-chart-s157-vitreous-white.webp",
+      "status": "documented",
+      "note": {
+        "el": "S157",
+        "en": "S157"
+      },
+      "group": {
+        "el": "Υαλώματα",
+        "en": "Glazes"
+      }
+    },
+    {
+      "id": "mineral-grey",
+      "name": "Mineral Grey",
+      "swatch": "/media/tubes/terre/terre-swatch-chart-s158-mineral-grey.webp",
+      "status": "documented",
+      "note": {
+        "el": "S158",
+        "en": "S158"
+      },
+      "group": {
+        "el": "Υαλώματα",
+        "en": "Glazes"
+      }
+    },
+    {
+      "id": "bark-brown",
+      "name": "Bark Brown",
+      "swatch": "/media/tubes/terre/terre-swatch-chart-s570-bark-brown.webp",
+      "status": "documented",
+      "note": {
+        "el": "S570",
+        "en": "S570"
+      },
+      "group": {
+        "el": "Υαλώματα",
+        "en": "Glazes"
+      }
+    },
+    {
+      "id": "transparent-glazed-terracotta",
+      "name": "Transparent Glazed Terracotta",
+      "swatch": "/media/tubes/terre/terre-swatch-chart-m40s-transparent-glazed-terracotta.webp",
+      "status": "documented",
+      "note": {
+        "el": "M40S",
+        "en": "M40S"
+      },
+      "group": {
+        "el": "Υαλώματα",
+        "en": "Glazes"
+      }
+    },
+    {
+      "id": "ocean-blue",
+      "name": "Ocean Blue",
+      "swatch": "/media/tubes/terre/terre-swatch-chart-s758-ocean-blue.webp",
+      "status": "documented",
+      "note": {
+        "el": "S758",
+        "en": "S758"
+      },
+      "group": {
+        "el": "Υαλώματα",
+        "en": "Glazes"
+      }
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/tubes/terre/tubes-terre-terracotta-trasparente-lr-02.webp",
+      "width": 1151,
+      "height": 1600,
+      "alt": {
+        "el": "Τρία θερμαντικά σώματα TERRE δίπλα δίπλα σε τοίχο στο χρώμα της άμμου, πάνω από καμπύλη πολυθρόνα και πέτρινο τραπεζάκι",
+        "en": "Three TERRE radiators side by side on a sand-coloured wall, above a curved armchair and a stone side table"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/tubes/terre/tubes-terre-terracotta-trasparente-lr-01.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "el": "Τρία θερμαντικά σώματα TERRE δίπλα δίπλα σε τοίχο σαλονιού στο χρώμα της άμμου, ανάμεσα σε δύο καμπύλες πολυθρόνες και πέτρινο τραπεζάκι",
+        "en": "Three TERRE radiators side by side on the sand-coloured wall of a living room, between two curved armchairs and a stone side table"
+      },
+      "position": "50% 55%",
+      "rights": "review"
+    },
+    "portraits": [
+      {
+        "src": "/media/tubes/terre/tubes-terre-marrone-corteccia-lr.webp",
+        "width": 1084,
+        "height": 1600,
+        "alt": {
+          "el": "Τρία θερμαντικά σώματα TERRE δίπλα δίπλα, πάνω από στρογγυλό πέτρινο τραπέζι με ανοιχτό βιβλίο",
+          "en": "Three TERRE radiators side by side, above a round stone table with an open book"
+        },
+        "rights": "review"
+      },
+      {
+        "src": "/media/tubes/terre/tubes-mensola-terre-marmo-bianco-calacatta-lr.webp",
+        "width": 1084,
+        "height": 1600,
+        "alt": {
+          "el": "Κοντινό σε λευκό θερμαντικό σώμα TERRE με το ράφι του από μάρμαρο Calacatta Carrara White",
+          "en": "Close-up of a white TERRE radiator with its shelf in Calacatta Carrara White marble"
+        },
+        "rights": "review"
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο TERRE (αγγλικά)",
+        "en": "TERRE data sheet (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Tubes Radiatori S.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο TERRE (ιταλικά)",
+        "en": "TERRE data sheet (Italian)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Tubes Radiatori S.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Χρωματολόγιο TERRE",
+        "en": "TERRE colour chart"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Tubes Radiatori S.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες εγκατάστασης TERRE (ιταλικά και αγγλικά)",
+        "en": "TERRE installation manual (Italian and English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Tubes Radiatori S.r.l.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  }
+}

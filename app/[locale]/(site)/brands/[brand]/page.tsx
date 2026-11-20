@@ -1,39 +1,46 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
+import { brandPageSlugs } from "@/components/prototype/brand-pages";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
 import { BrandView } from "@/components/prototype/BrandViews";
-import { BRAND_IDS, brandHref, RECORD_BRAND_IDS } from "@/components/prototype/nav";
+import { BRAND_IDS } from "@/components/prototype/nav";
 import { pageLocale } from "@/components/prototype/page-locale";
 import { brandTitle, pageMeta } from "@/components/prototype/page-titles";
 import { getBrand } from "@/lib/content";
+import { pathFor } from "@/lib/content/routes";
 
-export function generateStaticParams() {
-  return [...BRAND_IDS, ...RECORD_BRAND_IDS].map((brand) => ({ brand }));
+// The demo dataset's brand pages (Kronos, Florim) and, since round 17, a page for every brand record the content layer
+// serves, so a new brand record has its page with no code. Any other slug is Not found.
+export async function generateStaticParams() {
+  return (await brandPageSlugs()).map((brand) => ({ brand }));
 }
 
 export const dynamicParams = false;
 
 type BrandProps = { params: Promise<{ locale: string; brand: string }> };
 
+const demoBrand = (brand: string) => BRAND_IDS.find((candidate) => candidate === brand);
+
 export async function generateMetadata({ params }: BrandProps): Promise<Metadata> {
   const { brand } = await params;
   const locale = pageLocale((await params).locale);
-  if ((RECORD_BRAND_IDS as readonly string[]).includes(brand)) {
-    const record = await getBrand(locale, brand);
-    return record === null ? {} : pageMeta(record.name, brandHref(brand, "el"), locale);
+  // Every brand page stands at /brands/<slug>, in each language (lib/content/routes.ts).
+  const path = pathFor("brand", brand, "el");
+  if (demoBrand(brand) !== undefined) {
+    const name = brandTitle(brand);
+    return name === undefined ? {} : pageMeta(name, path, locale);
   }
-  const name = brandTitle(brand);
-  return name === undefined ? {} : pageMeta(name, brandHref(brand, "el"), locale);
+  const record = await getBrand(locale, brand);
+  return record === null ? {} : pageMeta(record.name, path, locale);
 }
 
 export default async function BrandPage({ params }: BrandProps) {
   const { brand } = await params;
   const locale = pageLocale((await params).locale);
   setRequestLocale(locale);
-  const id = BRAND_IDS.find((candidate) => candidate === brand);
+  const id = demoBrand(brand);
   if (id !== undefined) return <BrandView id={id} locale={locale} />;
-  const recordId = RECORD_BRAND_IDS.find((candidate) => candidate === brand);
-  if (recordId === undefined) notFound();
-  return <BrandRecordView id={recordId} locale={locale} />;
+  if ((await getBrand(locale, brand)) === null) notFound();
+  return <BrandRecordView id={brand} locale={locale} />;
 }

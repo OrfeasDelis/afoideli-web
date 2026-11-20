@@ -1,0 +1,305 @@
+{
+  "id": "ceramica-flaminia-app-ap118s",
+  "slug": "ceramica-flaminia-app-ap118s",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, website",
+      "file": null,
+      "url": "https://www.ceramicaflaminia.it/en/product/wc/app-goclean-wall-hung/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "APP gosilent wall-hung wc",
+  "brand": "ceramica-flaminia",
+  "collection": "ceramica-flaminia-app",
+  "category": "sanitary",
+  "type": {
+    "el": "Κρεμαστή λεκάνη",
+    "en": "wall-hung wc"
+  },
+  "summary": {
+    "el": "Κρεμαστή λεκάνη με σύστημα gosilent. Περιλαμβάνεται το κιτ στερέωσης art. 9008.",
+    "en": "Wall-hung wc with gosilent system. Fixing kit art. 9008 included."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "silver-black-matt",
+      "name": "Silver Black - matt",
+      "swatch": "/media/ceramica-flaminia/app/silverblack-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SSCP",
+        "en": "AP118SSCP"
+      }
+    },
+    {
+      "id": "silver-white-matt",
+      "name": "Silver White - matt",
+      "swatch": "/media/ceramica-flaminia/app/silverwhite-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SSLP",
+        "en": "AP118SSLP"
+      }
+    },
+    {
+      "id": "argilla-matt",
+      "name": "Argilla - matt",
+      "swatch": "/media/ceramica-flaminia/app/argilla-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SARG",
+        "en": "AP118SARG"
+      }
+    },
+    {
+      "id": "avana-glossy",
+      "name": "Avana - glossy",
+      "swatch": "/media/ceramica-flaminia/app/avana-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SAV",
+        "en": "AP118SAV"
+      }
+    },
+    {
+      "id": "azzurro-polvere-glossy",
+      "name": "Azzurro Polvere - glossy",
+      "swatch": "/media/ceramica-flaminia/app/azzurropolvere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SAP",
+        "en": "AP118SAP"
+      }
+    },
+    {
+      "id": "menta-matt",
+      "name": "Menta - matt",
+      "swatch": "/media/ceramica-flaminia/app/menta-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SME",
+        "en": "AP118SME"
+      }
+    },
+    {
+      "id": "terracotta-glossy",
+      "name": "Terracotta - glossy",
+      "swatch": "/media/ceramica-flaminia/app/terracotta-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118STC",
+        "en": "AP118STC"
+      }
+    },
+    {
+      "id": "uva-matt",
+      "name": "Uva - matt",
+      "swatch": "/media/ceramica-flaminia/app/uva-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SUV",
+        "en": "AP118SUV"
+      }
+    },
+    {
+      "id": "verde-giada-glossy",
+      "name": "Verde Giada - glossy",
+      "swatch": "/media/ceramica-flaminia/app/verdegiada-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SVG",
+        "en": "AP118SVG"
+      }
+    },
+    {
+      "id": "white-glossy",
+      "name": "White - glossy",
+      "swatch": "/media/ceramica-flaminia/app/bianco-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118S.",
+        "en": "AP118S."
+      }
+    },
+    {
+      "id": "carbone-matt",
+      "name": "Carbone - matt",
+      "swatch": "/media/ceramica-flaminia/app/carbone-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SCAR",
+        "en": "AP118SCAR"
+      }
+    },
+    {
+      "id": "nuvola-matt",
+      "name": "Nuvola - matt",
+      "swatch": "/media/ceramica-flaminia/app/nuvola-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SNUV",
+        "en": "AP118SNUV"
+      }
+    },
+    {
+      "id": "cenere-matt",
+      "name": "Cenere - matt",
+      "swatch": "/media/ceramica-flaminia/app/cenere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SCEN",
+        "en": "AP118SCEN"
+      }
+    },
+    {
+      "id": "black-glossy",
+      "name": "Black - glossy",
+      "swatch": "/media/ceramica-flaminia/app/nero-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SNER",
+        "en": "AP118SNER"
+      }
+    },
+    {
+      "id": "fango-matt",
+      "name": "Fango - matt",
+      "swatch": "/media/ceramica-flaminia/app/fango-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SFAN",
+        "en": "AP118SFAN"
+      }
+    },
+    {
+      "id": "latte-matt",
+      "name": "Latte - matt",
+      "swatch": "/media/ceramica-flaminia/app/latte-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118SLAT",
+        "en": "AP118SLAT"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "AP118S"
+    },
+    {
+      "label": {
+        "el": "Βάρος",
+        "en": "Weight"
+      },
+      "value": "24 kg"
+    },
+    {
+      "label": {
+        "el": "Πρότυπο",
+        "en": "Standard"
+      },
+      "value": "UNI EN 997"
+    },
+    {
+      "label": {
+        "el": "Σημείωση",
+        "en": "Note"
+      },
+      "value": {
+        "el": "Η Flaminia δεν συνιστά τον συνδυασμό αυτής της λεκάνης με συστήματα ταχείας ροής/flushometer ή με παραδοσιακά ψηλά καζανάκια",
+        "en": "Flaminia does not recommend combining this toilet model with rapid-flow/flushometer systems or traditional high tanks"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "DATA SHEET"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 2D",
+        "en": "2D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 3D",
+        "en": "3D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες",
+        "en": "INSTRUCTIONS"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap118s/ap118s-imm-prod.webp",
+      "width": 1000,
+      "height": 1000,
+      "alt": {
+        "el": "APP gosilent wall-hung wc, κρεμαστή λεκάνη",
+        "en": "APP gosilent wall-hung wc, wall-hung wc"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap118s/ap118s-imm-prod.webp",
+      "width": 1000,
+      "height": 1000,
+      "alt": {
+        "el": "APP gosilent wall-hung wc, κρεμαστή λεκάνη",
+        "en": "APP gosilent wall-hung wc, wall-hung wc"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

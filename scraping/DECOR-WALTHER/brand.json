@@ -1,0 +1,27 @@
+{
+  "slug": "decor-walther",
+  "name": "Decor Walther",
+  "legal": "Decor Walther Einrichtungs GmbH",
+  "website": "https://www.decor-walther.de",
+  "status": "review",
+  "summary": {
+    "el": "Αξεσουάρ μπάνιου της Decor Walther Einrichtungs GmbH.",
+    "en": "Bathroom accessories by Decor Walther Einrichtungs GmbH."
+  },
+  "sources": [
+    {
+      "label": "Decor Walther, producer information (PDF), offered on each product page as «Manufacturer's certificate»",
+      "url": "https://myfactory.decor-walther.com/myfactory33/CustomUpload/374O357O340O370O356O369O350O323O356O354O366O369O342O352O363O371O359O356O369O/Herstellerinformation.pdf",
+      "page": "Producer information: Decor Walther Einrichtungs GmbH, Bettinastraße 72, 63067 Offenbach, Germany"
+    },
+    {
+      "label": "Decor Walther, website, About page",
+      "url": "https://www.decor-walther.de/en/pages/about",
+      "page": "That’s how Decor Walther began in 1973 as a small specialty shop for brass, door, and furniture hardware"
+    }
+  ],
+  "unknown": [
+    "The brand's description is not collected beyond its beginning in 1973: only the About page's opening and ten product pages were read.",
+    "The website and the producer information write Decor Walther; the producer information's name, Decor Walther Einrichtungs GmbH, is the record's legal name."
+  ]
+}

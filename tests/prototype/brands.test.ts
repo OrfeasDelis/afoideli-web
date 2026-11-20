@@ -1,4 +1,6 @@
-import { describe, expect, test } from "vitest";
+import { describe, expect, test, vi } from "vitest";
+vi.mock("server-only", () => ({}));
+
 import { BRANDS, brandCategoryLine, brandPageHref } from "@/components/prototype/brands";
 import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
 import { brandHref, isSoon } from "@/components/prototype/nav";

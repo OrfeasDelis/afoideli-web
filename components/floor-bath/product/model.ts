@@ -7,12 +7,10 @@
 // words are messages (site.product), given in the page's language by the component (round 17).
 import type { GalleryImage } from "@/components/ds/Gallery/types";
 import type { SwatchOption } from "@/components/ds/Swatch";
-import { recordBack, type RecordBack } from "@/components/prototype/record-back";
 import type { FinishChoice } from "@/components/site/finish-link";
 import type { Translate } from "@/components/site/i18n";
 import { productPictures } from "@/components/site/product-pictures";
 import type { EnquiryType, OptionView, ProductView, SetScopeView } from "@/lib/content";
-import type { Locale } from "@/lib/content/constants";
 import { arrangeFacts, familyOf, gripName, legendLine, primaryRequest, swatchOption, type HeadFact } from "../collection/model";
 
 // ---------------------------------------------------------------- which blocks and sections
@@ -233,10 +231,6 @@ export function sheetRequest(view: ProductView): EnquiryType {
   return primaryRequest(view.enquiry.types, familyOf(null));
 }
 
-/** Where the trail leads back to: the brand's category page, else the view's own way back (a demo product's category page). */
-export function sheetBack(view: ProductView, locale: Locale): RecordBack {
-  return recordBack(view.brand.slug, locale) ?? { href: view.back.href, label: view.back.label };
-}
 
 /** The related products' heading: the collection's, when every one of them belongs to the product's collection. */
 export function relatedTitle(view: ProductView, t: Translate): string {

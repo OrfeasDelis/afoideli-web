@@ -1,0 +1,27 @@
+{
+  "slug": "ceramica-flaminia",
+  "name": "Ceramica Flaminia",
+  "legal": "Ceramica Flaminia S.p.A.",
+  "website": "https://www.ceramicaflaminia.it",
+  "status": "review",
+  "summary": {
+    "el": "Είδη υγιεινής, νιπτήρες και μπαταρίες της Ceramica Flaminia S.p.A.",
+    "en": "Sanitary ware, washbasins and mixers by Ceramica Flaminia S.p.A."
+  },
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, website, Company page: footer",
+      "url": "https://www.ceramicaflaminia.it/en/company/",
+      "page": "footer: Ceramica Flaminia S.p.A.; 2026 © Copyright Ceramica Flaminia"
+    },
+    {
+      "label": "Ceramica Flaminia, website, App collection page",
+      "url": "https://www.ceramicaflaminia.it/en/collection/app/",
+      "page": "WCs, bidets, urinals, washbasins, and mixers are unified through form and proportion"
+    }
+  ],
+  "unknown": [
+    "The brand's history is printed on the Company page but not collected into the record; only the App pages and their data sheets were read.",
+    "The client's brand list does not name Ceramica Flaminia: its page exists and its collection links it, but the Brands index does not list it."
+  ]
+}

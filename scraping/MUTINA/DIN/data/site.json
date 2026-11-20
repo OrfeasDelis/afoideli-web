@@ -1,0 +1,308 @@
+{
+  "slug": "mutina-din",
+  "category": "tiles",
+  "sub": null,
+  "name": {
+    "use": "DIN",
+    "note": "The page title adds the designer («DIN by Konstantin Grcic»); the catalogue and the page's text name the collection DIN, and the record states the designer as a fact of its own."
+  },
+  "options": "colours",
+  "coloursBySurface": true,
+  "copy": {
+    "summary": {
+      "el": "Εφυαλωμένα πρεσαριστά πλακίδια σε τέσσερα αρθρωτά μεγέθη, 8 χρώματα και 2 φινιρίσματα, με έξι ειδικά τεμάχια.",
+      "en": "Glazed pressed tiles in four modular sizes, 8 colours and 2 finishes, with six special pieces."
+    },
+    "intro": {
+      "el": "Το DIN, σχέδιο του Konstantin Grcic του 2021, είναι ένα αρθρωτό μωσαϊκό σε τέσσερα μεγέθη, 15x15 cm, 7,4x15 cm, 7,4x7,4 cm και 3,6x7,4 cm, σε 8 χρώματα και 2 φινιρίσματα, ματ και γυαλιστερό. Έξι ειδικά τεμάχια το φέρνουν στην τρίτη διάσταση, για γωνίες και προφίλ.",
+      "en": "DIN, designed by Konstantin Grcic in 2021, is a modular mosaic in four sizes, 15x15 cm, 7,4x15 cm, 7,4x7,4 cm and 3,6x7,4 cm, in 8 colours and 2 finishes, matt and glossy. Six special pieces take it into the third dimension, for angles and profiles."
+    },
+    "source": "Mutina, DIN collection page (en): its introduction and its features on the sizes, colours, finishes and special pieces, shortened",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα, ματ και γυαλιστερό",
+      "en": "8 colours, matt and glossy"
+    },
+    {
+      "el": "6 ειδικά τεμάχια",
+      "en": "6 special pieces"
+    }
+  ],
+  "glossary": {
+    "Matt": "Ματ",
+    "Glossy": "Γυαλιστερό",
+    "water absorption": "Υδαταπορρόφηση",
+    "breaking strength": "Αντοχή στη θραύση",
+    "thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "frost resistance": "Αντοχή στον παγετό",
+    "resistance to chemical attacks": "Αντοχή σε χημικές προσβολές",
+    "stains resistance": "Αντοχή σε λεκέδες",
+    "slip resistance": "Αντιολισθητικότητα",
+    "DCOF": "DCOF",
+    "BS 7976-2": "BS 7976-2",
+    "VOC Emission": "Εκπομπή VOC",
+    "Declaration of Contents": "Δήλωση περιεχομένου",
+    "EPD": "EPD",
+    "SDS": "SDS",
+    "Red List Building Materials": "Red List Building Materials",
+    "BPD3": "BPD3",
+    "HPD": "HPD",
+    "resistant": "ανθεκτικό",
+    "no visible alteration": "καμία ορατή αλλοίωση",
+    "class 5": "κλάση 5",
+    "class 3": "κλάση 3",
+    "available upon request / disponibile su richiesta": "διαθέσιμο κατόπιν αιτήματος"
+  },
+  "surfaces": [
+    {
+      "name": "Matt",
+      "id": "matt",
+      "codeKey": "{colour} Matt"
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour} Glossy"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "White",
+      "image": "images/swatch-8328-6952_z_kgdm01_din_white_matt_845.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8328 in its MATT group with the image 6952_z_kgdm01_din_white_matt_845.jpg, the file collected as images/swatch-8328-6952_z_kgdm01_din_white_matt_845.jpg (its url); the file name names the colour and finish, «din_white_matt». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Black",
+      "image": "images/swatch-8330-6954_z_kgdm02_din_black_matt_845.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8330 in its MATT group with the image 6954_z_kgdm02_din_black_matt_845.jpg, the file collected as images/swatch-8330-6954_z_kgdm02_din_black_matt_845.jpg (its url); the file name names the colour and finish, «din_black_matt». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Light Blue",
+      "image": "images/swatch-8332-6956_z_kgdm04_din_light_blue_matt_845.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8332 in its MATT group with the image 6956_z_kgdm04_din_light_blue_matt_845.jpg, the file collected as images/swatch-8332-6956_z_kgdm04_din_light_blue_matt_845.jpg (its url); the file name names the colour and finish, «din_light_blue_matt». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Light Green",
+      "image": "images/swatch-8336-6960_z_kgdm06_din_light_green_matt_845.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8336 in its MATT group with the image 6960_z_kgdm06_din_light_green_matt_845.jpg, the file collected as images/swatch-8336-6960_z_kgdm06_din_light_green_matt_845.jpg (its url); the file name names the colour and finish, «din_light_green_matt». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Dark Green",
+      "image": "images/swatch-8340-6963_z_kgdm07_din_dark_green_matt_845_1.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8340 in its MATT group with the image 6963_z_kgdm07_din_dark_green_matt_845_1.jpg, the file collected as images/swatch-8340-6963_z_kgdm07_din_dark_green_matt_845_1.jpg (its url); the file name names the colour and finish, «din_dark_green_matt». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Rose",
+      "image": "images/swatch-8341-6965_z_kgdm08_din_rose_matt_845.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8341 in its MATT group with the image 6965_z_kgdm08_din_rose_matt_845.jpg, the file collected as images/swatch-8341-6965_z_kgdm08_din_rose_matt_845.jpg (its url); the file name names the colour and finish, «din_rose_matt». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Red",
+      "image": "images/swatch-8343-6967_z_kgdm09_din_red_matt_845.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8343 in its MATT group with the image 6967_z_kgdm09_din_red_matt_845.jpg, the file collected as images/swatch-8343-6967_z_kgdm09_din_red_matt_845.jpg (its url); the file name names the colour and finish, «din_red_matt». Checked by this sidecar's build script."
+    },
+    {
+      "option": "White",
+      "image": "images/swatch-8329-6953_z_kgdg51_din_white_glossy_rif_845.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8329 in its GLOSSY group with the image 6953_z_kgdg51_din_white_glossy_rif_845.jpg, the file collected as images/swatch-8329-6953_z_kgdg51_din_white_glossy_rif_845.jpg (its url); the file name names the colour and finish, «din_white_glossy». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Black",
+      "image": "images/swatch-8331-6955_z_kgdg52_din_black_glossy_rif_845.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8331 in its GLOSSY group with the image 6955_z_kgdg52_din_black_glossy_rif_845.jpg, the file collected as images/swatch-8331-6955_z_kgdg52_din_black_glossy_rif_845.jpg (its url); the file name names the colour and finish, «din_black_glossy». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Light Blue",
+      "image": "images/swatch-8333-6957_z_kgdg54_din_light_blue_glossy_845.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8333 in its GLOSSY group with the image 6957_z_kgdg54_din_light_blue_glossy_845.jpg, the file collected as images/swatch-8333-6957_z_kgdg54_din_light_blue_glossy_845.jpg (its url); the file name names the colour and finish, «din_light_blue_glossy». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Dark Blue",
+      "image": "images/swatch-8335-6959_z_kgdg55_din_dark_blue_glossy_rif_845.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8335 in its GLOSSY group with the image 6959_z_kgdg55_din_dark_blue_glossy_rif_845.jpg, the file collected as images/swatch-8335-6959_z_kgdg55_din_dark_blue_glossy_rif_845.jpg (its url); the file name names the colour and finish, «din_dark_blue_glossy». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Light Green",
+      "image": "images/swatch-8337-6961_z_kgdg56_din_light_green_glossy_rif_845.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8337 in its GLOSSY group with the image 6961_z_kgdg56_din_light_green_glossy_rif_845.jpg, the file collected as images/swatch-8337-6961_z_kgdg56_din_light_green_glossy_rif_845.jpg (its url); the file name names the colour and finish, «din_light_green_glossy». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Dark Green",
+      "image": "images/swatch-8338-6962_z_kgdg57_din_dark_green_glossy_rif_845.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8338 in its GLOSSY group with the image 6962_z_kgdg57_din_dark_green_glossy_rif_845.jpg, the file collected as images/swatch-8338-6962_z_kgdg57_din_dark_green_glossy_rif_845.jpg (its url); the file name names the colour and finish, «din_dark_green_glossy». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Rose",
+      "image": "images/swatch-8342-6966_z_kgdg58_din_rose_glossy_rif_2_845.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8342 in its GLOSSY group with the image 6966_z_kgdg58_din_rose_glossy_rif_2_845.jpg, the file collected as images/swatch-8342-6966_z_kgdg58_din_rose_glossy_rif_2_845.jpg (its url); the file name names the colour and finish, «din_rose_glossy». Checked by this sidecar's build script."
+    },
+    {
+      "option": "Red",
+      "image": "images/swatch-8344-6968_z_kgdg59_din_red_glossy_rif_845.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's DIN data (raw/pages/api-compositions-din-en.json) lists item 8344 in its GLOSSY group with the image 6968_z_kgdg59_din_red_glossy_rif_845.jpg, the file collected as images/swatch-8344-6968_z_kgdg59_din_red_glossy_rif_845.jpg (its url); the file name names the colour and finish, «din_red_glossy». Checked by this sidecar's build script."
+    }
+  ],
+  "untied": [
+    {
+      "image": "images/swatch-8334-6958_z_6959_z_kgdg55a_din_dark_blue_glossy_rif_845.jpg",
+      "note": "The site's DIN data lists item 8334 in its MATT group, but its image's file name, «6958_z_6959_z_kgdg55a_din_dark_blue_glossy_rif_845.jpg», says dark blue glossy; by eye the picture is flat like the matt swatches. Neither proves that it shows Dark Blue Matt, so the colour shows no picture in that finish until the owner checks it."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall or floor",
+      "as": [
+        "wall",
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "decorLines": {
+    "one": {
+      "el": "Ειδικό τεμάχιο",
+      "en": "Special piece"
+    },
+    "other": {
+      "el": "Ειδικά τεμάχια",
+      "en": "Special pieces"
+    }
+  },
+  "media": {
+    "card": {
+      "file": "images/ambient-10-6900_z_01_Din_Bistrot_Green_mod_2074x2640.jpg",
+      "alt": {
+        "el": "Γωνιά καφέ σε DIN Light Green Matt, Light Green Glossy και Dark Green Matt, σε διάφορα μεγέθη και ειδικά τεμάχια, με μαρμάρινο τραπέζι και τσαγιέρα",
+        "en": "A café corner in DIN Light Green Matt, Light Green Glossy and Dark Green Matt, in different sizes and special pieces, with a marble table and a teapot"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/ambient-13-6992_z_01_Din_Bagno_Dark_Blue_2640x1650.jpg",
+      "alt": {
+        "el": "Μπάνιο σε DIN Dark Blue Glossy, Light Blue Matt και Dark Blue Matt, σε διάφορα μεγέθη, με ελεύθερη μπανιέρα και επίτοιχη μπαταρία",
+        "en": "A bathroom in DIN Dark Blue Glossy, Light Blue Matt and Dark Blue Matt, in different sizes, with a freestanding bath and a wall-mounted mixer"
+      },
+      "caption": "none"
+    },
+    "portraits": [
+      {
+        "file": "images/ambient-07-6884_z_01_Din_Living_2074x2640.jpg",
+        "alt": {
+          "el": "Καθιστικό με δάπεδο DIN Red Matt, κίτρινη πολυθρόνα και γυάλινο φωτιστικό δαπέδου",
+          "en": "A living room floored in DIN Red Matt, with a yellow armchair and a glass floor lamp"
+        },
+        "caption": "none"
+      },
+      {
+        "file": "images/ambient-05-6881_z_01_Din_Bagno_White_Black_2074x2640.jpg",
+        "alt": {
+          "el": "Μπάνιο σε DIN White Matt και Black Matt, σε διάφορα μεγέθη και ειδικά τεμάχια, με επενδυμένο πάγκο νιπτήρα και καθρέπτη με μαύρο πλαίσιο",
+          "en": "A bathroom in DIN White Matt and Black Matt, in different sizes and special pieces, with a tiled washbasin counter and a black-framed mirror"
+        },
+        "caption": "none"
+      }
+    ],
+    "wide": {
+      "file": "images/ambient-02-6869_z_01_Din_Dining_esterno_02_2640x1650.jpg",
+      "alt": {
+        "el": "Τραπεζαρία σε DIN Light Green Matt, White Glossy, Red Matt και Dark Blue Matt, σε διάφορα μεγέθη και ειδικά τεμάχια, με στρογγυλό μαρμάρινο τραπέζι μπροστά σε τοξωτά παράθυρα",
+        "en": "A dining room in DIN Light Green Matt, White Glossy, Red Matt and Dark Blue Matt, in different sizes and special pieces, with a round marble table before arched windows"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/Catalogue_DIN_2022.pdf",
+      "label": {
+        "el": "Κατάλογος DIN",
+        "en": "DIN catalogue"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Mutina, κατάλογος DIN 2022, σελίδα 88 (Technical features)",
+      "en": "Mutina, DIN catalogue 2022, page 88 (Technical features)"
+    },
+    "columns": [
+      {
+        "heading": "Value required",
+        "value": "required"
+      },
+      {
+        "heading": "DIN",
+        "value": "value"
+      }
+    ]
+  },
+  "leftOut": {
+    "collection.year": "The page prints that Konstantin Grcic designed DIN in 2021; the record has no field for a year, so the introduction states it.",
+    "collection.colours[].code": "The numbers are the item ids of the site's shop data (8328 to 8344), printed neither on the page nor in the catalogue: not article codes."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No article codes are printed per size, colour or finish.",
+    "The packing table (catalogue page 88) is not shown.",
+    "The technical features, certifications, 3D, texture and high-resolution archives are ZIP files, not downloaded.",
+    "No price, stock or delivery data is shown, though the site's data holds sample prices."
+  ],
+  "notes": [
+    "Swatches: tied by /tmp/r17/build/din.py in round 17 against the site's compositions data: each item's group (MATT, GLOSSY) and its image's file name, which names the colour and finish, must agree with the colour's name and surface.",
+    "Photographs: the captions list the DIN colours and products of other Mutina collections (Accents), so no slot shows caption rows; the alt texts name only the DIN colours the captions print.",
+    "Copy: the introduction drops «a complete new way», «almost unlimited flexibility» and «the most complex ones»."
+  ]
+}

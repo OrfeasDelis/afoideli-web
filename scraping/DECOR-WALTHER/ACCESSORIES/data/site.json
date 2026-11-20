@@ -1,0 +1,284 @@
+{
+  "slug": "decor-walther-accessories",
+  "category": "accessories",
+  "sub": null,
+  "name": {
+    "use": "Accessories",
+    "note": "collected.json's name adds the collector's remark «(a selection, not a collection of the supplier)» to the page's name; the record's name is the part before it."
+  },
+  "copy": {
+    "summary": {
+      "el": "Αξεσουάρ μπάνιου από συνθετικό δέρμα (BROWNIE), solid surface (STONE) και χυτό γυαλί (CRYSTAL).",
+      "en": "Bathroom accessories in faux leather (BROWNIE), solid surface (STONE) and cast glass (CRYSTAL)."
+    },
+    "intro": {
+      "el": "Η επιφάνεια της σειράς BROWNIE είναι από συνθετικό δέρμα με ραφές στον ίδιο τόνο, και η σειρά STONE είναι από 100% ανακυκλώσιμο υλικό solid surface με μη πορώδη επιφάνεια. Η σειρά CRYSTAL είναι από χυτό γυαλί.",
+      "en": "The BROWNIE surface features faux leather with a tone-on-tone stitching effect, and STONE is made from 100% recyclable solid surface material with a non-porous surface. CRYSTAL is cast in glass."
+    },
+    "source": "Decor Walther, the BROWNIE, STONE and KRISTALL series pages (en), their descriptions, shortened",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "3 σειρές: BROWNIE, STONE, CRYSTAL",
+      "en": "3 series: BROWNIE, STONE, CRYSTAL"
+    }
+  ],
+  "glossary": {
+    "Soap dispenser": "Δοχείο κρεμοσάπουνου",
+    "Soap dish": "Σαπουνοθήκη",
+    "Toilet Brush Set": "Σετ πιγκάλ",
+    "Trash can": "Κάδος απορριμμάτων",
+    "Towel bar": "Κρεμάστρα πετσετών",
+    "Toothbrush cup": "Ποτήρι οδοντόβουρτσας",
+    "Towel rack with 3 shelves": "Πετσετοθήκη με 3 ράφια",
+    "Kleenex box": "Θήκη χαρτομάντιλων",
+    "Tray": "Δίσκος",
+    "Utensil container": "Δοχείο για μικροαντικείμενα",
+    "Stand": "Ελεύθερη τοποθέτηση",
+    "for screwing": "Βιδώνεται",
+    "optional acrylic inner container (Art.:0006089)": "προαιρετικό ακρυλικό εσωτερικό δοχείο (Art.:0006089)",
+    "Towel ladder, for screwing": "Σκάλα πετσετών, βιδώνεται",
+    "Manufacturer's certificate": "Πιστοποιητικό κατασκευαστή",
+    "Dimensional drawing": "Σχέδιο διαστάσεων",
+    "0940xxx Brownie SBG dimensional drawing": "Σχέδιο διαστάσεων 0940xxx Brownie SBG",
+    "0942xxx KR TAB Dimension drawing": "Σχέδιο διαστάσεων 0942xxx KR TAB",
+    "20220216 Brownie AWB": "20220216 Brownie AWB",
+    "20220216 Brownie AWB (002)": "20220216 Brownie AWB (002)"
+  },
+  "media": {
+    "card": {
+      "file": "images/kr-kb-09.jpg",
+      "alt": {
+        "el": "Κομμάτια της σειράς CRYSTAL από μωβ και ροζ κρύσταλλο, από κοντά, με πράσινα και κεχριμπαρένια κομμάτια πίσω τους",
+        "en": "Pieces of the CRYSTAL series in purple and pink crystal glass, close up, with green and amber pieces behind"
+      }
+    },
+    "hero": {
+      "file": "images/stone-hte-16.jpg",
+      "alt": {
+        "el": "Λευκά αξεσουάρ STONE σε ανοιχτό γκρι φόντο, ανάμεσά τους θήκη πιγκάλ, δοχεία με καπάκι, στρογγυλός κάδος, δίσκος, θήκη χαρτομάντιλων και δύο σαπουνοθήκες",
+        "en": "White STONE accessories on a pale grey ground, among them a toilet brush holder, lidded containers, a round bin, a tray, a tissue box and two soap dishes"
+      },
+      "position": "50% 60%"
+    },
+    "portraits": [
+      {
+        "file": "images/brownie-sbg-1-06.jpg",
+        "alt": {
+          "el": "Μαύρα αξεσουάρ BROWNIE από συνθετικό δέρμα σε λευκό φόντο: καλάθι, δοχείο κρεμοσάπουνου με λευκό πορσελάνινο ένθετο, σαπουνοθήκη, κουτιά, δίσκοι και θήκη χαρτομάντιλων, σε έναν δίσκο πράσινες πετσέτες",
+          "en": "Black BROWNIE accessories in faux leather on a white ground: a bin, a soap dispenser with a white porcelain insert, a soap dish, boxes, trays and a tissue box, green towels in one tray"
+        },
+        "position": "30% 60%"
+      },
+      {
+        "file": "images/kr-tab-37.jpg",
+        "alt": {
+          "el": "Κομμάτια CRYSTAL από μπλε κρύσταλλο σε λευκό φόντο: δίσκος KR TAB με λαβές, κουτί με καπάκι, ποτήρι, δύο σαπουνοθήκες και επιτραπέζιος καθρέπτης σε κρυστάλλινη βάση, με λεμόνια και μανταρίνια",
+          "en": "CRYSTAL pieces in blue crystal glass on a white ground: a KR TAB tray with handles, a lidded box, a tumbler, two soap dishes and a standing mirror on a crystal base, with lemons and mandarins"
+        },
+        "position": "45% 60%"
+      }
+    ]
+  },
+  "products": {
+    "imageMode": "isolated",
+    "imageKinds": [
+      "product"
+    ],
+    "specs": {
+      "Diameter (cm)": {
+        "key": "diameter"
+      },
+      "EAN": {
+        "leaveOut": "One finish's barcode only: each finish has its own EAN (collected.json notes)."
+      },
+      "Customs tariff number": {
+        "leaveOut": "A customs classification for trade, not a property of the piece."
+      },
+      "Width": {
+        "key": "width"
+      },
+      "Height": {
+        "key": "height"
+      },
+      "Depth": {
+        "key": "depth"
+      },
+      "Fill volume": {
+        "key": "capacity"
+      },
+      "Floor / Wall": {
+        "key": "placement"
+      },
+      "Fixing type": {
+        "key": "fixing"
+      },
+      "Other information": {
+        "key": "other"
+      }
+    },
+    "items": {
+      "BROWNIE SSP": {
+        "type": "Soap dispenser",
+        "summary": {
+          "en": "The low-maintenance material is ideal for the bathroom: it feels pleasantly soft, is washable, and water-repellent.",
+          "el": "Το υλικό θέλει ελάχιστη φροντίδα και είναι ιδανικό για το μπάνιο: είναι απαλό στην αφή, πλένεται και απωθεί το νερό."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "BROWNIE STS": {
+        "type": "Soap dish",
+        "summary": {
+          "en": "The low-maintenance material is ideal for the bathroom: it feels pleasantly soft, is washable, and water-repellent.",
+          "el": "Το υλικό θέλει ελάχιστη φροντίδα και είναι ιδανικό για το μπάνιο: είναι απαλό στην αφή, πλένεται και απωθεί το νερό."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "BROWNIE SBG": {
+        "type": "Toilet Brush Set",
+        "summary": {
+          "en": "Designed as a practical freestanding model, the set can be placed flexibly anywhere in the bathroom.",
+          "el": "Σχεδιασμένο ως πρακτικό επιδαπέδιο μοντέλο, το σετ τοποθετείται ελεύθερα οπουδήποτε στο μπάνιο."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "BROWNIE AWB": {
+        "type": "Trash can",
+        "summary": {
+          "en": "The Brownie storage bin lets you tidy up in a flash. The matching lid ensures that no one can see what’s inside.",
+          "el": "Ο κάδος Brownie σας βοηθά να τακτοποιείτε γρήγορα. Το ασορτί καπάκι κρύβει ό,τι υπάρχει μέσα."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "unknown": [
+          "The product offers two dimensional drawings dated 17 February 2022 that print different inner sizes (180 × 120 mm and 200 × 140 mm); which applies is not printed."
+        ],
+        "flags": [
+          "The page's colour list does not match its spec blocks, and its type line says «Available in three colors» while four finishes are listed (Sand, White, Black, Taupe); the collector matched each finish's name to its article number through the gallery's file names. Check the finishes against the page before publishing."
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "STONE HTE": {
+        "type": "Towel bar",
+        "summary": {
+          "en": "The specially processed solid surface material, which is dyed throughout, stands out for its low-maintenance properties, making it particularly well-suited for the bathroom.",
+          "el": "Το ειδικά επεξεργασμένο υλικό solid surface, βαμμένο σε όλη του τη μάζα, θέλει ελάχιστη φροντίδα και γι' αυτό ταιριάζει ιδιαίτερα στο μπάνιο."
+        },
+        "leaveOut": [
+          "Diameter (cm)",
+          "Width"
+        ],
+        "unknown": [
+          "The width differs by variant (30, 45, 60 and 80 cm, as the finishes' names print them); the page's one width, 30 cm, is not shown as the product's."
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "STONE BER": {
+        "type": "Toothbrush cup",
+        "summary": {
+          "en": "This naturally shaped cup, made of smooth mineral cast, resembles a smooth, rounded stone from the sea.",
+          "el": "Το ποτήρι, με φυσικό σχήμα από λείο ορυκτό χυτό υλικό, θυμίζει λείο, στρογγυλεμένο βότσαλο της θάλασσας."
+        },
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "STONE HTLA": {
+        "type": "Towel rack with 3 shelves",
+        "summary": {
+          "en": "The 5-step towel ladder is mounted directly on the wall, ensuring it stands securely and cannot tip over.",
+          "el": "Η σκάλα πετσετών με 5 σκαλιά στερεώνεται απευθείας στον τοίχο, ώστε να στέκεται σταθερά και να μην ανατρέπεται."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "unknown": [
+          "The dimensional drawing prints 59,5 . 180 . 33,5 cm; the page's 60, 180 and 34 cm are shown."
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "KR KB": {
+        "type": "Kleenex box",
+        "summary": {
+          "en": "The paper towel dispenser from the Kristall series is round and features a lid with an opening for easy access to the paper towels.",
+          "el": "Η θήκη χαρτιού της σειράς Kristall είναι στρογγυλή και έχει καπάκι με άνοιγμα, για να βγαίνει εύκολα το χαρτί."
+        },
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "KR TAB": {
+        "type": "Tray",
+        "summary": {
+          "en": "Thanks to transparent rubber pads on the underside, it reliably protects delicate surfaces from scratches—ideal for marble, glass, or high-quality furniture.",
+          "el": "Χάρη στα διάφανα λαστιχένια πέλματα στην κάτω πλευρά, προστατεύει τις ευαίσθητες επιφάνειες από γρατζουνιές· ιδανικός για μάρμαρο, γυαλί ή καλά έπιπλα."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "KR BMD": {
+        "type": "Utensil container",
+        "summary": {
+          "en": "Utensil container, With lid",
+          "el": "Δοχείο για μικροαντικείμενα, με καπάκι"
+        },
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      }
+    },
+    "documentTitles": {
+      "Manufacturer's certificate (PDF)": "Manufacturer's certificate",
+      "Dimensional drawing (PDF)": "Dimensional drawing",
+      "0940xxx Brownie SBG dimensional drawing (PDF)": "0940xxx Brownie SBG dimensional drawing",
+      "0942xxx KR TAB Dimension drawing (PDF)": "0942xxx KR TAB Dimension drawing",
+      "20220216 Brownie AWB (PDF)": "20220216 Brownie AWB",
+      "20220216 Brownie AWB (002) (PDF)": "20220216 Brownie AWB (002)"
+    }
+  },
+  "leftOut": {
+    "collection.series": "The three series' descriptions give the introduction; the record is one selection of the three, and each product's name begins with its series (BROWNIE, STONE, KR).",
+    "products[].series": "Each product's name begins with its series (BROWNIE, STONE, KR for KRISTALL)."
+  },
+  "enquiry": [
+    "info"
+  ],
+  "unknown": [
+    "Decor Walther does not present these ten pieces as one collection: the record is a selection from its BROWNIE, STONE and CRYSTAL series, as the collector notes.",
+    "Each finish has its own article number and EAN; the EANs and the customs tariff numbers are not shown.",
+    "The CRYSTAL series page names the series KRISTALL in its text and the product pages write Kristall; the record writes CRYSTAL, the name collected.json gives it.",
+    "No price, stock or delivery data is shown."
+  ],
+  "notes": [
+    "Photographs: the four collection photographs are the products' context photographs (kind ambient), none captioned; each alt text names the series by the photograph's file name on the supplier's server (EMO_BROWNIE…, EMO_STONE…, the KR KB and KR TAB pages). The products show their isolated photographs only (imageKinds), none tied to a finish: collected.json ties none.",
+    "Copy: the introduction takes the BROWNIE description's second sentence and the STONE description's last, without «particularly hygienic», and the CRYSTAL description's «Cast in glass». The product summaries are printed sentences about material and use; KR TAB's description says «exclusive touch» and KR BMD's prints only superlatives, so KR BMD's summary is the start of its printed type line.",
+    "Codes: each product's code in collected.json is its first finish's article number, so every item leaves it out (code.leaveOut)."
+  ]
+}

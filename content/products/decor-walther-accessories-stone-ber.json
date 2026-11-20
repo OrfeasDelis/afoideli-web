@@ -1,0 +1,137 @@
+{
+  "id": "decor-walther-accessories-stone-ber",
+  "slug": "decor-walther-accessories-stone-ber",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Decor Walther, website",
+      "file": null,
+      "url": "https://www.decor-walther.com/en/products/stone-ber-1",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "STONE BER",
+  "brand": "decor-walther",
+  "collection": "decor-walther-accessories",
+  "category": "accessories",
+  "type": {
+    "el": "Ποτήρι οδοντόβουρτσας",
+    "en": "Toothbrush cup"
+  },
+  "summary": {
+    "el": "Το ποτήρι, με φυσικό σχήμα από λείο ορυκτό χυτό υλικό, θυμίζει λείο, στρογγυλεμένο βότσαλο της θάλασσας.",
+    "en": "This naturally shaped cup, made of smooth mineral cast, resembles a smooth, rounded stone from the sea."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "matte-white",
+      "name": "Matte White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0971550",
+        "en": "0971550"
+      }
+    },
+    {
+      "id": "matte-black",
+      "name": "Matte Black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0971560",
+        "en": "0971560"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Πλάτος",
+        "en": "Width"
+      },
+      "value": "8 cm"
+    },
+    {
+      "label": {
+        "el": "Ύψος",
+        "en": "Height"
+      },
+      "value": "10 cm"
+    },
+    {
+      "label": {
+        "el": "Βάθος",
+        "en": "Depth"
+      },
+      "value": "8 cm"
+    },
+    {
+      "label": {
+        "el": "Διάμετρος",
+        "en": "Diameter"
+      },
+      "value": "8 cm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Πιστοποιητικό κατασκευαστή",
+        "en": "Manufacturer's certificate"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-ber/stone-ber-1-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE BER, ποτήρι οδοντόβουρτσας",
+        "en": "STONE BER, toothbrush cup"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-ber/stone-ber-1-02.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE BER, ποτήρι οδοντόβουρτσας",
+        "en": "STONE BER, toothbrush cup"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-ber/stone-ber-1-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE BER, ποτήρι οδοντόβουρτσας",
+        "en": "STONE BER, toothbrush cup"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -10,10 +10,11 @@ import { demoSearchIndex } from "@/components/ds-preview/demo/search";
 import { SaveMarkProvider } from "@/components/ds/SaveButton";
 import { Shortlist } from "@/components/ds/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
-import { getSite, listShowrooms } from "@/lib/content";
+import { getSearchIndex, getSite, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { FrameNav } from "./FrameNav";
 import { categoryNavLinks, pageHref, productsPanelColumns, searchHref, spaceHref } from "./nav";
+import { mergeSearchIndex } from "./search-index";
 import { footerColumns, menuData, type ShellLabels } from "./shell-data";
 import { SiteFrame } from "./SiteFrame";
 import { spaceLabel, SPACES } from "./spaces";
@@ -26,7 +27,7 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
   const shell = await getTranslations({ locale, namespace: "site.shell" });
   const header = await getTranslations({ locale, namespace: "tpl.header" });
   const spaces = await getTranslations({ locale, namespace: "site.spaces" });
-  const [site, showrooms] = await Promise.all([getSite(locale), listShowrooms(locale)]);
+  const [site, showrooms, records] = await Promise.all([getSite(locale), listShowrooms(locale), getSearchIndex(locale)]);
   const labels: ShellLabels = {
     allProducts: ds("allProducts"),
     allCollections: nav("allCollections"),
@@ -46,11 +47,13 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
   };
   const rooms = showrooms.items.map((room) => ({ id: room.id, name: room.name, address: room.address }));
   const spaceLinks = SPACES.map((space) => ({ href: spaceHref(space.id, locale), label: spaceLabel(space, spaces) }));
-  // A result whose page the prototype has not built is left out: none leads to the shared page.
-  const index = demoSearchIndex(locale).flatMap((entry) => {
+  // A result whose page the prototype has not built is left out: none leads to the shared page. Round 17: the content
+  // layer's records follow, in the page's language, each page once, so a new record is found with no code.
+  const demoIndex = demoSearchIndex(locale).flatMap((entry) => {
     const href = searchHref(entry.name, locale);
     return href === undefined ? [] : [{ ...entry, href }];
   });
+  const index = mergeSearchIndex(demoIndex, records);
 
   return (
     <SaveMarkProvider mark="plus">

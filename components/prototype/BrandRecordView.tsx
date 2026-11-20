@@ -1,8 +1,8 @@
-// The brand pages of the brands with a content record (Zucchetti, Ceramica Cielo, Fantini), as SITE_PLAN.md 3.3 composes Brand:
-// the back link to Brands, the title row (the record's legal name and summary, as the record writes them), the wide
-// photograph of the brand's collection, the collections with their count, a few of the brand's products with a link to the
-// category listing, and the enquiry. Cards lead to the prototype's own pages for the collection and the products. Round 17:
-// in the page's language, its words from messages.
+// The brand pages of the brands with a content record (every brand record but the demo's Kronos and Florim, round 17), as
+// SITE_PLAN.md 3.3 composes Brand: the back link to Brands, the title row (the record's legal name and summary, as the
+// record writes them), the wide photograph of the brand's collection, the collections with their count, a few of the brand's
+// products with a link to their listing, and the enquiry. Cards lead to the prototype's own pages for the collection and
+// the products. Round 17: in the page's language, its words from messages.
 import { createElement, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { ModelCard } from "@/components/ds/ModelCard";
@@ -18,21 +18,21 @@ import { CIELO_ITEMS, ZUCCHETTI_ITEMS } from "./catalogue";
 import { EnquirySection } from "./EnquirySection";
 import { siteTranslator } from "./messages";
 import { brandsTrail, countLabel } from "./trails";
-import { collectionPageHref, compositionHref, isCompositionCollection, pageHref, type PageName, type RECORD_BRAND_IDS } from "./nav";
+import { collectionPageHref, compositionHref, hasCollectionPage, isCompositionCollection, pageHref, type PageName } from "./nav";
 import { sanitaryCard } from "./SanitaryListing";
 import { faucetCard } from "./TapsListing";
-
-export type RecordBrandId = (typeof RECORD_BRAND_IDS)[number];
 
 /** How many products the page shows before the link to the category listing. */
 const SHOWN_PRODUCTS = 6;
 
-/** Where each brand's collections live in the prototype, in the page's language; a collection with no page of its own is left off. */
+/** The collections whose page is one of the prototype's named pages; every other collection record stands at its own (round 17). */
+const NAMED_PAGES: Readonly<Record<string, PageName>> = { "ceramica-cielo-itaca": "itaca", "fantini-nostromo": "nostromo", "scavolini-poetica": "poetica" };
+
+/** A collection's page in the page's language, or undefined when it has none of its own (its card is then left off). */
 function collectionPage(slug: string, locale: Locale): string | undefined {
-  const pages: Readonly<Record<string, PageName>> = { "ceramica-cielo-itaca": "itaca", "fantini-nostromo": "nostromo", "scavolini-poetica": "poetica" };
-  if (slug === "zucchetti-octo-x") return collectionPageHref(slug, locale);
-  const name = Object.hasOwn(pages, slug) ? pages[slug] : undefined;
-  return name === undefined ? undefined : pageHref(name, locale);
+  const name = Object.hasOwn(NAMED_PAGES, slug) ? NAMED_PAGES[slug] : undefined;
+  if (name !== undefined) return pageHref(name, locale);
+  return hasCollectionPage(slug) ? collectionPageHref(slug, locale) : undefined;
 }
 
 interface Listing {
@@ -58,12 +58,16 @@ async function recordProductCards(slug: string, locale: Locale): Promise<readonl
   );
 }
 
-async function productListing(id: RecordBrandId, locale: Locale): Promise<Listing> {
+/** A few products: the catalogue's for Zucchetti and Ceramica Cielo, else those of the brand's first collection, linked to its page. */
+async function productListing(id: string, firstCollection: string | undefined, locale: Locale): Promise<Listing> {
   if (id === "fantini") return { href: pageHref("nostromo", locale), cards: await recordProductCards("fantini-nostromo", locale) };
   if (id === "scavolini") return { href: pageHref("poetica", locale), cards: await recordProductCards("scavolini-poetica", locale) };
-  return id === "zucchetti"
-    ? { href: pageHref("taps", locale), cards: ZUCCHETTI_ITEMS.slice(0, SHOWN_PRODUCTS).map((item) => faucetCard(item, locale)) }
-    : { href: pageHref("sanitary", locale), cards: CIELO_ITEMS.slice(0, SHOWN_PRODUCTS).map((item) => sanitaryCard(item, locale)) };
+  if (id === "zucchetti") return { href: pageHref("taps", locale), cards: ZUCCHETTI_ITEMS.slice(0, SHOWN_PRODUCTS).map((item) => faucetCard(item, locale)) };
+  if (id === "ceramica-cielo") return { href: pageHref("sanitary", locale), cards: CIELO_ITEMS.slice(0, SHOWN_PRODUCTS).map((item) => sanitaryCard(item, locale)) };
+  const href = firstCollection === undefined ? undefined : collectionPage(firstCollection, locale);
+  return firstCollection === undefined || href === undefined
+    ? { href: pageHref("collections", locale), cards: [] }
+    : { href, cards: await recordProductCards(firstCollection, locale) };
 }
 
 function collectionCard(card: CollectionCardView, index: number, locale: Locale): ReactElement {
@@ -81,13 +85,13 @@ function collectionCard(card: CollectionCardView, index: number, locale: Locale)
   });
 }
 
-export async function BrandRecordView({ id, locale }: { readonly id: RecordBrandId; readonly locale: Locale }): Promise<ReactElement | null> {
+export async function BrandRecordView({ id, locale }: { readonly id: string; readonly locale: Locale }): Promise<ReactElement | null> {
   const common = siteTranslator(locale, "site.common");
   const brand = await getBrand(locale, id);
   if (brand === null) return null;
   const collections = brand.collections.items.filter((card) => collectionPage(card.slug, locale) !== undefined);
   const hero = brand.media.hero ?? collections[0]?.image ?? null;
-  const listing = await productListing(id, locale);
+  const listing = await productListing(id, collections[0]?.slug, locale);
   const logo = brandLogos()[id];
   return (
     <SiteMain>

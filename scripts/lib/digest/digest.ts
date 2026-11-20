@@ -6,13 +6,17 @@
 import type { z } from "zod";
 import type { BrandSchema, CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { contextOf, documentPath, listed, pageReference, type Context, type DigestInput } from "./context.ts";
+import { mapDecorProducts } from "./decor-products.ts";
+import { checkLeftOut } from "./leftout.ts";
 import { mapMedia, uniqueJobs, type PictureJob } from "./media.ts";
+import { relativePaths } from "./paths.ts";
 import { mapProducts, requestDownload } from "./products.ts";
 import { decorFacts, mapApplications, mapRange, sizeFact } from "./range.ts";
 import { refuse } from "./schemas.ts";
+import { mapTechnical } from "./technical.ts";
 import { checkCopy, checkIntro, checkWords, printedText, typeset } from "./text.ts";
 
-export type { DigestInput, TaxonomyCategory } from "./context.ts";
+export type { DigestInput, FamilyField, TaxonomyCategory } from "./context.ts";
 
 type SiteCollection = z.output<typeof CollectionSchema>;
 type SiteBrand = z.output<typeof BrandSchema>;
@@ -26,7 +30,6 @@ export interface Digest {
   readonly pictures: readonly PictureJob[];
 }
 
-const ABSOLUTE = /^(?:[A-Za-z]:[\\/]|[\\/])/;
 const DESIGNER = { el: "Σχεδιαστής", en: "Designer" } as const;
 
 /** The site category and sub-category the sidecar names exist, and the slug begins with the brand's. */
@@ -40,19 +43,14 @@ function checkPlace(ctx: Context): void {
   if (!site.slug.startsWith(`${ctx.brand.slug}-`)) refuse(ctx.files.site, "slug", `"${site.slug}" must begin with "${ctx.brand.slug}-", the brand's slug and a hyphen`);
 }
 
-/** What collected.json may hold that the digest does not carry yet: it stops rather than leave a printed value out. */
-function checkUnmapped(ctx: Context): void {
-  const { collection, products } = ctx.collected;
-  if (collection.technical.length > 0) {
-    refuse(ctx.files.collected, "collection.technical", `${collection.technical.length} ${collection.technical.length === 1 ? "row" : "rows"} printed; technical tables are not mapped yet`);
-  }
-  const files = [
-    ...collection.images.map((image, index) => ({ file: image.file, field: `collection.images[${index}].file` })),
-    ...products.flatMap((product, at) => product.images.map((image, index) => ({ file: image.file, field: `products[${at}].images[${index}].file` }))),
-    ...[...collection.colours, ...collection.finishes, ...collection.surfaces].flatMap((option) => (option.swatch == null ? [] : [{ file: option.swatch, field: "collection swatch" }])),
-  ];
-  const absolute = files.find((entry) => ABSOLUTE.test(entry.file));
-  if (absolute !== undefined) refuse(ctx.files.collected, absolute.field, `"${absolute.file}" must be relative to the collection folder`);
+/** The record's name: the collection's as collected, or the sidecar's when collected.json prints it (a collector's remark removed). */
+function recordName(ctx: Context): string {
+  const chosen = ctx.site.name;
+  if (chosen === undefined) return ctx.collected.collection.name;
+  const { collection } = ctx.collected;
+  const printed = [collection.name, ...collection.intro.map((text) => text.text), ...collection.features.map((text) => text.text)];
+  if (!printed.some((text) => text.includes(chosen.use))) refuse(ctx.files.site, "name.use", `"${chosen.use}" is not printed in collected.json (the collection's name, introduction or features)`);
+  return chosen.use;
 }
 
 /** Every "<file>#page=<n>" reference the collection's facts make, by document file name. */
@@ -66,6 +64,7 @@ function pagesRead(ctx: Context): ReadonlyMap<string, readonly number[]> {
     ...collection.surfaces,
     ...collection.sizes,
     ...collection.decors,
+    ...collection.technical,
     ...collection.applications,
     ...collection.images,
   ].flatMap((entry) => {
@@ -155,16 +154,23 @@ function downloads(ctx: Context): SiteCollection["downloads"] {
 }
 
 export function digestCollection(input: DigestInput): Digest {
-  const ctx = contextOf(input);
+  const ctx = contextOf({ ...input, collected: relativePaths(input.collected, input.folder, `${input.folder}/data/collected.json`) });
   checkPlace(ctx);
-  checkUnmapped(ctx);
+  const name = recordName(ctx);
   const range = mapRange(ctx);
   const decors = decorFacts(ctx);
   const applications = mapApplications(ctx);
+  const technical = mapTechnical(ctx);
+  checkLeftOut(ctx);
   checkSidecarWords(ctx);
   const media = mapMedia(ctx);
   const sources = collectionSources(ctx);
   const products = mapProducts(ctx, sources);
+  const decorProducts = mapDecorProducts(ctx, sources);
+  const allProducts = [...products.products, ...decorProducts.products];
+  const slugs = allProducts.map((product) => product.slug);
+  const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);
+  if (twice !== undefined) refuse(ctx.files.collected, "products", `two products would both be ${twice}: a product and a decor share a name`);
   const { site, collected } = ctx;
   const unknown = [...site.unknown, ...copyNote(ctx)];
   const designer = collected.collection.designer ?? null;
@@ -175,7 +181,7 @@ export function digestCollection(input: DigestInput): Digest {
     sources: [...sources],
     ...(unknown.length === 0 ? {} : { unknown }),
     ...(site.flags.length === 0 ? {} : { flags: [...site.flags] }),
-    name: collected.collection.name,
+    name,
     brand: ctx.brand.slug,
     category: site.category,
     sub: site.sub,
@@ -196,8 +202,9 @@ export function digestCollection(input: DigestInput): Digest {
     thickness: [...range.thickness],
     formatGroups: [...site.formatGroups],
     media: media.media,
+    ...(technical === undefined ? {} : { technical }),
     downloads: downloads(ctx),
     enquiry: { types: [...site.enquiry] },
   };
-  return { collection, brand: brandRecord(ctx), products: products.products, pictures: uniqueJobs(ctx, [...media.jobs, ...range.jobs, ...products.jobs]) };
+  return { collection, brand: brandRecord(ctx), products: allProducts, pictures: uniqueJobs(ctx, [...media.jobs, ...range.jobs, ...products.jobs, ...decorProducts.jobs]) };
 }

@@ -6,7 +6,7 @@
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside } from "../scraped/translate.ts";
-import { collectedImage, picturePath, type Context } from "./context.ts";
+import { allImages, collectedImage, picturePath, type Context } from "./context.ts";
 import type { PictureChoice } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 
@@ -29,7 +29,7 @@ export interface PictureJob {
 
 /** The job for a file, in the collection's folder or in a product's; the size is collected.json's when it lists the file. */
 export function pictureJob(ctx: Context, file: string, folder?: string, listed?: { readonly width?: number | null; readonly height?: number | null }): PictureJob {
-  const entry = listed ?? ctx.collected.collection.images.find((image) => image.file === file);
+  const entry = listed ?? allImages(ctx).find((image) => image.file === file);
   const width = entry?.width ?? null;
   const height = entry?.height ?? null;
   const size = width === null || height === null ? null : fitInside(width, height, MAX_SIDE);
@@ -66,9 +66,9 @@ function corrected(ctx: Context, choice: PictureChoice, field: string, caption: 
   }, caption);
 }
 
-/** The printed caption as rows: a role, then each product with the size printed after it, if any. */
+/** The printed caption as rows: a role, then each product with the size printed after it, if any; none when the sidecar says the caption is no such list. */
 function shownRows(ctx: Context, choice: PictureChoice, field: string, caption: string | null | undefined): readonly ShownRow[] {
-  if (caption == null) return [];
+  if (caption == null || choice.caption === "none") return [];
   const parts = corrected(ctx, choice, field, caption).split(" / ");
   const rows = parts.reduce<{ readonly role: string | null; readonly rows: readonly ShownRow[] }>(
     (state, part) => {

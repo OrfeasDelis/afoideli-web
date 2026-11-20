@@ -1,0 +1,157 @@
+{
+  "id": "effe-yoku-s",
+  "slug": "effe-yoku-s",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Effe Perfect Wellness, website",
+      "file": null,
+      "url": "https://www.effe.it/en-us/product/yoku-s/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The Yoku S page lists three wood finishes (HEAT-TREATED ASPEN, DARK HEAT-TREATED SOLID WOOD, CANALETTO WALNUT) that collected.json does not hold; they are not shown until the collector adds them.",
+    "No power or supply is printed for Yoku S.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Yoku S",
+  "brand": "effe",
+  "collection": "effe-yoku",
+  "category": "wellness",
+  "type": {
+    "el": "Σάουνα",
+    "en": "Sauna"
+  },
+  "summary": {
+    "el": "Ο θερμαντήρας είναι ενσωματωμένος στον χαμηλότερο πάγκο, για ένα καθαρό, γραμμικό αποτέλεσμα.",
+    "en": "The heater is built into the lowest bench, creating an uncluttered, linear effect."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις, Yoku S 105",
+        "en": "Dimensions, Yoku S 105"
+      },
+      "value": "CM 230 x 200 x 214"
+    },
+    {
+      "label": {
+        "el": "Διαστάσεις, Yoku S 80",
+        "en": "Dimensions, Yoku S 80"
+      },
+      "value": "CM 202 x 180 x 214"
+    },
+    {
+      "label": {
+        "el": "Διαστάσεις, Yoku S 60",
+        "en": "Dimensions, Yoku S 60"
+      },
+      "value": "CM 174 x 170 x 214"
+    },
+    {
+      "label": {
+        "el": "Διαστάσεις, Yoku S 45",
+        "en": "Dimensions, Yoku S 45"
+      },
+      "value": "CM 174 x 132 x 214"
+    },
+    {
+      "label": {
+        "el": "Θερμαντήρας",
+        "en": "Heater"
+      },
+      "value": {
+        "el": "Ο θερμαντήρας είναι ενσωματωμένος στον χαμηλότερο πάγκο",
+        "en": "The heater is built into the lowest bench"
+      }
+    },
+    {
+      "label": {
+        "el": "Υβριδική σάουνα",
+        "en": "Hybrid sauna option"
+      },
+      "value": {
+        "el": "Διατίθεται κατόπιν αιτήματος μόνο στην έκδοση Yoku S",
+        "en": "Available on request only in Yoku S version"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Φυλλάδιο",
+        "en": "Brochure"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Effegibi",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/effe/effe-yoku-s/s-gallery-1.webp",
+      "width": 1150,
+      "height": 1600,
+      "alt": {
+        "el": "Yoku S, σάουνα",
+        "en": "Yoku S, sauna"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/effe/effe-yoku-s/s-version-glass-45.webp",
+      "width": 1600,
+      "height": 1333,
+      "alt": {
+        "el": "Yoku S, σάουνα",
+        "en": "Yoku S, sauna"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/effe/effe-yoku-s/s-version-glass-80.webp",
+      "width": 1600,
+      "height": 1333,
+      "alt": {
+        "el": "Yoku S, σάουνα",
+        "en": "Yoku S, sauna"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/effe/effe-yoku-s/s-version-glass-105.webp",
+      "width": 1600,
+      "height": 1333,
+      "alt": {
+        "el": "Yoku S, σάουνα",
+        "en": "Yoku S, sauna"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/effe/effe-yoku-s/s-version-glass-80.webp",
+      "width": 1600,
+      "height": 1333,
+      "alt": {
+        "el": "Yoku S, σάουνα",
+        "en": "Yoku S, sauna"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

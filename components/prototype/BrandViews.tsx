@@ -19,7 +19,7 @@ import { unitOf } from "@/components/site/i18n";
 import { brandLogos } from "@/lib/brand-logos";
 import { getCollection, getSite, listCollections, type CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
-import { BRANDS, brandCategoryLine, brandPageHref } from "./brands";
+import { BRANDS, brandCategoryLine, brandPageHref, linkedBrands } from "./brands";
 import { modelCardFor } from "./cards";
 import { cardWords } from "./CategoryViews";
 import { siteTranslator } from "./messages";
@@ -56,7 +56,7 @@ export async function BrandsIndexView({ locale }: { readonly locale: Locale }): 
   const common = siteTranslator(locale, "site.common");
   const site = await getSite(locale);
   const logos = brandLogos();
-  const brands: readonly DirectoryBrand[] = BRANDS.map((brand) => {
+  const brands: readonly DirectoryBrand[] = (await linkedBrands()).map((brand) => {
     const href = brandPageHref(brand, locale);
     return {
       id: brand.id,

@@ -12,6 +12,7 @@ import { unitOf } from "@/components/site/i18n";
 import { getCollection } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { BRAND_NAMES, facetsFor, imageView, productHref, valuesOf, ZUCCHETTI_ITEMS, type CatalogueItem } from "./catalogue";
+import { categoryRecordCards } from "./category-records";
 import { siteTranslator } from "./messages";
 import { collectionPageHref, pageHref } from "./nav";
 import { countLabel } from "./trails";
@@ -65,19 +66,8 @@ export function nostromoCollectionCard(record: NonNullable<Awaited<ReturnType<ty
   return recordCollectionCard(record, pageHref("nostromo", locale), { collection: siteTranslator(locale, "site.collection"), units: siteTranslator(locale, "site.units") }, eager);
 }
 
-interface SeriesCardsProps {
-  readonly octo: Awaited<ReturnType<typeof getCollection>>;
-  readonly nostromo: Awaited<ReturnType<typeof getCollection>>;
-  readonly locale: Locale;
-}
-
-function SeriesCards({ octo, nostromo, locale }: SeriesCardsProps): ReactElement {
-  return (
-    <div className="ad-grid ad-grid--collections">
-      {octo !== null && octoCollectionCard(octo, locale)}
-      {nostromo !== null && nostromoCollectionCard(nostromo, locale)}
-    </div>
-  );
+function SeriesCards({ cards }: { readonly cards: readonly ReactElement[] }): ReactElement {
+  return <div className="ad-grid ad-grid--collections">{cards}</div>;
 }
 
 export async function TapsListing({ locale }: { readonly locale: Locale }): Promise<ReactElement> {
@@ -86,6 +76,9 @@ export async function TapsListing({ locale }: { readonly locale: Locale }): Prom
   const units = siteTranslator(locale, "site.units");
   const products = unitOf(units, "products");
   const [octo, nostromo] = await Promise.all([getCollection(locale, "zucchetti-octo-x"), getCollection(locale, "fantini-nostromo")]);
+  const lead = [...(octo === null ? [] : [octoCollectionCard(octo, locale)]), ...(nostromo === null ? [] : [nostromoCollectionCard(nostromo, locale)])];
+  // Round 17: the other tap records follow, read from the records, so a new collection joins the page with no code.
+  const series = [...lead, ...(await categoryRecordCards("taps", locale, ["zucchetti-octo-x", "fantini-nostromo"], lead.length))];
   const ordered = FUNCTION_ORDER.flatMap((id) => ZUCCHETTI_ITEMS.filter((item) => item.function.id === id));
   const items: readonly FilterItem[] = ordered.map((item) => ({
     id: item.id,
@@ -97,8 +90,8 @@ export async function TapsListing({ locale }: { readonly locale: Locale }): Prom
   return (
     <div className="site-listing">
       <section aria-labelledby="taps-collections">
-        <SectionHeading id="taps-collections" title={common("collections")} kicker={countLabel((octo === null ? 0 : 1) + (nostromo === null ? 0 : 1), unitOf(units, "collections"))} />
-        <SeriesCards octo={octo} nostromo={nostromo} locale={locale} />
+        <SectionHeading id="taps-collections" title={common("collections")} kicker={countLabel(series.length, unitOf(units, "collections"))} />
+        <SeriesCards cards={series} />
       </section>
       <section aria-labelledby="taps-products">
         <SectionHeading id="taps-products" title={common("products")} kicker={countLabel(items.length, products)} />

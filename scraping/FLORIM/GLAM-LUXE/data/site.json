@@ -1,0 +1,408 @@
+{
+  "slug": "florim-glam-luxe",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πορσελανάτο σε δώδεκα όψεις μαρμάρου, μπρέτσιας και διακοσμητικής πέτρας, πάχους 6 mm και 9 mm, από 60x120 έως 120x280 cm.",
+      "en": "Porcelain stoneware in twelve marble, breccia and decorative stone looks, 6 mm and 9 mm thick, from 60x120 to 120x280 cm."
+    },
+    "intro": {
+      "el": "Το Glam Luxe ερμηνεύει τα σύγχρονα μάρμαρα με επιφάνειες έντονου χαρακτήρα, βάθους υλικού και πλούσιας λεπτομέρειας. Δώδεκα όψεις, από μάρμαρα, μπρέτσιες και διακοσμητικές πέτρες, δίνουν συντονισμένες λύσεις για δάπεδα, τοίχους και έπιπλα.",
+      "en": "Glam Luxe interprets contemporary marbles through surfaces defined by strong aesthetic character, material depth and a wealth of detail. Twelve aesthetics spanning marbles, breccias and decorative stones offer coordinated solutions for floors, walls and furnishings."
+    },
+    "source": "Florim, Glam Luxe collection page (en): the third and fifth paragraphs, shortened",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    },
+    {
+      "el": "6 mm και 9 mm",
+      "en": "6 mm and 9 mm"
+    }
+  ],
+  "glossary": {
+    "Production type": "Τύπος παραγωγής",
+    "Rectification": "Ρεκτιφιέ κοπή",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Recommended joint": "Συνιστώμενος αρμός",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistance to staining": "Αντοχή σε λεκέδες",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Fine porcelain stoneware": "Λεπτό πορσελανάτο",
+    "Rectified (single caliber)*": "Ρεκτιφιέ (ενιαίο καλιμπράρισμα)*",
+    "A minimun of 95% of the tiles are to be free from visible defects": "Τουλάχιστον το 95% των πλακιδίων χωρίς ορατά ελαττώματα",
+    "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm 1/12\" όταν τοποθετείται ένα μέγεθος και 3 mm 1/8\" όταν συνδυάζονται μεγέθη.",
+    "≤ 0,5% Average value 0,08%": "≤ 0,5% Μέση τιμή 0,08%",
+    "≥ 700 Average value 1350 N": "≥ 700 Μέση τιμή 1350 N",
+    "≥ 1300 Average value 2200 N": "≥ 1300 Μέση τιμή 2200 N",
+    "≥ 35 Average value 52 N/mm2": "≥ 35 Μέση τιμή 52 N/mm2",
+    "≥ 35 Average value 50 N/mm2": "≥ 35 Μέση τιμή 50 N/mm2",
+    "≤ 175 mm3 Average value 140 mm3": "≤ 175 mm3 Μέση τιμή 140 mm3",
+    "Resistant": "Ανθεκτικό",
+    "Class 4": "Κλάση 4",
+    "Canneté": "Canneté",
+    "Glossy": "Γυαλιστερή",
+    "Matte": "Ματ"
+  },
+  "surfaces": [
+    {
+      "name": "Glossy",
+      "id": "glossy"
+    },
+    {
+      "name": "Matte Silk",
+      "id": "matte-silk"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10"
+    },
+    {
+      "name": "Matte Leather - R10",
+      "id": "matte-leather"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Apuano Oro",
+      "image": "images/swatch-apuano-oro.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Apuano Oro» shows the preview Apuano_Oro_3_120x280.jpg, named «Glam Luxe Apuano Oro 120X280 Glossy 6 mm - 793562 Fläche 3», the file collected as images/swatch-apuano-oro.jpg (its url); 793562 is the sizes table's 120x280 cm 6 mm Glossy code of Apuano Oro. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Mahal",
+      "image": "images/swatch-mahal.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Mahal» shows the preview Mahal_3_120x280%20copia.jpg, named «Glam Luxe Mahal 120X280 Glossy 6 mm - 793561 лицо 3», the file collected as images/swatch-mahal.jpg (its url); 793561 is the sizes table's 120x280 cm 6 mm Glossy code of Mahal. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Orosei Crust",
+      "image": "images/swatch-orosei-crust.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Orosei Crust» shows the preview OROSEI_CRUST_3_120x280%20.jpg, named «Glam Luxe Orosei Crust 120X280 Glossy 6 mm - 793726 Fläche 3», the file collected as images/swatch-orosei-crust.jpg (its url); 793726 is the sizes table's 120x280 cm 6 mm Glossy code of Orosei Crust. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Orobic Wave",
+      "image": "images/swatch-orobic-wave.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Orobic Wave» shows the preview Orobic_Wave_1_120x280%20copia.jpg, named «Glam Luxe Orobic Wave 120X280 Glossy 6 mm - 793724 Fläche 1», the file collected as images/swatch-orobic-wave.jpg (its url); 793724 is the sizes table's 120x280 cm 6 mm Glossy code of Orobic Wave. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Muted Sand",
+      "image": "images/swatch-muted-sand.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Muted Sand» shows the preview Muted_Sand_1_120x280%20copia.jpg, named «Glam Luxe Muted Sand 120X280 Glossy 6 mm - 793723 Fläche 1», the file collected as images/swatch-muted-sand.jpg (its url); 793723 is the sizes table's 120x280 cm 6 mm Glossy code of Muted Sand. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Coral Reef",
+      "image": "images/swatch-coral-reef.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Coral Reef» shows the preview Coral_Reef_GRA_f2_1400x3100_T11_M0_CMYKPW_ENS22.jpg, named «Glam Luxe Coral Reef 120X280 Glossy 6 mm - 793722 face 2», the file collected as images/swatch-coral-reef.jpg (its url); 793722 is the sizes table's 120x280 cm 6 mm Glossy code of Coral Reef. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Saison Sauvage",
+      "image": "images/swatch-saison-sauvage.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Saison Sauvage» shows the preview Saison_Sauvage_1_120x280%20.jpg, named «Glam Luxe Saison Sauvage 120X280 Glossy 6 mm - 793560 cara 1», the file collected as images/swatch-saison-sauvage.jpg (its url); 793560 is the sizes table's 120x280 cm 6 mm Glossy code of Saison Sauvage. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Dusty Rose",
+      "image": "images/swatch-dusty-rose.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Dusty Rose» shows the preview DUSTYROSE_6.jpg, named «Glam Luxe Dusty Rose 120X280 Glossy 6 mm - 793559 Fläche 6», the file collected as images/swatch-dusty-rose.jpg (its url); 793559 is the sizes table's 120x280 cm 6 mm Glossy code of Dusty Rose. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Calcarea Greige",
+      "image": "images/swatch-calcarea-greige.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Calcarea Greige» shows the preview 3_Calcarea_Greige_120x280.jpg, named «Glam Luxe Calcarea Greige 120X280 Glossy 6 mm - 793725 Fläche 3», the file collected as images/swatch-calcarea-greige.jpg (its url); 793725 is the sizes table's 120x280 cm 6 mm Glossy code of Calcarea Greige. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Persian Greige",
+      "image": "images/swatch-persian-greige.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Persian Greige» shows the preview Persian_Greige_2_120x280%20.jpg, named «Glam Luxe Persian Greige 120X280 Glossy 6 mm - 793727 Fläche 2», the file collected as images/swatch-persian-greige.jpg (its url); 793727 is the sizes table's 120x280 cm 6 mm Glossy code of Persian Greige. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Forest Green",
+      "image": "images/swatch-forest-green.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Forest Green» shows the preview Forest_Green_1_120x280.jpg, named «Glam Luxe Forest Green 120X280 Glossy 6 mm - 793564 лицо 1», the file collected as images/swatch-forest-green.jpg (its url); 793564 is the sizes table's 120x280 cm 6 mm Glossy code of Forest Green. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Baroque Red",
+      "image": "images/swatch-baroque-red.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data (raw/pages/collection-en-nextdata.json, gruppiColori): the colour «Baroque Red» shows the preview MARBLE_BAROQUE_3_120x280%20copia.jpg, named «Glam Luxe Baroque Red 120X280 Glossy 6 mm - 793563 face 3», the file collected as images/swatch-baroque-red.jpg (its url); 793563 is the sizes table's 120x280 cm 6 mm Glossy code of Baroque Red. Checked by this sidecar's build script."
+    }
+  ],
+  "applications": [
+    {
+      "from": "floor",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "wall",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "wall/fireplace",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "wall/table top/ceramic cabinet doors",
+      "as": [
+        "wall",
+        "worktop"
+      ]
+    },
+    {
+      "from": "table top/floor",
+      "as": [
+        "worktop",
+        "floor"
+      ]
+    },
+    {
+      "from": "wall/washbasin",
+      "as": [
+        "wall"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "images/ambient-09.jpg",
+      "alt": {
+        "el": "Τραπεζαρία σε Glam Luxe Orosei Crust και Baroque Red: ανοιχτόχρωμο δάπεδο όψης μαρμάρου, μακρύ τραπέζι με δερμάτινες καρέκλες και ορειχάλκινους σωλήνες",
+        "en": "A dining area in Glam Luxe Orosei Crust and Baroque Red: a pale marble-look floor, a long table with leather chairs and brass tubes"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/ambient-01.jpg",
+      "alt": {
+        "el": "Καθιστικό σε Glam Luxe Calcarea Greige και Dusty Rose: ανοιχτόχρωμο δάπεδο όψης μαρμάρου, δύο μωβ πολυθρόνες και σκούρο τραπέζι μπροστά σε τζαμαρία",
+        "en": "A living room in Glam Luxe Calcarea Greige and Dusty Rose: a pale marble-look floor, two purple armchairs and a dark table before a glazed wall"
+      },
+      "caption": "none"
+    },
+    "portraits": [
+      {
+        "file": "images/ambient-13.jpg",
+        "alt": {
+          "el": "Μπάνιο σε Glam Luxe Mahal και Persian Greige: σκούρος νιπτήρας-κύβος και τοίχοι με νερά, ανοιχτόχρωμο δάπεδο και στρογγυλός καθρέπτης",
+          "en": "A bathroom in Glam Luxe Mahal and Persian Greige: a dark veined washbasin block and walls, a pale floor and a round mirror"
+        },
+        "caption": "none"
+      },
+      {
+        "file": "images/ambient-20.jpg",
+        "alt": {
+          "el": "Μπάνιο σε Glam Luxe Coral Reef και Mahal: τοίχος και δάπεδο όψης μαρμάρου σε ροζ-καφέ τόνους, ελεύθερη λευκή μπανιέρα και επιδαπέδια μπαταρία",
+          "en": "A bathroom in Glam Luxe Coral Reef and Mahal: a pink-brown marble-look wall and floor, a freestanding white bath and a floor-standing mixer"
+        },
+        "caption": "none"
+      }
+    ],
+    "wide": {
+      "file": "images/ambient-16.jpg",
+      "alt": {
+        "el": "Καθιστικό με δάπεδο Glam Luxe Muted Sand και σκούρο πράσινο τοίχο με νερά κάτω από φαρδύ παράθυρο, με δύο λευκές πολυθρόνες",
+        "en": "A living room with a Glam Luxe Muted Sand floor and a dark green veined wall below a wide window, with two white armchairs"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/GLAM-LUXE-catalogue-2026.pdf",
+      "label": {
+        "el": "Κατάλογος Glam Luxe",
+        "en": "Glam Luxe catalogue"
+      }
+    },
+    {
+      "document": "documents/GLAM-LUXE-technical-features-en.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Glam Luxe (αγγλικά)",
+        "en": "Glam Luxe technical features (English)"
+      }
+    },
+    {
+      "document": "documents/GLAM-LUXE-fiche-technique-fr.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Glam Luxe (γαλλικά)",
+        "en": "Glam Luxe technical features (French)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, GLAM LUXE – Technical Features (αγγλικά): σελίδα 1 για τα 6 mm, σελίδα 2 για τα 9 mm· τύπος παραγωγής και ρεκτιφιέ από τον πίνακα χρωμάτων της σελίδας της συλλογής",
+      "en": "Florim, GLAM LUXE – Technical Features (English): page 1 for 6 mm, page 2 for 9 mm; production type and rectification from the collection page's colour table"
+    },
+    "columns": [
+      {
+        "heading": "6 mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "6 mm",
+            "both"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "9 mm",
+            "both"
+          ]
+        }
+      }
+    ],
+    "fixes": [
+      {
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "rows": {
+          "sheet": [
+            "9 mm"
+          ]
+        },
+        "field": "norm",
+        "printed": "ISO 10545-6",
+        "use": "ISO 10545-4",
+        "note": "On the rendered 9 mm sheet the reference cell beside breaking and bending strength reads ISO 10545-4; ISO 10545-6 is the next row's, deep abrasion. The text layer prints ISO 10545-4."
+      },
+      {
+        "label": "Frost resistance",
+        "rows": {
+          "sheet": [
+            "6 mm"
+          ]
+        },
+        "field": "value",
+        "printed": "Minimum class B Resistant",
+        "use": "Resistant",
+        "note": "The text layer runs «Minimum class B», the household chemicals row's requirement, into this row; the rendered 6 mm sheet prints «Required» and «Resistant»."
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Quality specifications, according to control tests of",
+        "note": "The sheet's heading line («Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group BIa UGL») is split into a label, a norm and a value, and the group BIa UGL is dropped."
+      },
+      {
+        "label": "Resistance to staining",
+        "rows": {
+          "sheet": [
+            "6 mm"
+          ]
+        },
+        "note": "The 6 mm sheet prints a class per surface (Class 4 for Glossy and Matte Silk, Class 5 for Matte Leather); the table has one column per thickness."
+      },
+      {
+        "label": "Resistance to low concentrations of acids and alkali",
+        "note": "The 6 mm sheet prints a class per surface (LB, LA) and the collected value keeps one with the requirement run in; the 9 mm row was not collected."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Groove": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Harmonic": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "context",
+    "proof": "The decor table of the collection page data (raw/pages/collection-en-nextdata.json, decoriTabella) gives each Groove and Harmonic row its own gallery; its first image, collected as the row's image (same url), is named with the row's colour, size, surface and code (e.g. «Glam Luxe Apuano Oro Groove 60X120 Cannete 9 mm - 794011 cara 10»). Checked for all 13 rows by the sidecar's build script.",
+    "shared": {
+      "Step": "Every Step row of the page's trim table prints the same stylised drawing (gradino.png, «Stilisiertes Stufenbild»): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board": "Every Skirting Board row of the page's trim table prints the same stylised drawing (battiscopa.png, «Stilisiertes Bild von Fußleisten»): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.year": "The catalogue's cover prints «Two thousand and twenty-six»; the website prints no year, and the record has no field for it.",
+    "collection.decors[].kind": "Whether a row comes from the page's decor table or its trim table; each family's product names its type (Decor, Step, Skirting board)."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer is printed.",
+    "The technical sheets print slip resistance (R10, R11, pendulum PTV > 36), dynamic friction, ramp tests, resistance to high concentrations of acids and to household chemicals, and the 9 mm frost and low-acid rows; they were not collected, so the table does not show them.",
+    "The sheets print the norms of bending strength (ISO 10545-4), deep abrasion (ISO 10545-6) and the dimensional rows (ISO 10545-2), which collected.json does not tie to its rows; the table shows them as unknown.",
+    "The collection sits under Florim's Luxury Design line, which the page prints; the record names the brand only.",
+    "No price, stock or delivery data is shown."
+  ],
+  "notes": [
+    "Swatches: each colour's preview on the page is its 120x280 cm Glossy 6 mm slab, so each tie names the Glossy surface; matched by /tmp/r17/build/glam.py in round 17.",
+    "Applications: the catalogue's role captions; «table top» is read as worktop because the 6 mm sheet declares a value for surfaces intended for countertop applications. «ceramic cabinet doors», «fireplace» and «washbasin» name no application of the site's list.",
+    "Spelling: the colour list prints «Orobic Wave» and «Saison Sauvage»; some photograph titles print «Oribic Wave», «Saison Savage», «Mute Sand» and «Forest». Alt texts name colours as the colour list prints them, and only where the photograph's title names them.",
+    "Copy: the introduction drops «Luxury is a matter of detail», «the most sophisticated expression» and «innovative»; it names no sub-brand, since «Luxury Design» would read as prestige."
+  ]
+}

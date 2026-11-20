@@ -336,6 +336,21 @@
           "description": "As printed",
           "x-label-el": "Εγκατάσταση",
           "x-site": "keyFacts"
+        },
+        "glass": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Glass",
+          "description": "As printed, with its thickness: the doors and front panels",
+          "x-label-el": "Κρύσταλλο",
+          "x-site": "keyFacts"
         }
       },
       "required": [
@@ -349,7 +364,8 @@
         "jets",
         "material",
         "weight",
-        "installation"
+        "installation",
+        "glass"
       ],
       "additionalProperties": false
     },

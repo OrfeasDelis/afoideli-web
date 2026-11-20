@@ -11,7 +11,6 @@ import {
   PANEL_ORDER,
   relatedTitle,
   SHEET_SECTION_ORDER,
-  sheetBack,
   sheetFacts,
   sheetPlan,
   sheetRequest,
@@ -19,6 +18,7 @@ import {
   sizeRows,
   stagePictures,
 } from "@/components/floor-bath/product/model";
+import { sheetBack } from "@/components/floor-bath/product/sheet-back";
 import { siteTranslator } from "@/components/prototype/messages";
 import { GROUPED, MINIMAL, NB, option, product, RICH, SINGLE } from "./product-fixtures";
 

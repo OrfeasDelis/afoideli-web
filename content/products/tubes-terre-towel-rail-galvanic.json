@@ -1,0 +1,141 @@
+{
+  "id": "tubes-terre-towel-rail-galvanic",
+  "slug": "tubes-terre-towel-rail-galvanic",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Tubes Radiatori, website",
+      "file": null,
+      "url": "https://www.tubesradiatori.com/en/products/terre/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "TOWEL RAIL with HOOKS - GALVANIC finish",
+  "brand": "tubes",
+  "collection": "tubes-terre",
+  "category": "radiators",
+  "type": {
+    "el": "Κρεμάστρα πετσετών με άγκιστρα",
+    "en": "Towel rail with hooks"
+  },
+  "summary": {
+    "el": "Κρεμάστρα πετσετών για το μοντέλο TERRE Electric, παρέχεται ως εξάρτημα",
+    "en": "TOWEL RAIL for TERRE Electric model supplied as an accessory"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "g1-crs-satin-chrome",
+      "name": "G1-CRS Satin Chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "G1-CRS",
+        "en": "G1-CRS"
+      }
+    },
+    {
+      "id": "g1-nis-satin-nickel",
+      "name": "G1-NIS Satin Nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "G1-NIS",
+        "en": "G1-NIS"
+      }
+    },
+    {
+      "id": "g5-014-14k-gold-finish",
+      "name": "G5-014 14K Gold finish",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "G5-014",
+        "en": "G5-014"
+      }
+    },
+    {
+      "id": "g2-stl-polished-tin",
+      "name": "G2-STL Polished Tin",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "G2-STL",
+        "en": "G2-STL"
+      }
+    },
+    {
+      "id": "g2-nno-matt-black-nickel",
+      "name": "G2-NNO Matt Black Nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "G2-NNO",
+        "en": "G2-NNO"
+      }
+    },
+    {
+      "id": "g3-oto-matt-brass",
+      "name": "G3-OTO Matt Brass",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "G3-OTO",
+        "en": "G3-OTO"
+      }
+    },
+    {
+      "id": "g2-nne-glossy-black-nickel",
+      "name": "G2-NNE Glossy Black Nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "G2-NNE",
+        "en": "G2-NNE"
+      }
+    },
+    {
+      "id": "g0-cro-polished-chrome",
+      "name": "G0-CRO Polished Chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "G0-CRO",
+        "en": "G0-CRO"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "ZATEPSG#P yyy"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "TOWEL RAIL with HOOKS - GALVANIC finish, κρεμάστρα πετσετών με άγκιστρα",
+        "en": "TOWEL RAIL with HOOKS - GALVANIC finish, towel rail with hooks"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

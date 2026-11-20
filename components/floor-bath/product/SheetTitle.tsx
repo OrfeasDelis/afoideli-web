@@ -6,15 +6,17 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
-import { brandHref, hasCollectionPage, isSoon } from "@/components/prototype/nav";
+import { hasCollectionPage, isSoon } from "@/components/prototype/nav";
 import { productTrail } from "@/components/prototype/trails";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { ProductView } from "@/lib/content";
-import { sheetBack } from "./model";
+import { sheetBack } from "./sheet-back";
 
 /** The brand, linked where the prototype has its page, and the collection, linked to its page. */
 function Kicker({ view }: { readonly view: ProductView }): ReactElement {
-  const brand = brandHref(view.brand.slug, useSiteLocale());
+  // The view's own address, in the page's language: every brand record has its page since round 17; a demo view's brand
+  // without one reads the shared «not built» page, in either language.
+  const brand = view.brand.href;
   const { collection } = view;
   return (
     <p className="kicker">

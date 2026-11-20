@@ -3,10 +3,13 @@
 //
 //     node scraping/schemas/build.mjs
 //
-// Writes generated/*.schema.json (JSON Schema 2020-12), templates/*.json (blank records), FIELDS.md, and the two readable
-// schema files that sit beside the supplier lists (FAUCETS SCHEMA.txt, KITCHENS SCHEMA.txt).
-import { mkdirSync, writeFileSync } from "node:fs";
+// Writes generated/*.schema.json (JSON Schema 2020-12), templates/*.json (blank records), FIELDS.md, the two readable
+// schema files that sit beside the supplier lists (FAUCETS SCHEMA.txt, KITCHENS SCHEMA.txt) and, since round 17, the
+// owner's guide to the families, docs/family-schemas.md, which also reads the sidecars (data/site.json) to name the
+// collections that prove each field.
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
+import { familySchemas } from "./family-schemas.ts";
 import {
   CATEGORIES,
   DOWNLOAD_KINDS,
@@ -168,11 +171,26 @@ function categoryText(category) {
     .join("\n");
 }
 
+/** Every sidecar of the supplier folders: scraping/<BRAND>/<COLLECTION>/data/site.json, in folder order. */
+function sidecars() {
+  const scraping = `${root}/scraping`;
+  const folders = readdirSync(scraping, { withFileTypes: true }).filter((entry) => entry.isDirectory() && entry.name !== "schemas");
+  return folders.flatMap((brand) =>
+    readdirSync(`${scraping}/${brand.name}`, { withFileTypes: true })
+      .filter((entry) => entry.isDirectory())
+      .map((collection) => `${scraping}/${brand.name}/${collection.name}/data/site.json`)
+      .filter((file) => existsSync(file))
+      .sort()
+      .map((file) => JSON.parse(readFileSync(file, "utf8"))),
+  );
+}
+
 writeSchemasAndTemplates();
 write(`${here}/FIELDS.md`, fieldGuide());
+write(`${root}/docs/family-schemas.md`, familySchemas(CATEGORIES, sidecars()));
 for (const [id, path] of Object.entries(SUPPLIER_TEXT_FILES)) {
   write(path, categoryText(CATEGORIES.find((category) => category.id === id)));
 }
 process.stdout.write(
-  `${CATEGORIES.length + 2} schemas, ${CATEGORIES.length + 2} templates, FIELDS.md, ${Object.keys(SUPPLIER_TEXT_FILES).length} supplier schema files\n`,
+  `${CATEGORIES.length + 2} schemas, ${CATEGORIES.length + 2} templates, FIELDS.md, ${Object.keys(SUPPLIER_TEXT_FILES).length} supplier schema files, docs/family-schemas.md\n`,
 );

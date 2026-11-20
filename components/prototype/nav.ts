@@ -8,6 +8,7 @@ import { demo } from "@/components/ds-preview/demo/data";
 import type { LinkView } from "@/components/ds/types";
 import { LOCALES, type Locale } from "@/lib/content/constants";
 import { localizeHref } from "@/lib/content/routes";
+import { siteTranslator } from "./messages";
 
 /** The prototype's pages by name, at their Greek address; pageHref gives each in a language. */
 const PATHS = {
@@ -110,7 +111,11 @@ export function modelHref(id: string, locale: Locale): string {
 /** The brands whose page is built from the demo dataset (the address is /brands/<id>). */
 export const BRAND_IDS = ["kronos", "florim"] as const;
 
-/** The brands whose page is built from a content record (Zucchetti, Ceramica Cielo, Fantini, Scavolini). */
+/**
+ * The brand records the synchronous links (brandHref) know of: the demo adapters' brands and the Brands list's. Since
+ * round 17 the brand route serves every brand record (brand-pages.ts) and the list links them from the records
+ * (brands.ts linkedBrands); this list no longer decides which brand has a page.
+ */
 export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini", "scavolini"] as const;
 
 /**
@@ -154,15 +159,19 @@ export function brandHref(id: string, locale: Locale): string {
   return hasPage ? at(`${PATHS.brands}/${id}`, locale) : pageHref("soon", locale);
 }
 
-/** The eleven categories, in the system's order; each has a page in the prototype (an empty one where the data has no record). */
-export const CATEGORY_IDS = ["tiles", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "shading", "kitchens", "parquet"] as const;
+/**
+ * The eleven categories, in the system's order, then Αξεσουάρ, the family the owner added (round 17); each has a page in the
+ * prototype (its records, or an empty one where the data has none).
+ */
+export const CATEGORY_IDS = ["tiles", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "shading", "kitchens", "parquet", "accessories"] as const;
 export type CategoryId = (typeof CATEGORY_IDS)[number];
 
 /**
  * The categories as the menu, the mobile navigation, the footer and Home list them, in Home's order: the eleven with a page,
- * and Terrazzo, the tile look the business carries as a category of its own (Euval), at its look's page.
+ * and Terrazzo, the tile look the business carries as a category of its own (Euval), at its look's page; then Αξεσουάρ
+ * (round 17), last, so that the entries before it keep their places.
  */
-export const NAV_CATEGORY_IDS = ["tiles", "terrazzo", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "shading"] as const;
+export const NAV_CATEGORY_IDS = ["tiles", "terrazzo", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "shading", "accessories"] as const;
 export type NavCategoryId = (typeof NAV_CATEGORY_IDS)[number];
 
 /** Terrazzo's entry is named by the material, which both languages write so (the look itself is «Όψη terrazzo», «Terrazzo look»). */
@@ -233,9 +242,15 @@ export function cleanLabel(label: string): string {
   return label.replace(/\*$/, "");
 }
 
-/** A category's label in the page's language, as the demo dataset writes it. */
+/**
+ * The categories the owner added after the design system's eleven, which its demo dataset lacks (round 17: Αξεσουάρ). Their
+ * names are messages, site.categories, in both languages (content/taxonomy/categories.json writes the same pair).
+ */
+const OWNER_CATEGORIES: ReadonlySet<string> = new Set(["accessories"]);
+
+/** A category's label in the page's language: as the demo dataset writes it, or a category the owner added, as its message. */
 export function categoryLabel(id: string, locale: Locale): string {
-  return category(id)[locale];
+  return OWNER_CATEGORIES.has(id) ? siteTranslator(locale, "site.categories")(id) : category(id)[locale];
 }
 
 /** A sub-category's label in the page's language, as the demo dataset writes it; undefined when the category has no such sub-category. */
@@ -247,7 +262,7 @@ export function subCategoryLabel(categoryId: string, subId: string, locale: Loca
 /** The products panel's columns, as the system lays the categories out (tpl.megaMenu); Terrazzo is a title of its own under Πλακάκια. */
 const PANEL_COLUMNS: readonly (readonly NavCategoryId[])[] = [
   ["tiles"],
-  ["sanitary", "furniture", "mirrors", "enclosures"],
+  ["sanitary", "furniture", "mirrors", "enclosures", "accessories"],
   ["taps"],
   ["terrazzo", "parquet", "kitchens", "wellness", "radiators", "shading"],
 ];

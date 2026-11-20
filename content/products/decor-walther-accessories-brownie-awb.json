@@ -1,0 +1,218 @@
+{
+  "id": "decor-walther-accessories-brownie-awb",
+  "slug": "decor-walther-accessories-brownie-awb",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Decor Walther, website",
+      "file": null,
+      "url": "https://www.decor-walther.com/en/products/brownie-awb-1",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own.",
+    "The product offers two dimensional drawings dated 17 February 2022 that print different inner sizes (180 × 120 mm and 200 × 140 mm); which applies is not printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "flags": [
+    "The page's colour list does not match its spec blocks, and its type line says «Available in three colors» while four finishes are listed (Sand, White, Black, Taupe); the collector matched each finish's name to its article number through the gallery's file names. Check the finishes against the page before publishing."
+  ],
+  "name": "BROWNIE AWB",
+  "brand": "decor-walther",
+  "collection": "decor-walther-accessories",
+  "category": "accessories",
+  "type": {
+    "el": "Κάδος απορριμμάτων",
+    "en": "Trash can"
+  },
+  "summary": {
+    "el": "Ο κάδος Brownie σας βοηθά να τακτοποιείτε γρήγορα. Το ασορτί καπάκι κρύβει ό,τι υπάρχει μέσα.",
+    "en": "The Brownie storage bin lets you tidy up in a flash. The matching lid ensures that no one can see what’s inside."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0937547",
+        "en": "0937547"
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0937550",
+        "en": "0937550"
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0937560",
+        "en": "0937560"
+      }
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0937549",
+        "en": "0937549"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Πλάτος",
+        "en": "Width"
+      },
+      "value": "38 cm"
+    },
+    {
+      "label": {
+        "el": "Ύψος",
+        "en": "Height"
+      },
+      "value": "67 cm"
+    },
+    {
+      "label": {
+        "el": "Βάθος",
+        "en": "Depth"
+      },
+      "value": "32 cm"
+    },
+    {
+      "label": {
+        "el": "Τοποθέτηση",
+        "en": "Placement"
+      },
+      "value": {
+        "el": "Ελεύθερη τοποθέτηση",
+        "en": "Stand"
+      }
+    },
+    {
+      "label": {
+        "el": "Άλλες πληροφορίες",
+        "en": "Other information"
+      },
+      "value": {
+        "el": "προαιρετικό ακρυλικό εσωτερικό δοχείο (Art.:0006089)",
+        "en": "optional acrylic inner container (Art.:0006089)"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "20220216 Brownie AWB",
+        "en": "20220216 Brownie AWB"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Πιστοποιητικό κατασκευαστή",
+        "en": "Manufacturer's certificate"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "20220216 Brownie AWB (002)",
+        "en": "20220216 Brownie AWB (002)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-awb/brownie-awb-1-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "BROWNIE AWB, κάδος απορριμμάτων",
+        "en": "BROWNIE AWB, trash can"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-awb/brownie-awb-1-02.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "BROWNIE AWB, κάδος απορριμμάτων",
+        "en": "BROWNIE AWB, trash can"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-awb/brownie-awb-1-03.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "BROWNIE AWB, κάδος απορριμμάτων",
+        "en": "BROWNIE AWB, trash can"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-awb/brownie-awb-1-04.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "BROWNIE AWB, κάδος απορριμμάτων",
+        "en": "BROWNIE AWB, trash can"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-awb/brownie-awb-1-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "BROWNIE AWB, κάδος απορριμμάτων",
+        "en": "BROWNIE AWB, trash can"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

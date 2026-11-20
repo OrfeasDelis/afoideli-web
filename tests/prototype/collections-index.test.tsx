@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 // The Collections index (round 11, task 4): one list of every collection built from the spaces' references, the cards the
-// listings draw, the FilterBar with its two facets, and the navigation that leads to it.
+// listings draw, the FilterBar with its two facets, and the navigation that leads to it; in Greek and, since round 17, in
+// English, with every imported collection.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -16,8 +17,36 @@ afterEach(cleanup);
 
 const assist = { title: "Χρειάζεστε βοήθεια;", body: "Μιλήστε μαζί μας." };
 const LABELS = { brand: "Brand", category: "Κατηγορία" };
-// The records follow the content layer's recommended order inside their category (Nostromo before Octo X, by name).
-const TEN = ["tile:pierre-vive", "tile:sensiterre", "record:kronos-crush", "record:kronos-giant", "record:kronos-kore", "record:ceramica-cielo-itaca", "record:fantini-nostromo", "record:zucchetti-octo-x", "kitchen:kover-kitchen-outdoor", "record:scavolini-poetica"];
+/**
+ * Every collection the index holds, in its order: the category list's, then the content layer's recommended order inside a
+ * category (Nostromo before Octo X, by name). Each with its category and the page its card leads to, at its Greek address.
+ * Round 17 adds each imported collection here.
+ */
+const COLLECTIONS: readonly (readonly [key: string, category: string, href: string])[] = [
+  ["tile:pierre-vive", "tiles", "/collections/pierre-vive"],
+  ["tile:sensiterre", "tiles", "/collections/sensiterre"],
+  ["record:kronos-crush", "tiles", "/collections/kronos-crush"],
+  ["record:mutina-din", "tiles", "/collections/mutina-din"],
+  ["record:kronos-giant", "tiles", "/collections/kronos-giant"],
+  ["record:florim-glam-luxe", "tiles", "/collections/florim-glam-luxe"],
+  ["record:kronos-kore", "tiles", "/collections/kronos-kore"],
+  ["record:ceramica-flaminia-app", "sanitary", "/collections/ceramica-flaminia-app"],
+  ["record:ceramica-cielo-enjoy", "sanitary", "/collections/ceramica-cielo-enjoy"],
+  ["record:ceramica-cielo-itaca", "sanitary", pageHref("itaca", "el")],
+  ["record:treemme-aurelia", "taps", "/collections/treemme-aurelia"],
+  ["record:fantini-nostromo", "taps", pageHref("nostromo", "el")],
+  ["record:zucchetti-octo-x", "taps", "/collections/zucchetti-octo-x"],
+  ["record:effe-yoku", "wellness", "/collections/effe-yoku"],
+  ["record:tubes-terre", "radiators", "/collections/tubes-terre"],
+  ["kitchen:kover-kitchen-outdoor", "kitchens", pageHref("kitchen", "el")],
+  ["record:scavolini-poetica", "kitchens", pageHref("poetica", "el")],
+  ["record:decor-walther-accessories", "accessories", "/collections/decor-walther-accessories"],
+];
+const KEYS = COLLECTIONS.map(([key]) => key);
+const COUNT = COLLECTIONS.length;
+/** The category facet's options: the categories of the index, each once, in the category list's order. */
+const CATEGORY_LABELS = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Αξεσουάρ"];
+const CATEGORY_LABELS_EN = ["Tiles", "Sanitary ware", "Taps", "Wellness", "Radiators", "Kitchens", "Accessories"];
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {
@@ -29,27 +58,27 @@ describe("nav addresses", () => {
 });
 
 describe("allCollectionRefs", () => {
-  it("holds the ten collections once each, in the order of the category list, the records read with their categories", async () => {
+  it("holds every collection once, in the order of the category list, the records read with their categories", async () => {
     const keys = allCollectionRefs(await loadRecordCollectionRefs()).map((ref) => `${ref.kind}:${ref.id}`);
 
-    expect(keys).toEqual(TEN);
+    expect(keys).toEqual(KEYS);
     expect(new Set(keys).size).toBe(keys.length);
   });
 
   it("puts each collection in the category of its own page, a record in the category its record names", async () => {
     const categories = allCollectionRefs(await loadRecordCollectionRefs()).map((ref) => collectionCategoryId(ref));
 
-    expect(categories).toEqual(["tiles", "tiles", "tiles", "tiles", "tiles", "sanitary", "taps", "taps", "kitchens", "kitchens"]);
+    expect(categories).toEqual(COLLECTIONS.map(([, category]) => category));
   });
 });
 
 describe("loadCollectionEntries", () => {
-  it("has a card for each of the ten, each leading to a real page and never to the shared page", async () => {
+  it("has a card for each, each leading to a real page and never to the shared page", async () => {
     const entries = await loadCollectionEntries("el");
     // Octo X's card leads to its collection page (round 15 review), no longer to the configurator's product page.
-    const real = [pageHref("itaca", "el"), "/collections/zucchetti-octo-x", pageHref("nostromo", "el"), pageHref("kitchen", "el"), pageHref("poetica", "el"), "/collections/pierre-vive", "/collections/sensiterre", "/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"];
+    const real = COLLECTIONS.map(([, , href]) => href);
 
-    expect(entries).toHaveLength(10);
+    expect(entries).toHaveLength(COUNT);
     expect(entries.map((entry) => entry.card.props.href).sort()).toEqual([...real].sort());
   });
 });
@@ -62,22 +91,22 @@ describe("collectionFacets", () => {
 
     expect(facets.map((facet) => facet.label)).toEqual(["Brand", "Κατηγορία"]);
     for (const facet of facets) expect(facet.options.length).toBeGreaterThanOrEqual(2);
-    expect(facets[1]?.options.map((option) => option.label)).toEqual(["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Κουζίνες"]);
+    expect(facets[1]?.options.map((option) => option.label)).toEqual(CATEGORY_LABELS);
     expect(collectionFacets(entries.slice(0, 1), "el", LABELS)).toEqual([]);
   });
 });
 
 describe("CollectionsView", () => {
-  it("has one h1 «Συλλογές» in the hero with its breadcrumb and counts, ten cards and the count", async () => {
+  it("has one h1 «Συλλογές» in the hero with its breadcrumb and counts, a card for each and the count", async () => {
     const entries = await loadCollectionEntries("el");
     const { container } = renderClient(<CollectionsView entries={entries} assist={assist} />);
 
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Συλλογές");
-    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent(/^10 συλλογές · \d+ brands$/);
+    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent(new RegExp(`^${COUNT} συλλογές · \\d+ brands$`));
     expect(container.querySelector('.crumb a[href="/"]')).toHaveTextContent("Αρχική");
-    expect(container.querySelectorAll("article")).toHaveLength(10);
-    expect(container).toHaveTextContent("10 συλλογές");
+    expect(container.querySelectorAll("article")).toHaveLength(COUNT);
+    expect(container).toHaveTextContent(`${COUNT} συλλογές`);
     expect(container).not.toHaveTextContent("[PLACEHOLDER]");
   });
 
@@ -100,15 +129,15 @@ describe("CollectionsView", () => {
 });
 
 describe("the Collections index in English (round 17)", () => {
-  it("has the same ten cards at their English addresses, its title, counts and facets in English", async () => {
+  it("has the same cards at their English addresses, its title, counts and facets in English", async () => {
     const entries = await loadCollectionEntries("en");
     expect(entries.map((entry) => `${entry.ref.kind}:${entry.ref.id}`)).toEqual((await loadCollectionEntries("el")).map((entry) => `${entry.ref.kind}:${entry.ref.id}`));
-    expect(entries.every((entry) => String(entry.card.props.href).startsWith("/en/"))).toBe(true);
-    expect(collectionFacets(entries, "en", { brand: "Brand", category: "Category" })[1]?.options.map((option) => option.label)).toEqual(["Tiles", "Sanitary ware", "Taps", "Kitchens"]);
+    expect(entries.map((entry) => entry.card.props.href).sort()).toEqual(COLLECTIONS.map(([, , href]) => `/en${href}`).sort());
+    expect(collectionFacets(entries, "en", { brand: "Brand", category: "Category" })[1]?.options.map((option) => option.label)).toEqual(CATEGORY_LABELS_EN);
 
     const { container } = renderClient(<CollectionsView entries={entries} assist={assist} />, { locale: "en" });
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Collections");
-    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent(/^10 collections · \d+ brands$/);
+    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent(new RegExp(`^${COUNT} collections · \\d+ brands$`));
     expect(container.querySelector('.crumb a[href="/en"]')).toHaveTextContent("Home");
     expect(screen.getAllByRole("button", { name: /^Category/ }).length).toBeGreaterThan(0);
   });

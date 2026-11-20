@@ -7,7 +7,7 @@
 import type { ReactElement } from "react";
 import { SiteMain } from "@/components/site/Rhythm";
 import type { Translate } from "@/components/site/i18n";
-import { BRANDS, brandPageHref } from "@/components/prototype/brands";
+import { BRANDS, brandPageHref, linkedBrands, type BrandEntry } from "@/components/prototype/brands";
 import { categoryEntries, type CategoryEntry } from "@/components/prototype/categories";
 import { siteTranslator } from "@/components/prototype/messages";
 import { pageHref, showroomHref } from "@/components/prototype/nav";
@@ -48,9 +48,9 @@ function heroWorlds(entries: readonly CategoryEntry[], t: Translate): readonly H
 const NOT_DRAWABLE_ON_INK: ReadonlySet<string> = new Set(["scavolini"]);
 
 /** Every brand, in the list's order: with its logo where the band can draw one, otherwise to be written by name. */
-function bandBrands(locale: Locale): readonly BandBrand[] {
+function bandBrands(brands: readonly BrandEntry[], locale: Locale): readonly BandBrand[] {
   const logos = brandLogos();
-  return BRANDS.map((brand) => {
+  return brands.map((brand) => {
     const href = brandPageHref(brand, locale);
     const logo = NOT_DRAWABLE_ON_INK.has(brand.id) ? undefined : logos[brand.id];
     return { id: brand.id, name: brand.name, ...(href === undefined ? {} : { href }), ...(logo === undefined ? {} : { logo }) };
@@ -58,7 +58,7 @@ function bandBrands(locale: Locale): readonly BandBrand[] {
 }
 
 export async function HomePage({ locale }: { readonly locale: Locale }): Promise<ReactElement> {
-  const [entries, site, showrooms] = await Promise.all([categoryEntries(locale), getSite(locale), listShowrooms(locale)]);
+  const [entries, site, showrooms, brands] = await Promise.all([categoryEntries(locale), getSite(locale), listShowrooms(locale), linkedBrands()]);
   const t = siteTranslator(locale, "site.home");
   return (
     <SiteMain>
@@ -75,7 +75,7 @@ export async function HomePage({ locale }: { readonly locale: Locale }): Promise
         showroomCount={showrooms.items.length}
         categoryCount={entries.length}
         brandCount={BRANDS.length}
-        brands={bandBrands(locale)}
+        brands={bandBrands(brands, locale)}
         partnersHref={pageHref("brands", locale)}
       />
       <ServicesSection />

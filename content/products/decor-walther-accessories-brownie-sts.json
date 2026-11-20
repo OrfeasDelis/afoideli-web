@@ -1,0 +1,210 @@
+{
+  "id": "decor-walther-accessories-brownie-sts",
+  "slug": "decor-walther-accessories-brownie-sts",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Decor Walther, website",
+      "file": null,
+      "url": "https://www.decor-walther.com/en/products/brownie-sts-1",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "BROWNIE STS",
+  "brand": "decor-walther",
+  "collection": "decor-walther-accessories",
+  "category": "accessories",
+  "type": {
+    "el": "Σαπουνοθήκη",
+    "en": "Soap dish"
+  },
+  "summary": {
+    "el": "Το υλικό θέλει ελάχιστη φροντίδα και είναι ιδανικό για το μπάνιο: είναι απαλό στην αφή, πλένεται και απωθεί το νερό.",
+    "en": "The low-maintenance material is ideal for the bathroom: it feels pleasantly soft, is washable, and water-repellent."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-white",
+      "name": "White / White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0937350",
+        "en": "0937350"
+      }
+    },
+    {
+      "id": "black-white",
+      "name": "Black / White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0937360",
+        "en": "0937360"
+      }
+    },
+    {
+      "id": "sand-white",
+      "name": "Sand / White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0937347",
+        "en": "0937347"
+      }
+    },
+    {
+      "id": "black-black",
+      "name": "Black / Black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0937960",
+        "en": "0937960"
+      }
+    },
+    {
+      "id": "taupe-white",
+      "name": "Taupe / White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0937349",
+        "en": "0937349"
+      }
+    },
+    {
+      "id": "taupe-black",
+      "name": "Taupe / Black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0937949",
+        "en": "0937949"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Πλάτος",
+        "en": "Width"
+      },
+      "value": "13 cm"
+    },
+    {
+      "label": {
+        "el": "Ύψος",
+        "en": "Height"
+      },
+      "value": "3.7 cm"
+    },
+    {
+      "label": {
+        "el": "Βάθος",
+        "en": "Depth"
+      },
+      "value": "9.5 cm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Πιστοποιητικό κατασκευαστή",
+        "en": "Manufacturer's certificate"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sts/brownie-sts-1-01.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE STS, σαπουνοθήκη",
+        "en": "BROWNIE STS, soap dish"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sts/brownie-sts-1-02.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE STS, σαπουνοθήκη",
+        "en": "BROWNIE STS, soap dish"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sts/brownie-sts-1-03.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE STS, σαπουνοθήκη",
+        "en": "BROWNIE STS, soap dish"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sts/brownie-sts-1-04.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE STS, σαπουνοθήκη",
+        "en": "BROWNIE STS, soap dish"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sts/brownie-sts-1-05.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE STS, σαπουνοθήκη",
+        "en": "BROWNIE STS, soap dish"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sts/brownie-sts-1-06.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE STS, σαπουνοθήκη",
+        "en": "BROWNIE STS, soap dish"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sts/brownie-sts-1-01.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE STS, σαπουνοθήκη",
+        "en": "BROWNIE STS, soap dish"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

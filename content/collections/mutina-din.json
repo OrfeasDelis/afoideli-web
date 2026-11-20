@@ -1,0 +1,636 @@
+{
+  "id": "mutina-din",
+  "slug": "mutina-din",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Mutina, Catalogue, catalogue (PDF)",
+      "file": "scraping/MUTINA/DIN/documents/Catalogue_DIN_2022.pdf",
+      "url": "https://www.mutina.it/downloads/8275/540/Catalogue_DIN_2022.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Mutina, website",
+      "file": null,
+      "url": "https://www.mutina.it/en/collection/din-by-konstantin-grcic",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "No article codes are printed per size, colour or finish.",
+    "The packing table (catalogue page 88) is not shown.",
+    "The technical features, certifications, 3D, texture and high-resolution archives are ZIP files, not downloaded.",
+    "No price, stock or delivery data is shown, though the site's data holds sample prices.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, DIN collection page (en): its introduction and its features on the sizes, colours, finishes and special pieces, shortened) and awaits the owner's review."
+  ],
+  "name": "DIN",
+  "brand": "mutina",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Εφυαλωμένα πρεσαριστά πλακίδια σε τέσσερα αρθρωτά μεγέθη, 8 χρώματα και 2 φινιρίσματα, με έξι ειδικά τεμάχια.",
+    "en": "Glazed pressed tiles in four modular sizes, 8 colours and 2 finishes, with six special pieces."
+  },
+  "intro": {
+    "el": "Το DIN, σχέδιο του Konstantin Grcic του 2021, είναι ένα αρθρωτό μωσαϊκό σε τέσσερα μεγέθη, 15x15 cm, 7,4x15 cm, 7,4x7,4 cm και 3,6x7,4 cm, σε 8 χρώματα και 2 φινιρίσματα, ματ και γυαλιστερό. Έξι ειδικά τεμάχια το φέρνουν στην τρίτη διάσταση, για γωνίες και προφίλ.",
+    "en": "DIN, designed by Konstantin Grcic in 2021, is a modular mosaic in four sizes, 15x15 cm, 7,4x15 cm, 7,4x7,4 cm and 3,6x7,4 cm, in 8 colours and 2 finishes, matt and glossy. Six special pieces take it into the third dimension, for angles and profiles."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα, ματ και γυαλιστερό",
+      "en": "8 colours, matt and glossy"
+    },
+    {
+      "el": "6 ειδικά τεμάχια",
+      "en": "6 special pieces"
+    },
+    {
+      "el": "Ειδικό τεμάχιο A: 3,8x3,8x3,8 cm, πραγματικό μέγεθος 39x39x39 mm +-2 mm.",
+      "en": "Special piece A: 3,8x3,8x3,8 cm, real size 39x39x39 mm +-2 mm."
+    },
+    {
+      "el": "Ειδικό τεμάχιο B: 4,5x4,5x4,5 cm, πραγματικό μέγεθος 45x45x45 mm +-2 mm.",
+      "en": "Special piece B: 4,5x4,5x4,5 cm, real size 45x45x45 mm +-2 mm."
+    },
+    {
+      "el": "Ειδικό τεμάχιο C: 7,4x7,4x3,8 cm, πραγματικό μέγεθος 74x74x39 mm +-2 mm.",
+      "en": "Special piece C: 7,4x7,4x3,8 cm, real size 74x74x39 mm +-2 mm."
+    },
+    {
+      "el": "Ειδικό τεμάχιο D: 7,4x7,4x4,5 cm, πραγματικό μέγεθος 74x74x45 mm +-2 mm.",
+      "en": "Special piece D: 7,4x7,4x4,5 cm, real size 74x74x45 mm +-2 mm."
+    },
+    {
+      "el": "Ειδικό τεμάχιο E: 3,8x3,8x15 cm, πραγματικό μέγεθος 39x39x150,5 mm +-2 mm.",
+      "en": "Special piece E: 3,8x3,8x15 cm, real size 39x39x150,5 mm +-2 mm."
+    },
+    {
+      "el": "Ειδικό τεμάχιο F: 4,5x4,5x15 cm, πραγματικό μέγεθος 45x45x150,5 mm +-2 mm.",
+      "en": "Special piece F: 4,5x4,5x15 cm, real size 45x45x150,5 mm +-2 mm."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Konstantin Grcic"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "15·15 cm (6”·6”) · 7,4·15 cm (3”·6”) · 7,4·7,4 cm (3”·3”) · 3,6·7,4 cm (1,5”·3”)"
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/mutina/din/swatch-8328-6952-z-kgdm01-din-white-matt-845.webp",
+      "status": "documented"
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "swatch": "/media/mutina/din/swatch-8330-6954-z-kgdm02-din-black-matt-845.webp",
+      "status": "documented"
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "swatch": "/media/mutina/din/swatch-8332-6956-z-kgdm04-din-light-blue-matt-845.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dark-blue",
+      "name": "Dark Blue",
+      "swatch": "/media/mutina/din/swatch-8335-6959-z-kgdg55-din-dark-blue-glossy-rif-845.webp",
+      "status": "documented"
+    },
+    {
+      "id": "light-green",
+      "name": "Light Green",
+      "swatch": "/media/mutina/din/swatch-8336-6960-z-kgdm06-din-light-green-matt-845.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dark-green",
+      "name": "Dark Green",
+      "swatch": "/media/mutina/din/swatch-8340-6963-z-kgdm07-din-dark-green-matt-845-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "swatch": "/media/mutina/din/swatch-8341-6965-z-kgdm08-din-rose-matt-845.webp",
+      "status": "documented"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "swatch": "/media/mutina/din/swatch-8343-6967-z-kgdm09-din-red-matt-845.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "15·15 cm (6”·6”)",
+        "thickness": 9,
+        "codes": {},
+        "note": {
+          "el": "Πραγματικό μέγεθος 151x151 mm +-0,9 mm",
+          "en": "Real size 151x151 mm +-0,9 mm"
+        }
+      },
+      {
+        "format": "7,4·15 cm (3”·6”)",
+        "thickness": 9,
+        "codes": {},
+        "note": {
+          "el": "Πραγματικό μέγεθος 151x75 mm +-0,9 mm",
+          "en": "Real size 151x75 mm +-0,9 mm"
+        }
+      },
+      {
+        "format": "7,4·7,4 cm (3”·3”)",
+        "thickness": 9,
+        "codes": {},
+        "note": {
+          "el": "Πραγματικό μέγεθος Rete/net 304x304 mm +-0,9 mm (75x75mm)",
+          "en": "Real size Rete/net 304x304 mm +-0,9 mm (75x75mm)"
+        }
+      },
+      {
+        "format": "3,6·7,4 cm (1,5”·3”)",
+        "thickness": 9,
+        "codes": {},
+        "note": {
+          "el": "Πραγματικό μέγεθος Rete/net 304x304 mm +-0,9 mm (75x36,5mm)",
+          "en": "Real size Rete/net 304x304 mm +-0,9 mm (75x36,5mm)"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "15·15 cm (6”·6”)",
+        "thickness": 9,
+        "codes": {},
+        "note": {
+          "el": "Πραγματικό μέγεθος 151x151 mm +-0,9 mm",
+          "en": "Real size 151x151 mm +-0,9 mm"
+        }
+      },
+      {
+        "format": "7,4·15 cm (3”·6”)",
+        "thickness": 9,
+        "codes": {},
+        "note": {
+          "el": "Πραγματικό μέγεθος 151x75 mm +-0,9 mm",
+          "en": "Real size 151x75 mm +-0,9 mm"
+        }
+      },
+      {
+        "format": "7,4·7,4 cm (3”·3”)",
+        "thickness": 9,
+        "codes": {},
+        "note": {
+          "el": "Πραγματικό μέγεθος Rete/net 304x304 mm +-0,9 mm (75x75mm)",
+          "en": "Real size Rete/net 304x304 mm +-0,9 mm (75x75mm)"
+        }
+      },
+      {
+        "format": "3,6·7,4 cm (1,5”·3”)",
+        "thickness": 9,
+        "codes": {},
+        "note": {
+          "el": "Πραγματικό μέγεθος Rete/net 304x304 mm +-0,9 mm (75x36,5mm)",
+          "en": "Real size Rete/net 304x304 mm +-0,9 mm (75x36,5mm)"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "white": {
+      "matt": {
+        "src": "/media/mutina/din/swatch-8328-6952-z-kgdm01-din-white-matt-845.webp",
+        "swatch": "/media/mutina/din/swatch-8328-6952-z-kgdm01-din-white-matt-845.webp"
+      },
+      "glossy": {
+        "src": "/media/mutina/din/swatch-8329-6953-z-kgdg51-din-white-glossy-rif-845.webp",
+        "swatch": "/media/mutina/din/swatch-8329-6953-z-kgdg51-din-white-glossy-rif-845.webp"
+      }
+    },
+    "black": {
+      "matt": {
+        "src": "/media/mutina/din/swatch-8330-6954-z-kgdm02-din-black-matt-845.webp",
+        "swatch": "/media/mutina/din/swatch-8330-6954-z-kgdm02-din-black-matt-845.webp"
+      },
+      "glossy": {
+        "src": "/media/mutina/din/swatch-8331-6955-z-kgdg52-din-black-glossy-rif-845.webp",
+        "swatch": "/media/mutina/din/swatch-8331-6955-z-kgdg52-din-black-glossy-rif-845.webp"
+      }
+    },
+    "light-blue": {
+      "matt": {
+        "src": "/media/mutina/din/swatch-8332-6956-z-kgdm04-din-light-blue-matt-845.webp",
+        "swatch": "/media/mutina/din/swatch-8332-6956-z-kgdm04-din-light-blue-matt-845.webp"
+      },
+      "glossy": {
+        "src": "/media/mutina/din/swatch-8333-6957-z-kgdg54-din-light-blue-glossy-845.webp",
+        "swatch": "/media/mutina/din/swatch-8333-6957-z-kgdg54-din-light-blue-glossy-845.webp"
+      }
+    },
+    "light-green": {
+      "matt": {
+        "src": "/media/mutina/din/swatch-8336-6960-z-kgdm06-din-light-green-matt-845.webp",
+        "swatch": "/media/mutina/din/swatch-8336-6960-z-kgdm06-din-light-green-matt-845.webp"
+      },
+      "glossy": {
+        "src": "/media/mutina/din/swatch-8337-6961-z-kgdg56-din-light-green-glossy-rif-845.webp",
+        "swatch": "/media/mutina/din/swatch-8337-6961-z-kgdg56-din-light-green-glossy-rif-845.webp"
+      }
+    },
+    "dark-green": {
+      "matt": {
+        "src": "/media/mutina/din/swatch-8340-6963-z-kgdm07-din-dark-green-matt-845-1.webp",
+        "swatch": "/media/mutina/din/swatch-8340-6963-z-kgdm07-din-dark-green-matt-845-1.webp"
+      },
+      "glossy": {
+        "src": "/media/mutina/din/swatch-8338-6962-z-kgdg57-din-dark-green-glossy-rif-845.webp",
+        "swatch": "/media/mutina/din/swatch-8338-6962-z-kgdg57-din-dark-green-glossy-rif-845.webp"
+      }
+    },
+    "rose": {
+      "matt": {
+        "src": "/media/mutina/din/swatch-8341-6965-z-kgdm08-din-rose-matt-845.webp",
+        "swatch": "/media/mutina/din/swatch-8341-6965-z-kgdm08-din-rose-matt-845.webp"
+      },
+      "glossy": {
+        "src": "/media/mutina/din/swatch-8342-6966-z-kgdg58-din-rose-glossy-rif-2-845.webp",
+        "swatch": "/media/mutina/din/swatch-8342-6966-z-kgdg58-din-rose-glossy-rif-2-845.webp"
+      }
+    },
+    "red": {
+      "matt": {
+        "src": "/media/mutina/din/swatch-8343-6967-z-kgdm09-din-red-matt-845.webp",
+        "swatch": "/media/mutina/din/swatch-8343-6967-z-kgdm09-din-red-matt-845.webp"
+      },
+      "glossy": {
+        "src": "/media/mutina/din/swatch-8344-6968-z-kgdg59-din-red-glossy-rif-845.webp",
+        "swatch": "/media/mutina/din/swatch-8344-6968-z-kgdg59-din-red-glossy-rif-845.webp"
+      }
+    },
+    "dark-blue": {
+      "glossy": {
+        "src": "/media/mutina/din/swatch-8335-6959-z-kgdg55-din-dark-blue-glossy-rif-845.webp",
+        "swatch": "/media/mutina/din/swatch-8335-6959-z-kgdg55-din-dark-blue-glossy-rif-845.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    9
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/mutina/din/ambient-10-6900-z-01-din-bistrot-green-mod-2074x2640.webp",
+      "width": 1257,
+      "height": 1600,
+      "alt": {
+        "el": "Γωνιά καφέ σε DIN Light Green Matt, Light Green Glossy και Dark Green Matt, σε διάφορα μεγέθη και ειδικά τεμάχια, με μαρμάρινο τραπέζι και τσαγιέρα",
+        "en": "A café corner in DIN Light Green Matt, Light Green Glossy and Dark Green Matt, in different sizes and special pieces, with a marble table and a teapot"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/mutina/din/ambient-13-6992-z-01-din-bagno-dark-blue-2640x1650.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "el": "Μπάνιο σε DIN Dark Blue Glossy, Light Blue Matt και Dark Blue Matt, σε διάφορα μεγέθη, με ελεύθερη μπανιέρα και επίτοιχη μπαταρία",
+        "en": "A bathroom in DIN Dark Blue Glossy, Light Blue Matt and Dark Blue Matt, in different sizes, with a freestanding bath and a wall-mounted mixer"
+      },
+      "rights": "review"
+    },
+    "portraits": [
+      {
+        "src": "/media/mutina/din/ambient-07-6884-z-01-din-living-2074x2640.webp",
+        "width": 1257,
+        "height": 1600,
+        "alt": {
+          "el": "Καθιστικό με δάπεδο DIN Red Matt, κίτρινη πολυθρόνα και γυάλινο φωτιστικό δαπέδου",
+          "en": "A living room floored in DIN Red Matt, with a yellow armchair and a glass floor lamp"
+        },
+        "rights": "review"
+      },
+      {
+        "src": "/media/mutina/din/ambient-05-6881-z-01-din-bagno-white-black-2074x2640.webp",
+        "width": 1257,
+        "height": 1600,
+        "alt": {
+          "el": "Μπάνιο σε DIN White Matt και Black Matt, σε διάφορα μεγέθη και ειδικά τεμάχια, με επενδυμένο πάγκο νιπτήρα και καθρέπτη με μαύρο πλαίσιο",
+          "en": "A bathroom in DIN White Matt and Black Matt, in different sizes and special pieces, with a tiled washbasin counter and a black-framed mirror"
+        },
+        "rights": "review"
+      }
+    ],
+    "wide": {
+      "src": "/media/mutina/din/ambient-02-6869-z-01-din-dining-esterno-02-2640x1650.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "el": "Τραπεζαρία σε DIN Light Green Matt, White Glossy, Red Matt και Dark Blue Matt, σε διάφορα μεγέθη και ειδικά τεμάχια, με στρογγυλό μαρμάρινο τραπέζι μπροστά σε τοξωτά παράθυρα",
+        "en": "A dining room in DIN Light Green Matt, White Glossy, Red Matt and Dark Blue Matt, in different sizes and special pieces, with a round marble table before arched windows"
+      },
+      "rights": "review"
+    }
+  },
+  "technical": {
+    "columns": [
+      "Value required",
+      "DIN"
+    ],
+    "source": {
+      "el": "Mutina, κατάλογος DIN 2022, σελίδα 88 (Technical features)",
+      "en": "Mutina, DIN catalogue 2022, page 88 (Technical features)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "water absorption"
+        },
+        "norm": "ISO 10545/3",
+        "values": [
+          "0,5<x<3%",
+          "2,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση",
+          "en": "breaking strength"
+        },
+        "norm": "ISO 10545/4",
+        "values": [
+          "Sp> 7,5 min 1100",
+          {
+            "el": "ανθεκτικό",
+            "en": "resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "thermal shock resistance"
+        },
+        "norm": "ISO 10545/9",
+        "values": [
+          {
+            "el": "καμία ορατή αλλοίωση",
+            "en": "no visible alteration"
+          },
+          {
+            "el": "ανθεκτικό",
+            "en": "resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "frost resistance"
+        },
+        "norm": "ISO 10545/12",
+        "values": [
+          {
+            "el": "καμία ορατή αλλοίωση",
+            "en": "no visible alteration"
+          },
+          {
+            "el": "ανθεκτικό",
+            "en": "resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικές προσβολές",
+          "en": "resistance to chemical attacks"
+        },
+        "norm": "ISO 10545/13",
+        "values": [
+          "min B",
+          "A"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε λεκέδες",
+          "en": "stains resistance"
+        },
+        "norm": "ISO 10545/14",
+        "values": [
+          {
+            "el": "κλάση 3",
+            "en": "class 3"
+          },
+          {
+            "el": "κλάση 5",
+            "en": "class 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "slip resistance"
+        },
+        "norm": "DIN 51130-04",
+        "values": [
+          "–",
+          "R10 15x15 and 7,4x15 – Matt; R11 30,2x30,2 su rete / on net – Matt"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "slip resistance"
+        },
+        "norm": "DIN 51097",
+        "values": [
+          "–",
+          "B 15x15 and 7,4x15 – Matt; C 30,2x30,2 su rete / on net – Matt"
+        ]
+      },
+      {
+        "label": {
+          "el": "DCOF",
+          "en": "DCOF"
+        },
+        "norm": null,
+        "values": [
+          null,
+          "> 0,77 matt"
+        ]
+      },
+      {
+        "label": {
+          "el": "BS 7976-2",
+          "en": "BS 7976-2"
+        },
+        "norm": null,
+        "values": [
+          null,
+          "53 asciutto/dry - Matt; 38 bagnato/wet - Matt"
+        ]
+      },
+      {
+        "label": {
+          "el": "Εκπομπή VOC",
+          "en": "VOC Emission"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request / disponibile su richiesta"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δήλωση περιεχομένου",
+          "en": "Declaration of Contents"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request / disponibile su richiesta"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "EPD",
+          "en": "EPD"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request / disponibile su richiesta"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "SDS",
+          "en": "SDS"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request / disponibile su richiesta"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Red List Building Materials",
+          "en": "Red List Building Materials"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request / disponibile su richiesta"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "BPD3",
+          "en": "BPD3"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request / disponibile su richiesta"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "HPD",
+          "en": "HPD"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request / disponibile su richiesta"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος DIN",
+        "en": "DIN catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

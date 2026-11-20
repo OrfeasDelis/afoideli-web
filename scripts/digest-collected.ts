@@ -1,5 +1,6 @@
 // The digest step's shell (scraping/README.md, "From collected.json to a site record"): reads a collection folder's
-// data/collected.json, its sidecar data/site.json and its brand folder's brand.json, has scripts/lib/digest map them
+// data/collected.json, its sidecar data/site.json, its brand folder's brand.json, the families' fields of
+// scraping/schemas/categories.json and the collected documents' extracted texts, has scripts/lib/digest map them
 // (pure, tested), checks the result against the site's record schemas and each picture against collected.json, and
 // only then writes:
 //   content/collections/<slug>.json      always (rewritten the same on a rerun)
@@ -15,9 +16,10 @@ import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import sharp from "sharp";
 import { BrandSchema, CollectionSchema, ProductSchema } from "../lib/content/schemas/records.ts";
-import { digestCollection, type Digest, type TaxonomyCategory } from "./lib/digest/digest.ts";
+import { digestCollection, type Digest, type FamilyField, type TaxonomyCategory } from "./lib/digest/digest.ts";
 import { MAX_SIDE, type PictureJob } from "./lib/digest/media.ts";
-import { DigestError, parseBrandSidecar, parseCollected, parseSiteSidecar } from "./lib/digest/schemas.ts";
+import { relativePaths } from "./lib/digest/paths.ts";
+import { DigestError, parseBrandSidecar, parseCollected, parseSiteSidecar, type Collected } from "./lib/digest/schemas.ts";
 
 export const ROOT = join(import.meta.dirname, "..");
 const WEBP_QUALITY = 82;
@@ -48,6 +50,20 @@ const writeJson = (relative: string, value: unknown): void => {
 function taxonomy(): readonly TaxonomyCategory[] {
   const categories = readJson("content/taxonomy/categories.json") as readonly { id: string; subs?: readonly { id: string }[] }[];
   return categories.map((category) => ({ id: category.id, subs: (category.subs ?? []).map((sub) => ({ id: sub.id })) }));
+}
+
+/** Each family's fields, by category id, as scraping/schemas/categories.json lists them: a product's printed labels land on them. */
+function families(): Readonly<Record<string, readonly FamilyField[]>> {
+  const categories = readJson("scraping/schemas/categories.json") as readonly { id: string; specs: readonly FamilyField[] }[];
+  return Object.fromEntries(categories.map((category) => [category.id, category.specs.map(({ key, el, en }) => ({ key, el, en }))]));
+}
+
+/** The extracted text of each collected document that has one, by its path in the folder: what a correction may cite. */
+function documentTexts(folder: string, collected: Collected): Readonly<Record<string, string>> {
+  const relative = relativePaths(collected, folder, `${folder}/data/collected.json`);
+  const documents = [...relative.collection.documents, ...relative.products.flatMap((product) => product.documents)];
+  const files = [...new Set(documents.flatMap((document) => (typeof document.textFile === "string" ? [document.textFile] : [])))];
+  return Object.fromEntries(files.flatMap((file) => (existsSync(join(ROOT, folder, file)) ? [[file, readFileSync(join(ROOT, folder, file), "utf8")]] : [])));
 }
 
 /** Every planned picture exists, and its pixel size is the one collected.json records. */
@@ -108,13 +124,16 @@ export interface DigestResult {
 export async function digestFolder(argument: string): Promise<DigestResult> {
   const folder = collectionFolder(argument);
   const brandFolder = folder.split("/").slice(0, 2).join("/");
+  const collected = parseCollected(readJson(`${folder}/data/collected.json`), `${folder}/data/collected.json`);
   const digest: Digest = digestCollection({
     folder,
     brandFolder,
-    collected: parseCollected(readJson(`${folder}/data/collected.json`), `${folder}/data/collected.json`),
+    collected,
     site: parseSiteSidecar(readJson(`${folder}/data/site.json`), `${folder}/data/site.json`),
     brand: parseBrandSidecar(readJson(`${brandFolder}/brand.json`), `${brandFolder}/brand.json`),
     taxonomy: taxonomy(),
+    families: families(),
+    documentTexts: documentTexts(folder, collected),
   });
   const collection = CollectionSchema.parse(digest.collection);
   const brand = BrandSchema.parse(digest.brand);

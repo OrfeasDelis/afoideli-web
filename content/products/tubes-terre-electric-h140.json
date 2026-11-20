@@ -1,0 +1,163 @@
+{
+  "id": "tubes-terre-electric-h140",
+  "slug": "tubes-terre-electric-h140",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Tubes Radiatori, website",
+      "file": null,
+      "url": "https://www.tubesradiatori.com/en/products/terre/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The connection cable is not shown: the data sheet prints «(W.150 cm)» beside it and the installation manual «CAVO/CABLE 180 cm» and «MAX 150 cm» near its wiring diagram, and neither says what the values measure.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "TERRE Electric h.140 Colored",
+  "brand": "tubes",
+  "collection": "tubes-terre",
+  "category": "radiators",
+  "type": {
+    "el": "Ηλεκτρικό θερμαντικό σώμα design από αλουμίνιο και τερακότα",
+    "en": "Electric DESIGN radiator in ALUMINIUM and TERRACOTTA"
+  },
+  "summary": {
+    "el": "Ηλεκτρικό θερμαντικό σώμα design από αλουμίνιο και τερακότα",
+    "en": "Electric DESIGN radiator in ALUMINIUM and TERRACOTTA"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "vitreous-white",
+      "name": "Vitreous White",
+      "swatch": "/media/tubes/terre/terre-swatch-chart-s157-vitreous-white.webp",
+      "status": "documented",
+      "note": {
+        "el": "S157",
+        "en": "S157"
+      }
+    },
+    {
+      "id": "mineral-grey",
+      "name": "Mineral Grey",
+      "swatch": "/media/tubes/terre/terre-swatch-chart-s158-mineral-grey.webp",
+      "status": "documented",
+      "note": {
+        "el": "S158",
+        "en": "S158"
+      }
+    },
+    {
+      "id": "bark-brown",
+      "name": "Bark Brown",
+      "swatch": "/media/tubes/terre/terre-swatch-chart-s570-bark-brown.webp",
+      "status": "documented",
+      "note": {
+        "el": "S570",
+        "en": "S570"
+      }
+    },
+    {
+      "id": "transparent-glazed-terracotta",
+      "name": "Transparent Glazed Terracotta",
+      "swatch": "/media/tubes/terre/terre-swatch-chart-m40s-transparent-glazed-terracotta.webp",
+      "status": "documented",
+      "note": {
+        "el": "M40S",
+        "en": "M40S"
+      }
+    },
+    {
+      "id": "ocean-blue",
+      "name": "Ocean Blue",
+      "swatch": "/media/tubes/terre/terre-swatch-chart-s758-ocean-blue.webp",
+      "status": "documented",
+      "note": {
+        "el": "S758",
+        "en": "S758"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "TE# 1400 tttt"
+    },
+    {
+      "label": {
+        "el": "Διαστάσεις H (cm)",
+        "en": "Dimensions H (cm)"
+      },
+      "value": "140,0"
+    },
+    {
+      "label": {
+        "el": "Διαστάσεις L (cm)",
+        "en": "Dimensions L (cm)"
+      },
+      "value": "11,0"
+    },
+    {
+      "label": {
+        "el": "Λειτουργία",
+        "en": "Operation mode"
+      },
+      "value": {
+        "el": "Ηλεκτρικό",
+        "en": "Electric"
+      }
+    },
+    {
+      "label": {
+        "el": "Ηλεκτρική αντίσταση (Watt)",
+        "en": "Electrical resistance (Watt)"
+      },
+      "value": "500 w"
+    },
+    {
+      "label": {
+        "el": "Θερμαντικό στοιχείο",
+        "en": "Heating element"
+      },
+      "value": {
+        "el": "Θερμαντικό στοιχείο 220/240V με θερμοστάτη ασφαλείας",
+        "en": "220/240V heating element with a safety thermostat"
+      }
+    },
+    {
+      "label": {
+        "el": "Βάρος",
+        "en": "Weight"
+      },
+      "value": {
+        "el": "περίπου 30 kg",
+        "en": "weighs about 30 kg"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "TERRE Electric h.140 Colored, ηλεκτρικό θερμαντικό σώμα design από αλουμίνιο και τερακότα",
+        "en": "TERRE Electric h.140 Colored, electric DESIGN radiator in ALUMINIUM and TERRACOTTA"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "treemme",
+  "name": "Treemme",
+  "legal": "Rubinetterie 3M S.r.l.",
+  "website": "https://www.rubinetterie3m.it",
+  "status": "review",
+  "summary": {
+    "el": "Μπαταρίες της Rubinetterie Treemme.",
+    "en": "Taps by Rubinetterie Treemme."
+  },
+  "sources": [
+    {
+      "label": "Rubinetterie Treemme, website, Aurelia collection page: footer",
+      "url": "https://www.rubinetterie3m.it/en/design/aurelia",
+      "page": "footer: Rubinetterie 3M S.r.l.; VAT no. 00109100529; Copyright © 2026 Rubinetterie Treemme. All Rights Reserved"
+    }
+  ],
+  "unknown": [
+    "The brand's history and description are not collected: only the Aurelia pages and their files were read.",
+    "The site writes Rubinetterie Treemme and its footer Rubinetterie 3M S.r.l.; the client's brand list writes Treemme, so the record's name is Treemme and the footer's company its legal name."
+  ]
+}

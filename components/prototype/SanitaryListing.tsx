@@ -13,6 +13,7 @@ import { unitOf } from "@/components/site/i18n";
 import { getCollection } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { BRAND_NAMES, CIELO_ITEMS, facetsFor, imageView, productHref, valuesOf, type CatalogueItem } from "./catalogue";
+import { categoryRecordCards } from "./category-records";
 import { siteTranslator } from "./messages";
 import { pageHref, type SanitarySub } from "./nav";
 import { countLabel } from "./trails";
@@ -81,18 +82,20 @@ export function itacaCollectionCard(record: NonNullable<Awaited<ReturnType<typeo
   });
 }
 
+/** Itaca's card, then the cards of the other sanitary ware records (round 17: a new record joins the page with no code). */
 async function ItacaCard({ locale }: { readonly locale: Locale }): Promise<ReactElement | null> {
   const record = await getCollection(locale, "ceramica-cielo-itaca");
-  if (record === null) return null;
-  const card = itacaCollectionCard(record, locale);
+  const lead = record === null ? [] : [itacaCollectionCard(record, locale)];
+  const cards = [...lead, ...(await categoryRecordCards("sanitary", locale, ["ceramica-cielo-itaca"], lead.length))];
+  if (cards.length === 0) return null;
   return (
     <section aria-labelledby="sanitary-collections">
       <SectionHeading
         id="sanitary-collections"
         title={siteTranslator(locale, "site.common")("collections")}
-        kicker={countLabel(1, unitOf(siteTranslator(locale, "site.units"), "collections"))}
+        kicker={countLabel(cards.length, unitOf(siteTranslator(locale, "site.units"), "collections"))}
       />
-      <div className="ad-grid ad-grid--collections">{card}</div>
+      <div className="ad-grid ad-grid--collections">{cards}</div>
     </section>
   );
 }

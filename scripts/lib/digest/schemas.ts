@@ -38,7 +38,8 @@ const Maybe = z.string().nullable().optional();
 const Codes = z.record(z.string(), z.string());
 const Pixels = z.number().int().positive().nullable().optional();
 
-const PrintedText = z.looseObject({ lang: z.string(), text: z.string(), sourceUrl: Reference });
+/** A printed paragraph or statement, with its language when the collector names it (features often come without). */
+const PrintedText = z.looseObject({ lang: z.string().nullable().optional(), text: z.string(), sourceUrl: Reference });
 const CollectedImage = z.looseObject({ file: NonEmpty, kind: Maybe, caption: Maybe, width: Pixels, height: Pixels, sourceUrl: Reference, url: Maybe });
 const CollectedDocument = z.looseObject({ file: Maybe, url: Maybe, title: NonEmpty, kind: Maybe });
 const CollectedOption = z.looseObject({ name: NonEmpty, code: Maybe, codes: Codes.optional(), swatch: Maybe, sourceUrl: Reference });
@@ -56,12 +57,21 @@ const CollectedDecor = z.looseObject({
   name: NonEmpty,
   size: z.string().nullable(),
   thickness: Maybe,
+  realSize: Maybe,
   surface: Maybe,
   colours: z.array(NonEmpty).default([]),
   codes: Codes.default({}),
   code: Maybe,
+  image: Maybe,
   sourceUrl: Reference,
 });
+/** A row of a technical table as printed: its label (null when the table prints none), its norm, and its values under keys the sidecar names. */
+const CollectedTechnicalRow = z.looseObject({ label: z.string().nullable().default(null), norm: z.string().nullable().default(null), sourceUrl: Reference });
+/** An application as the collector wrote it: a text with its source, or the printed words alone. */
+const CollectedApplication = z.union([
+  NonEmpty.transform((text) => ({ text, sourceUrl: null })),
+  z.looseObject({ text: NonEmpty, sourceUrl: Reference }),
+]);
 const CollectedProduct = z.looseObject({
   name: NonEmpty,
   code: Maybe,
@@ -89,8 +99,8 @@ export const CollectedSchema = z.looseObject({
     surfaces: z.array(CollectedSurface).default([]),
     sizes: z.array(CollectedSize).default([]),
     decors: z.array(CollectedDecor).default([]),
-    technical: z.array(z.unknown()).default([]),
-    applications: z.array(z.looseObject({ text: NonEmpty, sourceUrl: Reference })).default([]),
+    technical: z.array(CollectedTechnicalRow).default([]),
+    applications: z.array(CollectedApplication).default([]),
     images: z.array(CollectedImage).default([]),
     documents: z.array(CollectedDocument).default([]),
   }),
@@ -98,6 +108,8 @@ export const CollectedSchema = z.looseObject({
   notes: z.array(z.string()).default([]),
 });
 export type Collected = z.output<typeof CollectedSchema>;
+export type CollectedTechnicalEntry = z.output<typeof CollectedTechnicalRow>;
+export type CollectedDecorEntry = z.output<typeof CollectedDecor>;
 export type CollectedImageEntry = z.output<typeof CollectedImage>;
 export type CollectedDocumentEntry = z.output<typeof CollectedDocument>;
 export type CollectedProductEntry = z.output<typeof CollectedProduct>;
@@ -110,15 +122,78 @@ const Position = z.string().regex(/^[a-z0-9.%\s-]+$/i, { error: "must be a CSS o
 
 /** A printed value the page shows corrected: `printed` is in the photograph's caption, `use` is printed elsewhere. */
 const Fix = z.strictObject({ printed: NonEmpty, use: NonEmpty, note: NonEmpty });
-/** A photograph of collected.json in one of the record's slots, with its Greek and English alt text. */
-const Picture = z.strictObject({ file: NonEmpty, alt: Copy, position: Position.optional(), fixes: z.array(Fix).default([]) });
+/**
+ * A photograph of collected.json in one of the record's slots, with its Greek and English alt text. `caption` "none" says
+ * that its printed caption is a title or a file name, not a list of what is shown by role: no «Στη φωτογραφία» rows.
+ */
+const Picture = z.strictObject({
+  file: NonEmpty,
+  alt: Copy,
+  position: Position.optional(),
+  fixes: z.array(Fix).default([]),
+  caption: z.enum(["rows", "none"]).default("rows"),
+});
+
+/** Which rows of a technical table an entry means: those whose value under each named key is one of the listed ones. */
+const RowMatch = z.record(z.string(), z.array(z.string()).min(1));
+
+/** A technical table: the column each printed value goes to, corrections proved by a source text, and rows left out. */
+const TechnicalMap = z.strictObject({
+  /** The line under the table: the document and pages the values come from, in both languages. */
+  source: Copy,
+  /** Each column's heading as printed, the row key holding its value, and which rows it takes (all when `rows` is absent). */
+  columns: z.array(z.strictObject({ heading: NonEmpty, value: NonEmpty, rows: RowMatch.optional() })).min(1, { error: "names at least one column" }),
+  /** A value the collector read wrong: `printed` is what the row holds, `use` what the source prints (proved by its text). */
+  fixes: z
+    .array(z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), field: NonEmpty, printed: NonEmpty, use: NonEmpty, note: NonEmpty }))
+    .default([]),
+  /** Rows the record does not show, with the reason. */
+  leaveOut: z.array(z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), note: NonEmpty })).default([]),
+});
+
+/** Decors printed with codes: one product of the collection per value of the decor rows' key `by` (a family of decors). */
+const DecorProducts = z.strictObject({
+  by: NonEmpty,
+  /** Each product's type line, by the value of `by`. */
+  types: z.record(z.string(), Copy),
+  imageMode: z.enum(IMAGE_MODES),
+  /** How each row's own photograph shows that row: the proof that ties a finish to its photograph. */
+  proof: NonEmpty,
+  /** Families whose rows all print one drawing, which shows the piece and no colour: no finish is tied to it (the reason, in the product's unknown). */
+  shared: z.record(z.string(), NonEmpty).default({}),
+});
+
+/** Where one printed label of a product's specs goes: a field of the family (with the label shown, if not the field's), or nowhere, with the reason. */
+const SpecTarget = z.union([z.strictObject({ key: NonEmpty, label: Copy.optional() }), z.strictObject({ leaveOut: NonEmpty })]);
+
+/** What the sidecar says of one product, found by its printed code, else its name. */
+const ProductItem = z.strictObject({
+  /** The printed type line to show, when the collected one carries more than the source prints: part of it. */
+  type: NonEmpty.optional(),
+  /** The summary: whole sentences of the printed description in English, and their Greek. */
+  summary: Copy.optional(),
+  /** The product's slug after the collection's, when its code would make a poor one. */
+  slug: Slug.optional(),
+  /** The photograph its card shows, one of its own. */
+  card: NonEmpty.optional(),
+  /** A printed code the collector read short or wrong: not shown, and the reason goes to the product's unknown. */
+  code: z.strictObject({ leaveOut: NonEmpty }).optional(),
+  /** Printed labels this product does not show (the reason is in notes). */
+  leaveOut: z.array(NonEmpty).default([]),
+  unknown: z.array(NonEmpty).default([]),
+  flags: z.array(NonEmpty).default([]),
+});
 
 export const SiteSidecarSchema = z.strictObject({
   slug: Slug,
   category: NonEmpty,
   sub: z.string().nullable().default(null),
+  /** The record's name when collected.json's carries a remark of the collector: a name collected.json prints. */
+  name: z.strictObject({ use: NonEmpty, note: NonEmpty }).optional(),
   /** Which collected list is the record's options: its colours (with its surfaces), its surfaces alone, or its finishes. */
   options: z.enum(["colours", "surfaces", "finishes"]).optional(),
+  /** Each collected colour is one colour in one surface, named by that surface's codeKey («White Matt»): the record's colours are the names it wraps. */
+  coloursBySurface: z.boolean().default(false),
   /** What the source calls the options when it is not the family's word («Υφές» for textures): each option's group. */
   optionsGroup: Copy.optional(),
   copy: z.strictObject({ summary: Copy, intro: Copy, source: NonEmpty, greek: z.enum(["translated", "printed"]) }),
@@ -138,13 +213,32 @@ export const SiteSidecarSchema = z.strictObject({
     )
     .default([]),
   optionImages: z.array(z.strictObject({ option: NonEmpty, image: NonEmpty, surfaces: z.array(NonEmpty).default([]), proof: NonEmpty })).default([]),
+  /** Images collected.json ties to an option that no proof backs: they stay untied, for the reason given. */
+  untied: z.array(z.strictObject({ image: NonEmpty, note: NonEmpty })).default([]),
   applications: z.array(z.strictObject({ from: NonEmpty, as: z.array(z.enum(APPLICATIONS)) })).default([]),
   formatGroups: z.array(z.enum(FORMAT_GROUPS)).default([]),
   /** A caption's printed role ("FLOOR") and the system's role key it stands for ("floor"). */
   roles: z.record(z.string(), NonEmpty).default({}),
   media: z.strictObject({ card: Picture, hero: Picture, portraits: z.tuple([Picture, Picture]).optional(), wide: Picture.optional() }),
   downloads: z.array(z.strictObject({ document: NonEmpty, label: Copy })).default([]),
-  products: z.strictObject({ imageMode: z.enum(IMAGE_MODES) }).optional(),
+  technical: TechnicalMap.optional(),
+  decorProducts: DecorProducts.optional(),
+  /** The lead of a decor line printed without codes, for one decor and for several (default: «Διακοσμητικό», «Διακοσμητικά»). */
+  decorLines: z.strictObject({ one: Copy, other: Copy }).optional(),
+  products: z
+    .strictObject({
+      imageMode: z.enum(IMAGE_MODES),
+      /** The collected kinds of photograph a product shows (all when absent). */
+      imageKinds: z.array(NonEmpty).min(1).optional(),
+      /** Every printed label of the products' specs: the family's field it goes to, or left out with the reason. */
+      specs: z.record(z.string(), SpecTarget).default({}),
+      items: z.record(z.string(), ProductItem).default({}),
+      /** A file's collected title that carries the collector's remark, and the part of it the source prints, which the file is offered under. */
+      documentTitles: z.record(z.string(), NonEmpty).default({}),
+    })
+    .optional(),
+  /** Printed fields of collected.json the record does not show, by path ("collection.year", "products[].versions"), with the reason. */
+  leftOut: z.record(z.string(), NonEmpty).default({}),
   enquiry: z.array(z.enum(ENQUIRY_TYPES)).min(1, { error: "names at least one request type" }),
   unknown: z.array(NonEmpty).default([]),
   flags: z.array(NonEmpty).default([]),
@@ -153,6 +247,9 @@ export const SiteSidecarSchema = z.strictObject({
 });
 export type SiteSidecar = z.output<typeof SiteSidecarSchema>;
 export type PictureChoice = z.output<typeof Picture>;
+export type TechnicalMapping = z.output<typeof TechnicalMap>;
+export type RowMatcher = z.output<typeof RowMatch>;
+export type ProductItemSidecar = z.output<typeof ProductItem>;
 
 export const BrandSidecarSchema = z.strictObject({
   slug: Slug,

@@ -1,0 +1,100 @@
+{
+  "id": "decor-walther-accessories",
+  "slug": "decor-walther-accessories",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Decor Walther, website",
+      "file": null,
+      "url": "https://www.decor-walther.de/en/collections/accessories",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "Decor Walther does not present these ten pieces as one collection: the record is a selection from its BROWNIE, STONE and CRYSTAL series, as the collector notes.",
+    "Each finish has its own article number and EAN; the EANs and the customs tariff numbers are not shown.",
+    "The CRYSTAL series page names the series KRISTALL in its text and the product pages write Kristall; the record writes CRYSTAL, the name collected.json gives it.",
+    "No price, stock or delivery data is shown.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Decor Walther, the BROWNIE, STONE and KRISTALL series pages (en), their descriptions, shortened) and awaits the owner's review."
+  ],
+  "name": "Accessories",
+  "brand": "decor-walther",
+  "category": "accessories",
+  "sub": null,
+  "summary": {
+    "el": "Αξεσουάρ μπάνιου από συνθετικό δέρμα (BROWNIE), solid surface (STONE) και χυτό γυαλί (CRYSTAL).",
+    "en": "Bathroom accessories in faux leather (BROWNIE), solid surface (STONE) and cast glass (CRYSTAL)."
+  },
+  "intro": {
+    "el": "Η επιφάνεια της σειράς BROWNIE είναι από συνθετικό δέρμα με ραφές στον ίδιο τόνο, και η σειρά STONE είναι από 100% ανακυκλώσιμο υλικό solid surface με μη πορώδη επιφάνεια. Η σειρά CRYSTAL είναι από χυτό γυαλί.",
+    "en": "The BROWNIE surface features faux leather with a tone-on-tone stitching effect, and STONE is made from 100% recyclable solid surface material with a non-porous surface. CRYSTAL is cast in glass."
+  },
+  "facts": [
+    {
+      "el": "3 σειρές: BROWNIE, STONE, CRYSTAL",
+      "en": "3 series: BROWNIE, STONE, CRYSTAL"
+    }
+  ],
+  "keyFacts": [],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/decor-walther/accessories/kr-kb-09.webp",
+      "width": 1199,
+      "height": 1600,
+      "alt": {
+        "el": "Κομμάτια της σειράς CRYSTAL από μωβ και ροζ κρύσταλλο, από κοντά, με πράσινα και κεχριμπαρένια κομμάτια πίσω τους",
+        "en": "Pieces of the CRYSTAL series in purple and pink crystal glass, close up, with green and amber pieces behind"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/decor-walther/accessories/stone-hte-16.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "el": "Λευκά αξεσουάρ STONE σε ανοιχτό γκρι φόντο, ανάμεσά τους θήκη πιγκάλ, δοχεία με καπάκι, στρογγυλός κάδος, δίσκος, θήκη χαρτομάντιλων και δύο σαπουνοθήκες",
+        "en": "White STONE accessories on a pale grey ground, among them a toilet brush holder, lidded containers, a round bin, a tray, a tissue box and two soap dishes"
+      },
+      "position": "50% 60%",
+      "rights": "review"
+    },
+    "portraits": [
+      {
+        "src": "/media/decor-walther/accessories/brownie-sbg-1-06.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": {
+          "el": "Μαύρα αξεσουάρ BROWNIE από συνθετικό δέρμα σε λευκό φόντο: καλάθι, δοχείο κρεμοσάπουνου με λευκό πορσελάνινο ένθετο, σαπουνοθήκη, κουτιά, δίσκοι και θήκη χαρτομάντιλων, σε έναν δίσκο πράσινες πετσέτες",
+          "en": "Black BROWNIE accessories in faux leather on a white ground: a bin, a soap dispenser with a white porcelain insert, a soap dish, boxes, trays and a tissue box, green towels in one tray"
+        },
+        "position": "30% 60%",
+        "rights": "review"
+      },
+      {
+        "src": "/media/decor-walther/accessories/kr-tab-37.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": {
+          "el": "Κομμάτια CRYSTAL από μπλε κρύσταλλο σε λευκό φόντο: δίσκος KR TAB με λαβές, κουτί με καπάκι, ποτήρι, δύο σαπουνοθήκες και επιτραπέζιος καθρέπτης σε κρυστάλλινη βάση, με λεμόνια και μανταρίνια",
+          "en": "CRYSTAL pieces in blue crystal glass on a white ground: a KR TAB tray with handles, a lidded box, a tumbler, two soap dishes and a standing mirror on a crystal base, with lemons and mandarins"
+        },
+        "position": "45% 60%",
+        "rights": "review"
+      }
+    ]
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  }
+}

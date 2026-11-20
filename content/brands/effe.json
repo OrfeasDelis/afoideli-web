@@ -1,0 +1,25 @@
+{
+  "id": "effe",
+  "slug": "effe",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Effe Perfect Wellness, website, Yoku collection page: menu and footer",
+      "file": null,
+      "url": "https://www.effe.it/en-us/yoku-collection/",
+      "page": "menu: PRODUCTS Saunas, Hammams, Saunas + hammams; footer: © 2026 Effegibi All Rights Reserved – P.I. 03914050400",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The brand's history and description are not collected: only the Yoku pages and the Yoku catalogue section were read.",
+    "The site's header reads «Effe Perfect Wellness» and its footer «Effegibi»; the client's brand list writes Effe, so the record's name is Effe and the footer's name its legal name."
+  ],
+  "name": "Effe",
+  "legal": "Effegibi",
+  "website": "https://www.effe.it",
+  "summary": {
+    "el": "Σάουνες και χαμάμ της Effegibi.",
+    "en": "Saunas and hammams by Effegibi."
+  }
+}

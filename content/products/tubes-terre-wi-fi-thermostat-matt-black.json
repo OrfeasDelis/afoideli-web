@@ -1,0 +1,60 @@
+{
+  "id": "tubes-terre-wi-fi-thermostat-matt-black",
+  "slug": "tubes-terre-wi-fi-thermostat-matt-black",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Tubes Radiatori, website",
+      "file": null,
+      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "WI-FI Thermostat Matt BLACK",
+  "brand": "tubes",
+  "collection": "tubes-terre",
+  "category": "radiators",
+  "type": {
+    "el": "Θερμοστάτης",
+    "en": "Thermostat"
+  },
+  "summary": {
+    "el": "Οι θερμοστάτες επιτρέπουν τον έλεγχο της θερμοκρασίας του χώρου και διαχειρίζονται έως 5 θερμαντικά σώματα.",
+    "en": "The use of Thermostats allows room temperature control, managing up to 5 radiators."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "ZRF082"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "WI-FI Thermostat Matt BLACK, θερμοστάτης",
+        "en": "WI-FI Thermostat Matt BLACK, thermostat"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

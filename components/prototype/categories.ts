@@ -12,7 +12,7 @@
 import { demoImage } from "@/components/ds-preview/demo/assets";
 import { demo, localize } from "@/components/ds-preview/demo/data";
 import type { ImageView } from "@/components/ds/types";
-import { getCollection, getProduct } from "@/lib/content";
+import { getCollection, getProduct, listCollections } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import credits from "@/public/categories/credits.json";
 import { CATEGORY_BRAND_LINES } from "./category-brands";
@@ -106,6 +106,15 @@ function highlinePhoto(index: number, locale: Locale): ImageView {
   return photo === undefined ? null : demoPhoto(photo, locale);
 }
 
+/**
+ * The card photograph of a category's first collection record, or null: a family the owner added after the brand
+ * photographs were chosen (Αξεσουάρ, round 17) shows its own record's.
+ */
+async function firstRecordCard(id: string, locale: Locale): Promise<ImageView> {
+  const first = (await listCollections(locale, { category: id })).items[0];
+  return first === undefined ? null : ((await getCollection(locale, first.slug))?.media.card ?? null);
+}
+
 /** Each of the five data-backed photographs is read from its record; where the record lacks it, the category shows its earlier photograph. */
 async function photographOf(id: CategoryId, locale: Locale): Promise<ImageView> {
   switch (id) {
@@ -124,7 +133,7 @@ async function photographOf(id: CategoryId, locale: Locale): Promise<ImageView> 
     case "kitchens":
       return (await productFirstPhoto("scavolini-poetica-6", locale)) ?? demoPhoto(demo.kitchen.media.hero, locale, "50% 62%");
     default:
-      return webImage(id, locale);
+      return webImage(id, locale) ?? firstRecordCard(id, locale);
   }
 }
 

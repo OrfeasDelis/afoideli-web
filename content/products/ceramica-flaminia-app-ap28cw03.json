@@ -1,0 +1,156 @@
+{
+  "id": "ceramica-flaminia-app-ap28cw03",
+  "slug": "ceramica-flaminia-app-ap28cw03",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, website",
+      "file": null,
+      "url": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/app-4/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "APP soft-close cover for urinal",
+  "brand": "ceramica-flaminia",
+  "collection": "ceramica-flaminia-app",
+  "category": "sanitary",
+  "type": {
+    "el": "Κάλυμμα ουρητηρίου με απαλό κλείσιμο",
+    "en": "soft-close cover for urinal"
+  },
+  "summary": {
+    "el": "Κάλυμμα ουρητηρίου από θερμοσκληρυνόμενο υλικό, με απαλό κλείσιμο και μεντεσέδες γρήγορης αφαίρεσης",
+    "en": "Thermosetting soft-close cover suitable for urinal with quick- release hinges"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-glossy",
+      "name": "White - glossy",
+      "swatch": "/media/ceramica-flaminia/app/bianco-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP28CW03.",
+        "en": "AP28CW03."
+      }
+    },
+    {
+      "id": "carbone-matt",
+      "name": "Carbone - matt",
+      "swatch": "/media/ceramica-flaminia/app/carbone-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP28CW03CAR",
+        "en": "AP28CW03CAR"
+      }
+    },
+    {
+      "id": "cenere-matt",
+      "name": "Cenere - matt",
+      "swatch": "/media/ceramica-flaminia/app/cenere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP28CW03CEN",
+        "en": "AP28CW03CEN"
+      }
+    },
+    {
+      "id": "latte-matt",
+      "name": "Latte - matt",
+      "swatch": "/media/ceramica-flaminia/app/latte-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP28CW03LAT",
+        "en": "AP28CW03LAT"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "AP28CW03"
+    },
+    {
+      "label": {
+        "el": "Βάρος",
+        "en": "Weight"
+      },
+      "value": "1,3 kg"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "DATA SHEET"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 2D",
+        "en": "2D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 3D",
+        "en": "3D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap28cw03/ap28cw03-imm-prod-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "APP soft-close cover for urinal, κάλυμμα ουρητηρίου με απαλό κλείσιμο",
+        "en": "APP soft-close cover for urinal, soft-close cover for urinal"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap28cw03/ap28cw03-imm-prod-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "APP soft-close cover for urinal, κάλυμμα ουρητηρίου με απαλό κλείσιμο",
+        "en": "APP soft-close cover for urinal, soft-close cover for urinal"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

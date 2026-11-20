@@ -1,0 +1,822 @@
+{
+  "id": "decor-walther-accessories-kr-tab",
+  "slug": "decor-walther-accessories-kr-tab",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Decor Walther, website",
+      "file": null,
+      "url": "https://www.decor-walther.com/en/products/kr-tab",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "KR TAB",
+  "brand": "decor-walther",
+  "collection": "decor-walther-accessories",
+  "category": "accessories",
+  "type": {
+    "el": "Δίσκος",
+    "en": "Tray"
+  },
+  "summary": {
+    "el": "Χάρη στα διάφανα λαστιχένια πέλματα στην κάτω πλευρά, προστατεύει τις ευαίσθητες επιφάνειες από γρατζουνιές· ιδανικός για μάρμαρο, γυαλί ή καλά έπιπλα.",
+    "en": "Thanks to transparent rubber pads on the underside, it reliably protects delicate surfaces from scratches—ideal for marble, glass, or high-quality furniture."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "crystal-clear-chrome",
+      "name": "Crystal clear / Chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942456",
+        "en": "0942456"
+      }
+    },
+    {
+      "id": "pink-chrome",
+      "name": "Pink / Chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942461",
+        "en": "0942461"
+      }
+    },
+    {
+      "id": "purple-chrome",
+      "name": "Purple / Chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942480",
+        "en": "0942480"
+      }
+    },
+    {
+      "id": "amber-chrome",
+      "name": "Amber / Chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942481",
+        "en": "0942481"
+      }
+    },
+    {
+      "id": "anthracite-chrome",
+      "name": "Anthracite / Chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942494",
+        "en": "0942494"
+      }
+    },
+    {
+      "id": "capri-blue-chrome",
+      "name": "Capri Blue / Chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942495",
+        "en": "0942495"
+      }
+    },
+    {
+      "id": "english-green-chrome",
+      "name": "English green / Chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942496",
+        "en": "0942496"
+      }
+    },
+    {
+      "id": "crystal-clear-24-karat-gold",
+      "name": "Crystal clear / 24-karat gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942556",
+        "en": "0942556"
+      }
+    },
+    {
+      "id": "pink-24-karat-gold",
+      "name": "Pink / 24-karat gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942561",
+        "en": "0942561"
+      }
+    },
+    {
+      "id": "purple-24-karat-gold",
+      "name": "Purple / 24-karat gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942580",
+        "en": "0942580"
+      }
+    },
+    {
+      "id": "amber-24-karat-gold",
+      "name": "Amber / 24-karat gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942581",
+        "en": "0942581"
+      }
+    },
+    {
+      "id": "anthracite-24-karat-gold",
+      "name": "Anthracite / 24-karat gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942594",
+        "en": "0942594"
+      }
+    },
+    {
+      "id": "capri-blue-24-karat-gold",
+      "name": "Capri Blue / 24-karat gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942595",
+        "en": "0942595"
+      }
+    },
+    {
+      "id": "english-green-24-karat-gold",
+      "name": "English green / 24-karat gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942596",
+        "en": "0942596"
+      }
+    },
+    {
+      "id": "crystal-clear-24-karat-matte-gold",
+      "name": "Crystal clear / 24-karat matte gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942656",
+        "en": "0942656"
+      }
+    },
+    {
+      "id": "pink-24-karat-matte-gold",
+      "name": "Pink / 24-karat matte gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942661",
+        "en": "0942661"
+      }
+    },
+    {
+      "id": "purple-24-karat-matte-gold",
+      "name": "Purple / 24-karat matte gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942680",
+        "en": "0942680"
+      }
+    },
+    {
+      "id": "amber-24-karat-matte-gold",
+      "name": "Amber / 24-karat matte gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942681",
+        "en": "0942681"
+      }
+    },
+    {
+      "id": "anthracite-24-karat-matte-gold",
+      "name": "Anthracite / 24-karat matte gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942694",
+        "en": "0942694"
+      }
+    },
+    {
+      "id": "capri-blue-24-karat-matte-gold",
+      "name": "Capri Blue / 24-karat matte gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942695",
+        "en": "0942695"
+      }
+    },
+    {
+      "id": "english-green-24-karat-matte-gold",
+      "name": "English green / 24-karat matte gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942696",
+        "en": "0942696"
+      }
+    },
+    {
+      "id": "crystal-clear-matte-black",
+      "name": "Crystal clear / Matte Black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942756",
+        "en": "0942756"
+      }
+    },
+    {
+      "id": "anthracite-matte-black",
+      "name": "Anthracite / Matte Black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942794",
+        "en": "0942794"
+      }
+    },
+    {
+      "id": "capri-blue-matte-black",
+      "name": "Capri Blue / Matte Black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942795",
+        "en": "0942795"
+      }
+    },
+    {
+      "id": "crystal-clear-satin-finished-nickel",
+      "name": "Crystal clear / Satin-finished nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942856",
+        "en": "0942856"
+      }
+    },
+    {
+      "id": "pink-satin-finished-nickel",
+      "name": "Pink / Satin-finished nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942861",
+        "en": "0942861"
+      }
+    },
+    {
+      "id": "purple-satin-finished-nickel",
+      "name": "Purple / Satin-finished nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942880",
+        "en": "0942880"
+      }
+    },
+    {
+      "id": "amber-satin-finished-nickel",
+      "name": "Amber / Satin-finished nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942881",
+        "en": "0942881"
+      }
+    },
+    {
+      "id": "anthracite-satin-finished-nickel",
+      "name": "Anthracite / Satin-finished nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942894",
+        "en": "0942894"
+      }
+    },
+    {
+      "id": "capri-blue-satin-finished-nickel",
+      "name": "Capri Blue / Satin-finished nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942895",
+        "en": "0942895"
+      }
+    },
+    {
+      "id": "english-green-satin-finished-nickel",
+      "name": "English green / Satin-finished nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942896",
+        "en": "0942896"
+      }
+    },
+    {
+      "id": "rich-burgundy-24-karat-matte-gold",
+      "name": "Rich Burgundy / 24-karat matte gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942697",
+        "en": "0942697"
+      }
+    },
+    {
+      "id": "rich-burgundy-24-karat-gold",
+      "name": "Rich Burgundy / 24-karat gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942597",
+        "en": "0942597"
+      }
+    },
+    {
+      "id": "rich-burgundy-chrome",
+      "name": "Rich Burgundy / Chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942497",
+        "en": "0942497"
+      }
+    },
+    {
+      "id": "rich-burgundy-matte-black",
+      "name": "Rich Burgundy / Matte Black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942797",
+        "en": "0942797"
+      }
+    },
+    {
+      "id": "rich-burgundy-satin-finished-nickel",
+      "name": "Rich Burgundy / Satin-finished nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0942897",
+        "en": "0942897"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Πλάτος",
+        "en": "Width"
+      },
+      "value": "36 cm"
+    },
+    {
+      "label": {
+        "el": "Ύψος",
+        "en": "Height"
+      },
+      "value": "5.8 cm"
+    },
+    {
+      "label": {
+        "el": "Βάθος",
+        "en": "Depth"
+      },
+      "value": "18.5 cm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Σχέδιο διαστάσεων 0942xxx KR TAB",
+        "en": "0942xxx KR TAB Dimension drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Πιστοποιητικό κατασκευαστή",
+        "en": "Manufacturer's certificate"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-01.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-02.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-03.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-04.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-05.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-06.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-07.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-08.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-09.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-10.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-11.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-12.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-13.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-14.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-15.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-16.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-17.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-18.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-19.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-20.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-21.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-22.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-23.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-24.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-25.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-26.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-27.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-28.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-29.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-30.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-31.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-32.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-33.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-34.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-35.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-36.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-tab/kr-tab-01.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR TAB, δίσκος",
+        "en": "KR TAB, tray"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

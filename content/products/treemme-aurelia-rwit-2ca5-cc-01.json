@@ -1,0 +1,98 @@
+{
+  "id": "treemme-aurelia-rwit-2ca5-cc-01",
+  "slug": "treemme-aurelia-rwit-2ca5-cc-01",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Rubinetterie Treemme, website",
+      "file": null,
+      "url": "https://www.rubinetterie3m.it/en/design/aurelia/rwit-2ca5-cc-01-pconcealed-washbasin-mixer-187p",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "9 printed values have no label and are not shown: ITRTVT254ZZ, ITRTAE145ZZ, ITRTAT118ZZ, RWIT51C5ZZ90, 6 l/min, C3, 1,5 CM --> RWIT51A5ZZ80, 3 CM --> RWIT51A5ZZ85, 5 CM --> RWIT51A5ZZ90",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Concealed washbasin mixer 187",
+  "brand": "treemme",
+  "collection": "treemme-aurelia",
+  "category": "taps",
+  "type": {
+    "el": "Νιπτήρας εντοιχισμού",
+    "en": "Built-in washbasin"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
+    "en": "[PLACEHOLDER] Product description"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "RWIT 2CA5 CC 01"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Φωτογραφικός κατάλογος",
+        "en": "Photographic catalog"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες",
+        "en": "Instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Data sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Concealed washbasin mixer 187, νιπτήρας εντοιχισμού",
+        "en": "Concealed washbasin mixer 187, built-in washbasin"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

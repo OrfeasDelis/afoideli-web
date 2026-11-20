@@ -37,7 +37,7 @@ describe("the spaces", () => {
   });
 
   it("map the categories as the user approved", () => {
-    expect(space("bathroom").categoryIds).toEqual(["sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators"]);
+    expect(space("bathroom").categoryIds).toEqual(["sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "accessories"]);
     expect(space("kitchen").categoryIds).toEqual(["kitchens"]);
     expect(space("floors-walls").categoryIds).toEqual(["tiles", "terrazzo", "parquet"]);
     expect(space("outdoor").categoryIds).toEqual(["shading"]);

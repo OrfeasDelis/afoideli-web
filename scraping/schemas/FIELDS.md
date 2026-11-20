@@ -61,6 +61,7 @@ carries `formats`, `technical` and `scope`.
 - Fantini Nostromo, scraped 2026-10-07 (scraping/FANTINI/NOSTROMO): spout projection, handle, flow restrictor, cartridge, waste, supply lines, mounting
 - Zucchetti Octo X records in content/products: material, flexible hose length, PVD finishes with codes, 2D and 3D drawings
 - Fantini Nostromo datasheets: a pressure and flow-rate table per article, which the technical block holds
+- Treemme Aurelia, collected 2026-11-14 (scraping/TREEMME/AURELIA): twelve mixers whose pages print the article code and the use as type, and their characteristics only as unlabelled icon values (spare part codes, flow rates such as 5 l/min, cartridge codes), so no field can be named from them; no finishes in the static pages
 
 Also uses: `technical` (norm table).
 
@@ -84,6 +85,8 @@ Also uses: `technical` (norm table).
 **Basis:** Grounded in records already on the site or scraped from a supplier.
 
 - Ceramica Cielo Itaca records in content/products: dimensions as printed (cm 53 x 37 x 26 h), article codes, colour finishes with swatches, set scope, 2D/3D drawing ZIP
+- Ceramica Cielo Enjoy, collected 2026-11-14 (scraping/CERAMICA-CIELO/ENJOY): twelve washbasins, toilets and bidets whose pages print one unlabelled dimension line (cm 50 x 48 x 12,5 h), an article code, the category line as type, a sentence naming overflow and tap hole, the finishes with swatches, a technical sheet and instructions (PDF); no flush, drainage, tap-hole count or weight as a field
+- Ceramica Flaminia App, collected 2026-11-14 (scraping/FLAMINIA/APP): eleven WCs, a bidet, washbasins and a urinal cover whose data sheets print the weight, pieces per pallet, the standard (UNI EN 997, 14528, 14688 with its class), the DoP number, overflow and tap holes, the drain range, a maker's note, complements and technical accessories with codes, and sizes only on drawings; the pages print a sentence, codes per finish and the finishes with swatches
 
 Also uses: `scope` (what is included, sold separately, shown).
 
@@ -98,12 +101,16 @@ Also uses: `scope` (what is included, sold separately, shown).
 | `overflow` | Overflow | Υπερχείλιση | text | As printed |
 | `capacity` | Capacity | Χωρητικότητα | text | As printed with its unit (baths) |
 | `weight` | Weight | Βάρος | text | As printed with its unit |
+| `standard` | Standard | Πρότυπο | text | As printed: the European standard the piece is declared to, with its class, e.g. UNI EN 14688 - CL20 |
+| `note` | Note | Σημείωση | text | As printed: the maker's installation or use note, e.g. what the piece must not be combined with |
 
 ### Tiles (`tiles`)
 
 **Basis:** Grounded in records already on the site or scraped from a supplier.
 
 - The site's Collection and Product shapes in lib/content/schemas/records.ts: colours, surfaces with thickness, formats with a code per colour, applications, format groups, technical table. The seeded records are placeholders; no supplier tile data has been uploaded yet
+- Florim Glam Luxe, collected 2026-11-14 (scraping/FLORIM/GLAM-LUXE): 12 colours with slab previews, 5 surfaces (two more printed only on decors and trims), 14 size rows of size, thickness and surface with an article code per colour, decors and trims printed with codes (Groove, Harmonic, Step, Skirting Board), a technical table in two sheets (6 mm and 9 mm) with norms, and applications from the catalogue's role captions
+- Mutina DIN, collected 2026-11-14 (scraping/MUTINA/DIN): 8 colours printed per finish (16 colour-finish swatches), 2 surfaces, 4 sizes with thickness and real size and no article codes, 6 special pieces printed without codes, a technical table of norm, value required and result, rows named only by their norm, and one application phrase
 
 Also uses: `formats` (size rows with a code per finish), `technical` (norm table).
 
@@ -181,9 +188,9 @@ Also uses: `formats` (size rows with a code per finish), `scope` (what is includ
 
 ### Wellness (`wellness`)
 
-**Basis:** Proposed from the category: no supplier data yet, so a first real record should confirm or change these fields.
+**Basis:** Grounded in records already on the site or scraped from a supplier.
 
-- No supplier wellness products have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them
+- Effe Yoku, collected 2026-11-14 (scraping/EFFE/YOKU): four sauna and hammam cabins whose pages and catalogue print dimensions (centimetres and inches), absorbed power, supply, the heater and the hammam's steam generator, remote control, materials by position (frame, back wall, hammam interior), the door glass, front panel options and wood and stone material combinations with images; no article codes, capacity, jets or weight
 
 Also uses: `scope` (what is included, sold separately, shown).
 
@@ -200,12 +207,13 @@ Also uses: `scope` (what is included, sold separately, shown).
 | `material` | Material | Υλικό | text | As printed |
 | `weight` | Weight | Βάρος | text | As printed with its unit |
 | `installation` | Installation | Εγκατάσταση | text | As printed |
+| `glass` | Glass | Κρύσταλλο | text | As printed, with its thickness: the doors and front panels |
 
 ### Radiators (`radiators`)
 
-**Basis:** Proposed from the category: no supplier data yet, so a first real record should confirm or change these fields.
+**Basis:** Grounded in records already on the site or scraped from a supplier.
 
-- No supplier radiators have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them
+- Tubes TERRE, collected 2026-11-14 (scraping/TUBES/TERRE): an electric radiator and its bathroom version, whose page and data sheet print the operation mode, height and width in centimetres (the bathroom width including the towel rail), the heating element's resistance in watts, the heating element and its safety thermostat, the weight and the connection cable, and the glazes with codes; its shelves, towel rails and thermostats are printed as accessories with codes and finishes. No heat output, centre distance, water content, pressure or temperature is printed for this electric model, so those fields stay unconfirmed
 
 Also uses: `formats` (size rows with a code per finish).
 
@@ -216,6 +224,8 @@ Also uses: `formats` (size rows with a code per finish).
 | `heatOutput` | Heat output | Θερμική απόδοση | text | As printed with its unit and the temperature difference it is stated for |
 | `centreDistance` | Connection centre distance | Απόσταση συνδέσεων | text | As printed with its unit |
 | `energy` | Energy supply | Τροφοδοσία | text | As printed: hydronic, electric, dual |
+| `power` | Electrical power | Ηλεκτρική ισχύς | text | As printed with its unit: the heating element's rating of an electric radiator |
+| `element` | Heating element | Θερμαντικό στοιχείο | text | As printed: an electric radiator's heating element, its voltage and its safety devices |
 | `connection` | Connection | Σύνδεση | text | As printed |
 | `material` | Material | Υλικό | text | As printed |
 | `weight` | Weight | Βάρος | text | As printed with its unit |
@@ -281,3 +291,22 @@ Also uses: `formats` (size rows with a code per finish), `technical` (norm table
 | `edge` | Edge | Ακμή | text | As printed: bevelled, square |
 | `installation` | Installation | Τοποθέτηση | text | As printed: glued, floating, nailed |
 | `underfloorHeating` | Underfloor heating | Ενδοδαπέδια θέρμανση | text | As printed |
+
+### Accessories (`accessories`)
+
+**Basis:** Grounded in records already on the site or scraped from a supplier.
+
+- Decor Walther, collected 2026-11-14 (scraping/DECOR-WALTHER/ACCESSORIES): ten bathroom accessories of the BROWNIE, STONE and CRYSTAL series. Each product page prints an article code per finish, width, height and depth with their unit, a diameter (0 cm on pieces that are not round), a fill volume for the soap dispenser, floor or wall placement or a fixing type on some pieces, a free line of other information, an EAN per finish and a customs tariff number; each offers a dimensional drawing and a manufacturer's certificate (PDF)
+
+No formats, technical table or scope.
+
+| Key | English label | Greek label | Value | As printed |
+|---|---|---|---|---|
+| `width` | Width | Πλάτος | text | As printed with its unit, e.g. 9.9 cm |
+| `height` | Height | Ύψος | text | As printed with its unit |
+| `depth` | Depth | Βάθος | text | As printed with its unit |
+| `diameter` | Diameter | Διάμετρος | text | As printed with its unit, for a round piece; a printed 0 cm states no diameter |
+| `capacity` | Fill volume | Χωρητικότητα | text | As printed with its unit, e.g. 430ml |
+| `placement` | Placement | Τοποθέτηση | text | As printed: floor, wall, stand |
+| `fixing` | Fixing type | Στερέωση | text | As printed, e.g. for screwing |
+| `other` | Other information | Άλλες πληροφορίες | text | As printed: what the page adds, such as an optional insert with its article number |

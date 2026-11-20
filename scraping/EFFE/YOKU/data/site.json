@@ -1,0 +1,314 @@
+{
+  "slug": "effe-yoku",
+  "category": "wellness",
+  "sub": null,
+  "options": "finishes",
+  "optionsGroup": {
+    "el": "Υλικά",
+    "en": "Materials"
+  },
+  "copy": {
+    "summary": {
+      "el": "Το Yoku είναι ένα αρθρωτό σύστημα με τρεις διαφορετικές επιλογές πρόσοψης: Shelf, Glass και Door.",
+      "en": "Yoku is a modular system with three distinct front panel options: Shelf, Glass, and Door."
+    },
+    "intro": {
+      "el": "Το Yoku, σχεδιασμένο από τον Marco Williams Fagioli, αναπαράγει την αίσθηση της πλήρους εμβύθισης στη φύση. Η συλλογή πήρε το όνομά της από τον κλάδο της ιαπωνικής φυσικής ιατρικής Shinrin-yoku, που προτείνει την πρακτική που ονομάζουμε «λουτρό του δάσους».",
+      "en": "Yoku, designed by Marco Williams Fagioli, recreates the sensation of being totally immersed in nature. The collection is named after the branch of Japanese natural medicine, Shinrin-yoku, which promotes this practice we call forest bathing."
+    },
+    "source": "Effe, Yoku collection page (en-us), its paragraph; the catalogue's Yoku SH page (page 50) for the front panel options",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "3 επιλογές πρόσοψης: Shelf, Glass, Door",
+      "en": "3 front panel options: Shelf, Glass, Door"
+    }
+  ],
+  "glossary": {
+    "Sauna + Hammam + Shower": "Σάουνα + χαμάμ + ντους",
+    "Hammam + Shower": "Χαμάμ + ντους",
+    "Sauna": "Σάουνα",
+    "Brochure": "Φυλλάδιο",
+    "REMOTE CONTROL: the product can be remotely controlled via the My Effe app": "Τηλεχειρισμός: το προϊόν ελέγχεται από απόσταση μέσω της εφαρμογής My Effe",
+    "The heater is built into the lowest bench": "Ο θερμαντήρας είναι ενσωματωμένος στον χαμηλότερο πάγκο",
+    "Available on request only in Yoku S version": "Διατίθεται κατόπιν αιτήματος μόνο στην έκδοση Yoku S"
+  },
+  "optionImages": [
+    {
+      "option": "Heat-Treated Aspen (smooth)",
+      "image": "images/swatch-heat-treated-aspen-smooth.jpg",
+      "proof": "Yoku SH product page (raw/pages/en-product-yoku-sh.html), finish block «ASPEN - CALACATTA»: the material figure whose figcaption reads «1 Frame Heat-Treated Aspen (smooth)» holds the image AspenTermotrattato.jpg, the file collected as images/swatch-heat-treated-aspen-smooth.jpg (its url)."
+    },
+    {
+      "option": "Heat-Treated Aspen (slats)",
+      "image": "images/swatch-heat-treated-aspen-slats.jpg",
+      "proof": "Yoku SH product page (raw/pages/en-product-yoku-sh.html), finish block «ASPEN - CALACATTA»: the material figure whose figcaption reads «2 Inside Back Wall, Fittings Heat-Treated Aspen (slats)» holds the image AspenTermotrattato-Doghe_1-1.jpg, the file collected as images/swatch-heat-treated-aspen-slats.jpg (its url)."
+    },
+    {
+      "option": "Dark Heat-treated Wood (smooth)",
+      "image": "images/swatch-dark-heat-treated-wood-smooth.jpg",
+      "proof": "Yoku SH product page (raw/pages/en-product-yoku-sh.html), finish block «DARK HEAT-TREATED WOOD - FIOR DI BOSCO»: the material figure whose figcaption reads «1 Frame Dark Heat-treated Wood (smooth)» holds the image LegnoMassiccioTermotratrScuro-Liscio.jpg, the file collected as images/swatch-dark-heat-treated-wood-smooth.jpg (its url)."
+    },
+    {
+      "option": "Canaletto Walnut (smooth)",
+      "image": "images/swatch-canaletto-walnut-smooth.jpg",
+      "proof": "Yoku SH product page (raw/pages/en-product-yoku-sh.html), finish block «WALNUT CANALETTO - CALACATTA»: the material figure whose figcaption reads «1 Frame Canaletto Walnut (smooth)» holds the image NoceCanaletto-Liscio.jpg, the file collected as images/swatch-canaletto-walnut-smooth.jpg (its url)."
+    },
+    {
+      "option": "Grès Porcelain Calacatta Gold Extra",
+      "image": "images/swatch-calacatta-gold-extra.jpg",
+      "proof": "Yoku SH product page (raw/pages/en-product-yoku-sh.html), finish block «ASPEN - CALACATTA»: the material figure whose figcaption reads «3 Hammam Interior Grès Porcelain Calacatta Gold Extra» holds the image CalacattaGoldExtra.jpg, the file collected as images/swatch-calacatta-gold-extra.jpg (its url)."
+    },
+    {
+      "option": "Grès Porcelain Fior di Bosco Tortora",
+      "image": "images/swatch-fior-di-bosco-tortora.jpg",
+      "proof": "Yoku SH product page (raw/pages/en-product-yoku-sh.html), finish block «DARK HEAT-TREATED WOOD - FIOR DI BOSCO»: the material figure whose figcaption reads «3 Hammam Interior Grès Porcelain Fior di Bosco Tortora» holds the image FiorDiBoscoTortora.jpg, the file collected as images/swatch-fior-di-bosco-tortora.jpg (its url)."
+    },
+    {
+      "option": "Travertino Light",
+      "image": "images/swatch-travertino-light.jpg",
+      "proof": "Yoku SH product page (raw/pages/en-product-yoku-sh.html), finish block «ASPEN - TRAVERTINO LIGHT»: the material figure whose figcaption reads «3 Hammam Interior Travertino Light» holds the image Travertino-Light.jpg, the file collected as images/swatch-travertino-light.jpg (its url)."
+    },
+    {
+      "option": "Travertino Dark",
+      "image": "images/swatch-travertino-dark.jpg",
+      "proof": "Yoku SH product page (raw/pages/en-product-yoku-sh.html), finish block «DARK HEAT-TREATED WOOD - TRAVERTINO DARK»: the material figure whose figcaption reads «3 Hammam Interior Travertino Dark» holds the image Travertino-Dark.jpg, the file collected as images/swatch-travertino-dark.jpg (its url)."
+    }
+  ],
+  "media": {
+    "card": {
+      "file": "images/sh-gallery-1.jpg",
+      "alt": {
+        "el": "Ξύλινη καμπίνα Yoku SH με γυάλινες πόρτες, ανάμεσα σε ράφια με βιβλία, βάζα και πετσέτες, δίπλα σε φυτό σε γλάστρα",
+        "en": "A Yoku SH wooden cabin with glass doors, between shelves with books, vases and towels, beside a potted plant"
+      }
+    },
+    "hero": {
+      "file": "images/sh-gallery-1.jpg",
+      "alt": {
+        "el": "Ξύλινη καμπίνα Yoku SH με γυάλινες πόρτες, ανάμεσα σε ράφια με βιβλία, βάζα και πετσέτες, δίπλα σε φυτό σε γλάστρα",
+        "en": "A Yoku SH wooden cabin with glass doors, between shelves with books, vases and towels, beside a potted plant"
+      }
+    },
+    "portraits": [
+      {
+        "file": "images/s-gallery-1.jpg",
+        "alt": {
+          "el": "Κοντινό σε ξύλινα κάθετα στοιχεία και σκούρα ράφια του Yoku S",
+          "en": "Close-up of the wooden uprights and dark shelves of Yoku S"
+        }
+      },
+      {
+        "file": "images/sh-gallery-3.jpg",
+        "alt": {
+          "el": "Σκούρο ράφι ανάμεσα στα ξύλινα κάθετα στοιχεία του Yoku SH, από πάνω",
+          "en": "A dark shelf between the wooden uprights of Yoku SH, seen from above"
+        }
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "document": "documents/yoku-sh-brochure-en.pdf",
+      "label": {
+        "el": "Κατάλογος Yoku (αγγλικά, έκδοση ΗΠΑ)",
+        "en": "Yoku catalogue (English, US edition)"
+      }
+    },
+    {
+      "document": "documents/yoku-h-yoku-s-catalogue-en.pdf",
+      "label": {
+        "el": "Κατάλογος Yoku (ιταλικά)",
+        "en": "Yoku catalogue (Italian)"
+      }
+    }
+  ],
+  "products": {
+    "imageMode": "isolated",
+    "specs": {
+      "Absorbed power": {
+        "key": "power",
+        "label": {
+          "el": "Απορροφούμενη ισχύς",
+          "en": "Absorbed power"
+        }
+      },
+      "Supply (English brochure)": {
+        "leaveOut": "The catalogue's US English edition and its Italian edition print different supplies; which applies in Greece is not printed (the product's unknown)."
+      },
+      "Supply (Italian catalogue)": {
+        "leaveOut": "The catalogue's US English edition and its Italian edition print different supplies; which applies in Greece is not printed (the product's unknown)."
+      },
+      "Heater (hybrid option)": {
+        "leaveOut": "The collected value rewords two printed lines, and the hybrid option it describes is available only in Yoku S, as the same page prints."
+      },
+      "Steam generator (hammam)": {
+        "key": "heating",
+        "label": {
+          "el": "Γεννήτρια ατμού χαμάμ",
+          "en": "Hammam steam generator"
+        }
+      },
+      "Controls": {
+        "key": "controls"
+      },
+      "Glass (doors), English": {
+        "leaveOut": "The US English edition prints 3/8\" glass, the Italian edition 8 mm; which applies in Greece is not printed (the product's unknown)."
+      },
+      "Glass (doors), Italian": {
+        "leaveOut": "The US English edition prints 3/8\" glass, the Italian edition 8 mm; which applies in Greece is not printed (the product's unknown)."
+      },
+      "Materials": {
+        "leaveOut": "The printed list ends with the door glass, which the two editions print differently."
+      },
+      "Hybrid sauna option": {
+        "key": "heating",
+        "label": {
+          "el": "Υβριδική σάουνα",
+          "en": "Hybrid sauna option"
+        }
+      },
+      "Heater": {
+        "key": "heating",
+        "label": {
+          "el": "Θερμαντήρας",
+          "en": "Heater"
+        }
+      },
+      "Dimensions (brochure, cm)": {
+        "key": "dimensions"
+      },
+      "Dimensions (catalogue, cm)": {
+        "key": "dimensions"
+      },
+      "Dimensions (brochure, imperial)": {
+        "leaveOut": "Imperial values: the product pages print them rounded differently from the catalogue (11' 3\" against 11'2 5/8\" for Yoku SH); the centimetre values, which agree, are shown."
+      },
+      "Dimensions (catalogue, imperial)": {
+        "leaveOut": "Imperial values: the product pages print them rounded differently from the catalogue (11' 3\" against 11'2 5/8\" for Yoku SH); the centimetre values, which agree, are shown."
+      },
+      "Dimensions (product page, imperial)": {
+        "leaveOut": "Imperial values: the product pages print them rounded differently from the catalogue (11' 3\" against 11'2 5/8\" for Yoku SH); the centimetre values, which agree, are shown."
+      },
+      "Dimensions (product page, cm)": {
+        "leaveOut": "The product page's centimetre values, the same as the catalogue's, which are shown."
+      },
+      "Dimensions (catalogue, cm) Yoku S 105": {
+        "key": "dimensions",
+        "label": {
+          "el": "Διαστάσεις, Yoku S 105",
+          "en": "Dimensions, Yoku S 105"
+        }
+      },
+      "Dimensions (catalogue, cm) Yoku S 80": {
+        "key": "dimensions",
+        "label": {
+          "el": "Διαστάσεις, Yoku S 80",
+          "en": "Dimensions, Yoku S 80"
+        }
+      },
+      "Dimensions (catalogue, cm) Yoku S 60": {
+        "key": "dimensions",
+        "label": {
+          "el": "Διαστάσεις, Yoku S 60",
+          "en": "Dimensions, Yoku S 60"
+        }
+      },
+      "Dimensions (catalogue, cm) Yoku S 45": {
+        "key": "dimensions",
+        "label": {
+          "el": "Διαστάσεις, Yoku S 45",
+          "en": "Dimensions, Yoku S 45"
+        }
+      },
+      "Dimensions (catalogue, imperial) Yoku S 105": {
+        "leaveOut": "Imperial values: the product pages print them rounded differently from the catalogue (11' 3\" against 11'2 5/8\" for Yoku SH); the centimetre values, which agree, are shown."
+      },
+      "Dimensions (catalogue, imperial) Yoku S 80": {
+        "leaveOut": "Imperial values: the product pages print them rounded differently from the catalogue (11' 3\" against 11'2 5/8\" for Yoku SH); the centimetre values, which agree, are shown."
+      },
+      "Dimensions (catalogue, imperial) Yoku S 60": {
+        "leaveOut": "Imperial values: the product pages print them rounded differently from the catalogue (11' 3\" against 11'2 5/8\" for Yoku SH); the centimetre values, which agree, are shown."
+      },
+      "Dimensions (catalogue, imperial) Yoku S 45": {
+        "leaveOut": "Imperial values: the product pages print them rounded differently from the catalogue (11' 3\" against 11'2 5/8\" for Yoku SH); the centimetre values, which agree, are shown."
+      }
+    },
+    "items": {
+      "Yoku SH": {
+        "type": "Sauna + Hammam + Shower",
+        "summary": {
+          "el": "Στη σάουνα η άνεση εξασφαλίζεται από δύο πάγκους ίδιου μεγέθους και στο χαμάμ από ένα ενιαίο, πολύ βαθύ κάθισμα.",
+          "en": "In the sauna comfort is provided by two benches of the same size and in the Hammam by one single, very deep seat."
+        },
+        "slug": "sh",
+        "card": "images/sh-version-glass.png",
+        "leaveOut": [
+          "Hybrid sauna option"
+        ],
+        "unknown": [
+          "The catalogue's US English edition prints a supply of 208VAC 3PH 60HZ or 240VAC 1PH 60HZ and 3/8\" clear tempered glass doors, its Italian edition 230VAC 1N 50-60HZ or 400VAC 3N 50-60HZ and 8 mm clear tempered glass; which applies in Greece is not printed, so neither is shown."
+        ]
+      },
+      "Yoku Spa": {
+        "type": "Sauna + Hammam + Shower",
+        "summary": {
+          "el": "Στη σάουνα η άνεση εξασφαλίζεται από δύο πάγκους ίδιου μεγέθους και στο χαμάμ από ένα ενιαίο, πολύ βαθύ κάθισμα.",
+          "en": "In the sauna comfort is provided by two benches of the same size and in the Hammam by one single, very deep seat."
+        },
+        "slug": "spa",
+        "card": "images/spa-version-glass.png",
+        "unknown": [
+          "The catalogue prints power, supply and the steam generator once, on its Yoku SH page; none is printed for Yoku Spa."
+        ]
+      },
+      "Yoku H": {
+        "type": "Hammam + Shower",
+        "summary": {
+          "el": "Στο εσωτερικό του χαμάμ την άνεση εξασφαλίζει ένα ενιαίο, πολύ βαθύ κάθισμα.",
+          "en": "Inside the Hammam, comfort is provided by one single, very deep seat."
+        },
+        "slug": "h",
+        "card": "images/h-version-glass.png",
+        "unknown": [
+          "The catalogue prints power, supply and the steam generator once, on its Yoku SH page; none is printed for Yoku H."
+        ]
+      },
+      "Yoku S": {
+        "summary": {
+          "el": "Ο θερμαντήρας είναι ενσωματωμένος στον χαμηλότερο πάγκο, για ένα καθαρό, γραμμικό αποτέλεσμα.",
+          "en": "The heater is built into the lowest bench, creating an uncluttered, linear effect."
+        },
+        "slug": "s",
+        "card": "images/s-version-glass-80.png",
+        "unknown": [
+          "The Yoku S page lists three wood finishes (HEAT-TREATED ASPEN, DARK HEAT-TREATED SOLID WOOD, CANALETTO WALNUT) that collected.json does not hold; they are not shown until the collector adds them.",
+          "No power or supply is printed for Yoku S."
+        ]
+      }
+    },
+    "documentTitles": {
+      "Brochure (same file as Yoku SH brochure)": "Brochure",
+      "Brochure (same file as Yoku S brochure)": "Brochure"
+    }
+  },
+  "enquiry": [
+    "info"
+  ],
+  "unknown": [
+    "Year and article codes are not printed for Yoku.",
+    "The Yoku SH page lists eleven material names, the slatted versions of the dark heat-treated wood and of the Canaletto walnut among them; collected.json holds eight, with their images, and the record shows those.",
+    "Assembly manuals, technical drawings, preinstallation cards and CAD files are behind Effe's professional area or a sign-in, which were not used.",
+    "No price, stock or delivery data is printed."
+  ],
+  "leftOut": {
+    "products[].versions": "Each product's versions are its front panel options (Door, Glass, Shelf) and, for Yoku S, its four sizes: the collection's facts name the fronts and each size's dimensions are a key fact; the imperial dimensions printed with them differ from the catalogue's."
+  },
+  "notes": [
+    "Material images: tied by the Yoku SH page's own markup (raw/pages/en-product-yoku-sh.html): each image sits in a figure whose figcaption prints the material's name; the collected file is the same address (its url). Each proof was read by build script, not by eye, and checked against the collected url.",
+    "Copy: the English is Effe's by selection: the collection page's first two sentences without 'with all the surprising benefits this can have on our health' (a health claim) and the catalogue's 'Yoku is a highly versatile modular system ... three distinct front panel options' without 'highly versatile' and 'ideal for both residential and public spaces' (claims). The product summaries are one printed sentence each. The Greek translates them and awaits the owner's review.",
+    "Electrical data: the catalogue's Yoku SH page (page 50) prints the absorbed power, the supply, the infrared option, the materials, remote control and the hybrid option once; the two files are the catalogue's US English and Italian editions, which differ on the supply and the door glass.",
+    "Photographs not used: spa-gallery-1 shows a person; h-gallery-1 shows steam only; collection-yoku-1 is the four models drawn on black. The product cards take the drawings (version renders), the portraits two close-ups."
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "effe-yoku-spa",
+  "slug": "effe-yoku-spa",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Effe Perfect Wellness, website",
+      "file": null,
+      "url": "https://www.effe.it/en-us/product/yoku-spa/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The catalogue prints power, supply and the steam generator once, on its Yoku SH page; none is printed for Yoku Spa.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Yoku Spa",
+  "brand": "effe",
+  "collection": "effe-yoku",
+  "category": "wellness",
+  "type": {
+    "el": "Σάουνα + χαμάμ + ντους",
+    "en": "Sauna + Hammam + Shower"
+  },
+  "summary": {
+    "el": "Στη σάουνα η άνεση εξασφαλίζεται από δύο πάγκους ίδιου μεγέθους και στο χαμάμ από ένα ενιαίο, πολύ βαθύ κάθισμα.",
+    "en": "In the sauna comfort is provided by two benches of the same size and in the Hammam by one single, very deep seat."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "aspen-calacatta",
+      "name": "ASPEN - CALACATTA",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "dark-heat-treated-wood-fior-di-bosco",
+      "name": "DARK HEAT-TREATED WOOD - FIOR DI BOSCO",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "walnut-canaletto-calacatta",
+      "name": "WALNUT CANALETTO - CALACATTA",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "walnut-canaletto-fior-di-bosco",
+      "name": "WALNUT CANALETTO-FIOR DI BOSCO",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "aspen-travertino-light",
+      "name": "ASPEN - TRAVERTINO LIGHT",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "dark-heat-treated-wood-travertino-dark",
+      "name": "DARK HEAT-TREATED WOOD - TRAVERTINO DARK",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "walnut-canaletto-travertino-light",
+      "name": "WALNUT CANALETTO - TRAVERTINO LIGHT",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "walnut-canaletto-travertino-dark",
+      "name": "WALNUT CANALETTO - TRAVERTINO DARK",
+      "swatch": null,
+      "status": "documented"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "CM 444 x 170 x 214 H"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Φυλλάδιο",
+        "en": "Brochure"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Effegibi",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/effe/effe-yoku-spa/spa-gallery-1.webp",
+      "width": 1600,
+      "height": 1006,
+      "alt": {
+        "el": "Yoku Spa, σάουνα + χαμάμ + ντους",
+        "en": "Yoku Spa, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/effe/effe-yoku-spa/spa-version-door.webp",
+      "width": 1600,
+      "height": 1334,
+      "alt": {
+        "el": "Yoku Spa, σάουνα + χαμάμ + ντους",
+        "en": "Yoku Spa, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/effe/effe-yoku-spa/spa-version-glass.webp",
+      "width": 1600,
+      "height": 1334,
+      "alt": {
+        "el": "Yoku Spa, σάουνα + χαμάμ + ντους",
+        "en": "Yoku Spa, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/effe/effe-yoku-spa/spa-version-shelf.webp",
+      "width": 1600,
+      "height": 1334,
+      "alt": {
+        "el": "Yoku Spa, σάουνα + χαμάμ + ντους",
+        "en": "Yoku Spa, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/effe/effe-yoku-spa/spa-version-glass.webp",
+      "width": 1600,
+      "height": 1334,
+      "alt": {
+        "el": "Yoku Spa, σάουνα + χαμάμ + ντους",
+        "en": "Yoku Spa, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

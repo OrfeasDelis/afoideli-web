@@ -1,0 +1,399 @@
+{
+  "id": "florim-glam-luxe-step",
+  "slug": "florim-glam-luxe-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Glam Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-catalogue-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/df8493a2-53ae-433e-9007-e248e3c94ee5/pdf/Glam-Luxe-cat-09-2026.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, GLAM LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-technical-features-en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, GLAM LUXE - Fiche technique, technical (PDF)",
+      "file": "scraping/FLORIM/GLAM-LUXE/documents/GLAM-LUXE-fiche-technique-fr.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8cfe2658-cba8-4213-bf8c-d9b756259e6f/pdf/2611%20-%20FR%20-%20GLAM%20LUXE%20-%20Fiche%20technique.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/glam-luxe",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "Every Step row of the page's trim table prints the same stylised drawing (gradino.png, «Stilisiertes Stufenbild»): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-glam-luxe",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
+    "en": "[PLACEHOLDER] Product description"
+  },
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "apuano-oro-glossy": "794142",
+        "apuano-oro-matte": "794132",
+        "baroque-red-glossy": "794143",
+        "baroque-red-matte": "794133",
+        "calcarea-greige-glossy": "794147",
+        "calcarea-greige-matte": "794137",
+        "coral-reef-glossy": "794150",
+        "coral-reef-matte": "794140",
+        "forest-green-glossy": "794144",
+        "forest-green-matte": "794134",
+        "mahal-glossy": "794141",
+        "mahal-matte": "794131",
+        "muted-sand-glossy": "794148",
+        "muted-sand-matte": "794138",
+        "orobic-wave-glossy": "794149",
+        "orobic-wave-matte": "794139",
+        "orosei-crust-glossy": "794146",
+        "orosei-crust-matte": "794136",
+        "persian-greige-glossy": "794145",
+        "persian-greige-matte": "794135"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "apuano-oro-glossy",
+      "name": "Apuano Oro",
+      "swatch": "/media/florim/glam-luxe/swatch-apuano-oro.webp",
+      "status": "documented",
+      "note": {
+        "el": "794142",
+        "en": "794142"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "apuano-oro-matte",
+      "name": "Apuano Oro",
+      "swatch": "/media/florim/glam-luxe/swatch-apuano-oro.webp",
+      "status": "documented",
+      "note": {
+        "el": "794132",
+        "en": "794132"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "baroque-red-glossy",
+      "name": "Baroque Red",
+      "swatch": "/media/florim/glam-luxe/swatch-baroque-red.webp",
+      "status": "documented",
+      "note": {
+        "el": "794143",
+        "en": "794143"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "baroque-red-matte",
+      "name": "Baroque Red",
+      "swatch": "/media/florim/glam-luxe/swatch-baroque-red.webp",
+      "status": "documented",
+      "note": {
+        "el": "794133",
+        "en": "794133"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "calcarea-greige-glossy",
+      "name": "Calcarea Greige",
+      "swatch": "/media/florim/glam-luxe/swatch-calcarea-greige.webp",
+      "status": "documented",
+      "note": {
+        "el": "794147",
+        "en": "794147"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "calcarea-greige-matte",
+      "name": "Calcarea Greige",
+      "swatch": "/media/florim/glam-luxe/swatch-calcarea-greige.webp",
+      "status": "documented",
+      "note": {
+        "el": "794137",
+        "en": "794137"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "coral-reef-glossy",
+      "name": "Coral Reef",
+      "swatch": "/media/florim/glam-luxe/swatch-coral-reef.webp",
+      "status": "documented",
+      "note": {
+        "el": "794150",
+        "en": "794150"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "coral-reef-matte",
+      "name": "Coral Reef",
+      "swatch": "/media/florim/glam-luxe/swatch-coral-reef.webp",
+      "status": "documented",
+      "note": {
+        "el": "794140",
+        "en": "794140"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "forest-green-glossy",
+      "name": "Forest Green",
+      "swatch": "/media/florim/glam-luxe/swatch-forest-green.webp",
+      "status": "documented",
+      "note": {
+        "el": "794144",
+        "en": "794144"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "forest-green-matte",
+      "name": "Forest Green",
+      "swatch": "/media/florim/glam-luxe/swatch-forest-green.webp",
+      "status": "documented",
+      "note": {
+        "el": "794134",
+        "en": "794134"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "mahal-glossy",
+      "name": "Mahal",
+      "swatch": "/media/florim/glam-luxe/swatch-mahal.webp",
+      "status": "documented",
+      "note": {
+        "el": "794141",
+        "en": "794141"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "mahal-matte",
+      "name": "Mahal",
+      "swatch": "/media/florim/glam-luxe/swatch-mahal.webp",
+      "status": "documented",
+      "note": {
+        "el": "794131",
+        "en": "794131"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "muted-sand-glossy",
+      "name": "Muted Sand",
+      "swatch": "/media/florim/glam-luxe/swatch-muted-sand.webp",
+      "status": "documented",
+      "note": {
+        "el": "794148",
+        "en": "794148"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "muted-sand-matte",
+      "name": "Muted Sand",
+      "swatch": "/media/florim/glam-luxe/swatch-muted-sand.webp",
+      "status": "documented",
+      "note": {
+        "el": "794138",
+        "en": "794138"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "orobic-wave-glossy",
+      "name": "Orobic Wave",
+      "swatch": "/media/florim/glam-luxe/swatch-orobic-wave.webp",
+      "status": "documented",
+      "note": {
+        "el": "794149",
+        "en": "794149"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "orobic-wave-matte",
+      "name": "Orobic Wave",
+      "swatch": "/media/florim/glam-luxe/swatch-orobic-wave.webp",
+      "status": "documented",
+      "note": {
+        "el": "794139",
+        "en": "794139"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "orosei-crust-glossy",
+      "name": "Orosei Crust",
+      "swatch": "/media/florim/glam-luxe/swatch-orosei-crust.webp",
+      "status": "documented",
+      "note": {
+        "el": "794146",
+        "en": "794146"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "orosei-crust-matte",
+      "name": "Orosei Crust",
+      "swatch": "/media/florim/glam-luxe/swatch-orosei-crust.webp",
+      "status": "documented",
+      "note": {
+        "el": "794136",
+        "en": "794136"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "persian-greige-glossy",
+      "name": "Persian Greige",
+      "swatch": "/media/florim/glam-luxe/swatch-persian-greige.webp",
+      "status": "documented",
+      "note": {
+        "el": "794145",
+        "en": "794145"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "persian-greige-matte",
+      "name": "Persian Greige",
+      "swatch": "/media/florim/glam-luxe/swatch-persian-greige.webp",
+      "status": "documented",
+      "note": {
+        "el": "794135",
+        "en": "794135"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-glam-luxe-step/trim-step-apuano-oro-glossy.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-glam-luxe-step/trim-step-apuano-oro-glossy.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "context"
+}

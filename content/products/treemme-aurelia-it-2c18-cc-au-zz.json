@@ -1,0 +1,98 @@
+{
+  "id": "treemme-aurelia-it-2c18-cc-au-zz",
+  "slug": "treemme-aurelia-it-2c18-cc-au-zz",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Rubinetterie Treemme, website",
+      "file": null,
+      "url": "https://www.rubinetterie3m.it/en/design/aurelia/it-2c18-cc-au-zz-pwashbasin-mixer-230p",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "5 printed values have no label and are not shown: ITRTVT255ZZ, ITRTAE137ZZ, ITRTAT105ZZ, 5 l/min, CCS",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Washbasin mixer 230",
+  "brand": "treemme",
+  "collection": "treemme-aurelia",
+  "category": "taps",
+  "type": {
+    "el": "Νιπτήρας",
+    "en": "Washbasin"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
+    "en": "[PLACEHOLDER] Product description"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "IT 2C18 CC AU ZZ"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Φωτογραφικός κατάλογος",
+        "en": "Photographic catalog"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες",
+        "en": "Instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Data sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Washbasin mixer 230, νιπτήρας",
+        "en": "Washbasin mixer 230, washbasin"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

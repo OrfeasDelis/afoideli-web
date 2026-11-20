@@ -11,6 +11,16 @@ export const TAXONOMY = [
   { id: "taps", subs: [] },
 ] as const;
 
+/** Each family's fields, as scraping/schemas/categories.json lists them (here: invented, a few per family). */
+export const FAMILIES = {
+  tiles: [{ key: "material", el: "Υλικό", en: "Material" }],
+  taps: [
+    { key: "mounting", el: "Τοποθέτηση", en: "Mounting" },
+    { key: "flowRate", el: "Παροχή", en: "Flow rate" },
+    { key: "dimensions", el: "Διαστάσεις", en: "Dimensions" },
+  ],
+} as const;
+
 export const BRAND_SIDECAR = {
   slug: "brand-test",
   name: "Brand Test",
@@ -184,9 +194,9 @@ export const FAMILY_SIDECAR = {
     "Basin mixer": "Μπαταρία νιπτήρα",
     Spout: "Στόμιο",
     "Single-lever basin mixer.": "Μπαταρία νιπτήρα μονής λαβής.",
-    "Flow rate": "Παροχή",
     "Data sheet": "Τεχνικό φύλλο",
   },
+  optionImages: [{ option: "Chrome", image: "images/swatch-chrome.png", proof: "The finish list prints «Chrome» under this swatch." }],
   applications: [],
   roles: {},
   media: {
@@ -194,7 +204,7 @@ export const FAMILY_SIDECAR = {
     hero: { file: "images/rivo-scene.jpg", alt: { el: "Μπαταρία Rivo", en: "Rivo mixer" } },
   },
   downloads: [{ document: "documents/rivo-catalogue.pdf", label: { el: "Κατάλογος", en: "Catalogue" } }],
-  products: { imageMode: "isolated" },
+  products: { imageMode: "isolated", specs: { "Flow rate": { key: "flowRate" } } },
   enquiry: ["info", "showroom"],
 };
 
@@ -253,7 +263,13 @@ export const MINIMAL_SIDECAR = {
 };
 
 /** A digest input from plain fixture objects, each parsed at the boundary as the script parses its files. */
-export function input(collected: unknown, site: unknown, brand: unknown = BRAND_SIDECAR, folder = "scraping/BRAND-TEST/TESSERA"): DigestInput {
+export function input(
+  collected: unknown,
+  site: unknown,
+  brand: unknown = BRAND_SIDECAR,
+  folder = "scraping/BRAND-TEST/TESSERA",
+  documentTexts: Readonly<Record<string, string>> = {},
+): DigestInput {
   return {
     folder,
     brandFolder: folder.split("/").slice(0, -1).join("/"),
@@ -261,6 +277,8 @@ export function input(collected: unknown, site: unknown, brand: unknown = BRAND_
     site: parseSiteSidecar(site, `${folder}/data/site.json`),
     brand: parseBrandSidecar(brand, `${folder.split("/").slice(0, -1).join("/")}/brand.json`),
     taxonomy: TAXONOMY,
+    families: FAMILIES,
+    documentTexts,
   };
 }
 

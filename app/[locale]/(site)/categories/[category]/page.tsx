@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { EmptyCategoryView, FurnitureView, KitchensView, SanitaryView, TapsView, TilesView } from "@/components/prototype/CategoryViews";
+import { FurnitureView, KitchensView, RecordsCategoryView, SanitaryView, TapsView, TilesView } from "@/components/prototype/CategoryViews";
 import { CATEGORY_IDS, categoryHref } from "@/components/prototype/nav";
 import { pageLocale } from "@/components/prototype/page-locale";
 import { categoryTitle, pageMeta } from "@/components/prototype/page-titles";
@@ -30,6 +30,6 @@ export default async function CategoryPage({ params }: CategoryProps) {
   if (category === "taps") return <TapsView locale={locale} />;
   if (category === "furniture") return <FurnitureView locale={locale} />;
   if (category === "kitchens") return <KitchensView locale={locale} />;
-  if ((CATEGORY_IDS as readonly string[]).includes(category)) return <EmptyCategoryView id={category} locale={locale} />;
+  if ((CATEGORY_IDS as readonly string[]).includes(category)) return <RecordsCategoryView id={category} locale={locale} />;
   notFound();
 }

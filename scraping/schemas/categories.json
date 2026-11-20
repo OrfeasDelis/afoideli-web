@@ -6,7 +6,8 @@
     "evidence": [
       "Fantini Nostromo, scraped 2026-10-07 (scraping/FANTINI/NOSTROMO): spout projection, handle, flow restrictor, cartridge, waste, supply lines, mounting",
       "Zucchetti Octo X records in content/products: material, flexible hose length, PVD finishes with codes, 2D and 3D drawings",
-      "Fantini Nostromo datasheets: a pressure and flow-rate table per article, which the technical block holds"
+      "Fantini Nostromo datasheets: a pressure and flow-rate table per article, which the technical block holds",
+      "Treemme Aurelia, collected 2026-11-14 (scraping/TREEMME/AURELIA): twelve mixers whose pages print the article code and the use as type, and their characteristics only as unlabelled icon values (spare part codes, flow rates such as 5 l/min, cartridge codes), so no field can be named from them; no finishes in the static pages"
     ],
     "formats": false,
     "technical": true,
@@ -31,7 +32,9 @@
     "label": { "el": "Είδη υγιεινής", "en": "Sanitary ware" },
     "basis": "uploaded",
     "evidence": [
-      "Ceramica Cielo Itaca records in content/products: dimensions as printed (cm 53 x 37 x 26 h), article codes, colour finishes with swatches, set scope, 2D/3D drawing ZIP"
+      "Ceramica Cielo Itaca records in content/products: dimensions as printed (cm 53 x 37 x 26 h), article codes, colour finishes with swatches, set scope, 2D/3D drawing ZIP",
+      "Ceramica Cielo Enjoy, collected 2026-11-14 (scraping/CERAMICA-CIELO/ENJOY): twelve washbasins, toilets and bidets whose pages print one unlabelled dimension line (cm 50 x 48 x 12,5 h), an article code, the category line as type, a sentence naming overflow and tap hole, the finishes with swatches, a technical sheet and instructions (PDF); no flush, drainage, tap-hole count or weight as a field",
+      "Ceramica Flaminia App, collected 2026-11-14 (scraping/FLAMINIA/APP): eleven WCs, a bidet, washbasins and a urinal cover whose data sheets print the weight, pieces per pallet, the standard (UNI EN 997, 14528, 14688 with its class), the DoP number, overflow and tap holes, the drain range, a maker's note, complements and technical accessories with codes, and sizes only on drawings; the pages print a sentence, codes per finish and the finishes with swatches"
     ],
     "formats": false,
     "technical": false,
@@ -45,7 +48,9 @@
       { "key": "tapHoles", "en": "Tap holes", "el": "Οπές μπαταρίας", "hint": "As printed, e.g. 1 hole, no hole" },
       { "key": "overflow", "en": "Overflow", "el": "Υπερχείλιση", "hint": "As printed" },
       { "key": "capacity", "en": "Capacity", "el": "Χωρητικότητα", "hint": "As printed with its unit (baths)" },
-      { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" }
+      { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" },
+      { "key": "standard", "en": "Standard", "el": "Πρότυπο", "hint": "As printed: the European standard the piece is declared to, with its class, e.g. UNI EN 14688 - CL20" },
+      { "key": "note", "en": "Note", "el": "Σημείωση", "hint": "As printed: the maker's installation or use note, e.g. what the piece must not be combined with" }
     ]
   },
   {
@@ -53,7 +58,9 @@
     "label": { "el": "Πλακάκια", "en": "Tiles" },
     "basis": "uploaded",
     "evidence": [
-      "The site's Collection and Product shapes in lib/content/schemas/records.ts: colours, surfaces with thickness, formats with a code per colour, applications, format groups, technical table. The seeded records are placeholders; no supplier tile data has been uploaded yet"
+      "The site's Collection and Product shapes in lib/content/schemas/records.ts: colours, surfaces with thickness, formats with a code per colour, applications, format groups, technical table. The seeded records are placeholders; no supplier tile data has been uploaded yet",
+      "Florim Glam Luxe, collected 2026-11-14 (scraping/FLORIM/GLAM-LUXE): 12 colours with slab previews, 5 surfaces (two more printed only on decors and trims), 14 size rows of size, thickness and surface with an article code per colour, decors and trims printed with codes (Groove, Harmonic, Step, Skirting Board), a technical table in two sheets (6 mm and 9 mm) with norms, and applications from the catalogue's role captions",
+      "Mutina DIN, collected 2026-11-14 (scraping/MUTINA/DIN): 8 colours printed per finish (16 colour-finish swatches), 2 surfaces, 4 sizes with thickness and real size and no article codes, 6 special pieces printed without codes, a technical table of norm, value required and result, rows named only by their norm, and one application phrase"
     ],
     "formats": true,
     "technical": true,
@@ -133,8 +140,10 @@
   {
     "id": "wellness",
     "label": { "el": "Wellness", "en": "Wellness" },
-    "basis": "proposed",
-    "evidence": ["No supplier wellness products have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "basis": "uploaded",
+    "evidence": [
+      "Effe Yoku, collected 2026-11-14 (scraping/EFFE/YOKU): four sauna and hammam cabins whose pages and catalogue print dimensions (centimetres and inches), absorbed power, supply, the heater and the hammam's steam generator, remote control, materials by position (frame, back wall, hammam interior), the door glass, front panel options and wood and stone material combinations with images; no article codes, capacity, jets or weight"
+    ],
     "formats": false,
     "technical": false,
     "scope": true,
@@ -149,14 +158,17 @@
       { "key": "jets", "en": "Jets", "el": "Ακροφύσια", "hint": "As printed" },
       { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed" },
       { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" },
-      { "key": "installation", "en": "Installation", "el": "Εγκατάσταση", "hint": "As printed" }
+      { "key": "installation", "en": "Installation", "el": "Εγκατάσταση", "hint": "As printed" },
+      { "key": "glass", "en": "Glass", "el": "Κρύσταλλο", "hint": "As printed, with its thickness: the doors and front panels" }
     ]
   },
   {
     "id": "radiators",
     "label": { "el": "Θερμαντικά σώματα", "en": "Radiators" },
-    "basis": "proposed",
-    "evidence": ["No supplier radiators have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "basis": "uploaded",
+    "evidence": [
+      "Tubes TERRE, collected 2026-11-14 (scraping/TUBES/TERRE): an electric radiator and its bathroom version, whose page and data sheet print the operation mode, height and width in centimetres (the bathroom width including the towel rail), the heating element's resistance in watts, the heating element and its safety thermostat, the weight and the connection cable, and the glazes with codes; its shelves, towel rails and thermostats are printed as accessories with codes and finishes. No heat output, centre distance, water content, pressure or temperature is printed for this electric model, so those fields stay unconfirmed"
+    ],
     "formats": true,
     "technical": false,
     "scope": false,
@@ -166,6 +178,8 @@
       { "key": "heatOutput", "en": "Heat output", "el": "Θερμική απόδοση", "hint": "As printed with its unit and the temperature difference it is stated for" },
       { "key": "centreDistance", "en": "Connection centre distance", "el": "Απόσταση συνδέσεων", "hint": "As printed with its unit" },
       { "key": "energy", "en": "Energy supply", "el": "Τροφοδοσία", "hint": "As printed: hydronic, electric, dual" },
+      { "key": "power", "en": "Electrical power", "el": "Ηλεκτρική ισχύς", "hint": "As printed with its unit: the heating element's rating of an electric radiator" },
+      { "key": "element", "en": "Heating element", "el": "Θερμαντικό στοιχείο", "hint": "As printed: an electric radiator's heating element, its voltage and its safety devices" },
       { "key": "connection", "en": "Connection", "el": "Σύνδεση", "hint": "As printed" },
       { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed" },
       { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" },
@@ -233,6 +247,27 @@
       { "key": "edge", "en": "Edge", "el": "Ακμή", "hint": "As printed: bevelled, square" },
       { "key": "installation", "en": "Installation", "el": "Τοποθέτηση", "hint": "As printed: glued, floating, nailed" },
       { "key": "underfloorHeating", "en": "Underfloor heating", "el": "Ενδοδαπέδια θέρμανση", "hint": "As printed" }
+    ]
+  },
+  {
+    "id": "accessories",
+    "label": { "el": "Αξεσουάρ", "en": "Accessories" },
+    "basis": "uploaded",
+    "evidence": [
+      "Decor Walther, collected 2026-11-14 (scraping/DECOR-WALTHER/ACCESSORIES): ten bathroom accessories of the BROWNIE, STONE and CRYSTAL series. Each product page prints an article code per finish, width, height and depth with their unit, a diameter (0 cm on pieces that are not round), a fill volume for the soap dispenser, floor or wall placement or a fixing type on some pieces, a free line of other information, an EAN per finish and a customs tariff number; each offers a dimensional drawing and a manufacturer's certificate (PDF)"
+    ],
+    "formats": false,
+    "technical": false,
+    "scope": false,
+    "specs": [
+      { "key": "width", "en": "Width", "el": "Πλάτος", "hint": "As printed with its unit, e.g. 9.9 cm" },
+      { "key": "height", "en": "Height", "el": "Ύψος", "hint": "As printed with its unit" },
+      { "key": "depth", "en": "Depth", "el": "Βάθος", "hint": "As printed with its unit" },
+      { "key": "diameter", "en": "Diameter", "el": "Διάμετρος", "hint": "As printed with its unit, for a round piece; a printed 0 cm states no diameter" },
+      { "key": "capacity", "en": "Fill volume", "el": "Χωρητικότητα", "hint": "As printed with its unit, e.g. 430ml" },
+      { "key": "placement", "en": "Placement", "el": "Τοποθέτηση", "hint": "As printed: floor, wall, stand" },
+      { "key": "fixing", "en": "Fixing type", "el": "Στερέωση", "hint": "As printed, e.g. for screwing" },
+      { "key": "other", "en": "Other information", "el": "Άλλες πληροφορίες", "hint": "As printed: what the page adds, such as an optional insert with its article number" }
     ]
   }
 ]
