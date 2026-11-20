@@ -1,0 +1,14 @@
+// The designer's punch list of round 17, guarded where an item fixed a defect that could come back. Each test names its
+// item. No colour literal appears in this file (npm run verify scans it): blends are read as computed keywords, and
+// positions as boxes.
+import { expect, test } from "@playwright/test";
+import { openHydrated } from "./hydration.ts";
+
+test("a packshot on a white ground is multiplied onto the sheet's stage, never drawn as a white square (A-04)", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/products/zucchetti-z92254");
+  const stage = page.locator(".site-gallery--contain .ad-gallery__stage img").first();
+  await expect(stage).toHaveCSS("mix-blend-mode", "multiply");
+  const thumb = page.locator(".site-gallery--contain .ad-gallery__thumb img").first();
+  await expect(thumb).toHaveCSS("mix-blend-mode", "multiply");
+});
