@@ -345,15 +345,9 @@
   font-size: 11px;
 }
 
-/* ---------- From 761px: three products across ---------- */
+/* ---------- From 761px: three products across; the head's two columns (A-03: from the design's 761px step, so a 1024px
+   window holds the name, the facts and the action beside the photographs) ---------- */
 @media (min-width: 761px) {
-  :is(.fb-collection-grid, .fb-product-related) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-/* ---------- From 1051px: the head's two columns, four products across, the range and the documents side by side ---------- */
-@media (min-width: 1051px) {
   .fb-collection-head__grid {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     grid-template-rows: auto 1fr;
@@ -371,6 +365,13 @@
   .fb-collection-head__body {
     grid-area: body;
   }
+  :is(.fb-collection-grid, .fb-product-related) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ---------- From 1051px: four products across, the range and the documents side by side ---------- */
+@media (min-width: 1051px) {
   :is(.fb-collection-grid, .fb-product-related) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }

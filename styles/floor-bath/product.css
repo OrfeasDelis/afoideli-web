@@ -124,8 +124,9 @@
   color: var(--color-text-secondary);
 }
 
-/* ---------- From 1051px: the summary beside the name, the stage beside the column ---------- */
-@media (min-width: 1051px) {
+/* ---------- From 761px: the summary beside the name, the stage beside the column (A-03: the design's 761px step, so that a
+   1024px window shows the photograph, the facts and the action together; the stage holds only from 1051px, below) ---------- */
+@media (min-width: 761px) {
   .fb-product-title__grid,
   .fb-product-sheet {
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
@@ -136,6 +137,9 @@
   .fb-product-sheet {
     align-items: start;
   }
+}
+
+@media (min-width: 1051px) {
   /* The action stays the column's last block; while the column runs past the window's foot (a record rich in facts and
      finishes), it holds at the foot, on the page's ground under a hairline, so the first screen always carries it. */
   .fb-product-action {
