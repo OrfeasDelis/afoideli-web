@@ -36,3 +36,16 @@ describe.each(routing.locales)("the layout in %s", (locale) => {
     expect(shell ? childElements(shell).map((child) => child.type) : []).toEqual([page.type, Toast]);
   });
 });
+
+describe("the layout and the build's stage (round 17, R-40)", () => {
+  it("serves no page when the server's stage is not the build's: it throws the guard's error", async () => {
+    vi.resetModules();
+    vi.doMock("../../lib/stage-guard.ts", async () => {
+      const actual = await vi.importActual<typeof import("../../lib/stage-guard.ts")>("../../lib/stage-guard.ts");
+      return { ...actual, assertBuiltStage: () => actual.assertBuiltStage({ SITE_STAGE: "" }, { SITE_STAGE: "production", DS_PREVIEW: false }) };
+    });
+    const { default: Layout } = await import("../../app/[locale]/layout.tsx");
+    await expect(Layout({ children: <main />, params: Promise.resolve({ locale: "el" }) })).rejects.toThrow(/^The site refuses to run: the site was built for the review stage/u);
+    vi.doUnmock("../../lib/stage-guard.ts");
+  });
+});
