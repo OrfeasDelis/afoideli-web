@@ -1,28 +1,41 @@
 {
   "slug": "florim",
   "name": "Florim",
-  "legal": "Florim S.p.A. SB a socio unico",
+  "legal": "Florim S.p.A. SB",
   "website": "https://www.florim.com",
   "status": "review",
   "summary": {
-    "el": "Πλακίδια και πλάκες από πορσελανάτο της Florim S.p.A.",
-    "en": "Porcelain stoneware tiles and slabs by Florim S.p.A."
+    "el": "Πλακίδια και πλάκες από γρες πορσελανάτο και κεραμικό, της Florim S.p.A. SB από το Fiorano Modenese της Ιταλίας.",
+    "en": "Porcelain stoneware and ceramic tiles and slabs by Florim S.p.A. SB of Fiorano Modenese, Italy."
   },
   "sources": [
+    {
+      "label": "Florim, website, Legal notices",
+      "url": "https://www.florim.com/en/legal-notices",
+      "page": "«This website is managed by Florim S.p.A. SB»"
+    },
+    {
+      "label": "Florim, website, home page: title",
+      "url": "https://www.florim.com/en/",
+      "page": "«Porcelain stoneware and ceramic tiles and slabs | Florim»"
+    },
     {
       "label": "Florim, GLAM LUXE – Technical Features (PDF): footer",
       "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf",
       "page": "Copyright © 2025 Florim S.p.A. SB a socio unico. Sede Legale: Via Canaletto 24, 41042 Fiorano Modenese"
     },
     {
-      "label": "Florim, website, home page: description",
-      "url": "https://www.florim.com/en/",
-      "page": "porcelain stoneware and ceramic tiles and slabs"
+      "label": "Florim, SensiTerre - Catalog (PDF): back cover",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2c340e6-3b08-480b-894e-ba8f8f7440e7/pdf/Aggiornamento_06_2026_CATALOGO%20SENSI%20TERRE.pdf",
+      "page": "Florim Ceramiche S.p.A. SB Via Canaletto, 24 /41042 Fiorano Modenese (MO) / T. +39 0536 840111 / florim.com"
     }
   ],
   "unknown": [
-    "The brand's history is not collected: only the Glam Luxe page and its files were read.",
+    "The brand's history is not collected: the home page, the legal notices and the Glam Luxe and SensiTerre pages and files were read.",
+    "The maker's name is printed three ways: «Florim S.p.A. SB» on the website's legal notices, «Florim S.p.A. SB a socio unico» in the Glam Luxe technical sheet's footer and «Florim Ceramiche S.p.A. SB» on the SensiTerre catalogue's back cover; the legal name follows the website.",
     "The site writes FLORIM in capitals in its brand line; the client's brand list writes Florim, so the record's name is Florim.",
-    "The design system's demo dataset has its own Florim brand page: while the demo data is kept, /brands/florim is the demo's page, which lists this record's collections after its own."
+    "The design system's demo dataset has its own Florim brand page: while the demo data is kept, /brands/florim is the demo's page, which lists this record's collections after its own.",
+    "The home page's description adds «wide range of high-quality» and «Ideal for any setting»; the summary keeps its factual words only.",
+    "The Greek summary translates the English and awaits the owner's review."
   ]
 }
