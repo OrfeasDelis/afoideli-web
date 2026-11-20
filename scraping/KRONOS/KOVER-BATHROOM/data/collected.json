@@ -1,0 +1,130 @@
+{
+ "retrieved": "2026-11-20",
+ "robots": "kronosceramiche.com/robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php». The event page, the journal under /src/uploads/ and /wp-json/ are allowed.",
+ "brand": {
+  "name": "Kronos Ceramiche",
+  "site": "https://kronosceramiche.com",
+  "about": null,
+  "sourceUrl": "https://kronosceramiche.com/kore-more/"
+ },
+ "collection": {
+  "name": "Kover Bathroom",
+  "category": "furniture",
+  "pageUrl": null,
+  "designer": null,
+  "intro": [
+   {
+    "lang": "it",
+    "text": "KOVER nasce dall’incontro tra materiali differenti e il nostro gres porcellanato, uniti in un unico linguaggio progettuale. Il rivestimento diventa elemento identitario: il gres avvolge l’anima strutturale, ne cambia la percezione e costruisce nuove relazioni tra superficie e volume.",
+    "sourceUrl": "KoreMore.pdf#page=11"
+   },
+   {
+    "lang": "en",
+    "text": "KOVER is the result of the interplay of different materials and our porcelain stoneware, brought together in a single design language. The covering becomes an identifying feature: stoneware envelops the structural core, altering our perception of it and creating new relationships between surface and volume.",
+    "sourceUrl": "KoreMore.pdf#page=11"
+   },
+   {
+    "lang": "en",
+    "text": "It then extends to the Kover universe, now enriched with new bathroom furniture, LED solutions for indoor and outdoor settings, and an exclusive modular kitchen designed for outdoor spaces.",
+    "sourceUrl": "https://kronosceramiche.com/kore-more/"
+   }
+  ],
+  "features": [],
+  "colours": [],
+  "finishes": [],
+  "surfaces": [],
+  "sizes": [],
+  "decors": [],
+  "technical": [],
+  "applications": [],
+  "images": [],
+  "documents": [
+   {
+    "file": "documents/KoreMore.pdf",
+    "url": "https://kronosceramiche.com/src/uploads/sites/3/2026/09/KoreMore.pdf",
+    "title": "Kore & More, The Art of Making (2026)",
+    "kind": "journal",
+    "pages": 23,
+    "textFile": null,
+    "label": "Download Journal",
+    "sourceUrl": "https://kronosceramiche.com/kore-more/"
+   }
+  ],
+  "printedNames": [
+   "KOVER Bathroom (PDF page 11, the list «KOVER Light / KOVER Bathroom / KOVER Kitchen Outdoor»)",
+   "Kover Bathroom (PDF page 13, heading)"
+  ]
+ },
+ "products": [
+  {
+   "name": "Dave Cabinet Highline",
+   "code": null,
+   "pageUrl": null,
+   "type": "KOVER Bathroom",
+   "description": "Highline stems from the desire to merge the washbasin and the vanity unit beneath it into a single monolithic element, entirely clad in stoneware. A distinguishing feature is the innovative top-opening system: an integrated grip along the top edge of the unit provides immediate access to the doors, eliminating visible grooves and handles.",
+   "descriptionIt": "Highline nasce dalla volontà di fondere lavabo e mobile sottostante in un’unica presenza monolitica, interamente rivestita in gres. Elemento distintivo è l’innovativo sistema di apertura superiore: una presa integrata nel profilo alto del mobile che consente un accesso immediato alle ante, eliminando alla vista gole e maniglie.",
+   "specs": [],
+   "finishes": [],
+   "images": [],
+   "documents": [
+    {
+     "file": "documents/KoreMore.pdf",
+     "url": "https://kronosceramiche.com/src/uploads/sites/3/2026/09/KoreMore.pdf",
+     "title": "Kore & More, The Art of Making (2026)",
+     "kind": "journal",
+     "pages": 23,
+     "textFile": null,
+     "label": "Download Journal",
+     "sourceUrl": "https://kronosceramiche.com/kore-more/"
+    }
+   ],
+   "photographCaption": {
+    "page": 16,
+    "text": "WALL: PIERRE VIVE Morvan Noble 120x280 - 48”x112” / FLOOR: PIERRE VIVE Morvan Noble 60x120 - 24”x48” / NICHE: PIERRE VIVE Morvan Noble 2.0 / WASHBASIN: PIERRE VIVE Morvan Noble"
+   },
+   "sourceUrl": "KoreMore.pdf#page=16"
+  },
+  {
+   "name": "Dave Cabinet Backwall",
+   "code": null,
+   "pageUrl": null,
+   "type": "KOVER Bathroom",
+   "description": "Backwall was designed to integrate the washbasin into its surrounding context, moving beyond the perception of the product as a standalone element. The built-in splashback extends naturally upwards from the basin onto the wall, creating a continuous surface that ensures material consistency and minimises any visual breaks.",
+   "descriptionIt": "Backwall è stato progettato con l’intento di integrare il lavabo al contesto circostante, superando la percezione del prodotto come elemento autonomo. Il paraschizzi incorporato si estende naturalmente dalla vaschetta in verticale sulla parete, dando origine a una superficie continua tale da garantire un’uniformità materica che attenua ogni separazione visiva.",
+   "specs": [],
+   "finishes": [],
+   "images": [],
+   "documents": [
+    {
+     "file": "documents/KoreMore.pdf",
+     "url": "https://kronosceramiche.com/src/uploads/sites/3/2026/09/KoreMore.pdf",
+     "title": "Kore & More, The Art of Making (2026)",
+     "kind": "journal",
+     "pages": 23,
+     "textFile": null,
+     "label": "Download Journal",
+     "sourceUrl": "https://kronosceramiche.com/kore-more/"
+    }
+   ],
+   "photographCaption": {
+    "page": 14,
+    "text": "WALL: PIERRE VIVE Brionne Noble 120x280 - 48”x112” / FLOOR: PIERRE VIVE Brionne Noble 120x120 - 48\"x48\" / WASHBASIN: PIERRE VIVE Brionne Noble",
+    "alsoOnPage": 13
+   },
+   "sourceUrl": "KoreMore.pdf#page=14"
+  }
+ ],
+ "notes": [
+  "Sources read on 2026-11-20 with live fetches: the Kore & More event page on kronosceramiche.com (modified 2026-09-30 per its metadata), which links the journal «Download Journal», and the journal itself (KoreMore.pdf, 23 PDF pages) through Firecrawl's PDF parser. Nothing came from the design system's demo data.",
+  "The website has no page of its own for these products: a search of the site and of its media library (wp-json/wp/v2/media for «kover», «highline», «backwall», «flow») found none, and the K-LAB pages «Bespoke bathroom furniture» and «Bespoke washbasins» print other Dave pieces (Dave, Dave Freestanding, Dave Surface-Mounted, Draining Dave …) but neither Highline, Backwall nor Flow. The event page prints the names Kover and Flow in its text; the journal prints the products.",
+  "Pages: PDF page numbers were counted from the parser's page separators (23 parts for 23 pages). The Kore collector's notes put Kover on PDF pages 11 to 18 and Flow on 19 to 20; this reading has Kover on 11 to 19 (Kitchen Outdoor on 18 and 19) and the Flow text on 20. Check on the downloaded journal before citing a page.",
+  "The journal's parse carries OCR noise on photograph pages (words such as «MARBLE», «TREADED MARBLE», «EWE», «MATRONALI», «LON», a garbled Kitchen Outdoor caption «PETRRE VIVE Marran Noce», and a table of hexadecimal colours for Takta that the journal does not print); none of it is recorded.",
+  "Photographs: the products' photographs exist only inside the journal (PDF pages 13 to 16 for Kover Bathroom, 20 for Flow). They were not extracted, so images[] is empty: the next collector extracts them from the downloaded journal, as the Kore collector did, with their pixel sizes. The event page's 34 gallery photographs carry only file names (Kore-More_1 … Kore-More_14-collection) in the page and in the media library, so none is tied to these products and none is listed.",
+  "The journal file: it is the same journal the Kore, Giant and Crush collections cite (23 pages; Kronos 2 ceramiche S.p.A. on its back cover). brand.json keeps its one copy at KRONOS/CRUSH/documents/KoreMore.pdf, and the download list targets that path (the fetch script keeps a file that is already there).",
+  "Not printed for these products: codes, dimensions, materials beyond «stoneware», finishes or colours offered, weights, prices or delivery. No prices, stock or delivery data are collected.",
+  "Found as named: «Dave Cabinet Highline» (PDF page 16) and «Dave Cabinet Backwall» (PDF page 14) are printed as headings in the journal's Kover section, under «Kover Bathroom» (page 13) and «KOVER Bathroom» (page 11, beside KOVER Light and KOVER Kitchen Outdoor). Each heading is followed by its Italian and English text, recorded in products[].descriptionIt and description, and the page's photograph caption, in photographCaption.",
+  "Type: the journal prints no type line for either product; type is the line they are printed under, «KOVER Bathroom». The descriptions say what each is: a washbasin merged with the vanity unit beneath it, entirely clad in stoneware, opened by a grip along the top edge (Highline); a washbasin with a built-in splashback that rises onto the wall (Backwall).",
+  "Captions: the photograph captions name the Pierre Vive surfaces the photographed room and pieces are clad in (Morvan Noble for Highline; Brionne Noble for Backwall); they do not say which surfaces the products are offered in, so no finish is recorded.",
+  "Family: bathroom furniture (category furniture) is not among the families the owner locked for this round; the collection is recorded as furniture, as the products are a washbasin with its vanity unit."
+ ]
+}
