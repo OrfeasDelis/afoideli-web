@@ -289,6 +289,20 @@
 .site-frame .ad-grid {
   gap: var(--s-block) var(--gap);
 }
+/* Product listings four across from 1051px, as the collection pages draw the same products (A-07). A group of products
+   shows its first eight cards until «Εμφάνιση όλων»: before hydration by position here, then by the hidden attribute
+   (components/ds/FilterBar/GroupedGrids.tsx marks the grid data-ready). */
+@media (min-width: 1051px) {
+  .site-frame .ad-grid--models {
+    --ad-cols: 4;
+  }
+}
+.site-frame .site-group__grid--rest:not([data-ready]) > :nth-child(n + 9) {
+  display: none;
+}
+.site-frame .site-group__more {
+  margin-top: var(--s-row);
+}
 .site-frame .ad-assist {
   background: var(--paper2);
   padding: var(--s-block) var(--g);
