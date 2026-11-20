@@ -160,13 +160,22 @@ describe("surfaces as the options: a range the source names by texture, one size
       });
     });
     const site = edited(TILE_SIDECAR, (s) => {
-      Object.assign(s, { options: "surfaces", optionsGroup: { el: "Υφές", en: "Textures" }, surfaces: [], optionImages: [], formatGroups: ["slab"] });
+      Object.assign(s, {
+        options: "surfaces",
+        optionsGroup: { el: "Υφές", en: "Textures" },
+        surfaces: [],
+        optionImages: [
+          { option: "PIETRA VENA", image: "images/t-p4-1.jpeg", proof: "The name is printed inside the swatch." },
+          { option: "ROCCIA", image: "images/t-p4-2.jpeg", proof: "The name is printed inside the swatch." },
+        ],
+        formatGroups: ["slab"],
+      });
       Object.assign(s.copy.intro, { el: "Πλάκες 160x320 cm. Πάχος 12 mm.", en: "Slabs of 160x320 cm. 12 mm thick." });
     });
     return digestCollection(input(collected, site)).collection;
   };
 
-  it("takes the surfaces as the options, each with the collector's swatch and the source's word as its group", () => {
+  it("takes the surfaces as the options, each with the swatch the sidecar proves and the source's word as its group", () => {
     expect(textures().colours).toEqual([
       { id: "pietra-vena", name: "PIETRA VENA", swatch: "/media/brand-test/tessera/t-p4-1.webp", status: "documented", group: { el: "Υφές", en: "Textures" } },
       { id: "roccia", name: "ROCCIA", swatch: "/media/brand-test/tessera/t-p4-2.webp", status: "documented", group: { el: "Υφές", en: "Textures" } },
@@ -209,9 +218,9 @@ describe("refusals: the digest stops, naming the file and the field", () => {
   it.each([
     ["a code whose label names no colour × surface", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!.codes, { "Alba Lucida": "TS09" })), TILE_SIDECAR, /collected\.json: collection\.sizes\[0\]\.codes: "Alba Lucida" names no colour × surface/],
     ["a thickness in another unit", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!, { thickness: "0,8 cm" })), TILE_SIDECAR, /collected\.json: collection\.sizes\[0\]\.thickness: "0,8 cm" is not printed in mm/],
-    ["a technical table", edited(TILE_COLLECTED, (c) => Object.assign(c.collection, { technical: [{ label: "slip", value: "R10" }] })), TILE_SIDECAR, /collected\.json: collection\.technical: 1 row.*not mapped yet/],
-    ["a decor with codes", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.decors[0]!, { codes: { Alba: "D1" } })), TILE_SIDECAR, /collected\.json: collection\.decors\[0\]\.codes: .*not mapped yet/],
-    ["an absolute image path", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.images[0]!, { file: "C:/Users/x/images/t-p2-1.jpeg" })), TILE_SIDECAR, /collected\.json: collection\.images\[0\]\.file: .*relative to the collection folder/],
+    ["a technical table with no columns in the sidecar", edited(TILE_COLLECTED, (c) => Object.assign(c.collection, { technical: [{ label: "slip", value: "R10" }] })), TILE_SIDECAR, /site\.json: technical: collected\.json prints 1 technical row; give technical/],
+    ["a decor with codes and no decorProducts", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.decors[0]!, { codes: { Alba: "D1" } })), TILE_SIDECAR, /collected\.json: collection\.decors\[0\]\.codes: .*give decorProducts/],
+    ["an absolute image path outside the collection folder", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.images[0]!, { file: "C:/Users/x/images/t-p2-1.jpeg" })), TILE_SIDECAR, /collected\.json: collection\.images\[0\]\.file: .*not inside scraping\/BRAND-TEST\/TESSERA/],
     ["an option image for an option that does not exist", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s.optionImages[0]!, { option: "Albo" })), /site\.json: optionImages\[0\]\.option: "Albo" is not an option of collected\.json \(Alba, Notte\)/],
     ["an option image that is not a collected image", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s.optionImages[0]!, { image: "images/none.jpeg" })), /site\.json: optionImages\[0\]\.image: "images\/none\.jpeg" is not an image of collected\.json/],
     ["a printed word with no Greek", TILE_COLLECTED, edited(TILE_SIDECAR, (s) => Object.assign(s, { glossary: {} })), /site\.json: glossary: no Greek for "glossy glaze"/],

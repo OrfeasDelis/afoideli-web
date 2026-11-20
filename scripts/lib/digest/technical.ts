@@ -1,0 +1,130 @@
+// A collection's technical table (the site's TechTable: columns, rows of label, norm and one value per column), from the
+// rows collected.json prints. The sidecar names the columns: each column's heading as printed, the row key that holds its
+// value, and which rows it takes (by the value of another key, such as the sheet of a thickness). Rows that print the same
+// label become one row; their norm is the one they print (a row printed without one takes it from its sibling, two
+// different norms make two rows). A row with no printed label is named by its norm. A row whose values are equal in every
+// column spans them. A value the collector read wrong is corrected only with a value the sources print (collected.json, or
+// a collected document's extracted text); a row the record does not show is left out by name, with the reason. Labels take
+// their Greek from the glossary; values are kept as printed unless the glossary gives one exactly.
+import type { z } from "zod";
+import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
+import { greek, listed, type Context } from "./context.ts";
+import type { CollectedTechnicalEntry, RowMatcher } from "./schemas.ts";
+import { refuse } from "./schemas.ts";
+import { textValue, typeset } from "./text.ts";
+
+type TechTable = NonNullable<z.output<typeof CollectionSchema>["technical"]>;
+type TechRow = TechTable["rows"][number];
+
+interface Row {
+  readonly index: number;
+  readonly data: Readonly<Record<string, unknown>>;
+  readonly label: string;
+  readonly norm: string | null;
+}
+
+const text = (value: unknown): string | null => (typeof value === "string" && value.trim() !== "" ? value : null);
+
+/** Whether a row is one the match names: its value under each key is one of the listed ones. */
+function matches(row: Readonly<Record<string, unknown>>, match: RowMatcher | undefined): boolean {
+  return Object.entries(match ?? {}).every(([key, values]) => values.includes(text(row[key]) ?? ""));
+}
+
+/** A row's label: its printed label, else its norm (the table names the row by it alone). */
+function labelOf(row: CollectedTechnicalEntry): string | null {
+  return text(row.label) ?? text(row.norm);
+}
+
+const squash = (value: string): string => value.replace(/\s+/g, " ").trim();
+
+/** Whether the sources print a value: collected.json anywhere, or the extracted text of a collected document. */
+function printedInSources(ctx: Context, value: string): boolean {
+  const wanted = squash(value);
+  const texts = [JSON.stringify(ctx.collected), ...Object.values(ctx.input.documentTexts)];
+  return texts.some((source) => squash(source).includes(wanted));
+}
+
+/** The rows as the table reads them: those left out removed, the corrections made, each with its label and norm. */
+function readRows(ctx: Context): readonly Row[] {
+  const map = ctx.site.technical;
+  if (map === undefined) return [];
+  const all = ctx.collected.collection.technical.map((data, index) => ({ index, data: data as Readonly<Record<string, unknown>> }));
+  const named = (label: string, match: RowMatcher | undefined) =>
+    all.filter(({ data }) => labelOf(data as CollectedTechnicalEntry) === label && matches(data, match));
+  const dropped = new Set(
+    map.leaveOut.flatMap((entry, at) => {
+      const found = named(entry.label, entry.rows);
+      if (found.length === 0) refuse(ctx.files.site, `technical.leaveOut[${at}]`, `no row "${entry.label}" matches`);
+      return found.map(({ index }) => index);
+    }),
+  );
+  const fixed = map.fixes.reduce((rows, fix, at) => {
+    const field = `technical.fixes[${at}]`;
+    const found = named(fix.label, fix.rows);
+    if (found.length === 0) refuse(ctx.files.site, field, `no row "${fix.label}" matches`);
+    if (!printedInSources(ctx, fix.use)) refuse(ctx.files.site, `${field}.use`, `"${fix.use}" is printed neither in collected.json nor in a collected document's text`);
+    return rows.map((row) => {
+      if (!found.some(({ index }) => index === row.index)) return row;
+      const held = text(row.data[fix.field]);
+      if (held !== fix.printed) refuse(ctx.files.site, `${field}.printed`, `the row prints ${held === null ? "nothing" : `"${held}"`}, not "${fix.printed}"`);
+      return { ...row, data: { ...row.data, [fix.field]: fix.use } };
+    });
+  }, all);
+  return fixed
+    .filter(({ index }) => !dropped.has(index))
+    .map(({ index, data }) => {
+      const entry = data as CollectedTechnicalEntry;
+      const label = labelOf(entry) ?? refuse(ctx.files.collected, `collection.technical[${index}]`, "the row prints neither a label nor a norm");
+      return { index, data, label, norm: text(entry.label) === null ? null : text(entry.norm) };
+    });
+}
+
+interface Group {
+  readonly label: string;
+  readonly norm: string | null;
+  readonly rows: readonly Row[];
+}
+
+/** Rows of one label become one row: with the norm they print; a second norm makes a second row. */
+function groupRows(rows: readonly Row[]): readonly Group[] {
+  const groups = rows.reduce<readonly Group[]>((list, row) => {
+    const same = list.findIndex((group) => group.label === row.label && (group.norm === row.norm || row.norm === null || group.norm === null));
+    if (same === -1) return [...list, { label: row.label, norm: row.norm, rows: [row] }];
+    return list.map((group, at) => (at === same ? { ...group, norm: group.norm ?? row.norm, rows: [...group.rows, row] } : group));
+  }, []);
+  return groups;
+}
+
+/** A printed value, as the record keeps it: in the glossary's Greek when the glossary has it exactly, else as printed. */
+function valueOf(ctx: Context, value: string): TechRow["values"][number] {
+  const own = ctx.site.glossary[value];
+  return own === undefined ? typeset({ el: value, en: value }).el : textValue(typeset({ el: own, en: value }));
+}
+
+export function mapTechnical(ctx: Context): TechTable | undefined {
+  const { technical } = ctx.collected.collection;
+  const map = ctx.site.technical;
+  if (map === undefined) {
+    if (technical.length === 0) return undefined;
+    return refuse(ctx.files.site, "technical", `collected.json prints ${technical.length} technical ${technical.length === 1 ? "row" : "rows"}; give technical (its columns and source line)`);
+  }
+  if (technical.length === 0) return refuse(ctx.files.site, "technical", "collected.json prints no technical rows");
+  const rows = readRows(ctx);
+  const homeless = rows.find((row) => !map.columns.some((column) => matches(row.data, column.rows) && text(row.data[column.value]) !== null));
+  if (homeless !== undefined) refuse(ctx.files.site, "technical.columns", `the row "${homeless.label}" (collection.technical[${homeless.index}]) is in no column`);
+  const tableRows = groupRows(rows).map((group): TechRow => {
+    const values = map.columns.map((column, at) => {
+      const found = [...new Set(group.rows.filter((row) => matches(row.data, column.rows)).flatMap((row) => text(row.data[column.value]) ?? []))];
+      if (found.length > 1) refuse(ctx.files.site, `technical.columns[${at}]`, `"${group.label}" has two values in "${column.heading}": ${listed(found)}`);
+      return found[0] ?? null;
+    });
+    const span = values.length > 1 && values.every((value) => value !== null && value === values[0]);
+    return {
+      label: typeset({ el: greek(ctx, group.label), en: group.label }),
+      norm: group.norm,
+      values: values.map((value) => (value === null ? null : valueOf(ctx, value))),
+      ...(span ? { span: true } : {}),
+    };
+  });
+  return { columns: map.columns.map((column) => column.heading), source: typeset(map.source), rows: tableRows };
+}

@@ -1,22 +1,31 @@
 // A product family's products (taps, sanitary ware, radiators…): each collected product becomes its own product record of
-// the collection, named and coded as printed. Its type, description, spec labels and file titles are printed English, so
-// each takes its Greek from the sidecar's glossary, and the digest stops on one it has none for. A spec printed without a
-// label cannot be named on the page: it is left out, and the record's `unknown` says so.
+// the collection, named and coded as printed. Its type, description and file titles are printed English, so each takes its
+// Greek from the sidecar's glossary, and the digest stops on one it has none for. Round 17: each printed label of its specs
+// lands on a field of its family (scraping/schemas/categories.json, through the sidecar's products.specs), shown under the
+// field's label or the sidecar's, in the family's order, or is left out with the reason; a value keeps its printed form
+// unless the glossary gives its Greek exactly. The sidecar may shorten a type line to the part the source prints, select
+// whole sentences of the description as the summary, choose the slug and the card, and leave labels out per product. A spec
+// printed without a label cannot be named on the page: it is left out, and the record's `unknown` says so.
 import type { z } from "zod";
 import { DOWNLOAD_TYPES } from "../../../lib/content/constants.ts";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside, lowerFirst, nbsp, slugify } from "../scraped/translate.ts";
-import { greek, picturePath, type Context } from "./context.ts";
+import { greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
 import { MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
-import type { CollectedDocumentEntry, CollectedProductEntry } from "./schemas.ts";
+import { provedImage } from "./range.ts";
+import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
+import { checkCopy, checkWords, printedText, textValue, typeset, unprintedSentence } from "./text.ts";
 
 type SiteProduct = z.output<typeof ProductSchema>;
 type Download = SiteProduct["downloads"][number];
 type Source = SiteProduct["sources"][number];
+type KeyFact = SiteProduct["keyFacts"][number];
 
 const NO_DESCRIPTION = { el: "[PLACEHOLDER] Περιγραφή προϊόντος", en: "[PLACEHOLDER] Product description" } as const;
 const CODE = { el: "Κωδικός", en: "Code" } as const;
+const REVIEW =
+  "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.";
 
 /** A request-only download of a printed document: its type from the file's extension, no file until rights are cleared. */
 export function requestDownload(ctx: Context, document: CollectedDocumentEntry, label: Download["label"], field: string): Download {
@@ -27,47 +36,119 @@ export function requestDownload(ctx: Context, document: CollectedDocumentEntry, 
 
 const isWeb = (address: string | null | undefined): address is string => /^https?:\/\//.test(address ?? "");
 
-function productSlug(ctx: Context, product: CollectedProductEntry): string {
-  return `${ctx.site.slug}-${slugify(product.code ?? product.name)}`;
+/** The sidecar's entry for a product: by its printed code, else its name. */
+function itemOf(ctx: Context, product: CollectedProductEntry): { readonly key: string; readonly item: ProductItemSidecar | undefined } {
+  const items = ctx.site.products?.items ?? {};
+  const key = product.code != null && items[product.code] !== undefined ? product.code : product.name;
+  return { key, item: items[key] };
 }
 
-function gallery(ctx: Context, product: CollectedProductEntry, slug: string, type: { el: string; en: string }, field: string) {
-  return product.images.map((image, index) => {
-    if (image.width == null || image.height == null) refuse(ctx.files.collected, `${field}.images[${index}]`, `${image.file} has no pixel size`);
-    return {
-      src: picturePath(ctx, image.file, slug),
-      ...fitInside(image.width, image.height, MAX_SIDE),
-      alt: { el: `${product.name}, ${lowerFirst(type.el)}`, en: `${product.name}, ${lowerFirst(type.en)}` },
-      rights: "review" as const,
-    };
+/** A printed value as a key fact keeps it: the glossary's Greek when the glossary has it exactly, else as printed. */
+function valueOf(ctx: Context, value: string): KeyFact["value"] {
+  const own = ctx.site.glossary[value];
+  return own === undefined ? nbsp(value) : textValue({ el: nbsp(own), en: nbsp(value) });
+}
+
+interface Fact {
+  readonly order: number;
+  readonly at: number;
+  readonly fact: KeyFact;
+  readonly printed: string;
+}
+
+/** The product's labelled specs as key facts: each on its family's field, in the family's order, or left out. */
+function specFacts(ctx: Context, product: CollectedProductEntry, index: number, item: { readonly key: string; readonly item: ProductItemSidecar | undefined }): readonly KeyFact[] {
+  const field = `products[${index}]`;
+  const family: readonly FamilyField[] = ctx.input.families[ctx.site.category] ?? [];
+  const targets = ctx.site.products?.specs ?? {};
+  const leaveOut = item.item?.leaveOut ?? [];
+  const labels = product.specs.flatMap((spec) => (spec.label === null ? [] : [spec.label]));
+  leaveOut.forEach((label, at) => {
+    if (!labels.includes(label)) refuse(ctx.files.site, `products.items["${item.key}"].leaveOut[${at}]`, `"${label}" is not a printed label of this product (${listed(labels)})`);
   });
+  const facts = product.specs.flatMap((spec, at): readonly Fact[] => {
+    if (spec.label === null || leaveOut.includes(spec.label)) return [];
+    const target = targets[spec.label] ?? refuse(ctx.files.site, "products.specs", `no entry for the printed label "${spec.label}" (${field}.specs[${at}]); give it a field of ${ctx.site.category}, or leaveOut with the reason`);
+    if ("leaveOut" in target) return [];
+    const order = family.findIndex((entry) => entry.key === target.key);
+    const own = family[order] ?? refuse(ctx.files.site, `products.specs["${spec.label}"].key`, `"${target.key}" is not a field of ${ctx.site.category} (${listed(family.map((entry) => entry.key))})`);
+    const label = target.label ?? { el: own.el, en: own.en };
+    return [{ order, at, fact: { label, value: valueOf(ctx, spec.value) }, printed: spec.value }];
+  });
+  const byLabel = facts.reduce<ReadonlyMap<string, readonly Fact[]>>((map, fact) => new Map([...map, [fact.fact.label.en, [...(map.get(fact.fact.label.en) ?? []), fact]]]), new Map());
+  for (const [label, same] of byLabel) {
+    const values = [...new Set(same.map((fact) => fact.printed))];
+    if (values.length > 1) refuse(ctx.files.site, `${field}.specs`, `"${label}" shows two values: ${listed(values)}; leave one out in products.items, or flag the conflict`);
+  }
+  const once = facts.filter((fact) => byLabel.get(fact.fact.label.en)?.[0] === fact);
+  return [...once].sort((a, b) => a.order - b.order || a.at - b.at).map(({ fact }) => fact);
+}
+
+/** The summary: the sidecar's selection of whole printed sentences, else the printed description with the glossary's Greek. */
+function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, item: { readonly key: string; readonly item: ProductItemSidecar | undefined }): SiteProduct["summary"] {
+  const printed = printedText(ctx);
+  const chosen = item.item?.summary;
+  if (chosen !== undefined) {
+    const field = `products.items["${item.key}"].summary`;
+    const texts = [product.description ?? "", product.name, product.type, ...product.specs.map((spec) => spec.value)].join(" ");
+    const stray = unprintedSentence(chosen.en, texts);
+    if (stray !== null) refuse(ctx.files.site, `${field}.en`, `"${stray}" is not a sentence of the printed description, name, type or specs of this product`);
+    checkCopy(ctx, field, chosen, printed);
+    return typeset(chosen);
+  }
+  const description = product.description ?? null;
+  if (description === null) return { ...NO_DESCRIPTION };
+  const prestige = /\b(premium|luxury|luxurious|exclusive|exclusivity)\b/i.exec(description);
+  if (prestige !== null) {
+    refuse(ctx.files.collected, `products[${index}].description`, `"${prestige[0].toLowerCase()}" describes prestige; select a summary in products.items of data/site.json`);
+  }
+  const el = greek(ctx, description);
+  checkWords(ctx, `glossary["${description.slice(0, 40)}…"]`, el, printed);
+  return typeset({ el, en: description });
 }
 
 function mapProduct(ctx: Context, product: CollectedProductEntry, index: number, sources: readonly Source[]): { readonly record: SiteProduct; readonly jobs: readonly PictureJob[] } {
   const field = `products[${index}]`;
-  const slug = productSlug(ctx, product);
-  const imageMode = ctx.site.products?.imageMode ?? refuse(ctx.files.site, "products", "give products.imageMode");
-  const type = { el: greek(ctx, product.type), en: product.type };
-  const description = product.description ?? null;
+  const products = ctx.site.products ?? refuse(ctx.files.site, "products", "give products.imageMode");
+  const item = itemOf(ctx, product);
+  const slug = `${ctx.site.slug}-${item.item?.slug ?? slugify(product.code ?? product.name)}`;
+  const typeEn = item.item?.type ?? product.type;
+  if (!product.type.includes(typeEn)) refuse(ctx.files.site, `products.items["${item.key}"].type`, `"${typeEn}" is not in the printed type "${product.type}"`);
+  const type = { el: greek(ctx, typeEn), en: typeEn };
   const unlabelled = product.specs.filter((spec) => spec.label === null).map((spec) => spec.value);
-  const images = gallery(ctx, product, slug, type, `${field}`);
-  const finishes = ctx.collected.collection.finishes;
+  const kinds = products.imageKinds;
+  const shown = product.images.filter((image) => kinds === undefined || kinds.includes(image.kind ?? ""));
+  const alt = { el: `${product.name}, ${lowerFirst(type.el)}`, en: `${product.name}, ${lowerFirst(type.en)}` };
+  const gallery = shown.map((image, at) => {
+    if (image.width == null || image.height == null) refuse(ctx.files.collected, `${field}.images[${at}]`, `${image.file} has no pixel size`);
+    return { src: picturePath(ctx, image.file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt, rights: "review" as const };
+  });
+  const cardFile = item.item?.card;
+  const cardAt = cardFile === undefined ? 0 : shown.findIndex((image) => image.file === cardFile);
+  if (cardAt === -1) refuse(ctx.files.site, `products.items["${item.key}"].card`, `"${cardFile}" is not a photograph this product shows`);
+  const unknown = [
+    ...(unlabelled.length === 0 ? [] : [`${unlabelled.length} printed ${unlabelled.length === 1 ? "value has" : "values have"} no label and ${unlabelled.length === 1 ? "is" : "are"} not shown: ${unlabelled.join(", ")}`]),
+    ...(item.item?.unknown ?? []),
+    ...(ctx.site.copy.greek === "translated" ? [REVIEW] : []),
+  ];
+  const flags = item.item?.flags ?? [];
   const record: SiteProduct = {
     id: slug,
     slug,
     status: ctx.brand.status,
     sources: isWeb(product.pageUrl) ? [{ label: `${ctx.collected.brand.name}, website`, file: null, url: product.pageUrl, retrieved: ctx.collected.retrieved }] : [...sources],
-    ...(unlabelled.length === 0 ? {} : { unknown: [`${unlabelled.length} printed ${unlabelled.length === 1 ? "value has" : "values have"} no label and ${unlabelled.length === 1 ? "is" : "are"} not shown: ${unlabelled.join(", ")}`] }),
+    ...(unknown.length === 0 ? {} : { unknown }),
+    ...(flags.length === 0 ? {} : { flags: [...flags] }),
     name: product.name,
     brand: ctx.brand.slug,
     collection: ctx.site.slug,
     category: ctx.site.category,
     type,
-    summary: description === null ? { ...NO_DESCRIPTION } : { el: nbsp(greek(ctx, description)), en: nbsp(description) },
+    summary: summaryOf(ctx, product, index, item),
     formats: [],
     formatLegend: [],
     finishes: product.finishes.map((finish) => {
-      const swatch = finishes.find((entry) => entry.name === finish.name)?.swatch ?? null;
+      const swatch = provedImage(ctx, finish.name);
       return {
         id: slugify(finish.name),
         name: finish.name,
@@ -76,17 +157,14 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
         ...(finish.code == null ? {} : { note: { el: finish.code, en: finish.code } }),
       };
     }),
-    keyFacts: [
-      ...(product.code == null ? [] : [{ label: { ...CODE }, value: product.code }]),
-      ...product.specs.flatMap((spec) => (spec.label === null ? [] : [{ label: { el: greek(ctx, spec.label), en: spec.label }, value: nbsp(spec.value) }])),
-    ],
+    keyFacts: [...(product.code == null ? [] : [{ label: { ...CODE }, value: product.code }]), ...specFacts(ctx, product, index, item)],
     downloads: product.documents.map((document, at) => requestDownload(ctx, document, { el: greek(ctx, document.title), en: document.title }, `${field}.documents[${at}]`)),
     enquiry: { types: [...ctx.site.enquiry] },
-    gallery: images,
-    media: { card: images[0] ?? { src: null, width: null, height: null, alt: { el: `${product.name}, ${lowerFirst(type.el)}`, en: `${product.name}, ${lowerFirst(type.en)}` }, rights: "review" } },
-    imageMode,
+    gallery,
+    media: { card: gallery[cardAt] ?? { src: null, width: null, height: null, alt, rights: "review" } },
+    imageMode: products.imageMode,
   };
-  return { record, jobs: product.images.map((image) => pictureJob(ctx, image.file, slug, image)) };
+  return { record, jobs: shown.map((image) => pictureJob(ctx, image.file, slug, image)) };
 }
 
 export interface ProductParts {
@@ -98,6 +176,9 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   const { products } = ctx.collected;
   if (products.length === 0) return { products: [], jobs: [] };
   if (ctx.site.products === undefined) refuse(ctx.files.site, "products", `collected.json holds ${products.length} products; give products.imageMode`);
+  const keys = new Set(products.flatMap((product) => [product.name, ...(product.code == null ? [] : [product.code])]));
+  const stray = Object.keys(ctx.site.products.items).find((key) => !keys.has(key));
+  if (stray !== undefined) refuse(ctx.files.site, `products.items["${stray}"]`, "no product of collected.json has this code or name");
   const mapped = products.map((product, index) => mapProduct(ctx, product, index, sources));
   const slugs = mapped.map(({ record }) => record.slug);
   const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);

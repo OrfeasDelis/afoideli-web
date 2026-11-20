@@ -2,10 +2,13 @@
 // sidecar names as the options), its surfaces, one size row per surface with the printed size, thickness and the code of
 // each option, the material images the sidecar proves, the thicknesses, the uses and the decors stated as printed.
 // Nothing is combined that the source does not print: a size row holds only the codes its table prints.
+// Round 17: colours printed per surface («White Matt», «White Glossy») become one colour in two surfaces, read through the
+// surfaces' codeKeys; every image collected.json ties to an option is shown only with the sidecar's proof (optionImages),
+// and one it leaves without proof is named in `untied`; a surface only decors print needs no entry of the record.
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { slugify } from "../scraped/translate.ts";
-import { collectedImage, greek, listed, picturePath, type Context } from "./context.ts";
+import { greek, isCollectedFile, listed, picturePath, type Context } from "./context.ts";
 import { pictureJob, type PictureJob } from "./media.ts";
 import type { Collected } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
@@ -16,6 +19,7 @@ type Option = SiteCollection["colours"][number];
 type Surface = SiteCollection["surfaces"][number];
 type FormatRow = SiteCollection["formats"][string][number];
 type Row = Collected["collection"]["sizes"][number];
+type SidecarSurface = Context["site"]["surfaces"][number];
 
 /** The key of `formats` and `material` when the record has no surfaces (SITE_PLAN.md 2.4). */
 const NO_SURFACE = "_";
@@ -28,15 +32,40 @@ export function optionsMode(ctx: Context): OptionsMode {
   return ctx.site.options ?? (collection.colours.length === 0 && collection.finishes.length > 0 ? "finishes" : "colours");
 }
 
+/** An option as collected.json prints it, with the surface it is printed in when colours are printed per surface. */
 interface PrintedOption {
   readonly name: string;
   readonly swatch: string | null;
+  readonly code: string | null;
+  readonly surface: string | null;
+  readonly field: string;
 }
 
+const escape = (text: string): string => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/** A codeKey as a pattern that reads the colour's name out of a printed name: "{colour} Matt" reads «White» out of «White Matt». */
+function codeKeyPattern(codeKey: string): RegExp {
+  return new RegExp(`^${codeKey.split("{colour}").map(escape).join("(.+)")}$`, "u");
+}
+
+/** The collected entries of the options' list, each read into its colour and its surface when colours are printed per surface. */
 function printedOptions(ctx: Context, mode: OptionsMode): readonly PrintedOption[] {
   const { collection } = ctx.collected;
   const list = mode === "surfaces" ? collection.surfaces : mode === "finishes" ? collection.finishes : collection.colours;
-  return list.map((entry) => ({ name: entry.name, swatch: entry.swatch ?? null }));
+  const at = mode === "surfaces" ? "collection.surfaces" : mode === "finishes" ? "collection.finishes" : "collection.colours";
+  return list.map((entry, index) => {
+    const field = `${at}[${index}]`;
+    const printedCode = (entry as { readonly code?: unknown }).code;
+    const option: PrintedOption = { name: entry.name, swatch: entry.swatch ?? null, code: typeof printedCode === "string" ? printedCode : null, surface: null, field };
+    if (!(mode === "colours" && ctx.site.coloursBySurface)) return option;
+    const read = ctx.site.surfaces.flatMap((surface) => {
+      const match = codeKeyPattern(surface.codeKey).exec(entry.name);
+      return match?.[1] === undefined || surface.codeKey === "{colour}" ? [] : [{ colour: match[1], surface: surface.name }];
+    });
+    if (read.length === 0) refuse(ctx.files.collected, `${field}.name`, `"${entry.name}" is in no surface's codeKey (${listed(ctx.site.surfaces.map((surface) => surface.codeKey))})`);
+    if (read.length > 1) refuse(ctx.files.collected, `${field}.name`, `"${entry.name}" is in two surfaces' codeKeys`);
+    return { ...option, name: read[0]?.colour ?? entry.name, surface: read[0]?.surface ?? null };
+  });
 }
 
 /** A size or thickness in millimetres, as printed: "8 mm" is 8, "8,5 mm" is 8.5; any other unit stops the digest. */
@@ -55,32 +84,54 @@ export interface RangeParts {
   readonly jobs: readonly PictureJob[];
 }
 
-/** Each option's image: the one the sidecar proves, else the swatch the collector tied; two different ones stop the digest. */
-function optionImage(ctx: Context, option: PrintedOption): string | null {
-  const proved = ctx.site.optionImages.find((entry) => entry.option === option.name)?.image ?? null;
-  if (proved !== null && option.swatch !== null && proved !== option.swatch) {
-    refuse(ctx.files.site, "optionImages", `"${option.name}" is tied to ${proved}, but collected.json ties it to ${option.swatch}`);
-  }
-  return proved ?? option.swatch;
+function unique<T>(values: readonly T[]): readonly T[] {
+  return [...new Set(values)];
 }
 
-function checkOptionImages(ctx: Context, options: readonly PrintedOption[], surfaceNames: readonly string[]): void {
+/**
+ * Every tie collected.json makes between an option and an image needs the sidecar's proof of the same image (for the same
+ * surface when colours are printed per surface), or the image named in `untied`; a proof that names another image stops.
+ */
+function checkTies(ctx: Context, printed: readonly PrintedOption[]): void {
+  const { optionImages, untied } = ctx.site;
+  const ties = printed.filter((option) => option.swatch !== null);
+  for (const option of ties) {
+    const proofs = optionImages.map((entry, index) => ({ entry, index })).filter(({ entry }) => entry.option === option.name && (option.surface === null || entry.surfaces.includes(option.surface)));
+    const proof = proofs[0];
+    if (proof === undefined) {
+      if (!untied.some((entry) => entry.image === option.swatch)) {
+        refuse(ctx.files.site, "optionImages", `collected.json ties "${option.name}" to ${option.swatch}; prove it in optionImages, or list the image in untied with the reason`);
+      }
+    } else if (proof.entry.image !== option.swatch) {
+      const what = option.surface === null ? `"${option.name}"` : `"${option.name}" in ${option.surface}`;
+      refuse(ctx.files.site, `optionImages[${proof.index}]`, `${what} is tied to ${proof.entry.image}, but collected.json ties it to ${option.swatch}`);
+    }
+  }
+  untied.forEach((entry, index) => {
+    if (!ties.some((option) => option.swatch === entry.image)) refuse(ctx.files.site, `untied[${index}].image`, `"${entry.image}" is tied to no option in collected.json`);
+  });
+}
+
+function checkOptionImages(ctx: Context, names: readonly string[], surfaceNames: readonly string[]): void {
   ctx.site.optionImages.forEach((entry, index) => {
     const field = `optionImages[${index}]`;
-    if (!options.some((option) => option.name === entry.option)) {
-      refuse(ctx.files.site, `${field}.option`, `"${entry.option}" is not an option of collected.json (${listed(options.map((option) => option.name))})`);
-    }
-    collectedImage(ctx, entry.image, `${field}.image`);
+    if (!names.includes(entry.option)) refuse(ctx.files.site, `${field}.option`, `"${entry.option}" is not an option of collected.json (${listed(names)})`);
+    if (!isCollectedFile(ctx, entry.image)) refuse(ctx.files.site, `${field}.image`, `"${entry.image}" is not an image of collected.json`);
     const stray = entry.surfaces.find((name) => !surfaceNames.includes(name));
     if (stray !== undefined) refuse(ctx.files.site, `${field}.surfaces`, `"${stray}" is not a surface of the record (${listed(surfaceNames)})`);
   });
 }
 
-/** The sidecar's surfaces, one for each collected surface and no other, when the options are colours. */
+/**
+ * The sidecar's surfaces, when the options are colours: one for each collected surface but those only decors print, and
+ * none for a surface collected.json does not list.
+ */
 function sidecarSurfaces(ctx: Context, mode: OptionsMode): Context["site"]["surfaces"] {
-  const collected = mode === "colours" ? ctx.collected.collection.surfaces.map((surface) => surface.name) : [];
+  const { collection } = ctx.collected;
+  const decorOnly = new Set(collection.decors.flatMap((decor) => (decor.surface == null ? [] : [decor.surface])));
+  const collected = mode === "colours" ? collection.surfaces.map((surface) => surface.name) : [];
   const given = ctx.site.surfaces;
-  const missing = collected.find((name) => !given.some((entry) => entry.name === name));
+  const missing = collected.find((name) => !given.some((entry) => entry.name === name) && !decorOnly.has(name));
   if (missing !== undefined) refuse(ctx.files.site, "surfaces", `the collected surface "${missing}" has no entry`);
   const extra = given.find((entry) => !collected.includes(entry.name));
   if (extra !== undefined) refuse(ctx.files.site, "surfaces", `"${extra.name}" is not a surface of the record's options in collected.json (${listed(collected)})`);
@@ -91,7 +142,7 @@ interface RowContext {
   readonly ctx: Context;
   readonly mode: OptionsMode;
   readonly optionIds: ReadonlyMap<string, string>;
-  readonly surfaces: Context["site"]["surfaces"];
+  readonly surfaces: readonly SidecarSurface[];
 }
 
 /** One size row per surface it lists, each with the codes printed for its options in that surface. */
@@ -126,38 +177,45 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
   return rows;
 }
 
-function unique<T>(values: readonly T[]): readonly T[] {
-  return [...new Set(values)];
+/** The proved image of an option (its first proof), or none: an unproved tie stays untied. */
+export function provedImage(ctx: Context, name: string): string | null {
+  return ctx.site.optionImages.find((entry) => entry.option === name)?.image ?? null;
 }
 
 export function mapRange(ctx: Context): RangeParts {
   const mode = optionsMode(ctx);
-  const options = printedOptions(ctx, mode);
+  const printed = printedOptions(ctx, mode);
   const surfaces = sidecarSurfaces(ctx, mode);
-  checkOptionImages(ctx, options, surfaces.map((surface) => surface.name));
-  const optionIds = new Map(options.map((option) => [option.name, slugify(option.name)]));
+  const names = [...unique(printed.map((option) => option.name))];
+  checkOptionImages(ctx, names, surfaces.map((surface) => surface.name));
+  checkTies(ctx, printed);
+  const optionIds = new Map(names.map((name) => [name, slugify(name)]));
   const rc: RowContext = { ctx, mode, optionIds, surfaces };
   const rows = ctx.collected.collection.sizes.flatMap((row, index) => rowsOf(rc, row, index));
   const formats = rows.reduce<Record<string, readonly FormatRow[]>>((byKey, [key, row]) => ({ ...byKey, [key]: [...(byKey[key] ?? []), row] }), {});
-  const images = options.map((option) => ({ option, image: optionImage(ctx, option) }));
-  const jobs = images.flatMap(({ image }) => (image === null ? [] : [pictureJob(ctx, image)]));
-  const material = Object.fromEntries(
-    ctx.site.optionImages
-      .filter((entry) => entry.surfaces.length > 0)
-      .map((entry) => {
-        const src = picturePath(ctx, entry.image);
-        const bySurface = entry.surfaces.map((name) => [surfaces.find((surface) => surface.name === name)?.id ?? NO_SURFACE, { src, swatch: src }] as const);
-        return [optionIds.get(entry.option) ?? entry.option, Object.fromEntries(bySurface)] as const;
-      }),
-  );
+  const byName = ctx.site.coloursBySurface;
+  const materials = ctx.site.optionImages.filter((entry) => entry.surfaces.length > 0);
+  const material = materials.reduce<Record<string, Record<string, { readonly src: string; readonly swatch: string }>>>((byOption, entry) => {
+    const id = optionIds.get(entry.option) ?? entry.option;
+    const src = picturePath(ctx, entry.image);
+    const bySurface = Object.fromEntries(entry.surfaces.map((name) => [surfaces.find((surface) => surface.name === name)?.id ?? NO_SURFACE, { src, swatch: src }]));
+    return { ...byOption, [id]: { ...(byOption[id] ?? {}), ...bySurface } };
+  }, {});
+  const swatches = names.map((name) => provedImage(ctx, name));
+  const jobs = unique([...swatches.flatMap((image) => (image === null ? [] : [image])), ...materials.map((entry) => entry.image)]).map((image) => pictureJob(ctx, image));
   return {
-    colours: images.map(({ option, image }) => ({
-      id: slugify(option.name),
-      name: option.name,
-      swatch: image === null ? null : picturePath(ctx, image),
-      status: "documented" as const,
-      ...(ctx.site.optionsGroup === undefined ? {} : { group: ctx.site.optionsGroup }),
-    })),
+    colours: names.map((name, index) => {
+      const code = byName ? null : (printed.find((option) => option.name === name)?.code ?? null);
+      const image = swatches[index] ?? null;
+      return {
+        id: slugify(name),
+        name,
+        swatch: image === null ? null : picturePath(ctx, image),
+        status: "documented" as const,
+        ...(code === null ? {} : { note: { el: code, en: code } }),
+        ...(ctx.site.optionsGroup === undefined ? {} : { group: ctx.site.optionsGroup }),
+      };
+    }),
     surfaces: surfaces.map((surface) => ({
       id: surface.id,
       name: surface.label ?? surface.name,
@@ -166,7 +224,7 @@ export function mapRange(ctx: Context): RangeParts {
     })),
     formats,
     material,
-    thickness: unique(rows.map(([, row]) => row.thickness).filter((value): value is number => value !== null)),
+    thickness: [...unique(rows.map(([, row]) => row.thickness).filter((value): value is number => value !== null))],
     jobs,
   };
 }
@@ -197,28 +255,34 @@ export function sizeFact(ctx: Context): readonly SiteCollection["keyFacts"][numb
 const joined = (names: readonly string[], and: string): string =>
   names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} ${and} ${names[names.length - 1]}`;
 
+const DECOR_LINES = { one: { el: "Διακοσμητικό", en: "Decorative element" }, other: { el: "Διακοσμητικά", en: "Decorative elements" } } as const;
+
 /**
  * The decors as the source prints them: decors printed with one shared size line, colours and surface are one line, and
- * the line says which decors share them, never which takes which. A decor with codes would be a product: not mapped yet.
+ * the line says which decors share them, never which takes which. A decor printed with codes is a product of the
+ * collection (decor-products.ts), which the sidecar's decorProducts declares; without it the digest stops.
  */
 export function decorFacts(ctx: Context): readonly Words[] {
+  if (ctx.site.decorProducts !== undefined) return [];
   const { decors } = ctx.collected.collection;
   decors.forEach((decor, index) => {
     if (Object.keys(decor.codes).length > 0 || (decor.code ?? null) !== null) {
-      refuse(ctx.files.collected, `collection.decors[${index}].codes`, "decors with codes are not mapped yet; they would be products of the collection");
+      refuse(ctx.files.collected, `collection.decors[${index}].codes`, "a decor printed with codes is a product of the collection: give decorProducts in data/site.json");
     }
   });
+  const words = ctx.site.decorLines ?? DECOR_LINES;
   const groups = decors.reduce<readonly { readonly key: string; readonly names: readonly string[]; readonly decor: (typeof decors)[number] }[]>((list, decor) => {
-    const key = JSON.stringify([decor.size, decor.thickness ?? null, decor.colours, decor.surface ?? null]);
+    const key = JSON.stringify([decor.size, decor.thickness ?? null, decor.realSize ?? null, decor.colours, decor.surface ?? null]);
     const found = list.find((group) => group.key === key);
     return found === undefined ? [...list, { key, names: [decor.name], decor }] : list.map((group) => (group === found ? { ...group, names: [...group.names, decor.name] } : group));
   }, []);
   return groups.map(({ names, decor }) => {
     const colours = decor.colours.length === 0 ? null : { count: decor.colours.length, names: decor.colours.join(", ") };
     const surface = decor.surface ?? null;
-    const el = [decor.size, decor.thickness ?? null, colours && `σε ${colours.count} ${colours.count === 1 ? "χρώμα" : "χρώματα"} (${colours.names})`, surface && greek(ctx, surface)];
-    const en = [decor.size, decor.thickness ?? null, colours && `in ${colours.count} ${colours.count === 1 ? "colour" : "colours"} (${colours.names})`, surface];
-    const lead = plural(names.length, { el: "Διακοσμητικό", en: "Decorative element" }, { el: "Διακοσμητικά", en: "Decorative elements" });
+    const real = decor.realSize ?? null;
+    const el = [decor.size, decor.thickness ?? null, real && `πραγματικό μέγεθος ${real}`, colours && `σε ${colours.count} ${colours.count === 1 ? "χρώμα" : "χρώματα"} (${colours.names})`, surface && greek(ctx, surface)];
+    const en = [decor.size, decor.thickness ?? null, real && `real size ${real}`, colours && `in ${colours.count} ${colours.count === 1 ? "colour" : "colours"} (${colours.names})`, surface];
+    const lead = plural(names.length, words.one, words.other);
     const line = (head: string, list: string, parts: readonly (string | null)[]): string => {
       const shown = parts.filter((part): part is string => part !== null && part !== "");
       return shown.length === 0 ? `${head} ${list}.` : `${head} ${list}: ${shown.join(", ")}.`;

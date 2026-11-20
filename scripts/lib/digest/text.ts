@@ -23,15 +23,31 @@ function normalised(text: string): string {
 
 /** Everything collected.json prints that a measure in the copy may repeat, normalised once. */
 export function printedText(ctx: Context): string {
-  const { collection } = ctx.collected;
+  const { collection, products } = ctx.collected;
   const parts = [
     ...collection.sizes.flatMap((size) => [size.size, size.thickness ?? "", size.realSize ?? ""]),
-    ...collection.decors.flatMap((decor) => [decor.size ?? "", decor.thickness ?? ""]),
+    ...collection.decors.flatMap((decor) => [decor.size ?? "", decor.thickness ?? "", decor.realSize ?? ""]),
     ...[...collection.intro, ...collection.features].map((text) => text.text),
     ...collection.images.map((image) => image.caption ?? ""),
     ...collection.surfaces.map((surface) => surface.description ?? ""),
+    ...collection.technical.flatMap((row) => Object.values(row).filter((value): value is string => typeof value === "string")),
+    ...products.flatMap((product) => [product.name, product.type, product.description ?? "", ...product.specs.map((spec) => spec.value)]),
   ];
   return normalised(parts.join("|"));
+}
+
+const SENTENCE = /[^.!?]+[.!?]*/g;
+
+/** A text's sentences, trimmed, each with its closing mark. */
+export function sentences(text: string): readonly string[] {
+  return (text.match(SENTENCE) ?? []).map((sentence) => sentence.trim()).filter((sentence) => sentence !== "");
+}
+
+/** The first sentence of `selection` that `printed` does not print whole (spaces as they may be), or null when it prints them all. */
+export function unprintedSentence(selection: string, printed: string): string | null {
+  const squash = (text: string): string => text.replace(/\s+/g, " ").trim();
+  const source = squash(printed);
+  return sentences(selection).find((sentence) => !source.includes(squash(sentence))) ?? null;
 }
 
 /** Stops on prestige wording or on a measure collected.json does not print. */

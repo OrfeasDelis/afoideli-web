@@ -11,6 +11,13 @@ export interface TaxonomyCategory {
   readonly subs: readonly { readonly id: string }[];
 }
 
+/** A field of a family, as scraping/schemas/categories.json lists it: a product's printed label lands on one. */
+export interface FamilyField {
+  readonly key: string;
+  readonly el: string;
+  readonly en: string;
+}
+
 export interface DigestInput {
   /** The collection folder, relative to the repository and written with forward slashes: scraping/<BRAND>/<COLLECTION>. */
   readonly folder: string;
@@ -20,6 +27,10 @@ export interface DigestInput {
   readonly site: SiteSidecar;
   readonly brand: BrandSidecar;
   readonly taxonomy: readonly TaxonomyCategory[];
+  /** Each family's fields, by category id (scraping/schemas/categories.json). */
+  readonly families: Readonly<Record<string, readonly FamilyField[]>>;
+  /** The extracted text of each collected document that has one, by its textFile path: what a correction may cite. */
+  readonly documentTexts: Readonly<Record<string, string>>;
 }
 
 export interface Context {
@@ -70,10 +81,22 @@ export function picturePath(ctx: Context, file: string, folder: string = ctx.sho
   return `/media/${ctx.brand.slug}/${folder}/${slugify(baseName(file))}.webp`;
 }
 
-/** A photograph collected.json lists, by its file; the digest stops, naming the sidecar's field, on any other. */
+/** Every photograph collected.json lists: the collection's, then each product's. */
+export function allImages(ctx: Context): readonly CollectedImageEntry[] {
+  return [...ctx.collected.collection.images, ...ctx.collected.products.flatMap((product) => product.images)];
+}
+
+/** A photograph collected.json lists (the collection's or a product's), by its file; the digest stops, naming the sidecar's field, on any other. */
 export function collectedImage(ctx: Context, file: string, field: string): CollectedImageEntry {
-  const found = ctx.collected.collection.images.find((image) => image.file === file);
+  const found = allImages(ctx).find((image) => image.file === file);
   return found ?? refuse(ctx.files.site, field, `"${file}" is not an image of collected.json`);
+}
+
+/** Every image file collected.json names: its photographs and the swatches of its options. */
+export function isCollectedFile(ctx: Context, file: string): boolean {
+  const { collection } = ctx.collected;
+  const swatches = [...collection.colours, ...collection.finishes, ...collection.surfaces].map((option) => option.swatch);
+  return allImages(ctx).some((image) => image.file === file) || swatches.includes(file);
 }
 
 /** A list for a message: the names, or «none». */

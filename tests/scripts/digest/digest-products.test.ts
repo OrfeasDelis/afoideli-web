@@ -9,13 +9,13 @@ const FOLDER = "scraping/TAP-TEST/RIVO";
 const family = (collected: unknown = FAMILY_COLLECTED, site: unknown = FAMILY_SIDECAR) => digestCollection(input(collected, site, FAMILY_BRAND_SIDECAR, FOLDER));
 
 describe("a product family", () => {
-  it("takes the finishes as the collection's options, the designer as a key fact, the catalogue as a request", () => {
+  it("takes the finishes as the collection's options with their printed codes, the designer as a key fact, the catalogue as a request", () => {
     const { collection } = family();
 
     expect(() => CollectionSchema.parse(collection)).not.toThrow();
     expect(collection.colours).toEqual([
-      { id: "chrome", name: "Chrome", swatch: "/media/tap-test/rivo/swatch-chrome.webp", status: "documented" },
-      { id: "matt-black", name: "Matt Black", swatch: null, status: "documented" },
+      { id: "chrome", name: "Chrome", swatch: "/media/tap-test/rivo/swatch-chrome.webp", status: "documented", note: { el: "CR", en: "CR" } },
+      { id: "matt-black", name: "Matt Black", swatch: null, status: "documented", note: { el: "NO", en: "NO" } },
     ]);
     expect(collection.keyFacts).toEqual([{ label: { el: "Σχεδιαστής", en: "Designer" }, value: "Studio Test" }]);
     expect(collection.downloads).toEqual([{ label: { el: "Κατάλογος", en: "Catalogue" }, type: "PDF", sizeBytes: null, languages: [], source: "Tap Test", status: "request", file: null }]);
@@ -50,7 +50,10 @@ describe("a product family", () => {
       { src: "/media/tap-test/tap-test-rivo-rv-100/rv100.webp", width: 1500, height: 1500, alt: { el: "Rivo basin mixer, μπαταρία νιπτήρα", en: "Rivo basin mixer, basin mixer" }, rights: "review" },
     ]);
     expect(mixer?.downloads).toEqual([{ label: { el: "Τεχνικό φύλλο", en: "Data sheet" }, type: "PDF", sizeBytes: null, languages: [], source: "Tap Test", status: "request", file: null }]);
-    expect(mixer?.unknown).toEqual(["1 printed value has no label and is not shown: XX12"]);
+    expect(mixer?.unknown).toEqual([
+      "1 printed value has no label and is not shown: XX12",
+      "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.",
+    ]);
     expect(spout?.summary).toEqual({ el: "[PLACEHOLDER] Περιγραφή προϊόντος", en: "[PLACEHOLDER] Product description" });
     expect(spout?.media.card).toMatchObject({ src: null, width: null, height: null });
   });
