@@ -29,7 +29,40 @@ export type OptionsMode = "colours" | "surfaces" | "finishes";
 /** The collected list that becomes the record's options: the sidecar's choice, else finishes for a product family. */
 export function optionsMode(ctx: Context): OptionsMode {
   const { collection } = ctx.collected;
+  if (ctx.site.options === undefined && ctx.site.printedFinishes !== undefined) return "finishes";
   return ctx.site.options ?? (collection.colours.length === 0 && collection.finishes.length > 0 ? "finishes" : "colours");
+}
+
+type CollectedDocument = Collected["collection"]["documents"][number];
+
+/** The collected document the sidecar's printedFinishes names, with its extracted text; null when it names none. */
+export function printedFinishesDocument(ctx: Context): { readonly document: CollectedDocument; readonly text: string } | null {
+  const printed = ctx.site.printedFinishes;
+  if (printed === undefined) return null;
+  const { collection, products } = ctx.collected;
+  const documents = [...collection.documents, ...products.flatMap((product) => product.documents)];
+  const document = documents.find((candidate) => candidate.file === printed.document);
+  const text = typeof document?.textFile === "string" ? ctx.input.documentTexts[document.textFile] : undefined;
+  if (document === undefined || text === undefined) refuse(ctx.files.site, "printedFinishes.document", `"${printed.document}" is not a collected document with extracted text`);
+  return { document, text };
+}
+
+const squashed = (value: string): string => value.replace(/\s+/g, " ").trim();
+const escaped = (value: string): string => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/** The sidecar's printed finishes as options, each name and code checked against the document's text. */
+function documentFinishes(ctx: Context): readonly PrintedOption[] {
+  const printed = ctx.site.printedFinishes;
+  if (ctx.collected.collection.finishes.length > 0) refuse(ctx.files.site, "printedFinishes", "collected.json prints the finishes already");
+  const found = printedFinishesDocument(ctx);
+  if (printed === undefined || found === null) return [];
+  const text = squashed(found.text);
+  return printed.finishes.map((finish, index) => {
+    const field = `printedFinishes.finishes[${index}]`;
+    if (!text.includes(squashed(finish.name))) refuse(ctx.files.site, field, `"${finish.name}" is not printed in ${printed.document}`);
+    if (!new RegExp(`(^|[^A-Za-z0-9])${escaped(finish.code)}([^A-Za-z0-9]|$)`).test(text)) refuse(ctx.files.site, field, `"${finish.code}" is not printed in ${printed.document}`);
+    return { name: finish.name, swatch: null, code: finish.code, surface: null, field };
+  });
 }
 
 /** An option as collected.json prints it, with the surface it is printed in when colours are printed per surface. */
@@ -51,6 +84,10 @@ function codeKeyPattern(codeKey: string): RegExp {
 /** The collected entries of the options' list, each read into its colour and its surface when colours are printed per surface. */
 function printedOptions(ctx: Context, mode: OptionsMode): readonly PrintedOption[] {
   const { collection } = ctx.collected;
+  if (ctx.site.printedFinishes !== undefined) {
+    if (mode !== "finishes") refuse(ctx.files.site, "printedFinishes", `the options are the ${mode}, not the finishes`);
+    return documentFinishes(ctx);
+  }
   const list = mode === "surfaces" ? collection.surfaces : mode === "finishes" ? collection.finishes : collection.colours;
   const at = mode === "surfaces" ? "collection.surfaces" : mode === "finishes" ? "collection.finishes" : "collection.colours";
   return list.map((entry, index) => {

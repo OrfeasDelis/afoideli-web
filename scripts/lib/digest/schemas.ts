@@ -218,6 +218,18 @@ export const SiteSidecarSchema = z.strictObject({
   name: z.strictObject({ use: NonEmpty, note: NonEmpty }).optional(),
   /** Which collected list is the record's options: its colours (with its surfaces), its surfaces alone, or its finishes. */
   options: z.enum(["colours", "surfaces", "finishes"]).optional(),
+  /**
+   * Finishes a collected document prints and the page does not (Aurelia's photographic catalogue): each printed code and
+   * name, the document (one of collected.json's, with its extracted text, which must print both) and the page they are
+   * on. They are the collection's finishes; no picture is tied to them. Refused beside finishes collected.json prints.
+   */
+  printedFinishes: z
+    .strictObject({
+      document: NonEmpty,
+      page: NonEmpty,
+      finishes: z.array(z.strictObject({ code: NonEmpty, name: NonEmpty })).min(1, { error: "names at least one finish" }),
+    })
+    .optional(),
   /** Each collected colour is one colour in one surface, named by that surface's codeKey («White Matt»): the record's colours are the names it wraps. */
   coloursBySurface: z.boolean().default(false),
   /** What the source calls the options when it is not the family's word («Υφές» for textures): each option's group. */

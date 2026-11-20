@@ -114,6 +114,43 @@ describe("a product family", () => {
     expect(() => family(FAMILY_COLLECTED, confirm({ date: "20 November" }))).toThrow(/date/);
   });
 
+  describe("finishes printed in a collected document, not on the page", () => {
+    const TEXT = "Finishes  CR          NO\nchrome   matt black\n";
+    const collected = edited(FAMILY_COLLECTED, (copy) => {
+      copy.collection.finishes = [];
+      Object.assign(copy.products[0]?.documents[0] ?? {}, { textFile: "documents/text/rv100-sheet.txt" });
+    });
+    const printed = (finishes: readonly object[], document = "documents/rv100-sheet.pdf") =>
+      edited(FAMILY_SIDECAR, (copy) => Object.assign(copy, { optionImages: [], printedFinishes: { document, page: "PDF page 1", finishes } }));
+    const digest = (site: unknown) => digestCollection(input(collected, site, FAMILY_BRAND_SIDECAR, FOLDER, { "documents/text/rv100-sheet.txt": TEXT }));
+
+    it("become the collection's options, named and coded as the document prints them, the document's page as their source", () => {
+      const { collection } = digest(printed([{ code: "CR", name: "chrome" }, { code: "NO", name: "matt black" }]));
+
+      expect(() => CollectionSchema.parse(collection)).not.toThrow();
+      expect(collection.colours).toEqual([
+        { id: "chrome", name: "chrome", swatch: null, status: "documented", note: { el: "CR", en: "CR" } },
+        { id: "matt-black", name: "matt black", swatch: null, status: "documented", note: { el: "NO", en: "NO" } },
+      ]);
+      expect(collection.sources).toContainEqual({ label: "Tap Test, Data sheet (PDF): finishes", file: `${FOLDER}/documents/rv100-sheet.pdf`, page: "PDF page 1", retrieved: "2026-11-15" });
+    });
+
+    it.each([
+      ["a finish the document does not print", printed([{ code: "CR", name: "polished chrome" }]), /site\.json: printedFinishes\.finishes\[0\]: "polished chrome" is not printed in documents\/rv100-sheet\.pdf/],
+      ["a code the document does not print", printed([{ code: "XX", name: "chrome" }]), /site\.json: printedFinishes\.finishes\[0\]: "XX" is not printed in documents\/rv100-sheet\.pdf/],
+      ["a document that is not collected, or has no text", printed([{ code: "CR", name: "chrome" }], "documents/other.pdf"), /site\.json: printedFinishes\.document: "documents\/other\.pdf" is not a collected document with extracted text/],
+    ])("refuse %s", (_, site, message) => {
+      expect(() => digest(site)).toThrow(message);
+    });
+
+    it("refuse a list beside the finishes collected.json prints", () => {
+      const site = printed([{ code: "CR", name: "chrome" }]);
+      expect(() => digestCollection(input(FAMILY_COLLECTED, site, FAMILY_BRAND_SIDECAR, FOLDER, { "documents/text/rv100-sheet.txt": TEXT }))).toThrow(
+        /site\.json: printedFinishes: collected\.json prints the finishes already/,
+      );
+    });
+  });
+
   it("refuses a product type with no Greek, naming it", () => {
     const glossary = Object.fromEntries(Object.entries(FAMILY_SIDECAR.glossary).filter(([english]) => english !== "Spout"));
 

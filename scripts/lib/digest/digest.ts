@@ -12,7 +12,7 @@ import { checkLeftOut } from "./leftout.ts";
 import { mapMedia, uniqueJobs, type PictureJob } from "./media.ts";
 import { relativePaths } from "./paths.ts";
 import { mapProducts, requestDownload } from "./products.ts";
-import { decorFacts, mapApplications, mapRange, sizeFact } from "./range.ts";
+import { decorFacts, mapApplications, mapRange, printedFinishesDocument, sizeFact } from "./range.ts";
 import { refuse } from "./schemas.ts";
 import { mapTechnical } from "./technical.ts";
 import { checkCopy, checkIntro, checkWords, printedText, typeset } from "./text.ts";
@@ -81,6 +81,12 @@ function pagesRead(ctx: Context): ReadonlyMap<string, readonly number[]> {
 const isWeb = (address: string | null | undefined): address is string => /^https?:\/\//.test(address ?? "");
 const extensionOf = (address: string): string => /\.([a-z0-9]+)$/i.exec(address)?.[1]?.toUpperCase() ?? "";
 
+/** « (PDF)» for a document whose address ends in a file extension, else nothing. */
+function documentExtension(document: { readonly file?: string | null; readonly url?: string | null }): string {
+  const extension = extensionOf((document.file ?? document.url ?? "").split(/[?#]/)[0] ?? "");
+  return extension === "" ? "" : ` (${extension})`;
+}
+
 /** The collection's sources: each collected document with the pages read, and the collection's web page. */
 function collectionSources(ctx: Context): readonly Source[] {
   const { collected } = ctx;
@@ -100,7 +106,20 @@ function collectionSources(ctx: Context): readonly Source[] {
   });
   const page = collected.collection.pageUrl;
   const web: readonly Source[] = isWeb(page) ? [{ label: `${collected.brand.name}, website`, file: null, url: page, retrieved: collected.retrieved }] : [];
-  const sources = [...documents, ...web];
+  const finishes = printedFinishesDocument(ctx);
+  const finishSource: readonly Source[] =
+    finishes === null || ctx.site.printedFinishes === undefined
+      ? []
+      : [
+          {
+            label: `${collected.brand.name}, ${finishes.document.title}${documentExtension(finishes.document)}: finishes`,
+            file: documentPath(ctx, ctx.site.printedFinishes.document),
+            ...(isWeb(finishes.document.url) ? { url: finishes.document.url } : {}),
+            page: ctx.site.printedFinishes.page,
+            retrieved: collected.retrieved,
+          },
+        ];
+  const sources = [...documents, ...web, ...finishSource];
   return sources.length > 0 ? sources : refuse(ctx.files.collected, "collection.documents", "the collection names no source document and no web page");
 }
 
