@@ -189,7 +189,7 @@
   overflow-wrap: break-word;
 }
 .fb-brand-section {
-  padding-bottom: var(--s-section);
+  padding-bottom: 0;
 }
 @media (max-width: 1050px) {
   .fb-brand-hero__heading,
@@ -203,25 +203,66 @@
   }
 }
 
-/* ---------- Section heading ---------- */
-.fb-section-heading__link {
-  justify-self: end;
+/* ---------- Section heading: the collection page's head row (A-12) ----------
+   One hairline row under an ink rule: the kicker and the heading at the card step on its left, the note or the link on its
+   right, as .fb-collection-section__head draws it (collection.css). The design's .compact-heading set these headings at
+   the section step (66px at 1440), where the collection and product pages, since round 14, set theirs at 29px. */
+.site-frame .fb-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px var(--gap-tight);
+  margin-bottom: var(--gap-tight);
+  padding-top: 10px;
+  border-top: 1px solid var(--ink);
 }
-.fb-section-heading h2 {
+.site-frame .fb-section-heading > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px var(--gap-tight);
+  min-width: 0;
+}
+.site-frame .fb-section-heading .kicker {
+  margin: 0;
+  color: var(--color-text-secondary);
+}
+.site-frame .fb-section-heading h2 {
+  max-width: none;
+  margin: 0;
+  font-size: var(--t-card);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
   overflow-wrap: break-word;
+}
+.site-frame .fb-section-heading > p {
+  flex: 1 1 22em;
+  max-width: 56ch;
+  margin: 0 0 0 auto;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+.fb-section-heading__link {
+  margin-left: auto;
 }
 
 /* ---------- Showrooms ---------- */
+/* The design's 130px foot under the showroom pair stood on top of the main's step (A-12). */
+.site-frame .fb-showroom-grid {
+  padding-bottom: 0;
+}
 .fb-showroom-grid article {
   min-width: 0;
 }
 .fb-showroom-other {
-  padding-bottom: var(--s-section);
+  padding-bottom: 0;
 }
 
 /* ---------- Contact ---------- */
 .fb-contact-studio {
-  padding-top: var(--s-block);
+  padding-top: 0;
 }
 .fb-contact-studio aside h2 {
   max-width: none;
