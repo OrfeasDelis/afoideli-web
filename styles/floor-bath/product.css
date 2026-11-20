@@ -43,12 +43,16 @@
 .fb-product-title .kicker {
   color: var(--color-text-secondary);
 }
+/* The brand and collection are links, underlined as on the collection page's head (A-19): never told from the words beside
+   them by colour alone. */
 .fb-product-title .kicker a {
   color: var(--ink);
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 .fb-product-title .kicker a:hover {
-  text-decoration: underline;
+  color: var(--muted);
 }
 .site-frame .fb-product-title h1 {
   font-size: var(--fb-p-name);
