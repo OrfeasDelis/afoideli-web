@@ -284,6 +284,53 @@
         "heading": "DIN",
         "value": "value"
       }
+    ],
+    "blanks": [
+      {
+        "label": "DCOF",
+        "column": "Value required",
+        "note": "The catalogue's Technical features table (page 88) prints this row's «Value required / Valore prescritto» cell empty."
+      },
+      {
+        "label": "BS 7976-2",
+        "column": "Value required",
+        "note": "The catalogue's Technical features table (page 88) prints this row's «Value required / Valore prescritto» cell empty."
+      },
+      {
+        "label": "VOC Emission",
+        "column": "Value required",
+        "note": "The catalogue's Technical features table (page 88) prints this row's «Value required / Valore prescritto» cell empty."
+      },
+      {
+        "label": "Declaration of Contents",
+        "column": "Value required",
+        "note": "The catalogue's Technical features table (page 88) prints this row's «Value required / Valore prescritto» cell empty."
+      },
+      {
+        "label": "EPD",
+        "column": "Value required",
+        "note": "The catalogue's Technical features table (page 88) prints this row's «Value required / Valore prescritto» cell empty."
+      },
+      {
+        "label": "SDS",
+        "column": "Value required",
+        "note": "The catalogue's Technical features table (page 88) prints this row's «Value required / Valore prescritto» cell empty."
+      },
+      {
+        "label": "Red List Building Materials",
+        "column": "Value required",
+        "note": "The catalogue's Technical features table (page 88) prints this row's «Value required / Valore prescritto» cell empty."
+      },
+      {
+        "label": "BPD3",
+        "column": "Value required",
+        "note": "The catalogue's Technical features table (page 88) prints this row's «Value required / Valore prescritto» cell empty."
+      },
+      {
+        "label": "HPD",
+        "column": "Value required",
+        "note": "The catalogue's Technical features table (page 88) prints this row's «Value required / Valore prescritto» cell empty."
+      }
     ]
   },
   "leftOut": {

@@ -101,6 +101,23 @@ function valueOf(ctx: Context, value: string): TechRow["values"][number] {
   return own === undefined ? typeset({ el: value, en: value }).el : textValue(typeset({ el: own, en: value }));
 }
 
+/** The cells the source prints blank, kept blank (""): each must be a cell of the table that holds no value. */
+function withBlanks(ctx: Context, rows: readonly TechRow[]): TechRow[] {
+  const map = ctx.site.technical;
+  const headings = map?.columns.map((column) => column.heading) ?? [];
+  return (map?.blanks ?? []).reduce<TechRow[]>((table, blank, at) => {
+    const field = `technical.blanks[${at}]`;
+    const column = headings.indexOf(blank.column);
+    if (column === -1) refuse(ctx.files.site, `${field}.column`, `"${blank.column}" is not a column (${listed(headings)})`);
+    const label = typeset({ el: blank.label, en: blank.label }).en;
+    const found = table.filter((row) => row.label.en === label);
+    if (found.length === 0) refuse(ctx.files.site, field, `no row "${blank.label}" matches`);
+    const held = found.map((row) => row.values[column]).find((value) => value !== null && value !== undefined);
+    if (held !== undefined) refuse(ctx.files.site, field, `"${blank.label}" holds "${typeof held === "string" ? held : held.en}" in "${blank.column}"`);
+    return table.map((row) => (row.label.en === label ? { ...row, values: row.values.map((value, index) => (index === column ? "" : value)) } : row));
+  }, [...rows]);
+}
+
 export function mapTechnical(ctx: Context): TechTable | undefined {
   const { technical } = ctx.collected.collection;
   const map = ctx.site.technical;
@@ -126,5 +143,5 @@ export function mapTechnical(ctx: Context): TechTable | undefined {
       ...(span ? { span: true } : {}),
     };
   });
-  return { columns: map.columns.map((column) => column.heading), source: typeset(map.source), rows: tableRows };
+  return { columns: map.columns.map((column) => column.heading), source: typeset(map.source), rows: withBlanks(ctx, tableRows) };
 }

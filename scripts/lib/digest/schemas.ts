@@ -149,6 +149,11 @@ const TechnicalMap = z.strictObject({
     .default([]),
   /** Rows the record does not show, with the reason. */
   leaveOut: z.array(z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), note: NonEmpty })).default([]),
+  /**
+   * Cells the source prints blank, by row label and column heading, with where it prints them so: kept blank (""), not
+   * unknown (null), which is a cell no one has read.
+   */
+  blanks: z.array(z.strictObject({ label: NonEmpty, column: NonEmpty, note: NonEmpty })).default([]),
 });
 
 /** Decors printed with codes: one product of the collection per value of the decor rows' key `by` (a family of decors). */

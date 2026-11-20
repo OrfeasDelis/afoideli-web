@@ -161,7 +161,8 @@ export const TechTable = z.strictObject({
     z.strictObject({
       label: Localized,
       norm: z.string().nullable(),
-      values: z.array(Text.nullable()),
+      /** Each column's value: as printed; "" where the source prints the cell blank (shown empty); null where no one has read it (unknown). */
+      values: z.array(z.union([Text, z.literal("")]).nullable()),
       span: z.boolean().optional(),
     }),
   ),

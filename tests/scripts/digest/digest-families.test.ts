@@ -202,6 +202,27 @@ describe("a technical table", () => {
     expect(() => tile(TECH_COLLECTED, site, TECH_TEXTS)).toThrow(message);
   });
 
+  it("keeps a cell the source prints blank as blank, and leaves a cell no one read unknown (null)", () => {
+    const site = edited(TECH_SIDECAR, (s) =>
+      Object.assign((s as unknown as { technical: object }).technical, { blanks: [{ label: "DCOF", column: "6 mm", note: "The sheet prints the 6 mm cell of DCOF empty (page 11)." }] }),
+    );
+    const rows = tile(TECH_COLLECTED, site, TECH_TEXTS).collection.technical?.rows ?? [];
+
+    expect(rows.find((row) => row.label.en === "DCOF")?.values).toEqual(["", "> 0,42"]);
+    expect(technical()?.rows.find((row) => row.label.en === "DCOF")?.values).toEqual([null, "> 0,42"]);
+    expect(() => CollectionSchema.parse(tile(TECH_COLLECTED, site, TECH_TEXTS).collection)).not.toThrow();
+  });
+
+  it.each([
+    ["a blank cell of a row the table does not hold", { label: "Slip", column: "6 mm" }, /site\.json: technical\.blanks\[0\]: no row "Slip" matches/],
+    ["a blank cell of a column the table does not have", { label: "DCOF", column: "12 mm" }, /site\.json: technical\.blanks\[0\]\.column: "12 mm" is not a column \(6 mm, 9 mm\)/],
+    ["a blank cell that holds a value", { label: "DCOF", column: "9 mm" }, /site\.json: technical\.blanks\[0\]: "DCOF" holds "> 0,42" in "9 mm"/],
+  ])("refuses %s", (_, blank, message) => {
+    const site = edited(TECH_SIDECAR, (s) => Object.assign((s as unknown as { technical: object }).technical, { blanks: [{ ...blank, note: "Printed empty." }] }));
+
+    expect(() => tile(TECH_COLLECTED, site, TECH_TEXTS)).toThrow(message);
+  });
+
   it("refuses two values for one cell", () => {
     const twice = edited(TECH_COLLECTED, (c) => (c.collection.technical as object[]).push({ sheet: "6 mm", label: "Water absorption", norm: null, value: "0,1%" }));
 
