@@ -184,8 +184,19 @@ const ProductItem = z.strictObject({
   slug: Slug.optional(),
   /** The photograph its card shows, one of its own. */
   card: NonEmpty.optional(),
-  /** A printed code the collector read short or wrong: not shown, and the reason goes to the product's unknown. */
-  code: z.strictObject({ leaveOut: NonEmpty }).optional(),
+  /**
+   * A printed code the collector read short or wrong: not shown, and the reason goes to the product's unknown; or a code
+   * the owner confirmed against the printed sheet (S-05): shown in place of the collected one, the sheet (one of the
+   * product's printed files), its page and the confirmation's date cited in the record's sources.
+   */
+  code: z
+    .union([
+      z.strictObject({ leaveOut: NonEmpty }),
+      z.strictObject({
+        confirmed: z.strictObject({ code: NonEmpty, document: NonEmpty, page: NonEmpty, date: z.iso.date({ error: "must be a date written YYYY-MM-DD" }) }),
+      }),
+    ])
+    .optional(),
   /** Printed labels this product does not show (the reason is in notes). */
   leaveOut: z.array(NonEmpty).default([]),
   unknown: z.array(NonEmpty).default([]),

@@ -88,6 +88,32 @@ describe("a product family", () => {
     expect(() => family(FAMILY_COLLECTED, stray)).toThrow(/site\.json: products\.uses\["Bath mixer"\]: no product of collected\.json prints the type "Bath mixer"/);
   });
 
+  it("shows a code the owner confirmed against the printed sheet, citing the sheet's page and the confirmation's date (S-05)", () => {
+    const confirmed = { code: "RV 100/A", document: "documents/rv100-sheet.pdf", page: "1", date: "2026-11-20" };
+    const site = edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { items: { "RV 100": { code: { confirmed } } } }));
+    const [mixer] = family(FAMILY_COLLECTED, site).products;
+
+    expect(() => ProductSchema.parse(mixer)).not.toThrow();
+    expect(mixer?.keyFacts[0]).toEqual({ label: { el: "Κωδικός", en: "Code" }, value: "RV 100/A" });
+    expect(mixer?.sources).toContainEqual({
+      label: "The owner's confirmation of the code RV 100/A against the printed sheet «Data sheet», on 2026-11-20",
+      file: `${FOLDER}/documents/rv100-sheet.pdf`,
+      page: "1",
+    });
+  });
+
+  it("refuses a confirmed code whose sheet is not one of the product's printed files, or whose date is not a date (S-05)", () => {
+    const confirm = (extra: object) =>
+      edited(FAMILY_SIDECAR, (copy) =>
+        Object.assign(copy.products, { items: { "RV 100": { code: { confirmed: { code: "RV 100", document: "documents/rv100-sheet.pdf", page: "1", date: "2026-11-20", ...extra } } } } }),
+      );
+
+    expect(() => family(FAMILY_COLLECTED, confirm({ document: "documents/other.pdf" }))).toThrow(
+      /site\.json: products\.items\["RV 100"\]\.code\.confirmed\.document: "documents\/other\.pdf" is not a printed file of this product \(documents\/rv100-sheet\.pdf\)/,
+    );
+    expect(() => family(FAMILY_COLLECTED, confirm({ date: "20 November" }))).toThrow(/date/);
+  });
+
   it("refuses a product type with no Greek, naming it", () => {
     const glossary = Object.fromEntries(Object.entries(FAMILY_SIDECAR.glossary).filter(([english]) => english !== "Spout"));
 

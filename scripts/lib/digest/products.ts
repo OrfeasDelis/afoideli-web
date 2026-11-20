@@ -12,7 +12,7 @@ import { DOWNLOAD_TYPES } from "../../../lib/content/constants.ts";
 import type { ProductUse } from "../../../lib/content/constants.ts";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside, lowerFirst, nbsp, slugify } from "../scraped/translate.ts";
-import { greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
+import { documentPath, greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
 import { MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { provedImage } from "./range.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
@@ -142,13 +142,32 @@ function usesOf(ctx: Context, product: CollectedProductEntry, item: ItemMatch): 
   return uses;
 }
 
+type Confirmation = Extract<NonNullable<ProductItemSidecar["code"]>, { confirmed: unknown }>["confirmed"];
+
+/** A code the owner confirmed against one of the product's printed files (S-05): the code, and the source that cites it. */
+function confirmedCode(ctx: Context, product: CollectedProductEntry, key: string, confirmed: Confirmation): { readonly code: string; readonly source: Source } {
+  const files = product.documents.flatMap((document) => (document.file == null ? [] : [document.file]));
+  const sheet = product.documents.find((document) => document.file === confirmed.document);
+  if (sheet === undefined) refuse(ctx.files.site, `products.items["${key}"].code.confirmed.document`, `"${confirmed.document}" is not a printed file of this product (${listed(files)})`);
+  return {
+    code: confirmed.code,
+    source: {
+      label: `The owner's confirmation of the code ${confirmed.code} against the printed sheet «${sheet.title}», on ${confirmed.date}`,
+      file: documentPath(ctx, confirmed.document),
+      page: confirmed.page,
+    },
+  };
+}
+
 function mapProduct(ctx: Context, product: CollectedProductEntry, index: number, sources: readonly Source[]): { readonly record: SiteProduct; readonly jobs: readonly PictureJob[] } {
   const field = `products[${index}]`;
   const products = ctx.site.products ?? refuse(ctx.files.site, "products", "give products.imageMode");
   const item = itemOf(ctx, product);
-  const codeLeftOut = item.item?.code?.leaveOut;
+  const codeEntry = item.item?.code;
+  const codeLeftOut = codeEntry !== undefined && "leaveOut" in codeEntry ? codeEntry.leaveOut : undefined;
   if (codeLeftOut !== undefined && product.code == null) refuse(ctx.files.site, `products.items["${item.key}"].code`, "this product prints no code");
-  const code = codeLeftOut === undefined ? (product.code ?? null) : null;
+  const confirmation = codeEntry !== undefined && "confirmed" in codeEntry ? confirmedCode(ctx, product, item.key, codeEntry.confirmed) : null;
+  const code = confirmation?.code ?? (codeLeftOut === undefined ? (product.code ?? null) : null);
   const slug = `${products.slugPrefix ?? ctx.site.slug}-${item.item?.slug ?? slugify(code ?? product.name)}`;
   const typeEn = item.item?.type ?? product.type;
   if (!product.type.includes(typeEn)) refuse(ctx.files.site, `products.items["${item.key}"].type`, `"${typeEn}" is not in the printed type "${product.type}"`);
@@ -177,7 +196,10 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     id: slug,
     slug,
     status: ctx.brand.status,
-    sources: isWeb(product.pageUrl) ? [{ label: `${ctx.collected.brand.name}, website`, file: null, url: product.pageUrl, retrieved: ctx.collected.retrieved }] : [...sources],
+    sources: [
+      ...(isWeb(product.pageUrl) ? [{ label: `${ctx.collected.brand.name}, website`, file: null, url: product.pageUrl, retrieved: ctx.collected.retrieved }] : sources),
+      ...(confirmation === null ? [] : [confirmation.source]),
+    ],
     ...(unknown.length === 0 ? {} : { unknown }),
     ...(flags.length === 0 ? {} : { flags: [...flags] }),
     name: product.name,
