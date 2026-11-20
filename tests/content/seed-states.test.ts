@@ -246,7 +246,8 @@ describe("through the data layer", () => {
       showroom: api.getShowroom,
     };
     for (const locale of LOCALES) {
-      expect((await api.getSite(locale)).navigation.header).toHaveLength(6);
+      // SITE_PLAN.md 1.2's six, but Moodboard (D-06, round 17).
+      expect((await api.getSite(locale)).navigation.header).toHaveLength(5);
       for (const key of PAGE_KEYS) expect(await api.getPage(locale, key), `${locale} ${key}`).not.toBeNull();
       for (const type of ROUTED_TYPES) {
         for (const slug of await api.listSlugs(type)) expect(await getters[type](locale, slug), `${locale} ${type} ${slug}`).not.toBeNull();

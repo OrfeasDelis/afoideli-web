@@ -46,7 +46,6 @@ const PAGES = [
   "/en/showrooms/kolonaki",
   "/en/contact",
   "/en/credits",
-  "/en/soon",
   // The import of round 17: the eight collections, a product of each that has products, the new brands and families.
   "/en/collections/effe-yoku",
   "/en/collections/tubes-terre",

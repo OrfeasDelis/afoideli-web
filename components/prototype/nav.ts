@@ -1,5 +1,6 @@
 // The clickable prototype's addresses and category navigation (the user's change of plan, DECISIONS.md "Prototype").
-// Only the requested pages exist; every other link leads to one shared page. The prototype's own addresses are kept here
+// A page the site does not have is named by the address "/soon", which every list filters out (isSoon) and no page links
+// to: the shared «not built yet» page it once led to is gone since Moodboard, its last link, left the menu (round 17, D-06). The prototype's own addresses are kept here
 // in their Greek form and given in the page's language by lib/content/routes.ts (round 17: the site is Greek and English,
 // Greek at the root and English under /en), so a link inside an English page stays in English. Every builder takes the
 // page's language; none is assembled anywhere else. Round 17 (R-11): the categories, their labels and their sub-categories

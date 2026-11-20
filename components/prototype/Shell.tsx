@@ -34,7 +34,6 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
     allCollections: nav("allCollections"),
     collections: nav("collections"),
     brands: ds("brands"),
-    moodboard: ds("moodboard"),
     showrooms: ds("showrooms"),
     contact: ds("contact"),
     library: shell("library"),

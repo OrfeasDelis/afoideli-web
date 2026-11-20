@@ -2,7 +2,8 @@
 // the old header's Products panel (nav.ts productsPanelColumns), the library items the old header carried, the two showrooms
 // from the content records, the spaces and the category list. Pure: Shell resolves the words and passes them in, so the
 // arrangement is tested without a page. Nothing here is the design system's demo data, and no count is shown, because the
-// site holds no real number for a category's rows. Every address is in the page's language (round 17).
+// site holds no real number for a category's rows. Every address is in the page's language (round 17). The owner's answer
+// D-06 (round 17): Moodboard is built later, so neither the menu nor the footer links it.
 import type { ProductsPanelGroup } from "@/components/ds/SiteHeader";
 import type { FooterColumn, MenuData, NavLink } from "@/components/floor-bath/types";
 import type { Locale } from "@/lib/content/constants";
@@ -14,7 +15,6 @@ export interface ShellLabels {
   readonly allCollections: string;
   readonly collections: string;
   readonly brands: string;
-  readonly moodboard: string;
   readonly showrooms: string;
   readonly contact: string;
   readonly library: string;
@@ -36,12 +36,11 @@ export interface ShellShowroom {
 
 const link = (href: string, label: string): NavLink => ({ href, label });
 
-/** The library: the collections, the brands, the moodboard, the showrooms' index and the contact page, as the old header listed them. */
+/** The library: the collections, the brands, the showrooms' index and the contact page, as the old header listed them, but Moodboard (D-06). */
 function libraryLinks(labels: ShellLabels, locale: Locale): readonly NavLink[] {
   return [
     link(pageHref("collections", locale), labels.collections),
     link(pageHref("brands", locale), labels.brands),
-    link(pageHref("soon", locale), labels.moodboard),
     link(pageHref("showrooms", locale), labels.showrooms),
     link(pageHref("contact", locale), labels.contact),
   ];
@@ -82,7 +81,7 @@ export function footerColumns(
     { title: labels.products, links: [...categories, link(pageHref("categories", locale), labels.allProducts)] },
     {
       title: labels.library,
-      links: [link(pageHref("collections", locale), labels.allCollections), link(pageHref("brands", locale), labels.brands), link(pageHref("soon", locale), labels.moodboard)],
+      links: [link(pageHref("collections", locale), labels.allCollections), link(pageHref("brands", locale), labels.brands)],
     },
     {
       title: labels.visit,

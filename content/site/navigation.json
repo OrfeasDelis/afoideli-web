@@ -41,16 +41,6 @@
       }
     },
     {
-      "id": "moodboard",
-      "label": {
-        "el": "Moodboard",
-        "en": "Moodboard"
-      },
-      "target": {
-        "page": "moodboard"
-      }
-    },
-    {
       "id": "showrooms",
       "label": {
         "el": "Showrooms",
@@ -114,16 +104,6 @@
           },
           "target": {
             "page": "about"
-          }
-        },
-        {
-          "id": "footer-moodboard",
-          "label": {
-            "el": "Moodboard",
-            "en": "Moodboard"
-          },
-          "target": {
-            "page": "moodboard"
           }
         },
         {
