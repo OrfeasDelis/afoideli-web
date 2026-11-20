@@ -57,28 +57,15 @@ function nav(el: string, en: string, page: string) {
  * word «Προϊόντα», and its company column, titled «Εταιρεία», whose first item is the About page. English is the
  * system's dictionary (Products, Company, Contact) and «Συλλογές» / Collections.
  */
-/** SITE_PLAN.md 1.2's navigation, but Moodboard, which the owner will build later (D-06, round 17). */
+/**
+ * SITE_PLAN.md 1.2's navigation, trimmed to the pages the site serves (round 17): Moodboard is built later (D-06), and the
+ * Products and Company (About) pages do not exist (R-17).
+ */
 const NAVIGATION = {
-  header: [
-    nav("Brands", "Brands", "brands"),
-    nav("Συλλογές", "Collections", "collections"),
-    nav("Προϊόντα", "Products", "products"),
-    nav("Επικοινωνία", "Contact", "contact"),
-    nav("Showrooms", "Showrooms", "showrooms"),
-  ],
+  header: [nav("Brands", "Brands", "brands"), nav("Συλλογές", "Collections", "collections"), nav("Επικοινωνία", "Contact", "contact"), nav("Showrooms", "Showrooms", "showrooms")],
   footer: [
-    {
-      title: { el: "Προϊόντα", en: "Products" },
-      items: [nav("Brands", "Brands", "brands"), nav("Συλλογές", "Collections", "collections"), nav("Προϊόντα", "Products", "products")],
-    },
-    {
-      title: { el: "Εταιρεία", en: "Company" },
-      items: [
-        nav("Εταιρεία", "Company", "about"),
-        nav("Showrooms", "Showrooms", "showrooms"),
-        nav("Επικοινωνία", "Contact", "contact"),
-      ],
-    },
+    { title: { el: "Προϊόντα", en: "Products" }, items: [nav("Brands", "Brands", "brands"), nav("Συλλογές", "Collections", "collections")] },
+    { title: { el: "Εταιρεία", en: "Company" }, items: [nav("Showrooms", "Showrooms", "showrooms"), nav("Επικοινωνία", "Contact", "contact")] },
   ],
 };
 

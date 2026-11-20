@@ -1,7 +1,8 @@
 // Integrity rule 2 (SITE_PLAN.md 2.8): every brand, collection, category, EntityRef, navigation target, related entry
 // and action showroom resolves, and a product's brand equals its collection's. referencesOf is shared with the
-// production gate that fails a published record referencing a hidden one.
-import { ENTITY_FOLDERS } from "../constants.ts";
+// production gate that fails a published record referencing a hidden one. Round 17: a page target resolves to its page
+// record, or, with none, to a page the site serves without one (SERVED_PAGE_KEYS), which no stage hides.
+import { ENTITY_FOLDERS, SERVED_PAGE_KEYS } from "../constants.ts";
 import type { EntityType, PageKey } from "../constants.ts";
 import { problem } from "../problems.ts";
 import type { PathSegment, Problem } from "../problems.ts";
@@ -54,14 +55,16 @@ export function describeTarget(target: ReferenceTarget): string {
 
 export function targetStatus(target: ReferenceTarget, index: ContentIndex): string | null {
   const record = target.type === "page" ? index.pages.get(target.id) : index.entities[target.type].get(target.id);
-  return record ? record.status : null;
+  if (record) return record.status;
+  // A page the site builds from other records is always served: it is as visible as a published record.
+  return target.type === "page" && SERVED_PAGE_KEYS.includes(target.id) ? "published" : null;
 }
 
 function checkTargets(entries: readonly RecordEntry[], index: ContentIndex): Problem[] {
   return entries.flatMap((entry) =>
     referencesOf(entry).flatMap(({ path, target }) => {
       if (targetStatus(target, index) !== null) return [];
-      const where = target.type === "page" ? `pages/${target.id}.json` : `${ENTITY_FOLDERS[target.type]}/${target.id}.json`;
+      const where = target.type === "page" ? `pages/${target.id}.json, and the site has no such page without one` : `${ENTITY_FOLDERS[target.type]}/${target.id}.json`;
       return [problem(entry.file, path, "rule-2", `${describeTarget(target)} does not exist: content/ has no ${where}`)];
     }),
   );

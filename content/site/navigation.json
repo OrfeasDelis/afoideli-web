@@ -21,16 +21,6 @@
       }
     },
     {
-      "id": "products",
-      "label": {
-        "el": "Προϊόντα",
-        "en": "Products"
-      },
-      "target": {
-        "page": "products"
-      }
-    },
-    {
       "id": "contact",
       "label": {
         "el": "Επικοινωνία",
@@ -77,16 +67,6 @@
           "target": {
             "page": "collections"
           }
-        },
-        {
-          "id": "footer-products",
-          "label": {
-            "el": "Προϊόντα",
-            "en": "Products"
-          },
-          "target": {
-            "page": "products"
-          }
         }
       ]
     },
@@ -96,16 +76,6 @@
         "en": "Company"
       },
       "items": [
-        {
-          "id": "footer-about",
-          "label": {
-            "el": "Εταιρεία",
-            "en": "Company"
-          },
-          "target": {
-            "page": "about"
-          }
-        },
         {
           "id": "footer-showrooms",
           "label": {
