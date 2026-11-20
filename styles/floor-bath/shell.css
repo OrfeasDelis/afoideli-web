@@ -133,3 +133,9 @@ html {
     display: contents;
   }
 }
+
+/* The breadcrumb opens on the page's ground under the header's own line (A-25): the design's rule above it drew a second
+   hairline 20px under the first (10px on phones). */
+.site-frame .crumb {
+  border-top: 0;
+}
