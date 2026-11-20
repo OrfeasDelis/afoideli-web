@@ -474,3 +474,15 @@ a.fb-home-brand__cell:focus-visible {
     display: none;
   }
 }
+
+/* ---------- One section step (A-11) ----------
+   Each section stands one --s-section from the one before (the main's own margin between sections, restyle.css); a
+   section that opens on its hairline sets its content one --s-block under it, and none adds padding at its foot. Before
+   this the design's own paddings stood on top of the margin, so the gaps ran 179, 219, 159 and 263px at 1440. The ink
+   band keeps its own --s-section inside it. */
+.site-frame .fb-home-categories,
+.site-frame .fb-home-services,
+.site-frame .fb-home-showrooms {
+  padding-top: var(--s-block);
+  padding-bottom: 0;
+}
