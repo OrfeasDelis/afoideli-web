@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-// Μπαταρίες (round 11, task 2): the collections row holds the collections that have a page (Octo X, Fantini Nostromo); a
-// companion series (Helm) has none, so it has no card and no link to the shared page, and the count follows the cards. Its
-// products stay in the listing below.
+// Μπαταρίες (round 11, task 2): the collections row holds the collections that have a page (Octo X, Fantini Nostromo, and
+// since round 17 every other taps record, Treemme Aurelia); a companion series (Helm) has none, so it has no card and no
+// link to the shared page, and the count follows the cards. Its products stay in the listing below.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -18,8 +18,9 @@ describe("TapsListing", () => {
 
     const row = container.querySelector('section[aria-labelledby="taps-collections"]');
 
-    expect(row?.querySelectorAll("article")).toHaveLength(2);
-    expect(row).toHaveTextContent("2 συλλογές");
+    expect(row?.querySelectorAll("article")).toHaveLength(3);
+    expect(row).toHaveTextContent("3 συλλογές");
+    expect(row?.querySelector('a[href="/collections/treemme-aurelia"]')).not.toBeNull();
     expect(row).not.toHaveTextContent("Helm");
     expect(row).not.toHaveTextContent("Sablier");
   });

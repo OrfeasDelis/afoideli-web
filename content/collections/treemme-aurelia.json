@@ -1,0 +1,113 @@
+{
+  "id": "treemme-aurelia",
+  "slug": "treemme-aurelia",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Rubinetterie Treemme, website",
+      "file": null,
+      "url": "https://www.rubinetterie3m.it/en/design/aurelia",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The 12 finishes are not listed in the page's HTML: the site loads them from its API, which robots.txt disallows, so no finish is shown.",
+    "No product photograph is in the pages' HTML (the Photographic catalog PDFs hold them, not extracted), so every product shows the placeholder.",
+    "The product pages print no description, so each product's summary is the labelled placeholder.",
+    "The product pages print their characteristics as icon values without labels (spare part codes, flow rates such as 5 l/min, cartridge codes); the products do not show them.",
+    "Twelve of the 44 Aurelia products in the site's sitemap were collected.",
+    "Exploded views, 3D, DXF and DWG files are behind a lock on the site and were not downloaded.",
+    "No price, stock or delivery data is shown.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Rubinetterie Treemme, Aurelia collection page (en): the first sentence of its first paragraph, shortened, and the first sentence of its second) and awaits the owner's review."
+  ],
+  "name": "Aurelia",
+  "brand": "treemme",
+  "category": "taps",
+  "sub": "treemme",
+  "summary": {
+    "el": "Μπαταρίες μονής λαβής από ορείχαλκο, σχέδιο του Danilo Fedeli, για νιπτήρα, μπιντέ, μπανιέρα και ντους.",
+    "en": "Single-lever brass mixers designed by Danilo Fedeli, for washbasin, bidet, bath and shower."
+  },
+  "intro": {
+    "el": "Η συλλογή Aurelia, σχεδιασμένη για τη Rubinetterie Treemme από τον Danilo Fedeli, ερμηνεύει ξανά κλασικές μορφές με σύγχρονα σχήματα και αναλογίες. Είναι μια πλήρης συλλογή μπαταριών μονής λαβής, από ορείχαλκο, σε 12 φινιρίσματα.",
+    "en": "The Aurelia collection, designed for Rubinetterie Treemme by Danilo Fedeli, reinterprets classical forms with modern shapes and proportions. Aurelia is a complete collection of single-lever faucets, made of brass and available in 12 finishes."
+  },
+  "facts": [
+    {
+      "el": "Μονής λαβής, από ορείχαλκο",
+      "en": "Single-lever, brass"
+    },
+    {
+      "el": "12 φινιρίσματα",
+      "en": "12 finishes"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Danilo Fedeli"
+    }
+  ],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/treemme/aurelia/aurelia-ambient-02.webp",
+      "width": 911,
+      "height": 1175,
+      "alt": {
+        "el": "Ψηλή μπαταρία νιπτήρα Aurelia σε μαύρο ματ, δίπλα σε λευκό επικαθήμενο νιπτήρα σε καφέ μάρμαρο",
+        "en": "A tall Aurelia washbasin mixer in matt black beside a white countertop basin on brown marble"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/treemme/aurelia/aurelia-ambient-01.webp",
+      "width": 1600,
+      "height": 1034,
+      "alt": {
+        "el": "Μπάνιο με μπαταρίες Aurelia: επιδαπέδια μπαταρία δίπλα σε ελεύθερη μπανιέρα και δύο επίτοιχες μπαταρίες νιπτήρα κάτω από στρογγυλούς καθρέπτες, με τοξωτή πόρτα ανοιχτή προς κήπο",
+        "en": "A bathroom with Aurelia mixers: a floor-standing mixer beside a freestanding bath and two wall-mounted washbasin mixers below round mirrors, an arched door open to a garden"
+      },
+      "position": "50% 55%",
+      "rights": "review"
+    },
+    "portraits": [
+      {
+        "src": "/media/treemme/aurelia/aurelia-ambient-04.webp",
+        "width": 532,
+        "height": 684,
+        "alt": {
+          "el": "Επίτοιχη μπαταρία νιπτήρα Aurelia σε χρυσαφί απόχρωση, με ορθογώνια πλάκα, πάνω από λευκό νιπτήρα",
+          "en": "An Aurelia wall-mounted washbasin mixer in a gold colour, with a rectangular plate, above a white basin"
+        },
+        "rights": "review"
+      },
+      {
+        "src": "/media/treemme/aurelia/aurelia-ambient-05.webp",
+        "width": 911,
+        "height": 1175,
+        "alt": {
+          "el": "Εντοιχισμένη μπαταρία μπανιέρας-ντους Aurelia με τηλέφωνο ντους, σε τοίχο στο χρώμα της πέτρας, πάνω από λευκή μπανιέρα",
+          "en": "An Aurelia concealed bath and shower mixer with a hand shower on a stone-coloured wall, above a white bath"
+        },
+        "rights": "review"
+      }
+    ]
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  }
+}

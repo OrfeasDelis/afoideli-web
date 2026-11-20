@@ -1,0 +1,86 @@
+{
+  "id": "treemme-aurelia-it-2c61-cc-zz-zz",
+  "slug": "treemme-aurelia-it-2c61-cc-zz-zz",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Rubinetterie Treemme, website",
+      "file": null,
+      "url": "https://www.rubinetterie3m.it/en/design/aurelia/it-2c61-cc-zz-zz-pwall-mtd-spout-230p",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "3 printed values have no label and are not shown: ITRTAE145ZZ, ITRTAT118ZZ, 6 l/min",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Wall-mtd spout 230",
+  "brand": "treemme",
+  "collection": "treemme-aurelia",
+  "category": "taps",
+  "type": {
+    "el": "Νιπτήρας εντοιχισμού",
+    "en": "Built-in washbasin"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
+    "en": "[PLACEHOLDER] Product description"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "IT 2C61 CC ZZ ZZ"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Φωτογραφικός κατάλογος",
+        "en": "Photographic catalog"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Data sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Wall-mtd spout 230, νιπτήρας εντοιχισμού",
+        "en": "Wall-mtd spout 230, built-in washbasin"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

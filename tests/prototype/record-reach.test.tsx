@@ -51,7 +51,8 @@ describe("categoryRecordCards", () => {
     const cards = await categoryRecordCards("tiles", ["kronos-giant"]);
 
     expect(cards.map((card) => (card.props as { readonly href: string }).href).sort()).toEqual(["/collections/kronos-crush", "/collections/kronos-kore"]);
-    expect(await categoryRecordCards("taps", ["zucchetti-octo-x", "fantini-nostromo"])).toEqual([]);
+    const taps = await categoryRecordCards("taps", ["zucchetti-octo-x", "fantini-nostromo"]);
+    expect(taps.map((card) => (card.props as { readonly href: string }).href)).toEqual(["/collections/treemme-aurelia"]);
   });
 });
 

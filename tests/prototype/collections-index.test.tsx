@@ -29,6 +29,7 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["record:ceramica-flaminia-app", "sanitary", "/collections/ceramica-flaminia-app"],
   ["record:ceramica-cielo-enjoy", "sanitary", "/collections/ceramica-cielo-enjoy"],
   ["record:ceramica-cielo-itaca", "sanitary", HREF.itaca],
+  ["record:treemme-aurelia", "taps", "/collections/treemme-aurelia"],
   ["record:fantini-nostromo", "taps", HREF.nostromo],
   ["record:zucchetti-octo-x", "taps", "/collections/zucchetti-octo-x"],
   ["record:effe-yoku", "wellness", "/collections/effe-yoku"],

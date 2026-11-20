@@ -1,0 +1,98 @@
+{
+  "id": "treemme-aurelia-it-2c68-cc-au-zz",
+  "slug": "treemme-aurelia-it-2c68-cc-au-zz",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Rubinetterie Treemme, website",
+      "file": null,
+      "url": "https://www.rubinetterie3m.it/en/design/aurelia/it-2c68-cc-au-zz-p4-hole-deck-mounted-bathtubp",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "7 printed values have no label and are not shown: ITRTVT167ZZ, ITRTAE123ZZ, ITRTAT114ZZ, 1,5 M PVC, METAL, 26 l/min, 8 l/min",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "4 hole deck-mounted bathtub",
+  "brand": "treemme",
+  "collection": "treemme-aurelia",
+  "category": "taps",
+  "type": {
+    "el": "Μπανιέρα",
+    "en": "Bathtub"
+  },
+  "summary": {
+    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
+    "en": "[PLACEHOLDER] Product description"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "IT 2C68 CC AU ZZ"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Φωτογραφικός κατάλογος",
+        "en": "Photographic catalog"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες",
+        "en": "Instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Data sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Rubinetterie 3M S.r.l.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "4 hole deck-mounted bathtub, μπανιέρα",
+        "en": "4 hole deck-mounted bathtub, bathtub"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}
