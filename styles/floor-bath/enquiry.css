@@ -19,3 +19,20 @@
   align-items: center;
   gap: var(--space-2) var(--gap-tight);
 }
+
+/* ---------- A-27: Contact lists each showroom once: its name, the link to its page, then its address and phones ---------- */
+.site-frame .fb-contact-studio .site-contact-showrooms {
+  display: grid;
+  gap: var(--s-row);
+  margin-top: var(--s-row);
+}
+.site-frame .fb-contact-studio .site-contact-showrooms .site-contactgroup + .site-contactgroup {
+  margin-top: 0;
+}
+.site-frame .fb-contact-studio .site-contactgroup address {
+  font-style: normal;
+}
+.site-frame .fb-contact-studio .site-contactgroup h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

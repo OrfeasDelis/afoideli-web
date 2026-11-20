@@ -1,15 +1,16 @@
 // Επικοινωνία, drawn as the Floor + Bath design's Contact page (round 13, task 4): the hero, then the studio band (paper2): on
-// the left the company's links, each showroom's phones and the list of showrooms (each a link to its page, with its address;
-// hours stand on the showroom pages); on the right the demo form. The values are the seed's records, which the design system
-// recorded from afoideli.gr (status review). The form is the site's, which sends (step 8). The design's map embeds are external frames and
-// are not used; the directions link stays on the showrooms' cards.
+// the left the company's email and web lines, then one block per showroom (A-27): its name as the link to its page, its
+// address and its phones, in the order the brand book's showroom card gives them (hours stand on the showroom pages); on the
+// right the site's form, which sends (step 8) and attaches the saved list (R-27). The values are the seed's records, which
+// the design system recorded from afoideli.gr (status review). The design's map embeds are external frames and are not
+// used; the directions link stays on the showrooms' cards.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { EnquiryForm } from "@/components/ds/EnquiryForm";
 import { Icon } from "@/components/ds/Icon";
-import { Plus } from "@/components/floor-bath/Plus";
+import { AddressLines } from "@/components/ds/ShowroomCard";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";
@@ -17,8 +18,9 @@ import type { ShowroomView } from "@/lib/content";
 import { prototypeEnquiryFormProps } from "./enquiry-consent";
 import { liveEnquiry } from "./enquiry-live";
 import { showroomHref } from "./nav";
-import { showroomNumber } from "./ShowroomEntry";
 import { homeTrail } from "./trails";
+// Contact's own rules (A-27) and the form's (styles/floor-bath/enquiry.css), after the site's stylesheets.
+import "@/styles/floor-bath/enquiry.css";
 
 interface ContactViewProps {
   readonly showrooms: readonly ShowroomView[];
@@ -50,27 +52,27 @@ export function ContactView({ showrooms, company }: ContactViewProps): ReactElem
                 <span>{company.web}</span>
               </a>
             </div>
-            {showrooms.map((room) => (
-              <div key={room.id} className="site-contactgroup">
-                <h3 className="ad-h3">{room.name}</h3>
-                <div className="ad-contactlist site-contactlist">
-                  {room.phones.map(phoneLink).map((phone) => (
-                    <a key={phone.href} href={phone.href}>
-                      <Icon name="phone" className="ad-icon--sm" />
-                      <span>{phone.label}</span>
-                    </a>
-                  ))}
+            <div className="site-contact-showrooms" id="showrooms">
+              {showrooms.map((room) => (
+                <div key={room.id} className="site-contactgroup">
+                  <h3 className="ad-h3">
+                    <Link href={showroomHref(room.id, locale)}>
+                      {room.name}
+                      <span aria-hidden="true"> ↗</span>
+                    </Link>
+                  </h3>
+                  <address>
+                    <AddressLines lines={room.address} />
+                  </address>
+                  <div className="ad-contactlist site-contactlist">
+                    {room.phones.map(phoneLink).map((phone) => (
+                      <a key={phone.href} href={phone.href}>
+                        <Icon name="phone" className="ad-icon--sm" />
+                        <span>{phone.label}</span>
+                      </a>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            ))}
-            <div className="contact-location-list" id="showrooms">
-              {showrooms.map((room, index) => (
-                <Link key={room.id} href={showroomHref(room.id, locale)}>
-                  <span>{`${room.name} · ${room.address.join(", ")}`}</span>
-                  <b>
-                    {common("showroomNumber", { number: showroomNumber(index) })} <Plus />
-                  </b>
-                </Link>
               ))}
             </div>
           </aside>
