@@ -85,6 +85,7 @@ Also uses: `technical` (norm table).
 
 - Ceramica Cielo Itaca records in content/products: dimensions as printed (cm 53 x 37 x 26 h), article codes, colour finishes with swatches, set scope, 2D/3D drawing ZIP
 - Ceramica Cielo Enjoy, collected 2026-11-14 (scraping/CERAMICA-CIELO/ENJOY): twelve washbasins, toilets and bidets whose pages print one unlabelled dimension line (cm 50 x 48 x 12,5 h), an article code, the category line as type, a sentence naming overflow and tap hole, the finishes with swatches, a technical sheet and instructions (PDF); no flush, drainage, tap-hole count or weight as a field
+- Ceramica Flaminia App, collected 2026-11-14 (scraping/FLAMINIA/APP): eleven WCs, a bidet, washbasins and a urinal cover whose data sheets print the weight, pieces per pallet, the standard (UNI EN 997, 14528, 14688 with its class), the DoP number, overflow and tap holes, the drain range, a maker's note, complements and technical accessories with codes, and sizes only on drawings; the pages print a sentence, codes per finish and the finishes with swatches
 
 Also uses: `scope` (what is included, sold separately, shown).
 
@@ -99,6 +100,8 @@ Also uses: `scope` (what is included, sold separately, shown).
 | `overflow` | Overflow | Υπερχείλιση | text | As printed |
 | `capacity` | Capacity | Χωρητικότητα | text | As printed with its unit (baths) |
 | `weight` | Weight | Βάρος | text | As printed with its unit |
+| `standard` | Standard | Πρότυπο | text | As printed: the European standard the piece is declared to, with its class, e.g. UNI EN 14688 - CL20 |
+| `note` | Note | Σημείωση | text | As printed: the maker's installation or use note, e.g. what the piece must not be combined with |
 
 ### Tiles (`tiles`)
 

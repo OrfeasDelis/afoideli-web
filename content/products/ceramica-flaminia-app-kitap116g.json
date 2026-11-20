@@ -1,0 +1,174 @@
+{
+  "id": "ceramica-flaminia-app-kitap116g",
+  "slug": "ceramica-flaminia-app-kitap116g",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, website",
+      "file": null,
+      "url": "https://www.ceramicaflaminia.it/en/product/wc/monoblock/kit-monoblock-app/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The data sheet's standard line reads «UNI EN 997 pag. 1/2» in its text layer, the sheet's page number run in; it is not shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "APP goclean KIT monoblock wc goclean",
+  "brand": "ceramica-flaminia",
+  "collection": "ceramica-flaminia-app",
+  "category": "sanitary",
+  "type": {
+    "el": "Κιτ λεκάνης μονομπλόκ goclean",
+    "en": "KIT monoblock wc goclean"
+  },
+  "summary": {
+    "el": "Πλήρες κιτ λεκάνης μονομπλόκ που αποτελείται από: λεκάνη μονομπλόκ goclean με σιφώνι S/P (art. AP116RG), ρακόρ αποχέτευσης (art. LK5018), κεραμικό καζανάκι (art. AP39), μηχανισμό εκκένωσης (art. MBBO), κάθισμα με καπάκι (art. APCW07) και κιτ στερέωσης δαπέδου (art. 9003). Το καζανάκι έχει την οπή παροχής νερού επάνω στο κέντρο· στο κιτ δεν μπορεί να ζητηθεί πλάγια οπή.",
+    "en": "Complete monoblock wc Kit consisting of: monoblock wc goclean with S/P trap (art. AP116RG), drainage connectors (art. LK5018), ceramic cistern (art. AP39), discharge mechanism (art. MBBO), seat&cover (art. APCW07) and floor fixing kit (art. 9003). The cistern has the water inlet hole at the top center; it is not possible to request a lateral one in the kit."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "argilla-matt",
+      "name": "Argilla - matt",
+      "swatch": "/media/ceramica-flaminia/app/argilla-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "KITAP116GARG",
+        "en": "KITAP116GARG"
+      }
+    },
+    {
+      "id": "white-glossy",
+      "name": "White - glossy",
+      "swatch": "/media/ceramica-flaminia/app/bianco-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "KITAP116G.",
+        "en": "KITAP116G."
+      }
+    },
+    {
+      "id": "carbone-matt",
+      "name": "Carbone - matt",
+      "swatch": "/media/ceramica-flaminia/app/carbone-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "KITAP116GCAR",
+        "en": "KITAP116GCAR"
+      }
+    },
+    {
+      "id": "cenere-matt",
+      "name": "Cenere - matt",
+      "swatch": "/media/ceramica-flaminia/app/cenere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "KITAP116GCEN",
+        "en": "KITAP116GCEN"
+      }
+    },
+    {
+      "id": "latte-matt",
+      "name": "Latte - matt",
+      "swatch": "/media/ceramica-flaminia/app/latte-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "KITAP116GLAT",
+        "en": "KITAP116GLAT"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "KITAP116G"
+    },
+    {
+      "label": {
+        "el": "Βάρος κιτ",
+        "en": "Kit weight"
+      },
+      "value": "34 kg"
+    },
+    {
+      "label": {
+        "el": "Βάρος λεκάνης",
+        "en": "WC weight"
+      },
+      "value": "14 kg"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "DATA SHEET"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 3D",
+        "en": "3D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες",
+        "en": "INSTRUCTIONS"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-kitap116g/ap116g-ap39-apcw07-bianco.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "APP goclean KIT monoblock wc goclean, κιτ λεκάνης μονομπλόκ goclean",
+        "en": "APP goclean KIT monoblock wc goclean, kIT monoblock wc goclean"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-kitap116g/ap116g-ap39-apcw07-bianco.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "APP goclean KIT monoblock wc goclean, κιτ λεκάνης μονομπλόκ goclean",
+        "en": "APP goclean KIT monoblock wc goclean, kIT monoblock wc goclean"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,155 @@
+{
+  "id": "ceramica-flaminia-app-ap118",
+  "slug": "ceramica-flaminia-app-ap118",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, website",
+      "file": null,
+      "url": "https://www.ceramicaflaminia.it/en/product/wc/app-wallhung/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "APP wall hung wc",
+  "brand": "ceramica-flaminia",
+  "collection": "ceramica-flaminia-app",
+  "category": "sanitary",
+  "type": {
+    "el": "Κρεμαστή λεκάνη",
+    "en": "wall hung wc"
+  },
+  "summary": {
+    "el": "Κρεμαστή λεκάνη. Περιλαμβάνεται το κιτ στερέωσης art. 9008.",
+    "en": "Wall hung wc. Fixing kit art. 9008 included."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-glossy",
+      "name": "White - glossy",
+      "swatch": "/media/ceramica-flaminia/app/bianco-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP118.",
+        "en": "AP118."
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "AP118"
+    },
+    {
+      "label": {
+        "el": "Βάρος",
+        "en": "Weight"
+      },
+      "value": "22 kg"
+    },
+    {
+      "label": {
+        "el": "Πρότυπο",
+        "en": "Standard"
+      },
+      "value": "UNI EN 997"
+    },
+    {
+      "label": {
+        "el": "Σημείωση",
+        "en": "Note"
+      },
+      "value": {
+        "el": "Η Flaminia δεν συνιστά τον συνδυασμό αυτής της λεκάνης με συστήματα ταχείας ροής/flushometer ή με παραδοσιακά ψηλά καζανάκια",
+        "en": "Flaminia does not recommend combining this toilet model with rapid-flow/flushometer systems or traditional high tanks"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "DATA SHEET"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 2D",
+        "en": "2D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 3D",
+        "en": "3D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες",
+        "en": "INSTRUCTIONS"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap118/ap118-imm-prod-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "APP wall hung wc, κρεμαστή λεκάνη",
+        "en": "APP wall hung wc, wall hung wc"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap118/ap118-imm-prod-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "APP wall hung wc, κρεμαστή λεκάνη",
+        "en": "APP wall hung wc, wall hung wc"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

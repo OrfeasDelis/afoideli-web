@@ -26,6 +26,7 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["record:kronos-crush", "tiles", "/collections/kronos-crush"],
   ["record:kronos-giant", "tiles", "/collections/kronos-giant"],
   ["record:kronos-kore", "tiles", "/collections/kronos-kore"],
+  ["record:ceramica-flaminia-app", "sanitary", "/collections/ceramica-flaminia-app"],
   ["record:ceramica-cielo-enjoy", "sanitary", "/collections/ceramica-cielo-enjoy"],
   ["record:ceramica-cielo-itaca", "sanitary", HREF.itaca],
   ["record:fantini-nostromo", "taps", HREF.nostromo],

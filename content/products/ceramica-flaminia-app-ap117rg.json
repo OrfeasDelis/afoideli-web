@@ -1,0 +1,285 @@
+{
+  "id": "ceramica-flaminia-app-ap117rg",
+  "slug": "ceramica-flaminia-app-ap117rg",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, website",
+      "file": null,
+      "url": "https://www.ceramicaflaminia.it/en/product/wc/app-plus-goclean/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "APP PLUS goclean back to wall wc",
+  "brand": "ceramica-flaminia",
+  "collection": "ceramica-flaminia-app",
+  "category": "sanitary",
+  "type": {
+    "el": "Λεκάνη δαπέδου τοποθέτησης στον τοίχο",
+    "en": "back to wall wc"
+  },
+  "summary": {
+    "el": "Λεκάνη δαπέδου PLUS, τοποθέτησης στον τοίχο, με σύστημα goclean.",
+    "en": "Back to wall wc PLUS with goclean system."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "argilla-matt",
+      "name": "Argilla - matt",
+      "swatch": "/media/ceramica-flaminia/app/argilla-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGARG",
+        "en": "AP117RGARG"
+      }
+    },
+    {
+      "id": "avana-glossy",
+      "name": "Avana - glossy",
+      "swatch": "/media/ceramica-flaminia/app/avana-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGAV",
+        "en": "AP117RGAV"
+      }
+    },
+    {
+      "id": "azzurro-polvere-glossy",
+      "name": "Azzurro Polvere - glossy",
+      "swatch": "/media/ceramica-flaminia/app/azzurropolvere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGAP",
+        "en": "AP117RGAP"
+      }
+    },
+    {
+      "id": "menta-matt",
+      "name": "Menta - matt",
+      "swatch": "/media/ceramica-flaminia/app/menta-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGME",
+        "en": "AP117RGME"
+      }
+    },
+    {
+      "id": "terracotta-glossy",
+      "name": "Terracotta - glossy",
+      "swatch": "/media/ceramica-flaminia/app/terracotta-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGTC",
+        "en": "AP117RGTC"
+      }
+    },
+    {
+      "id": "uva-matt",
+      "name": "Uva - matt",
+      "swatch": "/media/ceramica-flaminia/app/uva-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGUV",
+        "en": "AP117RGUV"
+      }
+    },
+    {
+      "id": "verde-giada-glossy",
+      "name": "Verde Giada - glossy",
+      "swatch": "/media/ceramica-flaminia/app/verdegiada-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGVG",
+        "en": "AP117RGVG"
+      }
+    },
+    {
+      "id": "white-glossy",
+      "name": "White - glossy",
+      "swatch": "/media/ceramica-flaminia/app/bianco-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RG.",
+        "en": "AP117RG."
+      }
+    },
+    {
+      "id": "carbone-matt",
+      "name": "Carbone - matt",
+      "swatch": "/media/ceramica-flaminia/app/carbone-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGCAR",
+        "en": "AP117RGCAR"
+      }
+    },
+    {
+      "id": "cenere-matt",
+      "name": "Cenere - matt",
+      "swatch": "/media/ceramica-flaminia/app/cenere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGCEN",
+        "en": "AP117RGCEN"
+      }
+    },
+    {
+      "id": "black-glossy",
+      "name": "Black - glossy",
+      "swatch": "/media/ceramica-flaminia/app/nero-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGNER",
+        "en": "AP117RGNER"
+      }
+    },
+    {
+      "id": "fango-matt",
+      "name": "Fango - matt",
+      "swatch": "/media/ceramica-flaminia/app/fango-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGFAN",
+        "en": "AP117RGFAN"
+      }
+    },
+    {
+      "id": "latte-matt",
+      "name": "Latte - matt",
+      "swatch": "/media/ceramica-flaminia/app/latte-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP117RGLAT",
+        "en": "AP117RGLAT"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "AP117RG"
+    },
+    {
+      "label": {
+        "el": "Εύρος αποχέτευσης",
+        "en": "Drain range"
+      },
+      "value": {
+        "el": "από 50 έως 320 mm",
+        "en": "da/from 50 a/to 320 mm"
+      }
+    },
+    {
+      "label": {
+        "el": "Βάρος",
+        "en": "Weight"
+      },
+      "value": "28 kg"
+    },
+    {
+      "label": {
+        "el": "Πρότυπο",
+        "en": "Standard"
+      },
+      "value": "UNI EN 997"
+    },
+    {
+      "label": {
+        "el": "Σημείωση",
+        "en": "Note"
+      },
+      "value": {
+        "el": "Η Flaminia δεν συνιστά τον συνδυασμό αυτής της λεκάνης με συστήματα ταχείας ροής/flushometer ή με παραδοσιακά ψηλά καζανάκια· προσοχή: τα ρακόρ αποχέτευσης δεν περιλαμβάνονται",
+        "en": "Flaminia does not recommend combining this toilet model with rapid-flow/flushometer systems or traditional high tanks; ATTENTION: THE DRAINAGE CONNECTORS ARE NOT INCLUDED"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "DATA SHEET"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 2D",
+        "en": "2D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 3D",
+        "en": "3D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες",
+        "en": "INSTRUCTIONS"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap117rg/ap117rg-imm-prod-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "APP PLUS goclean back to wall wc, λεκάνη δαπέδου τοποθέτησης στον τοίχο",
+        "en": "APP PLUS goclean back to wall wc, back to wall wc"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap117rg/ap117rg-imm-prod-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "APP PLUS goclean back to wall wc, λεκάνη δαπέδου τοποθέτησης στον τοίχο",
+        "en": "APP PLUS goclean back to wall wc, back to wall wc"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,290 @@
+{
+  "id": "ceramica-flaminia-app",
+  "slug": "ceramica-flaminia-app",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, DATASHEET, catalogue (PDF)",
+      "file": "scraping/FLAMINIA/APP/documents/App_en.pdf",
+      "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2024/05/App_en.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Ceramica Flaminia, 2D FILE, other (ZIP)",
+      "file": "scraping/FLAMINIA/APP/documents/drawings/App_2D.zip",
+      "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/04/App_2D.zip",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Ceramica Flaminia, 3D FILE, other (ZIP)",
+      "file": "scraping/FLAMINIA/APP/documents/drawings/App_3D.zip",
+      "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/App_3D.zip",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Ceramica Flaminia, CLEANING AND MAINTENANCE, other (PDF)",
+      "file": "scraping/FLAMINIA/APP/documents/materiali_completo_EN_24.pdf",
+      "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2023/06/materiali_completo_EN_24.pdf",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Ceramica Flaminia, website",
+      "file": null,
+      "url": "https://www.ceramicaflaminia.it/en/collection/app/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "Sizes are printed only on the data sheets' drawings, in mm; they are not read into the record, so no dimensions are shown.",
+    "A year is printed per data sheet (2014 to 2023), not for the collection.",
+    "Only these eleven products were collected: cisterns, urinals, taps, furniture and the other App and AppLight pieces were not.",
+    "The complements and technical accessories each data sheet lists (seats, taps, furniture, siphons, fixing kits, with codes) are not shown: the record has no place for related products.",
+    "The names on the colour chart image were not transcribed; the finishes are those the product pages list.",
+    "No price, stock or delivery data is shown.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Ceramica Flaminia, App collection page (en), its first paragraph, shortened) and awaits the owner's review."
+  ],
+  "name": "APP - APPLIGHT",
+  "brand": "ceramica-flaminia",
+  "category": "sanitary",
+  "sub": null,
+  "summary": {
+    "el": "Λεκάνες, μπιντέ και νιπτήρες σε γυαλιστερά και ματ κεραμικά φινιρίσματα.",
+    "en": "WCs, bidets and washbasins in glossy and matt ceramic finishes."
+  },
+  "intro": {
+    "el": "Το App συνδυάζει λιτό σχέδιο με μαλακές γραμμές, για κατοικίες και επαγγελματικούς χώρους· λεκάνες, μπιντέ, ουρητήρια, νιπτήρες και μπαταρίες ενώνονται με τη μορφή και τις αναλογίες τους. Οι νιπτήρες AppLight φέρνουν μια πιο καθαρή, αυστηρή και γεωμετρική αισθητική.",
+    "en": "App combines essential design with soft lines, for private residences and contract environments; WCs, bidets, urinals, washbasins and mixers are unified through form and proportion. The AppLight washbasins introduce a more defined, rigorous and geometric aesthetic."
+  },
+  "facts": [
+    {
+      "el": "App και AppLight",
+      "en": "App and AppLight"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "FLAMINIA DESIGN TEAM"
+    }
+  ],
+  "colours": [
+    {
+      "id": "white-glossy",
+      "name": "White - glossy",
+      "swatch": "/media/ceramica-flaminia/app/bianco-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "silver-black-matt",
+      "name": "Silver Black - matt",
+      "swatch": "/media/ceramica-flaminia/app/silverblack-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "silver-white-matt",
+      "name": "Silver White - matt",
+      "swatch": "/media/ceramica-flaminia/app/silverwhite-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "argilla-matt",
+      "name": "Argilla - matt",
+      "swatch": "/media/ceramica-flaminia/app/argilla-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "avana-glossy",
+      "name": "Avana - glossy",
+      "swatch": "/media/ceramica-flaminia/app/avana-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "azzurro-polvere-glossy",
+      "name": "Azzurro Polvere - glossy",
+      "swatch": "/media/ceramica-flaminia/app/azzurropolvere-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "menta-matt",
+      "name": "Menta - matt",
+      "swatch": "/media/ceramica-flaminia/app/menta-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "terracotta-glossy",
+      "name": "Terracotta - glossy",
+      "swatch": "/media/ceramica-flaminia/app/terracotta-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "uva-matt",
+      "name": "Uva - matt",
+      "swatch": "/media/ceramica-flaminia/app/uva-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "verde-giada-glossy",
+      "name": "Verde Giada - glossy",
+      "swatch": "/media/ceramica-flaminia/app/verdegiada-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "carbone-matt",
+      "name": "Carbone - matt",
+      "swatch": "/media/ceramica-flaminia/app/carbone-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "nuvola-matt",
+      "name": "Nuvola - matt",
+      "swatch": "/media/ceramica-flaminia/app/nuvola-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cenere-matt",
+      "name": "Cenere - matt",
+      "swatch": "/media/ceramica-flaminia/app/cenere-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "black-glossy",
+      "name": "Black - glossy",
+      "swatch": "/media/ceramica-flaminia/app/nero-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fango-matt",
+      "name": "Fango - matt",
+      "swatch": "/media/ceramica-flaminia/app/fango-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "latte-matt",
+      "name": "Latte - matt",
+      "swatch": "/media/ceramica-flaminia/app/latte-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "petrolio-matt",
+      "name": "Petrolio - matt",
+      "swatch": "/media/ceramica-flaminia/app/petrolio-finish.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rosso-rubens-matt",
+      "name": "Rosso Rubens - matt",
+      "swatch": "/media/ceramica-flaminia/app/rossorubens-finish.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-flaminia/app/app.webp",
+      "width": 1200,
+      "height": 1586,
+      "alt": {
+        "el": "Λευκός επικαθήμενος νιπτήρας App σε ράφι από ακατέργαστο ξύλο, κάτω από φωτιζόμενο καθρέπτη σε σκούρο τοίχο",
+        "en": "A white App countertop washbasin on a rough wooden shelf, below a backlit mirror on a dark wall"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/ceramica-flaminia/app/app-11.webp",
+      "width": 1200,
+      "height": 1162,
+      "alt": {
+        "el": "Λεκάνη και μπιντέ δαπέδου App σε καφέ ματ φινίρισμα, μπροστά σε σκούρο τοίχο, δίπλα σε φύλλα",
+        "en": "An App back-to-wall WC and bidet in a brown matt finish against a dark wall, beside leaves"
+      },
+      "position": "50% 65%",
+      "rights": "review"
+    },
+    "portraits": [
+      {
+        "src": "/media/ceramica-flaminia/app/app-2.webp",
+        "width": 1185,
+        "height": 1600,
+        "alt": {
+          "el": "Κρεμαστή λεκάνη και μπιντέ App σε μαύρο ματ, κάτω από κάδρα, θήκη χαρτιού και κρεμάστρα πετσετών",
+          "en": "An App wall-hung WC and bidet in matt black, below framed pictures, a roll holder and a towel rail"
+        },
+        "rights": "review"
+      },
+      {
+        "src": "/media/ceramica-flaminia/app/app-7.webp",
+        "width": 1200,
+        "height": 1204,
+        "alt": {
+          "el": "Λευκή κρεμαστή λεκάνη App με ανοιχτό κάθισμα, δίπλα σε θήκη πιγκάλ και θήκη χαρτιού, σε ανοιχτό καφέ τοίχο",
+          "en": "A white App wall-hung WC with its seat open, beside a toilet brush holder and a roll holder, on a light brown wall"
+        },
+        "rights": "review"
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικά φύλλα App και AppLight (αγγλικά)",
+        "en": "App and AppLight datasheets (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχεία 2D του App",
+        "en": "App 2D files"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχεία 3D του App",
+        "en": "App 3D files"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Καθαρισμός και συντήρηση των υλικών (αγγλικά)",
+        "en": "Cleaning and maintenance of the materials (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "id": "ceramica-flaminia-app-ap5025",
+  "slug": "ceramica-flaminia-app-ap5025",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, website",
+      "file": null,
+      "url": "https://www.ceramicaflaminia.it/en/product/basins/applight-5025/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "APPLIGHT 5025 countertop basin",
+  "brand": "ceramica-flaminia",
+  "collection": "ceramica-flaminia-app",
+  "category": "sanitary",
+  "type": {
+    "el": "Επικαθήμενος νιπτήρας",
+    "en": "countertop basin"
+  },
+  "summary": {
+    "el": "Αναστρέψιμος επικαθήμενος νιπτήρας 50x25 cm με πλατό μπαταρίας",
+    "en": "Reversible countertop basin 50x25 cm with tap ledge"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "argilla-matt",
+      "name": "Argilla - matt",
+      "swatch": "/media/ceramica-flaminia/app/argilla-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025ARG",
+        "en": "AP5025ARG"
+      }
+    },
+    {
+      "id": "avana-glossy",
+      "name": "Avana - glossy",
+      "swatch": "/media/ceramica-flaminia/app/avana-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025AV",
+        "en": "AP5025AV"
+      }
+    },
+    {
+      "id": "azzurro-polvere-glossy",
+      "name": "Azzurro Polvere - glossy",
+      "swatch": "/media/ceramica-flaminia/app/azzurropolvere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025AP",
+        "en": "AP5025AP"
+      }
+    },
+    {
+      "id": "menta-matt",
+      "name": "Menta - matt",
+      "swatch": "/media/ceramica-flaminia/app/menta-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025ME",
+        "en": "AP5025ME"
+      }
+    },
+    {
+      "id": "terracotta-glossy",
+      "name": "Terracotta - glossy",
+      "swatch": "/media/ceramica-flaminia/app/terracotta-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025TC",
+        "en": "AP5025TC"
+      }
+    },
+    {
+      "id": "uva-matt",
+      "name": "Uva - matt",
+      "swatch": "/media/ceramica-flaminia/app/uva-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025UV",
+        "en": "AP5025UV"
+      }
+    },
+    {
+      "id": "verde-giada-glossy",
+      "name": "Verde Giada - glossy",
+      "swatch": "/media/ceramica-flaminia/app/verdegiada-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025VG",
+        "en": "AP5025VG"
+      }
+    },
+    {
+      "id": "white-glossy",
+      "name": "White - glossy",
+      "swatch": "/media/ceramica-flaminia/app/bianco-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025.",
+        "en": "AP5025."
+      }
+    },
+    {
+      "id": "carbone-matt",
+      "name": "Carbone - matt",
+      "swatch": "/media/ceramica-flaminia/app/carbone-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025CAR",
+        "en": "AP5025CAR"
+      }
+    },
+    {
+      "id": "nuvola-matt",
+      "name": "Nuvola - matt",
+      "swatch": "/media/ceramica-flaminia/app/nuvola-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025NUV",
+        "en": "AP5025NUV"
+      }
+    },
+    {
+      "id": "cenere-matt",
+      "name": "Cenere - matt",
+      "swatch": "/media/ceramica-flaminia/app/cenere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025CEN",
+        "en": "AP5025CEN"
+      }
+    },
+    {
+      "id": "latte-matt",
+      "name": "Latte - matt",
+      "swatch": "/media/ceramica-flaminia/app/latte-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP5025LAT",
+        "en": "AP5025LAT"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "AP5025"
+    },
+    {
+      "label": {
+        "el": "Υπερχείλιση και οπές μπαταρίας",
+        "en": "Overflow and tap holes"
+      },
+      "value": {
+        "el": "•χωρίς υπερχείλιση •με πρόβλεψη για μία οπή μπαταρίας",
+        "en": "•without overflow •arranged for single-tap hole"
+      }
+    },
+    {
+      "label": {
+        "el": "Βάρος",
+        "en": "Weight"
+      },
+      "value": "11 kg"
+    },
+    {
+      "label": {
+        "el": "Πρότυπο",
+        "en": "Standard"
+      },
+      "value": "UNI EN 14688 - CL00"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "DATA SHEET"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 2D",
+        "en": "2D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 3D",
+        "en": "3D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap5025/ap5025-imm-prod.webp",
+      "width": 1000,
+      "height": 1000,
+      "alt": {
+        "el": "APPLIGHT 5025 countertop basin, επικαθήμενος νιπτήρας",
+        "en": "APPLIGHT 5025 countertop basin, countertop basin"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap5025/ap5025-imm-prod.webp",
+      "width": 1000,
+      "height": 1000,
+      "alt": {
+        "el": "APPLIGHT 5025 countertop basin, επικαθήμενος νιπτήρας",
+        "en": "APPLIGHT 5025 countertop basin, countertop basin"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

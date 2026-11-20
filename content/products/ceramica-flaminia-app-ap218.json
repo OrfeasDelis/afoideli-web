@@ -1,0 +1,305 @@
+{
+  "id": "ceramica-flaminia-app-ap218",
+  "slug": "ceramica-flaminia-app-ap218",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, website",
+      "file": null,
+      "url": "https://www.ceramicaflaminia.it/en/product/bidet/app/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "APP wall hung bidet",
+  "brand": "ceramica-flaminia",
+  "collection": "ceramica-flaminia-app",
+  "category": "sanitary",
+  "type": {
+    "el": "Κρεμαστό μπιντέ",
+    "en": "wall hung bidet"
+  },
+  "summary": {
+    "el": "Κρεμαστό μπιντέ μίας οπής. Περιλαμβάνεται το κιτ στερέωσης art. 9008.",
+    "en": "Wall hung single-hole bidet. Fixing kit art. 9008 included."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "silver-black-matt",
+      "name": "Silver Black - matt",
+      "swatch": "/media/ceramica-flaminia/app/silverblack-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218SCP",
+        "en": "AP218SCP"
+      }
+    },
+    {
+      "id": "silver-white-matt",
+      "name": "Silver White - matt",
+      "swatch": "/media/ceramica-flaminia/app/silverwhite-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218SLP",
+        "en": "AP218SLP"
+      }
+    },
+    {
+      "id": "argilla-matt",
+      "name": "Argilla - matt",
+      "swatch": "/media/ceramica-flaminia/app/argilla-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218ARG",
+        "en": "AP218ARG"
+      }
+    },
+    {
+      "id": "avana-glossy",
+      "name": "Avana - glossy",
+      "swatch": "/media/ceramica-flaminia/app/avana-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218AV",
+        "en": "AP218AV"
+      }
+    },
+    {
+      "id": "azzurro-polvere-glossy",
+      "name": "Azzurro Polvere - glossy",
+      "swatch": "/media/ceramica-flaminia/app/azzurropolvere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218AP",
+        "en": "AP218AP"
+      }
+    },
+    {
+      "id": "menta-matt",
+      "name": "Menta - matt",
+      "swatch": "/media/ceramica-flaminia/app/menta-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218MEN",
+        "en": "AP218MEN"
+      }
+    },
+    {
+      "id": "terracotta-glossy",
+      "name": "Terracotta - glossy",
+      "swatch": "/media/ceramica-flaminia/app/terracotta-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218TC",
+        "en": "AP218TC"
+      }
+    },
+    {
+      "id": "uva-matt",
+      "name": "Uva - matt",
+      "swatch": "/media/ceramica-flaminia/app/uva-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218UV",
+        "en": "AP218UV"
+      }
+    },
+    {
+      "id": "verde-giada-glossy",
+      "name": "Verde Giada - glossy",
+      "swatch": "/media/ceramica-flaminia/app/verdegiada-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218VG",
+        "en": "AP218VG"
+      }
+    },
+    {
+      "id": "white-glossy",
+      "name": "White - glossy",
+      "swatch": "/media/ceramica-flaminia/app/bianco-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218.",
+        "en": "AP218."
+      }
+    },
+    {
+      "id": "carbone-matt",
+      "name": "Carbone - matt",
+      "swatch": "/media/ceramica-flaminia/app/carbone-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218CAR",
+        "en": "AP218CAR"
+      }
+    },
+    {
+      "id": "nuvola-matt",
+      "name": "Nuvola - matt",
+      "swatch": "/media/ceramica-flaminia/app/nuvola-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218NUV",
+        "en": "AP218NUV"
+      }
+    },
+    {
+      "id": "cenere-matt",
+      "name": "Cenere - matt",
+      "swatch": "/media/ceramica-flaminia/app/cenere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218CEN",
+        "en": "AP218CEN"
+      }
+    },
+    {
+      "id": "black-glossy",
+      "name": "Black - glossy",
+      "swatch": "/media/ceramica-flaminia/app/nero-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218NER",
+        "en": "AP218NER"
+      }
+    },
+    {
+      "id": "fango-matt",
+      "name": "Fango - matt",
+      "swatch": "/media/ceramica-flaminia/app/fango-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218FAN",
+        "en": "AP218FAN"
+      }
+    },
+    {
+      "id": "latte-matt",
+      "name": "Latte - matt",
+      "swatch": "/media/ceramica-flaminia/app/latte-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "AP218LAT",
+        "en": "AP218LAT"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "AP218"
+    },
+    {
+      "label": {
+        "el": "Υπερχείλιση και οπές μπαταρίας",
+        "en": "Overflow and tap holes"
+      },
+      "value": {
+        "el": "•με υπερχείλιση •χωρίς οπή/3 οπές μπαταρίας κατόπιν ζήτησης",
+        "en": "•with overflow •without hole/3 tap hole on demand"
+      }
+    },
+    {
+      "label": {
+        "el": "Βάρος",
+        "en": "Weight"
+      },
+      "value": "17,5 kg"
+    },
+    {
+      "label": {
+        "el": "Πρότυπο",
+        "en": "Standard"
+      },
+      "value": "UNI EN 14528 - CL20"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "DATA SHEET"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 2D",
+        "en": "2D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 3D",
+        "en": "3D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες",
+        "en": "INSTRUCTIONS"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap218/ap218-imm-prod-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "APP wall hung bidet, κρεμαστό μπιντέ",
+        "en": "APP wall hung bidet, wall hung bidet"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-ap218/ap218-imm-prod-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "APP wall hung bidet, κρεμαστό μπιντέ",
+        "en": "APP wall hung bidet, wall hung bidet"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}
