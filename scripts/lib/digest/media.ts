@@ -2,7 +2,8 @@
 // the slot the sidecar gives it (card, hero, portraits, wide), with the sidecar's alt text; its «Στη φωτογραφία» rows are
 // its printed caption only («ROLE: product size / product size»), the printed role read through the sidecar's roles. A
 // value the sidecar corrects is replaced only by the same value printed elsewhere in collected.json. Every picture is
-// written under its own file's name, fitted inside 1600 px and never enlarged, its rights "review" until cleared.
+// written under its own file's name, fitted inside 1600 px and never enlarged, its rights "review" until the brand file
+// states the maker's permission (then "cleared", naming who states it).
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside } from "../scraped/translate.ts";
@@ -86,6 +87,11 @@ function shownRows(ctx: Context, choice: PictureChoice, field: string, caption: 
   return rows.rows;
 }
 
+/** The rights of a picture with a file: cleared, naming the source, when the brand file states the maker's permission. */
+export function imageRights(ctx: Context): { readonly rights: "cleared"; readonly rightsSource: string } | { readonly rights: "review" } {
+  return ctx.brand.rights === undefined ? { rights: "review" } : { rights: "cleared", rightsSource: ctx.brand.rights.source };
+}
+
 /** A photograph in its slot: the file fitted, the sidecar's alt text and position, the printed caption's rows. */
 export function imageRef(ctx: Context, choice: PictureChoice, field: string): ImageRef {
   const image = collectedImage(ctx, choice.file, `${field}.file`);
@@ -96,7 +102,7 @@ export function imageRef(ctx: Context, choice: PictureChoice, field: string): Im
     ...fitInside(image.width, image.height, MAX_SIDE),
     alt: choice.alt,
     ...(choice.position === undefined ? {} : { position: choice.position }),
-    rights: "review",
+    ...imageRights(ctx),
     ...(shown.length === 0 ? {} : { shown: [...shown] }),
   };
 }

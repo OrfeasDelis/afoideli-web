@@ -9,7 +9,7 @@ import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside, lowerFirst, slugify } from "../scraped/translate.ts";
 import { collectedImage, greek, listed, picturePath, type Context } from "./context.ts";
-import { MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
+import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { NO_DESCRIPTION } from "./products.ts";
 import { millimetres, provedImage } from "./range.ts";
 import type { CollectedDecorEntry } from "./schemas.ts";
@@ -80,7 +80,7 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
   const gallery = images.map((file) => {
     const image = collectedImage(ctx, file, "decorProducts");
     if (image.width == null || image.height == null) refuse(ctx.files.collected, "collection.images", `${file} has no pixel size`);
-    return { src: picturePath(ctx, file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: alt(file), rights: "review" as const };
+    return { src: picturePath(ctx, file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: alt(file), ...imageRights(ctx) };
   });
   const sizes = unique(rows.map((row) => JSON.stringify([row.decor.size ?? "", row.decor.thickness ?? null])));
   const formats = sizes.map((key) => {

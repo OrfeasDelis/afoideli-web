@@ -120,7 +120,7 @@ The digest step turns a collection folder into the site's records with no code p
   its own retrieval), and `documents`: a document's file name and its one copy in the brand folder, for collections
   that cite it without holding it (`"KoreMore.pdf": "CRUSH/documents/KoreMore.pdf"`). A collection's digest writes the
   brand record only when there is none; after the brand file is rewritten, `npm run digest -- --brand scraping/<BRAND>`
-  rewrites the record from it alone (every source then carries `retrieved`).
+  rewrites the record from it alone (every source then carries `retrieved`). `rights`, `{ "source": <who states the maker's permission, and when> }`, has the digest write the brand's pictures `cleared`, naming that source (a picture without a file stays `review`); without it they are `review`. Every brand file names the owner's statement of 2026-11-20 (D-02, I-01); `node scripts/clear-image-rights.ts` applied it to the records already written.
 - `schemas/categories.json`: each family's fields, onto which a product's printed labels land (`products.specs` below).
 - The extracted text of each collected document (`textFile`): a correction of a technical value must be printed there or
   in `collected.json`.

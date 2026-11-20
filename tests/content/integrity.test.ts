@@ -379,7 +379,8 @@ describe("production gates", () => {
     const files = setIn(withCard(live()), BRAND, ["media", "card", "rights"], "review");
     const publicFiles = memoryPublicFiles({ [CARD]: { size: 2048, width: 800, height: 1000 } });
     expect(found(files, { ...production, publicFiles })).toEqual([{ file: BRAND, path: "media.card.rights", rule: "gate-published" }]);
-    expect(found(setIn(files, BRAND, ["media", "card", "rights"], "cleared"), { ...production, publicFiles })).toEqual([]);
+    const cleared = setIn(setIn(files, BRAND, ["media", "card", "rights"], "cleared"), BRAND, ["media", "card", "rightsSource"], "The owner's statement");
+    expect(found(cleared, { ...production, publicFiles })).toEqual([]);
   });
 
   it("allow no null inside a declared row of a published record", () => {

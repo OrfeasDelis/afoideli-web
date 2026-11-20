@@ -151,6 +151,19 @@ describe("a product family", () => {
     });
   });
 
+  it("writes its pictures cleared, naming the source, when the brand file states the maker's permission; an empty frame stays under review", () => {
+    const brand = { ...FAMILY_BRAND_SIDECAR, rights: { source: "The owner's statement of 2026-11-20 (D-02, I-01)" } };
+    const { collection, products } = digestCollection(input(FAMILY_COLLECTED, FAMILY_SIDECAR, brand, FOLDER));
+    const [mixer, spout] = products;
+
+    expect(collection.media.hero).toMatchObject({ rights: "cleared", rightsSource: "The owner's statement of 2026-11-20 (D-02, I-01)" });
+    expect(mixer?.gallery[0]).toMatchObject({ rights: "cleared", rightsSource: "The owner's statement of 2026-11-20 (D-02, I-01)" });
+    expect(spout?.media.card).toEqual({ src: null, width: null, height: null, alt: expect.anything(), rights: "review" });
+    for (const product of products) expect(() => ProductSchema.parse(product)).not.toThrow();
+    expect(() => CollectionSchema.parse(collection)).not.toThrow();
+    expect(family().products[0]?.gallery[0]?.rights).toBe("review");
+  });
+
   it("refuses a product type with no Greek, naming it", () => {
     const glossary = Object.fromEntries(Object.entries(FAMILY_SIDECAR.glossary).filter(([english]) => english !== "Spout"));
 

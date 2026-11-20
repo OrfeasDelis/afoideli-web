@@ -13,7 +13,7 @@ import type { ProductUse } from "../../../lib/content/constants.ts";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside, lowerFirst, nbsp, slugify } from "../scraped/translate.ts";
 import { documentPath, greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
-import { MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
+import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { provedImage } from "./range.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
@@ -178,7 +178,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   const alt = { el: `${product.name}, ${lowerFirst(type.el)}`, en: `${product.name}, ${lowerFirst(type.en)}` };
   const gallery = shown.map((image, at) => {
     if (image.width == null || image.height == null) refuse(ctx.files.collected, `${field}.images[${at}]`, `${image.file} has no pixel size`);
-    return { src: picturePath(ctx, image.file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt, rights: "review" as const };
+    return { src: picturePath(ctx, image.file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt, ...imageRights(ctx) };
   });
   const cardFile = item.item?.card;
   const cardAt = cardFile === undefined ? 0 : shown.findIndex((image) => image.file === cardFile);

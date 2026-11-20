@@ -75,6 +75,14 @@ describe("schemas", () => {
     ]);
   });
 
+  it("require the source of an image's cleared rights, and take one only with cleared rights", () => {
+    const SOURCE = "The owner's statement of 2026-11-20 (D-02, I-01)";
+    const cleared = setIn(setIn(contentFiles(), COLLECTION, ["media", "hero", "rights"], "cleared"), COLLECTION, ["media", "hero", "rightsSource"], SOURCE);
+    expect(problemsOf(cleared)).toEqual([]);
+    expect(problemsOf(setIn(contentFiles(), COLLECTION, ["media", "hero", "rights"], "cleared"))).toEqual([{ file: COLLECTION, path: "media.hero.rightsSource", rule: "schema" }]);
+    expect(problemsOf(setIn(contentFiles(), COLLECTION, ["media", "hero", "rightsSource"], SOURCE))).toEqual([{ file: COLLECTION, path: "media.hero.rightsSource", rule: "schema" }]);
+  });
+
   it("name a wrong type deep inside a list", () => {
     const files = setIn(contentFiles(), COLLECTION, ["technical", "rows", 1, "values", 0], 11);
     expect(problemsOf(files)).toEqual([{ file: COLLECTION, path: "technical.rows[1].values[0]", rule: "schema" }]);
