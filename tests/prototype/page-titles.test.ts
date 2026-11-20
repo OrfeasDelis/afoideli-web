@@ -4,7 +4,9 @@ import { describe, expect, it } from "vitest";
 import {
   alternatesMeta,
   categoryTitle,
+  cleanDescription,
   cleanTitle,
+  descriptionMeta,
   pageMeta,
   sanitarySubTitle,
   siteTitle,
@@ -17,6 +19,18 @@ describe("siteTitle", () => {
     const title = siteTitle("Afoi Deli");
     expect(title.default).toBe("Afoi Deli");
     expect(title.template).toBe("%s · Afoi Deli");
+  });
+
+  it("takes the site record's title template once it is written, and never placeholder copy (round 17, R-30)", () => {
+    expect(siteTitle("Afoi Deli", "%s | Afoi Deli, Peristeri").template).toBe("%s | Afoi Deli, Peristeri");
+    expect(siteTitle("Afoi Deli", "[PLACEHOLDER] %s · Όνομα του site μετά τον τίτλο της σελίδας").template).toBe("%s · Afoi Deli");
+    expect(siteTitle("Afoi Deli", "").template).toBe("%s · Afoi Deli");
+    expect(siteTitle("Afoi Deli", null).template).toBe("%s · Afoi Deli");
+  });
+
+  it("keeps its own template when the record's does not place the page's name exactly once", () => {
+    expect(siteTitle("Afoi Deli", "Afoi Deli").template).toBe("%s · Afoi Deli");
+    expect(siteTitle("Afoi Deli", "%s · %s").template).toBe("%s · Afoi Deli");
   });
 });
 
@@ -93,5 +107,36 @@ describe("a page's language versions (round 17)", () => {
     expect(pageMeta("[PLACEHOLDER]", "/contact", "el")).toEqual({
       alternates: { canonical: "/contact", languages: { el: "/contact", en: "/en/contact", "x-default": "/contact" } },
     });
+  });
+});
+
+describe("a page's description (round 17, R-30)", () => {
+  it("keeps sourced text as it is written, trimmed", () => {
+    expect(cleanDescription("  Πλακάκια πορσελανάτα για δάπεδο και τοίχο.  ")).toBe("Πλακάκια πορσελανάτα για δάπεδο και τοίχο.");
+  });
+
+  it("gives nothing for empty, missing or placeholder copy, so the page keeps the site's description", () => {
+    expect(cleanDescription("")).toBeUndefined();
+    expect(cleanDescription(null)).toBeUndefined();
+    expect(cleanDescription(undefined)).toBeUndefined();
+    expect(cleanDescription("[PLACEHOLDER] Περιγραφή του site για τις μηχανές αναζήτησης, μία πρόταση")).toBeUndefined();
+    expect(cleanDescription("Λίγες λέξεις [PLACEHOLDER]")).toBeUndefined();
+  });
+
+  it("is set only when there is one", () => {
+    expect(descriptionMeta("A tile for floors.")).toEqual({ description: "A tile for floors." });
+    expect(descriptionMeta("[PLACEHOLDER] x")).toEqual({});
+  });
+
+  it("joins a page's title and language versions", () => {
+    expect(pageMeta("Kore", "/collections/kronos-kore", "en", "A porcelain stoneware tile.")).toEqual({
+      title: "Kore",
+      description: "A porcelain stoneware tile.",
+      alternates: {
+        canonical: "/en/collections/kronos-kore",
+        languages: { el: "/collections/kronos-kore", en: "/en/collections/kronos-kore", "x-default": "/collections/kronos-kore" },
+      },
+    });
+    expect(pageMeta("Kore", "/collections/kronos-kore", "el", "[PLACEHOLDER] Σύνοψη")).not.toHaveProperty("description");
   });
 });

@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: ShowroomProps): Promise<Metad
   const { showroom } = await params;
   const locale = pageLocale((await params).locale);
   const room = await getShowroom(locale, showroom);
-  return room === null ? {} : pageMeta(room.name, showroomHref(room.slug, "el"), locale);
+  return room === null ? {} : pageMeta(room.name, showroomHref(room.slug, "el"), locale, room.seo.description);
 }
 
 export default async function ShowroomPage({ params }: ShowroomProps) {

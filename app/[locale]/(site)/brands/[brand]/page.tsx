@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: BrandProps): Promise<Metadata
   const demoName = demoBrandName(brand);
   if (demoName !== undefined) return pageMeta(demoName, path, locale);
   const record = await getBrand(locale, brand);
-  return record === null ? {} : pageMeta(record.name, path, locale);
+  return record === null ? {} : pageMeta(record.name, path, locale, record.seo.description);
 }
 
 export default async function BrandPage({ params }: BrandProps) {

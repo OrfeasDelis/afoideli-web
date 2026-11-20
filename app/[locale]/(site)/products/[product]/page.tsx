@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: ProductProps): Promise<Metada
   const { product } = await params;
   const locale = pageLocale((await params).locale);
   const page = await loadProductPage(product, locale);
-  return page === null ? {} : pageMeta(page.view.name, pathFor("product", page.view.slug, "el"), locale);
+  return page === null ? {} : pageMeta(page.view.name, pathFor("product", page.view.slug, "el"), locale, page.view.seo.description);
 }
 
 export default async function ProductPage({ params }: ProductProps) {
