@@ -33,11 +33,12 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["record:tubes-terre", "radiators", "/collections/tubes-terre"],
   ["kitchen:kover-kitchen-outdoor", "kitchens", HREF.kitchen],
   ["record:scavolini-poetica", "kitchens", HREF.poetica],
+  ["record:decor-walther-accessories", "accessories", "/collections/decor-walther-accessories"],
 ];
 const KEYS = COLLECTIONS.map(([key]) => key);
 const COUNT = COLLECTIONS.length;
 /** The category facet's options: the categories of the index, each once, in the category list's order. */
-const CATEGORY_LABELS = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Καλοριφέρ", "Κουζίνες"];
+const CATEGORY_LABELS = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Αξεσουάρ"];
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {

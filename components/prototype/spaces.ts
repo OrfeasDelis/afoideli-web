@@ -17,7 +17,7 @@ export interface Space {
 }
 
 export const SPACES: readonly Space[] = [
-  { id: "bathroom", label: "Μπάνιο", categoryIds: ["sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators"] },
+  { id: "bathroom", label: "Μπάνιο", categoryIds: ["sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "accessories"] },
   { id: "kitchen", label: "Κουζίνα", categoryIds: ["kitchens"] },
   { id: "floors-walls", label: "Δάπεδα και τοίχοι", categoryIds: ["tiles", "terrazzo", "parquet"] },
   { id: "outdoor", label: "Εξωτερικοί χώροι", categoryIds: ["shading"], outdoorUse: true },

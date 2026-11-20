@@ -1,0 +1,416 @@
+{
+  "id": "decor-walther-accessories-stone-hte",
+  "slug": "decor-walther-accessories-stone-hte",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Decor Walther, website",
+      "file": null,
+      "url": "https://www.decor-walther.com/en/products/stone-hte",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own.",
+    "The width differs by variant (30, 45, 60 and 80 cm, as the finishes' names print them); the page's one width, 30 cm, is not shown as the product's.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "STONE HTE",
+  "brand": "decor-walther",
+  "collection": "decor-walther-accessories",
+  "category": "accessories",
+  "type": {
+    "el": "Κρεμάστρα πετσετών",
+    "en": "Towel bar"
+  },
+  "summary": {
+    "el": "Το ειδικά επεξεργασμένο υλικό solid surface, βαμμένο σε όλη του τη μάζα, θέλει ελάχιστη φροντίδα και γι' αυτό ταιριάζει ιδιαίτερα στο μπάνιο.",
+    "en": "The specially processed solid surface material, which is dyed throughout, stands out for its low-maintenance properties, making it particularly well-suited for the bathroom."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "matte-white-chrome-30-cm",
+      "name": "Matte White / Chrome / 30 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975054",
+        "en": "0975054"
+      }
+    },
+    {
+      "id": "matte-white-brushed-stainless-steel-30-cm",
+      "name": "Matte White / Brushed stainless steel / 30 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975055",
+        "en": "0975055"
+      }
+    },
+    {
+      "id": "matte-white-chrome-45-cm",
+      "name": "Matte White / Chrome / 45 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975154",
+        "en": "0975154"
+      }
+    },
+    {
+      "id": "matte-white-chrome-60-cm",
+      "name": "Matte White / Chrome / 60 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975254",
+        "en": "0975254"
+      }
+    },
+    {
+      "id": "matte-white-chrome-80-cm",
+      "name": "Matte White / Chrome / 80 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975354",
+        "en": "0975354"
+      }
+    },
+    {
+      "id": "matte-white-brushed-stainless-steel-45-cm",
+      "name": "Matte White / Brushed stainless steel / 45 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975155",
+        "en": "0975155"
+      }
+    },
+    {
+      "id": "matte-white-brushed-stainless-steel-60-cm",
+      "name": "Matte White / Brushed stainless steel / 60 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975255",
+        "en": "0975255"
+      }
+    },
+    {
+      "id": "matte-white-brushed-stainless-steel-80-cm",
+      "name": "Matte White / Brushed stainless steel / 80 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975355",
+        "en": "0975355"
+      }
+    },
+    {
+      "id": "matte-black-chrome-30-cm",
+      "name": "Matte Black / Chrome / 30 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975064",
+        "en": "0975064"
+      }
+    },
+    {
+      "id": "matte-black-brushed-stainless-steel-30-cm",
+      "name": "Matte Black / Brushed stainless steel / 30 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975065",
+        "en": "0975065"
+      }
+    },
+    {
+      "id": "matte-black-chrome-45-cm",
+      "name": "Matte Black / Chrome / 45 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975164",
+        "en": "0975164"
+      }
+    },
+    {
+      "id": "matte-black-brushed-stainless-steel-45-cm",
+      "name": "Matte Black / Brushed stainless steel / 45 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975165",
+        "en": "0975165"
+      }
+    },
+    {
+      "id": "matte-black-chrome-60-cm",
+      "name": "Matte Black / Chrome / 60 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975264",
+        "en": "0975264"
+      }
+    },
+    {
+      "id": "matte-black-brushed-stainless-steel-60-cm",
+      "name": "Matte Black / Brushed stainless steel / 60 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975265",
+        "en": "0975265"
+      }
+    },
+    {
+      "id": "matte-black-chrome-80-cm",
+      "name": "Matte Black / Chrome / 80 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975364",
+        "en": "0975364"
+      }
+    },
+    {
+      "id": "matte-black-brushed-stainless-steel-80-cm",
+      "name": "Matte Black / Brushed stainless steel / 80 cm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0975365",
+        "en": "0975365"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Ύψος",
+        "en": "Height"
+      },
+      "value": "4 cm"
+    },
+    {
+      "label": {
+        "el": "Βάθος",
+        "en": "Depth"
+      },
+      "value": "4.5 cm"
+    },
+    {
+      "label": {
+        "el": "Στερέωση",
+        "en": "Fixing type"
+      },
+      "value": {
+        "el": "Βιδώνεται",
+        "en": "for screwing"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Σχέδιο διαστάσεων",
+        "en": "Dimensional drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Πιστοποιητικό κατασκευαστή",
+        "en": "Manufacturer's certificate"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-02.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-03.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-04.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-05.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-06.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-07.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-08.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-09.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-10.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-11.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-12.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-13.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-14.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-15.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-hte/stone-hte-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTE, κρεμάστρα πετσετών",
+        "en": "STONE HTE, towel bar"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

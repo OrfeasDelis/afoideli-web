@@ -129,17 +129,21 @@ export function brandHref(id: string): string {
   return (BRAND_IDS as readonly string[]).includes(id) || (RECORD_BRAND_IDS as readonly string[]).includes(id) ? `${HREF.brands}/${id}` : HREF.soon;
 }
 
-/** The eleven categories, in the system's order; each has a page in the prototype (its records, or an empty one where the data has none). */
-export const CATEGORY_IDS = ["tiles", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "shading", "kitchens", "parquet"] as const;
+/**
+ * The eleven categories, in the system's order, then Αξεσουάρ, the family the owner added (round 17); each has a page in the
+ * prototype (its records, or an empty one where the data has none).
+ */
+export const CATEGORY_IDS = ["tiles", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "shading", "kitchens", "parquet", "accessories"] as const;
 export type CategoryId = (typeof CATEGORY_IDS)[number];
 
 const CATEGORY_PAGES: Readonly<Record<string, string>> = Object.fromEntries(CATEGORY_IDS.map((id) => [id, `/categories/${id}`]));
 
 /**
  * The categories as the menu, the mobile navigation, the footer and Home list them, in Home's order: the eleven with a page,
- * and Terrazzo, the tile look the business carries as a category of its own (Euval), at its look's page.
+ * and Terrazzo, the tile look the business carries as a category of its own (Euval), at its look's page; then Αξεσουάρ
+ * (round 17), last, so that the entries before it keep their places.
  */
-export const NAV_CATEGORY_IDS = ["tiles", "terrazzo", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "shading"] as const;
+export const NAV_CATEGORY_IDS = ["tiles", "terrazzo", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "shading", "accessories"] as const;
 export type NavCategoryId = (typeof NAV_CATEGORY_IDS)[number];
 
 /** The four spaces the catalogue can also be browsed by (spaces.ts holds their labels and categories); the id is the slug. */
@@ -204,14 +208,20 @@ export function cleanLabel(label: string): string {
   return label.replace(/\*$/, "");
 }
 
+/**
+ * The labels of the categories the owner added after the design system's eleven, which its demo dataset lacks: as
+ * content/taxonomy/categories.json writes them (round 17).
+ */
+const OWNER_CATEGORY_LABELS: Readonly<Record<string, string>> = { accessories: "Αξεσουάρ" };
+
 export function categoryLabel(id: string): string {
-  return category(id).el;
+  return OWNER_CATEGORY_LABELS[id] ?? category(id).el;
 }
 
 /** The products panel's columns, as the system lays the categories out (tpl.megaMenu); Terrazzo is a title of its own under Πλακάκια. */
 const PANEL_COLUMNS: readonly (readonly NavCategoryId[])[] = [
   ["tiles"],
-  ["sanitary", "furniture", "mirrors", "enclosures"],
+  ["sanitary", "furniture", "mirrors", "enclosures", "accessories"],
   ["taps"],
   ["terrazzo", "parquet", "kitchens", "wellness", "radiators", "shading"],
 ];

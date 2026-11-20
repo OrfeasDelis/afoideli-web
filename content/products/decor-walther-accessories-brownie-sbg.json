@@ -1,0 +1,202 @@
+{
+  "id": "decor-walther-accessories-brownie-sbg",
+  "slug": "decor-walther-accessories-brownie-sbg",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Decor Walther, website",
+      "file": null,
+      "url": "https://www.decor-walther.com/en/products/brownie-sbg-1",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "BROWNIE SBG",
+  "brand": "decor-walther",
+  "collection": "decor-walther-accessories",
+  "category": "accessories",
+  "type": {
+    "el": "Σετ πιγκάλ",
+    "en": "Toilet Brush Set"
+  },
+  "summary": {
+    "el": "Σχεδιασμένο ως πρακτικό επιδαπέδιο μοντέλο, το σετ τοποθετείται ελεύθερα οπουδήποτε στο μπάνιο.",
+    "en": "Designed as a practical freestanding model, the set can be placed flexibly anywhere in the bathroom."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "sand-white",
+      "name": "Sand / White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0940547",
+        "en": "0940547"
+      }
+    },
+    {
+      "id": "taupe-white",
+      "name": "Taupe / White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0940549",
+        "en": "0940549"
+      }
+    },
+    {
+      "id": "white-white",
+      "name": "White / White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0940550",
+        "en": "0940550"
+      }
+    },
+    {
+      "id": "black-white",
+      "name": "Black / White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0940560",
+        "en": "0940560"
+      }
+    },
+    {
+      "id": "black-black",
+      "name": "Black / Black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0940760",
+        "en": "0940760"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Πλάτος",
+        "en": "Width"
+      },
+      "value": "11.5 cm"
+    },
+    {
+      "label": {
+        "el": "Ύψος",
+        "en": "Height"
+      },
+      "value": "46 cm"
+    },
+    {
+      "label": {
+        "el": "Βάθος",
+        "en": "Depth"
+      },
+      "value": "11.5 cm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Σχέδιο διαστάσεων 0940xxx Brownie SBG",
+        "en": "0940xxx Brownie SBG dimensional drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Πιστοποιητικό κατασκευαστή",
+        "en": "Manufacturer's certificate"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sbg/brownie-sbg-1-01.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE SBG, σετ πιγκάλ",
+        "en": "BROWNIE SBG, toilet Brush Set"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sbg/brownie-sbg-1-02.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE SBG, σετ πιγκάλ",
+        "en": "BROWNIE SBG, toilet Brush Set"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sbg/brownie-sbg-1-03.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE SBG, σετ πιγκάλ",
+        "en": "BROWNIE SBG, toilet Brush Set"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sbg/brownie-sbg-1-04.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE SBG, σετ πιγκάλ",
+        "en": "BROWNIE SBG, toilet Brush Set"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sbg/brownie-sbg-1-05.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE SBG, σετ πιγκάλ",
+        "en": "BROWNIE SBG, toilet Brush Set"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/decor-walther/decor-walther-accessories-brownie-sbg/brownie-sbg-1-01.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "BROWNIE SBG, σετ πιγκάλ",
+        "en": "BROWNIE SBG, toilet Brush Set"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

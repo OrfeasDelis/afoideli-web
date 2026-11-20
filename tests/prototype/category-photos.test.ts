@@ -77,9 +77,9 @@ describe("credits.json", () => {
 });
 
 describe("categoryEntries", () => {
-  it("gives all twelve categories an image", async () => {
+  it("gives all thirteen categories an image", async () => {
     const entries = await categoryEntries();
-    expect(entries).toHaveLength(12);
+    expect(entries).toHaveLength(13);
     for (const entry of entries) expect(entry.image, entry.id).not.toBeNull();
   });
 
@@ -119,6 +119,13 @@ describe("categoryEntries", () => {
     const entry = (await categoryEntries()).find((candidate) => candidate.id === "furniture");
     expect(photo?.alt.el).toBe("Μετωπική όψη με ανοιχτά ράφια");
     expect(entry?.image).toMatchObject({ src: demoImage(photo?.src ?? "", "")?.src, alt: "Μετωπική όψη με ανοιχτά ράφια" });
+  });
+
+  it("takes accessories, which has no brand photograph, from the card of its first collection record", async () => {
+    const collection = await getCollection("el", "decor-walther-accessories");
+    const entry = (await categoryEntries()).find((candidate) => candidate.id === "accessories");
+    expect(collection?.media.card).not.toBeNull();
+    expect(entry?.image).toMatchObject({ src: collection?.media.card?.src, alt: collection?.media.card?.alt });
   });
 
   it("takes kitchens from the first gallery photograph of Poetica 6", async () => {

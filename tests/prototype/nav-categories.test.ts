@@ -49,6 +49,12 @@ describe("the category list", () => {
     expect(labelInSentence("Wellness")).toBe("Wellness");
   });
 
+  it("lists Αξεσουάρ, the family the owner added (round 17), last, with its page, in the panel's bathroom column", () => {
+    expect(navCategories().at(-1)).toEqual({ id: "accessories", label: "Αξεσουάρ", href: "/categories/accessories" });
+    const column = productsPanelColumns().find((entries) => entries.some((group) => group.id === "sanitary"));
+    expect(column?.map((group) => group.id)).toEqual(["sanitary", "furniture", "mirrors", "enclosures", "accessories"]);
+  });
+
   it("leaves the faucet brands and uses off the panel", () => {
     const taps = productsPanelColumns().flat().find((group) => group.id === "taps");
     expect(taps?.links).toEqual([]);

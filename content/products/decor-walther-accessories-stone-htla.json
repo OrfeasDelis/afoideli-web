@@ -1,0 +1,153 @@
+{
+  "id": "decor-walther-accessories-stone-htla",
+  "slug": "decor-walther-accessories-stone-htla",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Decor Walther, website",
+      "file": null,
+      "url": "https://www.decor-walther.com/en/products/stone-htla",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own.",
+    "The dimensional drawing prints 59,5 . 180 . 33,5 cm; the page's 60, 180 and 34 cm are shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "STONE HTLA",
+  "brand": "decor-walther",
+  "collection": "decor-walther-accessories",
+  "category": "accessories",
+  "type": {
+    "el": "Πετσετοθήκη με 3 ράφια",
+    "en": "Towel rack with 3 shelves"
+  },
+  "summary": {
+    "el": "Η σκάλα πετσετών με 5 σκαλιά στερεώνεται απευθείας στον τοίχο, ώστε να στέκεται σταθερά και να μην ανατρέπεται.",
+    "en": "The 5-step towel ladder is mounted directly on the wall, ensuring it stands securely and cannot tip over."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "matte-white",
+      "name": "Matte White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0932050",
+        "en": "0932050"
+      }
+    },
+    {
+      "id": "matte-black",
+      "name": "Matte Black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0932060",
+        "en": "0932060"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Πλάτος",
+        "en": "Width"
+      },
+      "value": "60 cm"
+    },
+    {
+      "label": {
+        "el": "Ύψος",
+        "en": "Height"
+      },
+      "value": "180 cm"
+    },
+    {
+      "label": {
+        "el": "Βάθος",
+        "en": "Depth"
+      },
+      "value": "34 cm"
+    },
+    {
+      "label": {
+        "el": "Άλλες πληροφορίες",
+        "en": "Other information"
+      },
+      "value": {
+        "el": "Σκάλα πετσετών, βιδώνεται",
+        "en": "Towel ladder, for screwing"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Σχέδιο διαστάσεων",
+        "en": "Dimensional drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Πιστοποιητικό κατασκευαστή",
+        "en": "Manufacturer's certificate"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-htla/stone-htla-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTLA, πετσετοθήκη με 3 ράφια",
+        "en": "STONE HTLA, towel rack with 3 shelves"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-htla/stone-htla-02.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTLA, πετσετοθήκη με 3 ράφια",
+        "en": "STONE HTLA, towel rack with 3 shelves"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/decor-walther/decor-walther-accessories-stone-htla/stone-htla-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "STONE HTLA, πετσετοθήκη με 3 ράφια",
+        "en": "STONE HTLA, towel rack with 3 shelves"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,279 @@
+{
+  "id": "decor-walther-accessories-kr-kb",
+  "slug": "decor-walther-accessories-kr-kb",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Decor Walther, website",
+      "file": null,
+      "url": "https://www.decor-walther.com/en/products/kr-kb",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "KR KB",
+  "brand": "decor-walther",
+  "collection": "decor-walther-accessories",
+  "category": "accessories",
+  "type": {
+    "el": "Θήκη χαρτομάντιλων",
+    "en": "Kleenex box"
+  },
+  "summary": {
+    "el": "Η θήκη χαρτιού της σειράς Kristall είναι στρογγυλή και έχει καπάκι με άνοιγμα, για να βγαίνει εύκολα το χαρτί.",
+    "en": "The paper towel dispenser from the Kristall series is round and features a lid with an opening for easy access to the paper towels."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "crystal-clear",
+      "name": "Crystal clear",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0931556",
+        "en": "0931556"
+      }
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0931561",
+        "en": "0931561"
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0931580",
+        "en": "0931580"
+      }
+    },
+    {
+      "id": "english-green",
+      "name": "English green",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0931596",
+        "en": "0931596"
+      }
+    },
+    {
+      "id": "capri-blue",
+      "name": "Capri Blue",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0931595",
+        "en": "0931595"
+      }
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0931581",
+        "en": "0931581"
+      }
+    },
+    {
+      "id": "anthracite",
+      "name": "Anthracite",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0931594",
+        "en": "0931594"
+      }
+    },
+    {
+      "id": "rich-burgundy",
+      "name": "Rich Burgundy",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "0931597",
+        "en": "0931597"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Πλάτος",
+        "en": "Width"
+      },
+      "value": "15 cm"
+    },
+    {
+      "label": {
+        "el": "Ύψος",
+        "en": "Height"
+      },
+      "value": "15 cm"
+    },
+    {
+      "label": {
+        "el": "Βάθος",
+        "en": "Depth"
+      },
+      "value": "15 cm"
+    },
+    {
+      "label": {
+        "el": "Διάμετρος",
+        "en": "Diameter"
+      },
+      "value": "15 cm"
+    },
+    {
+      "label": {
+        "el": "Τοποθέτηση",
+        "en": "Placement"
+      },
+      "value": {
+        "el": "Ελεύθερη τοποθέτηση",
+        "en": "Stand"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Σχέδιο διαστάσεων",
+        "en": "Dimensional drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Πιστοποιητικό κατασκευαστή",
+        "en": "Manufacturer's certificate"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Decor Walther Einrichtungs GmbH",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-kb/kr-kb-01.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR KB, θήκη χαρτομάντιλων",
+        "en": "KR KB, kleenex box"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-kb/kr-kb-02.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR KB, θήκη χαρτομάντιλων",
+        "en": "KR KB, kleenex box"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-kb/kr-kb-03.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR KB, θήκη χαρτομάντιλων",
+        "en": "KR KB, kleenex box"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-kb/kr-kb-04.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR KB, θήκη χαρτομάντιλων",
+        "en": "KR KB, kleenex box"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-kb/kr-kb-05.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR KB, θήκη χαρτομάντιλων",
+        "en": "KR KB, kleenex box"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-kb/kr-kb-06.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR KB, θήκη χαρτομάντιλων",
+        "en": "KR KB, kleenex box"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-kb/kr-kb-07.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR KB, θήκη χαρτομάντιλων",
+        "en": "KR KB, kleenex box"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-kb/kr-kb-08.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR KB, θήκη χαρτομάντιλων",
+        "en": "KR KB, kleenex box"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/decor-walther/decor-walther-accessories-kr-kb/kr-kb-01.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": {
+        "el": "KR KB, θήκη χαρτομάντιλων",
+        "en": "KR KB, kleenex box"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}
