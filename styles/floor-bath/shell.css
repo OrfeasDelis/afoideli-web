@@ -139,3 +139,10 @@ html {
 .site-frame .crumb {
   border-top: 0;
 }
+
+/* The footer's statement and Home's company statement break into lines of even length (A-26): the footer's 12ch measure
+   left «την» alone on a line at 1440. */
+.site-frame .footer h2,
+.site-frame .fb-home-band h2 {
+  text-wrap: balance;
+}
