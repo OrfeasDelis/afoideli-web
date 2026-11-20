@@ -48,6 +48,15 @@ describe("applications printed as plain words", () => {
   });
 });
 
+describe("features printed without a language", () => {
+  it("are read as printed statements", () => {
+    const collected = edited(TILE_COLLECTED, (c) => Object.assign(c.collection, { features: [{ text: "The four sizes are modular, with a joint of 2 mm.", sourceUrl: null }] }));
+    const site = edited(TILE_SIDECAR, (s) => s.facts.push({ el: "Αρμός 2 mm", en: "2 mm joint" }));
+
+    expect(tile(collected, site).collection.facts).toContainEqual({ el: `Αρμός 2${NBSP}mm`, en: `2${NBSP}mm joint` });
+  });
+});
+
 // ---------------------------------------------------------------- the record's name
 
 describe("the record's name", () => {
@@ -440,6 +449,28 @@ describe("a product's printed labels", () => {
     const collected = edited(SPEC_COLLECTED, (c) => (c.products[0]!.specs as unknown as object[]).push({ label: "Flow rate", value: "6 l/min" }));
 
     expect(() => tap(collected, site)).toThrow(/site\.json: products\[0\]\.specs: "Flow rate" shows two values: 5 l\/min, 6 l\/min/);
+  });
+});
+
+describe("a product's file whose collected title carries the collector's remark", () => {
+  const collected = edited(FAMILY_COLLECTED, (c) => Object.assign(c.products[0]!.documents[0]!, { title: "Data sheet (same file as the catalogue)" }));
+
+  it("is offered under the part of the title the sidecar names", () => {
+    const site = edited(FAMILY_SIDECAR, (s) => Object.assign(s.products, { documentTitles: { "Data sheet (same file as the catalogue)": "Data sheet" } }));
+
+    expect(tap(collected, site).products[0]?.downloads[0]?.label).toEqual({ el: "Τεχνικό φύλλο", en: "Data sheet" });
+  });
+
+  it("refuses a title that is not part of the collected one", () => {
+    const site = edited(FAMILY_SIDECAR, (s) => Object.assign(s.products, { documentTitles: { "Data sheet (same file as the catalogue)": "Drawing" } }));
+
+    expect(() => tap(collected, site)).toThrow(/site\.json: products\.documentTitles\["Data sheet \(same file as the catalogue\)"\]: "Drawing" is not part of the collected title/);
+  });
+
+  it("refuses a title no product file has", () => {
+    const site = edited(FAMILY_SIDECAR, (s) => Object.assign(s.products, { documentTitles: { "Manual (copy)": "Manual" } }));
+
+    expect(() => tap(FAMILY_COLLECTED, site)).toThrow(/site\.json: products\.documentTitles\["Manual \(copy\)"\]: no product file of collected\.json has this title/);
   });
 });
 

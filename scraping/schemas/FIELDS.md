@@ -181,9 +181,9 @@ Also uses: `formats` (size rows with a code per finish), `scope` (what is includ
 
 ### Wellness (`wellness`)
 
-**Basis:** Proposed from the category: no supplier data yet, so a first real record should confirm or change these fields.
+**Basis:** Grounded in records already on the site or scraped from a supplier.
 
-- No supplier wellness products have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them
+- Effe Yoku, collected 2026-11-14 (scraping/EFFE/YOKU): four sauna and hammam cabins whose pages and catalogue print dimensions (centimetres and inches), absorbed power, supply, the heater and the hammam's steam generator, remote control, materials by position (frame, back wall, hammam interior), the door glass, front panel options and wood and stone material combinations with images; no article codes, capacity, jets or weight
 
 Also uses: `scope` (what is included, sold separately, shown).
 
@@ -200,6 +200,7 @@ Also uses: `scope` (what is included, sold separately, shown).
 | `material` | Material | Υλικό | text | As printed |
 | `weight` | Weight | Βάρος | text | As printed with its unit |
 | `installation` | Installation | Εγκατάσταση | text | As printed |
+| `glass` | Glass | Κρύσταλλο | text | As printed, with its thickness: the doors and front panels |
 
 ### Radiators (`radiators`)
 

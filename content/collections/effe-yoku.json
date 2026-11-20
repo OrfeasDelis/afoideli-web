@@ -1,0 +1,223 @@
+{
+  "id": "effe-yoku",
+  "slug": "effe-yoku",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Effe Perfect Wellness, Brochure (Yoku SH, catalogue pages 50-63), catalogue (PDF)",
+      "file": "scraping/EFFE/YOKU/documents/yoku-sh-brochure-en.pdf",
+      "url": "https://drive.google.com/file/d/1Xukg9KkwhmwF1USXAwuNavAEgD8RFfed/view?usp=drive_link",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Effe Perfect Wellness, Yoku H and Yoku S catalogue (multilingual), catalogue (PDF)",
+      "file": "scraping/EFFE/YOKU/documents/yoku-h-yoku-s-catalogue-en.pdf",
+      "url": "https://drive.google.com/file/d/1pOpZ8mDReKKax3xRbmSNL9Ng7bLAh8fO/view",
+      "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Effe Perfect Wellness, website",
+      "file": null,
+      "url": "https://www.effe.it/en-us/yoku-collection/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "Year and article codes are not printed for Yoku.",
+    "The Yoku SH page lists eleven material names, the slatted versions of the dark heat-treated wood and of the Canaletto walnut among them; collected.json holds eight, with their images, and the record shows those.",
+    "Assembly manuals, technical drawings, preinstallation cards and CAD files are behind Effe's professional area or a sign-in, which were not used.",
+    "No price, stock or delivery data is printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Effe, Yoku collection page (en-us), its paragraph; the catalogue's Yoku SH page (page 50) for the front panel options) and awaits the owner's review."
+  ],
+  "name": "Yoku",
+  "brand": "effe",
+  "category": "wellness",
+  "sub": null,
+  "summary": {
+    "el": "Το Yoku είναι ένα αρθρωτό σύστημα με τρεις διαφορετικές επιλογές πρόσοψης: Shelf, Glass και Door.",
+    "en": "Yoku is a modular system with three distinct front panel options: Shelf, Glass, and Door."
+  },
+  "intro": {
+    "el": "Το Yoku, σχεδιασμένο από τον Marco Williams Fagioli, αναπαράγει την αίσθηση της πλήρους εμβύθισης στη φύση. Η συλλογή πήρε το όνομά της από τον κλάδο της ιαπωνικής φυσικής ιατρικής Shinrin-yoku, που προτείνει την πρακτική που ονομάζουμε «λουτρό του δάσους».",
+    "en": "Yoku, designed by Marco Williams Fagioli, recreates the sensation of being totally immersed in nature. The collection is named after the branch of Japanese natural medicine, Shinrin-yoku, which promotes this practice we call forest bathing."
+  },
+  "facts": [
+    {
+      "el": "3 επιλογές πρόσοψης: Shelf, Glass, Door",
+      "en": "3 front panel options: Shelf, Glass, Door"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Marco Williams Fagioli"
+    }
+  ],
+  "colours": [
+    {
+      "id": "heat-treated-aspen-smooth",
+      "name": "Heat-Treated Aspen (smooth)",
+      "swatch": "/media/effe/yoku/swatch-heat-treated-aspen-smooth.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υλικά",
+        "en": "Materials"
+      }
+    },
+    {
+      "id": "heat-treated-aspen-slats",
+      "name": "Heat-Treated Aspen (slats)",
+      "swatch": "/media/effe/yoku/swatch-heat-treated-aspen-slats.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υλικά",
+        "en": "Materials"
+      }
+    },
+    {
+      "id": "dark-heat-treated-wood-smooth",
+      "name": "Dark Heat-treated Wood (smooth)",
+      "swatch": "/media/effe/yoku/swatch-dark-heat-treated-wood-smooth.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υλικά",
+        "en": "Materials"
+      }
+    },
+    {
+      "id": "canaletto-walnut-smooth",
+      "name": "Canaletto Walnut (smooth)",
+      "swatch": "/media/effe/yoku/swatch-canaletto-walnut-smooth.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υλικά",
+        "en": "Materials"
+      }
+    },
+    {
+      "id": "gr-s-porcelain-calacatta-gold-extra",
+      "name": "Grès Porcelain Calacatta Gold Extra",
+      "swatch": "/media/effe/yoku/swatch-calacatta-gold-extra.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υλικά",
+        "en": "Materials"
+      }
+    },
+    {
+      "id": "gr-s-porcelain-fior-di-bosco-tortora",
+      "name": "Grès Porcelain Fior di Bosco Tortora",
+      "swatch": "/media/effe/yoku/swatch-fior-di-bosco-tortora.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υλικά",
+        "en": "Materials"
+      }
+    },
+    {
+      "id": "travertino-light",
+      "name": "Travertino Light",
+      "swatch": "/media/effe/yoku/swatch-travertino-light.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υλικά",
+        "en": "Materials"
+      }
+    },
+    {
+      "id": "travertino-dark",
+      "name": "Travertino Dark",
+      "swatch": "/media/effe/yoku/swatch-travertino-dark.webp",
+      "status": "documented",
+      "group": {
+        "el": "Υλικά",
+        "en": "Materials"
+      }
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/effe/yoku/sh-gallery-1.webp",
+      "width": 1600,
+      "height": 1473,
+      "alt": {
+        "el": "Ξύλινη καμπίνα Yoku SH με γυάλινες πόρτες, ανάμεσα σε ράφια με βιβλία, βάζα και πετσέτες, δίπλα σε φυτό σε γλάστρα",
+        "en": "A Yoku SH wooden cabin with glass doors, between shelves with books, vases and towels, beside a potted plant"
+      },
+      "rights": "review"
+    },
+    "hero": {
+      "src": "/media/effe/yoku/sh-gallery-1.webp",
+      "width": 1600,
+      "height": 1473,
+      "alt": {
+        "el": "Ξύλινη καμπίνα Yoku SH με γυάλινες πόρτες, ανάμεσα σε ράφια με βιβλία, βάζα και πετσέτες, δίπλα σε φυτό σε γλάστρα",
+        "en": "A Yoku SH wooden cabin with glass doors, between shelves with books, vases and towels, beside a potted plant"
+      },
+      "rights": "review"
+    },
+    "portraits": [
+      {
+        "src": "/media/effe/yoku/s-gallery-1.webp",
+        "width": 1150,
+        "height": 1600,
+        "alt": {
+          "el": "Κοντινό σε ξύλινα κάθετα στοιχεία και σκούρα ράφια του Yoku S",
+          "en": "Close-up of the wooden uprights and dark shelves of Yoku S"
+        },
+        "rights": "review"
+      },
+      {
+        "src": "/media/effe/yoku/sh-gallery-3.webp",
+        "width": 1600,
+        "height": 1470,
+        "alt": {
+          "el": "Σκούρο ράφι ανάμεσα στα ξύλινα κάθετα στοιχεία του Yoku SH, από πάνω",
+          "en": "A dark shelf between the wooden uprights of Yoku SH, seen from above"
+        },
+        "rights": "review"
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Yoku (αγγλικά, έκδοση ΗΠΑ)",
+        "en": "Yoku catalogue (English, US edition)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Effegibi",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Κατάλογος Yoku (ιταλικά)",
+        "en": "Yoku catalogue (Italian)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Effegibi",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  }
+}

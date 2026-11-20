@@ -1,0 +1,198 @@
+{
+  "id": "effe-yoku-sh",
+  "slug": "effe-yoku-sh",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Effe Perfect Wellness, website",
+      "file": null,
+      "url": "https://www.effe.it/en-us/product/yoku-sh/",
+      "retrieved": "2026-11-14"
+    }
+  ],
+  "unknown": [
+    "The catalogue's US English edition prints a supply of 208VAC 3PH 60HZ or 240VAC 1PH 60HZ and 3/8\" clear tempered glass doors, its Italian edition 230VAC 1N 50-60HZ or 400VAC 3N 50-60HZ and 8 mm clear tempered glass; which applies in Greece is not printed, so neither is shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Yoku SH",
+  "brand": "effe",
+  "collection": "effe-yoku",
+  "category": "wellness",
+  "type": {
+    "el": "Σάουνα + χαμάμ + ντους",
+    "en": "Sauna + Hammam + Shower"
+  },
+  "summary": {
+    "el": "Στη σάουνα η άνεση εξασφαλίζεται από δύο πάγκους ίδιου μεγέθους και στο χαμάμ από ένα ενιαίο, πολύ βαθύ κάθισμα.",
+    "en": "In the sauna comfort is provided by two benches of the same size and in the Hammam by one single, very deep seat."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "aspen-calacatta",
+      "name": "ASPEN - CALACATTA",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "dark-heat-treated-wood-fior-di-bosco",
+      "name": "DARK HEAT-TREATED WOOD - FIOR DI BOSCO",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "walnut-canaletto-calacatta",
+      "name": "WALNUT CANALETTO - CALACATTA",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "walnut-canaletto-fior-di-bosco",
+      "name": "WALNUT CANALETTO-FIOR DI BOSCO",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "aspen-travertino-light",
+      "name": "ASPEN - TRAVERTINO LIGHT",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "dark-heat-treated-wood-travertino-dark",
+      "name": "DARK HEAT-TREATED WOOD - TRAVERTINO DARK",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "walnut-canaletto-travertino-light",
+      "name": "WALNUT CANALETTO - TRAVERTINO LIGHT",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "walnut-canaletto-travertino-dark",
+      "name": "WALNUT CANALETTO - TRAVERTINO DARK",
+      "swatch": null,
+      "status": "documented"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "CM 342 x 170 x 214 H"
+    },
+    {
+      "label": {
+        "el": "Απορροφούμενη ισχύς",
+        "en": "Absorbed power"
+      },
+      "value": "10,5 KW MAX; 6,0 KW SAUNA + 4,5 KW HAMMAM"
+    },
+    {
+      "label": {
+        "el": "Γεννήτρια ατμού χαμάμ",
+        "en": "Hammam steam generator"
+      },
+      "value": "Nuvola Smart"
+    },
+    {
+      "label": {
+        "el": "Χειρισμός",
+        "en": "Controls"
+      },
+      "value": {
+        "el": "Τηλεχειρισμός: το προϊόν ελέγχεται από απόσταση μέσω της εφαρμογής My Effe",
+        "en": "REMOTE CONTROL: the product can be remotely controlled via the My Effe app"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Φυλλάδιο",
+        "en": "Brochure"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Effegibi",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/effe/effe-yoku-sh/sh-gallery-1.webp",
+      "width": 1600,
+      "height": 1473,
+      "alt": {
+        "el": "Yoku SH, σάουνα + χαμάμ + ντους",
+        "en": "Yoku SH, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/effe/effe-yoku-sh/sh-gallery-3.webp",
+      "width": 1600,
+      "height": 1470,
+      "alt": {
+        "el": "Yoku SH, σάουνα + χαμάμ + ντους",
+        "en": "Yoku SH, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/effe/effe-yoku-sh/sh-version-door.webp",
+      "width": 1600,
+      "height": 1334,
+      "alt": {
+        "el": "Yoku SH, σάουνα + χαμάμ + ντους",
+        "en": "Yoku SH, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/effe/effe-yoku-sh/sh-version-glass.webp",
+      "width": 1600,
+      "height": 1334,
+      "alt": {
+        "el": "Yoku SH, σάουνα + χαμάμ + ντους",
+        "en": "Yoku SH, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    },
+    {
+      "src": "/media/effe/effe-yoku-sh/sh-version-shelf.webp",
+      "width": 1600,
+      "height": 1334,
+      "alt": {
+        "el": "Yoku SH, σάουνα + χαμάμ + ντους",
+        "en": "Yoku SH, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/effe/effe-yoku-sh/sh-version-glass.webp",
+      "width": 1600,
+      "height": 1334,
+      "alt": {
+        "el": "Yoku SH, σάουνα + χαμάμ + ντους",
+        "en": "Yoku SH, sauna + Hammam + Shower"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

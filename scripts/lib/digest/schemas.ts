@@ -38,7 +38,8 @@ const Maybe = z.string().nullable().optional();
 const Codes = z.record(z.string(), z.string());
 const Pixels = z.number().int().positive().nullable().optional();
 
-const PrintedText = z.looseObject({ lang: z.string(), text: z.string(), sourceUrl: Reference });
+/** A printed paragraph or statement, with its language when the collector names it (features often come without). */
+const PrintedText = z.looseObject({ lang: z.string().nullable().optional(), text: z.string(), sourceUrl: Reference });
 const CollectedImage = z.looseObject({ file: NonEmpty, kind: Maybe, caption: Maybe, width: Pixels, height: Pixels, sourceUrl: Reference, url: Maybe });
 const CollectedDocument = z.looseObject({ file: Maybe, url: Maybe, title: NonEmpty, kind: Maybe });
 const CollectedOption = z.looseObject({ name: NonEmpty, code: Maybe, codes: Codes.optional(), swatch: Maybe, sourceUrl: Reference });
@@ -228,6 +229,8 @@ export const SiteSidecarSchema = z.strictObject({
       /** Every printed label of the products' specs: the family's field it goes to, or left out with the reason. */
       specs: z.record(z.string(), SpecTarget).default({}),
       items: z.record(z.string(), ProductItem).default({}),
+      /** A file's collected title that carries the collector's remark, and the part of it the source prints, which the file is offered under. */
+      documentTitles: z.record(z.string(), NonEmpty).default({}),
     })
     .optional(),
   /** Printed fields of collected.json the record does not show, by path ("collection.year", "products[].versions"), with the reason. */

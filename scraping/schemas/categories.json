@@ -133,8 +133,10 @@
   {
     "id": "wellness",
     "label": { "el": "Wellness", "en": "Wellness" },
-    "basis": "proposed",
-    "evidence": ["No supplier wellness products have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "basis": "uploaded",
+    "evidence": [
+      "Effe Yoku, collected 2026-11-14 (scraping/EFFE/YOKU): four sauna and hammam cabins whose pages and catalogue print dimensions (centimetres and inches), absorbed power, supply, the heater and the hammam's steam generator, remote control, materials by position (frame, back wall, hammam interior), the door glass, front panel options and wood and stone material combinations with images; no article codes, capacity, jets or weight"
+    ],
     "formats": false,
     "technical": false,
     "scope": true,
@@ -149,7 +151,8 @@
       { "key": "jets", "en": "Jets", "el": "Ακροφύσια", "hint": "As printed" },
       { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed" },
       { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" },
-      { "key": "installation", "en": "Installation", "el": "Εγκατάσταση", "hint": "As printed" }
+      { "key": "installation", "en": "Installation", "el": "Εγκατάσταση", "hint": "As printed" },
+      { "key": "glass", "en": "Glass", "el": "Κρύσταλλο", "hint": "As printed, with its thickness: the doors and front panels" }
     ]
   },
   {

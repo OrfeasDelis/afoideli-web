@@ -84,6 +84,14 @@ function specFacts(ctx: Context, product: CollectedProductEntry, index: number, 
   return [...once].sort((a, b) => a.order - b.order || a.at - b.at).map(({ fact }) => fact);
 }
 
+/** A file's title: the part of the collected title the sidecar names (the collector's remark left off), else the collected title. */
+function documentTitle(ctx: Context, collected: string): string {
+  const shown = ctx.site.products?.documentTitles[collected];
+  if (shown === undefined) return collected;
+  if (!collected.includes(shown)) refuse(ctx.files.site, `products.documentTitles["${collected}"]`, `"${shown}" is not part of the collected title`);
+  return shown;
+}
+
 /** The summary: the sidecar's selection of whole printed sentences, else the printed description with the glossary's Greek. */
 function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, item: { readonly key: string; readonly item: ProductItemSidecar | undefined }): SiteProduct["summary"] {
   const printed = printedText(ctx);
@@ -158,7 +166,10 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
       };
     }),
     keyFacts: [...(product.code == null ? [] : [{ label: { ...CODE }, value: product.code }]), ...specFacts(ctx, product, index, item)],
-    downloads: product.documents.map((document, at) => requestDownload(ctx, document, { el: greek(ctx, document.title), en: document.title }, `${field}.documents[${at}]`)),
+    downloads: product.documents.map((document, at) => {
+      const title = documentTitle(ctx, document.title);
+      return requestDownload(ctx, document, { el: greek(ctx, title), en: title }, `${field}.documents[${at}]`);
+    }),
     enquiry: { types: [...ctx.site.enquiry] },
     gallery,
     media: { card: gallery[cardAt] ?? { src: null, width: null, height: null, alt, rights: "review" } },
@@ -179,6 +190,9 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   const keys = new Set(products.flatMap((product) => [product.name, ...(product.code == null ? [] : [product.code])]));
   const stray = Object.keys(ctx.site.products.items).find((key) => !keys.has(key));
   if (stray !== undefined) refuse(ctx.files.site, `products.items["${stray}"]`, "no product of collected.json has this code or name");
+  const titles = new Set(products.flatMap((product) => product.documents.map((document) => document.title)));
+  const strayTitle = Object.keys(ctx.site.products.documentTitles).find((title) => !titles.has(title));
+  if (strayTitle !== undefined) refuse(ctx.files.site, `products.documentTitles["${strayTitle}"]`, "no product file of collected.json has this title");
   const mapped = products.map((product, index) => mapProduct(ctx, product, index, sources));
   const slugs = mapped.map(({ record }) => record.slug);
   const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);

@@ -15,8 +15,28 @@ import { renderClient } from "../behaviour/render-client.tsx";
 afterEach(cleanup);
 
 const assist = { title: "Χρειάζεστε βοήθεια;", body: "Μιλήστε μαζί μας." };
-// The records follow the content layer's recommended order inside their category (Nostromo before Octo X, by name).
-const TEN = ["tile:pierre-vive", "tile:sensiterre", "record:kronos-crush", "record:kronos-giant", "record:kronos-kore", "record:ceramica-cielo-itaca", "record:fantini-nostromo", "record:zucchetti-octo-x", "kitchen:kover-kitchen-outdoor", "record:scavolini-poetica"];
+/**
+ * Every collection the index holds, in its order: the category list's, then the content layer's recommended order inside a
+ * category (Nostromo before Octo X, by name). Each with its category and the page its card leads to. Round 17 adds each
+ * imported collection here.
+ */
+const COLLECTIONS: readonly (readonly [key: string, category: string, href: string])[] = [
+  ["tile:pierre-vive", "tiles", "/collections/pierre-vive"],
+  ["tile:sensiterre", "tiles", "/collections/sensiterre"],
+  ["record:kronos-crush", "tiles", "/collections/kronos-crush"],
+  ["record:kronos-giant", "tiles", "/collections/kronos-giant"],
+  ["record:kronos-kore", "tiles", "/collections/kronos-kore"],
+  ["record:ceramica-cielo-itaca", "sanitary", HREF.itaca],
+  ["record:fantini-nostromo", "taps", HREF.nostromo],
+  ["record:zucchetti-octo-x", "taps", "/collections/zucchetti-octo-x"],
+  ["record:effe-yoku", "wellness", "/collections/effe-yoku"],
+  ["kitchen:kover-kitchen-outdoor", "kitchens", HREF.kitchen],
+  ["record:scavolini-poetica", "kitchens", HREF.poetica],
+];
+const KEYS = COLLECTIONS.map(([key]) => key);
+const COUNT = COLLECTIONS.length;
+/** The category facet's options: the categories of the index, each once, in the category list's order. */
+const CATEGORY_LABELS = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Κουζίνες"];
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {
@@ -26,27 +46,27 @@ describe("nav addresses", () => {
 });
 
 describe("allCollectionRefs", () => {
-  it("holds the ten collections once each, in the order of the category list, the records read with their categories", async () => {
+  it("holds every collection once, in the order of the category list, the records read with their categories", async () => {
     const keys = allCollectionRefs(await loadRecordCollectionRefs()).map((ref) => `${ref.kind}:${ref.id}`);
 
-    expect(keys).toEqual(TEN);
+    expect(keys).toEqual(KEYS);
     expect(new Set(keys).size).toBe(keys.length);
   });
 
   it("puts each collection in the category of its own page, a record in the category its record names", async () => {
     const categories = allCollectionRefs(await loadRecordCollectionRefs()).map((ref) => collectionCategoryId(ref));
 
-    expect(categories).toEqual(["tiles", "tiles", "tiles", "tiles", "tiles", "sanitary", "taps", "taps", "kitchens", "kitchens"]);
+    expect(categories).toEqual(COLLECTIONS.map(([, category]) => category));
   });
 });
 
 describe("loadCollectionEntries", () => {
-  it("has a card for each of the ten, each leading to a real page and never to the shared page", async () => {
+  it("has a card for each, each leading to a real page and never to the shared page", async () => {
     const entries = await loadCollectionEntries();
     // Octo X's card leads to its collection page (round 15 review), no longer to the configurator's product page.
-    const real = [HREF.itaca, "/collections/zucchetti-octo-x", HREF.nostromo, HREF.kitchen, HREF.poetica, "/collections/pierre-vive", "/collections/sensiterre", "/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"];
+    const real = COLLECTIONS.map(([, , href]) => href);
 
-    expect(entries).toHaveLength(10);
+    expect(entries).toHaveLength(COUNT);
     expect(entries.map((entry) => entry.card.props.href).sort()).toEqual([...real].sort());
   });
 });
@@ -59,22 +79,22 @@ describe("collectionFacets", () => {
 
     expect(facets.map((facet) => facet.label)).toEqual(["Brand", "Κατηγορία"]);
     for (const facet of facets) expect(facet.options.length).toBeGreaterThanOrEqual(2);
-    expect(facets[1]?.options.map((option) => option.label)).toEqual(["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Κουζίνες"]);
+    expect(facets[1]?.options.map((option) => option.label)).toEqual(CATEGORY_LABELS);
     expect(collectionFacets(entries.slice(0, 1))).toEqual([]);
   });
 });
 
 describe("CollectionsView", () => {
-  it("has one h1 «Συλλογές» in the hero with its breadcrumb and counts, ten cards and the count", async () => {
+  it("has one h1 «Συλλογές» in the hero with its breadcrumb and counts, a card for each and the count", async () => {
     const entries = await loadCollectionEntries();
     const { container } = renderClient(<CollectionsView entries={entries} assist={assist} />);
 
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Συλλογές");
-    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent(/^10 συλλογές · \d+ brands$/);
+    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent(new RegExp(`^${COUNT} συλλογές · \\d+ brands$`));
     expect(container.querySelector('.crumb a[href="/"]')).toHaveTextContent("Αρχική");
-    expect(container.querySelectorAll("article")).toHaveLength(10);
-    expect(container).toHaveTextContent("10 συλλογές");
+    expect(container.querySelectorAll("article")).toHaveLength(COUNT);
+    expect(container).toHaveTextContent(`${COUNT} συλλογές`);
     expect(container).not.toHaveTextContent("[PLACEHOLDER]");
   });
 
