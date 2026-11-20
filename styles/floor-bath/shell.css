@@ -88,14 +88,17 @@ html {
 
 /* Round 17: the language switch, «EL» and «EN», in the third of the footer's bottom row's places (FooterLanguages.tsx), in the
    row's own small capitals; the page's language is underlined, as the system marks it (aria-current). Each link is a
-   size-touch target that overhangs the row above and below, so the row keeps its height. */
+   size-touch target that overhangs the row above and below, so the row keeps its height; its letters sit at the target's
+   outer edge, so the last code ends where the row ends, and below 760px the first starts where the lines above start. The
+   gap keeps one link's focus ring off the other's letters. */
 .fb-footer-lang {
   display: flex;
   justify-content: flex-end;
+  gap: var(--space-2);
 }
 .fb-footer-lang a {
   display: inline-grid;
-  place-items: center;
+  place-items: center end;
   min-width: var(--size-touch);
   min-height: var(--size-touch);
   margin-block: calc((1em * 1.55 - var(--size-touch)) / 2);
@@ -113,6 +116,9 @@ html {
 @media (max-width: 760px) {
   .fb-footer-lang {
     justify-content: flex-start;
+  }
+  .fb-footer-lang a {
+    place-items: center start;
   }
 }
 

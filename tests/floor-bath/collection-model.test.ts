@@ -208,6 +208,13 @@ describe("in English (round 17)", () => {
     expect(notes).toEqual(["Hand-finished edges"]);
   });
 
+  it("reads a count whose noun is two words, as Kore's English line writes its surfaces, and leaves a longer line a sentence", () => {
+    const view = collection({ facts: ["2 surface finishes", "3 big bold words"] });
+    const { facts, notes } = headStatements(view, enApps, en);
+    expect(facts.map((fact) => [fact.label, fact.value])).toEqual([["Surface finishes", "2"]]);
+    expect(notes).toEqual(["3 big bold words"]);
+  });
+
   it("names what the source lacks in English, and counts an English size label as sizes shown", () => {
     expect(missingNote(MINIMAL, en, enCommon)).toBe("Finishes, sizes, codes, technical data and files are not given in the source for this collection and are not shown.");
     const stated = collection({ category: "tiles", colours: TILE.colours, keyFacts: [{ label: "Sizes", value: "60×120 cm" }] });

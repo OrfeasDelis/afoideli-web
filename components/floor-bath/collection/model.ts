@@ -184,8 +184,8 @@ export interface HeadStatements {
 
 /** A value longer than this takes the fact list's whole width. */
 const WIDE_VALUE = 26;
-/** «4 χρώματα»: a count and its noun. */
-const COUNTED = /^(\d+(?:[.,]\d+)?)\s+(\p{L}+)$/u;
+/** «4 χρώματα», "2 surface finishes": a count and its noun, of one word or two (Kore's English line is the supplier's two). */
+const COUNTED = /^(\d+(?:[.,]\d+)?)\s+(\p{L}+(?:\s\p{L}+)?)$/u;
 /** «6 / 9 / 20 mm»: a thickness. */
 const THICKNESS = /^[\d.,\s/]+mm$/u;
 /** «160×320 cm»: a size. */
