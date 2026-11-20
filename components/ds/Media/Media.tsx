@@ -21,8 +21,17 @@ export interface MediaProps {
   readonly contain?: boolean;
   /** Loads the image at once, as the template's eager option: images in the first view. Otherwise it loads lazily. */
   readonly eager?: boolean;
-  /** next/image's `sizes`: the slot's width, so the browser picks a file that fits it (see sizes.ts); without it the image's own width. */
+  /**
+   * next/image's `sizes`: the slot's width, so the browser picks a file that fits it (see sizes.ts). Without it, the window's
+   * width up to the file's own (fileSizes, A-28): never a larger file than before, and a phone no longer takes the file's
+   * full width for a frame of a third of it.
+   */
   readonly sizes?: string;
+}
+
+/** The default `sizes` of a frame that names none: the window's width, at most the file's own width. */
+export function fileSizes(width: number): string {
+  return `(max-width: ${width}px) 100vw, ${width}px`;
 }
 
 export function Media({ image, ratio, contain = false, eager = false, sizes }: MediaProps): ReactElement {
@@ -46,7 +55,7 @@ export function Media({ image, ratio, contain = false, eager = false, sizes }: M
         alt={image.alt}
         width={image.width}
         height={image.height}
-        sizes={sizes}
+        sizes={sizes ?? fileSizes(image.width)}
         loading={eager ? "eager" : "lazy"}
         style={image.position ? { objectPosition: image.position } : undefined}
       />
