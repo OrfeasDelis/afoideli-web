@@ -57,7 +57,7 @@ export function TileColours({ explorer, slabs, legend, enquiryHref }: TileColour
             <EnquiryAction variant="secondary" enquiryHref={enquiryHref}>
               {ds("requestSamples")}
             </EnquiryAction>
-            <SaveToggle variant="secondary" item={selectionItem(explorer, choice, swatch)} />
+            <SaveToggle variant="secondary" item={selectionItem(explorer, choice, swatch, explorer.formats[surfaceId])} />
           </div>
         </div>
       </div>
