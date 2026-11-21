@@ -28,6 +28,7 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["kronos-kore", "tiles", "/collections/kronos-kore"],
   ["kronos-pierre-vive", "tiles", "/collections/kronos-pierre-vive"],
   ["florim-sensiterre", "tiles", "/collections/florim-sensiterre"],
+  ["euval-matheria", "natural-materials", "/collections/euval-matheria"],
   ["ceramica-flaminia-app", "sanitary", "/collections/ceramica-flaminia-app"],
   ["ceramica-cielo-enjoy", "sanitary", "/collections/ceramica-cielo-enjoy"],
   ["ceramica-cielo-itaca", "sanitary", pageHref("itaca", "el")],
@@ -46,8 +47,8 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
 const KEYS = COLLECTIONS.map(([key]) => key);
 const COUNT = COLLECTIONS.length;
 /** The category facet's options: the categories of the index, each once, in the category list's order. */
-const CATEGORY_LABELS = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Παρκέ", "Σκίαστρα", "Αξεσουάρ"];
-const CATEGORY_LABELS_EN = ["Tiles", "Sanitary ware", "Taps", "Wellness", "Radiators", "Kitchens", "Parquet", "Celosias", "Accessories"];
+const CATEGORY_LABELS = ["Πλακάκια", "Φυσικά υλικά", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Παρκέ", "Σκίαστρα", "Αξεσουάρ"];
+const CATEGORY_LABELS_EN = ["Tiles", "Natural materials", "Sanitary ware", "Taps", "Wellness", "Radiators", "Kitchens", "Parquet", "Celosias", "Accessories"];
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {

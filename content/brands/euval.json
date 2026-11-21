@@ -1,0 +1,35 @@
+{
+  "id": "euval",
+  "slug": "euval",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Euval, website, footer of the Matheria page",
+      "file": null,
+      "url": "https://euval.com/en/collections/matheria/",
+      "page": "«©2026 Euragglo s.r.l. - Via Domenico da Lugo 12 - 37023 Lugo di Grezzana - VR - Italy - P.IVA 03737580237»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, terrazzo «SPECIFICATION» (English), page 2",
+      "file": "scraping/EUVAL/MATHERIA/documents/Specification-en.pdf",
+      "url": "https://euval.com/wp-content/uploads/Specification-en.pdf",
+      "page": "«Producer EurAgglo s.r.l. - EUVAL® terrazzo» (page 2, seen rendered on 2026-11-21)",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "Written by Records in wave 5 from the brand block of scraping/EUVAL/MATHERIA/data/collected.json; no collector wrote a brand file for Euval.",
+    "The maker prints its name «EUVAL®» (its terrazzo «EUVAL® terrazzo», its Italian site «EUVAL® agglocemento») and its company «Euragglo s.r.l.» in the footer, «EurAgglo s.r.l.» in the specification; the record uses «Euval», as the owner's list of brands writes it, until he says otherwise.",
+    "The catalogue's «In Verona, 1974, Pietro Nicolini and his sons came up with the concept of EUVAL® terrazzo.» (PDF page 9, seen rendered) dates the concept of EUVAL® terrazzo, not the company; the summary states no year.",
+    "The site's «Through the use of the most advanced technologies we create EUVAL® terrazzo, a modern and natural material.» is a claim the content rules keep off a page.",
+    "The Greek summary translates the English and awaits the owner's review."
+  ],
+  "name": "Euval",
+  "legal": "Euragglo s.r.l.",
+  "website": "https://euval.com",
+  "summary": {
+    "el": "Terrazzo EUVAL® της Euragglo s.r.l., από το Lugo di Grezzana της Βερόνας, στην Ιταλία.",
+    "en": "EUVAL® terrazzo by Euragglo s.r.l. of Lugo di Grezzana, Verona, Italy."
+  }
+}
