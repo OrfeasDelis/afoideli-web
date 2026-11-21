@@ -117,6 +117,13 @@
         }
       },
       {
+        "value": "pdfPage",
+        "label": {
+          "el": "Σελίδα φύλλου",
+          "en": "Sheet page"
+        }
+      },
+      {
         "value": "typeEn",
         "label": {
           "el": "Τύπος",
@@ -145,10 +152,17 @@
         }
       },
       {
-        "value": "pdfPage",
+        "value": "materialEn",
         "label": {
-          "el": "Σελίδα φύλλου",
-          "en": "Sheet page"
+          "el": "Υλικό",
+          "en": "Material"
+        }
+      },
+      {
+        "value": "overflowEn",
+        "label": {
+          "el": "Υπερχείλιση",
+          "en": "Overflow"
         }
       }
     ],
@@ -212,7 +226,8 @@
     "All 46 pages of the technical sheet were rendered and read: the table's 44 rows are pages 1 to 44 as printed, so it is complete; pages 45 and 46 (tap holes) are the technical table.",
     "The descriptions are not the same on every page: they say «double» and «with back canal» where the type line says so; the table shows the type line instead. Page 23 prints the material «Marble or Moodlight», the others «Marble as per our samples or Moodlight.».",
     "The marble names of the captions and the H. lines are review notes for when the gallery photographs arrive.",
-    "Alt texts written from the two opening photographs as seen (2026-11-21); neither caption names its marble, so no marble name is given."
+    "Alt texts written from the two opening photographs as seen (2026-11-21); neither caption names its marble, so no marble name is given.",
+    "Column order (the designer's request, 2026-11-21): the articles first, as the pinned column that names each configuration, then the sheet page. The material column is kept although 43 of 44 pages print the same line (page 23 prints «Marble or Moodlight»), and the overflow column although all 44 print «NO»: whether a column the same in every row becomes one line above the table is the designer's and the owner's question."
   ],
   "glossary": {
     "Solution 1": "Λύση 1",
