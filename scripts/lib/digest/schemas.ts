@@ -293,6 +293,11 @@ export const SiteSidecarSchema = z.strictObject({
        * them; a line not given here lists none, and the page groups it by its words.
        */
       uses: z.record(z.string(), Uses).default({}),
+      /**
+       * Where a product printed with its description in Greek (`descriptionLang` "el", wave 5: Zebis) prints its English: a
+       * dotted path on the product to a text or a list of printed lines. The summary is the Greek and that English, as printed.
+       */
+      englishDescription: NonEmpty.optional(),
       /** A file's collected title that carries the collector's remark, and the part of it the source prints, which the file is offered under. */
       documentTitles: z.record(z.string(), NonEmpty).default({}),
     })

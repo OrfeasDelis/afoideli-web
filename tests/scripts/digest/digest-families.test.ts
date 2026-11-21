@@ -697,3 +697,25 @@ describe("variants as products", () => {
     expect(() => tap(withVariants, site(extra))).toThrow(message);
   });
 });
+
+// ---------------------------------------------------------------- a description printed in Greek (round 17, wave 5: Zebis)
+
+// A maker that prints its descriptions in Greek and their English in its catalogue: the Greek is the summary's Greek as
+// printed, and the English is the catalogue's, read from the path the sidecar names; neither is translated.
+describe("a product description printed in Greek, its English in another source", () => {
+  const greek = edited(FAMILY_COLLECTED, (c) => {
+    Object.assign(c.products[0]!, { description: "ΒΑΣΗ ΜΕ ΣΥΡΤΑΡΙ", descriptionLang: "el", catalogueEn: { description: ["BASE WITH DRAWER", "TOP 046 WASHBASIN"] } });
+    c.products.splice(1, 1);
+  });
+  const site = (englishDescription: string | undefined) =>
+    edited(FAMILY_SIDECAR, (s) => Object.assign(s, { leftOut: { "products[].descriptionLang": "x", "products[].catalogueEn": "x" }, products: { ...s.products, ...(englishDescription === undefined ? {} : { englishDescription }) } }));
+
+  it("shows the printed Greek and the catalogue's English, joined as printed lines", () => {
+    const { products } = tap(greek, site("catalogueEn.description"));
+    expect(products[0]?.summary).toEqual({ el: "ΒΑΣΗ ΜΕ ΣΥΡΤΑΡΙ", en: "BASE WITH DRAWER · TOP 046 WASHBASIN" });
+  });
+
+  it("refuses a Greek description with no English path", () => {
+    expect(() => tap(greek, site(undefined))).toThrow(/site\.json: products\.englishDescription: collected\.json prints the description of "Rivo basin mixer" in Greek; name the path of its printed English/);
+  });
+});
