@@ -86,8 +86,23 @@ const SYSTEM_CATEGORIES = demoData.categories.map((category) => ({
   subs: category.subs.map((sub) => ({ id: sub.id, ...systemLabel(sub.el, sub.en) })),
 }));
 
-/** The families the owner added after the design system's eleven (round 17: accessories, from the Decor Walther material). */
-const OWNER_CATEGORIES = [{ id: "accessories", label: { el: "Αξεσουάρ", en: "Accessories" }, subs: [] }];
+/**
+ * The families the owner added after the design system's eleven (round 17: accessories, from the Decor Walther material;
+ * wave 5: natural materials and wall panels, their labels proposed until he confirms them).
+ */
+const OWNER_CATEGORIES = [
+  { id: "accessories", label: { el: "Αξεσουάρ", en: "Accessories" }, subs: [] },
+  {
+    id: "natural-materials",
+    label: { el: "Φυσικά υλικά", en: "Natural materials" },
+    proposed: true,
+    subs: [
+      { id: "natural-terrazzo", label: { el: "Φυσικό terrazzo", en: "Natural terrazzo" }, proposed: true },
+      { id: "surfaces", label: { el: "Επιφάνειες", en: "Surfaces" }, proposed: true },
+    ],
+  },
+  { id: "wall-panels", label: { el: "Πάνελ τοίχου", en: "Wall panels" }, proposed: true, subs: [] },
+];
 
 /** The footer template's short day names, which step 1.6 moved into content with each showroom (register.json). */
 const SHORT_DAYS: Readonly<Record<string, { readonly el: string; readonly en: string }>> = {

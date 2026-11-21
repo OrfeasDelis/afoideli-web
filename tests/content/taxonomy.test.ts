@@ -41,6 +41,24 @@ describe("the taxonomy", () => {
     expect(categoryIn(CONTENT, "sanitary", "en")?.subs.map((sub) => sub.label)).toEqual(["Toilets and bidets", "Washbasins", "Bathtubs"]);
   });
 
+  // Wave 5 (2026-11-21): the owner's two new families. The labels are proposed until he confirms them; the tile look
+  // «Όψη terrazzo» stays where it is until he decides on the approval page whether Terrazzo moves.
+  it("holds the owner's new families, Natural materials with its two parts and Wall panels, their labels proposed", () => {
+    expect(categoryIn(CONTENT, "natural-materials", "el")).toEqual({
+      id: "natural-materials",
+      label: "Φυσικά υλικά",
+      proposed: true,
+      subs: [
+        { id: "natural-terrazzo", label: "Φυσικό terrazzo", proposed: true },
+        { id: "surfaces", label: "Επιφάνειες", proposed: true },
+      ],
+    });
+    expect(categoryIn(CONTENT, "natural-materials", "en")?.subs.map((sub) => sub.label)).toEqual(["Natural terrazzo", "Surfaces"]);
+    expect(categoryIn(CONTENT, "wall-panels", "el")).toEqual({ id: "wall-panels", label: "Πάνελ τοίχου", proposed: true, subs: [] });
+    expect(categoryIn(CONTENT, "wall-panels", "en")?.label).toBe("Wall panels");
+    expect(categoryIn(CONTENT, "tiles", "el")?.subs.find((sub) => sub.id === "terrazzo")?.label).toBe("Όψη terrazzo");
+  });
+
   it("answers undefined for an id the file does not hold, an inherited name included", () => {
     expect(categoryIn(CONTENT, "garden", "el")).toBeUndefined();
     expect(categoryIn(CONTENT, "constructor", "en")).toBeUndefined();

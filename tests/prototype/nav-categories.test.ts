@@ -29,13 +29,24 @@ describe("the category list", () => {
   });
 
   it("names the categories in the page's language", () => {
-    expect(navCategories("el").slice(0, 4).map((entry) => entry.label)).toEqual(["Πλακάκια", "Terrazzo", "Είδη υγιεινής", "Μπαταρίες"]);
-    expect(navCategories("en").slice(0, 4).map((entry) => entry.label)).toEqual(["Tiles", "Terrazzo", "Sanitary ware", "Taps"]);
+    expect(navCategories("el").slice(0, 4).map((entry) => entry.label)).toEqual(["Πλακάκια", "Terrazzo", "Φυσικά υλικά", "Είδη υγιεινής"]);
+    expect(navCategories("en").slice(0, 4).map((entry) => entry.label)).toEqual(["Tiles", "Terrazzo", "Natural materials", "Sanitary ware"]);
     expect(categoryLabel("shading", "el")).toBe("Σκίαστρα");
     expect(categoryLabel("shading", "en")).toBe("Celosias");
     expect(subCategoryLabel("tiles", "terrazzo", "el")).toBe("Όψη terrazzo");
     expect(subCategoryLabel("tiles", "terrazzo", "en")).toBe("Terrazzo look");
     expect(subCategoryLabel("sanitary", "wc", "en")).toBe("Toilets and bidets");
+  });
+
+  // Wave 5: Natural materials after Terrazzo, the surfaces together; Wall panels after Παρκέ, the other wall and floor
+  // finish of wood. Both are proposed places, awaiting the owner's word.
+  it("places the new families where they read with the surfaces: Natural materials after Terrazzo, Wall panels after Παρκέ", () => {
+    const ids = navCategories("el").map((entry) => entry.id);
+    expect(ids.slice(0, 3)).toEqual(["tiles", "terrazzo", "natural-materials"]);
+    expect(ids[ids.indexOf("parquet") + 1]).toBe("wall-panels");
+    expect(navCategories("en").find((entry) => entry.id === "natural-materials")).toEqual({ id: "natural-materials", label: "Natural materials", href: "/en/categories/natural-materials" });
+    const column = productsPanelColumns("el").find((entries) => entries.some((group) => group.id === "parquet"));
+    expect(column?.map((group) => group.id).slice(0, 4)).toEqual(["terrazzo", "natural-materials", "parquet", "wall-panels"]);
   });
 
   it("gives the menu's panel every category once as a title, in its columns", () => {
@@ -65,9 +76,10 @@ describe("the category list", () => {
     expect(tiles("en")?.links.map((link) => link.label)).toContain("Terrazzo look");
   });
 
-  it("puts Terrazzo first in the column of the floors, above Παρκέ", () => {
+  it("puts Terrazzo first in the column of the floors, above Παρκέ (Natural materials between them since wave 5)", () => {
     const column = productsPanelColumns("el").find((entries) => entries.some((group) => group.id === "parquet"));
-    expect(column?.slice(0, 2).map((group) => group.id)).toEqual(["terrazzo", "parquet"]);
+    expect(column?.slice(0, 1).map((group) => group.id)).toEqual(["terrazzo"]);
+    expect(column?.map((group) => group.id).indexOf("parquet")).toBeGreaterThan(0);
   });
 
   it("writes a label in lower case after «για», keeping names that start in Latin letters", () => {

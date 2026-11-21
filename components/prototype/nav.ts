@@ -116,10 +116,11 @@ const TERRAZZO_LABEL = "Terrazzo";
 
 /**
  * The order the menu, the mobile navigation, the footer and Home list the categories in (the owner's, round 12), Terrazzo
- * after Πλακάκια and Αξεσουάρ (round 17) last. It only orders: an entry the taxonomy lacks is left out, and a category the
+ * after Πλακάκια and Αξεσουάρ (round 17) last; wave 5's proposed places, awaiting the owner's word: Φυσικά υλικά after Terrazzo,
+ * with the surfaces, and Πάνελ τοίχου after Παρκέ, the other finish of wood. It only orders: an entry the taxonomy lacks is left out, and a category the
  * taxonomy adds later comes after these, in the taxonomy's order.
  */
-const NAV_ORDER: readonly NavCategoryId[] = ["tiles", "terrazzo", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "shading", "accessories"];
+const NAV_ORDER: readonly NavCategoryId[] = ["tiles", "terrazzo", "natural-materials", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "wall-panels", "shading", "accessories"];
 
 /** The taxonomy's categories, in its order (each has a page, /categories/<id>). */
 export function categoryIds(): readonly CategoryId[] {
@@ -262,7 +263,7 @@ const PANEL_COLUMNS: readonly (readonly NavCategoryId[])[] = [
   ["tiles"],
   ["sanitary", "furniture", "mirrors", "enclosures", "accessories"],
   ["taps"],
-  ["terrazzo", "parquet", "kitchens", "wellness", "radiators", "shading"],
+  ["terrazzo", "natural-materials", "parquet", "wall-panels", "kitchens", "wellness", "radiators", "shading"],
 ];
 
 /** The sub-category whose photograph the panel shows while its link is hovered, as the preview of its own id (Terrazzo). */
