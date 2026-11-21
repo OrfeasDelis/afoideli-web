@@ -912,3 +912,115 @@ tile range); queries with ids that exist in another collection, surfaces of anot
 keys (`toString`, `__proto__`: lookups use `find` on arrays, not object keys, except `explorerProps(view).formats[...]`,
 reached only after the surface id matched a record surface); long ids near `isItemPath`'s 60-character value limit; the
 chip words (client, visitor's storage) versus the email words (server, content).
+
+## The samples link and the last guard
+
+Branch `round-17/w5-enquiries` in `/home/claude/wt/w2-enquiries`, from `round-17/finalize` at `55d637d`. Two commits,
+nothing pushed, worktree clean. Ports 3500–3502 (Playwright), 3510 and 3511 (my measurement servers), 3519 (my fake
+mailbox); all stopped. Results in `/home/claude/round17/tools-enquiries-w3/out/` (`w5-samples.txt`, `w5-samples-mail/`,
+the logs `w5-*.log`). The kit has a new group, `samples` (`kit/measure.mjs`).
+
+### 1. What I did
+
+| Commit | Item | What changed |
+|---|---|---|
+| `2137319` | The missing guard | A test in `tests/prototype/tile-selection.test.ts`: Kore with its material emptied (its page shows no range band, though its colours and surfaces exist) names nothing; plain Kore still names the pair. |
+| `d0be846` | The samples link carries the choice | `selectionEnquiry` (`components/ds/RangeExplorer/selection.ts`) builds the choice item: id `choice:<range>-<colour>-<surface>`, the saved colour's words and address (`selectionHref`, `?col=&sur=`). `TileColours.tsx`: a click on the band's «Ζητήστε δείγματα» link calls `prefillEnquiry` with type samples, the pair chosen at that moment, and focus. |
+
+**What it does.**
+- With scripts: the link goes to the form on the same page, sets the type to samples and attaches the pair as a chip
+  beside the collection's own chip, e.g. «Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8 mm · KO012». The email's
+  «Επιλογές:» line is written by the server from the record, through the same exact reader as a saved colour
+  (`exactTileSelection`); the chip's words are never used in the email.
+- It follows the choice: the pair is read at the click, not at render. A visitor who changes colour or surface and
+  clicks again gets the new pair; two different pairs clicked are two chips (distinct ids), the same pair twice is one.
+- A struck-through pair is never attached: the band does not attach a colour its options mark unavailable on the chosen
+  surface, and if one were forged into the request the server answers `unknownItem` and sends nothing.
+- Without scripts: the link is `#enquiry` and the form carries the collection alone (`{"kind":"page"}`). This is the
+  honest reading: the colour and surface are chosen in the page by scripts, so the server never knows them; attaching
+  the server's default pair would name in the email a colour the visitor may never have looked at. The type is also not
+  preset without scripts (no radio is checked; the visitor chooses one), as before this change.
+- The SaveToggle beside the link is a button, not a link, so saving does not open the request.
+
+**Tests first.** Item 1: the test passes on the base and fails when the `showsExplorer` check is removed from
+`exactTileSelection` (1 failed, 24 passed; the edit was undone and `git diff` showed only the test). Item 2: the unit test
+for `selectionEnquiry` was written and failed before the function existed. The Chrome test was written after the code;
+against a build with `TileColours.tsx` reverted it fails (the chip count is 1, not 2; `w5-e2e-red.log`), and passes with
+the change. The no-script Chrome test describes behaviour that was already so: it passes either way.
+
+### 2. How I checked it
+
+- Production build, through the site's action (`w5-samples.txt`, all 16 emails read), scripted from the collection
+  page with its record and the pair as the band attaches them, Greek and English pages:
+  - Kore Forest on GROOVE: «Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8 mm · KO012
+    (…/collections/kronos-kore?col=forest&sur=groove)», with «Αίτημα: Δείγματα», «Σχετικά με: Kronos Kore».
+  - SensiTerre Sabbia Cannettato on Canneté: «… · 60x120 cm · 9 mm · 781495»; Sabbia on Matte (several sizes): «Florim
+    SensiTerre · Sabbia · Matte», no size or code; Cotone Grana on Matte - R10 + PTV (struck through, forged):
+    `unknownItem`, no email, both languages.
+  - Pierre Vive Loire on Trace: «… · 60x120 - 24”x48” · 9 mm · PV016»; Orval on Ancienne: «Kronos Pierre Vive · Orval ·
+    Ancienne», the withheld code not named.
+  - The English page's line carries the `/en` address; the email's words are Greek in both, as for saved colours.
+  - Without scripts, the page's own form on each of the three collections in both languages: its items are
+    `{"kind":"page"}` alone; the email names the collection and its page, with no «Επιλογές:».
+  - The band link's address without scripts is `#enquiry` on both languages (read from the rendered page).
+- Chrome (new in `enquiry.spec.ts`, Greek and English): on Kore choose Kaolin, then GROOVE, then change to Forest; click
+  «Ζητήστε δείγματα»: samples is chosen, two chips, the second naming Forest GROOVE with KO012; the email's line names
+  Forest GROOVE with its address. Without scripts the band's link leads to the form with one item, the page.
+- `npm run lint`, `npm run typecheck`: pass. `npm run content:check`: 268 files, no problems. Whole unit suite: 288
+  files, 4,425 passed, 8 skipped. `npm run build`: pass. Chrome suite (`--project=chromium --project=controls`,
+  Chrome): 372 passed, 2 skipped, 0 failed, 17.5 min.
+
+### 3. Not verified
+
+- Two clicks on two different pairs giving two chips, in a browser: follows from the distinct ids and the form's
+  dedupe by id, tested in units, not in Chrome.
+- The link activated by keyboard (Enter on a link fires the same click event; not run).
+- The band on the standard and kitchen layouts (`RangeExplorer`): no record shows it; it is not changed.
+- An unknown colour on a real record (none exists); its email words are covered by the wave 4 test.
+- Firefox and WebKit: not run (not installed). Screen readers, a real mail server, merge with other wave 5 branches.
+
+### 4. Choices made on the owner's behalf
+
+1. Without scripts the request carries the collection alone, not the server's default pair (reason above).
+2. Each click attaches the pair of that moment and keeps earlier chips; the visitor removes a chip with its own button.
+3. The type is set to samples on every click, also when the visitor had chosen another type before.
+
+### 5. Questions for the owner
+
+**Q4. The type without scripts.** The band's link could preset samples without scripts (for example
+`?type=samples#enquiry`, read by the page), but collection pages are static and reading the query would make them
+dynamic. (a) Leave it (the visitor chooses the type). (b) Make it work. Recommendation: (a).
+
+### 6. Found outside my task
+
+- None new. The configurators' buttons and the tile band now attach their choice in the same way.
+
+### 7. Changes outside the Enquiries track's files
+
+- `components/ds/RangeExplorer/selection.ts`: `selectionEnquiry` added, with an import of the type
+  `EnquiryContextItem` from `components/ds/EnquiryForm/types`.
+- `components/floor-bath/collection/tile/TileColours.tsx`: imports of `prefillEnquiry` and `selectionEnquiry`, the
+  `struck` and `askSamples` lines, and an `onClickCapture` on the actions `div` around the existing link and save
+  toggle. Nothing else in the band, and nothing in grouped cells, folding, the tile product grid or the product sheet.
+- Tests: `tests/components/range-selection.test.ts` (one describe), `tests/prototype/tile-selection.test.ts` (one test),
+  `tests/e2e/enquiry.spec.ts` (four tests).
+
+### 8. Message keys added
+
+None.
+
+### 9. For `DECISIONS.md`
+
+**The tile band's samples request (`2137319`, `d0be846`, branch `round-17/w5-enquiries`).** «Ζητήστε δείγματα» on a
+tile range band sets the request to samples and attaches the colour and surface chosen at the moment of the click, as a
+choice with the saved colour's address (`?col=…&sur=…`); the server names it from the record through the same reader,
+so the email's words never come from the page. A pair the band strikes through is never attached, and if forged is
+refused. Without scripts the link leads to the form with the collection alone: the server cannot know a choice made in
+the page, and naming a default pair would put in the email a colour the visitor did not choose. A test now guards that
+a tile query on a collection whose page shows no range band names nothing.
+
+### For the security re-check
+
+Worth attacking: nothing new on the server; the choice item takes the path the wave 4 reader already guards. On the
+client, the capture handler reads the pair from the band's state at the click; check that a pair made unavailable by a
+surface change is not attached in the moment between the change and the band moving the colour.
