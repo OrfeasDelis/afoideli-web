@@ -215,6 +215,41 @@ describe("a product family", () => {
       expect(() => family(collected, tie("Chrome", "images/other.jpg"))).toThrow(/products\.items\["RV 100"\]\.finishImages\[0\]\.image: "images\/other\.jpg" is not a picture this product shows/);
     });
 
+    it("keeps off a product's pictures one the sidecar has seen not to show it, the reason in its unknown (round 17, wave 5)", () => {
+      const note = "The picture the maker's data gives this product shows another product; it is not shown.";
+      const digest = family(collected, site({ untied: [{ image: "images/rv100-b.jpg", note }] }));
+      const [mixer] = digest.products;
+      expect(mixer?.gallery.map((image) => image.src)).toEqual(["/media/tap-test/tap-test-rivo-rv-100/rv100.webp"]);
+      expect(mixer?.unknown).toContain(note);
+      expect(digest.pictures.map((picture) => picture.to)).not.toContain("/media/tap-test/tap-test-rivo-rv-100/rv100-b.webp");
+      expect(() => ProductSchema.parse(mixer)).not.toThrow();
+    });
+
+    it("refuses to keep off a picture the product does not have, and to tie or show one it keeps off", () => {
+      const off = { untied: [{ image: "images/rv100-b.jpg", note: "It shows another product." }] };
+      expect(() => family(collected, site({ untied: [{ image: "images/other.jpg", note: "It shows another product." }] }))).toThrow(
+        /products\.items\["RV 100"\]\.untied\[0\]\.image: "images\/other\.jpg" is not a picture of this product/,
+      );
+      expect(() => family(collected, site({ ...off, finishImages: [{ finish: "Chrome", image: "images/rv100-b.jpg", proof: "The page names the finish." }] }))).toThrow(
+        /products\.items\["RV 100"\]\.finishImages\[0\]\.image: "images\/rv100-b\.jpg" is not a picture this product shows/,
+      );
+      expect(() => family(collected, site({ ...off, card: "images/rv100-b.jpg" }))).toThrow(/products\.items\["RV 100"\]\.card: "images\/rv100-b\.jpg" is not a photograph this product shows/);
+    });
+
+    it("gives a product's finishes no swatch of the collection's options where the sidecar says they are its own (round 17, wave 5)", () => {
+      const own = "Its finishes are its own colours, named like the collection's options but not them.";
+      const [mixer] = family(collected, site({ ownFinishes: own })).products;
+      expect(mixer?.finishes[0]).toMatchObject({ name: "Chrome", swatch: null, status: "documented" });
+      expect(family(collected).products[0]?.finishes[0]?.swatch).toBe("/media/tap-test/rivo/swatch-chrome.webp");
+      expect(() => ProductSchema.parse(mixer)).not.toThrow();
+    });
+
+    it("refuses own finishes for a product none of whose finishes is named like an option with a picture", () => {
+      expect(() => family(collected, site({}, { ownFinishes: "Its finishes are its own." }))).toThrow(
+        /products\.items\["Rivo spout"\]\.ownFinishes: no finish of this product is named like an option of the collection with a picture/,
+      );
+    });
+
     it("lists the products a source says go with it as related, each way the sidecar states, and refuses one the collection lacks", () => {
       const proof = "The data sheet's page for the mixer lists the spout.";
       const [mixer, spout] = family(collected, site({ related: [{ product: "Rivo spout", proof }] }, { related: [{ product: "RV 100", proof }] })).products;

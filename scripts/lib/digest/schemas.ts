@@ -155,7 +155,7 @@ const TechnicalMap = z.strictObject({
    * Cells the source prints blank, by row label and column heading, with where it prints them so: kept blank (""), not
    * unknown (null), which is a cell no one has read.
    */
-  blanks: z.array(z.strictObject({ label: NonEmpty, column: NonEmpty, note: NonEmpty })).default([]),
+  blanks: z.array(z.strictObject({ label: NonEmpty, norm: NonEmpty.optional(), column: NonEmpty, note: NonEmpty })).default([]),
 });
 
 /** Decors printed with codes: one product of the collection per value of the decor rows' key `by` (a family of decors). */
@@ -190,6 +190,16 @@ const ProductItem = z.strictObject({
   alts: z.record(z.string(), Copy).default({}),
   /** A finish tied to its own picture, with the proof (the picture's page names the finish). */
   finishImages: z.array(z.strictObject({ finish: NonEmpty, image: NonEmpty, proof: NonEmpty })).default([]),
+  /**
+   * Pictures collected.json gives the product that, seen, do not show it (round 17, wave 5: Mutina's data gives «Noses
+   * Glossy» the file of «Nipples Glossy»): not shown and not written, each note in the product's unknown.
+   */
+  untied: z.array(z.strictObject({ image: NonEmpty, note: NonEmpty })).default([]),
+  /**
+   * Why its finishes are its own, though named like options of the collection (round 17, wave 5: Body's terracotta «Chalk»
+   * beside the plain tiles' Chalk): no option's picture becomes the swatch of one of its finishes.
+   */
+  ownFinishes: NonEmpty.optional(),
   /** Its image mode, when its pictures are not those of the collection's other products (a close room photograph: context). */
   imageMode: z.enum(IMAGE_MODES).optional(),
   /** The products a source says go with it (round 17, wave 4), by printed code or name, with the source. */
