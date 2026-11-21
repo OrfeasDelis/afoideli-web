@@ -71,6 +71,20 @@ export function sheetFacts(view: ProductView, t: Translate): SheetFacts {
   return { facts, notes, ...(scope === undefined ? {} : { scope }) };
 }
 
+/**
+ * Round 17: a fact's value printed as bullets («•με υπερχείλιση •με πρόβλεψη για δύο/έξι οπές μπαταρίας», Flaminia's data
+ * sheets), each item as printed, so the sheet sets each on a line of its own; null for a value that is not two bullets or
+ * more, which stays as it is.
+ */
+export function bulletItems(value: string): readonly string[] | null {
+  if (!value.includes("•")) return null;
+  const items = value
+    .split("•")
+    .map((item) => item.trim())
+    .filter((item) => item !== "");
+  return items.length >= 2 && value.trim().startsWith("•") ? items : null;
+}
+
 // ---------------------------------------------------------------- the options
 
 /** One option group: its legend and its options, in the record's order. */

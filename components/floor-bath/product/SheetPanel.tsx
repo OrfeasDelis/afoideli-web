@@ -8,8 +8,21 @@ import { EnquiryAction } from "@/components/ds/Button";
 import { SaveToggle } from "@/components/ds/SaveButton";
 import { SetScope } from "@/components/ds/SetScope";
 import type { EnquiryType, ProductView } from "@/lib/content";
-import { finishGroups, sheetFacts, sizeLegend, sizeRows, type PanelBlock, type SizeRow } from "./model";
+import { bulletItems, finishGroups, sheetFacts, sizeLegend, sizeRows, type PanelBlock, type SizeRow } from "./model";
 import { SheetOptions } from "./SheetOptions";
+
+/** A fact's value, or its printed bullets each on a line of its own (round 17). */
+function FactValue({ value }: { readonly value: string }): ReactElement {
+  const items = bulletItems(value);
+  if (items === null) return <>{value}</>;
+  return (
+    <ul className="fb-product-bullets">
+      {items.map((item, position) => (
+        <li key={`${position} ${item}`}>{item}</li>
+      ))}
+    </ul>
+  );
+}
 
 function FactsBlock({ view }: { readonly view: ProductView }): ReactElement {
   const t = useTranslations("site.product");
@@ -24,7 +37,9 @@ function FactsBlock({ view }: { readonly view: ProductView }): ReactElement {
           {facts.map((fact) => (
             <div key={fact.label} className={fact.wide ? "fb-product-facts__wide" : undefined}>
               <dt>{fact.label}</dt>
-              <dd>{fact.value}</dd>
+              <dd>
+                <FactValue value={fact.value} />
+              </dd>
             </div>
           ))}
         </dl>
