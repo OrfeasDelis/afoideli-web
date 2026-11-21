@@ -15,7 +15,7 @@ const en = siteTranslator("en", "site.collection");
 const enCommon = siteTranslator("en", "site.common");
 
 const SHEET: DownloadView = { label: "Φύλλο δοκιμής", type: "PDF", size: "—", lang: "—", source: "Brand Test", status: "request", url: "" };
-const TECHNICAL = { columns: ["Βάθος 40"], rows: [{ label: "Λύση 1", values: ["1 οπή"] }], source: "Φύλλο δοκιμής" };
+const TECHNICAL = { columns: ["Βάθος 40"], rows: [{ label: "Λύση 1", norm: "", values: ["1 οπή"] }], source: "Φύλλο δοκιμής" };
 
 /** A collection without products, as Street is: its configurations, a technical table and its sheets. */
 const CONFIGURED: CollectionView = collection({ category: "furniture", configurations: CONFIGURATIONS, technical: TECHNICAL, downloads: [SHEET] });
