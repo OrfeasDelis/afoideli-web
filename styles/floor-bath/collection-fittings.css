@@ -196,11 +196,12 @@
   justify-self: start;
 }
 
-/* ---------- Round 17: a head that opens the page, with its photograph, stands in two columns from 761px ----------
-   As the standard head does since A-03: at 1024px the photograph, the words and the action share the first view. The
-   areas are the 1051px rule's, below; a head under an opener keeps one column to 1050px, as round 15 drew it. */
+/* ---------- Round 17: a head that opens the page, or a family's of round 17, stands in two columns from 761px ----------
+   As the standard head does since A-03: at 1024px the photograph, the words and the action share the first view, and the
+   photograph is not drawn a column wide under the words (Itaca). The areas are the 1051px rule's, below; the taps' heads
+   keep one column to 1050px, as round 15 drew them. */
 @media (min-width: 761px) {
-  .fb-fit-head--first .fb-fit-head__grid {
+  .fb-fit-head--early .fb-fit-head__grid {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     grid-template-rows: auto 1fr;
     grid-template-areas:
@@ -208,20 +209,20 @@
       "figure body";
     column-gap: var(--gap);
   }
-  .fb-fit-head--first .fb-fit-head__title {
+  .fb-fit-head--early .fb-fit-head__title {
     grid-area: title;
   }
-  .fb-fit-head--first .fb-fit-head__body {
+  .fb-fit-head--early .fb-fit-head__body {
     grid-area: body;
   }
-  .fb-fit-head--first .fb-fit-head__figure {
+  .fb-fit-head--early .fb-fit-head__figure {
     grid-area: figure;
     align-self: stretch;
     display: flex;
     flex-direction: column;
     container-type: inline-size;
   }
-  .site-frame .fb-fit-head--first .fb-fit-head__figure .ad-media {
+  .site-frame .fb-fit-head--early .fb-fit-head__figure .ad-media {
     flex: 1 0 auto;
     max-height: 125cqi;
   }

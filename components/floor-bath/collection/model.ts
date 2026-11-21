@@ -4,12 +4,23 @@
 // record has. Family differences come from the record's category through FAMILIES, never from a slug or a brand. The page's
 // own words are messages (site.collection), passed in as a translator (`t`) in the page's language (round 17); what the
 // rules read of a record's own wording (a count's noun, a key fact's label) they read in Greek and in English alike.
-import type { ExplorerFormatRow, RangeExplorerProps } from "@/components/ds/RangeExplorer";
+import type {
+  ExplorerFormatRow,
+  RangeExplorerProps,
+} from "@/components/ds/RangeExplorer";
 import type { FormatMatrixProps } from "@/components/ds/FormatMatrix";
 import type { SwatchOption } from "@/components/ds/Swatch";
 import { doorTypeNames } from "@/components/prototype/poetica-editorial";
 import type { CountUnit, Translate } from "@/components/site/i18n";
-import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView, OptionView, SpecRowView } from "@/lib/content";
+import type {
+  Application,
+  CollectionView,
+  EnquiryType,
+  FormatRowView,
+  ImageView,
+  OptionView,
+  SpecRowView,
+} from "@/lib/content";
 
 // ---------------------------------------------------------------- families
 
@@ -50,33 +61,83 @@ export interface Family {
    * frames round 15 drew for taps, or as lines of names (shared/ProductLines.tsx), the families of round 17.
    */
   readonly pictureless: "cells" | "lines";
+  /**
+   * From which window width a fittings head with a photograph stands in two columns: 1051px, as round 15 drew taps; or
+   * 761px, as the standard head does since A-03, the families of round 17, so that a 1024px window holds the photograph,
+   * the words and the action and the photograph is not drawn a column wide under them. A head that opens the page with its
+   * own photograph always takes 761px.
+   */
+  readonly headSplit: 761 | 1051;
 }
 
-const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses", opens: true, pictureless: "cells" };
+const DEFAULT_FAMILY: Family = {
+  layout: "standard",
+  products: "cards",
+  options: "finishes",
+  prefers: "info",
+  sentences: true,
+  groups: "uses",
+  opens: true,
+  pictureless: "cells",
+  headSplit: 1051,
+};
 
 /** The families that differ from the default, by the record's category. */
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // Round 15: tiles take their own layout, after the reference collection page the user chose (components/floor-bath/collection/tile).
-  tiles: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples" },
+  tiles: {
+    ...DEFAULT_FAMILY,
+    layout: "tile",
+    options: "colours",
+    prefers: "samples",
+  },
   // Round 15: taps take their own layout, after the reference collection page the user chose (components/floor-bath/collection/fittings).
   taps: { ...DEFAULT_FAMILY, layout: "fittings" },
   // Round 17: sanitary ware takes the fittings layout (the audit's direction: the head with the designer and the finishes,
   // the products in cells with their finishes), its products grouped by the piece each is.
-  sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces", pictureless: "lines" },
+  sanitary: {
+    ...DEFAULT_FAMILY,
+    layout: "fittings",
+    groups: "pieces",
+    pictureless: "lines",
+    headSplit: 761,
+  },
   // Round 17: accessories take the fittings layout too: a series of a few pieces in one grid of cells, each a packshot
   // on the cell's ground, and the series' still life in the head beside the words, never cut to a band across the window.
-  accessories: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", opens: false, pictureless: "lines" },
+  accessories: {
+    ...DEFAULT_FAMILY,
+    layout: "fittings",
+    groups: "none",
+    opens: false,
+    pictureless: "lines",
+    headSplit: 761,
+  },
   // Round 17: radiators take the tile layout (the audit's direction: the opener, the about split with the designer, the
   // glazes as slabs on the band), their products grouped by piece, the radiators before their shelves, towel rails and
   // thermostats, and a group with no photograph listed by name.
-  radiators: { ...DEFAULT_FAMILY, layout: "tile", groups: "pieces", pictureless: "lines" },
+  radiators: {
+    ...DEFAULT_FAMILY,
+    layout: "tile",
+    groups: "pieces",
+    pictureless: "lines",
+  },
   // Round 17: wellness takes the tile layout (the audit's direction): the opener, the materials as slabs on the band, the
   // models as cards of the maker's drawings; each model's versions and their measures are on its own page.
   wellness: { ...DEFAULT_FAMILY, layout: "tile", pictureless: "lines" },
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
   // Round 17: kitchens take a layout of their own (kitchen/KitchenLayout.tsx), the tile layout's opener and parts in a
   // kitchen's order: the compositions first, then the door types and the collection's words.
-  kitchens: { layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true, pictureless: "cells" },
+  kitchens: {
+    layout: "kitchen",
+    products: "compositions",
+    options: "door-types",
+    prefers: "showroom",
+    sentences: false,
+    groups: "none",
+    opens: true,
+    pictureless: "cells",
+    headSplit: 1051,
+  },
 };
 
 export function familyOf(category: string | null): Family {
@@ -85,10 +146,18 @@ export function familyOf(category: string | null): Family {
 
 // ---------------------------------------------------------------- which sections
 
-export type SectionId = "range" | "sizes" | "products" | "configurator" | "editorial" | "documents";
+export type SectionId =
+  "range" | "sizes" | "products" | "configurator" | "editorial" | "documents";
 
 /** The one order of every collection page, after the head and the section nav and before the enquiry band. */
-export const SECTION_ORDER: readonly SectionId[] = ["range", "sizes", "products", "configurator", "editorial", "documents"];
+export const SECTION_ORDER: readonly SectionId[] = [
+  "range",
+  "sizes",
+  "products",
+  "configurator",
+  "editorial",
+  "documents",
+];
 
 export interface SectionEntry {
   readonly id: SectionId;
@@ -103,22 +172,34 @@ export interface PageSlots {
 
 /** A kitchen's door types, from its finish groups: no carcass, no thickness, each once. */
 export function doorTypes(view: CollectionView): readonly string[] {
-  return doorTypeNames(view.colours.map((colour) => colour.group ?? "")).filter((name) => name !== "");
+  return doorTypeNames(view.colours.map((colour) => colour.group ?? "")).filter(
+    (name) => name !== "",
+  );
 }
 
 /** Whether the record has a material close-up for at least one colour and surface. */
 function hasMaterial(view: CollectionView): boolean {
-  return Object.values(view.material).some((bySurface) => Object.values(bySurface).some((image) => image.src !== null));
+  return Object.values(view.material).some((bySurface) =>
+    Object.values(bySurface).some((image) => image.src !== null),
+  );
 }
 
 /** The range explorer (colour × surface with close-up and sizes) needs colours, surfaces and material images. */
 export function showsExplorer(view: CollectionView, family: Family): boolean {
-  return family.options !== "door-types" && view.colours.length > 0 && view.surfaces.length > 0 && hasMaterial(view);
+  return (
+    family.options !== "door-types" &&
+    view.colours.length > 0 &&
+    view.surfaces.length > 0 &&
+    hasMaterial(view)
+  );
 }
 
 /** How many surfaces have size rows: keyed by a surface's id, or "_" for a record without surfaces (SITE_PLAN.md 2.4). */
 function sizedSurfaces(view: CollectionView): number {
-  const keys = view.surfaces.length > 0 ? view.surfaces.map((surface) => surface.id) : ["_"];
+  const keys =
+    view.surfaces.length > 0
+      ? view.surfaces.map((surface) => surface.id)
+      : ["_"];
   return keys.filter((key) => (view.formats[key] ?? []).length > 0).length;
 }
 
@@ -137,7 +218,11 @@ export function showsRange(view: CollectionView, family: Family): boolean {
 }
 
 /** Each family's word for its options: its key in site.collection.options. */
-const OPTION_KEYS: Readonly<Record<Family["options"], string>> = { colours: "options.colours", finishes: "options.finishes", "door-types": "options.doorTypes" };
+const OPTION_KEYS: Readonly<Record<Family["options"], string>> = {
+  colours: "options.colours",
+  finishes: "options.finishes",
+  "door-types": "options.doorTypes",
+};
 
 /** The family's own word for its options («Χρώματα», «Φινιρίσματα», «Πόρτες και υλικά»), from the site.collection messages. */
 export function familyWord(family: Family, t: Translate): string {
@@ -148,51 +233,100 @@ export function familyWord(family: Family, t: Translate): string {
  * The options' word: the group every option of the record shares, when they share one (the source's own term, Giant's
  * «Υφές», round 13 task D), else the family's. A kitchen's groups name several door types, so it keeps its family's word.
  */
-export function optionsWord(view: Pick<CollectionView, "colours">, family: Family, t: Translate): string {
+export function optionsWord(
+  view: Pick<CollectionView, "colours">,
+  family: Family,
+  t: Translate,
+): string {
   const groups = new Set(view.colours.map((colour) => colour.group ?? ""));
   const [shared] = groups;
-  return family.options !== "door-types" && groups.size === 1 && shared !== undefined && shared !== "" ? shared : familyWord(family, t);
+  return family.options !== "door-types" &&
+    groups.size === 1 &&
+    shared !== undefined &&
+    shared !== ""
+    ? shared
+    : familyWord(family, t);
 }
 
 /** The range section's heading: the options' word, «και επιφάνειες» when the record names surfaces. */
-export function rangeTitle(view: CollectionView, family: Family, t: Translate): string {
+export function rangeTitle(
+  view: CollectionView,
+  family: Family,
+  t: Translate,
+): string {
   const word = optionsWord(view, family, t);
-  return family.options !== "door-types" && view.surfaces.length > 0 ? t("withSurfaces", { word }) : word;
+  return family.options !== "door-types" && view.surfaces.length > 0
+    ? t("withSurfaces", { word })
+    : word;
 }
 
 /** The products' unit and heading, by family; `units` is the site.units messages. */
-export function productUnits(family: Family, t: Translate, units: Translate): CountUnit & { readonly title: string } {
+export function productUnits(
+  family: Family,
+  t: Translate,
+  units: Translate,
+): CountUnit & { readonly title: string } {
   return family.products === "compositions"
-    ? { one: units("compositions.one"), other: units("compositions.other"), title: t("compositions") }
-    : { one: units("products.one"), other: units("products.other"), title: t("products") };
+    ? {
+        one: units("compositions.one"),
+        other: units("compositions.other"),
+        title: t("compositions"),
+      }
+    : {
+        one: units("products.one"),
+        other: units("products.other"),
+        title: t("products"),
+      };
 }
 
 /** What the technical data and files section reads of a record: a collection's, or a product's (round 13, task C). */
-export type DocumentsView = Pick<CollectionView, "downloads" | "technical" | "enquiry">;
+export type DocumentsView = Pick<
+  CollectionView,
+  "downloads" | "technical" | "enquiry"
+>;
 
 /** «Τεχνικά στοιχεία και αρχεία», or the one of the two the record has. */
-export function documentsTitle(view: Omit<DocumentsView, "enquiry">, t: Translate): string {
+export function documentsTitle(
+  view: Omit<DocumentsView, "enquiry">,
+  t: Translate,
+): string {
   const files = view.downloads.length > 0;
   if (view.technical === undefined) return t("files");
   return files ? t("technicalDataAndFiles") : t("technicalData");
 }
 
 /** The page index's word for technical data and files, or the one of the two the record has. */
-export function documentsLabel(view: Omit<DocumentsView, "enquiry">, t: Translate): string {
+export function documentsLabel(
+  view: Omit<DocumentsView, "enquiry">,
+  t: Translate,
+): string {
   if (view.technical === undefined) return t("files");
   return view.downloads.length > 0 ? t("technicalAndFiles") : t("technical");
 }
 
 /** The sections the record has data for, in the one order, with the section nav's labels (`common`: the site.common messages). */
-export function collectionSections(view: CollectionView, slots: PageSlots, t: Translate, common: Translate): readonly SectionEntry[] {
+export function collectionSections(
+  view: CollectionView,
+  slots: PageSlots,
+  t: Translate,
+  common: Translate,
+): readonly SectionEntry[] {
   const family = familyOf(view.category);
   const present: Readonly<Record<SectionId, string | null>> = {
     range: showsRange(view, family) ? optionsWord(view, family, t) : null,
     sizes: showsSizes(view, family) ? t("sizes") : null,
-    products: view.products.items.length > 0 ? (family.products === "compositions" ? t("compositions") : t("products")) : null,
+    products:
+      view.products.items.length > 0
+        ? family.products === "compositions"
+          ? t("compositions")
+          : t("products")
+        : null,
     configurator: slots.configurator ? common("configuration") : null,
     editorial: view.editorial === undefined ? null : common("theCollection"),
-    documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view, t) : null,
+    documents:
+      view.downloads.length > 0 || view.technical !== undefined
+        ? documentsLabel(view, t)
+        : null,
   };
   return SECTION_ORDER.flatMap((id) => {
     const label = present[id];
@@ -225,18 +359,23 @@ const THICKNESS = /^[\d.,\s/]+mm$/u;
 /** «160×320 cm»: a size. */
 const SIZE = /^[\d.,\s×x/]+cm$/u;
 
-const capitalised = (word: string): string => word.charAt(0).toLocaleUpperCase("el") + word.slice(1);
+const capitalised = (word: string): string =>
+  word.charAt(0).toLocaleUpperCase("el") + word.slice(1);
 const keyOf = (label: string): string => label.toLocaleLowerCase("el");
 
 /**
  * A fact line as label and value when it is a measure or a count; null when it is a sentence. A measure is read first, so
  * «20 mm» is a thickness, never a count of «mm». The measures' labels are the site.collection messages.
  */
-function lineFact(line: string, t: Translate): { readonly label: string; readonly value: string } | null {
+function lineFact(
+  line: string,
+  t: Translate,
+): { readonly label: string; readonly value: string } | null {
   if (THICKNESS.test(line)) return { label: t("thickness"), value: line };
   if (SIZE.test(line)) return { label: t("size"), value: line };
   const counted = COUNTED.exec(line);
-  if (counted?.[1] !== undefined && counted[2] !== undefined) return { label: capitalised(counted[2]), value: counted[1] };
+  if (counted?.[1] !== undefined && counted[2] !== undefined)
+    return { label: capitalised(counted[2]), value: counted[1] };
   return null;
 }
 
@@ -254,12 +393,20 @@ export function thicknessValue(values: readonly string[]): string {
  * once, the first given wins; the short facts fill the cells first and the long ones, each a whole row, follow them,
  * so no cell stands alone.
  */
-export function arrangeFacts(candidates: readonly SpecRowView[]): readonly HeadFact[] {
+export function arrangeFacts(
+  candidates: readonly SpecRowView[],
+): readonly HeadFact[] {
   const kept = candidates.reduce<readonly HeadFact[]>(
-    (list, fact) => (list.some((other) => keyOf(other.label) === keyOf(fact.label)) ? list : [...list, { ...fact, wide: fact.value.length > WIDE_VALUE }]),
+    (list, fact) =>
+      list.some((other) => keyOf(other.label) === keyOf(fact.label))
+        ? list
+        : [...list, { ...fact, wide: fact.value.length > WIDE_VALUE }],
     [],
   );
-  return [...kept.filter((fact) => !fact.wide), ...kept.filter((fact) => fact.wide)];
+  return [
+    ...kept.filter((fact) => !fact.wide),
+    ...kept.filter((fact) => fact.wide),
+  ];
 }
 
 /**
@@ -267,20 +414,50 @@ export function arrangeFacts(candidates: readonly SpecRowView[]): readonly HeadF
  * gives them; its applications; and how many products it holds. Each label once, the first given wins. The other fact
  * lines are the notes, unless the family keeps them off the page.
  */
-export function headStatements(view: CollectionView, appLabel: (application: Application) => string, t: Translate): HeadStatements {
+export function headStatements(
+  view: CollectionView,
+  appLabel: (application: Application) => string,
+  t: Translate,
+): HeadStatements {
   const family = familyOf(view.category);
   const lines = view.facts.map((line) => ({ line, fact: lineFact(line, t) }));
   const total = view.products.total;
   const candidates: readonly SpecRowView[] = [
     ...view.keyFacts,
     ...lines.flatMap(({ fact }) => (fact === null ? [] : [fact])),
-    ...(view.thickness.length > 0 ? [{ label: t("thickness"), value: thicknessValue(view.thickness) }] : []),
-    ...(view.applications.length > 0 ? [{ label: t("use"), value: view.applications.map(appLabel).join(" · ") }] : []),
-    ...(total > 0 ? [{ label: family.products === "compositions" ? t("compositions") : t("products"), value: String(total) }] : []),
+    ...(view.thickness.length > 0
+      ? [{ label: t("thickness"), value: thicknessValue(view.thickness) }]
+      : []),
+    ...(view.applications.length > 0
+      ? [
+          {
+            label: t("use"),
+            value: view.applications.map(appLabel).join(" · "),
+          },
+        ]
+      : []),
+    ...(total > 0
+      ? [
+          {
+            label:
+              family.products === "compositions"
+                ? t("compositions")
+                : t("products"),
+            value: String(total),
+          },
+        ]
+      : []),
   ];
   const facts = arrangeFacts(candidates);
-  const stated = new Set([...facts.map((fact) => keyOf(fact.value)), ...view.applications.map((application) => keyOf(appLabel(application)))]);
-  const notes = family.sentences ? lines.flatMap(({ line, fact }) => (fact === null && !stated.has(keyOf(line)) ? [line] : [])) : [];
+  const stated = new Set([
+    ...facts.map((fact) => keyOf(fact.value)),
+    ...view.applications.map((application) => keyOf(appLabel(application))),
+  ]);
+  const notes = family.sentences
+    ? lines.flatMap(({ line, fact }) =>
+        fact === null && !stated.has(keyOf(line)) ? [line] : [],
+      )
+    : [];
   return { facts, notes };
 }
 
@@ -290,7 +467,9 @@ function statedLabels(view: CollectionView, t: Translate): ReadonlySet<string> {
     const fact = lineFact(line, t);
     return fact === null ? [] : [fact.label];
   });
-  return new Set([...view.keyFacts.map((fact) => fact.label), ...lines].map(keyOf));
+  return new Set(
+    [...view.keyFacts.map((fact) => fact.label), ...lines].map(keyOf),
+  );
 }
 
 /** A record's labels for its sizes and for its codes, as Greek and English records write them. */
@@ -300,18 +479,39 @@ const CODE_LABELS: readonly string[] = ["κωδικός", "κωδικοί", "cod
 const NO_CODE = "[PLACEHOLDER]";
 
 function hasCodes(view: CollectionView): boolean {
-  return Object.values(view.formats).some((rows) => rows.some((row) => Object.values(row.codes).some((code) => code !== "" && code !== NO_CODE)));
+  return Object.values(view.formats).some((rows) =>
+    rows.some((row) =>
+      Object.values(row.codes).some((code) => code !== "" && code !== NO_CODE),
+    ),
+  );
 }
 
 /** What the line names, in its order, each with whether the page shows it. */
-function shownKinds(view: CollectionView, family: Family, t: Translate): readonly (readonly [string, boolean])[] {
+function shownKinds(
+  view: CollectionView,
+  family: Family,
+  t: Translate,
+): readonly (readonly [string, boolean])[] {
   const labels = statedLabels(view, t);
   const options: readonly (readonly [string, boolean])[] =
-    family.options === "door-types" ? [] : [[optionsWord(view, family, t).toLocaleLowerCase("el"), view.colours.length > 0 || view.surfaces.length > 0]];
+    family.options === "door-types"
+      ? []
+      : [
+          [
+            optionsWord(view, family, t).toLocaleLowerCase("el"),
+            view.colours.length > 0 || view.surfaces.length > 0,
+          ],
+        ];
   return [
     ...options,
-    [t("missing.sizes"), sizedSurfaces(view) > 0 || SIZE_LABELS.some((label) => labels.has(label))],
-    [t("missing.codes"), hasCodes(view) || CODE_LABELS.some((label) => labels.has(label))],
+    [
+      t("missing.sizes"),
+      sizedSurfaces(view) > 0 || SIZE_LABELS.some((label) => labels.has(label)),
+    ],
+    [
+      t("missing.codes"),
+      hasCodes(view) || CODE_LABELS.some((label) => labels.has(label)),
+    ],
     [t("missing.technical"), view.technical !== undefined],
     [t("missing.files"), view.downloads.length > 0],
   ];
@@ -322,16 +522,28 @@ function shownKinds(view: CollectionView, family: Family, t: Translate): readonl
  * nothing when it shows every kind. A record whose products hold their own sizes, codes and files says nothing either.
  * `common` is the site.common messages, which give the word that joins the last two.
  */
-export function missingNote(view: CollectionView, t: Translate, common: Translate): string | undefined {
+export function missingNote(
+  view: CollectionView,
+  t: Translate,
+  common: Translate,
+): string | undefined {
   if (view.products.total > 0) return undefined;
-  const absent = shownKinds(view, familyOf(view.category), t).flatMap(([name, shown]) => (shown ? [] : [name]));
+  const absent = shownKinds(view, familyOf(view.category), t).flatMap(
+    ([name, shown]) => (shown ? [] : [name]),
+  );
   if (absent.length === 0) return undefined;
-  const list = absent.length === 1 ? (absent[0] ?? "") : `${absent.slice(0, -1).join(", ")} ${common("and")} ${absent[absent.length - 1]}`;
+  const list =
+    absent.length === 1
+      ? (absent[0] ?? "")
+      : `${absent.slice(0, -1).join(", ")} ${common("and")} ${absent[absent.length - 1]}`;
   return t("missingNote", { list: capitalised(list) });
 }
 
 /** The request the page's one action makes: samples where offered, else the family's preference, else information. */
-export function primaryRequest(types: readonly EnquiryType[], family: Family): EnquiryType {
+export function primaryRequest(
+  types: readonly EnquiryType[],
+  family: Family,
+): EnquiryType {
   if (types.includes("samples")) return "samples";
   if (types.includes(family.prefers)) return family.prefers;
   return types.includes("info") ? "info" : (types[0] ?? "info");
@@ -339,9 +551,19 @@ export function primaryRequest(types: readonly EnquiryType[], family: Family): E
 
 /** The photographs of the stage: the hero, the portraits, the wide one, then the card when it differs; each once. */
 export function stageImages(view: CollectionView): readonly ImageView[] {
-  const candidates = [view.media.hero, ...(view.media.portraits ?? []), view.media.wide, view.media.card];
+  const candidates = [
+    view.media.hero,
+    ...(view.media.portraits ?? []),
+    view.media.wide,
+    view.media.card,
+  ];
   return candidates.reduce<readonly ImageView[]>(
-    (kept, image) => (image === null || image === undefined || kept.some((other) => other.src === image.src) ? kept : [...kept, image]),
+    (kept, image) =>
+      image === null ||
+      image === undefined ||
+      kept.some((other) => other.src === image.src)
+        ? kept
+        : [...kept, image],
     [],
   );
 }
@@ -356,7 +578,15 @@ export function swatchOption(option: OptionView): SwatchOption {
   return {
     value: option.id,
     name: option.name,
-    swatch: option.swatch === null ? null : { src: option.swatch, width: SWATCH_PIXELS, height: SWATCH_PIXELS, alt: "" },
+    swatch:
+      option.swatch === null
+        ? null
+        : {
+            src: option.swatch,
+            width: SWATCH_PIXELS,
+            height: SWATCH_PIXELS,
+            alt: "",
+          },
     status: option.status,
     ...(option.note === undefined ? {} : { note: option.note }),
   };
@@ -367,7 +597,11 @@ export function swatchOption(option: OptionView): SwatchOption {
  * legend names none is shown with the system's word, which Kronos prints too.
  */
 export function gripName(view: Pick<CollectionView, "formatLegend">): string {
-  return view.formatLegend.find((item) => item.badge !== "" && !/\d/u.test(item.badge))?.badge ?? "Grip";
+  return (
+    view.formatLegend.find(
+      (item) => item.badge !== "" && !/\d/u.test(item.badge),
+    )?.badge ?? "Grip"
+  );
 }
 
 function matrixRow(row: FormatRowView, grip: string): ExplorerFormatRow {
@@ -381,14 +615,21 @@ function matrixRow(row: FormatRowView, grip: string): ExplorerFormatRow {
 }
 
 /** The record's legend as the one line under the explorer's size list (and the product sheet's size table). */
-export function legendLine(view: Pick<CollectionView, "formatLegend">): string | undefined {
-  const parts = view.formatLegend.map((item) => (item.badge === "" ? item.meaning : `${item.badge}: ${item.meaning}`));
+export function legendLine(
+  view: Pick<CollectionView, "formatLegend">,
+): string | undefined {
+  const parts = view.formatLegend.map((item) =>
+    item.badge === "" ? item.meaning : `${item.badge}: ${item.meaning}`,
+  );
   return parts.length === 0 ? undefined : parts.join(" · ");
 }
 
 export function explorerProps(view: CollectionView): RangeExplorerProps {
   const grip = gripName(view);
-  const image = (src: string | null, size: { readonly width: number; readonly height: number }) => (src === null ? null : { src, ...size, alt: "" });
+  const image = (
+    src: string | null,
+    size: { readonly width: number; readonly height: number },
+  ) => (src === null ? null : { src, ...size, alt: "" });
   const legend = legendLine(view);
   return {
     id: view.id,
@@ -396,15 +637,30 @@ export function explorerProps(view: CollectionView): RangeExplorerProps {
     brand: view.brand.name,
     href: view.href,
     colours: view.colours.map(({ id, name }) => ({ id, name })),
-    surfaces: view.surfaces.map(({ id, name, desc }) => ({ id, name, description: desc ?? "" })),
-    formats: Object.fromEntries(Object.entries(view.formats).map(([surface, rows]) => [surface, rows.map((row) => matrixRow(row, grip))])),
+    surfaces: view.surfaces.map(({ id, name, desc }) => ({
+      id,
+      name,
+      description: desc ?? "",
+    })),
+    formats: Object.fromEntries(
+      Object.entries(view.formats).map(([surface, rows]) => [
+        surface,
+        rows.map((row) => matrixRow(row, grip)),
+      ]),
+    ),
     material: Object.fromEntries(
       Object.entries(view.material).map(([colour, bySurface]) => [
         colour,
         Object.fromEntries(
           Object.entries(bySurface).map(([surface, pair]) => [
             surface,
-            { closeUp: image(pair.src, CLOSE_UP), swatch: image(pair.swatch, { width: SWATCH_PIXELS, height: SWATCH_PIXELS }) },
+            {
+              closeUp: image(pair.src, CLOSE_UP),
+              swatch: image(pair.swatch, {
+                width: SWATCH_PIXELS,
+                height: SWATCH_PIXELS,
+              }),
+            },
           ]),
         ),
       ]),
@@ -415,10 +671,22 @@ export function explorerProps(view: CollectionView): RangeExplorerProps {
 
 export function matrixProps(view: CollectionView): FormatMatrixProps {
   const grip = gripName(view);
-  const surfaces = view.surfaces.length > 0 ? view.surfaces.map(({ id, name }) => ({ id, name })) : [{ id: "_", name: view.name }];
+  const surfaces =
+    view.surfaces.length > 0
+      ? view.surfaces.map(({ id, name }) => ({ id, name }))
+      : [{ id: "_", name: view.name }];
   return {
     surfaces,
-    formats: Object.fromEntries(Object.entries(view.formats).map(([surface, rows]) => [surface, rows.map((row) => matrixRow(row, grip))])),
-    legend: view.formatLegend.map((item) => (item.badge === "" ? { meaning: item.meaning } : { badge: item.badge, meaning: item.meaning })),
+    formats: Object.fromEntries(
+      Object.entries(view.formats).map(([surface, rows]) => [
+        surface,
+        rows.map((row) => matrixRow(row, grip)),
+      ]),
+    ),
+    legend: view.formatLegend.map((item) =>
+      item.badge === ""
+        ? { meaning: item.meaning }
+        : { badge: item.badge, meaning: item.meaning },
+    ),
   };
 }
