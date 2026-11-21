@@ -314,6 +314,19 @@ function hasCodes(view: CollectionView): boolean {
   return Object.values(view.formats).some((rows) => rows.some((row) => Object.values(row.codes).some((code) => code !== "" && code !== NO_CODE)));
 }
 
+/**
+ * Round 17, wave 5: codes the page shows in a section of their own, a sheet's configurations (ConfigurationsSection) or a
+ * list of codes as printed (CodesSection), as a record without products prints them (Antonio Lupi Street, Collage).
+ */
+function listsCodes(view: Pick<CollectionView, "configurations" | "codes">): boolean {
+  return (view.configurations?.rows.length ?? 0) > 0 || (view.codes?.codes.length ?? 0) > 0;
+}
+
+/** Round 17, wave 5: technical data the page shows: the technical table, or the builds a list of codes prints from its sheet. */
+function showsTechnical(view: Pick<CollectionView, "technical" | "codes">): boolean {
+  return view.technical !== undefined || (view.codes?.builds.length ?? 0) > 0;
+}
+
 /** What the line names, in its order, each with whether the page shows it. */
 function shownKinds(view: CollectionView, family: Family, t: Translate): readonly (readonly [string, boolean])[] {
   const labels = statedLabels(view, t);
@@ -322,8 +335,8 @@ function shownKinds(view: CollectionView, family: Family, t: Translate): readonl
   return [
     ...options,
     [t("missing.sizes"), sizedSurfaces(view) > 0 || SIZE_LABELS.some((label) => labels.has(label))],
-    [t("missing.codes"), hasCodes(view) || CODE_LABELS.some((label) => labels.has(label))],
-    [t("missing.technical"), view.technical !== undefined],
+    [t("missing.codes"), hasCodes(view) || CODE_LABELS.some((label) => labels.has(label)) || listsCodes(view)],
+    [t("missing.technical"), showsTechnical(view)],
     [t("missing.files"), view.downloads.length > 0],
   ];
 }
