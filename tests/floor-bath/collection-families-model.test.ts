@@ -30,7 +30,11 @@ describe("the registry, by the record's category", () => {
   it("gives radiators the tile layout with their products grouped by piece, and lists a group without photographs by name", () => {
     expect(familyOf("radiators")).toMatchObject({ layout: "tile", groups: "pieces", pictureless: "lines" });
     expect(familyOf("taps").pictureless).toBe("lines");
-    expect(familyOf("tiles").pictureless).toBe("cells");
+    // Round 17, wave 4: every family's card grids list a product without a picture by name; a kitchen's compositions keep
+    // the system's placeholder in their editorial sequence.
+    expect(familyOf("tiles").pictureless).toBe("lines");
+    expect(familyOf(null).pictureless).toBe("lines");
+    expect(familyOf("kitchens").pictureless).toBe("cells");
   });
 
   it("gives wellness the tile layout, its models as cards", () => {

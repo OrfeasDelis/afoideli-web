@@ -121,6 +121,16 @@ export function productGroups(items: readonly ProductCard[], t: Translate, group
   return grouped(items, [...USE_RULES.map((rule) => rule.id), OTHER.id], (item) => item.uses ?? [useGroupOf(item.type)], t);
 }
 
+/**
+ * How many columns a group takes in the row of groups (round 17, wave 4, the owner's answer q-small-groups): a group of one
+ * or two cells takes as many, so that small groups stand side by side in one row instead of each leaving empty cells; any
+ * other group, and the one group of a page, takes the whole row (null). Lines of names stay under their group's cells.
+ */
+export function groupSpan(cells: number, groups: number): 1 | 2 | null {
+  if (groups < 2) return null;
+  return cells === 1 || cells === 2 ? cells : null;
+}
+
 /** A group's place on the page, which its jump link leads to. */
 export function groupAnchor(id: ProductGroupId): string {
   return `products-${id}`;

@@ -1,5 +1,6 @@
 "use client";
-// A contained picture (round 17, wave 3): next/image as Media draws it, which marks its frame data-light once it has loaded
+// A contained picture (round 17, wave 3; the product sheet's gallery stage and thumbnails, wave 4): next/image, which
+// marks its frame (its parent element) data-light once it has loaded
 // when it is a large, light object on a white ground (light-object.ts), so that the stylesheet keeps its own white ground
 // instead of multiplying it onto the stone. Every other contained picture keeps the system's multiply. A picture the
 // browser cannot read (an error, a foreign origin) is left as the system draws it.

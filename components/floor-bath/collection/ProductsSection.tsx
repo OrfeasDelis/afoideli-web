@@ -12,6 +12,8 @@ import { countLabel } from "@/components/prototype/count-label";
 import { compositionCaption, doorLine, photoWidth } from "@/components/prototype/poetica-editorial";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";
+import { byPicture, ProductLines } from "./shared/ProductLines";
+import { firstOf, ShowAllRest } from "./shared/ShowAllRest";
 import { productUnits, type Family } from "./model";
 
 /** Where a composition's photograph is held in its frame: the room's working height. */
@@ -31,6 +33,27 @@ function Composition({ card, index }: { readonly card: ProductCard; readonly ind
   );
 }
 
+/** The model cards of a collection's grid. */
+function Cards({ items }: { readonly items: readonly ProductCard[] }): ReactElement {
+  return (
+    <div className="fb-collection-grid">
+      {items.map((card) => (
+        <ModelCard
+          key={card.id}
+          id={card.id}
+          brand={card.brand.name}
+          name={card.name}
+          href={card.href}
+          type={card.type}
+          facts={card.facts ?? []}
+          image={card.image}
+          imageMode={card.imageMode}
+        />
+      ))}
+    </div>
+  );
+}
+
 export function ProductsSection({ view, family }: { readonly view: CollectionView; readonly family: Family }): ReactElement {
   const units = productUnits(family, useTranslations("site.collection"), useTranslations("site.units"));
   const kicker = countLabel(view.products.total, units);
@@ -45,23 +68,20 @@ export function ProductsSection({ view, family }: { readonly view: CollectionVie
       </CollectionSection>
     );
   }
+  // Round 17, wave 4: a product without a picture is a line of its name under the cards, never an empty frame
+  // (Pierre Vive's skirting), in the families that list such products by name (Family.pictureless).
+  const { pictured, unpictured } = family.pictureless === "lines" ? byPicture(view.products.items) : { pictured: view.products.items, unpictured: [] };
+  // Round 17, wave 4 (q-tall): the first eight cards, then the rest behind «Εμφάνιση όλων (n)».
+  const { first, rest } = firstOf(pictured);
   return (
     <CollectionSection id="products" kicker={kicker} title={units.title}>
-      <div className="fb-collection-grid">
-        {view.products.items.map((card) => (
-          <ModelCard
-            key={card.id}
-            id={card.id}
-            brand={card.brand.name}
-            name={card.name}
-            href={card.href}
-            type={card.type}
-            facts={card.facts ?? []}
-            image={card.image}
-            imageMode={card.imageMode}
-          />
-        ))}
-      </div>
+      {first.length === 0 ? null : <Cards items={first} />}
+      {rest.length === 0 ? null : (
+        <ShowAllRest count={view.products.items.length}>
+          <Cards items={rest} />
+        </ShowAllRest>
+      )}
+      {unpictured.length === 0 ? null : <ProductLines items={unpictured} headingLevel={3} brandStated />}
     </CollectionSection>
   );
 }

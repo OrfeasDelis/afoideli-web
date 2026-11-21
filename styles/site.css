@@ -103,6 +103,9 @@
    as the system's contained media are (bundle.css, .ad-media--contain), so a packshot on white shows no white square (A-04) ---------- */
 .site-gallery--contain .ad-gallery__stage img { object-fit: contain; padding: var(--space-8); mix-blend-mode: multiply; }
 .site-gallery--contain .ad-gallery__thumb img { object-fit: contain; mix-blend-mode: multiply; }
+/* Round 17, wave 4 (the owner's answer, q-white-product): a large, light object on white keeps its own white ground on the
+   stage and in its thumbnail (components/ds/Media/light-object.ts); every other packshot stays multiplied (A-04). */
+.site-gallery--contain :is(.ad-gallery__stage, .ad-gallery__thumb)[data-light] img { mix-blend-mode: normal; }
 
 /* ---------- From 600px ---------- */
 @container page (min-width: 600px) {

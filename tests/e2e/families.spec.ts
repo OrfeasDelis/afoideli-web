@@ -154,3 +154,86 @@ test("Itaca's eighteen cards read as one set: every render contained on the card
   await expect(page.locator("#products .fb-fit-cell")).toHaveCount(18);
   await expect(page.locator("#products .fb-fit-cell .ad-media:not(.ad-media--contain)")).toHaveCount(0);
 });
+
+test("a tile collection's product without a picture is a line of its name under the cards, never an empty frame", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/kronos-pierre-vive");
+  await loadAllPictures(page);
+  const products = page.locator("#products");
+  await expect(products.locator(".ad-media--empty")).toHaveCount(0);
+  await expect(products.locator(".fb-collection-grid + .fb-lines .fb-line")).toHaveCount(1);
+  await expect(products.locator(".fb-collection-grid .ad-card:not(:has(img))")).toHaveCount(0);
+});
+
+/** The computed blend of a product sheet's main picture, after every picture has loaded. */
+async function stageBlend(page: import("@playwright/test").Page, path: string): Promise<string> {
+  await openHydrated(page, path);
+  await loadAllPictures(page);
+  const picture = page.locator(":is(.fb-product-figure .ad-media--contain, .site-gallery--contain .ad-gallery__stage) img").first();
+  await expect(picture).toBeVisible();
+  return picture.evaluate((img) => getComputedStyle(img).mixBlendMode);
+}
+
+test("a white product keeps its own white ground on its own page too; tap and sanitary packshots there stay multiplied (A-04)", async ({ page }) => {
+  test.setTimeout(150_000);
+  await page.setViewportSize({ width: 1440, height: 900 });
+  expect(await stageBlend(page, "/products/tubes-terre-wi-fi-thermostat-matt-white")).toBe("normal");
+  expect(await stageBlend(page, "/products/tubes-terre-wi-fi-thermostat-matt-black")).toBe("multiply");
+  for (const path of ["/products/fantini-nostromo-5002e903wf", "/products/ceramica-flaminia-app-ap62a", "/products/zucchetti-r96545", "/products/ceramica-cielo-enjoy-ejbi"]) {
+    expect(await stageBlend(page, path)).toBe("multiply");
+    // Every thumbnail of a contained gallery stays multiplied as well.
+    const thumbs = await page.locator(".site-gallery--contain .ad-gallery__thumb img").evaluateAll((imgs) => imgs.map((img) => getComputedStyle(img).mixBlendMode));
+    expect(thumbs.every((blend) => blend === "multiply")).toBe(true);
+  }
+});
+
+test("small groups stand side by side in one row, in the page's order (q-small-groups)", async ({ page }) => {
+  for (const width of [1440, 1024, 390]) {
+    await page.setViewportSize({ width, height: 900 });
+    await openHydrated(page, "/collections/ceramica-flaminia-app");
+    const boxes = await page.locator("#products .fb-fit-group").evaluateAll((groups) =>
+      groups.map((group) => {
+        const box = group.getBoundingClientRect();
+        return { id: group.id, top: Math.round(box.top + window.scrollY), left: Math.round(box.left), width: Math.round(box.width) };
+      }),
+    );
+    // The page's order is the reading order: each group starts below the one before it, or beside it in the same row.
+    for (let index = 1; index < boxes.length; index++) {
+      const [before, after] = [boxes[index - 1], boxes[index]];
+      expect(after.top > before.top || (after.top === before.top && after.left > before.left)).toBe(true);
+    }
+    // The bidet and the other piece, one product each, share a row.
+    const bidet = boxes.find((box) => box.id === "products-bidet");
+    const other = boxes.find((box) => box.id === "products-other");
+    expect(bidet?.top).toBe(other?.top);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
+  }
+});
+
+test("a group shows its first eight products, then «Εμφάνιση όλων (n)», which opens in place (q-tall)", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/ceramica-cielo-itaca");
+  const basins = page.locator("#products-basin");
+  await expect(basins.locator(".fb-fit-cell:visible")).toHaveCount(8);
+  const summary = basins.locator("summary");
+  await expect(summary).toHaveText("Εμφάνιση όλων (11)");
+  await summary.click();
+  await expect(basins.locator(".fb-fit-cell:visible")).toHaveCount(11);
+  await summary.press("Enter");
+  await expect(basins.locator(".fb-fit-cell:visible")).toHaveCount(8);
+});
+
+test("the fold works without scripts, and a link to a folded product opens it", async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 1440, height: 900 } });
+  const page = await context.newPage();
+  await page.goto("/collections/ceramica-cielo-itaca");
+  const basins = page.locator("#products-basin");
+  await expect(basins.locator(".fb-fit-cell:visible")).toHaveCount(8);
+  await basins.locator("summary").click();
+  await expect(basins.locator(".fb-fit-cell:visible")).toHaveCount(11);
+  const folded = await page.locator("#products-basin details .fb-fit-cell").first().getAttribute("id");
+  await page.goto(`/collections/ceramica-cielo-itaca#${folded}`);
+  await expect(page.locator(`[id="${folded}"]`)).toBeVisible();
+  await expect(page.locator("#products-basin details")).toHaveAttribute("open", "");
+  await context.close();
+});

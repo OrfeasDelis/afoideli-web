@@ -16,6 +16,7 @@ import { PageNav } from "@/components/ds/PageNav";
 import { PAGE_NAV_CLASS } from "@/components/site/Rhythm/classes";
 import type { FilterItem } from "./FilterBar";
 import type { CountUnit } from "./ListHead";
+import { GROUP_FIRST } from "./group-first";
 import { useHiddenCards } from "./useHiddenCards";
 
 /** The group an item sits in: an id for the page index to jump to, and the title shown. */
@@ -40,8 +41,7 @@ interface GroupSectionProps {
   readonly countUnit: CountUnit;
 }
 
-/** How many product cards a group shows before «Εμφάνιση όλων» (A-07, the owner's choice). */
-export const GROUP_FIRST = 8;
+export { GROUP_FIRST };
 
 /** The items a group shows: those the filters leave, the first GROUP_FIRST of them while the rest is closed. */
 export function shownInGroup(items: readonly FilterItem[], visible: ReadonlySet<string>, open: boolean): ReadonlySet<string> {
