@@ -542,3 +542,28 @@
     --fb-c-name: calc(var(--t-section) * 0.82);
   }
 }
+
+/* ---------- Round 17, wave 5: a sheet's configurations (ConfigurationsSection.tsx) ----------
+   The configuration table is the system's technical table (bundle.css .ad-tablewrap, .ad-table): a table at every width,
+   scrolling in its labelled region, the rows' headers pinned. Its cells are long printed lines (Street's «Version»): each
+   column holds at least 9rem and wraps past 13.5rem; the pinned column wraps too, so that it never covers a phone's width.
+   A notice, the table, the source line and the request follow one another a row's step apart. */
+.fb-config-table .ad-table {
+  min-width: 100%;
+  width: max-content;
+}
+.fb-config-table .ad-table :is(td, tbody th) {
+  min-width: 9rem;
+  max-width: 13.5rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.fb-record-configurations .ad-notice {
+  margin-bottom: var(--s-row);
+}
+.fb-record-source {
+  margin-top: var(--s-row);
+}
+.fb-record-configurations .fb-actions {
+  margin-top: var(--s-row);
+}

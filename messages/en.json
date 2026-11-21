@@ -375,6 +375,10 @@
       "thicknesses": {
         "one": "thickness",
         "other": "thicknesses"
+      },
+      "configurations": {
+        "one": "configuration",
+        "other": "configurations"
       }
     },
     "spaces": {
@@ -574,7 +578,9 @@
       "downloadCatalogue": "Download the catalogue",
       "finishesMore": "and {count} more",
       "materialsText": "The {name} catalogue includes these door types: {types}. Finishes and dimensions are set together with the showroom's designers.",
-      "notInSurface": "Not in {surface}"
+      "notInSurface": "Not in {surface}",
+      "configurations": "Configurations",
+      "configurationsIncomplete": "The table is not complete."
     },
     "demo": {
       "sizes": "Sizes",
