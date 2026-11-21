@@ -174,6 +174,17 @@
   },
   "gallery": [
     {
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejbs/20230227-5683-bidet-sosp.webp",
+      "width": 1000,
+      "height": 750,
+      "alt": {
+        "el": "Ο κρεμαστός μπιντές Enjoy EJBS με μαύρη μπαταρία, σε γκρι φόντο",
+        "en": "The Enjoy EJBS wall-hung bidet with a black mixer, on a grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
       "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejbs/20180607-1614-bidet-sospeso-top.webp",
       "width": 1160,
       "height": 638,
@@ -198,16 +209,16 @@
   ],
   "media": {
     "card": {
-      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejbs/20180607-1614-bidet-sospeso-top.webp",
-      "width": 1160,
-      "height": 638,
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejbs/20230227-5683-bidet-sosp.webp",
+      "width": 1000,
+      "height": 750,
       "alt": {
-        "el": "Wall-hung one hole bidet, κρεμαστές λεκάνες και μπιντέ",
-        "en": "Wall-hung one hole bidet, wall hung wc & bidet"
+        "el": "Ο κρεμαστός μπιντές Enjoy EJBS με μαύρη μπαταρία, σε γκρι φόντο",
+        "en": "The Enjoy EJBS wall-hung bidet with a black mixer, on a grey ground"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "context"
+  "imageMode": "isolated"
 }

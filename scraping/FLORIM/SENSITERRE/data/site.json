@@ -43,6 +43,11 @@
     "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
     "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
     "Recommended joint": "Συνιστώμενος αρμός",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile from the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresponding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
     "Resistant": "Ανθεκτικό",
     "Compliant": "Συμμορφώνεται",
     "Class 5": "Κλάση 5",
@@ -321,18 +326,18 @@
   ],
   "media": {
     "card": {
-      "file": "images/gallery-03.jpg",
+      "file": "images/gallery-13.jpg",
       "alt": {
-        "el": "SensiTerre Rosato 120x120 cm Matte, Tavella Amaranto 15x30 cm και Listel Carbone, όπως τα αναφέρει η Florim για τη φωτογραφία",
-        "en": "SensiTerre Rosato 120x120 cm Matte, Tavella Amaranto 15x30 cm and Listel Carbone, as Florim lists them for the photograph"
+        "el": "Τραπεζαρία κάτω από ξύλινη δίρριχτη οροφή, μακρύ τραπέζι με ξύλινες καρέκλες μπροστά σε τζαμαρία προς τον κήπο, με δάπεδο SensiTerre Sabbia 120x120 cm Matte",
+        "en": "A dining room under a pitched timber ceiling, a long table with wooden chairs before a glazed wall to the garden, the floor in SensiTerre Sabbia 120x120 cm Matte"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "images/gallery-12.jpg",
+      "file": "images/gallery-14.jpg",
       "alt": {
-        "el": "SensiTerre Sabbia 120x120 cm Matte, όπως το αναφέρει η Florim για τη φωτογραφία",
-        "en": "SensiTerre Sabbia 120x120 cm Matte, as Florim lists it for the photograph"
+        "el": "Τραπεζαρία και καθιστικό κάτω από ξύλινη οροφή, με τζαμαρίες προς τον κήπο, οβάλ τραπέζι, πράσινο καναπέ και δάπεδο SensiTerre Sabbia 120x120 cm Matte",
+        "en": "A dining and living room under a timber ceiling, glazed to the garden, with an oval table, a green sofa and a floor in SensiTerre Sabbia 120x120 cm Matte"
       },
       "caption": "none"
     }
@@ -355,12 +360,12 @@
   ],
   "technical": {
     "source": {
-      "el": "Florim, SENSITERRE – Technical Features: σελίδα 1 (MATTE), σελίδα 2 (MATTE SILK), σελίδα 4 (GRIP)",
-      "en": "Florim, SENSITERRE – Technical Features: page 1 (MATTE), page 2 (MATTE SILK), page 4 (GRIP)"
+      "el": "Florim, SENSITERRE – Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 8,5 mm (MATTE SILK)· σελίδα 3, 9 mm (MATTE, CANNETÉ, GRIP, κοινές τιμές)· σελίδα 4, 20 mm (GRIP)",
+      "en": "Florim, SENSITERRE – Technical Features: page 1, 6 mm (MATTE); page 2, 8,5 mm (MATTE SILK); page 3, 9 mm (MATTE, CANNETÉ, GRIP, values printed across the three); page 4, 20 mm (GRIP)"
     },
     "columns": [
       {
-        "heading": "MATTE",
+        "heading": "6 mm",
         "value": "value",
         "rows": {
           "sheet": [
@@ -369,7 +374,7 @@
         }
       },
       {
-        "heading": "MATTE SILK",
+        "heading": "8,5 mm",
         "value": "value",
         "rows": {
           "sheet": [
@@ -378,7 +383,16 @@
         }
       },
       {
-        "heading": "GRIP",
+        "heading": "9 mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm",
         "value": "value",
         "rows": {
           "sheet": [
@@ -395,52 +409,7 @@
             "page 1"
           ]
         },
-        "note": "The heading line's group is read as «Bla UGL / Bla GL», which the rendered sheet must confirm."
-      },
-      {
-        "label": "Lenght and with: deviation of the average size for each tile from the work size",
-        "rows": {
-          "sheet": [
-            "page 1"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Thickness: deviation of the average thickness of each tile from the work size thickness",
-        "rows": {
-          "sheet": [
-            "page 1"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Straightness: maximum deviation to the corresponding work sizes",
-        "rows": {
-          "sheet": [
-            "page 1"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
-        "rows": {
-          "sheet": [
-            "page 1"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
-        "rows": {
-          "sheet": [
-            "page 1"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+        "note": "The sheet's heading line (EN 14411-ISO 13006 Appendix G group «Bla UGL» or «Bla GL», as printed) names the standard the tests follow; it is not a test result."
       },
       {
         "label": "Release of hazardous substances",
@@ -449,7 +418,7 @@
             "page 1"
           ]
         },
-        "note": "Printed for GL surfaces intended for countertop applications, on page 1 only; it waits for the rendered sheet."
+        "note": "Printed for GL surfaces intended for countertop applications, on the 6 mm page only."
       },
       {
         "label": "Quality specifications, according to control tests of",
@@ -458,52 +427,7 @@
             "page 2"
           ]
         },
-        "note": "The heading line's group is read as «Bla UGL / Bla GL», which the rendered sheet must confirm."
-      },
-      {
-        "label": "Lenght and with: deviation of the average size for each tile from the work size",
-        "rows": {
-          "sheet": [
-            "page 2"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Thickness: deviation of the average thickness of each tile from the work size thickness",
-        "rows": {
-          "sheet": [
-            "page 2"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Straightness: maximum deviation to the corresponding work sizes",
-        "rows": {
-          "sheet": [
-            "page 2"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
-        "rows": {
-          "sheet": [
-            "page 2"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
-        "rows": {
-          "sheet": [
-            "page 2"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+        "note": "The sheet's heading line (EN 14411-ISO 13006 Appendix G group «Bla UGL» or «Bla GL», as printed) names the standard the tests follow; it is not a test result."
       },
       {
         "label": "Resistance to surface abrasion",
@@ -512,7 +436,7 @@
             "page 2"
           ]
         },
-        "note": "The value is printed per colour and read as «MATTTONE»; it waits for the rendered sheet."
+        "note": "The 8,5 mm page prints a class per colour («COTONE CLASS 3 | … | MATTTONE CLASS 2 | …»), which one column cannot hold."
       },
       {
         "label": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of",
@@ -521,151 +445,7 @@
             "page 3"
           ]
         },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Lenght and with: deviation of the average size for each tile from the work size",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Thickness: deviation of the average thickness of each tile from the work size thickness",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Straightness: maximum deviation to the corresponding work sizes",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Surface quality",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Water absorption, percent mass fraction",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Breaking strength in N (thickness < 7.5 mm)",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Bending strength in N/mm2",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Resistance to deep abrasion",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Thermal shock resistance",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Resistance to staining",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Resistance to low concentrations of acids and alkali",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Resistance to high concentrations of acids and alkali",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Resistance to household chemicals and swimming pool salts",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Frost resistance",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+        "note": "The sheet's heading line (EN 14411-ISO 13006 Appendix G group «Bla UGL» or «Bla GL», as printed) names the standard the tests follow; it is not a test result."
       },
       {
         "label": "Dynamic coefficient of friction",
@@ -674,7 +454,7 @@
             "page 3"
           ]
         },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+        "note": "On the 9 mm page these rows print a value per surface (MATTE, CANNETÉ, GRIP), which one 9 mm column cannot hold."
       },
       {
         "label": "Pendulum test slipperiness",
@@ -683,16 +463,7 @@
             "page 3"
           ]
         },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
-      },
-      {
-        "label": "Recommended joint",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+        "note": "On the 9 mm page these rows print a value per surface (MATTE, CANNETÉ, GRIP), which one 9 mm column cannot hold."
       },
       {
         "label": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of",
@@ -701,52 +472,7 @@
             "page 4"
           ]
         },
-        "note": "The heading line's group is read as «Bla UGL / Bla GL», which the rendered sheet must confirm."
-      },
-      {
-        "label": "Lenght and with: deviation of the average size for each tile from the work size",
-        "rows": {
-          "sheet": [
-            "page 4"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Thickness: deviation of the average thickness of each tile from the work size thickness",
-        "rows": {
-          "sheet": [
-            "page 4"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Straightness: maximum deviation to the corresponding work sizes",
-        "rows": {
-          "sheet": [
-            "page 4"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
-        "rows": {
-          "sheet": [
-            "page 4"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
-      },
-      {
-        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
-        "rows": {
-          "sheet": [
-            "page 4"
-          ]
-        },
-        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+        "note": "The sheet's heading line (EN 14411-ISO 13006 Appendix G group «Bla UGL» or «Bla GL», as printed) names the standard the tests follow; it is not a test result."
       },
       {
         "label": "Resistance to deep abrasion",
@@ -755,7 +481,7 @@
             "page 4"
           ]
         },
-        "note": "The value is read as «Average value 140 N/mm3», a unit that does not fit the row; it waits for the rendered sheet."
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (the 6 mm and 9 mm pages print mm3); it waits for Florim."
       }
     ]
   },
@@ -865,14 +591,13 @@
     "info"
   ],
   "unknown": [
-    "The alt text of the card and opening photographs names what Florim lists for each photograph: the files were not downloaded, so the scenes are to be described when the files are seen.",
-    "Page 3 of the technical sheet, its dimensional rows, its heading's group, its per-colour surface abrasion and page 4's deep abrasion are not shown: the text read is garbled or does not say which column or thickness a value belongs to.",
-    "The sheet does not say which thickness each page covers.",
+    "A photograph names a product only where Florim's list for that photograph names it (Sabbia 120x120 cm Matte for the card and the opening photograph).",
+    "The technical table was checked on the rendered sheet: each page prints its thickness (6, 8,5, 9 and 20 mm). Not shown: the 9 mm page's per-surface friction, ramp and pendulum rows, the ramp rows of the 6 mm page (not collected), the 8,5 mm page's per-colour surface abrasion and the 20 mm page's deep abrasion, printed «140 N/mm3».",
     "The page prints four awards; the record does not list them.",
     "The collection sits under Florim's Creative Design line, which the page prints; the record names the brand only.",
     "No price, stock or delivery data is shown."
   ],
   "notes": [
-    "Built by /tmp/r17/build/st.py in round 17 (wave 2): option images, decor images and the technical rows checked against collected.json."
+    "Built by /tmp/r17/build/st.py in round 17 (waves 2 and 3; the photographs and the technical sheet were seen in wave 3): option images, decor images and the technical rows checked against collected.json."
   ]
 }

@@ -144,6 +144,17 @@
   },
   "gallery": [
     {
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejva/20230227-5686-wc-terra.webp",
+      "width": 1000,
+      "height": 750,
+      "alt": {
+        "el": "Η επιδαπέδια λεκάνη Enjoy EJVA, με το καπάκι κλειστό, σε γκρι φόντο",
+        "en": "The Enjoy EJVA back-to-wall WC, its lid closed, on a grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
       "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejva/20180601-1518-ejva-top.webp",
       "width": 1160,
       "height": 638,
@@ -168,16 +179,16 @@
   ],
   "media": {
     "card": {
-      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejva/20180601-1518-ejva-top.webp",
-      "width": 1160,
-      "height": 638,
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejva/20230227-5686-wc-terra.webp",
+      "width": 1000,
+      "height": 750,
       "alt": {
-        "el": "Back to wall toilet, λεκάνες και μπιντέ δαπέδου",
-        "en": "Back to wall toilet, floor mounted wc & bidet"
+        "el": "Η επιδαπέδια λεκάνη Enjoy EJVA, με το καπάκι κλειστό, σε γκρι φόντο",
+        "en": "The Enjoy EJVA back-to-wall WC, its lid closed, on a grey ground"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "context"
+  "imageMode": "isolated"
 }

@@ -85,17 +85,30 @@
       "info"
     ]
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "src": "/media/treemme/treemme-aurelia-rwit-2c03-cc-50/drawing-rwit-2c03-cc-50.webp",
+      "width": 1287,
+      "height": 1600,
+      "alt": {
+        "el": "Floor standing bathub mixer, μπανιέρα: διαστασιολογημένο σχέδιο",
+        "en": "Floor standing bathub mixer, bathtub: dimensioned drawing"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
   "media": {
     "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+      "src": "/media/treemme/treemme-aurelia-rwit-2c03-cc-50/drawing-rwit-2c03-cc-50.webp",
+      "width": 1287,
+      "height": 1600,
       "alt": {
-        "el": "Floor standing bathub mixer, μπανιέρα",
-        "en": "Floor standing bathub mixer, bathtub"
+        "el": "Floor standing bathub mixer, μπανιέρα: διαστασιολογημένο σχέδιο",
+        "en": "Floor standing bathub mixer, bathtub: dimensioned drawing"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

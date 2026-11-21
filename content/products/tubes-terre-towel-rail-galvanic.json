@@ -8,10 +8,17 @@
       "file": null,
       "url": "https://www.tubesradiatori.com/en/products/terre/",
       "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Tubes Radiatori, TERRE Accessories page: «Manuale di installazione» (PDF)",
+      "file": "scraping/TUBES/TERRE/documents/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN.pdf",
+      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN_.pdf",
+      "retrieved": "2026-11-21"
     }
   ],
   "unknown": [
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.",
+    "The card and the second picture are tied to the galvanic towel rail by their metallic finish, which the pictures show; Tubes's file names carry «NIS» and «NNO», which no collected source prints as finish names, so the finishes stay unnamed."
   ],
   "name": "TOWEL RAIL with HOOKS - GALVANIC finish",
   "brand": "tubes",
@@ -118,23 +125,60 @@
       "value": "ZATEPSG#P yyy"
     }
   ],
-  "downloads": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Οδηγίες εγκατάστασης αξεσουάρ TERRE (ιταλικά και αγγλικά)",
+        "en": "TERRE accessories installation manual (Italian and English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Tubes Radiatori S.r.l.",
+      "status": "request",
+      "file": null
+    }
+  ],
   "enquiry": {
     "types": [
       "info"
     ]
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "src": "/media/tubes/tubes-terre-towel-rail-galvanic/tubes-portasalviette-terre-bathroom-ph-omar-sartor-nis-lr-1.webp",
+      "width": 1084,
+      "height": 1600,
+      "alt": {
+        "el": "Η πετσετοκρεμάστρα TERRE σε ματ μεταλλικό φινίρισμα γύρω από λευκό σώμα θερμαντικού TERRE, σε κοντινό πλάνο",
+        "en": "The TERRE towel rail in a satin metallic finish around a white TERRE radiator body, in close-up"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/tubes/tubes-terre-towel-rail-galvanic/tubes-portasalviette-terre-bathroom-ph-omar-sartor-nno-lr.webp",
+      "width": 1083,
+      "height": 1600,
+      "alt": {
+        "el": "Η πετσετοκρεμάστρα TERRE σε σκούρο μεταλλικό φινίρισμα γύρω από ανοιχτόχρωμο σώμα θερμαντικού TERRE, σε κοντινό πλάνο",
+        "en": "The TERRE towel rail in a dark metallic finish around a pale TERRE radiator body, in close-up"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
   "media": {
     "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+      "src": "/media/tubes/tubes-terre-towel-rail-galvanic/tubes-portasalviette-terre-bathroom-ph-omar-sartor-nis-lr-1.webp",
+      "width": 1084,
+      "height": 1600,
       "alt": {
-        "el": "TOWEL RAIL with HOOKS - GALVANIC finish, κρεμάστρα πετσετών με άγκιστρα",
-        "en": "TOWEL RAIL with HOOKS - GALVANIC finish, towel rail with hooks"
+        "el": "Η πετσετοκρεμάστρα TERRE σε ματ μεταλλικό φινίρισμα γύρω από λευκό σώμα θερμαντικού TERRE, σε κοντινό πλάνο",
+        "en": "The TERRE towel rail in a satin metallic finish around a white TERRE radiator body, in close-up"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

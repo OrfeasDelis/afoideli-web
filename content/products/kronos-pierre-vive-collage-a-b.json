@@ -1,0 +1,168 @@
+{
+  "id": "kronos-pierre-vive-collage-a-b",
+  "slug": "kronos-pierre-vive-collage-a-b",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, PIERRE VIVE TIMELESS NATURE, catalogue (PDF)",
+      "file": "scraping/KRONOS/PIERRE-VIVE/documents/pierre-vive.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2026/08/pierre-vive.pdf",
+      "page": "PDF pages 3, 4, 5, 6, 8, 9, 11, 13, 21, 24, 32, 34, 35, 37, 43, 46, 64, 65, 66, 67, 69",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/pierre-vive/",
+      "retrieved": "2026-11-20"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Collage A/B",
+  "brand": "kronos",
+  "collection": "kronos-pierre-vive",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "60x120 - 24\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "loire": "PV131",
+        "orval": "PV132",
+        "morvan": "PV133",
+        "brionne": "PV134"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "loire",
+      "name": "Loire",
+      "swatch": "/media/kronos/pierre-vive/loirenoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV131",
+        "en": "PV131"
+      },
+      "image": 0
+    },
+    {
+      "id": "orval",
+      "name": "Orval",
+      "swatch": "/media/kronos/pierre-vive/orvalnoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV132",
+        "en": "PV132"
+      },
+      "image": 1
+    },
+    {
+      "id": "morvan",
+      "name": "Morvan",
+      "swatch": "/media/kronos/pierre-vive/morvannoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV133",
+        "en": "PV133"
+      },
+      "image": 2
+    },
+    {
+      "id": "brionne",
+      "name": "Brionne",
+      "swatch": "/media/kronos/pierre-vive/brionnenoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV134",
+        "en": "PV134"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120 - 24\"x48\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-pierre-vive-collage-a-b/pv131.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Collage A/B Loire, διακοσμητικό",
+        "en": "Collage A/B Loire, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-pierre-vive-collage-a-b/pv132.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Collage A/B Orval, διακοσμητικό",
+        "en": "Collage A/B Orval, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-pierre-vive-collage-a-b/pv133.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Collage A/B Morvan, διακοσμητικό",
+        "en": "Collage A/B Morvan, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-pierre-vive-collage-a-b/pv134.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Collage A/B Brionne, διακοσμητικό",
+        "en": "Collage A/B Brionne, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-pierre-vive-collage-a-b/pv131.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Collage A/B Loire, διακοσμητικό",
+        "en": "Collage A/B Loire, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

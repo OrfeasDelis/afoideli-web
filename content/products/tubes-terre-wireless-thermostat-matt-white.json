@@ -8,6 +8,12 @@
       "file": null,
       "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
       "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Tubes Radiatori, Wireless Thermostat page: «Installation manual» (PDF)",
+      "file": "scraping/TUBES/TERRE/documents/EN_USER-MANUAL_WIRELESS-THERMOSTAT-ZRF007.pdf",
+      "url": "https://www.tubesradiatori.com/contrib/uploads/EN_USER-MANUAL_WIRELESS-THERMOSTAT-ZRF007.pdf",
+      "retrieved": "2026-11-21"
     }
   ],
   "unknown": [
@@ -37,7 +43,20 @@
       "value": "ZRF007"
     }
   ],
-  "downloads": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Εγχειρίδιο χρήσης θερμοστάτη ασύρματης σύνδεσης ZRF007 (αγγλικά)",
+        "en": "Wireless thermostat ZRF007 user manual (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Tubes Radiatori S.r.l.",
+      "status": "request",
+      "file": null
+    }
+  ],
   "enquiry": {
     "types": [
       "info"

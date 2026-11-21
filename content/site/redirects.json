@@ -6,5 +6,53 @@
   {
     "from": "/en/collections/decor-walther-accessories",
     "to": "/en/categories/accessories"
+  },
+  {
+    "from": "/products/pierre-vive-vestige",
+    "to": "/products/kronos-pierre-vive-vestige"
+  },
+  {
+    "from": "/en/products/pierre-vive-vestige",
+    "to": "/en/products/kronos-pierre-vive-vestige"
+  },
+  {
+    "from": "/products/pierre-vive-collage",
+    "to": "/products/kronos-pierre-vive-collage-a-b"
+  },
+  {
+    "from": "/en/products/pierre-vive-collage",
+    "to": "/en/products/kronos-pierre-vive-collage-a-b"
+  },
+  {
+    "from": "/products/pierre-vive-trace-mix",
+    "to": "/products/kronos-pierre-vive-trace-mix"
+  },
+  {
+    "from": "/en/products/pierre-vive-trace-mix",
+    "to": "/en/products/kronos-pierre-vive-trace-mix"
+  },
+  {
+    "from": "/products/pierre-vive-papillon",
+    "to": "/products/kronos-pierre-vive-papillon"
+  },
+  {
+    "from": "/en/products/pierre-vive-papillon",
+    "to": "/en/products/kronos-pierre-vive-papillon"
+  },
+  {
+    "from": "/products/pierre-vive-mosaico-35x15",
+    "to": "/products/kronos-pierre-vive-mosaico-3-5x15"
+  },
+  {
+    "from": "/en/products/pierre-vive-mosaico-35x15",
+    "to": "/en/products/kronos-pierre-vive-mosaico-3-5x15"
+  },
+  {
+    "from": "/products/pierre-vive-mosaico-3x3",
+    "to": "/collections/kronos-pierre-vive"
+  },
+  {
+    "from": "/en/products/pierre-vive-mosaico-3x3",
+    "to": "/en/collections/kronos-pierre-vive"
   }
 ]

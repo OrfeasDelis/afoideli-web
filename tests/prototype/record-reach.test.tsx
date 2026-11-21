@@ -57,13 +57,13 @@ async function cardHrefs(category: string, locale: "el" | "en", sub?: string): P
 describe("categoryCollections", () => {
   it("lists a category's collections, the demo's first in review, then every record, each at its page", async () => {
     expect(await cardHrefs("tiles", "el")).toEqual([
-      "/collections/pierre-vive",
-      "/collections/sensiterre",
       "/collections/kronos-crush",
       "/collections/mutina-din",
       "/collections/kronos-giant",
       "/collections/florim-glam-luxe",
       "/collections/kronos-kore",
+      "/collections/kronos-pierre-vive",
+      "/collections/florim-sensiterre",
     ]);
     expect(await cardHrefs("taps", "el")).toEqual(["/collections/treemme-aurelia", "/collections/fantini-nostromo", "/collections/zucchetti-octo-x"]);
     expect(await cardHrefs("tiles", "el", "bricklane")).toEqual(["/collections/kronos-kore"]);
@@ -83,8 +83,8 @@ describe("the brand pages", () => {
     if (page === null) throw new Error("no brand page for kronos");
     const { container } = renderClient(page);
 
-    expect(container.querySelector('section[aria-labelledby="brand-collections"]')).toHaveTextContent("3 συλλογές");
-    expect(hrefsIn(container)).toEqual(expect.arrayContaining(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"]));
+    expect(container.querySelector('section[aria-labelledby="brand-collections"]')).toHaveTextContent("4 συλλογές");
+    expect(hrefsIn(container)).toEqual(expect.arrayContaining(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush", "/collections/kronos-pierre-vive"]));
     expect(hrefsIn(container).filter((href) => href === "#" || href === "/soon")).toEqual([]);
   });
 });

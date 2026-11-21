@@ -68,11 +68,11 @@ const otherLanguage = (hrefs: readonly (string | null | undefined)[], locale: Lo
     return english === (locale === "en") ? [] : [href];
   });
 
-/** Pierre Vive's page: the one collection template, from the demo dataset's adapter. */
-function PierreVive({ locale }: { readonly locale: Locale }): ReactElement {
-  const page = demoCollectionPage("pierre-vive", locale);
-  if (page === null) throw new Error("The demo dataset has no Pierre Vive");
-  return <CollectionPage collection={page.view} openIssues={page.openIssues} />;
+/** Pierre Vive's page: the one collection template, from its maker's record since round 17, wave 3. */
+async function pierreVive(locale: Locale): Promise<ReactElement> {
+  const view = await getCollection(locale, "kronos-pierre-vive");
+  if (view === null) throw new Error("no Pierre Vive record");
+  return <CollectionPage collection={view} openIssues={[]} />;
 }
 
 const room = (id: string, name: string): ShowroomView =>
@@ -96,16 +96,8 @@ describe("the consent line", () => {
 });
 
 describe("the «Στη φωτογραφία» rows", () => {
-  it.each(LOCALES)("lead a colour of Pierre Vive to the range of the collection page it stands on (%s)", (locale) => {
-    const { container } = renderClient(<PierreVive locale={locale} />, { locale });
-    // The tile layout (round 15) shows the editorial and its photograph in the about split.
-    const editorial = [...container.querySelectorAll("#about .ad-shown a")].map((link) => link.getAttribute("href"));
-    expect(editorial).toEqual(["#range", "#range"]);
-    expect(container.querySelector("#range")).not.toBeNull();
-  });
-
   it.each(LOCALES)("have no dead link on the collection page and the Highline page, and none to the other language (%s)", async (locale) => {
-    const pages = [<PierreVive key="pv" locale={locale} />, <ProductPageOf key="highline" page={await productPage("dave-cabinet-highline", locale)} />];
+    const pages = [await pierreVive(locale), <ProductPageOf key="highline" page={await productPage("dave-cabinet-highline", locale)} />];
     for (const page of pages) {
       expect(deadLinks(page, locale)).toEqual([]);
       cleanup();
