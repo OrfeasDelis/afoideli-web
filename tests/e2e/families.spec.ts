@@ -90,6 +90,28 @@ async function loadAllPictures(page: import("@playwright/test").Page): Promise<v
   });
 }
 
+for (const width of [390, 1024, 1440]) {
+  test(`a card's count of finishes is read in full under its words, never over its picture, at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await openHydrated(page, "/collections/tubes-terre");
+    await loadAllPictures(page);
+    const counts = page.locator("#products .fb-fit-dots--count");
+    expect(await counts.count()).toBeGreaterThan(0);
+    const overlaps = await counts.evaluateAll((nodes) =>
+      nodes.map((node) => {
+        const cell = node.closest(".fb-fit-cell") as HTMLElement;
+        const text = node.getBoundingClientRect();
+        const picture = cell.querySelector("img")?.getBoundingClientRect();
+        const box = cell.getBoundingClientRect();
+        const crosses = picture !== undefined && text.top < picture.bottom && text.bottom > picture.top && text.left < picture.right && text.right > picture.left;
+        const inside = text.left >= box.left && text.right <= box.right && text.top >= box.top && text.bottom <= box.bottom;
+        return { crosses, inside, clipped: node.scrollWidth > node.clientWidth };
+      }),
+    );
+    for (const overlap of overlaps) expect(overlap).toEqual({ crosses: false, inside: true, clipped: false });
+  });
+}
+
 test("SensiTerre's colours band: every colour shows its picture in one frame, a colour the surface does not offer marked so", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/collections/florim-sensiterre");

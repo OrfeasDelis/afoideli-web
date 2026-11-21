@@ -224,6 +224,15 @@
   .site-frame .fb-fit-cell .ad-card__body {
     padding-bottom: 14px;
   }
+  /* Round 17, wave 3: a count of finishes is words, which never lie over the picture: it stays under the cell's words,
+     as on a phone, read in full at every width. */
+  .fb-fit-dots.fb-fit-dots--count {
+    position: static;
+    padding: 0 14px 14px;
+  }
+  .site-frame .fb-fit-cell:has(> .fb-fit-dots--count) .ad-card__body {
+    padding-bottom: 6px;
+  }
 }
 
 /* ---------- From 1051px: four cells across ---------- */
