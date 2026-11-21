@@ -641,6 +641,7 @@ describe("variants as products", () => {
     Object.assign(line, {
       line: "Rivo",
       substrates: ["MDF"],
+      sizes: [{ kind: "RIGID PANELS", size: "3000 × 600 MM" }],
       variants: [
         { name: "RIVO P10", image: "images/p10.jpg", imageWidth: 900, imageHeight: 1100, sourceUrl: "https://www.example.org/rivo", technicalSheet: "documents/p10.pdf", technicalSheetUrl: "https://www.example.org/p10.pdf", sheet: { heading: "RIVO P10", page: 3, millsSpacing: "10 mm", finishedThickness: { rigidPanel: "16 mm" }, sourceUrl: "https://www.example.org/sheet.pdf#page=3" } },
         { name: "RIVO P20", image: "images/p20.jpg", imageWidth: 900, imageHeight: 1100, sourceUrl: "https://www.example.org/rivo", technicalSheet: null, technicalSheetNote: "No link." },
@@ -656,7 +657,7 @@ describe("variants as products", () => {
         variantProducts: {
           from: "variants",
           sheetSpecs: { millsSpacing: "Mills spacing", "finishedThickness.rigidPanel": "Finished thickness, rigid panel" },
-          lineFields: { line: "The line is the record.", substrates: "Shown on the collection.", description: "The line's description is the collection's introduction.", finishes: "x", images: "x", documents: "x" },
+          lineFields: { line: "The line is the record.", substrates: "Shown on the collection.", sizes: "Shown as a key fact.", description: "The line's description is the collection's introduction.", finishes: "x", images: "x", documents: "x" },
           variantFields: { technicalSheetNote: "The page's note that the sheet has no link." },
           unknown: ["The sheet values were read through a PDF parser."],
         },
@@ -664,6 +665,11 @@ describe("variants as products", () => {
         ...extra,
       }),
     );
+
+  it("lets a key fact quote the line's printed size", () => {
+    const quoted = edited(site(), (s) => Object.assign(s, { keyFacts: [{ label: { el: "Μεγέθη", en: "Sizes" }, value: "3000 × 600 MM" }] }));
+    expect(tap(withVariants, quoted).collection.keyFacts.map((fact) => fact.label.en)).toContain("Sizes");
+  });
 
   it("gives the record the line's own pictures and files, not its variants'", () => {
     const { collection } = tap(withVariants, site());
@@ -684,9 +690,9 @@ describe("variants as products", () => {
   });
 
   it.each([
-    ["a line field it neither carries nor names", { variantProducts: { from: "variants", sheetSpecs: {}, lineFields: { line: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { technicalSheetNote: "x" }, unknown: [] } }, /site\.json: variantProducts\.lineFields: the line prints substrates, which no product carries/],
-    ["a sheet path no variant prints", { variantProducts: { from: "variants", sheetSpecs: { millsSpacing: "Mills spacing", nothing: "Nothing" }, lineFields: { line: "x", substrates: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { technicalSheetNote: "x", "sheet.finishedThickness": "x" }, unknown: [] } }, /site\.json: variantProducts\.sheetSpecs\["nothing"\]: no variant's sheet prints it/],
-    ["a variant field it neither carries nor names", { variantProducts: { from: "variants", sheetSpecs: { millsSpacing: "Mills spacing" }, lineFields: { line: "x", substrates: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { "sheet.finishedThickness": "x" }, unknown: [] } }, /site\.json: variantProducts\.variantFields: a variant prints technicalSheetNote, which no product carries/],
+    ["a line field it neither carries nor names", { variantProducts: { from: "variants", sheetSpecs: {}, lineFields: { line: "x", sizes: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { technicalSheetNote: "x" }, unknown: [] } }, /site\.json: variantProducts\.lineFields: the line prints substrates, which no product carries/],
+    ["a sheet path no variant prints", { variantProducts: { from: "variants", sheetSpecs: { millsSpacing: "Mills spacing", nothing: "Nothing" }, lineFields: { line: "x", substrates: "x", sizes: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { technicalSheetNote: "x", "sheet.finishedThickness": "x" }, unknown: [] } }, /site\.json: variantProducts\.sheetSpecs\["nothing"\]: no variant's sheet prints it/],
+    ["a variant field it neither carries nor names", { variantProducts: { from: "variants", sheetSpecs: { millsSpacing: "Mills spacing" }, lineFields: { line: "x", substrates: "x", sizes: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { "sheet.finishedThickness": "x" }, unknown: [] } }, /site\.json: variantProducts\.variantFields: a variant prints technicalSheetNote, which no product carries/],
   ])("refuses %s", (_, extra, message) => {
     expect(() => tap(withVariants, site(extra))).toThrow(message);
   });
