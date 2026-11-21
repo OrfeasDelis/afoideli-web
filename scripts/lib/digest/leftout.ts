@@ -5,7 +5,7 @@
 import type { Context } from "./context.ts";
 import { refuse } from "./schemas.ts";
 
-const TOP = ["retrieved", "robots", "brand", "collection", "products", "notes"];
+const TOP = ["retrieved", "robots", "brand", "collection", "products", "notes", "variantLines"];
 const COLLECTION = ["name", "category", "pageUrl", "designer", "intro", "features", "colours", "finishes", "surfaces", "sizes", "decors", "technical", "applications", "images", "documents"];
 const TEXT = ["lang", "text", "sourceUrl"];
 const SURFACE = ["name", "printed", "description", "swatch", "sourceUrl"];

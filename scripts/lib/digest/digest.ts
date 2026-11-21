@@ -259,7 +259,9 @@ function variantsAsProducts(input: DigestInput, collected: DigestInput["collecte
       documents: [...collected.collection.documents, ...lineDocuments.filter((document) => document.file == null || !known(collected.collection.documents, document.file))],
     },
     products: products as unknown as DigestInput["collected"]["products"],
-  };
+    // The lines as printed, so that what the record's copy and facts quote of them is still found among the printed words.
+    variantLines: lines,
+  } as DigestInput["collected"];
 }
 
 /** The collected file without the size rows the sidecar withholds by name (`withheldFormats`); a name no row prints stops the digest. */
