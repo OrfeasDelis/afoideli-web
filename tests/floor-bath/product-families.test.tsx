@@ -3,13 +3,14 @@
 // data for it and keeps the sheet's one order: related products without a photograph as lines (a radiator's accessories,
 // a WC's seat); a fact printed as bullets, each on a line (sanitary ware's data sheets); finishes the maker names as pairs
 // («Crystal clear / Chrome»), chosen one part at a time; a code printed as a pattern («TE# 1400 tttt»), its parts to be
-// completed marked. The same sheet in Greek and in English. Every value is a test value, not a fact of any product.
+// completed marked; a model's versions with the measures printed for each (Yoku S 105 to 45). The same sheet in Greek and
+// in English. Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { ProductSheet } from "@/components/floor-bath/product";
 import { axisChoice, axisStates, finishAxes } from "@/components/floor-bath/product/finish-axes";
-import { bulletItems, codePattern } from "@/components/floor-bath/product/model";
+import { bulletItems, codePattern, productVersions } from "@/components/floor-bath/product/model";
 import type { ProductView } from "@/lib/content";
 import type { Lang } from "../fixtures/system-bundle.ts";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -243,5 +244,49 @@ describe("a code printed as a pattern", () => {
     const { container } = render(view, "en");
     expect(container.querySelectorAll(".fb-product-code-slot")).toHaveLength(2);
     expect(container.querySelector(".fb-product-code-note")).toHaveTextContent("The marked parts of the code are completed according to your choices.");
+  });
+});
+
+describe("a model's versions", () => {
+  const model = product({
+    name: "Model S",
+    keyFacts: [
+      { label: "Διαστάσεις, Model S 105", value: "CM 230 x 200 x 214" },
+      { label: "Διαστάσεις, Model S 80", value: "CM 202 x 180 x 214" },
+      { label: "Θερμαντήρας", value: "Ενσωματωμένος στον πάγκο" },
+      { label: "Βάρος, Model S 80", value: "300 kg" },
+    ],
+  });
+
+  it("reads the facts printed for each version, named after the model, as a table of versions by measure", () => {
+    expect(productVersions(model)?.table).toEqual({
+      columns: ["Διαστάσεις", "Βάρος"],
+      rows: [
+        { version: "Model S 105", values: ["CM 230 x 200 x 214", ""] },
+        { version: "Model S 80", values: ["CM 202 x 180 x 214", "300 kg"] },
+      ],
+    });
+  });
+
+  it("leaves a measure per jet or per side, and a single version, as facts", () => {
+    const jets = product({ name: "Z94281", keyFacts: [{ label: "Ελάχιστη παροχή, δέσμη βροχής", value: "8 l/min" }, { label: "Ελάχιστη παροχή, δέσμη εκνέφωσης", value: "6 l/min" }] });
+    expect(productVersions(jets)).toBeUndefined();
+    const one = product({ name: "Model S", keyFacts: [{ label: "Διαστάσεις, Model S 105", value: "CM 230 x 200 x 214" }] });
+    expect(productVersions(one)).toBeUndefined();
+  });
+
+  it("shows the table in the facts, said once: the versions' facts leave the list", () => {
+    const { container } = render(model);
+    const table = container.querySelector(".fb-product-versions table") as HTMLElement;
+    expect([...table.querySelectorAll("thead th")].map((cell) => cell.textContent)).toEqual(["Έκδοση", "Διαστάσεις", "Βάρος"]);
+    expect([...table.querySelectorAll("tbody th")].map((cell) => cell.textContent)).toEqual(["Model S 105", "Model S 80"]);
+    expect(within(container.querySelector(".fb-product-versions") as HTMLElement).getByRole("region", { name: "Εκδόσεις" })).toBeInTheDocument();
+    expect([...container.querySelectorAll(".fb-product-facts dt")].map((term) => term.textContent)).toEqual(["Τύπος", "Θερμαντήρας"]);
+  });
+
+  it("is the same in English, in its own words", () => {
+    const english = product({ name: "Model S", keyFacts: [{ label: "Dimensions, Model S 105", value: "CM 230" }, { label: "Dimensions, Model S 80", value: "CM 202" }] });
+    const { container } = render(english, "en");
+    expect([...container.querySelectorAll(".fb-product-versions thead th")].map((cell) => cell.textContent)).toEqual(["Version", "Dimensions"]);
   });
 });

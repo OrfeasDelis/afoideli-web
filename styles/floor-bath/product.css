@@ -194,3 +194,22 @@
   line-height: 1.5;
   color: var(--color-text-secondary);
 }
+
+/* ---------- Round 17: a model's versions, one row each, the measures printed for each as columns ---------- */
+.fb-product-versions {
+  display: grid;
+  gap: 8px;
+}
+.fb-product-block > .fb-product-versions {
+  width: 100%;
+}
+.site-frame .fb-product-versions__title {
+  margin: 0;
+  font-size: var(--fb-c-read);
+  font-weight: var(--weight-medium);
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+.fb-product-versions .ad-table {
+  font-variant-numeric: tabular-nums;
+}

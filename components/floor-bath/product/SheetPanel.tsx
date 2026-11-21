@@ -8,7 +8,7 @@ import { EnquiryAction } from "@/components/ds/Button";
 import { SaveToggle } from "@/components/ds/SaveButton";
 import { SetScope } from "@/components/ds/SetScope";
 import type { EnquiryType, ProductView } from "@/lib/content";
-import { bulletItems, codePattern, finishGroups, sheetFacts, sizeLegend, sizeRows, type CodePart, type PanelBlock, type SizeRow } from "./model";
+import { bulletItems, codePattern, finishGroups, sheetFacts, sizeLegend, sizeRows, type CodePart, type PanelBlock, type SizeRow, type VersionTable } from "./model";
 import { finishAxes } from "./finish-axes";
 import { SheetAxes } from "./SheetAxes";
 import { SheetOptions } from "./SheetOptions";
@@ -47,9 +47,46 @@ function FactValue({ label, value }: { readonly label: string; readonly value: s
   );
 }
 
+/**
+ * A model's versions (round 17): one row per version, the measures the record prints for each as columns, in a table that
+ * scrolls inside a labelled region with its first column pinned, as the sizes' table does.
+ */
+function VersionsTable({ table }: { readonly table: VersionTable }): ReactElement {
+  const t = useTranslations("site.product");
+  return (
+    <div className="fb-product-versions">
+      <h3 className="fb-product-versions__title">{t("versions")}</h3>
+      <div className="ad-tablewrap" tabIndex={0} role="region" aria-label={t("versions")}>
+        <table className="ad-table">
+          <thead>
+            <tr>
+              <th scope="col">{t("version")}</th>
+              {table.columns.map((column) => (
+                <th key={column} scope="col">
+                  {column}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {table.rows.map((row) => (
+              <tr key={row.version}>
+                <th scope="row">{row.version}</th>
+                {row.values.map((value, position) => (
+                  <td key={`${position} ${value}`}>{value}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
+
 function FactsBlock({ view }: { readonly view: ProductView }): ReactElement {
   const t = useTranslations("site.product");
-  const { facts, notes, scope } = sheetFacts(view, t);
+  const { facts, notes, scope, versions } = sheetFacts(view, t);
   return (
     <section className="fb-product-block" data-block="facts" aria-labelledby="sheet-facts-title">
       <h2 id="sheet-facts-title" className="fb-product-subhead">
@@ -68,6 +105,7 @@ function FactsBlock({ view }: { readonly view: ProductView }): ReactElement {
         </dl>
       )}
       {facts.some((fact) => codePattern(fact.label, fact.value) !== null) ? <p className="fb-product-code-note">{t("codePattern")}</p> : null}
+      {versions === undefined ? null : <VersionsTable table={versions} />}
       {notes.length === 0 ? null : (
         <ul className="fb-product-notes">
           {notes.map((line, position) => (

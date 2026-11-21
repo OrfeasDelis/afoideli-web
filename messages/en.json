@@ -294,7 +294,9 @@
       "finishes": "Finishes",
       "axis": "Choice {number}",
       "codeSlot": "(to be completed)",
-      "codePattern": "The marked parts of the code are completed according to your choices."
+      "codePattern": "The marked parts of the code are completed according to your choices.",
+      "versions": "Versions",
+      "version": "Version"
     },
     "showrooms": {
       "destinations": "Two Athens destinations",
