@@ -93,10 +93,12 @@ describe("the family field lists (scraping/schemas/categories.json)", () => {
     ["shading", ["EMISFERI"], ["production", "material", "nominalSize", "thickness", "realSize", "use", "mounting", "complementaryPieces"]],
     ["parquet", ["IMPREGNATI"], ["species", "grade", "topLayer"]],
     ["natural-materials", ["MATHERIA", "BEAT"], ["material", "surface", "slipResistance", "applications"]],
+    ["tiles", ["FACES-FIGURES"], ["material", "look", "surface", "edge", "shadeVariation", "slipResistance", "waterAbsorption", "applications", "production", "nominalSize", "thickness", "realSize", "use", "classification"]],
     ["wall-panels", ["DECORATIVES"], ["substrate", "bendingRadius", "finishType", "finishThickness", "millSpacing", "supplied"]],
   ])("grounds %s in the collected makers' pages", (id, folders, keys) => {
     const family = families.find((entry) => entry.id === id);
     expect(family?.basis).toBe("uploaded");
+    // Tiles keeps its earlier evidence; the folders named are the wave 5 makers'.
     for (const folder of folders) expect(family?.evidence.join(" "), folder).toContain(`/${folder})`);
     expect(family?.specs.map((field) => field.key)).toEqual(keys);
   });

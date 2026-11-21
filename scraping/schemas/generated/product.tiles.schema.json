@@ -308,6 +308,96 @@
           "description": "One entry per use as printed: floor, wall, outdoor, pool, worktop",
           "x-label-el": "Χρήσεις",
           "x-site": "keyFacts"
+        },
+        "production": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Production",
+          "description": "As printed, e.g. Industrial, Artisanal",
+          "x-label-el": "Παραγωγή",
+          "x-site": "keyFacts"
+        },
+        "nominalSize": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Nominal size",
+          "description": "As printed with its units, e.g. «15·15 cm (7”·7”)»",
+          "x-label-el": "Ονομαστικό μέγεθος",
+          "x-site": "keyFacts"
+        },
+        "thickness": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Thickness",
+          "description": "As printed with its unit; never converted",
+          "x-label-el": "Πάχος",
+          "x-site": "keyFacts"
+        },
+        "realSize": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Real size",
+          "description": "As printed, with its tolerance",
+          "x-label-el": "Πραγματικό μέγεθος",
+          "x-site": "keyFacts"
+        },
+        "use": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Use",
+          "description": "As printed, as one line, e.g. «Wall - indoor and outdoor»",
+          "x-label-el": "Χρήση",
+          "x-site": "keyFacts"
+        },
+        "classification": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Classification",
+          "description": "As printed with its norm, e.g. «UNI EN 14411 App G (Bla group) UGL»",
+          "x-label-el": "Κατάταξη",
+          "x-site": "keyFacts"
         }
       },
       "required": [
@@ -318,7 +408,13 @@
         "shadeVariation",
         "slipResistance",
         "waterAbsorption",
-        "applications"
+        "applications",
+        "production",
+        "nominalSize",
+        "thickness",
+        "realSize",
+        "use",
+        "classification"
       ],
       "additionalProperties": false
     },

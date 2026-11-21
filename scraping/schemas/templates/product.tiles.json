@@ -26,7 +26,13 @@
     "shadeVariation": null,
     "slipResistance": null,
     "waterAbsorption": null,
-    "applications": []
+    "applications": [],
+    "production": null,
+    "nominalSize": null,
+    "thickness": null,
+    "realSize": null,
+    "use": null,
+    "classification": null
   },
   "features": [],
   "components": [],
