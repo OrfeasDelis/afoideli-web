@@ -1,0 +1,26 @@
+{
+  "slug": "inda",
+  "name": "Inda",
+  "legal": "INDA S.p.A.",
+  "website": "https://www.inda.net",
+  "status": "review",
+  "summary": {
+    "el": "Αξεσουάρ, καθρέπτες, έπιπλα, καμπίνες ντους και φωτιστικά μπάνιου της INDA S.p.A.",
+    "en": "Bathroom accessories, mirrors, furniture, shower enclosures and lamps by INDA S.p.A."
+  },
+  "documents": {},
+  "sources": [
+    {
+      "label": "Inda, website, Testadura page: menu and footer",
+      "url": "https://www.inda.net/en/products/furniture/testadura",
+      "page": "menu «Products: Accessories, Mirrors, Furniture, Shower enclosures, Lamps»; footer «INDA S.p.A. - Partita IVA IT03868760962 Numero REA: BG – 386581 - Capitale Sociale Euro 4.000.000,00 i.v.»",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The brand's description, history and country are not collected: only the Testadura page and its washbasin pages were read (the Company Profile page was not). The footer's VAT number begins «IT».",
+    "The site prints the brand as «INDA» (logo alt) and the company as «INDA S.p.A.» (footer); the client's brand list writes Inda, so the record's name is Inda and the footer's name its legal name.",
+    "The summary lists the product groups of the site's menu, in its order; the Greek summary translates the English and awaits the owner's review.",
+    "Inda's pages were read on 2026-11-21 partly through Firecrawl's stealth proxy, which Firecrawl chose itself after the basic proxy's connection was closed (the Testadura page among them); see the collector's report."
+  ]
+}

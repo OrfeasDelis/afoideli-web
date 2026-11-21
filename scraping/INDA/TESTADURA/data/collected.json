@@ -1,0 +1,3597 @@
+{
+  "retrieved": "2026-11-21",
+  "robots": "https://www.inda.net/robots.txt answered HTTP 200 with the home page as text/html (no robots rules), as an earlier collector also found; that read went through Firecrawl's stealth proxy after the basic proxy's connection was closed (ERR_CONNECTION_CLOSED). https://admin.inda.net/robots.txt (the host of every photograph, swatch and sheet below): HTTP 404, no rules. https://inda.box.com/robots.txt: «User-agent: *» «Disallow: /» with «Allow: /s/» and «Allow: /shared/» among others (the series' sheet link is under /s/).",
+  "brand": {
+    "name": "Inda",
+    "site": "https://www.inda.net",
+    "legal": "INDA S.p.A.",
+    "about": null,
+    "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+    "printedFooter": "INDA S.p.A. - Partita IVA IT03868760962 Numero REA: BG – 386581 - Capitale Sociale Euro 4.000.000,00 i.v."
+  },
+  "collection": {
+    "name": "Testadura",
+    "printedNames": [
+      "Testadura (the page's h3)",
+      "TESTADURA (breadcrumb)"
+    ],
+    "category": "furniture",
+    "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+    "designer": "Studio INDA",
+    "designerPrinted": "Design: Studio INDA",
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Indeed, the aesthetic characterization is strong and determined, highlighted by the precious woods pressed in relief and set in the frames in the Your Own Colour finishes or in the precious bronze.The structure of the furniture can be matched with the color of the frame or alternatively - in different smooth veneered wood finishes.",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      }
+    ],
+    "features": [],
+    "types": {
+      "heading": "Types",
+      "items": [
+        "Integrated washbasin tops",
+        "FREE CONSOLE"
+      ],
+      "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+      "note": "Printed as an image grid under the heading «Types»; each tile's picture is the placeholder image in the served page, so no picture is tied to a type."
+    },
+    "finishes": [
+      {
+        "name": "Matt lacquered Bianco",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Perla",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Cemento",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt Seta",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt Titanio",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Ardesia",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt Grafite",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "BM - Matt Black",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Bianco latte",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Avorio",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt Platino",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Creta",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Terra di Luna",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt Visone",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt Avana",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Bruno",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Ambra",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Camoscio",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Cannella",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Cacao",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Porcellana",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Cipria",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Marsala",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Lavanda",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Rosso rubino",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Terracotta",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Cuoio bruciato",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt Blu denim",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Giada",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Acquamarina",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Azzurro capri",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt Avio",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt Verde salvia",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt Verde felce",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Matt lacquered Verde bosco",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Smooth wood Rovere chiaro",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Smooth wood Rovere naturale",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Smooth wood Rovere testa di moro",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Smooth wood Rovere tabacco",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Smooth wood Noce naturale",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Smooth wood Rovere selenio",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Smooth wood Rovere cenere",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Scratched wood Rovere chiaro",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Scratched wood Rovere naturale",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Scratched wood Rovere testa di moro",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Scratched wood Rovere tabacco",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Scratched wood Noce naturale",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Scratched wood Rovere selenio",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Scratched wood Rovere cenere",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Stripes wood Rovere chiaro",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Stripes wood Rovere naturale",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Stripes wood Rovere testa di moro",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Stripes wood Rovere tabacco",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Stripes wood Noce naturale",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Stripes wood Rovere selenio",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      },
+      {
+        "name": "Stripes wood Rovere cenere",
+        "code": null,
+        "swatch": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+      }
+    ],
+    "finishesNote": "56 finish names under the heading «Finishes» (6 shown, 50 behind «See all»), as printed and in page order; every tile's picture is the site's placeholder image in the served page (the real swatches are loaded later by script), so no swatch is tied. No codes are printed.",
+    "optionalCladding": {
+      "heading": "CLADDING_CORRETTO_OPTIONAL_",
+      "text": [
+        {
+          "lang": "en",
+          "text": "Highly aesthetic cladding, consisting of two side panels and one bottom panel, available in a wide range of finishes. \n\tCombined with the top, it creates a visual frame that embraces the entire composition.",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Matt Bianco",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Perla",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Cemento",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Seta",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Titanio",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Ardesia",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Grafite",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Nero",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Bianco latte",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Avorio",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Platino",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Creta",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Terra di luna",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Visone",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Avana",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Bruno",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Ambra",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Camoscio",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Cannella",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Cacao",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Porcellana",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Cipria",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Marsala",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Lavanda",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Rosso rubino",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Terracotta",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Cuoio bruciato",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Blu denim",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Giada",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Acquamarina",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Azzurro capri",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Avio",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Verde salvia",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt Verde felce",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Matt lacquered Verde bosco",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Scratched wood Rovere chiaro",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Scratched wood Rovere naturale",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Scratched wood Rovere testa di moro",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Scratched wood Rovere tabacco",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Scratched wood Noce naturale",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Scratched wood Rovere selenio",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        },
+        {
+          "name": "Scratched wood Rovere cenere",
+          "code": null,
+          "swatch": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura"
+        }
+      ],
+      "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+      "note": "Printed under its own heading on the series page, after the Types and before the Washbasin list; the heading is printed exactly «CLADDING_CORRETTO_OPTIONAL_» (an internal name, as printed). Its finish list (42) differs from the series' (56): no Smooth or Stripes wood, and several names are printed without «lacquered» (Matt Bianco, Matt Perla, Matt Nero, Matt Avorio, Matt Creta, Matt Terra di luna, Matt Bruno). Swatch pictures are placeholders in the served page. Not a product here: the page prints no type, code or picture of its own for it."
+    },
+    "washbasinCards": [
+      {
+        "name": "ALICUDI",
+        "href": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+        "thumbnail": "https://admin.inda.net//media/1731588629.jpg"
+      },
+      {
+        "name": "TIZIANO BIANCO",
+        "href": "https://www.inda.net/en/products/furniture/testadura/tiziano-bianco",
+        "thumbnail": "https://admin.inda.net//media/1732552013.jpg"
+      },
+      {
+        "name": "LEONARDO FUSION",
+        "href": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+        "thumbnail": "https://admin.inda.net//media/1769588884.jpg"
+      },
+      {
+        "name": "SALINA",
+        "href": "https://www.inda.net/en/products/furniture/testadura/salina",
+        "thumbnail": "https://admin.inda.net//media/1773047512.jpg"
+      },
+      {
+        "name": null,
+        "href": "https://www.inda.net/en/products/furniture/testadura",
+        "thumbnail": "https://admin.inda.net//media/1773049369.jpg"
+      },
+      {
+        "name": null,
+        "href": "https://www.inda.net/en/products/furniture/testadura",
+        "thumbnail": "https://admin.inda.net//media/1773052993.jpg"
+      },
+      {
+        "name": "CARAVAGGIO",
+        "href": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+        "thumbnail": "https://admin.inda.net//media/1773331235.jpg"
+      },
+      {
+        "name": "DHARMA",
+        "href": "https://www.inda.net/en/products/furniture/testadura/dharma",
+        "thumbnail": "https://admin.inda.net//media/1773412401.jpg"
+      },
+      {
+        "name": "GIOTTO BIANCO",
+        "href": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+        "thumbnail": "https://admin.inda.net//media/1773652659.jpg"
+      },
+      {
+        "name": "MANTEGNA",
+        "href": "https://www.inda.net/en/products/furniture/testadura/mantegna",
+        "thumbnail": "https://admin.inda.net//media/1773657443.jpg"
+      },
+      {
+        "name": "BOTTICELLI",
+        "href": "https://www.inda.net/en/products/furniture/testadura/botticelli",
+        "thumbnail": "https://admin.inda.net//media/1773665404.jpg"
+      },
+      {
+        "name": "CRETA",
+        "href": "https://www.inda.net/en/products/furniture/testadura/creta",
+        "thumbnail": "https://admin.inda.net//media/1779884278.jpg"
+      },
+      {
+        "name": "GORGONA",
+        "href": "https://www.inda.net/en/products/furniture/testadura/gorgona",
+        "thumbnail": "https://admin.inda.net//media/1773735296.jpg"
+      },
+      {
+        "name": "RAFFAELLO",
+        "href": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+        "thumbnail": "https://admin.inda.net//media/1618582705.jpg"
+      },
+      {
+        "name": "LEONARDO",
+        "href": "https://www.inda.net/en/products/furniture/testadura/leonardo",
+        "thumbnail": "https://admin.inda.net//media/1663931058.jpg"
+      },
+      {
+        "name": "GALILEO OVALE",
+        "href": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+        "thumbnail": "https://admin.inda.net//media/1618487808.jpg"
+      },
+      {
+        "name": "GALILEO RETTANGOLO",
+        "href": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+        "thumbnail": "https://admin.inda.net//media/1602149601.jpg"
+      },
+      {
+        "name": "KOS",
+        "href": "https://www.inda.net/en/products/furniture/testadura/kos",
+        "thumbnail": "https://admin.inda.net//media/1618236260.jpg"
+      },
+      {
+        "name": "PANAREA 40",
+        "href": "https://www.inda.net/en/products/furniture/testadura/panarea-40",
+        "thumbnail": "https://admin.inda.net//media/1618234744.jpg"
+      },
+      {
+        "name": "PANAREA 50",
+        "href": "https://www.inda.net/en/products/furniture/testadura/panarea-50",
+        "thumbnail": "https://admin.inda.net//media/1602159368.jpg"
+      },
+      {
+        "name": "PANAREA CC",
+        "href": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+        "thumbnail": "https://admin.inda.net//media/1602153287.jpg"
+      },
+      {
+        "name": "GIGLIO",
+        "href": "https://www.inda.net/en/products/furniture/testadura/giglio",
+        "thumbnail": "https://admin.inda.net//media/1602153936.jpg"
+      },
+      {
+        "name": "GHIBLI",
+        "href": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+        "thumbnail": "https://admin.inda.net//media/1602163345.jpg"
+      },
+      {
+        "name": "KONA",
+        "href": "https://www.inda.net/en/products/furniture/testadura/kona",
+        "thumbnail": "https://admin.inda.net//media/1602164249.jpg"
+      },
+      {
+        "name": "PANAREA 45",
+        "href": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+        "thumbnail": "https://admin.inda.net//media/1602163850.jpg"
+      }
+    ],
+    "washbasinCardsNote": "The «Washbasin» list: 25 cards in page order, each a link with a thumbnail. 23 carry a name and link to a page of the washbasin under Testadura; 2 carry no name (empty <h5>, alt «null») and link back to the series page itself.",
+    "surfaces": [],
+    "colours": [],
+    "sizes": [],
+    "decors": [],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/testadura-gallery-01__1774434481.jpg",
+        "url": "https://admin.inda.net//media/1774434481.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 1
+      },
+      {
+        "file": "images/testadura-gallery-02__1764938568.jpg",
+        "url": "https://admin.inda.net//media/1764938568.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 2
+      },
+      {
+        "file": "images/testadura-gallery-03__1764942275.jpg",
+        "url": "https://admin.inda.net//media/1764942275.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 3
+      },
+      {
+        "file": "images/testadura-gallery-04__1765957226.jpg",
+        "url": "https://admin.inda.net//media/1765957226.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 4
+      },
+      {
+        "file": "images/testadura-gallery-05__1731580187.jpg",
+        "url": "https://admin.inda.net//media/1731580187.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 5
+      },
+      {
+        "file": "images/testadura-gallery-06__1765957552.jpg",
+        "url": "https://admin.inda.net//media/1765957552.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 6
+      },
+      {
+        "file": "images/testadura-gallery-07__1765957640.jpg",
+        "url": "https://admin.inda.net//media/1765957640.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 7
+      },
+      {
+        "file": "images/testadura-gallery-08__1731572733.jpg",
+        "url": "https://admin.inda.net//media/1731572733.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 8
+      },
+      {
+        "file": "images/testadura-gallery-09__1764942135.jpg",
+        "url": "https://admin.inda.net//media/1764942135.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 9
+      },
+      {
+        "file": "images/testadura-gallery-10__1779115340.jpg",
+        "url": "https://admin.inda.net//media/1779115340.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 10
+      },
+      {
+        "file": "images/testadura-gallery-11__1764942485.jpg",
+        "url": "https://admin.inda.net//media/1764942485.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 11
+      },
+      {
+        "file": "images/testadura-gallery-12__1764946746.jpg",
+        "url": "https://admin.inda.net//media/1764946746.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 12
+      },
+      {
+        "file": "images/testadura-gallery-13__1764942818.jpg",
+        "url": "https://admin.inda.net//media/1764942818.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 13
+      },
+      {
+        "file": "images/testadura-gallery-14__1764942668.jpg",
+        "url": "https://admin.inda.net//media/1764942668.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 14
+      },
+      {
+        "file": "images/testadura-gallery-15__1764942714.jpg",
+        "url": "https://admin.inda.net//media/1764942714.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 15
+      },
+      {
+        "file": "images/testadura-gallery-16__1764942746.jpg",
+        "url": "https://admin.inda.net//media/1764942746.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 16
+      },
+      {
+        "file": "images/testadura-gallery-17__1764942773.jpg",
+        "url": "https://admin.inda.net//media/1764942773.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 17
+      },
+      {
+        "file": "images/testadura-gallery-18__1776253472.jpg",
+        "url": "https://admin.inda.net//media/1776253472.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 18
+      },
+      {
+        "file": "images/testadura-gallery-19__1776253576.jpg",
+        "url": "https://admin.inda.net//media/1776253576.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 19
+      },
+      {
+        "file": "images/testadura-gallery-20__1776253789.jpg",
+        "url": "https://admin.inda.net//media/1776253789.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 20
+      },
+      {
+        "file": "images/testadura-gallery-21__1776254050.jpg",
+        "url": "https://admin.inda.net//media/1776254050.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 21
+      },
+      {
+        "file": "images/testadura-gallery-22__1776254310.jpg",
+        "url": "https://admin.inda.net//media/1776254310.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 22
+      },
+      {
+        "file": "images/testadura-gallery-23__1776254890.jpg",
+        "url": "https://admin.inda.net//media/1776254890.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 23
+      },
+      {
+        "file": "images/testadura-gallery-24__1779115652.jpg",
+        "url": "https://admin.inda.net//media/1779115652.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 24
+      },
+      {
+        "file": "images/testadura-gallery-25__1779115906.jpg",
+        "url": "https://admin.inda.net//media/1779115906.jpg",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "kind": null,
+        "caption": null,
+        "alt": "null",
+        "width": null,
+        "height": null,
+        "slide": 25
+      }
+    ],
+    "documents": [
+      {
+        "file": null,
+        "url": "https://inda.box.com/s/vqwkgwikfdj5hu5fi9afsyja45nf5k8n",
+        "title": "Technical sheet",
+        "kind": "technical",
+        "pages": null,
+        "textFile": null,
+        "sourceUrl": "https://www.inda.net/en/products/furniture/testadura",
+        "status": "The link (inda.box.com, Inda's Box account) answered HTTP 404 «This shared file or folder link has been removed or is unavailable to you», read 2026-11-21. No file."
+      }
+    ],
+    "unreadProducts": [
+      {
+        "name": "LEONARDO",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo",
+        "card": {
+          "file": "images/leonardo-card__1663931058.jpg",
+          "url": "https://admin.inda.net//media/1663931058.jpg"
+        },
+        "reason": "one read failed («All scraping engines failed»), the second answered the site's Italian «explore» page with no product; Firecrawl's credits ran out before a third"
+      },
+      {
+        "name": "GIGLIO",
+        "pageUrl": "https://www.inda.net/en/products/furniture/testadura/giglio",
+        "card": {
+          "file": "images/giglio-card__1602153936.jpg",
+          "url": "https://admin.inda.net//media/1602153936.jpg"
+        },
+        "reason": "two reads failed: Firecrawl «All scraping engines failed» (basic proxy), then a 230 s timeout; Firecrawl's credits ran out before a third"
+      }
+    ],
+    "collectionKind": "A furniture series that leads with room photographs (25, uncaptioned). What it prints: 56 finishes for the frames and structure; two «Types» («Integrated washbasin tops», «FREE CONSOLE»); an optional cladding (two side panels and one bottom panel) with its own 42 finishes; and 25 compatible washbasins, each its own page with a type line, gallery, finishes and sheet. A visitor would choose the type, a finish, the cladding or not, and a washbasin with its finish. No module, width, drawer or size is printed, so the furniture itself has no product here; the washbasins are the products."
+  },
+  "products": [
+    {
+      "name": "ALICUDI",
+      "cardName": "ALICUDI",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+      "type": "INTEGRATED WASHBASIN GLOSSYOR MATTE CERAMIC",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "White ceramic",
+          "code": null,
+          "swatch": "images/swatch__1597161303__white-ceramic.jpg"
+        },
+        {
+          "name": "White matt ceramic",
+          "code": null,
+          "swatch": "images/swatch__1663852018__white-matt-ceramic.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/alicudi-01__1731588629.jpg",
+          "url": "https://admin.inda.net/media/1731588629.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/alicudi-02__1731594556.jpg",
+          "url": "https://admin.inda.net/media/1731594556.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/alicudi-03__1731594541.jpg",
+          "url": "https://admin.inda.net/media/1731594541.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/alicudi-04__1731594576.jpg",
+          "url": "https://admin.inda.net/media/1731594576.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/alicudi-05__1731589905.jpg",
+          "url": "https://admin.inda.net/media/1731589905.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597161303__white-ceramic.jpg",
+          "url": "https://admin.inda.net//media/1597161303.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "kind": "swatch",
+          "caption": "White ceramic",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1663852018__white-matt-ceramic.jpg",
+          "url": "https://admin.inda.net//media/1663852018.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+          "kind": "swatch",
+          "caption": "White matt ceramic",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/alicudi__technical-sheet__1773733476.pdf",
+          "url": "https://admin.inda.net/media/1773733476.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi"
+        }
+      ],
+      "readVia": "stealth proxy (chosen by Firecrawl itself)"
+    },
+    {
+      "name": "TIZIANO BIANCO",
+      "cardName": "TIZIANO BIANCO",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/tiziano-bianco",
+      "type": "LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO",
+      "typeLang": "it",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Mineralguss bianco opaco",
+          "code": null,
+          "swatch": null
+        }
+      ],
+      "images": [
+        {
+          "file": "images/tiziano-bianco-01__1732552013.jpg",
+          "url": "https://admin.inda.net/media/1732552013.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/tiziano-bianco",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/tiziano-bianco",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/tiziano-bianco-02__1732552050.jpg",
+          "url": "https://admin.inda.net/media/1732552050.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/tiziano-bianco",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/tiziano-bianco",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/tiziano-bianco__technical-sheet__1772805068.pdf",
+          "url": "https://admin.inda.net/media/1772805068.pdf",
+          "title": "Scheda Tecnica",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/tiziano-bianco"
+        }
+      ],
+      "readVia": "stealth proxy (chosen by Firecrawl itself)",
+      "servedIn": "Italian fallback: the server rendered the page with untranslated keys («breadcrumbs.home», «see_all») and Italian content («Scheda Tecnica», «Finiture», «Prodotti Simili»); the name is the breadcrumb's last item, the type line and finish names are Italian, and every finish picture is the placeholder image."
+    },
+    {
+      "name": "LEONARDO FUSION",
+      "cardName": "LEONARDO FUSION",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+      "type": "HIGH-PRESSURE LAMINATE (HPL) TOP WITH INTEGRATED MATT CERAMIC BASIN",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "HPL Geo",
+          "code": null,
+          "swatch": "images/swatch__1732546359__hpl-geo.jpg"
+        },
+        {
+          "name": "HPL Yule",
+          "code": null,
+          "swatch": "images/swatch__1617956049__hpl-yule.jpg"
+        },
+        {
+          "name": "HPL Calacatta",
+          "code": null,
+          "swatch": "images/swatch__1593625040__hpl-calacatta.jpg"
+        },
+        {
+          "name": "HP Fenix bianco",
+          "code": null,
+          "swatch": "images/swatch__1769589152__hp-fenix-bianco.jpg"
+        },
+        {
+          "name": "Bianco",
+          "code": null,
+          "swatch": "images/swatch__1625058664__bianco.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/leonardo-fusion-01__1769588884.jpg",
+          "url": "https://admin.inda.net/media/1769588884.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/leonardo-fusion-02__1769530247.jpg",
+          "url": "https://admin.inda.net/media/1769530247.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/leonardo-fusion-03__1769586077.jpg",
+          "url": "https://admin.inda.net/media/1769586077.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1732546359__hpl-geo.jpg",
+          "url": "https://admin.inda.net//media/1732546359.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "kind": "swatch",
+          "caption": "HPL Geo",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1617956049__hpl-yule.jpg",
+          "url": "https://admin.inda.net//media/1617956049.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "kind": "swatch",
+          "caption": "HPL Yule",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1593625040__hpl-calacatta.jpg",
+          "url": "https://admin.inda.net//media/1593625040.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "kind": "swatch",
+          "caption": "HPL Calacatta",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1769589152__hp-fenix-bianco.jpg",
+          "url": "https://admin.inda.net//media/1769589152.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "kind": "swatch",
+          "caption": "HP Fenix bianco",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1625058664__bianco.jpg",
+          "url": "https://admin.inda.net//media/1625058664.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+          "kind": "swatch",
+          "caption": "Bianco",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/leonardo-fusion__technical-sheet__1773415182.pdf",
+          "url": "https://admin.inda.net/media/1773415182.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion"
+        }
+      ],
+      "readVia": "stealth proxy (chosen by Firecrawl itself)",
+      "unnamedFinishSwatches": [
+        {
+          "src": "https://admin.inda.net//media/1776764444.jpg",
+          "alt": "null",
+          "note": "a finish tile with a picture and no label (alt «null»); left out of finishes",
+          "file": "images/swatch__1776764444__unnamed.jpg"
+        },
+        {
+          "src": "https://admin.inda.net//media/1776764264.jpg",
+          "alt": "null",
+          "note": "a finish tile with a picture and no label (alt «null»); left out of finishes",
+          "file": "images/swatch__1776764264__unnamed.jpg"
+        }
+      ]
+    },
+    {
+      "name": "SALINA",
+      "cardName": "SALINA",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/salina",
+      "type": "LAVABO INTEGRATO MINERALGUSS BIANCO",
+      "typeLang": "it",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Mineralguss bianco lucido",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Mineralguss bianco opaco",
+          "code": null,
+          "swatch": null
+        }
+      ],
+      "images": [
+        {
+          "file": "images/salina-01__1773047512.jpg",
+          "url": "https://admin.inda.net/media/1773047512.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/salina",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/salina",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/salina-02__1773047547.jpg",
+          "url": "https://admin.inda.net/media/1773047547.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/salina",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/salina",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/salina__technical-sheet__1773048452.pdf",
+          "url": "https://admin.inda.net/media/1773048452.pdf",
+          "title": "Scheda Tecnica",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/salina"
+        }
+      ],
+      "readVia": "stealth proxy (chosen by Firecrawl itself)",
+      "servedIn": "Italian fallback: the server rendered the page with untranslated keys («breadcrumbs.home», «see_all») and Italian content («Scheda Tecnica», «Finiture», «Prodotti Simili»); the name is the breadcrumb's last item, the type line and finish names are Italian, and every finish picture is the placeholder image."
+    },
+    {
+      "name": "CARAVAGGIO FREE",
+      "cardName": "CARAVAGGIO",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+      "type": "QUARTZ AGGLOMERATE BASIN",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Quartz Sabbia",
+          "code": null,
+          "swatch": "images/swatch__1745402478__quartz-sabbia.jpg"
+        },
+        {
+          "name": "Quartz Bianco nuvola",
+          "code": null,
+          "swatch": "images/swatch__1745402525__quartz-bianco-nuvola.jpg"
+        },
+        {
+          "name": "Quartz Grigio nuvola",
+          "code": null,
+          "swatch": "images/swatch__1745402591__quartz-grigio-nuvola.jpg"
+        },
+        {
+          "name": "Quartz Nuvola scuro",
+          "code": null,
+          "swatch": "images/swatch__1745402651__quartz-nuvola-scuro.jpg"
+        },
+        {
+          "name": "Quartz Beige chiaro",
+          "code": null,
+          "swatch": "images/swatch__1745402699__quartz-beige-chiaro.jpg"
+        },
+        {
+          "name": "Quartz Marmo nero",
+          "code": null,
+          "swatch": "images/swatch__1745402749__quartz-marmo-nero.jpg"
+        },
+        {
+          "name": "Matt lacquered Bianco",
+          "code": null,
+          "swatch": "images/swatch__1593624722__matt-lacquered-bianco.jpg"
+        },
+        {
+          "name": "Matt lacquered Seta",
+          "code": null,
+          "swatch": "images/swatch__1709107946__matt-lacquered-seta.jpg"
+        },
+        {
+          "name": "Matt lacquered Nero",
+          "code": null,
+          "swatch": "images/swatch__1593624839__matt-lacquered-nero.jpg"
+        },
+        {
+          "name": "Matt lacquered Terra di Luna",
+          "code": null,
+          "swatch": "images/swatch__1593624851__matt-lacquered-terra-di-luna.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/caravaggio-01__1773311372.jpg",
+          "url": "https://admin.inda.net/media/1773311372.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/caravaggio-02__1773311654.jpg",
+          "url": "https://admin.inda.net/media/1773311654.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/caravaggio-03__1773311679.jpg",
+          "url": "https://admin.inda.net/media/1773311679.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1745402478__quartz-sabbia.jpg",
+          "url": "https://admin.inda.net//media/1745402478.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": "swatch",
+          "caption": "Quartz Sabbia",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1745402525__quartz-bianco-nuvola.jpg",
+          "url": "https://admin.inda.net//media/1745402525.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": "swatch",
+          "caption": "Quartz Bianco nuvola",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1745402591__quartz-grigio-nuvola.jpg",
+          "url": "https://admin.inda.net//media/1745402591.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": "swatch",
+          "caption": "Quartz Grigio nuvola",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1745402651__quartz-nuvola-scuro.jpg",
+          "url": "https://admin.inda.net//media/1745402651.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": "swatch",
+          "caption": "Quartz Nuvola scuro",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1745402699__quartz-beige-chiaro.jpg",
+          "url": "https://admin.inda.net//media/1745402699.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": "swatch",
+          "caption": "Quartz Beige chiaro",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1745402749__quartz-marmo-nero.jpg",
+          "url": "https://admin.inda.net//media/1745402749.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": "swatch",
+          "caption": "Quartz Marmo nero",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1593624722__matt-lacquered-bianco.jpg",
+          "url": "https://admin.inda.net//media/1593624722.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": "swatch",
+          "caption": "Matt lacquered Bianco",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1709107946__matt-lacquered-seta.jpg",
+          "url": "https://admin.inda.net//media/1709107946.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": "swatch",
+          "caption": "Matt lacquered Seta",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1593624839__matt-lacquered-nero.jpg",
+          "url": "https://admin.inda.net//media/1593624839.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": "swatch",
+          "caption": "Matt lacquered Nero",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1593624851__matt-lacquered-terra-di-luna.jpg",
+          "url": "https://admin.inda.net//media/1593624851.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+          "kind": "swatch",
+          "caption": "Matt lacquered Terra di Luna",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/caravaggio__technical-sheet__1773320378.pdf",
+          "url": "https://admin.inda.net/media/1773320378.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio"
+        }
+      ],
+      "readVia": "stealth proxy (chosen by Firecrawl itself)"
+    },
+    {
+      "name": "DHARMA",
+      "cardName": "DHARMA",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/dharma",
+      "type": "LAVABO INTEGRATO VETRO",
+      "typeLang": "it",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Vetro Bianco",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Bianco",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Perla",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Perla",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Cemento",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Cemento",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Seta",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Seta",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Bianco latte",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Bianco latte",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Avorio",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Avorio",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Platino",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Platino",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro Creta",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Creta",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro Terra di luna",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Terra di luna",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Visone",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Visone",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro Avana",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Avana",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Ambra",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Ambra",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Camoscio",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Camoscio",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Porcellana",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Porcellana",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Cipria",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Cipria",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Blu denim",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Blu denim",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Giada",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Giada",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Azzurro capri",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Azzurro capri",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro laccato Verde salvia",
+          "code": null,
+          "swatch": null
+        },
+        {
+          "name": "Vetro satinato Verde salvia",
+          "code": null,
+          "swatch": null
+        }
+      ],
+      "images": [
+        {
+          "file": "images/dharma-01__1773412401.jpg",
+          "url": "https://admin.inda.net/media/1773412401.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/dharma",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/dharma",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/dharma-02__1773412428.jpg",
+          "url": "https://admin.inda.net/media/1773412428.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/dharma",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/dharma",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/dharma__technical-sheet__1773412074.pdf",
+          "url": "https://admin.inda.net/media/1773412074.pdf",
+          "title": "Scheda Tecnica",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/dharma"
+        }
+      ],
+      "readVia": "basic proxy",
+      "servedIn": "Italian fallback: the server rendered the page with untranslated keys («breadcrumbs.home», «see_all») and Italian content («Scheda Tecnica», «Finiture», «Prodotti Simili»); the name is the breadcrumb's last item, the type line and finish names are Italian, and every finish picture is the placeholder image."
+    },
+    {
+      "name": "GIOTTO BIANCO",
+      "cardName": "GIOTTO BIANCO",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+      "type": "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Glossy mineral marble",
+          "code": null,
+          "swatch": "images/swatch__1597224004__glossy-mineral-marble.jpg"
+        },
+        {
+          "name": "Matt mineral marble",
+          "code": null,
+          "swatch": "images/swatch__1597222706__matt-mineral-marble.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/giotto-bianco-01__1773652659.jpg",
+          "url": "https://admin.inda.net/media/1773652659.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/giotto-bianco-02__1773652691.jpg",
+          "url": "https://admin.inda.net/media/1773652691.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597224004__glossy-mineral-marble.jpg",
+          "url": "https://admin.inda.net//media/1597224004.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+          "kind": "swatch",
+          "caption": "Glossy mineral marble",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597222706__matt-mineral-marble.jpg",
+          "url": "https://admin.inda.net//media/1597222706.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+          "kind": "swatch",
+          "caption": "Matt mineral marble",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "MANTEGNA",
+      "cardName": "MANTEGNA",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/mantegna",
+      "type": "INTEGRATED WASHBASIN IN SOLID SURFACE",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Matt mineral marble",
+          "code": null,
+          "swatch": "images/swatch__1597222706__matt-mineral-marble.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/mantegna-01__1773657443.jpg",
+          "url": "https://admin.inda.net/media/1773657443.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/mantegna",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/mantegna",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/mantegna-02__1773657480.jpg",
+          "url": "https://admin.inda.net/media/1773657480.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/mantegna",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/mantegna",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597222706__matt-mineral-marble.jpg",
+          "url": "https://admin.inda.net//media/1597222706.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/mantegna",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/mantegna",
+          "kind": "swatch",
+          "caption": "Matt mineral marble",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/mantegna__technical-sheet__1773660088.pdf",
+          "url": "https://admin.inda.net/media/1773660088.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/mantegna"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "BOTTICELLI",
+      "cardName": "BOTTICELLI",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/botticelli",
+      "type": "INTEGRATED WASHBASIN IN SOLID SURFACE",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Matt mineral marble",
+          "code": null,
+          "swatch": "images/swatch__1597222706__matt-mineral-marble.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/botticelli-01__1773665404.jpg",
+          "url": "https://admin.inda.net/media/1773665404.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/botticelli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/botticelli",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/botticelli-02__1773665446.jpg",
+          "url": "https://admin.inda.net/media/1773665446.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/botticelli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/botticelli",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597222706__matt-mineral-marble.jpg",
+          "url": "https://admin.inda.net//media/1597222706.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/botticelli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/botticelli",
+          "kind": "swatch",
+          "caption": "Matt mineral marble",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "CRETA",
+      "cardName": "CRETA",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+      "type": "INTEGRATED WASHBASIN GLOSSY",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "White ceramic",
+          "code": null,
+          "swatch": "images/swatch__1597161303__white-ceramic.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/creta-01__1779884278.jpg",
+          "url": "https://admin.inda.net/media/1779884278.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/creta-02__1773675854.jpg",
+          "url": "https://admin.inda.net/media/1773675854.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/creta-03__1779883738.jpg",
+          "url": "https://admin.inda.net/media/1779883738.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/creta-04__1779883826.jpg",
+          "url": "https://admin.inda.net/media/1779883826.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597161303__white-ceramic.jpg",
+          "url": "https://admin.inda.net//media/1597161303.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/creta",
+          "kind": "swatch",
+          "caption": "White ceramic",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/creta__technical-sheet__1773675814.pdf",
+          "url": "https://admin.inda.net/media/1773675814.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/creta"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "GORGONA",
+      "cardName": "GORGONA",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona",
+      "type": "INTEGRATED WASHBASIN GLOSSY",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "White ceramic",
+          "code": null,
+          "swatch": "images/swatch__1597161303__white-ceramic.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/gorgona-01__1773735296.jpg",
+          "url": "https://admin.inda.net/media/1773735296.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/gorgona-02__1773735325.jpg",
+          "url": "https://admin.inda.net/media/1773735325.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/gorgona-03__1773735365.jpg",
+          "url": "https://admin.inda.net/media/1773735365.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597161303__white-ceramic.jpg",
+          "url": "https://admin.inda.net//media/1597161303.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona",
+          "kind": "swatch",
+          "caption": "White ceramic",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/gorgona__technical-sheet__1773735008.pdf",
+          "url": "https://admin.inda.net/media/1773735008.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "RAFFAELLO",
+      "cardName": "RAFFAELLO",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+      "type": "INTEGRATED WASHBASIN GRES",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Matt gres Bianco statuario",
+          "code": null,
+          "swatch": "images/swatch__1732549321__matt-gres-bianco-statuario.jpg"
+        },
+        {
+          "name": "Matt gres Bianco naturale fusion",
+          "code": null,
+          "swatch": "images/swatch__1732549209__matt-gres-bianco-naturale-fusion.jpg"
+        },
+        {
+          "name": "Matt gres Cristallo oro",
+          "code": null,
+          "swatch": "images/swatch__1732549556__matt-gres-cristallo-oro.jpg"
+        },
+        {
+          "name": "Matt gres Travertino bianco opaco",
+          "code": null,
+          "swatch": "images/swatch__1732549838__matt-gres-travertino-bianco-opaco.jpg"
+        },
+        {
+          "name": "Matt gres Travertino argento",
+          "code": null,
+          "swatch": "images/swatch__1732549991__matt-gres-travertino-argento.jpg"
+        },
+        {
+          "name": "Matt gres Crema diamante",
+          "code": null,
+          "swatch": "images/swatch__1732550342__matt-gres-crema-diamante.jpg"
+        },
+        {
+          "name": "Matt Gres Calce",
+          "code": null,
+          "swatch": "images/swatch__1771578034__matt-gres-calce.png"
+        },
+        {
+          "name": "Matt gres Terra di Siena",
+          "code": null,
+          "swatch": "images/swatch__1771578206__matt-gres-terra-di-siena.png"
+        },
+        {
+          "name": "Matt gres Pietra naturale",
+          "code": null,
+          "swatch": "images/swatch__1617963493__matt-gres-pietra-naturale.jpg"
+        },
+        {
+          "name": "Matt gres Pietra d'Iseo",
+          "code": null,
+          "swatch": "images/swatch__1617963875__matt-gres-pietra-d-iseo.jpg"
+        },
+        {
+          "name": "Matt gres Pietra grigia",
+          "code": null,
+          "swatch": "images/swatch__1617963706__matt-gres-pietra-grigia.jpg"
+        },
+        {
+          "name": "Matt gres Nero greco",
+          "code": null,
+          "swatch": "images/swatch__1732551071__matt-gres-nero-greco.jpg"
+        },
+        {
+          "name": "Matt gres Nero agadez",
+          "code": null,
+          "swatch": "images/swatch__1617963928__matt-gres-nero-agadez.jpg"
+        },
+        {
+          "name": "Glossy gres Calacatta viola",
+          "code": null,
+          "swatch": "images/swatch__1771578848__glossy-gres-calacatta-viola.png"
+        },
+        {
+          "name": "Glossy gres Bianco statuario",
+          "code": null,
+          "swatch": "images/swatch__1617963241__glossy-gres-bianco-statuario.jpg"
+        },
+        {
+          "name": "Glossy gres Cristallo oro",
+          "code": null,
+          "swatch": "images/swatch__1745842807__glossy-gres-cristallo-oro.jpg"
+        },
+        {
+          "name": "Glossy gres Crema Diamante",
+          "code": null,
+          "swatch": "images/swatch__1744979104__glossy-gres-crema-diamante.jpg"
+        },
+        {
+          "name": "Glossy gres Onice",
+          "code": null,
+          "swatch": "images/swatch__1745402203__glossy-gres-onice.jpg"
+        },
+        {
+          "name": "Glossy gres Pietra grigia",
+          "code": null,
+          "swatch": "images/swatch__1663847539__glossy-gres-pietra-grigia.jpg"
+        },
+        {
+          "name": "Glossy gres Verde alpino",
+          "code": null,
+          "swatch": "images/swatch__1745402161__glossy-gres-verde-alpino.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/raffaello-01__1618582705.jpg",
+          "url": "https://admin.inda.net/media/1618582705.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/raffaello-02__1618582631.jpg",
+          "url": "https://admin.inda.net/media/1618582631.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/raffaello-03__1618582663.jpg",
+          "url": "https://admin.inda.net/media/1618582663.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/raffaello-04__1618582724.jpg",
+          "url": "https://admin.inda.net/media/1618582724.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/raffaello-05__1663935345.jpg",
+          "url": "https://admin.inda.net/media/1663935345.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/raffaello-06__1663935369.jpg",
+          "url": "https://admin.inda.net/media/1663935369.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/raffaello-07__1663935313.jpg",
+          "url": "https://admin.inda.net/media/1663935313.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/raffaello-08__1663935393.jpg",
+          "url": "https://admin.inda.net/media/1663935393.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/raffaello-09__1618582451.jpg",
+          "url": "https://admin.inda.net/media/1618582451.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/raffaello-10__1618582474.jpg",
+          "url": "https://admin.inda.net/media/1618582474.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/raffaello-11__1618582592.jpg",
+          "url": "https://admin.inda.net/media/1618582592.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1732549321__matt-gres-bianco-statuario.jpg",
+          "url": "https://admin.inda.net//media/1732549321.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Bianco statuario",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1732549209__matt-gres-bianco-naturale-fusion.jpg",
+          "url": "https://admin.inda.net//media/1732549209.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Bianco naturale fusion",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1732549556__matt-gres-cristallo-oro.jpg",
+          "url": "https://admin.inda.net//media/1732549556.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Cristallo oro",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1732549838__matt-gres-travertino-bianco-opaco.jpg",
+          "url": "https://admin.inda.net//media/1732549838.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Travertino bianco opaco",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1732549991__matt-gres-travertino-argento.jpg",
+          "url": "https://admin.inda.net//media/1732549991.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Travertino argento",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1732550342__matt-gres-crema-diamante.jpg",
+          "url": "https://admin.inda.net//media/1732550342.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Crema diamante",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1771578034__matt-gres-calce.png",
+          "url": "https://admin.inda.net//media/1771578034.png",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt Gres Calce",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1771578206__matt-gres-terra-di-siena.png",
+          "url": "https://admin.inda.net//media/1771578206.png",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Terra di Siena",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1617963493__matt-gres-pietra-naturale.jpg",
+          "url": "https://admin.inda.net//media/1617963493.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Pietra naturale",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1617963875__matt-gres-pietra-d-iseo.jpg",
+          "url": "https://admin.inda.net//media/1617963875.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Pietra d'Iseo",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1617963706__matt-gres-pietra-grigia.jpg",
+          "url": "https://admin.inda.net//media/1617963706.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Pietra grigia",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1732551071__matt-gres-nero-greco.jpg",
+          "url": "https://admin.inda.net//media/1732551071.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Nero greco",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1617963928__matt-gres-nero-agadez.jpg",
+          "url": "https://admin.inda.net//media/1617963928.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Matt gres Nero agadez",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1771578848__glossy-gres-calacatta-viola.png",
+          "url": "https://admin.inda.net//media/1771578848.png",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Glossy gres Calacatta viola",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1617963241__glossy-gres-bianco-statuario.jpg",
+          "url": "https://admin.inda.net//media/1617963241.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Glossy gres Bianco statuario",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1745842807__glossy-gres-cristallo-oro.jpg",
+          "url": "https://admin.inda.net//media/1745842807.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Glossy gres Cristallo oro",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1744979104__glossy-gres-crema-diamante.jpg",
+          "url": "https://admin.inda.net//media/1744979104.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Glossy gres Crema Diamante",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1745402203__glossy-gres-onice.jpg",
+          "url": "https://admin.inda.net//media/1745402203.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Glossy gres Onice",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1663847539__glossy-gres-pietra-grigia.jpg",
+          "url": "https://admin.inda.net//media/1663847539.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Glossy gres Pietra grigia",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1745402161__glossy-gres-verde-alpino.jpg",
+          "url": "https://admin.inda.net//media/1745402161.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+          "kind": "swatch",
+          "caption": "Glossy gres Verde alpino",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/raffaello__technical-sheet__1773389135.pdf",
+          "url": "https://admin.inda.net/media/1773389135.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "GALILEO OVALE",
+      "cardName": "GALILEO OVALE",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+      "type": "INTEGRATED WHITE BASIN",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Glossy mineral marble",
+          "code": null,
+          "swatch": "images/swatch__1597224004__glossy-mineral-marble.jpg"
+        },
+        {
+          "name": "Matt mineral marble",
+          "code": null,
+          "swatch": "images/swatch__1597222706__matt-mineral-marble.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/galileo-ovale---single-washbasin-01__1618487808.jpg",
+          "url": "https://admin.inda.net/media/1618487808.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/galileo-ovale---single-washbasin-02__1618487934.jpg",
+          "url": "https://admin.inda.net/media/1618487934.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/galileo-ovale---single-washbasin-03__1618488484.jpg",
+          "url": "https://admin.inda.net/media/1618488484.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/galileo-ovale---single-washbasin-04__1618488510.jpg",
+          "url": "https://admin.inda.net/media/1618488510.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597224004__glossy-mineral-marble.jpg",
+          "url": "https://admin.inda.net//media/1597224004.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "kind": "swatch",
+          "caption": "Glossy mineral marble",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597222706__matt-mineral-marble.jpg",
+          "url": "https://admin.inda.net//media/1597222706.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+          "kind": "swatch",
+          "caption": "Matt mineral marble",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/galileo-ovale---single-washbasin__technical-sheet__1773649951.pdf",
+          "url": "https://admin.inda.net/media/1773649951.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "GALILEO RETTANGOLO",
+      "cardName": "GALILEO RETTANGOLO",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+      "type": "INTEGRATED WASHBASIN WHITE",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Glossy mineral marble",
+          "code": null,
+          "swatch": "images/swatch__1597224004__glossy-mineral-marble.jpg"
+        },
+        {
+          "name": "Matt mineral marble",
+          "code": null,
+          "swatch": "images/swatch__1597222706__matt-mineral-marble.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/galileo-rettangolo-01__1602149601.jpg",
+          "url": "https://admin.inda.net/media/1602149601.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/galileo-rettangolo-02__1602149688.jpg",
+          "url": "https://admin.inda.net/media/1602149688.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/galileo-rettangolo-03__1618490223.jpg",
+          "url": "https://admin.inda.net/media/1618490223.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/galileo-rettangolo-04__1618490249.jpg",
+          "url": "https://admin.inda.net/media/1618490249.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597224004__glossy-mineral-marble.jpg",
+          "url": "https://admin.inda.net//media/1597224004.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "kind": "swatch",
+          "caption": "Glossy mineral marble",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597222706__matt-mineral-marble.jpg",
+          "url": "https://admin.inda.net//media/1597222706.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+          "kind": "swatch",
+          "caption": "Matt mineral marble",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/galileo-rettangolo__technical-sheet__1773650745.pdf",
+          "url": "https://admin.inda.net/media/1773650745.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "KOS",
+      "cardName": "KOS",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+      "type": "INTEGRATED WASHBASIN GLOSSY CERAMICS",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "White ceramic",
+          "code": null,
+          "swatch": "images/swatch__1597161303__white-ceramic.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/kos-01__1618236260.jpg",
+          "url": "https://admin.inda.net/media/1618236260.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/kos-02__1618236238.jpg",
+          "url": "https://admin.inda.net/media/1618236238.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/kos-03__1618236284.jpg",
+          "url": "https://admin.inda.net/media/1618236284.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/kos-04__1618236306.jpg",
+          "url": "https://admin.inda.net/media/1618236306.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597161303__white-ceramic.jpg",
+          "url": "https://admin.inda.net//media/1597161303.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kos",
+          "kind": "swatch",
+          "caption": "White ceramic",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/kos__technical-sheet__1773736287.pdf",
+          "url": "https://admin.inda.net/media/1773736287.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kos"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "PANAREA 40",
+      "cardName": "PANAREA 40",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40",
+      "type": "INTEGRATED WASHBASIN GLOSSY CERAMIC",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "White ceramic",
+          "code": null,
+          "swatch": "images/swatch__1597161303__white-ceramic.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/panarea-40-01__1618234744.jpg",
+          "url": "https://admin.inda.net/media/1618234744.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/panarea-40-02__1618234962.jpg",
+          "url": "https://admin.inda.net/media/1618234962.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/panarea-40-03__1618235084.jpg",
+          "url": "https://admin.inda.net/media/1618235084.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597161303__white-ceramic.jpg",
+          "url": "https://admin.inda.net//media/1597161303.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40",
+          "kind": "swatch",
+          "caption": "White ceramic",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/panarea-40__technical-sheet__1773669986.pdf",
+          "url": "https://admin.inda.net/media/1773669986.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "PANAREA 50",
+      "cardName": "PANAREA 50",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-50",
+      "type": "INTEGRATED WASHBASIN CERAMIC",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "White ceramic",
+          "code": null,
+          "swatch": "images/swatch__1597161303__white-ceramic.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/panarea-50-01__1602159368.jpg",
+          "url": "https://admin.inda.net/media/1602159368.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-50",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-50",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/panarea-50-02__1619078332.jpg",
+          "url": "https://admin.inda.net/media/1619078332.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-50",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-50",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597161303__white-ceramic.jpg",
+          "url": "https://admin.inda.net//media/1597161303.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-50",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-50",
+          "kind": "swatch",
+          "caption": "White ceramic",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/panarea-50__technical-sheet__1632126364.pdf",
+          "url": "https://admin.inda.net/media/1632126364.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-50"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "PANAREA CC",
+      "cardName": "PANAREA CC",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+      "type": "INTEGRATED WASHBASIN CERAMIC",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "White ceramic",
+          "code": null,
+          "swatch": "images/swatch__1597161303__white-ceramic.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/panarea-cc-01__1602153287.jpg",
+          "url": "https://admin.inda.net/media/1602153287.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/panarea-cc-02__1597314924.jpg",
+          "url": "https://admin.inda.net/media/1597314924.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/panarea-cc-03__1602153298.jpg",
+          "url": "https://admin.inda.net/media/1602153298.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/panarea-cc-04__1602153312.jpg",
+          "url": "https://admin.inda.net/media/1602153312.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/panarea-cc-05__1602153321.jpg",
+          "url": "https://admin.inda.net/media/1602153321.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597161303__white-ceramic.jpg",
+          "url": "https://admin.inda.net//media/1597161303.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc",
+          "kind": "swatch",
+          "caption": "White ceramic",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/panarea-cc__technical-sheet__1779894227.pdf",
+          "url": "https://admin.inda.net/media/1779894227.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "GHIBLI",
+      "cardName": "GHIBLI",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+      "type": "INTEGRATED WASHBASIN IN MINERAL MARBLE GLOSSY OR MATT",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "Glossy mineral marble",
+          "code": null,
+          "swatch": "images/swatch__1597224004__glossy-mineral-marble.jpg"
+        },
+        {
+          "name": "Matt mineral marble",
+          "code": null,
+          "swatch": "images/swatch__1597222706__matt-mineral-marble.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/ghibli-01__1602163345.jpg",
+          "url": "https://admin.inda.net/media/1602163345.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/ghibli-02__1602163356.jpg",
+          "url": "https://admin.inda.net/media/1602163356.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/ghibli-03__1597326308.jpg",
+          "url": "https://admin.inda.net/media/1597326308.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/ghibli-04__1597326328.jpg",
+          "url": "https://admin.inda.net/media/1597326328.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/ghibli-05__1597326348.jpg",
+          "url": "https://admin.inda.net/media/1597326348.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/ghibli-06__1602163170.jpg",
+          "url": "https://admin.inda.net/media/1602163170.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597224004__glossy-mineral-marble.jpg",
+          "url": "https://admin.inda.net//media/1597224004.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "kind": "swatch",
+          "caption": "Glossy mineral marble",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597222706__matt-mineral-marble.jpg",
+          "url": "https://admin.inda.net//media/1597222706.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+          "kind": "swatch",
+          "caption": "Matt mineral marble",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/ghibli__technical-sheet__1773737153.pdf",
+          "url": "https://admin.inda.net/media/1773737153.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "KONA",
+      "cardName": "KONA",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+      "type": "INTEGRATED WASHBASIN WHITE CERAMIC",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "White ceramic",
+          "code": null,
+          "swatch": "images/swatch__1597161303__white-ceramic.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/kona-01__1602164249.jpg",
+          "url": "https://admin.inda.net/media/1602164249.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/kona-02__1597326600.jpg",
+          "url": "https://admin.inda.net/media/1597326600.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/kona-03__1597326625.jpg",
+          "url": "https://admin.inda.net/media/1597326625.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/kona-04__1597326658.jpg",
+          "url": "https://admin.inda.net/media/1597326658.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/kona-05__1597326686.jpg",
+          "url": "https://admin.inda.net/media/1597326686.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/kona-06__1602164259.jpg",
+          "url": "https://admin.inda.net/media/1602164259.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/kona-07__1602164269.jpg",
+          "url": "https://admin.inda.net/media/1602164269.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/kona-08__1602164278.jpg",
+          "url": "https://admin.inda.net/media/1602164278.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597161303__white-ceramic.jpg",
+          "url": "https://admin.inda.net//media/1597161303.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona",
+          "kind": "swatch",
+          "caption": "White ceramic",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/kona__technical-sheet__1773671653.pdf",
+          "url": "https://admin.inda.net/media/1773671653.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona"
+        }
+      ],
+      "readVia": "basic proxy"
+    },
+    {
+      "name": "PANAREA 45",
+      "cardName": "PANAREA 45",
+      "code": null,
+      "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+      "type": "INTEGRATED WHITE CERAMIC WASHBASIN",
+      "typeLang": "en",
+      "description": null,
+      "specs": [],
+      "finishes": [
+        {
+          "name": "White ceramic",
+          "code": null,
+          "swatch": "images/swatch__1597161303__white-ceramic.jpg"
+        }
+      ],
+      "images": [
+        {
+          "file": "images/panarea-45-01__1602163850.jpg",
+          "url": "https://admin.inda.net/media/1602163850.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/panarea-45-02__1597326885.jpg",
+          "url": "https://admin.inda.net/media/1597326885.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/panarea-45-03__1602163864.jpg",
+          "url": "https://admin.inda.net/media/1602163864.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/panarea-45-04__1602163873.jpg",
+          "url": "https://admin.inda.net/media/1602163873.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+          "kind": null,
+          "caption": null,
+          "alt": "",
+          "width": null,
+          "height": null
+        },
+        {
+          "file": "images/swatch__1597161303__white-ceramic.jpg",
+          "url": "https://admin.inda.net//media/1597161303.jpg",
+          "pageUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+          "kind": "swatch",
+          "caption": "White ceramic",
+          "width": null,
+          "height": null
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/panarea-45__technical-sheet__1773673935.pdf",
+          "url": "https://admin.inda.net/media/1773673935.pdf",
+          "title": "Technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null,
+          "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45"
+        }
+      ],
+      "readVia": "basic proxy"
+    }
+  ],
+  "notes": [
+    "Read on 2026-11-21 with Firecrawl (markdown and raw HTML, maxAge 0): the Testadura series page, 21 of the 23 named washbasin pages it links (products[]), the robots.txt of www.inda.net, admin.inda.net and inda.box.com, and the series' Box link.",
+    "How Inda was read: on the first requests www.inda.net closed the connection of Firecrawl's basic proxy (ERR_CONNECTION_CLOSED), and Firecrawl switched by itself to its stealth proxy. That is how robots.txt, the series page and five washbasin pages were read (Alicudi, Tiziano Bianco, Leonardo Fusion, Salina, Caravaggio; metadata «proxyUsed»: «stealth», products[].readVia). The collector's one explicit request for the stealth proxy was refused by the permission system; every later read named the basic proxy and was answered normally. Re-reading those six with the basic proxy was planned, but Firecrawl's credits ran out first: the orchestrator decides whether to keep them.",
+    "The server renders pages inconsistently. Dharma, Salina and Tiziano Bianco came back in an Italian fallback (untranslated keys «breadcrumbs.home», «see_all»; Italian type line, «Scheda Tecnica», «Finiture»; placeholder finish pictures; products[].servedIn). One read of Leonardo came back as the site's Italian «explore» page. Gorgona, Raffaello, Creta and Mantegna needed a second read («All scraping engines failed», or an empty page).",
+    "Not read: GIGLIO and LEONARDO (collection.unreadProducts, with the reason; their card thumbnails are on the download list). The series page's two unnamed cards link back to the series page and are listed in collection.washbasinCards.",
+    "What the series page prints: the name, one introduction paragraph (copied as printed, «bronze.The» without a space), «Design: Studio INDA», a «Technical sheet» link, 56 finishes, the «Types» «Integrated washbasin tops» and «FREE CONSOLE», an optional cladding with its own 42 finishes, and the «Washbasin» list. It prints no code, size, width, depth, module, drawer or door option, handle, top thickness or price.",
+    "The series' «Technical sheet» link (inda.box.com, Inda's Box account) answers HTTP 404 «This shared file or folder link has been removed or is unavailable to you».",
+    "Finishes: the series page's 56 and the cladding's 42 are names only; their tiles show the site's placeholder image in the served page (the swatches load later by script), so no swatch is tied. The washbasin pages' finish tiles carry real swatches (images of kind «swatch», caption = the printed name), except on the three Italian-fallback pages.",
+    "Each washbasin page prints: its name, one type line in capitals (typos as printed: «GLOSSYOR»), a gallery, a «Technical sheet» PDF (Botticelli and Giotto Bianco have none), its finishes, and «Similar Products» from other series (not collected). No code, size or text beyond the type line. The technical sheets may print sizes and codes; none was read (credits).",
+    "CARAVAGGIO: the series page's card reads «CARAVAGGIO»; the page it links titles the washbasin «CARAVAGGIO FREE» (h3 and breadcrumb). name is the page's; cardName keeps the card's.",
+    "TIZIANO BIANCO (Italian fallback): its type line reads «LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO» (glossy) while its one finish is «Mineralguss bianco opaco» (matt). Recorded as printed; the record should carry this as a flag.",
+    "LEONARDO FUSION prints two finish tiles with a picture and no name (alt «null»): kept under unnamedFinishSwatches, out of finishes. Its finish «HP Fenix bianco» is printed «HP», not «HPL», as are its other HPL finishes.",
+    "Images: no alt text (the series gallery's alt is the literal «null»), no caption, no pixel size (one file per <picture> for every width); kinds were not seen. URLs are kept as printed: admin.inda.net//media/ with a double slash for the series page and swatches, single slash in product galleries.",
+    "The Italian series page was not read (no link names it; the header's language links go to each language's home page).",
+    "Brand logo: already on collect-images' list (scraping/_logos/inda.png and inda-positive.png in manifest-images.jsonl); not repeated here.",
+    "No login or form was used. No prices, stock or delivery data are printed on these pages or recorded."
+  ]
+}

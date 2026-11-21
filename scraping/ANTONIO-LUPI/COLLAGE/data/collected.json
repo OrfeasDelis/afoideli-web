@@ -1,0 +1,1236 @@
+{
+  "retrieved": "2026-11-21",
+  "robots": "(the full text is reproduced in the collector's report and in collected.json \"robots\"): - There is no \"User-Agent: *\" group. Named groups only. - Every named search or AI bot (OAI-SearchBot, PerplexityBot, ClaudeBot, Claude-Web, anthropic-ai, Google-Extended,   Applebot-Extended, Amazonbot, Bingbot, YouBot, MistralAI-User, DuckAssistBot, GPTBot, meta-externalagent, FacebookBot,   cohere-ai, CCBot): \"Allow: /*\" and \"Disallow: /zh/*\", \"/*/page-not-found\", \"/upload/*\", \"/resources/*\", \"/system/*\". - Bytespider, Diffbot, Omgili, Omgilibot: \"Disallow: /\". - It names, for AI consumers, llms.txt, llms-full.txt and the product feed https://www.antoniolupi.it/llm/products.json. Reading for this task: no file is taken from /upload/, /resources/ or /system/ (closed to every AI bot the file names, Claude's included). \"/uploads/\" (plural, the site's original files) is not matched by \"/upload/*\". fetch.py's user agent (\"AfoiDeliCatalogueCollector/1.0\") is named by no group and there is no \"*\" group, so Python's robotparser allows every path.",
+  "brand": {
+    "name": "Antonio Lupi",
+    "site": "https://www.antoniolupi.it",
+    "legal": "Antonio Lupi Design S.p.A.",
+    "about": null,
+    "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors"
+  },
+  "collection": {
+    "name": "Collage",
+    "category": "mirrors",
+    "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+    "breadcrumb": [
+      "AL",
+      "Products",
+      "Mirrors",
+      "Collage"
+    ],
+    "designer": "Luca Galofaro",
+    "designerPrinted": "the heading «Luca Galofaro» above the first text (a statement in his own words), and «Luca Galofaro, Architect and Teacher» in the second",
+    "metaDescription": [
+      {
+        "text": "Collage bathroom mirror or living room, modern design, rectangular or horizontal, wall, 3d, superimposed architectural images, aluminum frame.",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "where": "the page's <meta name=\"description\">, not visible text"
+      }
+    ],
+    "intro": [
+      {
+        "lang": "en",
+        "text": "The Collage mirrors are born from a larger project that I’ve shared with Andrea Lupi in the past year. The construction of the antoniolupi architectural drawings collection. Some of my collages have become part of the collection. The idea of turning some of these works into furnishing objects was a natural consequence of our shared reflections. Transforming an image used to think about architecture into an object of use, a bridge between imagination and life. An intrusion of real world into imagination.",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors"
+      },
+      {
+        "lang": "en",
+        "text": "The common thread between art and design is now a distinctive sign of antoniolupi’s work. More than fusion, we would refer to two different experiences mixed together to achieve a common goal: an univocal experience of beauty that becomes part of our daily life. Luca Galofaro, Architect and Teacher, has focused his attention on relationships between representation, urban architecture and image. An area of antoniolupi showroom La Pietra e il Fuoco in Stabbia is currently hosting an Exhibition/Architecture Drawing Collection curated by Galofaro himself: an important step forward in the company’s growth strategy. Now Galofaro ‘influences’ some antoniolupi products with his vision and the collaboration between him and Andrea Lupi is becoming even closer:",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors"
+      },
+      {
+        "lang": "en",
+        "text": "some Architecture Drawings of the exhibition have been chosen to be used on antoniolupi mirrors. Transforming some of these works in real furniture objects was a natural consequence of the reflection shared by Galofaro and Andrea Lupi. The idea consists of transferring an image used to think of architecture to an item of everyday life, building a bridge between imagination, which dominates art, and life, normally dominated by the function of the object. The collage technique is based on overlapping fragments. The image comes from the stratification of images of memory. Mirrors are made overlapping printed glass plates, creating tridimensional collages. The last mirrored layer establishes a relationship with the observer, who becomes part of the image itself.",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "Article: COLLAGE",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2024/1/10/collage_t_web_1704902882479.pdf#page=1"
+      },
+      {
+        "lang": "en",
+        "text": "Material: Aluminum",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2024/1/10/collage_t_web_1704902882479.pdf#page=1"
+      },
+      {
+        "lang": "it",
+        "text": "Articolo: COLLAGE",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2024/1/10/collage_t_web_1704902882479.pdf#page=1"
+      },
+      {
+        "lang": "it",
+        "text": "Materiale: Alluminio",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2024/1/10/collage_t_web_1704902882479.pdf#page=1"
+      }
+    ],
+    "versions": [
+      {
+        "name": "3 STRATI / 3 LAYERS",
+        "frameThickness": {
+          "it": "5,4 cm",
+          "en": "5.4 cm"
+        },
+        "glass": "3 mm silver glass (vetro argentato da 3 mm)",
+        "text": {
+          "it": "Sono composti da tre lastre di vetro inserite in una cornice di alluminio finitura bronzo. La prima lastra trasparente, con l'applicazione del vetro argentato da 3 mm a creare la superficie specchiante, la seconda ospita una stampa parziale su fondo trasparente, mentre la terza, in sequenza, è stampata con una immagine su fondo bianco. La leggera distanza tra i tre vetri, lo spessore della cornice è di 5,4 cm, crea un forte effetto di tridimensionalità.",
+          "en": "They consist of three layers of glass inserted in a bronze finish aluminum frame. The first layer is transparent, with the application of 3 mm silver glass, the second has a partial print on a transparent background, while the third, in sequence, is a printed image on a white background. The slight distance between the three glasses, the thickness of the frame is 5.4 cm, creates a strong three-dimensional effect."
+        },
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2024/1/10/collage_t_web_1704902882479.pdf#page=1"
+      },
+      {
+        "name": "2 STRATI / 2 LAYERS",
+        "frameThickness": {
+          "it": "4,2 cm",
+          "en": "4.2 cm"
+        },
+        "glass": "3 mm silver glass (vetro argentato da 3 mm)",
+        "text": {
+          "it": "Sono composti da due lastre di vetro inserite in una cornice di alluminio finitura bronzo. La prima lastra è trasparente, con l'applicazione del vetro argentato da 3 mm, a creare la superficie specchiante mentre l'altra sullo sfondo, è stampata con le varie immagini su fondo bianco. La leggera distanza tra i due vetri, lo spessore della cornice è di 4,2 cm, crea un suggestivo effetto di tridimensionalità.",
+          "en": "They consist of two layers of glass inserted in a bronze finish aluminum frame. The first layer is transparent, with the application of 3 mm silver glass while the other in the background is printed with various images on a white background. The slight distance between the two glasses, the thickness of the frame is 4.2 cm, creates a striking three-dimensional effect."
+        },
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2024/1/10/collage_t_web_1704902882479.pdf#page=1"
+      }
+    ],
+    "frameFinish": {
+      "it": "cornice di alluminio finitura bronzo",
+      "en": "bronze finish aluminum frame",
+      "sourceUrl": "https://www.antoniolupi.it/uploads/2024/1/10/collage_t_web_1704902882479.pdf#page=1"
+    },
+    "models": [
+      {
+        "code": "collage212",
+        "images": [
+          "images/collage-g05-12__1589536063179_12_al_showroom_mi_2019_04_17_ambiente_05_gen_2_porta_chiusaweb.jpg"
+        ]
+      },
+      {
+        "code": "collage213",
+        "images": [
+          "images/collage-g05-01__1589535953265_1_salonedelmobile_2018_showroomfiera_lavabo_fum__01_gen_neutroweb.jpg",
+          "images/collage-g05-10__1589536042718_10_al_showroom_2019_10_28_pedana_3_lunaria_01_genweb.jpg"
+        ]
+      },
+      {
+        "code": "collage221",
+        "images": [
+          "images/collage-g05-07__1589536014134_7_al_showroom_2019_10_09_pedana_5_bespoke_02web.jpg"
+        ]
+      },
+      {
+        "code": "collage225",
+        "images": [
+          "images/collage-g04-05__1589535866498_5_al_showroom_2018_11_21_galofaro_01_gen_neutroweb.jpg",
+          "images/collage-g05-06__1589536004920_6_al_showroom_2019_11_18_piana_noce_canaletto_01_genweb.jpg"
+        ]
+      },
+      {
+        "code": "collage227",
+        "images": [
+          "images/collage-g04-05__1589535866498_5_al_showroom_2018_11_21_galofaro_01_gen_neutroweb.jpg",
+          "images/collage-g05-06__1589536004920_6_al_showroom_2019_11_18_piana_noce_canaletto_01_genweb.jpg"
+        ]
+      },
+      {
+        "code": "collage252",
+        "images": [
+          "images/collage-g04-02__1589535839050_2_al_showroom_2019_05_16_collage_252_252b_01_genweb.jpg"
+        ]
+      },
+      {
+        "code": "collage252b",
+        "images": [
+          "images/collage-g04-02__1589535839050_2_al_showroom_2019_05_16_collage_252_252b_01_genweb.jpg"
+        ]
+      },
+      {
+        "code": "collage305",
+        "images": [
+          "images/collage-g04-05__1589535866498_5_al_showroom_2018_11_21_galofaro_01_gen_neutroweb.jpg",
+          "images/collage-g05-03__1589535975481_3_al_showroom_2019_09_20_binario_3_veneziano_01_liscioweb.jpg"
+        ]
+      },
+      {
+        "code": "collage307",
+        "images": [
+          "images/collage-g05-11__1589536053366_11_salonedelmobile_2018_showroomfiera_mobile_blu_01_gen_neutriweb.jpg"
+        ]
+      },
+      {
+        "code": "collage309",
+        "images": [
+          "images/collage-g04-07__1589535884888_7_al_showroom_2018_11_28_orma_fondo_bianco_06_genweb.jpg",
+          "images/collage-g05-04__1589535984761_4_salonedelmobile_2018_showroomfiera_mobile_bianco_01_gen_neutroweb.jpg"
+        ]
+      },
+      {
+        "code": "collage314a",
+        "images": [
+          "images/collage-g05-02__1589535964654_2_salonedelmobile_2018_showroomfiera_intreccio_02_gen_neutroweb.jpg"
+        ]
+      },
+      {
+        "code": "collage314c",
+        "images": [
+          "images/collage-g05-02__1589535964654_2_salonedelmobile_2018_showroomfiera_intreccio_02_gen_neutroweb.jpg"
+        ]
+      },
+      {
+        "code": "collage317",
+        "images": [
+          "images/collage-g04-04__1589535856455_4_al_showroom_2018_11_21_galofaro_03_gen_neutroweb.jpg",
+          "images/collage-g05-05__1589535994927_5_al_showroom_2019_11_11_orma_ovatta_nuvola_02_genweb.jpg"
+        ]
+      },
+      {
+        "code": "collage318",
+        "images": [
+          "images/collage-g05-11__1589536053366_11_salonedelmobile_2018_showroomfiera_mobile_blu_01_gen_neutriweb.jpg"
+        ]
+      },
+      {
+        "code": "collage350",
+        "images": [
+          "images/collage-g04-06__1589535875837_6_al_showroom_2019_03_22_vitreocollage_01_gen_unico_livelloweb.jpg"
+        ]
+      },
+      {
+        "code": "collage353",
+        "images": [
+          "images/collage-g04-03__1589535847259_3_al_showroom_2019_10_10_reflex_fum__01web.jpg"
+        ]
+      },
+      {
+        "code": "COLLAGE353W",
+        "images": [
+          "images/collage-g01-01__1607349632941_03_al_showroom_2020_11_09_collage_01_gen_spenti.jpg",
+          "images/collage-g01-01-vertical__al_showroom_2020_11_09_collage_01_gen_spenti_1637223177824.jpg"
+        ]
+      },
+      {
+        "code": "collage354",
+        "images": [
+          "images/collage-g04-03__1589535847259_3_al_showroom_2019_10_10_reflex_fum__01web.jpg"
+        ]
+      },
+      {
+        "code": "COLLAGE354W",
+        "images": [
+          "images/collage-g01-01__1607349632941_03_al_showroom_2020_11_09_collage_01_gen_spenti.jpg",
+          "images/collage-g01-01-vertical__al_showroom_2020_11_09_collage_01_gen_spenti_1637223177824.jpg"
+        ]
+      },
+      {
+        "code": "collage356",
+        "images": [
+          "images/collage-g05-08__1589536023601_8_al_showroom_2020_02_13_pedana_7_bespoke_nuvola_03_genweb.jpg"
+        ]
+      },
+      {
+        "code": "collage365",
+        "images": [
+          "images/collage-g05-09__1589536033420_9_al_showroom_2019_11_04_soffio_01_gen_1web.jpg"
+        ]
+      }
+    ],
+    "modelsNote": "Every code the page prints, each only in a photograph's caption (galleries 1, 4 and 5), joined with «+» where one photograph shows several («collage225 + collage227 + collage305»); written as printed (lower case, and COLLAGE353W / COLLAGE354W in capitals with a W in gallery 1). Which version (3 or 2 layers), size, shape or lighting each code has is not printed. File names of uncaptioned photographs carry further numbers (219, 305, 350, 351, 356, 357, 358, 361, 363, 364, 365, 368); file names are not proof, so these are not models here.",
+    "galleries": [
+      {
+        "gallery": 1,
+        "component": "lupi-wide-gallery",
+        "heading": null
+      },
+      {
+        "gallery": 2,
+        "component": "lupi-compact-highlight",
+        "heading": "Light adds a new layer to the layering of Collage’s Mirror collection."
+      },
+      {
+        "gallery": 3,
+        "component": "lupi-compact-highlight",
+        "heading": "Let there be light!"
+      },
+      {
+        "gallery": 4,
+        "component": "lupi-wide-gallery",
+        "heading": null
+      },
+      {
+        "gallery": 5,
+        "component": "lupi-wide-gallery",
+        "heading": null
+      },
+      {
+        "gallery": 6,
+        "component": "lupi-compact-highlight",
+        "heading": "transferring an image used to think of architecture to an item of everyday life"
+      },
+      {
+        "gallery": 7,
+        "component": "lupi-compact-highlight",
+        "heading": "The image comes from the stratification of images of memory."
+      },
+      {
+        "gallery": 8,
+        "component": "lupi-compact-highlight",
+        "heading": "The last mirrored layer establishes a relationship with the observer, who becomes part of the image itself."
+      }
+    ],
+    "finishes": [],
+    "colours": [],
+    "surfaces": [],
+    "sizes": [],
+    "decors": [],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/collage-opening__1607350168917_home_page.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/7/1607350168917_home_page.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": "ambient",
+        "role": "opening",
+        "caption": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "file": "images/collage-g01-01__1607349632941_03_al_showroom_2020_11_09_collage_01_gen_spenti.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/7/1607349632941_03_al_showroom_2020_11_09_collage_01_gen_spenti.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fce358176e2a2b378df20a5/uploads/2020/12/7/1607349632941_03_al_showroom_2020_11_09_collage_01_gen_spenti.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "COLLAGE353W + COLLAGE354W",
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 1,
+        "codesInCaption": [
+          "COLLAGE353W",
+          "COLLAGE354W"
+        ]
+      },
+      {
+        "file": "images/collage-g01-01-vertical__al_showroom_2020_11_09_collage_01_gen_spenti_1637223177824.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2021/11/18/al_showroom_2020_11_09_collage_01_gen_spenti_1637223177824.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhdvertical/61960aa2f0263d1a565d5ed5/uploads/2021/11/18/al_showroom_2020_11_09_collage_01_gen_spenti_1637223177824.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "COLLAGE353W + COLLAGE354W",
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 1,
+        "variant": "vertical",
+        "codesInCaption": [
+          "COLLAGE353W",
+          "COLLAGE354W"
+        ]
+      },
+      {
+        "file": "images/collage-g01-02__1607349651652_01_al_showroom_2020_11_09_collage_01_gen_notturna.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/7/1607349651652_01_al_showroom_2020_11_09_collage_01_gen_notturna.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fce359376e2a22ae7df20a7/uploads/2020/12/7/1607349651652_01_al_showroom_2020_11_09_collage_01_gen_notturna.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 2,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g01-02-vertical__al_showroom_2020_11_09_collage_01_gen_notturna_1637223136268.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2021/11/18/al_showroom_2020_11_09_collage_01_gen_notturna_1637223136268.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhdvertical/61960aabf0263d39d35d5ed8/uploads/2021/11/18/al_showroom_2020_11_09_collage_01_gen_notturna_1637223136268.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 2,
+        "variant": "vertical",
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g01-03__1607349666017_02_al_showroom_2020_11_09_collage_01_gen_accesi.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/7/1607349666017_02_al_showroom_2020_11_09_collage_01_gen_accesi.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fce35a2ef3ec06d9490c221/uploads/2020/12/7/1607349666017_02_al_showroom_2020_11_09_collage_01_gen_accesi.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 3,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g01-03-vertical__al_showroom_2020_11_09_collage_01_gen_accesi_1637223160873.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2021/11/18/al_showroom_2020_11_09_collage_01_gen_accesi_1637223160873.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhdvertical/61960ab5f0263d5d855d5edb/uploads/2021/11/18/al_showroom_2020_11_09_collage_01_gen_accesi_1637223160873.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 3,
+        "variant": "vertical",
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g02-01__1607349368703_al_showroom_2020_11_09_collage_01_gen_notturna_verticale.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/7/1607349368703_al_showroom_2020_11_09_collage_01_gen_notturna_verticale.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fce33f1ef3ec0fa1390c211/uploads/2020/12/7/1607349368703_al_showroom_2020_11_09_collage_01_gen_notturna_verticale.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 1,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g02-02__1607349393197_01_al_showroom_2020_11_09_collage_03_gen_acc.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/7/1607349393197_01_al_showroom_2020_11_09_collage_03_gen_acc.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fce3412ef3ec0f0fb90c215/uploads/2020/12/7/1607349393197_01_al_showroom_2020_11_09_collage_03_gen_acc.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 2,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g02-03__1607349408168_02_al_showroom_2020_11_09_collage_03_gen_spenta.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/7/1607349408168_02_al_showroom_2020_11_09_collage_03_gen_spenta.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fce34216b8420826ff83df6/uploads/2020/12/7/1607349408168_02_al_showroom_2020_11_09_collage_03_gen_spenta.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 3,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g02-04__1607349429255_03_al_showroom_2020_11_09_collage_02_gen_acc.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/7/1607349429255_03_al_showroom_2020_11_09_collage_02_gen_acc.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fce34b5ef3ec0e16b90c21a/uploads/2020/12/7/1607349429255_03_al_showroom_2020_11_09_collage_02_gen_acc.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 4,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g02-05__1607349441097_04_al_showroom_2020_11_09_collage_02_gen_spenta.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/7/1607349441097_04_al_showroom_2020_11_09_collage_02_gen_spenta.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fce34c1ef3ec07fc190c21d/uploads/2020/12/7/1607349441097_04_al_showroom_2020_11_09_collage_02_gen_spenta.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 5,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g03-01__1607685198325_al_showroom_2020_10_15_pedana_1_01_gen_notturna.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/11/1607685198325_al_showroom_2020_10_15_pedana_1_01_gen_notturna.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fd3544e63823548b189aa95/uploads/2020/12/11/1607685198325_al_showroom_2020_10_15_pedana_1_01_gen_notturna.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 1,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g03-02__1607685215261_al_showroom_2020_10_15_pedana_1_01_gen_accesa.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/11/1607685215261_al_showroom_2020_10_15_pedana_1_01_gen_accesa.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fd3545f6382354b6689aa98/uploads/2020/12/11/1607685215261_al_showroom_2020_10_15_pedana_1_01_gen_accesa.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 2,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g03-03__1607685232986_al_showroom_2020_10_15_pedana_1_01_gen.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/11/1607685232986_al_showroom_2020_10_15_pedana_1_01_gen.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fd35471bb026eeff2699897/uploads/2020/12/11/1607685232986_al_showroom_2020_10_15_pedana_1_01_gen.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 3,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g03-04__1607685246681_al_showroom_2020_10_15_pedana_1_02_gen_notturna.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/12/11/1607685246681_al_showroom_2020_10_15_pedana_1_02_gen_notturna.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5fd3547ebb026e5f49699899/uploads/2020/12/11/1607685246681_al_showroom_2020_10_15_pedana_1_02_gen_notturna.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 4,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g04-01__collage_24_07_23_web_1690207327705.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/24/collage_24_07_23_web_1690207327705.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe6454abce08e9c5feeef6/uploads/2023/7/24/collage_24_07_23_web_1690207327705.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "COLLAGE",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 1,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g04-02__1589535839050_2_al_showroom_2019_05_16_collage_252_252b_01_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535839050_2_al_showroom_2019_05_16_collage_252_252b_01_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe645fabce08e63bfeeef9/uploads/2020/5/15/1589535839050_2_al_showroom_2019_05_16_collage_252_252b_01_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage252 + collage252b",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 2,
+        "codesInCaption": [
+          "collage252",
+          "collage252b"
+        ]
+      },
+      {
+        "file": "images/collage-g04-03__1589535847259_3_al_showroom_2019_10_10_reflex_fum__01web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535847259_3_al_showroom_2019_10_10_reflex_fum__01web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe6467abce08cdb0feeefc/uploads/2020/5/15/1589535847259_3_al_showroom_2019_10_10_reflex_fum__01web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage353 + collage354",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 3,
+        "codesInCaption": [
+          "collage353",
+          "collage354"
+        ]
+      },
+      {
+        "file": "images/collage-g04-04__1589535856455_4_al_showroom_2018_11_21_galofaro_03_gen_neutroweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535856455_4_al_showroom_2018_11_21_galofaro_03_gen_neutroweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe6470abce083f9ffeeeff/uploads/2020/5/15/1589535856455_4_al_showroom_2018_11_21_galofaro_03_gen_neutroweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage317",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 4,
+        "codesInCaption": [
+          "collage317"
+        ]
+      },
+      {
+        "file": "images/collage-g04-05__1589535866498_5_al_showroom_2018_11_21_galofaro_01_gen_neutroweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535866498_5_al_showroom_2018_11_21_galofaro_01_gen_neutroweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe647aabce082b76feef02/uploads/2020/5/15/1589535866498_5_al_showroom_2018_11_21_galofaro_01_gen_neutroweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage225 + collage227 + collage305",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 5,
+        "codesInCaption": [
+          "collage225",
+          "collage227",
+          "collage305"
+        ]
+      },
+      {
+        "file": "images/collage-g04-06__1589535875837_6_al_showroom_2019_03_22_vitreocollage_01_gen_unico_livelloweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535875837_6_al_showroom_2019_03_22_vitreocollage_01_gen_unico_livelloweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe6484abce08db19feef05/uploads/2020/5/15/1589535875837_6_al_showroom_2019_03_22_vitreocollage_01_gen_unico_livelloweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage350",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 6,
+        "codesInCaption": [
+          "collage350"
+        ]
+      },
+      {
+        "file": "images/collage-g04-07__1589535884888_7_al_showroom_2018_11_28_orma_fondo_bianco_06_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535884888_7_al_showroom_2018_11_28_orma_fondo_bianco_06_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe648dabce086483feef08/uploads/2020/5/15/1589535884888_7_al_showroom_2018_11_28_orma_fondo_bianco_06_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage309",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 7,
+        "codesInCaption": [
+          "collage309"
+        ]
+      },
+      {
+        "file": "images/collage-g05-01__1589535953265_1_salonedelmobile_2018_showroomfiera_lavabo_fum__01_gen_neutroweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535953265_1_salonedelmobile_2018_showroomfiera_lavabo_fum__01_gen_neutroweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe64d1abce083ecefeef0c/uploads/2020/5/15/1589535953265_1_salonedelmobile_2018_showroomfiera_lavabo_fum__01_gen_neutroweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage213",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 1,
+        "codesInCaption": [
+          "collage213"
+        ]
+      },
+      {
+        "file": "images/collage-g05-02__1589535964654_2_salonedelmobile_2018_showroomfiera_intreccio_02_gen_neutroweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535964654_2_salonedelmobile_2018_showroomfiera_intreccio_02_gen_neutroweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe64dcabce084a9cfeef0f/uploads/2020/5/15/1589535964654_2_salonedelmobile_2018_showroomfiera_intreccio_02_gen_neutroweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage314a + collage314c",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 2,
+        "codesInCaption": [
+          "collage314a",
+          "collage314c"
+        ]
+      },
+      {
+        "file": "images/collage-g05-03__1589535975481_3_al_showroom_2019_09_20_binario_3_veneziano_01_liscioweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535975481_3_al_showroom_2019_09_20_binario_3_veneziano_01_liscioweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe64e7abce08fb71feef12/uploads/2020/5/15/1589535975481_3_al_showroom_2019_09_20_binario_3_veneziano_01_liscioweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage305",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 3,
+        "codesInCaption": [
+          "collage305"
+        ]
+      },
+      {
+        "file": "images/collage-g05-04__1589535984761_4_salonedelmobile_2018_showroomfiera_mobile_bianco_01_gen_neutroweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535984761_4_salonedelmobile_2018_showroomfiera_mobile_bianco_01_gen_neutroweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe64f1abce081ecbfeef15/uploads/2020/5/15/1589535984761_4_salonedelmobile_2018_showroomfiera_mobile_bianco_01_gen_neutroweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage309",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 4,
+        "codesInCaption": [
+          "collage309"
+        ]
+      },
+      {
+        "file": "images/collage-g05-05__1589535994927_5_al_showroom_2019_11_11_orma_ovatta_nuvola_02_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589535994927_5_al_showroom_2019_11_11_orma_ovatta_nuvola_02_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe64fbabce080959feef18/uploads/2020/5/15/1589535994927_5_al_showroom_2019_11_11_orma_ovatta_nuvola_02_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage317",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 5,
+        "codesInCaption": [
+          "collage317"
+        ]
+      },
+      {
+        "file": "images/collage-g05-06__1589536004920_6_al_showroom_2019_11_18_piana_noce_canaletto_01_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589536004920_6_al_showroom_2019_11_18_piana_noce_canaletto_01_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe6505abce089e25feef1b/uploads/2020/5/15/1589536004920_6_al_showroom_2019_11_18_piana_noce_canaletto_01_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage225 + collage227",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 6,
+        "codesInCaption": [
+          "collage225",
+          "collage227"
+        ]
+      },
+      {
+        "file": "images/collage-g05-07__1589536014134_7_al_showroom_2019_10_09_pedana_5_bespoke_02web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589536014134_7_al_showroom_2019_10_09_pedana_5_bespoke_02web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe650eabce080876feef1e/uploads/2020/5/15/1589536014134_7_al_showroom_2019_10_09_pedana_5_bespoke_02web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage221",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 7,
+        "codesInCaption": [
+          "collage221"
+        ]
+      },
+      {
+        "file": "images/collage-g05-08__1589536023601_8_al_showroom_2020_02_13_pedana_7_bespoke_nuvola_03_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589536023601_8_al_showroom_2020_02_13_pedana_7_bespoke_nuvola_03_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe6517abce089c2ffeef21/uploads/2020/5/15/1589536023601_8_al_showroom_2020_02_13_pedana_7_bespoke_nuvola_03_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage356",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 8,
+        "codesInCaption": [
+          "collage356"
+        ]
+      },
+      {
+        "file": "images/collage-g05-09__1589536033420_9_al_showroom_2019_11_04_soffio_01_gen_1web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589536033420_9_al_showroom_2019_11_04_soffio_01_gen_1web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe6521abce080e63feef24/uploads/2020/5/15/1589536033420_9_al_showroom_2019_11_04_soffio_01_gen_1web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage365",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 9,
+        "codesInCaption": [
+          "collage365"
+        ]
+      },
+      {
+        "file": "images/collage-g05-10__1589536042718_10_al_showroom_2019_10_28_pedana_3_lunaria_01_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589536042718_10_al_showroom_2019_10_28_pedana_3_lunaria_01_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe652aabce087db7feef27/uploads/2020/5/15/1589536042718_10_al_showroom_2019_10_28_pedana_3_lunaria_01_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage213",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 10,
+        "codesInCaption": [
+          "collage213"
+        ]
+      },
+      {
+        "file": "images/collage-g05-11__1589536053366_11_salonedelmobile_2018_showroomfiera_mobile_blu_01_gen_neutriweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589536053366_11_salonedelmobile_2018_showroomfiera_mobile_blu_01_gen_neutriweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe6535abce084898feef2a/uploads/2020/5/15/1589536053366_11_salonedelmobile_2018_showroomfiera_mobile_blu_01_gen_neutriweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage318 + collage307",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 11,
+        "codesInCaption": [
+          "collage318",
+          "collage307"
+        ]
+      },
+      {
+        "file": "images/collage-g05-12__1589536063179_12_al_showroom_mi_2019_04_17_ambiente_05_gen_2_porta_chiusaweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589536063179_12_al_showroom_mi_2019_04_17_ambiente_05_gen_2_porta_chiusaweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe653fabce087d2afeef2d/uploads/2020/5/15/1589536063179_12_al_showroom_mi_2019_04_17_ambiente_05_gen_2_porta_chiusaweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": "collage212",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 12,
+        "codesInCaption": [
+          "collage212"
+        ]
+      },
+      {
+        "file": "images/collage-g06-01__1589538990775_3_al_showroom_2019_03_14_introverso_01_gen_versione_2web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589538990775_3_al_showroom_2019_03_14_introverso_01_gen_versione_2web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe70afabce0813bcfeef6c/uploads/2020/5/15/1589538990775_3_al_showroom_2019_03_14_introverso_01_gen_versione_2web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 1,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g06-02__1589539011188_5_al_showroom_2019_05_15_collage_368_01web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539011188_5_al_showroom_2019_05_15_collage_368_01web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe70c3abce086024feef72/uploads/2020/5/15/1589539011188_5_al_showroom_2019_05_15_collage_368_01web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 2,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g06-03__1589539019701_6_al_showroom_2019_05_15_collage_358_01web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539019701_6_al_showroom_2019_05_15_collage_358_01web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe70cbabce0858a6feef75/uploads/2020/5/15/1589539019701_6_al_showroom_2019_05_15_collage_358_01web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 3,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g06-04__1589539072690_10al_showroom_2019_05_15_collage_305web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539072690_10al_showroom_2019_05_15_collage_305web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe7100abce08f725feef81/uploads/2020/5/15/1589539072690_10al_showroom_2019_05_15_collage_305web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 4,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g06-05__1589539082732_11_al_showroom_2019_05_15_collage_350web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539082732_11_al_showroom_2019_05_15_collage_350web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe710aabce0860d1feef84/uploads/2020/5/15/1589539082732_11_al_showroom_2019_05_15_collage_350web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 5,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g06-06__1589539092032_12_al_showroom_2019_05_15_collage_351_01_specchio_neutroweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539092032_12_al_showroom_2019_05_15_collage_351_01_specchio_neutroweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe7114abce08d47afeef87/uploads/2020/5/15/1589539092032_12_al_showroom_2019_05_15_collage_351_01_specchio_neutroweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 6,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-01__1589539261774_13_al_showroom_2019_05_15_collage_356_02web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539261774_13_al_showroom_2019_05_15_collage_356_02web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe71bdabce08a4b7feef8b/uploads/2020/5/15/1589539261774_13_al_showroom_2019_05_15_collage_356_02web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 1,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-02__1589539273332_14_al_showroom_2019_05_15_collage_357_02web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539273332_14_al_showroom_2019_05_15_collage_357_02web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe71c9abce087eaafeef8e/uploads/2020/5/15/1589539273332_14_al_showroom_2019_05_15_collage_357_02web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 2,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-03__1589539285731_15_al_showroom_2019_05_15_collage_363_01web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539285731_15_al_showroom_2019_05_15_collage_363_01web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe71d5abce081071feef91/uploads/2020/5/15/1589539285731_15_al_showroom_2019_05_15_collage_363_01web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 3,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-04__1589539298402_16_al_showroom_2019_05_15_collage_364web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539298402_16_al_showroom_2019_05_15_collage_364web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe71e2abce0883c1feef94/uploads/2020/5/15/1589539298402_16_al_showroom_2019_05_15_collage_364web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 4,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-05__1589539309686_17_al_showroom_2019_05_15_collage_365_01web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539309686_17_al_showroom_2019_05_15_collage_365_01web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe71edabce083e3efeef96/uploads/2020/5/15/1589539309686_17_al_showroom_2019_05_15_collage_365_01web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 5,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-06__1589539321821_18_al_showroom_2019_05_15_collage_365_02web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539321821_18_al_showroom_2019_05_15_collage_365_02web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe71faabce081b27feef99/uploads/2020/5/15/1589539321821_18_al_showroom_2019_05_15_collage_365_02web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 6,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-07__1589539333444_19_al_showroom_2019_05_15_collage_368_02web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539333444_19_al_showroom_2019_05_15_collage_368_02web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe7205abce08603ffeef9c/uploads/2020/5/15/1589539333444_19_al_showroom_2019_05_15_collage_368_02web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 7,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-08__1589539379625_21al_showroom_mi_2019_05_23_euclide_01_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539379625_21al_showroom_mi_2019_05_23_euclide_01_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe7233abce08ce59feefa2/uploads/2020/5/15/1589539379625_21al_showroom_mi_2019_05_23_euclide_01_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 8,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-09__1589539393092_22_al_showroom_2019_05_15_collage_361_01web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539393092_22_al_showroom_2019_05_15_collage_361_01web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe7241abce084a77feefa5/uploads/2020/5/15/1589539393092_22_al_showroom_2019_05_15_collage_361_01web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 9,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-10__1589539402374_23_al_showroom_2019_05_15_collage_219web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539402374_23_al_showroom_2019_05_15_collage_219web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe724aabce08452bfeefa8/uploads/2020/5/15/1589539402374_23_al_showroom_2019_05_15_collage_219web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 10,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g07-11__1589539417112_24_al_showroom_2019_05_15_collage_356_01_web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589539417112_24_al_showroom_2019_05_15_collage_356_01_web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe7259abce084336feefab/uploads/2020/5/15/1589539417112_24_al_showroom_2019_05_15_collage_356_01_web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 11,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g08-01__1589544373860_25_al_showroom_2019_05_15_collage_358_02web.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589544373860_25_al_showroom_2019_05_15_collage_358_02web.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe85b6abce089abbfeefb0/uploads/2020/5/15/1589544373860_25_al_showroom_2019_05_15_collage_358_02web.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 1,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g08-02__1589544404750_28_al_showroom_mi_2019_05_23_collage_03_gen_neutroweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589544404750_28_al_showroom_mi_2019_05_23_collage_03_gen_neutroweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe85d4abce083e93feefb9/uploads/2020/5/15/1589544404750_28_al_showroom_mi_2019_05_23_collage_03_gen_neutroweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 2,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g08-03__1589544415882_29_al_showroom_mi_2019_05_23_collage_01_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589544415882_29_al_showroom_mi_2019_05_23_collage_01_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe85e0abce081a20feefbc/uploads/2020/5/15/1589544415882_29_al_showroom_mi_2019_05_23_collage_01_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 3,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g08-04__1589544427405_30salonedelmobile_2018_showroom_specchio_01_neutroweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589544427405_30salonedelmobile_2018_showroom_specchio_01_neutroweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe85ebabce08307ffeefbf/uploads/2020/5/15/1589544427405_30salonedelmobile_2018_showroom_specchio_01_neutroweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 4,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g08-05__1589544438833_31_salonedelmobile_2018_showroom_specchio_03_neutroweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589544438833_31_salonedelmobile_2018_showroom_specchio_03_neutroweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe85f7abce0827b9feefc2/uploads/2020/5/15/1589544438833_31_salonedelmobile_2018_showroom_specchio_03_neutroweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 5,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g08-06__1589544451322_32_salonedelmobile_2018_showroom_specchio_05_neutroweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589544451322_32_salonedelmobile_2018_showroom_specchio_05_neutroweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe8603abce080692feefc5/uploads/2020/5/15/1589544451322_32_salonedelmobile_2018_showroom_specchio_05_neutroweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 6,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g08-07__1589544477498_34_salonedelmobile_2018_showroomfiera_specchio_05_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589544477498_34_salonedelmobile_2018_showroomfiera_specchio_05_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe861dabce08d6d7feefcb/uploads/2020/5/15/1589544477498_34_salonedelmobile_2018_showroomfiera_specchio_05_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 7,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g08-08__1589544503979_35_salonedelmobile_2018_showroomfiera_specchio_06_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589544503979_35_salonedelmobile_2018_showroomfiera_specchio_06_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe8638abce0841e0feefce/uploads/2020/5/15/1589544503979_35_salonedelmobile_2018_showroomfiera_specchio_06_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 8,
+        "codesInCaption": []
+      },
+      {
+        "file": "images/collage-g08-09__1589544520196_36_salonedelmobile_2018_showroomfiera_specchio_07_genweb.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2020/5/15/1589544520196_36_salonedelmobile_2018_showroomfiera_specchio_07_genweb.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/5ebe8648abce08fc2afeefd1/uploads/2020/5/15/1589544520196_36_salonedelmobile_2018_showroomfiera_specchio_07_genweb.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 9,
+        "codesInCaption": []
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/collage_t_web_1704902882479.pdf",
+        "url": "https://www.antoniolupi.it/uploads/2024/1/10/collage_t_web_1704902882479.pdf",
+        "title": "Technical Data Sheets / COLLAGE",
+        "kind": "technical",
+        "pages": 2,
+        "textFile": "raw/collage_t_web_1704902882479.pdf.md (parser output, git-ignored)",
+        "languages": [
+          "it",
+          "en",
+          "fr",
+          "de",
+          "es",
+          "ru"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "note": "page 2 is a disclaimer in six languages and the maker's address"
+      },
+      {
+        "file": null,
+        "url": "https://www.antoniolupi.it/uploads/2023/9/28/collage_web_1695888758599.zip",
+        "title": "Manuals / COLLAGE",
+        "kind": "assembly-instructions",
+        "pages": null,
+        "textFile": null,
+        "sourceUrl": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+        "note": "a ZIP: not an image or a PDF, so not on the download list"
+      }
+    ],
+    "collectionKind": "A mirror collection led by art: mirrors whose layered glass is printed with Luca Galofaro's architectural collages, shown in rooms. Models are known only by the codes in photograph captions. There are two builds (3 layers, 5,4 cm frame; 2 layers, 4,2 cm frame), in a bronze-finish aluminium frame. A visitor would choose a model, meaning an image, and perhaps the build. No size, shape or lighting data is printed."
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-11-21 with Firecrawl (basic proxy, maxAge 0): robots.txt, the product page «Collage» (/en/products/mirrors-lamps/collage-mirrors, under Products / Mirrors) and its technical data sheet with the PDF parser (2 pages).",
+    "The page prints no size, shape, lighting figures (watts, lumens, colour temperature), protection rating, mounting or per-model data. Its meta description, not visible text, reads «rectangular or horizontal, wall, 3d, superimposed architectural images, aluminum frame». Light appears only in two gallery headings («Light adds a new layer to the layering of Collage’s Mirror collection.», «Let there be light!») and in file names («spenti», «accesi», «notturna»).",
+    "Models: 21 codes, each printed only in a photograph's caption (collection.models). Lower-case «collage212»-style codes appear in galleries 4 and 5; gallery 1 prints «COLLAGE353W + COLLAGE354W» in capitals with a W, while gallery 4 prints «collage353 + collage354». Whether W is a separate (lit?) version is not printed. Uncaptioned photographs' file names carry other numbers; file names are not proof, so those are not models.",
+    "The technical sheet prints the build of two versions (3 layers, frame 5,4 cm / 5.4 cm; 2 layers, frame 4,2 cm / 4.2 cm), 3 mm silver glass and a bronze-finish aluminium frame. It names no model codes and gives no sizes. Its page 2 is a six-language disclaimer and the maker's address.",
+    "Gallery 1's slides each carry a horizontal and a vertical copy of the same scene: both are listed. Only slide 1 carries a caption («COLLAGE353W + COLLAGE354W»); slides 2 and 3 show the same set at night and lit, by their file names only.",
+    "Photographs are printed at /resources/fullhd/ and /resources/fullhdvertical/ (closed to AI agents by robots.txt); the download list gives the /uploads/ originals, proven for the opening photograph by its og:image and inferred for the rest from the same pattern.",
+    "Not read: the «Manuals / COLLAGE» ZIP (not an image or a PDF) and the Italian page. The page's «Inside category Mirrors» products (Albore, Apice, Bespoke mirrors, Bolla) and its Vimeo video are not collected.",
+    "No login or form was used. No prices recorded."
+  ]
+}

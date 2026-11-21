@@ -1,0 +1,3795 @@
+{
+  "retrieved": "2026-11-21",
+  "robots": "(the full text is reproduced in the collector's report and in collected.json \"robots\"): - There is no \"User-Agent: *\" group. Named groups only. - Every named search or AI bot (OAI-SearchBot, PerplexityBot, ClaudeBot, Claude-Web, anthropic-ai, Google-Extended,   Applebot-Extended, Amazonbot, Bingbot, YouBot, MistralAI-User, DuckAssistBot, GPTBot, meta-externalagent, FacebookBot,   cohere-ai, CCBot): \"Allow: /*\" and \"Disallow: /zh/*\", \"/*/page-not-found\", \"/upload/*\", \"/resources/*\", \"/system/*\". - Bytespider, Diffbot, Omgili, Omgilibot: \"Disallow: /\". - It names, for AI consumers, llms.txt, llms-full.txt and the product feed https://www.antoniolupi.it/llm/products.json. Reading for this task: no file is taken from /upload/, /resources/ or /system/ (closed to every AI bot the file names, Claude's included). \"/uploads/\" (plural, the site's original files) is not matched by \"/upload/*\". fetch.py's user agent (\"AfoiDeliCatalogueCollector/1.0\") is named by no group and there is no \"*\" group, so Python's robotparser allows every path.",
+  "brand": {
+    "name": "Antonio Lupi",
+    "site": "https://www.antoniolupi.it",
+    "legal": "Antonio Lupi Design S.p.A.",
+    "about": null,
+    "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+    "printedFooter": "Antonio Lupi Design S.p.A - Via Mazzini 73/75, 50050 Stabbia Cerreto Guidi (Firenze) Italy - P.IVA 04980750485"
+  },
+  "collection": {
+    "name": "Street",
+    "identifiedAs": "The owner's address https://www.antoniolupi.it/en/collections/666305094c9a14d4fdbae57c is the collection «Street»: its page title «Street - bath or living system antoniolupi», its breadcrumb «AL / Collections / Street». It is not «Street_light» (https://www.antoniolupi.it/en/collections/68078dbc0086314544222fb0). The collection page renders only its title (also after 8 s of waiting); the content comes from the product page «Street» under Products / Sinks (https://www.antoniolupi.it/en/products/sinks/street), found by a site-restricted search.",
+    "category": "furniture",
+    "pageUrl": "https://www.antoniolupi.it/en/collections/666305094c9a14d4fdbae57c",
+    "productPage": "https://www.antoniolupi.it/en/products/sinks/street",
+    "designer": "AL Studio",
+    "designerPrinted": "Design AL Studio",
+    "metaDescription": [
+      {
+        "text": "Street bathroom or living system, modular, designer, suspended or floor-standing, stone or solid surface resin top, with or without LED lighting",
+        "sourceUrl": "https://www.antoniolupi.it/en/collections/666305094c9a14d4fdbae57c",
+        "where": "the collection page's <meta name=\"description\">, not visible text"
+      },
+      {
+        "text": "Street is the modern and minimal bathroom or living area sink. It can be mounted on a vanity, on the wall, or suspended, made of marble, stone, or Corian, with or without lighting.",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "where": "the product page's <meta name=\"description\">, not visible text"
+      }
+    ],
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Perfect in its rigorous geometry, contemporary in the squareness and essentiality of the lines enhanced by the infinite shades and color variations of marble. A sink that best expresses the tailoring of all antoniolupi projects, capable of interpreting the identity of any environment, of accommodating dimensional requirements, of expressing a sophisticated and elegant aesthetic. Two parallel straight lines draw the space, defining the space of water, two lines interrupted only by the changes in height of the top that give life to the orderly and modular sequence of bathtubs and countertops. Can be integrated in a niche or placed on the wall, in the version with cabinet or suspended, it identifies with formal cleanliness and material excellence the sink area.",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street"
+      },
+      {
+        "lang": "en",
+        "text": "In the cabinet-integrated version it dialogues with the finishes, textures and colors of the fronts revealing itself to the eye only from close up, while when suspended it allows the full perception of the uniqueness of the material. The essentiality of man's gesture meets the uniqueness of nature, which finds its highest expression in marble. The whiteness and classic beauty of Bianco Carrara, the mysterious charm of Nero Marquina, the flickers of color and bright reflections of Rosso Levanto, unrepeatable aesthetic effects for a proposal that redefines the hierarchy of the bathroom space.",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street"
+      }
+    ],
+    "features": [],
+    "materials": [
+      {
+        "text": "Marmo come da nostro campionario o Moodlight.",
+        "lang": "it",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=1"
+      },
+      {
+        "text": "Marble as per our samples or Moodlight.",
+        "lang": "en",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=1"
+      }
+    ],
+    "materialsNote": "The technical sheet's material line, printed the same on every page read (page 23 prints «Marmo o Moodlight» in Italian). The page's captions name the materials photographed (captionMaterials); no colour or finish list with codes is printed.",
+    "captionMaterials": {
+      "MARMO BOTTICINO": 5,
+      "PIETRA LUNA": 13,
+      "Rosso Levanto Marble": 10,
+      "MARMO COLLEMANDINA": 10,
+      "MARMO GRIGIO LAVICO": 3,
+      "NERO MARQUINIA MARBLE": 15,
+      "TRAVERTINO": 2,
+      "ROSSO LEVANTO MARBLE": 2,
+      "MOODLIGHT": 29,
+      "NERO MARQUINIA MARBLE + BIANCO CARRARA MARBLE": 1,
+      "BIANCO CARRARA MARBLE": 27,
+      "VERDE ALPI MARBLE": 6,
+      "PORT LAURENT MARBLE": 3,
+      "MARMO VERDE ALPI": 1,
+      "MARBLE BIANCO CARRARA": 1
+    },
+    "captionLines": {
+      "STREET": 63,
+      "STREET LIVING": 13,
+      "STREET H. 90": 27,
+      "Street": 2,
+      "STREET + PANTA REI": 7,
+      "STREET H. 65": 9,
+      "STREET H. 50": 9,
+      "MARBLE": 1
+    },
+    "finishes": [],
+    "colours": [],
+    "surfaces": [],
+    "sizes": [],
+    "decors": [],
+    "technical": [],
+    "applications": [],
+    "configurations": [
+      {
+        "pdfPage": 1,
+        "article": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "articleEn": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO",
+          "OFF CENTER SINK",
+          "IN NICCHIA",
+          "WITHIN WALLS",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 153/162",
+          "L min 108 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=1"
+      },
+      {
+        "pdfPage": 2,
+        "article": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "articleEn": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO OFF CENTER SINK IN NICCHIA WITHIN WALLS",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 153/162",
+          "L min 108 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=2"
+      },
+      {
+        "pdfPage": 3,
+        "article": "STREET240 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "</em> STREET240 prof. 40 + STREET4072 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO OFF CENTER SINK IN NICCHIA WITHIN WALLS",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 135",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=3"
+      },
+      {
+        "pdfPage": 4,
+        "article": "STREET247 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "</em> STREET247 prof. 47 + STREET4772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO",
+          "OFF CENTER SINK",
+          "IN NICCHIA",
+          "WITHIN WALLS",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 135",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=4"
+      },
+      {
+        "pdfPage": 5,
+        "article": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "articleEn": "</em> STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO",
+          "OFF CENTER SINK",
+          "CON FIANCHI DI CHIUSURA",
+          "WITH CLOSED SIDES",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 153/162",
+          "L min 108 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=5"
+      },
+      {
+        "pdfPage": 6,
+        "article": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "articleEn": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO",
+          "OFF CENTER SINK",
+          "CON FIANCHI DI CHIUSURA",
+          "WITH CLOSED SIDES",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 153/162",
+          "L min 108 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=6"
+      },
+      {
+        "pdfPage": 7,
+        "article": "STREET140 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "</em> STREET140 prof. 40 + STREET4072 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO",
+          "OFF CENTER SINK",
+          "CON FIANCHI DI CHIUSURA",
+          "WITH CLOSED SIDES",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 135",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=7"
+      },
+      {
+        "pdfPage": 8,
+        "article": "STREET147 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "</em> STREET147 prof. 47 + STREET4772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO",
+          "OFF CENTER SINK",
+          "CON FIANCHI DI CHIUSURA",
+          "WITH CLOSED SIDES",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 135",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=8"
+      },
+      {
+        "pdfPage": 9,
+        "article": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "articleEn": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO",
+          "CENTERED SINK",
+          "IN NICCHIA",
+          "WITHIN WALLS"
+        ],
+        "drawingText": [
+          "Min 27 - Max 90/94",
+          "L min 108 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=9"
+      },
+      {
+        "pdfPage": 10,
+        "article": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "articleEn": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO",
+          "CENTERED SINK",
+          "IN NICCHIA",
+          "WITHIN WALLS"
+        ],
+        "drawingText": [
+          "Min 27 - Max 90/94",
+          "L min 108 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=10"
+      },
+      {
+        "pdfPage": 11,
+        "article": "STREET240 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "</em> STREET240 prof. 40 + STREET4072 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO",
+          "CENTERED SINK",
+          "IN NICCHIA",
+          "WITHIN WALLS"
+        ],
+        "drawingText": [
+          "Min 27 - Max 81",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=11"
+      },
+      {
+        "pdfPage": 12,
+        "article": "STREET247 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "</em> STREET247 prof. 47 + STREET4772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone.La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon.The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO",
+          "CENTERED SINK",
+          "IN NICCHIA",
+          "WITHIN WALLS"
+        ],
+        "drawingText": [
+          "Min 27 - Max 81",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=12"
+      },
+      {
+        "pdfPage": 13,
+        "article": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "articleEn": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO",
+          "CENTERED SINK",
+          "CON FIANCHI DI CHIUSURA",
+          "WITH CLOSED SIDES"
+        ],
+        "drawingText": [
+          "Min 27 - Max 90/94"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=13"
+      },
+      {
+        "pdfPage": 14,
+        "article": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "articleEn": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO",
+          "CENTERED SINK",
+          "CON FIANCHI DI CHIUSURA",
+          "WITH CLOSED SIDES"
+        ],
+        "drawingText": [
+          "Min 27 - Max 90/94"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=14"
+      },
+      {
+        "pdfPage": 15,
+        "article": "STREET140 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "</em> STREET140 prof. 40 + STREET4072 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO",
+          "CENTERED SINK",
+          "CON FIANCHI DI CHIUSURA",
+          "WITH CLOSED SIDES"
+        ],
+        "drawingText": [
+          "Min 27 - Max 81",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=15"
+      },
+      {
+        "pdfPage": 16,
+        "article": "STREET147 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "</em> STREET147 prof. 47 + STREET4772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO",
+          "CENTERED SINK",
+          "CON FIANCHI DI CHIUSURA",
+          "WITH CLOSED SIDES"
+        ],
+        "drawingText": [
+          "Min 27 - Max 81",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=16"
+      },
+      {
+        "pdfPage": 17,
+        "article": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47",
+        "articleEn": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO CON CANALE OFF CENTER SINK WITH CANAL IN NICCHIA WITHIN WALLS",
+          "OFF CENTER SINK �ITH CANAL",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 153/162"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=17"
+      },
+      {
+        "pdfPage": 18,
+        "article": "STREET447 prof. 47 + STREET24772 prof. 47",
+        "articleEn": "STREET447 prof. 47 + STREET24772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO CON CANALE OFF CENTER SINK WITH CANAL IN NICCHIA WITHIN WALLS",
+          "OFF CENTER SINK �ITH CANAL",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 135",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=18"
+      },
+      {
+        "pdfPage": 19,
+        "article": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47",
+        "articleEn": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO CON CANALE OFF CENTER SINK WITH CANAL CON FIANCHI DI CHIUSURA WITH CLOSED SIDES",
+          "OFF CENTER SINK �ITH CANAL",
+          "Versione sinistra - Left version",
+          "Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 153/162"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=19"
+      },
+      {
+        "pdfPage": 20,
+        "article": "STREET347 prof. 47 + STREET24772 prof. 47",
+        "articleEn": "STREET347 prof. 47 + STREET24772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DECENTRATO CON CANALE OFF CENTER SINK WITH CANAL CON FIANCHI DI CHIUSURA WITH CLOSED SIDES",
+          "OFF CENTER SINK �ITH CANAL",
+          "Versione sinistra - Left version"
+        ],
+        "drawingText": [
+          "Min 27 - Max 135",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=20"
+      },
+      {
+        "pdfPage": 21,
+        "article": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47",
+        "articleEn": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO CON CANALE CENTERED SINK WITH CANAL IN NICCHIA WITHIN WALLS",
+          "CENTERED SINK �ITH CANAL"
+        ],
+        "drawingText": [
+          "Min 27 - Max 90/94"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=21"
+      },
+      {
+        "pdfPage": 22,
+        "article": "STREET447 prof. 47 + STREET24772 prof. 47",
+        "articleEn": "STREET447 prof. 47 + STREET24772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone.La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO CON CANALE CENTERED SINK WITH CANAL IN NICCHIA WITHIN WALLS",
+          "CENTERED SINK �ITH CANAL"
+        ],
+        "drawingText": [],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=22"
+      },
+      {
+        "pdfPage": 23,
+        "article": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47",
+        "articleEn": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47",
+        "material": "Marmo o Moodlight",
+        "materialEn": "Marble or Moodlight",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO CON CANALE CENTERED SINK WITH CANAL CON FIANCHI DI CHIUSURA WITH CLOSED SIDES",
+          "CENTERED SINK �ITH CANAL"
+        ],
+        "drawingText": [
+          "Min 27 - Max 90/94"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=23"
+      },
+      {
+        "pdfPage": 24,
+        "article": "STREET347 prof. 47 + STREET24772 prof. 47",
+        "articleEn": "STREET347 prof. 47 + STREET24772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO CENTRATO CON CANALE CENTERED SINK WITH CANAL CON FIANCHI DI CHIUSURA WITH CLOSED SIDES",
+          "CENTERED SINK �ITH CANAL"
+        ],
+        "drawingText": [
+          "Min 27 - Max 81",
+          "L min 126 - max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=24"
+      },
+      {
+        "pdfPage": 25,
+        "article": "STREET240 prof. 40 + N°2 STREET4045/STREET4054 prof. 40",
+        "articleEn": "STREET240 prof. 40 + N°2 STREET4045/STREET4054 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight , con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight , with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO",
+          "DOUBLE SINK",
+          "IN NICCHIA"
+        ],
+        "drawingText": [
+          "Min 27 - Max 72/90"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=25"
+      },
+      {
+        "pdfPage": 26,
+        "article": "STREET247 prof. 47 + N°2 STREET4745/STREET4754 prof. 47",
+        "articleEn": "STREET247 prof. 47 + N°2 STREET4745/STREET4754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO",
+          "DOUBLE SINK",
+          "IN NICCHIA"
+        ],
+        "drawingText": [
+          "Min 27 - Max 72/90"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=26"
+      },
+      {
+        "pdfPage": 27,
+        "article": "STREET240 prof. 40 + N°2 STREET4072 prof. 40",
+        "articleEn": "</em> STREET240 prof. 40 + N°2 STREET4072 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO",
+          "DOUBLE SINK",
+          "IN NICCHIA"
+        ],
+        "drawingText": [
+          "Min 27 - Max 36"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=27"
+      },
+      {
+        "pdfPage": 28,
+        "article": "STREET247 prof. 47 + N°2 STREET4772 prof. 47",
+        "articleEn": "STREET247 prof. 47 + N°2 STREET4772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO",
+          "DOUBLE SINK",
+          "IN NICCHIA"
+        ],
+        "drawingText": [
+          "Min 27 - Max 36"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=28"
+      },
+      {
+        "pdfPage": 29,
+        "article": "STREET140 prof. 40 + N°2 STREET4045/STREET4054 prof. 40",
+        "articleEn": "STREET140 prof. 40 + N°2 STREET4045/STREET4054 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight , con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO DOUBLE SINK CON FIANCHI DI CHIUSURA WITH CLOSED SIDES"
+        ],
+        "drawingText": [
+          "Min 27 - Max 72/90"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=29"
+      },
+      {
+        "pdfPage": 30,
+        "article": "STREET147 prof. 47 + N°2 STREET4745/STREET4754 prof. 47",
+        "articleEn": "STREET147 prof. 47 + N°2 STREET4745/STREET4754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO",
+          "DOUBLE SINK"
+        ],
+        "drawingText": [
+          "Min 27 - Max 72/90"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=30"
+      },
+      {
+        "pdfPage": 31,
+        "article": "STREET140 prof. 40 + N°2 STREET4072 prof. 40",
+        "articleEn": "</em> STREET140 prof. 40 + N°2 STREET4072 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO DOUBLE SINK CON FIANCHI DI CHIUSURA WITH CLOSED SIDES"
+        ],
+        "drawingText": [
+          "Min 27 - Max 36"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=31"
+      },
+      {
+        "pdfPage": 32,
+        "article": "STREET147 prof. 47 + N°2 STREET4772 prof. 47",
+        "articleEn": "STREET147 prof. 47 + N°2 STREET4772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO DOUBLE SINK CON FIANCHI DI CHIUSURA WITH CLOSED SIDES"
+        ],
+        "drawingText": [
+          "Min 27 - Max 36"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=32"
+      },
+      {
+        "pdfPage": 33,
+        "article": "STREET447 prof. 47 + N°2 STREET24745/STREET24754 prof. 47",
+        "articleEn": "STREET447 prof. 47 + N°2 STREET24745/STREET24754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO CON CANALE",
+          "DOUBLE SINK WITH CANAL",
+          "IN NICCHIA",
+          "WITHIN WALLS",
+          "DOUBLE SINK �ITH CANAL"
+        ],
+        "drawingText": [
+          "Min 27 - Max 72/90"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=33"
+      },
+      {
+        "pdfPage": 34,
+        "article": "STREET447 prof. 47 + N°2 STREET24772 prof. 47",
+        "articleEn": "STREET447 prof. 47 + N°2 STREET24772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO CON CANALE",
+          "DOUBLE SINK WITH CANAL",
+          "IN NICCHIA",
+          "WITHIN WALLS",
+          "DOUBLE SINK �ITH CANAL"
+        ],
+        "drawingText": [
+          "Min 27 - Max 36"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=34"
+      },
+      {
+        "pdfPage": 35,
+        "article": "STREET347 prof. 47 + N°2 STREET24745/STREET24754 prof. 47",
+        "articleEn": "STREET347 prof. 47 + N°2 STREET24745/STREET24754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO CON CANALE",
+          "DOUBLE SINK WITH CANAL",
+          "CON FIANCHI DI CHIUSURA",
+          "WITH CLOSED SIDES",
+          "DOUBLE SINK �ITH CANAL"
+        ],
+        "drawingText": [
+          "Min 27 - Max 72/90"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=35"
+      },
+      {
+        "pdfPage": 36,
+        "article": "STREET347 prof. 47 + N°2 STREET24772 prof. 47",
+        "articleEn": "STREET347 prof. 47 + N°2 STREET24772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con doppio lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with double integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "LAVABO DOPPIO CON CANALE",
+          "DOUBLE SINK WITH CANAL",
+          "CON FIANCHI DI CHIUSURA",
+          "WITH CLOSED SIDES",
+          "DOUBLE SINK �ITH CANAL"
+        ],
+        "drawingText": [
+          "Min 27 - Max 36"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=36"
+      },
+      {
+        "pdfPage": 37,
+        "article": "STREET2040 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "articleEn": "STREET2040 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "IN NICCHIA",
+          "WITHIN WALLS"
+        ],
+        "drawingText": [
+          "Min 27 - Max 90/94"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=37"
+      },
+      {
+        "pdfPage": 38,
+        "article": "STREET2047 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "articleEn": "STREET2047 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon.",
+        "labels": [
+          "IN NICCHIA",
+          "WITHIN WALLS"
+        ],
+        "drawingText": [
+          "Min 27 - Max 90/94"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=38"
+      },
+      {
+        "pdfPage": 39,
+        "article": "STREET2040 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "</em> STREET2040 prof. 40 + STREET4072 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "IN NICCHIA",
+          "WITHIN WALLS"
+        ],
+        "drawingText": [
+          "Min 27 - Max 81"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=39"
+      },
+      {
+        "pdfPage": 40,
+        "article": "STREET2047 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "</em> STREET2047 prof. 47 + STREET4772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone.La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon.The Moodlight version features the drain system with an invisible automatic overflow.",
+        "labels": [
+          "IN NICCHIA",
+          "WITHIN WALLS"
+        ],
+        "drawingText": [
+          "Min 27 - Max 81"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=40"
+      }
+    ],
+    "configurationsNote": "One entry per page of the technical data sheet read (pages 1 to 40 of 46): the article line (a console code with its depth, «prof. 40» or «prof. 47», plus one or two sink modules), material, overflow, description in Italian and English, the version labels as the parser read them, and the dimension strings the drawings carry. The drawings' units and axes are not in the text layer; the parser's tables headed «(mm)» are its own invention and are not copied. Pages 41 to 46 were not read.",
+    "articleCodes": {
+      "STREET240": [
+        1,
+        3,
+        9,
+        11,
+        25,
+        27
+      ],
+      "STREET4045": [
+        1,
+        5,
+        9,
+        13,
+        25,
+        29,
+        37
+      ],
+      "STREET4054": [
+        1,
+        5,
+        9,
+        13,
+        25,
+        29,
+        37
+      ],
+      "STREET247": [
+        2,
+        4,
+        10,
+        12,
+        26,
+        28
+      ],
+      "STREET4745": [
+        2,
+        6,
+        10,
+        14,
+        26,
+        30,
+        38
+      ],
+      "STREET4754": [
+        2,
+        6,
+        10,
+        14,
+        26,
+        30,
+        38
+      ],
+      "STREET4072": [
+        3,
+        7,
+        11,
+        15,
+        27,
+        31,
+        39
+      ],
+      "STREET4772": [
+        4,
+        8,
+        12,
+        16,
+        28,
+        32,
+        40
+      ],
+      "STREET140": [
+        5,
+        7,
+        13,
+        15,
+        29,
+        31
+      ],
+      "STREET147": [
+        6,
+        8,
+        14,
+        16,
+        30,
+        32
+      ],
+      "STREET447": [
+        17,
+        18,
+        21,
+        22,
+        33,
+        34
+      ],
+      "STREET24745": [
+        17,
+        19,
+        21,
+        23,
+        33,
+        35
+      ],
+      "STREET24754": [
+        17,
+        19,
+        21,
+        23,
+        33,
+        35
+      ],
+      "STREET24772": [
+        18,
+        20,
+        22,
+        24,
+        34,
+        36
+      ],
+      "STREET347": [
+        19,
+        20,
+        23,
+        24,
+        35,
+        36
+      ],
+      "STREET2040": [
+        37,
+        39
+      ],
+      "STREET2047": [
+        38,
+        40
+      ]
+    },
+    "galleries": [
+      {
+        "gallery": 1,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "gallery": 2,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "gallery": 3,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "gallery": 4,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "gallery": 5,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "gallery": 6,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "gallery": 7,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "gallery": 8,
+        "component": "lupi-wide-gallery",
+        "slides": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "gallery": 9,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "gallery": 10,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "gallery": 11,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "gallery": 12,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "gallery": 13,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "gallery": 14,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "gallery": 15,
+        "component": "lupi-compact-highlight",
+        "slides": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/street-hero__al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_04_ric_w_1794475999973.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2026/11/12/al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_04_ric_w_1794475999973.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/645500f001f8b68321e8d6cb/uploads/2026/11/12/al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_04_ric_w_1794475999973.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": "ambient",
+        "role": "opening",
+        "caption": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "file": "images/street-collection__orizzontale_opt_1717765431930.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/6/7/orizzontale_opt_1717765431930.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/collections/666305094c9a14d4fdbae57c",
+        "sourceUrl": "https://www.antoniolupi.it/en/collections/666305094c9a14d4fdbae57c",
+        "kind": null,
+        "role": "collection page og:image",
+        "caption": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "file": "images/street-g01-01__01_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_01_gen_w_1794475160777.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2026/11/12/01_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_01_gen_w_1794475160777.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6af58498bd08da1fda591d8e/uploads/2026/11/12/01_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_01_gen_w_1794475160777.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | immagine assoluta | MARMO BOTTICINO",
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "immagine assoluta",
+          "material": "MARMO BOTTICINO"
+        }
+      },
+      {
+        "file": "images/street-g01-02__02_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_05_gen_w_1794475175103.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2026/11/12/02_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_05_gen_w_1794475175103.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6af584a7bd08da5d37591d91/uploads/2026/11/12/02_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_05_gen_w_1794475175103.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | absolute image | MARMO BOTTICINO",
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "absolute image",
+          "material": "MARMO BOTTICINO"
+        }
+      },
+      {
+        "file": "images/street-g01-03__03_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_02_gen___mod_w_1794475202589.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2026/11/12/03_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_02_gen___mod_w_1794475202589.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6af584c223d8eb3350d04380/uploads/2026/11/12/03_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_02_gen___mod_w_1794475202589.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | absolute image | MARMO BOTTICINO",
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "absolute image",
+          "material": "MARMO BOTTICINO"
+        }
+      },
+      {
+        "file": "images/street-g01-04__04_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_02_var2_gen_w_1794475213214.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2026/11/12/04_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_02_var2_gen_w_1794475213214.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6af584cdbd08dab87e591d94/uploads/2026/11/12/04_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_02_var2_gen_w_1794475213214.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | absolute image | MARMO BOTTICINO",
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "absolute image",
+          "material": "MARMO BOTTICINO"
+        }
+      },
+      {
+        "file": "images/street-g01-05__05_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_02_var_gen_w_1794475239754.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2026/11/12/05_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_02_var_gen_w_1794475239754.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6af584e723d8eb69e1d04383/uploads/2026/11/12/05_al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_02_var_gen_w_1794475239754.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | absolute image | MARMO BOTTICINO",
+        "width": null,
+        "height": null,
+        "gallery": 1,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "absolute image",
+          "material": "MARMO BOTTICINO"
+        }
+      },
+      {
+        "file": "images/street-g02-01__00_al_showroom_2024_11_26_street_rovere_naturale_01_gen_1794476639114.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2026/11/12/00_al_showroom_2024_11_26_street_rovere_naturale_01_gen_1794476639114.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6af58a5fbd08da2500591d9d/uploads/2026/11/12/00_al_showroom_2024_11_26_street_rovere_naturale_01_gen_1794476639114.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | A mysterious charm | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "A mysterious charm",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g02-02__01_al_showroom_2024_11_26_street_rovere_naturale_02_gen_w_1735807136838.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/1/2/01_al_showroom_2024_11_26_street_rovere_naturale_02_gen_w_1735807136838.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/677650a06ac556872fad60f1/uploads/2025/1/2/01_al_showroom_2024_11_26_street_rovere_naturale_02_gen_w_1735807136838.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | A mysterious charm | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "A mysterious charm",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g02-03__02_al_showroom_2024_11_26_street_rovere_naturale_03_gen_w_1735807153822.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/1/2/02_al_showroom_2024_11_26_street_rovere_naturale_03_gen_w_1735807153822.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/677650b16ac556e5adad60f4/uploads/2025/1/2/02_al_showroom_2024_11_26_street_rovere_naturale_03_gen_w_1735807153822.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | A mysterious charm | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "A mysterious charm",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g02-04__03_al_showroom_2024_11_26_street_rovere_naturale_04_gen_w_1735807172037.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/1/2/03_al_showroom_2024_11_26_street_rovere_naturale_04_gen_w_1735807172037.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/677650c46ac5567bdcad60f7/uploads/2025/1/2/03_al_showroom_2024_11_26_street_rovere_naturale_04_gen_w_1735807172037.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | A mysterious charm | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "A mysterious charm",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g02-05__04_al_showroom_2024_11_26_street_rovere_naturale_06_gen_w_1735807184942.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/1/2/04_al_showroom_2024_11_26_street_rovere_naturale_06_gen_w_1735807184942.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/677650d16ac55610f3ad60fa/uploads/2025/1/2/04_al_showroom_2024_11_26_street_rovere_naturale_06_gen_w_1735807184942.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | A mysterious charm | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "A mysterious charm",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g02-06__05_al_showroom_2024_11_26_street_rovere_naturale_05_gen_w_1735807203523.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/1/2/05_al_showroom_2024_11_26_street_rovere_naturale_05_gen_w_1735807203523.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/677650e36ac556273dad60fd/uploads/2025/1/2/05_al_showroom_2024_11_26_street_rovere_naturale_05_gen_w_1735807203523.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | A mysterious charm | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "A mysterious charm",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g02-07__06_al_showroom_2024_11_26_street_rovere_naturale_05_cass_aperto_var_w_1735807218124.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/1/2/06_al_showroom_2024_11_26_street_rovere_naturale_05_cass_aperto_var_w_1735807218124.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/677650f26ac556d654ad6100/uploads/2025/1/2/06_al_showroom_2024_11_26_street_rovere_naturale_05_cass_aperto_var_w_1735807218124.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | A mysterious charm | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 2,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "A mysterious charm",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g03-01__01_al_showroom_2024_12_16_ambiente_pedana_1_box_4_5_01_01_gen_w_1739189707428.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/2/10/01_al_showroom_2024_12_16_ambiente_pedana_1_box_4_5_01_01_gen_w_1739189707428.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/67a9edcb0f2b4b6beed8ee6b/uploads/2025/2/10/01_al_showroom_2024_12_16_ambiente_pedana_1_box_4_5_01_01_gen_w_1739189707428.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | the flickers of color and bright reflections | Rosso Levanto Marble",
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "the flickers of color and bright reflections",
+          "material": "Rosso Levanto Marble"
+        }
+      },
+      {
+        "file": "images/street-g03-02__02_al_showroom_2024_11_26_street_rosso_levanto_01_gen_w_1739189723490.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/2/10/02_al_showroom_2024_11_26_street_rosso_levanto_01_gen_w_1739189723490.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/67a9eddb0f2b4b1119d8ee6e/uploads/2025/2/10/02_al_showroom_2024_11_26_street_rosso_levanto_01_gen_w_1739189723490.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | the flickers of color and bright reflections | Rosso Levanto Marble",
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "the flickers of color and bright reflections",
+          "material": "Rosso Levanto Marble"
+        }
+      },
+      {
+        "file": "images/street-g03-03__03_al_showroom_2024_11_26_street_rosso_levanto_02_gen_w_1739189736398.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/2/10/03_al_showroom_2024_11_26_street_rosso_levanto_02_gen_w_1739189736398.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/67a9ede80f2b4b46fbd8ee71/uploads/2025/2/10/03_al_showroom_2024_11_26_street_rosso_levanto_02_gen_w_1739189736398.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | the flickers of color and bright reflections | Rosso Levanto Marble",
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "the flickers of color and bright reflections",
+          "material": "Rosso Levanto Marble"
+        }
+      },
+      {
+        "file": "images/street-g03-04__04_al_showroom_2024_11_27_street_rosso_levanto_03_gen_w_1739189749067.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/2/10/04_al_showroom_2024_11_27_street_rosso_levanto_03_gen_w_1739189749067.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/67a9edf50f2b4b65b0d8ee74/uploads/2025/2/10/04_al_showroom_2024_11_27_street_rosso_levanto_03_gen_w_1739189749067.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | the flickers of color and bright reflections | Rosso Levanto Marble",
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "the flickers of color and bright reflections",
+          "material": "Rosso Levanto Marble"
+        }
+      },
+      {
+        "file": "images/street-g03-05__05_al_showroom_2024_11_27_street_rosso_levanto_03_var1_var_w_1739189762937.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/2/10/05_al_showroom_2024_11_27_street_rosso_levanto_03_var1_var_w_1739189762937.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/67a9ee030c169a6831c9ccf7/uploads/2025/2/10/05_al_showroom_2024_11_27_street_rosso_levanto_03_var1_var_w_1739189762937.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | the flickers of color and bright reflections | Rosso Levanto Marble",
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "the flickers of color and bright reflections",
+          "material": "Rosso Levanto Marble"
+        }
+      },
+      {
+        "file": "images/street-g03-06__06_al_showroom_2024_11_27_street_rosso_levanto_03_var2_var_w_1739189777150.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/2/10/06_al_showroom_2024_11_27_street_rosso_levanto_03_var2_var_w_1739189777150.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/67a9ee110f2b4b1c0cd8ee77/uploads/2025/2/10/06_al_showroom_2024_11_27_street_rosso_levanto_03_var2_var_w_1739189777150.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | the flickers of color and bright reflections | Rosso Levanto Marble",
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "the flickers of color and bright reflections",
+          "material": "Rosso Levanto Marble"
+        }
+      },
+      {
+        "file": "images/street-g03-07__07_al_showroom_2024_11_27_street_rosso_levanto_04_gen_w_1739189790491.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/2/10/07_al_showroom_2024_11_27_street_rosso_levanto_04_gen_w_1739189790491.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/67a9ee1e0c169ae8dec9ccfa/uploads/2025/2/10/07_al_showroom_2024_11_27_street_rosso_levanto_04_gen_w_1739189790491.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | the flickers of color and bright reflections | Rosso Levanto Marble",
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "the flickers of color and bright reflections",
+          "material": "Rosso Levanto Marble"
+        }
+      },
+      {
+        "file": "images/street-g03-08__08_al_showroom_2024_11_27_street_rosso_levanto_05_gen_w_1739189803208.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/2/10/08_al_showroom_2024_11_27_street_rosso_levanto_05_gen_w_1739189803208.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/67a9ee2b0f2b4b04fbd8ee7a/uploads/2025/2/10/08_al_showroom_2024_11_27_street_rosso_levanto_05_gen_w_1739189803208.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | the flickers of color and bright reflections | Rosso Levanto Marble",
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 8,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "the flickers of color and bright reflections",
+          "material": "Rosso Levanto Marble"
+        }
+      },
+      {
+        "file": "images/street-g03-09__09_al_showroom_2024_11_27_street_rosso_levanto_05_var_w_1739189815869.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/2/10/09_al_showroom_2024_11_27_street_rosso_levanto_05_var_w_1739189815869.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/67a9ee370f2b4b177ad8ee7c/uploads/2025/2/10/09_al_showroom_2024_11_27_street_rosso_levanto_05_var_w_1739189815869.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | the flickers of color and bright reflections | Rosso Levanto Marble",
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 9,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "the flickers of color and bright reflections",
+          "material": "Rosso Levanto Marble"
+        }
+      },
+      {
+        "file": "images/street-g03-10__10_al_showroom_2024_11_27_street_rosso_levanto_06_gen_w_1739189830712.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/2/10/10_al_showroom_2024_11_27_street_rosso_levanto_06_gen_w_1739189830712.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/67a9ee460f2b4b0eacd8ee7e/uploads/2025/2/10/10_al_showroom_2024_11_27_street_rosso_levanto_06_gen_w_1739189830712.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | the flickers of color and bright reflections | Rosso Levanto Marble",
+        "width": null,
+        "height": null,
+        "gallery": 3,
+        "slide": 10,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "the flickers of color and bright reflections",
+          "material": "Rosso Levanto Marble"
+        }
+      },
+      {
+        "file": "images/street-g04-01__01_2025_04_09_salone_del_mobile_mi_box_12_13_14_ambiente_01_gen_w_1747311797106.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/5/15/01_2025_04_09_salone_del_mobile_mi_box_12_13_14_ambiente_01_gen_w_1747311797106.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6825dcb54e81510d21e062f8/uploads/2025/5/15/01_2025_04_09_salone_del_mobile_mi_box_12_13_14_ambiente_01_gen_w_1747311797106.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | whiteness and beauty | MARMO COLLEMANDINA",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "whiteness and beauty",
+          "material": "MARMO COLLEMANDINA"
+        }
+      },
+      {
+        "file": "images/street-g04-02__02_2025_04_09_salone_del_mobile_mi_box_14_street_consolle_grigio_collemandina_01_gen_w_1747311814268.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/5/15/02_2025_04_09_salone_del_mobile_mi_box_14_street_consolle_grigio_collemandina_01_gen_w_1747311814268.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6825dcc64e81515e0ee062fb/uploads/2025/5/15/02_2025_04_09_salone_del_mobile_mi_box_14_street_consolle_grigio_collemandina_01_gen_w_1747311814268.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | whiteness and beauty | MARMO COLLEMANDINA",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "whiteness and beauty",
+          "material": "MARMO COLLEMANDINA"
+        }
+      },
+      {
+        "file": "images/street-g04-03__03_2025_04_11_salone_del_mobile_mi_box_14_street_consolle_grigio_collemandina_02_gen_w_1747311829039.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/5/15/03_2025_04_11_salone_del_mobile_mi_box_14_street_consolle_grigio_collemandina_02_gen_w_1747311829039.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6825dcd54e8151af43e062fe/uploads/2025/5/15/03_2025_04_11_salone_del_mobile_mi_box_14_street_consolle_grigio_collemandina_02_gen_w_1747311829039.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | whiteness and beauty | MARMO COLLEMANDINA",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "whiteness and beauty",
+          "material": "MARMO COLLEMANDINA"
+        }
+      },
+      {
+        "file": "images/street-g04-04__01_street_living___salone_2024_opt_1715007368596.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/5/6/01_street_living___salone_2024_opt_1715007368596.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6638ef8896976ece99406578/uploads/2024/5/6/01_street_living___salone_2024_opt_1715007368596.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | whiteness and beauty | MARMO GRIGIO LAVICO",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "whiteness and beauty",
+          "material": "MARMO GRIGIO LAVICO"
+        }
+      },
+      {
+        "file": "images/street-g04-05__02_al_salone_del_mobile_2024_04_15_area_26_27_28_street_grigio_lavico_02_h20_opt_1715007404558.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/5/6/02_al_salone_del_mobile_2024_04_15_area_26_27_28_street_grigio_lavico_02_h20_opt_1715007404558.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6638efac96976e816b40657a/uploads/2024/5/6/02_al_salone_del_mobile_2024_04_15_area_26_27_28_street_grigio_lavico_02_h20_opt_1715007404558.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | whiteness and beauty | MARMO GRIGIO LAVICO",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "whiteness and beauty",
+          "material": "MARMO GRIGIO LAVICO"
+        }
+      },
+      {
+        "file": "images/street-g04-06__03_al_salone_del_mobile_2024_04_15_area_26_27_28_street_grigio_lavico_03_h20_opt_1715007426814.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/5/6/03_al_salone_del_mobile_2024_04_15_area_26_27_28_street_grigio_lavico_03_h20_opt_1715007426814.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6638efc396976e4e0240657d/uploads/2024/5/6/03_al_salone_del_mobile_2024_04_15_area_26_27_28_street_grigio_lavico_03_h20_opt_1715007426814.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | whiteness and beauty | MARMO GRIGIO LAVICO",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "whiteness and beauty",
+          "material": "MARMO GRIGIO LAVICO"
+        }
+      },
+      {
+        "file": "images/street-g04-07__04_street_h_90___salone_2024_opt_1715007455594.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/5/6/04_street_h_90___salone_2024_opt_1715007455594.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6638efdf96976e50ef406580/uploads/2024/5/6/04_street_h_90___salone_2024_opt_1715007455594.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | whiteness and beauty | MARMO COLLEMANDINA",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "whiteness and beauty",
+          "material": "MARMO COLLEMANDINA"
+        }
+      },
+      {
+        "file": "images/street-g04-08__05_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_01_ante_aperte_2_opt_1715007465522.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/5/6/05_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_01_ante_aperte_2_opt_1715007465522.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6638efe996976ec89b406583/uploads/2024/5/6/05_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_01_ante_aperte_2_opt_1715007465522.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | whiteness and beauty | MARMO COLLEMANDINA",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 8,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "whiteness and beauty",
+          "material": "MARMO COLLEMANDINA"
+        }
+      },
+      {
+        "file": "images/street-g04-09__06_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_01_ante_aperte_1_opt_1715007480758.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/5/6/06_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_01_ante_aperte_1_opt_1715007480758.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6638eff896976e1b56406586/uploads/2024/5/6/06_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_01_ante_aperte_1_opt_1715007480758.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | whiteness and beauty | MARMO COLLEMANDINA",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 9,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "whiteness and beauty",
+          "material": "MARMO COLLEMANDINA"
+        }
+      },
+      {
+        "file": "images/street-g04-10__07_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_02_opt_1715007493931.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/5/6/07_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_02_opt_1715007493931.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6638f00696976e990d406589/uploads/2024/5/6/07_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_02_opt_1715007493931.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | whiteness and beauty | MARMO COLLEMANDINA",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 10,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "whiteness and beauty",
+          "material": "MARMO COLLEMANDINA"
+        }
+      },
+      {
+        "file": "images/street-g04-11__08_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_02_var_ante_aperte_opt_1715007507958.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/5/6/08_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_02_var_ante_aperte_opt_1715007507958.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6638f01496976e6f2540658c/uploads/2024/5/6/08_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_02_var_ante_aperte_opt_1715007507958.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | whiteness and beauty | MARMO COLLEMANDINA",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 11,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "whiteness and beauty",
+          "material": "MARMO COLLEMANDINA"
+        }
+      },
+      {
+        "file": "images/street-g04-12__09_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_05_opt_1715007521131.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/5/6/09_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_05_opt_1715007521131.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6638f02196976e62cd40658f/uploads/2024/5/6/09_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_05_opt_1715007521131.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | whiteness and beauty | MARMO COLLEMANDINA",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 12,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "whiteness and beauty",
+          "material": "MARMO COLLEMANDINA"
+        }
+      },
+      {
+        "file": "images/street-g04-13__10_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_05_var_aperto_3_opt_1715007531223.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/5/6/10_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_05_var_aperto_3_opt_1715007531223.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6638f02b96976e0eaa406592/uploads/2024/5/6/10_al_salone_del_mobile_2024_04_18_area_18_street_grigio_collemandina_05_var_aperto_3_opt_1715007531223.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | whiteness and beauty | MARMO COLLEMANDINA",
+        "width": null,
+        "height": null,
+        "gallery": 4,
+        "slide": 13,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "whiteness and beauty",
+          "material": "MARMO COLLEMANDINA"
+        }
+      },
+      {
+        "file": "images/street-g05-01__01_al_showroom_2023_12_19_teca_cucina_02_variante_h2o_1707390355889.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/01_al_showroom_2023_12_19_teca_cucina_02_variante_h2o_1707390355889.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4b5948d870e773a65571b/uploads/2024/2/8/01_al_showroom_2023_12_19_teca_cucina_02_variante_h2o_1707390355889.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | A sink that best expresses the tailoring of all antoniolupi projects | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "A sink that best expresses the tailoring of all antoniolupi projects",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g05-02__02_al_showroom_2023_12_19_teca_cucina_04_mod_2_1707390381981.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/02_al_showroom_2023_12_19_teca_cucina_04_mod_2_1707390381981.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4b5ae8d870e766565571f/uploads/2024/2/8/02_al_showroom_2023_12_19_teca_cucina_04_mod_2_1707390381981.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | A sink that best expresses the tailoring of all antoniolupi projects | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "A sink that best expresses the tailoring of all antoniolupi projects",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g05-03__03_al_showroom_2023_12_19_teca_cucina_01_1707390401740.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/03_al_showroom_2023_12_19_teca_cucina_01_1707390401740.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4b5c18d870e9bb9655722/uploads/2024/2/8/03_al_showroom_2023_12_19_teca_cucina_01_1707390401740.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | A sink that best expresses the tailoring of all antoniolupi projects | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "A sink that best expresses the tailoring of all antoniolupi projects",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g05-04__01_set03_vista3_1700750995463.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/11/23/01_set03_vista3_1700750995463.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/655f66931365471bf1656528/uploads/2023/11/23/01_set03_vista3_1700750995463.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | A sink that best expresses the tailoring of all antoniolupi projects | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "A sink that best expresses the tailoring of all antoniolupi projects",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g05-05__02_set03_vista4_1700751015394.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/11/23/02_set03_vista4_1700751015394.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/655f66a713654740af65652b/uploads/2023/11/23/02_set03_vista4_1700751015394.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | A sink that best expresses the tailoring of all antoniolupi projects | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "A sink that best expresses the tailoring of all antoniolupi projects",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g05-06__03_set03_vista1_senza_vetri_aperto_1700751031071.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/11/23/03_set03_vista1_senza_vetri_aperto_1700751031071.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/655f66b713654765f665652e/uploads/2023/11/23/03_set03_vista1_senza_vetri_aperto_1700751031071.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | A sink that best expresses the tailoring of all antoniolupi projects | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "A sink that best expresses the tailoring of all antoniolupi projects",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g05-07__04_set03_vista2_senza_vetri_1700751045887.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/11/23/04_set03_vista2_senza_vetri_1700751045887.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/655f66c61365478705656531/uploads/2023/11/23/04_set03_vista2_senza_vetri_1700751045887.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET LIVING | A sink that best expresses the tailoring of all antoniolupi projects | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 5,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET LIVING",
+          "heading": "A sink that best expresses the tailoring of all antoniolupi projects",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g06-01__al_35_street_travertino_w_1758803435055.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/9/25/al_35_street_travertino_w_1758803435055.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/68d535ebc2fc27dd72b31bcc/uploads/2025/9/25/al_35_street_travertino_w_1758803435055.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "Street | a sophisticated and elegant aesthetic | TRAVERTINO",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 1,
+        "captionParts": {
+          "line": "Street",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "TRAVERTINO"
+        }
+      },
+      {
+        "file": "images/street-g06-02__al_35_street_travertino_dettaglio_w_1758803551694.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2025/9/25/al_35_street_travertino_dettaglio_w_1758803551694.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/68d5365fc2fc276882b31bce/uploads/2025/9/25/al_35_street_travertino_dettaglio_w_1758803551694.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "Street | a sophisticated and elegant aesthetic | TRAVERTINO",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 2,
+        "captionParts": {
+          "line": "Street",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "TRAVERTINO"
+        }
+      },
+      {
+        "file": "images/street-g06-03__01_2023_04_18_salone_del_mobile_al_ambiente_8_street_marquinia_01_mod_1689771709944.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/01_2023_04_18_salone_del_mobile_al_ambiente_8_street_marquinia_01_mod_1689771709944.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6455063201f8b6045fe8d6f6/uploads/2023/7/19/01_2023_04_18_salone_del_mobile_al_ambiente_8_street_marquinia_01_mod_1689771709944.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | a sophisticated and elegant aesthetic | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g06-04__02_street_panta_rei_2_1689771767342.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/02_street_panta_rei_2_1689771767342.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7def7b0e0ffd00ddc1f9d/uploads/2023/7/19/02_street_panta_rei_2_1689771767342.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET + PANTA REI | a sophisticated and elegant aesthetic | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET + PANTA REI",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g06-05__03_street_panta_rei_1_1689771781974.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/03_street_panta_rei_1_1689771781974.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7df06b0e0ff0806dc1fa0/uploads/2023/7/19/03_street_panta_rei_1_1689771781974.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET + PANTA REI | a sophisticated and elegant aesthetic | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET + PANTA REI",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g06-06__03_img_6498_1687791777117.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/6/26/03_img_6498_1687791777117.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a8a101f8b6824be8e2f5/uploads/2023/6/26/03_img_6498_1687791777117.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | a sophisticated and elegant aesthetic | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g06-07__06_2023_04_21_salone_del_mobile_al_ambiente_8_street_marquinia_03_1683293801973.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/5/5/06_2023_04_21_salone_del_mobile_al_ambiente_8_street_marquinia_03_1683293801973.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6455066a01f8b6437ee8d705/uploads/2023/5/5/06_2023_04_21_salone_del_mobile_al_ambiente_8_street_marquinia_03_1683293801973.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | a sophisticated and elegant aesthetic | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g06-08__01_set04_v1_1687790588312.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/6/26/01_set04_v1_1687790588312.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a3fc01f8b67a44e8e2e1/uploads/2023/6/26/01_set04_v1_1687790588312.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | a sophisticated and elegant aesthetic | ROSSO LEVANTO MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 8,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "ROSSO LEVANTO MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g06-09__02_set04_v2_1687790699746.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/6/26/02_set04_v2_1687790699746.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a46b01f8b6df2de8e2e3/uploads/2023/6/26/02_set04_v2_1687790699746.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | a sophisticated and elegant aesthetic | ROSSO LEVANTO MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 9,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "ROSSO LEVANTO MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g06-10__08_set04_vista1_corian_v1_cmyk_eci_1689772047308.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/08_set04_vista1_corian_v1_cmyk_eci_1689772047308.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e00fb0e0ff3641dc1fa3/uploads/2023/7/19/08_set04_vista1_corian_v1_cmyk_eci_1689772047308.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | a sophisticated and elegant aesthetic | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 10,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g06-11__09_set04_vista2_corian_v2_cmyk_eci_1689772058828.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/09_set04_vista2_corian_v2_cmyk_eci_1689772058828.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e01bb0e0ff6be7dc1fa6/uploads/2023/7/19/09_set04_vista2_corian_v2_cmyk_eci_1689772058828.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | a sophisticated and elegant aesthetic | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 11,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g06-12__04_set01_v3_mod_1687790769616.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/6/26/04_set01_v3_mod_1687790769616.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a4b201f8b69b54e8e2e9/uploads/2023/6/26/04_set01_v3_mod_1687790769616.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | a sophisticated and elegant aesthetic | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 12,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g06-13__05_set01_v4_1687790782283.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/6/26/05_set01_v4_1687790782283.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a4be01f8b69f6fe8e2ec/uploads/2023/6/26/05_set01_v4_1687790782283.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | a sophisticated and elegant aesthetic | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 6,
+        "slide": 13,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "a sophisticated and elegant aesthetic",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g07-01__01_al_showroom_2023_12_19_street_alzata_corean_01_1707391341847.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/01_al_showroom_2023_12_19_street_alzata_corean_01_1707391341847.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4b96e8d870e0e62655724/uploads/2024/2/8/01_al_showroom_2023_12_19_street_alzata_corean_01_1707391341847.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | infinite shades and color variations of marble | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "infinite shades and color variations of marble",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g07-02__02_al_showroom_2023_12_19_street_alzata_corean_03_1707391355482.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/02_al_showroom_2023_12_19_street_alzata_corean_03_1707391355482.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4b97b8d870e37e0655727/uploads/2024/2/8/02_al_showroom_2023_12_19_street_alzata_corean_03_1707391355482.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | infinite shades and color variations of marble | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "infinite shades and color variations of marble",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g07-03__03_al_showroom_2023_12_19_street_alzata_corean_04_1707391366972.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/03_al_showroom_2023_12_19_street_alzata_corean_04_1707391366972.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4b9878d870e969865572a/uploads/2024/2/8/03_al_showroom_2023_12_19_street_alzata_corean_04_1707391366972.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | infinite shades and color variations of marble | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "infinite shades and color variations of marble",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g07-04__04_al_showroom_2023_12_19_street_alzata_corean_02_arredata_cassetto_aperto_1_1707391378201.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/04_al_showroom_2023_12_19_street_alzata_corean_02_arredata_cassetto_aperto_1_1707391378201.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4b9928d870efdd165572d/uploads/2024/2/8/04_al_showroom_2023_12_19_street_alzata_corean_02_arredata_cassetto_aperto_1_1707391378201.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | infinite shades and color variations of marble | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "infinite shades and color variations of marble",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g07-05__01_al_showroom_2023_07_17_street_marmo_marquinia_carrara_01_1690298956619.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/25/01_al_showroom_2023_07_17_street_marmo_marquinia_carrara_01_1690298956619.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64bfea4c5f346daac3567ea3/uploads/2023/7/25/01_al_showroom_2023_07_17_street_marmo_marquinia_carrara_01_1690298956619.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | infinite shades and color variations of marble | NERO MARQUINIA MARBLE + BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "infinite shades and color variations of marble",
+          "material": "NERO MARQUINIA MARBLE + BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g07-06__03_al_showroom_2023_07_17_street_marmo_marquinia_01_1690298986303.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/25/03_al_showroom_2023_07_17_street_marmo_marquinia_01_1690298986303.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64bfea6a5f346d0e3c567ea9/uploads/2023/7/25/03_al_showroom_2023_07_17_street_marmo_marquinia_01_1690298986303.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | infinite shades and color variations of marble | NERO MARQUINIA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "infinite shades and color variations of marble",
+          "material": "NERO MARQUINIA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g07-07__02_al_showroom_2023_07_17_street_marmo_carrara_01_1690298972624.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/25/02_al_showroom_2023_07_17_street_marmo_carrara_01_1690298972624.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64bfea5c5f346d587b567ea6/uploads/2023/7/25/02_al_showroom_2023_07_17_street_marmo_carrara_01_1690298972624.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | infinite shades and color variations of marble | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 7,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "infinite shades and color variations of marble",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g08-01__03_al_showroom_2023_07_17_street_marmo_carrara_04_1690299390547.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/25/03_al_showroom_2023_07_17_street_marmo_carrara_04_1690299390547.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64bfebfe5f346d0d19567eb4/uploads/2023/7/25/03_al_showroom_2023_07_17_street_marmo_carrara_04_1690299390547.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET",
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 1
+      },
+      {
+        "file": "images/street-g08-02__al_showroom_2023_07_17_street_marmo_carrara_03___mod_1690357453406.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/26/al_showroom_2023_07_17_street_marmo_carrara_03___mod_1690357453406.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64bfec095f346dd4d7567eb7/uploads/2023/7/26/al_showroom_2023_07_17_street_marmo_carrara_03___mod_1690357453406.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 2
+      },
+      {
+        "file": "images/street-g08-03__01_al_showroom_2023_07_17_street_marmo_marquinia_04_variante_1690299370216.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/25/01_al_showroom_2023_07_17_street_marmo_marquinia_04_variante_1690299370216.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64bfebea5f346d2a20567eae/uploads/2023/7/25/01_al_showroom_2023_07_17_street_marmo_marquinia_04_variante_1690299370216.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 3
+      },
+      {
+        "file": "images/street-g08-04__02_al_showroom_2023_07_17_street_marmo_marquinia_02_notturna_1690299380434.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/25/02_al_showroom_2023_07_17_street_marmo_marquinia_02_notturna_1690299380434.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64bfebf45f346dc57d567eb1/uploads/2023/7/25/02_al_showroom_2023_07_17_street_marmo_marquinia_02_notturna_1690299380434.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "gallery": 8,
+        "slide": 4
+      },
+      {
+        "file": "images/street-g09-01__01_set_1c_v1_1689773893389.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/01_set_1c_v1_1689773893389.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a1f101f8b63a9de8e2ce/uploads/2023/7/19/01_set_1c_v1_1689773893389.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 65 | formal cleanliness and material excellence | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 9,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET H. 65",
+          "heading": "formal cleanliness and material excellence",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g09-02__02_set_1c_v2_cassetto_1689773929202.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/02_set_1c_v2_cassetto_1689773929202.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a20701f8b6b59ce8e2d1/uploads/2023/7/19/02_set_1c_v2_cassetto_1689773929202.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 65 | formal cleanliness and material excellence | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 9,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET H. 65",
+          "heading": "formal cleanliness and material excellence",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g09-03__03_set_1c_v2_1689773947896.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/03_set_1c_v2_1689773947896.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a21d01f8b6d0e7e8e2d4/uploads/2023/7/19/03_set_1c_v2_1689773947896.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 65 | formal cleanliness and material excellence | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 9,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET H. 65",
+          "heading": "formal cleanliness and material excellence",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g09-04__04_set_2_v2_pioggia_1689773964489.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/04_set_2_v2_pioggia_1689773964489.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a2af01f8b6e7e3e8e2d7/uploads/2023/7/19/04_set_2_v2_pioggia_1689773964489.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | formal cleanliness and material excellence | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 9,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "formal cleanliness and material excellence",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g09-05__05_set_2_v4_1689773980372.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/05_set_2_v4_1689773980372.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a2e001f8b60708e8e2db/uploads/2023/7/19/05_set_2_v4_1689773980372.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | formal cleanliness and material excellence | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 9,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "formal cleanliness and material excellence",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g09-06__06_set_2_v4_aperto_1689773994516.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/06_set_2_v4_aperto_1689773994516.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a2f101f8b64fe5e8e2de/uploads/2023/7/19/06_set_2_v4_aperto_1689773994516.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | formal cleanliness and material excellence | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 9,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "formal cleanliness and material excellence",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g09-07__set_2_v1_mod_2_1707408045314.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/set_2_v1_mod_2_1707408045314.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4bb338d870e2728655736/uploads/2024/2/8/set_2_v1_mod_2_1707408045314.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | formal cleanliness and material excellence | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 9,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "formal cleanliness and material excellence",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g09-08__07_set_2_v4_verde_1689774007318.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/07_set_2_v4_verde_1689774007318.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e7b7b0e0ff2679dc1fba/uploads/2023/7/19/07_set_2_v4_verde_1689774007318.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | formal cleanliness and material excellence | VERDE ALPI MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 9,
+        "slide": 8,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "formal cleanliness and material excellence",
+          "material": "VERDE ALPI MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g09-09__08_set_2_v4_verde_aperto_1689774019701.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/08_set_2_v4_verde_aperto_1689774019701.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e7c3b0e0ff1263dc1fbd/uploads/2023/7/19/08_set_2_v4_verde_aperto_1689774019701.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | formal cleanliness and material excellence | VERDE ALPI MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 9,
+        "slide": 9,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "formal cleanliness and material excellence",
+          "material": "VERDE ALPI MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-01__01_set_1a_v2_1_1689774068006.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/01_set_1a_v2_1_1689774068006.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e7f4b0e0ff2e40dc1fc1/uploads/2023/7/19/01_set_1a_v2_1_1689774068006.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 50 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET H. 50",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-02__02_set_1a_v3_1_1689774079172.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/02_set_1a_v3_1_1689774079172.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e7ffb0e0ff4528dc1fc4/uploads/2023/7/19/02_set_1a_v3_1_1689774079172.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 50 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET H. 50",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-03__03_set_1a_v5_1_antaaperta_1689774090729.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/03_set_1a_v5_1_antaaperta_1689774090729.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e80ab0e0ff3d40dc1fc7/uploads/2023/7/19/03_set_1a_v5_1_antaaperta_1689774090729.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 50 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET H. 50",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-04__04_set_1a_v5_1689774102997.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/04_set_1a_v5_1689774102997.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e817b0e0ff82e9dc1fca/uploads/2023/7/19/04_set_1a_v5_1689774102997.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 50 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET H. 50",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-05__06_set_1a_v4_aperto_cmyk_eci_1689774126188.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/06_set_1a_v4_aperto_cmyk_eci_1689774126188.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e82eb0e0ff6244dc1fd0/uploads/2023/7/19/06_set_1a_v4_aperto_cmyk_eci_1689774126188.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 50 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET H. 50",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-06__set_1a_v1_1690449535892.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/27/set_1a_v1_1690449535892.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e824b0e0ff3c7ddc1fcd/uploads/2023/7/27/set_1a_v1_1690449535892.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 50 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET H. 50",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-07__07_set_1a_v3_1_65_1689774137363.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/07_set_1a_v3_1_65_1689774137363.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e839b0e0ff7c26dc1fd3/uploads/2023/7/19/07_set_1a_v3_1_65_1689774137363.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 65 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET H. 65",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-08__08_set_1a_v4_65_aperto_1689774150185.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/08_set_1a_v4_65_aperto_1689774150185.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e846b0e0ffe912dc1fd6/uploads/2023/7/19/08_set_1a_v4_65_aperto_1689774150185.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 65 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 8,
+        "captionParts": {
+          "line": "STREET H. 65",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-09__09_set_1a_v4_65_1689774164720.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/09_set_1a_v4_65_1689774164720.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e854b0e0ffb2e3dc1fd9/uploads/2023/7/19/09_set_1a_v4_65_1689774164720.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 65 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 9,
+        "captionParts": {
+          "line": "STREET H. 65",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-10__10_set_1a_v5_1_65_1689774175972.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/10_set_1a_v5_1_65_1689774175972.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e860b0e0ffb3c7dc1fdc/uploads/2023/7/19/10_set_1a_v5_1_65_1689774175972.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 65 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 10,
+        "captionParts": {
+          "line": "STREET H. 65",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g10-11__11_set_1a_v2_3_65_1689774191814.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/11_set_1a_v2_3_65_1689774191814.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e86fb0e0ff85f9dc1fdf/uploads/2023/7/19/11_set_1a_v2_3_65_1689774191814.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 65 | Two parallel straight lines draw the space of water | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 10,
+        "slide": 11,
+        "captionParts": {
+          "line": "STREET H. 65",
+          "heading": "Two parallel straight lines draw the space of water",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g11-01__04_set_1b_v1_port_laurent_1689774270591.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/04_set_1b_v1_port_laurent_1689774270591.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e8beb0e0ff3fc6dc1feb/uploads/2023/7/19/04_set_1b_v1_port_laurent_1689774270591.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET + PANTA REI | unrepeatable aesthetic effects | PORT LAURENT MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET + PANTA REI",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "PORT LAURENT MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g11-02__05_set_1b_v4_port_laurent_1689774285905.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/05_set_1b_v4_port_laurent_1689774285905.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e8ceb0e0fff1b4dc1fee/uploads/2023/7/19/05_set_1b_v4_port_laurent_1689774285905.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET + PANTA REI | unrepeatable aesthetic effects | PORT LAURENT MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET + PANTA REI",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "PORT LAURENT MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g11-03__06_set_1b_v5_port_laurent_1689774296218.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/06_set_1b_v5_port_laurent_1689774296218.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e8d8b0e0ffaa27dc1ff1/uploads/2023/7/19/06_set_1b_v5_port_laurent_1689774296218.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET + PANTA REI | unrepeatable aesthetic effects | PORT LAURENT MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET + PANTA REI",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "PORT LAURENT MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g11-04__07_set01_vista1_1707392091580.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/07_set01_vista1_1707392091580.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4bc5b8d870efb81655739/uploads/2024/2/8/07_set01_vista1_1707392091580.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | unrepeatable aesthetic effects | VERDE ALPI MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "VERDE ALPI MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g11-05__08_set01_vista5_1707392104513.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/08_set01_vista5_1707392104513.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4bc688d870e455565573b/uploads/2024/2/8/08_set01_vista5_1707392104513.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | unrepeatable aesthetic effects | VERDE ALPI MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "VERDE ALPI MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g11-06__09_set01_vista4_1707392114220.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/09_set01_vista4_1707392114220.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4bc728d870e2e7765573e/uploads/2024/2/8/09_set01_vista4_1707392114220.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | unrepeatable aesthetic effects | VERDE ALPI MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "VERDE ALPI MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g11-07__10_set01_vista1_panta_rei_1707392126575.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/10_set01_vista1_panta_rei_1707392126575.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4bc7e8d870e7a8b655741/uploads/2024/2/8/10_set01_vista1_panta_rei_1707392126575.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET + PANTA REI | unrepeatable aesthetic effects | VERDE ALPI MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET + PANTA REI",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "VERDE ALPI MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g11-08__11_set01_vista4_pantarei_1707392138298.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/11_set01_vista4_pantarei_1707392138298.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4bc8a85efbc6c025f6a54/uploads/2024/2/8/11_set01_vista4_pantarei_1707392138298.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET + PANTA REI | unrepeatable aesthetic effects | MARMO VERDE ALPI",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 8,
+        "captionParts": {
+          "line": "STREET + PANTA REI",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "MARMO VERDE ALPI"
+        }
+      },
+      {
+        "file": "images/street-g11-09__12_set01_vista4_carrara_bemade_aperto_1707392149096.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/12_set01_vista4_carrara_bemade_aperto_1707392149096.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4bc9585efbc42995f6a56/uploads/2024/2/8/12_set01_vista4_carrara_bemade_aperto_1707392149096.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | unrepeatable aesthetic effects | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 9,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g11-10__13_set02_vista1_1707392159779.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/13_set02_vista1_1707392159779.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4bca085efbc0f255f6a59/uploads/2024/2/8/13_set02_vista1_1707392159779.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | unrepeatable aesthetic effects | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 10,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g11-11__14_set02_vista3_1707392170280.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/14_set02_vista3_1707392170280.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4bcaa8d870e6892655744/uploads/2024/2/8/14_set02_vista3_1707392170280.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | unrepeatable aesthetic effects | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 11,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g11-12__15_set02_vista2_1707392180880.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/15_set02_vista2_1707392180880.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4bcb58d870e30d9655746/uploads/2024/2/8/15_set02_vista2_1707392180880.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | unrepeatable aesthetic effects | PIETRA LUNA",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 12,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "unrepeatable aesthetic effects",
+          "material": "PIETRA LUNA"
+        }
+      },
+      {
+        "file": "images/street-g11-13__01_set_1b_v1_1689774230057.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/01_set_1b_v1_1689774230057.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e896b0e0ffe4dadc1fe2/uploads/2023/7/19/01_set_1b_v1_1689774230057.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | unrepeatable aesthetic effects",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 13,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "unrepeatable aesthetic effects",
+          "material": null
+        }
+      },
+      {
+        "file": "images/street-g11-14__02_set_1b_v4_1689774242092.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/02_set_1b_v4_1689774242092.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e8a2b0e0ff3614dc1fe5/uploads/2023/7/19/02_set_1b_v4_1689774242092.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | unrepeatable aesthetic effects",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 14,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "unrepeatable aesthetic effects",
+          "material": null
+        }
+      },
+      {
+        "file": "images/street-g11-15__03_set_1b_v5_cascata_1689774256382.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/03_set_1b_v5_cascata_1689774256382.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7e8b0b0e0ff79addc1fe8/uploads/2023/7/19/03_set_1b_v5_cascata_1689774256382.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | unrepeatable aesthetic effects",
+        "width": null,
+        "height": null,
+        "gallery": 11,
+        "slide": 15,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "unrepeatable aesthetic effects",
+          "material": null
+        }
+      },
+      {
+        "file": "images/street-g12-01__img_6830_mod_1688127194247.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/6/30/img_6830_mod_1688127194247.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/649ec6da01f8b6281ce8e39a/uploads/2023/6/30/img_6830_mod_1688127194247.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | a modular sequence of bathtubs and countertops | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 12,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "a modular sequence of bathtubs and countertops",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g12-02__02_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_07_1718100594887.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/6/11/02_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_07_1718100594887.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6455037301f8b68683e8d6d0/uploads/2024/6/11/02_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_07_1718100594887.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | a modular sequence of bathtubs and countertops | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 12,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "a modular sequence of bathtubs and countertops",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g12-03__03_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_07_mod_alzata_w_1718100610433.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/6/11/03_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_07_mod_alzata_w_1718100610433.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6455129d00d27cf6f7eb1718/uploads/2024/6/11/03_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_07_mod_alzata_w_1718100610433.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | a modular sequence of bathtubs and countertops | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 12,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "a modular sequence of bathtubs and countertops",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g12-04__04_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_07_w_1718100624817.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/6/11/04_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_07_w_1718100624817.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/645503f701f8b63a25e8d6d4/uploads/2024/6/11/04_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_07_w_1718100624817.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | a modular sequence of bathtubs and countertops | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 12,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "a modular sequence of bathtubs and countertops",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g12-05__05_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_08_mod_alzata_w_1718100643382.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/6/11/05_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_08_mod_alzata_w_1718100643382.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6455043f01f8b666b1e8d6d7/uploads/2024/6/11/05_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_08_mod_alzata_w_1718100643382.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | a modular sequence of bathtubs and countertops | MARBLE BIANCO CARRARA",
+        "width": null,
+        "height": null,
+        "gallery": 12,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "a modular sequence of bathtubs and countertops",
+          "material": "MARBLE BIANCO CARRARA"
+        }
+      },
+      {
+        "file": "images/street-g12-06__06_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_08_var1_w_1718100664413.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/6/11/06_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_08_var1_w_1718100664413.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6455049c01f8b63747e8d6dd/uploads/2024/6/11/06_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_08_var1_w_1718100664413.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "MARBLE | a modular sequence of bathtubs and countertops | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 12,
+        "slide": 6,
+        "captionParts": {
+          "line": "MARBLE",
+          "heading": "a modular sequence of bathtubs and countertops",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g12-07__07_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_09_1683293375924.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/5/5/07_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_09_1683293375924.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/645504c001f8b6491ae8d6e0/uploads/2023/5/5/07_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_09_1683293375924.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | a modular sequence of bathtubs and countertops | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 12,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "a modular sequence of bathtubs and countertops",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g12-08__08_2023_04_21_salone_del_mobile_al_ambiente_letto_sofi_blu_16_1718100689586.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/6/11/08_2023_04_21_salone_del_mobile_al_ambiente_letto_sofi_blu_16_1718100689586.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/666822d1752f0c44828ab1c8/uploads/2024/6/11/08_2023_04_21_salone_del_mobile_al_ambiente_letto_sofi_blu_16_1718100689586.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | a modular sequence of bathtubs and countertops | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 12,
+        "slide": 8,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "a modular sequence of bathtubs and countertops",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g12-09__09_2023_04_21_salone_del_mobile_al_ambiente_letto_sofi_blu_17_1718100701159.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/6/11/09_2023_04_21_salone_del_mobile_al_ambiente_letto_sofi_blu_17_1718100701159.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/666822dd752f0c70088ab1cb/uploads/2024/6/11/09_2023_04_21_salone_del_mobile_al_ambiente_letto_sofi_blu_17_1718100701159.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | a modular sequence of bathtubs and countertops | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 12,
+        "slide": 9,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "a modular sequence of bathtubs and countertops",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g12-10__10_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_09_1718100713403.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/6/11/10_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_09_1718100713403.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/666822e9752f0c54198ab1ce/uploads/2024/6/11/10_2023_04_16_salone_del_mobile_al_ambiente_letto_sofi_blu_09_1718100713403.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | a modular sequence of bathtubs and countertops | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 12,
+        "slide": 10,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "a modular sequence of bathtubs and countertops",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g13-01__01_set05_v1_50_1687789936618.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/6/26/01_set05_v1_50_1687789936618.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a17001f8b65ef2e8e2c1/uploads/2023/6/26/01_set05_v1_50_1687789936618.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 65 | Perfect in its rigorous geometry | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 13,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET H. 65",
+          "heading": "Perfect in its rigorous geometry",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g13-02__02_set05_v6_chiuso_50_mod_1687789963246.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/6/26/02_set05_v6_chiuso_50_mod_1687789963246.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a18b01f8b63600e8e2c4/uploads/2023/6/26/02_set05_v6_chiuso_50_mod_1687789963246.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 50 | Perfect in its rigorous geometry | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 13,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET H. 50",
+          "heading": "Perfect in its rigorous geometry",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g13-03__03_set05_v6_aperto_50__mod_1687789975716.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/6/26/03_set05_v6_aperto_50__mod_1687789975716.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a19701f8b69692e8e2c7/uploads/2023/6/26/03_set05_v6_aperto_50__mod_1687789975716.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 50 | Perfect in its rigorous geometry | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 13,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET H. 50",
+          "heading": "Perfect in its rigorous geometry",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g13-04__04_set05_v5_chiuso_50_1687789991449.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/6/26/04_set05_v5_chiuso_50_1687789991449.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/6499a1a701f8b63e17e8e2ca/uploads/2023/6/26/04_set05_v5_chiuso_50_1687789991449.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 50 | Perfect in its rigorous geometry | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 13,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET H. 50",
+          "heading": "Perfect in its rigorous geometry",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g13-05__05_set05_v1_90_1689771204284.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/05_set05_v1_90_1689771204284.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7dcc4b0e0ffc06edc1f8c/uploads/2023/7/19/05_set05_v1_90_1689771204284.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | Perfect in its rigorous geometry | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 13,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "Perfect in its rigorous geometry",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g13-06__06_set05_v4_chiuso_mod_1689771221096.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/06_set05_v4_chiuso_mod_1689771221096.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7dcd5b0e0ffda1bdc1f8f/uploads/2023/7/19/06_set05_v4_chiuso_mod_1689771221096.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | Perfect in its rigorous geometry | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 13,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "Perfect in its rigorous geometry",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g13-07__07_set05_v4_aperto_mod_1689771234008.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/07_set05_v4_aperto_mod_1689771234008.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7dce2b0e0ffb8e7dc1f92/uploads/2023/7/19/07_set05_v4_aperto_mod_1689771234008.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | Perfect in its rigorous geometry | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 13,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "Perfect in its rigorous geometry",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g13-08__08_set05_v5_aperto_50_1689771246223.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/08_set05_v5_aperto_50_1689771246223.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7dceeb0e0ffbabadc1f95/uploads/2023/7/19/08_set05_v5_aperto_50_1689771246223.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | Perfect in its rigorous geometry | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 13,
+        "slide": 8,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "Perfect in its rigorous geometry",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g13-09__09_set05_v5_chiuso_90_1689771259004.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2023/7/19/09_set05_v5_chiuso_90_1689771259004.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/64b7dcfbb0e0ffdd83dc1f98/uploads/2023/7/19/09_set05_v5_chiuso_90_1689771259004.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET H. 90 | Perfect in its rigorous geometry | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 13,
+        "slide": 9,
+        "captionParts": {
+          "line": "STREET H. 90",
+          "heading": "Perfect in its rigorous geometry",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g14-01__01_al_showroom_2023_06_27_street_corian_01_1707393147951.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/01_al_showroom_2023_06_27_street_corian_01_1707393147951.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4c07c8d870e9388655748/uploads/2024/2/8/01_al_showroom_2023_06_27_street_corian_01_1707393147951.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | balanced proportions, thin thicknesses and measured heights | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 14,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "balanced proportions, thin thicknesses and measured heights",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g14-02__02_al_showroom_2023_06_27_street_corian_02_no_marmo_1707393162268.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/02_al_showroom_2023_06_27_street_corian_02_no_marmo_1707393162268.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4c08a8d870e056d65574b/uploads/2024/2/8/02_al_showroom_2023_06_27_street_corian_02_no_marmo_1707393162268.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | balanced proportions, thin thicknesses and measured heights | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 14,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "balanced proportions, thin thicknesses and measured heights",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g14-03__03_al_showroom_2023_06_27_street_corian_02_no_marmo_al_centro_1707393187110.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/03_al_showroom_2023_06_27_street_corian_02_no_marmo_al_centro_1707393187110.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4c0a38d870ee6b365574e/uploads/2024/2/8/03_al_showroom_2023_06_27_street_corian_02_no_marmo_al_centro_1707393187110.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | balanced proportions, thin thicknesses and measured heights | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 14,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "balanced proportions, thin thicknesses and measured heights",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g14-04__04_al_showroom_2023_06_27_street_corian_02_gen_1707393199877.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/04_al_showroom_2023_06_27_street_corian_02_gen_1707393199877.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4c0b08d870e1ef4655751/uploads/2024/2/8/04_al_showroom_2023_06_27_street_corian_02_gen_1707393199877.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | balanced proportions, thin thicknesses and measured heights | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 14,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "balanced proportions, thin thicknesses and measured heights",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g14-05__05_al_showroom_2023_06_27_street_corian_02_var2_no_marmo_1707393211477.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/05_al_showroom_2023_06_27_street_corian_02_var2_no_marmo_1707393211477.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4c0bb8d870e9de3655754/uploads/2024/2/8/05_al_showroom_2023_06_27_street_corian_02_var2_no_marmo_1707393211477.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | balanced proportions, thin thicknesses and measured heights | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 14,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "balanced proportions, thin thicknesses and measured heights",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g14-06__06_al_showroom_2023_06_27_street_corian_02_var1_no_marmo_1707393226095.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/06_al_showroom_2023_06_27_street_corian_02_var1_no_marmo_1707393226095.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4c0ca8d870e389e655757/uploads/2024/2/8/06_al_showroom_2023_06_27_street_corian_02_var1_no_marmo_1707393226095.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | balanced proportions, thin thicknesses and measured heights | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 14,
+        "slide": 6,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "balanced proportions, thin thicknesses and measured heights",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g14-07__07_al_showroom_2023_12_19_street_binario_03_01__1707393235916.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/07_al_showroom_2023_12_19_street_binario_03_01__1707393235916.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4c0d48d870e563965575a/uploads/2024/2/8/07_al_showroom_2023_12_19_street_binario_03_01__1707393235916.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | balanced proportions, thin thicknesses and measured heights | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 14,
+        "slide": 7,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "balanced proportions, thin thicknesses and measured heights",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g14-08__08_al_showroom_2023_12_19_street_binario_03_03_1707393246389.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/08_al_showroom_2023_12_19_street_binario_03_03_1707393246389.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4c0de8d870e517d65575d/uploads/2024/2/8/08_al_showroom_2023_12_19_street_binario_03_03_1707393246389.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | balanced proportions, thin thicknesses and measured heights | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 14,
+        "slide": 8,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "balanced proportions, thin thicknesses and measured heights",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g14-09__09_al_showroom_2023_12_19_street_binario_03_04_1707393258833.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/09_al_showroom_2023_12_19_street_binario_03_04_1707393258833.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4c0eb8d870efef9655760/uploads/2024/2/8/09_al_showroom_2023_12_19_street_binario_03_04_1707393258833.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | balanced proportions, thin thicknesses and measured heights | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 14,
+        "slide": 9,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "balanced proportions, thin thicknesses and measured heights",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g14-10__10_al_showroom_2023_12_19_street_binario_03_03_casseti_aperti1_1707393269392.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/10_al_showroom_2023_12_19_street_binario_03_03_casseti_aperti1_1707393269392.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4c0f58d870e5842655763/uploads/2024/2/8/10_al_showroom_2023_12_19_street_binario_03_03_casseti_aperti1_1707393269392.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | balanced proportions, thin thicknesses and measured heights | MOODLIGHT",
+        "width": null,
+        "height": null,
+        "gallery": 14,
+        "slide": 10,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "balanced proportions, thin thicknesses and measured heights",
+          "material": "MOODLIGHT"
+        }
+      },
+      {
+        "file": "images/street-g15-01__01_al_showroom_2023_12_19_my_street_carrara_su_mobile_05_1707398564755.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/01_al_showroom_2023_12_19_my_street_carrara_su_mobile_05_1707398564755.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4d5a58d870e7135655769/uploads/2024/2/8/01_al_showroom_2023_12_19_my_street_carrara_su_mobile_05_1707398564755.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | perfect aesthetic and formal continuity | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 15,
+        "slide": 1,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "perfect aesthetic and formal continuity",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g15-02__02_al_showroom_2023_12_19_my_street_carrara_su_mobile_04_1707398577004.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/02_al_showroom_2023_12_19_my_street_carrara_su_mobile_04_1707398577004.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4d5b18d870e09ae65576c/uploads/2024/2/8/02_al_showroom_2023_12_19_my_street_carrara_su_mobile_04_1707398577004.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | perfect aesthetic and formal continuity | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 15,
+        "slide": 2,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "perfect aesthetic and formal continuity",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g15-03__03_al_showroom_2023_12_19_my_street_carrara_su_mobile_02_1707398588804.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/03_al_showroom_2023_12_19_my_street_carrara_su_mobile_02_1707398588804.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4d5bc8d870ed4a465576f/uploads/2024/2/8/03_al_showroom_2023_12_19_my_street_carrara_su_mobile_02_1707398588804.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | perfect aesthetic and formal continuity | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 15,
+        "slide": 3,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "perfect aesthetic and formal continuity",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g15-04__04_al_showroom_2023_12_19_my_street_carrara_su_mobile_03_arredata_1707398600885.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/04_al_showroom_2023_12_19_my_street_carrara_su_mobile_03_arredata_1707398600885.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4d5c98d870e829b655772/uploads/2024/2/8/04_al_showroom_2023_12_19_my_street_carrara_su_mobile_03_arredata_1707398600885.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | perfect aesthetic and formal continuity | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 15,
+        "slide": 4,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "perfect aesthetic and formal continuity",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      },
+      {
+        "file": "images/street-g15-05__05_al_showroom_2023_12_19_my_street_carrara_su_mobile_03_cassetto_aperto_1707398613683.jpg",
+        "url": "https://www.antoniolupi.it/uploads/2024/2/8/05_al_showroom_2023_12_19_my_street_carrara_su_mobile_03_cassetto_aperto_1707398613683.jpg",
+        "printedUrl": "https://www.antoniolupi.it/resources/fullhd/65c4d5d68d870e0350655775/uploads/2024/2/8/05_al_showroom_2023_12_19_my_street_carrara_su_mobile_03_cassetto_aperto_1707398613683.jpg",
+        "pageUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "kind": null,
+        "caption": "STREET | perfect aesthetic and formal continuity | BIANCO CARRARA MARBLE",
+        "width": null,
+        "height": null,
+        "gallery": 15,
+        "slide": 5,
+        "captionParts": {
+          "line": "STREET",
+          "heading": "perfect aesthetic and formal continuity",
+          "material": "BIANCO CARRARA MARBLE"
+        }
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/street_st_web_1764249905846.pdf",
+        "url": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf",
+        "title": "Technical Data Sheets / STREET",
+        "kind": "technical",
+        "pages": 46,
+        "textFile": "raw/street_st_web_1764249905846.pdf.md (parser output, git-ignored)",
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "pagesRead": 40
+      },
+      {
+        "file": null,
+        "url": "https://www.antoniolupi.it/uploads/2024/2/5/al_street_1707125058065.zip",
+        "title": "2D Models / STREET",
+        "kind": "cad-2d",
+        "pages": null,
+        "textFile": null,
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "note": "a ZIP of 2D drawings: not an image or a PDF, so not on the download list"
+      },
+      {
+        "file": "documents/street_sp_web_1759918287580.pdf",
+        "url": "https://www.antoniolupi.it/uploads/2025/10/8/street_sp_web_1759918287580.pdf",
+        "title": "Product Sheets / STREET",
+        "kind": "product-details",
+        "pages": null,
+        "textFile": null,
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street"
+      },
+      {
+        "file": "documents/street_consolle_m_web_1781619316295.pdf",
+        "url": "https://www.antoniolupi.it/uploads/2026/6/16/street_consolle_m_web_1781619316295.pdf",
+        "title": "Manuals / STREET",
+        "kind": "assembly-instructions",
+        "pages": null,
+        "textFile": null,
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street"
+      },
+      {
+        "file": "documents/bestreet_m_web_1773127506119.pdf",
+        "url": "https://www.antoniolupi.it/uploads/2026/3/10/bestreet_m_web_1773127506119.pdf",
+        "title": "Manuals / BESTREET",
+        "kind": "assembly-instructions",
+        "pages": null,
+        "textFile": null,
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street"
+      },
+      {
+        "file": null,
+        "url": "https://www.antoniolupi.it/en/download/5e6f469f66d10a004db40cee",
+        "title": "DOWNLOAD CATALOGUE",
+        "kind": "catalogue",
+        "pages": null,
+        "textFile": null,
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "note": "a link in the product text to the site's download page for a catalogue; the page was not read (credits), so the file is not known"
+      }
+    ],
+    "collectionKind": "A modular system, «bath or living». The page leads with material photography: marbles and Moodlight, in rooms, captioned by version (STREET, H. 50, H. 65, H. 90, LIVING). Its technical sheet defines it as configurations of article codes: a console in depth 40 or 47 with one or two sink modules, the sink off-centre, centred, with canal or double, in a niche or with closed sides, and a left version. A visitor would choose the console and depth, the sink module and position, the fitting, and the material (marble from the maker's samples, or Moodlight)."
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-11-21 with Firecrawl (basic proxy, maxAge 0): robots.txt; the owner's collection page, twice (it renders only its title and breadcrumb, also after 8 s of waiting); llms.txt and the feed it names, /llm/products.json (redirected to the site's not-found page); a site-restricted search (raw/search_street_2026-11-21.md); the product page «Street»; and the technical data sheet with the PDF parser (its first 40 of 46 pages).",
+    "Photographs are printed at /resources/fullhd/<id>/uploads/<path>, resized copies under a path robots.txt closes to every AI agent it names (Claude's included). Nothing under /resources/ was opened. The download list gives the /uploads/<path> originals: the product page's og:image proves this for the opening photograph, and the downloads are served from /uploads/ too. That the other originals exist at those addresses is an inference from the same pattern; fetch.py will report a 404 if not.",
+    "Each gallery slide prints three lines: the product line (STREET, STREET H. 50, STREET H. 65, STREET H. 90, STREET LIVING, STREET + PANTA REI, «Street», and once «MARBLE»), a heading, and a material. The materials are those photographed, not an option list. They are written as printed, in mixed languages and word orders («MARMO BOTTICINO» and «Rosso Levanto Marble»; «VERDE ALPI MARBLE» and «MARMO VERDE ALPI»; «BIANCO CARRARA MARBLE» and «MARBLE BIANCO CARRARA»). Gallery 1, slide 1 prints its heading in Italian («immagine assoluta») where the others print «absolute image».",
+    "The heights «H. 50», «H. 65» and «H. 90» are printed only in caption lines: what they measure and in which unit is not printed. «STREET + PANTA REI» shows another product (Panta Rei), not collected.",
+    "Technical sheet: every page read is one configuration (collection.configurations): a console (STREET140, STREET147, STREET240, STREET247, STREET347, STREET447, STREET2040 or STREET2047, depth «prof. 40» or «prof. 47») with one or two sink modules (STREET4045/STREET4054, STREET4072, STREET4745/STREET4754, STREET4772, STREET24745/STREET24754, STREET24772). Its position labels read off-centre, centred, «CON CANALE» / «WITH CANAL», «LAVABO DOPPIO» / «DOUBLE SINK», «IN NICCHIA» / «WITHIN WALLS», «CON FIANCHI DI CHIUSURA» / «WITH CLOSED SIDES», and «Versione sinistra» / «Left version». Material is «Marble as per our samples or Moodlight», overflow NO, and the automatic invisible overflow is valid only for Moodlight. The drawings' numbers have no unit in the text layer; the strings «L min 108 - max 234», «Min 27 - Max 153/162» and so on are copied as printed. The parser garbled some labels («�ITH CANAL»); they are kept as read. What the codes mean (the console code's widths, the sink codes' 45/54/72) is not printed in words. Pages 41 to 46 were not read (credits).",
+    "Products: none is written. The maker prints the system as configurations of article codes, not as named products; the Records track decides whether a configuration, an article or the whole system is a product.",
+    "No finish list, colour codes, prices or lead times are printed. The marble names are those of the captions (collection.captionMaterials, counted per photograph); the sheet's material line is «Marmo come da nostro campionario o Moodlight».",
+    "Not read (credits): the PDFs «Product Sheets / STREET», «Manuals / STREET» (street_consolle_m_web) and «Manuals / BESTREET», the catalogue download page linked from the text, the Italian product page, and the technical sheet's pages 41 to 46. The «2D Models / STREET» ZIP is not an image or a PDF.",
+    "The product page also lists «Inside category Sinks» products (024, AMDL CIRCLE, ASTRO and AURA, Ago): not collected.",
+    "The footer states «The contents of the site are the exclusive property of antoniolupi design spa»: every picture stays review material.",
+    "No login or form was used. No prices recorded."
+  ]
+}
