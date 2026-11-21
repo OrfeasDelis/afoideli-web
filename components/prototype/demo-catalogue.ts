@@ -7,7 +7,7 @@
 //
 // Removing the demo is one change: delete this module, demo-addresses.ts, demo-collection-view.ts, demo-product-view.ts,
 // cards.ts, shown-links.ts and BrandViews.tsx's BrandView, and the calls of this module's functions in the files that import
-// it (catalogue-records.ts, categories.ts, page-titles.ts, brand-pages.ts, collection-pages.ts, product-pages.ts, Shell.tsx,
+// it (catalogue-records.ts, categories.ts, brand-pages.ts, collection-pages.ts, product-pages.ts, Shell.tsx,
 // app/[locale]/(site)/brands/[brand]/page.tsx); each call adds the demo to what the records give, so the records alone are
 // left. Or, before that, make demoShown() answer false.
 import { createElement, type ReactElement } from "react";
