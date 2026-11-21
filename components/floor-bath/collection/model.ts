@@ -60,14 +60,14 @@ export interface Family {
   readonly headSplit: 761 | 1051;
 }
 
-const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses", opens: true, pictureless: "cells", headSplit: 1051 };
+const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses", opens: true, pictureless: "lines", headSplit: 1051 };
 
 /** The families that differ from the default, by the record's category. */
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // Round 15: tiles take their own layout, after the reference collection page the user chose (components/floor-bath/collection/tile).
   tiles: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples" },
   // Round 15: taps take their own layout, after the reference collection page the user chose (components/floor-bath/collection/fittings).
-  taps: { ...DEFAULT_FAMILY, layout: "fittings", pictureless: "lines" },
+  taps: { ...DEFAULT_FAMILY, layout: "fittings" },
   // Round 17: sanitary ware takes the fittings layout (the audit's direction: the head with the designer and the finishes,
   // the products in cells with their finishes), its products grouped by the piece each is.
   sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces", pictureless: "lines", headSplit: 761 },

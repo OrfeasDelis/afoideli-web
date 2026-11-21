@@ -296,6 +296,14 @@ describe("radiators", () => {
     expect(products(container).querySelector(".ad-media--empty")).toBeNull();
   });
 
+  it("list a tile record's product without a picture by name under the cards, never as an empty frame (round 17, wave 4: Pierre Vive's skirting)", () => {
+    const tile = collection({ category: "tiles", products: { items: [card("t1"), card("t2", { name: "Skirting test", type: "Σοβατεπί", image: null }), card("t3")], total: 3 } });
+    const { container } = render(tile);
+    expect([...products(container).querySelectorAll(".fb-collection-grid .ad-card__name a")].map((link) => link.textContent)).toEqual(["Product t1", "Product t3"]);
+    expect(products(container).querySelector(".fb-collection-grid + .fb-lines .fb-line h3 a")).toHaveTextContent("Skirting test");
+    expect(products(container).querySelector(".ad-media--empty")).toBeNull();
+  });
+
   it("leave a tile record's products as cards", () => {
     const tile = collection({ category: "tiles", products: { items: [card("t1")], total: 1 } });
     const { container } = render(tile);

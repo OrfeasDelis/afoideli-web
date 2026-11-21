@@ -154,3 +154,13 @@ test("Itaca's eighteen cards read as one set: every render contained on the card
   await expect(page.locator("#products .fb-fit-cell")).toHaveCount(18);
   await expect(page.locator("#products .fb-fit-cell .ad-media:not(.ad-media--contain)")).toHaveCount(0);
 });
+
+test("a tile collection's product without a picture is a line of its name under the cards, never an empty frame", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/kronos-pierre-vive");
+  await loadAllPictures(page);
+  const products = page.locator("#products");
+  await expect(products.locator(".ad-media--empty")).toHaveCount(0);
+  await expect(products.locator(".fb-collection-grid + .fb-lines .fb-line")).toHaveCount(1);
+  await expect(products.locator(".fb-collection-grid .ad-card:not(:has(img))")).toHaveCount(0);
+});

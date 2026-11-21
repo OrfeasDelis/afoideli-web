@@ -12,6 +12,7 @@ import { countLabel } from "@/components/prototype/count-label";
 import { compositionCaption, doorLine, photoWidth } from "@/components/prototype/poetica-editorial";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";
+import { byPicture, ProductLines } from "./shared/ProductLines";
 import { productUnits, type Family } from "./model";
 
 /** Where a composition's photograph is held in its frame: the room's working height. */
@@ -45,23 +46,29 @@ export function ProductsSection({ view, family }: { readonly view: CollectionVie
       </CollectionSection>
     );
   }
+  // Round 17, wave 4: a product without a picture is a line of its name under the cards, never an empty frame
+  // (Pierre Vive's skirting), in the families that list such products by name (Family.pictureless).
+  const { pictured, unpictured } = family.pictureless === "lines" ? byPicture(view.products.items) : { pictured: view.products.items, unpictured: [] };
   return (
     <CollectionSection id="products" kicker={kicker} title={units.title}>
-      <div className="fb-collection-grid">
-        {view.products.items.map((card) => (
-          <ModelCard
-            key={card.id}
-            id={card.id}
-            brand={card.brand.name}
-            name={card.name}
-            href={card.href}
-            type={card.type}
-            facts={card.facts ?? []}
-            image={card.image}
-            imageMode={card.imageMode}
-          />
-        ))}
-      </div>
+      {pictured.length === 0 ? null : (
+        <div className="fb-collection-grid">
+          {pictured.map((card) => (
+            <ModelCard
+              key={card.id}
+              id={card.id}
+              brand={card.brand.name}
+              name={card.name}
+              href={card.href}
+              type={card.type}
+              facts={card.facts ?? []}
+              image={card.image}
+              imageMode={card.imageMode}
+            />
+          ))}
+        </div>
+      )}
+      {unpictured.length === 0 ? null : <ProductLines items={unpictured} headingLevel={3} brandStated />}
     </CollectionSection>
   );
 }

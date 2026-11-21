@@ -30,7 +30,7 @@ describe("familyOf", () => {
     expect(familyOf("kitchens")).toMatchObject({ options: "door-types", products: "compositions", prefers: "showroom", sentences: false });
     // Round 15: taps keep the default's words and take the fittings layout; round 17, wave 3: a product without a photograph
     // is a line of its name under its group's cells.
-    expect(familyOf("taps")).toEqual({ ...familyOf(null), layout: "fittings", pictureless: "lines" });
+    expect(familyOf("taps")).toEqual({ ...familyOf(null), layout: "fittings" });
     expect(familyOf("radiators")).toMatchObject({ options: "finishes", products: "cards", prefers: "info", sentences: true });
   });
 });
