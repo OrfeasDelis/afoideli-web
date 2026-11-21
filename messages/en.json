@@ -379,6 +379,10 @@
       "configurations": {
         "one": "configuration",
         "other": "configurations"
+      },
+      "codes": {
+        "one": "code",
+        "other": "codes"
       }
     },
     "spaces": {
@@ -580,7 +584,8 @@
       "materialsText": "The {name} catalogue includes these door types: {types}. Finishes and dimensions are set together with the showroom's designers.",
       "notInSurface": "Not in {surface}",
       "configurations": "Configurations",
-      "configurationsIncomplete": "The table is not complete."
+      "configurationsIncomplete": "The table is not complete.",
+      "codes": "Codes"
     },
     "demo": {
       "sizes": "Sizes",

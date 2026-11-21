@@ -379,6 +379,10 @@
       "configurations": {
         "one": "διαμόρφωση",
         "other": "διαμορφώσεις"
+      },
+      "codes": {
+        "one": "κωδικός",
+        "other": "κωδικοί"
       }
     },
     "spaces": {
@@ -580,7 +584,8 @@
       "materialsText": "Ο κατάλογος της {name} περιλαμβάνει τους εξής τύπους πόρτας: {types}. Τα φινιρίσματα και οι διαστάσεις ορίζονται μαζί με τους σχεδιαστές του showroom.",
       "notInSurface": "Όχι σε {surface}",
       "configurations": "Διαμορφώσεις",
-      "configurationsIncomplete": "Ο πίνακας δεν είναι πλήρης."
+      "configurationsIncomplete": "Ο πίνακας δεν είναι πλήρης.",
+      "codes": "Κωδικοί"
     },
     "demo": {
       "sizes": "Μεγέθη",
