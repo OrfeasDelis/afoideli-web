@@ -17,6 +17,8 @@ export interface WindowLimit {
 export interface WindowLimiter {
   /** Counts a hit for `key`: 0 when it is within the limit, else the milliseconds left in its window. */
   hit(key: string): number;
+  /** What a hit for `key` would answer now, without counting it or keeping the key. */
+  peek(key: string): number;
 }
 
 export interface LockoutPolicy {
@@ -110,12 +112,17 @@ export function createWindowLimiter(limit: WindowLimit, options: { readonly now?
   const now = options.now ?? Date.now;
   const maxKeys = options.maxKeys ?? DEFAULT_MAX_KEYS;
   const windows = new Map<string, Window>();
+  const wait = (window: Window, time: number): number => (window.count <= limit.limit ? 0 : window.start + limit.windowMs - time);
   return {
     hit(key) {
       const time = now();
       const window = counted(windows.get(key), time, limit.windowMs);
       touch(windows, key, window, maxKeys);
-      return window.count <= limit.limit ? 0 : window.start + limit.windowMs - time;
+      return wait(window, time);
+    },
+    peek(key) {
+      const time = now();
+      return wait(counted(windows.get(key), time, limit.windowMs), time);
     },
   };
 }

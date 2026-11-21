@@ -454,7 +454,7 @@ describe("an enquiry that is refused", () => {
     expect(next.outcome).toBe("sent");
   });
 
-  it("refuses more requests from one network than its limit, however many addresses it takes there (finding 3)", async () => {
+  it("refuses a network's messages past its limit, however many addresses it takes there (finding 3)", async () => {
     const run = setup();
     const limit = ENQUIRY_LIMITS.network[0]?.limit ?? 0;
     const outcomes: string[] = [];
@@ -472,6 +472,55 @@ describe("an enquiry that is refused", () => {
       v6.push((await handleEnquiry(form({ ...VALID, token }), { ...FACTS, address: `2001:db8:aa:${(count + 1).toString(16)}::1` }, run.deps)).outcome);
     }
     expect(v6.at(-1)).toBe("limited");
+  });
+
+  it("counts in a network only the messages handed to the mail server: refused requests from one address leave its neighbours free (follow-up 4)", async () => {
+    const run = setup();
+    for (let count = 0; count < 30; count += 1) await handleEnquiry(form({ ...VALID, consent: "" }), { address: "203.0.113.50" }, run.deps);
+    for (let count = 0; count < 10; count += 1) await handleEnquiry(form({ ...VALID, lang: "xx" }), { address: "203.0.113.60" }, run.deps);
+    expect((await handleEnquiry(form(VALID), { address: "203.0.113.51" }, run.deps)).outcome).toBe("sent");
+  });
+
+  it("sends no more than the network's limit of parallel messages, each with a token of its own (follow-up 4)", async () => {
+    const run = setup();
+    const limit = ENQUIRY_LIMITS.network[0]?.limit ?? 0;
+    const results = await Promise.all(
+      Array.from({ length: limit + 5 }, (_, count) => handleEnquiry(form({ ...VALID, token: issueFormToken(NOW - 60_000 - count, KEY) }), { address: `198.51.100.${count + 1}` }, run.deps)),
+    );
+    expect(results.filter((result) => result.outcome === "sent")).toHaveLength(limit);
+    expect(results.filter((result) => result.outcome === "limited")).toHaveLength(5);
+    expect(run.sent).toHaveLength(limit);
+  });
+
+  it("sends one message for one token sent in parallel from many networks (finding 3, after follow-up 4)", async () => {
+    const run = setup();
+    const results = await Promise.all(Array.from({ length: 20 }, (_, count) => handleEnquiry(form(VALID), { address: `198.51.${count + 1}.9` }, run.deps)));
+    expect(results.filter((result) => result.outcome === "sent")).toHaveLength(1);
+    expect(results.filter((result) => result.outcome === "expired")).toHaveLength(19);
+    expect(run.sent).toHaveLength(1);
+  });
+
+  it("spends no token on a message the site or the network has no room for: the same form sends once there is room (follow-up 4)", async () => {
+    let time = NOW;
+    const run = setup({ now: () => time, limits: createEnquiryLimits({ now: () => time }) });
+    const later = (): void => {
+      time += 60 * 60 * 1000;
+    };
+    for (let count = 0; count < (ENQUIRY_LIMITS.site[0]?.limit ?? 0); count += 1) {
+      await handleEnquiry(form({ ...VALID, token: issueFormToken(NOW - 60_000 - count, KEY) }), { address: `198.51.${count + 1}.1` }, run.deps);
+    }
+    const waiting = issueFormToken(NOW - 90_000, KEY);
+    expect((await handleEnquiry(form({ ...VALID, token: waiting }), { address: "192.0.2.200" }, run.deps)).outcome).toBe("busy");
+    later();
+    expect((await handleEnquiry(form({ ...VALID, token: waiting }), { address: "192.0.2.200" }, run.deps)).outcome).toBe("sent");
+    // The network's limit, at the door: the next hour, the same token sends.
+    for (let count = 0; count < (ENQUIRY_LIMITS.network[0]?.limit ?? 0); count += 1) {
+      await handleEnquiry(form({ ...VALID, token: issueFormToken(NOW - 100_000 - count, KEY) }), { address: `203.0.113.${count + 1}` }, run.deps);
+    }
+    const held = issueFormToken(NOW - 120_000, KEY);
+    expect((await handleEnquiry(form({ ...VALID, token: held }), { address: "203.0.113.200" }, run.deps)).outcome).toBe("limited");
+    later();
+    expect((await handleEnquiry(form({ ...VALID, token: held }), { address: "203.0.113.200" }, run.deps)).outcome).toBe("sent");
   });
 
   it("refuses more requests from one address than its limit, whether they were valid or not", async () => {

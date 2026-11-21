@@ -1,6 +1,7 @@
 // What happens to an enquiry, from the form's data to the owner's inbox (D-04): nothing is kept, and the visitor is told
 // the truth. In order:
-//   1. the client address's limits (every request counts, refused or not);
+//   1. the client address's limits (every request counts, refused or not), and whether its network has room for another
+//      message (looked at, not counted: lib/mail/limits.ts);
 //   2. the data read with the form's rules (lib/mail/request.ts): a request the form does not make is refused whole;
 //   3. the honeypot, which only a script fills in, and the token that dates the form (lib/mail/form-token.ts);
 //   4. the fields: a broken rule goes back to the form, which says how to fix it;
@@ -10,7 +11,9 @@
 //      notice that says so. The page is the form's own field, which the server writes in the form's markup, so a form
 //      sent without scripts and without a Referer names it too (follow-up 1 of the re-check); no header names it;
 //   6. with no mail settings (this machine, the review copy), nothing is sent, and the form says so;
-//   7. the site's limit on messages sent;
+//   7. the network's and the site's limits on messages sent, then the token, which sends one message: a message is
+//      counted in those windows only once it passes every check, and a window with no room spends no token (follow-up 4
+//      of the re-check); from the first look to the count nothing waits, so parallel requests cannot pass together;
 //   8. one email to the addresses of the settings, never to an address from the request, with the visitor's address as
 //      Reply-To and nowhere else in a header; "sent" only once the mail server has accepted it.
 // The only line this writes to a log is a send's failure, by its stage and code: never a name, an address or a word of
@@ -138,9 +141,14 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
   const items = await attachedItems(request.items, page, site.resolve);
   if (items === null) return { outcome: "unknownItem", values };
   if (deps.mail === null) return { outcome: "unconfigured", values };
+  // The network's and the site's windows count what costs the owner something: a message about to be handed to the mail
+  // server (follow-up 4). One with no room is refused before its token is taken, so the same form sends later.
+  const full = deps.limits.full(facts.address);
+  if (full === "network") return { outcome: "limited", values };
+  if (full === "site") return { outcome: "busy", values, token: issueFormToken(now, deps.tokenKey) };
   // One message per token (finding 3): a token that already sent one is answered as an old form is.
   if (!deps.spent.take(read.token, now)) return { outcome: "expired", values, token: issueFormToken(now, deps.tokenKey) };
-  if (!deps.limits.toSend()) return { outcome: "busy", values, token: issueFormToken(now, deps.tokenKey) };
+  deps.limits.sending(facts.address);
 
   const text = enquiryText(
     { ...request, items, page: page?.href ?? null },

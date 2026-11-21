@@ -46,6 +46,21 @@ describe("createWindowLimiter", () => {
     expect(() => createWindowLimiter({ limit: 0, windowMs: 1000 })).toThrow(/limit/u);
     expect(() => createWindowLimiter({ limit: 1, windowMs: 0 })).toThrow(/window/u);
   });
+
+  it("says what a hit would answer without counting one, and keeps no key for a look", () => {
+    const time = clock();
+    const limiter = createWindowLimiter({ limit: 2, windowMs: 1000 }, { now: time.now, maxKeys: 2 });
+    expect([limiter.peek("a"), limiter.peek("a"), limiter.peek("a")]).toEqual([0, 0, 0]);
+    expect([limiter.hit("a"), limiter.hit("a")]).toEqual([0, 0]);
+    time.advance(300);
+    expect([limiter.peek("a"), limiter.peek("a")]).toEqual([700, 700]);
+    // Looks at other keys drop no key that was counted.
+    limiter.peek("b");
+    limiter.peek("c");
+    expect(limiter.hit("a")).toBe(700);
+    time.advance(700);
+    expect(limiter.peek("a")).toBe(0);
+  });
 });
 
 const OPTIONS: Omit<FailureGuardOptions, "now"> = {
