@@ -237,6 +237,8 @@ describe("the sections under the sheet", () => {
   it("ends with the enquiry band, with the product attached", () => {
     render(SINGLE);
 
-    expect(screen.getByRole("heading", { name: "Ρωτήστε για το S-200" })).toBeInTheDocument();
+    // A name that is only a code carries its brand (and its collection, where it has one) in the band (finding 2 of the
+    // enquiries' security review, the owner's choice).
+    expect(screen.getByRole("heading", { name: "Ρωτήστε για το Brand Test S-200" })).toBeInTheDocument();
   });
 });
