@@ -312,7 +312,14 @@ export function digestCollection(input: DigestInput): Digest {
   const { site, collected } = ctx;
   checkWithheld(ctx);
   const wide = [site.brandWide?.surfaces, site.brandWide?.sizes, site.withheldLists?.finishes, site.withheldLists?.surfaces, site.withheldLists?.sizes].filter((note): note is string => note !== undefined);
-  const unknown = [...site.unknown, ...wide, ...ctx.site.withheld.map((entry) => entry.note), ...ctx.site.withheldFormats.map((entry) => entry.note), ...copyNote(ctx)];
+  const unknown = [
+    ...site.unknown,
+    ...wide,
+    ...ctx.site.withheld.map((entry) => entry.note),
+    ...ctx.site.withheldFormats.map((entry) => entry.note),
+    ...(site.configurations?.fixes ?? []).map((fix) => fix.note),
+    ...copyNote(ctx),
+  ];
   const designer = collected.collection.designer ?? null;
   const collection: SiteCollection = {
     id: site.slug,
