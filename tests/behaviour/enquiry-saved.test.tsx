@@ -110,6 +110,38 @@ describe("the saved list on Contact", () => {
     expect(attached().parentElement).toHaveTextContent("2 επιλογές της λίστας σας δεν επισυνάφθηκαν");
   });
 
+  it("is one chip for entries that name the same page in the same words, however many the list holds (follow-up 2)", async () => {
+    for (let index = 0; index < 50; index += 1) savedList.add({ ...KORE, id: `kore-copy-${index}` });
+    savedList.add(ZOX);
+    await renderPage(contactForm([]));
+
+    expect(chips()).toEqual(["Kronos Kore", "Zucchetti ZOX5515"]);
+    expect(carried()).toEqual([
+      { kind: "saved", href: "/collections/kronos-kore" },
+      { kind: "saved", href: "/products/zucchetti-zox5515" },
+    ]);
+    expect(attached().parentElement).not.toHaveTextContent("δεν επισυνάφθηκ");
+  });
+
+  it("keeps every copy out of the request once its chip is removed, and a new copy too", async () => {
+    savedList.add({ ...KORE, id: "kore-a" });
+    savedList.add({ ...KORE, id: "kore-b" });
+    await renderPage(contactForm([]));
+    const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
+    await user.click(within(attached()).getByRole("button", { name: MESSAGES.el.tpl.enquiryForm.removeItem.replace("{item}", "Kronos Kore") }));
+
+    expect(chips()).toEqual([]);
+    act(() => savedList.add({ ...KORE, id: "kore-c" }));
+    expect(chips()).toEqual([]);
+  });
+
+  it("keeps two selections of one page apart, as the visitor saved them", async () => {
+    savedList.add({ ...KORE, id: "kore-pietra", kind: "selection", sel: "Pietra · Matt" });
+    savedList.add({ ...KORE, id: "kore-bianco", kind: "selection", sel: "Bianco · Matt" });
+    await renderPage(contactForm([]));
+    expect(chips()).toEqual(["Kronos Kore · Pietra · Matt", "Kronos Kore · Bianco · Matt"]);
+  });
+
   it("is not attached on a page whose form does not ask for it", async () => {
     savedList.add(ZOX);
     await renderPage(<EnquiryForm {...enquiryFormProps([{ lang: "el", type: "info", context: ["Kore"] }])} live={{ action: async () => ({ outcome: "sent" }), token: "t", sending: true, lang: "el" }} />);
@@ -128,7 +160,12 @@ describe("a saved item as the request attaches it", () => {
     expect(savedContextItem({ ...ZOX, name: "ZOX\u2028" })).toBeNull();
     expect(savedContextItem({ ...ZOX, href: "/a b" })).toBeNull();
     expect(savedContextItem({ ...ZOX, href: "/contact" })).toBeNull();
-    expect(savedContextItem(ZOX)).toEqual({ id: "saved:zucchetti-zox5515", label: "Zucchetti ZOX5515", kind: "saved", href: "/products/zucchetti-zox5515" });
+    expect(savedContextItem(ZOX)).toEqual({ id: "saved:/products/zucchetti-zox5515 Zucchetti ZOX5515", label: "Zucchetti ZOX5515", kind: "saved", href: "/products/zucchetti-zox5515" });
+  });
+
+  it("is the same chip for any entry that names the same page in the same words (follow-up 2)", () => {
+    expect(savedContextItem({ ...ZOX, id: "another-id" })?.id).toBe(savedContextItem(ZOX)?.id);
+    expect(savedContextItem({ ...ZOX, sel: "Chrome" })?.id).not.toBe(savedContextItem(ZOX)?.id);
   });
 });
 

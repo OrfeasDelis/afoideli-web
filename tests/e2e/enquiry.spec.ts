@@ -291,6 +291,29 @@ test("the saved list reaches the request: Contact attaches each saved item, and 
   await page.context().close();
 });
 
+for (const [lang, words, contact, href] of [
+  ["el", EL, "/contact", "/collections/kronos-kore"],
+  ["en", EN, "/en/contact", "/en/collections/kronos-kore"],
+] as const) {
+  test(`fifty copies of one item in the saved list are one chip, and one line in the email (${lang}, follow-up 2)`, async ({ browser }) => {
+    const page = await visitor(browser);
+    // The visitor's own storage: fifty entries under ids of their own, each the same page in the same words.
+    const copies = Array.from({ length: 50 }, (_, index) => ({ id: `kore-copy-${index}`, kind: "collection", name: "Kore", brand: "Kronos", href }));
+    await page.addInitScript((list) => window.localStorage.setItem("afoideli:saved-list:v1", JSON.stringify(list)), copies);
+    await open(page, contact);
+    const chip = page.locator("#enquiry .ad-chiprow").getByRole("button");
+    await expect(chip).toHaveCount(1);
+    await expect(chip).toContainText("Kronos Kore");
+    await fill(page, words, { name: "Copies Visitor", email: "copies@example.com", message: "Copies" });
+    const before = mail.received.length;
+    await page.locator("#enquiry form").getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
+    await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "", ANSWER);
+    expect(mail.received).toHaveLength(before + 1);
+    expect(lastMail().body).toContain(`Από τη λίστα επιλογών:\r\n- Kronos Kore (http://localhost:${PORT}${href})\r\nShowroom:`);
+    await page.context().close();
+  });
+}
+
 test("a record's band is compact: closed, it is what the request is about and the four types; the head's link lands on it open (A-06)", async ({ browser }) => {
   const page = await visitor(browser);
   await page.setViewportSize({ width: 1440, height: 900 });

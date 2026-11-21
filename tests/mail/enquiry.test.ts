@@ -27,15 +27,18 @@ const MAIL: MailEnv = {
   ENQUIRY_TO: ["owner@afoideli.test", "kolonaki@afoideli.test"],
 };
 
-/** The site's pages as content would name them (components/prototype/enquiry-pages.ts does it for the site). */
+/**
+ * The site's pages as content would name them (components/prototype/enquiry-pages.ts does it for the site): the address
+ * the site builds, what the page is in either language (its Greek address), and the record's words.
+ */
 const PAGES: ReadonlyMap<string, SitePage> = new Map([
-  ["/collections/kronos-kore", { href: "/collections/kronos-kore", label: "Kronos Kore" }],
-  ["/en/collections/kronos-kore", { href: "/en/collections/kronos-kore", label: "Kronos Kore" }],
-  ["/products/zucchetti-zox5515", { href: "/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
-  ["/en/products/zucchetti-zox5515", { href: "/en/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
-  ["/collections/kronos-kore?f=pietra", { href: "/collections/kronos-kore?f=pietra&s=60x120", label: "Kore · Pietra · Matt · 60×120 cm" }],
-  ["/contact", { href: "/contact", label: null }],
-  ["/en/contact", { href: "/en/contact", label: null }],
+  ["/collections/kronos-kore", { href: "/collections/kronos-kore", key: "/collections/kronos-kore", label: "Kronos Kore" }],
+  ["/en/collections/kronos-kore", { href: "/en/collections/kronos-kore", key: "/collections/kronos-kore", label: "Kronos Kore" }],
+  ["/products/zucchetti-zox5515", { href: "/products/zucchetti-zox5515", key: "/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
+  ["/en/products/zucchetti-zox5515", { href: "/en/products/zucchetti-zox5515", key: "/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
+  ["/collections/kronos-kore?f=pietra", { href: "/collections/kronos-kore?f=pietra&s=60x120", key: "/collections/kronos-kore?f=pietra&s=60x120", label: "Kore · Pietra · Matt · 60×120 cm" }],
+  ["/contact", { href: "/contact", key: "/contact", label: null }],
+  ["/en/contact", { href: "/en/contact", key: "/contact", label: null }],
 ]);
 
 const SITE: EnquirySite = {
@@ -247,7 +250,8 @@ describe("an enquiry the form sends", () => {
   });
 
   it("writes the address the site builds for the page the field names, and the record's words, never the field's own text", async () => {
-    const run = setup({ site: async () => ({ ...SITE, resolve: async (path) => (path === "/en/brands/effe" ? { href: "/en/brands/effe-built-by-the-site", label: "Effe" } : null) }) });
+    const built = { href: "/en/brands/effe-built-by-the-site", key: "/brands/effe", label: "Effe" };
+    const run = setup({ site: async () => ({ ...SITE, resolve: async (path) => (path === "/en/brands/effe" ? built : null) }) });
     const result = await handleEnquiry(form({ ...VALID, page: "/en/brands/effe", item: [PAGE_ITEM] }), FACTS, run.deps);
     expect(result.outcome).toBe("sent");
     expect(bodyOf(run.sent[0]?.message ?? "")).toContain("Σχετικά με: Effe\r\nΣελίδα: https://www.afoideli.test/en/brands/effe-built-by-the-site\r\n");
@@ -332,6 +336,45 @@ describe("attached items and the page, named from the site's content only (findi
     const run = setup();
     const result = await handleEnquiry(form(VALID), FACTS, run.deps);
     expect(result.sent?.items).toEqual(["Kronos Kore", "Kore · Pietra · Matt · 60×120 cm", "Zucchetti ZOX5515"]);
+  });
+});
+
+describe("each attached item, listed once (follow-up 2 of the security re-check)", () => {
+  const KORE = JSON.stringify({ kind: "saved", href: "/collections/kronos-kore" });
+  const FROM_CONTACT = { ...VALID, page: "/contact" };
+
+  it("writes fifty copies of one item as one line, and the confirmation names it once", async () => {
+    const run = setup();
+    const result = await handleEnquiry(form({ ...FROM_CONTACT, item: Array.from({ length: 50 }, () => KORE) }), FACTS, run.deps);
+    expect(result.outcome).toBe("sent");
+    expect(result.sent?.items).toEqual(["Kronos Kore"]);
+    expect(bodyOf(run.sent[0]?.message ?? "")).toContain("Από τη λίστα επιλογών:\r\n- Kronos Kore (https://www.afoideli.test/collections/kronos-kore)\r\nShowroom:");
+  });
+
+  it("names a record once whichever language's page names it, the first address it was attached with", async () => {
+    const run = setup();
+    const both = [KORE, JSON.stringify({ kind: "saved", href: "/en/collections/kronos-kore" }), JSON.stringify({ kind: "saved", href: "/en/products/zucchetti-zox5515" }), JSON.stringify({ kind: "saved", href: "/products/zucchetti-zox5515" })];
+    expect((await handleEnquiry(form({ ...FROM_CONTACT, item: both }), FACTS, run.deps)).sent?.items).toEqual(["Kronos Kore", "Zucchetti ZOX5515"]);
+    expect(bodyOf(run.sent[0]?.message ?? "")).toContain(
+      "Από τη λίστα επιλογών:\r\n- Kronos Kore (https://www.afoideli.test/collections/kronos-kore)\r\n- Zucchetti ZOX5515 (https://www.afoideli.test/en/products/zucchetti-zox5515)\r\nShowroom:",
+    );
+  });
+
+  it("writes no saved copy of the page's own record, which the email names already", async () => {
+    const run = setup();
+    const result = await handleEnquiry(form({ ...VALID, item: [PAGE_ITEM, KORE, JSON.stringify({ kind: "saved", href: "/products/zucchetti-zox5515" })] }), FACTS, run.deps);
+    expect(result.sent?.items).toEqual(["Kronos Kore", "Zucchetti ZOX5515"]);
+    const body = bodyOf(run.sent[0]?.message ?? "");
+    expect(body).toContain("Σχετικά με: Kronos Kore\r\n");
+    expect(body).toContain("Από τη λίστα επιλογών:\r\n- Zucchetti ZOX5515 (https://www.afoideli.test/products/zucchetti-zox5515)\r\nShowroom:");
+  });
+
+  it("still counts every copy against what one request takes, and refuses a request with an item that names no record among copies", async () => {
+    const run = setup();
+    expect(await handleEnquiry(form({ ...FROM_CONTACT, item: Array.from({ length: 51 }, () => KORE) }), FACTS, run.deps)).toEqual({ outcome: "refused" });
+    const unknown = [...Array.from({ length: 49 }, () => KORE), JSON.stringify({ kind: "saved", href: "/collections/no-such-collection" })];
+    expect((await handleEnquiry(form({ ...FROM_CONTACT, item: unknown }), FACTS, run.deps)).outcome).toBe("unknownItem");
+    expect(run.sent).toEqual([]);
   });
 });
 

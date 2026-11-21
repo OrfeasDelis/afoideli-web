@@ -48,17 +48,25 @@ export interface EnquirySite {
 /** A page of the site as content gives it: the address the site builds, and a record's words (null for a page of the site's own). */
 export interface SitePage {
   readonly href: string;
+  /** What the page is, whichever language's address names it: its Greek address. An email lists each page once by it. */
+  readonly key: string;
   readonly label: string | null;
 }
 
-/** Each item as content names it, in the request's order; null as soon as one names no record of the site. */
+/**
+ * Each item as content names it, in the request's order, each page once (follow-up 2 of the security re-check): a copy
+ * of an item, the same record from its other language's page, or a saved copy of the page's own record, is written once,
+ * where it first came, since a copy adds no word and no address the first does not give. Null as soon as one item names
+ * no record of the site; the request's limit on items counts every copy it sent (lib/mail/request.ts).
+ */
 async function attachedItems(items: readonly ItemRef[], page: SitePage | null, resolve: EnquirySite["resolve"]): Promise<readonly AttachedItem[] | null> {
   const found = await Promise.all(items.map(async (item) => (item.kind === "page" || item.href === null ? page : resolve(item.href))));
-  const attached = items.flatMap((item, index) => {
+  const named = items.flatMap((item, index) => {
     const record = found[index];
-    return record === null || record === undefined || record.label === null ? [] : [{ kind: item.kind, label: record.label, href: record.href }];
+    return record === null || record === undefined || record.label === null ? [] : [{ kind: item.kind, label: record.label, href: record.href, key: record.key }];
   });
-  return attached.length === items.length ? attached : null;
+  if (named.length !== items.length) return null;
+  return named.filter((item, index) => named.findIndex((other) => other.key === item.key) === index).map(({ kind, label, href }) => ({ kind, label, href }));
 }
 
 export interface EnquiryDeps {

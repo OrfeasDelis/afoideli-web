@@ -6,7 +6,9 @@
 //   - a configurator's selection, the page of the collection it stands on with its query (Itaca, Octo X): the selection is
 //     read again from the configurator's own data, as the page reads it, and named as its summary names it;
 //   - a page the site serves without a record (Home, the indexes, Contact), with no words.
-// Anything else names nothing: the action then refuses the request (lib/mail/enquiry.ts). Loaded by the action only.
+// Anything else names nothing: the action then refuses the request (lib/mail/enquiry.ts). Each page also says what it is
+// whatever its language, by its Greek address, so the email lists a page once (follow-up 2 of the security re-check).
+// Loaded by the action only.
 import { getBrand, getCollection, getProduct, getShowroom } from "@/lib/content";
 import { LOCALES, SERVED_PAGE_KEYS, type Locale, type RoutedType } from "@/lib/content/constants";
 import { pagePath, pathFor } from "@/lib/content/routes";
@@ -63,8 +65,9 @@ function selection(slug: string, query: string, locale: Locale): SitePage | null
   const keys = [...params.keys()];
   if (keys.some((key) => !configurator.keys.includes(key)) || new Set(keys).size !== keys.length) return null;
   try {
-    const summary = configurator.summary(Object.fromEntries(params), greekText(), pathFor("collection", slug, locale));
-    return summary.save.href === undefined ? null : { href: summary.save.href, label: summary.enquiry.label };
+    const at = (lang: Locale): SummaryView => configurator.summary(Object.fromEntries(params), greekText(), pathFor("collection", slug, lang));
+    const summary = at(locale);
+    return { href: summary.save.href, key: locale === "el" ? summary.save.href : at("el").save.href, label: summary.enquiry.label };
   } catch {
     return null;
   }
@@ -72,8 +75,8 @@ function selection(slug: string, query: string, locale: Locale): SitePage | null
 
 /** A page of the site that has no record of its own (Home, the indexes, Contact), in either language. */
 function servedPage(path: string): SitePage | null {
-  const found = LOCALES.some((locale) => SERVED_PAGE_KEYS.some((key) => pagePath(key, locale) === path));
-  return found ? { href: path, label: null } : null;
+  const found = SERVED_PAGE_KEYS.find((key) => LOCALES.some((locale) => pagePath(key, locale) === path));
+  return found === undefined ? null : { href: path, key: pagePath(found, "el"), label: null };
 }
 
 /** The page a path names, as content serves it, with its record's words; null when it names nothing the site serves. */
@@ -88,5 +91,5 @@ export async function sitePage(path: string): Promise<SitePage | null> {
   const words = await recordWords(type, slug);
   if (words === null) return null;
   if (query !== undefined) return type === "collection" ? selection(slug, query, locale) : null;
-  return { href: pathFor(type, slug, locale), label: words };
+  return { href: pathFor(type, slug, locale), key: pathFor(type, slug, "el"), label: words };
 }
