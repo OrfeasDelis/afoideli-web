@@ -26,16 +26,16 @@
     "card": {
       "file": "images/collage-opening__1607350168917_home_page.jpg",
       "alt": {
-        "el": "Καθρέπτης Collage της Antonio Lupi",
-        "en": "An Antonio Lupi Collage mirror"
+        "el": "Δύο καθρέπτες Collage με τυπωμένα κολάζ από κλασικά κεφάλια, σε σκούρο τοίχο",
+        "en": "Two Collage mirrors with printed collages of classical heads, on a dark wall"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/collage-opening__1607350168917_home_page.jpg",
       "alt": {
-        "el": "Καθρέπτης Collage της Antonio Lupi σε χώρο",
-        "en": "An Antonio Lupi Collage mirror in a room"
+        "el": "Δύο καθρέπτες Collage με τυπωμένα κολάζ από κλασικά κεφάλια σε σκούρο τοίχο, πάνω από δύο επιδαπέδιους νιπτήρες με νευρώσεις",
+        "en": "Two Collage mirrors with printed collages of classical heads on a dark wall, above two ribbed freestanding washbasins"
       },
       "caption": "none"
     }
@@ -55,8 +55,8 @@
       "en": "Antonio Lupi, Collage page: the codes as the photographs' captions print them; Collage technical data sheet: the two builds"
     },
     "note": {
-      "el": "Οι φωτογραφίες των κωδικών δεν είναι ακόμη στο αρχείο: ο ιστότοπος της Antonio Lupi κλείνει τον φάκελό τους σε αυτόματη ανάγνωση. Δεν τυπώνεται ποια κατασκευή, μέγεθος, σχήμα ή φωτισμός αντιστοιχεί σε κάθε κωδικό.",
-      "en": "The codes' photographs are not on file yet: Antonio Lupi's site closes their folder to automated readers. Which build, size, shape or lighting each code has is not printed."
+      "el": "Οι φωτογραφίες κάθε κωδικού δεν εμφανίζονται ακόμη. Δεν τυπώνεται ποια κατασκευή, μέγεθος, σχήμα ή φωτισμός αντιστοιχεί σε κάθε κωδικό.",
+      "en": "The photographs of each code are not shown yet. Which build, size, shape or lighting each code has is not printed."
     },
     "photos": "pending",
     "builds": [
@@ -111,8 +111,7 @@
   "unknown": [
     "No size, shape, lighting figure, protection rating or mounting is printed for Collage, nor which build each code has.",
     "Gallery 1 prints «COLLAGE353W + COLLAGE354W» in capitals with a W, gallery 4 «collage353 + collage354»: whether W is another version is not printed; both are kept as printed.",
-    "The codes' photographs are not on file until the owner obtains them from Antonio Lupi: each code shows its printed captions and no picture.",
-    "The technical sheet was read through a PDF parser; the builds are provisional until checked on the rendered sheet."
+    "The codes' photographs are not on file: the page prints them under a path Antonio Lupi's robots.txt closes to AI agents, so they wait until the owner obtains them from Antonio Lupi. Each code shows its printed captions and no picture."
   ],
   "leftOut": {
     "collection.breadcrumb": "The page's breadcrumb (Products / Mirrors).",
@@ -132,6 +131,6 @@
     "collection.documents[].note": "The collector's note on a document."
   },
   "notes": [
-    "Built by /tmp/r17/build/w5/collage.py in wave 5, before any picture or PDF was on this machine."
+    "Built by /tmp/r17/build/w5/collage.py in wave 5, before any picture or PDF was on this machine; checked on 2026-11-21 by the Records track against the downloaded files: the sheet's two pages rendered (the builds agree word for word), the opening photograph viewed and its alt texts written from it."
   ]
 }
