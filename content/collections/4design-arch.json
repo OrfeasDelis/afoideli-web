@@ -1,0 +1,263 @@
+{
+  "id": "4design-arch",
+  "slug": "4design-arch",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, Download Techno Veneers Catalogue, catalogue (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4D_Cat_TV_2026_WEB_8set.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_Cat_TV_2026_WEB_8set.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, Technical sheet, technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_8SET.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S15P28), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S15P28_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S15P28_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S13P26), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S13P26_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S13P26_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S11P37), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S11P37_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S11P37_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S10P15), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S10P15_8SET.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_S10P15_8SET.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S8P19), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S8P19_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S8P19_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S8P10), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S8P10_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S8P10_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S6P30), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S6P30_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P30_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S6P20), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S6P20_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P20_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S6P15_3), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S6P15_3_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P15_3_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S6P13), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S6P13_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P13_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S6P10 SP), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S6P10_SP_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P10_SP_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S6P10), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S6P10_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P10_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S3P20), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S3P20_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P20_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S3P15), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S3P15_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P15_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S3P10), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S3P10_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P10_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S3P7.5), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S3P7_5_NEW_8set.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_S3P7_5_NEW_8set.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S3P5), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S3P5_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P5_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (ARCH S3P3), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/ARCH_S3P3_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P3_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/decoratives/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed: each pattern's name is its only identifier.",
+    "The wooden sheets are «3130 (GRAIN DIRECTION) × 1220 MM» on the product page and «3130 (vena/grain) x 1220 mm» on every pattern's sheet, but «3130 (vena/grain) x 1200 mm» on the sheets' materials page (ARCH_8SET.pdf, page 39, seen rendered): the sheet size is not shown until 4Design confirms it.",
+    "Which panel kinds each pattern is made in is printed on its sheet («Pannelli rigidi, flessibili e cartelle» or «Pannelli rigidi e cartelle»); the record shows the line's sizes, not each pattern's kinds.",
+    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Arch page (en): its description, shortened, without prestige wording) and awaits the owner's review."
+  ],
+  "name": "Arch",
+  "brand": "4design",
+  "category": "wall-panels",
+  "sub": null,
+  "summary": {
+    "el": "Εύκαμπτο διακοσμητικό πάνελ για καμπύλους τοίχους, μεταβάσεις και σύνθετες γεωμετρίες, σε 18 σχέδια.",
+    "en": "A flexible decorative panel for curved walls, transition elements and complex geometries, in 18 patterns."
+  },
+  "intro": {
+    "el": "Το Arch ερμηνεύει το διακοσμητικό πάνελ ως εύκαμπτη επιφάνεια που προσαρμόζεται σε καμπύλους τοίχους, στοιχεία μετάβασης και σύνθετες γεωμετρίες. Η κατασκευή του επιτρέπει συνεχείς και τρισδιάστατες επενδύσεις.",
+    "en": "Arch interprets the decorative panel as a flexible surface capable of adapting to curved walls, transition elements, and complex geometries. The panel’s construction allows the creation of continuous and three-dimensional cladding systems."
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υποστρώματα",
+        "en": "Substrates"
+      },
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · PLYWOOD · NON-WOVEN FABRIC (NWF)"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM · FLEXIBLE PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+    },
+    {
+      "label": {
+        "el": "Τύποι φινιρίσματος",
+        "en": "Finish types"
+      },
+      "value": "RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF"
+    },
+    {
+      "label": {
+        "el": "Κατάσταση παράδοσης",
+        "en": "Supplied"
+      },
+      "value": {
+        "el": "Τα πάνελ παραδίδονται χωρίς τελικό φινίρισμα και λειασμένα, έτοιμα για βαφή.",
+        "en": "The panels are supplied unfinished and sanded, ready for painting."
+      }
+    }
+  ],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/4design/arch/arch-copertina-arch-new.webp",
+      "width": 1281,
+      "height": 1600,
+      "alt": {
+        "el": "Κοντινή όψη πάνελ Arch: οριζόντιες στρογγυλεμένες ραβδώσεις σε σκούρο ξύλο με λεπτές ανοιχτόχρωμες νερβούρες",
+        "en": "Close view of an Arch panel: horizontal rounded flutes in dark wood with fine light streaks"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "hero": {
+      "src": "/media/4design/arch/arch-radius-hero.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Τοίχος με λεπτές κάθετες ραβδώσεις σε σκούρο ξύλο, ARCH S6P10 SP, πίσω από ταπετσαρισμένο κεφαλάρι κρεβατιού σε ανοιχτό γκρι, από κοντά",
+        "en": "A wall of fine vertical flutes in dark wood, ARCH S6P10 SP, behind a bed's light grey upholstered headboard, seen close"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "portraits": [
+      {
+        "src": "/media/4design/arch/project-s15p28-05.webp",
+        "width": 1143,
+        "height": 1600,
+        "alt": {
+          "el": "Κατάστημα ρούχων με τοίχο από κάθετες ξύλινες ραβδώσεις ARCH S15P28, κρεμάστρα από την οροφή, τοξωτούς καθρέπτες και ανοιχτόχρωμα καθιστικά σε δάπεδο terrazzo",
+          "en": "A clothes shop with a wall of vertical wooden flutes, ARCH S15P28, a rail hung from the ceiling, arched mirrors and light upholstered seats on a terrazzo floor"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      },
+      {
+        "src": "/media/4design/arch/project-radius-s6p30.webp",
+        "width": 1143,
+        "height": 1600,
+        "alt": {
+          "el": "Καθιστικό με τοίχο από κάθετες ξύλινες ραβδώσεις ARCH S6P30, μπρούτζινη ραφιέρα, κρεμ πολυθρόνα σε οβάλ χαλί και φυτό",
+          "en": "A living room with a wall of vertical wooden flutes, ARCH S6P30, a brass shelving unit, a cream armchair on an oval rug and a plant"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο Arch",
+        "en": "Arch technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  }
+}

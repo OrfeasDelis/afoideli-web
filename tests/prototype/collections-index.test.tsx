@@ -37,6 +37,7 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["effe-yoku", "wellness", "/collections/effe-yoku"],
   ["tubes-terre", "radiators", "/collections/tubes-terre"],
   ["scavolini-poetica", "kitchens", pageHref("poetica", "el")],
+  ["4design-arch", "wall-panels", "/collections/4design-arch"],
   ["mutina-emisferi", "shading", "/collections/mutina-emisferi"],
   ["decor-walther-brownie", "accessories", "/collections/decor-walther-brownie"],
   ["decor-walther-crystal", "accessories", "/collections/decor-walther-crystal"],
@@ -45,8 +46,8 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
 const KEYS = COLLECTIONS.map(([key]) => key);
 const COUNT = COLLECTIONS.length;
 /** The category facet's options: the categories of the index, each once, in the category list's order. */
-const CATEGORY_LABELS = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Σκίαστρα", "Αξεσουάρ"];
-const CATEGORY_LABELS_EN = ["Tiles", "Sanitary ware", "Taps", "Wellness", "Radiators", "Kitchens", "Celosias", "Accessories"];
+const CATEGORY_LABELS = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Πάνελ τοίχου", "Σκίαστρα", "Αξεσουάρ"];
+const CATEGORY_LABELS_EN = ["Tiles", "Sanitary ware", "Taps", "Wellness", "Radiators", "Kitchens", "Wall panels", "Celosias", "Accessories"];
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {

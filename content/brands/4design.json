@@ -1,0 +1,41 @@
+{
+  "id": "4design",
+  "slug": "4design",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, website, About",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/about/",
+      "page": "Meta description: «4Design develops Made in Italy decorative surfaces and acoustic systems, offering custom solutions and technical support.»; text: «For over 10 years, we have been developing decorative surfaces and acoustic systems designed to improve comfort, define the identity of spaces, and support the work of architects and designers.»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, website, footer of the Decoratives page",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/decoratives/",
+      "page": "«©4DESIGN SRL 2026. • ALL RIGHTS RESERVED • C.F. / P.IVA 02580830418 • R.E.A. 1932236»; contact «Via La Villa 5,Loc.Ghilardino 61034 Fossombrone,PU,Italy»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, Bark technical sheet, back page",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/BARK_4DESIGN.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf",
+      "page": "«4 DESIGN SRL Via La Villa 5, Loc. Ghilardino - 61034 Fossombrone (PU) Italy»",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The founding year is not printed: the About page says «For over 10 years».",
+    "The name is printed «4DESIGN» (logo, site name), «4Design» (text), «4DESIGN SRL» (footer), «4 DESIGN SRL» (Bark sheet) and «4Design srl» (bespoke folder); the record's name is «4Design», as the text writes it, and the footer's form is the legal name.",
+    "The About page's other wording («MASTERS OF COMFORTABLE SPACES», «High-quality materials») is a claim the content rules keep off a page; the summary keeps the meta description's factual words.",
+    "The Greek summary translates the English and awaits the owner's review."
+  ],
+  "name": "4Design",
+  "legal": "4DESIGN SRL",
+  "website": "https://www.4designsrl.it",
+  "summary": {
+    "el": "Διακοσμητικές επιφάνειες και ηχοαπορροφητικά συστήματα κατασκευασμένα στην Ιταλία, της 4DESIGN SRL από το Fossombrone (PU) της Ιταλίας.",
+    "en": "Made in Italy decorative surfaces and acoustic systems, by 4DESIGN SRL of Fossombrone (PU), Italy."
+  }
+}

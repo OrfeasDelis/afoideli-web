@@ -47,6 +47,16 @@
         "en": "Finish types"
       },
       "value": "RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF"
+    },
+    {
+      "label": {
+        "el": "Κατάσταση παράδοσης",
+        "en": "Supplied"
+      },
+      "value": {
+        "el": "Τα πάνελ παραδίδονται χωρίς τελικό φινίρισμα και λειασμένα, έτοιμα για βαφή.",
+        "en": "The panels are supplied unfinished and sanded, ready for painting."
+      }
     }
   ],
   "glossary": {
@@ -93,19 +103,37 @@
     "card": {
       "file": "images/arch__copertina_arch_new.webp",
       "alt": {
-        "el": "Πάνελ Arch της 4Design",
-        "en": "A 4Design Arch panel"
+        "el": "Κοντινή όψη πάνελ Arch: οριζόντιες στρογγυλεμένες ραβδώσεις σε σκούρο ξύλο με λεπτές ανοιχτόχρωμες νερβούρες",
+        "en": "Close view of an Arch panel: horizontal rounded flutes in dark wood with fine light streaks"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/arch__radius_hero.webp",
       "alt": {
-        "el": "Χώρος με πάνελ Arch της 4Design",
-        "en": "A space with 4Design Arch panels"
+        "el": "Τοίχος με λεπτές κάθετες ραβδώσεις σε σκούρο ξύλο, ARCH S6P10 SP, πίσω από ταπετσαρισμένο κεφαλάρι κρεβατιού σε ανοιχτό γκρι, από κοντά",
+        "en": "A wall of fine vertical flutes in dark wood, ARCH S6P10 SP, behind a bed's light grey upholstered headboard, seen close"
       },
       "caption": "none"
-    }
+    },
+    "portraits": [
+      {
+        "file": "images/project__S15P28_05.webp",
+        "alt": {
+          "el": "Κατάστημα ρούχων με τοίχο από κάθετες ξύλινες ραβδώσεις ARCH S15P28, κρεμάστρα από την οροφή, τοξωτούς καθρέπτες και ανοιχτόχρωμα καθιστικά σε δάπεδο terrazzo",
+          "en": "A clothes shop with a wall of vertical wooden flutes, ARCH S15P28, a rail hung from the ceiling, arched mirrors and light upholstered seats on a terrazzo floor"
+        },
+        "caption": "none"
+      },
+      {
+        "file": "images/project__RADIUS_S6P30.webp",
+        "alt": {
+          "el": "Καθιστικό με τοίχο από κάθετες ξύλινες ραβδώσεις ARCH S6P30, μπρούτζινη ραφιέρα, κρεμ πολυθρόνα σε οβάλ χαλί και φυτό",
+          "en": "A living room with a wall of vertical wooden flutes, ARCH S6P30, a brass shelving unit, a cream armchair on an oval rug and a plant"
+        },
+        "caption": "none"
+      }
+    ]
   },
   "downloads": [
     {
@@ -131,24 +159,22 @@
       "sizes": "Shown as the collection's key fact «Μεγέθη / Sizes», but for what the record withholds (unknown).",
       "finishTypes": "Shown as the collection's key fact «Τύποι φινιρίσματος / Finish types».",
       "finishes": "The line's finish types again, as the collector listed them.",
-      "heroLabel": "The page's label on its opening photograph, which names a pattern.",
+      "heroLabel": "The page's label on its opening photograph, which names a pattern: the hero's alt names it.",
       "sheetIntro": "The sheet's introduction, which repeats the page's.",
       "modified": "The page's last-modified date, not printed.",
-      "sheetMaterials": "The sheets' materials page; its 1200 mm sheet width and its finish lists disagree with the pages (unknown), the rest is in the sheet offered for download."
+      "sheetMaterials": "The sheets' materials page: its 1200 mm sheet width and its finish lists disagree with the pages (unknown); its supply sentence is the key fact «Κατάσταση παράδοσης / Supplied»; the rest is in the sheet offered for download."
     },
     "variantFields": {
-      "sheet.fabric": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.rigidSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.sheetSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.fabric": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.rigidSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.sheetSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
       "sheet.minimumRadius": "The sheet's minimum radius; the product shows the page's «MINIMUM BENDING RADIUS» of the line.",
       "sheet.standardDimension": "The sheet's standard dimensions include the wooden sheet width of 1220 mm, which the sheets' materials page prints as 1200 mm: withheld (the collection's unknown).",
-      "sheet.flexibleSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.finishedThickness": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.balancingMaterial": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen."
+      "sheet.flexibleSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.finishedThickness": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.balancingMaterial": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5."
     },
-    "unknown": [
-      "Its sheet values (finish thickness, mill spacing) rest on the line's sheet read through a PDF parser (wave 5); they are provisional until checked on the rendered sheet."
-    ]
+    "unknown": []
   },
   "products": {
     "imageMode": "isolated",
@@ -167,8 +193,153 @@
     "items": {
       "ARCH S3P3": {
         "unknown": [
-          "The sheet prints the mill spacing «5 mm (1,8 vuoto + 4,2 pieno)», whose parts add up to 6 mm."
+          "Its sheet prints the mill spacing «5 mm (1,8 vuoto + 4,2 pieno) / (1,8 empty + 4,2 full)» (ARCH_S3P3_NEW.pdf, page 1, and ARCH_8SET.pdf, page 3, both seen rendered), whose parts add up to 6 mm: it is not shown until 4Design confirms it."
+        ],
+        "alts": {
+          "images/arch__S3P3.webp": {
+            "el": "ARCH S3P3: σχέδιο της διατομής με διαστάσεις, μικρές στρογγυλεμένες ράχες με στενά διάκενα, ως φύλλο και άκαμπτο πάνελ",
+            "en": "ARCH S3P3: dimensioned drawing of the profile, small rounded ridges with narrow gaps, as a wooden sheet and a rigid panel"
+          }
+        },
+        "leaveOut": [
+          "Mills spacing"
         ]
+      },
+      "ARCH S15P28": {
+        "alts": {
+          "images/arch__S15P28_1.webp": {
+            "el": "ARCH S15P28: σχέδιο της διατομής με διαστάσεις, τριγωνικές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S15P28: dimensioned drawing of the profile, triangular ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S13P26": {
+        "alts": {
+          "images/arch__S13P26.webp": {
+            "el": "ARCH S13P26: σχέδιο της διατομής με διαστάσεις, ημικυκλικές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S13P26: dimensioned drawing of the profile, half-round ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S11P37": {
+        "alts": {
+          "images/arch__S11P37.webp": {
+            "el": "ARCH S11P37: σχέδιο της διατομής με διαστάσεις, φαρδιές στρογγυλεμένες ράχες με στρογγυλεμένες κοιλότητες ανάμεσα, ως φύλλο και άκαμπτο πάνελ",
+            "en": "ARCH S11P37: dimensioned drawing of the profile, wide rounded ridges with rounded hollows between them, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "ARCH S10P15": {
+        "alts": {
+          "images/arch__S10P15.webp": {
+            "el": "ARCH S10P15: σχέδιο της διατομής με διαστάσεις, στρογγυλεμένες ράχες με αυλάκια σε σχήμα V, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S10P15: dimensioned drawing of the profile, rounded ridges with V-shaped grooves, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S8P19": {
+        "alts": {
+          "images/arch__S8P19.webp": {
+            "el": "ARCH S8P19: σχέδιο της διατομής με διαστάσεις, ημικυκλικές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S8P19: dimensioned drawing of the profile, half-round ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S8P10": {
+        "alts": {
+          "images/arch__S8P10.webp": {
+            "el": "ARCH S8P10: σχέδιο της διατομής με διαστάσεις, στενές στρογγυλεμένες ράχες με στενά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "ARCH S8P10: dimensioned drawing of the profile, narrow rounded ridges with narrow grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "ARCH S6P30": {
+        "alts": {
+          "images/arch__S6P30.webp": {
+            "el": "ARCH S6P30: σχέδιο της διατομής με διαστάσεις, χαμηλές τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S6P30: dimensioned drawing of the profile, low arched ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S6P20": {
+        "alts": {
+          "images/arch__S6P20.webp": {
+            "el": "ARCH S6P20: σχέδιο της διατομής με διαστάσεις, τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S6P20: dimensioned drawing of the profile, arched ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S6P15_3": {
+        "alts": {
+          "images/arch__S6P15_3.webp": {
+            "el": "ARCH S6P15_3: σχέδιο της διατομής με διαστάσεις, τοξωτές ράχες με επίπεδες λωρίδες ανάμεσα, ως φύλλο και άκαμπτο πάνελ",
+            "en": "ARCH S6P15_3: dimensioned drawing of the profile, arched ridges separated by flat strips, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "ARCH S6P13": {
+        "alts": {
+          "images/arch__S6P13.webp": {
+            "el": "ARCH S6P13: σχέδιο της διατομής με διαστάσεις, τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S6P13: dimensioned drawing of the profile, arched ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S6P10 SP": {
+        "alts": {
+          "images/arch__S6P10-SP.webp": {
+            "el": "ARCH S6P10 SP: σχέδιο της διατομής με διαστάσεις, τριγωνικές ράχες, ως φύλλο και άκαμπτο πάνελ",
+            "en": "ARCH S6P10 SP: dimensioned drawing of the profile, triangular ridges, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "ARCH S6P10": {
+        "alts": {
+          "images/arch__S6P10.webp": {
+            "el": "ARCH S6P10: σχέδιο της διατομής με διαστάσεις, τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S6P10: dimensioned drawing of the profile, arched ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S3P20": {
+        "alts": {
+          "images/arch__S3P20.webp": {
+            "el": "ARCH S3P20: σχέδιο της διατομής με διαστάσεις, χαμηλές τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S3P20: dimensioned drawing of the profile, low arched ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S3P15": {
+        "alts": {
+          "images/arch__S3P15.webp": {
+            "el": "ARCH S3P15: σχέδιο της διατομής με διαστάσεις, χαμηλές τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S3P15: dimensioned drawing of the profile, low arched ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S3P10": {
+        "alts": {
+          "images/arch__S3P10.webp": {
+            "el": "ARCH S3P10: σχέδιο της διατομής με διαστάσεις, χαμηλές τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S3P10: dimensioned drawing of the profile, low arched ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S3P7.5": {
+        "alts": {
+          "images/arch__S3P75.webp": {
+            "el": "ARCH S3P7.5: σχέδιο της διατομής με διαστάσεις, χαμηλές τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S3P7.5: dimensioned drawing of the profile, low arched ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
+      },
+      "ARCH S3P5": {
+        "alts": {
+          "images/arch__S3P5.webp": {
+            "el": "ARCH S3P5: σχέδιο της διατομής με διαστάσεις, μικρές τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+            "en": "ARCH S3P5: dimensioned drawing of the profile, small arched ridges, as a wooden sheet, a flexible and a rigid panel"
+          }
+        }
       }
     }
   },
@@ -179,9 +350,8 @@
   ],
   "unknown": [
     "No article code is printed: each pattern's name is its only identifier.",
-    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line.",
-    "The wooden sheets are «3130 (GRAIN DIRECTION) × 1220 MM» on the product pages and the patterns' sheets but «3130 (vena/grain) x 1200 mm» on the sheets' materials page: the sheet size is not shown until 4Design confirms it.",
-    "The Techno Veneers sheets say «The panels are supplied unfinished and sanded, ready for painting», which is not shown until the rendered sheet is seen."
+    "The wooden sheets are «3130 (GRAIN DIRECTION) × 1220 MM» on the product page and «3130 (vena/grain) x 1220 mm» on every pattern's sheet, but «3130 (vena/grain) x 1200 mm» on the sheets' materials page (ARCH_8SET.pdf, page 39, seen rendered): the sheet size is not shown until 4Design confirms it.",
+    "Which panel kinds each pattern is made in is printed on its sheet («Pannelli rigidi, flessibili e cartelle» or «Pannelli rigidi e cartelle»); the record shows the line's sizes, not each pattern's kinds."
   ],
   "leftOut": {
     "collection.nameIt": "The Italian name of the page.",
@@ -194,6 +364,7 @@
     "collection.documents[].languages": "The languages each document prints."
   },
   "notes": [
-    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures."
+    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
+    "Seen in wave 5 (downloaded files, Records E): the 18 pattern pictures are the maker's dimensioned profile drawings on a grey ground, each printing the height and spacing its sheet gives and drawn as the build-ups its sheet lists; each is tied by its place directly above the pattern's heading and by those printed dimensions. Every pattern's sheet (page 1) and the product sheet's page for it were read rendered; all values agree with collected.json. The card is a close view of horizontal flutes; the hero is the product sheet's cover, labelled «Arch S6P10 SP» on the page; the two portraits are the Decoratives page's project photographs captioned «arch s15p28» and «arch s6p30», each also page 2 of that pattern's own sheet. The render under «Product information» (arch__radius_render.webp, recorded as kind drawing) shows a fluted panel's corner and names no pattern: unused."
   ]
 }

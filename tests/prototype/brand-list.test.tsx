@@ -18,7 +18,7 @@ import { renderClient } from "../behaviour/render-client.tsx";
 afterEach(cleanup);
 
 const OWNER = BRANDS.map((brand) => brand.name);
-const EXTRA = ["Ceramica Flaminia", "Decor Walther", "Mutina"];
+const EXTRA = ["4Design", "Ceramica Flaminia", "Decor Walther", "Mutina"];
 
 describe("the brand list", () => {
   it("is the owner's seventeen in his order, then each brand that has a record and is not among them", async () => {
@@ -75,5 +75,6 @@ describe("Home's category tiles", () => {
     expect(entries.find((entry) => entry.id === "taps")?.line).toBe("Zucchetti · Fantini · Treemme");
     expect(entries.find((entry) => entry.id === "accessories")?.line).toBe("Decor Walther");
     expect(entries.find((entry) => entry.id === "mirrors")?.line).toBe("Antonio Lupi");
+    expect(entries.find((entry) => entry.id === "wall-panels")?.line).toBe("4Design");
   });
 });
