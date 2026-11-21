@@ -314,6 +314,51 @@ for (const [lang, words, contact, href] of [
   });
 }
 
+type Configurator = { readonly site: { readonly configurator: { readonly askAbout: string; readonly itaca: Readonly<Record<string, string>> } } };
+const ITACA = "/collections/ceramica-cielo-itaca";
+
+for (const [lang, words] of [
+  ["el", EL],
+  ["en", EN],
+] as const) {
+  const at = lang === "el" ? ITACA : `/en${ITACA}`;
+  const configurator = (words as unknown as Configurator).site.configurator;
+
+  test(`the configurator's own choice sends, and the email names exactly the selection made (${lang}, follow-up 3)`, async ({ browser }) => {
+    const page = await visitor(browser);
+    await open(page, `${at}?t=on-top&cc=ceramic-bl&o=without&a=none`);
+    await page.locator("#configurator").getByRole("radio", { name: configurator.itaca.withOverflow ?? "" }).click();
+    await expect(page).toHaveURL(/[?&]o=with(?:&|$)/u);
+    const chosen = new URL(page.url());
+    await page.locator("#configurator").getByRole("button", { name: configurator.askAbout }).click();
+    const form = page.locator("#enquiry form");
+    await expect(form.locator(".ad-chiprow").getByRole("button")).toHaveCount(2);
+    await fill(page, words, { name: "Configurator Visitor", email: "configurator@example.com", message: "Itaca" });
+    const before = mail.received.length;
+    await form.getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
+    await expect(form.locator(".ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "", ANSWER);
+    expect(mail.received).toHaveLength(before + 1);
+    expect(lastMail().body).toMatch(new RegExp(`\\r\\nΕπιλογές:\\r\\n- Itaca · [^\\r]*Με υπερχείλιση[^\\r]* \\(http://localhost:${PORT}${chosen.pathname}\\${chosen.search}\\)\\r\\n`, "u"));
+    await page.context().close();
+  });
+
+  test(`a saved selection whose values the configurator's data does not hold is refused, and nothing is sent (${lang}, follow-up 3)`, async ({ browser }) => {
+    const page = await visitor(browser);
+    const invented = [{ id: "itaca-invented", kind: "selection", name: "Itaca", brand: "Ceramica Cielo", sel: "Lavabo", href: `${at}?t=EVIL&cc=PHISH&o=without&a=none` }];
+    await page.addInitScript((list) => window.localStorage.setItem("afoideli:saved-list:v1", JSON.stringify(list)), invented);
+    await open(page, lang === "el" ? "/contact" : "/en/contact");
+    await expect(page.locator("#enquiry .ad-chiprow").getByRole("button")).toHaveCount(1);
+    await fill(page, words, { name: "Invented Values", email: "invented@example.com", message: "Itaca" });
+    const before = mail.received.length;
+    await page.locator("#enquiry form").getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
+    const notice = page.locator("#enquiry .ad-notice[role='status']");
+    await expect(notice).toContainText(words.site.enquiry.notSentTitle ?? "", ANSWER);
+    await expect(notice).toContainText((words.site.enquiry.unknownItem ?? "").split("{submit}")[0] ?? "");
+    expect(mail.received).toHaveLength(before);
+    await page.context().close();
+  });
+}
+
 test("a record's band is compact: closed, it is what the request is about and the four types; the head's link lands on it open (A-06)", async ({ browser }) => {
   const page = await visitor(browser);
   await page.setViewportSize({ width: 1440, height: 900 });

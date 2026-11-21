@@ -28,11 +28,24 @@ describe("sitePage", () => {
   });
 
   it("names a configurator's selection as its summary does, at the address the configurator builds", async () => {
-    const found = await sitePage("/collections/ceramica-cielo-itaca?t=on-top");
-    expect(found?.label).toMatch(/^Itaca · /u);
-    expect(found?.href).toMatch(/^\/collections\/ceramica-cielo-itaca\?t=on-top&/u);
+    const itaca = "/collections/ceramica-cielo-itaca?t=on-top&cc=ceramic-bl&o=without&a=none";
+    expect(await sitePage(itaca)).toMatchObject({ href: itaca, label: expect.stringMatching(/^Itaca · /u) });
+    expect((await sitePage(`/en${itaca}`))?.href).toBe(`/en${itaca}`);
+    const octo = "/collections/zucchetti-octo-x?fn=bidet&g=single-lever-bidet-mixer&m=ZOX379&f=xp21";
+    expect(await sitePage(octo)).toMatchObject({ href: octo, label: expect.stringMatching(/^Octo X · ZOX379 · .* · ZOX379\.XP21$/u) });
     expect(await sitePage("/collections/ceramica-cielo-itaca?zz=1")).toBeNull();
     expect(await sitePage("/collections/kronos-kore?t=on-top")).toBeNull();
+  });
+
+  it.each([
+    ["Itaca, values the data does not hold", "/collections/ceramica-cielo-itaca?t=EVIL&c=zzz&w=999&cc=PHISH&af=evil.example"],
+    ["Itaca, a query that leaves out what the choice needs", "/collections/ceramica-cielo-itaca?t=on-top"],
+    ["Itaca, a key that does not apply to the choice", "/en/collections/ceramica-cielo-itaca?t=on-top&c=floor&cc=ceramic-bl&o=without&a=none"],
+    ["Octo X, values the data does not hold", "/collections/zucchetti-octo-x?fn=EVIL&g=x&m=y&f=z"],
+    ["Octo X, a model of another group", "/en/collections/zucchetti-octo-x?fn=bidet&g=single-lever-bidet-mixer&m=ZOX564&f=xp21"],
+    ["Octo X, a query that leaves the finish out", "/collections/zucchetti-octo-x?fn=bidet&g=single-lever-bidet-mixer&m=ZOX379"],
+  ])("names no selection for %s, rather than the configurator's defaults (follow-up 3)", async (_label, path) => {
+    expect(await sitePage(path)).toBeNull();
   });
 
   it("gives a page of the site's own no words, and names nothing else", async () => {

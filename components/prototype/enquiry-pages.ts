@@ -4,7 +4,9 @@
 // request carries are never written. A path is one of:
 //   - a record's page, /brands|collections|products|showrooms/<slug>, in either language, of a record the stage serves;
 //   - a configurator's selection, the page of the collection it stands on with its query (Itaca, Octo X): the selection is
-//     read again from the configurator's own data, as the page reads it, and named as its summary names it;
+//     read again from the configurator's own data, exactly (exactItaca, exactOcto: a value the data does not hold, a key
+//     left out or one that does not apply names nothing, where the page would show its defaults; follow-up 3 of the
+//     security re-check), and named as its summary names it;
 //   - a page the site serves without a record (Home, the indexes, Contact), with no words.
 // Anything else names nothing: the action then refuses the request (lib/mail/enquiry.ts). Each page also says what it is
 // whatever its language, by its Greek address, so the email lists a page once (follow-up 2 of the security re-check).
@@ -15,9 +17,9 @@ import { pagePath, pathFor } from "@/lib/content/routes";
 import type { SitePage } from "@/lib/mail/enquiry";
 import { productLabel, recordLabel } from "@/lib/mail/item-label";
 import { isItemPath, isSitePath } from "@/lib/mail/rules";
-import { ITACA_KEYS, itacaSummary, resolveItaca } from "./configurator/itaca";
+import { exactItaca, ITACA_KEYS, itacaSummary } from "./configurator/itaca";
 import { itacaData } from "./configurator/itaca-data";
-import { OCTO_KEYS, octoSummary, resolveOcto } from "./configurator/octo-x";
+import { exactOcto, OCTO_KEYS, octoSummary } from "./configurator/octo-x";
 import { octoXData } from "./configurator/octo-x-data";
 import type { Query } from "./configurator/query";
 import type { ConfiguratorText, SummaryView } from "./configurator/types";
@@ -26,10 +28,25 @@ import { siteTranslator } from "./messages";
 const TYPES: Readonly<Record<string, RoutedType>> = { brands: "brand", collections: "collection", products: "product", showrooms: "showroom" };
 const RECORD_PATH = /^\/(?:(en)\/)?(brands|collections|products|showrooms)\/([a-z0-9-]+)(?:\?(.+))?$/u;
 
-/** The collections a configurator stands on, by slug: the keys of its query and its summary, in Greek, of a query. */
-const CONFIGURATORS: Readonly<Record<string, { readonly keys: readonly string[]; readonly summary: (query: Query, text: ConfiguratorText, path: string) => SummaryView }>> = {
-  "ceramica-cielo-itaca": { keys: ITACA_KEYS, summary: (query, text, path) => itacaSummary(itacaData("el"), resolveItaca(itacaData("el"), query), text, path) },
-  "zucchetti-octo-x": { keys: OCTO_KEYS, summary: (query, text, path) => octoSummary(octoXData("el"), resolveOcto(octoXData("el"), query), text, path) },
+/** A summary in Greek of the selection a query names exactly, at a path; null when the query names no selection. */
+type Summarize = (query: Query, text: ConfiguratorText, path: string) => SummaryView | null;
+
+/** The collections a configurator stands on, by slug: the keys of its query and the summary of a query it reads exactly. */
+const CONFIGURATORS: Readonly<Record<string, { readonly keys: readonly string[]; readonly summary: Summarize }>> = {
+  "ceramica-cielo-itaca": {
+    keys: ITACA_KEYS,
+    summary: (query, text, path) => {
+      const resolved = exactItaca(itacaData("el"), query);
+      return resolved === null ? null : itacaSummary(itacaData("el"), resolved, text, path);
+    },
+  },
+  "zucchetti-octo-x": {
+    keys: OCTO_KEYS,
+    summary: (query, text, path) => {
+      const resolved = exactOcto(octoXData("el"), query);
+      return resolved === null ? null : octoSummary(octoXData("el"), resolved, text, path);
+    },
+  },
 };
 
 /** The configurators' words in Greek, the email's language. */
@@ -65,9 +82,10 @@ function selection(slug: string, query: string, locale: Locale): SitePage | null
   const keys = [...params.keys()];
   if (keys.some((key) => !configurator.keys.includes(key)) || new Set(keys).size !== keys.length) return null;
   try {
-    const at = (lang: Locale): SummaryView => configurator.summary(Object.fromEntries(params), greekText(), pathFor("collection", slug, lang));
+    const at = (lang: Locale): SummaryView | null => configurator.summary(Object.fromEntries(params), greekText(), pathFor("collection", slug, lang));
     const summary = at(locale);
-    return { href: summary.save.href, key: locale === "el" ? summary.save.href : at("el").save.href, label: summary.enquiry.label };
+    const greek = locale === "el" ? summary : at("el");
+    return summary === null || greek === null ? null : { href: summary.save.href, key: greek.save.href, label: summary.enquiry.label };
   } catch {
     return null;
   }
