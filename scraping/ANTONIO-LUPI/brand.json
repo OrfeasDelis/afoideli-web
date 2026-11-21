@@ -1,0 +1,38 @@
+{
+  "slug": "antonio-lupi",
+  "name": "Antonio Lupi",
+  "legal": "Antonio Lupi Design S.p.A.",
+  "website": "https://www.antoniolupi.it",
+  "status": "review",
+  "summary": {
+    "el": "Νιπτήρες, μπανιέρες, καθρέπτες, συστήματα ντους και ολοκληρωμένα περιβάλλοντα μπάνιου, που σχεδιάζει και κατασκευάζει από το 1950 η Antonio Lupi Design S.p.A. στη Stabbia του Cerreto Guidi (Φλωρεντία), Ιταλία.",
+    "en": "Sinks, bathtubs, mirrors, shower systems and complete bathroom environments, designed and manufactured since 1950 by Antonio Lupi Design S.p.A. in Stabbia, Cerreto Guidi (Florence), Italy."
+  },
+  "documents": {},
+  "sources": [
+    {
+      "label": "Antonio Lupi, llms.txt (the site's own text for AI readers)",
+      "url": "https://www.antoniolupi.it/llms.txt",
+      "page": "«founded in 1950 in Cerreto Guidi (Tuscany). The brand designs and manufactures high-end sinks, bathtubs, mirrors, shower systems, and complete bathroom environments»; «historical headquarters in Stabbia, Cerreto Guidi (Florence)»; «Company: Antonio Lupi Design S.p.A.»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Antonio Lupi, website, product pages: footer",
+      "url": "https://www.antoniolupi.it/en/products/sinks/street",
+      "page": "«Antonio Lupi Design S.p.A - Via Mazzini 73/75, 50050 Stabbia Cerreto Guidi (Firenze) Italy - P.IVA 04980750485»; «Copyright 2021 Antonio Lupi Design s.p.a. All rights reserved.»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Antonio Lupi, Technical Data Sheets / COLLAGE, page 2",
+      "url": "https://www.antoniolupi.it/uploads/2024/1/10/collage_t_web_1704902882479.pdf",
+      "page": "PDF page 2: «Antonio Lupi Design S.p.A. via Mazzini 73/75 - 50050 Stabbia Cerreto Guidi (Firenze) - Italy»",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The site writes the brand «antoniolupi» (logo and running text) and the company «Antonio Lupi Design S.p.A.» (footer, llms.txt, data sheets) or «Antonio Lupi Design s.p.a.» (copyright line); the client's brand list writes Antonio Lupi, so the record's name is Antonio Lupi and the company's its legal name.",
+    "The summary keeps the factual words of llms.txt; its «luxury», «high-end» and «leading» are prestige wording the content rules exclude.",
+    "The Greek summary translates the English and awaits the owner's review.",
+    "The page footers state «The contents of the site are the exclusive property of antoniolupi design spa»: every picture stays review material until the owner's permission is recorded for this brand."
+  ]
+}

@@ -1,0 +1,2922 @@
+{
+  "retrieved": "2026-11-21",
+  "robots": "https://zebis.gr/robots.txt: «User-agent: *» «Disallow: /wp-admin/» «Allow: /wp-admin/admin-ajax.php», sitemap https://zebis.gr/wp-sitemap.xml. Nothing read or listed is under /wp-admin/.",
+  "brand": {
+    "name": "Zebis",
+    "site": "https://zebis.gr",
+    "about": null,
+    "sourceUrl": "https://zebis.gr/en/company/"
+  },
+  "collection": {
+    "name": "Smile",
+    "category": "furniture",
+    "pageUrl": "https://zebis.gr/category/smile/",
+    "language": "el",
+    "languageNote": "No English version of the Smile pages: each product page's hreflang links name only «el» and «x-default», the category page has none, and the English company page's menu links «Smile» to the Greek category page. The site's English pages are the catalogue page (https://zebis.gr/en/catalogue/, with the English catalogue) and the company page. The English wording for each model is the English catalogue's (products[].catalogueEn).",
+    "designer": null,
+    "intro": [],
+    "features": [],
+    "finishes": [
+      {
+        "name": "L1013",
+        "code": "L1013",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L1015",
+        "code": "L1015",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L1019",
+        "code": "L1019",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L3015",
+        "code": "L3015",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L5000",
+        "code": "L5000",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L5024",
+        "code": "L5024",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L6013",
+        "code": "L6013",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L6019",
+        "code": "L6019",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L7035",
+        "code": "L7035",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L7036",
+        "code": "L7036",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L7046",
+        "code": "L7046",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L7047",
+        "code": "L7047",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L9002",
+        "code": "L9002",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L9003",
+        "code": "L9003",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "L9005",
+        "code": "L9005",
+        "group": "LACQUER COLOURS OF FURNITURE OR COUNTERTOPS IN SHINY OR MATT COLOURS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M1010",
+        "code": "M1010",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M2600",
+        "code": "M2600",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M3230",
+        "code": "M3230",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M3510",
+        "code": "M3510",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M3800",
+        "code": "M3800",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M3980",
+        "code": "M3980",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M3990",
+        "code": "M3990",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M4200",
+        "code": "M4200",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M5230",
+        "code": "M5230",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M5250",
+        "code": "M5250",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "M7180",
+        "code": "M7180",
+        "group": "MELAMINES OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1001",
+        "code": "D1001",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1002",
+        "code": "D1002",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1003",
+        "code": "D1003",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1004",
+        "code": "D1004",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1005",
+        "code": "D1005",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1006",
+        "code": "D1006",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1007",
+        "code": "D1007",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1008",
+        "code": "D1008",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1009",
+        "code": "D1009",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1010",
+        "code": "D1010",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1011",
+        "code": "D1011",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1012",
+        "code": "D1012",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1013",
+        "code": "D1013",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "D1014",
+        "code": "D1014",
+        "group": "COLOURS OF PLYWOOD IN OAK WOOD GRAIN OF FURNITURE, COUNTERTOPS AND LINEA/WAVE/STripes VENEER (POSSIBILITY FOR SELECTION FROM OAK PLYWOOD WITH OAK RUSTIC VENEER)",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "E2000",
+        "code": "E2000",
+        "group": "CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "E2100",
+        "code": "E2100",
+        "group": "CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "E2200",
+        "code": "E2200",
+        "group": "CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "E2300",
+        "code": "E2300",
+        "group": "CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "E2400",
+        "code": "E2400",
+        "group": "CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "E2500",
+        "code": "E2500",
+        "group": "CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "E2600",
+        "code": "E2600",
+        "group": "CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "E2700",
+        "code": "E2700",
+        "group": "CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "E2800",
+        "code": "E2800",
+        "group": "CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "E2900",
+        "code": "E2900",
+        "group": "CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117"
+      },
+      {
+        "name": "S1000",
+        "code": "S1000",
+        "group": "WHITE SURFACES OF COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117",
+        "printedWith": "(SOLID 12mm)"
+      },
+      {
+        "name": "Y1000",
+        "code": "Y1000",
+        "group": "WHITE SURFACES OF COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117",
+        "printedWith": "(GLASSMARBLE 12mm)"
+      },
+      {
+        "name": "T1100",
+        "code": "T1100",
+        "group": "WHITE SURFACES OF COUNTERTOPS",
+        "sourceUrl": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf#page=117",
+        "printedWith": "(TECHNOGRANITE 20mm)"
+      }
+    ],
+    "finishesNote": "The colour palette the catalogues print on their page «XPΩМАТОЛΟГЮ 233» / «COLOUR PALETTE 233» (PDF page 117), codes only, in the English catalogue's wording and order (the Greek file prints the same codes; its headings are garbled). The site prints no colour list: its «Χρωματολόγιο» popup shows the material charts as pictures (products[].materialCharts), not read. Which palette entries each model offers is not printed. The English page ends «*pictures may not represent the true colours of the final product».",
+    "surfaces": [],
+    "colours": [],
+    "sizes": [],
+    "decors": [],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/chart__kontra.jpg",
+        "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg",
+        "pageUrl": "https://zebis.gr/smile/matrix-090/",
+        "sourceUrl": "https://zebis.gr/smile/matrix-090/",
+        "kind": "chart",
+        "caption": "Κόντρα Πλακέ",
+        "alt": "Κόντρα Πλακέ",
+        "width": null,
+        "height": null,
+        "note": "material chart shown in the «Χρωματολόγιο» popup of 20 of the 20 product pages"
+      },
+      {
+        "file": "images/chart__laka.jpg",
+        "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg",
+        "pageUrl": "https://zebis.gr/smile/matrix-090/",
+        "sourceUrl": "https://zebis.gr/smile/matrix-090/",
+        "kind": "chart",
+        "caption": "Λάκα",
+        "alt": "Λάκα",
+        "width": null,
+        "height": null,
+        "note": "material chart shown in the «Χρωματολόγιο» popup of 20 of the 20 product pages"
+      },
+      {
+        "file": "images/chart__melamini.jpg",
+        "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg",
+        "pageUrl": "https://zebis.gr/smile/matrix-090/",
+        "sourceUrl": "https://zebis.gr/smile/matrix-090/",
+        "kind": "chart",
+        "caption": "Μελαμίνη",
+        "alt": "Μελαμίνη",
+        "width": null,
+        "height": null,
+        "note": "material chart shown in the «Χρωματολόγιο» popup of 20 of the 20 product pages"
+      },
+      {
+        "file": "images/chart__epifaneies.jpg",
+        "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg",
+        "pageUrl": "https://zebis.gr/smile/matrix-090/",
+        "sourceUrl": "https://zebis.gr/smile/matrix-090/",
+        "kind": "chart",
+        "caption": "Επιφάνειες",
+        "alt": "Επιφάνειες",
+        "width": null,
+        "height": null,
+        "note": "material chart shown in the «Χρωματολόγιο» popup of 15 of the 20 product pages"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/zebis_catalogue_2026_final_compressed.pdf",
+        "url": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "title": "Κατάλογος (flipbook «catalogue»)",
+        "kind": "catalogue",
+        "pages": 119,
+        "sizeBytes": 46669078,
+        "languages": [
+          "el",
+          "en"
+        ],
+        "textFile": null,
+        "sourceUrl": "https://zebis.gr/katalogos/",
+        "note": "Greek catalogue 2026, read with the PDF parser (garbled text layer; raw/ keeps a verbatim excerpt). Larger than fetch.py's 40 MB limit."
+      },
+      {
+        "file": "documents/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "url": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "title": "Catalogue (flipbook «catalogue»)",
+        "kind": "catalogue",
+        "pages": 119,
+        "sizeBytes": 44087843,
+        "languages": [
+          "en"
+        ],
+        "textFile": null,
+        "sourceUrl": "https://zebis.gr/en/catalogue/",
+        "note": "English catalogue 2026, read with the PDF parser (clean text layer; raw/ keeps a verbatim excerpt). Larger than fetch.py's 40 MB limit."
+      }
+    ],
+    "catalogueOnlyModels": [
+      {
+        "name": "SMILE 080",
+        "printedPage": 51,
+        "pdfPage": 26,
+        "note": "named on the SMILE 090 page and in both indexes; no product page"
+      },
+      {
+        "name": "MATRIX 080",
+        "printedPage": 69,
+        "pdfPage": 35,
+        "note": "named on the MATRIX 090 page and in both indexes; no product page"
+      },
+      {
+        "name": "SYSTEMA 070",
+        "printedPage": 73,
+        "pdfPage": 37,
+        "note": "named on the SYSTEMA 060 page and in both indexes; no product page"
+      },
+      {
+        "name": "SYSTEMA 050",
+        "printedPage": 75,
+        "pdfPage": 38,
+        "note": "named on the SYSTEMA 043 page and in both indexes; no product page"
+      },
+      {
+        "name": "SENTIMENTI 100",
+        "printedPage": 77,
+        "pdfPage": 39,
+        "note": "named on the SENTIMENTI 080 page and in both indexes; no product page"
+      }
+    ],
+    "catalogueIndexNote": "Both catalogue indexes list MATRIX 070 twice, at printed pages 67 and 69 (its own page, and the MATRIX 090 page that also names it).",
+    "materialCharts": [
+      {
+        "name": "Κόντρα Πλακέ",
+        "file": "images/chart__kontra.jpg",
+        "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg",
+        "products": 20
+      },
+      {
+        "name": "Λάκα",
+        "file": "images/chart__laka.jpg",
+        "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg",
+        "products": 20
+      },
+      {
+        "name": "Μελαμίνη",
+        "file": "images/chart__melamini.jpg",
+        "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg",
+        "products": 20
+      },
+      {
+        "name": "Επιφάνειες",
+        "file": "images/chart__epifaneies.jpg",
+        "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg",
+        "products": 15
+      }
+    ],
+    "variantTerms": [
+      {
+        "id": 14,
+        "name": "Επιφάνειες",
+        "slug": "epifaneies"
+      },
+      {
+        "id": 11,
+        "name": "Κόντρα Πλακέ",
+        "slug": "kontra-plake"
+      },
+      {
+        "id": 12,
+        "name": "Λάκα",
+        "slug": "laka"
+      },
+      {
+        "id": 13,
+        "name": "Μελαμίνη",
+        "slug": "melamine"
+      }
+    ],
+    "variantTermsSource": "https://zebis.gr/wp-json/wp/v2/Variant?per_page=100 (the site's own WordPress taxonomy «Variant»; terms carry no description or picture)",
+    "collectionKind": "A range of complete bathroom compositions, one model per page. Each is a base (drawers, a tilt-out or doors), a top on some, a named washbasin and a mirror (with cabinet, frame or light), photographed in one colour; the page leads with that photograph. A visitor would choose a model, then a material and colour: the material charts (Κόντρα Πλακέ, Λάκα, Μελαμίνη, Επιφάνειες) and the palette's codes. The number in each name (050 to 170) equals the first number of its catalogue drawing (SMILE 100: «100»), which suggests a width; that is not printed as such. Sizes exist only in the drawings (pictures)."
+  },
+  "products": [
+    {
+      "name": "MATRIX 070",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/matrix-070/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ME ΣΥΡΤΑΡΙ PUSH OPEN ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ 7036 ΜΑΤ ΑΠO MDF ΚΑΙ ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046 -ΚΑΘΡΕΠΤΗΣ ΦΩΤΙΖΟΜΕΝΟΣ ΜΕ ΡΥΘΜΙΣΕΙΣ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/matrix-070__MATRIX-070.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/MATRIX-070.jpg",
+          "pageUrl": "https://zebis.gr/smile/matrix-070/",
+          "sourceUrl": "https://zebis.gr/smile/matrix-070/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "MATRIX 070",
+          "width": 1920,
+          "height": 1528
+        },
+        {
+          "file": "images/matrix-070__MATRIX-070-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/MATRIX-070-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/matrix-070/",
+          "sourceUrl": "https://zebis.gr/smile/matrix-070/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "MATRIX 070",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/matrix-070__sxedio_matrix070.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_matrix070.png",
+          "pageUrl": "https://zebis.gr/smile/matrix-070/",
+          "sourceUrl": "https://zebis.gr/smile/matrix-070/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "MATRIX 070",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 903,
+      "wpModified": "2026-06-05T11:23:37",
+      "materialCharts": [
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/MATRIX-070-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 34,
+        "printedPage": "SMILE 67",
+        "namesOnPage": [
+          "MATRIX 070"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "MATTE LACQUER BASE IN COLOR 7036 WITH PUSH-TO-OPEN DRAWER IN MDF WITH SOLID SURFACE 12mm",
+          "TOP 046 PORCELAIN WASHBASIN",
+          "ILLUMINATED MIRROR WITH ADJUSTABLE SETTINGS"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 34,
+        "printedPage": "SMILE 67",
+        "namesOnPage": [
+          "MATRIX 070"
+        ],
+        "drawingText": [],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "TOP 046",
+        "lines": [
+          "46 x 32 x 14"
+        ],
+        "printedWith": [
+          "W WHITE MATT"
+        ],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 113,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "MATRIX 090",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/matrix-090/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ME ΣΥΡΤΑΡΙ PUSH OPEN ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΕΣΩΤΕΡΙΚΑ ΣΕ ΠΛΑΙΣΙΟ ΑΠO ΧΡΩΜΑ ΜΕΛΑΜΙΝΗΣ Μ5230 -ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ MATRIX 090 ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/matrix-090__MATRIX-090.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/MATRIX-090.jpg",
+          "pageUrl": "https://zebis.gr/smile/matrix-090/",
+          "sourceUrl": "https://zebis.gr/smile/matrix-090/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "MATRIX 090",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/matrix-090__MATRIX-090-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/MATRIX-090-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/matrix-090/",
+          "sourceUrl": "https://zebis.gr/smile/matrix-090/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "MATRIX 090",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/matrix-090__sxedio_matrix090.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_matrix090.png",
+          "pageUrl": "https://zebis.gr/smile/matrix-090/",
+          "sourceUrl": "https://zebis.gr/smile/matrix-090/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "MATRIX 090",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 904,
+      "wpModified": "2026-06-05T11:23:43",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/MATRIX-090-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 35,
+        "printedPage": "SMILE 69",
+        "namesOnPage": [
+          "MATRIX 090",
+          "MATRIX 080",
+          "MATRIX 070",
+          "MATRIX 090",
+          "MATRIX 090 PORCELAIN WASHBASIN WITH LIGHT"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "BASE WITH PUSH-TO-OPEN DRAWER AND MIRROR IN INTERNAL FRAME IN MELAMINE COLOR M5230",
+          "MATRIX 090 PORCELAIN WASHBASIN WITH LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 35,
+        "printedPage": "SMILE 69",
+        "namesOnPage": [
+          "MATRIX 090",
+          "MATRIX 080",
+          "MATRIX 070",
+          "MATRIX 090"
+        ],
+        "drawingText": [
+          "60",
+          "90",
+          "11",
+          "47",
+          "91",
+          "40"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "MATRIX 090",
+        "lines": [
+          "91 x 40 x 2",
+          "45 x 22 x 12"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 114,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SENTIMENTI 080",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/sentimenti-080/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ 2 ΣΥΡΤΑΡΙA ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΣΕ ΠΛΑΙΣΙΟ ΑΛΟΥΜΙΝΙΟΥ ΜΑΥΡΟ ΜΑΤ ΑΝΑΚΛΙΝΟΜΕΝΟΣ ΜΕ ΕΡΜΑΡΙΟ ΣΕ ΧΡΩΜΑ ΜΕΛΑΜΙΝΗΣ Μ5230-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ ELEGANCE 080 ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/sentimenti-080__SENTIMENTI-080.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SENTIMENTI-080.jpg",
+          "pageUrl": "https://zebis.gr/smile/sentimenti-080/",
+          "sourceUrl": "https://zebis.gr/smile/sentimenti-080/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SENTIMENTI 080",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/sentimenti-080__SENTIMENTI-080-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SENTIMENTI-080-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/sentimenti-080/",
+          "sourceUrl": "https://zebis.gr/smile/sentimenti-080/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SENTIMENTI 080",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/sentimenti-080__sxedio_sentimenti080.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_sentimenti080.png",
+          "pageUrl": "https://zebis.gr/smile/sentimenti-080/",
+          "sourceUrl": "https://zebis.gr/smile/sentimenti-080/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SENTIMENTI 080",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 929,
+      "wpModified": "2026-06-05T11:34:50",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SENTIMENTI-080-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 39,
+        "printedPage": "SMILE 77",
+        "namesOnPage": [
+          "SENTIMENT1080",
+          "SENTIMENTI 100",
+          "SENTIMENTI 080"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "BASE WITH 2 DRAWERS AND MIRROR IN MATT BLACK ALUMINIUM FRAME TILTING WITH CABINET IN MELAMINE COLOR M5230",
+          "ELEGANCE 080 PORCELAIN WASHBASIN WITH LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 39,
+        "printedPage": "SMILE 77",
+        "namesOnPage": [
+          "SENTIMENTI 080",
+          "SENTIMENTI 100",
+          "SENTIMENTI 080"
+        ],
+        "drawingText": [],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "ELEGANCE 080",
+        "lines": [
+          "81 x 46 x 4",
+          "70 x 28 x 10"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 114,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 050",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-050/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ/ΣΥΡΤΑΡΙ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ ΑΠO MDF ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ RAL 7047 ΜΑΤ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 050  ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-050__SMILE-050.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-050.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-050/",
+          "sourceUrl": "https://zebis.gr/smile/smile-050/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 050",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-050__SMILE-050-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-050-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-050/",
+          "sourceUrl": "https://zebis.gr/smile/smile-050/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 050",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-050__sxedio_smile050.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile050.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-050/",
+          "sourceUrl": "https://zebis.gr/smile/smile-050/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 050",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 936,
+      "wpModified": "2026-06-05T11:24:52",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-050-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 30,
+        "printedPage": "SMILE 050",
+        "namesOnPage": [
+          "SMILE 050 PORCELAIN WASHBASIN WITH LIGHT",
+          "SMILE 59"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "MATTE LACQUER BASE IN COLOR RAL 7047 WITH TILT/DRAWER AND MIRROR CABINET IN MDF",
+          "SMILE 050 PORCELAIN WASHBASIN WITH LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 30,
+        "printedPage": "SMILE 050",
+        "namesOnPage": [
+          "SMILE 59"
+        ],
+        "drawingText": [
+          "50",
+          "13",
+          "62",
+          "62",
+          "ουριδρα",
+          "51",
+          "40"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "SMILE 050",
+        "lines": [
+          "51 x 40 x 2",
+          "37 x 21 x 12"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 114,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 050ME",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-050me/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ 2 ΣΥΡΤΑΡΙΑ ΚΑΙ ΕΠΙΦΑΝΕΙΑ ΜΕΛΑΜΙΝΗΣ Μ3510-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 040-ΚΑΘΡΕΠΤΗΣ ΣΕ ΠΛΑΙΣΙΟ ΑΛΟΥΜΙΝΙΟΥ ΜΑΥΡΟ ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-050me__SMILE-050ME.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-050ME.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-050me/",
+          "sourceUrl": "https://zebis.gr/smile/smile-050me/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 050ME",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-050me__SMILE-050ME-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-050ME-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-050me/",
+          "sourceUrl": "https://zebis.gr/smile/smile-050me/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 050ME",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-050me__sxedio_smile050me.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile050me.png",
+          "pageUrl": "https://zebis.gr/smile/smile-050me/",
+          "sourceUrl": "https://zebis.gr/smile/smile-050me/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 050ME",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 935,
+      "wpModified": "2026-06-05T11:24:16",
+      "materialCharts": [
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-050ME-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 31,
+        "printedPage": "SMILE 61",
+        "namesOnPage": [
+          "SMILE 050ME"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "BASE WITH 2 DRAWERS AND MELAMINE SURFACE M3510 – TOP 040 PORCELAIN WASHBASIN",
+          "MIRROR IN BLACK ALUMINIUM FRAME WITH LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 31,
+        "printedPage": "SMILE 61",
+        "namesOnPage": [
+          "SMILE 050ME"
+        ],
+        "drawingText": [
+          "50",
+          "2",
+          "80",
+          "62",
+          "51",
+          "40"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "TOP 040",
+        "lines": [
+          "41 x 34 x 15"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 113,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 060",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-060/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ/ΣΥΡΤΑΡΙ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ ΣΕ ΧΡΩΜΑ ΜΕΛΑΜΙΝΗΣ Μ5250-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 060 ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-060__SMILE-060.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-060.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-060/",
+          "sourceUrl": "https://zebis.gr/smile/smile-060/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 060",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-060__SMILE-060-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-060-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-060/",
+          "sourceUrl": "https://zebis.gr/smile/smile-060/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 060",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-060__sxedio_smile060.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile060.png",
+          "pageUrl": "https://zebis.gr/smile/smile-060/",
+          "sourceUrl": "https://zebis.gr/smile/smile-060/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 060",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 937,
+      "wpModified": "2026-06-05T11:24:52",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-060-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 29,
+        "printedPage": "SMILE 060",
+        "namesOnPage": [
+          "SMILE 060 PORCELAIN WASHBASIN WITH LIGHT",
+          "SMILE 57"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "MELAMINE BASE WITH TILT/DRAWER AND MIRROR CABINET IN COLOR M5250",
+          "SMILE 060 PORCELAIN WASHBASIN WITH LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 29,
+        "printedPage": "SMILE 060",
+        "namesOnPage": [
+          "SMILE 57"
+        ],
+        "drawingText": [
+          "60",
+          "13",
+          "62",
+          "62",
+          "ouptdpi",
+          "61",
+          "46"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "SMILE 060",
+        "lines": [
+          "61 x 46 x 2",
+          "43 x 27 x 12"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 114,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 061",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-061/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ ΣΕ ΜΕΛΑΜΙΝΗ Μ3230-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 061-ΚΑΘΡΕΠΤΗΣ ΜΕ ΓΥΑΛΙΝΗ ΕΤΑΖΕΡΑ ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-061__SMILE-061.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-061.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-061/",
+          "sourceUrl": "https://zebis.gr/smile/smile-061/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 061",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-061__SMILE-061-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-061-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-061/",
+          "sourceUrl": "https://zebis.gr/smile/smile-061/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 061",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-061__sxedio_smile061.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile061.png",
+          "pageUrl": "https://zebis.gr/smile/smile-061/",
+          "sourceUrl": "https://zebis.gr/smile/smile-061/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 061",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 939,
+      "wpModified": "2026-06-05T11:24:52",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-061-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 32,
+        "printedPage": "SMILE 061",
+        "namesOnPage": [
+          "SMILE 061 PORCELAIN WASHBASIN",
+          "SMILE 63"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "MELAMINE M3230 BASE WITH TILT",
+          "SMILE 061 PORCELAIN WASHBASIN",
+          "MIRROR WITH GLASS SHELF AND LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 32,
+        "printedPage": "SMILE 061",
+        "namesOnPage": [
+          "SMILE 63"
+        ],
+        "drawingText": [
+          "60",
+          "80",
+          "8",
+          "47",
+          "61",
+          "36"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "SMILE 061",
+        "lines": [
+          "61 x 36 x 2",
+          "43 x 19 x 12"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 114,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 061E",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-061e/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΣΥΡΤΑΡΙ ΑΠO ΚΟΝ/ΚΕ ΔΡΥΣ ΧΡΩΜΑΤΟΣ D1013 ΚΑΙ ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 040-ΚΑΘΡΕΠΤΗΣ ΣΕ ΜΑΥΡΟ ΠΛΑΙΣΙΟ ΜΕΤΑΛΛΙΚΟ ΚΑΙ ΦΩΤΙΖΟΜΕΝΟΣ ΜΕ ΡΥΘΜΙΣΕΙΣ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-061e__SMILE-061E.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-061E.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-061e/",
+          "sourceUrl": "https://zebis.gr/smile/smile-061e/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 061E",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-061e__SMILE-061E-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-061E-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-061e/",
+          "sourceUrl": "https://zebis.gr/smile/smile-061e/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 061E",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-061e__sxedio_smile061e.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile061e.png",
+          "pageUrl": "https://zebis.gr/smile/smile-061e/",
+          "sourceUrl": "https://zebis.gr/smile/smile-061e/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 061E",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 938,
+      "wpModified": "2026-06-05T11:24:16",
+      "materialCharts": [
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-061E-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 33,
+        "printedPage": "SMILE 65",
+        "namesOnPage": [
+          "SMILE 061E"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "OAK PLYWOOD BASE WITH DRAWER IN COLOR D1013 AND SOLID SURFACE 12mm",
+          "TOP 040 PORCELAIN WASHBASIN",
+          "ILLUMINATED MIRROR IN BLACK METAL FRAME WITH ADJUSTABLE SETTINGS"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 33,
+        "printedPage": "SMILE 65",
+        "namesOnPage": [
+          "SMILE 061E"
+        ],
+        "drawingText": [
+          "60",
+          "46",
+          "61",
+          "36"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "TOP 040",
+        "lines": [
+          "41 x 34 x 15"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 113,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 070",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-070/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ/ΣΥΡΤΑΡΙ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ ΑΠO MDF ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ RAL 7046 ΜΑΤ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 070  ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-070__SMILE-070.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-070.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-070/",
+          "sourceUrl": "https://zebis.gr/smile/smile-070/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 070",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-070__SMILE-070-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-070-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-070/",
+          "sourceUrl": "https://zebis.gr/smile/smile-070/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 070",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-070__sxedio_smile070.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile070.png",
+          "pageUrl": "https://zebis.gr/smile/smile-070/",
+          "sourceUrl": "https://zebis.gr/smile/smile-070/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 070",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 940,
+      "wpModified": "2026-06-05T11:24:52",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-070-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 28,
+        "printedPage": "SMILE 070",
+        "namesOnPage": [
+          "SMILE 070 PORCELAIN WASHBASIN WITH LIGHT",
+          "SMILE 55"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "BASE IN MATTE LACQUER COLOR RAL 7046 WITH TILT/DRAWER AND MIRROR CABINET IN MDF",
+          "SMILE 070 PORCELAIN WASHBASIN WITH LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 28,
+        "printedPage": "SMILE 070",
+        "namesOnPage": [
+          "SMILE 55"
+        ],
+        "drawingText": [
+          "70",
+          "13",
+          "62",
+          "62",
+          "cuptrdpi",
+          "71",
+          "46"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "SMILE 070",
+        "lines": [
+          "71 x 46 x 2",
+          "46 x 27 x 12"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 114,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 080E",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-080e/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ 2 ΣΥΡΤΑΡΙΑ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΣΕ ΠΛΑΙΣΙΟ ΑΠO MDF ΛΑΚΑ ΜΑΤ ΛΕΥΚΗ-ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046 ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-080e__SMILE-080E.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-080E.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-080e/",
+          "sourceUrl": "https://zebis.gr/smile/smile-080e/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 080E",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-080e__SMILE-080E-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-080E-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-080e/",
+          "sourceUrl": "https://zebis.gr/smile/smile-080e/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 080E",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-080e__sxedio_smile080e.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile080e.png",
+          "pageUrl": "https://zebis.gr/smile/smile-080e/",
+          "sourceUrl": "https://zebis.gr/smile/smile-080e/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 080E",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 941,
+      "wpModified": "2026-06-05T11:24:16",
+      "materialCharts": [
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-080E-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 27,
+        "printedPage": "SMILE 53",
+        "namesOnPage": [
+          "SMILE 080E"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "MATTE WHITE LACQUER BASE WITH TWO DRAWERS AND MIRROR IN MDF FRAME",
+          "SOLID SURFACE 12mm",
+          "TOP 046 PORCELAIN WASHBASIN WITH LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 27,
+        "printedPage": "SMILE 53",
+        "namesOnPage": [
+          "SMILE 080E"
+        ],
+        "drawingText": [
+          "70",
+          "2",
+          "80",
+          "61",
+          "81",
+          "46"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "TOP 046",
+        "lines": [
+          "46 x 32 x 14"
+        ],
+        "printedWith": [
+          "W WHITE MATT"
+        ],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 113,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 090",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-090/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ/ΣΥΡΤΑΡΙ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ ΣΕ ΧΡΩΜΑ ΜΕΛΑΜΙΝΗΣ Μ4200-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 090 ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-090__SMILE-090.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-090.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-090/",
+          "sourceUrl": "https://zebis.gr/smile/smile-090/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 090",
+          "width": 1920,
+          "height": 1527
+        },
+        {
+          "file": "images/smile-090__SMILE-090-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-090-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-090/",
+          "sourceUrl": "https://zebis.gr/smile/smile-090/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 090",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-090__sxedio_smile090.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile090.png",
+          "pageUrl": "https://zebis.gr/smile/smile-090/",
+          "sourceUrl": "https://zebis.gr/smile/smile-090/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 090",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 942,
+      "wpModified": "2026-06-05T11:24:53",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-090-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 26,
+        "printedPage": "SMILE 090",
+        "namesOnPage": [
+          "SMILE 080",
+          "SMILE 090 PORCELAIN WASHBASIN WITH LIGHT",
+          "SMILE 51"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "MELAMINE BASE WITH TILT/DRAWER AND MIRROR CABINET IN COLOR M4200",
+          "SMILE 090 PORCELAIN WASHBASIN WITH LIGHT"
+        ],
+        "drawingText": [
+          "90",
+          "13",
+          "62",
+          "62",
+          "Drawer",
+          "91",
+          "46"
+        ]
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 26,
+        "printedPage": "SMILE 080",
+        "namesOnPage": [
+          "SMILE 090",
+          "SMILE 090",
+          "SMILE 51"
+        ],
+        "drawingText": [
+          "90",
+          "13",
+          "62",
+          "62",
+          "91",
+          "46"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "SMILE 090",
+        "lines": [
+          "Εξίστ. Διόταση 91 x 46 x 2",
+          "Εξίστ. Διόταση 53 x 27 x 12"
+        ],
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 114,
+        "note": "the washbasin the description names, as the Greek catalogue's washbasin page prints it (the English file's text layer, as parsed, does not list this basin); both lines read «Εξίστ. Διόταση», a garbled reading (probably external and internal dimension: not verified), sizes without unit"
+      }
+    },
+    {
+      "name": "SMILE 100",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-100/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ/ΣΥΡΤΑΡΙ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ ΣΕ ΧΡΩΜΑ ΜΕΛΑΜΙΝΗΣ Μ3800-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 100 .",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-100__SMILE-100.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-100.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-100/",
+          "sourceUrl": "https://zebis.gr/smile/smile-100/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 100",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-100__SMILE-100-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-100-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-100/",
+          "sourceUrl": "https://zebis.gr/smile/smile-100/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 100",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-100__sxedio_smile100.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile100.png",
+          "pageUrl": "https://zebis.gr/smile/smile-100/",
+          "sourceUrl": "https://zebis.gr/smile/smile-100/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 100",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 943,
+      "wpModified": "2026-06-05T11:24:53",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-100-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 25,
+        "printedPage": "SMILE 100",
+        "namesOnPage": [
+          "SMILE 100 PORCELAIN WASHBASIN",
+          "SMILE 49"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "MELAMINE BASE WITH TILT/DRAWER AND MELAMINE MIRROR CABINET IN COLOR M3800",
+          "SMILE 100 PORCELAIN WASHBASIN"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 25,
+        "printedPage": "SMILE 100",
+        "namesOnPage": [
+          "SMILE 49"
+        ],
+        "drawingText": [
+          "100",
+          "13",
+          "62",
+          "62",
+          "101",
+          "46"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "SMILE 100",
+        "lines": [
+          "101 x 46 x 2",
+          "53 x 27 x 12"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 114,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 100Ε",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-100%ce%b5/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ 2 ΣΥΡΤΑΡΙΑ ΑΠO ΚΟΝ/ΚΕ ΔΡΥΣ ΧΡΩΜΑΤΟΣ D1009-ΕΠΙΦΑΝΕΙΑ ΚΕΡΑΜΙΚΗ SLATE GREY 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 062-ΚΑΘΡΕΠΤΗΣ ΦΩΤΙΖΟΜΕΝΟΣ ΜΕ ΡΥΘΜΙΣΕΙΣ ΚΑΙ ΜΕΓΕΘΥΝΤΙΚΟ ΚΑΘΡΕΠΤΗ ΦΩΤΙΖΟΜΕΝΟ.",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-100e__SMILE-100E.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-100E.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-100%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-100%ce%b5/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 100Ε",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-100e__SMILE-100E-Detail-1.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-100E-Detail-1.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-100%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-100%ce%b5/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 100Ε",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-100e__sxedio_smile100e-1.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile100e-1.png",
+          "pageUrl": "https://zebis.gr/smile/smile-100%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-100%ce%b5/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 100Ε",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 944,
+      "wpModified": "2026-06-05T11:24:52",
+      "nameCodePoints": "the title ends in U+0395 GREEK CAPITAL LETTER EPSILON (h2, <title>, the category link's text); the picture's alt and file name write a Latin E",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-100E-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 20,
+        "printedPage": "SMILE 39",
+        "namesOnPage": [
+          "SMILE 100E"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "OAK PLYWOOD BASE IN COLOR D1009 WITH TWO DRAWERS",
+          "SLATE GREY CERAMIC SURFACE 12mm",
+          "TOP 062 PORCELAIN WASHBASIN",
+          "ILLUMINATED MIRROR WITH ADJUSTABLE SETTINGS AND ILLUMINATED",
+          "MAGNIFYING MIRROR"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 20,
+        "printedPage": "SMILE 39",
+        "namesOnPage": [
+          "SMILE 100E"
+        ],
+        "drawingText": [
+          "100",
+          "80",
+          "61",
+          "101",
+          "46"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "TOP 062",
+        "lines": [
+          "60 x 40 x 13"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 113,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 120",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-120/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ/ΣΥΡΤΑΡΙ ΚΑΙ ΠΛΑΙΝΗ ΠΟΡΤΑ ΜΕ ΡΑΦΙ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ ΑΠO MDF ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ 9003-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 120.",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-120__SMILE-120.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-120.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-120/",
+          "sourceUrl": "https://zebis.gr/smile/smile-120/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 120",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-120__SMILE-120-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-120-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-120/",
+          "sourceUrl": "https://zebis.gr/smile/smile-120/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 120",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-120__sxedio_smile120.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile120.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-120/",
+          "sourceUrl": "https://zebis.gr/smile/smile-120/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 120",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 947,
+      "wpModified": "2026-06-05T11:24:52",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-120-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 24,
+        "printedPage": "SMILE 120",
+        "namesOnPage": [
+          "SMILE 120 PORCELAIN WASHBASIN",
+          "SMILE 47"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "MDF BASE WITH TILT/DRAWER AND SIDE DOOR WITH SHELF AND MDF MIRROR CABINET IN LACQUER COLOR 9005",
+          "SMILE 120 PORCELAIN WASHBASIN"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 24,
+        "printedPage": "SMILE 120",
+        "namesOnPage": [
+          "SMILE 47"
+        ],
+        "drawingText": [
+          "120",
+          "13",
+          "62",
+          "62",
+          "121",
+          "46"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "SMILE 120",
+        "lines": [
+          "121 x 46 x 2",
+          "54 x 27 x 12"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 114,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      },
+      "flags": [
+        "Lacquer colour: «ΛΑΚΑΣ 9003» on the product page and in the Greek catalogue (PDF page 24); «LACQUER COLOR 9005» in the English catalogue (PDF page 24). Not resolved."
+      ]
+    },
+    {
+      "name": "SMILE 120Ε",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-120%ce%b5/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ 2 ΣΥΡΤΑΡΙΑ ΚΑΙ ΕΠΙΦΑΝΕΙΑ ΑΠO ΜΕΛΑΜΙΝΗ ΣΕ ΧΡΩΜΑ Μ5250-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 060-ΚΑΘΡΕΠΤΗΣ ΦΩΤΙΖΟΜΕΝΟΣ ΜΕ ΡΥΘΜΙΣΕΙΣ.",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-120e__SMILE-120E.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-120E.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-120%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-120%ce%b5/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 120Ε",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-120e__SMILE-120E-Detail-1.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-120E-Detail-1.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-120%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-120%ce%b5/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 120Ε",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-120e__sxedio_smile120e-1.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile120e-1.png",
+          "pageUrl": "https://zebis.gr/smile/smile-120%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-120%ce%b5/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 120Ε",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 948,
+      "wpModified": "2026-06-05T11:24:16",
+      "nameCodePoints": "the title ends in U+0395 GREEK CAPITAL LETTER EPSILON (h2, <title>, the category link's text); the picture's alt and file name write a Latin E",
+      "materialCharts": [
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-120E-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 21,
+        "printedPage": "SMILE 41",
+        "namesOnPage": [
+          "SMILE 120E"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "BASE WITH 2 DRAWERS AND MELAMINE SURFACE IN COLOR M5250",
+          "PORCELAIN WASHBASIN TOP 060",
+          "ILLUMINATED MIRROR WITH ADJUSTABLE SETTINGS"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 21,
+        "printedPage": "SMILE 41",
+        "namesOnPage": [
+          "SMILE 120E"
+        ],
+        "drawingText": [],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "TOP 060",
+        "lines": [
+          "60 x 40 x 14"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 113,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 140Ε",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-140%ce%b5/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ 4 ΣΥΡΤΑΡΙΑ ΑΠO MDF ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ RAL 7047 MAT-ΕΠΙΦΑΝΕΙΑ ΚΑΙ ΕΤΑΖΕΡΕΣ ΑΠO ΚΟΝ/ΚΕ ΔΡΥΣ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 062-ΚΑΘΡΕΠΤΗΣ ΦΩΤΙΖΟΜΕΝΟΣ ΣΕ ΜΑΥΡΟ ΠΛΑΙΣΙΟ ΜΕ ΡΥΘΜΙΣΕΙΣ.",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-140e__SMILE-140E.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-140%CE%95.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-140%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-140%ce%b5/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 140Ε",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-140e__SMILE-140E-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-140%CE%95-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-140%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-140%ce%b5/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 140Ε",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-140e__sxedio_smile140e-1.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile140e-1.png",
+          "pageUrl": "https://zebis.gr/smile/smile-140%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-140%ce%b5/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 140Ε",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 951,
+      "wpModified": "2026-06-05T11:24:52",
+      "nameCodePoints": "the title ends in U+0395 GREEK CAPITAL LETTER EPSILON (h2, <title>, the category link's text); the picture's alt and file name write a Latin E",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-140%CE%95-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 22,
+        "printedPage": "SMILE 43",
+        "namesOnPage": [
+          "SMILE 140E"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "BASE ON MDF WITH 4 DRAWERS IN MATTE LACQUER COLOR RAL 7047",
+          "OAK PLYWOOD SURFACE AND SHELVES",
+          "TOP 062 PORCELAIN WASHBASIN",
+          "ILLUMINATED MIRROR IN BLACK FRAME WITH ADJUSTABLE SETTINGS"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 22,
+        "printedPage": "SMILE 43",
+        "namesOnPage": [
+          "SMILE 140E"
+        ],
+        "drawingText": [
+          "60",
+          "85",
+          "50",
+          "3",
+          "13",
+          "62",
+          "140",
+          "46"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "TOP 062",
+        "lines": [
+          "60 x 40 x 13"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 113,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SMILE 170Ε",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/smile-170%ce%b5/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ 4 ΣΥΡΤΑΡΙΑ ΚΑΙ ΕΡΜΑΡΙΟ ΑΠO ΜΕΛΑΜΙΝΗ ΣΕ ΧΡΩΜΑ Μ3980-ΚΑΛΑΘΙ ΑΠΛΥΤΩΝ ΣΥΡΟΜΕΝΟ-ΕΠΙΦΑΝΕΙΑ ΚΕΡΑΜΙΚΗ SLATE BLACK 12mm-ΝΙΠΤΗΡΕΣ ΠΟΡΣΕΛΑΝΗΣ ISVEA 050-ΚΑΘΡΕΠΤΕΣ ΣΕ ΠΛΑΙΣΙΟ ΑΛΟΥΜΙΝΙΟΥ ΜΑΥΡΟ ΜΕ ΦΩΤΙΣΤΙΚΑ.",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/smile-170e__SMILE-170E.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-170%CE%95.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-170%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-170%ce%b5/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SMILE 170Ε",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/smile-170e__SMILE-170E-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-170%CE%95-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/smile-170%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-170%ce%b5/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SMILE 170Ε",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/smile-170e__sxedio_smile170e-1.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_smile170e-1.png",
+          "pageUrl": "https://zebis.gr/smile/smile-170%ce%b5/",
+          "sourceUrl": "https://zebis.gr/smile/smile-170%ce%b5/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SMILE 170Ε",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 953,
+      "wpModified": "2026-06-05T11:24:52",
+      "nameCodePoints": "the title ends in U+0395 GREEK CAPITAL LETTER EPSILON (h2, <title>, the category link's text); the picture's alt and file name write a Latin E",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SMILE-170%CE%95-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 23,
+        "printedPage": "SMILE 45",
+        "namesOnPage": [
+          "SMILE 170E"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "MELAMINE BASE WITH 4 DRAWERS AND CABINET IN COLOR M3980",
+          "SLIDING LAUNDRY BASKET",
+          "SLATE BLACK CERAMIC SURFACE 12mm",
+          "ISVEA 050 PORCELAIN WASHBASINS",
+          "MIRRORS IN BLACK ALUMINIUM FRAME WITH ADJUSTABLE SETTINGS"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 23,
+        "printedPage": "SMILE 45",
+        "namesOnPage": [
+          "SMILE 170E"
+        ],
+        "drawingText": [
+          "60 25 60 15",
+          "80",
+          "170",
+          "61",
+          "70 30 70 46"
+        ],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "ISVEA 050",
+        "lines": [
+          "50 x 42 x 13"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 112,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SYSTEMA 043",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/systema-043/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΑΝΟΙΓΟΜΕΝΗ ΠΟΡΤΑ ΚΑΙ ΡΑΦΙΕΡΑ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SYSTEMA 043 -ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ-ΧΡΩΜΑ ΛΑΚΑΣ ΛΕΥΚΗ ΜΑΤ ΑΠO MDF ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/systema-043__SYSTEMA-043.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SYSTEMA-043.jpg",
+          "pageUrl": "https://zebis.gr/smile/systema-043/",
+          "sourceUrl": "https://zebis.gr/smile/systema-043/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SYSTEMA 043",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/systema-043__SYSTEMA-043-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SYSTEMA-043-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/systema-043/",
+          "sourceUrl": "https://zebis.gr/smile/systema-043/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SYSTEMA 043",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/systema-043__sxedio_systema043.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_systema043.png",
+          "pageUrl": "https://zebis.gr/smile/systema-043/",
+          "sourceUrl": "https://zebis.gr/smile/systema-043/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SYSTEMA 043",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 956,
+      "wpModified": "2026-06-05T11:25:23",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SYSTEMA-043-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 38,
+        "printedPage": "SMILE 75",
+        "namesOnPage": [
+          "SYSTEMA 043",
+          "SYSTEMA 050",
+          "SYSTEMA 043",
+          "SYSTEMA 043 PORCELAIN WASHBASIN"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "BASE WITH HINGED DOOR AND SHELVING UNIT",
+          "SYSTEMA 043 PORCELAIN WASHBASIN",
+          "MIRROR WITH CABINET",
+          "MDF IN MATT WHITE LACQUER WITH LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 38,
+        "printedPage": "SMILE 75",
+        "namesOnPage": [
+          "SYSTEMA 043",
+          "SYSTEMA 050",
+          "SYSTEMA 043"
+        ],
+        "drawingText": [],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "SYSTEMA 043",
+        "lines": [
+          "43 x 30 x 13"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 113,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SYSTEMA 060",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/systema-060/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΣΥΡΤΑΡΙ ΚΑΙ ΡΑΦΙΕΡΑ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ ISVEA 060 -ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ-ΧΡΩΜΑ ΣΕ ΜΕΛΑΜΙΝΗ Μ3800 ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/systema-060__SYSTEMA-060.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SYSTEMA-060.jpg",
+          "pageUrl": "https://zebis.gr/smile/systema-060/",
+          "sourceUrl": "https://zebis.gr/smile/systema-060/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SYSTEMA 060",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/systema-060__SYSTEMA-060-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SYSTEMA-060-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/systema-060/",
+          "sourceUrl": "https://zebis.gr/smile/systema-060/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SYSTEMA 060",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/systema-060__sxedio_systema060.png",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_systema060.png",
+          "pageUrl": "https://zebis.gr/smile/systema-060/",
+          "sourceUrl": "https://zebis.gr/smile/systema-060/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SYSTEMA 060",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 957,
+      "wpModified": "2026-06-05T11:25:23",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SYSTEMA-060-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 37,
+        "printedPage": "SMILE 73",
+        "namesOnPage": [
+          "SYSTEMA 060",
+          "SYSTEMA 070",
+          "SYSTEMA 060"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "BASE WITH DRAWER AND SHELVING UNIT",
+          "ISVEA 060 PORCELAIN WASHBASIN",
+          "MIRROR WITH CABINET",
+          "MELAMINE COLOR M3800 WITH LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 37,
+        "printedPage": "SMILE 73",
+        "namesOnPage": [
+          "SYSTEMA 060",
+          "SYSTEMA 070",
+          "SYSTEMA 060"
+        ],
+        "drawingText": [],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "ISVEA 060",
+        "lines": [
+          "60 x 42 x 13"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 112,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    },
+    {
+      "name": "SYSTEMA 090",
+      "code": null,
+      "pageUrl": "https://zebis.gr/smile/systema-090/",
+      "type": "BATHROOM FURNITURE",
+      "description": "ΒΑΣΗ ΜΕ ΣΥΡΤΑΡΙ ΚΑΙ ΡΑΦΙΕΡΑ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ ISVEA 090 -ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ-ΧΡΩΜΑ ΣΕ ΚΟΝ/ΚΕ ΔΡΥΣ D1004 ΜΕ ΦΩΤΙΣΤΙΚΟ",
+      "descriptionLang": "el",
+      "descriptionLabel": "Περιγραφή επίπλου",
+      "specs": [],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/systema-090__SYSTEMA-090.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SYSTEMA-090.jpg",
+          "pageUrl": "https://zebis.gr/smile/systema-090/",
+          "sourceUrl": "https://zebis.gr/smile/systema-090/",
+          "kind": "ambient",
+          "caption": null,
+          "alt": "SYSTEMA 090",
+          "width": 1919,
+          "height": 1555
+        },
+        {
+          "file": "images/systema-090__SYSTEMA-090-Detail.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/SYSTEMA-090-Detail.jpg",
+          "pageUrl": "https://zebis.gr/smile/systema-090/",
+          "sourceUrl": "https://zebis.gr/smile/systema-090/",
+          "kind": "detail",
+          "caption": null,
+          "alt": "SYSTEMA 090",
+          "width": 1416,
+          "height": 1499
+        },
+        {
+          "file": "images/systema-090__sxedio_systema090.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/05/sxedio_systema090.jpg",
+          "pageUrl": "https://zebis.gr/smile/systema-090/",
+          "sourceUrl": "https://zebis.gr/smile/systema-090/",
+          "kind": "drawing",
+          "caption": null,
+          "alt": "SYSTEMA 090",
+          "width": 1964,
+          "height": 1740
+        }
+      ],
+      "documents": [],
+      "wpPostId": 958,
+      "wpModified": "2026-06-05T11:25:23",
+      "materialCharts": [
+        {
+          "name": "Επιφάνειες",
+          "file": "images/chart__epifaneies.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg"
+        },
+        {
+          "name": "Κόντρα Πλακέ",
+          "file": "images/chart__kontra.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg"
+        },
+        {
+          "name": "Λάκα",
+          "file": "images/chart__laka.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg"
+        },
+        {
+          "name": "Μελαμίνη",
+          "file": "images/chart__melamini.jpg",
+          "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg"
+        }
+      ],
+      "variantTerms": [
+        "Variant-epifaneies",
+        "Variant-kontra-plake",
+        "Variant-laka",
+        "Variant-melamine"
+      ],
+      "cardThumbnail": "https://zebis.gr/wp-content/uploads/2026/05/SYSTEMA-090-380x310.jpg",
+      "catalogueEn": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 36,
+        "printedPage": "SMILE 71",
+        "namesOnPage": [
+          "SYSTEMA 090"
+        ],
+        "descriptionLabel": "DESCRIPTION:",
+        "description": [
+          "BASE WITH DRAWER AND SHELVING UNIT",
+          "ISVEA 090 PORCELAIN WASHBASIN",
+          "MIRROR WITH CABINET",
+          "COLOR IN OAK PLYWOOD D1004 WITH LIGHT"
+        ],
+        "drawingText": []
+      },
+      "catalogueEl": {
+        "document": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+        "pdfPage": 36,
+        "printedPage": "SMILE 71",
+        "namesOnPage": [
+          "SYSTEMA 090"
+        ],
+        "drawingText": [],
+        "note": "the Greek text layer is garbled (Cyrillic and Latin look-alikes); its description is not copied here, see raw/"
+      },
+      "washbasinInCatalogue": {
+        "name": "ISVEA 090",
+        "lines": [
+          "90 x 42 x 13"
+        ],
+        "printedWith": [],
+        "document": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+        "pdfPage": 112,
+        "note": "the washbasin the description names, as the English catalogue's washbasin pages print it (sizes without a unit or axis labels; two lines for the Smile, Matrix and Elegance basins, which the Greek file prints as «Εξίστ. Διόταση» on both, garbled)"
+      }
+    }
+  ],
+  "notes": [
+    "Read on 2026-11-21 with Firecrawl (basic proxy, maxAge 0): the Smile category page, its 20 product pages, the site's own WordPress JSON (the posts of category 9 with their featured images and «Variant» terms, the media records attached to the 20 posts, the «Variant» terms, the media uploaded since June 2026), the catalogue pages in Greek and English, both catalogues with the PDF parser, and the company page in both languages.",
+    "Language: every product page is Greek (lang «el»). No English version of Smile exists: the product pages' hreflang names only «el» and «x-default», and the English company page's menu links «Smile» to the Greek category page. The English wording of each model is the English catalogue's «DESCRIPTION» (products[].catalogueEn), a document, not a page.",
+    "What a product page prints: the model's name (h2), the label «Περιγραφή επίπλου» and one description line in capitals, the photograph, a detail photograph, and two buttons: «Χρωματολόγιο» (a popup of material charts, as pictures) and «Σχεδιαστικό επίπλου» (a popup with the drawing). No code, size, width or price is printed on the pages. The catalogue calls the same line «ΠΕΡΙΓΡΑΦΗ ΕΙΚΟΝΑΣ» / «DESCRIPTION», the description of the picture: it describes the composition photographed (base, top, washbasin, mirror and the colour shown), not a list of options.",
+    "Descriptions are copied byte for byte. They mix Greek and Latin capitals («ΑΠO» with a Latin O, «ΣΥΡΤΑΡΙA» with a Latin A) and write the melamine codes with a Greek capital Mu («Μ5230», «Μ5250», «Μ3510», «Μ3230», «Μ4200», «Μ3800», «Μ3980»), where the palette prints «M5230» and so on; the oak plywood codes («D1013», «D1009», «D1004») are Latin. SMILE 050 and SMILE 070 have a double space before «ΜΕ ΦΩΤΙΣΤΙΚΟ». The lacquer codes in descriptions («7036», «RAL 7047», «RAL 7046», «9003») are written without the palette's «L» prefix; they are not matched to it here.",
+    "Names: SMILE 100Ε, SMILE 120Ε, SMILE 140Ε and SMILE 170Ε end in a Greek capital Epsilon (U+0395) in their titles; SMILE 061E and SMILE 080E use a Latin E. Alt texts and file names write a Latin E (SMILE-100E.jpg, SMILE-120E.jpg) or the Greek one (SMILE-140Ε.jpg, SMILE-170Ε.jpg). The catalogues print «SMILE 100E» and so on; their code points cannot be told from the parser's text.",
+    "type: no type line is printed per model. «BATHROOM FURNITURE», which both catalogues print on their covers, is used for all twenty; the Records track decides.",
+    "Pixel sizes are WordPress's own media records (media_details, raw/wp-json_media_parent-smile-posts.firecrawl.json), not the page's width and height attributes (1200×800, 566×600 and 471×417 on every page, which are display sizes).",
+    "Material charts: the «Χρωματολόγιο» popup shows Κόντρα Πλακέ, Λάκα and Μελαμίνη on all twenty pages, plus Επιφάνειες on the fifteen with a top; each matches the post's WordPress «Variant» terms. What each chart shows was not seen.",
+    "Palette (collection.finishes): the 53 codes the catalogues print on their colour-palette page, in five groups, codes only. Which codes each model offers is not printed.",
+    "Conflict: SMILE 120's lacquer is «9003» on its page and in the Greek catalogue, but «9005» in the English catalogue (products[].flags).",
+    "MATRIX 070's mirror reads «ΚΑΘΡΕΠΤΗΣ ΦΩΤΙΖΟΜΕΝΟΣ ΜΕ ΡΥΘΜΙΣΕΙΣ» on its page and «ILLUMINATED MIRROR WITH ADJUSTABLE SETTINGS» in the English catalogue; the Greek catalogue's garbled layer reads «…ΦΩΤIZOMENOΣ LED». Recorded only here.",
+    "Catalogues: both are over fetch.py's 40 MB limit (46669078 and 44087843 bytes, per the site's media records), so fetch.py will refuse them; they are on the list so the files can be fetched another way. The Greek catalogue's text layer is garbled (Cyrillic and Latin look-alikes): only model names, numbers, codes and washbasin sizes are taken from it, and only where legible. The back cover calls the catalogue a price list; the parser returned at least one price (PDF page 113) and the back cover's bank accounts. None is recorded.",
+    "products[].washbasinInCatalogue: the washbasin each description names, with the size lines the catalogue's washbasin pages print for it (no unit, no axis labels; SMILE 090's from the Greek file only). The washbasins are separate products of Zebis's «Νιπτήρες» category and are not collected.",
+    "products[].catalogueEl/catalogueEn.drawingText: the numbers the catalogue's drawings carry in the text layer, without axis labels; not dimensions. The Greek layer garbles «συρτάρι» (drawer) into words such as «ουριδρα».",
+    "collection.catalogueOnlyModels: five models the catalogues print on the pages of Smile models but which have no product page.",
+    "Not collected: the catalogue's mirrors (printed pages 216-219), lamps (220), cabinets (215) and tops (228-229, whose material lines are in raw/). The category page's 380×310 card thumbnails are not listed; the full-size photographs are.",
+    "Logo: two files, logo_y.png (header, alt «logo», 300×60) and logo_g.png (footer and company page, empty alt, 300×60). Which is dark-on-light is not stated; both are listed.",
+    "The maker states «Πώληση μόνο χονδρική» / «Wholesale sales only» (catalogue and company pages).",
+    "No login or form was used. No prices recorded."
+  ]
+}

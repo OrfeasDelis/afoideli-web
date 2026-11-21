@@ -1,0 +1,46 @@
+{
+  "slug": "zebis",
+  "name": "Zebis",
+  "legal": "ZEMPI I. BROS LTD",
+  "website": "https://zebis.gr",
+  "status": "review",
+  "summary": {
+    "el": "Έπιπλα μπάνιου που σχεδιάζει και κατασκευάζει η Zebis στον Άγ. Ιωάννη Ρέντη.",
+    "en": "Bathroom furniture designed and manufactured by Zebis in Ag. Ioannis Renti."
+  },
+  "documents": {},
+  "sources": [
+    {
+      "label": "Zebis, website, Company page (Greek)",
+      "url": "https://zebis.gr/etaireia/",
+      "page": "«ΣΧΕΔΙΑΖΟΥΜΕ & ΚΑΤΑΣΚΕΥΑΖΟΥΜΕ έπιπλα μπάνιου με πρώτες ύλες υψηλής ποιότητας και προδιαγραφών.»; «Πώληση μόνο χονδρική»; footer «Χατζηανέστη 14-16 (πάροδος), 18233, Άγ. Ιωάννη Ρέντη»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Zebis, website, Company page (English)",
+      "url": "https://zebis.gr/en/company/",
+      "page": "«WE DESIGN & MANUFACTURE bathroom furniture with high-quality raw materials and standards.»; «Wholesale sales only»; footer «Chatzianesti 14-16 (side road), 18233, Ag. Ioannis Renti»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Zebis, Catalogue 2026 (English), back cover",
+      "url": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+      "page": "PDF page 118: «Zebis BATHROOM FURNITURE», «ZEMPI I. BROS LTD Bathroom Furniture»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Zebis, Κατάλογος 2026 (Greek), back cover",
+      "url": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+      "page": "PDF page 118, as the PDF parser read it (garbled text layer): «ΑΦΟΙ ΙΩANNH ZEMΠΗ Ε.Π.E.», «Κατασκευή επίπηλων μπάνιοι»",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The company's legal name is printed «ZEMPI I. BROS LTD» on the English catalogue's back cover; the Greek catalogue's back cover was read only through a garbled text layer («ΑΦΟΙ ΙΩANNH ZEMΠΗ Ε.Π.E.»), so its exact Greek spelling is not confirmed and is not used.",
+    "No country is printed as a word: the address (18233, Άγ. Ιωάννη Ρέντη) and the catalogue's phone prefix «(+030)» are all the pages give.",
+    "The site prints the brand as «Zebis» (logo alt «logo», page titles «… – Zebis», footer «2026 Zebis»); the catalogues print «Zebis BATHROOM FURNITURE».",
+    "The summary keeps the maker's factual words; «πρώτες ύλες υψηλής ποιότητας» / «high-quality raw materials» and «αποκλειστικότητες» / «exclusive designs» are prestige wording the content rules exclude. «Wholesale sales only» is the maker's sales statement, not repeated in the summary.",
+    "Both summaries are the collector's wording of the maker's own Greek and English sentences and await the owner's review.",
+    "The brand's history and founding year are not printed on the pages read."
+  ]
+}
