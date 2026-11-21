@@ -2,6 +2,7 @@
 // colour and surface, the records they name, the size rows with the colour's codes, and the saved selection. The
 // RangeExplorer README: show only the combinations the source lists, and save the exact colour and surface.
 import type { SavedItem } from "@/components/ds/behaviour";
+import type { EnquiryContextItem } from "@/components/ds/EnquiryForm/types";
 import type { FormatMatrixRow } from "@/components/ds/FormatMatrix";
 import type { ImageView } from "@/components/ds/types";
 import type { FormatRowView } from "./FormatRows";
@@ -125,4 +126,18 @@ export function selectionItem(range: SelectionRange, { colour, surface }: Explor
     sel: [colour.name, surface.name, ...selectionDetail(rows, colour.id)].join(" · "),
   };
   return swatch?.src ? { ...item, image: swatch.src } : item;
+}
+
+/**
+ * The band's samples request (round 17, wave 5): the chosen colour and surface attached to the enquiry form as a choice made
+ * on the page, at the address a saved selection has, so the owner's email names it from the record through the same exact
+ * reader (components/prototype/tile-selection.ts). Its words are the chip's only: the server writes the record's.
+ */
+export function selectionEnquiry(range: SelectionRange, { colour, surface }: ExplorerChoice, rows: readonly ExplorerFormatRow[] | undefined): EnquiryContextItem {
+  return {
+    id: `choice:${range.id}-${colour.id}-${surface.id}`,
+    kind: "choice",
+    label: [`${range.brand} ${range.name}`, colour.name, surface.name, ...selectionDetail(rows, colour.id)].join(" · "),
+    href: selectionHref(range.href, colour.id, surface.id),
+  };
 }

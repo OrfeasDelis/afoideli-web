@@ -407,6 +407,50 @@ for (const [lang, words] of [
   });
 }
 
+type SamplesWords = { readonly ds: { readonly colour: string; readonly surface: string; readonly requestSamples: string } };
+
+for (const [lang, words] of [
+  ["el", EL],
+  ["en", EN],
+] as const) {
+  const prefix = lang === "el" ? "" : "/en";
+  const ds = (words as unknown as SamplesWords).ds;
+
+  test(`«request samples» on a tile band attaches the pair chosen at that moment, named in the email from the record (${lang}, wave 5)`, async ({ browser }) => {
+    const page = await visitor(browser);
+    await open(page, `${prefix}/collections/kronos-kore`);
+    const band = page.locator("#range");
+    await band.getByRole("radiogroup", { name: ds.colour }).getByRole("radio", { name: /^Kaolin/u }).click();
+    await band.getByRole("radiogroup", { name: ds.surface }).getByRole("radio", { name: "GROOVE" }).click();
+    // The visitor changes the colour before asking: the request follows the change.
+    await band.getByRole("radiogroup", { name: ds.colour }).getByRole("radio", { name: /^Forest/u }).click();
+    await band.getByRole("link", { name: ds.requestSamples }).click();
+    const form = page.locator("#enquiry form");
+    await expect(form.locator("input[name='type'][value='samples']")).toBeChecked();
+    await expect(form.locator(".ad-chiprow").getByRole("button")).toHaveCount(2);
+    await expect(form.locator(".ad-chiprow")).toContainText("Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO012");
+    await fill(page, words, { name: "Samples Visitor", email: "samples@example.com", message: "Kore" });
+    const before = mail.received.length;
+    await form.getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
+    await expect(form.locator(".ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "", ANSWER);
+    expect(mail.received).toHaveLength(before + 1);
+    const body = lastMail().body;
+    expect(body).toContain("Αίτημα: Δείγματα\r\nΣχετικά με: Kronos Kore\r\n");
+    expect(body).toContain(`Επιλογές:\r\n- Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO012 (http://localhost:${PORT}${prefix}/collections/kronos-kore?col=forest&sur=groove)\r\n`);
+    await page.context().close();
+  });
+
+  test(`without scripts «request samples» on a tile band leads to the form with the collection alone (${lang}, wave 5)`, async ({ browser }) => {
+    const page = await visitor(browser, { scripts: false });
+    await open(page, `${prefix}/collections/kronos-kore`, false);
+    await page.locator("#range").getByRole("link", { name: ds.requestSamples }).click();
+    const form = page.locator("#enquiry form");
+    await expect(form.locator("input[name='item']")).toHaveCount(1);
+    await expect(form.locator("input[name='item']")).toHaveValue(JSON.stringify({ kind: "page" }));
+    await page.context().close();
+  });
+}
+
 test("a record's band is compact: closed, it is what the request is about and the four types; the head's link lands on it open (A-06)", async ({ browser }) => {
   const page = await visitor(browser);
   await page.setViewportSize({ width: 1440, height: 900 });
