@@ -1,0 +1,40 @@
+{
+  "slug": "opificio-ceramico",
+  "name": "Opificio Ceramico",
+  "legal": "Opificio Ceramico Srl",
+  "website": "https://opificioceramico.com",
+  "status": "review",
+  "summary": {
+    "el": "Χειροποίητα κεραμικά πλακίδια, διαμορφωμένα με διέλαση και φινιρισμένα στο χέρι, της Opificio Ceramico Srl από τη Μόντενα της Ιταλίας.",
+    "en": "Hand-crafted ceramic tiles, extruded and finished by hand, by Opificio Ceramico Srl of Modena, Italy."
+  },
+  "documents": {},
+  "sources": [
+    {
+      "label": "Opificio Ceramico, website, About",
+      "url": "https://opificioceramico.com/en/about/",
+      "page": "«Opificio Ceramico proposes becoming a reference in the world of hand-crafted ceramic tiles.»; «The production process is ‘extruding’, which is a technique that had almost disappeared from the ceramics industry and enables the body to be modelled, engraved, sponged and finished by hand during the different production phases to create a genuine product.»; «The company headquarters are located in Modena’s old town, in Palazzo Aggazzotti»; «The production facility is located in the Modenese Apennines»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Opificio Ceramico, Beat grouts sheet («Stucchi Beat»)",
+      "document": "OC_collezione_beat_stucchi.pdf",
+      "url": "https://opificioceramico.com/wp-content/uploads/2026/06/OC_collezione_beat_stucchi.pdf",
+      "page": "«Showroom and Offices Via San Pietro, 4 41121 Modena - Italy»; «Registered Office Via V. Palmieri, 3 41043 Formigine, Mo - Italy»; «Opificio Ceramico Srl Cap.Soc. i.v. 50.000 - N. REA 421093 Reg. Imp. MO C.F. 03827700364 P. IVA/VAT N. IT-03827700364»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Opificio Ceramico, website, footer of the Beat collection page",
+      "url": "https://opificioceramico.com/en/collections/beat-collection/",
+      "page": "«© OPIFICIO CERAMICO 2025 IT03827700364»",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The founding year is not printed on the pages read.",
+    "The About page's other descriptions («proposes becoming a reference in the world of hand-crafted ceramic tiles», «Most of the company’s resources are devoted to research …», «designers with an international reputation») are aspirations or claims the content rules keep off a page; the summary keeps only the factual words «hand-crafted ceramic tiles», extrusion and finishing by hand, and the town of the offices.",
+    "The summary names Modena, where the grouts sheet prints the showroom and offices; the registered office is in Formigine (Mo) and the production facility in the Modenese Apennines.",
+    "The Greek summary translates the English and awaits the owner's review.",
+    "Opificio Ceramico is a new brand: the owner's statement of 2026-11-20 on photographs does not name it, so this file has no rights line until the owner confirms the brand's permission."
+  ]
+}

@@ -1,0 +1,1902 @@
+{
+ "retrieved": "2026-11-21",
+ "robots": "euval.com/robots.txt (read 2026-11-21): a Yoast block «User-agent: * / Disallow:» (empty) and a sitemap line: everything is allowed, including /wp-content/uploads/. www.euval.com serves the same site.",
+ "brand": {
+  "name": "Euval",
+  "printedName": "EUVAL® (EUVAL® terrazzo; the Italian site name «EUVAL® agglocemento»; the logo's alt «logo euval betonwerstein»)",
+  "site": "https://euval.com",
+  "legal": "Euragglo s.r.l.",
+  "vat": "03737580237",
+  "country": "Italy",
+  "address": "Via Domenico da Lugo 12 - 37023 Lugo di Grezzana - VR - Italy",
+  "about": "Through the use of the most advanced technologies we create EUVAL® terrazzo, a modern and natural material.",
+  "sourceUrl": "https://euval.com/en/collections/matheria/",
+  "printed": "Footer: «©2026 Euragglo s.r.l. - Via Domenico da Lugo 12 - 37023 Lugo di Grezzana - VR - Italy - P.IVA 03737580237»; Specification p. 2: «Producer EurAgglo s.r.l. - EUVAL® terrazzo»; catalogue: «In Verona, 1974, Pietro Nicolini and his sons came up with the concept of EUVAL® terrazzo.»"
+ },
+ "collection": {
+  "name": "Matheria",
+  "category": "natural-materials",
+  "familyAsOwnerWrote": "Natural materials: natural terrazzo",
+  "pageUrl": "https://euval.com/en/collections/matheria/",
+  "pageUrlIt": "https://euval.com/collezioni/matheria/",
+  "designer": null,
+  "printedName": "«Matheria collection» (English heading), «Collezione Matheria» (Italian), «MATHERIA COLLECTION» (catalogue 2025)",
+  "intro": [
+   {
+    "lang": "en",
+    "text": "Trendy terrazzo surfaces",
+    "sourceUrl": "https://euval.com/en/collections/matheria/",
+    "role": "subtitle"
+   },
+   {
+    "lang": "en",
+    "text": "An innovative collection developed with bigger chips that stands out for a modern concept of design.",
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   },
+   {
+    "lang": "it",
+    "text": "Superfici in terrazzo di tendenza",
+    "sourceUrl": "https://euval.com/collezioni/matheria/",
+    "role": "subtitle"
+   },
+   {
+    "lang": "it",
+    "text": "Una collezione innovativa sviluppata con graniglie di grandi dimensioni che si distingue per un nuovo concept di design.",
+    "sourceUrl": "https://euval.com/collezioni/matheria/"
+   }
+  ],
+  "features": [
+   {
+    "lang": "en",
+    "text": "Cement base terrazzo monolayer for floor tiles, stairs, windowsills, Facades and wallcoverings.",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=1",
+    "scope": "EUVAL® terrazzo (the specification every colour page links)"
+   },
+   {
+    "lang": "en",
+    "text": "Cement base terrazzo monolayer produced in blocks using a mix of white Cement and natural marble aggregates through a vibrocompaction system. Resin free.",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=1",
+    "scope": "EUVAL® terrazzo"
+   },
+   {
+    "lang": "en",
+    "text": "After 28 days seasoning time the blocks reach the technical characteristics and are ready to be cut in slabs, tiles, stairs, windowsills, facade and wall covering in indoor areas.",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=1",
+    "scope": "EUVAL® terrazzo"
+   },
+   {
+    "lang": "en",
+    "text": "EUVAL® terrazzo comply to the quality standards of the norm EN 13748-1 e DIN 18500-1.",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=1",
+    "scope": "EUVAL® terrazzo"
+   },
+   {
+    "lang": "en",
+    "text": "EUVAL ® is a terrazzo produced with marble grits and white cement.",
+    "sourceUrl": "https://www.euval.com/en/technical-area/care-and-maintainance/",
+    "scope": "EUVAL® terrazzo"
+   },
+   {
+    "lang": "en",
+    "text": "Blocks measuring 305×125×90cm are produced through an automated mixing and vibrocompaction process.",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Catalog-2025-EURAGGLO-INGLESE.pdf",
+    "scope": "EUVAL® terrazzo (catalogue, «ITALIAN-DESIGNED TERRAZZO»)"
+   },
+   {
+    "lang": "en",
+    "text": "white cement and marble chips in different sizes are dosed, mixed and transformed through a vibrocompaction system, into large, rough blocks that measuring 305×125×85cm and 305×140×85cm.",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Catalog-2025-EURAGGLO-INGLESE.pdf",
+    "scope": "EUVAL® terrazzo (catalogue, «ARCHITECTURAL SOLUTIONS»)"
+   }
+  ],
+  "colours": [
+   {
+    "name": "SIVAK",
+    "code": "82.10",
+    "printed": "«82.10 SIVAK» (collection page link and colour page heading); «Sivak» in the sheet's file name",
+    "subtitle": "White Carrara Marble Aggregate Terrazzo with Attractive Grain Scale",
+    "description": "A pure white background with Carrara White marble grits with almost silvery hues. This simple but interesting combination brings to life a terrazzo that gives rooms brightness and timeless elegance.",
+    "swatch": "images/82.10-SIVAK.jpg",
+    "pagePhoto": "images/82.10-SIVAK-1.jpg",
+    "still": null,
+    "colourPage": "https://euval.com/en/collections/matheria/82-10-sivak/",
+    "colourPageIt": "https://euval.com/collezioni/matheria/82-10-sivak/",
+    "technicalSheet": "documents/82.10-Sivak.pdf",
+    "webTechnical": [
+     {
+      "label": "Compressive strength:",
+      "value": "from 70 to 100 N/mm²"
+     },
+     {
+      "label": "Bending resistance:",
+      "value": "7.6 N/mm²=MPA"
+     },
+     {
+      "label": "Abrasion resistance:",
+      "value": "16.5 cm³/50 cm²"
+     },
+     {
+      "label": "Water absorption:",
+      "value": "3,5 M%"
+     },
+     {
+      "label": "Classification of the anti-slip properties:",
+      "value": "R9, R10, R11"
+     },
+     {
+      "label": "Fire resistance:",
+      "value": "A1 fl not flammable"
+     },
+     {
+      "label": "Specific gravity:",
+      "value": "2.600 kg/m³"
+     }
+    ],
+    "inCatalogue2025": true,
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   },
+   {
+    "name": "NAZAN",
+    "code": "82.20",
+    "printed": "«82.20 NAZAN» (collection page link and colour page heading); «Nazan» in the sheet's file name",
+    "subtitle": "Light Grey Terrazzo for Elegant and Stylish Spaces",
+    "description": "Nazan is a terrazzo created by mixing gray stone with White Carrara marble. The different grain scales blend and hide with the light gray base for a very natural and irregular effect. Modernity and functionality are the hallmarks of this terrazzo, suitable for covering any kind of room with elegance and style.",
+    "swatch": "images/82.20-NAZAN.jpg",
+    "pagePhoto": "images/82.20-NAZAN-1.jpg",
+    "still": null,
+    "colourPage": "https://euval.com/en/collections/matheria/82-20-nazan/",
+    "colourPageIt": "https://euval.com/collezioni/matheria/82-20-nazan/",
+    "technicalSheet": "documents/82.20-Nazan.pdf",
+    "webTechnical": [
+     {
+      "label": "Compressive strength:",
+      "value": "from 70 to 100 N/mm²"
+     },
+     {
+      "label": "Bending resistance:",
+      "value": "7.2 N/mm²=MPA"
+     },
+     {
+      "label": "Abrasion resistance:",
+      "value": "13.1 cm³/50 cm²"
+     },
+     {
+      "label": "Water absorption:",
+      "value": "4,2 M%"
+     },
+     {
+      "label": "Classification of the anti-slip properties:",
+      "value": "R9, R10, R11"
+     },
+     {
+      "label": "Fire resistance:",
+      "value": "A1 fl not flammable"
+     },
+     {
+      "label": "Specific gravity:",
+      "value": "2.600 kg/m³"
+     }
+    ],
+    "inCatalogue2025": true,
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   },
+   {
+    "name": "MEDAS",
+    "code": "82.30",
+    "printed": "«82.30 MEDAS» (collection page link and colour page heading); «Medas» in the sheet's file name",
+    "subtitle": "Dark Green and Dove Grey Marble Aggregates Terrazzo for Eco-Friendly Spaces",
+    "description": "This terrazzo with its veiled green background conveys freshness. Dark green grits add depth and intensity to the design, evoking the shadows of lush forests, while taupe-toned grits hint at the earth, offering a subtle and delicate contrast. Ideal for spaces with an eco-friendly look.",
+    "swatch": "images/82.30-MEDAS.jpg",
+    "pagePhoto": "images/82.30-MEDAS-1.jpg",
+    "still": null,
+    "colourPage": "https://euval.com/en/collections/matheria/82-30-medas/",
+    "colourPageIt": "https://euval.com/collezioni/matheria/82-30-medas/",
+    "technicalSheet": "documents/82.30-Medas.pdf",
+    "webTechnical": [
+     {
+      "label": "Compressive strength:",
+      "value": "from 70 to 100 N/mm²"
+     },
+     {
+      "label": "Bending resistance:",
+      "value": "7.2 N/mm²=MPA"
+     },
+     {
+      "label": "Abrasion resistance:",
+      "value": "14.5 cm³/50 cm²"
+     },
+     {
+      "label": "Water absorption:",
+      "value": "4,1 M%"
+     },
+     {
+      "label": "Classification of the anti-slip properties:",
+      "value": "R9, R10, R11"
+     },
+     {
+      "label": "Fire resistance:",
+      "value": "A1 fl not flammable"
+     },
+     {
+      "label": "Specific gravity:",
+      "value": "2.600 kg/m³"
+     }
+    ],
+    "inCatalogue2025": true,
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   },
+   {
+    "name": "KODRA",
+    "code": "82.40",
+    "printed": "«82.40 KODRA» (collection page link and colour page heading); «Kodra» in the sheet's file name",
+    "subtitle": "Taupe Terrazzo for Sophisticated Stairs and Floors",
+    "description": "A versatile terrazzo, where taupe-colored grits are included in an interesting grain scale that enhances the texture. This material can be successfully implemented to cover contemporary designed flooring and stairs with character.",
+    "swatch": "images/82.40-KODRA.jpg",
+    "pagePhoto": "images/Kodra.jpg",
+    "still": null,
+    "colourPage": "https://euval.com/en/collections/matheria/82-40-kodra/",
+    "colourPageIt": "https://euval.com/collezioni/matheria/82-40-kodra/",
+    "technicalSheet": "documents/82.40-Kodra.pdf",
+    "webTechnical": [
+     {
+      "label": "Compressive strength:",
+      "value": "from 70 to 100 N/mm²"
+     },
+     {
+      "label": "Bending resistance:",
+      "value": "7.3 N/mm²=MPA"
+     },
+     {
+      "label": "Abrasion resistance:",
+      "value": "16.4 cm³/50 cm²"
+     },
+     {
+      "label": "Water absorption:",
+      "value": "3,5 M%"
+     },
+     {
+      "label": "Classification of the anti-slip properties:",
+      "value": "R9, R10, R11"
+     },
+     {
+      "label": "Fire resistance:",
+      "value": "A1 fl not flammable"
+     },
+     {
+      "label": "Specific gravity:",
+      "value": "2.600 kg/m³"
+     }
+    ],
+    "inCatalogue2025": true,
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   },
+   {
+    "name": "ARGOR",
+    "code": "82.50",
+    "printed": "«82.50 ARGOR» (collection page link and colour page heading); «Argor» in the sheet's file name",
+    "subtitle": "Anthracite Terrazzo with Intricate Marble Aggregates for Sophisticated Designs",
+    "description": "A terrazzo with an elegant color scheme: against the anthracite background, grits in shades of white, black and taupe tones are arranged in an intriguing and lively pattern. It is perfect for cladding floors and staircases of projects with sophisticated design.",
+    "swatch": "images/82.50-ARGOR.jpg",
+    "pagePhoto": "images/82.50-ARGOR-1.jpg",
+    "still": null,
+    "colourPage": "https://euval.com/en/collections/matheria/82-50-argor/",
+    "colourPageIt": "https://euval.com/collezioni/matheria/82-50-argor/",
+    "technicalSheet": "documents/82.50-Argor.pdf",
+    "webTechnical": [
+     {
+      "label": "Compressive strength:",
+      "value": "from 70 to 100 N/mm²"
+     },
+     {
+      "label": "Bending resistance:",
+      "value": "7.5 N/mm²=MPA"
+     },
+     {
+      "label": "Abrasion resistance:",
+      "value": "17.5 cm³/50 cm²"
+     },
+     {
+      "label": "Water absorption:",
+      "value": "3,9 M%"
+     },
+     {
+      "label": "Classification of the anti-slip properties:",
+      "value": "R9, R10, R11"
+     },
+     {
+      "label": "Fire resistance:",
+      "value": "A1 fl not flammable"
+     },
+     {
+      "label": "Specific gravity:",
+      "value": "2.600 kg/m³"
+     }
+    ],
+    "inCatalogue2025": true,
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   },
+   {
+    "name": "MAVEL",
+    "code": "82.60",
+    "printed": "«82.60 MAVEL» (collection page link and colour page heading); «Mavel» in the sheet's file name",
+    "subtitle": "Black and White Marble Aggregate Terrazzo for Refined Designs",
+    "description": "A terrazzo that evokes the essence of a starry night. On a sumptuous and elegant black base are precisely distributed black marble grits, among which pure white hued elements stand out, creating a pattern that evokes luxury and sophistication. This combination of colors and textures creates a charming and refined atmosphere, perfect for stylish rooms.",
+    "swatch": "images/82.60-MAVEL.jpg",
+    "pagePhoto": "images/82.60-MAVEL-1.jpg",
+    "still": null,
+    "colourPage": "https://euval.com/en/collections/matheria/82-60-mavel/",
+    "colourPageIt": "https://euval.com/collezioni/matheria/82-60-mavel/",
+    "technicalSheet": "documents/82.60-Mavel.pdf",
+    "webTechnical": [
+     {
+      "label": "Compressive strength:",
+      "value": "from 70 to 100 N/mm²"
+     },
+     {
+      "label": "Bending resistance:",
+      "value": "7,0 N/mm²=MPA"
+     },
+     {
+      "label": "Abrasion resistance:",
+      "value": "14,2 cm³/50 cm²"
+     },
+     {
+      "label": "Water absorption:",
+      "value": "4,5 M%"
+     },
+     {
+      "label": "Classification of the anti-slip properties:",
+      "value": "R9, R10, R11"
+     },
+     {
+      "label": "Fire resistance:",
+      "value": "A1 fl not flammable"
+     },
+     {
+      "label": "Specific gravity:",
+      "value": "2.600 kg/m³"
+     }
+    ],
+    "inCatalogue2025": true,
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   },
+   {
+    "name": "NUREK",
+    "code": "83.00",
+    "printed": "«83.00 NUREK» (collection page link and colour page heading); «Nurek» in the sheet's file name",
+    "subtitle": "Vibrant and sophisticated terrazzo, ideal for spaces full of character",
+    "description": "A terrazzo that radiates natural brightness, where fragments of white and silver-grey marble blend with marble aggregates featuring warm veining in shades of reddish brown, terracotta, and oxidized copper, highlighted by an unexpected touch of green. All harmonized by an off-white base that enhances the visual balance of the composition. The dynamic and vibrant color palette brings movement and lightness to the surface, transforming it into a decorative element with strong personality. A material that speaks the language of modernity with sophisticated accents — ideal for bright, dynamic spaces full of character.",
+    "swatch": "images/83.00-NUREK-2048x2048.webp",
+    "pagePhoto": "images/83.00-NUREKlastra.jpg",
+    "still": "images/83.00-NUREK-still.jpg",
+    "colourPage": "https://euval.com/en/collections/matheria/83-00-nurek/",
+    "colourPageIt": "https://euval.com/collezioni/matheria/83-00-nurek/",
+    "technicalSheet": "documents/83.00-Nurek.pdf",
+    "webTechnical": [
+     {
+      "label": "Bending resistance:",
+      "value": "7.5 N/mm²=MPA"
+     },
+     {
+      "label": "Abrasion resistance:",
+      "value": "16,5 cm³/50 cm²"
+     },
+     {
+      "label": "Water absorption:",
+      "value": "4,2 M%"
+     },
+     {
+      "label": "Classification of the anti-slip properties",
+      "value": "R9, R10, R11"
+     },
+     {
+      "label": "Fire resistance:",
+      "value": "A1 fl non-flammable"
+     },
+     {
+      "label": "Specific gravity:",
+      "value": "2,600 kg/m³"
+     }
+    ],
+    "inCatalogue2025": false,
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   },
+   {
+    "name": "KOREN",
+    "code": "83.10",
+    "printed": "«83.10 KOREN» (collection page link and colour page heading); «Koren» in the sheet's file name",
+    "subtitle": "Terrazzo with a composition of marble aggregates in warm and refined tones",
+    "description": "A terrazzo with warm and unexpected tones, where silver-white marble aggregates blend with earthy, vibrant hues, all set against a taupe base. The result is a chromatic composition that feels original and perfectly balanced, pairing effortlessly with natural materials like wood and warm metallic finishes such as copper and brass. A terrazzo that expresses a new kind of elegance: warm, modern, and never conventional. Ideal for interior design projects seeking refinement and atmospheres with authentic, sophisticated charm.",
+    "swatch": "images/83.10-KOREN-2048x2048.webp",
+    "pagePhoto": "images/83.10-KORENlastra.jpg",
+    "still": "images/83.10-KOREN-still.jpg",
+    "colourPage": "https://euval.com/en/collections/matheria/83-10-koren/",
+    "colourPageIt": "https://euval.com/collezioni/matheria/83-10-koren/",
+    "technicalSheet": "documents/83.10-Koren.pdf",
+    "webTechnical": [
+     {
+      "label": "Bending resistance:",
+      "value": "7,7 N/mm²=MPA"
+     },
+     {
+      "label": "Abrasion resistance:",
+      "value": "16,3 cm³/50 cm²"
+     },
+     {
+      "label": "Water absorption:",
+      "value": "3,7 M%"
+     },
+     {
+      "label": "Classification of the anti-slip properties",
+      "value": "R9, R10, R11"
+     },
+     {
+      "label": "Fire resistance:",
+      "value": "A1 fl non-flammable"
+     },
+     {
+      "label": "Specific gravity:",
+      "value": "2,600 kg/m³"
+     }
+    ],
+    "inCatalogue2025": false,
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   },
+   {
+    "name": "TAKAI",
+    "code": "83.20",
+    "printed": "«83.20 TAKAI» (collection page link and colour page heading); «Takai» in the sheet's file name",
+    "subtitle": "Elegant terrazzo with ice white, silver grey, and anthracite marble aggregates, perfect for contemporary projects",
+    "description": "A terrazzo surface with a strong, sophisticated identity: set on a crisp white base, marble aggregates in ice white, silver grey, and anthracite blend into a refined material balance with striking visual impact. The sharp yet harmonious contrast evokes the essence of Japanese design, where simplicity and elegance coexist in perfect harmony. An ideal choice for contemporary interior design projects seeking a clean, minimalist aesthetic with a distinctive, refined character.",
+    "swatch": "images/83.20-TAKAI-2048x2048.webp",
+    "pagePhoto": "images/83.20-TAKAIlastra.jpg",
+    "still": "images/83.20-TAKAI-still.jpg",
+    "colourPage": "https://euval.com/en/collections/matheria/83-20-takai/",
+    "colourPageIt": "https://euval.com/collezioni/matheria/83-20-takai/",
+    "technicalSheet": "documents/83.20-Takai.pdf",
+    "webTechnical": [
+     {
+      "label": "Bending resistance:",
+      "value": "7,7 N/mm²=MPA"
+     },
+     {
+      "label": "Abrasion resistance:",
+      "value": "14,8 cm³/50 cm²"
+     },
+     {
+      "label": "Water absorption:",
+      "value": "3,3 M%"
+     },
+     {
+      "label": "Classification of the anti-slip properties",
+      "value": "R9, R10, R11"
+     },
+     {
+      "label": "Fire resistance:",
+      "value": "A1 fl non-flammable"
+     },
+     {
+      "label": "Specific gravity:",
+      "value": "2,600 kg/m³"
+     }
+    ],
+    "inCatalogue2025": false,
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   }
+  ],
+  "finishes": [],
+  "surfaces": [
+   {
+    "name": "honed R9",
+    "description": null,
+    "swatch": null,
+    "printedElsewhere": "«Honed R9» (Slabs page, catalogue); «honed R9» (Terrazzo technical specifications page)",
+    "placeOfUse": [
+     {
+      "text": "Entrance, stairs and tiles of schools, hotels, public buildings",
+      "sourceUrl": "https://euval.com/en/architectural-solutions/slabs/"
+     }
+    ],
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2"
+   },
+   {
+    "name": "honed R10",
+    "description": null,
+    "swatch": null,
+    "printedElsewhere": "«Honed R10» (Slabs page, catalogue); the Terrazzo technical specifications page prints «polished R10» against R10 instead",
+    "placeOfUse": [
+     {
+      "text": "Toilets, changing rooms, kitchen, laundry",
+      "sourceUrl": "https://euval.com/en/architectural-solutions/slabs/"
+     }
+    ],
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2"
+   },
+   {
+    "name": "sandblasted R11",
+    "description": null,
+    "swatch": null,
+    "printedElsewhere": "«Sandblasted R11» (Slabs page, catalogue); «sandblasted R11» (technical specifications page)",
+    "placeOfUse": [
+     {
+      "text": "building site, parking lots",
+      "sourceUrl": "https://euval.com/en/architectural-solutions/slabs/"
+     }
+    ],
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2"
+   },
+   {
+    "name": "brushed",
+    "description": null,
+    "swatch": null,
+    "printedElsewhere": "«Brushed R9» (Slabs page, catalogue); «brush R9» (technical specifications page)",
+    "placeOfUse": [
+     {
+      "text": "Entrance, stairs and tiles of schools, hotels, public buildings",
+      "sourceUrl": "https://euval.com/en/architectural-solutions/slabs/"
+     }
+    ],
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2"
+   },
+   {
+    "name": "polished",
+    "description": null,
+    "swatch": null,
+    "printedElsewhere": "«Polished» with no class (Slabs page, catalogue); «polished R10» (technical specifications page)",
+    "placeOfUse": [
+     {
+      "text": "Entrance, stairs and tiles of schools, hotels, public buildings",
+      "sourceUrl": "https://euval.com/en/architectural-solutions/slabs/"
+     }
+    ],
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2"
+   }
+  ],
+  "sizes": [
+   {
+    "kind": "Slabs",
+    "size": "305x125cm",
+    "thickness": "2 - 3 - 4cm",
+    "realSize": null,
+    "surfaces": [
+     "honed R9",
+     "honed R10",
+     "sandblasted R11",
+     "brushed",
+     "polished"
+    ],
+    "colours": [],
+    "codes": {},
+    "note": null,
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2",
+    "printedElsewhere": [
+     {
+      "size": "305×125 cm / 305×140 cm",
+      "thickness": "from 2 till 6cm",
+      "sourceUrl": "https://euval.com/en/architectural-solutions/slabs/"
+     },
+     {
+      "size": "305×125cm - 305×140cm",
+      "thickness": "from 2cm till 6cm",
+      "sourceUrl": "https://euval.com/wp-content/uploads/Catalog-2025-EURAGGLO-INGLESE.pdf (section «SLABS»)"
+     }
+    ]
+   },
+   {
+    "kind": "Tiles",
+    "size": "50x30 - 60x30 - 60x40cm 30x30 - 40x40 - 60x60cm 50x50 - 25x25 - 20x20cm",
+    "thickness": "2 - 3 - 4cm",
+    "realSize": null,
+    "surfaces": [
+     "honed R9",
+     "honed R10",
+     "sandblasted R11",
+     "brushed",
+     "polished"
+    ],
+    "colours": [],
+    "codes": {},
+    "note": null,
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2",
+    "printedElsewhere": [
+     {
+      "size": null,
+      "thickness": "2cm – 3cm – 4cm",
+      "sourceUrl": "https://euval.com/en/architectural-solutions/tiles/",
+      "note": "the sizes are shown only in the picture Formati-pavimenti.jpg"
+     },
+     {
+      "size": "50×30cm - 60×30cm - 60×40cm / 30×30cm - 40×40cm - 60×60cm / 50×50cm - 25×25cm - 20×20cm",
+      "thickness": "from 2cm till 4cm",
+      "sourceUrl": "https://euval.com/wp-content/uploads/Catalog-2025-EURAGGLO-INGLESE.pdf (section «FLOOR TILES», «TILE SIZE»)"
+     }
+    ]
+   },
+   {
+    "kind": "Large size tiles",
+    "size": "80x40 - 80x60 - 120x60cm 100x100 - 120x120cm 80x80 - 90x90cm",
+    "thickness": "2 - 3 - 4cm",
+    "realSize": null,
+    "surfaces": [
+     "honed R9",
+     "honed R10",
+     "sandblasted R11",
+     "brushed",
+     "polished"
+    ],
+    "colours": [],
+    "codes": {},
+    "note": null,
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2",
+    "printedElsewhere": [
+     {
+      "size": "80×40cm – 80×60cm / 120×60cm – 100×100cm / 120×120cm / 80×80cm – 90×90cm",
+      "thickness": "3cm – 4cm",
+      "sourceUrl": "https://euval.com/wp-content/uploads/Catalog-2025-EURAGGLO-INGLESE.pdf (section «FLOOR TILES», «LARGE SIZE TILES»)"
+     }
+    ]
+   },
+   {
+    "kind": "Skirting",
+    "size": "50x7cm",
+    "thickness": "1cm",
+    "realSize": null,
+    "surfaces": [
+     "honed R9"
+    ],
+    "colours": [],
+    "codes": {},
+    "note": "edge honed and bevelled",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2",
+    "printedElsewhere": [
+     {
+      "size": "50×7 cm",
+      "thickness": "1 cm",
+      "sourceUrl": "https://euval.com/en/architectural-solutions/skirtings-and-stairs-skirtings/",
+      "note": "«Other sizes and thicknesses upon request!»"
+     }
+    ]
+   },
+   {
+    "kind": "Stair skirting",
+    "size": "7cm",
+    "thickness": "1cm",
+    "realSize": null,
+    "surfaces": [
+     "honed R9"
+    ],
+    "colours": [],
+    "codes": {},
+    "note": "edge honed and bevelled",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2"
+   },
+   {
+    "kind": "Treads",
+    "size": "from cutting list",
+    "thickness": "4*- 5 - 6 cm",
+    "realSize": null,
+    "surfaces": [
+     "honed R9",
+     "honed R10",
+     "sandblasted R11",
+     "brushed",
+     "polished"
+    ],
+    "colours": [],
+    "codes": {},
+    "note": "* till a max. length of 140 cm",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2",
+    "printedElsewhere": [
+     {
+      "size": "From your cutting list / From shape / From .dwg or .dxf file",
+      "thickness": "2, 3, 4, 5, 6 cm / 2+2, 2+3, 3+3, 3+4, 4+4 cm",
+      "sourceUrl": "https://euval.com/en/architectural-solutions/stairs-steps/"
+     },
+     {
+      "size": null,
+      "thickness": "from 2cm till 6cm / 2+2, 2+3, 3+3, 3+4, 4+4cm",
+      "sourceUrl": "https://euval.com/wp-content/uploads/Catalog-2025-EURAGGLO-INGLESE.pdf (section «STAIRS ... AND CUT TO SIZE STAIRS»)"
+     }
+    ]
+   },
+   {
+    "kind": "Riser",
+    "size": "from cutting list",
+    "thickness": "2 - 3 - 4cm",
+    "realSize": null,
+    "surfaces": [
+     "honed R9",
+     "honed R10",
+     "sandblasted R11",
+     "brushed",
+     "polished"
+    ],
+    "colours": [],
+    "codes": {},
+    "note": null,
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2"
+   },
+   {
+    "kind": "Pre-glued steps",
+    "size": "from cutting list",
+    "thickness": "4cm *",
+    "realSize": null,
+    "surfaces": [
+     "honed R9",
+     "honed R10",
+     "sandblasted R11",
+     "brushed",
+     "polished"
+    ],
+    "colours": [],
+    "codes": {},
+    "note": "* till a max. length of 140 cm",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2"
+   },
+   {
+    "kind": "Window sills",
+    "size": "from cutting list",
+    "thickness": "2 - 3 - 4cm",
+    "realSize": null,
+    "surfaces": [
+     "honed R9",
+     "honed R10",
+     "sandblasted R11",
+     "brushed",
+     "polished"
+    ],
+    "colours": [],
+    "codes": {},
+    "note": null,
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=2"
+   }
+  ],
+  "decors": [],
+  "technical": [
+   {
+    "colour": "SIVAK",
+    "code": "82.10",
+    "label": "Flexion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≥ 5 N/mm2",
+    "value": "7,6 N/mm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf"
+   },
+   {
+    "colour": "SIVAK",
+    "code": "82.10",
+    "label": "Abrasion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 30 cm3/50 cm2",
+    "value": "16,5 cm3/50 cm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf"
+   },
+   {
+    "colour": "SIVAK",
+    "code": "82.10",
+    "label": "Water absorption",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 8 %",
+    "value": "3,5 %",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf"
+   },
+   {
+    "colour": "SIVAK",
+    "code": "82.10",
+    "label": "Classification of anti slip properties",
+    "norm": "DIN 51130",
+    "requirement": null,
+    "value": "R9 - R10 - R11",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf"
+   },
+   {
+    "colour": "SIVAK",
+    "code": "82.10",
+    "label": "Fire resistance",
+    "norm": "EN 13748-1",
+    "requirement": "A1fl NICHT BRENNBAR Not flammable",
+    "value": "A1fl NICHT BRENNBAR Not flammable",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf"
+   },
+   {
+    "colour": "SIVAK",
+    "code": "82.10",
+    "label": "Specific gravity",
+    "norm": null,
+    "requirement": null,
+    "value": "2.600 kg/m3",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf"
+   },
+   {
+    "colour": "NAZAN",
+    "code": "82.20",
+    "label": "Flexion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≥ 5 N/mm2",
+    "value": "7,2 N/mm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf"
+   },
+   {
+    "colour": "NAZAN",
+    "code": "82.20",
+    "label": "Abrasion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 30 cm3/50 cm2",
+    "value": "13,1 cm3/50 cm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf"
+   },
+   {
+    "colour": "NAZAN",
+    "code": "82.20",
+    "label": "Water absorption",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 8 %",
+    "value": "4,2 %",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf"
+   },
+   {
+    "colour": "NAZAN",
+    "code": "82.20",
+    "label": "Classification of anti slip properties",
+    "norm": "DIN 51130",
+    "requirement": null,
+    "value": "R9 - R10 - R11",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf"
+   },
+   {
+    "colour": "NAZAN",
+    "code": "82.20",
+    "label": "Fire resistance",
+    "norm": "EN 13748-1",
+    "requirement": "A1fl NICHT BRENNBAR Not flammable",
+    "value": "A1fl NICHT BRENNBAR Not flammable",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf"
+   },
+   {
+    "colour": "NAZAN",
+    "code": "82.20",
+    "label": "Specific gravity",
+    "norm": null,
+    "requirement": null,
+    "value": "2.600 kg/m3",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf"
+   },
+   {
+    "colour": "MEDAS",
+    "code": "82.30",
+    "label": "Flexion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≥ 5 N/mm2",
+    "value": "7,2 N/mm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.30-Medas.pdf"
+   },
+   {
+    "colour": "MEDAS",
+    "code": "82.30",
+    "label": "Abrasion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 30 cm3/50 cm2",
+    "value": "14,5 cm3/50 cm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.30-Medas.pdf"
+   },
+   {
+    "colour": "MEDAS",
+    "code": "82.30",
+    "label": "Water absorption",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 8 %",
+    "value": "4,1 %",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.30-Medas.pdf"
+   },
+   {
+    "colour": "MEDAS",
+    "code": "82.30",
+    "label": "Classification of anti slip properties",
+    "norm": "DIN 51130",
+    "requirement": null,
+    "value": "R9 - R10 - R11",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.30-Medas.pdf"
+   },
+   {
+    "colour": "MEDAS",
+    "code": "82.30",
+    "label": "Fire resistance",
+    "norm": "EN 13748-1",
+    "requirement": "A1fl NICHT BRENNBAR Not flammable",
+    "value": "A1fl NICHT BRENNBAR Not flammable",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.30-Medas.pdf"
+   },
+   {
+    "colour": "MEDAS",
+    "code": "82.30",
+    "label": "Specific gravity",
+    "norm": null,
+    "requirement": null,
+    "value": "2.600 kg/m3",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.30-Medas.pdf"
+   },
+   {
+    "colour": "KODRA",
+    "code": "82.40",
+    "label": "Flexion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≥ 5 N/mm2",
+    "value": "7,3 N/mm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf"
+   },
+   {
+    "colour": "KODRA",
+    "code": "82.40",
+    "label": "Abrasion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 30 cm3/50 cm2",
+    "value": "16,4 cm3/50 cm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf"
+   },
+   {
+    "colour": "KODRA",
+    "code": "82.40",
+    "label": "Water absorption",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 8 %",
+    "value": "3,5 %",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf"
+   },
+   {
+    "colour": "KODRA",
+    "code": "82.40",
+    "label": "Classification of anti slip properties",
+    "norm": "DIN 51130",
+    "requirement": null,
+    "value": "R9 - R10 - R11",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf"
+   },
+   {
+    "colour": "KODRA",
+    "code": "82.40",
+    "label": "Fire resistance",
+    "norm": "EN 13748-1",
+    "requirement": "A1fl NICHT BRENNBAR Not flammable",
+    "value": "A1fl NICHT BRENNBAR Not flammable",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf"
+   },
+   {
+    "colour": "KODRA",
+    "code": "82.40",
+    "label": "Specific gravity",
+    "norm": null,
+    "requirement": null,
+    "value": "2.600 kg/m3",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf"
+   },
+   {
+    "colour": "ARGOR",
+    "code": "82.50",
+    "label": "Flexion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≥ 5 N/mm2",
+    "value": "7,5 N/mm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.50-Argor.pdf"
+   },
+   {
+    "colour": "ARGOR",
+    "code": "82.50",
+    "label": "Abrasion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 30 cm3/50 cm2",
+    "value": "17,5 cm3/50 cm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.50-Argor.pdf"
+   },
+   {
+    "colour": "ARGOR",
+    "code": "82.50",
+    "label": "Water absorption",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 8 %",
+    "value": "3,9 %",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.50-Argor.pdf"
+   },
+   {
+    "colour": "ARGOR",
+    "code": "82.50",
+    "label": "Classification of anti slip properties",
+    "norm": "DIN 51130",
+    "requirement": null,
+    "value": "R9 - R10 - R11",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.50-Argor.pdf"
+   },
+   {
+    "colour": "ARGOR",
+    "code": "82.50",
+    "label": "Fire resistance",
+    "norm": "EN 13748-1",
+    "requirement": "A1fl NICHT BRENNBAR Not flammable",
+    "value": "A1fl NICHT BRENNBAR Not flammable",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.50-Argor.pdf"
+   },
+   {
+    "colour": "ARGOR",
+    "code": "82.50",
+    "label": "Specific gravity",
+    "norm": null,
+    "requirement": null,
+    "value": "2.600 kg/m3",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.50-Argor.pdf"
+   },
+   {
+    "colour": "MAVEL",
+    "code": "82.60",
+    "label": "Flexion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≥ 5 N/mm2",
+    "value": "7 N/mm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf"
+   },
+   {
+    "colour": "MAVEL",
+    "code": "82.60",
+    "label": "Abrasion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 30 cm3/50 cm2",
+    "value": "14,2 cm3/50 cm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf"
+   },
+   {
+    "colour": "MAVEL",
+    "code": "82.60",
+    "label": "Water absorption",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 8 %",
+    "value": "4,5 %",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf"
+   },
+   {
+    "colour": "MAVEL",
+    "code": "82.60",
+    "label": "Classification of anti slip properties",
+    "norm": "DIN 51130",
+    "requirement": null,
+    "value": "R9 - R10 - R11",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf"
+   },
+   {
+    "colour": "MAVEL",
+    "code": "82.60",
+    "label": "Fire resistance",
+    "norm": "EN 13748-1",
+    "requirement": "A1fl NICHT BRENNBAR Not flammable",
+    "value": "A1fl NICHT BRENNBAR Not flammable",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf"
+   },
+   {
+    "colour": "MAVEL",
+    "code": "82.60",
+    "label": "Specific gravity",
+    "norm": null,
+    "requirement": null,
+    "value": "2.600 kg/m3",
+    "sourceUrl": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf"
+   },
+   {
+    "colour": "NUREK",
+    "code": "83.00",
+    "label": "Flexion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≥ 5 N/mm2",
+    "value": "7,5 N/mm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf"
+   },
+   {
+    "colour": "NUREK",
+    "code": "83.00",
+    "label": "Abrasion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 30 cm3/50 cm2",
+    "value": "16,5 cm3/50 cm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf"
+   },
+   {
+    "colour": "NUREK",
+    "code": "83.00",
+    "label": "Water absorption",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 8 %",
+    "value": "4,2 %",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf"
+   },
+   {
+    "colour": "NUREK",
+    "code": "83.00",
+    "label": "Classification of anti slip properties",
+    "norm": "DIN 51130",
+    "requirement": null,
+    "value": "R9 - R10 - R11",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf"
+   },
+   {
+    "colour": "NUREK",
+    "code": "83.00",
+    "label": "Fire resistance",
+    "norm": "EN 13748-1",
+    "requirement": "A1fl NICHT BRENNBAR Not flammable",
+    "value": "A1fl NICHT BRENNBAR Not flammable",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf"
+   },
+   {
+    "colour": "NUREK",
+    "code": "83.00",
+    "label": "Specific gravity",
+    "norm": null,
+    "requirement": null,
+    "value": "2.600 kg/m3",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf"
+   },
+   {
+    "colour": "KOREN",
+    "code": "83.10",
+    "label": "Flexion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≥ 5 N/mm2",
+    "value": "7,7 N/mm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.10-Koren.pdf"
+   },
+   {
+    "colour": "KOREN",
+    "code": "83.10",
+    "label": "Abrasion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 30 cm3/50 cm2",
+    "value": "16,3 cm3/50 cm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.10-Koren.pdf"
+   },
+   {
+    "colour": "KOREN",
+    "code": "83.10",
+    "label": "Water absorption",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 8 %",
+    "value": "3,7 %",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.10-Koren.pdf"
+   },
+   {
+    "colour": "KOREN",
+    "code": "83.10",
+    "label": "Classification of anti slip properties",
+    "norm": "DIN 51130",
+    "requirement": null,
+    "value": "R9 - R10 - R11",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.10-Koren.pdf"
+   },
+   {
+    "colour": "KOREN",
+    "code": "83.10",
+    "label": "Fire resistance",
+    "norm": "EN 13748-1",
+    "requirement": "A1fl NICHT BRENNBAR Not flammable",
+    "value": "A1fl NICHT BRENNBAR Not flammable",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.10-Koren.pdf"
+   },
+   {
+    "colour": "KOREN",
+    "code": "83.10",
+    "label": "Specific gravity",
+    "norm": null,
+    "requirement": null,
+    "value": "2.600 kg/m3",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.10-Koren.pdf"
+   },
+   {
+    "colour": "TAKAI",
+    "code": "83.20",
+    "label": "Flexion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≥ 5 N/mm2",
+    "value": "7,7 N/mm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.20-Takai.pdf"
+   },
+   {
+    "colour": "TAKAI",
+    "code": "83.20",
+    "label": "Abrasion resistance",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 30 cm3/50 cm2",
+    "value": "14,8 cm3/50 cm2",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.20-Takai.pdf"
+   },
+   {
+    "colour": "TAKAI",
+    "code": "83.20",
+    "label": "Water absorption",
+    "norm": "EN 13748-1",
+    "requirement": "≤ 8 %",
+    "value": "3,3 %",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.20-Takai.pdf"
+   },
+   {
+    "colour": "TAKAI",
+    "code": "83.20",
+    "label": "Classification of anti slip properties",
+    "norm": "DIN 51130",
+    "requirement": null,
+    "value": "R9 - R10 - R11",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.20-Takai.pdf"
+   },
+   {
+    "colour": "TAKAI",
+    "code": "83.20",
+    "label": "Fire resistance",
+    "norm": "EN 13748-1",
+    "requirement": "A1fl NICHT BRENNBAR Not flammable",
+    "value": "A1fl NICHT BRENNBAR Not flammable",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.20-Takai.pdf"
+   },
+   {
+    "colour": "TAKAI",
+    "code": "83.20",
+    "label": "Specific gravity",
+    "norm": null,
+    "requirement": null,
+    "value": "2.600 kg/m3",
+    "sourceUrl": "https://euval.com/wp-content/uploads/83.20-Takai.pdf"
+   }
+  ],
+  "applications": [
+   {
+    "text": "floor tiles, stairs, windowsills, Facades and wallcoverings",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=1"
+   },
+   {
+    "text": "slabs, tiles, stairs, windowsills, facade and wall covering in indoor areas",
+    "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=1"
+   },
+   {
+    "text": "Floor tiles / Stairs / Skirtings and stairs-skirtings / Slabs («Find out how to customize your project», every colour page)",
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-10-sivak/"
+   },
+   {
+    "text": "Honed R9, Brushed R9, Polished: Entrance, stairs and tiles of schools, hotels, public buildings",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/slabs/"
+   },
+   {
+    "text": "Honed R10: Toilets, changing rooms, kitchen, laundry",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/slabs/"
+   },
+   {
+    "text": "Sandblasted R11: building site, parking lots",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/slabs/"
+   },
+   {
+    "text": "R9 (honed R9, brush R9): entrances, stairs and floors of public areas",
+    "sourceUrl": "https://www.euval.com/en/technical-area/terrazzo-technical-specifications/"
+   },
+   {
+    "text": "R10 (polished R10): Kitchens, toilets, changing rooms and laundries",
+    "sourceUrl": "https://www.euval.com/en/technical-area/terrazzo-technical-specifications/"
+   },
+   {
+    "text": "R11 (sandblasted R11): Warehouses and parking lots",
+    "sourceUrl": "https://www.euval.com/en/technical-area/terrazzo-technical-specifications/"
+   }
+  ],
+  "images": [
+   {
+    "file": "images/82.10-SIVAK.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.10-SIVAK.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/",
+    "kind": "swatch",
+    "caption": "82.10 SIVAK",
+    "width": 1800,
+    "height": 1800
+   },
+   {
+    "file": "images/82.10-SIVAK-1.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.10-SIVAK-1.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/82-10-sivak/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-10-sivak/",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "file": "images/82.20-NAZAN.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.20-NAZAN.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/",
+    "kind": "swatch",
+    "caption": "82.20 NAZAN",
+    "width": 1800,
+    "height": 1800
+   },
+   {
+    "file": "images/82.20-NAZAN-1.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.20-NAZAN-1.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/82-20-nazan/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-20-nazan/",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "file": "images/82.30-MEDAS.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.30-MEDAS.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/",
+    "kind": "swatch",
+    "caption": "82.30 MEDAS",
+    "width": 1800,
+    "height": 1800
+   },
+   {
+    "file": "images/82.30-MEDAS-1.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.30-MEDAS-1.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/82-30-medas/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-30-medas/",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "file": "images/82.40-KODRA.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.40-KODRA.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/",
+    "kind": "swatch",
+    "caption": "82.40 KODRA",
+    "width": 1800,
+    "height": 1800
+   },
+   {
+    "file": "images/Kodra.jpg",
+    "url": "https://euval.com/wp-content/uploads/Kodra.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/82-40-kodra/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-40-kodra/",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "file": "images/82.50-ARGOR.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.50-ARGOR.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/",
+    "kind": "swatch",
+    "caption": "82.50 ARGOR",
+    "width": 1800,
+    "height": 1800
+   },
+   {
+    "file": "images/82.50-ARGOR-1.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.50-ARGOR-1.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/82-50-argor/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-50-argor/",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "file": "images/82.60-MAVEL.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.60-MAVEL.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/",
+    "kind": "swatch",
+    "caption": "82.60 MAVEL",
+    "width": 1800,
+    "height": 1800
+   },
+   {
+    "file": "images/82.60-MAVEL-1.jpg",
+    "url": "https://euval.com/wp-content/uploads/2024/04/82.60-MAVEL-1.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/82-60-mavel/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-60-mavel/",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "file": "images/83.00-NUREK-2048x2048.webp",
+    "url": "https://euval.com/wp-content/uploads/83.00-NUREK-2048x2048.webp",
+    "pageUrl": "https://euval.com/en/collections/matheria/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/",
+    "kind": "swatch",
+    "caption": "83.00 NUREK",
+    "width": 2048,
+    "height": 2048
+   },
+   {
+    "file": "images/83.00-NUREKlastra.jpg",
+    "url": "https://euval.com/wp-content/uploads/83.00-NUREKlastra.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/83-00-nurek/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/83-00-nurek/",
+    "kind": "detail",
+    "caption": null,
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "file": "images/83.00-NUREK-still.jpg",
+    "url": "https://euval.com/wp-content/uploads/83.00-NUREK-still.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/83-00-nurek/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/83-00-nurek/",
+    "kind": "editorial",
+    "caption": null,
+    "width": 1800,
+    "height": 1800
+   },
+   {
+    "file": "images/83.10-KOREN-2048x2048.webp",
+    "url": "https://euval.com/wp-content/uploads/83.10-KOREN-2048x2048.webp",
+    "pageUrl": "https://euval.com/en/collections/matheria/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/",
+    "kind": "swatch",
+    "caption": "83.10 KOREN",
+    "width": 2048,
+    "height": 2048
+   },
+   {
+    "file": "images/83.10-KORENlastra.jpg",
+    "url": "https://euval.com/wp-content/uploads/83.10-KORENlastra.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/83-10-koren/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/83-10-koren/",
+    "kind": "detail",
+    "caption": null,
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "file": "images/83.10-KOREN-still.jpg",
+    "url": "https://euval.com/wp-content/uploads/83.10-KOREN-still.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/83-10-koren/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/83-10-koren/",
+    "kind": "editorial",
+    "caption": null,
+    "width": 1800,
+    "height": 1800
+   },
+   {
+    "file": "images/83.20-TAKAI-2048x2048.webp",
+    "url": "https://euval.com/wp-content/uploads/83.20-TAKAI-2048x2048.webp",
+    "pageUrl": "https://euval.com/en/collections/matheria/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/",
+    "kind": "swatch",
+    "caption": "83.20 TAKAI",
+    "width": 2048,
+    "height": 2048
+   },
+   {
+    "file": "images/83.20-TAKAIlastra.jpg",
+    "url": "https://euval.com/wp-content/uploads/83.20-TAKAIlastra.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/83-20-takai/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/83-20-takai/",
+    "kind": "detail",
+    "caption": null,
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "file": "images/83.20-TAKAI-still.jpg",
+    "url": "https://euval.com/wp-content/uploads/83.20-TAKAI-still.jpg",
+    "pageUrl": "https://euval.com/en/collections/matheria/83-20-takai/",
+    "sourceUrl": "https://euval.com/en/collections/matheria/83-20-takai/",
+    "kind": "editorial",
+    "caption": null,
+    "width": 1800,
+    "height": 1800
+   },
+   {
+    "file": "images/Formati-pavimenti.jpg",
+    "url": "https://euval.com/wp-content/uploads/Formati-pavimenti.jpg",
+    "pageUrl": "https://euval.com/en/architectural-solutions/tiles/",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/tiles/",
+    "kind": "drawing",
+    "caption": null,
+    "width": 1920,
+    "height": 1080
+   },
+   {
+    "file": "images/stairs_skirting_typ_a.jpg",
+    "url": "https://euval.com/wp-content/uploads/stairs_skirting_typ_a.jpg",
+    "pageUrl": "https://euval.com/en/architectural-solutions/skirtings-and-stairs-skirtings/",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/skirtings-and-stairs-skirtings/",
+    "kind": "drawing",
+    "caption": null,
+    "width": 1000,
+    "height": 917
+   },
+   {
+    "file": "images/stairs_skirting_type_b.jpg",
+    "url": "https://euval.com/wp-content/uploads/stairs_skirting_type_b.jpg",
+    "pageUrl": "https://euval.com/en/architectural-solutions/skirtings-and-stairs-skirtings/",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/skirtings-and-stairs-skirtings/",
+    "kind": "drawing",
+    "caption": null,
+    "width": 1000,
+    "height": 917
+   }
+  ],
+  "documents": [
+   {
+    "file": "documents/82.10-Sivak.pdf",
+    "url": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf",
+    "title": "Technical data sheet",
+    "kind": "technical",
+    "pages": 1,
+    "textFile": null,
+    "label": "Technical data sheet",
+    "languages": [
+     "de",
+     "en",
+     "it",
+     "fr",
+     "es"
+    ],
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-10-sivak/"
+   },
+   {
+    "file": "documents/82.20-Nazan.pdf",
+    "url": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf",
+    "title": "Technical data sheet",
+    "kind": "technical",
+    "pages": 1,
+    "textFile": null,
+    "label": "Technical data sheet",
+    "languages": [
+     "de",
+     "en",
+     "it",
+     "fr",
+     "es"
+    ],
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-20-nazan/"
+   },
+   {
+    "file": "documents/82.30-Medas.pdf",
+    "url": "https://euval.com/wp-content/uploads/82.30-Medas.pdf",
+    "title": "Technical data sheet",
+    "kind": "technical",
+    "pages": 1,
+    "textFile": null,
+    "label": "Technical data sheet",
+    "languages": [
+     "de",
+     "en",
+     "it",
+     "fr",
+     "es"
+    ],
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-30-medas/"
+   },
+   {
+    "file": "documents/82.40-Kodra.pdf",
+    "url": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf",
+    "title": "Technical data sheet",
+    "kind": "technical",
+    "pages": 1,
+    "textFile": null,
+    "label": "Technical data sheet",
+    "languages": [
+     "de",
+     "en",
+     "it",
+     "fr",
+     "es"
+    ],
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-40-kodra/"
+   },
+   {
+    "file": "documents/82.50-Argor.pdf",
+    "url": "https://euval.com/wp-content/uploads/82.50-Argor.pdf",
+    "title": "Technical data sheet",
+    "kind": "technical",
+    "pages": 1,
+    "textFile": null,
+    "label": "Technical data sheet",
+    "languages": [
+     "de",
+     "en",
+     "it",
+     "fr",
+     "es"
+    ],
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-50-argor/"
+   },
+   {
+    "file": "documents/82.60-Mavel.pdf",
+    "url": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf",
+    "title": "Technical data sheet",
+    "kind": "technical",
+    "pages": 1,
+    "textFile": null,
+    "label": "Technical data sheet",
+    "languages": [
+     "de",
+     "en",
+     "it",
+     "fr",
+     "es"
+    ],
+    "sourceUrl": "https://euval.com/en/collections/matheria/82-60-mavel/"
+   },
+   {
+    "file": "documents/83.00-Nurek.pdf",
+    "url": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf",
+    "title": "Technical data sheet",
+    "kind": "technical",
+    "pages": 1,
+    "textFile": null,
+    "label": "Technical data sheet",
+    "languages": [
+     "de",
+     "en",
+     "it",
+     "fr",
+     "es"
+    ],
+    "sourceUrl": "https://euval.com/en/collections/matheria/83-00-nurek/"
+   },
+   {
+    "file": "documents/83.10-Koren.pdf",
+    "url": "https://euval.com/wp-content/uploads/83.10-Koren.pdf",
+    "title": "Technical data sheet",
+    "kind": "technical",
+    "pages": 1,
+    "textFile": null,
+    "label": "Technical data sheet",
+    "languages": [
+     "de",
+     "en",
+     "it",
+     "fr",
+     "es"
+    ],
+    "sourceUrl": "https://euval.com/en/collections/matheria/83-10-koren/"
+   },
+   {
+    "file": "documents/83.20-Takai.pdf",
+    "url": "https://euval.com/wp-content/uploads/83.20-Takai.pdf",
+    "title": "Technical data sheet",
+    "kind": "technical",
+    "pages": 1,
+    "textFile": null,
+    "label": "Technical data sheet",
+    "languages": [
+     "de",
+     "en",
+     "it",
+     "fr",
+     "es"
+    ],
+    "sourceUrl": "https://euval.com/en/collections/matheria/83-20-takai/"
+   },
+   {
+    "file": "documents/Specification-en.pdf",
+    "url": "https://euval.com/wp-content/uploads/Specification-en.pdf",
+    "title": "Specification",
+    "kind": "technical",
+    "pages": 4,
+    "textFile": null,
+    "label": "Download the specifications",
+    "languages": [
+     "en"
+    ],
+    "sourceUrl": "https://euval.com/en/collections/matheria/"
+   },
+   {
+    "file": "documents/Voci-di-capitolato.pdf",
+    "url": "https://euval.com/wp-content/uploads/Voci-di-capitolato.pdf",
+    "title": "Scarica il capitolato",
+    "kind": "technical",
+    "pages": null,
+    "textFile": null,
+    "label": "Scarica il capitolato",
+    "languages": [
+     "it"
+    ],
+    "sourceUrl": "https://euval.com/collezioni/matheria/83-00-nurek/"
+   },
+   {
+    "file": "documents/laying-instruction-v-01-21-1.pdf",
+    "url": "https://euval.com/wp-content/uploads/laying-instruction-v-01-21-1.pdf",
+    "title": "Laying instructions",
+    "kind": "assembly-instructions",
+    "pages": null,
+    "textFile": null,
+    "label": "Laying instructions",
+    "languages": [
+     "en"
+    ],
+    "sourceUrl": "https://www.euval.com/en/technical-area/download/"
+   },
+   {
+    "file": "documents/care-and-maintenance-v-01-21.pdf",
+    "url": "https://euval.com/wp-content/uploads/care-and-maintenance-v-01-21.pdf",
+    "title": "Care and maintainance",
+    "kind": "care",
+    "pages": null,
+    "textFile": null,
+    "label": "Care and maintainance",
+    "languages": [
+     "en"
+    ],
+    "sourceUrl": "https://www.euval.com/en/technical-area/download/"
+   },
+   {
+    "file": "documents/Catalog-2025-EURAGGLO-INGLESE.pdf",
+    "url": "https://euval.com/wp-content/uploads/Catalog-2025-EURAGGLO-INGLESE.pdf",
+    "title": "Catalogue 2025",
+    "kind": "catalogue",
+    "pages": 58,
+    "textFile": null,
+    "label": "Catalogue 2025",
+    "languages": [
+     "en"
+    ],
+    "sourceUrl": "https://www.euval.com/en/technical-area/download/"
+   },
+   {
+    "file": "documents/FILA-Care-and-maintenance-sheet-for-EUVAL-terrazzo-EN-1.pdf",
+    "url": "https://euval.com/wp-content/uploads/FILA-Care-and-maintenance-sheet-for-EUVAL-terrazzo-EN-1.pdf",
+    "title": "Download FILA care and maintainance",
+    "kind": "care",
+    "pages": null,
+    "textFile": null,
+    "label": "Download FILA care and maintainance",
+    "languages": [
+     "en"
+    ],
+    "sourceUrl": "https://www.euval.com/en/technical-area/care-and-maintainance/"
+   },
+   {
+    "file": "documents/Moller-stone-Care-Terrazzo-EN-1.pdf",
+    "url": "https://euval.com/wp-content/uploads/Moller-stone-Care-Terrazzo-EN-1.pdf",
+    "title": "Download MÖLLER CHEMIE care and maintainance",
+    "kind": "care",
+    "pages": null,
+    "textFile": null,
+    "label": "Download MÖLLER CHEMIE care and maintainance",
+    "languages": [
+     "en"
+    ],
+    "sourceUrl": "https://www.euval.com/en/technical-area/care-and-maintainance/"
+   }
+  ],
+  "brandMediumValues": {
+   "sourceUrl": "https://euval.com/wp-content/uploads/Specification-en.pdf#page=4",
+   "heading": "EUVAL® MEDIUM VALUES",
+   "rows": [
+    [
+     "FLEXION RESISTANCE",
+     "EN 13748-1",
+     "≥ 5 N/mm2",
+     "9 N/mm2"
+    ],
+    [
+     "ABRASION RESISTANCE",
+     "EN 13748-1",
+     "≤ 30 cm3/ 50 cm2",
+     "17,8 cm3/ 50 cm2"
+    ],
+    [
+     "WATER ABSORPTION",
+     "EN 13748-1",
+     "≤ 8 %",
+     "3,1 %"
+    ],
+    [
+     "CLASSIFICATION OF ANTI SLIP PROPERTIES",
+     "DIN 51130",
+     null,
+     "R9 - R10 - R11"
+    ],
+    [
+     "FIRE RESISTANCE",
+     "EN 13748-1",
+     "A1fl NOT FLAMMABLE",
+     "A1fl NOT FLAMMABLE"
+    ],
+    [
+     "SPECIFIC GRAVITY",
+     null,
+     null,
+     "2.600 kg/m3"
+    ]
+   ],
+   "note": "EUVAL® averages across its terrazzo, not Matheria's: the colour sheets print Matheria's own values (technical[])."
+  },
+  "weightByThickness": {
+   "sourceUrl": "https://www.euval.com/en/technical-area/terrazzo-technical-specifications/",
+   "rows": [
+    [
+     "2cm",
+     "52 kg / m²"
+    ],
+    [
+     "3cm",
+     "78 kg / m²"
+    ],
+    [
+     "4cm",
+     "104 kg / m²"
+    ],
+    [
+     "5cm",
+     "130 kg / m²"
+    ]
+   ]
+  },
+  "tolerances": [
+   {
+    "text": "Values in accordance with standard DIN EN 13748-1 / Thickness: +/- 2mm (thickness < 40mm) +/- 3mm (thickness ≥ 40mm) / Size: +/- 0,3%",
+    "scope": "Floor tiles",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/tiles/"
+   },
+   {
+    "text": "Values in accordance with DIN V 18500 standard / Thickness: ± 2mm / Size: ± 3mm (for length ≤ 150cm) ± 5mm (for length > 150 cm)",
+    "scope": "Stairs",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/stairs-steps/"
+   }
+  ],
+  "laying": [
+   {
+    "text": "≤ 50x75cm lay full / > 50x75cm lay on strips of mortar or glue",
+    "scope": "Floor tiles, «Laying advise»",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/tiles/"
+   },
+   {
+    "text": "Values in accordance with standards DIN 18 333-2010-04 / For floors with a length ≤ 60cm = joint of 3mm. For floors with a length > 60cm = joint of 5mm.",
+    "scope": "Floor tiles, «Joints»",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/tiles/"
+   },
+   {
+    "text": "In accordance with standard DIN 18 333 – paragraph 3.2.2 / Lay steps without tension into only 2 mortar strips with a width <15cm. Warning: for steps with a length>110cm, the mortar strips must be placed further inwards (at approx. 1/6 of the total length).",
+    "scope": "Stairs",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/stairs-steps/"
+   },
+   {
+    "text": "The width of joints between treads and risers should be 2 mm. (Values in accordance with DIN18333 standard)",
+    "scope": "Stairs, «Joints»",
+    "sourceUrl": "https://euval.com/en/architectural-solutions/stairs-steps/"
+   }
+  ],
+  "care": [
+   {
+    "text": "For the cleaning, protection and care we advise to use products with a neutral pH (7 to 10), because terrazzo is an acid sensitive product.",
+    "sourceUrl": "https://www.euval.com/en/technical-area/care-and-maintainance/"
+   },
+   {
+    "text": "Avoid contact with products such as vinegar, wine, lemon juice, sanitary cleaners (with pH < 7), these are acidic and can damage the surfaces. Also highly alkaline (pH > 10) and solvents or abrasive can damage the surfaces.",
+    "sourceUrl": "https://www.euval.com/en/technical-area/care-and-maintainance/"
+   }
+  ],
+  "brandRanges": {
+   "sourceUrl": "https://www.euval.com/en/technical-area/terrazzo-technical-specifications/",
+   "bending": "The values of EUVAL® terrazzo materials are between 7,9 - 12,1 MPa.",
+   "waterAbsorption": "EUVAL® terrazzo materials have values between 4,2 - 5,2% on untreated and not impregnated materials. After impregnation (recommended after installation and once the surfaces are completely dry) the values can range between 2 - 2,5%.",
+   "note": "Brand-wide ranges printed on the technical specifications page; Matheria's sheets print flexion 7 to 7,7 N/mm2 and water absorption 3,3 to 4,5 %, outside both ranges."
+  }
+ },
+ "products": [],
+ "notes": [
+  "Sources read on 2026-11-21 with live fetches: the English collection page (the owner's) and its nine colour pages (markdown and raw HTML); the Italian collection page and the Italian 83.00 NUREK page (markdown, compared with the English); each colour's one-page technical data sheet and the four-page Specification through Firecrawl's PDF parser; the four «Architectural solutions» pages every colour page links (Floor tiles, Stairs, Skirtings and stairs-skirtings, Slabs); the technical-area pages Download, Laying instructions, Care and maintainance and Terrazzo technical specifications; the 58-page «Catalogue 2025». Not read: the German pages, the Italian colour pages other than NUREK, the certifications and «Specifications» web pages, the Italian Voci-di-capitolato.pdf, the laying and care PDFs (their web pages were read), the FILA and Möller sheets.",
+  "What the collection is: a terrazzo range sold by colour (nine mixes, each a code and a name: «82.10 SIVAK» … «83.20 TAKAI», each with its own page, card, photograph and sheet); the sizes, thicknesses and surfaces are EUVAL®'s general ones (the specification and the architectural-solutions pages), printed for every collection, with nothing tying a size, thickness or surface to a Matheria colour. A visitor would choose a colour, then a product type (slab, tile, stair, skirting), a size, a thickness and a surface.",
+  "Colours: the collection page and the colour pages print nine; the 2025 catalogue's «MATHERIA COLLECTION» prints six (82.10 SIVAK, 82.20 NAZAN, 82.30 MEDAS, 82.50 ARGOR, 82.40 KODRA, 82.60 MAVEL). The Italian NUREK page was published on 2025-09-19 (its metadata), after the catalogue: the three 83.xx colours are newer, not a conflict.",
+  "Codes: «82.10» … «83.20» are the colour (mix) codes printed before each name; no article code per size, thickness or surface is printed anywhere read, so sizes[] carries no codes and no colours.",
+  "Technical values: technical[] holds each colour's sheet as printed (label in English, norm, the norm's required value, the EUVAL® value); colours[].webTechnical holds the colour page's own table. They agree in every value (the page writes 7.6 where the sheet writes 7,6, «3,5 M%» where the sheet writes «3,5 %», and 82.60 MAVEL «7,0 N/mm²» where its sheet writes «7 N/mm2»). The 82.xx pages add «Compressive strength: from 70 to 100 N/mm²», which no sheet prints; the 83.xx pages print a stray «:» line in its place and omit it. Superscripts in the sheets (cm3, mm2) are read as digits.",
+  "Conflict inside the maker's pages: the Specification (p. 2) and the Slabs page and the catalogue pair R10 with «honed R10»; the Terrazzo technical specifications page pairs R10 with «polished R10» and lists «polished» nowhere else, while the Slabs page and catalogue list «Polished» with no class among the R9 finishes. Flag the class of «polished» until Euval confirms.",
+  "Conflicts between the Specification (p. 2) and the Slabs page and catalogue: slabs «305x125cm» against «305×125 cm / 305×140 cm»; slab thickness «2 - 3 - 4cm» against «from 2 till 6cm» / «from 2cm till 6cm»; large size tiles «2 - 3 - 4cm» against the catalogue's «3cm – 4cm»; floor tiles «2 - 3 - 4cm» against the catalogue's «from 2cm till 4cm» (same values). Inside the catalogue the blocks are «305×125×90cm» in one place and «305×125×85cm and 305×140×85cm» in another.",
+  "Thicknesses are printed in centimetres («2 - 3 - 4cm», «1cm»); the digest refuses a thickness not printed in mm and converts nothing, so Records must decide how a size row is shown.",
+  "The Specification's size cells were returned by the PDF parser as one line per cell («50x30 - 60x30 - 60x40cm 30x30 - 40x40 - 60x60cm …»); the PDF probably breaks them over three lines, as the catalogue does. They are kept as returned, not split.",
+  "Uses as printed: «for floor tiles, stairs, windowsills, Facades and wallcoverings» and, in the next paragraph of the same page, «in indoor areas» (Specification p. 1). Outdoor use is therefore not stated for EUVAL® terrazzo; «Facades» is. The places of use per surface differ between the Slabs page and the technical specifications page (applications[]).",
+  "Brand-wide ranges against Matheria's sheets: the technical specifications page says EUVAL® bending values are «between 7,9 - 12,1 MPa» and untreated water absorption «between 4,2 - 5,2%»; Matheria's sheets print 7 to 7,7 N/mm2 and 3,3 to 4,5 %. Recorded in brandRanges; a page should show the sheets' values.",
+  "Prestige wording in the maker's descriptions (82.60 MAVEL «sumptuous», «luxury»; «sophisticated», «refined») is kept verbatim in colours[].description for the record; the content rules keep it off the site's copy.",
+  "Photographs: every colour has a square card (1800×1800 JPG for the 82.xx, 2048×2048 WebP for the 83.xx, the largest in each srcset) and one uncaptioned 1800×1200 photograph on its page; the 83.xx pages add an uncaptioned square «still» (1800×1800). The collection page has no opening photograph; nothing on the pages read is 2,400 px wide. The project photographs on the colour pages («Last projects») name no Matheria colour and are not listed.",
+  "Grout, packaging, prices, stock and delivery are not printed for Matheria and not collected. The logo is already on the earlier download list (scraping/_logos/euval.webp).",
+  "Text: tags stripped, entities decoded, line breaks inside a paragraph read as spaces (NUREK, KOREN and TAKAI descriptions); wording, case and punctuation as printed."
+ ]
+}

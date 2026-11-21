@@ -1,0 +1,778 @@
+{
+ "retrieved": "2026-11-21",
+ "robots": "originalparquet.com/robots.txt (read 2026-11-21): a Yoast block «User-agent: * / Disallow:» (empty) and a sitemap line: everything is allowed, including /wp-content/uploads/, /PDF/ and /wp-json/.",
+ "brand": {
+  "name": "Original Parquet",
+  "site": "https://originalparquet.com",
+  "legal": "Original Parquet SpA",
+  "vat": "00604910398",
+  "country": "Italy",
+  "headquarters": "SEDE E PRODUZIONE: Via dell’Artigianato 18, 48011 Alfonsine, Ravenna",
+  "showroom": "SHOWROOM AZIENDALE: Via del Lavoro 4, 48011 Alfonsine, Ravenna",
+  "about": "Our floors are produced in the manufacturing plant in Alfonsine – Ravenna – Italy controlling the process from pressing to final packaging, in every single element.",
+  "tagline": "Quality wood from the world",
+  "sourceUrl": "https://originalparquet.com/company/?lang=en",
+  "printed": "Footer of every page: «2026 © Original Parquet SpA – P.IVA 00604910398»; Company page: «Original Parquet Spa is one of the leading companies in Europe in the production of wooden floors.» (prestige wording, not for a page); «Our floors are produced in the manufacturing plant in Alfonsine – Ravenna – Italy»; the site's JSON-LD description «Quality wood from the world»."
+ },
+ "collection": {
+  "name": "Impregnati",
+  "category": "parquet",
+  "familyAsOwnerWrote": "Parquet",
+  "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+  "pageUrlIt": "https://originalparquet.com/legni-impregnati/",
+  "designer": null,
+  "productLine": "CORPORATE PRODUCTS (the menu group the page sits in, PRODUCTS > CORPORATE PRODUCTS > IMPREGNATI)",
+  "intro": [
+   {
+    "lang": "en",
+    "text": "The Impregnati collection represents one of the foundations of the company range; natural oak is treated with colors created specifically to reproduce the tones of certain essences such as Walnut or Wenge, or to give the possibility to choose a wooden floor with a design color or one that proposes a trend of the moment.",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "lang": "en",
+    "text": "The collection is available in many formats and different finishes to best suit the most diverse needs.",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "lang": "it",
+    "text": "La collezione Impregnati rappresenta una delle fondamenta della gamma aziendale; il Rovere naturale viene trattato con colori creati appositamente per riprodurre i toni di certe essenze come il Noce o il Wengè, oppure per dare la possibilità di scegliere un pavimento in legno dal colore di design o che propone una tendenza del momento.",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/"
+   },
+   {
+    "lang": "it",
+    "text": "La collezione è disponibile in molti formati e diverse finiture per adattarsi al meglio alle più disparate esigenze.",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/"
+   }
+  ],
+  "features": [
+   {
+    "lang": "en",
+    "text": "Note: Both FSC ® C106780 and PEFC (PEFC/18-31-932) certifications can’t be attributed to the same product.",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "lang": "it",
+    "text": "N.B. La certificazione FSC ® C106780 e la certificazione PEFC (PEFC/18-31-932) non possono essere attribuite entrambe ad un medesimo prodotto.",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/"
+   },
+   {
+    "lang": "fr",
+    "text": "*Information sur le niveau d’émission de substances volatiles dans l’air intérieur, présentant un risque de toxicité par inhalation, sur une échelle de classe allant de A+ (très faibles émissions) à C (fortes émissions)",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   }
+  ],
+  "woodSpecies": {
+   "en": "Oak",
+   "it": "Rovere",
+   "printed": "«Wood Species: Oak» (English page); «Specie legnose: Rovere» (Italian page); the sheet prints the heading «Specie legnose wooden species . essence de bois» with no value in the text read",
+   "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+  },
+  "grades": {
+   "standard": "UNI EN 13489",
+   "printed": "English page: «Quality grades compliant with UNI EN 13489 technical standard: • Standard Prime ▵ • Rustic Select □»; Italian page: «Scelte qualitative conformi alla norma tecnica UNI EN13489: • Standard Prime ▵ • Rustica Select □»; the sheet's column headings: «STANDARD PRIME», «SELECT RUSTICO»",
+   "grades": [
+    {
+     "name": "Standard Prime",
+     "symbol": "▵",
+     "printedIt": "Standard Prime",
+     "printedSheet": "STANDARD PRIME"
+    },
+    {
+     "name": "Rustic Select",
+     "symbol": "□",
+     "printedIt": "Rustica Select",
+     "printedSheet": "SELECT RUSTICO"
+    }
+   ],
+   "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+  },
+  "formatNotes": {
+   "en": [
+    "* Nominal top layer +/- 0.5 mm",
+    "** About 15% cut into 2 pieces"
+   ],
+   "it": [
+    "* Spessore nobile nominale +/- 0,5 mm.",
+    "** 15% circa tagliato in 2 pezzi"
+   ],
+   "sheet": [
+    "** nominale     0,5 mm.* (as the parser returned it)",
+    "** circa 15% tagliato in due parti"
+   ],
+   "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+  },
+  "colours": [
+   {
+    "name": "Noce Miele",
+    "code": null,
+    "swatch": "images/CorporateImprTintoNoceMiele.jpg",
+    "roomPhoto": "images/tintonocemiele-ambientazione.jpg",
+    "printed": "«Tinto Noce Miele» (English page, slat caption); «Noce Miele» (English page, room caption); «Noce Miele» (Italian page); «NOCE MIELE» (technical sheet, PDF page 1)",
+    "technicalSheetPage": 1,
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "Noce Chiaro",
+    "code": null,
+    "swatch": "images/doga_impregnato-nocechiaro.jpg",
+    "roomPhoto": "images/impregnati-nocechiaro.jpg",
+    "printed": "«Noce Chiaro» (English page, slat caption); «Noce chiaro» (English page, room caption); «Noce Chiaro» (Italian page); «NOCE CHIARO» (technical sheet, PDF page 2)",
+    "technicalSheetPage": 2,
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "Terra di Siena",
+    "code": null,
+    "swatch": "images/tintoterradisiena_doga.jpg",
+    "roomPhoto": "images/tintoterradisiena.jpg",
+    "printed": "«Terra di Siena» (English page, slat caption); «Terra di Siena» (English page, room caption); «Terra di Siena» (Italian page); «TERRA DI SIENA» (technical sheet, PDF page 3)",
+    "technicalSheetPage": 3,
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "Cognac",
+    "code": null,
+    "swatch": "images/CorporateImprTintoCognac.jpg",
+    "roomPhoto": "images/cognac.jpg",
+    "printed": "«Cognac» (English page, slat caption); «Cognac» (English page, room caption); «Cognac» (Italian page); «COGNAC» (technical sheet, PDF page 4)",
+    "technicalSheetPage": 4,
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "Fumo di Londra Light",
+    "code": null,
+    "swatch": "images/fumodilondralight_doga.jpg",
+    "roomPhoto": "images/FUMO-DI-LONDRA-LIGHT.jpg",
+    "printed": "«Fumo di Londra Light» (English page, slat caption); «Fumo di Londra light» (English page, room caption); «Fumo di Londra Light» (Italian page); «FUMO DI LONDRA LIGHT» (technical sheet, PDF page 5)",
+    "technicalSheetPage": 5,
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "Fumo di Londra",
+    "code": null,
+    "swatch": "images/CorporateImprTintoFumodiLondra.jpg",
+    "roomPhoto": "images/tintofumodilondra-1.jpg",
+    "printed": "«Fumo di Londra» (English page, slat caption); «Fumo di Londra» (English page, room caption); «Fumo di Londra» (Italian page); «FUMO DI LONDRA» (technical sheet, PDF page 6)",
+    "technicalSheetPage": 6,
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "Milano Eleganza",
+    "code": null,
+    "swatch": "images/JumboSpina_milanoeleganza.jpg",
+    "roomPhoto": "images/milanoeleganza.jpg",
+    "printed": "«Milano Eleganza» (English page, slat caption); «Milano Eleganza» (English page, room caption); «Milano Eleganza» (Italian page); «MILANO ELEGANZA» (technical sheet, PDF page 7)",
+    "technicalSheetPage": 7,
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "Noce Scuro",
+    "code": null,
+    "swatch": "images/doga-nocescuro.jpg",
+    "roomPhoto": "images/impregnati-nocescuro.jpg",
+    "printed": "«Noce Scuro» (English page, slat caption); «Noce Scuro» (English page, room caption); «Noce Scuro» (Italian page); «NOCE SCURO» (technical sheet, PDF page 8)",
+    "technicalSheetPage": 8,
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "Noce Coffee",
+    "code": null,
+    "swatch": "images/doga_impregnato-nocecoffee-1.jpg",
+    "roomPhoto": "images/impregnato-nocecoffee.jpg",
+    "printed": "«Noce Coffee» (English page, slat caption); «Noce coffee» (English page, room caption); «Noce Coffee» (Italian page); «NOCE COFFEE» (technical sheet, PDF page 9)",
+    "technicalSheetPage": 9,
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   }
+  ],
+  "finishes": [],
+  "surfaces": [],
+  "sizes": [
+   {
+    "name": "SUPERDOGHE 260",
+    "nameIt": "SUPERDOGHE 260",
+    "nameInSheet": "Superdoghe 260",
+    "size": "width 260 mm. – length 2.200 mm**",
+    "thickness": "mm. 15 (nobile 4 mm.)*",
+    "realSize": null,
+    "surfaces": [],
+    "colours": [
+     "Noce Miele",
+     "Noce Chiaro",
+     "Terra di Siena",
+     "Cognac",
+     "Fumo di Londra Light",
+     "Fumo di Londra",
+     "Milano Eleganza",
+     "Noce Scuro",
+     "Noce Coffee"
+    ],
+    "codes": {},
+    "printed": "Thickness mm. 15 (nobile 4 mm.)* – width 260 mm. – length 2.200 mm**",
+    "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 260 mm. – lungh. 1.900/2.200 mm**",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "DOGHE TOSCANE 190",
+    "nameIt": "DOGHE TOSCANE 190",
+    "nameInSheet": "Doghe Toscane 190",
+    "size": "width 190 mm. – length 1.900 mm**",
+    "thickness": "mm. 15 (nobile 4 mm.)*",
+    "realSize": null,
+    "surfaces": [],
+    "colours": [
+     "Noce Miele",
+     "Noce Chiaro",
+     "Terra di Siena",
+     "Cognac",
+     "Fumo di Londra Light",
+     "Fumo di Londra",
+     "Milano Eleganza",
+     "Noce Scuro",
+     "Noce Coffee"
+    ],
+    "codes": {},
+    "printed": "Thickness mm. 15 (nobile 4 mm.)* – width 190 mm. – length 1.900 mm**",
+    "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 190 mm. – lungh. 1.900 mm**",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "DOGHE TOSCANE 90",
+    "nameIt": "DOGHE TOSCANE 90",
+    "nameInSheet": "Doghe Toscane 90",
+    "size": "width 90 mm.* – length 1.900 mm.**",
+    "thickness": "mm. 15 (nobile 4 mm.)*",
+    "realSize": null,
+    "surfaces": [],
+    "colours": [
+     "Noce Miele",
+     "Noce Chiaro",
+     "Terra di Siena",
+     "Cognac",
+     "Fumo di Londra Light",
+     "Fumo di Londra",
+     "Milano Eleganza",
+     "Noce Scuro",
+     "Noce Coffee"
+    ],
+    "codes": {},
+    "printed": "Thickness mm. 15 (nobile 4 mm.)* – width 90 mm.* – length 1.900 mm.**",
+    "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 90 mm.* – lungh. 1.900 mm.**",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "TRE FORMATI 260 – 90 – 190",
+    "nameIt": "TRE FORMATI 260 – 90 -190",
+    "nameInSheet": "Tre Formati 260-90-190",
+    "size": "width 260 – 90 – 190 mm. – length 1.900/2.200 mm.**",
+    "thickness": "mm. 15 (nobile 4 mm.)*",
+    "realSize": null,
+    "surfaces": [],
+    "colours": [
+     "Noce Miele",
+     "Noce Chiaro",
+     "Terra di Siena",
+     "Cognac",
+     "Fumo di Londra Light",
+     "Fumo di Londra",
+     "Milano Eleganza",
+     "Noce Scuro",
+     "Noce Coffee"
+    ],
+    "codes": {},
+    "printed": "Thickness mm. 15 (nobile 4 mm.)* – width 260 – 90 – 190 mm. – length 1.900/2.200 mm.**",
+    "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 260 – 90 -190 mm.* – lungh. 1.900/2.200 mm.**",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "SPINA ITALIANA 90°",
+    "nameIt": "SPINA ITALIANA 90°",
+    "nameInSheet": "Spina Italiana 90°",
+    "size": "width 90 mm. – length 620 mm",
+    "thickness": "mm. 15 (nobile 4 mm.)",
+    "realSize": null,
+    "surfaces": [],
+    "colours": [
+     "Noce Miele",
+     "Noce Chiaro",
+     "Terra di Siena",
+     "Cognac",
+     "Fumo di Londra Light",
+     "Fumo di Londra",
+     "Milano Eleganza",
+     "Noce Scuro",
+     "Noce Coffee"
+    ],
+    "codes": {},
+    "printed": "Thickness mm. 15 (nobile 4 mm.) – width 90 mm. – length 620 mm",
+    "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 90 mm. – lungh. 620 mm",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "SPINA FRANCESE 45°",
+    "nameIt": "SPINA FRANCESE 45°",
+    "nameInSheet": "Spina Francese 45°",
+    "size": "width 90 mm. – length 580 mm",
+    "thickness": "mm. 15 (nobile 4 mm.)",
+    "realSize": null,
+    "surfaces": [],
+    "colours": [
+     "Noce Miele",
+     "Noce Chiaro",
+     "Terra di Siena",
+     "Cognac",
+     "Fumo di Londra Light",
+     "Fumo di Londra",
+     "Milano Eleganza",
+     "Noce Scuro",
+     "Noce Coffee"
+    ],
+    "codes": {},
+    "printed": "Thickness mm. 15 (nobile 4 mm.) – width 90 mm. – length 580 mm",
+    "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 90 mm. – lungh. 580 mm",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "SPINA UNGHERESE 30°",
+    "nameIt": "SPINA UNGHERESE 30°",
+    "nameInSheet": "Spina Ungherese 30°",
+    "size": "width 90 mm. – length 590 mm",
+    "thickness": "mm. 15 (nobile 4 mm.)",
+    "realSize": null,
+    "surfaces": [],
+    "colours": [
+     "Noce Miele",
+     "Noce Chiaro",
+     "Terra di Siena",
+     "Cognac",
+     "Fumo di Londra Light",
+     "Fumo di Londra",
+     "Milano Eleganza",
+     "Noce Scuro",
+     "Noce Coffee"
+    ],
+    "codes": {},
+    "printed": "Thickness mm. 15 (nobile 4 mm.) – width 90 mm. – length 590 mm",
+    "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 90 mm. – lungh. 590 mm",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "JUMBO SPINA SMALL 38°",
+    "nameIt": "JUMBO SMALL",
+    "nameInSheet": "Jumbo Small",
+    "size": "width 190 mm. – length 380 mm",
+    "thickness": "mm. 15 (nobile 4 mm.)",
+    "realSize": null,
+    "surfaces": [],
+    "colours": [
+     "Noce Miele",
+     "Noce Chiaro",
+     "Terra di Siena",
+     "Cognac",
+     "Fumo di Londra Light",
+     "Fumo di Londra",
+     "Milano Eleganza",
+     "Noce Scuro",
+     "Noce Coffee"
+    ],
+    "codes": {},
+    "printed": "Thickness mm. 15 (nobile 4 mm.) – width 190 mm. – length 380 mm",
+    "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 190 mm. – lungh. 380 mm",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "name": "JUMBO SPINA 45°",
+    "nameIt": "JUMBO SPINA 38°",
+    "nameInSheet": "Jumbo Spina 38°",
+    "size": "width 190 mm. – length 650 mm",
+    "thickness": "mm. 15 (nobile 4 mm.)",
+    "realSize": null,
+    "surfaces": [],
+    "colours": [
+     "Noce Miele",
+     "Noce Chiaro",
+     "Terra di Siena",
+     "Cognac",
+     "Fumo di Londra Light",
+     "Fumo di Londra",
+     "Milano Eleganza",
+     "Noce Scuro",
+     "Noce Coffee"
+    ],
+    "codes": {},
+    "printed": "Thickness mm. 15 (nobile 4 mm.) – width 190 mm. – length 650 mm",
+    "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 190 mm. – lungh. 650 mm",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   }
+  ],
+  "decors": [],
+  "technical": [],
+  "applications": [],
+  "images": [
+   {
+    "file": "images/impregnati_top.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2016/09/impregnati_top.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "ambient",
+    "caption": null,
+    "width": 1400,
+    "height": 388
+   },
+   {
+    "file": "images/CorporateImprTintoNoceMiele.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2016/06/CorporateImprTintoNoceMiele.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "swatch",
+    "caption": "Tinto Noce Miele",
+    "width": 1000,
+    "height": 227,
+    "captionIt": "Noce Miele",
+    "mediaTitle": "CorporateImprTintoNoceMiele"
+   },
+   {
+    "file": "images/tintonocemiele-ambientazione.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2019/10/tintonocemiele-ambientazione.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "ambient",
+    "caption": "Noce Miele",
+    "width": 900,
+    "height": 1200,
+    "captionIt": "Noce Miele"
+   },
+   {
+    "file": "images/doga_impregnato-nocechiaro.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2022/02/doga_impregnato-nocechiaro.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "swatch",
+    "caption": "Noce Chiaro",
+    "width": 1000,
+    "height": 227,
+    "captionIt": "Noce Chiaro",
+    "mediaTitle": "doga_impregnato-nocechiaro"
+   },
+   {
+    "file": "images/impregnati-nocechiaro.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2023/03/impregnati-nocechiaro.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "ambient",
+    "caption": "Noce chiaro",
+    "width": 901,
+    "height": 1200,
+    "captionIt": "Noce chiaro"
+   },
+   {
+    "file": "images/tintoterradisiena_doga.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2016/09/tintoterradisiena_doga.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "swatch",
+    "caption": "Terra di Siena",
+    "width": 1000,
+    "height": 227,
+    "captionIt": "Terra di Siena",
+    "mediaTitle": "tintoterradisiena_doga"
+   },
+   {
+    "file": "images/tintoterradisiena.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2020/04/tintoterradisiena.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "ambient",
+    "caption": "Terra di Siena",
+    "width": 901,
+    "height": 1200,
+    "captionIt": "Terra di Siena"
+   },
+   {
+    "file": "images/CorporateImprTintoCognac.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2016/06/CorporateImprTintoCognac.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "swatch",
+    "caption": "Cognac",
+    "width": 1000,
+    "height": 227,
+    "captionIt": "Cognac",
+    "mediaTitle": "CorporateImprTintoCognac"
+   },
+   {
+    "file": "images/cognac.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2025/10/cognac.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "ambient",
+    "caption": "Cognac",
+    "width": 1000,
+    "height": 1333,
+    "captionIt": "Cognac"
+   },
+   {
+    "file": "images/fumodilondralight_doga.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2016/06/fumodilondralight_doga.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "swatch",
+    "caption": "Fumo di Londra Light",
+    "width": 1000,
+    "height": 227,
+    "captionIt": "Fumo di Londra Light",
+    "mediaTitle": "Tinto Fumo di Londra Light"
+   },
+   {
+    "file": "images/FUMO-DI-LONDRA-LIGHT.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2025/10/FUMO-DI-LONDRA-LIGHT.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "ambient",
+    "caption": "Fumo di Londra light",
+    "width": 901,
+    "height": 1200,
+    "captionIt": "Fumo di Londra light"
+   },
+   {
+    "file": "images/CorporateImprTintoFumodiLondra.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2016/06/CorporateImprTintoFumodiLondra.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "swatch",
+    "caption": "Fumo di Londra",
+    "width": 1000,
+    "height": 227,
+    "captionIt": "Fumo di Londra",
+    "mediaTitle": "CorporateImprTintoFumodiLondra"
+   },
+   {
+    "file": "images/tintofumodilondra-1.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2016/09/tintofumodilondra-1.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "ambient",
+    "caption": "Fumo di Londra",
+    "width": 901,
+    "height": 1200,
+    "captionIt": "Fumo di Londra"
+   },
+   {
+    "file": "images/JumboSpina_milanoeleganza.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2018/10/JumboSpina_milanoeleganza.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "swatch",
+    "caption": "Milano Eleganza",
+    "width": 1000,
+    "height": 227,
+    "captionIt": "Milano Eleganza",
+    "mediaTitle": "JumboSpina_milanoeleganza"
+   },
+   {
+    "file": "images/milanoeleganza.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2019/12/milanoeleganza.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "ambient",
+    "caption": "Milano Eleganza",
+    "width": 742,
+    "height": 994,
+    "captionIt": "Milano Eleganza"
+   },
+   {
+    "file": "images/doga-nocescuro.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2025/10/doga-nocescuro.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "swatch",
+    "caption": "Noce Scuro",
+    "width": 1000,
+    "height": 227,
+    "captionIt": "Noce Scuro",
+    "mediaTitle": "doga-nocescuro"
+   },
+   {
+    "file": "images/impregnati-nocescuro.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2025/10/impregnati-nocescuro.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "ambient",
+    "caption": "Noce Scuro",
+    "width": 901,
+    "height": 1200,
+    "captionIt": "Noce Scuro"
+   },
+   {
+    "file": "images/doga_impregnato-nocecoffee-1.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2022/02/doga_impregnato-nocecoffee-1.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "swatch",
+    "caption": "Noce Coffee",
+    "width": 1000,
+    "height": 227,
+    "captionIt": "Noce Coffee",
+    "mediaTitle": "doga_impregnato-nocecoffee"
+   },
+   {
+    "file": "images/impregnato-nocecoffee.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2022/02/impregnato-nocecoffee.jpg",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "ambient",
+    "caption": "Noce coffee",
+    "width": 901,
+    "height": 1200,
+    "captionIt": "Noce coffee"
+   },
+   {
+    "file": "images/simboli-impregnati.png",
+    "url": "https://originalparquet.com/wp-content/uploads/2025/10/simboli-impregnati.png",
+    "pageUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "kind": "certification",
+    "caption": null,
+    "width": 782,
+    "height": 134
+   },
+   {
+    "file": "images/OP-formati-CORPORATE.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2025/10/OP-formati-CORPORATE.jpg",
+    "pageUrl": "https://originalparquet.com/formati/?lang=en",
+    "sourceUrl": "https://originalparquet.com/formati/?lang=en",
+    "kind": "drawing",
+    "caption": null,
+    "width": 1800,
+    "height": 2341
+   },
+   {
+    "file": "images/grading-criteria.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2019/10/grading-criteria.jpg",
+    "pageUrl": "https://originalparquet.com/grading-criteria/?lang=en",
+    "sourceUrl": "https://originalparquet.com/grading-criteria/?lang=en",
+    "kind": "detail",
+    "caption": null,
+    "width": 1000,
+    "height": 838
+   },
+   {
+    "file": "images/standardprime.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2019/10/standardprime.jpg",
+    "pageUrl": "https://originalparquet.com/grading-criteria/?lang=en",
+    "sourceUrl": "https://originalparquet.com/grading-criteria/?lang=en",
+    "kind": "detail",
+    "caption": "Standar Prime",
+    "width": 400,
+    "height": 908
+   },
+   {
+    "file": "images/rusticaselect.jpg",
+    "url": "https://originalparquet.com/wp-content/uploads/2019/10/rusticaselect.jpg",
+    "pageUrl": "https://originalparquet.com/grading-criteria/?lang=en",
+    "sourceUrl": "https://originalparquet.com/grading-criteria/?lang=en",
+    "kind": "detail",
+    "caption": "Rustica Select",
+    "width": 400,
+    "height": 908
+   }
+  ],
+  "documents": [
+   {
+    "file": "documents/impregnati.pdf",
+    "url": "https://originalparquet.com/PDF/impregnati.pdf",
+    "title": "Technical Specifications",
+    "kind": "technical",
+    "pages": 9,
+    "textFile": null,
+    "label": "Technical Specifications",
+    "languages": [
+     "it",
+     "en",
+     "fr"
+    ],
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   },
+   {
+    "file": "documents/sinottica.pdf",
+    "url": "https://originalparquet.com//PDF/sinottica.pdf",
+    "title": "SYNOPTIC 2025",
+    "kind": "other",
+    "pages": 1,
+    "textFile": null,
+    "label": "SYNOPTIC 2025",
+    "languages": [],
+    "sourceUrl": "https://originalparquet.com/folder/?lang=en"
+   },
+   {
+    "file": "documents/Manuale-Manutenzione.pdf",
+    "url": "https://originalparquet.com/wp-content/uploads/2019/Manuale-Manutenzione.pdf",
+    "title": "CLEANING AND MAINTENANCE MANUAL",
+    "kind": "care",
+    "pages": null,
+    "textFile": null,
+    "label": "CLEANING AND MAINTENANCE MANUAL",
+    "languages": [],
+    "sourceUrl": "https://originalparquet.com/folder/?lang=en"
+   },
+   {
+    "file": null,
+    "url": "https://originalparquet.com/PDF/corporate.pdf",
+    "title": "CATALOGUE 2026",
+    "kind": "catalogue",
+    "pages": null,
+    "textFile": null,
+    "label": "CATALOGUE 2026",
+    "languages": [],
+    "sourceUrl": "https://originalparquet.com/folder/?lang=en",
+    "notOnDownloadList": "Firecrawl refused it as larger than 50 MiB, and scraping/_fetch/fetch.py refuses files over 40 MB, so it is not on the download list; it is the corporate catalogue the Impregnati collection belongs to («CORPORATE PRODUCTS» in the menu) and was not read."
+   }
+  ],
+  "symbolsImageOcr": {
+   "image": "images/simboli-impregnati.png",
+   "ocr": [
+    "adatto a riscaldamento a pavimento",
+    "classe di emissione di formaldeide",
+    "classe di reazione al fuoco a richiest",
+    "resistenza agil agenti chimici a richMess",
+    "FSC",
+    "www.fsc.org FSC* C106780",
+    "PEFC/18-31-932",
+    "normativa 11622-1"
+   ],
+   "note": "Firecrawl's OCR of the symbols image, verbatim with its errors; no value is recorded from it until the file is seen."
+  },
+  "brandSurfacesAndFinishes": {
+   "sourceUrl": "https://originalparquet.com/superfici-e-finiture/?lang=en",
+   "surfaceAspects": [
+    "ANTIQUE",
+    "TOTAL SAWN CUT",
+    "PARTIAL SAWN CUT",
+    "HANDSCRAPED",
+    "BRUSHED"
+   ],
+   "finishing": [
+    "VARNISHING UV OIL",
+    "NATURAL OXIDATIVE OILING",
+    "UV VARNISHING (SATIN, SEMI-GLOSSY)"
+   ],
+   "note": "The «Surfaces & Finishes» page of the CORPORATE PRODUCTS prints these surface aspects and finishes; neither the Impregnati page nor its sheet says which of them Impregnati is offered in, so none is recorded as an Impregnati finish."
+  }
+ },
+ "products": [],
+ "notes": [
+  "Sources read on 2026-11-21 with live fetches (maxAge 0): the English collection page (the owner's) and the Italian page (markdown, links and raw HTML); the technical sheet impregnati.pdf (9 pages) through Firecrawl's PDF parser; the pages the collection page leads to in the CORPORATE PRODUCTS menu (Surfaces & Finishes, Formats, Grading Criteria), the TOOLS pages (Catalogues, Instructions for installation and maintenance, Certifications), Company, Technology and the «JOINING SYSTEM – tongue&groove» news; the WordPress media API for the pixel size of the 19 files the page shows; the SYNOPTIC 2025 PDF (OCR noise) and the symbols image (OCR). The French page was not read.",
+  "What the collection is: one finish family (natural oak treated with colours) sold by colour, format and grade. The page leads with two galleries, one slat picture and one room photograph per colour, then the formats, the grading and the species. No code, finish, surface, technical value with a norm or use is printed for the collection.",
+  "Colours: nine, the same nine on the English page, the Italian page and the sheet (one sheet page per colour). The English page captions the first slat «Tinto Noce Miele» and its room photograph «Noce Miele»; the Italian page and the sheet print «Noce Miele»; the WordPress titles of two files say «Tinto Fumo di Londra Light» and «Tinto Fumo di Londra» (not printed on the page). colours[] uses the Italian page's names in its case; the slat file of Milano Eleganza is named «JumboSpina_milanoeleganza» and may show a herringbone, not a plank (not seen).",
+  "Formats: nine lines, each «Thickness mm. 15 (nobile 4 mm.)» with a width and a length. sizes[] keeps each printed line whole in «printed» and «printedIt», and splits only at the first « – » into thickness and size, both verbatim; the thickness is printed «mm. 15», unit first, so a digest that wants «15 mm» must take it from the owner or Records, not convert it.",
+  "Conflict (English against Italian and the sheet): the 650 mm herringbone is «JUMBO SPINA 45°» on the English Impregnati and Formats pages, but «JUMBO SPINA 38°» on the Italian page and «Jumbo Spina 38°» on the sheet; the 380 mm one is «JUMBO SPINA SMALL 38°» in English, «JUMBO SMALL» in Italian and «Jumbo Small» on the sheet. Flag the angle until Original Parquet confirms.",
+  "Conflict (English against Italian): SUPERDOGHE 260 is «length 2.200 mm**» on the English page and the English Formats page, «lungh. 1.900/2.200 mm**» on the Italian page.",
+  "Differences that change nothing a visitor reads, recorded as printed: the Italian page puts the footnote asterisk «*» after «(nobile 4 mm.)» on the herringbone lines and after the widths of TRE FORMATI, where the English page does not; the English TRE FORMATI line has soft hyphens between its two asterisks (U+00AD, invisible); the sheet writes «Doghe Toscano 190» and «Doghe Toscano 90» on some colour pages (and «Toscanе» with a Cyrillic «е» in the parser's text on others), the pages «DOGHE TOSCANE».",
+  "Combinations: each colour's sheet page prints the same nine format rows under STANDARD PRIME and SELECT RUSTICO with a figure in every cell, so sizes[] lists all nine colours on every format (no code proves more). The figures (56 to 73) are printed under a column whose heading the parser did not read; they are not recorded, as they may be list prices.",
+  "Not printed for Impregnati: codes, finishes (the page says «different finishes» and names none; the brand's Surfaces & Finishes page lists five surface aspects and three finishes without tying them to a collection), the board construction and support, the joint (the «JOINING SYSTEM – tongue&groove» news describes a 6.8 mm tongue for the planks in general), uses, underfloor heating (only the OCR of the symbols image reads «adatto a riscaldamento a pavimento»), technical values with norms, and the designer.",
+  "Brand-wide statements on pages the collection page leads to, not tied to Impregnati: Certifications (FSC® C106780 since 2011, PEFC/18-31-932 since 2016, class E1 formaldehyde to UNI EN 14342 : 2013 EN 717-1, UNI 11622-1 «High attendance», French VOC Class A+, CAM, LEED v4.1, CFL-S1 under UNI EN 13501-1 «for all the wood floors in Oak with support in Fir, Birch and Poplar» on request, ASEPTICA® and MAX FORT on request with extra charge, ISO 9001, 14001, 45001); Company («The hardwood top layer of our planks, between 4 and 5 mm»); the installation page (humidity 45% to 65%, temperature 15° C to 24° C, floor heating checks). Records may use them only as brand statements.",
+  "The corporate catalogue «CATALOGUE 2026» (https://originalparquet.com/PDF/corporate.pdf) is over 50 MiB: Firecrawl would not parse it and fetch.py refuses files over 40 MB, so it is in documents[] with no file and is not on the download list.",
+  "Photographs: the opening photograph is 1400×388 (the page offers nothing larger); the nine slat pictures are 1000×227 and the nine room photographs about 900×1200 (742×994 for Milano Eleganza), all from the site's media records. None is captioned by format.",
+  "The logo: the site serves only one logo file, a light (cream) wordmark on transparency, already on the earlier download list (scraping/_logos/original-parquet.png); no dark version is referenced on any page read.",
+  "Text: tags stripped, entities decoded; wording, case and punctuation as printed. No prices, stock or delivery data are recorded."
+ ]
+}

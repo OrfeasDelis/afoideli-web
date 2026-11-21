@@ -1,0 +1,5239 @@
+{
+ "retrieved": "2026-11-21",
+ "robots": "www.4designsrl.it/robots.txt (read 2026-11-21): a Yoast block «User-agent: * / Disallow:» (empty) and a sitemap line: everything is allowed. One page, /en/finishes/, answered with a «Robot Challenge Screen» (SiteGround, «Checking the site connection security») and was not read; it was not retried.",
+ "brand": {
+  "name": "4Design",
+  "printedName": "«4DESIGN» (logo, site name), «4Design» (text), «4 DESIGN SRL», «4Design srl»",
+  "site": "https://www.4designsrl.it",
+  "legal": "4DESIGN SRL",
+  "vat": "02580830418",
+  "rea": "1932236",
+  "country": "Italy",
+  "address": "Via La Villa 5, Loc. Ghilardino - 61034 Fossombrone (PU) Italy",
+  "about": "For over 10 years, we have been developing decorative surfaces and acoustic systems designed to improve comfort, define the identity of spaces, and support the work of architects and designers.",
+  "sourceUrl": "https://www.4designsrl.it/en/about/",
+  "printed": "Footer: «©4DESIGN SRL 2026. • ALL RIGHTS RESERVED • C.F. / P.IVA 02580830418 • R.E.A. 1932236»; About meta description: «4Design develops Made in Italy decorative surfaces and acoustic systems, offering custom solutions and technical support.»; Bark sheet: «4 DESIGN SRL Via La Villa 5, Loc. Ghilardino - 61034 Fossombrone (PU) Italy»."
+ },
+ "collection": {
+  "name": "Decoratives",
+  "nameIt": "Decorativi",
+  "category": "wall-panels",
+  "familyAsOwnerWrote": "Wall panels",
+  "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+  "pageUrlIt": "https://www.4designsrl.it/decorativi/",
+  "designer": null,
+  "intro": [
+   {
+    "lang": "en",
+    "text": "Each geometry is conceived to address aesthetic, technical, and functional requirements with precision, adapting to a wide range of design contexts. Design goes beyond aesthetics: it becomes a practical tool that supports decision-making, enhances spaces, and streamlines every phase of the project.",
+    "sourceUrl": "https://www.4designsrl.it/en/decoratives/"
+   },
+   {
+    "lang": "it",
+    "text": "Ogni geometria nasce per rispondere in modo preciso a esigenze estetiche, tecniche e funzionali, integrandosi nei diversi contesti progettuali. Il design non è solo un elemento visivo, ma un supporto concreto che aiuta a orientare le scelte, valorizzare gli spazi e semplificare ogni fase del lavoro.",
+    "sourceUrl": "https://www.4designsrl.it/decorativi/"
+   },
+   {
+    "lang": "it",
+    "text": "Pannelli decorativi per interni con superfici tridimensionali, fresate, progettati per architettura, interior design e contract.",
+    "sourceUrl": "https://www.4designsrl.it/decorativi/",
+    "role": "meta description"
+   }
+  ],
+  "features": [],
+  "groups": [
+   {
+    "name": "Techno Veneers",
+    "products": [
+     "Arch",
+     "Wave",
+     "Milled"
+    ],
+    "catalogue": "documents/4D_Cat_TV_2026_WEB_8set.pdf"
+   },
+   {
+    "name": "Decorative lines",
+    "nameIt": "Linee decorative",
+    "products": [
+     "Geometric cover",
+     "Deco laser",
+     "Quadra",
+     "Bark"
+    ]
+   }
+  ],
+  "colours": [],
+  "finishes": [
+   {
+    "name": "Gabon ebony",
+    "code": null,
+    "swatch": "images/finish__gabon-ebony.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "white oak",
+    "code": null,
+    "swatch": "images/finish__white_oak.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "Rustic Walnut",
+    "code": null,
+    "swatch": "images/finish__walnut.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "Rustic Oak",
+    "code": null,
+    "swatch": "images/finish__oak.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "Taupe",
+    "code": null,
+    "swatch": "images/finish__taupe.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "bambù",
+    "code": null,
+    "swatch": "images/finish__bambu.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "makassar*",
+    "code": null,
+    "swatch": "images/finish__makassar.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "american walnut",
+    "code": null,
+    "swatch": "images/finish__american_walnut.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "light american walnut",
+    "code": null,
+    "swatch": "images/finish__light_american_walnut.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "Ebony",
+    "code": null,
+    "swatch": "images/finish__ebony.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "light grey",
+    "code": null,
+    "swatch": "images/finish__light_grey.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "grey oak",
+    "code": null,
+    "swatch": "images/finish__grey_oak.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "name": "teak",
+    "code": null,
+    "swatch": "images/finish__teak.webp",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   }
+  ],
+  "finishesNote": "«The proposed shades may not accurately reflect the actual colors.» and «*MAKASSAR FINISH AVAILABLE FOR TECHNO VENEERS PANELS ONLY» (every product page, under the carousel).",
+  "surfaces": [],
+  "sizes": [],
+  "decors": [],
+  "technical": [],
+  "applications": [
+   {
+    "text": "interior design, contract, and hospitality projects (Arch)",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+   },
+   {
+    "text": "architectural cladding, feature walls, and bespoke furnishing solutions (Wave)",
+    "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+   },
+   {
+    "text": "walls, furniture and cladding; residential, hospitality, retail and contract interiors (Milled)",
+    "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+   },
+   {
+    "text": "walls, furniture, and cladding systems; residential, hospitality, retail, and office environments (Geometric cover)",
+    "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+   },
+   {
+    "text": "walls, furniture, and cladding systems for residential, hospitality, retail, and contract applications (Deco laser)",
+    "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/"
+   },
+   {
+    "text": "walls and surfaces; interior design, hospitality, retail and contract projects (Quadra)",
+    "sourceUrl": "https://www.4designsrl.it/en/products/quadra/"
+   },
+   {
+    "text": "interior design, hospitality, retail and wellness spaces (Bark); «BARK is designed for wall coverings, furnishings and curved surfaces» (Bark sheet)",
+    "sourceUrl": "https://www.4designsrl.it/en/products/bark/"
+   },
+   {
+    "text": "Pannelli decorativi per interni (Italian page's description: interiors)",
+    "sourceUrl": "https://www.4designsrl.it/decorativi/"
+   }
+  ],
+  "images": [
+   {
+    "file": "images/finish__gabon-ebony.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/gabon-ebony.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "Gabon ebony",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__white_oak.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/white_oak.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "white oak",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__walnut.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/walnut.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "Rustic Walnut",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__oak.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/oak.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "Rustic Oak",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__taupe.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/taupe.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "Taupe",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__bambu.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/bambu.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "bambù",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__makassar.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/makassar.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "makassar*",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__american_walnut.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/american_walnut.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "american walnut",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__light_american_walnut.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/light_american_walnut.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "light american walnut",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__ebony.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/ebony.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "Ebony",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__light_grey.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/light_grey.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "light grey",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__grey_oak.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/grey_oak.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "grey oak",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/finish__teak.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/teak.webp",
+    "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+    "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+    "kind": "swatch",
+    "caption": "teak",
+    "width": 888,
+    "height": 1230
+   },
+   {
+    "file": "images/project__Wave_P30R.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/Wave_P30R.webp",
+    "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+    "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+    "kind": "ambient",
+    "caption": "wave p30r",
+    "width": null,
+    "height": null
+   },
+   {
+    "file": "images/project__MILLED_P4F04.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/MILLED_P4F04.webp",
+    "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+    "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+    "kind": "ambient",
+    "caption": "Milled p4f04",
+    "width": null,
+    "height": null
+   },
+   {
+    "file": "images/project__S15P28_05.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/S15P28_05.webp",
+    "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+    "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+    "kind": "ambient",
+    "caption": "arch s15p28",
+    "width": null,
+    "height": null
+   },
+   {
+    "file": "images/project__MILLED-P35F15.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/MILLED-P35F15.webp",
+    "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+    "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+    "kind": "ambient",
+    "caption": "milled p35f15",
+    "width": null,
+    "height": null
+   },
+   {
+    "file": "images/project__Swing.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/Swing.webp",
+    "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+    "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+    "kind": "ambient",
+    "caption": "swing",
+    "width": null,
+    "height": null
+   },
+   {
+    "file": "images/project__WAVE_P30.50.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/WAVE_P30.50.webp",
+    "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+    "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+    "kind": "ambient",
+    "caption": "wave p30,50",
+    "width": null,
+    "height": null
+   },
+   {
+    "file": "images/project__Bark_generale.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/Bark_generale.webp",
+    "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+    "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+    "kind": "ambient",
+    "caption": "BARK WILD OAK",
+    "width": null,
+    "height": null
+   },
+   {
+    "file": "images/project__RADIUS_S6P30.webp",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/RADIUS_S6P30.webp",
+    "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+    "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+    "kind": "ambient",
+    "caption": "arch s6p30",
+    "width": null,
+    "height": null
+   }
+  ],
+  "documents": [
+   {
+    "file": "documents/4D_Cat_TV_2026_WEB_8set.pdf",
+    "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_Cat_TV_2026_WEB_8set.pdf",
+    "title": "Download Techno Veneers Catalogue",
+    "kind": "catalogue",
+    "pages": null,
+    "textFile": null,
+    "label": "Download Techno Veneers Catalogue",
+    "languages": [],
+    "sourceUrl": "https://www.4designsrl.it/en/decoratives/"
+   }
+  ]
+ },
+ "products": [
+  {
+   "name": "Arch",
+   "code": null,
+   "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+   "pageUrlIt": "https://www.4designsrl.it/prodotti/arch/",
+   "type": "Techno Veneers",
+   "series": "Techno Veneers",
+   "line": "Arch",
+   "description": "Arch interprets the decorative panel as a flexible surface capable of adapting to curved walls, transition elements, and complex geometries. The panel’s construction allows the creation of continuous and three-dimensional cladding systems, expanding design possibilities across interior design, contract, and hospitality projects. Available in a range of finishes and configurations, Arch combines compositional freedom, manufacturing quality, and architectural continuity.",
+   "specs": [
+    {
+     "label": "MINIMUM BENDING RADIUS",
+     "value": "100 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    }
+   ],
+   "substrates": [
+    "STANDARD MDF",
+    "FIRE-RETARDANT MDF",
+    "MOISTURE-RESISTANT MDF",
+    "NAF MDF",
+    "CARB2 MDF",
+    "BLACK-CORE MDF",
+    "PLYWOOD",
+    "NON-WOVEN FABRIC (NWF)"
+   ],
+   "sizes": [
+    {
+     "kind": "SHEETS",
+     "size": "3130 (GRAIN DIRECTION) × 1220 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 1200 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "kind": "FLEXIBLE PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 1200 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    }
+   ],
+   "finishTypes": [
+    "RECONSTITUTED WOOD VENEER",
+    "BAMBOO",
+    "RAW MDF"
+   ],
+   "finishes": [
+    {
+     "name": "RECONSTITUTED WOOD VENEER",
+     "code": null
+    },
+    {
+     "name": "BAMBOO",
+     "code": null
+    },
+    {
+     "name": "RAW MDF",
+     "code": null
+    }
+   ],
+   "heroLabel": "Arch S6P10 SP",
+   "sheetIntro": "Curvature, continuity, and fluidity. ARCH transforms the decorative surface into a fluid architectural element, capable of following walls, volumes, and transitions through continuous three-dimensional geometries. Designed for curved applications and enveloping surfaces, the collection introduces movement and depth into space, overcoming the rigidity of traditional forms while enhancing the dialogue between materiality, light, and architecture.",
+   "variants": [
+    {
+     "name": "ARCH S15P28",
+     "image": "images/arch__S15P28_1.webp",
+     "imageWidth": 944,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S15P28_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S15P28_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S15P28",
+      "page": 37,
+      "finishThickness": "15,6 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "28 mm",
+      "finishedThickness": {
+       "rigidPanel": "31,6 mm",
+       "flexiblePanel": "21,6 mm",
+       "woodenSheet": "15,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=37"
+     }
+    },
+    {
+     "name": "ARCH S13P26",
+     "image": "images/arch__S13P26.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S13P26_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S13P26_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S13P26",
+      "page": 35,
+      "finishThickness": "10,4 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "25,5 mm",
+      "finishedThickness": {
+       "rigidPanel": "26,4 mm",
+       "flexiblePanel": "16,4 mm",
+       "woodenSheet": "10,7 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=35"
+     }
+    },
+    {
+     "name": "ARCH S11P37",
+     "image": "images/arch__S11P37.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S11P37_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S11P37_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S11P37",
+      "page": 33,
+      "finishThickness": "10,4 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "37 mm",
+      "finishedThickness": {
+       "rigidPanel": "26,4 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "10,7 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=33"
+     }
+    },
+    {
+     "name": "ARCH S10P15",
+     "image": "images/arch__S10P15.webp",
+     "imageWidth": 944,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S10P15_8SET.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_S10P15_8SET.pdf",
+     "sheet": {
+      "heading": "ARCH S10P15",
+      "page": 31,
+      "finishThickness": "7,8 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "15 mm",
+      "finishedThickness": {
+       "rigidPanel": "23,8 mm",
+       "flexiblePanel": "14,3 mm",
+       "woodenSheet": "8,1 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=31"
+     }
+    },
+    {
+     "name": "ARCH S8P19",
+     "image": "images/arch__S8P19.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S8P19_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S8P19_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S8P19",
+      "page": 29,
+      "finishThickness": "7,8 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "19 mm",
+      "finishedThickness": {
+       "rigidPanel": "23,8 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "8,1 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=29"
+     }
+    },
+    {
+     "name": "ARCH S8P10",
+     "image": "images/arch__S8P10.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S8P10_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S8P10_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S8P10",
+      "page": 27,
+      "finishThickness": "7,8 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "10 mm",
+      "finishedThickness": {
+       "rigidPanel": "23,8 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "8,1 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=27"
+     }
+    },
+    {
+     "name": "ARCH S6P30",
+     "image": "images/arch__S6P30.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S6P30_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P30_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S6P30",
+      "page": 25,
+      "finishThickness": "5,2 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "30 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=25"
+     }
+    },
+    {
+     "name": "ARCH S6P20",
+     "image": "images/arch__S6P20.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S6P20_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P20_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S6P20",
+      "page": 23,
+      "finishThickness": "5,2 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "20 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": "11,7 mm",
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=23"
+     }
+    },
+    {
+     "name": "ARCH S6P15_3",
+     "image": "images/arch__S6P15_3.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S6P15_3_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P15_3_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S6P15_3",
+      "page": 21,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=21"
+     }
+    },
+    {
+     "name": "ARCH S6P13",
+     "image": "images/arch__S6P13.webp",
+     "imageWidth": 944,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S6P13_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P13_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S6P13",
+      "page": 19,
+      "finishThickness": "5,2 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "13 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": "11,7 mm",
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=19"
+     }
+    },
+    {
+     "name": "ARCH S6P10 SP",
+     "image": "images/arch__S6P10-SP.webp",
+     "imageWidth": 944,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S6P10_SP_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P10_SP_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S6P10 SP",
+      "page": 17,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "10 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=17"
+     }
+    },
+    {
+     "name": "ARCH S6P10",
+     "image": "images/arch__S6P10.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S6P10_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P10_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S6P10",
+      "page": 15,
+      "finishThickness": "5,2 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "10 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": "11,7 mm",
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=15"
+     }
+    },
+    {
+     "name": "ARCH S3P20",
+     "image": "images/arch__S3P20.webp",
+     "imageWidth": 944,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S3P20_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P20_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S3P20",
+      "page": 13,
+      "finishThickness": "2,6 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "20 mm",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": "8,7 mm",
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=13"
+     }
+    },
+    {
+     "name": "ARCH S3P15",
+     "image": "images/arch__S3P15.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S3P15_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P15_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S3P15",
+      "page": 11,
+      "finishThickness": "2,6 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "15 mm",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": "8,7 mm",
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=11"
+     }
+    },
+    {
+     "name": "ARCH S3P10",
+     "image": "images/arch__S3P10.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S3P10_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P10_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S3P10",
+      "page": 9,
+      "finishThickness": "2,6 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "10 mm",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": "8,7 mm",
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=9"
+     }
+    },
+    {
+     "name": "ARCH S3P7.5",
+     "image": "images/arch__S3P75.webp",
+     "imageWidth": 944,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S3P7_5_NEW_8set.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_S3P7_5_NEW_8set.pdf",
+     "sheet": {
+      "heading": "ARCH S3P7.5",
+      "page": 7,
+      "finishThickness": "2,6 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "7,5 mm",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": "8,7 mm",
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=7"
+     }
+    },
+    {
+     "name": "ARCH S3P5",
+     "image": "images/arch__S3P5.webp",
+     "imageWidth": 943,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S3P5_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P5_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S3P5",
+      "page": 5,
+      "finishThickness": "2,6 mm",
+      "fabric": "0,5 mm",
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": "5 mm",
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "5 mm",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": "8,7 mm",
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": "3000 (vena/grain) x 1200 mm",
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=5"
+     }
+    },
+    {
+     "name": "ARCH S3P3",
+     "image": "images/arch__S3P3.webp",
+     "imageWidth": 944,
+     "imageHeight": 1167,
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "technicalSheet": "documents/ARCH_S3P3_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P3_NEW.pdf",
+     "sheet": {
+      "heading": "ARCH S3P3",
+      "page": 3,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "5 mm (1,8 vuoto + 4,2 pieno) / (1,8 empty + 4,2 full)",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "100 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf#page=3"
+     }
+    }
+   ],
+   "images": [
+    {
+     "file": "images/arch__copertina_arch_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/copertina_arch_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+     "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+     "kind": "product",
+     "caption": null,
+     "width": 1281,
+     "height": 1600
+    },
+    {
+     "file": "images/arch__radius_hero.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/radius_hero.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "ambient",
+     "caption": "Arch S6P10 SP",
+     "width": null,
+     "height": null
+    },
+    {
+     "file": "images/arch__radius_render.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/radius_render.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "drawing",
+     "caption": null,
+     "width": 1600,
+     "height": 1143
+    },
+    {
+     "file": "images/arch__S15P28_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S15P28_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S15P28",
+     "width": 944,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S13P26.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S13P26.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S13P26",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S11P37.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S11P37.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S11P37",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S10P15.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S10P15.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S10P15",
+     "width": 944,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S8P19.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S8P19.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S8P19",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S8P10.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S8P10.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S8P10",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S6P30.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S6P30.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S6P30",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S6P20.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S6P20.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S6P20",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S6P15_3.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S6P15_3.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S6P15_3",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S6P13.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S6P13.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S6P13",
+     "width": 944,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S6P10-SP.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S6P10-SP.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S6P10 SP",
+     "width": 944,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S6P10.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S6P10.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S6P10",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S3P20.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S3P20.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S3P20",
+     "width": 944,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S3P15.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S3P15.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S3P15",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S3P10.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S3P10.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S3P10",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S3P75.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S3P75.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S3P7.5",
+     "width": 944,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S3P5.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S3P5.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S3P5",
+     "width": 943,
+     "height": 1167
+    },
+    {
+     "file": "images/arch__S3P3.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/S3P3.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/arch/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/",
+     "kind": "product",
+     "caption": "ARCH S3P3",
+     "width": 944,
+     "height": 1167
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/ARCH_8SET.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_8SET.pdf",
+     "title": "Technical sheet",
+     "kind": "technical-sheet",
+     "pages": 40,
+     "textFile": null,
+     "label": "Technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S15P28_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S15P28_NEW.pdf",
+     "title": "technical sheet (ARCH S15P28)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S13P26_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S13P26_NEW.pdf",
+     "title": "technical sheet (ARCH S13P26)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S11P37_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S11P37_NEW.pdf",
+     "title": "technical sheet (ARCH S11P37)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S10P15_8SET.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_S10P15_8SET.pdf",
+     "title": "technical sheet (ARCH S10P15)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S8P19_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S8P19_NEW.pdf",
+     "title": "technical sheet (ARCH S8P19)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S8P10_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S8P10_NEW.pdf",
+     "title": "technical sheet (ARCH S8P10)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S6P30_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P30_NEW.pdf",
+     "title": "technical sheet (ARCH S6P30)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S6P20_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P20_NEW.pdf",
+     "title": "technical sheet (ARCH S6P20)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S6P15_3_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P15_3_NEW.pdf",
+     "title": "technical sheet (ARCH S6P15_3)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S6P13_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P13_NEW.pdf",
+     "title": "technical sheet (ARCH S6P13)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S6P10_SP_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P10_SP_NEW.pdf",
+     "title": "technical sheet (ARCH S6P10 SP)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S6P10_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S6P10_NEW.pdf",
+     "title": "technical sheet (ARCH S6P10)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S3P20_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P20_NEW.pdf",
+     "title": "technical sheet (ARCH S3P20)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S3P15_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P15_NEW.pdf",
+     "title": "technical sheet (ARCH S3P15)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S3P10_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P10_NEW.pdf",
+     "title": "technical sheet (ARCH S3P10)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S3P7_5_NEW_8set.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/ARCH_S3P7_5_NEW_8set.pdf",
+     "title": "technical sheet (ARCH S3P7.5)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S3P5_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P5_NEW.pdf",
+     "title": "technical sheet (ARCH S3P5)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    },
+    {
+     "file": "documents/ARCH_S3P3_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ARCH_S3P3_NEW.pdf",
+     "title": "technical sheet (ARCH S3P3)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/arch/"
+    }
+   ],
+   "modified": "2026-09-08T12:25:56+00:00",
+   "sheetMaterials": {
+    "sourcePages": "the last two pages of ARCH_8SET.pdf, WAVE.pdf and MILLED.pdf (identical): «MATERIALI E FINITURE / MATERIAL AND FINISHES»",
+    "sheetSupport": "TNT tessuto non tessuto precollato / Pre-glued non-woven fabric TNT",
+    "flexiblePanelSupports": "Pannello MDF Ignifugo - Idrofugo - CARB2 - NAF / Pannello MDF pasta nera / Pannello multistrato di betulla — MDF panel Fireproof - Waterproof - CARB2 - NAF / Black MDF panel / Birch plywood panel; «Supporti disponibili solo per la linea di prodotto “ARCH” / Supports available only for the “ARCH” product line»",
+    "rigidPanelSupports": "Pannello MDF Ignifugo - Idrofugo - CARB2 - NAF / Pannello MDF pasta nera / Pannello multistrato di betulla — MDF panel Fireproof - Waterproof - CARB2 - NAF / Black MDF panel / Birch plywood panel",
+    "standardDimension": [
+     "Cartelle / Wooden sheet: 3130 (vena/grain) x 1200 mm, **Special 2440 (vena/grain) x 1200 mm",
+     "Pannelli flessibili / Flexible panels: 3000 (vena/grain) x 1200 mm, **Special 2440 (vena/grain) x 1200 mm",
+     "Pannelli rigidi / Rigid panels: 3000 (vena/grain) x 1200 mm, **Special 2440 (vena/grain) x 1200 mm"
+    ],
+    "onRequest": "Su richiesta / On request: Design personalizzato / Custom design; Altri supporti e spessori / Other supports and thicknesses; Verniciatura / Painting",
+    "finishesStatement": "All products in the TECHNO VENEERS collection are available in 15 reconstituted veneer finishes and in ecrù bamboo. *Makassar finish is only available for some products",
+    "supply": "The panels are supplied unfinished and sanded, ready for painting. They feature precision milling on the outer face and square, unedged perimeter sides, making them ideal for bespoke customization.",
+    "finishes": [
+     "Makassar*",
+     "Ebony",
+     "Teak",
+     "Oak",
+     "Light American Walnut",
+     "Rosewood",
+     "Rustic walnut",
+     "Taupe",
+     "American Walnut",
+     "Grey Oak",
+     "Light Grey",
+     "White Oak",
+     "Gabon Ebony",
+     "Thermo Oak",
+     "Rustic oak",
+     "Bamboo ecrù*"
+    ]
+   }
+  },
+  {
+   "name": "Wave",
+   "code": null,
+   "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+   "pageUrlIt": "https://www.4designsrl.it/prodotti/wave/",
+   "type": "Techno Veneers",
+   "series": "Techno Veneers",
+   "line": "Wave",
+   "description": "Wave is a collection of three-dimensional decorative panels designed to create dynamic surfaces through a continuous alternation of solids and voids. The undulating geometries enhance the perception of depth and light, providing designers with a versatile tool for the creation of architectural cladding, feature walls, and bespoke furnishing solutions.",
+   "specs": [
+    {
+     "label": "MINIMUM BENDING RADIUS",
+     "value": "250 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    }
+   ],
+   "substrates": [
+    "STANDARD MDF",
+    "FIRE-RETARDANT MDF",
+    "MOISTURE-RESISTANT MDF",
+    "NAF MDF",
+    "CARB2 MDF",
+    "BLACK-CORE MDF",
+    "PLYWOOD",
+    "NON-WOVEN FABRIC (NWF)"
+   ],
+   "sizes": [
+    {
+     "kind": "SHEETS",
+     "size": "3130 (GRAIN DIRECTION) × 1220 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 1200 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    }
+   ],
+   "finishTypes": [
+    "RECONSTITUTED WOOD VENEER",
+    "BAMBOO",
+    "RAW MDF"
+   ],
+   "finishes": [
+    {
+     "name": "RECONSTITUTED WOOD VENEER",
+     "code": null
+    },
+    {
+     "name": "BAMBOO",
+     "code": null
+    },
+    {
+     "name": "RAW MDF",
+     "code": null
+    }
+   ],
+   "heroLabel": "Wave Plus",
+   "sheetIntro": "Movement, depth, and rhythm. WAVE transforms the surface into a continuous interplay of light and shadow. Its grooved patterns create a dynamic three-dimensionality that enhances spatial perception and highlights the material through ever-changing visual effects. A collection designed for cladding and decorative surfaces that introduce character, energy, and architectural identity.",
+   "variants": [
+    {
+     "name": "WAVE PLUS",
+     "image": "images/wave__PLUS_1.webp",
+     "imageWidth": 944,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_PLUS_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_PLUS_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE PLUS",
+      "page": 35,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "5/10/11/12/13/16 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=35"
+     }
+    },
+    {
+     "name": "WAVE P37",
+     "image": "images/wave__P37.webp",
+     "imageWidth": 943,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P37_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P37_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P37",
+      "page": 31,
+      "finishThickness": "10,4 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "37 mm",
+      "finishedThickness": {
+       "rigidPanel": "26,4 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "10,7 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=31"
+     }
+    },
+    {
+     "name": "WAVE P37.5",
+     "image": "images/wave__P37_5.webp",
+     "imageWidth": 944,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P37_5_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P37_5_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P37.5",
+      "page": 33,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "37,5 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=33"
+     }
+    },
+    {
+     "name": "WAVE P30R",
+     "image": "images/wave__P30R.webp",
+     "imageWidth": 944,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P30_R_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P30_R_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P30 R",
+      "page": 29,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "30 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=29"
+     },
+     "sheetHeading": "WAVE P30 R"
+    },
+    {
+     "name": "WAVE P30",
+     "image": "images/wave__P30.webp",
+     "imageWidth": 943,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P30_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P30_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P30",
+      "page": 27,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "30 mm (14,8 vuoto + 15,2 pieno) / (14,8 empty + 15,2 full)",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=27"
+     }
+    },
+    {
+     "name": "WAVE P25",
+     "image": "images/wave__P25.webp",
+     "imageWidth": 944,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P25_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P25_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P25",
+      "page": 25,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "24,5 mm",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=25"
+     }
+    },
+    {
+     "name": "WAVE P23.5",
+     "image": "images/wave__P23_5.webp",
+     "imageWidth": 943,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P23_5_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P23_5_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P23.5",
+      "page": 23,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "23,5 mm (17,6 vuoto + 6 pieno) / (17,6 empty + 6 full)",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=23"
+     }
+    },
+    {
+     "name": "WAVE P23_3",
+     "image": "images/wave__P23_3.webp",
+     "imageWidth": 943,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P23_3_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P23_3_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P23_3",
+      "page": 21,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "23 mm (19,6 vuoto + 3,4 pieno) / (19,6 empty + 3,4 full)",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=21"
+     }
+    },
+    {
+     "name": "WAVE P22",
+     "image": "images/wave__P22.webp",
+     "imageWidth": 944,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P22_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P22_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P22",
+      "page": 19,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "19,5 mm",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=19"
+     }
+    },
+    {
+     "name": "WAVE P20_3",
+     "image": "images/wave__P20_3.webp",
+     "imageWidth": 943,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P20_3_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P20_3_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P20_3",
+      "page": 17,
+      "finishThickness": "10,4 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "23 mm (19,9 vuoto + 3,1 pieno) / (19,9 empty + 3,1 full)",
+      "finishedThickness": {
+       "rigidPanel": "26,4 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "10,7 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=17"
+     }
+    },
+    {
+     "name": "WAVE P20",
+     "image": "images/wave__P20.webp",
+     "imageWidth": 943,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P20_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P20_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P20",
+      "page": 15,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "20 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=15"
+     }
+    },
+    {
+     "name": "WAVE P17",
+     "image": "images/wave__P17.webp",
+     "imageWidth": 944,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P17_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P17_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P17",
+      "page": 13,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "17 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=13"
+     }
+    },
+    {
+     "name": "WAVE P16",
+     "image": "images/wave__P16.webp",
+     "imageWidth": 943,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P16_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P16_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P16",
+      "page": 11,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "16 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=11"
+     }
+    },
+    {
+     "name": "WAVE P12|19",
+     "image": "images/wave__P12_19.webp",
+     "imageWidth": 944,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P1219_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P1219_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P12|19",
+      "page": 9,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "12 | 19 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=9"
+     }
+    },
+    {
+     "name": "WAVE P9 SLIM",
+     "image": "images/wave__P9-SLIM.webp",
+     "imageWidth": 943,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P9_SLIM_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P9_SLIM_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P9 SLIM",
+      "page": 7,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "9 mm",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=7"
+     }
+    },
+    {
+     "name": "WAVE P8",
+     "image": "images/wave__P8.webp",
+     "imageWidth": 944,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P8_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P8_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P8",
+      "page": 5,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "8,4 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=5"
+     }
+    },
+    {
+     "name": "WAVE P6.8",
+     "image": "images/wave__P6_8.webp",
+     "imageWidth": 943,
+     "imageHeight": 836,
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "technicalSheet": "documents/WAVE_P6_8_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P6_8_NEW.pdf",
+     "sheet": {
+      "heading": "WAVE P6.8",
+      "page": 3,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "6,8 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf#page=3"
+     }
+    }
+   ],
+   "images": [
+    {
+     "file": "images/wave__copertina_wave.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/copertina_wave.webp",
+     "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+     "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+     "kind": "product",
+     "caption": null,
+     "width": 1280,
+     "height": 1600
+    },
+    {
+     "file": "images/wave__wave_hero_2.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/wave_hero_2.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "ambient",
+     "caption": "Wave Plus",
+     "width": null,
+     "height": null
+    },
+    {
+     "file": "images/wave__wave_render.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/wave_render.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "drawing",
+     "caption": null,
+     "width": 1600,
+     "height": 1143
+    },
+    {
+     "file": "images/wave__PLUS_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/PLUS_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE PLUS",
+     "width": 944,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P37.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P37.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P37",
+     "width": 943,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P37_5.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P37_5.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P37.5",
+     "width": 944,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P30R.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P30R.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P30R",
+     "width": 944,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P30.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P30.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P30",
+     "width": 943,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P25.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P25.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P25",
+     "width": 944,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P23_5.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P23_5.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P23.5",
+     "width": 943,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P23_3.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P23_3.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P23_3",
+     "width": 943,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P22.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P22.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P22",
+     "width": 944,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P20_3.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P20_3.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P20_3",
+     "width": 943,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P20.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P20.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P20",
+     "width": 943,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P17.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P17.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P17",
+     "width": 944,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P16.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P16.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P16",
+     "width": 943,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P12_19.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P12_19.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P12|19",
+     "width": 944,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P9-SLIM.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P9-SLIM.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P9 SLIM",
+     "width": 943,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P8.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P8.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P8",
+     "width": 944,
+     "height": 836
+    },
+    {
+     "file": "images/wave__P6_8.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P6_8.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/wave/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/",
+     "kind": "product",
+     "caption": "WAVE P6.8",
+     "width": 943,
+     "height": 836
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/WAVE.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf",
+     "title": "Technical sheet",
+     "kind": "technical-sheet",
+     "pages": 38,
+     "textFile": null,
+     "label": "Technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_PLUS_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_PLUS_NEW.pdf",
+     "title": "technical sheet (WAVE PLUS)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P37_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P37_NEW.pdf",
+     "title": "technical sheet (WAVE P37)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P37_5_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P37_5_NEW.pdf",
+     "title": "technical sheet (WAVE P37.5)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P30_R_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P30_R_NEW.pdf",
+     "title": "technical sheet (WAVE P30R)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P30_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P30_NEW.pdf",
+     "title": "technical sheet (WAVE P30)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P25_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P25_NEW.pdf",
+     "title": "technical sheet (WAVE P25)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P23_5_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P23_5_NEW.pdf",
+     "title": "technical sheet (WAVE P23.5)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P23_3_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P23_3_NEW.pdf",
+     "title": "technical sheet (WAVE P23_3)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P22_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P22_NEW.pdf",
+     "title": "technical sheet (WAVE P22)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P20_3_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P20_3_NEW.pdf",
+     "title": "technical sheet (WAVE P20_3)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P20_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P20_NEW.pdf",
+     "title": "technical sheet (WAVE P20)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P17_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P17_NEW.pdf",
+     "title": "technical sheet (WAVE P17)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P16_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P16_NEW.pdf",
+     "title": "technical sheet (WAVE P16)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P1219_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P1219_NEW.pdf",
+     "title": "technical sheet (WAVE P12|19)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P9_SLIM_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P9_SLIM_NEW.pdf",
+     "title": "technical sheet (WAVE P9 SLIM)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P8_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P8_NEW.pdf",
+     "title": "technical sheet (WAVE P8)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    },
+    {
+     "file": "documents/WAVE_P6_8_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P6_8_NEW.pdf",
+     "title": "technical sheet (WAVE P6.8)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/wave/"
+    }
+   ],
+   "modified": "2026-08-17T12:36:13+00:00",
+   "sheetMaterials": {
+    "sourcePages": "the last two pages of ARCH_8SET.pdf, WAVE.pdf and MILLED.pdf (identical): «MATERIALI E FINITURE / MATERIAL AND FINISHES»",
+    "sheetSupport": "TNT tessuto non tessuto precollato / Pre-glued non-woven fabric TNT",
+    "flexiblePanelSupports": "Pannello MDF Ignifugo - Idrofugo - CARB2 - NAF / Pannello MDF pasta nera / Pannello multistrato di betulla — MDF panel Fireproof - Waterproof - CARB2 - NAF / Black MDF panel / Birch plywood panel; «Supporti disponibili solo per la linea di prodotto “ARCH” / Supports available only for the “ARCH” product line»",
+    "rigidPanelSupports": "Pannello MDF Ignifugo - Idrofugo - CARB2 - NAF / Pannello MDF pasta nera / Pannello multistrato di betulla — MDF panel Fireproof - Waterproof - CARB2 - NAF / Black MDF panel / Birch plywood panel",
+    "standardDimension": [
+     "Cartelle / Wooden sheet: 3130 (vena/grain) x 1200 mm, **Special 2440 (vena/grain) x 1200 mm",
+     "Pannelli flessibili / Flexible panels: 3000 (vena/grain) x 1200 mm, **Special 2440 (vena/grain) x 1200 mm",
+     "Pannelli rigidi / Rigid panels: 3000 (vena/grain) x 1200 mm, **Special 2440 (vena/grain) x 1200 mm"
+    ],
+    "onRequest": "Su richiesta / On request: Design personalizzato / Custom design; Altri supporti e spessori / Other supports and thicknesses; Verniciatura / Painting",
+    "finishesStatement": "All products in the TECHNO VENEERS collection are available in 15 reconstituted veneer finishes and in ecrù bamboo. *Makassar finish is only available for some products",
+    "supply": "The panels are supplied unfinished and sanded, ready for painting. They feature precision milling on the outer face and square, unedged perimeter sides, making them ideal for bespoke customization.",
+    "finishes": [
+     "Makassar*",
+     "Ebony",
+     "Teak",
+     "Oak",
+     "Light American Walnut",
+     "Rosewood",
+     "Rustic walnut",
+     "Taupe",
+     "American Walnut",
+     "Grey Oak",
+     "Light Grey",
+     "White Oak",
+     "Gabon Ebony",
+     "Thermo Oak",
+     "Rustic oak",
+     "Bamboo ecrù*"
+    ]
+   }
+  },
+  {
+   "name": "Milled",
+   "code": null,
+   "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+   "pageUrlIt": "https://www.4designsrl.it/prodotti/milled/",
+   "type": "Techno Veneers",
+   "series": "Techno Veneers",
+   "line": "Milled",
+   "description": "Milled is 4Design’s collection of milled decorative panels, designed to transform walls, furniture and cladding through precise geometries and three-dimensional surfaces. Different milling configurations create rhythm and depth, offering design flexibility and visual continuity. Available in a wide range of formats and finishes, Milled provides a versatile solution for residential, hospitality, retail and contract interiors.",
+   "specs": [
+    {
+     "label": "MINIMUM BENDING RADIUS",
+     "value": "250 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    }
+   ],
+   "substrates": [
+    "STANDARD MDF",
+    "FIRE-RETARDANT MDF",
+    "MOISTURE-RESISTANT MDF",
+    "NAF MDF",
+    "CARB2 MDF",
+    "BLACK-CORE MDF",
+    "PLYWOOD",
+    "NON-WOVEN FABRIC (NWF)"
+   ],
+   "sizes": [
+    {
+     "kind": "SHEETS",
+     "size": "3130 (GRAIN DIRECTION) × 1220 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 1200 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    }
+   ],
+   "finishTypes": [
+    "RECONSTITUTED WOOD VENEER",
+    "BAMBOO",
+    "RAW MDF"
+   ],
+   "finishes": [
+    {
+     "name": "RECONSTITUTED WOOD VENEER",
+     "code": null
+    },
+    {
+     "name": "BAMBOO",
+     "code": null
+    },
+    {
+     "name": "RAW MDF",
+     "code": null
+    }
+   ],
+   "heroLabel": "milled P6F06 - grey oak finish",
+   "sheetIntro": "Rigour, rhythm, and materiality. MILLED transforms the surface into an architectural statement defined by proportion, depth, and precision. The grooves create a continuous visual rhythm that enhances the material itself while generating sophisticated effects of light and shadow. A collection designed for cladding, furniture, and decorative surfaces that bring character and identity to contemporary spaces.",
+   "variants": [
+    {
+     "name": "MILLED PLUS",
+     "image": "images/milled__PLUS.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_PLUS_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_PLUS_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED PLUS",
+      "page": 33,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "4/5/6/7/9/13 mm",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=33"
+     }
+    },
+    {
+     "name": "MILLED P35F15",
+     "image": "images/milled__P35F15_1.webp",
+     "imageWidth": 944,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P35F15_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P35F15_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P35F15",
+      "page": 27,
+      "finishThickness": "7,8 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "35 mm (15 vuoto + 20 pieno) / (15 empty + 20 full)",
+      "finishedThickness": {
+       "rigidPanel": "23,8 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "8,1 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=27"
+     }
+    },
+    {
+     "name": "MILLED P35F15 SLIM",
+     "image": "images/milled__P35F15-SLIM_1.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P35F15_SLIM_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P35F15_SLIM_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P35F15 SLIM",
+      "page": 29,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "35 mm (15 vuoto + 20 pieno) / (15 empty + 20 full)",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=29"
+     }
+    },
+    {
+     "name": "MILLED P35F15 S.SLIM",
+     "image": "images/milled__P35F15-SUPER-SLIM_1.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P35F15_SUPER_SLIM_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P35F15_SUPER_SLIM_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P35F15 SUPER SLIM",
+      "page": 31,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "35 mm (15 vuoto + 20 pieno) / (15 empty + 20 full)",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=31"
+     },
+     "sheetHeading": "MILLED P35F15 SUPER SLIM"
+    },
+    {
+     "name": "MILLED P20F05",
+     "image": "images/milled__P20F05_1.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P20F05_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P20F05_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P20F05",
+      "page": 25,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "20 mm (5 vuoto + 15 pieno) / (5 empty + 15 full)",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=25"
+     }
+    },
+    {
+     "name": "MILLED P12F12",
+     "image": "images/milled__P12F12_1.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P12F12_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P12F12_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P12F12",
+      "page": 23,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "24 mm (12 vuoto + 12 pieno) / (12 empty + 12 full)",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=23"
+     }
+    },
+    {
+     "name": "MILLED P10F10",
+     "image": "images/milled__P10F10_1.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P10F10_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P10F10_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P10F10",
+      "page": 19,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "20 mm (10 vuoto + 10 pieno)/ (10 empty + 10 full)",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=19"
+     }
+    },
+    {
+     "name": "MILLED P10F10 SLIM",
+     "image": "images/milled__P10F10-SLIM_1.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P10F10_SLIM_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P10F10_SLIM_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P10F10 SLIM",
+      "page": 21,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "20 mm (9,8 vuoto + 10,2 pieno)/ (9,8 empty + 10,2 full)",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=21"
+     }
+    },
+    {
+     "name": "MILLED P6F06",
+     "image": "images/milled__P6F06_1.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P6F06_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P6F06_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P6F06",
+      "page": 15,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "12 mm (5,8 vuoto + 6,2 pieno) / (5,8 empty + 6,2 full)",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=15"
+     }
+    },
+    {
+     "name": "MILLED P6F06 SLIM",
+     "image": "images/milled__P6F06-SLIM_1.webp",
+     "imageWidth": 944,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P6F06_SLIM_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P6F06_SLIM_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P6F06 SLIM",
+      "page": 17,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "12 mm (5,8 vuoto + 6,2 pieno) / (5,8 empty + 6,2 full)",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=17"
+     }
+    },
+    {
+     "name": "MILLED P5F05",
+     "image": "images/milled__P5F05_1.webp",
+     "imageWidth": 944,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P5F05_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P5F05_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P5F05",
+      "page": 11,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "10 mm (4,8 vuoto + 5,2 pieno) / (4,8 empty + 5,2 full)",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=11"
+     }
+    },
+    {
+     "name": "MILLED P5F05 SLIM",
+     "image": "images/milled__P5F05-SLIM_1.webp",
+     "imageWidth": 944,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P5F05_SLIM_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P5F05_SLIM_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P5F05 SLIM",
+      "page": 13,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "10 mm (5 vuoto + 5 pieno) / (5 empty + 5 full)",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=13"
+     }
+    },
+    {
+     "name": "MILLED P4F04 SLIM",
+     "image": "images/milled__P4F04-SLIM_1.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P4F04_SLIM_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P4F04_SLIM_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P4F04 SLIM",
+      "page": 9,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "8 mm (3,9 vuoto + 4,1 pieno) / (3,9 empty + 4,1 full)",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=9"
+     }
+    },
+    {
+     "name": "MILLED P4F04",
+     "image": "images/milled__P4F04_1.webp",
+     "imageWidth": 944,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P4F04_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P4F04_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P4F04",
+      "page": 7,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "8 mm (3,9 vuoto + 4,1 pieno) / (3,9 empty + 4,1 full)",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=7"
+     }
+    },
+    {
+     "name": "MILLED P4|6|8|12",
+     "image": "images/milled__P4_6_8_12_1.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P46812_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P46812_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P4|6|8|12",
+      "page": 5,
+      "finishThickness": "5,2 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "1 mm",
+      "millsSpacing": "4 | 6 | 8 | 12 mm",
+      "finishedThickness": {
+       "rigidPanel": "21,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "5,5 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=5"
+     }
+    },
+    {
+     "name": "MILLED P3F03 SLIM",
+     "image": "images/milled__P3F03-SLIM_1.webp",
+     "imageWidth": 943,
+     "imageHeight": 835,
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "technicalSheet": "documents/MILLED_P3F03_SLIM_NEW.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P3F03_SLIM_NEW.pdf",
+     "sheet": {
+      "heading": "MILLED P3F03 SLIM",
+      "page": 3,
+      "finishThickness": "2,6 mm",
+      "fabric": null,
+      "rigidSupport": "15 mm (MDF panel / Birch plywood panel)",
+      "flexibleSupport": null,
+      "sheetSupport": "0,3 mm TNT",
+      "balancingMaterial": "0,6 mm",
+      "millsSpacing": "6 mm (3 vuoto + 3 pieno) / (3 empty + 3 full)",
+      "finishedThickness": {
+       "rigidPanel": "18,2 mm",
+       "flexiblePanel": null,
+       "woodenSheet": "2,9 mm"
+      },
+      "standardDimension": {
+       "rigidPanels": "3000 (vena/grain) x 1200 mm",
+       "flexiblePanels": null,
+       "woodenSheets": "3130 (vena/grain) x 1220 mm"
+      },
+      "minimumRadius": "250 mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf#page=3"
+     }
+    }
+   ],
+   "images": [
+    {
+     "file": "images/milled__copertina_milled_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/copertina_milled_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+     "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+     "kind": "product",
+     "caption": null,
+     "width": 1281,
+     "height": 1600
+    },
+    {
+     "file": "images/milled__milled_copertina.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/milled_copertina.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "ambient",
+     "caption": "milled P6F06 - grey oak finish",
+     "width": null,
+     "height": null
+    },
+    {
+     "file": "images/milled__milled_render.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/milled_render.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "drawing",
+     "caption": null,
+     "width": 1600,
+     "height": 1143
+    },
+    {
+     "file": "images/milled__PLUS.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/PLUS.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED PLUS",
+     "width": 943,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P35F15_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P35F15_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P35F15",
+     "width": 944,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P35F15-SLIM_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P35F15-SLIM_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P35F15 SLIM",
+     "width": 943,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P35F15-SUPER-SLIM_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P35F15-SUPER-SLIM_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P35F15 S.SLIM",
+     "width": 943,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P20F05_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P20F05_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P20F05",
+     "width": 943,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P12F12_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P12F12_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P12F12",
+     "width": 943,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P10F10_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P10F10_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P10F10",
+     "width": 943,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P10F10-SLIM_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P10F10-SLIM_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P10F10 SLIM",
+     "width": 943,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P6F06_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P6F06_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P6F06",
+     "width": 943,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P6F06-SLIM_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P6F06-SLIM_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P6F06 SLIM",
+     "width": 944,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P5F05_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P5F05_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P5F05",
+     "width": 944,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P5F05-SLIM_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P5F05-SLIM_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P5F05 SLIM",
+     "width": 944,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P4F04-SLIM_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P4F04-SLIM_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P4F04 SLIM",
+     "width": 943,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P4F04_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P4F04_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P4F04",
+     "width": 944,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P4_6_8_12_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P4_6_8_12_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P4|6|8|12",
+     "width": 943,
+     "height": 835
+    },
+    {
+     "file": "images/milled__P3F03-SLIM_1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/P3F03-SLIM_1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/milled/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/",
+     "kind": "product",
+     "caption": "MILLED P3F03 SLIM",
+     "width": 943,
+     "height": 835
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/MILLED.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf",
+     "title": "Technical sheet",
+     "kind": "technical-sheet",
+     "pages": 36,
+     "textFile": null,
+     "label": "Technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_PLUS_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_PLUS_NEW.pdf",
+     "title": "technical sheet (MILLED PLUS)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P35F15_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P35F15_NEW.pdf",
+     "title": "technical sheet (MILLED P35F15)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P35F15_SLIM_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P35F15_SLIM_NEW.pdf",
+     "title": "technical sheet (MILLED P35F15 SLIM)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P35F15_SUPER_SLIM_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P35F15_SUPER_SLIM_NEW.pdf",
+     "title": "technical sheet (MILLED P35F15 S.SLIM)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P20F05_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P20F05_NEW.pdf",
+     "title": "technical sheet (MILLED P20F05)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P12F12_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P12F12_NEW.pdf",
+     "title": "technical sheet (MILLED P12F12)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P10F10_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P10F10_NEW.pdf",
+     "title": "technical sheet (MILLED P10F10)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P10F10_SLIM_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P10F10_SLIM_NEW.pdf",
+     "title": "technical sheet (MILLED P10F10 SLIM)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P6F06_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P6F06_NEW.pdf",
+     "title": "technical sheet (MILLED P6F06)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P6F06_SLIM_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P6F06_SLIM_NEW.pdf",
+     "title": "technical sheet (MILLED P6F06 SLIM)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P5F05_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P5F05_NEW.pdf",
+     "title": "technical sheet (MILLED P5F05)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P5F05_SLIM_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P5F05_SLIM_NEW.pdf",
+     "title": "technical sheet (MILLED P5F05 SLIM)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P4F04_SLIM_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P4F04_SLIM_NEW.pdf",
+     "title": "technical sheet (MILLED P4F04 SLIM)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P4F04_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P4F04_NEW.pdf",
+     "title": "technical sheet (MILLED P4F04)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P46812_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P46812_NEW.pdf",
+     "title": "technical sheet (MILLED P4|6|8|12)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    },
+    {
+     "file": "documents/MILLED_P3F03_SLIM_NEW.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P3F03_SLIM_NEW.pdf",
+     "title": "technical sheet (MILLED P3F03 SLIM)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/milled/"
+    }
+   ],
+   "modified": "2026-09-08T10:36:57+00:00",
+   "sheetMaterials": {
+    "sourcePages": "the last two pages of ARCH_8SET.pdf, WAVE.pdf and MILLED.pdf (identical): «MATERIALI E FINITURE / MATERIAL AND FINISHES»",
+    "sheetSupport": "TNT tessuto non tessuto precollato / Pre-glued non-woven fabric TNT",
+    "flexiblePanelSupports": "Pannello MDF Ignifugo - Idrofugo - CARB2 - NAF / Pannello MDF pasta nera / Pannello multistrato di betulla — MDF panel Fireproof - Waterproof - CARB2 - NAF / Black MDF panel / Birch plywood panel; «Supporti disponibili solo per la linea di prodotto “ARCH” / Supports available only for the “ARCH” product line»",
+    "rigidPanelSupports": "Pannello MDF Ignifugo - Idrofugo - CARB2 - NAF / Pannello MDF pasta nera / Pannello multistrato di betulla — MDF panel Fireproof - Waterproof - CARB2 - NAF / Black MDF panel / Birch plywood panel",
+    "standardDimension": [
+     "Cartelle / Wooden sheet: 3130 (vena/grain) x 1200 mm, **Special 2440 (vena/grain) x 1200 mm",
+     "Pannelli flessibili / Flexible panels: 3000 (vena/grain) x 1200 mm, **Special 2440 (vena/grain) x 1200 mm",
+     "Pannelli rigidi / Rigid panels: 3000 (vena/grain) x 1200 mm, **Special 2440 (vena/grain) x 1200 mm"
+    ],
+    "onRequest": "Su richiesta / On request: Design personalizzato / Custom design; Altri supporti e spessori / Other supports and thicknesses; Verniciatura / Painting",
+    "finishesStatement": "All products in the TECHNO VENEERS collection are available in 15 reconstituted veneer finishes and in ecrù bamboo. *Makassar finish is only available for some products",
+    "supply": "The panels are supplied unfinished and sanded, ready for painting. They feature precision milling on the outer face and square, unedged perimeter sides, making them ideal for bespoke customization.",
+    "finishes": [
+     "Makassar*",
+     "Ebony",
+     "Teak",
+     "Oak",
+     "Light American Walnut",
+     "Rosewood",
+     "Rustic walnut",
+     "Taupe",
+     "American Walnut",
+     "Grey Oak",
+     "Light Grey",
+     "White Oak",
+     "Gabon Ebony",
+     "Thermo Oak",
+     "Rustic oak",
+     "Bamboo ecrù*"
+    ]
+   }
+  },
+  {
+   "name": "Geometric cover",
+   "code": null,
+   "pageUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+   "pageUrlIt": "https://www.4designsrl.it/prodotti/geometric-cover-2/",
+   "type": "Decorative lines",
+   "series": "Decorative lines",
+   "line": "Geometric cover",
+   "description": "Geometric Cover interprets the decorative panel as a three-dimensional graphic surface. The grooved patterns create geometric designs that enhance walls, furniture, and cladding systems, generating depth and dynamic light effects. Available in a variety of configurations and finishes, the collection provides architects and designers with a versatile tool for creating bespoke decorative surfaces across residential, hospitality, retail, and office environments.",
+   "specs": [],
+   "substrates": [
+    "STANDARD MDF",
+    "FIRE-RETARDANT MDF",
+    "MOISTURE-RESISTANT MDF",
+    "NAF MDF",
+    "CARB2 MDF",
+    "BLACK-CORE MDF"
+   ],
+   "sizes": [
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 600 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+    },
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 1200 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+    }
+   ],
+   "finishTypes": [
+    "NATURAL WOOD VENEER",
+    "RECONSTITUTED WOOD VENEER",
+    "MELAMINE FINISH"
+   ],
+   "finishes": [
+    {
+     "name": "NATURAL WOOD VENEER",
+     "code": null
+    },
+    {
+     "name": "RECONSTITUTED WOOD VENEER",
+     "code": null
+    },
+    {
+     "name": "MELAMINE FINISH",
+     "code": null
+    }
+   ],
+   "heroLabel": "Swing",
+   "sheetIntro": null,
+   "variants": [
+    {
+     "name": "BLUES",
+     "image": "images/geometric-cover__BLUES.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "technicalSheet": "documents/4Design_GC_BLUES_new2026_compressed.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_BLUES_new2026_compressed.pdf",
+     "sheet": {
+      "heading": "BLUES",
+      "page": 1,
+      "layers": [
+       "0,6 mm Finish thickness",
+       "12 mm Standard MDF panel / Black MDF panel",
+       "1 mm Finish thickness",
+       "12 mm Standard MDF panel / Black MDF panel",
+       "0,6 mm Balancing material"
+      ],
+      "millSpacing": "25 mm",
+      "finishedThickness": "26 mm",
+      "availableFinishes": [
+       "Tranciato di legno / Wood veneers"
+      ],
+      "standardSize": [
+       "3000 x 600 mm"
+      ],
+      "description": null,
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GEOMETRIC_COVER.pdf#page=1"
+     }
+    },
+    {
+     "name": "FUNK",
+     "image": "images/geometric-cover__FUNK.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "technicalSheet": "documents/4Design_GC_FUNK_new2026_compressed.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_FUNK_new2026_compressed.pdf",
+     "sheet": {
+      "heading": "FUNK",
+      "page": 3,
+      "layers": [
+       "0,6 mm Finish thickness",
+       "18 mm Black MDF panel / Colored MDF panel",
+       "0,6 mm Balancing material"
+      ],
+      "millSpacing": "25 mm",
+      "finishedThickness": "19 mm",
+      "availableFinishes": [
+       "Tranciato di legno / Wood veneers",
+       "Melamminico / Melamine paper"
+      ],
+      "standardSize": [
+       "3000 x 1200 mm",
+       "3000 x 600 mm"
+      ],
+      "description": null,
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GEOMETRIC_COVER.pdf#page=3"
+     }
+    },
+    {
+     "name": "HIP HOP",
+     "image": "images/geometric-cover__HIP-HOP.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "technicalSheet": "documents/4Design_GC_HIPHOP_new2026_compressed.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_HIPHOP_new2026_compressed.pdf",
+     "sheet": {
+      "heading": "HIP HOP",
+      "page": 5,
+      "layers": [
+       "0,6 mm Finish thickness",
+       "18 mm Black MDF panel",
+       "0,6 mm Balancing material"
+      ],
+      "millSpacing": "Varied (Vario)",
+      "finishedThickness": "19 mm",
+      "availableFinishes": [
+       "Tranciato di legno / Wood veneers",
+       "Melamminico / Melamine paper"
+      ],
+      "standardSize": [
+       "3000 x 1200 mm",
+       "3000 x 600 mm"
+      ],
+      "description": null,
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GEOMETRIC_COVER.pdf#page=5"
+     }
+    },
+    {
+     "name": "JAZZ",
+     "image": "images/geometric-cover__JAZZ.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "technicalSheet": "documents/4Design_GC_JAZZ_new2026_compressed.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_JAZZ_new2026_compressed.pdf",
+     "sheet": {
+      "heading": "JAZZ",
+      "page": 7,
+      "layers": [
+       "0,6 mm Finish thickness",
+       "18 mm Black MDF panel",
+       "0,6 mm Balancing material"
+      ],
+      "millSpacing": "Varied (Vario)",
+      "finishedThickness": "19 mm",
+      "availableFinishes": [
+       "Tranciato di legno / Wood veneers",
+       "Melamminico / Melamine paper"
+      ],
+      "standardSize": [
+       "3000 x 1200 mm",
+       "3000 x 600 mm"
+      ],
+      "description": null,
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GEOMETRIC_COVER.pdf#page=7"
+     }
+    },
+    {
+     "name": "POP",
+     "image": "images/geometric-cover__POP.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "technicalSheet": "documents/4Design_GC_POP_new2026_compressed.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_POP_new2026_compressed.pdf",
+     "sheet": {
+      "heading": "POP",
+      "page": 9,
+      "layers": [
+       "0,6 mm Finish thickness",
+       "18 mm Black MDF panel",
+       "0,6 mm Balancing material"
+      ],
+      "millSpacing": "Varied (Vario)",
+      "finishedThickness": "19 mm",
+      "availableFinishes": [
+       "Tranciato di legno / Wood veneers",
+       "Melamminico / Melamine paper"
+      ],
+      "standardSize": [
+       "3000 x 1200 mm",
+       "3000 x 600 mm"
+      ],
+      "description": "Hexagonal pattern on a flat surface.",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GEOMETRIC_COVER.pdf#page=9"
+     }
+    },
+    {
+     "name": "SOUL",
+     "image": "images/geometric-cover__SOUL.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "technicalSheet": "documents/4Design_GC_SOUL_new2026_compressed.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_SOUL_new2026_compressed.pdf",
+     "sheet": {
+      "heading": "SOUL",
+      "page": 11,
+      "layers": [
+       "0,6 mm Finish thickness",
+       "18 mm Black MDF panel",
+       "0,6 mm Balancing material"
+      ],
+      "millSpacing": "10 mm",
+      "finishedThickness": "19 mm",
+      "availableFinishes": [
+       "Tranciato di legno / Wood veneers",
+       "Melamminico / Melamine paper"
+      ],
+      "standardSize": [
+       "3000 x 1200 mm",
+       "3000 x 600 mm"
+      ],
+      "description": null,
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GEOMETRIC_COVER.pdf#page=11"
+     }
+    },
+    {
+     "name": "SWING",
+     "image": "images/geometric-cover__SWING.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "technicalSheet": "documents/4Design_GC_SWING_new2026_compressed.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_SWING_new2026_compressed.pdf",
+     "sheet": {
+      "heading": "SWING",
+      "page": 13,
+      "layers": [
+       "0,6 mm Finish thickness",
+       "18 mm Black MDF panel",
+       "0,6 mm Balancing material"
+      ],
+      "millSpacing": "25 mm",
+      "finishedThickness": "19 mm",
+      "availableFinishes": [
+       "Tranciato di legno / Wood veneers"
+      ],
+      "standardSize": [
+       "3000 x 1200 mm",
+       "3000 x 600 mm"
+      ],
+      "description": null,
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GEOMETRIC_COVER.pdf#page=13"
+     }
+    }
+   ],
+   "images": [
+    {
+     "file": "images/geometric-cover__copertina_geometric_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/copertina_geometric_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+     "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+     "kind": "product",
+     "caption": null,
+     "width": 1280,
+     "height": 1600
+    },
+    {
+     "file": "images/geometric-cover__geometric-cover_hero.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/geometric-cover_hero.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "kind": "ambient",
+     "caption": "Swing",
+     "width": null,
+     "height": null
+    },
+    {
+     "file": "images/geometric-cover__geometric_cover_dettaglio.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/geometric_cover_dettaglio.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "kind": "detail",
+     "caption": null,
+     "width": 1600,
+     "height": 1143
+    },
+    {
+     "file": "images/geometric-cover__BLUES.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/BLUES.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "kind": "product",
+     "caption": "BLUES",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/geometric-cover__FUNK.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/FUNK.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "kind": "product",
+     "caption": "FUNK",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/geometric-cover__HIP-HOP.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/HIP-HOP.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "kind": "product",
+     "caption": "HIP HOP",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/geometric-cover__JAZZ.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/JAZZ.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "kind": "product",
+     "caption": "JAZZ",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/geometric-cover__POP.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/POP.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "kind": "product",
+     "caption": "POP",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/geometric-cover__SOUL.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/SOUL.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "kind": "product",
+     "caption": "SOUL",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/geometric-cover__SWING.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/SWING.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/",
+     "kind": "product",
+     "caption": "SWING",
+     "width": 1528,
+     "height": 1570
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/4Design_GEOMETRIC_COVER.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GEOMETRIC_COVER.pdf",
+     "title": "Technical sheet",
+     "kind": "technical-sheet",
+     "pages": 14,
+     "textFile": null,
+     "label": "Technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+    },
+    {
+     "file": "documents/4Design_GC_BLUES_new2026_compressed.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_BLUES_new2026_compressed.pdf",
+     "title": "technical sheet (BLUES)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+    },
+    {
+     "file": "documents/4Design_GC_FUNK_new2026_compressed.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_FUNK_new2026_compressed.pdf",
+     "title": "technical sheet (FUNK)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+    },
+    {
+     "file": "documents/4Design_GC_HIPHOP_new2026_compressed.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_HIPHOP_new2026_compressed.pdf",
+     "title": "technical sheet (HIP HOP)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+    },
+    {
+     "file": "documents/4Design_GC_JAZZ_new2026_compressed.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_JAZZ_new2026_compressed.pdf",
+     "title": "technical sheet (JAZZ)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+    },
+    {
+     "file": "documents/4Design_GC_POP_new2026_compressed.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_POP_new2026_compressed.pdf",
+     "title": "technical sheet (POP)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+    },
+    {
+     "file": "documents/4Design_GC_SOUL_new2026_compressed.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_SOUL_new2026_compressed.pdf",
+     "title": "technical sheet (SOUL)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+    },
+    {
+     "file": "documents/4Design_GC_SWING_new2026_compressed.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_SWING_new2026_compressed.pdf",
+     "title": "technical sheet (SWING)",
+     "kind": "technical-sheet",
+     "pages": null,
+     "textFile": null,
+     "label": "technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/geometric-cover/"
+    }
+   ],
+   "modified": "2026-09-08T12:30:38+00:00"
+  },
+  {
+   "name": "Deco laser",
+   "code": null,
+   "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+   "pageUrlIt": "https://www.4designsrl.it/prodotti/deco-laser/",
+   "type": "Decorative lines",
+   "series": "Decorative lines",
+   "line": "Deco laser",
+   "description": "Deco Laser interprets the decorative panel as a highly customizable surface with exceptional precision. Laser processing technologies enable the creation of bespoke engravings, textures, and patterns, enhancing the material qualities of the substrate while generating three-dimensional effects of light and shadow. The versatility of the available materials and configurations allows the collection to be integrated into walls, furniture, and cladding systems for residential, hospitality, retail, and contract applications.",
+   "specs": [
+    {
+     "label": "MINIMUM BENDING RADIUS",
+     "value": "250 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/"
+    }
+   ],
+   "substrates": [
+    "STANDARD MDF",
+    "FIRE-RETARDANT MDF",
+    "MOISTURE-RESISTANT MDF",
+    "NAF MDF",
+    "CARB2 MDF",
+    "BLACK-CORE MDF",
+    "NON-WOVEN FABRIC (NWF)"
+   ],
+   "sizes": [
+    {
+     "kind": "SHEETS",
+     "size": "3130 (GRAIN DIRECTION) × 600 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/"
+    },
+    {
+     "kind": "SHEETS",
+     "size": "3130 (GRAIN DIRECTION) × 1200 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/"
+    },
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 600 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/"
+    },
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 1200 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/"
+    }
+   ],
+   "finishTypes": [
+    "RECONSTITUTED WOOD VENEER"
+   ],
+   "finishes": [
+    {
+     "name": "RECONSTITUTED WOOD VENEER",
+     "code": null
+    }
+   ],
+   "heroLabel": "logo 4d",
+   "sheetIntro": "Laser technology enables customisation right on the surface. Patterns, textures, graphic motifs and bespoke designs become high-precision engravings, crafted to reflect the identity of each project.",
+   "variants": [
+    {
+     "name": "MATRIX",
+     "image": "images/deco-laser__MATRIX.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "KALEIDO",
+     "image": "images/deco-laser__KALEIDO.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "TRACE",
+     "image": "images/deco-laser__GROVIGLIO.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "TRAMA",
+     "image": "images/deco-laser__TRAMA.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "MORPH",
+     "image": "images/deco-laser__MARTELLATO.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "SCACCO",
+     "image": "images/deco-laser__GEOMETRICO-2.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "GRID",
+     "image": "images/deco-laser__GEOMETRICO-1.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "HERBA",
+     "image": "images/deco-laser__CANNETO.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "FOREST",
+     "image": "images/deco-laser__BOSCO.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "FLORA",
+     "image": "images/deco-laser__ANEMONE.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "ARCHI",
+     "image": "images/deco-laser__ARCHI.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "PRISMA",
+     "image": "images/deco-laser__PRISMA.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "CUBO",
+     "image": "images/deco-laser__CUBO-1.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "LOGO",
+     "image": "images/deco-laser__4D.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "IVY",
+     "image": "images/deco-laser__ABSTRACT.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "OPTICAL",
+     "image": "images/deco-laser__OPTICAL.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    }
+   ],
+   "images": [
+    {
+     "file": "images/deco-laser__copertina_deco_laser_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/copertina_deco_laser_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+     "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+     "kind": "product",
+     "caption": null,
+     "width": 1281,
+     "height": 1600
+    },
+    {
+     "file": "images/deco-laser__deco_laser_hero.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/deco_laser_hero.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "ambient",
+     "caption": "logo 4d",
+     "width": null,
+     "height": null
+    },
+    {
+     "file": "images/deco-laser__decolaser_dettaglio.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/decolaser_dettaglio.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "detail",
+     "caption": null,
+     "width": 1600,
+     "height": 1143
+    },
+    {
+     "file": "images/deco-laser__MATRIX.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/MATRIX.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "MATRIX",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__KALEIDO.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/KALEIDO.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "KALEIDO",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__GROVIGLIO.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/GROVIGLIO.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "TRACE",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__TRAMA.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/TRAMA.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "TRAMA",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__MARTELLATO.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/MARTELLATO.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "MORPH",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__GEOMETRICO-2.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/GEOMETRICO-2.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "SCACCO",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__GEOMETRICO-1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/GEOMETRICO-1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "GRID",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__CANNETO.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/CANNETO.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "HERBA",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__BOSCO.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/BOSCO.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "FOREST",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__ANEMONE.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/ANEMONE.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "FLORA",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__ARCHI.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/ARCHI.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "ARCHI",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__PRISMA.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/PRISMA.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "PRISMA",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__CUBO-1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/CUBO-1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "CUBO",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__4D.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4D.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "LOGO",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__ABSTRACT.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/ABSTRACT.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "IVY",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/deco-laser__OPTICAL.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/OPTICAL.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/",
+     "kind": "product",
+     "caption": "OPTICAL",
+     "width": 1528,
+     "height": 1570
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/4D_PIEGHEVOLE_bespoke_web.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_PIEGHEVOLE_bespoke_web.pdf",
+     "title": "Technical sheet",
+     "kind": "catalogue",
+     "pages": 6,
+     "textFile": null,
+     "label": "Technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/deco-laser/"
+    }
+   ],
+   "modified": "2026-09-11T12:50:42+00:00"
+  },
+  {
+   "name": "Quadra",
+   "code": null,
+   "pageUrl": "https://www.4designsrl.it/en/products/quadra/",
+   "pageUrlIt": "https://www.4designsrl.it/prodotti/quadra/",
+   "type": "Decorative lines",
+   "series": "Decorative lines",
+   "line": "Quadra",
+   "description": "Quadra is 4Design’s collection of three-dimensional decorative panels, designed to transform walls and surfaces into architectural elements with strong visual and tactile impact. Sculpted geometric patterns create depth and variations of light and shadow, enhancing the material quality of the surface. A distinctive solution for interior design, hospitality, retail and contract projects seeking texture, character and sensory quality.",
+   "specs": [
+    {
+     "label": "MINIMUM BENDING RADIUS",
+     "value": "250 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/"
+    }
+   ],
+   "substrates": [
+    "STANDARD MDF",
+    "FIRE-RETARDANT MDF",
+    "MOISTURE-RESISTANT MDF",
+    "NAF MDF",
+    "CARB2 MDF",
+    "BLACK-CORE MDF",
+    "NON-WOVEN FABRIC (NWF)"
+   ],
+   "sizes": [
+    {
+     "kind": "SHEETS",
+     "size": "3130 (GRAIN DIRECTION) × 600 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/"
+    },
+    {
+     "kind": "SHEETS",
+     "size": "3130 (GRAIN DIRECTION) × 1200 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/"
+    },
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 600 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/"
+    },
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 1200 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/"
+    }
+   ],
+   "finishTypes": [
+    "RECONSTITUTED WOOD VENEER"
+   ],
+   "finishes": [
+    {
+     "name": "RECONSTITUTED WOOD VENEER",
+     "code": null
+    }
+   ],
+   "heroLabel": "Quadra",
+   "sheetIntro": "Modular geometries and 3D volumes shape the surface through the dialogue between material, light and shadow. This flexibility brings new design possibilities, adapting to the rhythm and identity of each project.",
+   "variants": [
+    {
+     "name": "QUADRA 50|100",
+     "image": "images/quadra__QUADRA_50_100_new.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "QUADRA 50|50 BICOLOR",
+     "image": "images/quadra__QUADRA_50_50_BICOLOR_new.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "QUADRA 50|50",
+     "image": "images/quadra__QUADRA_50_50_new.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "QUADRA 30|30 BICOLOR",
+     "image": "images/quadra__QUADRA_30_30_BICOLOR_new.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "QUADRA 30|30",
+     "image": "images/quadra__QUADRA_30_30_new.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "QUADRA 25|25 BICOLOR",
+     "image": "images/quadra__QUADRA_25_25_BICOLOR_new.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    },
+    {
+     "name": "QUADRA 25|25",
+     "image": "images/quadra__QUADRA_25_25_new.webp",
+     "imageWidth": 1528,
+     "imageHeight": 1570,
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "technicalSheet": null,
+     "technicalSheetNote": "The page prints «technical sheet» under the heading with no link."
+    }
+   ],
+   "images": [
+    {
+     "file": "images/quadra__copertina_quadra_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/copertina_quadra_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+     "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+     "kind": "product",
+     "caption": null,
+     "width": 1281,
+     "height": 1600
+    },
+    {
+     "file": "images/quadra__quadra_hero.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/05/quadra_hero.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "kind": "ambient",
+     "caption": "Quadra",
+     "width": null,
+     "height": null
+    },
+    {
+     "file": "images/quadra__quadra_tecnica-1.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/quadra_tecnica-1.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "kind": "drawing",
+     "caption": null,
+     "width": 1200,
+     "height": 960
+    },
+    {
+     "file": "images/quadra__QUADRA_50_100_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/QUADRA_50_100_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "kind": "product",
+     "caption": "QUADRA 50|100",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/quadra__QUADRA_50_50_BICOLOR_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/QUADRA_50_50_BICOLOR_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "kind": "product",
+     "caption": "QUADRA 50|50 BICOLOR",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/quadra__QUADRA_50_50_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/QUADRA_50_50_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "kind": "product",
+     "caption": "QUADRA 50|50",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/quadra__QUADRA_30_30_BICOLOR_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/QUADRA_30_30_BICOLOR_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "kind": "product",
+     "caption": "QUADRA 30|30 BICOLOR",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/quadra__QUADRA_30_30_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/QUADRA_30_30_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "kind": "product",
+     "caption": "QUADRA 30|30",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/quadra__QUADRA_25_25_BICOLOR_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/QUADRA_25_25_BICOLOR_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "kind": "product",
+     "caption": "QUADRA 25|25 BICOLOR",
+     "width": 1528,
+     "height": 1570
+    },
+    {
+     "file": "images/quadra__QUADRA_25_25_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/08/QUADRA_25_25_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "kind": "product",
+     "caption": "QUADRA 25|25",
+     "width": 1528,
+     "height": 1570
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/4D_PIEGHEVOLE_bespoke_web.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_PIEGHEVOLE_bespoke_web.pdf",
+     "title": "Technical sheet",
+     "kind": "catalogue",
+     "pages": 6,
+     "textFile": null,
+     "label": "Technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/quadra/",
+     "sameFileAs": "deco-laser"
+    }
+   ],
+   "modified": "2026-09-11T12:50:13+00:00"
+  },
+  {
+   "name": "Bark",
+   "code": null,
+   "pageUrl": "https://www.4designsrl.it/en/products/bark/",
+   "pageUrlIt": "https://www.4designsrl.it/prodotti/bark/",
+   "type": "Decorative lines",
+   "series": "Decorative lines",
+   "line": "Bark",
+   "description": "Bark is 4Design’s decorative panel with a bark-effect finish, inspired by the irregular textures and patterns found in nature. Its three-dimensional surface creates depth and variations of light and shadow, enhancing the tactile and material quality of the wall. The natural texture makes Bark a distinctive solution for interior design, hospitality, retail and wellness spaces seeking to incorporate natural references and Biophilic Design principles.",
+   "specs": [
+    {
+     "label": "MINIMUM BENDING RADIUS",
+     "value": "250 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/"
+    }
+   ],
+   "substrates": [
+    "STANDARD MDF",
+    "FIRE-RETARDANT MDF",
+    "MOISTURE-RESISTANT MDF",
+    "NAF MDF",
+    "CARB2 MDF",
+    "BLACK-CORE MDF",
+    "NON-WOVEN FABRIC (NWF)"
+   ],
+   "sizes": [
+    {
+     "kind": "SHEETS",
+     "size": "3130 (GRAIN DIRECTION) × 600 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/"
+    },
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 600 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/"
+    },
+    {
+     "kind": "RIGID PANELS",
+     "size": "3000 (GRAIN DIRECTION) × 1200 MM",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/"
+    }
+   ],
+   "finishTypes": [
+    "RECONSTITUTED WOOD VENEER"
+   ],
+   "finishes": [
+    {
+     "name": "RECONSTITUTED WOOD VENEER",
+     "code": null
+    }
+   ],
+   "heroLabel": "BARK WILD OAK",
+   "sheetIntro": "BARK is inspired by the organic textures of natural bark. Three-dimensional carvings transform wood into a living surface designed to interact with light, shadow and tactility, creating a material and sensory experience.",
+   "variants": [
+    {
+     "name": "WILD OAK",
+     "image": "images/bark__WILD_OAK_NEW.webp",
+     "imageWidth": 1121,
+     "imageHeight": 1400,
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "technicalSheet": "documents/BARK_4DESIGN.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf",
+     "sheet": {
+      "heading": "ASH / BAOBAB / BLACK CHERRY / CEDAR / OAK / SPRUCE / WILD OAK",
+      "woodenSheetPanels": [
+       "1,5 mm Finish thickness (Spessore finitura)",
+       "0,3 mm WOODEN SHEET SUPPORT TNT (SUPPORTO CARTELLA TNT)",
+       "1,8 mm WOODEN SHEET Finished thickness (CARTELLA Spessore finito)"
+      ],
+      "standardDimension": [
+       "Cartelle / Wooden sheets: 3130 (vena / grain) x 1220 mm",
+       "3130 (vena / grain) x 600 mm"
+      ],
+      "minimumRadius": "MINIMUM RADIUS SIZE 250mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf"
+     }
+    },
+    {
+     "name": "SPRUCE",
+     "image": "images/bark__SPRUCE_NEW.webp",
+     "imageWidth": 1121,
+     "imageHeight": 1400,
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "technicalSheet": "documents/BARK_4DESIGN.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf",
+     "sheet": {
+      "heading": "ASH / BAOBAB / BLACK CHERRY / CEDAR / OAK / SPRUCE / WILD OAK",
+      "woodenSheetPanels": [
+       "1,5 mm Finish thickness (Spessore finitura)",
+       "0,3 mm WOODEN SHEET SUPPORT TNT (SUPPORTO CARTELLA TNT)",
+       "1,8 mm WOODEN SHEET Finished thickness (CARTELLA Spessore finito)"
+      ],
+      "standardDimension": [
+       "Cartelle / Wooden sheets: 3130 (vena / grain) x 1220 mm",
+       "3130 (vena / grain) x 600 mm"
+      ],
+      "minimumRadius": "MINIMUM RADIUS SIZE 250mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf"
+     }
+    },
+    {
+     "name": "OAK",
+     "image": "images/bark__OAK_NEW.webp",
+     "imageWidth": 1121,
+     "imageHeight": 1400,
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "technicalSheet": "documents/BARK_4DESIGN.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf",
+     "sheet": {
+      "heading": "ASH / BAOBAB / BLACK CHERRY / CEDAR / OAK / SPRUCE / WILD OAK",
+      "woodenSheetPanels": [
+       "1,5 mm Finish thickness (Spessore finitura)",
+       "0,3 mm WOODEN SHEET SUPPORT TNT (SUPPORTO CARTELLA TNT)",
+       "1,8 mm WOODEN SHEET Finished thickness (CARTELLA Spessore finito)"
+      ],
+      "standardDimension": [
+       "Cartelle / Wooden sheets: 3130 (vena / grain) x 1220 mm",
+       "3130 (vena / grain) x 600 mm"
+      ],
+      "minimumRadius": "MINIMUM RADIUS SIZE 250mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf"
+     }
+    },
+    {
+     "name": "CEDAR",
+     "image": "images/bark__CEDAR_NEW.webp",
+     "imageWidth": 1121,
+     "imageHeight": 1400,
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "technicalSheet": "documents/BARK_4DESIGN.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf",
+     "sheet": {
+      "heading": "ASH / BAOBAB / BLACK CHERRY / CEDAR / OAK / SPRUCE / WILD OAK",
+      "woodenSheetPanels": [
+       "1,5 mm Finish thickness (Spessore finitura)",
+       "0,3 mm WOODEN SHEET SUPPORT TNT (SUPPORTO CARTELLA TNT)",
+       "1,8 mm WOODEN SHEET Finished thickness (CARTELLA Spessore finito)"
+      ],
+      "standardDimension": [
+       "Cartelle / Wooden sheets: 3130 (vena / grain) x 1220 mm",
+       "3130 (vena / grain) x 600 mm"
+      ],
+      "minimumRadius": "MINIMUM RADIUS SIZE 250mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf"
+     }
+    },
+    {
+     "name": "BLACK CHERRY",
+     "image": "images/bark__BLACK_CHERRY_NEW.webp",
+     "imageWidth": 1121,
+     "imageHeight": 1400,
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "technicalSheet": "documents/BARK_4DESIGN.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf",
+     "sheet": {
+      "heading": "ASH / BAOBAB / BLACK CHERRY / CEDAR / OAK / SPRUCE / WILD OAK",
+      "woodenSheetPanels": [
+       "1,5 mm Finish thickness (Spessore finitura)",
+       "0,3 mm WOODEN SHEET SUPPORT TNT (SUPPORTO CARTELLA TNT)",
+       "1,8 mm WOODEN SHEET Finished thickness (CARTELLA Spessore finito)"
+      ],
+      "standardDimension": [
+       "Cartelle / Wooden sheets: 3130 (vena / grain) x 1220 mm",
+       "3130 (vena / grain) x 600 mm"
+      ],
+      "minimumRadius": "MINIMUM RADIUS SIZE 250mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf"
+     }
+    },
+    {
+     "name": "BAOBAB",
+     "image": "images/bark__BAOBAB_NEW.webp",
+     "imageWidth": 1121,
+     "imageHeight": 1400,
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "technicalSheet": "documents/BARK_4DESIGN.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf",
+     "sheet": {
+      "heading": "ASH / BAOBAB / BLACK CHERRY / CEDAR / OAK / SPRUCE / WILD OAK",
+      "woodenSheetPanels": [
+       "1,5 mm Finish thickness (Spessore finitura)",
+       "0,3 mm WOODEN SHEET SUPPORT TNT (SUPPORTO CARTELLA TNT)",
+       "1,8 mm WOODEN SHEET Finished thickness (CARTELLA Spessore finito)"
+      ],
+      "standardDimension": [
+       "Cartelle / Wooden sheets: 3130 (vena / grain) x 1220 mm",
+       "3130 (vena / grain) x 600 mm"
+      ],
+      "minimumRadius": "MINIMUM RADIUS SIZE 250mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf"
+     }
+    },
+    {
+     "name": "ASH",
+     "image": "images/bark__ASH_NEW.webp",
+     "imageWidth": 1121,
+     "imageHeight": 1400,
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "technicalSheet": "documents/BARK_4DESIGN.pdf",
+     "technicalSheetUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf",
+     "sheet": {
+      "heading": "ASH / BAOBAB / BLACK CHERRY / CEDAR / OAK / SPRUCE / WILD OAK",
+      "woodenSheetPanels": [
+       "1,5 mm Finish thickness (Spessore finitura)",
+       "0,3 mm WOODEN SHEET SUPPORT TNT (SUPPORTO CARTELLA TNT)",
+       "1,8 mm WOODEN SHEET Finished thickness (CARTELLA Spessore finito)"
+      ],
+      "standardDimension": [
+       "Cartelle / Wooden sheets: 3130 (vena / grain) x 1220 mm",
+       "3130 (vena / grain) x 600 mm"
+      ],
+      "minimumRadius": "MINIMUM RADIUS SIZE 250mm",
+      "sourceUrl": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf"
+     }
+    }
+   ],
+   "images": [
+    {
+     "file": "images/bark__copertina_bark_new.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/copertina_bark_new.webp",
+     "pageUrl": "https://www.4designsrl.it/en/decoratives/",
+     "sourceUrl": "https://www.4designsrl.it/en/decoratives/",
+     "kind": "product",
+     "caption": null,
+     "width": 1280,
+     "height": 1600
+    },
+    {
+     "file": "images/bark__Bark_close-up_2.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/Bark_close-up_2.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/bark/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "kind": "ambient",
+     "caption": "BARK WILD OAK",
+     "width": null,
+     "height": null
+    },
+    {
+     "file": "images/bark__Bark_close-up_3.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/03/Bark_close-up_3.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/bark/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "kind": "detail",
+     "caption": null,
+     "width": 1600,
+     "height": 1143
+    },
+    {
+     "file": "images/bark__WILD_OAK_NEW.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WILD_OAK_NEW.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/bark/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "kind": "product",
+     "caption": "WILD OAK",
+     "width": 1121,
+     "height": 1400
+    },
+    {
+     "file": "images/bark__SPRUCE_NEW.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/SPRUCE_NEW.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/bark/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "kind": "product",
+     "caption": "SPRUCE",
+     "width": 1121,
+     "height": 1400
+    },
+    {
+     "file": "images/bark__OAK_NEW.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/OAK_NEW.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/bark/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "kind": "product",
+     "caption": "OAK",
+     "width": 1121,
+     "height": 1400
+    },
+    {
+     "file": "images/bark__CEDAR_NEW.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/CEDAR_NEW.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/bark/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "kind": "product",
+     "caption": "CEDAR",
+     "width": 1121,
+     "height": 1400
+    },
+    {
+     "file": "images/bark__BLACK_CHERRY_NEW.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/BLACK_CHERRY_NEW.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/bark/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "kind": "product",
+     "caption": "BLACK CHERRY",
+     "width": 1121,
+     "height": 1400
+    },
+    {
+     "file": "images/bark__BAOBAB_NEW.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/BAOBAB_NEW.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/bark/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "kind": "product",
+     "caption": "BAOBAB",
+     "width": 1121,
+     "height": 1400
+    },
+    {
+     "file": "images/bark__ASH_NEW.webp",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/ASH_NEW.webp",
+     "pageUrl": "https://www.4designsrl.it/en/products/bark/",
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/",
+     "kind": "product",
+     "caption": "ASH",
+     "width": 1121,
+     "height": 1400
+    }
+   ],
+   "documents": [
+    {
+     "file": "documents/BARK_4DESIGN.pdf",
+     "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf",
+     "title": "Technical sheet",
+     "kind": "technical-sheet",
+     "pages": 8,
+     "textFile": null,
+     "label": "Technical sheet",
+     "languages": [
+      "it",
+      "en"
+     ],
+     "sourceUrl": "https://www.4designsrl.it/en/products/bark/"
+    }
+   ],
+   "modified": "2026-10-15T08:25:06+00:00",
+   "sheetMaterials": {
+    "textures": "ASH / BAOBAB / BLACK CHERRY / CEDAR / OAK / SPRUCE / WILD OAK",
+    "woodenSheetPanels": [
+     "1,5 mm Finish thickness (Spessore finitura)",
+     "0,3 mm WOODEN SHEET SUPPORT TNT (SUPPORTO CARTELLA TNT)",
+     "1,8 mm WOODEN SHEET Finished thickness (CARTELLA Spessore finito)"
+    ],
+    "standardDimension": [
+     "Cartelle / Wooden sheets: 3130 (vena / grain) x 1220 mm",
+     "3130 (vena / grain) x 600 mm"
+    ],
+    "minimumRadius": "MINIMUM RADIUS SIZE 250mm",
+    "supply": "I pannelli vengono forniti grezzi al naturale. La verniciatura è a carico del cliente. / The panels are supplied unfinished. All finishing, staining and lacquering by others.",
+    "onRequest": "Design personalizzato / Custom design; Altri supporti e spessori / Other supports and thicknesses; Verniciatura / Painting",
+    "finishesStatement": "All products in the BARK collection are available in 14 reconstituted veneer finishes.",
+    "woods": [
+     "EBONY",
+     "TEAK",
+     "OAK",
+     "LIGHT AMERICAN WALNUT",
+     "ROSEWOOD",
+     "RUSTIC WALNUT",
+     "DOVE-GREY OAK",
+     "AMERICAN WALNUT",
+     "GREY OAK",
+     "LIGHT GREY",
+     "WHITE OAK",
+     "GABON EBONY",
+     "THERMO OAK",
+     "RUSTIC OAK"
+    ],
+    "fieldsOfApplication": [
+     "HO.RE.CA",
+     "WELLNESS (WELLNESS CENTERS)",
+     "UFFICI (WORKING SPACES)",
+     "SALE MEETING (METTING ROOMS)",
+     "RESIDENZIALE (RESIDENTIAL)",
+     "RETAIL (STORE, NEGOZI)",
+     "SCUOLA (EDUCATIONAL PLACES)",
+     "AUDITORIUM"
+    ],
+    "uses": "BARK is designed for wall coverings, furnishings and curved surfaces, offering visual continuity and design flexibility."
+   }
+  }
+ ],
+ "notes": [
+  "Sources read on 2026-11-21 with live fetches: the English Decoratives page (the owner's) and its seven product pages (markdown, links and raw HTML), the Italian Decoratives page (markdown, compared), the About page; through Firecrawl's PDF parser, the product sheets ARCH_8SET.pdf (40 pages), WAVE.pdf (38), MILLED.pdf (36), 4Design_GEOMETRIC_COVER.pdf (14), BARK_4DESIGN.pdf (8) and the «BESPOKE» folder 4D_PIEGHEVOLE_bespoke_web.pdf (6), which the Deco laser and Quadra pages link as their technical sheet. Not read: the 58 per-variant sheets (their pages are inside the product sheets read), the Techno Veneers catalogue, the Italian product pages, the /en/finishes/ page (robot challenge), the Resources page and the certificates.",
+  "What the collection is: a category page of seven product lines in two groups, «Techno Veneers» (Arch, Wave, Milled) and «Decorative lines» (Geometric cover, Deco laser, Quadra, Bark). Each line has its own page: a description, substrates, sizes (sheets, rigid and, for Arch, flexible panels), a minimum bending radius, finish types, and a «Variants» list of patterns, each with a picture and (Arch, Wave, Milled, Geometric cover, Bark) a technical sheet. A visitor would choose a line, a variant (pattern), a support (sheet, rigid or flexible panel), a substrate and a veneer finish. products[] holds the seven lines with their variants; each could be a collection of its own (each has a «line» key for the sidecar's «select»), and each variant a product.",
+  "Variants: 88 in all (Arch 18, Wave 17, Milled 16, Geometric cover 7, Deco laser 16, Quadra 7, Bark 7), named as each product page prints them. No article code is printed: a variant's name is its only identifier (Arch «S3P5», Milled «P35F15 SLIM»).",
+  "Variant values: the three Techno Veneers sheets print one page per variant (finish thickness, fabric for flexible panels, supports, balancing, mills spacing, finished thickness of rigid panel, flexible panel and wooden sheet, standard dimensions, minimum radius), recorded in products[].variants[].sheet with the PDF page from the sheet's own contents list. The Geometric cover sheet prints each variant's layers, mill spacing, finished thickness, finishes and standard size. Bark's sheet prints one build-up for all seven textures. Deco laser and Quadra print no values per variant (their pages show «technical sheet» with no link).",
+  "Names that differ between page and sheet: Wave «WAVE P30R» (page, sheet contents) and «WAVE P30 R» (sheet heading); «WAVE P37.5» (page, sheet heading) and «WAVE P37,5» (sheet contents); Milled «MILLED P35F15 S.SLIM» (page) and «MILLED P35F15 SUPER SLIM» (sheet, and the sheet file's name). Deco laser's pictures are named for another word than the variant (MORPH: MARTELLATO.webp; SCACCO: GEOMETRICO-2; GRID: GEOMETRICO-1; HERBA: CANNETO; FOREST: BOSCO; FLORA: ANEMONE; LOGO: 4D; IVY: ABSTRACT; TRACE: GROVIGLIO): the printed heading is the name.",
+  "Values to check on the sheets: ARCH S3P3 prints mills spacing «5 mm (1,8 vuoto + 4,2 pieno)», whose parts add up to 6 mm and whose name says P3; WAVE P8 prints «8,4 mm». ARCH S6P30 prints a fabric layer, a flexible support and the flexible panel's standard dimension but no flexible panel thickness; ARCH S8P19 prints a fabric layer and a flexible support but neither a flexible thickness nor a flexible dimension. Recorded as printed.",
+  "Conflict (sheet size): every Techno Veneers variant page prints «Cartelle / Wooden sheets 3130 (vena/grain) x 1220 mm», and the product pages print «SHEETS 3130 (GRAIN DIRECTION) × 1220 MM»; the sheets' common «MATERIALI E FINITURE» page prints «Cartelle / Wooden sheet 3130 (vena/grain) x 1200 mm». Flag 1200 against 1220.",
+  "Conflict (finishes): the product pages' carousel shows 13 finishes (Gabon ebony, white oak, Rustic Walnut, Rustic Oak, Taupe, bambù, makassar*, american walnut, light american walnut, Ebony, light grey, grey oak, teak); the Techno Veneers sheets list 15 reconstituted veneers and «Bamboo ecrù*» (adding Oak, Rosewood and Thermo Oak), and the Bark sheet lists 14 woods (adding Oak, Rosewood, Thermo Oak and «DOVE-GREY OAK», without Makassar, Taupe or bamboo). The carousel says Makassar is «AVAILABLE FOR TECHNO VENEERS PANELS ONLY»; the Techno Veneers sheets say «Makassar finish is only available for some products». The finish names are recorded as each source prints them; no finish is tied to a variant.",
+  "Conflict (Bark sizes): the Bark page prints «SHEETS 3130 × 600 MM» and «RIGID PANELS 3000 × 600 / 3000 × 1200 MM»; its sheet prints wooden sheets «3130 x 1220 mm» and «3130 x 600 mm» and no rigid panels.",
+  "Supply: the Techno Veneers sheets say «The panels are supplied unfinished and sanded, ready for painting»; the Bark sheet «The panels are supplied unfinished. All finishing, staining and lacquering by others.» Both are kept in sheetMaterials; they bear on what a visitor is offered.",
+  "Uses: the pages describe interiors and furniture (walls, cladding, furniture; residential, hospitality, retail, office, contract), the Italian page «Pannelli decorativi per interni». Nothing about outdoor use, wet areas or fire class per product is printed on the pages read (FIRE-RETARDANT MDF and MOISTURE-RESISTANT MDF are substrates).",
+  "Certificates on the About page (FSC®, EPD Verified, ISO 9001:2015, «Low VOC emission … A+ rating») are brand-level and their PDFs are not listed. The Bark sheet prints «FSC® C164854», the bespoke folder «FSC® G164854»: one of them is misprinted or misread.",
+  "Photographs: each product has a card (1280×1600, the og:image), an opening photograph (background image, size not stated), a product-information render or close-up (1600×1143; Quadra 1200×960) and its variants' pictures (943×1167 Arch; 943×836 Wave; 943×835 Milled; 1528×1570 Geometric cover, Deco laser, Quadra; 1121×1400 Bark). The Decoratives page's project gallery shows eight captioned room photographs; their lightbox links point to devmad.it (not the maker's host), so the www.4designsrl.it files are listed. Nothing is 2,400 px wide except the wordmark logo.",
+  "Logos: the header wordmark 4design_logo-scaled.png (2560×702) and the compact mark 4d_logo_small.svg (395×245) are listed; their «_white» twins are not. Dark-on-light is judged from the file names, not seen.",
+  "Text: tags stripped, entities decoded; wording, case and punctuation as printed (sizes in capitals «MM», headings in capitals, «METTING ROOMS» as the Bark sheet prints it)."
+ ]
+}
