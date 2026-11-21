@@ -40,6 +40,16 @@
         "en": "Finish types"
       },
       "value": "RECONSTITUTED WOOD VENEER"
+    },
+    {
+      "label": {
+        "el": "Κατάσταση παράδοσης",
+        "en": "Supplied"
+      },
+      "value": {
+        "el": "Τα πάνελ παραδίδονται χωρίς τελικό φινίρισμα. Κάθε φινίρισμα, βαφή και βερνίκωμα γίνεται από τρίτους.",
+        "en": "The panels are supplied unfinished. All finishing, staining and lacquering by others."
+      }
     }
   ],
   "glossary": {
@@ -88,19 +98,37 @@
     "card": {
       "file": "images/bark__copertina_bark_new.webp",
       "alt": {
-        "el": "Πάνελ Bark της 4Design",
-        "en": "A 4Design Bark panel"
+        "el": "Δύο πάνελ Bark δίπλα δίπλα: ανάγλυφη υφή φλοιού σε σκουρότερο και ανοιχτότερο καφέ ξύλο",
+        "en": "Two Bark panels side by side: a bark relief in darker and lighter brown wood"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/bark__Bark_close-up_2.webp",
       "alt": {
-        "el": "Χώρος με πάνελ Bark της 4Design",
-        "en": "A space with 4Design Bark panels"
+        "el": "Θέα προς τα πάνω σε δέντρο από καμπύλα ξύλινα πτερύγια BARK WILD OAK που απλώνονται σε πράσινη οροφή με μοτίβο φύλλων",
+        "en": "Looking up into a tree of curved wooden BARK WILD OAK fins spreading across a green ceiling with a leaf pattern"
       },
       "caption": "none"
-    }
+    },
+    "portraits": [
+      {
+        "file": "images/project__Bark_generale.webp",
+        "alt": {
+          "el": "Παιδικός χώρος ανάγνωσης γύρω από δέντρο από καμπύλα ξύλινα πτερύγια BARK WILD OAK, με κλαδιά σε πράσινη οροφή, παιδιά σε στρογγυλό τραπέζι, ξύλινο σπιτάκι και παράθυρα σε κήπο",
+          "en": "A children's reading area around a tree of curved wooden BARK WILD OAK fins branching across a green ceiling, with children at a round table, a wooden playhouse and windows onto a garden"
+        },
+        "caption": "none"
+      },
+      {
+        "file": "images/bark__copertina_bark_new.webp",
+        "alt": {
+          "el": "Δύο πάνελ Bark δίπλα δίπλα: ανάγλυφη υφή φλοιού σε σκουρότερο και ανοιχτότερο καφέ ξύλο",
+          "en": "Two Bark panels side by side: a bark relief in darker and lighter brown wood"
+        },
+        "caption": "none"
+      }
+    ]
   },
   "downloads": [
     {
@@ -123,14 +151,14 @@
       "sizes": "Shown as the collection's key fact «Μεγέθη / Sizes», but for what the record withholds (unknown).",
       "finishTypes": "Shown as the collection's key fact «Τύποι φινιρίσματος / Finish types».",
       "finishes": "The line's finish types again, as the collector listed them.",
-      "heroLabel": "The page's label on its opening photograph, which names a pattern.",
+      "heroLabel": "The page's label on its opening photograph («BARK WILD OAK»), which names a texture: the hero's alt names it.",
       "sheetIntro": "The sheet's introduction, which repeats the page's.",
       "modified": "The page's last-modified date, not printed.",
-      "sheetMaterials": "The sheets' materials page; its 1200 mm sheet width and its finish lists disagree with the pages (unknown), the rest is in the sheet offered for download."
+      "sheetMaterials": "The sheet's pages: its sizes disagree with the page (unknown); its finish list disagrees with the other lists (unknown); its supply sentence is the key fact «Κατάσταση παράδοσης / Supplied»; its build-up, uses and fields of application are in the sheet offered for download."
     },
     "variantFields": {
       "sheet.standardDimension": "The sheet's standard dimensions include the wooden sheet width of 1220 mm, which the sheets' materials page prints as 1200 mm: withheld (the collection's unknown).",
-      "sheet.woodenSheetPanels": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.woodenSheetPanels": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
       "sheet.minimumRadius": "The sheet's minimum radius; the product shows the page's «MINIMUM BENDING RADIUS» of the line."
     },
     "unknown": []
@@ -143,7 +171,64 @@
         "key": "bendingRadius"
       }
     },
-    "items": {}
+    "items": {
+      "WILD OAK": {
+        "alts": {
+          "images/bark__WILD_OAK_NEW.webp": {
+            "el": "WILD OAK: η ανάγλυφη υφή σε γκρι απόδοση, οριζόντιες λωρίδες από πλάκες φλοιού",
+            "en": "WILD OAK: the relief texture rendered in grey, horizontal bands of bark plates"
+          }
+        }
+      },
+      "SPRUCE": {
+        "alts": {
+          "images/bark__SPRUCE_NEW.webp": {
+            "el": "SPRUCE: η ανάγλυφη υφή σε γκρι απόδοση, λεπτό δίκτυο από μικρές ρωγμές",
+            "en": "SPRUCE: the relief texture rendered in grey, a fine crackle of small cells"
+          }
+        }
+      },
+      "OAK": {
+        "alts": {
+          "images/bark__OAK_NEW.webp": {
+            "el": "OAK: η ανάγλυφη υφή σε γκρι απόδοση, μεγάλες ακανόνιστες πλάκες με βαθιές ρωγμές",
+            "en": "OAK: the relief texture rendered in grey, large irregular plates with deep cracks"
+          }
+        }
+      },
+      "CEDAR": {
+        "alts": {
+          "images/bark__CEDAR_NEW.webp": {
+            "el": "CEDAR: η ανάγλυφη υφή σε γκρι απόδοση, μικρά στρογγυλεμένα κελιά με σκούρα διάκενα",
+            "en": "CEDAR: the relief texture rendered in grey, small rounded cells with dark gaps"
+          }
+        }
+      },
+      "BLACK CHERRY": {
+        "alts": {
+          "images/bark__BLACK_CHERRY_NEW.webp": {
+            "el": "BLACK CHERRY: η ανάγλυφη υφή σε γκρι απόδοση, λεπτοί κόκκοι σαν βότσαλα",
+            "en": "BLACK CHERRY: the relief texture rendered in grey, fine pebble-like grains"
+          }
+        }
+      },
+      "BAOBAB": {
+        "alts": {
+          "images/bark__BAOBAB_NEW.webp": {
+            "el": "BAOBAB: η ανάγλυφη υφή σε γκρι απόδοση, λεπτό πλέγμα σαν κηρήθρα",
+            "en": "BAOBAB: the relief texture rendered in grey, a fine honeycomb-like mesh"
+          }
+        }
+      },
+      "ASH": {
+        "alts": {
+          "images/bark__ASH_NEW.webp": {
+            "el": "ASH: η ανάγλυφη υφή σε γκρι απόδοση, κάθετες αυλακώσεις με λεπτές ρωγμές",
+            "en": "ASH: the relief texture rendered in grey, vertical furrows with fine cracks"
+          }
+        }
+      }
+    }
   },
   "enquiry": [
     "samples",
@@ -152,9 +237,8 @@
   ],
   "unknown": [
     "No article code is printed: each pattern's name is its only identifier.",
-    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line.",
-    "Bark's sizes differ between its page (sheets 3130 × 600, rigid panels 3000 × 600 and 3000 × 1200 mm) and its sheet (wooden sheets 3130 x 1220 and 3130 x 600 mm, no rigid panels): no size is shown until 4Design confirms them.",
-    "The Bark sheet says «The panels are supplied unfinished. All finishing, staining and lacquering by others.», which is not shown until the rendered sheet is seen."
+    "Bark's sizes differ between its page (sheets 3130 × 600, rigid panels 3000 × 600 and 3000 × 1200 mm) and its sheet (BARK_4DESIGN.pdf, pages 5 and 7, seen rendered: wooden sheets 3130 x 1220 and 3130 x 600 mm, no rigid panels): no size is shown until 4Design confirms them.",
+    "The sheet prints one build-up for all seven textures (BARK_4DESIGN.pdf, page 5, seen rendered: a 1,5 mm finish thickness on a 0,3 mm TNT support, 1,8 mm finished); no texture prints a value of its own, and the build-up is in the sheet offered with each texture."
   ],
   "leftOut": {
     "collection.nameIt": "The Italian name of the page.",
@@ -167,6 +251,7 @@
     "collection.documents[].languages": "The languages each document prints."
   },
   "notes": [
-    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures."
+    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
+    "Seen in wave 5 (downloaded files, Records E): the 7 texture pictures are grey renders of the bark reliefs. Each is tied by its place directly above the texture's heading and by the Bark sheet, whose named circles (BARK_4DESIGN.pdf, page 5 for ASH, page 6 for the other six) show the same texture. The sheet's eight pages were read rendered; its values agree with collected.json, and its back page prints «FSC® C164854». The hero (the page's «BARK WILD OAK») and the project photograph captioned «BARK WILD OAK» show the tree installation of the sheet's pages 2 and 3; the card shows two panels of the relief. Unused: the close-up under «Product information» (Bark_close-up_3, the installation's trunk), which names no texture."
   ]
 }
