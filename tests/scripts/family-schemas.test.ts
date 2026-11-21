@@ -1,6 +1,7 @@
 // The owner's guide to the product families (round 17), written by scraping/schemas/build.mjs into
 // docs/family-schemas.md: per family, its fields, where the digest puts them and where the page shows them, the
 // collections whose sidecar proves each field, and what is still open. Every value here is invented.
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { type Family, familySchemas, provedFields, type Sidecar } from "../../scraping/schemas/family-schemas.ts";
 
@@ -70,5 +71,33 @@ describe("familySchemas", () => {
 
   it("names the family's tables beyond the facts: the technical table here", () => {
     expect(text).toMatch(/### Taps[\s\S]*`technical`/);
+  });
+});
+
+// Wave 5: the families the new makers print. Each category of the taxonomy has its field list; furniture, mirrors,
+// shading and parquet are brought to what Inda, Zebis, Antonio Lupi, Mutina and Original Parquet print, and the two new
+// families are listed from Euval, Opificio Ceramico and 4Design. Every label is in both languages.
+describe("the family field lists (scraping/schemas/categories.json)", () => {
+  const read = (path: string) => JSON.parse(readFileSync(path, "utf8")) as { id: string; basis: string; evidence: string[]; specs: { key: string; el: string; en: string }[] }[];
+  const families = read("scraping/schemas/categories.json");
+  const taxonomy = read("content/taxonomy/categories.json");
+
+  it("gives every category of the taxonomy a field list, with each label in Greek and English", () => {
+    expect(taxonomy.map((category) => category.id).filter((id) => !families.some((family) => family.id === id))).toEqual([]);
+    for (const family of families) for (const field of family.specs) expect([field.el, field.en].every((label) => label.trim() !== ""), `${family.id}.${field.key}`).toBe(true);
+  });
+
+  it.each([
+    ["furniture", ["TESTADURA", "SMILE", "STREET"], ["composition", "material", "top", "washbasin", "washbasinSize", "sinkPosition", "depth", "installation", "opening", "overflow"]],
+    ["mirrors", ["COLLAGE"], ["layers", "frame", "frameThickness", "glass", "material"]],
+    ["shading", ["EMISFERI"], ["production", "material", "nominalSize", "thickness", "realSize", "use", "mounting"]],
+    ["parquet", ["IMPREGNATI"], ["species", "grade", "topLayer"]],
+    ["natural-materials", ["MATHERIA", "BEAT"], ["material", "surface", "slipResistance", "applications"]],
+    ["wall-panels", ["DECORATIVES"], ["substrate", "bendingRadius", "finishType", "finishThickness", "millSpacing", "supplied"]],
+  ])("grounds %s in the collected makers' pages", (id, folders, keys) => {
+    const family = families.find((entry) => entry.id === id);
+    expect(family?.basis).toBe("uploaded");
+    for (const folder of folders) expect(family?.evidence.join(" "), folder).toContain(`/${folder})`);
+    expect(family?.specs.map((field) => field.key)).toEqual(keys);
   });
 });

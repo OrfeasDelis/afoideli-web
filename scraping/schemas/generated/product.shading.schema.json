@@ -172,7 +172,7 @@
     "specs": {
       "type": "object",
       "properties": {
-        "system": {
+        "production": {
           "anyOf": [
             {
               "type": "string",
@@ -182,9 +182,9 @@
               "type": "null"
             }
           ],
-          "title": "System",
-          "description": "As printed: fixed, sliding, folding, pivoting",
-          "x-label-el": "Σύστημα",
+          "title": "Production",
+          "description": "As printed, e.g. Artisanal, Industrial",
+          "x-label-el": "Παραγωγή",
           "x-site": "keyFacts"
         },
         "material": {
@@ -198,11 +198,11 @@
             }
           ],
           "title": "Material",
-          "description": "As printed",
+          "description": "As printed, e.g. «Glazed ceramic produced by slip casting»",
           "x-label-el": "Υλικό",
           "x-site": "keyFacts"
         },
-        "slat": {
+        "nominalSize": {
           "anyOf": [
             {
               "type": "string",
@@ -212,12 +212,12 @@
               "type": "null"
             }
           ],
-          "title": "Slat",
-          "description": "As printed: profile and size",
-          "x-label-el": "Πτερύγιο",
+          "title": "Nominal size",
+          "description": "As printed with its unit, e.g. «33·33·10 cm (13’’·13’’·4’’)»",
+          "x-label-el": "Ονομαστικό μέγεθος",
           "x-site": "keyFacts"
         },
-        "dimensions": {
+        "thickness": {
           "anyOf": [
             {
               "type": "string",
@@ -227,12 +227,12 @@
               "type": "null"
             }
           ],
-          "title": "Dimensions",
-          "description": "As printed; ranges as printed",
-          "x-label-el": "Διαστάσεις",
+          "title": "Thickness",
+          "description": "As printed with its unit, e.g. «10 cm»; never converted",
+          "x-label-el": "Πάχος",
           "x-site": "keyFacts"
         },
-        "operation": {
+        "realSize": {
           "anyOf": [
             {
               "type": "string",
@@ -242,9 +242,24 @@
               "type": "null"
             }
           ],
-          "title": "Operation",
-          "description": "As printed: manual, motorised",
-          "x-label-el": "Χειρισμός",
+          "title": "Real size",
+          "description": "As printed, with its tolerance",
+          "x-label-el": "Πραγματικό μέγεθος",
+          "x-site": "keyFacts"
+        },
+        "use": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Use",
+          "description": "As printed, e.g. «Wall – indoor, outdoor.»",
+          "x-label-el": "Χρήση",
           "x-site": "keyFacts"
         },
         "mounting": {
@@ -259,16 +274,17 @@
           ],
           "title": "Mounting",
           "description": "As printed",
-          "x-label-el": "Τοποθέτηση",
+          "x-label-el": "Στερέωση",
           "x-site": "keyFacts"
         }
       },
       "required": [
-        "system",
+        "production",
         "material",
-        "slat",
-        "dimensions",
-        "operation",
+        "nominalSize",
+        "thickness",
+        "realSize",
+        "use",
         "mounting"
       ],
       "additionalProperties": false
@@ -473,14 +489,22 @@
           "thickness": {
             "anyOf": [
               {
-                "type": "number",
-                "exclusiveMinimum": 0
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                ]
               },
               {
                 "type": "null"
               }
             ],
-            "description": "Millimetres, as the supplier prints it"
+            "description": "Millimetres where the supplier prints «N mm»; else the printed text, unchanged («10 cm», «mm. 15 (nobile 4 mm.)*»)"
           },
           "codes": {
             "type": "object",
@@ -532,6 +556,78 @@
         ],
         "additionalProperties": false
       }
+    },
+    "technical": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "columns": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "source": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "rows": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "norm": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "\\S"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "values": {
+                    "type": "array",
+                    "items": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "pattern": "\\S"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "label",
+                  "norm",
+                  "values"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "columns",
+            "source",
+            "rows"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
     "certifications": {
       "type": "array",
@@ -1101,6 +1197,7 @@
     "components",
     "finishes",
     "formats",
+    "technical",
     "certifications",
     "spareParts",
     "drawings",
