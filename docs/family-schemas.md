@@ -101,7 +101,7 @@ Basis: grounded in collected or uploaded records.
 - Florim Glam Luxe, collected 2026-11-14 (scraping/FLORIM/GLAM-LUXE): 12 colours with slab previews, 5 surfaces (two more printed only on decors and trims), 14 size rows of size, thickness and surface with an article code per colour, decors and trims printed with codes (Groove, Harmonic, Step, Skirting Board), a technical table in two sheets (6 mm and 9 mm) with norms, and applications from the catalogue's role captions
 - Mutina DIN, collected 2026-11-14 (scraping/MUTINA/DIN): 8 colours printed per finish (16 colour-finish swatches), 2 surfaces, 4 sizes with thickness and real size and no article codes, 6 special pieces printed without codes, a technical table of norm, value required and result, rows named only by their norm, and one application phrase
 
-Collections digested from a sidecar: florim-glam-luxe, kronos-crush, kronos-giant, kronos-kore, mutina-din.
+Collections digested from a sidecar: florim-glam-luxe, florim-sensiterre, kronos-crush, kronos-giant, kronos-kore, kronos-pierre-vive, mutina-din.
 
 Beyond the facts: `formats` (size rows with a code per finish: the sizes table); `technical` (a norm or measurement table: the technical table).
 
