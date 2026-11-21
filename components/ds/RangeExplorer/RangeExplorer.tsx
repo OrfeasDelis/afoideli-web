@@ -85,7 +85,7 @@ export function RangeExplorer(props: RangeExplorerProps): ReactElement {
           <EnquiryAction variant="primary" size="lg" block enquiryHref={enquiryHref}>
             {ds("requestSamples")}
           </EnquiryAction>
-          <SaveToggle variant="secondary" block item={selectionItem(props, choice, images?.swatch ?? null)} />
+          <SaveToggle variant="secondary" block item={selectionItem(props, choice, images?.swatch ?? null, formats[surface.id])} />
         </div>
       </div>
     </div>

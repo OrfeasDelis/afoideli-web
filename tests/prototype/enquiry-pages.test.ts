@@ -56,3 +56,50 @@ describe("sitePage", () => {
     }
   });
 });
+
+describe("a saved tile selection, named from the collection's own range data (round 17, wave 4)", () => {
+  it("names the collection, the colour and the surface, with the size, thickness and code where the choice names one", async () => {
+    expect(await sitePage("/collections/kronos-kore?col=kaolin&sur=natural")).toEqual({
+      href: "/collections/kronos-kore?col=kaolin&sur=natural",
+      key: "/collections/kronos-kore?col=kaolin&sur=natural",
+      label: "Kronos Kore · Kaolin · Natural finish · 5x30 cm - 2”x12” · 8 mm · KO001",
+    });
+    expect((await sitePage("/en/collections/kronos-kore?col=forest&sur=groove"))?.label).toBe("Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8 mm · KO012");
+    expect((await sitePage("/collections/florim-sensiterre?col=sabbia-cannettato&sur=cannete"))?.label).toMatch(/ · Sabbia Cannettato · Canneté · 60x120 cm · 9 mm · 781495$/u);
+    expect((await sitePage("/collections/kronos-pierre-vive?col=loire&sur=trace"))?.label).toMatch(/ · Loire · Trace · .* · PV016$/u);
+  });
+
+  it("names no size or code where the surface has several sizes, so no withheld code is ever named", async () => {
+    expect((await sitePage("/collections/florim-sensiterre?col=sabbia&sur=matte"))?.label).toMatch(/ · Sabbia · Matte$/u);
+    const orval = (await sitePage("/collections/kronos-pierre-vive?col=orval&sur=ancienne"))?.label ?? "";
+    expect(orval).toMatch(/ · Orval · Ancienne$/u);
+    expect(orval).not.toMatch(/PV0\d\d/u);
+    expect((await sitePage("/collections/mutina-din?col=dark-blue&sur=matt"))?.label).toMatch(/ · Dark Blue · Matt$/u);
+  });
+
+  it("is one page in either language and two for two colours", async () => {
+    const greek = await sitePage("/collections/florim-glam-luxe?col=mahal&sur=grip");
+    const english = await sitePage("/en/collections/florim-glam-luxe?col=mahal&sur=grip");
+    expect(english?.key).toBe(greek?.key);
+    expect(english?.href).toBe("/en/collections/florim-glam-luxe?col=mahal&sur=grip");
+    expect((await sitePage("/collections/florim-glam-luxe?col=apuano-oro&sur=grip"))?.key).not.toBe(greek?.key);
+  });
+
+  it.each([
+    ["a pair the code table rules out (struck through on the band)", "/collections/florim-sensiterre?col=cotone-grana&sur=matte-r10-ptv"],
+    ["a colour the grip surface's code table leaves out", "/collections/florim-glam-luxe?col=dusty-rose&sur=grip"],
+    ["a colour the record does not hold", "/collections/kronos-kore?col=PHISH&sur=natural"],
+    ["a surface the record does not hold", "/collections/kronos-kore?col=kaolin&sur=evil"],
+    ["a surface left out", "/collections/kronos-kore?col=kaolin"],
+    ["a key more", "/collections/kronos-kore?col=kaolin&sur=natural&x=1"],
+    ["a key twice", "/collections/kronos-kore?col=kaolin&col=shell&sur=natural"],
+    ["the keys in another case", "/collections/kronos-kore?COL=kaolin&sur=natural"],
+    ["a collection whose page has no range band", "/collections/kronos-giant?col=kaolin&sur=natural"],
+  ])("names nothing for %s", async (_label, path) => {
+    expect(await sitePage(path)).toBeNull();
+  });
+
+  it("still names a list saved before: the collection's address alone is the collection", async () => {
+    expect((await sitePage("/collections/kronos-kore"))?.label).toBe("Kronos Kore");
+  });
+});
