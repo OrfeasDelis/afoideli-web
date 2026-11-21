@@ -38,6 +38,7 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["tubes-terre", "radiators", "/collections/tubes-terre"],
   ["scavolini-poetica", "kitchens", pageHref("poetica", "el")],
   ["4design-arch", "wall-panels", "/collections/4design-arch"],
+  ["4design-geometric-cover", "wall-panels", "/collections/4design-geometric-cover"],
   ["4design-milled", "wall-panels", "/collections/4design-milled"],
   ["4design-wave", "wall-panels", "/collections/4design-wave"],
   ["mutina-emisferi", "shading", "/collections/mutina-emisferi"],

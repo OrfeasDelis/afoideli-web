@@ -1,0 +1,163 @@
+{
+  "id": "4design-geometric-cover",
+  "slug": "4design-geometric-cover",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, Download Techno Veneers Catalogue, catalogue (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4D_Cat_TV_2026_WEB_8set.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_Cat_TV_2026_WEB_8set.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, Technical sheet, technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4Design_GEOMETRIC_COVER.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GEOMETRIC_COVER.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (BLUES), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4Design_GC_BLUES_new2026_compressed.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_BLUES_new2026_compressed.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (FUNK), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4Design_GC_FUNK_new2026_compressed.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_FUNK_new2026_compressed.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (HIP HOP), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4Design_GC_HIPHOP_new2026_compressed.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_HIPHOP_new2026_compressed.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (JAZZ), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4Design_GC_JAZZ_new2026_compressed.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_JAZZ_new2026_compressed.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (POP), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4Design_GC_POP_new2026_compressed.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_POP_new2026_compressed.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (SOUL), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4Design_GC_SOUL_new2026_compressed.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_SOUL_new2026_compressed.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (SWING), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4Design_GC_SWING_new2026_compressed.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/06/4Design_GC_SWING_new2026_compressed.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/decoratives/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed: each pattern's name is its only identifier.",
+    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Geometric cover page (en): its description, shortened, without prestige wording) and awaits the owner's review."
+  ],
+  "name": "Geometric cover",
+  "brand": "4design",
+  "category": "wall-panels",
+  "sub": null,
+  "summary": {
+    "el": "Διακοσμητικό πάνελ με αυλακώσεις που σχηματίζουν γεωμετρικά σχέδια, σε 7 σχέδια.",
+    "en": "A decorative panel whose grooves form geometric designs, in 7 patterns."
+  },
+  "intro": {
+    "el": "Το Geometric Cover ερμηνεύει το διακοσμητικό πάνελ ως τρισδιάστατη γραφική επιφάνεια. Οι αυλακώσεις δημιουργούν γεωμετρικά σχέδια σε τοίχους, έπιπλα και επενδύσεις.",
+    "en": "Geometric Cover interprets the decorative panel as a three-dimensional graphic surface. The grooved patterns create geometric designs on walls, furniture, and cladding systems."
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υποστρώματα",
+        "en": "Substrates"
+      },
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "RIGID PANELS 3000 (GRAIN DIRECTION) × 600 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+    },
+    {
+      "label": {
+        "el": "Τύποι φινιρίσματος",
+        "en": "Finish types"
+      },
+      "value": "NATURAL WOOD VENEER · RECONSTITUTED WOOD VENEER · MELAMINE FINISH"
+    }
+  ],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/4design/geometric-cover/geometric-cover-copertina-geometric-new.webp",
+      "width": 1280,
+      "height": 1600,
+      "alt": {
+        "el": "Κοντινή όψη πάνελ Geometric cover: μαύρα αυλάκια που σχηματίζουν τρίγωνα σε ανοιχτόχρωμο ξύλο",
+        "en": "Close view of a Geometric cover panel: black grooves forming triangles in light wood"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "hero": {
+      "src": "/media/4design/geometric-cover/geometric-cover-geometric-cover-hero.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Σαλόνι με τοίχο από πάνελ SWING με κάθετα αυλάκια σε σκούρο ξύλο, γκρι καναπέ, στρογγυλό ξύλινο τραπέζι και παράθυρο με πράσινο",
+        "en": "A living room with a wall of SWING panels, vertical grooves in dark wood, a grey sofa, a round wooden table and a window onto greenery"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο Geometric cover",
+        "en": "Geometric cover technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  }
+}

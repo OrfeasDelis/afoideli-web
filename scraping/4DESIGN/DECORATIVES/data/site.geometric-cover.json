@@ -52,7 +52,8 @@
   "glossary": {
     "Techno Veneers": "Techno Veneers",
     "Decorative lines": "Διακοσμητικές σειρές",
-    "Technical sheet": "Τεχνικό φύλλο"
+    "Technical sheet": "Τεχνικό φύλλο",
+    "Varied": "Μεταβλητή"
   },
   "applications": [
     {
@@ -95,16 +96,16 @@
     "card": {
       "file": "images/geometric-cover__copertina_geometric_new.webp",
       "alt": {
-        "el": "Πάνελ Geometric cover της 4Design",
-        "en": "A 4Design Geometric cover panel"
+        "el": "Κοντινή όψη πάνελ Geometric cover: μαύρα αυλάκια που σχηματίζουν τρίγωνα σε ανοιχτόχρωμο ξύλο",
+        "en": "Close view of a Geometric cover panel: black grooves forming triangles in light wood"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/geometric-cover__geometric-cover_hero.webp",
       "alt": {
-        "el": "Χώρος με πάνελ Geometric cover της 4Design",
-        "en": "A space with 4Design Geometric cover panels"
+        "el": "Σαλόνι με τοίχο από πάνελ SWING με κάθετα αυλάκια σε σκούρο ξύλο, γκρι καναπέ, στρογγυλό ξύλινο τραπέζι και παράθυρο με πράσινο",
+        "en": "A living room with a wall of SWING panels, vertical grooves in dark wood, a grey sofa, a round wooden table and a window onto greenery"
       },
       "caption": "none"
     }
@@ -132,19 +133,17 @@
       "sizes": "Shown as the collection's key fact «Μεγέθη / Sizes», but for what the record withholds (unknown).",
       "finishTypes": "Shown as the collection's key fact «Τύποι φινιρίσματος / Finish types».",
       "finishes": "The line's finish types again, as the collector listed them.",
-      "heroLabel": "The page's label on its opening photograph, which names a pattern.",
+      "heroLabel": "The page's label on its opening photograph, which names a pattern: the hero's alt names it.",
       "modified": "The page's last-modified date, not printed."
     },
     "variantFields": {
       "sheet.standardSize": "The sheet's standard size; the line's sizes are shown on the collection.",
-      "sheet.layers": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.description": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.availableFinishes": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.finishedThickness": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen."
+      "sheet.layers": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.description": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.availableFinishes": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.finishedThickness": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5."
     },
-    "unknown": [
-      "Its sheet values (finish thickness, mill spacing) rest on the line's sheet read through a PDF parser (wave 5); they are provisional until checked on the rendered sheet."
-    ]
+    "unknown": []
   },
   "products": {
     "imageMode": "isolated",
@@ -157,7 +156,79 @@
         "key": "millSpacing"
       }
     },
-    "items": {}
+    "items": {
+      "BLUES": {
+        "alts": {
+          "images/geometric-cover__BLUES.webp": {
+            "el": "BLUES: σχέδιο με διαστάσεις, τομή και όψη, φαρδιά οριζόντια κανάλια κομμένα στο επάνω από δύο πάνελ",
+            "en": "BLUES: dimensioned drawing, section and front view, wide horizontal channels cut through the upper of two panels"
+          }
+        },
+        "unknown": [
+          "Its sheet (4Design_GEOMETRIC_COVER.pdf, page 1, seen rendered) prints one standard size, «3000 x 600 mm», two 12 mm MDF panels and wood veneers only; the line's page prints rigid panels of 3000 × 600 and 3000 × 1200 mm."
+        ]
+      },
+      "FUNK": {
+        "alts": {
+          "images/geometric-cover__FUNK.webp": {
+            "el": "FUNK: σχέδιο με διαστάσεις, τομή και όψη, ρηχά οριζόντια αυλάκια σε εναλλασσόμενες αποστάσεις",
+            "en": "FUNK: dimensioned drawing, section and front view, shallow horizontal grooves at alternating spacings"
+          }
+        }
+      },
+      "HIP HOP": {
+        "alts": {
+          "images/geometric-cover__HIP-HOP.webp": {
+            "el": "HIP HOP: σχέδιο με διαστάσεις, τομή και όψη, αυλάκια που συναντώνται σε σχήμα Y",
+            "en": "HIP HOP: dimensioned drawing, section and front view, grooves meeting in a Y"
+          }
+        },
+        "unknown": [
+          "Its sheet (4Design_GEOMETRIC_COVER.pdf, seen rendered) prints the mill spacing «Vario» in Italian and «Varied» in English; the English is shown, its Greek translated."
+        ]
+      },
+      "JAZZ": {
+        "alts": {
+          "images/geometric-cover__JAZZ.webp": {
+            "el": "JAZZ: σχέδιο με διαστάσεις, τομή και όψη, αυλάκια που ακτινοβολούν από ένα σημείο",
+            "en": "JAZZ: dimensioned drawing, section and front view, grooves radiating from one point"
+          }
+        },
+        "unknown": [
+          "Its sheet (4Design_GEOMETRIC_COVER.pdf, seen rendered) prints the mill spacing «Vario» in Italian and «Varied» in English; the English is shown, its Greek translated."
+        ]
+      },
+      "POP": {
+        "alts": {
+          "images/geometric-cover__POP.webp": {
+            "el": "POP: σχέδιο με διαστάσεις, τομή και όψη, αυλάκια που σχηματίζουν εξάγωνα",
+            "en": "POP: dimensioned drawing, section and front view, grooves forming hexagons"
+          }
+        },
+        "unknown": [
+          "Its sheet (4Design_GEOMETRIC_COVER.pdf, seen rendered) prints the mill spacing «Vario» in Italian and «Varied» in English; the English is shown, its Greek translated."
+        ]
+      },
+      "SOUL": {
+        "alts": {
+          "images/geometric-cover__SOUL.webp": {
+            "el": "SOUL: σχέδιο με διαστάσεις, τομή και όψη, βαθιές οριζόντιες σχισμές, μακριές και κοντές",
+            "en": "SOUL: dimensioned drawing, section and front view, deep horizontal slots, long and short"
+          }
+        }
+      },
+      "SWING": {
+        "alts": {
+          "images/geometric-cover__SWING.webp": {
+            "el": "SWING: σχέδιο με διαστάσεις, τομή και όψη, φαρδιά οριζόντια αυλάκια σε σχήμα V",
+            "en": "SWING: dimensioned drawing, section and front view, wide horizontal V-shaped grooves"
+          }
+        },
+        "unknown": [
+          "Its drawing on the page prints V-grooves «23» and «27» wide between lands of «4»; its sheet (4Design_GEOMETRIC_COVER.pdf, page 13, seen rendered) prints the mill spacing «25 mm», which is shown as printed. It prints wood veneers only."
+        ]
+      }
+    }
   },
   "enquiry": [
     "samples",
@@ -165,8 +236,7 @@
     "project"
   ],
   "unknown": [
-    "No article code is printed: each pattern's name is its only identifier.",
-    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line."
+    "No article code is printed: each pattern's name is its only identifier."
   ],
   "leftOut": {
     "collection.nameIt": "The Italian name of the page.",
@@ -179,6 +249,7 @@
     "collection.documents[].languages": "The languages each document prints."
   },
   "notes": [
-    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures."
+    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
+    "Seen in wave 5 (downloaded files, Records E): the 7 pattern pictures are the maker's dimensioned drawings, a section and a front view of the grooves; each is tied by its place directly above the pattern's heading and by the section its sheet draws. The seven pattern pages of 4Design_GEOMETRIC_COVER.pdf were read rendered; each pattern's own sheet holds the same text. The hero, labelled «Swing» on the page, is the photograph of SWING's sheet page (page 13). The card shows a lattice of grooves named by no source. Unused: the close-up under «Product information» (a bicycle saddle before the HIP HOP pattern, the photograph of HIP HOP's sheet page 5), which has no slot; and the Decoratives page's project photograph captioned «swing», a reception desk whose diagonal and vertical grooves do not show SWING's horizontal V-grooves beyond doubt."
   ]
 }
