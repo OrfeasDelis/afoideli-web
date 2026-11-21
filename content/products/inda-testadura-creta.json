@@ -1,0 +1,135 @@
+{
+  "id": "inda-testadura-creta",
+  "slug": "inda-testadura-creta",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/creta",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 4 codes by width as printed above each drawing (61 · 71 · 101 · 121; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "Its sheet prints T249060 under both «61» and «101» and T249080 under both «71» and «121» (page 2), while its lower drawings are labelled 61, 81, 101 and 121: the codes by width contradict each other.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "flags": [
+    "The Testadura page lists CRETA among the series' washbasins, but its technical sheet's note (page 2) reads «For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only»: whether it is offered with Testadura is not settled; ask Inda."
+  ],
+  "name": "CRETA",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΓΥΑΛΙΣΤΕΡΟΣ ΝΙΠΤΗΡΑΣ",
+    "en": "INTEGRATED WASHBASIN GLOSSY"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-ceramic",
+      "name": "White ceramic",
+      "swatch": null,
+      "status": "documented",
+      "image": 4
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-creta/creta-01-1779884278.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "CRETA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "CRETA: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-creta/creta-02-1773675854.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "CRETA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "CRETA: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-creta/creta-03-1779883738.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "CRETA σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε σκούρα πράσινη βάση, υπό γωνία",
+        "en": "CRETA in a bathroom: the white top and its basin over a dark green base, seen at an angle"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-creta/creta-04-1779883826.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "CRETA σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε σκούρα πράσινη βάση",
+        "en": "CRETA in a bathroom: the white top and its basin over a dark green base"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-creta/swatch-1597161303-white-ceramic.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CRETA: το δείγμα του φινιρίσματος «White ceramic»",
+        "en": "CRETA: the finish sample «White ceramic»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-creta/creta-01-1779884278.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "CRETA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "CRETA: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

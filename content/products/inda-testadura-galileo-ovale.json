@@ -1,0 +1,149 @@
+{
+  "id": "inda-testadura-galileo-ovale",
+  "slug": "inda-testadura-galileo-ovale",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 60 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "GALILEO OVALE",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΛΕΥΚΟΣ ΝΙΠΤΗΡΑΣ",
+    "en": "INTEGRATED WHITE BASIN"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "glossy-mineral-marble",
+      "name": "Glossy mineral marble",
+      "swatch": null,
+      "status": "documented",
+      "image": 4
+    },
+    {
+      "id": "matt-mineral-marble",
+      "name": "Matt mineral marble",
+      "swatch": null,
+      "status": "documented",
+      "image": 5
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-galileo-ovale/galileo-ovale-single-washbasin-01-1618487808.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "GALILEO OVALE: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "GALILEO OVALE: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-galileo-ovale/galileo-ovale-single-washbasin-02-1618487934.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "GALILEO OVALE: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "GALILEO OVALE: the integrated washbasin top seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-galileo-ovale/galileo-ovale-single-washbasin-03-1618488484.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "GALILEO OVALE σε μπάνιο: ο λευκός πάγκος με την οβάλ λεκάνη του πάνω σε γκρι βάση με συρτάρια",
+        "en": "GALILEO OVALE in a bathroom: the white top with its oval basin over a grey drawer base"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-galileo-ovale/galileo-ovale-single-washbasin-04-1618488510.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "GALILEO OVALE σε μπάνιο: ο λευκός πάγκος με δύο οβάλ λεκάνες πάνω σε γκρι βάση με συρτάρια",
+        "en": "GALILEO OVALE in a bathroom: the white top with two oval basins over a grey drawer base"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-galileo-ovale/swatch-1597224004-glossy-mineral-marble.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "GALILEO OVALE: το δείγμα του φινιρίσματος «Glossy mineral marble»",
+        "en": "GALILEO OVALE: the finish sample «Glossy mineral marble»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-galileo-ovale/swatch-1597222706-matt-mineral-marble.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "GALILEO OVALE: το δείγμα του φινιρίσματος «Matt mineral marble»",
+        "en": "GALILEO OVALE: the finish sample «Matt mineral marble»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-galileo-ovale/galileo-ovale-single-washbasin-01-1618487808.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "GALILEO OVALE: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "GALILEO OVALE: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

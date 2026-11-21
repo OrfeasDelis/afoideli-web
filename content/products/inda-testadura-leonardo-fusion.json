@@ -1,0 +1,210 @@
+{
+  "id": "inda-testadura-leonardo-fusion",
+  "slug": "inda-testadura-leonardo-fusion",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/leonardo-fusion",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
+    "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 51 made-to-measure codes by width range («Dim. cm») and depth (P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "The HPL finishes' codes (HP 195, HP 192, HP 182, HP 196) come from the sheet's combination table (page 3), which pairs Geo with a Travertino basin, Yule with Carparo, Calacatta and Fenix® bianco with Bianco. The page's two unnamed tiles are likely the Travertino and Carparo basins, which its cover names; no label ties them, so they stay out.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "LEONARDO FUSION",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΠΑΓΚΟΣ ΑΠΟ HPL ΜΕ ΕΝΣΩΜΑΤΩΜΕΝΟ ΝΙΠΤΗΡΑ ΑΠΟ ΜΑΤ ΚΕΡΑΜΙΚΟ",
+    "en": "HIGH-PRESSURE LAMINATE (HPL) TOP WITH INTEGRATED MATT CERAMIC BASIN"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "hpl-geo",
+      "name": "HPL Geo",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HP 195",
+        "en": "HP 195"
+      },
+      "image": 3
+    },
+    {
+      "id": "hpl-yule",
+      "name": "HPL Yule",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HP 192",
+        "en": "HP 192"
+      },
+      "image": 4
+    },
+    {
+      "id": "hpl-calacatta",
+      "name": "HPL Calacatta",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HP 182",
+        "en": "HP 182"
+      },
+      "image": 5
+    },
+    {
+      "id": "hp-fenix-bianco",
+      "name": "HP Fenix bianco",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HP 196",
+        "en": "HP 196"
+      },
+      "image": 6
+    },
+    {
+      "id": "bianco",
+      "name": "Bianco",
+      "swatch": null,
+      "status": "documented",
+      "image": 7
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-leonardo-fusion/leonardo-fusion-01-1769588884.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "LEONARDO FUSION: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη ανοιχτόχρωμου μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "LEONARDO FUSION: the integrated washbasin top in a pale marble look seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-leonardo-fusion/leonardo-fusion-02-1769530247.webp",
+      "width": 1600,
+      "height": 645,
+      "alt": {
+        "el": "LEONARDO FUSION: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη ανοιχτόχρωμου μαρμάρου από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "LEONARDO FUSION: the integrated washbasin top in a pale marble look seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-leonardo-fusion/leonardo-fusion-03-1769586077.webp",
+      "width": 1600,
+      "height": 645,
+      "alt": {
+        "el": "LEONARDO FUSION: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη ανοιχτόχρωμου μαρμάρου υπό γωνία, σε ανοιχτόχρωμο φόντο",
+        "en": "LEONARDO FUSION: the integrated washbasin top in a pale marble look seen at an angle, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-leonardo-fusion/swatch-1732546359-hpl-geo.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "LEONARDO FUSION: το δείγμα του φινιρίσματος «HPL Geo»",
+        "en": "LEONARDO FUSION: the finish sample «HPL Geo»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-leonardo-fusion/swatch-1617956049-hpl-yule.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "LEONARDO FUSION: το δείγμα του φινιρίσματος «HPL Yule»",
+        "en": "LEONARDO FUSION: the finish sample «HPL Yule»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-leonardo-fusion/swatch-1593625040-hpl-calacatta.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "LEONARDO FUSION: το δείγμα του φινιρίσματος «HPL Calacatta»",
+        "en": "LEONARDO FUSION: the finish sample «HPL Calacatta»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-leonardo-fusion/swatch-1769589152-hp-fenix-bianco.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "el": "LEONARDO FUSION: το δείγμα του φινιρίσματος «HP Fenix bianco»",
+        "en": "LEONARDO FUSION: the finish sample «HP Fenix bianco»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-leonardo-fusion/swatch-1625058664-bianco.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "LEONARDO FUSION: το δείγμα του φινιρίσματος «Bianco»",
+        "en": "LEONARDO FUSION: the finish sample «Bianco»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-leonardo-fusion/leonardo-fusion-01-1769588884.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "LEONARDO FUSION: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη ανοιχτόχρωμου μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "LEONARDO FUSION: the integrated washbasin top in a pale marble look seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

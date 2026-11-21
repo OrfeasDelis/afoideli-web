@@ -1221,7 +1221,256 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/alicudi"
         }
       ],
-      "readVia": "stealth proxy (chosen by Firecrawl itself)"
+      "readVia": "stealth proxy (chosen by Firecrawl itself)",
+      "sheet": {
+        "document": "documents/alicudi__technical-sheet__1773733476.pdf",
+        "pages": 2,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "ALICUDI",
+          "line": "Resistance and versatility",
+          "finishes": {
+            "heading": "Ceramica / Ceramic / Cerámica / Céramique / Keramiek / Keramik",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN GLOSSY OR MATT CERAMIC",
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "61",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T247060"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T248060"
+              },
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T273060"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T274060"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "71",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T247070"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T248070"
+              },
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T273070"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T274070"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "81",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T247080"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T248080"
+              },
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T273080"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T274080"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "91",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T247090"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T248090"
+              },
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T273090"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T274090"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "101",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T247100"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T248100"
+              },
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T273100"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T274100"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T247120"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T248120"
+              },
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T273120"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T274120"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T24712S"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T24812S"
+              },
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T27312S"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T27412S"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T24712D"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T24812D"
+              },
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T27312D"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T27412D"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "121",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T247122"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T248122"
+              },
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T273122"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T274122"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": [
+          {
+            "page": 2,
+            "en": "For installation on 120 cm base units",
+            "sourceUrl": "https://admin.inda.net/media/1773733476.pdf#page=2"
+          }
+        ]
+      }
     },
     {
       "name": "TIZIANO BIANCO",
@@ -1275,7 +1524,731 @@
         }
       ],
       "readVia": "stealth proxy (chosen by Firecrawl itself)",
-      "servedIn": "Italian fallback: the server rendered the page with untranslated keys («breadcrumbs.home», «see_all») and Italian content («Scheda Tecnica», «Finiture», «Prodotti Simili»); the name is the breadcrumb's last item, the type line and finish names are Italian, and every finish picture is the placeholder image."
+      "servedIn": "Italian fallback: the server rendered the page with untranslated keys («breadcrumbs.home», «see_all») and Italian content («Scheda Tecnica», «Finiture», «Prodotti Simili»); the name is the breadcrumb's last item, the type line and finish names are Italian, and every finish picture is the placeholder image.",
+      "sheet": {
+        "document": "documents/tiziano-bianco__technical-sheet__1772805068.pdf",
+        "pages": 3,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "TIZIANO BIANCO",
+          "line": "Colorful style",
+          "finishes": {
+            "heading": "Mineralguss lucido o opaco / Glossy or matt mineral marble / Mineral mármol brillante o mate / Brillant ou minéral marbre mat / Glanzend of mat mineraalmarmer / Glänzend oder matt Mineralguss",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN",
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "en": "INTEGRATED WASHBASIN WHITE SOLID SURFACE",
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=3"
+          }
+        ],
+        "codes": [],
+        "madeToMeasure": [
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "50,5 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 40"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 62",
+                "P 40": "T851 300 M0"
+              },
+              {
+                "dim": "63 – 82",
+                "P 40": "T851 300 MA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 40": "T851 300 MB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 40": "T851 300 MC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 40": "T851 300 MD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 40": "T851 300 ME"
+              },
+              {
+                "dim": "163 – 182",
+                "P 40": "T851 300 MF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 40": "T851 300 MG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 40": "T851 300 MH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 40": "T851 300 MI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "48 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45",
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 62",
+                "P 45": "T854 300 M0",
+                "P 50": "T852 300 M0",
+                "P 54": "T853 300 M0"
+              },
+              {
+                "dim": "63 – 82",
+                "P 45": "T854 300 MA",
+                "P 50": "T852 300 MA",
+                "P 54": "T853 300 MA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 45": "T854 300 MB",
+                "P 50": "T852 300 MB",
+                "P 54": "T853 300 MB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 45": "T854 300 MC",
+                "P 50": "T852 300 MC",
+                "P 54": "T853 300 MC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 45": "T854 300 MD",
+                "P 50": "T852 300 MD",
+                "P 54": "T853 300 MD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T854 300 ME",
+                "P 50": "T852 300 ME",
+                "P 54": "T853 300 ME"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T854 300 MF",
+                "P 50": "T852 300 MF",
+                "P 54": "T853 300 MF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T854 300 MG",
+                "P 50": "T852 300 MG",
+                "P 54": "T853 300 MG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T854 300 MH",
+                "P 50": "T852 300 MH",
+                "P 54": "T853 300 MH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T854 300 MI",
+                "P 50": "T852 300 MI",
+                "P 54": "T853 300 MI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "58 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45",
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "70 – 82",
+                "P 45": "T854 301 MA",
+                "P 50": "T852 301 MA",
+                "P 54": "T853 301 MA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 45": "T854 301 MB",
+                "P 50": "T852 301 MB",
+                "P 54": "T853 301 MB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 45": "T854 301 MC",
+                "P 50": "T852 301 MC",
+                "P 54": "T853 301 MC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 45": "T854 301 MD",
+                "P 50": "T852 301 MD",
+                "P 54": "T853 301 MD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T854 301 ME",
+                "P 50": "T852 301 ME",
+                "P 54": "T853 301 ME"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T854 301 MF",
+                "P 50": "T852 301 MF",
+                "P 54": "T853 301 MF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T854 301 MG",
+                "P 50": "T852 301 MG",
+                "P 54": "T853 301 MG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T854 301 MH",
+                "P 50": "T852 301 MH",
+                "P 54": "T853 301 MH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T854 301 MI",
+                "P 50": "T852 301 MI",
+                "P 54": "T853 301 MI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": "50,5 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 40"
+            ],
+            "rows": [
+              {
+                "dim": "120 – 122",
+                "P 40": "T851 310 MC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 40": "T851 310 MD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 40": "T851 310 ME"
+              },
+              {
+                "dim": "163 – 182",
+                "P 40": "T851 310 MF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 40": "T851 310 MG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 40": "T851 310 MH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 40": "T851 310 MI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": "48 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45",
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "120 – 122",
+                "P 45": "T854 310 MC",
+                "P 50": "T852 310 MC",
+                "P 54": "T853 310 MC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 45": "T854 310 MD",
+                "P 50": "T852 310 MD",
+                "P 54": "T853 310 MD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T854 310 ME",
+                "P 50": "T852 310 ME",
+                "P 54": "T853 310 ME"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T854 310 MF",
+                "P 50": "T852 310 MF",
+                "P 54": "T853 310 MF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T854 310 MG",
+                "P 50": "T852 310 MG",
+                "P 54": "T853 310 MG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T854 310 MH",
+                "P 50": "T852 310 MH",
+                "P 54": "T853 310 MH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T854 310 MI",
+                "P 50": "T852 310 MI",
+                "P 54": "T853 310 MI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": "58 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45",
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 45": "T854 311 MD",
+                "P 50": "T852 311 MD",
+                "P 54": "T853 311 MD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T854 311 ME",
+                "P 50": "T852 311 ME",
+                "P 54": "T853 311 ME"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T854 311 MF",
+                "P 50": "T852 311 MF",
+                "P 54": "T853 311 MF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T854 311 MG",
+                "P 50": "T852 311 MG",
+                "P 54": "T853 311 MG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T854 311 MH",
+                "P 50": "T852 311 MH",
+                "P 54": "T853 311 MH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T854 311 MI",
+                "P 50": "T852 311 MI",
+                "P 54": "T853 311 MI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": null,
+            "basin": "50,5 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 40"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 62",
+                "P 40": "T851 300 S0"
+              },
+              {
+                "dim": "63 – 82",
+                "P 40": "T851 300 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 40": "T851 300 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 40": "T851 300 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 40": "T851 300 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 40": "T851 300 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 40": "T851 300 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 40": "T851 300 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 40": "T851 300 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 40": "T851 300 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": null,
+            "basin": "48 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45",
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 62",
+                "P 45": "T854 300 S0",
+                "P 50": "T852 300 S0",
+                "P 54": "T853 300 S0"
+              },
+              {
+                "dim": "63 – 82",
+                "P 45": "T854 300 SA",
+                "P 50": "T852 300 SA",
+                "P 54": "T853 300 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 45": "T854 300 SB",
+                "P 50": "T852 300 SB",
+                "P 54": "T853 300 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 45": "T854 300 SC",
+                "P 50": "T852 300 SC",
+                "P 54": "T853 300 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 45": "T854 300 SD",
+                "P 50": "T852 300 SD",
+                "P 54": "T853 300 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T854 300 SE",
+                "P 50": "T852 300 SE",
+                "P 54": "T853 300 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T854 300 SF",
+                "P 50": "T852 300 SF",
+                "P 54": "T853 300 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T854 300 SG",
+                "P 50": "T852 300 SG",
+                "P 54": "T853 300 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T854 300 SH",
+                "P 50": "T852 300 SH",
+                "P 54": "T853 300 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T854 300 SI",
+                "P 50": "T852 300 SI",
+                "P 54": "T853 300 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": null,
+            "basin": "58 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45",
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "70 – 82",
+                "P 45": "T854 301 SA",
+                "P 50": "T852 301 SA",
+                "P 54": "T853 301 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 45": "T854 301 SB",
+                "P 50": "T852 301 SB",
+                "P 54": "T853 301 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 45": "T854 301 SC",
+                "P 50": "T852 301 SC",
+                "P 54": "T853 301 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 45": "T854 301 SD",
+                "P 50": "T852 301 SD",
+                "P 54": "T853 301 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T854 301 SE",
+                "P 50": "T852 301 SE",
+                "P 54": "T853 301 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T854 301 SF",
+                "P 50": "T852 301 SF",
+                "P 54": "T853 301 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T854 301 SG",
+                "P 50": "T852 301 SG",
+                "P 54": "T853 301 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T854 301 SH",
+                "P 50": "T852 301 SH",
+                "P 54": "T853 301 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T854 301 SI",
+                "P 50": "T852 301 SI",
+                "P 54": "T853 301 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": null,
+            "basin": "50,5 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 40"
+            ],
+            "rows": [
+              {
+                "dim": "120 – 122",
+                "P 40": "T851 310 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 40": "T851 310 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 40": "T851 310 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 40": "T851 310 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 40": "T851 310 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 40": "T851 310 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 40": "T851 310 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": null,
+            "basin": "48 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45",
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "120 – 122",
+                "P 45": "T854 310 SC",
+                "P 50": "T852 310 SC",
+                "P 54": "T853 310 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 45": "T854 310 SD",
+                "P 50": "T852 310 SD",
+                "P 54": "T853 310 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T854 310 SE",
+                "P 50": "T852 310 SE",
+                "P 54": "T853 310 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T854 310 SF",
+                "P 50": "T852 310 SF",
+                "P 54": "T853 310 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T854 310 SG",
+                "P 50": "T852 310 SG",
+                "P 54": "T853 310 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T854 310 SH",
+                "P 50": "T852 310 SH",
+                "P 54": "T853 310 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T854 310 SI",
+                "P 50": "T852 310 SI",
+                "P 54": "T853 310 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": null,
+            "basin": "58 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45",
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 45": "T854 311 SD",
+                "P 50": "T852 311 SD",
+                "P 54": "T853 311 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T854 311 SE",
+                "P 50": "T852 311 SE",
+                "P 54": "T853 311 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T854 311 SF",
+                "P 50": "T852 311 SF",
+                "P 54": "T853 311 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T854 311 SG",
+                "P 50": "T852 311 SG",
+                "P 54": "T853 311 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T854 311 SH",
+                "P 50": "T852 311 SH",
+                "P 54": "T853 311 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T854 311 SI",
+                "P 50": "T852 311 SI",
+                "P 54": "T853 311 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1772805068.pdf#page=3"
+          }
+        ],
+        "notes": []
+      }
     },
     {
       "name": "LEONARDO FUSION",
@@ -1289,23 +2262,27 @@
       "finishes": [
         {
           "name": "HPL Geo",
-          "code": null,
-          "swatch": "images/swatch__1732546359__hpl-geo.jpg"
+          "code": "HP 195",
+          "swatch": "images/swatch__1732546359__hpl-geo.jpg",
+          "codeSource": "technical sheet page 3, the combination table: «HP 195 Geo» (https://admin.inda.net/media/1773415182.pdf#page=3)"
         },
         {
           "name": "HPL Yule",
-          "code": null,
-          "swatch": "images/swatch__1617956049__hpl-yule.jpg"
+          "code": "HP 192",
+          "swatch": "images/swatch__1617956049__hpl-yule.jpg",
+          "codeSource": "technical sheet page 3, the combination table: «HP 192 Yule» (https://admin.inda.net/media/1773415182.pdf#page=3)"
         },
         {
           "name": "HPL Calacatta",
-          "code": null,
-          "swatch": "images/swatch__1593625040__hpl-calacatta.jpg"
+          "code": "HP 182",
+          "swatch": "images/swatch__1593625040__hpl-calacatta.jpg",
+          "codeSource": "technical sheet page 3, the combination table: «HP 182 Calacatta» (https://admin.inda.net/media/1773415182.pdf#page=3)"
         },
         {
           "name": "HP Fenix bianco",
-          "code": null,
-          "swatch": "images/swatch__1769589152__hp-fenix-bianco.jpg"
+          "code": "HP 196",
+          "swatch": "images/swatch__1769589152__hp-fenix-bianco.jpg",
+          "codeSource": "technical sheet page 3, the combination table: «HP 196 Fenix® bianco» (https://admin.inda.net/media/1773415182.pdf#page=3)"
         },
         {
           "name": "Bianco",
@@ -1423,7 +2400,287 @@
           "note": "a finish tile with a picture and no label (alt «null»); left out of finishes",
           "file": "images/swatch__1776764264__unnamed.jpg"
         }
-      ]
+      ],
+      "sheet": {
+        "document": "documents/leonardo-fusion__technical-sheet__1773415182.pdf",
+        "pages": 3,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "LEONARDO FUSION",
+          "line": "Evergreen beauty",
+          "finishes": {
+            "heading": "HPL Laminato / HPL Laminate / HPL Laminado / HPL Stratifié / HPL Laminaat / HPL Laminiert · Vasca / Basin / HPL Laminado / HPL Stratifié / HPL Laminaat / HPL Laminiert",
+            "names": [
+              "GEO",
+              "YULE",
+              "CALACATTA",
+              "FENIX® BIANCO",
+              "TRAVERTINO",
+              "CARPARO",
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773415182.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "HIGH-PRESSURE LAMINATE (HPL) TOP WITH INTEGRATED MATT CERAMIC BASIN",
+            "sourceUrl": "https://admin.inda.net/media/1773415182.pdf#page=2"
+          }
+        ],
+        "codes": [],
+        "madeToMeasure": [
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "50x27 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 62",
+                "P 45": "T654 500 R0"
+              },
+              {
+                "dim": "63 – 82",
+                "P 45": "T654 500 RA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 45": "T654 500 RB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 45": "T654 500 RC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 45": "T654 500 RD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T654 500 RE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T654 500 RF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T654 500 RG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T654 500 RH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T654 500 RI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773415182.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "50x32 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 62",
+                "P 50": "T652 501 R0",
+                "P 54": "T653 501 R0"
+              },
+              {
+                "dim": "63 – 82",
+                "P 50": "T652 501 RA",
+                "P 54": "T653 501 RA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T652 501 RB",
+                "P 54": "T653 501 RB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T652 501 RC",
+                "P 54": "T653 501 RC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T652 501 RD",
+                "P 54": "T653 501 RD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T652 501 RE",
+                "P 54": "T653 501 RE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T652 501 RF",
+                "P 54": "T653 501 RF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T652 501 RG",
+                "P 54": "T653 501 RG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T652 501 RH",
+                "P 54": "T653 501 RH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T652 501 RI",
+                "P 54": "T653 501 RI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773415182.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": null,
+            "header": "Dim. cm",
+            "columns": [
+              "P 45"
+            ],
+            "rows": [
+              {
+                "dim": "120 – 122",
+                "P 45": "T654 510 RC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 45": "T654 510 RD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T654 510 RE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T654 510 RF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T654 510 RG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T654 510 RH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T654 510 RI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773415182.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": null,
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "120 – 122",
+                "P 50": "T652 511 RC",
+                "P 54": "T653 511 RC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T652 511 RD",
+                "P 54": "T653 511 RD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T652 511 RE",
+                "P 54": "T653 511 RE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T652 511 RF",
+                "P 54": "T653 511 RF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T652 511 RG",
+                "P 54": "T653 511 RG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T652 511 RH",
+                "P 54": "T653 511 RH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T652 511 RI",
+                "P 54": "T653 511 RI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773415182.pdf#page=2"
+          }
+        ],
+        "notes": [
+          {
+            "page": 2,
+            "en": "Draining valve with cap coordinated with the washbasin",
+            "sourceUrl": "https://admin.inda.net/media/1773415182.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "en": "FOLLOW THE COLOUR COMBINATIONS",
+            "sourceUrl": "https://admin.inda.net/media/1773415182.pdf#page=2"
+          }
+        ],
+        "combinations": {
+          "page": 3,
+          "heading": "COMBINATIONS BETWEEN HPL FINISHES AND INTEGRATED CERAMIC BASIN COLOR",
+          "pageName": "LEONARDO FUSION",
+          "columns": [
+            "HPL",
+            "VASCA BASIN LAVABO LAVABO WASTAFEL WASCHBECKEN"
+          ],
+          "rows": [
+            [
+              "HP 195 Geo",
+              "Travertino"
+            ],
+            [
+              "HP 192 Yule",
+              "Carparo"
+            ],
+            [
+              "HP 182 Calacatta",
+              "Bianco"
+            ],
+            [
+              "HP 196 Fenix® bianco",
+              "Bianco"
+            ]
+          ],
+          "sourceUrl": "https://admin.inda.net/media/1773415182.pdf#page=3"
+        },
+        "pageNames": "Page 2's right half (double basin) prints «LEONARDO per piletta di scarico / for drain valve …», without «FUSION»."
+      }
     },
     {
       "name": "SALINA",
@@ -1482,7 +2739,185 @@
         }
       ],
       "readVia": "stealth proxy (chosen by Firecrawl itself)",
-      "servedIn": "Italian fallback: the server rendered the page with untranslated keys («breadcrumbs.home», «see_all») and Italian content («Scheda Tecnica», «Finiture», «Prodotti Simili»); the name is the breadcrumb's last item, the type line and finish names are Italian, and every finish picture is the placeholder image."
+      "servedIn": "Italian fallback: the server rendered the page with untranslated keys («breadcrumbs.home», «see_all») and Italian content («Scheda Tecnica», «Finiture», «Prodotti Simili»); the name is the breadcrumb's last item, the type line and finish names are Italian, and every finish picture is the placeholder image.",
+      "sheet": {
+        "document": "documents/salina__technical-sheet__1773048452.pdf",
+        "pages": 2,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "SALINA",
+          "line": "Pleasantness and functionality",
+          "finishes": {
+            "heading": "Mineralguss lucido o opaco / Glossy or matt mineral marble / Mineral mármol brillante o mate / Brillant ou minéral marbre mat / Glanzend of mat mineraalmarmer / Glänzend oder matt Mineralguss",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN WHITE MINERAL MARBLE",
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "120,4",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T268120"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T269120"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "140,4",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T268140"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T269140"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "160,4",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T268160"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T269160"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "120,4",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T278120"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T279120"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "140,4",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T278140"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T279140"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "160,4",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T278160"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T279160"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "120,4",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T280120"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T300120"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "140,4",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T280140"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T300140"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "160,4",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T280160"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T300160"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": [
+          {
+            "page": 2,
+            "en": "UPPER DRAWERS (under the basin): reduced side height and smaller internal drawer compared to the front panel. VANITY BASE UNITS COMPATIBLE WITH THE SALINA BASIN",
+            "sourceUrl": "https://admin.inda.net/media/1773048452.pdf#page=2"
+          }
+        ],
+        "bandNote": "Page 2's left half prints two bands of codes (T268/T269 and T278/T279) with the same widths, drawings and row labels; nothing printed tells them apart."
+      }
     },
     {
       "name": "CARAVAGGIO FREE",
@@ -1496,33 +2931,39 @@
       "finishes": [
         {
           "name": "Quartz Sabbia",
-          "code": null,
-          "swatch": "images/swatch__1745402478__quartz-sabbia.jpg"
+          "code": "QZ 001",
+          "swatch": "images/swatch__1745402478__quartz-sabbia.jpg",
+          "codeSource": "technical sheet page 3, the combination table: «QZ 001 Sabbia» (https://admin.inda.net/media/1773320378.pdf#page=3)"
         },
         {
           "name": "Quartz Bianco nuvola",
-          "code": null,
-          "swatch": "images/swatch__1745402525__quartz-bianco-nuvola.jpg"
+          "code": "QZ 002",
+          "swatch": "images/swatch__1745402525__quartz-bianco-nuvola.jpg",
+          "codeSource": "technical sheet page 3, the combination table: «QZ 002 Bianco nuvola» (https://admin.inda.net/media/1773320378.pdf#page=3)"
         },
         {
           "name": "Quartz Grigio nuvola",
-          "code": null,
-          "swatch": "images/swatch__1745402591__quartz-grigio-nuvola.jpg"
+          "code": "QZ 003",
+          "swatch": "images/swatch__1745402591__quartz-grigio-nuvola.jpg",
+          "codeSource": "technical sheet page 3, the combination table: «QZ 003 Grigio nuvola» (https://admin.inda.net/media/1773320378.pdf#page=3)"
         },
         {
           "name": "Quartz Nuvola scuro",
-          "code": null,
-          "swatch": "images/swatch__1745402651__quartz-nuvola-scuro.jpg"
+          "code": "QZ 004",
+          "swatch": "images/swatch__1745402651__quartz-nuvola-scuro.jpg",
+          "codeSource": "technical sheet page 3, the combination table: «QZ 004 Nuvola scuro» (https://admin.inda.net/media/1773320378.pdf#page=3)"
         },
         {
           "name": "Quartz Beige chiaro",
-          "code": null,
-          "swatch": "images/swatch__1745402699__quartz-beige-chiaro.jpg"
+          "code": "QZ 005",
+          "swatch": "images/swatch__1745402699__quartz-beige-chiaro.jpg",
+          "codeSource": "technical sheet page 3, the combination table: «QZ 005 Beige chiaro» (https://admin.inda.net/media/1773320378.pdf#page=3)"
         },
         {
           "name": "Quartz Marmo nero",
-          "code": null,
-          "swatch": "images/swatch__1745402749__quartz-marmo-nero.jpg"
+          "code": "QZ 006",
+          "swatch": "images/swatch__1745402749__quartz-marmo-nero.jpg",
+          "codeSource": "technical sheet page 3, the combination table: «QZ 006 Marmo nero» (https://admin.inda.net/media/1773320378.pdf#page=3)"
         },
         {
           "name": "Matt lacquered Bianco",
@@ -1691,7 +3132,296 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/caravaggio"
         }
       ],
-      "readVia": "stealth proxy (chosen by Firecrawl itself)"
+      "readVia": "stealth proxy (chosen by Firecrawl itself)",
+      "sheet": {
+        "document": "documents/caravaggio__technical-sheet__1773320378.pdf",
+        "pages": 3,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "CARAVAGGIO",
+          "line": "Elegant, practical design",
+          "finishes": {
+            "heading": "Mineralguss / Mineral marble / Mármol mineral / Marbre de synthèse / Mineraalmarmer / Mineralguss",
+            "names": [
+              "SABBIA",
+              "BIANCO NUVOLA",
+              "GRIGIO NUVOLA",
+              "NUVOLA SCURO",
+              "BEIGE CHIARO",
+              "MARMO NERO",
+              "BIANCO",
+              "SETA",
+              "NERO",
+              "TERRA DI LUNA"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773320378.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "QUARTZ AGGLOMERATE BASIN",
+            "sourceUrl": "https://admin.inda.net/media/1773320378.pdf#page=2"
+          }
+        ],
+        "codes": [],
+        "madeToMeasure": [
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "58 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND / GLÄNZEND",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "70 – 82",
+                "P 50": "T742 201 ZA",
+                "P 54": "T743 201 ZA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T742 201 ZB",
+                "P 54": "T743 201 ZB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T742 201 ZC",
+                "P 54": "T743 201 ZC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T742 201 ZD",
+                "P 54": "T743 201 ZD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T742 201 ZE",
+                "P 54": "T743 201 ZE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T742 201 ZF",
+                "P 54": "T743 201 ZF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T742 201 ZG",
+                "P 54": "T743 201 ZG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T742 201 ZH",
+                "P 54": "T743 201 ZH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T742 201 ZI",
+                "P 54": "T743 201 ZI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773320378.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND / GLÄNZEND 58 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "basin": "48 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken Dim. cm P 50 P 54",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 62",
+                "P 50": "T742 200 Z0",
+                "P 54": "T743 200 Z0"
+              },
+              {
+                "dim": "63 – 82",
+                "P 50": "T742 200 ZA",
+                "P 54": "T743 200 ZA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T742 200 ZB",
+                "P 54": "T743 200 ZB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T742 200 ZC",
+                "P 54": "T743 200 ZC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T742 200 ZD",
+                "P 54": "T743 200 ZD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T742 200 ZE",
+                "P 54": "T743 200 ZE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T742 200 ZF",
+                "P 54": "T743 200 ZF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T742 200 ZG",
+                "P 54": "T743 200 ZG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T742 200 ZH",
+                "P 54": "T743 200 ZH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T742 200 ZI",
+                "P 54": "T743 200 ZI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773320378.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": "58 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 50": "T742 211 ZD",
+                "P 54": "T743 211 ZD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T742 211 ZE",
+                "P 54": "T743 211 ZE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T742 211 ZF",
+                "P 54": "T743 211 ZF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T742 211 ZG",
+                "P 54": "T743 211 ZG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T742 211 ZH",
+                "P 54": "T743 211 ZH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T742 211 ZI",
+                "P 54": "T743 211 ZI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773320378.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND /",
+            "basin": "48 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "120 – 122",
+                "P 50": "T742 210 ZC",
+                "P 54": "T743 210 ZC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T742 210 ZD",
+                "P 54": "T743 210 ZD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T742 210 ZE",
+                "P 54": "T743 210 ZE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T742 210 ZF",
+                "P 54": "T743 210 ZF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T742 210 ZG",
+                "P 54": "T743 210 ZG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T742 210 ZH",
+                "P 54": "T743 210 ZH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T742 210 ZI",
+                "P 54": "T743 210 ZI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773320378.pdf#page=2"
+          }
+        ],
+        "notes": [],
+        "combinations": {
+          "page": 3,
+          "heading": "QUARTZ COUNTERTOP - SINK COMBINATIONS",
+          "pageName": "CARAVAGGIO FREE",
+          "columns": [
+            "QUARZO QUARTZ CUARZO QUARTZ KWARTS QUARZ",
+            "VASCA BASIN LAVABO LAVABO WASTAFEL WASCHBECKEN"
+          ],
+          "rows": [
+            [
+              "QZ 001 Sabbia",
+              "Bianco"
+            ],
+            [
+              "QZ 002 Bianco nuvola",
+              "Bianco"
+            ],
+            [
+              "QZ 003 Grigio nuvola",
+              "Seta"
+            ],
+            [
+              "QZ 004 Nuvola scuro",
+              "Nero"
+            ],
+            [
+              "QZ 005 Beige chiaro",
+              "Terra di luna"
+            ],
+            [
+              "QZ 006 Marmo nero",
+              "Nero"
+            ]
+          ],
+          "sourceUrl": "https://admin.inda.net/media/1773320378.pdf#page=3"
+        },
+        "pageNames": "Pages 1 and 2 print «CARAVAGGIO»; page 3 prints «CARAVAGGIO FREE»."
+      }
     },
     {
       "name": "DHARMA",
@@ -1930,7 +3660,312 @@
         }
       ],
       "readVia": "basic proxy",
-      "servedIn": "Italian fallback: the server rendered the page with untranslated keys («breadcrumbs.home», «see_all») and Italian content («Scheda Tecnica», «Finiture», «Prodotti Simili»); the name is the breadcrumb's last item, the type line and finish names are Italian, and every finish picture is the placeholder image."
+      "servedIn": "Italian fallback: the server rendered the page with untranslated keys («breadcrumbs.home», «see_all») and Italian content («Scheda Tecnica», «Finiture», «Prodotti Simili»); the name is the breadcrumb's last item, the type line and finish names are Italian, and every finish picture is the placeholder image.",
+      "sheet": {
+        "document": "documents/dharma__technical-sheet__1773412074.pdf",
+        "pages": 2,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "DHARMA",
+          "line": "Elegant, practical design",
+          "finishes": {
+            "heading": "Top vetro laccati e satinati / Glossy and frosted lacquered glass tops / Tops lacados brillantes y satinados / Plans en verre laqué brillant et satiné / Glanzende gelakte en satijnglasbladen / Abdeckplatte glas glänzend und satiniert lackier",
+            "names": [
+              "BIANCO",
+              "PERLA",
+              "CEMENTO",
+              "SETA",
+              "BIANCO LATTE",
+              "AVORIO",
+              "PLATINO",
+              "CRETA",
+              "TERRA DI LUNA",
+              "VISONE",
+              "AVANA",
+              "AMBRA",
+              "CAMOSCIO",
+              "PORCELLANA",
+              "CIPRIA",
+              "BLU DENIM",
+              "GIADA",
+              "AZZURRO CAPRI",
+              "VERDE SALVIA"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773412074.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN GLASS",
+            "sourceUrl": "https://admin.inda.net/media/1773412074.pdf#page=2"
+          }
+        ],
+        "codes": [],
+        "madeToMeasure": [
+          {
+            "page": 2,
+            "half": "left",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND / GLÄNZEND SATINATO / FROSTED GLASS / MATE / SATINÉ /",
+            "basin": "68 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken GESATINEERD GLAS / SATINIERT",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45",
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "80 – 82",
+                "P 45": "T306 000 EA",
+                "P 50": "T303 000 EA",
+                "P 54": "T301 000 EA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 45": "T306 000 EB",
+                "P 50": "T303 000 EB",
+                "P 54": "T301 000 EB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 45": "T306 000 EC",
+                "P 50": "T303 000 EC",
+                "P 54": "T301 000 EC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 45": "T306 000 ED",
+                "P 50": "T303 000 ED",
+                "P 54": "T301 000 ED"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T306 000 EE",
+                "P 50": "T303 000 EE",
+                "P 54": "T301 000 EE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T306 000 EF",
+                "P 50": "T303 000 EF",
+                "P 54": "T301 000 EF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T306 000 EG",
+                "P 50": "T303 000 EG",
+                "P 54": "T301 000 EG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T306 000 EH",
+                "P 50": "T303 000 EH",
+                "P 54": "T301 000 EH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T306 000 EI",
+                "P 50": "T303 000 EI",
+                "P 54": "T301 000 EI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773412074.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "68 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken Dim. cm P 50 P 54",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45",
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "80 – 82",
+                "P 45": "T306 000 SA",
+                "P 50": "T303 000 SA",
+                "P 54": "T301 000 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 45": "T306 000 SB",
+                "P 50": "T303 000 SB",
+                "P 54": "T301 000 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 45": "T306 000 SC",
+                "P 50": "T303 000 SC",
+                "P 54": "T301 000 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 45": "T306 000 SD",
+                "P 50": "T303 000 SD",
+                "P 54": "T301 000 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 45": "T306 000 SE",
+                "P 50": "T303 000 SE",
+                "P 54": "T301 000 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 45": "T306 000 SF",
+                "P 50": "T303 000 SF",
+                "P 54": "T301 000 SF"
+              },
+              {
+                "dim": "183 – 200",
+                "P 45": "T306 000 SG",
+                "P 50": "T303 000 SG",
+                "P 54": "T301 000 SG"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773412074.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND / GLÄNZEND",
+            "basin": "51 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 50": "T353 000 ED",
+                "P 54": "T351 000 ED"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T353 000 EE",
+                "P 54": "T351 000 EE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T353 000 EF",
+                "P 54": "T351 000 EF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T353 000 EG",
+                "P 54": "T351 000 EG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T353 000 EH",
+                "P 54": "T351 000 EH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T353 000 EI",
+                "P 54": "T351 000 EI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773412074.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": "51 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 50": "T353 000 SD",
+                "P 54": "T351 000 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T353 000 SE",
+                "P 54": "T351 000 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T353 000 SF",
+                "P 54": "T351 000 SF"
+              },
+              {
+                "dim": "183 – 200",
+                "P 50": "T353 000 SG",
+                "P 54": "T351 000 SG"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773412074.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT",
+            "basin": "68 cm vasca / basin / lavabo / lavabo / wastafel",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45"
+            ],
+            "rows": [
+              {
+                "dim": "180 – 182",
+                "P 45": "T356 000 EF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 45": "T356 000 EG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 45": "T356 000 EH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 45": "T356 000 EI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773412074.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": "68 cm vasca / basin / lavabo / lavabo / wastafel",
+            "header": "Dim. cm",
+            "columns": [
+              "P 45"
+            ],
+            "rows": [
+              {
+                "dim": "180 – 182",
+                "P 45": "T356 000 SF"
+              },
+              {
+                "dim": "183 – 200",
+                "P 45": "T356 000 SG"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773412074.pdf#page=2"
+          }
+        ],
+        "notes": [
+          {
+            "page": 2,
+            "en": "SMALL WASHBASINS AVAILABLE ON REQUEST: W 60 (basin W = 48) - W 70 (basin W 50)",
+            "sourceUrl": "https://admin.inda.net/media/1773412074.pdf#page=2"
+          }
+        ]
+      }
     },
     {
       "name": "GIOTTO BIANCO",
@@ -2061,7 +4096,838 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/mantegna"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/mantegna__technical-sheet__1773660088.pdf",
+        "pages": 4,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "MANTEGNA",
+          "line": "Elegant, practical design",
+          "finishes": {
+            "heading": "Mineralguss / Mineral marble / Mármol mineral / Marbre de synthèse / Mineraalmarmer / Mineralguss",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN IN SOLID SURFACE",
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "en": "INTEGRATED WASHBASIN IN SOLID SURFACE",
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=3"
+          },
+          {
+            "page": 4,
+            "en": "INTEGRATED WASHBASIN IN SOLID SURFACE",
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=4"
+          }
+        ],
+        "codes": [],
+        "madeToMeasure": [
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "50 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 40",
+              "P 45"
+            ],
+            "rows": [
+              {
+                "dim": "70 – 82",
+                "P 40": "T851 000 SA",
+                "P 45": "T854 000 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 40": "T851 000 SB",
+                "P 45": "T854 000 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 40": "T851 000 SC",
+                "P 45": "T854 000 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 40": "T851 000 SD",
+                "P 45": "T854 000 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 40": "T851 000 SE",
+                "P 45": "T854 000 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 40": "T851 000 SF",
+                "P 45": "T854 000 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 40": "T851 000 SG",
+                "P 45": "T854 000 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 40": "T851 000 SH",
+                "P 45": "T854 000 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 40": "T851 000 SI",
+                "P 45": "T854 000 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "70 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 40",
+              "P 45"
+            ],
+            "rows": [
+              {
+                "dim": "90 – 102",
+                "P 40": "T851 001 SB",
+                "P 45": "T854 001 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 40": "T851 001 SC",
+                "P 45": "T854 001 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 40": "T851 001 SD",
+                "P 45": "T854 001 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 40": "T851 001 SE",
+                "P 45": "T854 001 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 40": "T851 001 SF",
+                "P 45": "T854 001 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 40": "T851 001 SG",
+                "P 45": "T854 001 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 40": "T851 001 SH",
+                "P 45": "T854 001 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 40": "T851 001 SI",
+                "P 45": "T854 001 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": "70 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 40",
+              "P 45"
+            ],
+            "rows": [
+              {
+                "dim": "180 – 182",
+                "P 40": "T851 011 SF",
+                "P 45": "T854 011 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 40": "T851 011 SG",
+                "P 45": "T854 011 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 40": "T851 011 SH",
+                "P 45": "T854 011 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 40": "T851 011 SI",
+                "P 45": "T854 011 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": "50 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 40",
+              "P 45"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 40": "T851 010 SD",
+                "P 45": "T854 010 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 40": "T851 010 SE",
+                "P 45": "T854 010 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 40": "T851 010 SF",
+                "P 45": "T854 010 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 40": "T851 010 SG",
+                "P 45": "T854 010 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 40": "T851 010 SH",
+                "P 45": "T854 010 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 40": "T851 010 SI",
+                "P 45": "T854 010 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": null,
+            "basin": "40 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 62",
+                "P 50": "T852 000 S0",
+                "P 54": "T853 000 S0"
+              },
+              {
+                "dim": "63 – 82",
+                "P 50": "T852 000 SA",
+                "P 54": "T853 000 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T852 000 SB",
+                "P 54": "T853 000 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T852 000 SC",
+                "P 54": "T853 000 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T852 000 SD",
+                "P 54": "T853 000 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T852 000 SE",
+                "P 54": "T853 000 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T852 000 SF",
+                "P 54": "T853 000 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T852 000 SG",
+                "P 54": "T853 000 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T852 000 SH",
+                "P 54": "T853 000 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T852 000 SI",
+                "P 54": "T853 000 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": null,
+            "basin": "50 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "70 – 82",
+                "P 50": "T852 001 SA",
+                "P 54": "T853 001 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T852 001 SB",
+                "P 54": "T853 001 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T852 001 SC",
+                "P 54": "T853 001 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T852 001 SD",
+                "P 54": "T853 001 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T852 001 SE",
+                "P 54": "T853 001 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T852 001 SF",
+                "P 54": "T853 001 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T852 001 SG",
+                "P 54": "T853 001 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T852 001 SH",
+                "P 54": "T853 001 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T852 001 SI",
+                "P 54": "T853 001 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": null,
+            "basin": "60 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "80 – 82",
+                "P 50": "T852 002 SA",
+                "P 54": "T853 002 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T852 002 SB",
+                "P 54": "T853 002 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T852 002 SC",
+                "P 54": "T853 002 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T852 002 SD",
+                "P 54": "T853 002 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T852 002 SE",
+                "P 54": "T853 002 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T852 002 SF",
+                "P 54": "T853 002 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T852 002 SG",
+                "P 54": "T853 002 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T852 002 SH",
+                "P 54": "T853 002 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T852 002 SI",
+                "P 54": "T853 002 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": null,
+            "basin": "80 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 40",
+              "P 45"
+            ],
+            "rows": [
+              {
+                "dim": "100 – 102",
+                "P 40": "T852 004 SB",
+                "P 45": "T853 004 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 40": "T852 004 SC",
+                "P 45": "T853 004 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 40": "T852 004 SD",
+                "P 45": "T853 004 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 40": "T852 004 SE",
+                "P 45": "T853 004 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 40": "T852 004 SF",
+                "P 45": "T853 004 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 40": "T852 004 SG",
+                "P 45": "T853 004 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 40": "T852 004 SH",
+                "P 45": "T853 004 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 40": "T852 004 SI",
+                "P 45": "T853 004 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": null,
+            "basin": "70 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "90 – 102",
+                "P 50": "T852 003 SB",
+                "P 54": "T853 003 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T852 003 SC",
+                "P 54": "T853 003 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T852 003 SD",
+                "P 54": "T853 003 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T852 003 SE",
+                "P 54": "T853 003 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T852 003 SF",
+                "P 54": "T853 003 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T852 003 SG",
+                "P 54": "T853 003 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T852 003 SH",
+                "P 54": "T853 003 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T852 003 SI",
+                "P 54": "T853 003 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": null,
+            "basin": "100 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 40",
+              "P 45"
+            ],
+            "rows": [
+              {
+                "dim": "120 – 122",
+                "P 40": "T852 005 SC",
+                "P 45": "T853 005 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 40": "T852 005 SD",
+                "P 45": "T853 005 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 40": "T852 005 SE",
+                "P 45": "T853 005 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 40": "T852 005 SF",
+                "P 45": "T853 005 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 40": "T852 005 SG",
+                "P 45": "T853 005 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 40": "T852 005 SH",
+                "P 45": "T853 005 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 40": "T852 005 SI",
+                "P 45": "T853 005 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=3"
+          },
+          {
+            "page": 4,
+            "half": "left",
+            "finish": null,
+            "basin": "40 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 62",
+                "P 50": "T852 000 S0",
+                "P 54": "T853 000 S0"
+              },
+              {
+                "dim": "63 – 82",
+                "P 50": "T852 000 SA",
+                "P 54": "T853 000 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T852 000 SB",
+                "P 54": "T853 000 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T852 000 SC",
+                "P 54": "T853 000 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T852 000 SD",
+                "P 54": "T853 000 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T852 000 SE",
+                "P 54": "T853 000 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T852 000 SF",
+                "P 54": "T853 000 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T852 000 SG",
+                "P 54": "T853 000 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T852 000 SH",
+                "P 54": "T853 000 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T852 000 SI",
+                "P 54": "T853 000 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=4"
+          },
+          {
+            "page": 4,
+            "half": "left",
+            "finish": null,
+            "basin": "50 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "70 – 82",
+                "P 50": "T852 001 SA",
+                "P 54": "T853 001 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T852 001 SB",
+                "P 54": "T853 001 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T852 001 SC",
+                "P 54": "T853 001 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T852 001 SD",
+                "P 54": "T853 001 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T852 001 SE",
+                "P 54": "T853 001 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T852 001 SF",
+                "P 54": "T853 001 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T852 001 SG",
+                "P 54": "T853 001 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T852 001 SH",
+                "P 54": "T853 001 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T852 001 SI",
+                "P 54": "T853 001 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=4"
+          },
+          {
+            "page": 4,
+            "half": "left",
+            "finish": null,
+            "basin": "60 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "80 – 82",
+                "P 50": "T852 002 SA",
+                "P 54": "T853 002 SA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T852 002 SB",
+                "P 54": "T853 002 SB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T852 002 SC",
+                "P 54": "T853 002 SC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T852 002 SD",
+                "P 54": "T853 002 SD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T852 002 SE",
+                "P 54": "T853 002 SE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T852 002 SF",
+                "P 54": "T853 002 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T852 002 SG",
+                "P 54": "T853 002 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T852 002 SH",
+                "P 54": "T853 002 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T852 002 SI",
+                "P 54": "T853 002 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=4"
+          },
+          {
+            "page": 4,
+            "half": "right",
+            "finish": null,
+            "basin": "80 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "200 – 202",
+                "P 50": "T852 014 SG",
+                "P 54": "T853 014 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T852 014 SH",
+                "P 54": "T853 014 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T852 014 SI",
+                "P 54": "T853 014 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=4"
+          },
+          {
+            "page": 4,
+            "half": "right",
+            "finish": null,
+            "basin": "70 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "180 – 182",
+                "P 50": "T852 013 SF",
+                "P 54": "T853 013 SF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T852 013 SG",
+                "P 54": "T853 013 SG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T852 013 SH",
+                "P 54": "T853 013 SH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T852 013 SI",
+                "P 54": "T853 013 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=4"
+          },
+          {
+            "page": 4,
+            "half": "right",
+            "finish": null,
+            "basin": "100 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "240",
+                "P 50": "T852 015 SI",
+                "P 54": "T853 015 SI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773660088.pdf#page=4"
+          }
+        ],
+        "notes": []
+      }
     },
     {
       "name": "BOTTICELLI",
@@ -2199,7 +5065,88 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/creta"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/creta__technical-sheet__1773675814.pdf",
+        "pages": 2,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "CRETA",
+          "line": "Resistance and versatility",
+          "finishes": {
+            "heading": "Ceramica / Ceramic / Cerámica / Céramique / Keramiek / Keramik",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773675814.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN GLOSSY",
+            "sourceUrl": "https://admin.inda.net/media/1773675814.pdf#page=2"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "61",
+            "rows": [
+              {
+                "label": null,
+                "code": "T249060"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773675814.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "71",
+            "rows": [
+              {
+                "label": null,
+                "code": "T249080"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773675814.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "101",
+            "rows": [
+              {
+                "label": null,
+                "code": "T249060"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773675814.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "121",
+            "rows": [
+              {
+                "label": null,
+                "code": "T249080"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773675814.pdf#page=2"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": [
+          {
+            "page": 2,
+            "en": "For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only",
+            "sourceUrl": "https://admin.inda.net/media/1773675814.pdf#page=2"
+          }
+        ]
+      }
     },
     {
       "name": "GORGONA",
@@ -2273,7 +5220,130 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/gorgona"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/gorgona__technical-sheet__1773735008.pdf",
+        "pages": 2,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "GORGONA",
+          "line": "Resistance and versatility",
+          "finishes": {
+            "heading": "Ceramica / Ceramic / Cerámica / Céramique / Keramiek / Keramik",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773735008.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN GLOSSY",
+            "sourceUrl": "https://admin.inda.net/media/1773735008.pdf#page=2"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "61",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T275060"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T276060"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773735008.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "81",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T275080"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T276080"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773735008.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "101",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T275100"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T276100"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773735008.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T275120"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T276120"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773735008.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "121",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T275122"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T276122"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773735008.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "141",
+            "rows": [
+              {
+                "label": "lucido / glossy / brillo / brillant / glanzend / glänzend",
+                "code": "T275140"
+              },
+              {
+                "label": "opaco / mat / mate /matte / mat / matt",
+                "code": "T276140"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773735008.pdf#page=2"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": []
+      }
     },
     {
       "name": "RAFFAELLO",
@@ -2720,7 +5790,862 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/raffaello"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/raffaello__technical-sheet__1773389135.pdf",
+        "pages": 3,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "RAFFAELLO",
+          "line": "Elegant, practical design",
+          "finishes": {
+            "heading": "Gres opaco / Matt gres / Gres mate / Grès mat / Mat gres / Feinsteinzeug matt",
+            "names": [
+              "BIANCO STATUARIO OPACO",
+              "BIANCO NATURALE FUSION OPACO",
+              "CRISTALLO ORO OPACO",
+              "TRAVERTINO BIANCO OPACO",
+              "TRAVERTINO ARGENTO OPACO",
+              "CREMA DIAMANTE OPACO",
+              "CALCE OPACO",
+              "TERRA DI SIENA OPACO",
+              "PIETRA NATURALE",
+              "PIETRA D'ISEO",
+              "PIETRA GRIGIA OPACA",
+              "NERO GRECO OPACO",
+              "NERO AGADEZ OPACO",
+              "CALACATTA VIOLA LUCIDO",
+              "BIANCO STATUARIO LUCIDO",
+              "CRISTALLO ORO LUCIDO",
+              "CREMA DIAMANTE LUCIDO",
+              "ONICE LUCIDO",
+              "PIETRA GRIGIO LUCIDO",
+              "VERDE ALPINO LUCIDO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN GRES",
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "en": "INTEGRATED WASHBASIN GRES",
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=3"
+          }
+        ],
+        "codes": [],
+        "madeToMeasure": [
+          {
+            "page": 2,
+            "half": "left",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND / GLÄNZEND",
+            "basin": "49 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 82",
+                "P 50": "T752 200 UA",
+                "P 54": "T753 200 UA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T752 200 UB",
+                "P 54": "T753 200 UB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T752 200 UC",
+                "P 54": "T753 200 UC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T752 200 UD",
+                "P 54": "T753 200 UD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 200 UE",
+                "P 54": "T753 200 UE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 200 UF",
+                "P 54": "T753 200 UF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 200 UG",
+                "P 54": "T753 200 UG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 200 UH",
+                "P 54": "T753 200 UH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 200 UI",
+                "P 54": "T753 200 UI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND / GLÄNZEND",
+            "basin": "59 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "80 – 82",
+                "P 50": "T752 201 UA",
+                "P 54": "T753 201 UA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T752 201 UB",
+                "P 54": "T753 201 UB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T752 201 UC",
+                "P 54": "T753 201 UC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T752 201 UD",
+                "P 54": "T753 201 UD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 201 UE",
+                "P 54": "T753 201 UE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 201 UF",
+                "P 54": "T753 201 UF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 201 UG",
+                "P 54": "T753 201 UG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 201 UH",
+                "P 54": "T753 201 UH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 201 UI",
+                "P 54": "T753 201 UI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "finish": "OPACO / MAT / MATE / MATTE / MAT / MATT",
+            "basin": "49 cm vasca / basin / lavabo / lavabo",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "60 – 82",
+                "P 50": "T752 200 TA",
+                "P 54": "T753 200 TA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T752 200 TB",
+                "P 54": "T753 200 TB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T752 200 TC",
+                "P 54": "T753 200 TC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T752 200 TD",
+                "P 54": "T753 200 TD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 200 TE",
+                "P 54": "T753 200 TE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 200 TF",
+                "P 54": "T753 200 TF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 200 TG",
+                "P 54": "T753 200 TG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 200 TH",
+                "P 54": "T753 200 TH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 200 TI",
+                "P 54": "T753 200 TI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "finish": "OPACO / MAT / MATE / MATTE / MAT / MATT",
+            "basin": "59 cm vasca / basin / lavabo / lavabo",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "80 – 82",
+                "P 50": "T752 201 TA",
+                "P 54": "T753 201 TA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T752 201 TB",
+                "P 54": "T753 201 TB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T752 201 TC",
+                "P 54": "T753 201 TC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T752 201 TD",
+                "P 54": "T753 201 TD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 201 TE",
+                "P 54": "T753 201 TE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 201 TF",
+                "P 54": "T753 201 TF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 201 TG",
+                "P 54": "T753 201 TG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 201 TH",
+                "P 54": "T753 201 TH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 201 TI",
+                "P 54": "T753 201 TI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND / GLÄNZEND",
+            "basin": "49 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 50": "T752 210 UD",
+                "P 54": "T753 210 UD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 210 UE",
+                "P 54": "T753 210 UE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 210 UF",
+                "P 54": "T753 210 UF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 210 UG",
+                "P 54": "T753 210 UG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 210 UH",
+                "P 54": "T753 210 UH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 210 UI",
+                "P 54": "T753 210 UI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND /",
+            "basin": "59 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "160 – 162",
+                "P 50": "T752 211 UE",
+                "P 54": "T753 211 UE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 211 UF",
+                "P 54": "T753 211 UF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 211 UG",
+                "P 54": "T753 211 UG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 211 UH",
+                "P 54": "T753 211 UH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 211 UI",
+                "P 54": "T753 211 UI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": "OPACO / MAT / MATE / MATTE / MAT / MATT",
+            "basin": "49 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 50": "T752 210 TD",
+                "P 54": "T753 210 TD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 210 TE",
+                "P 54": "T753 210 TE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 210 TF",
+                "P 54": "T753 210 TF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 210 TG",
+                "P 54": "T753 210 TG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 210 TH",
+                "P 54": "T753 210 TH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 210 TI",
+                "P 54": "T753 210 TI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": "OPACO / MAT / MATE / MATTE / MAT / MATT",
+            "basin": "59 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "160 – 162",
+                "P 50": "T752 211 TE",
+                "P 54": "T753 211 TE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 211 TF",
+                "P 54": "T753 211 TF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 211 TG",
+                "P 54": "T753 211 TG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 211 TH",
+                "P 54": "T753 211 TH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 211 TI",
+                "P 54": "T753 211 TI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND / GLÄNZEND",
+            "basin": "49 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "70 – 82",
+                "P 50": "T752 100 UA",
+                "P 54": "T753 100 UA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T752 100 UB",
+                "P 54": "T753 100 UB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T752 100 UC",
+                "P 54": "T753 100 UC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T752 100 UD",
+                "P 54": "T753 100 UD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 100 UE",
+                "P 54": "T753 100 UE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 100 UF",
+                "P 54": "T753 100 UF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 100 UG",
+                "P 54": "T753 100 UG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 100 UH",
+                "P 54": "T753 100 UH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 100 UI",
+                "P 54": "T753 100 UI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND /",
+            "basin": "59 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "80 – 82",
+                "P 50": "T752 101 UA",
+                "P 54": "T753 101 UA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T752 101 UB",
+                "P 54": "T753 101 UB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T752 101 UC",
+                "P 54": "T753 101 UC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T752 101 UD",
+                "P 54": "T753 101 UD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 101 UE",
+                "P 54": "T753 101 UE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 101 UF",
+                "P 54": "T753 101 UF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 101 UG",
+                "P 54": "T753 101 UG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 101 UH",
+                "P 54": "T753 101 UH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 101 UI",
+                "P 54": "T753 101 UI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": "OPACO / MAT / MATE / MATTE / MAT / MATT",
+            "basin": "49 cm vasca / basin / lavabo / lavabo",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "70 – 82",
+                "P 50": "T752 100 TA",
+                "P 54": "T753 100 TA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T752 100 TB",
+                "P 54": "T753 100 TB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T752 100 TC",
+                "P 54": "T753 100 TC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T752 100 TD",
+                "P 54": "T753 100 TD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 100 TE",
+                "P 54": "T753 100 TE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 100 TF",
+                "P 54": "T753 100 TF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 100 TG",
+                "P 54": "T753 100 TG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 100 TH",
+                "P 54": "T753 100 TH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 100 TI",
+                "P 54": "T753 100 TI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": "OPACO / MAT / MATE / MATTE / MAT / MATT",
+            "basin": "59 cm vasca / basin / lavabo / lavabo",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "80 – 82",
+                "P 50": "T752 101 TA",
+                "P 54": "T753 101 TA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T752 101 TB",
+                "P 54": "T753 101 TB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T752 101 TC",
+                "P 54": "T753 101 TC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T752 101 TD",
+                "P 54": "T753 101 TD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 101 TE",
+                "P 54": "T753 101 TE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 101 TF",
+                "P 54": "T753 101 TF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 101 TG",
+                "P 54": "T753 101 TG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 101 TH",
+                "P 54": "T753 101 TH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 101 TI",
+                "P 54": "T753 101 TI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND / GLÄNZEND",
+            "basin": "49 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 50": "T752 110 UD",
+                "P 54": "T753 110 UD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 110 UE",
+                "P 54": "T753 110 UE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 110 UF",
+                "P 54": "T753 110 UF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 110 UG",
+                "P 54": "T753 110 UG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 110 UH",
+                "P 54": "T753 110 UH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 110 UI",
+                "P 54": "T753 110 UI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": "LUCIDO / GLOSSY / BRILLO / BRILLANT / GLANZEND /",
+            "basin": "59 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "160 – 162",
+                "P 50": "T752 111 UE",
+                "P 54": "T753 111 UE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 111 UF",
+                "P 54": "T753 111 UF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 111 UG",
+                "P 54": "T753 111 UG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 111 UH",
+                "P 54": "T753 111 UH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 111 UI",
+                "P 54": "T753 111 UI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": "OPACO / MAT / MATE / MATTE / MAT / MATT",
+            "basin": "49 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 50": "T752 110 TD",
+                "P 54": "T753 110 TD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T752 110 TE",
+                "P 54": "T753 110 TE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 110 TF",
+                "P 54": "T753 110 TF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 110 TG",
+                "P 54": "T753 110 TG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 110 TH",
+                "P 54": "T753 110 TH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 110 TI",
+                "P 54": "T753 110 TI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": "OPACO / MAT / MATE / MATTE / MAT / MATT",
+            "basin": "59 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "160 – 162",
+                "P 50": "T752 111 TE",
+                "P 54": "T753 111 TE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T752 111 TF",
+                "P 54": "T753 111 TF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T752 111 TG",
+                "P 54": "T753 111 TG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T752 111 TH",
+                "P 54": "T753 111 TH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T752 111 TI",
+                "P 54": "T753 111 TI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773389135.pdf#page=3"
+          }
+        ],
+        "notes": []
+      }
     },
     {
       "name": "GALILEO OVALE",
@@ -2820,7 +6745,250 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-ovale---single-washbasin"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/galileo-ovale---single-washbasin__technical-sheet__1773649951.pdf",
+        "pages": 3,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "GALILEO OVALE",
+          "line": "Formal pureness",
+          "finishes": {
+            "heading": "Mineralguss lucido o opaco / Glossy or matt mineral marble / Mineral mármol brillante o mate / Brillant ou minéral marbre mat / Glanzend of mat mineraalmarmer / Glänzend oder matt Mineralguss",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773649951.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN",
+            "sourceUrl": "https://admin.inda.net/media/1773649951.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "en": "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN",
+            "sourceUrl": "https://admin.inda.net/media/1773649951.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "en": "INTEGRATED WASHBASIN WHITE SOLID SURFACE",
+            "sourceUrl": "https://admin.inda.net/media/1773649951.pdf#page=3"
+          }
+        ],
+        "codes": [],
+        "madeToMeasure": [
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "63,5 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "70 – 82",
+                "P 50": "T258 000 QA",
+                "P 54": "T260 000 QA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T258 000 QB",
+                "P 54": "T260 000 QB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T258 000 QC",
+                "P 54": "T260 000 QC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T258 000 QD",
+                "P 54": "T260 000 QD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T258 000 QE",
+                "P 54": "T260 000 QE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T258 000 QF",
+                "P 54": "T260 000 QF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T258 000 QG",
+                "P 54": "T260 000 QG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T258 000 QH",
+                "P 54": "T260 000 QH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T258 000 QI",
+                "P 54": "T260 000 QI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773649951.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": "63,5 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 50": "T358 000 QD",
+                "P 54": "T360 000 QD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T358 000 QE",
+                "P 54": "T360 000 QE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T358 000 QF",
+                "P 54": "T360 000 QF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T358 000 QG",
+                "P 54": "T360 000 QG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T358 000 QH",
+                "P 54": "T360 000 QH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T358 000 QI",
+                "P 54": "T360 000 QI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773649951.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": null,
+            "basin": "63,5 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "70 – 82",
+                "P 50": "T258 000 PA",
+                "P 54": "T260 000 PA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T258 000 PB",
+                "P 54": "T260 000 PB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T258 000 PC",
+                "P 54": "T260 000 PC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T258 000 PD",
+                "P 54": "T260 000 PD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T258 000 PE",
+                "P 54": "T260 000 PE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T258 000 PF",
+                "P 54": "T260 000 PF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T258 000 PG",
+                "P 54": "T260 000 PG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T258 000 PH",
+                "P 54": "T260 000 PH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T258 000 PI",
+                "P 54": "T260 000 PI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773649951.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": null,
+            "basin": "63,5 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "140 – 142",
+                "P 50": "T358 000 PD",
+                "P 54": "T360 000 PD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T358 000 PE",
+                "P 54": "T360 000 PE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T358 000 PF",
+                "P 54": "T360 000 PF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T358 000 PG",
+                "P 54": "T360 000 PG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T358 000 PH",
+                "P 54": "T360 000 PH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T358 000 PI",
+                "P 54": "T360 000 PI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773649951.pdf#page=3"
+          }
+        ],
+        "notes": []
+      }
     },
     {
       "name": "GALILEO RETTANGOLO",
@@ -2920,7 +7088,240 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/galileo-rettangolo__technical-sheet__1773650745.pdf",
+        "pages": 3,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "GALILEO RETTANGOLO",
+          "line": "Formal pureness",
+          "finishes": {
+            "heading": "Mineralguss lucido o opaco / Glossy or matt mineral marble / Mineral mármol brillante o mate / Brillant ou minéral marbre mat / Glanzend of mat mineraalmarmer / Glänzend oder matt Mineralguss",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773650745.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN",
+            "sourceUrl": "https://admin.inda.net/media/1773650745.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN WHITE SOLID SURFACE",
+            "sourceUrl": "https://admin.inda.net/media/1773650745.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "en": "INTEGRATED WASHBASIN WHITE SOLID SURFACE",
+            "sourceUrl": "https://admin.inda.net/media/1773650745.pdf#page=3"
+          }
+        ],
+        "codes": [],
+        "madeToMeasure": [
+          {
+            "page": 2,
+            "half": "left",
+            "finish": null,
+            "basin": "68 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "80 – 82",
+                "P 50": "T257 000 QA",
+                "P 54": "T259 000 QA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T257 000 QB",
+                "P 54": "T259 000 QB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T257 000 QC",
+                "P 54": "T259 000 QC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T257 000 QD",
+                "P 54": "T259 000 QD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T257 000 QE",
+                "P 54": "T259 000 QE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T257 000 QF",
+                "P 54": "T259 000 QF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T257 000 QG",
+                "P 54": "T259 000 QG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T257 000 QH",
+                "P 54": "T259 000 QH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T257 000 QI",
+                "P 54": "T259 000 QI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773650745.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "finish": null,
+            "basin": "68 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "160 – 162",
+                "P 50": "T357 000 QE",
+                "P 54": "T359 000 QE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T357 000 QF",
+                "P 54": "T359 000 QF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T357 000 QG",
+                "P 54": "T359 000 QG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T357 000 QH",
+                "P 54": "T359 000 QH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T357 000 QI",
+                "P 54": "T359 000 QI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773650745.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "finish": null,
+            "basin": "68 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "80 – 82",
+                "P 50": "T257 000 PA",
+                "P 54": "T259 000 PA"
+              },
+              {
+                "dim": "83 – 102",
+                "P 50": "T257 000 PB",
+                "P 54": "T259 000 PB"
+              },
+              {
+                "dim": "103 – 122",
+                "P 50": "T257 000 PC",
+                "P 54": "T259 000 PC"
+              },
+              {
+                "dim": "123 – 142",
+                "P 50": "T257 000 PD",
+                "P 54": "T259 000 PD"
+              },
+              {
+                "dim": "143 – 162",
+                "P 50": "T257 000 PE",
+                "P 54": "T259 000 PE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T257 000 PF",
+                "P 54": "T259 000 PF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T257 000 PG",
+                "P 54": "T259 000 PG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T257 000 PH",
+                "P 54": "T259 000 PH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T257 000 PI",
+                "P 54": "T259 000 PI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773650745.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "finish": null,
+            "basin": "68 cm vasca / basin / lavabo / lavabo / wastafel / Waschbecken",
+            "header": "Dim. cm",
+            "columns": [
+              "P 50",
+              "P 54"
+            ],
+            "rows": [
+              {
+                "dim": "160 – 162",
+                "P 50": "T357 000 PE",
+                "P 54": "T359 000 PE"
+              },
+              {
+                "dim": "163 – 182",
+                "P 50": "T357 000 PF",
+                "P 54": "T359 000 PF"
+              },
+              {
+                "dim": "183 – 202",
+                "P 50": "T357 000 PG",
+                "P 54": "T359 000 PG"
+              },
+              {
+                "dim": "203 – 222",
+                "P 50": "T357 000 PH",
+                "P 54": "T359 000 PH"
+              },
+              {
+                "dim": "223 – 240",
+                "P 50": "T357 000 PI",
+                "P 54": "T359 000 PI"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773650745.pdf#page=3"
+          }
+        ],
+        "notes": []
+      }
     },
     {
       "name": "KOS",
@@ -3005,7 +7406,81 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kos"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/kos__technical-sheet__1773736287.pdf",
+        "pages": 2,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "KOS",
+          "line": "Resistance and versatility",
+          "finishes": {
+            "heading": "Ceramica / Ceramic / Cerámica / Céramique / Keramiek / Keramik",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773736287.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN GLOSSY CERAMICS",
+            "sourceUrl": "https://admin.inda.net/media/1773736287.pdf#page=2"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "81",
+            "rows": [
+              {
+                "label": null,
+                "code": "V004412"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773736287.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "101",
+            "rows": [
+              {
+                "label": null,
+                "code": "V004413"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773736287.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "101",
+            "rows": [
+              {
+                "label": null,
+                "code": "V004414"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773736287.pdf#page=2"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": [
+          {
+            "page": 2,
+            "en": "Basin L 101 code V004413 can also be used on a 70 cm vanity base and a 30 cm side base",
+            "sourceUrl": "https://admin.inda.net/media/1773736287.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "en": "Basin L 121 code V004414 can also be used on an 80 cm vanity base and a 40 cm side base",
+            "sourceUrl": "https://admin.inda.net/media/1773736287.pdf#page=2"
+          }
+        ]
+      }
     },
     {
       "name": "PANAREA 40",
@@ -3079,7 +7554,82 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-40"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/panarea-40__technical-sheet__1773669986.pdf",
+        "pages": 2,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "PANAREA 40",
+          "line": "Resistance and versatility",
+          "finishes": {
+            "heading": "Ceramica / Ceramic / Cerámica / Céramique / Keramiek / Keramik",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773669986.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN GLOSSY CERAMICS",
+            "sourceUrl": "https://admin.inda.net/media/1773669986.pdf#page=2"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "61",
+            "rows": [
+              {
+                "label": null,
+                "code": "T254060"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773669986.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "81",
+            "rows": [
+              {
+                "label": null,
+                "code": "T254080"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773669986.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "101",
+            "rows": [
+              {
+                "label": null,
+                "code": "T254100"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773669986.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "121,5",
+            "rows": [
+              {
+                "label": null,
+                "code": "T254120"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773669986.pdf#page=2"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": []
+      }
     },
     {
       "name": "PANAREA 50",
@@ -3142,7 +7692,81 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-50"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/panarea-50__technical-sheet__1632126364.pdf",
+        "pages": 2,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "PANAREA 50",
+          "line": "Resistance and versatility",
+          "finishes": {
+            "heading": "Ceramica / Ceramic / Cerámica / Céramique / Keramiek / Keramik",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1632126364.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN CERAMIC",
+            "sourceUrl": "https://admin.inda.net/media/1632126364.pdf#page=2"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "81",
+            "rows": [
+              {
+                "label": null,
+                "code": "T253080"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1632126364.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "101",
+            "rows": [
+              {
+                "label": null,
+                "code": "T253100"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1632126364.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": null,
+                "code": "T253120"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1632126364.pdf#page=2"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": [
+          {
+            "page": 2,
+            "en": "For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only",
+            "sourceUrl": "https://admin.inda.net/media/1632126364.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "en": "for lenght 120 cm on request with 2 holes for tap",
+            "sourceUrl": "https://admin.inda.net/media/1632126364.pdf#page=2"
+          }
+        ]
+      }
     },
     {
       "name": "PANAREA CC",
@@ -3238,7 +7862,221 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-cc"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/panarea-cc__technical-sheet__1779894227.pdf",
+        "pages": 3,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "PANAREA CC",
+          "line": "Resistance and versatility",
+          "finishes": {
+            "heading": "Ceramica / Ceramic / Cerámica / Céramique / Keramiek / Keramik",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN GLOSSY CERAMICS",
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "en": "INTEGRATED WASHBASIN GLOSSY CERAMICS",
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=3"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "61",
+            "rows": [
+              {
+                "label": null,
+                "code": "T240060"
+              },
+              {
+                "label": null,
+                "code": "T245060"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "91",
+            "rows": [
+              {
+                "label": null,
+                "code": "T240090"
+              },
+              {
+                "label": null,
+                "code": "T245090"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "120",
+            "rows": [
+              {
+                "label": null,
+                "code": "T24012S"
+              },
+              {
+                "label": null,
+                "code": "T24512S"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "71",
+            "rows": [
+              {
+                "label": null,
+                "code": "T240070"
+              },
+              {
+                "label": null,
+                "code": "T245070"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "81",
+            "rows": [
+              {
+                "label": null,
+                "code": "T240080"
+              },
+              {
+                "label": null,
+                "code": "T245080"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "101",
+            "rows": [
+              {
+                "label": null,
+                "code": "T240100"
+              },
+              {
+                "label": null,
+                "code": "T245100"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "121",
+            "rows": [
+              {
+                "label": null,
+                "code": "T240120"
+              },
+              {
+                "label": null,
+                "code": "T245120"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "120",
+            "rows": [
+              {
+                "label": null,
+                "code": "T24012D"
+              },
+              {
+                "label": null,
+                "code": "T24512D"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": null,
+                "code": "T240122"
+              },
+              {
+                "label": null,
+                "code": "T245122"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "right",
+            "width": "141",
+            "rows": [
+              {
+                "label": null,
+                "code": "T240140"
+              },
+              {
+                "label": null,
+                "code": "T245140"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=3"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": [
+          {
+            "page": 2,
+            "en": "For installation on 120 cm base units",
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "en": "2 basins - 121 cm wide version: please use only the 120 cm wide base unit.",
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "en": "Note: Panarea CC - in the version 141 cm wide - internal drawer not allowed. Not compatible with H 24 bases.",
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "en": "Sink with tap hole · Sink without tap hole (the two icons of the code rows)",
+            "sourceUrl": "https://admin.inda.net/media/1779894227.pdf#page=3"
+          }
+        ],
+        "rowIcons": "The code rows carry icons, not words: T240… rows the «Sink with tap hole» icon, T245… rows «NEW» and the «Sink without tap hole» icon (legend on page 3)."
+      }
     },
     {
       "name": "GHIBLI",
@@ -3360,7 +8198,231 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/ghibli"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/ghibli__technical-sheet__1773737153.pdf",
+        "pages": 3,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "GHIBLI",
+          "line": "Integrated washbasin",
+          "finishes": {
+            "heading": "Mineralguss / Polymarble / Mármol mineral / Marbre de synthèse / Mineralguss / Mineralguss",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WASHBASIN IN MINERAL MARBLE GLOSSY OR MATT",
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "en": "INTEGRATED WASHBASIN IN MINERAL MARBLE GLOSSY OR MATT",
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=3"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "61",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T298210"
+              },
+              {
+                "label": "mat",
+                "code": "T298410"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "71",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T298215"
+              },
+              {
+                "label": "mat",
+                "code": "T298415"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "81",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T298220"
+              },
+              {
+                "label": "mat",
+                "code": "T298420"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "91",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T298225"
+              },
+              {
+                "label": "mat",
+                "code": "T298425"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "101",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T298230"
+              },
+              {
+                "label": "mat",
+                "code": "T298430"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T298240"
+              },
+              {
+                "label": "mat",
+                "code": "T298440"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "101",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T29823S"
+              },
+              {
+                "label": "mat",
+                "code": "T29843S"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "121",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T29824S"
+              },
+              {
+                "label": "mat",
+                "code": "T29844S"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "101",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T29823D"
+              },
+              {
+                "label": "mat",
+                "code": "T29843D"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "121",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T29824D"
+              },
+              {
+                "label": "mat",
+                "code": "T29844D"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T298250"
+              },
+              {
+                "label": "mat",
+                "code": "T298450"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "width": "141",
+            "rows": [
+              {
+                "label": "glossy",
+                "code": "T298260"
+              },
+              {
+                "label": "mat",
+                "code": "T298460"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773737153.pdf#page=3"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": []
+      }
     },
     {
       "name": "KONA",
@@ -3489,7 +8551,189 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/kona"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/kona__technical-sheet__1773671653.pdf",
+        "pages": 3,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "KONA",
+          "line": "Integrated washbasin",
+          "finishes": {
+            "heading": "Ceramica / Ceramic / Cerámica / Céramique / Keramiek / Keramik",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WHITE CERAMIC WASHBASIN",
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "en": "INTEGRATED WHITE CERAMIC WASHBASIN",
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=3"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "61",
+            "rows": [
+              {
+                "label": null,
+                "code": "T298310"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "71",
+            "rows": [
+              {
+                "label": null,
+                "code": "T298315"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "101",
+            "rows": [
+              {
+                "label": null,
+                "code": "T298330"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "81",
+            "rows": [
+              {
+                "label": null,
+                "code": "T298320"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "91",
+            "rows": [
+              {
+                "label": null,
+                "code": "T298325"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": null,
+                "code": "T298340"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "101",
+            "rows": [
+              {
+                "label": null,
+                "code": "T29833S"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "121",
+            "rows": [
+              {
+                "label": null,
+                "code": "T29834S"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "101",
+            "rows": [
+              {
+                "label": null,
+                "code": "T29833D"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "121",
+            "rows": [
+              {
+                "label": null,
+                "code": "T29834D"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": null,
+                "code": "T298350"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=3"
+          },
+          {
+            "page": 3,
+            "half": "left",
+            "width": "141",
+            "rows": [
+              {
+                "label": null,
+                "code": "T298360"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=3"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": [
+          {
+            "page": 2,
+            "en": "For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only",
+            "sourceUrl": "https://admin.inda.net/media/1773671653.pdf#page=2"
+          }
+        ]
+      }
     },
     {
       "name": "PANAREA 45",
@@ -3574,7 +8818,136 @@
           "sourceUrl": "https://www.inda.net/en/products/furniture/testadura/panarea-45"
         }
       ],
-      "readVia": "basic proxy"
+      "readVia": "basic proxy",
+      "sheet": {
+        "document": "documents/panarea-45__technical-sheet__1773673935.pdf",
+        "pages": 2,
+        "read": "Read on the rendered pages (pdftoppm) on 2026-11-21 by the Records track; the code tables were taken from the text layer by word position and checked against the renders. As printed: names, widths, codes, labels, order.",
+        "cover": {
+          "name": "PANAREA 45",
+          "line": "Integrated washbasin",
+          "finishes": {
+            "heading": "Ceramica / Ceramic / Cerámica / Céramique / Keramiek / Keramik",
+            "names": [
+              "BIANCO"
+            ]
+          },
+          "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=1"
+        },
+        "types": [
+          {
+            "page": 2,
+            "en": "INTEGRATED WHITE CERAMIC WASHBASIN",
+            "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=2"
+          }
+        ],
+        "codes": [
+          {
+            "page": 2,
+            "half": "left",
+            "width": "61",
+            "rows": [
+              {
+                "label": null,
+                "code": "T255060"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "71",
+            "rows": [
+              {
+                "label": null,
+                "code": "T255070"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "81",
+            "rows": [
+              {
+                "label": null,
+                "code": "T255080"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "101",
+            "rows": [
+              {
+                "label": null,
+                "code": "T255100"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "91",
+            "rows": [
+              {
+                "label": null,
+                "code": "T255090"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "left",
+            "width": "121",
+            "rows": [
+              {
+                "label": null,
+                "code": "T255120"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "121",
+            "rows": [
+              {
+                "label": null,
+                "code": "T255122"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=2"
+          },
+          {
+            "page": 2,
+            "half": "right",
+            "width": "141",
+            "rows": [
+              {
+                "label": null,
+                "code": "T255140"
+              }
+            ],
+            "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=2"
+          }
+        ],
+        "madeToMeasure": [],
+        "notes": [
+          {
+            "page": 2,
+            "en": "For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only",
+            "sourceUrl": "https://admin.inda.net/media/1773673935.pdf#page=2"
+          }
+        ]
+      }
     }
   ],
   "notes": [
@@ -3592,6 +8965,7 @@
     "Images: no alt text (the series gallery's alt is the literal «null»), no caption, no pixel size (one file per <picture> for every width); kinds were not seen. URLs are kept as printed: admin.inda.net//media/ with a double slash for the series page and swatches, single slash in product galleries.",
     "The Italian series page was not read (no link names it; the header's language links go to each language's home page).",
     "Brand logo: already on collect-images' list (scraping/_logos/inda.png and inda-positive.png in manifest-images.jsonl); not repeated here.",
-    "No login or form was used. No prices, stock or delivery data are printed on these pages or recorded."
+    "No login or form was used. No prices, stock or delivery data are printed on these pages or recorded.",
+    "Records track, 2026-11-21: the 19 washbasin technical sheets were read on their rendered pages (49 pages); each washbasin's sheet is in products[].sheet (cover, type lines, code tables by width, made-to-measure tables, notes, combinations), as printed. The large drawings' dimension figures are not transcribed: no unit or axis is printed beside them. The 149 pictures were viewed: every washbasin photograph shows a washbasin of its sheet's shape (renders first, room photographs last), and every swatch shows its label's finish."
   ]
 }

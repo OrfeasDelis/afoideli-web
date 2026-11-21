@@ -1,0 +1,309 @@
+{
+  "id": "inda-testadura-caravaggio-free",
+  "slug": "inda-testadura-caravaggio-free",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/caravaggio",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
+    "The series page's card names this washbasin «CARAVAGGIO» and links to this page, titled «CARAVAGGIO FREE»; its sheet prints «CARAVAGGIO» on pages 1 and 2 and «CARAVAGGIO FREE» on page 3, and says nothing of the difference. The page's name is used.",
+    "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 64 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "The quartz finishes' codes (QZ 001 to QZ 006) come from the sheet's combination table (page 3), which pairs each quartz top with a basin colour (Bianco, Seta, Nero, Terra di luna); the pairs are not shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "CARAVAGGIO FREE",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΝΙΠΤΗΡΑΣ ΑΠΟ ΣΥΜΠΙΕΣΜΕΝΟ ΧΑΛΑΖΙΑ",
+    "en": "QUARTZ AGGLOMERATE BASIN"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "quartz-sabbia",
+      "name": "Quartz Sabbia",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "QZ 001",
+        "en": "QZ 001"
+      },
+      "image": 3
+    },
+    {
+      "id": "quartz-bianco-nuvola",
+      "name": "Quartz Bianco nuvola",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "QZ 002",
+        "en": "QZ 002"
+      },
+      "image": 4
+    },
+    {
+      "id": "quartz-grigio-nuvola",
+      "name": "Quartz Grigio nuvola",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "QZ 003",
+        "en": "QZ 003"
+      },
+      "image": 5
+    },
+    {
+      "id": "quartz-nuvola-scuro",
+      "name": "Quartz Nuvola scuro",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "QZ 004",
+        "en": "QZ 004"
+      },
+      "image": 6
+    },
+    {
+      "id": "quartz-beige-chiaro",
+      "name": "Quartz Beige chiaro",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "QZ 005",
+        "en": "QZ 005"
+      },
+      "image": 7
+    },
+    {
+      "id": "quartz-marmo-nero",
+      "name": "Quartz Marmo nero",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "QZ 006",
+        "en": "QZ 006"
+      },
+      "image": 8
+    },
+    {
+      "id": "matt-lacquered-bianco",
+      "name": "Matt lacquered Bianco",
+      "swatch": null,
+      "status": "documented",
+      "image": 9
+    },
+    {
+      "id": "matt-lacquered-seta",
+      "name": "Matt lacquered Seta",
+      "swatch": null,
+      "status": "documented",
+      "image": 10
+    },
+    {
+      "id": "matt-lacquered-nero",
+      "name": "Matt lacquered Nero",
+      "swatch": null,
+      "status": "documented",
+      "image": 11
+    },
+    {
+      "id": "matt-lacquered-terra-di-luna",
+      "name": "Matt lacquered Terra di Luna",
+      "swatch": null,
+      "status": "documented",
+      "image": 12
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/caravaggio-01-1773311372.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "CARAVAGGIO FREE: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι χαλαζία από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "CARAVAGGIO FREE: the integrated washbasin top in grey quartz seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/caravaggio-02-1773311654.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "CARAVAGGIO FREE: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι χαλαζία από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "CARAVAGGIO FREE: the integrated washbasin top in grey quartz seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/caravaggio-03-1773311679.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "CARAVAGGIO FREE: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι χαλαζία υπό γωνία, σε ανοιχτόχρωμο φόντο",
+        "en": "CARAVAGGIO FREE: the integrated washbasin top in grey quartz seen at an angle, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/swatch-1745402478-quartz-sabbia.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Sabbia»",
+        "en": "CARAVAGGIO FREE: the finish sample «Quartz Sabbia»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/swatch-1745402525-quartz-bianco-nuvola.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Bianco nuvola»",
+        "en": "CARAVAGGIO FREE: the finish sample «Quartz Bianco nuvola»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/swatch-1745402591-quartz-grigio-nuvola.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Grigio nuvola»",
+        "en": "CARAVAGGIO FREE: the finish sample «Quartz Grigio nuvola»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/swatch-1745402651-quartz-nuvola-scuro.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Nuvola scuro»",
+        "en": "CARAVAGGIO FREE: the finish sample «Quartz Nuvola scuro»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/swatch-1745402699-quartz-beige-chiaro.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Beige chiaro»",
+        "en": "CARAVAGGIO FREE: the finish sample «Quartz Beige chiaro»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/swatch-1745402749-quartz-marmo-nero.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Marmo nero»",
+        "en": "CARAVAGGIO FREE: the finish sample «Quartz Marmo nero»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/swatch-1593624722-matt-lacquered-bianco.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Matt lacquered Bianco»",
+        "en": "CARAVAGGIO FREE: the finish sample «Matt lacquered Bianco»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/swatch-1709107946-matt-lacquered-seta.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Matt lacquered Seta»",
+        "en": "CARAVAGGIO FREE: the finish sample «Matt lacquered Seta»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/swatch-1593624839-matt-lacquered-nero.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Matt lacquered Nero»",
+        "en": "CARAVAGGIO FREE: the finish sample «Matt lacquered Nero»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-caravaggio-free/swatch-1593624851-matt-lacquered-terra-di-luna.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Matt lacquered Terra di Luna»",
+        "en": "CARAVAGGIO FREE: the finish sample «Matt lacquered Terra di Luna»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-caravaggio-free/caravaggio-01-1773311372.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "CARAVAGGIO FREE: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι χαλαζία από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "CARAVAGGIO FREE: the integrated washbasin top in grey quartz seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

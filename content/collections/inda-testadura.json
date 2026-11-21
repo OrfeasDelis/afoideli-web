@@ -1,0 +1,436 @@
+{
+  "id": "inda-testadura",
+  "slug": "inda-testadura",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, Technical sheet, technical",
+      "file": null,
+      "url": "https://inda.box.com/s/vqwkgwikfdj5hu5fi9afsyja45nf5k8n",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The series page was read through a proxy mode the reading tool switched to by itself; its finishes, types and copy are provisional until it is read again normally.",
+    "The series' 56 finishes are names only: their tiles show the site's placeholder in the served page, so no swatch is shown.",
+    "No code, module, width, drawer, door, handle or top thickness is printed for the series as a whole; each washbasin's own sheet prints its codes and widths (in its product's unknown).",
+    "The series' technical sheet link (Inda's Box account) answers «removed or unavailable»: no sheet is offered for the series.",
+    "Two washbasins, GIGLIO and LEONARDO, were not read: they are not products yet.",
+    "The optional cladding prints 42 finishes of its own, names only, not shown until the page is read again.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Inda, Testadura series page (en): its paragraph, without «Indeed», «strong and determined», «precious»; read through a proxy mode the tool chose itself, so provisional) and awaits the owner's review."
+  ],
+  "name": "Testadura",
+  "brand": "inda",
+  "category": "furniture",
+  "sub": null,
+  "summary": {
+    "el": "Σειρά επίπλων μπάνιου με πλαίσια σε φινιρίσματα Your Own Colour ή μπρούντζο, ενσωματωμένους νιπτήρες και προαιρετική επένδυση.",
+    "en": "A bathroom furniture series with frames in the Your Own Colour finishes or in bronze, integrated washbasins and an optional cladding."
+  },
+  "intro": {
+    "el": "Ξύλα πρεσαρισμένα ανάγλυφα τοποθετούνται σε πλαίσια στα φινιρίσματα Your Own Colour ή σε μπρούντζο. Η δομή του επίπλου ταιριάζει με το χρώμα του πλαισίου ή, εναλλακτικά, με διάφορα λεία φινιρίσματα καπλαμά.",
+    "en": "Woods pressed in relief are set in the frames in the Your Own Colour finishes or in bronze. The structure of the furniture can be matched with the color of the frame or alternatively in different smooth veneered wood finishes."
+  },
+  "facts": [
+    {
+      "el": "Τύποι: Integrated washbasin tops, FREE CONSOLE",
+      "en": "Types: Integrated washbasin tops, FREE CONSOLE"
+    },
+    {
+      "el": "Προαιρετική επένδυση από δύο πλαϊνά και ένα κάτω πάνελ",
+      "en": "Optional cladding of two side panels and one bottom panel"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Studio INDA"
+    }
+  ],
+  "colours": [
+    {
+      "id": "matt-lacquered-bianco",
+      "name": "Matt lacquered Bianco",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-perla",
+      "name": "Matt lacquered Perla",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-cemento",
+      "name": "Matt lacquered Cemento",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-seta",
+      "name": "Matt Seta",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-titanio",
+      "name": "Matt Titanio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-ardesia",
+      "name": "Matt lacquered Ardesia",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-grafite",
+      "name": "Matt Grafite",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "bm-matt-black",
+      "name": "BM - Matt Black",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-bianco-latte",
+      "name": "Matt lacquered Bianco latte",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-avorio",
+      "name": "Matt lacquered Avorio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-platino",
+      "name": "Matt Platino",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-creta",
+      "name": "Matt lacquered Creta",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-terra-di-luna",
+      "name": "Matt lacquered Terra di Luna",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-visone",
+      "name": "Matt Visone",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-avana",
+      "name": "Matt Avana",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-bruno",
+      "name": "Matt lacquered Bruno",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-ambra",
+      "name": "Matt lacquered Ambra",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-camoscio",
+      "name": "Matt lacquered Camoscio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-cannella",
+      "name": "Matt lacquered Cannella",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-cacao",
+      "name": "Matt lacquered Cacao",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-porcellana",
+      "name": "Matt lacquered Porcellana",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-cipria",
+      "name": "Matt lacquered Cipria",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-marsala",
+      "name": "Matt lacquered Marsala",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-lavanda",
+      "name": "Matt lacquered Lavanda",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-rosso-rubino",
+      "name": "Matt lacquered Rosso rubino",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-terracotta",
+      "name": "Matt lacquered Terracotta",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-cuoio-bruciato",
+      "name": "Matt lacquered Cuoio bruciato",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-blu-denim",
+      "name": "Matt Blu denim",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-giada",
+      "name": "Matt lacquered Giada",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-acquamarina",
+      "name": "Matt lacquered Acquamarina",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-azzurro-capri",
+      "name": "Matt lacquered Azzurro capri",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-avio",
+      "name": "Matt Avio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-verde-salvia",
+      "name": "Matt Verde salvia",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-verde-felce",
+      "name": "Matt Verde felce",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "matt-lacquered-verde-bosco",
+      "name": "Matt lacquered Verde bosco",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "smooth-wood-rovere-chiaro",
+      "name": "Smooth wood Rovere chiaro",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "smooth-wood-rovere-naturale",
+      "name": "Smooth wood Rovere naturale",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "smooth-wood-rovere-testa-di-moro",
+      "name": "Smooth wood Rovere testa di moro",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "smooth-wood-rovere-tabacco",
+      "name": "Smooth wood Rovere tabacco",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "smooth-wood-noce-naturale",
+      "name": "Smooth wood Noce naturale",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "smooth-wood-rovere-selenio",
+      "name": "Smooth wood Rovere selenio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "smooth-wood-rovere-cenere",
+      "name": "Smooth wood Rovere cenere",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "scratched-wood-rovere-chiaro",
+      "name": "Scratched wood Rovere chiaro",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "scratched-wood-rovere-naturale",
+      "name": "Scratched wood Rovere naturale",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "scratched-wood-rovere-testa-di-moro",
+      "name": "Scratched wood Rovere testa di moro",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "scratched-wood-rovere-tabacco",
+      "name": "Scratched wood Rovere tabacco",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "scratched-wood-noce-naturale",
+      "name": "Scratched wood Noce naturale",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "scratched-wood-rovere-selenio",
+      "name": "Scratched wood Rovere selenio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "scratched-wood-rovere-cenere",
+      "name": "Scratched wood Rovere cenere",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "stripes-wood-rovere-chiaro",
+      "name": "Stripes wood Rovere chiaro",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "stripes-wood-rovere-naturale",
+      "name": "Stripes wood Rovere naturale",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "stripes-wood-rovere-testa-di-moro",
+      "name": "Stripes wood Rovere testa di moro",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "stripes-wood-rovere-tabacco",
+      "name": "Stripes wood Rovere tabacco",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "stripes-wood-noce-naturale",
+      "name": "Stripes wood Noce naturale",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "stripes-wood-rovere-selenio",
+      "name": "Stripes wood Rovere selenio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "stripes-wood-rovere-cenere",
+      "name": "Stripes wood Rovere cenere",
+      "swatch": null,
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/inda/testadura/testadura-gallery-02-1764938568.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Κρεμαστό έπιπλο Testadura με ραβδωτά μέτωπα σε ανοιχτό ξύλο και λευκή επιφάνεια, κάτω από στρογγυλό καθρέπτη με φωτισμό, δίπλα σε μεγάλο παράθυρο",
+        "en": "A wall-hung Testadura unit with fluted light wood fronts and a white top, under a round backlit mirror, beside a large window"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/inda/testadura/testadura-gallery-01-1774434481.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Μπάνιο με κρεμαστό έπιπλο Testadura σε ανοιχτό ξύλο κάτω από οβάλ καθρέπτη με φωτισμό, χαμηλό ξύλινο έπιπλο με ραβδωτά μέτωπα, ντουζιέρα και ελεύθερη μπανιέρα",
+        "en": "A bathroom with a wall-hung Testadura unit in light wood under an oval backlit mirror, a low fluted wood unit, a shower and a freestanding bath"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  }
+}

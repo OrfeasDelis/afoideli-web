@@ -1,0 +1,178 @@
+{
+  "id": "inda-testadura-kona",
+  "slug": "inda-testadura-kona",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/kona",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 12 codes by width as printed above each drawing (61 · 71 · 101 · 81 · 91 · 121 · 141; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "flags": [
+    "The Testadura page lists KONA among the series' washbasins, but its technical sheet's note (page 2) reads «For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only»: whether it is offered with Testadura is not settled; ask Inda."
+  ],
+  "name": "KONA",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ ΚΕΡΑΜΙΚΟ",
+    "en": "INTEGRATED WASHBASIN WHITE CERAMIC"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-ceramic",
+      "name": "White ceramic",
+      "swatch": null,
+      "status": "documented",
+      "image": 8
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-kona/kona-01-1602164249.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "KONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "KONA: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kona/kona-02-1597326600.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "KONA σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε ξύλινη βάση",
+        "en": "KONA in a bathroom: the white top and its basin over a wood base"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kona/kona-03-1597326625.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "KONA σε μπάνιο: κοντινό στη λεκάνη με επιχρωμιωμένη μπαταρία",
+        "en": "KONA in a bathroom: a close view of the basin with a chrome tap"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kona/kona-04-1597326658.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "KONA σε μπάνιο: κοντινό στη λεκάνη με μαύρη μπαταρία",
+        "en": "KONA in a bathroom: a close view of the basin with a black tap"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kona/kona-05-1597326686.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "KONA σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε ξύλινη βάση",
+        "en": "KONA in a bathroom: the white top and its basin over a wood base"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kona/kona-06-1602164259.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "KONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "KONA: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kona/kona-07-1602164269.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "KONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "KONA: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kona/kona-08-1602164278.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "KONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "KONA: the integrated washbasin top seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kona/swatch-1597161303-white-ceramic.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "KONA: το δείγμα του φινιρίσματος «White ceramic»",
+        "en": "KONA: the finish sample «White ceramic»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-kona/kona-01-1602164249.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "KONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "KONA: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

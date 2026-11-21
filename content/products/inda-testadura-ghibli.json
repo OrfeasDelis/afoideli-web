@@ -1,0 +1,171 @@
+{
+  "id": "inda-testadura-ghibli",
+  "slug": "inda-testadura-ghibli",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/ghibli",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 24 codes by width as printed above each drawing (61 · 71 · 81 · 91 · 101 · 121 · 141; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "GHIBLI",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ MINERAL MARBLE, ΓΥΑΛΙΣΤΕΡΟΣ Ή ΜΑΤ",
+    "en": "INTEGRATED WASHBASIN IN MINERAL MARBLE GLOSSY OR MATT"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "glossy-mineral-marble",
+      "name": "Glossy mineral marble",
+      "swatch": null,
+      "status": "documented",
+      "image": 6
+    },
+    {
+      "id": "matt-mineral-marble",
+      "name": "Matt mineral marble",
+      "swatch": null,
+      "status": "documented",
+      "image": 7
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-ghibli/ghibli-01-1602163345.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "GHIBLI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "GHIBLI: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-ghibli/ghibli-02-1602163356.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "GHIBLI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "GHIBLI: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-ghibli/ghibli-03-1597326308.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "GHIBLI σε μπάνιο: κοντινό στη λεκάνη με μαύρη μπαταρία",
+        "en": "GHIBLI in a bathroom: a close view of the basin with a black tap"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-ghibli/ghibli-04-1597326328.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "GHIBLI σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε ξύλινη βάση",
+        "en": "GHIBLI in a bathroom: the white top and its basin over a wood base"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-ghibli/ghibli-05-1597326348.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "GHIBLI σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε ανοιχτόγκριζη βάση, υπό γωνία",
+        "en": "GHIBLI in a bathroom: the white top and its basin over a light grey base, seen at an angle"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-ghibli/ghibli-06-1602163170.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "GHIBLI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "GHIBLI: the integrated washbasin top seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-ghibli/swatch-1597224004-glossy-mineral-marble.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "GHIBLI: το δείγμα του φινιρίσματος «Glossy mineral marble»",
+        "en": "GHIBLI: the finish sample «Glossy mineral marble»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-ghibli/swatch-1597222706-matt-mineral-marble.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "GHIBLI: το δείγμα του φινιρίσματος «Matt mineral marble»",
+        "en": "GHIBLI: the finish sample «Matt mineral marble»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-ghibli/ghibli-01-1602163345.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "GHIBLI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "GHIBLI: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
