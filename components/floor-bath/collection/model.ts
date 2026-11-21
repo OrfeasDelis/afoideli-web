@@ -45,9 +45,14 @@ export interface Family {
    * photographs are still lifes of its pieces on a plain ground (accessories) shows it in the head instead, whole.
    */
   readonly opens: boolean;
+  /**
+   * How a group none of whose products has a photograph is drawn where the layout groups them: as the cells of empty
+   * frames round 15 drew for taps, or as lines of names (shared/ProductLines.tsx), the families of round 17.
+   */
+  readonly pictureless: "cells" | "lines";
 }
 
-const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses", opens: true };
+const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses", opens: true, pictureless: "cells" };
 
 /** The families that differ from the default, by the record's category. */
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
@@ -57,12 +62,16 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   taps: { ...DEFAULT_FAMILY, layout: "fittings" },
   // Round 17: sanitary ware takes the fittings layout (the audit's direction: the head with the designer and the finishes,
   // the products in cells with their finishes), its products grouped by the piece each is.
-  sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces" },
+  sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces", pictureless: "lines" },
   // Round 17: accessories take the fittings layout too: a series of a few pieces in one grid of cells, each a packshot
   // on the cell's ground, and the series' still life in the head beside the words, never cut to a band across the window.
-  accessories: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", opens: false },
+  accessories: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", opens: false, pictureless: "lines" },
+  // Round 17: radiators take the tile layout (the audit's direction: the opener, the about split with the designer, the
+  // glazes as slabs on the band), their products grouped by piece, the radiators before their shelves, towel rails and
+  // thermostats, and a group with no photograph listed by name.
+  radiators: { ...DEFAULT_FAMILY, layout: "tile", groups: "pieces", pictureless: "lines" },
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
-  kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true },
+  kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true, pictureless: "cells" },
 };
 
 export function familyOf(category: string | null): Family {

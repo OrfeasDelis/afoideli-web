@@ -2,7 +2,8 @@
 // The five families locked in round 17, as their collection pages render: each record takes its family's layout by its
 // category alone (the registry), shows a section only when it has data for it, and makes the same page in Greek and in
 // English. Sanitary ware takes the fittings layout with its products grouped by piece and a long finish list shortened
-// to twelve; accessories take it with one grid as many across as the series has pieces, and the still life in the head.
+// to twelve; accessories take it with one grid as many across as the series has pieces, and the still life in the head;
+// radiators take the tile layout with their products grouped by piece, a group without photographs listed by name.
 // Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
@@ -209,5 +210,69 @@ describe("accessories", () => {
     const english = render(SERIES, "en");
     expect(shape(english.container)).toEqual(el);
     expect(products(english.container).querySelector(".fb-fit-dots--count")).toHaveTextContent("2 finishes");
+  });
+});
+
+/** A radiator collection: a landscape hero, glazes, a radiator and two accessories, none of them photographed yet. */
+const RADIATORS: CollectionView = collection({
+  name: "RADIATOR TEST",
+  category: "radiators",
+  intro: "Εισαγωγή του θερμαντικού σώματος δοκιμής.",
+  keyFacts: [{ label: "Σχεδιαστής", value: "Designer Test" }],
+  colours: ["g1", "g2", "g3"].map((id) => ({ id, name: `Glaze ${id}`, swatch: `/media/test/${id}.webp`, status: "documented" as const, group: "Υαλώματα" })),
+  media: { hero: photo("hero", { width: 1600, height: 1200 }), card: photo("card", { width: 1151, height: 1600 }), portraits: [photo("p1", { width: 1084, height: 1600 }), photo("p2", { width: 1084, height: 1600 })] },
+  products: {
+    items: [
+      card("shelf", { name: "SHELF - test finish", type: "Ράφι", image: null }),
+      card("radiator", { name: "RADIATOR TEST Electric h.140", type: "Ηλεκτρικό θερμαντικό σώμα", image: null }),
+      card("thermostat", { name: "Thermostat test", type: "Θερμοστάτης", image: null }),
+    ],
+    total: 3,
+  },
+});
+
+describe("radiators", () => {
+  it("take the tile layout by their category: the opener, the about split, the glazes on the band", () => {
+    const { container } = render(RADIATORS);
+    expect(container.querySelector("main.fb-collection--tile")).not.toBeNull();
+    expect(container.querySelector(".fb-tile-opener--wide")).not.toBeNull();
+    expect(container.querySelector("#range h2")).toHaveTextContent("Υαλώματα");
+  });
+
+  it("group the radiators before the other items, each group listed by name while none of its products has a photograph", () => {
+    const { container } = render(RADIATORS);
+    const groups = [...products(container).querySelectorAll(".fb-fit-group")];
+    expect(groups.map((group) => [group.id, group.querySelector("h3")?.textContent])).toEqual([
+      ["products-radiator", "Θερμαντικό σώμα"],
+      ["products-other", "Άλλα είδη"],
+    ]);
+    expect(products(container).querySelector(".ad-media--empty")).toBeNull();
+    expect([...(groups[1]?.querySelectorAll(".fb-line h4 a") ?? [])].map((link) => link.textContent)).toEqual(["SHELF - test finish", "Thermostat test"]);
+  });
+
+  it("draw a group as cells once one of its products has a photograph", () => {
+    const pictured = { ...RADIATORS, products: { items: RADIATORS.products.items.map((item) => (item.id === "radiator" ? { ...item, image: photo("radiator") } : item)), total: 3 } };
+    const { container } = render(pictured);
+    expect(products(container).querySelector("#products-radiator .fb-fit-cell")).not.toBeNull();
+    expect(products(container).querySelector("#products-other .fb-line")).not.toBeNull();
+  });
+
+  it("leave a tile record's products as cards", () => {
+    const tile = collection({ category: "tiles", products: { items: [card("t1")], total: 1 } });
+    const { container } = render(tile);
+    expect(products(container).querySelector(".fb-collection-grid")).not.toBeNull();
+    expect(products(container).querySelector(".fb-fit-group")).toBeNull();
+  });
+
+  it("make the same page in English", () => {
+    const shape = (container: HTMLElement) => ({
+      groups: [...products(container).querySelectorAll(".fb-fit-group")].map((group) => [group.id, group.querySelectorAll(".fb-line").length]),
+      sections: [...container.querySelectorAll("main section[id]:not(.fb-fit-group)")].map((section) => section.id),
+    });
+    const el = shape(render(RADIATORS).container);
+    cleanup();
+    const english = render(RADIATORS, "en");
+    expect(shape(english.container)).toEqual(el);
+    expect(products(english.container).querySelector("#products-radiator h3")).toHaveTextContent("Radiator");
   });
 });

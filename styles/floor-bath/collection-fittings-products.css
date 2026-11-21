@@ -76,6 +76,16 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* Round 17: a group listed by name (no product of it has a photograph) keeps the band's frame around its lines. */
+.fb-fit-group--lines .fb-lines {
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  column-gap: 0;
+}
+.fb-fit-group--lines .fb-line {
+  padding-inline: 16px;
+}
+
 /* The grid: cells sharing hairlines (the grid draws the top and left ones, each cell its right and bottom), each a tile
    of the card ground on which the product is contained with the system's inset. Two across, three from 761px, four from
    1051px. The grid lies on the band's quiet ground, as the reference's does, so a last row that does not fill reads as
