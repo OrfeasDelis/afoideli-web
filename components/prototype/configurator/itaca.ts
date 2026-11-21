@@ -12,7 +12,7 @@
 import type { DownloadView } from "@/components/ds/Downloads";
 import type { SwatchOption } from "@/components/ds/Swatch";
 import type { ImageView } from "@/components/ds/types";
-import type { Query } from "./query";
+import { sameQuery, type Query } from "./query";
 import type { ConfiguratorText, StepView, SummaryView } from "./types";
 
 /** The collection page the configurator stands on, at its Greek address (pageHref("itaca") gives it in a language). */
@@ -168,6 +168,17 @@ export function selectionQuery(selection: ItacaSelection): Query {
     return value === null ? [] : [[key, value] as const];
   });
   return Object.fromEntries(entries);
+}
+
+/**
+ * The selection a query names exactly, for an enquiry (follow-up 3 of the security re-check): null when resolveItaca would
+ * replace a value the data does not hold after the choices before it, put a default in for a key the query leaves out,
+ * or drop a key that does not apply. The address the configurator writes for a selection reads back as that selection;
+ * any other names no selection the visitor made, where the page itself would show its defaults.
+ */
+export function exactItaca(data: ItacaData, query: Query): ItacaResolved | null {
+  const resolved = resolveItaca(data, query);
+  return sameQuery(selectionQuery(selectionOf(resolved)), query) ? resolved : null;
 }
 
 /** The selection after a choice: the choice is applied to the current selection and what no longer fits is replaced. */

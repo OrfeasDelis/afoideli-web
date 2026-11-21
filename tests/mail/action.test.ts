@@ -93,6 +93,23 @@ describe("sendEnquiry with mail settings", () => {
     }
   });
 
+  it("names the page from the form's own page field, never from the Referer (follow-up 1 of the security re-check)", async () => {
+    const mail = await startFakeSmtp();
+    try {
+      for (const [name, value] of Object.entries({ SMTP_HOST: "127.0.0.1", SMTP_PORT: String(mail.port), SMTP_SECURITY: "none", ENQUIRY_FROM: "site@afoideli.test", ENQUIRY_TO: "owner@afoideli.test" })) {
+        vi.stubEnv(name, value);
+      }
+      request.headers = new Headers({ "x-forwarded-for": "192.0.2.60", host: "www.afoideli.test", referer: "http://www.afoideli.test/contact" });
+      expect((await sendEnquiry(IDLE, form())).outcome).toBe("sent");
+      expect(bodyOf(mail.received[0]?.data ?? "")).not.toContain("Σελίδα:");
+      request.headers = new Headers({ "x-forwarded-for": "192.0.2.61" });
+      expect((await sendEnquiry(IDLE, form({ page: "/en/contact", lang: "en" }))).outcome).toBe("sent");
+      expect(bodyOf(mail.received[1]?.data ?? "")).toMatch(/\r\nΣελίδα: \S*\/en\/contact\r\n/u);
+    } finally {
+      await mail.close();
+    }
+  });
+
   it.each([
     ["a string", "a string"],
     ["a number", 7],

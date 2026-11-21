@@ -14,9 +14,14 @@ export function savedLabel(item: Pick<SavedItem, "brand" | "name" | "sel">): str
   return item.sel === undefined || item.sel.trim() === "" ? name : `${name} · ${item.sel}`;
 }
 
-/** A saved item as the request attaches it, or null for one the server would refuse. */
+/**
+ * A saved item as the request attaches it, or null for one the server would refuse. Its chip is what it shows and what
+ * it sends, its page and its words: entries of the list that give the same page in the same words, under ids of their
+ * own, are one chip, removed together (follow-up 2 of the security re-check), while two selections of one page stay
+ * two.
+ */
 export function savedContextItem(item: SavedItem): EnquiryContextItem | null {
   const label = savedLabel(item);
   if (label.trim() === "" || label.length > ATTACHMENT_LIMITS.label || hasUnsendableCharacter(label, false) || !isItemPath(item.href)) return null;
-  return { id: `saved:${item.id}`, label, kind: "saved", href: item.href };
+  return { id: `saved:${item.href} ${label}`, label, kind: "saved", href: item.href };
 }

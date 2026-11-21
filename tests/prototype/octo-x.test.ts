@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, test } from "vitest";
 import { octoXData } from "@/components/prototype/configurator/octo-x-data";
-import { chooseOcto, OCTO_PATH, octoHref, octoSteps, octoSummary, resolveOcto } from "@/components/prototype/configurator/octo-x";
+import { chooseOcto, exactOcto, OCTO_PATH, octoHref, octoSteps, octoSummary, resolveOcto } from "@/components/prototype/configurator/octo-x";
 import { siteTranslator } from "@/components/prototype/messages";
 
 const data = octoXData("el");
@@ -91,6 +91,37 @@ describe("Octo X configurations", () => {
     const resolved = resolveOcto(data, THREE[1].query);
     const url = new URL(octoHref(resolved, OCTO_PATH), "http://localhost");
     expect(resolveOcto(data, Object.fromEntries(url.searchParams)).variant.sku).toBe("ZOX5738.XP41");
+  });
+});
+
+describe("Octo X's selection read exactly, as an enquiry names it (follow-up 3 of the security re-check)", () => {
+  const queryOf = (href: string) => Object.fromEntries(new URL(href, "http://localhost").searchParams);
+
+  test("every model in every finish the data holds reads back as itself from its address, in either language's page", () => {
+    const en = octoXData("en");
+    for (const group of data.groups) {
+      for (const model of group.models) {
+        for (const variant of model.variants) {
+          const selection = { fn: group.fn, g: group.id, m: model.code, f: variant.finish };
+          expect(exactOcto(data, queryOf(octoHref(selection, OCTO_PATH)))?.variant.sku).toBe(variant.sku);
+          // The English page's configurator writes the same ids, which the server reads with the Greek data.
+          expect(exactOcto(data, queryOf(octoHref(resolveOcto(en, selection), `/en${OCTO_PATH}`)))?.variant.sku).toBe(variant.sku);
+        }
+      }
+    }
+  });
+
+  test.each([
+    ["values the data does not hold", { fn: "EVIL", g: "x", m: "y", f: "z" }],
+    ["a model of another group", { fn: "bidet", g: "single-lever-bidet-mixer", m: "ZOX564", f: "xp21" }],
+    ["a group of another function", { fn: "bidet", g: "single-lever-basin-mixer", m: "ZOX564", f: "x" }],
+    ["a finish the model is not made in", { fn: "bidet", g: "single-lever-bidet-mixer", m: "ZOX379", f: "pink" }],
+    ["a query that leaves the finish out", { fn: "bidet", g: "single-lever-bidet-mixer", m: "ZOX379" }],
+    ["a query of the function alone", { fn: "bidet" }],
+    ["no query", {}],
+    ["a key the configurator does not read", { fn: "bidet", g: "single-lever-bidet-mixer", m: "ZOX379", f: "xp21", x: "1" }],
+  ])("names no selection for %s, where the configurator's page would show its first options", (_label, query) => {
+    expect(exactOcto(data, query)).toBeNull();
   });
 });
 

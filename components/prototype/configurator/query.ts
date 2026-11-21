@@ -16,6 +16,12 @@ export function parseQuery(search: string): Query {
   return Object.fromEntries(entries);
 }
 
+/** Whether two queries hold the same keys with the same values, in any order (follow-up 3 of the security re-check). */
+export function sameQuery(a: Query, b: Query): boolean {
+  const keys = Object.keys(a);
+  return keys.length === Object.keys(b).length && keys.every((key) => Object.hasOwn(b, key) && b[key] === a[key]);
+}
+
 /**
  * The query string after a patch: a key given a value is set, a key given null is removed, every other key stays
  * (so a page's other parameters survive). The result starts with "?" and is "" when nothing is left.

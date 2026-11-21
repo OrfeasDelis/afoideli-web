@@ -5,7 +5,7 @@
 // finish code. When a choice changes, the later ones that no longer fit are replaced by the first that does.
 import type { DownloadView } from "@/components/ds/Downloads";
 import type { ImageView } from "@/components/ds/types";
-import type { Query } from "./query";
+import { sameQuery, type Query } from "./query";
 import type { ConfiguratorText, StepView, SummaryList, SummaryView } from "./types";
 
 /** The product page the configurator stands on, at its Greek address (pageHref("octoX") gives it in a language). */
@@ -96,6 +96,18 @@ export function resolveOcto(data: OctoData, query: Query): OctoResolved {
   const finish = pick(data.finishes, variant.finish, (entry) => entry.id);
   if (finish === undefined) throw new Error(`Octo X data has no finish ${variant.finish} for ${variant.sku}`);
   return { fn, g: group.id, m: model.code, f: finish.id, groups, group, model, variant, finish };
+}
+
+/**
+ * The selection a query names exactly, for an enquiry (follow-up 3 of the security re-check): null when resolveOcto would
+ * replace a value with the first real option or fill in a key the query leaves out, or when the query holds a key the
+ * configurator does not read. The address the configurator writes reads back as its product in its finish; any other
+ * names no selection the visitor made, where the page itself would show its first options.
+ */
+export function exactOcto(data: OctoData, query: Query): OctoResolved | null {
+  const resolved = resolveOcto(data, query);
+  const { fn, g, m, f } = resolved;
+  return sameQuery({ fn, g, m, f }, query) ? resolved : null;
 }
 
 /** The selection after a choice: the keys before the chosen one stay, those after it are re-resolved. */

@@ -1,7 +1,8 @@
 "use server";
 // The enquiry forms' Server Action (step 8; D-04, R-26): what every form on the site posts to, with its page's scripts or
 // without them. It hands lib/mail/enquiry.ts the request's client address (lib/security/client-address.ts, the last
-// X-Forwarded-For entry, which npm run serve's front proxy sets), its Referer and host, the mail settings of this
+// X-Forwarded-For entry, which npm run serve's front proxy sets; no other header, since the page comes in the form's own
+// field, follow-up 1 of the security re-check), the mail settings of this
 // server's environment (lib/env.ts), the showrooms, the consent line and the categories (taxonomy) from content, the
 // lookup of the site's pages that names every attached item from content (enquiry-pages.ts), and the SMTP transport. The limits are kept per server process, on globalThis so that every copy of this module shares them. It
 // is reached only through the page's own address, so the site password (proxy.ts) and the page policy cover it as they
@@ -77,7 +78,7 @@ export async function sendEnquiry(_previous: EnquiryResult, data: FormData): Pro
   warnIfHidden(address, getEnv().SITE_URL);
   return handleEnquiry(
     data,
-    { address, referer: request.get("referer"), host: request.get("x-forwarded-host") ?? request.get("host") },
+    { address },
     {
       mail: getEnv().MAIL,
       transport: smtpTransport,

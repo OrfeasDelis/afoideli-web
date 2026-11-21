@@ -9,6 +9,7 @@ import "@testing-library/jest-dom/vitest";
 import { act, fireEvent, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import type { ReactElement } from "react";
+import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
 import { EnquiryForm, EnquirySiteProvider, prefillEnquiry, type EnquiryLive, type EnquirySite } from "@/components/ds/EnquiryForm";
@@ -16,6 +17,11 @@ import type { EnquiryResult } from "@/lib/mail/result";
 import { MIN_FILL_MS } from "@/lib/mail/rules";
 import { named, part, renderPage, submitButton, theForm, unmountPages } from "../components/enquiry-form/enquiry-form-page.tsx";
 import { MESSAGES } from "../parity/component-parity.ts";
+import { TestIntlProvider } from "../parity/render-react.tsx";
+
+/** The path the router renders the page at: on the server, the one next-intl rewrote a Greek page to. */
+const router = vi.hoisted(() => ({ pathname: "/el/collections/kronos-kore" as string | null }));
+vi.mock("next/navigation", () => ({ usePathname: () => router.pathname }));
 
 const SITE: EnquirySite = {
   contacts: {
@@ -66,6 +72,7 @@ async function fillValid(user: ReturnType<typeof userEvent.setup>): Promise<void
 
 beforeEach(() => {
   vi.useFakeTimers({ shouldAdvanceTime: true });
+  router.pathname = "/el/collections/kronos-kore";
   window.history.replaceState(null, "", "/collections/kronos-kore");
 });
 
@@ -86,6 +93,20 @@ describe("the site's form carries", () => {
     expect(trap).toHaveAttribute("tabindex", "-1");
     expect(trap).toHaveAttribute("autocomplete", "off");
     expect(trap?.closest("[aria-hidden='true']")).toHaveClass("ad-sr");
+  });
+
+  it("the page's own address in the server's markup, as visitors write it, so that a form sent without scripts or a Referer names its page (follow-up 1)", () => {
+    const html = renderToString(<TestIntlProvider locale="el">{liveForm(fakeAction([], { data: [] }))}</TestIntlProvider>);
+    expect(html).toContain('<input type="hidden" name="page" value="/collections/kronos-kore"/>');
+    router.pathname = "/en/collections/kronos-kore";
+    const english = renderToString(<TestIntlProvider locale="en">{liveForm(fakeAction([], { data: [] }), { lang: "en" })}</TestIntlProvider>);
+    expect(english).toContain('<input type="hidden" name="page" value="/en/collections/kronos-kore"/>');
+  });
+
+  it("no page address where the router names none, rather than one the server would refuse", async () => {
+    router.pathname = null;
+    await renderPage(liveForm(fakeAction([], { data: [] })));
+    expect(theForm().querySelector('input[name="page"]')).toBeNull();
   });
 
   it("each field's longest length, the roles' ids as values, and no caption beside the button while it sends", async () => {
@@ -131,6 +152,8 @@ describe("a submit", () => {
   it("waits out the form's minimum time, then sends the fields, the page's address and what the form carries", async () => {
     const calls: Calls = { data: [] };
     await renderPage(liveForm(fakeAction([{ outcome: "sent", sent: { type: "info", items: ["Kronos Kore"] } }], calls)));
+    // The address the form sends is the one in its markup, not the browser's address bar.
+    window.history.replaceState(null, "", "/somewhere/else");
     const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
     await fillValid(user);
     await user.click(submitButton());

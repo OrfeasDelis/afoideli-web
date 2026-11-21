@@ -2,7 +2,20 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, test } from "vitest";
 import { itacaData } from "@/components/prototype/configurator/itaca-data";
-import { chooseItaca, ITACA_PATH, itacaHref, itacaSteps, itacaSummary, resolveItaca, selectionQuery } from "@/components/prototype/configurator/itaca";
+import {
+  chooseItaca,
+  exactItaca,
+  ITACA_PATH,
+  itacaHref,
+  itacaSteps,
+  itacaSummary,
+  resolveItaca,
+  selectionOf,
+  selectionQuery,
+  type ItacaSelection,
+} from "@/components/prototype/configurator/itaca";
+import type { Query } from "@/components/prototype/configurator/query";
+import type { StepView } from "@/components/prototype/configurator/types";
 import { siteTranslator } from "@/components/prototype/messages";
 
 const data = itacaData("el");
@@ -177,6 +190,80 @@ describe("Itaca summary", () => {
   test("no price or availability word reaches the summary", () => {
     const json = JSON.stringify(itacaSummary(data, resolveItaca(data, THREE[0].query), text, ITACA_PATH));
     expect(json).not.toMatch(/τιμή|€|διαθέσιμο|απόθεμα|παράδοση/i);
+  });
+});
+
+describe("Itaca's selection read exactly, as an enquiry names it (follow-up 3 of the security re-check)", () => {
+  const queryOf = (href: string) => Object.fromEntries(new URL(href, "http://localhost").searchParams);
+  /** Each washbasin the type, cabinet and width steps lead to. */
+  const SHAPES: readonly Query[] = [
+    { t: "on-top" },
+    { t: "pedestal" },
+    { t: "round" },
+    ...["floor", "suspended"].flatMap((c) => ["90", "128"].map((w) => ({ t: "cabinet", c, w }))),
+    { t: "cabinet", c: "central" },
+    { t: "cabinet", c: "symmetrical" },
+  ];
+  /** The values a step offers (null for a step the washbasin does not have). */
+  const offered = (steps: readonly StepView[], id: string): readonly (string | null)[] => {
+    const step = steps.find((entry) => entry.id === id);
+    return step === undefined ? [null] : step.options.filter((option) => option.status !== "unavailable").map((option) => option.value);
+  };
+  const withValue = (query: Query, key: string, value: string | null): Query => (value === null ? query : { ...query, [key]: value });
+
+  /**
+   * Every selection the steps offer: each washbasin with every colour, cabinet finish, overflow and fitting its steps do
+   * not mark unavailable. The same 7,698 selections a walk of every choice from the first one reaches (compared once).
+   */
+  function everySelection(): readonly ItacaSelection[] {
+    return SHAPES.flatMap((shape) => {
+      const steps = itacaSteps(data, resolveItaca(data, shape), text);
+      return offered(steps, "cc").flatMap((cc) =>
+        offered(steps, "cf").flatMap((cf) =>
+          offered(steps, "o").flatMap((o) =>
+            offered(steps, "a").flatMap((a) => {
+              const query = withValue(withValue(withValue(withValue(shape, "cc", cc), "cf", cf), "o", o), "a", a);
+              const fittings = a === "fit" ? offered(itacaSteps(data, resolveItaca(data, query), text), "af") : [null];
+              return fittings.map((af) => selectionOf(resolveItaca(data, withValue(query, "af", af))));
+            }),
+          ),
+        ),
+      );
+    });
+  }
+
+  test("every selection the steps offer reads back as itself from its address, in either language's page", () => {
+    const all = everySelection();
+    expect(new Set(all.map((selection) => itacaHref(selection, ITACA_PATH))).size).toBe(7698);
+    const en = itacaData("en");
+    const enText = { t: siteTranslator("en", "site.configurator"), onRequest: siteTranslator("en", "ds")("onRequest") };
+    for (const selection of all) {
+      const greek = exactItaca(data, queryOf(itacaHref(selection, ITACA_PATH)));
+      expect(greek === null ? null : selectionOf(greek)).toEqual(selection);
+      // The English page's configurator writes the same ids, which the server reads with the Greek data.
+      const english = itacaSummary(en, resolveItaca(en, selectionQuery(selection)), enText, `/en${ITACA_PATH}`).enquiry.href ?? "";
+      const read = exactItaca(data, queryOf(english));
+      expect(read === null ? null : selectionOf(read)).toEqual(selection);
+    }
+  });
+
+  test.each([
+    ["values the data does not hold", { t: "EVIL", c: "zzz", w: "999", cc: "PHISH", af: "evil.example" }],
+    ["a query that leaves out what the choice needs", { t: "cabinet", c: "floor", w: "90" }],
+    ["a key that does not apply to the choice", { t: "on-top", c: "floor", cc: "ceramic-bl", o: "without", a: "none" }],
+    ["the documented fitting on a washbasin it is not documented for", { t: "pedestal", cc: "ceramic-bl", a: "fit" }],
+    ["a value in another case", { t: "on-top", cc: "ceramic-bl", o: "WITH", a: "none" }],
+    ["no query", {}],
+  ])("names no selection for %s, where the configurator's page would put its defaults in", (_label, query) => {
+    expect(exactItaca(data, query)).toBeNull();
+  });
+
+  test("names no selection for a colour the chosen washbasin does not list", () => {
+    const onTop = data.products["343"];
+    const unlisted = Object.values(data.finishes).find((finish) => finish.group === "ceramic" && !(onTop?.finishes ?? []).some((entry) => entry.id === finish.id));
+    expect(unlisted).toBeDefined();
+    expect(exactItaca(data, { t: "on-top", cc: unlisted?.id ?? "", o: "without", a: "none" })).toBeNull();
+    expect(exactItaca(data, { t: "on-top", cc: "ceramic-bl", o: "without", a: "none" })?.product.id).toBe("343");
   });
 });
 

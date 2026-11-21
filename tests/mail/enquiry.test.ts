@@ -5,7 +5,7 @@
 // does not make); a mail server that fails; no mail settings. Nothing about the visitor reaches the log.
 import { describe, expect, it } from "vitest";
 import type { MailEnv } from "@/lib/env";
-import { handleEnquiry, refererPath, type EnquiryDeps, type EnquirySite, type SitePage } from "@/lib/mail/enquiry";
+import { handleEnquiry, type EnquiryDeps, type EnquirySite, type SitePage } from "@/lib/mail/enquiry";
 import { createSpentTokens, issueFormToken } from "@/lib/mail/form-token";
 import { createEnquiryLimits, ENQUIRY_LIMITS } from "@/lib/mail/limits";
 import { bodyOf, decodeWords, headerOf } from "@/lib/mail/message";
@@ -27,15 +27,18 @@ const MAIL: MailEnv = {
   ENQUIRY_TO: ["owner@afoideli.test", "kolonaki@afoideli.test"],
 };
 
-/** The site's pages as content would name them (components/prototype/enquiry-pages.ts does it for the site). */
+/**
+ * The site's pages as content would name them (components/prototype/enquiry-pages.ts does it for the site): the address
+ * the site builds, what the page is in either language (its Greek address), and the record's words.
+ */
 const PAGES: ReadonlyMap<string, SitePage> = new Map([
-  ["/collections/kronos-kore", { href: "/collections/kronos-kore", label: "Kronos Kore" }],
-  ["/en/collections/kronos-kore", { href: "/en/collections/kronos-kore", label: "Kronos Kore" }],
-  ["/products/zucchetti-zox5515", { href: "/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
-  ["/en/products/zucchetti-zox5515", { href: "/en/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
-  ["/collections/kronos-kore?f=pietra", { href: "/collections/kronos-kore?f=pietra&s=60x120", label: "Kore · Pietra · Matt · 60×120 cm" }],
-  ["/contact", { href: "/contact", label: null }],
-  ["/en/contact", { href: "/en/contact", label: null }],
+  ["/collections/kronos-kore", { href: "/collections/kronos-kore", key: "/collections/kronos-kore", label: "Kronos Kore" }],
+  ["/en/collections/kronos-kore", { href: "/en/collections/kronos-kore", key: "/collections/kronos-kore", label: "Kronos Kore" }],
+  ["/products/zucchetti-zox5515", { href: "/products/zucchetti-zox5515", key: "/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
+  ["/en/products/zucchetti-zox5515", { href: "/en/products/zucchetti-zox5515", key: "/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
+  ["/collections/kronos-kore?f=pietra", { href: "/collections/kronos-kore?f=pietra&s=60x120", key: "/collections/kronos-kore?f=pietra&s=60x120", label: "Kore · Pietra · Matt · 60×120 cm" }],
+  ["/contact", { href: "/contact", key: "/contact", label: null }],
+  ["/en/contact", { href: "/en/contact", key: "/contact", label: null }],
 ]);
 
 const SITE: EnquirySite = {
@@ -119,7 +122,7 @@ function form(fields: Readonly<Record<string, string | readonly string[]>>): For
   return data;
 }
 
-const FACTS = { address: "203.0.113.9", referer: null, host: "www.afoideli.test" } as const;
+const FACTS = { address: "203.0.113.9" } as const;
 
 /** The message with its random Message-ID left out, for an exact comparison. */
 const withoutId = (message: string): string => message.replace(/^Message-ID: <[^>]+>\r\n/mu, "Message-ID: <id>\r\n");
@@ -237,20 +240,21 @@ describe("an enquiry the form sends", () => {
     );
   });
 
-  it("takes the page's address from a Referer of this site when the form came without its scripts", async () => {
+  it("knows the page only from the form's own page field (follow-up 1): without one, no page line, and the page's own record names nothing", async () => {
     const run = setup();
     const withoutPage = Object.fromEntries(Object.entries(VALID).filter(([key]) => key !== "page"));
-    await handleEnquiry(form(withoutPage), { ...FACTS, referer: "https://www.afoideli.test/collections/kronos-kore?x=1#enquiry" }, run.deps);
-    expect(bodyOf(run.sent[0]?.message ?? "")).toContain("Σελίδα: https://www.afoideli.test/collections/kronos-kore\r\n");
+    expect((await handleEnquiry(form(withoutPage), FACTS, run.deps)).outcome).toBe("unknownItem");
+    const plain = await handleEnquiry(form({ ...withoutPage, item: [], token: issueFormToken(NOW - 61_000, KEY) }), { address: "203.0.113.10" }, run.deps);
+    expect(plain.outcome).toBe("sent");
+    expect(bodyOf(run.sent[0]?.message ?? "")).not.toContain("Σελίδα:");
   });
 
-  it("reads no page from another site's Referer, nor from one that is not a path of this site", () => {
-    expect(refererPath({ referer: "https://evil.test/collections/x", host: "www.afoideli.test" })).toBeNull();
-    expect(refererPath({ referer: "javascript:alert(1)", host: "www.afoideli.test" })).toBeNull();
-    expect(refererPath({ referer: "not an address", host: "www.afoideli.test" })).toBeNull();
-    expect(refererPath({ referer: "https://www.afoideli.test//evil.test/x", host: "www.afoideli.test" })).toBeNull();
-    expect(refererPath({ referer: "https://www.afoideli.test/contact", host: null })).toBeNull();
-    expect(refererPath({ referer: "https://www.afoideli.test/contact", host: "www.afoideli.test" })).toBe("/contact");
+  it("writes the address the site builds for the page the field names, and the record's words, never the field's own text", async () => {
+    const built = { href: "/en/brands/effe-built-by-the-site", key: "/brands/effe", label: "Effe" };
+    const run = setup({ site: async () => ({ ...SITE, resolve: async (path) => (path === "/en/brands/effe" ? built : null) }) });
+    const result = await handleEnquiry(form({ ...VALID, page: "/en/brands/effe", item: [PAGE_ITEM] }), FACTS, run.deps);
+    expect(result.outcome).toBe("sent");
+    expect(bodyOf(run.sent[0]?.message ?? "")).toContain("Σχετικά με: Effe\r\nΣελίδα: https://www.afoideli.test/en/brands/effe-built-by-the-site\r\n");
   });
 
   it("sends to the settings' addresses only, whatever the data names", async () => {
@@ -328,20 +332,49 @@ describe("attached items and the page, named from the site's content only (findi
     expect(run.sent).toEqual([]);
   });
 
-  it("writes no page line for a Referer the site does not serve, and the served page's own address for one it does", async () => {
-    const run = setup();
-    const noScript = { ...VALID, page: "", item: [] };
-    await handleEnquiry(form(noScript), { ...FACTS, referer: "https://www.afoideli.test/collections/no-such-collection" }, run.deps);
-    await handleEnquiry(form({ ...noScript, token: issueFormToken(NOW - 61_000, KEY) }), { ...FACTS, address: "203.0.113.10", referer: "https://www.afoideli.test/collections/kronos-kore" }, run.deps);
-    const [first, second] = run.sent.map((one) => bodyOf(one.message));
-    expect(first).not.toContain("Σελίδα:");
-    expect(second).toContain("Σελίδα: https://www.afoideli.test/collections/kronos-kore\r\n");
-  });
-
   it("confirms the items by the words content gives them, never the page's", async () => {
     const run = setup();
     const result = await handleEnquiry(form(VALID), FACTS, run.deps);
     expect(result.sent?.items).toEqual(["Kronos Kore", "Kore · Pietra · Matt · 60×120 cm", "Zucchetti ZOX5515"]);
+  });
+});
+
+describe("each attached item, listed once (follow-up 2 of the security re-check)", () => {
+  const KORE = JSON.stringify({ kind: "saved", href: "/collections/kronos-kore" });
+  const FROM_CONTACT = { ...VALID, page: "/contact" };
+
+  it("writes fifty copies of one item as one line, and the confirmation names it once", async () => {
+    const run = setup();
+    const result = await handleEnquiry(form({ ...FROM_CONTACT, item: Array.from({ length: 50 }, () => KORE) }), FACTS, run.deps);
+    expect(result.outcome).toBe("sent");
+    expect(result.sent?.items).toEqual(["Kronos Kore"]);
+    expect(bodyOf(run.sent[0]?.message ?? "")).toContain("Από τη λίστα επιλογών:\r\n- Kronos Kore (https://www.afoideli.test/collections/kronos-kore)\r\nShowroom:");
+  });
+
+  it("names a record once whichever language's page names it, the first address it was attached with", async () => {
+    const run = setup();
+    const both = [KORE, JSON.stringify({ kind: "saved", href: "/en/collections/kronos-kore" }), JSON.stringify({ kind: "saved", href: "/en/products/zucchetti-zox5515" }), JSON.stringify({ kind: "saved", href: "/products/zucchetti-zox5515" })];
+    expect((await handleEnquiry(form({ ...FROM_CONTACT, item: both }), FACTS, run.deps)).sent?.items).toEqual(["Kronos Kore", "Zucchetti ZOX5515"]);
+    expect(bodyOf(run.sent[0]?.message ?? "")).toContain(
+      "Από τη λίστα επιλογών:\r\n- Kronos Kore (https://www.afoideli.test/collections/kronos-kore)\r\n- Zucchetti ZOX5515 (https://www.afoideli.test/en/products/zucchetti-zox5515)\r\nShowroom:",
+    );
+  });
+
+  it("writes no saved copy of the page's own record, which the email names already", async () => {
+    const run = setup();
+    const result = await handleEnquiry(form({ ...VALID, item: [PAGE_ITEM, KORE, JSON.stringify({ kind: "saved", href: "/products/zucchetti-zox5515" })] }), FACTS, run.deps);
+    expect(result.sent?.items).toEqual(["Kronos Kore", "Zucchetti ZOX5515"]);
+    const body = bodyOf(run.sent[0]?.message ?? "");
+    expect(body).toContain("Σχετικά με: Kronos Kore\r\n");
+    expect(body).toContain("Από τη λίστα επιλογών:\r\n- Zucchetti ZOX5515 (https://www.afoideli.test/products/zucchetti-zox5515)\r\nShowroom:");
+  });
+
+  it("still counts every copy against what one request takes, and refuses a request with an item that names no record among copies", async () => {
+    const run = setup();
+    expect(await handleEnquiry(form({ ...FROM_CONTACT, item: Array.from({ length: 51 }, () => KORE) }), FACTS, run.deps)).toEqual({ outcome: "refused" });
+    const unknown = [...Array.from({ length: 49 }, () => KORE), JSON.stringify({ kind: "saved", href: "/collections/no-such-collection" })];
+    expect((await handleEnquiry(form({ ...FROM_CONTACT, item: unknown }), FACTS, run.deps)).outcome).toBe("unknownItem");
+    expect(run.sent).toEqual([]);
   });
 });
 
@@ -421,7 +454,7 @@ describe("an enquiry that is refused", () => {
     expect(next.outcome).toBe("sent");
   });
 
-  it("refuses more requests from one network than its limit, however many addresses it takes there (finding 3)", async () => {
+  it("refuses a network's messages past its limit, however many addresses it takes there (finding 3)", async () => {
     const run = setup();
     const limit = ENQUIRY_LIMITS.network[0]?.limit ?? 0;
     const outcomes: string[] = [];
@@ -439,6 +472,55 @@ describe("an enquiry that is refused", () => {
       v6.push((await handleEnquiry(form({ ...VALID, token }), { ...FACTS, address: `2001:db8:aa:${(count + 1).toString(16)}::1` }, run.deps)).outcome);
     }
     expect(v6.at(-1)).toBe("limited");
+  });
+
+  it("counts in a network only the messages handed to the mail server: refused requests from one address leave its neighbours free (follow-up 4)", async () => {
+    const run = setup();
+    for (let count = 0; count < 30; count += 1) await handleEnquiry(form({ ...VALID, consent: "" }), { address: "203.0.113.50" }, run.deps);
+    for (let count = 0; count < 10; count += 1) await handleEnquiry(form({ ...VALID, lang: "xx" }), { address: "203.0.113.60" }, run.deps);
+    expect((await handleEnquiry(form(VALID), { address: "203.0.113.51" }, run.deps)).outcome).toBe("sent");
+  });
+
+  it("sends no more than the network's limit of parallel messages, each with a token of its own (follow-up 4)", async () => {
+    const run = setup();
+    const limit = ENQUIRY_LIMITS.network[0]?.limit ?? 0;
+    const results = await Promise.all(
+      Array.from({ length: limit + 5 }, (_, count) => handleEnquiry(form({ ...VALID, token: issueFormToken(NOW - 60_000 - count, KEY) }), { address: `198.51.100.${count + 1}` }, run.deps)),
+    );
+    expect(results.filter((result) => result.outcome === "sent")).toHaveLength(limit);
+    expect(results.filter((result) => result.outcome === "limited")).toHaveLength(5);
+    expect(run.sent).toHaveLength(limit);
+  });
+
+  it("sends one message for one token sent in parallel from many networks (finding 3, after follow-up 4)", async () => {
+    const run = setup();
+    const results = await Promise.all(Array.from({ length: 20 }, (_, count) => handleEnquiry(form(VALID), { address: `198.51.${count + 1}.9` }, run.deps)));
+    expect(results.filter((result) => result.outcome === "sent")).toHaveLength(1);
+    expect(results.filter((result) => result.outcome === "expired")).toHaveLength(19);
+    expect(run.sent).toHaveLength(1);
+  });
+
+  it("spends no token on a message the site or the network has no room for: the same form sends once there is room (follow-up 4)", async () => {
+    let time = NOW;
+    const run = setup({ now: () => time, limits: createEnquiryLimits({ now: () => time }) });
+    const later = (): void => {
+      time += 60 * 60 * 1000;
+    };
+    for (let count = 0; count < (ENQUIRY_LIMITS.site[0]?.limit ?? 0); count += 1) {
+      await handleEnquiry(form({ ...VALID, token: issueFormToken(NOW - 60_000 - count, KEY) }), { address: `198.51.${count + 1}.1` }, run.deps);
+    }
+    const waiting = issueFormToken(NOW - 90_000, KEY);
+    expect((await handleEnquiry(form({ ...VALID, token: waiting }), { address: "192.0.2.200" }, run.deps)).outcome).toBe("busy");
+    later();
+    expect((await handleEnquiry(form({ ...VALID, token: waiting }), { address: "192.0.2.200" }, run.deps)).outcome).toBe("sent");
+    // The network's limit, at the door: the next hour, the same token sends.
+    for (let count = 0; count < (ENQUIRY_LIMITS.network[0]?.limit ?? 0); count += 1) {
+      await handleEnquiry(form({ ...VALID, token: issueFormToken(NOW - 100_000 - count, KEY) }), { address: `203.0.113.${count + 1}` }, run.deps);
+    }
+    const held = issueFormToken(NOW - 120_000, KEY);
+    expect((await handleEnquiry(form({ ...VALID, token: held }), { address: "203.0.113.200" }, run.deps)).outcome).toBe("limited");
+    later();
+    expect((await handleEnquiry(form({ ...VALID, token: held }), { address: "203.0.113.200" }, run.deps)).outcome).toBe("sent");
   });
 
   it("refuses more requests from one address than its limit, whether they were valid or not", async () => {

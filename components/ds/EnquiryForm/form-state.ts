@@ -150,10 +150,13 @@ function prefilled(state: EnquiryFormState, { prefill, showrooms }: Extract<Enqu
   };
 }
 
-/** The saved list's items in the request: the list as it is now, but those removed or sent, up to the request's limit. */
+/**
+ * The saved list's items in the request: the list as it is now, each chip once (saved-items.ts), but those removed or
+ * sent, up to the request's limit.
+ */
 function withSaved(state: EnquiryFormState, items: readonly EnquiryContextItem[]): EnquiryFormState {
   const others = state.context.filter((item) => item.kind !== "saved");
-  const wanted = items.filter((item) => !state.detached.includes(item.id));
+  const wanted = withItems([], items.filter((item) => !state.detached.includes(item.id)));
   const room = Math.max(0, ATTACHMENT_LIMITS.items - others.length);
   return { ...state, context: withItems(others, wanted.slice(0, room)), leftOut: Math.max(0, wanted.length - room) };
 }

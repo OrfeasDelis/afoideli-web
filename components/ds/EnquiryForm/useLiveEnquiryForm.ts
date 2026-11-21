@@ -3,8 +3,8 @@
 //   - A submit is checked in the browser with the rules the server applies again (live-checks.ts); a failed check shows
 //     the error summary, which takes focus, as the system's does.
 //   - A valid one waits out what is left of the form's minimum time (lib/mail/rules.ts, MIN_FILL_MS), so that a quick
-//     visitor never meets that check, then calls the Server Action with the form's data and the page's address. The
-//     submit button is busy meanwhile.
+//     visitor never meets that check, then calls the Server Action with the form's data, which holds the page's address
+//     as the server wrote it in the markup (page-path.ts). The submit button is busy meanwhile.
 //   - The action's answer is shown as a notice that takes focus; an answer that names fields marks them and fills the
 //     summary; a sent request empties the form, which starts again as the page gave it. A call that fails on the way
 //     (the visitor's connection, a server error) reads as not sent.
@@ -32,7 +32,7 @@ import {
 } from "react";
 import { buttonAt, useFocusAfterRender, useSavedList } from "@/components/ds/behaviour";
 import { IDLE, type EnquiryResult } from "@/lib/mail/result";
-import { CARRIED, MIN_FILL_MS, type EnquiryField } from "@/lib/mail/rules";
+import { MIN_FILL_MS, type EnquiryField } from "@/lib/mail/rules";
 import type { CheckedControl, FieldCheck } from "./field-check";
 import {
   fieldState,
@@ -212,7 +212,6 @@ export function useLiveEnquiryForm(init: EnquiryFormInit, live: EnquiryLive, for
     }
     dispatch({ kind: "submit-started" });
     const data = new FormData(form);
-    data.set(CARRIED.page, window.location.pathname);
     const wait = Math.max(0, (tokenAt.current ?? Date.now()) + MIN_FILL_MS - Date.now());
     timer.current = setTimeout(() => send(data), wait);
   };
