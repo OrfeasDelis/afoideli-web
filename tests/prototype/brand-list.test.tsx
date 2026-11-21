@@ -35,7 +35,7 @@ describe("the brand list", () => {
     expect(walther === undefined ? "" : brandCategoryLine(walther, "el")).toBe("Αξεσουάρ");
     expect(walther === undefined ? "" : brandCategoryLine(walther, "en")).toBe("Accessories");
     const mutina = linked.find((brand) => brand.id === "mutina");
-    expect(mutina === undefined ? "" : brandCategoryLine(mutina, "el")).toBe("Πλακάκια");
+    expect(mutina === undefined ? "" : brandCategoryLine(mutina, "el")).toBe("Πλακάκια · Σκίαστρα");
   });
 
   it("files one of the seventeen under the categories its records are filed in too, after those the owner named", async () => {

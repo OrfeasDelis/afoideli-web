@@ -267,14 +267,15 @@
     "label": "content of active soluble salts",
     "norm": "UNI EN 772-5:2016",
     "required": "to declare",
-    "value": "SO",
+    "value": "S0",
     "sourceUrl": "https://www.mutina.it/downloads/16863/1810/TechnicalFeatures__Emisferi.pdf",
     "section": "EN part, «Technical features» (columns STANDARD, FEATURES, VALUE REQUIRED, EMISFERI)",
     "variants": {
      "IT": "S0",
      "ES": "SO",
      "FR": "S0"
-    }
+    },
+    "checked": "Read «S0» (S zero) on the rendered page 10 of TechnicalFeatures__Emisferi.pdf (English «Technical features»), where the glyph is the narrow zero of «5,60» below it, not Futura's round O; the PDF's text layer also holds «S0». Corrected by Records on 2026-11-21 from «SO», the parser's reading."
    },
    {
     "label": "freeze-thaw resistance",
@@ -833,6 +834,7 @@
   "Products: one product, «Emisferi», carries the element's printed specs and its three colours, for a product page; the collection carries the same colours and size as a range. The Records track uses one or both.",
   "Not read: the Italian press release, the ZIP archives (3D CAD library, high-resolution images, the press-kit images), the designer pages. The sheet's ES and FR parts were read with the IT and EN ones and are cited only where they differ.",
   "Brand: scraping/MUTINA/brand.json exists and is unchanged. The catalogue and the press release print a company text («For over twenty years, Mutina has shaped the essence of ceramics…»); it is quoted in the collector's report for the Records track, not here. Mutina's logo is already on disk (scraping/_logos/mutina.svg, from manifest-images.jsonl line 104; fill #1d1d1b, dark on light), so this list adds no logo line.",
-  "Page numbers: Firecrawl's reading of these PDFs gives no reliable page numbers (its page breaks do not match the 20 pages of the sheet), so a value from a PDF cites its language part and section heading instead."
+  "Page numbers: Firecrawl's reading of these PDFs gives no reliable page numbers (its page breaks do not match the 20 pages of the sheet), so a value from a PDF cites its language part and section heading instead.",
+  "2026-11-21, Records (wave 5, downloaded files): the English technical features (TechnicalFeatures__Emisferi.pdf, page 10) and general information (page 8) were checked on the rendered pages and the PDF's own text layer; every value agrees with technical[] and the product's specs except the soluble-salts value, «S0», corrected."
  ]
 }

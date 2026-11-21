@@ -1,0 +1,199 @@
+{
+  "id": "mutina-emisferi-element",
+  "slug": "mutina-emisferi-element",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Mutina, website",
+      "file": null,
+      "url": "https://www.mutina.it/en/3d-elements/emisferi-by-note-design-studio",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed for the element or its colours; the numbers of the site's data are item ids.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Emisferi",
+  "brand": "mutina",
+  "collection": "mutina-emisferi",
+  "category": "shading",
+  "type": {
+    "el": "Χειροποίητο τρισδιάστατο στοιχείο του Note (design studio)",
+    "en": "Handcrafted 3D element by Note (design studio)"
+  },
+  "summary": {
+    "el": "Το Emisferi είναι το νέο τρισδιάστατο στοιχείο που σχεδίασε το Note (design studio) για τη Mutina και μετατρέπει τον τοίχο σε ζωντανή, ρυθμική και διαπερατή επιφάνεια.",
+    "en": "Emisferi is the new three-dimensional element designed by Note (design studio) for Mutina, transforming the wall into a vibrant, rhythmic and permeable surface."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "beige",
+      "name": "Beige",
+      "swatch": "/media/mutina/emisferi/swatch-16956-17575-z-beige-5848-880.webp",
+      "status": "documented",
+      "image": 0
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "swatch": "/media/mutina/emisferi/swatch-16883-17511-z-azzurro-5853-880.webp",
+      "status": "documented",
+      "image": 1
+    },
+    {
+      "id": "brown",
+      "name": "Brown",
+      "swatch": "/media/mutina/emisferi/swatch-16955-17574-z-marrone-5855-880.webp",
+      "status": "documented",
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Παραγωγή",
+        "en": "Production"
+      },
+      "value": {
+        "el": "Χειροποίητη",
+        "en": "Artisanal"
+      }
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο κεραμικό, με χύτευση (slip casting)",
+        "en": "Glazed ceramic produced by slip casting"
+      }
+    },
+    {
+      "label": {
+        "el": "Ονομαστικό μέγεθος",
+        "en": "Nominal size"
+      },
+      "value": "33·33·10 cm (13’’·13’’·4’’)"
+    },
+    {
+      "label": {
+        "el": "Πάχος",
+        "en": "Thickness"
+      },
+      "value": "10 cm"
+    },
+    {
+      "label": {
+        "el": "Πραγματικό μέγεθος",
+        "en": "Real size"
+      },
+      "value": {
+        "el": "33x33x10 cm με ανοχή 5 mm (χειροποίητο προϊόν)",
+        "en": "33x33x10 cm with a tolerance of 5 mm (artisanal product)"
+      }
+    },
+    {
+      "label": {
+        "el": "Χρήση",
+        "en": "Use"
+      },
+      "value": {
+        "el": "Τοίχος – εσωτερικοί, εξωτερικοί χώροι.",
+        "en": "Wall – indoor, outdoor."
+      }
+    },
+    {
+      "label": {
+        "el": "Συμπληρωματικά τεμάχια",
+        "en": "Complementary pieces"
+      },
+      "value": "Linear profile 300, Top profile 300"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
+        "en": "Technical Features, Laying and maintenance tips"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Κατάλογος",
+        "en": "Catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/mutina/mutina-emisferi-element/swatch-16956-17575-z-beige-5848-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Στοιχείο Emisferi σε Beige, όρθιο σε λευκό φόντο",
+        "en": "An Emisferi element in Beige, standing on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-emisferi-element/swatch-16883-17511-z-azzurro-5853-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Στοιχείο Emisferi σε Light Blue, όρθιο σε λευκό φόντο",
+        "en": "An Emisferi element in Light Blue, standing on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-emisferi-element/swatch-16955-17574-z-marrone-5855-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Στοιχείο Emisferi σε Brown, όρθιο σε λευκό φόντο",
+        "en": "An Emisferi element in Brown, standing on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/mutina/mutina-emisferi-element/swatch-16956-17575-z-beige-5848-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Στοιχείο Emisferi σε Beige, όρθιο σε λευκό φόντο",
+        "en": "An Emisferi element in Beige, standing on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

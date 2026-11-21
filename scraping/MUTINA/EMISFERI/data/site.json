@@ -66,6 +66,7 @@
     "Linear profile 300, Top profile 300": "Linear profile 300, Top profile 300",
     "Technical Features, Laying and maintenance tips": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
     "Catalogue": "Κατάλογος",
+    "content of active soluble salts": "Περιεκτικότητα σε ενεργά διαλυτά άλατα",
     "Emisferi is the new three-dimensional element designed by Note (design studio) for Mutina, transforming the wall into a vibrant, rhythmic and permeable surface.": "Το Emisferi είναι το νέο τρισδιάστατο στοιχείο που σχεδίασε το Note (design studio) για τη Mutina και μετατρέπει τον τοίχο σε ζωντανή, ρυθμική και διαπερατή επιφάνεια."
   },
   "optionImages": [
@@ -99,16 +100,16 @@
     "card": {
       "file": "images/ambient-02-17497_z_260608_MUTINA_0359_2640.jpg",
       "alt": {
-        "el": "Τοίχος από στοιχεία Emisferi σε Beige",
-        "en": "A wall of Emisferi elements in Beige"
+        "el": "Τοίχος από στοιχεία Emisferi σε Beige, με τις ημισφαιρικές κοιλότητες σε σειρές, και μαύρη ξύλινη καρέκλα μπροστά",
+        "en": "A wall of Emisferi elements in Beige, their hemispherical hollows in rows, with a black wooden chair in front"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/ambient-01-17445_z_Nicolo_Panzeri_Mutina_1_2640.jpg",
       "alt": {
-        "el": "Τοίχος από στοιχεία Emisferi της Mutina",
-        "en": "A wall of Mutina Emisferi elements"
+        "el": "Στοιχεία Emisferi σε Beige, Brown και Light Blue, όρθια ή στοιβαγμένα ανά δύο σε δάπεδο, μπροστά σε γκρι τοίχο",
+        "en": "Emisferi elements in Beige, Brown and Light Blue, standing or stacked in twos on a floor, in front of a grey wall"
       },
       "caption": "none"
     }
@@ -143,16 +144,10 @@
         "heading": "Emisferi",
         "value": "value"
       }
-    ],
-    "leaveOut": [
-      {
-        "label": "content of active soluble salts",
-        "note": "The value reads «SO» in the English and Spanish tables and «S0» in the Italian and French ones, as a PDF parser read them; the row is not shown until the rendered sheet is seen."
-      }
     ]
   },
   "products": {
-    "imageMode": "context",
+    "imageMode": "isolated",
     "specs": {
       "Production": {
         "key": "production"
@@ -179,6 +174,20 @@
     "items": {
       "Emisferi": {
         "slug": "element",
+        "alts": {
+          "images/swatch-16956-17575_z_beige-5848_880.jpg": {
+            "el": "Στοιχείο Emisferi σε Beige, όρθιο σε λευκό φόντο",
+            "en": "An Emisferi element in Beige, standing on a white ground"
+          },
+          "images/swatch-16883-17511_z_azzurro-5853_880.jpg": {
+            "el": "Στοιχείο Emisferi σε Light Blue, όρθιο σε λευκό φόντο",
+            "en": "An Emisferi element in Light Blue, standing on a white ground"
+          },
+          "images/swatch-16955-17574_z_marrone-5855_880.jpg": {
+            "el": "Στοιχείο Emisferi σε Brown, όρθιο σε λευκό φόντο",
+            "en": "An Emisferi element in Brown, standing on a white ground"
+          }
+        },
         "finishImages": [
           {
             "finish": "Beige",
@@ -237,7 +246,8 @@
     "products[].images[].proof": "The collector's proof of a tie, which the sidecar's finishImages restate.",
     "products[].documents[].label": "The printed link text; the product offers each file under its title.",
     "products[].documents[].labelIt": "The Italian link text.",
-    "products[].documents[].languages": "The languages each document prints."
+    "products[].documents[].languages": "The languages each document prints.",
+    "collection.technical[].checked": "Records' note of the rendered-page check of a value."
   },
   "enquiry": [
     "samples",
@@ -246,7 +256,6 @@
   ],
   "unknown": [
     "No article code is printed for the element, its colours or its complementary pieces.",
-    "The technical table, the complementary pieces and the adhesive rest on the technical sheet read through a PDF parser (wave 5); they are provisional until the rendered sheet is seen.",
     "The two profiles have no picture and no record; their sizes are printed only beside a drawing whose numbers the text does not explain.",
     "The wall anchoring schemes and their maximum sizes are drawings; their pairing is not shown until the rendered sheet is seen.",
     "The packing table is printed in the technical sheet and not shown."
@@ -254,6 +263,6 @@
   "notes": [
     "Built by /tmp/r17/build/w5/emisferi.py in wave 5, before any picture or PDF was on this machine.",
     "Family: «Σκίαστρα» by Mutina's own filing (Bricks, «Non structural artisanal partition elements»), the coordinator's default until the owner answers.",
-    "Alt texts: Written from the maker's caption before the picture was seen (wave 5); to be checked against the picture and rewritten after the download."
+    "Pictures viewed on 2026-11-21 (wave 5, downloaded files): the three 880 px pictures each show one element in its colour on white, as the site's data ties them; the three 440 px slider pictures show the same colours in other shots and stay unused. The six photographs match their captions. Technical features checked on the rendered page 10 of the technical sheet: «S0», corrected in collected.json."
   ]
 }

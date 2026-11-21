@@ -1,0 +1,349 @@
+{
+  "id": "mutina-emisferi",
+  "slug": "mutina-emisferi",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Mutina, Catalogue, catalogue (PDF)",
+      "file": "scraping/MUTINA/EMISFERI/documents/Mutina_Emisferi.pdf",
+      "url": "https://www.mutina.it/downloads/16863/1808/Mutina_Emisferi.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Mutina, Technical Features, Laying and maintenance tips, technical (PDF)",
+      "file": "scraping/MUTINA/EMISFERI/documents/TechnicalFeatures__Emisferi.pdf",
+      "url": "https://www.mutina.it/downloads/16863/1810/TechnicalFeatures__Emisferi.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Mutina, 3DAYSOFDESIGN 2026 – EN, other (PDF)",
+      "file": "scraping/MUTINA/EMISFERI/documents/Mutina_Press_release_3daysofdesign_EN.pdf",
+      "url": "https://www.mutina.it/downloads/16959/1819/Mutina_Press_release_3daysofdesign_EN.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Mutina, website",
+      "file": null,
+      "url": "https://www.mutina.it/en/3d-elements/emisferi-by-note-design-studio",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed for the element, its colours or its complementary pieces.",
+    "The two profiles have no picture and no record; their sizes are printed only beside a drawing whose numbers the text does not explain.",
+    "The wall anchoring schemes and their maximum sizes are drawings; their pairing is not shown until the rendered sheet is seen.",
+    "The packing table is printed in the technical sheet and not shown.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, Emisferi page (en): its introduction without «new» and «vibrant», and its feature on the material and dimensions without «generous» and «larger than most ceramic bricks currently available on the market») and awaits the owner's review."
+  ],
+  "name": "Emisferi",
+  "brand": "mutina",
+  "category": "shading",
+  "sub": null,
+  "summary": {
+    "el": "Τρισδιάστατο στοιχείο από εφυαλωμένο κεραμικό, 33×33×10 cm, σε τρία χρώματα, για τοίχους σε εσωτερικούς και εξωτερικούς χώρους.",
+    "en": "A three-dimensional element of glazed ceramic, 33×33×10 cm, in three colours, for walls indoors and outdoors."
+  },
+  "intro": {
+    "el": "Το Emisferi είναι τρισδιάστατο στοιχείο που σχεδίασε το Note (design studio) για τη Mutina και μετατρέπει τον τοίχο σε ρυθμική και διαπερατή επιφάνεια. Κατασκευάζεται από εφυαλωμένο κεραμικό με την τεχνική της χύτευσης (slip casting), σε διαστάσεις 33×33×10 cm.",
+    "en": "Emisferi is the three-dimensional element designed by Note (design studio) for Mutina, transforming the wall into a rhythmic and permeable surface. It is made of glazed ceramic using the slip-casting technique, in 33×33×10 cm."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα: Beige, Light Blue, Brown",
+      "en": "3 colours: Beige, Light Blue, Brown"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Note (design studio)"
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33·33·10 cm (13’’·13’’·4’’)"
+    },
+    {
+      "label": {
+        "el": "Κόλλα",
+        "en": "Adhesive"
+      },
+      "value": {
+        "el": "Mutina adhesive, οργανική κόλλα χωρίς διαλύτες, πωλείται χωριστά",
+        "en": "Mutina adhesive: solvents-free, eco-friendly organic adhesive, sold separately"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "beige",
+      "name": "Beige",
+      "swatch": "/media/mutina/emisferi/swatch-16956-17575-z-beige-5848-880.webp",
+      "status": "documented"
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "swatch": "/media/mutina/emisferi/swatch-16883-17511-z-azzurro-5853-880.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brown",
+      "name": "Brown",
+      "swatch": "/media/mutina/emisferi/swatch-16955-17574-z-marrone-5855-880.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "33·33·10 cm (13’’·13’’·4’’)",
+        "thickness": "10 cm",
+        "codes": {},
+        "note": {
+          "el": "Πραγματικό μέγεθος 33x33x10 cm with a tolerance of 5 mm (artisanal product)",
+          "en": "Real size 33x33x10 cm with a tolerance of 5 mm (artisanal product)"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [
+    "10 cm"
+  ],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/mutina/emisferi/ambient-02-17497-z-260608-mutina-0359-2640.webp",
+      "width": 1257,
+      "height": 1600,
+      "alt": {
+        "el": "Τοίχος από στοιχεία Emisferi σε Beige, με τις ημισφαιρικές κοιλότητες σε σειρές, και μαύρη ξύλινη καρέκλα μπροστά",
+        "en": "A wall of Emisferi elements in Beige, their hemispherical hollows in rows, with a black wooden chair in front"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/mutina/emisferi/ambient-01-17445-z-nicolo-panzeri-mutina-1-2640.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "el": "Στοιχεία Emisferi σε Beige, Brown και Light Blue, όρθια ή στοιβαγμένα ανά δύο σε δάπεδο, μπροστά σε γκρι τοίχο",
+        "en": "Emisferi elements in Beige, Brown and Light Blue, standing or stacked in twos on a floor, in front of a grey wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Value required",
+      "Emisferi"
+    ],
+    "source": {
+      "el": "Mutina, Emisferi, Technical Features (TechnicalFeatures__Emisferi.pdf), αγγλικό μέρος",
+      "en": "Mutina, Emisferi, Technical Features (TechnicalFeatures__Emisferi.pdf), English part"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Διαστάσεις",
+          "en": "dimensions"
+        },
+        "norm": "UNI EN 772-16",
+        "values": [
+          {
+            "el": "προς δήλωση",
+            "en": "to declare"
+          },
+          "T2 – R2"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "water absorption"
+        },
+        "norm": "UNI EN 772-21:2011",
+        "values": [
+          {
+            "el": "προς δήλωση",
+            "en": "to declare"
+          },
+          "1%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Περιεκτικότητα σε ενεργά διαλυτά άλατα",
+          "en": "content of active soluble salts"
+        },
+        "norm": "UNI EN 772-5:2016",
+        "values": [
+          {
+            "el": "προς δήλωση",
+            "en": "to declare"
+          },
+          "S0"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε ψύξη-απόψυξη",
+          "en": "freeze-thaw resistance"
+        },
+        "norm": "UNI EN CEN/TS 772-22:2006",
+        "values": [
+          {
+            "el": "προς δήλωση",
+            "en": "to declare"
+          },
+          "F2"
+        ]
+      },
+      {
+        "label": {
+          "el": "Προσδιορισμός οριζόντιων μεταβλητών φορτίων",
+          "en": "determination of horizontal variable loads"
+        },
+        "norm": "D.M. 1401/2008",
+        "values": [
+          {
+            "el": "προς δήλωση",
+            "en": "to declare"
+          },
+          "C2"
+        ]
+      },
+      {
+        "label": {
+          "el": "Πιστοποίηση LEED 4.1",
+          "en": "LEED CERTIFICATION 4.1"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "5% ανακυκλωμένο υλικό",
+            "en": "5% recycled material"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Εκπομπή VOC",
+          "en": "VOC Emission"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δήλωση περιεχομένου",
+          "en": "Declaration of Contents"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "SDS",
+          "en": "SDS"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "BPD3",
+          "en": "BPD3"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "HPD",
+          "en": "HPD"
+        },
+        "norm": null,
+        "values": [
+          null,
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Emisferi",
+        "en": "Emisferi catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
+        "en": "Technical features, laying and maintenance tips"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  }
+}
