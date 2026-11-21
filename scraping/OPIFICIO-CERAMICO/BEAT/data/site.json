@@ -1,0 +1,310 @@
+{
+  "slug": "opificio-ceramico-beat",
+  "category": "natural-materials",
+  "sub": "surfaces",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Ένα μέγεθος, 20 x 50 cm, με δύο υφές αποτυπωμένες στο υλικό, Seed και Rain, σε τέσσερα χρώματα.",
+      "en": "A single size, 20 x 50 cm, with two textures impressed into the material, Seed and Rain, in four colours."
+    },
+    "intro": {
+      "el": "Η συλλογή αποτελείται από ένα μέγεθος, 20 x 50 cm, με δύο διαφορετικές υφές αποτυπωμένες στο υλικό, μία πιο ελαφριά (Seed) και μία πιο έντονη (Rain), σε τέσσερα χρώματα: Ash (ανθρακί), Clay (κεραμιδί), Stone (άμμου) και Snow (λευκό). Το NeoClay™ είναι κεραμικό υλικό από τους πηλούς της υαλοποιημένης ψημένης γης, στους οποίους έχουν προστεθεί ορυκτά και άλλα φυσικά συστατικά.",
+      "en": "The collection consists of a single size, 20 x 50 cm, with two different textures impressed into the material, one lighter (Seed), the other more pronounced (Rain), in four colours: Ash (Anthracite), Clay (Brick), Stone (Sand) and Snow (White). NeoClay™ is a ceramic material created from the clays used in vitrified stoneware to which minerals and other natural components have been added."
+    },
+    "source": "Opificio Ceramico, Beat catalogue (cat_beat.pdf), its collection sentence, and the NeoClay™ page, its first sentence without «brand new»; read through a PDF parser, to be checked on the rendered page",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "2 υφές, 4 χρώματα",
+      "en": "2 textures, 4 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": "NeoClay™"
+    },
+    {
+      "label": {
+        "el": "Παραγωγή",
+        "en": "Production"
+      },
+      "value": {
+        "el": "Χειροποίητη, με διέλαση (Artisanal Extruded)",
+        "en": "Artisanal Extruded"
+      }
+    },
+    {
+      "label": {
+        "el": "Διαφοροποίηση απόχρωσης",
+        "en": "Shade variation"
+      },
+      "value": {
+        "el": "V1 Ομοιόμορφη όψη",
+        "en": "V1 Uniform appearance"
+      }
+    }
+  ],
+  "glossary": {
+    "Water absorption": "Υδαταπορρόφηση",
+    "Thermal shock": "Αντοχή σε θερμικό σοκ",
+    "Frost freeze resistance": "Αντοχή στον παγετό",
+    "Chemical Resistance": "Αντοχή σε χημικές προσβολές",
+    "Breaking strength": "Αντοχή στη θραύση",
+    "Stain Resistance": "Αντοχή σε λεκέδες",
+    "ASTM C1378": "ASTM C1378",
+    "According to": "Συμμορφώνεται",
+    "Resistant": "Ανθεκτικό",
+    "Unaffected": "Χωρίς επίδραση",
+    "No visible alteration": "Καμία ορατή αλλοίωση"
+  },
+  "surfaces": [
+    {
+      "name": "Seed",
+      "id": "seed",
+      "desc": {
+        "el": "Η πιο ελαφριά υφή",
+        "en": "The lighter texture"
+      }
+    },
+    {
+      "name": "Rain",
+      "id": "rain",
+      "desc": {
+        "el": "Η πιο έντονη υφή",
+        "en": "The more pronounced texture"
+      }
+    }
+  ],
+  "applications": [
+    {
+      "from": "Rivestimento (interni ed esterni) - Wall (indoor and outdoor)",
+      "as": [
+        "wall",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "Pavimento / Floor: Seed Stone (photograph caption)",
+      "as": []
+    },
+    {
+      "from": "It can be used for wall and floor tiles even in heavy-duty environments. (NeoClay™, the material)",
+      "as": []
+    }
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "file": "images/15_OpificioCeramico_Seed_Ash-1.jpg",
+      "alt": {
+        "el": "Πλακίδια Beat σε Seed Ash",
+        "en": "Beat tiles in Seed Ash"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/07_OpificioCeramico_Rain_Ash-1-1.jpg",
+      "alt": {
+        "el": "Πλακίδια Beat σε Rain Ash",
+        "en": "Beat tiles in Rain Ash"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/Schema_collezione_Beat.pdf",
+      "label": {
+        "el": "Μέγεθος και χρώματα",
+        "en": "Size and colours"
+      }
+    },
+    {
+      "document": "documents/cat_beat.pdf",
+      "label": {
+        "el": "Κατάλογος Beat",
+        "en": "Beat catalogue"
+      }
+    },
+    {
+      "document": "documents/OC_specifiche_tecniche_packing_Beat.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά και συσκευασία",
+        "en": "Technical specifications and packing"
+      }
+    },
+    {
+      "document": "documents/OC_Posa-e-manutenzione_Beat.pdf",
+      "label": {
+        "el": "Τοποθέτηση, καθαρισμός και συντήρηση",
+        "en": "Installation advice, cleaning and maintenance"
+      }
+    },
+    {
+      "document": "documents/OC_collezione_beat_stucchi.pdf",
+      "label": {
+        "el": "Προτεινόμενοι αρμόστοκοι",
+        "en": "Suggested grouts"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Opificio Ceramico, Beat, τεχνικά χαρακτηριστικά και συσκευασία (OC_specifiche_tecniche_packing_Beat.pdf)",
+      "en": "Opificio Ceramico, Beat, technical specifications and packing (OC_specifiche_tecniche_packing_Beat.pdf)"
+    },
+    "columns": [
+      {
+        "heading": "Value required",
+        "value": "requirement"
+      },
+      {
+        "heading": "Beat NeoClay™",
+        "value": "value"
+      }
+    ],
+    "fixes": [
+      {
+        "label": "Thermal shock",
+        "rows": {
+          "norm": [
+            "ISO 10545/9"
+          ]
+        },
+        "field": "requirement",
+        "printed": "Nessuna alterazione visibile No visible alteration",
+        "use": "No visible alteration",
+        "note": "The sheet prints the cell in Italian and English, one after the other («Nessuna alterazione visibile No visible alteration»); the record shows its English part, and the Greek from the glossary."
+      },
+      {
+        "label": "Thermal shock",
+        "rows": {
+          "norm": [
+            "ISO 10545/9"
+          ]
+        },
+        "field": "value",
+        "printed": "Conforme According to",
+        "use": "According to",
+        "note": "The sheet prints the cell in Italian and English, one after the other («Conforme According to»); the record shows its English part, and the Greek from the glossary."
+      },
+      {
+        "label": "Frost freeze resistance",
+        "rows": {
+          "norm": [
+            "ISO 10545/12"
+          ]
+        },
+        "field": "requirement",
+        "printed": "Nessuna alterazione visibile No visible alteration",
+        "use": "No visible alteration",
+        "note": "The sheet prints the cell in Italian and English, one after the other («Nessuna alterazione visibile No visible alteration»); the record shows its English part, and the Greek from the glossary."
+      },
+      {
+        "label": "Frost freeze resistance",
+        "rows": {
+          "norm": [
+            "ISO 10545/12"
+          ]
+        },
+        "field": "value",
+        "printed": "Resiste Resistant",
+        "use": "Resistant",
+        "note": "The sheet prints the cell in Italian and English, one after the other («Resiste Resistant»); the record shows its English part, and the Greek from the glossary."
+      },
+      {
+        "label": "Chemical Resistance",
+        "rows": {
+          "norm": [
+            "ISO 10545/13"
+          ]
+        },
+        "field": "requirement",
+        "printed": "Nessuna alterazione visibile No visible alteration",
+        "use": "No visible alteration",
+        "note": "The sheet prints the cell in Italian and English, one after the other («Nessuna alterazione visibile No visible alteration»); the record shows its English part, and the Greek from the glossary."
+      },
+      {
+        "label": "Chemical Resistance",
+        "rows": {
+          "norm": [
+            "ISO 10545/13"
+          ]
+        },
+        "field": "value",
+        "printed": "Resiste Resistant",
+        "use": "Resistant",
+        "note": "The sheet prints the cell in Italian and English, one after the other («Resiste Resistant»); the record shows its English part, and the Greek from the glossary."
+      },
+      {
+        "label": "Breaking strength",
+        "rows": {
+          "norm": [
+            "ISO 10545/4"
+          ]
+        },
+        "field": "value",
+        "printed": "Conforme According to",
+        "use": "According to",
+        "note": "The sheet prints the cell in Italian and English, one after the other («Conforme According to»); the record shows its English part, and the Greek from the glossary."
+      }
+    ]
+  },
+  "leftOut": {
+    "collection.familyAsOwnerWrote": "The owner's family words, which the record states by its category and sub-category.",
+    "collection.pageUrlIt": "The Italian address answered with the English page; the record cites the English page.",
+    "collection.printedName": "The forms the name is printed in («BEAT», «Beat Collection»); the record names it «Beat», as the catalogue does.",
+    "collection.designerPrinted": "The forms the designers' names are printed in; the record states «Debiasi e Sandri», as the page head prints it.",
+    "collection.year": "The sheets print «Debiasi Sandri – 2025»; the record has no field for a year.",
+    "collection.material": "Shown as the key fact «Υλικό / Material».",
+    "collection.facts": "The page's facts: Material, Production and Shade variation are shown as key facts, Project as the designer, Thickness in the size rows, Use in the uses; «Features: Handmade» repeats Production.",
+    "collection.nominal": "The heading «Nominal sizes» of the sizes table: the size row shows the nominal size.",
+    "collection.calibres": "The calibre table of the long side; named in unknown.",
+    "collection.classification": "The UNI EN 14411 classification line of the technical sheet; the record's technical table has no row for it, and it rests on a parser's reading (unknown).",
+    "collection.installationAndCare": "Installation and care advice, offered as its sheet among the downloads.",
+    "collection.grouts": "The suggested grouts, offered as their sheet among the downloads (unknown).",
+    "collection.openingVideo": "The page's opening video; the site shows no video (unknown).",
+    "collection.features[].scope": "The collector's note of which page a sentence comes from; the introduction cites its source.",
+    "collection.colours[].printedEn": "The colour's name with its English gloss («Snow (White)»); the introduction prints the gloss, the range the name.",
+    "collection.colours[].printedIt": "The Italian gloss of the colour's name.",
+    "collection.colours[].grout": "The suggested grout per colour; offered in its sheet (unknown).",
+    "collection.surfaces[].descriptionIt": "The Italian words of the texture's description.",
+    "collection.sizes[].printed": "The collector's record of where the size row is printed.",
+    "collection.technical[].labelIt": "The Italian label of a bilingual row; the record labels it in English and Greek.",
+    "collection.technical[].column": "The table's one value column, named in the sidecar's technical columns.",
+    "collection.images[].mediaTitle": "WordPress's title for the file, not printed on the page.",
+    "collection.images[].shows": "The collector's reading of the caption; the alt texts name what the caption prints.",
+    "collection.documents[].label": "The printed link text; the downloads give each file its label in both languages.",
+    "collection.documents[].languages": "The languages the sheet prints.",
+    "collection.documents[].type": "The archive's type (ZIP); it is not offered.",
+    "collection.documents[].notOnDownloadList": "The collector's note that the ZIP is not on the download list."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No article code is printed for any size, texture or colour.",
+    "No material picture (swatch) of a texture or colour is printed: the page shows room photographs only, so the range shows the system's placeholder for each colour.",
+    "Every value of the technical table, the use line and the sizes rest on PDFs read through a parser (wave 5); they are provisional until checked on the rendered pages after the download.",
+    "The calibre table of the long side (sizes 3, 5 and 7, within +/- 3 mm) and the packing table are printed in the sheets and not shown.",
+    "The suggested Mapei® grout per colour is printed in the grouts sheet, which is offered as a download, and not shown as a fact.",
+    "The page opens with a video, which the site does not show."
+  ],
+  "flags": [
+    "Use: the Size and colours sheet and the catalogue print «Wall (indoor and outdoor)», while a photograph captioned «Pavimento / Floor: Seed Stone» and the catalogue's NeoClay™ page («can be used for wall and floor tiles even in heavy-duty environments») show or allow floors. The record shows the wall use the collection's own line prints until Opificio Ceramico confirms whether Beat is offered for floors."
+  ],
+  "notes": [
+    "Built by /tmp/r17/build/w5/beat.py in wave 5, before any picture or PDF was on this machine.",
+    "Alt texts: Written from the maker's caption before the picture was seen (wave 5: no picture is on this machine yet); to be checked against the picture and rewritten after the download.",
+    "The photograph 13_OpificioCeramico_Rain_Clay-2.jpg is captioned «Parete: Rain Stone» while its file name says Rain Clay: it is used in no slot until seen."
+  ]
+}
