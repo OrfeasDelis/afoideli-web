@@ -72,6 +72,10 @@
 :is(.fb-fit-group--span-1, .fb-fit-group--span-2) .fb-lines {
   grid-template-columns: minmax(0, 1fr);
 }
+/* A product's cell is reached by its slug (a folded one included): it stands clear of the header, as a group does. */
+.fb-fit-cell {
+  scroll-margin-top: calc(var(--header-h) + 44px);
+}
 /* The band: the system's light surface, framed by the grid's own hairlines. */
 .fb-fit-group__band {
   display: flex;
@@ -102,7 +106,8 @@
    so do the lines under a group's cells (some of its products have a photograph), which close the grid's frame, its last
    hairline theirs, on the cells' own card ground. */
 .fb-fit-group--lines .fb-lines,
-.fb-fit-grid + .fb-lines {
+.fb-fit-grid + .fb-lines,
+.fb-fit-products .fb-rest + .fb-lines {
   border: 1px solid var(--line);
   border-bottom: 0;
   column-gap: 0;
@@ -112,7 +117,8 @@
   background: var(--card-media-bg);
 }
 .fb-fit-group--lines .fb-line,
-.fb-fit-grid + .fb-lines .fb-line {
+.fb-fit-grid + .fb-lines .fb-line,
+.fb-fit-products .fb-rest + .fb-lines .fb-line {
   padding-inline: 16px;
 }
 

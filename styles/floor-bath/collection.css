@@ -295,8 +295,30 @@
   overflow-wrap: anywhere;
 }
 /* Round 17, wave 4: under a collection's cards, the products without a picture, a row's step below them. */
-.fb-collection-grid + .fb-lines {
+.fb-collection-grid + .fb-lines,
+.fb-rest + .fb-lines {
   margin-top: var(--s-row);
+}
+/* Round 17, wave 4 (q-tall): a group's products past its first eight, behind the system's «Εμφάνιση όλων (n)», a native
+   disclosure that opens in place without scripts (shared/ShowAllRest.tsx); its summary is the ghost button, ending with
+   «+», turned to × while open, as a button that opens in place (restyle.css, A-23). */
+.fb-rest__summary {
+  width: fit-content;
+  margin-top: var(--s-row);
+  list-style: none;
+  cursor: pointer;
+}
+.fb-rest__summary::-webkit-details-marker {
+  display: none;
+}
+.site-frame summary.ad-btn::after {
+  content: "+";
+}
+.site-frame .fb-rest[open] > summary.ad-btn::after {
+  transform: rotate(45deg);
+}
+.fb-rest[open] > .fb-rest__summary {
+  margin-bottom: var(--s-row);
 }
 /* ---------- Products without a photograph, as lines (round 17, shared/ProductLines.tsx) ----------
    The name is the line's one link, stretched over it, its focus ring ringing the line; the type line in the muted ink;

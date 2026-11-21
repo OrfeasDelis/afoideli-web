@@ -209,3 +209,31 @@ test("small groups stand side by side in one row, in the page's order (q-small-g
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
   }
 });
+
+test("a group shows its first eight products, then «Εμφάνιση όλων (n)», which opens in place (q-tall)", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/ceramica-cielo-itaca");
+  const basins = page.locator("#products-basin");
+  await expect(basins.locator(".fb-fit-cell:visible")).toHaveCount(8);
+  const summary = basins.locator("summary");
+  await expect(summary).toHaveText("Εμφάνιση όλων (11)");
+  await summary.click();
+  await expect(basins.locator(".fb-fit-cell:visible")).toHaveCount(11);
+  await summary.press("Enter");
+  await expect(basins.locator(".fb-fit-cell:visible")).toHaveCount(8);
+});
+
+test("the fold works without scripts, and a link to a folded product opens it", async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 1440, height: 900 } });
+  const page = await context.newPage();
+  await page.goto("/collections/ceramica-cielo-itaca");
+  const basins = page.locator("#products-basin");
+  await expect(basins.locator(".fb-fit-cell:visible")).toHaveCount(8);
+  await basins.locator("summary").click();
+  await expect(basins.locator(".fb-fit-cell:visible")).toHaveCount(11);
+  const folded = await page.locator("#products-basin details .fb-fit-cell").first().getAttribute("id");
+  await page.goto(`/collections/ceramica-cielo-itaca#${folded}`);
+  await expect(page.locator(`[id="${folded}"]`)).toBeVisible();
+  await expect(page.locator("#products-basin details")).toHaveAttribute("open", "");
+  await context.close();
+});

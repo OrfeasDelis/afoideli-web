@@ -6,6 +6,7 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { GROUP_FIRST } from "@/components/ds/FilterBar/group-first";
 import { CollectionPage } from "@/components/floor-bath/collection";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import type { Lang } from "../fixtures/system-bundle.ts";
@@ -71,5 +72,48 @@ describe("small groups side by side (q-small-groups)", () => {
     const { container } = render({ ...PAGE, products: { items: lines, total: lines.length } });
     expect(products(container).querySelector("#products-wc")).toHaveClass("fb-fit-group--lines");
     expect(products(container).querySelector("#products-wc")?.className).not.toContain("span");
+  });
+});
+
+describe("the first eight of a group (q-tall)", () => {
+  it("shows a group's first eight cells, then the rest in a native disclosure named «Εμφάνιση όλων (n)» for every product", () => {
+    expect(GROUP_FIRST).toBe(8);
+    const { container } = render(PAGE);
+    const basins = products(container).querySelector("#products-basin") as HTMLElement;
+    expect(basins.querySelectorAll(":scope > .fb-fit-grid > .fb-fit-cell")).toHaveLength(8);
+    const rest = basins.querySelector(":scope > details.fb-rest") as HTMLDetailsElement;
+    expect(rest.open).toBe(false);
+    expect(rest.querySelector(":scope > summary")).toHaveTextContent("Εμφάνιση όλων (11)");
+    expect([...rest.querySelectorAll(".fb-fit-cell h4 a")].map((link) => link.textContent)).toEqual(["Washbasin 9", "Washbasin 10", "Washbasin 11"]);
+    expect(basins.querySelector(".fb-fit-group__count")).toHaveTextContent("11 προϊόντα");
+  });
+
+  it("gives every cell its product's slug for an id, so that a link reaches a product folded away", () => {
+    const { container } = render(PAGE);
+    expect(products(container).querySelector("details.fb-rest #washbasin-11")).toHaveClass("fb-fit-cell");
+  });
+
+  it("folds nothing in a group of eight, and keeps the lines of a long group under its disclosure", () => {
+    const eight = render({ ...PAGE, products: { items: pieces("Washbasin", 8), total: 8 } });
+    expect(products(eight.container).querySelector("details")).toBeNull();
+    cleanup();
+    const items = [...pieces("Washbasin", 9), ...pieces("Washbasin", 1, { image: null }).map((item) => ({ ...item, id: "line", slug: "line", name: "Washbasin line" }))];
+    const { container } = render({ ...PAGE, products: { items, total: items.length } });
+    const basins = products(container).querySelector("#products-basin") as HTMLElement;
+    expect(basins.querySelector("details.fb-rest + .fb-lines")).toHaveTextContent("Washbasin line");
+    expect(basins.querySelector("summary")).toHaveTextContent("Εμφάνιση όλων (10)");
+  });
+
+  it("folds an ungrouped grid of cards the same way (a tile collection's products)", () => {
+    const items = pieces("Decor", 11);
+    const { container } = render(collection({ category: "tiles", products: { items, total: 11 } }));
+    expect(products(container).querySelectorAll(":scope .fb-collection-grid:not(details *) > *")).toHaveLength(8);
+    expect(products(container).querySelector("details.fb-rest > summary")).toHaveTextContent("Εμφάνιση όλων (11)");
+    expect(products(container).querySelectorAll("details.fb-rest .fb-collection-grid > *")).toHaveLength(3);
+  });
+
+  it("says it in English on the English page", () => {
+    const { container } = render(PAGE, "en");
+    expect(products(container).querySelector("details.fb-rest > summary")).toHaveTextContent("Show all (11)");
   });
 });

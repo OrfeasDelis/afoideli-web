@@ -20,6 +20,7 @@ import { countLabel } from "@/components/prototype/count-label";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { byPicture, ProductLines } from "../shared/ProductLines";
+import { firstOf, ShowAllRest } from "../shared/ShowAllRest";
 import { productUnits, type Family } from "../model";
 import { FinishDots } from "./FinishDots";
 import { CELL_SIZES, FEW_CELL_SIZES, fewAcross, groupAnchor, groupSpan, type ProductGroup } from "./model";
@@ -52,8 +53,9 @@ function GroupIndex({ groups, units, grouping }: { readonly groups: readonly Pro
 }
 
 function Cell({ card, headingLevel, sizes }: { readonly card: ProductCard; readonly headingLevel: 3 | 4; readonly sizes: string }): ReactElement {
+  // Round 17, wave 4: the product's slug for an id, so that a link reaches its cell, a folded one included.
   return (
-    <li className="fb-fit-cell">
+    <li className="fb-fit-cell" id={card.slug}>
       <ModelCard
         id={card.id}
         brand={card.brand.name}
@@ -95,9 +97,16 @@ function Grid({ items, headingLevel, across = null }: GridProps): ReactElement {
  */
 function Products({ items, family, headingLevel, few = false }: { readonly items: readonly ProductCard[]; readonly family: Family; readonly headingLevel: 3 | 4; readonly few?: boolean }): ReactElement {
   const { pictured, unpictured } = family.pictureless === "lines" ? byPicture(items) : { pictured: items, unpictured: [] };
+  // Round 17, wave 4 (q-tall): the first eight cells, then the rest behind «Εμφάνιση όλων (n)», n every product of the group.
+  const { first, rest } = firstOf(pictured);
   return (
     <>
-      {pictured.length === 0 ? null : <Grid items={pictured} headingLevel={headingLevel} across={few ? fewAcross(pictured.length) : null} />}
+      {first.length === 0 ? null : <Grid items={first} headingLevel={headingLevel} across={few ? fewAcross(pictured.length) : null} />}
+      {rest.length === 0 ? null : (
+        <ShowAllRest count={items.length}>
+          <Grid items={rest} headingLevel={headingLevel} across={few ? fewAcross(pictured.length) : null} />
+        </ShowAllRest>
+      )}
       {unpictured.length === 0 ? null : <ProductLines items={unpictured} headingLevel={headingLevel} brandStated />}
     </>
   );
