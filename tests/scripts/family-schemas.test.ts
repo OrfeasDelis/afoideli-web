@@ -90,7 +90,7 @@ describe("the family field lists (scraping/schemas/categories.json)", () => {
   it.each([
     ["furniture", ["TESTADURA", "SMILE", "STREET"], ["composition", "material", "top", "washbasin", "washbasinSize", "sinkPosition", "depth", "installation", "opening", "overflow"]],
     ["mirrors", ["COLLAGE"], ["layers", "frame", "frameThickness", "glass", "material"]],
-    ["shading", ["EMISFERI"], ["production", "material", "nominalSize", "thickness", "realSize", "use", "mounting"]],
+    ["shading", ["EMISFERI"], ["production", "material", "nominalSize", "thickness", "realSize", "use", "mounting", "complementaryPieces"]],
     ["parquet", ["IMPREGNATI"], ["species", "grade", "topLayer"]],
     ["natural-materials", ["MATHERIA", "BEAT"], ["material", "surface", "slipResistance", "applications"]],
     ["wall-panels", ["DECORATIVES"], ["substrate", "bendingRadius", "finishType", "finishThickness", "millSpacing", "supplied"]],

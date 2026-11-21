@@ -276,6 +276,21 @@
           "description": "As printed",
           "x-label-el": "Στερέωση",
           "x-site": "keyFacts"
+        },
+        "complementaryPieces": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Complementary pieces",
+          "description": "As printed, by name, e.g. «Linear profile 300, Top profile 300»; a piece with a record of its own is also related",
+          "x-label-el": "Συμπληρωματικά τεμάχια",
+          "x-site": "keyFacts"
         }
       },
       "required": [
@@ -285,7 +300,8 @@
         "thickness",
         "realSize",
         "use",
-        "mounting"
+        "mounting",
+        "complementaryPieces"
       ],
       "additionalProperties": false
     },

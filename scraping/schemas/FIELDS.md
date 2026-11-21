@@ -252,6 +252,7 @@ Also uses: `formats` (size rows with a code per finish), `technical` (norm table
 | `realSize` | Real size | Πραγματικό μέγεθος | text | As printed, with its tolerance |
 | `use` | Use | Χρήση | text | As printed, e.g. «Wall – indoor, outdoor.» |
 | `mounting` | Mounting | Στερέωση | text | As printed |
+| `complementaryPieces` | Complementary pieces | Συμπληρωματικά τεμάχια | text | As printed, by name, e.g. «Linear profile 300, Top profile 300»; a piece with a record of its own is also related |
 
 ### Kitchens (`kitchens`)
 

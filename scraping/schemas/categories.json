@@ -207,7 +207,8 @@
       { "key": "thickness", "en": "Thickness", "el": "Πάχος", "hint": "As printed with its unit, e.g. «10 cm»; never converted" },
       { "key": "realSize", "en": "Real size", "el": "Πραγματικό μέγεθος", "hint": "As printed, with its tolerance" },
       { "key": "use", "en": "Use", "el": "Χρήση", "hint": "As printed, e.g. «Wall – indoor, outdoor.»" },
-      { "key": "mounting", "en": "Mounting", "el": "Στερέωση", "hint": "As printed" }
+      { "key": "mounting", "en": "Mounting", "el": "Στερέωση", "hint": "As printed" },
+      { "key": "complementaryPieces", "en": "Complementary pieces", "el": "Συμπληρωματικά τεμάχια", "hint": "As printed, by name, e.g. «Linear profile 300, Top profile 300»; a piece with a record of its own is also related" }
     ]
   },
   {

@@ -267,8 +267,9 @@ Beyond the facts: `formats` (size rows with a code per finish: the sizes table);
 | `realSize` | Real size · Πραγματικό μέγεθος | As printed, with its tolerance | optional | none yet |
 | `use` | Use · Χρήση | As printed, e.g. «Wall – indoor, outdoor.» | optional | none yet |
 | `mounting` | Mounting · Στερέωση | As printed | optional | none yet |
+| `complementaryPieces` | Complementary pieces · Συμπληρωματικά τεμάχια | As printed, by name, e.g. «Linear profile 300, Top profile 300»; a piece with a record of its own is also related | optional | none yet |
 
-Open: no sidecar maps `production`, `material`, `nominalSize`, `thickness`, `realSize`, `use`, `mounting` yet; the evidence above says which of them an earlier record prints.
+Open: no sidecar maps `production`, `material`, `nominalSize`, `thickness`, `realSize`, `use`, `mounting`, `complementaryPieces` yet; the evidence above says which of them an earlier record prints.
 
 ### Kitchens · Κουζίνες (`kitchens`)
 
