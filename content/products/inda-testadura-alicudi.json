@@ -12,7 +12,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
-    "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
+    "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its name, its glossy or matt white ceramic (the page's type line writes «GLOSSYOR MATTE», the sheet «GLOSSY OR MATT») and its two finishes, so they are no longer provisional.",
     "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 36 codes by width as printed above each drawing (61 · 71 · 81 · 91 · 101 · 121; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],

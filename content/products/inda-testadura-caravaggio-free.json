@@ -12,7 +12,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
-    "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
+    "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its type line and the names of its ten finishes (six quartz, four basin colours), but calls the basin colours' material «Mineralguss / Mineral marble» where the page writes «Matt lacquered»: that material word stays provisional until the page is read again.",
     "The series page's card names this washbasin «CARAVAGGIO» and links to this page, titled «CARAVAGGIO FREE»; its sheet prints «CARAVAGGIO» on pages 1 and 2 and «CARAVAGGIO FREE» on page 3, and says nothing of the difference. The page's name is used.",
     "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 64 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
     "The quartz finishes' codes (QZ 001 to QZ 006) come from the sheet's combination table (page 3), which pairs each quartz top with a basin colour (Bianco, Seta, Nero, Terra di luna); the pairs are not shown.",

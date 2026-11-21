@@ -12,7 +12,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
-    "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
+    "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its name, its type line word for word and its five named finishes (Geo, Yule, Calacatta, Fenix® bianco, and the Bianco basin), so they are no longer provisional.",
     "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 51 made-to-measure codes by width range («Dim. cm») and depth (P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
     "The HPL finishes' codes (HP 195, HP 192, HP 182, HP 196) come from the sheet's combination table (page 3), which pairs Geo with a Travertino basin, Yule with Carparo, Calacatta and Fenix® bianco with Bianco. The page's two unnamed tiles are likely the Travertino and Carparo basins, which its cover names; no label ties them, so they stay out.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
