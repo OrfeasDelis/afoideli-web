@@ -1,0 +1,35 @@
+{
+  "slug": "original-parquet",
+  "name": "Original Parquet",
+  "legal": "Original Parquet SpA",
+  "website": "https://originalparquet.com",
+  "status": "review",
+  "summary": {
+    "el": "Ξύλινα δάπεδα που παράγει η Original Parquet SpA στο εργοστάσιό της στο Alfonsine της Ραβέννας, στην Ιταλία.",
+    "en": "Wooden floors produced by Original Parquet SpA in its manufacturing plant in Alfonsine, Ravenna, Italy."
+  },
+  "documents": {},
+  "sources": [
+    {
+      "label": "Original Parquet, website, Company page (English)",
+      "url": "https://originalparquet.com/company/?lang=en",
+      "page": "«Our floors are produced in the manufacturing plant in Alfonsine – Ravenna – Italy controlling the process from pressing to final packaging, in every single element.»",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Original Parquet, website, footer of every page",
+      "url": "https://originalparquet.com/legni-impregnati/?lang=en",
+      "page": "«2026 © Original Parquet SpA – P.IVA 00604910398»; «SEDE E PRODUZIONE: Via dell’Artigianato 18, 48011 Alfonsine, Ravenna»",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "Written by Records in wave 5 from the brand block of scraping/ORIGINAL-PARQUET/IMPREGNATI/data/collected.json; no collector wrote a brand file for Original Parquet.",
+    "The Company page's «one of the leading companies in Europe in the production of wooden floors» and the tagline «Quality wood from the world» are claims the content rules keep off a page; the summary keeps the place of production only.",
+    "The founding year is not printed on the pages read.",
+    "The Greek summary translates the English and awaits the owner's review."
+  ],
+  "rights": {
+    "source": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+  }
+}
