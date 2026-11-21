@@ -2,7 +2,8 @@
 // Neither a proxy nor a route handler sees the connection: Next.js hands both the X-Forwarded-For header, which it fills
 // with the connection's address only when the request carries none (next/dist/server/base-server.js, `??=`). So:
 //   - behind `npm run serve` (scripts/serve.ts), whose front proxy replaces any X-Forwarded-For with the connection's
-//     own address, the value is the visitor's;
+//     own address, the value is the visitor's when visitors connect to it directly; behind a reverse proxy or a tunnel on
+//     this machine it is this machine's for everyone, unless serve runs with --tunnel (docs/agent-api.md);
 //   - behind another reverse proxy that appends to the header, the last entry is the address that proxy saw;
 //   - on a bare `next start` reached directly, a client can name any address it likes, and every per-address limit can
 //     be dodged; the failure guard's alert (lib/security/rate-limit.ts) still holds guesses to its ceiling, unless the

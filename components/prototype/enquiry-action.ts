@@ -11,6 +11,7 @@
 // load it for the action's sake.
 import { headers } from "next/headers";
 import { getEnv } from "@/lib/env";
+import { hidesVisitors, LOOPBACK_WARNING, NONE_SEEN, seenAfter, type AddressesSeen } from "@/lib/mail/address-warning";
 import { handleEnquiry, type EnquirySite } from "@/lib/mail/enquiry";
 import { MAIL_WORDS } from "@/lib/mail/enquiry-mail";
 import { createEnquiryLimits, type EnquiryLimits } from "@/lib/mail/limits";
@@ -21,6 +22,17 @@ import { consentText, privacyLink } from "./enquiry-consent";
 import { siteTranslator } from "./messages";
 
 const LIMITS = Symbol.for("afoideli.enquiry.limits");
+const SEEN = Symbol.for("afoideli.enquiry.addresses-seen");
+
+/**
+ * Once per server process: the first requests all came from this machine while the site's address is not this machine's,
+ * so a reverse proxy hides the visitors and the limits count them as one (lib/mail/address-warning.ts).
+ */
+function warnIfHidden(address: string, siteUrl: string | null): void {
+  const store = globalThis as typeof globalThis & { [SEEN]?: AddressesSeen };
+  store[SEEN] = seenAfter(store[SEEN] ?? NONE_SEEN, hidesVisitors(address, siteUrl));
+  if (store[SEEN].warn) console.warn(LOOPBACK_WARNING);
+}
 
 function processLimits(): EnquiryLimits {
   const store = globalThis as typeof globalThis & { [LIMITS]?: EnquiryLimits };
@@ -46,9 +58,11 @@ async function enquirySite(): Promise<EnquirySite> {
 
 export async function sendEnquiry(_previous: EnquiryResult, data: FormData): Promise<EnquiryResult> {
   const request = await headers();
+  const address = clientAddress(request);
+  warnIfHidden(address, getEnv().SITE_URL);
   return handleEnquiry(
     data,
-    { address: clientAddress(request), referer: request.get("referer"), host: request.get("x-forwarded-host") ?? request.get("host") },
+    { address, referer: request.get("referer"), host: request.get("x-forwarded-host") ?? request.get("host") },
     {
       mail: getEnv().MAIL,
       transport: smtpTransport,
