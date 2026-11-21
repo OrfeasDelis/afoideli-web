@@ -17,10 +17,6 @@
   },
   "facts": [
     {
-      "el": "20 μοντέλα",
-      "en": "20 models"
-    },
-    {
       "el": "Χρωματολόγια: κόντρα πλακέ με επένδυση δρυός (14 κωδικοί), λάκα σε γυαλιστερό ή ματ (15), μελαμίνες (11), κεραμικές επιφάνειες (10), λευκές επιφάνειες (3)",
       "en": "Colour charts: oak-veneered plywood (14 codes), lacquer in glossy or matt (15), melamines (11), ceramic surfaces (10), white surfaces (3)"
     }
@@ -528,6 +524,7 @@
   },
   "notes": [
     "Built by /tmp/r17/build/w5/smile.py in wave 5, before any picture was on this machine; on 2026-11-21 the Records track viewed all 64 pictures and wrote each model's alt texts from them (/tmp/r17b/scripts/smile.py).",
-    "A light is named in an alt text only where the model's description prints one (SMILE 100 and SMILE 120 print none, though a light shows in their photographs)."
+    "A light is named in an alt text only where the model's description prints one (SMILE 100 and SMILE 120 print none, though a light shows in their photographs).",
+    "The fact «20 models» is gone: the page's head already counts the 20 products (2026-11-21, from the page as seen)."
   ]
 }
