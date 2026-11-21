@@ -48,8 +48,8 @@ export const SITE_FILES: readonly string[] = ["site/settings.json", "site/naviga
 
 /**
  * The files the agent API never deletes (lib/agent-api/overlay.ts, docs/agent-api.md): the site's two and the places of the
- * eight page records, as SITE_PLAN.md 2.9 named them. Kept as it was: round 17 leaves the agent API unchanged, and a page
- * record is optional to the loader alone.
+ * page records, the eight SITE_PLAN.md 2.9 named and the Privacy page's (R-35). Kept as it was: round 17 leaves the agent
+ * API unchanged, and a page record is optional to the loader alone.
  */
 export const REQUIRED_FILES: readonly string[] = [...SITE_FILES, ...PAGE_KEYS.map((key) => `pages/${key}.json`)];
 

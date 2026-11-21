@@ -233,6 +233,8 @@ export function contentFiles(mode: Mode = "review"): Files {
       },
       footer: { line: copy("Footer line"), social: [] },
       assist: { title: copy("Assist title"), body: copy("Assist text") },
+      // The enquiry forms' consent sentence (round 17): {privacy} marks where the Privacy page's link goes.
+      enquiry: { consent: { el: `${copy("Consent").el} ({privacy})`, en: `${copy("Consent").en} ({privacy})` } },
       seo: { titleTemplate: { el: "%s · Δοκιμή", en: "%s · Test" }, description: copy("Site description"), image: null },
     },
     "site/navigation.json": {

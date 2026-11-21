@@ -6,9 +6,10 @@
 // it, and the page behind is inert. Its title counts the saved items; its body lists them (SavedItems) from the page's
 // saved list, which is read after the page loads, so the server renders the empty state. Removing an item hands focus
 // to the item that takes its place, the one before, or the close button, where the system's list drops it. The one
-// primary action, «Αίτημα για τις επιλογές», leads to the Contact page's form, which reads the saved list itself: a link,
-// so that it works without scripting, which closes the drawer on the way (DrawerFrame), as the system's enquiry click
-// does. The note under it says the list is not an order.
+// primary action, «Αίτημα για τις επιλογές», leads to the Contact page's form, which reads the saved list in the browser
+// and attaches each item as a removable chip (R-27; components/ds/EnquiryForm, saved-items.ts): a link, so that it goes
+// to Contact without scripting too, which closes the drawer on the way (DrawerFrame), as the system's enquiry click does.
+// The note under it says the list is not an order.
 import { useTranslations } from "next-intl";
 import { useRef, type ReactElement } from "react";
 import { buttonAt, useDrawer, useFocusAfterRender, useSavedList } from "@/components/ds/behaviour";

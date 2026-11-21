@@ -9,10 +9,22 @@
 // own checks of a new server process and nobody else should. AGENT_DATA_DIR moves the API's data folder (by default
 // <project>/.agent-data). An invalid digest is reported without the value it was given: the usual mistake is to paste
 // the key or the password itself, which must not reach a log.
+//
+// The mail account that sends enquiries (D-04, lib/mail): SMTP_HOST turns sending on, and then ENQUIRY_FROM (the address
+// the account sends from) and ENQUIRY_TO (one to five addresses that receive every enquiry) are required; SMTP_PORT and
+// SMTP_SECURITY default to 465 with TLS, or 587 with STARTTLS; SMTP_USER and SMTP_PASSWORD go together. A connection
+// without TLS (SMTP_SECURITY=none) is accepted only to a relay on this machine. No error repeats a mail setting's value:
+// the password is a secret, and the addresses are the owner's.
+import { isIP } from "node:net";
 import { z } from "zod";
 import { STAGES } from "./content/constants.ts";
 import type { Stage } from "./content/constants.ts";
+import { isEmailAddress } from "./mail/rules.ts";
 import { SHA256_HEX_PATTERN } from "./security/secrets.ts";
+
+/** How the connection to the mail server is protected: TLS from the start, STARTTLS, or none (a relay on this machine). */
+export const SMTP_SECURITIES = ["tls", "starttls", "none"] as const;
+export type SmtpSecurity = (typeof SMTP_SECURITIES)[number];
 
 export interface Env {
   readonly SITE_URL: string | null;
@@ -24,11 +36,87 @@ export interface Env {
   readonly SITE_ACCESS_PASSWORD_SHA256: string | null;
   readonly SITE_ACCESS_SUPERVISOR_SHA256: string | null;
   readonly AGENT_DATA_DIR: string | null;
+  /** The enquiries' mail account, or null when SMTP_HOST is not set: the forms then say that nothing is sent. */
+  readonly MAIL: MailEnv | null;
+}
+
+export interface MailEnv {
+  readonly SMTP_HOST: string;
+  readonly SMTP_PORT: number;
+  readonly SMTP_SECURITY: SmtpSecurity;
+  readonly SMTP_USER: string | null;
+  readonly SMTP_PASSWORD: string | null;
+  readonly ENQUIRY_FROM: string;
+  readonly ENQUIRY_TO: readonly string[];
 }
 
 /** The variables that hold a digest; an error never repeats their value. */
 const DIGESTS = ["AGENT_API_KEY_SHA256", "OWNER_API_KEY_SHA256", "SITE_ACCESS_PASSWORD_SHA256", "SITE_ACCESS_SUPERVISOR_SHA256"] as const;
-const UNECHOED: ReadonlySet<string> = new Set(DIGESTS);
+const MAIL_SETTINGS = ["SMTP_HOST", "SMTP_PORT", "SMTP_SECURITY", "SMTP_USER", "SMTP_PASSWORD", "ENQUIRY_FROM", "ENQUIRY_TO"] as const;
+const UNECHOED: ReadonlySet<string> = new Set([...DIGESTS, ...MAIL_SETTINGS]);
+
+/** The most addresses ENQUIRY_TO names: every enquiry goes to each of them. */
+export const MAX_ENQUIRY_RECIPIENTS = 5;
+const DEFAULT_PORTS: Readonly<Record<SmtpSecurity, number>> = { tls: 465, starttls: 587, none: 25 };
+/** A host name of letters, digits, hyphens and dots, or an IP address. */
+const HOST_NAME = /^(?=.{1,253}$)[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)*$/u;
+
+/** Whether the host is this machine: localhost, 127.0.0.0/8 or ::1. */
+export function isLoopbackHost(host: string): boolean {
+  const lower = host.toLowerCase();
+  return lower === "localhost" || lower === "::1" || (isIP(lower) === 4 && lower.startsWith("127."));
+}
+
+const trimmed = (value: unknown): unknown => (typeof value === "string" && value.trim() !== "" ? value.trim() : undefined);
+const recipients = (value: unknown): unknown => (typeof trimmed(value) === "string" ? String(value).split(",").map((part) => part.trim()) : undefined);
+
+const mailShape = {
+  SMTP_HOST: z.preprocess(trimmed, z.string().refine((host) => HOST_NAME.test(host) || isIP(host) !== 0, { error: "must be a host name or an IP address" }).optional()),
+  SMTP_PORT: z.preprocess(trimmed, z.coerce.number().int().min(1, { error: "must be a port number" }).max(65_535, { error: "must be a port number" }).optional()),
+  SMTP_SECURITY: z.preprocess((value) => (typeof trimmed(value) === "string" ? String(value).trim().toLowerCase() : undefined), z.enum(SMTP_SECURITIES, { error: `must be one of ${SMTP_SECURITIES.join(", ")}` }).optional()),
+  // The user and the password reach the server base64-encoded inside AUTH, where a NUL separates them: none may hold one.
+  SMTP_USER: z.preprocess(trimmed, z.string().max(256).regex(/^[^\0\r\n]+$/u, { error: "must be one line" }).optional()),
+  SMTP_PASSWORD: z.preprocess((value) => (typeof value === "string" && value !== "" ? value : undefined), z.string().max(1024).regex(/^[^\0\r\n]+$/u, { error: "must be one line" }).optional()),
+  ENQUIRY_FROM: z.preprocess(trimmed, z.string().refine(isEmailAddress, { error: "must be an email address, name@example.com, with no display name" }).optional()),
+  ENQUIRY_TO: z.preprocess(
+    recipients,
+    z
+      .array(z.string().refine(isEmailAddress, { error: "must hold email addresses, separated by commas" }))
+      .max(MAX_ENQUIRY_RECIPIENTS, { error: `must hold at most ${MAX_ENQUIRY_RECIPIENTS} addresses` })
+      .refine((list) => new Set(list.map((address) => address.toLowerCase())).size === list.length, { error: "must name each address once" })
+      .optional(),
+  ),
+};
+
+type MailInput = { readonly [K in keyof typeof mailShape]?: z.output<(typeof mailShape)[K]> };
+
+/** The mail settings' rules across variables: all or nothing, the two addresses with the host, no plain connection afar. */
+function checkMail(env: MailInput, ctx: z.core.$RefinementCtx<MailInput>): void {
+  const issue = (path: keyof MailInput, message: string): void => ctx.addIssue({ code: "custom", path: [path], message });
+  if (env.SMTP_HOST === undefined) {
+    for (const name of MAIL_SETTINGS) if (name !== "SMTP_HOST" && env[name] !== undefined) issue(name, "is set while SMTP_HOST is not: set SMTP_HOST to send enquiries, or remove it");
+    return;
+  }
+  if (env.ENQUIRY_FROM === undefined) issue("ENQUIRY_FROM", "is required with SMTP_HOST: the address the mail account sends from");
+  if (env.ENQUIRY_TO === undefined) issue("ENQUIRY_TO", "is required with SMTP_HOST: the address that receives the enquiries");
+  if ((env.SMTP_USER === undefined) !== (env.SMTP_PASSWORD === undefined)) issue(env.SMTP_USER === undefined ? "SMTP_USER" : "SMTP_PASSWORD", "must be set together with the other of SMTP_USER and SMTP_PASSWORD");
+  if (env.SMTP_SECURITY === "none" && !isLoopbackHost(env.SMTP_HOST)) issue("SMTP_SECURITY", "may be none only for a mail relay on this machine (localhost): elsewhere the password and the enquiries would cross the network unencrypted");
+}
+
+/** The mail settings once valid, with the port and the protection their defaults give. */
+function mailEnv(env: MailInput): MailEnv | null {
+  if (env.SMTP_HOST === undefined || env.ENQUIRY_FROM === undefined || env.ENQUIRY_TO === undefined) return null;
+  const security = env.SMTP_SECURITY ?? (env.SMTP_PORT === DEFAULT_PORTS.tls || env.SMTP_PORT === undefined ? "tls" : "starttls");
+  return {
+    SMTP_HOST: env.SMTP_HOST,
+    SMTP_PORT: env.SMTP_PORT ?? DEFAULT_PORTS[security],
+    SMTP_SECURITY: security,
+    SMTP_USER: env.SMTP_USER ?? null,
+    SMTP_PASSWORD: env.SMTP_PASSWORD ?? null,
+    ENQUIRY_FROM: env.ENQUIRY_FROM,
+    ENQUIRY_TO: env.ENQUIRY_TO,
+  };
+}
 
 const digest = () =>
   z.preprocess(
@@ -70,7 +158,9 @@ const EnvSchema = z
     SITE_ACCESS_PASSWORD_SHA256: digest(),
     SITE_ACCESS_SUPERVISOR_SHA256: digest(),
     AGENT_DATA_DIR: z.preprocess((value) => (typeof value === "string" && value.trim() !== "" ? value.trim() : undefined), z.string().optional()),
+    ...mailShape,
   })
+  .superRefine(checkMail)
   .superRefine((env, ctx) => {
     if (env.AGENT_API_KEY_SHA256 !== undefined && env.AGENT_API_KEY_SHA256 === env.OWNER_API_KEY_SHA256) {
       ctx.addIssue({ code: "custom", path: ["OWNER_API_KEY_SHA256"], message: "must differ from AGENT_API_KEY_SHA256: one key cannot hold both roles" });
@@ -120,6 +210,7 @@ export function parseEnv(source: Readonly<Record<string, string | undefined>>): 
     SITE_ACCESS_PASSWORD_SHA256: result.data.SITE_ACCESS_PASSWORD_SHA256 ?? null,
     SITE_ACCESS_SUPERVISOR_SHA256: result.data.SITE_ACCESS_SUPERVISOR_SHA256 ?? null,
     AGENT_DATA_DIR: AGENT_DATA_DIR ?? null,
+    MAIL: mailEnv(result.data),
   };
 }
 

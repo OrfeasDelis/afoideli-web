@@ -16,6 +16,8 @@ const ACCESS_UNSET = {
   SITE_ACCESS_PASSWORD_SHA256: null,
   SITE_ACCESS_SUPERVISOR_SHA256: null,
   AGENT_DATA_DIR: null,
+  // The enquiries' mail account (tests/mail/env-mail.test.ts): none, so nothing is sent.
+  MAIL: null,
 } as const;
 
 /** A digest the test computes, of a value that is no real key. */

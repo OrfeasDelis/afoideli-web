@@ -9,15 +9,15 @@ import type { MouseEvent, ReactElement, RefObject } from "react";
 import { ErrorSummary, Notice } from "@/components/ds/Feedback";
 import type { SentRequest, SummaryLink } from "./form-state";
 import { ENQUIRY_TYPE_MESSAGES } from "./types";
-import type { RequiredField } from "./validation";
+import type { EnquiryField } from "@/lib/mail/rules";
 
 export interface FormErrorSummaryProps {
   readonly links: readonly SummaryLink[];
   readonly shown: boolean;
   readonly summaryRef: RefObject<HTMLDivElement | null>;
   /** The id of a field the summary links to. */
-  readonly fieldId: (field: RequiredField) => string;
-  readonly onFollow: (event: MouseEvent<HTMLAnchorElement>, field: RequiredField) => void;
+  readonly fieldId: (field: EnquiryField) => string;
+  readonly onFollow: (event: MouseEvent<HTMLAnchorElement>, field: EnquiryField) => void;
 }
 
 export function FormErrorSummary({ links, shown, summaryRef, fieldId, onFollow }: FormErrorSummaryProps): ReactElement {

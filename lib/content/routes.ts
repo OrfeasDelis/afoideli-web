@@ -30,6 +30,7 @@ const PAGE_PATHS: Readonly<Record<PageKey, string>> = {
   showrooms: "/showrooms",
   about: "/about",
   contact: "/contact",
+  privacy: "/privacy",
 };
 
 function assertSlug(value: string, what: string): string {

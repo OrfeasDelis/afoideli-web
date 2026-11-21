@@ -8,15 +8,17 @@ import { InlineLink } from "@/components/ds/Button";
 import { describedBy } from "./form-state";
 import { FieldMessage } from "./TextField";
 import type { ConsentPart } from "./types";
-import type { FieldCheck } from "./useEnquiryForm";
+import type { FieldCheck } from "./field-check";
 
 export interface ConsentFieldProps {
   readonly id: string;
   readonly consent: readonly ConsentPart[];
   readonly check: FieldCheck;
+  /** Ticked from the start: the site's form, on a page rendered after a submit made without scripts. */
+  readonly defaultChecked?: boolean;
 }
 
-export function ConsentField({ id, consent, check }: ConsentFieldProps): ReactElement {
+export function ConsentField({ id, consent, check, defaultChecked }: ConsentFieldProps): ReactElement {
   const errorId = `${id}-error`;
   return (
     <div className="ad-field">
@@ -29,6 +31,7 @@ export function ConsentField({ id, consent, check }: ConsentFieldProps): ReactEl
           aria-invalid={check.state.invalid ? "true" : undefined}
           onChange={check.onChange}
           onBlur={check.onBlur}
+          {...(defaultChecked === undefined ? {} : { defaultChecked })}
         />
         <span>
           {consent.map((part, index) => (

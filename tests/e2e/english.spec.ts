@@ -15,10 +15,10 @@ import { openHydrated } from "./hydration.ts";
 const Messages = z.object({
   ds: z.object({ search: z.string(), searchLabel: z.string(), save: z.string(), shortlist: z.string(), sendList: z.string() }),
   tpl: z.object({
-    enquiryForm: z.object({ submit: z.string(), errorSummaryTitle: z.string(), name: z.string(), email: z.string(), demoResult: z.string() }),
+    enquiryForm: z.object({ submit: z.string(), errorSummaryTitle: z.string(), name: z.string(), email: z.string() }),
     header: z.object({ langNameEl: z.string(), langNameEn: z.string() }),
   }),
-  site: z.object({ notFound: z.object({ title: z.string() }) }),
+  site: z.object({ notFound: z.object({ title: z.string() }), enquiry: z.object({ notSentTitle: z.string(), unconfigured: z.string() }) }),
 });
 const EN = Messages.parse(JSON.parse(readFileSync(fileURLToPath(new URL("../../messages/en.json", import.meta.url)), "utf8")));
 
@@ -161,6 +161,8 @@ test("the saved list holds a product saved on an English page and leads to the E
   await expect(list.getByRole("link", { name: EN.ds.sendList })).toHaveAttribute("href", "/en/contact#enquiry");
 });
 
+// Playwright's server has no mail settings (tests/e2e/enquiry.spec.ts has its own, with a fake mail server): the form
+// goes through the Server Action and says, in English, that sending is not set up and nothing was sent.
 test("the enquiry form explains its errors in English and says, in English, that nothing was sent", async ({ page }) => {
   await openHydrated(page, "/en/contact");
   const form = page.locator("#enquiry form");
@@ -170,7 +172,9 @@ test("the enquiry form explains its errors in English and says, in English, that
   await form.getByLabel(EN.tpl.enquiryForm.email, { exact: true }).fill("visitor@example.com");
   await form.locator("input[name='consent']").check();
   await form.getByRole("button", { name: EN.tpl.enquiryForm.submit }).click();
-  await expect(page.getByText(EN.tpl.enquiryForm.demoResult)).toBeVisible();
+  // The form waits out its minimum time (lib/mail/rules.ts) before it sends.
+  await expect(page.getByText(EN.site.enquiry.notSentTitle)).toBeVisible({ timeout: 15_000 });
+  await expect(page.getByText(EN.site.enquiry.unconfigured)).toBeVisible();
 });
 
 for (const size of WINDOWS) {

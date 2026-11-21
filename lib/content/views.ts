@@ -388,6 +388,8 @@ export interface SiteView {
   };
   readonly footer: { readonly line: string; readonly social: readonly { readonly label: string; readonly url: string }[] };
   readonly assist: { readonly title: string; readonly body: string };
+  /** The enquiry forms' consent sentence, with its {privacy} marker where the Privacy page's link goes (round 17). */
+  readonly enquiry: { readonly consent: string };
   readonly seo: { readonly titleTemplate: string; readonly description: string; readonly image: ImageView | null };
 }
 
@@ -434,6 +436,11 @@ export interface ContactPageView extends PageViewBase<"contact"> {
   readonly enquiry: { readonly defaultType: EnquiryType };
 }
 
+/** The privacy notice, by section; none until the owner supplies it, and the page shows only once it has one. */
+export interface PrivacyPageView extends PageViewBase<"privacy"> {
+  readonly sections: readonly { readonly title: string; readonly paragraphs: readonly string[] }[];
+}
+
 export interface PageViews {
   readonly home: HomePageView;
   readonly brands: PageViewBase<"brands">;
@@ -443,6 +450,7 @@ export interface PageViews {
   readonly showrooms: PageViewBase<"showrooms">;
   readonly about: AboutPageView;
   readonly contact: ContactPageView;
+  readonly privacy: PrivacyPageView;
 }
 
 export type PageView<K extends PageKey> = PageViews[K];

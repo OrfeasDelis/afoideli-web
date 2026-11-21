@@ -14,6 +14,10 @@ const nextConfig: NextConfig = {
   // An imported PDF is emitted as a static asset and the import gives its address (/_next/static/media/<name>.<hash>.pdf),
   // as an imported image is: the preview route serves the demo's vendored journal this way, never from public/ (step 1.10).
   turbopack: { rules: { "*.pdf": { type: "asset" } } },
+  // A Server Action's body is read whole before the action runs (the enquiry form is the site's one action): 256 kB, where
+  // Next.js's own limit is 1 MB, holds the largest request a form can make (every field full and 50 items, under 30 kB)
+  // many times over, and lets nobody make every page read a megabyte (finding 6 of the security review).
+  experimental: { serverActions: { bodySizeLimit: "256kb" } },
   // The preview route's switch is the build's (SITE_PLAN.md 4.3; DECISIONS.md 1.10): Next.js writes these values where
   // lib/preview.ts reads process.env.DS_PREVIEW and process.env.SITE_STAGE, so the server's environment never changes
   // what was built. A variable that is not set is passed as "", which the switch reads as unset: an undefined value

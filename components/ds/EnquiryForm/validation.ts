@@ -30,8 +30,8 @@ export function problemOf(field: RequiredField, value: string | boolean): Proble
 }
 
 /** What a field element holds: a box whether it is ticked, a text field its text. */
-export function valueOf(element: HTMLInputElement): string | boolean {
-  return element.type === "checkbox" ? element.checked : element.value;
+export function valueOf(element: HTMLInputElement | HTMLTextAreaElement): string | boolean {
+  return element instanceof HTMLInputElement && element.type === "checkbox" ? element.checked : element.value;
 }
 
 /** What the form's required fields hold now. */

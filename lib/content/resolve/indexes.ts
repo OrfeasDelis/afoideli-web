@@ -36,8 +36,14 @@ export function slugsOf(catalog: Catalog, type: RoutedType): string[] {
   return [...catalog[type].values()].map((item) => item.slug).sort();
 }
 
+/** Whether a page record makes a page: the Privacy page only once it holds a section of the owner's notice. */
+function makesPage(catalog: Catalog, key: (typeof PAGE_KEYS)[number]): boolean {
+  const page = catalog.pages.get(key);
+  return page !== undefined && (page.key !== "privacy" || page.sections.length > 0);
+}
+
 export function routeList(catalog: Catalog): RouteEntry[] {
-  const pages = PAGE_KEYS.filter((key) => catalog.pages.has(key)).map(
+  const pages = PAGE_KEYS.filter((key) => makesPage(catalog, key)).map(
     (key): RouteEntry => ({ type: "page", key, alternates: alternatesFor(pagePath(key, "el")) }),
   );
   const records = ROUTED_TYPES.flatMap((type) =>

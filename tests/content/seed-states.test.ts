@@ -13,6 +13,9 @@ import { createMemorySource } from "@/lib/content/sources/memory";
 import { readSeed } from "./seed-files";
 import type { Seed } from "./seed-files";
 
+/** The seed's page records: SITE_PLAN.md 2.9's eight. The Privacy page (round 17, R-35) has none until the owner's notice. */
+const SEED_PAGE_KEYS = PAGE_KEYS.filter((key) => key !== "privacy");
+
 const BRANDS = ["brand-a", "brand-b", "brand-c"] as const;
 
 /** SITE_PLAN.md 2.9 with the counts of 2.10. */
@@ -21,7 +24,7 @@ const FILES = [
   "site/navigation.json",
   "site/redirects.json",
   "taxonomy/categories.json",
-  ...PAGE_KEYS.map((key) => `pages/${key}.json`),
+  ...SEED_PAGE_KEYS.map((key) => `pages/${key}.json`),
   ...BRANDS.map((brand) => `brands/${brand}.json`),
   ...BRANDS.flatMap((brand) => [1, 2].map((n) => `collections/${brand}-collection-${n}.json`)),
   ...BRANDS.flatMap((brand) => [1, 2, 3, 4, 5, 6].map((n) => `products/${brand}-product-${n}.json`)),
@@ -251,7 +254,7 @@ describe("through the data layer", () => {
     for (const locale of LOCALES) {
       // SITE_PLAN.md 1.2's six, but Moodboard (D-06), Products and Company, which have no page (R-17, round 17).
       expect((await api.getSite(locale)).navigation.header).toHaveLength(4);
-      for (const key of PAGE_KEYS) expect(await api.getPage(locale, key), `${locale} ${key}`).not.toBeNull();
+      for (const key of SEED_PAGE_KEYS) expect(await api.getPage(locale, key), `${locale} ${key}`).not.toBeNull();
       for (const type of ROUTED_TYPES) {
         for (const slug of await api.listSlugs(type)) expect(await getters[type](locale, slug), `${locale} ${type} ${slug}`).not.toBeNull();
       }

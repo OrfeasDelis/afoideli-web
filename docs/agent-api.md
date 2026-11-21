@@ -341,11 +341,20 @@ ceiling's lines.
 
 These limits are kept in memory: they cover one server process, and a restart, or a switch to a new server process,
 starts them from zero. A copy hosted on the internet also needs a limit at its edge (its proxy or CDN), which is the only
-thing that can slow guessing. Behind `npm run serve` an address is the visitor's own. Behind an HTTP tunnel that connects
-to `npm run serve` from this machine (cloudflared, `ngrok http`), start it with `npm run serve -- --tunnel`: the front
-then takes the visitor's address from the last `X-Forwarded-For` entry, which the tunnel adds, for requests from this
-machine only. Without it every visitor of the tunnel comes from this machine's address and shares one lock-out.
-**`--tunnel` is for HTTP tunnels only**: a TCP tunnel (`ngrok tcp`, `ssh -R`) adds no header, so with `--tunnel` any
+thing that can slow guessing. An address is the visitor's own only when visitors reach `npm run serve`'s port directly.
+Anything on this machine that connects to `npm run serve` on the visitor's behalf, a reverse proxy for HTTPS (nginx,
+Caddy) or an HTTP tunnel (cloudflared, `ngrok http`), makes every visitor arrive from this machine's address, unless
+`npm run serve` is started with `--tunnel`: the front then takes the visitor's address from the last `X-Forwarded-For`
+entry, which the proxy or tunnel appends, for requests from this machine only. Without it every visitor shares one
+address: one lock-out here, and one budget of the enquiry form's limits, so that five requests from anyone close the form
+to everyone for ten minutes (`lib/mail/limits.ts`; the server writes `enquiry: every request comes from this machine's
+address…` once when it sees this). **Behind a reverse proxy on this machine**, start
+`npm run serve -- --tunnel --host=127.0.0.1` (the front's port then answers this machine only) and have the proxy pass
+the visitor's `Host` on and append the client's address to `X-Forwarded-For`. With nginx:
+`proxy_set_header Host $host;` and `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;` (nginx's default
+`Host` is the upstream's address, and then every enquiry form fails Next.js's check of the request's origin). Caddy's
+`reverse_proxy` passes `Host` on and sets `X-Forwarded-For` by default; confirm both in staging. **`--tunnel` needs a
+proxy or tunnel that appends the address**: a TCP tunnel (`ngrok tcp`, `ssh -R`) adds no header, so with `--tunnel` any
 visitor could name any address. On a bare `npm start` a client can name any address in `X-Forwarded-For`: it can spread
 its wrong attempts over invented addresses, or charge them to someone else's address so that that address's wrong
 passwords are answered `429`; it cannot keep out anyone who has the password, and it gains nothing towards guessing,

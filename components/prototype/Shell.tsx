@@ -7,13 +7,15 @@
 // stay in components/ds for the design-system preview.
 import { getTranslations } from "next-intl/server";
 import type { ReactElement, ReactNode } from "react";
+import { EnquirySiteProvider } from "@/components/ds/EnquiryForm";
 import { SaveMarkProvider } from "@/components/ds/SaveButton";
 import { Shortlist } from "@/components/ds/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
-import { getSearchIndex, getSite, listShowrooms } from "@/lib/content";
+import { getPage, getSearchIndex, getSite, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { subShown } from "./catalogue-records";
 import { demoSearchEntries } from "./demo-catalogue";
+import { enquirySite, privacyLink } from "./enquiry-live";
 import { FrameNav } from "./FrameNav";
 import { categoryNavLinks, pageHref, productsPanelColumns, spaceHref } from "./nav";
 import { mergeSearchIndex } from "./search-index";
@@ -30,7 +32,15 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
   const header = await getTranslations({ locale, namespace: "tpl.header" });
   const spaces = await getTranslations({ locale, namespace: "site.spaces" });
   // Round 17 (D-07): the menu and the footer leave out a sub-category that holds nothing.
-  const [site, showrooms, records, shown] = await Promise.all([getSite(locale), listShowrooms(locale), getSearchIndex(locale), subShown(locale)]);
+  const [site, showrooms, records, shown, privacyPage] = await Promise.all([
+    getSite(locale),
+    listShowrooms(locale),
+    getSearchIndex(locale),
+    subShown(locale),
+    getPage(locale, "privacy"),
+  ]);
+  // The Privacy page, once it holds the owner's notice: linked from the footer and from every form's consent line (R-35).
+  const privacy = privacyLink(privacyPage, ds("privacy"));
   const labels: ShellLabels = {
     allProducts: ds("allProducts"),
     allCollections: nav("allCollections"),
@@ -61,9 +71,9 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
           {header("skipLink")}
         </a>
         <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, shown), spaceLinks, rooms, locale)} searchIndex={index} />
-        {children}
+        <EnquirySiteProvider value={enquirySite(site, showrooms.items, privacy)}>{children}</EnquirySiteProvider>
         <Footer
-          columns={footerColumns(labels, categoryNavLinks(locale, shown), rooms, site.company.web, locale)}
+          columns={footerColumns(labels, categoryNavLinks(locale, shown), rooms, site.company.web, locale, privacy)}
           year={new Date().getFullYear()}
           company={site.company.name}
         />

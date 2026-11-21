@@ -1,0 +1,56 @@
+/* The enquiry band and Contact (round 17, wave 2): the compact band of a record's page (A-06) and Contact's showrooms
+   (A-27). Imported by components/prototype/EnquirySection.tsx and ContactView.tsx, after the site's stylesheets; every
+   selector names the band or the page, so these rules outrank the restyle's wherever the two meet. Tokens and the
+   system's classes only: no hue, no type size of its own. */
+
+/* ---------- The form's fields as one group, in the form's own grid (the site's form, components/ds/EnquiryForm) ---------- */
+.site-frame .site-enquiry__fields {
+  display: contents;
+}
+
+/* ---------- A-06: the compact band. Closed until a request type is chosen (the checked radio, so without scripts too). ---------- */
+.site-frame .site-enquiry--compact:not(:has(input[name="type"]:checked)) .site-enquiry__fields {
+  display: none;
+}
+/* What the request is about: the label beside its chips, so the closed band is the chips' row and the types' row. */
+.site-frame .site-enquiry--compact .site-enquiry__about {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--gap-tight);
+}
+
+/* ---------- Contact opened at #enquiry (Home's empty categories, the saved list, a showroom's booking link): the studio
+   stops one block step under the sticky header, which html's scroll padding already clears, so the form's heading and the
+   column's eyebrow do not sit against the header's rule. ---------- */
+.site-frame .fb-contact-studio {
+  scroll-margin-top: var(--s-block);
+}
+
+/* ---------- A-27: Contact lists each showroom once: its name, the link to its page, then its address and phones ---------- */
+.site-frame .fb-contact-studio .site-contact-showrooms {
+  display: grid;
+  gap: var(--s-row);
+  margin-top: var(--s-row);
+}
+.site-frame .fb-contact-studio .site-contact-showrooms .site-contactgroup + .site-contactgroup {
+  margin-top: 0;
+}
+.site-frame .fb-contact-studio .site-contactgroup address {
+  font-style: normal;
+}
+.site-frame .fb-contact-studio .site-contactgroup h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- R-35: the Privacy page's notice, section after section, within the measure ---------- */
+.site-frame .site-privacy {
+  display: grid;
+  gap: var(--s-block);
+  padding-block: var(--s-block) var(--s-section);
+}
+.site-frame .site-privacy section {
+  display: grid;
+  gap: var(--gap-tight);
+}
