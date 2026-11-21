@@ -590,3 +590,211 @@ brand and collection. A token sends one message; 10 requests an hour and 30 a da
 written out; the action refuses anything but form data; action bodies stop at 256 kB; a message the server took without
 answering is reported as possibly sent. The Privacy page has no record until the owner's notice exists. Checks: vitest
 4,287 passed, Chrome e2e 323 passed of 325 (2 skipped), verify check 3 failing on Design's stylesheets as before.
+
+## After the re-check (follow-ups)
+
+The four follow-ups of the re-check (`review-enquiries.md`, "Re-check of the fixes (df2bf3e)"), done by a second coder.
+Branch `round-17/w3-enquiries` in `/home/claude/wt/w2-enquiries`, from `round-17/finalize` at `9a236d1`. Four commits,
+nothing pushed, worktree clean. Ports 3500 (Playwright's server), 3501 (`enquiry.spec.ts`'s server), 3502 (the specs'
+side servers), 3510 (my measurement server), 3519 (my fake mailbox); every one stopped. The measurement kit (the
+reviewer's `site.mjs`, reading the action id from this build) and every result are in
+`/home/claude/round17/tools-enquiries-w3/` (`kit/`, `out/`: `before.txt`, `item1-after.txt` … `item4-after.txt`,
+`noref-chrome-*.txt`, each run's mailbox in `out/<run>-mail/`, the logs of every check). Screenshots are in
+`/home/claude/round17/shots/w3-enquiries/`. `npm ci` was not needed: `package-lock.json` is the same at `df2bf3e` and
+`9a236d1`.
+
+### 1. What I did
+
+| Commit | Item | What changed |
+|---|---|---|
+| `7025409` | 1. The no-script form and the Referer | The form writes the page's own address as a hidden `page` field in its markup (`components/ds/EnquiryForm/page-path.ts`, `CarriedFields.tsx`, `LiveEnquiryForm.tsx`): the path the router renders the page at, in the page's language, the `/el/` rewrite taken off (`switchLocalePath`), and only an address of the site's grammar (`isSitePath`). The scripted form sends the same field instead of the address bar (`useLiveEnquiryForm.ts`). The action reads no header but the client address (`enquiry-action.ts`); `refererPath` and the Referer and host facts are gone (`lib/mail/enquiry.ts`). |
+| `4e5b1c5` | 2. Items listed once | The server lists each page once, where it first came (`lib/mail/enquiry.ts`); the lookup says what each page is in either language, by its Greek address (`components/prototype/enquiry-pages.ts`, `key`). The confirmation follows. The form shows one chip for saved entries that give the same page in the same words (`saved-items.ts`, `form-state.ts`). |
+| `466da93` | 3. Configurator queries | `exactItaca` and `exactOcto` (`components/prototype/configurator/itaca.ts`, `octo-x.ts`) read a query exactly: the selection it resolves to must write back the same query (`sameQuery`, `query.ts`). `enquiry-pages.ts` names a selection only through them. |
+| `7b59df5` | 4. The per-network window | The network's windows count only messages handed to the mail server, after every check; the site's windows count the same; both are looked at before the token is taken and counted after it, with nothing awaited in between (`lib/mail/limits.ts`: `full`, `sending`; `lib/mail/enquiry.ts`). A request's network window is looked at, not counted, when it comes. `WindowLimiter.peek` (`lib/security/rate-limit.ts`). The per-address windows are unchanged. |
+
+**Two slips in the commit messages, not amended** (the brief forbids rewriting history): `7025409` has no blank line after
+its first line, so its subject runs into its first paragraph. `466da93` says "the eight altered queries answer
+unknownItem": the kit sent six altered queries, each twice (a Greek choice and an English saved item), and one without
+scripts, so 13 answers were `unknownItem`.
+
+**What each item does now.**
+
+1. **The no-script form names its page without a Referer.** The value is only an address: `readEnquiry` refuses one
+   outside `isSitePath`, the handler looks it up in content and refuses one the site does not serve, and the email writes
+   the address the site builds and the record's own words, never the field's text (test: a field naming `/en/brands/effe`
+   is written as the address the lookup returns). The Referer is not read at all any more.
+2. **Repeats are de-duplicated silently, not refused.** A copy carries nothing the first one does not: the server writes
+   every item's words and address from content. And the visitor's own browser makes copies: three colours of one tile
+   collection saved from its range each attach the collection's page (`RangeExplorer/selection.ts` saves the
+   collection's address), and a refusal would lose that honest request with «refused» and nothing more. An item is a
+   page in either language (its Greek address); the first is kept, so the page's own record keeps «Σχετικά με» and a
+   saved copy of it is dropped. The limit of 50 items still counts every copy sent (51 copies are refused), and one copy
+   that names no record still answers `unknownItem`. Two selections of one page stay two chips.
+3. **A configurator query the data does not hold names nothing.** Invented values, a key left out, a key that does not
+   apply to the choice, a model of another group, a colour the washbasin does not list: `unknownItem`, nothing sent, the
+   entries kept. The configurator's own addresses still send: all 7,698 Itaca selections its steps offer and all 186 Octo
+   X model-finish pairs read back as themselves from the address the configurator writes, from the Greek and the English
+   page. The configurators' pages keep their tolerant reading for a stale shared link.
+4. **Refused requests no longer close a network.** Its windows (10 an hour, 30 a day per IPv4 /24 or IPv6 /48) count
+   only messages handed to the mail server. A window with no room spends no token, so the same form sends once there is
+   room (before, «busy» spent the token). Spent tokens can no longer fill their table: only messages handed on spend one,
+   at most 300 in any 24 hours against 5,000 kept.
+
+**No second window for refused requests.** Counting only messages gives up one thing the old window did: a cap on
+refused requests per network (before, 10 an hour and 30 a day of any kind from a whole /24 or /48; now each address's own
+5 per 10 minutes and 20 a day, so up to 1,280 per 10 minutes from a full IPv4 /24, and no bound from an IPv6 /48 beyond
+its 65,536 /64s). Such requests cost the owner nothing: no email, none of the site's allowance, no token. Each costs the
+server less than a page load, which the application never limited; request floods are the edge's to stop
+(`docs/agent-api.md`). Finding 3's harms (the inbox, the site's off-switch, token replay) all need messages, which are
+still capped per network. A larger window for refused requests would bring the same off-switch back for a shared network
+at the price of a few more addresses. So nothing finding 3 closed is reopened, and I added no second window.
+
+**What a determined sender can do now, in numbers** (measured on the live build where marked, otherwise on the test
+clock of `tests/mail/limits.test.ts`):
+- **With refused or junk requests:** nothing to anyone else (live: 10, 25 and 30 refused requests, 10 malformed ones, and
+  one from each of 11 addresses of a /24, each followed by a neighbour that sent). To its own address: 5 per 10 minutes,
+  then «limited» for the rest of those 10 minutes; 20 a day, then «limited» until its day is over.
+- **With messages:** 10 delivered messages close its network for the rest of that hour (live). Each needs a page load
+  (one token, one message), 3 s, valid fields and the box ticked, and lands in the owner's inbox. One address alone sends
+  5, then 5 more ten minutes later, and its network is closed for the next 50 minutes; it can do the same once more in
+  the next hour, and then its own day (20) is spent; it cannot close its network's day alone (20 is under 30). Two
+  addresses close it for the rest of 24 hours with 30 messages over at least two hours.
+- **Site-wide (unchanged):** 30 messages an hour from 3 networks and 150 a day from 5, then «busy» for everyone (live:
+  34 parallel messages from 34 /24s sent 30, then a real visitor got «busy»).
+
+### 2. How I checked it
+
+Before any change I measured the existing build (`.next` built at 12:27 from `df2bf3e`, whose enquiry code is the same
+as `9a236d1`'s: `git diff df2bf3e 9a236d1` touches no file under `lib/`, `components/prototype/`, `components/ds/`, `app/`,
+`content/`, `next.config.ts` or `proxy.ts`). After each item I built under the lock and measured again, scripted and
+without scripts, from Greek and English pages, reading every email the fake mailbox received (bare `next start` on 3510,
+`X-Forwarded-For` believed, so every case names its own network).
+
+| Item | Before | After |
+|---|---|---|
+| 1 | Without scripts and without a Referer: brand, collection and product pages, Greek and English: `unknownItem` (6 of 6). Showroom, Greek and English: sent, with no «Σελίδα» line. With a Referer: sent. Chrome with JavaScript off, the post made again without its Referer: `unknownItem`; with it: sent. | All 8 sent, each email with «Σελίδα: …» (and «Σχετικά με: Effe», «Kronos Kore», «Fantini Nostromo 24028436»); the markup's `page` field is the address (`/brands/effe`, `/en/brands/effe`, …). Chrome: sent with and without the Referer. |
+| 2 | 50 copies of one saved item, scripted, Greek and English Contact: 50 lines, a confirmation of 50. Without scripts: 50 lines. The Greek and English page of one record: 2 lines. A collection page's record and a saved copy: «Σχετικά με» and a saved line. 51 copies: refused. | One line and a confirmation of one in each; the two languages: one line; the page's record: «Σχετικά με» only; 51: refused. |
+| 3 | Itaca with invented values, a query missing what it needs, a key that does not apply; Octo X with invented values, a model of another group, a query missing the finish: all sent and named as a selection (invented Itaca named «Επικαθήμενος νιπτήρας … ITLAO», invented Octo X «ZOX564.X», `m=ZOX564` in the bidet group «ZOX379.XP21»), as a Greek choice and an English saved item. | The configurators' own addresses: sent (4 of 4). The 12 altered cases: `unknownItem`, no email. Without scripts on Itaca's page: its own address sent («Σχετικά με: Ceramica Cielo Itaca» and the selection), invented values `unknownItem`. |
+| 4 | 10 refused requests from 203.0.113.50 (5 invalid, 5 limited), then 203.0.113.51 without scripts: limited. The same in English without scripts, after 30 refused, after 10 malformed, and after one each from 11 addresses of a /24 (the 11th already limited): limited. | Every neighbour: sent. One each from 11 addresses of a /24: 11 invalid, none limited. |
+
+Finding 3 still holds (live, after item 4): one token in 20 parallel requests from 20 /24s: 1 sent, 19 «expired»; 20
+tokens in parallel from 20 addresses of one /24: 10 sent, 10 limited; a forged well-formed token: «expired» with a new
+token, which sent 3 s later; the token «x»: refused; 11 messages from 11 addresses of 198.18.5.0/24, from its
+IPv4-mapped form, and from 11 /64s of one /48 written with capitals and leading zeros: 10 sent, the 11th limited, in each;
+34 parallel messages from 34 /24s: 30 sent, 4 «busy»; a real visitor afterwards: «busy».
+
+Checks on the final commit `7b59df5` (each heavy one under `flock -w 1800 /tmp/r17-heavy.lock`):
+- `npm run lint` (eslint and stylelint): pass. `npm run typecheck`: pass. `npm run content:check`: 249 files, no
+  problems.
+- `npm run test`, the whole unit suite: 284 files, 4,426 passed, 8 skipped, 385 s.
+- Coverage of the 14 files I changed (targeted run): 94.99% statements, 84.08% branches, 96.26% functions, 96.61% lines.
+  The lowest is `useLiveEnquiryForm.ts` (81.89% statements, 55.55% branches), whose uncovered paths are the band's link
+  handling, which the browser suite covers.
+- `npm run build`: pass, 670 pages, the 4 known Turbopack warnings.
+- Chrome, the whole suite with my config (`playwright.w3.config.mjs`: projects `chromium` and `controls`, both
+  `channel: "chrome"`): 358 passed, 2 skipped, 0 failed, 16.7 min. `enquiry.spec.ts` now has 24 tests, 14 of them new:
+  8 without scripts and without a Referer (brand, showroom, collection, product, Greek and English), 2 for fifty copies
+  in the saved list (one chip, one line), 2 for the configurator's own choice sending, 2 for an invented saved selection
+  refused with no email.
+- `npm run verify`: 3 of 4 pass. Check 3 fails as before, on colour values in `styles/floor-bath/bridge.css`, `home.css`,
+  `restyle-catalogue.css` and `restyle-forms.css`. That is four files, not three: `bridge.css` has not changed since
+  `da35236` (2026-11-15) and was in the list before my work; this branch touches no stylesheet.
+- Looked at (Chrome, the built site): Contact with fifty copies of one item in the saved list, one chip, Greek and
+  English at 1440 and 390 (`contact-copies-*`); Contact refusing an invented Itaca selection, the notice in each language
+  and the entries kept, at 1440 (`contact-invented-*`); a product's band sent without scripts and without a Referer,
+  Greek and English at 1440 (`noscript-noreferer-*`).
+
+### 3. Not verified
+
+- Firefox and WebKit: not run.
+- Behind `npm run serve` and a reverse proxy: every measurement ran on a bare `next start`, which believes
+  `X-Forwarded-For`. The limits group by the same client address there, but I did not run them behind serve or a proxy.
+- The production stage: not built (every record in `content/` is `review`, as the reviewer found).
+- The hour and day windows past the first hour were measured on the test clock only, not in real time.
+- Hex-written IPv4-mapped addresses and unparseable addresses, with messages, on the live build (the grouping code is
+  unchanged; I ran decimal IPv4-mapped and IPv6 /48 forms).
+- Memory under a flood of refused requests from many addresses of one network after item 4 (the per-address table keeps
+  at most 10,000 keys).
+- Whether Next's `usePathname` hands the server the rewritten `/el/…` path or the visitor's path: not determined. The
+  form writes the same address for both (unit test), and the production pages carried the right address in both
+  languages (kit and Chrome).
+- Screen readers and axe on the changed form: not run. The markup changes are one hidden field and fewer chips.
+- Real phones (390 is Chrome's viewport), a real mail server, delivery: not, as before.
+- My branch merged with the other wave 3 branches: not done.
+
+### 4. Choices I made on the owner's behalf
+
+1. **Item 1:** the form writes the address the router renders it at, rather than each page passing its own. One source
+   for both paths, no change in the seven layout and view files of the Design and Catalogue tracks that end with a band,
+   and the server's lookup decides in any case. The Referer is no longer read at all.
+2. **Item 2:** de-duplicate silently (reasons in section 1); an item is a page in either language; the first copy is
+   kept; one chip per page and words.
+3. **Item 3:** only the configurator's exact address of a selection the data holds is named; a missing key or one that
+   does not apply is refused too. The answer is `unknownItem`, as for any item that names nothing, so the visitor is told
+   to remove it. A selection saved under an older version of a configurator's data will be refused the same way.
+4. **Item 4:** the network's and site's windows count every message handed to the mail server, including those the mail
+   server then refuses or leaves unanswered, since each is an attempt on the account. A full window spends no token. The
+   network window is looked at when a request comes. No second window for refused requests.
+
+### 5. Questions for the owner
+
+**Q1. The per-address window behind a carrier's shared address.** Mobile carriers put many subscribers behind one public
+IPv4 address. The per-address window, kept as it was, counts every request: five refused requests from one subscriber
+close the form for 10 minutes to everyone on that address, and twenty for the rest of the day.
+- (a) Keep it as it is, with a limit on POST requests at the reverse proxy.
+- (b) Count only messages per address too, and leave refused requests to the edge's limit.
+- (c) Add a larger per-address window for refused requests (for example 30 per 10 minutes) beside the present one.
+
+Recommendation: **(a)** at launch. With scripts the form checks every field before it sends, so a person rarely sends a
+refused request, and nothing is gained by targeting a carrier's address. Revisit (b) if visitors report «limited».
+
+**Q2. Saved tile colours in the email** (found outside my task, item 6.1).
+- (a) Leave it: the email names the collection, and the visitor can write the colours in the message.
+- (b) Carry the colour and surface in a saved tile selection's address and have the server name them from the
+  collection's range data, as it names a configurator's selection (`RangeExplorer/selection.ts` is another track's file;
+  `enquiry-pages.ts` is this track's).
+
+Recommendation: **(b)** before launch.
+
+### 6. Found outside my task (left alone)
+
+1. **Saved tile colours lose their colour in the email.** `selectionItem` saves a tile colour with the collection's own
+   address, so the server can name only the collection. Before this work the email listed the collection once per colour
+   saved, with no colour; now it lists it once. The chips still show each colour. See Q2.
+2. **Demo product pages** (sample data, not content records, served in the review stage: `/products/flow`,
+   `/en/products/pierre-vive-vestige`) now answer «refused» to their own form without scripts too, as they already did
+   with scripts: their page is no page of the content. Before, without scripts, they answered `unknownItem`. They go with
+   D-03.
+3. `tests/agent-api/media.test.ts` ("refuses a photograph of more pixels than the optimizer is asked to decode") ran past
+   its 5 s limit once while the machine was busy; it passed alone and in the whole suite.
+4. `npm run verify` check 3 lists four stylesheets, `bridge.css` among them, where the earlier report named three
+   (section 2).
+
+### 7. Changes outside the Enquiries track's files
+
+- `lib/security/rate-limit.ts` (shared by the site password and the agent API): `WindowLimiter.peek`, +8 −1 lines.
+  `tests/security/rate-limit.test.ts`: +15.
+- `components/prototype/configurator/query.ts` (`sameQuery`, +6), `itaca.ts` (`exactItaca`, +12 −1), `octo-x.ts`
+  (`exactOcto`, +13 −1): the Catalogue track's folder, named as enquiry code in my task. Their tests:
+  `tests/prototype/query.test.ts` +10 −1, `itaca.test.ts` +88 −1, `octo-x.test.ts` +32 −1.
+- `tests/prototype/collection-routing.test.tsx`, `octo-x-collection.test.tsx`, `product-routing.test.tsx`,
+  `production-stage.test.tsx`: +2 each, `usePathname` in their mock of `next/navigation`, which the form now reads.
+
+### 8. Message keys added
+
+None.
+
+### 9. For `DECISIONS.md`
+
+**Enquiries, the re-check's follow-ups (`7025409`…`7b59df5`, branch `round-17/w3-enquiries`).** The form writes its
+page's own address in its markup, so a form sent without scripts from a browser that sends no Referer names its page;
+the server reads no header but the client address, and the address stays one it looks up in content. Each attached item
+is listed once in the email and once among the chips; repeats are dropped silently, since a copy adds no word and the
+visitor's own saved list makes them, while the 50-item limit counts every copy. A configurator's query is named only
+when its data holds every value as given; any other answers unknownItem, and the configurators' own addresses all still
+send. The per-network window (10 an hour, 30 a day per /24 or /48) counts only messages handed to the mail server, so
+refused requests from one address no longer close the form to its neighbours; a full window spends no token; one token
+still sends one message, and a burst from many networks still stops at 30 an hour. No second window for refused
+requests: they cost the owner nothing and floods are the edge's to stop. Checks: vitest 4,426 passed, Chrome 358 passed of
+360 (2 skipped), build pass, verify check 3 failing on the same stylesheets as before. Open: the per-address window
+behind a carrier's shared address (Q1); saved tile colours named only by their collection (Q2).
