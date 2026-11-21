@@ -18,12 +18,13 @@ import { BRANDS } from "@/components/prototype/brands";
 import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
 import { categoryEntries, photoCredit } from "@/components/prototype/categories";
 import { EmptyCategoryView } from "@/components/prototype/CategoryViews";
-import { getCollection, getProduct } from "@/lib/content";
+import { getCollection, getProduct, listCollections } from "@/lib/content";
 import credits from "@/public/categories/credits.json";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
 
+const NEW_FAMILIES: readonly string[] = ["natural-materials", "wall-panels"];
 const WEB_IDS = ["mirrors", "enclosures", "radiators", "shading", "terrazzo", "wellness", "parquet"] as const;
 const ALT = {
   mirrors: "Στρογγυλός καθρέπτης Circus της Antonio Lupi με περιμετρικό φωτισμό, πίσω από επιδαπέδιο νιπτήρα",
@@ -77,10 +78,17 @@ describe("credits.json", () => {
 });
 
 describe("categoryEntries", () => {
-  it("gives all thirteen categories an image", async () => {
+  // Wave 5: the owner's two new families take their first record's card photograph, as Αξεσουάρ does; until their records
+  // are digested (after the download) they show the system's placeholder, never a borrowed photograph.
+  it("gives the thirteen earlier categories an image, and the two new families their records' or the placeholder", async () => {
     const entries = await categoryEntries("el");
-    expect(entries).toHaveLength(13);
-    for (const entry of entries) expect(entry.image, entry.id).not.toBeNull();
+    expect(entries).toHaveLength(15);
+    for (const entry of entries.filter((candidate) => !NEW_FAMILIES.includes(candidate.id))) expect(entry.image, entry.id).not.toBeNull();
+    for (const id of NEW_FAMILIES) {
+      const card = (await listCollections("el", { category: id })).items[0];
+      const expected = card === undefined ? null : ((await getCollection("el", card.slug))?.media.card ?? null);
+      expect(entries.find((candidate) => candidate.id === id)?.image, id).toEqual(expected);
+    }
   });
 
   it("shows the seven brand photographs with their alternative text and crop position", async () => {

@@ -60,6 +60,7 @@
     "evidence": [
       "The site's Collection and Product shapes in lib/content/schemas/records.ts: colours, surfaces with thickness, formats with a code per colour, applications, format groups, technical table. The seeded records are placeholders; no supplier tile data has been uploaded yet",
       "Florim Glam Luxe, collected 2026-11-14 (scraping/FLORIM/GLAM-LUXE): 12 colours with slab previews, 5 surfaces (two more printed only on decors and trims), 14 size rows of size, thickness and surface with an article code per colour, decors and trims printed with codes (Groove, Harmonic, Step, Skirting Board), a technical table in two sheets (6 mm and 9 mm) with norms, and applications from the catalogue's role captions",
+      "Mutina Faces & Figures, collected 2026-11-21 (scraping/MUTINA/FACES-FIGURES): eight products (Figure, five figurative elements, Face, Body) whose technical pages print «PRODUCTION», «Nominal Sizes», «THICKNESS» (Body: «9 cm»), «calibers (real size)», «USE» and «category» (UNI EN 14411), the fields added in wave 5",
       "Mutina DIN, collected 2026-11-14 (scraping/MUTINA/DIN): 8 colours printed per finish (16 colour-finish swatches), 2 surfaces, 4 sizes with thickness and real size and no article codes, 6 special pieces printed without codes, a technical table of norm, value required and result, rows named only by their norm, and one application phrase"
     ],
     "formats": true,
@@ -73,47 +74,58 @@
       { "key": "shadeVariation", "en": "Shade variation", "el": "Διαφοροποίηση απόχρωσης", "hint": "As printed, e.g. V2" },
       { "key": "slipResistance", "en": "Slip resistance", "el": "Αντιολισθητικότητα", "hint": "As printed with its norm, e.g. R10" },
       { "key": "waterAbsorption", "en": "Water absorption", "el": "Απορρόφηση νερού", "hint": "As printed with its norm" },
-      { "key": "applications", "en": "Applications", "el": "Χρήσεις", "hint": "One entry per use as printed: floor, wall, outdoor, pool, worktop", "list": true }
+      { "key": "applications", "en": "Applications", "el": "Χρήσεις", "hint": "One entry per use as printed: floor, wall, outdoor, pool, worktop", "list": true },
+      { "key": "production", "en": "Production", "el": "Παραγωγή", "hint": "As printed, e.g. Industrial, Artisanal" },
+      { "key": "nominalSize", "en": "Nominal size", "el": "Ονομαστικό μέγεθος", "hint": "As printed with its units, e.g. «15·15 cm (7”·7”)»" },
+      { "key": "thickness", "en": "Thickness", "el": "Πάχος", "hint": "As printed with its unit; never converted" },
+      { "key": "realSize", "en": "Real size", "el": "Πραγματικό μέγεθος", "hint": "As printed, with its tolerance" },
+      { "key": "use", "en": "Use", "el": "Χρήση", "hint": "As printed, as one line, e.g. «Wall - indoor and outdoor»" },
+      { "key": "classification", "en": "Classification", "el": "Κατάταξη", "hint": "As printed with its norm, e.g. «UNI EN 14411 App G (Bla group) UGL»" }
     ]
   },
   {
     "id": "furniture",
     "label": { "el": "Έπιπλα μπάνιου", "en": "Bathroom furniture" },
-    "basis": "proposed",
-    "evidence": ["No supplier furniture has been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "basis": "uploaded",
+    "evidence": [
+      "Inda Testadura, collected 2026-11-21 (scraping/INDA/TESTADURA): 21 washbasin pages, each a name, a type line in capitals («INTEGRATED WASHBASIN GLOSSY OR MATTE CERAMIC») and finishes with swatches; the series prints 56 finishes, two types («Integrated washbasin tops», «FREE CONSOLE») and an optional cladding; no code, size, drawer, door, handle or top thickness",
+      "Zebis Smile, collected 2026-11-21 (scraping/ZEBIS/SMILE): 20 models, each one Greek description of the composition photographed («ΒΑΣΗ ME ΣΥΡΤΑΡΙ PUSH OPEN ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ 7036 ΜΑΤ ΑΠO MDF ΚΑΙ ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046 …»), four material charts and, in the catalogue, the washbasin's sizes; no code per model and no furniture size in words",
+      "Antonio Lupi Street, collected 2026-11-21 (scraping/ANTONIO-LUPI/STREET): 40 configurations on its technical sheet, each a console code with its depth («prof. 40»), one or two sink modules, the sink's place («OFF CENTER SINK»), the fitting («IN NICCHIA / WITHIN WALLS», «Versione sinistra - Left version»), the material («Marble as per our samples or Moodlight.») and the overflow («NO»); drawing strings without a unit",
+      "Removed in wave 5, as none of the three prints them: dimensions in words, carcass, front, doors and drawers, handle and weight. A first maker that prints one adds it back"
+    ],
     "formats": true,
     "technical": false,
     "scope": true,
     "specs": [
-      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed with unit and order (width, depth, height)" },
-      { "key": "mounting", "en": "Mounting", "el": "Τοποθέτηση", "hint": "As printed: suspended, floor-standing" },
-      { "key": "carcass", "en": "Carcass", "el": "Σκελετός", "hint": "As printed" },
-      { "key": "front", "en": "Front", "el": "Μέτωπο", "hint": "As printed" },
-      { "key": "top", "en": "Top", "el": "Επιφάνεια", "hint": "As printed" },
-      { "key": "doorsDrawers", "en": "Doors and drawers", "el": "Πόρτες και συρτάρια", "hint": "As printed" },
-      { "key": "handle", "en": "Handle", "el": "Χειρολαβή", "hint": "As printed" },
-      { "key": "washbasin", "en": "Washbasin", "el": "Νιπτήρας", "hint": "As printed; whether it is included goes in scope" },
-      { "key": "weight", "en": "Weight", "el": "Βάρος", "hint": "As printed with its unit" }
+      { "key": "composition", "en": "Composition", "el": "Σύνθεση", "hint": "As printed: the composition a page describes, whole (Zebis «Περιγραφή επίπλου»)" },
+      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed, e.g. «Marble as per our samples or Moodlight.», MDF" },
+      { "key": "top", "en": "Top", "el": "Επιφάνεια", "hint": "As printed, e.g. «SOLID 12mm», «Integrated washbasin tops»" },
+      { "key": "washbasin", "en": "Washbasin", "el": "Νιπτήρας", "hint": "As printed, e.g. «ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046»; whether it is included goes in scope" },
+      { "key": "washbasinSize", "en": "Washbasin size", "el": "Διαστάσεις νιπτήρα", "hint": "As printed with its unit and order; never converted" },
+      { "key": "sinkPosition", "en": "Sink position", "el": "Θέση νιπτήρα", "hint": "As printed, e.g. «OFF CENTER SINK»" },
+      { "key": "depth", "en": "Depth", "el": "Βάθος", "hint": "As printed, e.g. «prof. 40»; a unit the source does not print is not added" },
+      { "key": "installation", "en": "Installation", "el": "Τοποθέτηση", "hint": "As printed, e.g. «IN NICCHIA / WITHIN WALLS», «FREE CONSOLE»" },
+      { "key": "opening", "en": "Opening", "el": "Άνοιγμα", "hint": "As printed, e.g. «PUSH OPEN»" },
+      { "key": "overflow", "en": "Overflow", "el": "Υπερχείλιση", "hint": "As printed, e.g. «NO»" }
     ]
   },
   {
     "id": "mirrors",
     "label": { "el": "Καθρέφτες", "en": "Mirrors" },
-    "basis": "proposed",
-    "evidence": ["No supplier mirrors have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "basis": "uploaded",
+    "evidence": [
+      "Antonio Lupi Collage, collected 2026-11-21 (scraping/ANTONIO-LUPI/COLLAGE): 21 model codes printed only in photograph captions; its technical sheet prints two builds («3 STRATI / 3 LAYERS», frame «5,4 cm» / «5.4 cm»; «2 STRATI / 2 LAYERS», frame «4,2 cm» / «4.2 cm»), «3 mm silver glass», a «bronze finish aluminum frame» and «Material: Aluminum»",
+      "Removed in wave 5, as Collage prints none of them: dimensions, shape (only the page's invisible meta description names one), lighting, power, protection rating, anti-fog and mounting. A first maker that prints one adds it back"
+    ],
     "formats": true,
     "technical": false,
     "scope": false,
     "specs": [
-      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed with unit and order" },
-      { "key": "shape", "en": "Shape", "el": "Σχήμα", "hint": "As printed: round, rectangular, oval" },
-      { "key": "frame", "en": "Frame", "el": "Πλαίσιο", "hint": "As printed" },
-      { "key": "lighting", "en": "Lighting", "el": "Φωτισμός", "hint": "As printed, with colour temperature if printed" },
-      { "key": "power", "en": "Power", "el": "Ισχύς και τάση", "hint": "As printed with units" },
-      { "key": "protection", "en": "Protection rating", "el": "Βαθμός προστασίας", "hint": "As printed, e.g. IP44" },
-      { "key": "antiFog", "en": "Anti-fog", "el": "Αντιθαμβωτικό", "hint": "As printed" },
-      { "key": "glass", "en": "Glass", "el": "Κρύσταλλο", "hint": "As printed, with thickness if printed" },
-      { "key": "mounting", "en": "Mounting", "el": "Τοποθέτηση", "hint": "As printed" }
+      { "key": "layers", "en": "Layers", "el": "Στρώσεις", "hint": "As printed, e.g. «3 STRATI / 3 LAYERS»" },
+      { "key": "frame", "en": "Frame", "el": "Πλαίσιο", "hint": "As printed, e.g. «bronze finish aluminum frame»" },
+      { "key": "frameThickness", "en": "Frame thickness", "el": "Πάχος πλαισίου", "hint": "As printed with its unit, e.g. «5,4 cm»; never converted" },
+      { "key": "glass", "en": "Glass", "el": "Κρύσταλλο", "hint": "As printed, with its thickness, e.g. «3 mm silver glass»" },
+      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed, e.g. «Aluminum»" }
     ]
   },
   {
@@ -141,9 +153,7 @@
     "id": "wellness",
     "label": { "el": "Wellness", "en": "Wellness" },
     "basis": "uploaded",
-    "evidence": [
-      "Effe Yoku, collected 2026-11-14 (scraping/EFFE/YOKU): four sauna and hammam cabins whose pages and catalogue print dimensions (centimetres and inches), absorbed power, supply, the heater and the hammam's steam generator, remote control, materials by position (frame, back wall, hammam interior), the door glass, front panel options and wood and stone material combinations with images; no article codes, capacity, jets or weight"
-    ],
+    "evidence": ["Effe Yoku, collected 2026-11-14 (scraping/EFFE/YOKU): four sauna and hammam cabins whose pages and catalogue print dimensions (centimetres and inches), absorbed power, supply, the heater and the hammam's steam generator, remote control, materials by position (frame, back wall, hammam interior), the door glass, front panel options and wood and stone material combinations with images; no article codes, capacity, jets or weight"],
     "formats": false,
     "technical": false,
     "scope": true,
@@ -166,9 +176,7 @@
     "id": "radiators",
     "label": { "el": "Θερμαντικά σώματα", "en": "Radiators" },
     "basis": "uploaded",
-    "evidence": [
-      "Tubes TERRE, collected 2026-11-14 (scraping/TUBES/TERRE): an electric radiator and its bathroom version, whose page and data sheet print the operation mode, height and width in centimetres (the bathroom width including the towel rail), the heating element's resistance in watts, the heating element and its safety thermostat, the weight and the connection cable, and the glazes with codes; its shelves, towel rails and thermostats are printed as accessories with codes and finishes. No heat output, centre distance, water content, pressure or temperature is printed for this electric model, so those fields stay unconfirmed"
-    ],
+    "evidence": ["Tubes TERRE, collected 2026-11-14 (scraping/TUBES/TERRE): an electric radiator and its bathroom version, whose page and data sheet print the operation mode, height and width in centimetres (the bathroom width including the towel rail), the heating element's resistance in watts, the heating element and its safety thermostat, the weight and the connection cable, and the glazes with codes; its shelves, towel rails and thermostats are printed as accessories with codes and finishes. No heat output, centre distance, water content, pressure or temperature is printed for this electric model, so those fields stay unconfirmed"],
     "formats": true,
     "technical": false,
     "scope": false,
@@ -191,18 +199,23 @@
   {
     "id": "shading",
     "label": { "el": "Σκίαση (celosias)", "en": "Shading (celosias)" },
-    "basis": "proposed",
-    "evidence": ["No supplier shading products have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
+    "basis": "uploaded",
+    "evidence": [
+      "Mutina Emisferi, collected 2026-11-21 (scraping/MUTINA/EMISFERI): one 3D element in three colours, its page's specs «Production» (Artisanal), «Material» (Glazed ceramic produced by slip casting), «Nominal Sizes» («33·33·10 cm (13’’·13’’·4’’)»), «Thickness» («10 cm»), «Use», «calibers (real size)» and «complementary pieces» (two profiles and an adhesive), and an 11-row table to UNI EN 772",
+      "Removed in wave 5, as Emisferi prints none of them: system, slat, dimensions as ranges and operation (louvre words). A first maker that prints one adds it back"
+    ],
     "formats": true,
-    "technical": false,
+    "technical": true,
     "scope": false,
     "specs": [
-      { "key": "system", "en": "System", "el": "Σύστημα", "hint": "As printed: fixed, sliding, folding, pivoting" },
-      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed" },
-      { "key": "slat", "en": "Slat", "el": "Πτερύγιο", "hint": "As printed: profile and size" },
-      { "key": "dimensions", "en": "Dimensions", "el": "Διαστάσεις", "hint": "As printed; ranges as printed" },
-      { "key": "operation", "en": "Operation", "el": "Χειρισμός", "hint": "As printed: manual, motorised" },
-      { "key": "mounting", "en": "Mounting", "el": "Τοποθέτηση", "hint": "As printed" }
+      { "key": "production", "en": "Production", "el": "Παραγωγή", "hint": "As printed, e.g. Artisanal, Industrial" },
+      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed, e.g. «Glazed ceramic produced by slip casting»" },
+      { "key": "nominalSize", "en": "Nominal size", "el": "Ονομαστικό μέγεθος", "hint": "As printed with its unit, e.g. «33·33·10 cm (13’’·13’’·4’’)»" },
+      { "key": "thickness", "en": "Thickness", "el": "Πάχος", "hint": "As printed with its unit, e.g. «10 cm»; never converted" },
+      { "key": "realSize", "en": "Real size", "el": "Πραγματικό μέγεθος", "hint": "As printed, with its tolerance" },
+      { "key": "use", "en": "Use", "el": "Χρήση", "hint": "As printed, e.g. «Wall – indoor, outdoor.»" },
+      { "key": "mounting", "en": "Mounting", "el": "Στερέωση", "hint": "As printed" },
+      { "key": "complementaryPieces", "en": "Complementary pieces", "el": "Συμπληρωματικά τεμάχια", "hint": "As printed, by name, e.g. «Linear profile 300, Top profile 300»; a piece with a record of its own is also related" }
     ]
   },
   {
@@ -233,29 +246,25 @@
   {
     "id": "parquet",
     "label": { "el": "Παρκέ", "en": "Parquet" },
-    "basis": "proposed",
-    "evidence": ["No supplier parquet has been uploaded or scraped. Fields are proposed from the category and the site's format shape (length, width, thickness with a code per finish) and need a first real record to confirm them"],
+    "basis": "uploaded",
+    "evidence": [
+      "Original Parquet Impregnati, collected 2026-11-21 (scraping/ORIGINAL-PARQUET/IMPREGNATI): nine colours, nine formats each printed «Thickness mm. 15 (nobile 4 mm.)* – width … – length …» with the footnote «* Nominal top layer +/- 0.5 mm», «Wood Species: Oak» and two grades to UNI EN 13489 (Standard Prime, Rustic Select); no code, finish, construction, edge, installation, underfloor heating or technical value with a norm for the collection",
+      "Removed in wave 5, as Impregnati prints none of them for itself: construction, surface, edge, installation and underfloor heating (the brand's Surfaces & Finishes page names surfaces and finishes without tying them to a collection). A first maker that prints one adds it back"
+    ],
     "formats": true,
-    "technical": true,
+    "technical": false,
     "scope": false,
     "specs": [
-      { "key": "species", "en": "Wood species", "el": "Είδος ξύλου", "hint": "As printed" },
-      { "key": "grade", "en": "Grade", "el": "Ποιότητα", "hint": "As printed" },
-      { "key": "construction", "en": "Construction", "el": "Κατασκευή", "hint": "As printed: solid, engineered" },
-      { "key": "wearLayer", "en": "Wear layer", "el": "Στρώση φθοράς", "hint": "As printed with its unit" },
-      { "key": "surface", "en": "Surface", "el": "Επιφάνεια", "hint": "As printed: oiled, varnished, brushed" },
-      { "key": "edge", "en": "Edge", "el": "Ακμή", "hint": "As printed: bevelled, square" },
-      { "key": "installation", "en": "Installation", "el": "Τοποθέτηση", "hint": "As printed: glued, floating, nailed" },
-      { "key": "underfloorHeating", "en": "Underfloor heating", "el": "Ενδοδαπέδια θέρμανση", "hint": "As printed" }
+      { "key": "species", "en": "Wood species", "el": "Είδος ξύλου", "hint": "As printed, e.g. Oak" },
+      { "key": "grade", "en": "Grade", "el": "Ποιότητα", "hint": "As printed, with its norm, e.g. Standard Prime, Rustic Select (UNI EN 13489)", "list": true },
+      { "key": "topLayer", "en": "Top layer", "el": "Στρώση ευγενούς ξύλου", "hint": "As printed with its unit and tolerance, e.g. «nobile 4 mm.», «Nominal top layer +/- 0.5 mm»" }
     ]
   },
   {
     "id": "accessories",
     "label": { "el": "Αξεσουάρ", "en": "Accessories" },
     "basis": "uploaded",
-    "evidence": [
-      "Decor Walther, collected 2026-11-14 (scraping/DECOR-WALTHER/ACCESSORIES): ten bathroom accessories of the BROWNIE, STONE and CRYSTAL series. Each product page prints an article code per finish, width, height and depth with their unit, a diameter (0 cm on pieces that are not round), a fill volume for the soap dispenser, floor or wall placement or a fixing type on some pieces, a free line of other information, an EAN per finish and a customs tariff number; each offers a dimensional drawing and a manufacturer's certificate (PDF)"
-    ],
+    "evidence": ["Decor Walther, collected 2026-11-14 (scraping/DECOR-WALTHER/ACCESSORIES): ten bathroom accessories of the BROWNIE, STONE and CRYSTAL series. Each product page prints an article code per finish, width, height and depth with their unit, a diameter (0 cm on pieces that are not round), a fill volume for the soap dispenser, floor or wall placement or a fixing type on some pieces, a free line of other information, an EAN per finish and a customs tariff number; each offers a dimensional drawing and a manufacturer's certificate (PDF)"],
     "formats": false,
     "technical": false,
     "scope": false,
@@ -268,6 +277,41 @@
       { "key": "placement", "en": "Placement", "el": "Τοποθέτηση", "hint": "As printed: floor, wall, stand" },
       { "key": "fixing", "en": "Fixing type", "el": "Στερέωση", "hint": "As printed, e.g. for screwing" },
       { "key": "other", "en": "Other information", "el": "Άλλες πληροφορίες", "hint": "As printed: what the page adds, such as an optional insert with its article number" }
+    ]
+  },
+  {
+    "id": "natural-materials",
+    "label": { "el": "Φυσικά υλικά", "en": "Natural materials" },
+    "basis": "uploaded",
+    "evidence": [
+      "Euval Matheria, collected 2026-11-21 (scraping/EUVAL/MATHERIA): nine colours, each a code and a name («82.10 SIVAK»), its own page and its own one-page sheet of six values to EN 13748-1 and DIN 51130; Euval's general sizes, thicknesses (printed in cm) and surfaces are printed for its terrazzo in general, not tied to Matheria",
+      "Opificio Ceramico Beat, collected 2026-11-21 (scraping/OPIFICIO-CERAMICO/BEAT): «NeoClay™», one size «20x50» at «10 mm», two textures (Seed, Rain) in four colours (Snow, Stone, Clay, Ash), all eight pairs printed, an 11-row table to ISO 10545 and ASTM, the use «Wall (indoor and outdoor)»"
+    ],
+    "formats": true,
+    "technical": true,
+    "scope": false,
+    "specs": [
+      { "key": "material", "en": "Material", "el": "Υλικό", "hint": "As printed, e.g. «NeoClay™», terrazzo" },
+      { "key": "surface", "en": "Surface", "el": "Επιφάνεια", "hint": "As printed, e.g. Seed, Rain, honed R9" },
+      { "key": "slipResistance", "en": "Slip resistance", "el": "Αντιολισθητικότητα", "hint": "As printed with its norm, e.g. R10 (DIN 51130)" },
+      { "key": "applications", "en": "Applications", "el": "Χρήσεις", "hint": "One entry per use as printed: floor, wall, outdoor, pool, worktop", "list": true }
+    ]
+  },
+  {
+    "id": "wall-panels",
+    "label": { "el": "Πάνελ τοίχου", "en": "Wall panels" },
+    "basis": "uploaded",
+    "evidence": ["4Design Decoratives, collected 2026-11-21 (scraping/4DESIGN/DECORATIVES): seven lines in two groups (Techno Veneers: Arch, Wave, Milled; Decorative lines: Geometric cover, Deco laser, Quadra, Bark), each printing its substrates («STANDARD MDF», «FIRE-RETARDANT MDF» …), its sizes by kind («SHEETS 3130 (GRAIN DIRECTION) × 1220 MM», «RIGID PANELS …»), a «MINIMUM BENDING RADIUS», its finish types, and 88 named patterns («ARCH S15P28») with, on the sheets, a finish thickness and a mill spacing; no article code"],
+    "formats": true,
+    "technical": false,
+    "scope": false,
+    "specs": [
+      { "key": "substrate", "en": "Substrates", "el": "Υποστρώματα", "hint": "One entry per substrate as printed, e.g. «STANDARD MDF», «NON-WOVEN FABRIC (NWF)»", "list": true },
+      { "key": "bendingRadius", "en": "Minimum bending radius", "el": "Ελάχιστη ακτίνα κάμψης", "hint": "As printed with its unit, e.g. «100 MM»" },
+      { "key": "finishType", "en": "Finish types", "el": "Τύποι φινιρίσματος", "hint": "One entry per type as printed, e.g. «RECONSTITUTED WOOD VENEER»", "list": true },
+      { "key": "finishThickness", "en": "Finish thickness", "el": "Πάχος φινιρίσματος", "hint": "As printed with its unit, e.g. «15,6 mm»" },
+      { "key": "millSpacing", "en": "Mill spacing", "el": "Απόσταση φρεζαρίσματος", "hint": "As printed with its unit" },
+      { "key": "supplied", "en": "Supplied", "el": "Κατάσταση παράδοσης", "hint": "As printed, e.g. «The panels are supplied unfinished and sanded, ready for painting»" }
     ]
   }
 ]

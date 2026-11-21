@@ -100,7 +100,10 @@ const Drawing = z.strictObject({
 const Certification = z.strictObject({ name: printed, file: z.string().nullable(), url: url.nullable() });
 const FormatRow = z.strictObject({
   format: text,
-  thickness: z.number().positive().nullable().meta({ description: "Millimetres, as the supplier prints it" }),
+  thickness: z
+    .union([z.number().positive(), text])
+    .nullable()
+    .meta({ description: "Millimetres where the supplier prints «N mm»; else the printed text, unchanged («10 cm», «mm. 15 (nobile 4 mm.)*»)" }),
   codes: z.record(z.string(), printed).meta({ description: "Article code per finish id; null where the source is silent" }),
   label: printed,
   note: printed,
@@ -190,11 +193,11 @@ export function collectionSchema() {
       facts: z.array(text),
       factsEl: z.array(text).optional().meta({ description: "The Greek counterpart of facts, when the supplier's Greek site prints it" }),
       colours: z.array(Finish),
-      surfaces: z.array(z.strictObject({ id: slug, name: text, desc: printed, thickness: z.array(z.number().positive()) })),
+      surfaces: z.array(z.strictObject({ id: slug, name: text, desc: printed, thickness: z.array(z.union([z.number().positive(), text])) })),
       formats: z.record(z.string(), z.array(FormatRow)),
       formatLegend: z.array(z.strictObject({ badge: text, meaning: printed })),
       applications: z.array(z.enum(APPLICATIONS)),
-      thickness: z.array(z.number().positive()),
+      thickness: z.array(z.union([z.number().positive(), text])),
       formatGroups: z.array(z.enum(FORMAT_GROUPS)),
       technical: Technical.nullable(),
       ...provenance,

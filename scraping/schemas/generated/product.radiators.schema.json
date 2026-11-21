@@ -585,14 +585,22 @@
           "thickness": {
             "anyOf": [
               {
-                "type": "number",
-                "exclusiveMinimum": 0
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                ]
               },
               {
                 "type": "null"
               }
             ],
-            "description": "Millimetres, as the supplier prints it"
+            "description": "Millimetres where the supplier prints «N mm»; else the printed text, unchanged («10 cm», «mm. 15 (nobile 4 mm.)*»)"
           },
           "codes": {
             "type": "object",

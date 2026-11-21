@@ -284,5 +284,40 @@
       "en": "Accessories"
     },
     "subs": []
+  },
+  {
+    "id": "natural-materials",
+    "label": {
+      "el": "Φυσικά υλικά",
+      "en": "Natural materials"
+    },
+    "proposed": true,
+    "subs": [
+      {
+        "id": "natural-terrazzo",
+        "label": {
+          "el": "Φυσικό terrazzo",
+          "en": "Natural terrazzo"
+        },
+        "proposed": true
+      },
+      {
+        "id": "surfaces",
+        "label": {
+          "el": "Επιφάνειες",
+          "en": "Surfaces"
+        },
+        "proposed": true
+      }
+    ]
+  },
+  {
+    "id": "wall-panels",
+    "label": {
+      "el": "Πάνελ τοίχου",
+      "en": "Wall panels"
+    },
+    "proposed": true,
+    "subs": []
   }
 ]

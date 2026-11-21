@@ -19,15 +19,16 @@
   "printedDescription": null,
   "printedDescriptionEl": null,
   "specs": {
-    "dimensions": null,
-    "mounting": null,
-    "carcass": null,
-    "front": null,
+    "composition": null,
+    "material": null,
     "top": null,
-    "doorsDrawers": null,
-    "handle": null,
     "washbasin": null,
-    "weight": null
+    "washbasinSize": null,
+    "sinkPosition": null,
+    "depth": null,
+    "installation": null,
+    "opening": null,
+    "overflow": null
   },
   "features": [],
   "components": [],

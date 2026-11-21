@@ -172,7 +172,7 @@
     "specs": {
       "type": "object",
       "properties": {
-        "dimensions": {
+        "layers": {
           "anyOf": [
             {
               "type": "string",
@@ -182,24 +182,9 @@
               "type": "null"
             }
           ],
-          "title": "Dimensions",
-          "description": "As printed with unit and order",
-          "x-label-el": "Διαστάσεις",
-          "x-site": "keyFacts"
-        },
-        "shape": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Shape",
-          "description": "As printed: round, rectangular, oval",
-          "x-label-el": "Σχήμα",
+          "title": "Layers",
+          "description": "As printed, e.g. «3 STRATI / 3 LAYERS»",
+          "x-label-el": "Στρώσεις",
           "x-site": "keyFacts"
         },
         "frame": {
@@ -213,11 +198,11 @@
             }
           ],
           "title": "Frame",
-          "description": "As printed",
+          "description": "As printed, e.g. «bronze finish aluminum frame»",
           "x-label-el": "Πλαίσιο",
           "x-site": "keyFacts"
         },
-        "lighting": {
+        "frameThickness": {
           "anyOf": [
             {
               "type": "string",
@@ -227,54 +212,9 @@
               "type": "null"
             }
           ],
-          "title": "Lighting",
-          "description": "As printed, with colour temperature if printed",
-          "x-label-el": "Φωτισμός",
-          "x-site": "keyFacts"
-        },
-        "power": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Power",
-          "description": "As printed with units",
-          "x-label-el": "Ισχύς και τάση",
-          "x-site": "keyFacts"
-        },
-        "protection": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Protection rating",
-          "description": "As printed, e.g. IP44",
-          "x-label-el": "Βαθμός προστασίας",
-          "x-site": "keyFacts"
-        },
-        "antiFog": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Anti-fog",
-          "description": "As printed",
-          "x-label-el": "Αντιθαμβωτικό",
+          "title": "Frame thickness",
+          "description": "As printed with its unit, e.g. «5,4 cm»; never converted",
+          "x-label-el": "Πάχος πλαισίου",
           "x-site": "keyFacts"
         },
         "glass": {
@@ -288,11 +228,11 @@
             }
           ],
           "title": "Glass",
-          "description": "As printed, with thickness if printed",
+          "description": "As printed, with its thickness, e.g. «3 mm silver glass»",
           "x-label-el": "Κρύσταλλο",
           "x-site": "keyFacts"
         },
-        "mounting": {
+        "material": {
           "anyOf": [
             {
               "type": "string",
@@ -302,22 +242,18 @@
               "type": "null"
             }
           ],
-          "title": "Mounting",
-          "description": "As printed",
-          "x-label-el": "Τοποθέτηση",
+          "title": "Material",
+          "description": "As printed, e.g. «Aluminum»",
+          "x-label-el": "Υλικό",
           "x-site": "keyFacts"
         }
       },
       "required": [
-        "dimensions",
-        "shape",
+        "layers",
         "frame",
-        "lighting",
-        "power",
-        "protection",
-        "antiFog",
+        "frameThickness",
         "glass",
-        "mounting"
+        "material"
       ],
       "additionalProperties": false
     },
@@ -521,14 +457,22 @@
           "thickness": {
             "anyOf": [
               {
-                "type": "number",
-                "exclusiveMinimum": 0
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                ]
               },
               {
                 "type": "null"
               }
             ],
-            "description": "Millimetres, as the supplier prints it"
+            "description": "Millimetres where the supplier prints «N mm»; else the printed text, unchanged («10 cm», «mm. 15 (nobile 4 mm.)*»)"
           },
           "codes": {
             "type": "object",

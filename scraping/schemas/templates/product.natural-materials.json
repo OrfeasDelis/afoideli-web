@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "recordType": "product",
+  "id": null,
+  "slug": null,
+  "status": "review",
+  "category": "natural-materials",
+  "sub": null,
+  "brand": null,
+  "collection": null,
+  "name": null,
+  "code": null,
+  "designer": null,
+  "type": {
+    "en": null,
+    "el": null
+  },
+  "summary": null,
+  "printedDescription": null,
+  "printedDescriptionEl": null,
+  "specs": {
+    "material": null,
+    "surface": null,
+    "slipResistance": null,
+    "applications": []
+  },
+  "features": [],
+  "components": [],
+  "finishes": [],
+  "formats": [],
+  "technical": null,
+  "certifications": [],
+  "spareParts": [],
+  "drawings": [],
+  "related": [],
+  "images": [],
+  "downloads": [],
+  "sources": [],
+  "unknown": [],
+  "flags": [],
+  "retrieved": null
+}

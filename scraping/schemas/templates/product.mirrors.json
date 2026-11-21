@@ -19,15 +19,11 @@
   "printedDescription": null,
   "printedDescriptionEl": null,
   "specs": {
-    "dimensions": null,
-    "shape": null,
+    "layers": null,
     "frame": null,
-    "lighting": null,
-    "power": null,
-    "protection": null,
-    "antiFog": null,
+    "frameThickness": null,
     "glass": null,
-    "mounting": null
+    "material": null
   },
   "features": [],
   "components": [],

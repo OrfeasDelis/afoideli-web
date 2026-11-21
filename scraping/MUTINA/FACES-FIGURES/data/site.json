@@ -1,0 +1,611 @@
+{
+  "slug": "mutina-faces-figures",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "coloursBySurface": true,
+  "copy": {
+    "summary": {
+      "el": "Πλακίδια από πορσελανάτο σε τέσσερα χρώματα, ματ και γυαλιστερά, με ανάγλυφα παραστατικά στοιχεία, σχέδιο της Faye Toogood για τη Mutina.",
+      "en": "Porcelain stoneware tiles in four colours, matt and glossy, with high-relief figurative elements, designed by Faye Toogood for Mutina."
+    },
+    "intro": {
+      "el": "Το Faces & Figures γεννιέται από τη συνάντηση του σώματος με τον πηλό. Η συλλογή περιλαμβάνει πλακίδια σε μεγέθη 15·15, 15·30 και 30·30 cm, σε τέσσερα χρώματα, Chalk, Sand, Clay και Mud, σε γυαλιστερό και ματ φινίρισμα.",
+      "en": "Faces & Figures is born from the encounter between the body and clay. The collection includes field tiles in 15·15, 15·30 and 30·30 cm formats, in four colours, Chalk, Sand, Clay and Mud, and in both glossy and matt finishes."
+    },
+    "source": "Mutina, Faces & Figures page (en): its first sentence, and its sentence on the plain tiles without «earth-inspired»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα, ματ και γυαλιστερό",
+      "en": "4 colours, matt and glossy"
+    },
+    {
+      "el": "Figure, 5 παραστατικά στοιχεία, Face και Body",
+      "en": "Figure, 5 figurative elements, Face and Body"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Πάχος",
+        "en": "Thickness"
+      },
+      "value": "10 mm"
+    }
+  ],
+  "glossary": {
+    "Matt": "Ματ",
+    "Glossy": "Γυαλιστερό",
+    "Figure": "Figure",
+    "Decorative Elements": "Διακοσμητικά στοιχεία",
+    "Face": "Face",
+    "Handcrafted 3D element by Faye Toogood": "Χειροποίητο τρισδιάστατο στοιχείο της Faye Toogood",
+    "water absorption": "Υδαταπορρόφηση",
+    "breaking strength": "Αντοχή στη θραύση",
+    "thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "frost resistance": "Αντοχή στον παγετό",
+    "resistance to chemical attacks": "Αντοχή σε χημικές προσβολές",
+    "stains resistance": "Αντοχή σε λεκέδες",
+    "slip resistance": "Αντιολισθητικότητα",
+    "DCOF": "DCOF",
+    "english pendulum": "Εκκρεμές (English pendulum)",
+    "VOC Emission": "Εκπομπή VOC",
+    "Declaration of Contents": "Δήλωση περιεχομένου",
+    "EPD": "EPD",
+    "SDS": "SDS",
+    "Red List Building Materials": "Red List Building Materials",
+    "BPD3": "BPD3",
+    "HPD": "HPD",
+    "dimensions": "Διαστάσεις",
+    "freeze-thaw resistance": "Αντοχή σε ψύξη-απόψυξη",
+    "determination of horizontal variable loads": "Προσδιορισμός οριζόντιων μεταβλητών φορτίων",
+    "resistant": "ανθεκτικό",
+    "no visible alteration": "καμία ορατή αλλοίωση",
+    "class 3": "κλάση 3",
+    "class 5": "κλάση 5",
+    "available upon request": "διαθέσιμο κατόπιν αιτήματος",
+    "to declare": "προς δήλωση",
+    "R11 Matt": "R11 ματ",
+    "C Matt": "C ματ",
+    "0,78 matt": "0,78 ματ",
+    "65 dry – matt 60 wet – matt": "65 στεγνό – ματ 60 υγρό – ματ",
+    "F2 - extreme exposure": "F2 - ακραία έκθεση",
+    "Industrial": "Βιομηχανική",
+    "Artisanal": "Χειροποίητη",
+    "Technical Features, Laying and maintenance tips": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
+    "Catalogue": "Κατάλογος"
+  },
+  "surfaces": [
+    {
+      "name": "Matt",
+      "id": "matt",
+      "codeKey": "{colour} Matt",
+      "desc": {
+        "el": "Πορσελανάτο χωρίς εφυάλωση, χωρίς ρεκτιφιέ",
+        "en": "Unglazed and not rectified porcelain stoneware"
+      }
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour} Glossy",
+      "desc": {
+        "el": "Εφυαλωμένο πορσελανάτο, χωρίς ρεκτιφιέ",
+        "en": "Glazed and not rectified porcelain stoneware"
+      }
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Chalk",
+      "image": "images/swatch-17175-17938_z_chalk_glossy_30x30_880.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's Faces & Figures data lists item 17175 «Chalk Glossy» in its group «Plain tiles» with this file as its picture (imgHd)."
+    },
+    {
+      "option": "Sand",
+      "image": "images/swatch-17176-17939_z_sand_glossy_30x30_880.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's Faces & Figures data lists item 17176 «Sand Glossy» in its group «Plain tiles» with this file as its picture (imgHd)."
+    },
+    {
+      "option": "Clay",
+      "image": "images/swatch-17177-17940_z_clay_glossy_30x30_880.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's Faces & Figures data lists item 17177 «Clay Glossy» in its group «Plain tiles» with this file as its picture (imgHd)."
+    },
+    {
+      "option": "Mud",
+      "image": "images/swatch-17178-17941_z_mud_glossy_30x30_880.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "The site's Faces & Figures data lists item 17178 «Mud Glossy» in its group «Plain tiles» with this file as its picture (imgHd)."
+    },
+    {
+      "option": "Chalk",
+      "image": "images/swatch-17313-18117_z_chalk_matt_30x30_880.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's Faces & Figures data lists item 17313 «Chalk Matt» in its group «Plain tiles» with this file as its picture (imgHd)."
+    },
+    {
+      "option": "Sand",
+      "image": "images/swatch-17314-18118_z_sand_matt_30x30_880.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's Faces & Figures data lists item 17314 «Sand Matt» in its group «Plain tiles» with this file as its picture (imgHd)."
+    },
+    {
+      "option": "Clay",
+      "image": "images/swatch-17315-18119_z_clay_matt_30x30_880.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's Faces & Figures data lists item 17315 «Clay Matt» in its group «Plain tiles» with this file as its picture (imgHd)."
+    },
+    {
+      "option": "Mud",
+      "image": "images/swatch-17316-18120_z_mud_matt_30x30_880.jpg",
+      "surfaces": [
+        "Matt"
+      ],
+      "proof": "The site's Faces & Figures data lists item 17316 «Mud Matt» in its group «Plain tiles» with this file as its picture (imgHd)."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Matt: floor, wall indoor and outdoor Glossy: floor indoor residential use only, wall indoor and outdoor",
+      "as": [
+        "floor",
+        "wall",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "Floor, wall indoor and outdoor",
+      "as": [
+        "floor",
+        "wall",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "Wall indoor and outdoor.",
+      "as": [
+        "wall",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "Wall – indoor, outdoor.",
+      "as": [
+        "wall",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "file": "images/ambient-05-17786_z_Pic_260902_Mutina105344_2640.jpg",
+      "alt": {
+        "el": "Πλακίδια Faces & Figures σε Mud, γυαλιστερά και ματ",
+        "en": "Faces & Figures plain tiles in Mud, glossy and matt"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/ambient-01-17754_z_Pic_260902_Mutina106097_2640.jpg",
+      "alt": {
+        "el": "Χώρος με πλακίδια Faces & Figures της Mutina",
+        "en": "A space in Mutina Faces & Figures tiles"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/Mutina_FACES_AND_FIGURES_digital.pdf",
+      "label": {
+        "el": "Κατάλογος Faces & Figures",
+        "en": "Faces & Figures catalogue"
+      }
+    },
+    {
+      "document": "documents/TechnicalFeatures_FacesandFigures.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
+        "en": "Technical features, laying and maintenance tips"
+      }
+    },
+    {
+      "document": "documents/Mutina_BODY_digital.pdf",
+      "label": {
+        "el": "Κατάλογος Body",
+        "en": "Body catalogue"
+      }
+    },
+    {
+      "document": "documents/TechnicalFeatures_Body.pdf",
+      "label": {
+        "el": "Body: τεχνικά χαρακτηριστικά",
+        "en": "Body: technical features"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Mutina, Technical Features των Faces & Figures και του Body, αγγλικά μέρη",
+      "en": "Mutina, Technical Features of Faces & Figures and of Body, English parts"
+    },
+    "columns": [
+      {
+        "heading": "Value required",
+        "value": "required"
+      },
+      {
+        "heading": "Faces & Figures",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "FACES & FIGURES"
+          ]
+        }
+      },
+      {
+        "heading": "Body",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "FACES & FIGURES BODY"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "content of active soluble salts",
+        "note": "The value reads «SO» as a PDF parser read the sheet, where Mutina's other sheets print «S0» in some languages; the row is not shown until the rendered sheet is seen."
+      }
+    ]
+  },
+  "products": {
+    "imageMode": "context",
+    "specs": {
+      "SIZES": {
+        "key": "nominalSize"
+      },
+      "Nominal Sizes": {
+        "key": "nominalSize"
+      },
+      "Nominal Sizes (Body page)": {
+        "key": "nominalSize"
+      },
+      "PRODUCTION": {
+        "key": "production"
+      },
+      "MATERIAL": {
+        "key": "material"
+      },
+      "USE": {
+        "key": "use"
+      },
+      "THICKNESS": {
+        "key": "thickness"
+      },
+      "calibers (real size)": {
+        "key": "realSize"
+      },
+      "category": {
+        "key": "classification"
+      },
+      "specification": {
+        "leaveOut": "The colours and finishes the line names («4 colours in matt finish») are the product's finishes."
+      },
+      "PCS-BOX": {
+        "leaveOut": "Packing: the sets are stated in the products' unknown; the packing table is not shown."
+      }
+    },
+    "items": {
+      "Figure": {
+        "slug": "figure",
+        "summary": {
+          "el": "Δύο οργανικά σχήματα σε μέγεθος 20×30 cm συνδυάζονται σε επενδύσεις δαπέδου και τοίχου που κινούνται διαρκώς ανάμεσα στην παράσταση και την αφαίρεση.",
+          "en": "Two organic shapes in the 20×30 cm format combine to create floor and wall coverings that constantly oscillate between figuration and abstraction."
+        },
+        "finishImages": [
+          {
+            "finish": "Chalk Matt",
+            "image": "images/swatch-17179-17942_z_chalk_matt_20x30_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17179 «Chalk» in the product's group with this file as its picture (imgHd)."
+          },
+          {
+            "finish": "Sand Matt",
+            "image": "images/swatch-17180-17943_z_sand_matt_30x20_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17180 «Sand» in the product's group with this file as its picture (imgHd)."
+          },
+          {
+            "finish": "Clay Matt",
+            "image": "images/swatch-17181-17944_z_clay_matt_30x20_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17181 «Clay» in the product's group with this file as its picture (imgHd)."
+          },
+          {
+            "finish": "Mud Matt",
+            "image": "images/swatch-17182-17945_z_figure_mud_matt_30x20_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17182 «Mud» in the product's group with this file as its picture (imgHd)."
+          }
+        ],
+        "unknown": [
+          "Figure is printed in matt only, in the collection's four colours."
+        ]
+      },
+      "Face": {
+        "slug": "face",
+        "summary": {
+          "el": "Το Face είναι μια σύνθεση από 8 παραστατικά στοιχεία, που συνδυάζονται σε πολλά πρόσωπα, τα οποία ποτέ δεν αποδίδονται κυριολεκτικά αλλά υπονοούνται από την παράθεση των επιμέρους χαρακτηριστικών.",
+          "en": "Face is a special composition consisting of a mix of 8 figurative elements, combined to form multiple faces that are never represented literally, but rather suggested through the juxtaposition of individual features."
+        },
+        "finishImages": [
+          {
+            "finish": "Chalk Matt",
+            "image": "images/swatch-17323-18154_z_Face_MATT_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17323 «Face Matt» in the product's group with this file as its picture (imgHd)."
+          },
+          {
+            "finish": "Chalk Glossy",
+            "image": "images/swatch-17188-18155_z_Face_GLOSSY_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17188 «Face Glossy» in the product's group with this file as its picture (imgHd)."
+          }
+        ],
+        "leaveOut": [
+          "SIZES"
+        ],
+        "unknown": [
+          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown."
+        ]
+      },
+      "Body": {
+        "slug": "body",
+        "summary": {
+          "el": "Κάθε τεμάχιο είναι σκόπιμα μοναδικό, με λεπτές διαφορές στο σχήμα που σπάνε την ακαμψία της συμβατικής κατασκευής και εισάγουν μια πιο ελεύθερη, πιο υλική έκφραση.",
+          "en": "Each piece is intentionally unique, characterised by subtle variations in shape that break the rigidity of conventional construction and introduce a freer, more material expression."
+        },
+        "finishImages": [
+          {
+            "finish": "Chalk",
+            "image": "images/swatch-17189-17952_z_body_chalk_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17189 «Chalk» in the product's group with this file as its picture (imgHd)."
+          },
+          {
+            "finish": "Cotto",
+            "image": "images/swatch-17190-17953_z_body_cotto_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17190 «Cotto» in the product's group with this file as its picture (imgHd)."
+          }
+        ],
+        "leaveOut": [
+          "SIZES",
+          "Nominal Sizes",
+          "Nominal Sizes (Body page)",
+          "PRODUCTION"
+        ],
+        "unknown": [
+          "Body's size is printed five ways: «9,5·18,5 cm» (technical sheet), «9,5·18·9 cm» (collection page), «9,5·18,5·9 cm (3,8’’·17,3’’·43,5’)» (Body page), and «9,5 x 19,5cm x 9cm» and «9,5 x 18,5cm x 9cm» for its two colours in the site's data; no size is shown until Mutina confirms it. The real size of the sheet («9.5 x 18.5 x 9 cm with a tolerance of ± 5mm») is shown.",
+          "Body's production is «Artisanal» on its own sheet and «Industrial» in the collection page's one block for all products; it is not shown until Mutina confirms it.",
+          "The three shapes form one item, sold as a set of 6 pieces, not singly."
+        ]
+      },
+      "Eyes": {
+        "slug": "eyes",
+        "summary": {
+          "el": "Η συλλογή συμπληρώνεται από πέντε ανάγλυφα παραστατικά στοιχεία που απεικονίζουν μέρη του σώματος να αναδύονται από την επιφάνεια σαν αρχαιολογικά θραύσματα ή αρχαία αναθήματα: Eyes, Ears, Mouths, Noses και Nipples.",
+          "en": "The collection is complemented by five high-relief figurative elements depicting parts of the body emerging from the surface like archaeological fragments or ancient ex-votos—Eyes, Ears, Mouths, Noses and Nipples."
+        },
+        "finishImages": [
+          {
+            "finish": "Chalk Matt",
+            "image": "images/swatch-17317-18121_z_eyes_matt_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17317 «Eyes Matt» in the product's group with this file as its picture (imgHd)."
+          },
+          {
+            "finish": "Chalk Glossy",
+            "image": "images/swatch-17183-17946_z_Eyes_Glossy_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17183 «Eyes Glossy» in the product's group with this file as its picture (imgHd)."
+          }
+        ],
+        "leaveOut": [
+          "SIZES"
+        ],
+        "unknown": [
+          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown.",
+          "Each element is sold as a set of 6 pieces, not singly."
+        ]
+      },
+      "Ears": {
+        "slug": "ears",
+        "summary": {
+          "el": "Η συλλογή συμπληρώνεται από πέντε ανάγλυφα παραστατικά στοιχεία που απεικονίζουν μέρη του σώματος να αναδύονται από την επιφάνεια σαν αρχαιολογικά θραύσματα ή αρχαία αναθήματα: Eyes, Ears, Mouths, Noses και Nipples.",
+          "en": "The collection is complemented by five high-relief figurative elements depicting parts of the body emerging from the surface like archaeological fragments or ancient ex-votos—Eyes, Ears, Mouths, Noses and Nipples."
+        },
+        "finishImages": [
+          {
+            "finish": "Chalk Matt",
+            "image": "images/swatch-17321-18125_z_Ears_Matt_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17321 «Ears Matt» in the product's group with this file as its picture (imgHd)."
+          },
+          {
+            "finish": "Chalk Glossy",
+            "image": "images/swatch-17187-17950_z_Ears_Glossy_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17187 «Ears Glossy» in the product's group with this file as its picture (imgHd)."
+          }
+        ],
+        "leaveOut": [
+          "SIZES"
+        ],
+        "unknown": [
+          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown.",
+          "Each element is sold as a set of 6 pieces, not singly."
+        ]
+      },
+      "Mouths": {
+        "slug": "mouths",
+        "summary": {
+          "el": "Η συλλογή συμπληρώνεται από πέντε ανάγλυφα παραστατικά στοιχεία που απεικονίζουν μέρη του σώματος να αναδύονται από την επιφάνεια σαν αρχαιολογικά θραύσματα ή αρχαία αναθήματα: Eyes, Ears, Mouths, Noses και Nipples.",
+          "en": "The collection is complemented by five high-relief figurative elements depicting parts of the body emerging from the surface like archaeological fragments or ancient ex-votos—Eyes, Ears, Mouths, Noses and Nipples."
+        },
+        "finishImages": [
+          {
+            "finish": "Chalk Matt",
+            "image": "images/swatch-17318-18122_z_Mouths_Matt_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17318 «Mouths Matt» in the product's group with this file as its picture (imgHd)."
+          },
+          {
+            "finish": "Chalk Glossy",
+            "image": "images/swatch-17184-17947_z_Mouths_glossy_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17184 «Mouths Glossy» in the product's group with this file as its picture (imgHd)."
+          }
+        ],
+        "leaveOut": [
+          "SIZES"
+        ],
+        "unknown": [
+          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown.",
+          "Each element is sold as a set of 6 pieces, not singly."
+        ]
+      },
+      "Noses": {
+        "slug": "noses",
+        "summary": {
+          "el": "Η συλλογή συμπληρώνεται από πέντε ανάγλυφα παραστατικά στοιχεία που απεικονίζουν μέρη του σώματος να αναδύονται από την επιφάνεια σαν αρχαιολογικά θραύσματα ή αρχαία αναθήματα: Eyes, Ears, Mouths, Noses και Nipples.",
+          "en": "The collection is complemented by five high-relief figurative elements depicting parts of the body emerging from the surface like archaeological fragments or ancient ex-votos—Eyes, Ears, Mouths, Noses and Nipples."
+        },
+        "finishImages": [
+          {
+            "finish": "Chalk Matt",
+            "image": "images/swatch-17320-18124_z_Noses_Matt_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17320 «Noses Matt» in the product's group with this file as its picture (imgHd)."
+          }
+        ],
+        "leaveOut": [
+          "SIZES"
+        ],
+        "unknown": [
+          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown.",
+          "Each element is sold as a set of 6 pieces, not singly.",
+          "The glossy picture the site's data gives Noses («17949_z_Nipples_glossy_880.jpg») is named for Nipples, while its smaller copy is named for Noses: neither is shown until seen."
+        ]
+      },
+      "Nipples": {
+        "slug": "nipples",
+        "summary": {
+          "el": "Η συλλογή συμπληρώνεται από πέντε ανάγλυφα παραστατικά στοιχεία που απεικονίζουν μέρη του σώματος να αναδύονται από την επιφάνεια σαν αρχαιολογικά θραύσματα ή αρχαία αναθήματα: Eyes, Ears, Mouths, Noses και Nipples.",
+          "en": "The collection is complemented by five high-relief figurative elements depicting parts of the body emerging from the surface like archaeological fragments or ancient ex-votos—Eyes, Ears, Mouths, Noses and Nipples."
+        },
+        "finishImages": [
+          {
+            "finish": "Chalk Matt",
+            "image": "images/swatch-17319-18123_z_Nipples_Matt_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17319 «Nipples Matt» in the product's group with this file as its picture (imgHd)."
+          },
+          {
+            "finish": "Chalk Glossy",
+            "image": "images/swatch-17185-17948_z_Nipples_glossy_880.jpg",
+            "proof": "The site's Faces & Figures data lists item 17185 «Nipples Glossy» in the product's group with this file as its picture (imgHd)."
+          }
+        ],
+        "leaveOut": [
+          "SIZES"
+        ],
+        "unknown": [
+          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown.",
+          "Each element is sold as a set of 6 pieces, not singly.",
+          "The site's data prints «Nipples Matt» with the size «36cm x 20cm», which no other source prints."
+        ]
+      }
+    }
+  },
+  "leftOut": {
+    "collection.pageUrlIt": "The Italian page, compared by the collector; the record cites the English page.",
+    "collection.relatedPages": "The Body page and the press page, which the record cites through the products' sources.",
+    "collection.designerSheet": "The technical sheet's form of the designer's name; the record states the page's.",
+    "collection.year": "The year the design was presented; the record has no field for a year.",
+    "collection.mutinaCalls": "The collector's record of how Mutina's pages name the collection and its line.",
+    "collection.designerText": "The designer's biography and quotation: the content rules publish no designer quotation.",
+    "collection.pageSpecs": "The page's one block of specs for all products; each product shows its own sheet's.",
+    "collection.laying": "The laying advice, in the technical sheet offered among the downloads.",
+    "collection.layoutSuggestions": "The layout suggestions, drawings in the catalogue offered among the downloads.",
+    "collection.packing": "The packing tables (unknown).",
+    "collection.notInManifest": "The collector's list of files not on the download list (archives, portraits, the Italian press release).",
+    "collection.features[].section": "The collector's note of where on the page a sentence is printed.",
+    "collection.features[].note": "The collector's note on a sentence.",
+    "collection.colours[].siteItem": "The item ids of Mutina's site data, not article codes.",
+    "collection.colours[].group": "The site data's group of each colour, which the record's grouping states.",
+    "collection.colours[].printed": "The collector's record of where each colour's name is printed.",
+    "collection.surfaces[].pagePrinted": "The page's form of the finish's description.",
+    "collection.sizes[].sizeDocuments": "The sheets' form of the size, with other inch values (the products' unknown).",
+    "collection.sizes[].group": "The products the size row belongs to: the plain tiles.",
+    "collection.sizes[].statement": "The page's one sentence for all sizes, quoted in the introduction; it proves no combination.",
+    "collection.sizes[].proof": "The collector's proof that every colour exists in the size, which the range states.",
+    "collection.technical[].section": "The collector's note of where in the sheet the row is printed.",
+    "collection.technical[].alsoPrinted": "The other document that prints the same row.",
+    "collection.applications[].appliesTo": "The products the use applies to, which their own records state.",
+    "collection.applications[].section": "The collector's note of where the use is printed.",
+    "collection.applications[].it": "The Italian words of the use.",
+    "collection.applications[].alsoPrinted": "The other place the same use is printed.",
+    "collection.images[].alt": "The page's alt text, which names only the collection or its colour; the record writes its own.",
+    "collection.images[].section": "The collector's note of where on the page the picture is printed.",
+    "collection.images[].option": "The collector's tie of a picture to a colour; the sidecar's proofs decide the ties.",
+    "collection.images[].group": "The site data's group of a picture, restated in the proofs.",
+    "collection.images[].proof": "The collector's proof of a tie, which the sidecar's proofs restate.",
+    "collection.images[].note": "The collector's note on a picture (the Noses picture's file name, in the product's unknown).",
+    "collection.documents[].label": "The printed link text; the downloads give each file its label in both languages.",
+    "collection.documents[].labelIt": "The Italian link text.",
+    "collection.documents[].languages": "The languages each document prints.",
+    "products[].typeLines": "The collector's record of each product's type lines; the record shows the site data's.",
+    "products[].features": "Each product's printed sentences; the summary uses one, the sets and colours are in its unknown and finishes.",
+    "products[].pageUrlCollection": "The collection page that also prints Body.",
+    "products[].drawingText": "The numbers of a drawing, which the text does not explain.",
+    "products[].specs[].section": "The collector's note of where in the sheet a spec is printed.",
+    "products[].finishes[].siteItem": "The item ids of Mutina's site data, not article codes.",
+    "products[].finishes[].siteTitle": "The site data's title of each finish item, cited in the proofs.",
+    "products[].finishes[].image": "The collector's tie of a finish to its picture, restated in the sidecar's finishImages.",
+    "products[].images[].option": "The collector's tie of a picture to a finish; the sidecar's finishImages decide the ties.",
+    "products[].images[].group": "The site data's group of a picture, restated in the proofs.",
+    "products[].images[].proof": "The collector's proof of a tie, which the sidecar's finishImages restate.",
+    "products[].images[].alt": "The page's alt text; the record writes its own.",
+    "products[].images[].section": "The collector's note of where on the page a picture is printed.",
+    "products[].documents[].label": "The printed link text; the product offers each file under its title.",
+    "products[].documents[].labelIt": "The Italian link text.",
+    "products[].documents[].languages": "The languages each document prints.",
+    "products[].images[].note": "The collector's note on a picture (the Noses picture's file name, in the product's unknown).",
+    "products[].finishes[].siteSize": "The size the site data prints for each Body colour (the product's unknown)."
+  },
+  "enquiry": [
+    "samples",
+    "info",
+    "project"
+  ],
+  "unknown": [
+    "No article code is printed for a size, colour, finish or element.",
+    "No code or availability table ties a plain tile colour or finish to a size: the page prints one sentence for all sizes, so every size of every colour and finish is «on request».",
+    "The technical table, the products' sizes and their uses rest on the catalogue and sheets read through a PDF parser (wave 5); they are provisional until the rendered pages are seen.",
+    "The layout suggestions, the laying advice and the packing tables are printed in the catalogue and sheets, offered among the downloads, and not shown."
+  ],
+  "notes": [
+    "Built by /tmp/r17/build/w5/faces.py in wave 5, before any picture or PDF was on this machine.",
+    "Plain tiles are the collection's range (colours by finish, and sizes), not a product: a product page would repeat the range.",
+    "Alt texts: Written from the maker's caption before the picture was seen (wave 5); to be checked against the picture and rewritten after the download."
+  ]
+}

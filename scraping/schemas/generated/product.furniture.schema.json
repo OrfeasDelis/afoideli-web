@@ -172,7 +172,7 @@
     "specs": {
       "type": "object",
       "properties": {
-        "dimensions": {
+        "composition": {
           "anyOf": [
             {
               "type": "string",
@@ -182,12 +182,12 @@
               "type": "null"
             }
           ],
-          "title": "Dimensions",
-          "description": "As printed with unit and order (width, depth, height)",
-          "x-label-el": "Διαστάσεις",
+          "title": "Composition",
+          "description": "As printed: the composition a page describes, whole (Zebis «Περιγραφή επίπλου»)",
+          "x-label-el": "Σύνθεση",
           "x-site": "keyFacts"
         },
-        "mounting": {
+        "material": {
           "anyOf": [
             {
               "type": "string",
@@ -197,39 +197,9 @@
               "type": "null"
             }
           ],
-          "title": "Mounting",
-          "description": "As printed: suspended, floor-standing",
-          "x-label-el": "Τοποθέτηση",
-          "x-site": "keyFacts"
-        },
-        "carcass": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Carcass",
-          "description": "As printed",
-          "x-label-el": "Σκελετός",
-          "x-site": "keyFacts"
-        },
-        "front": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Front",
-          "description": "As printed",
-          "x-label-el": "Μέτωπο",
+          "title": "Material",
+          "description": "As printed, e.g. «Marble as per our samples or Moodlight.», MDF",
+          "x-label-el": "Υλικό",
           "x-site": "keyFacts"
         },
         "top": {
@@ -243,38 +213,8 @@
             }
           ],
           "title": "Top",
-          "description": "As printed",
+          "description": "As printed, e.g. «SOLID 12mm», «Integrated washbasin tops»",
           "x-label-el": "Επιφάνεια",
-          "x-site": "keyFacts"
-        },
-        "doorsDrawers": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Doors and drawers",
-          "description": "As printed",
-          "x-label-el": "Πόρτες και συρτάρια",
-          "x-site": "keyFacts"
-        },
-        "handle": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Handle",
-          "description": "As printed",
-          "x-label-el": "Χειρολαβή",
           "x-site": "keyFacts"
         },
         "washbasin": {
@@ -288,11 +228,11 @@
             }
           ],
           "title": "Washbasin",
-          "description": "As printed; whether it is included goes in scope",
+          "description": "As printed, e.g. «ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046»; whether it is included goes in scope",
           "x-label-el": "Νιπτήρας",
           "x-site": "keyFacts"
         },
-        "weight": {
+        "washbasinSize": {
           "anyOf": [
             {
               "type": "string",
@@ -302,22 +242,98 @@
               "type": "null"
             }
           ],
-          "title": "Weight",
-          "description": "As printed with its unit",
-          "x-label-el": "Βάρος",
+          "title": "Washbasin size",
+          "description": "As printed with its unit and order; never converted",
+          "x-label-el": "Διαστάσεις νιπτήρα",
+          "x-site": "keyFacts"
+        },
+        "sinkPosition": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sink position",
+          "description": "As printed, e.g. «OFF CENTER SINK»",
+          "x-label-el": "Θέση νιπτήρα",
+          "x-site": "keyFacts"
+        },
+        "depth": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Depth",
+          "description": "As printed, e.g. «prof. 40»; a unit the source does not print is not added",
+          "x-label-el": "Βάθος",
+          "x-site": "keyFacts"
+        },
+        "installation": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Installation",
+          "description": "As printed, e.g. «IN NICCHIA / WITHIN WALLS», «FREE CONSOLE»",
+          "x-label-el": "Τοποθέτηση",
+          "x-site": "keyFacts"
+        },
+        "opening": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Opening",
+          "description": "As printed, e.g. «PUSH OPEN»",
+          "x-label-el": "Άνοιγμα",
+          "x-site": "keyFacts"
+        },
+        "overflow": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Overflow",
+          "description": "As printed, e.g. «NO»",
+          "x-label-el": "Υπερχείλιση",
           "x-site": "keyFacts"
         }
       },
       "required": [
-        "dimensions",
-        "mounting",
-        "carcass",
-        "front",
+        "composition",
+        "material",
         "top",
-        "doorsDrawers",
-        "handle",
         "washbasin",
-        "weight"
+        "washbasinSize",
+        "sinkPosition",
+        "depth",
+        "installation",
+        "opening",
+        "overflow"
       ],
       "additionalProperties": false
     },
@@ -521,14 +537,22 @@
           "thickness": {
             "anyOf": [
               {
-                "type": "number",
-                "exclusiveMinimum": 0
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                ]
               },
               {
                 "type": "null"
               }
             ],
-            "description": "Millimetres, as the supplier prints it"
+            "description": "Millimetres where the supplier prints «N mm»; else the printed text, unchanged («10 cm», «mm. 15 (nobile 4 mm.)*»)"
           },
           "codes": {
             "type": "object",

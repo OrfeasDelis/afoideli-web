@@ -110,6 +110,7 @@ Also uses: `scope` (what is included, sold separately, shown).
 
 - The site's Collection and Product shapes in lib/content/schemas/records.ts: colours, surfaces with thickness, formats with a code per colour, applications, format groups, technical table. The seeded records are placeholders; no supplier tile data has been uploaded yet
 - Florim Glam Luxe, collected 2026-11-14 (scraping/FLORIM/GLAM-LUXE): 12 colours with slab previews, 5 surfaces (two more printed only on decors and trims), 14 size rows of size, thickness and surface with an article code per colour, decors and trims printed with codes (Groove, Harmonic, Step, Skirting Board), a technical table in two sheets (6 mm and 9 mm) with norms, and applications from the catalogue's role captions
+- Mutina Faces & Figures, collected 2026-11-21 (scraping/MUTINA/FACES-FIGURES): eight products (Figure, five figurative elements, Face, Body) whose technical pages print «PRODUCTION», «Nominal Sizes», «THICKNESS» (Body: «9 cm»), «calibers (real size)», «USE» and «category» (UNI EN 14411), the fields added in wave 5
 - Mutina DIN, collected 2026-11-14 (scraping/MUTINA/DIN): 8 colours printed per finish (16 colour-finish swatches), 2 surfaces, 4 sizes with thickness and real size and no article codes, 6 special pieces printed without codes, a technical table of norm, value required and result, rows named only by their norm, and one application phrase
 
 Also uses: `formats` (size rows with a code per finish), `technical` (norm table).
@@ -124,46 +125,53 @@ Also uses: `formats` (size rows with a code per finish), `technical` (norm table
 | `slipResistance` | Slip resistance | Αντιολισθητικότητα | text | As printed with its norm, e.g. R10 |
 | `waterAbsorption` | Water absorption | Απορρόφηση νερού | text | As printed with its norm |
 | `applications` | Applications | Χρήσεις | list | One entry per use as printed: floor, wall, outdoor, pool, worktop |
+| `production` | Production | Παραγωγή | text | As printed, e.g. Industrial, Artisanal |
+| `nominalSize` | Nominal size | Ονομαστικό μέγεθος | text | As printed with its units, e.g. «15·15 cm (7”·7”)» |
+| `thickness` | Thickness | Πάχος | text | As printed with its unit; never converted |
+| `realSize` | Real size | Πραγματικό μέγεθος | text | As printed, with its tolerance |
+| `use` | Use | Χρήση | text | As printed, as one line, e.g. «Wall - indoor and outdoor» |
+| `classification` | Classification | Κατάταξη | text | As printed with its norm, e.g. «UNI EN 14411 App G (Bla group) UGL» |
 
 ### Bathroom furniture (`furniture`)
 
-**Basis:** Proposed from the category: no supplier data yet, so a first real record should confirm or change these fields.
+**Basis:** Grounded in records already on the site or scraped from a supplier.
 
-- No supplier furniture has been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them
+- Inda Testadura, collected 2026-11-21 (scraping/INDA/TESTADURA): 21 washbasin pages, each a name, a type line in capitals («INTEGRATED WASHBASIN GLOSSY OR MATTE CERAMIC») and finishes with swatches; the series prints 56 finishes, two types («Integrated washbasin tops», «FREE CONSOLE») and an optional cladding; no code, size, drawer, door, handle or top thickness
+- Zebis Smile, collected 2026-11-21 (scraping/ZEBIS/SMILE): 20 models, each one Greek description of the composition photographed («ΒΑΣΗ ME ΣΥΡΤΑΡΙ PUSH OPEN ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ 7036 ΜΑΤ ΑΠO MDF ΚΑΙ ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046 …»), four material charts and, in the catalogue, the washbasin's sizes; no code per model and no furniture size in words
+- Antonio Lupi Street, collected 2026-11-21 (scraping/ANTONIO-LUPI/STREET): 40 configurations on its technical sheet, each a console code with its depth («prof. 40»), one or two sink modules, the sink's place («OFF CENTER SINK»), the fitting («IN NICCHIA / WITHIN WALLS», «Versione sinistra - Left version»), the material («Marble as per our samples or Moodlight.») and the overflow («NO»); drawing strings without a unit
+- Removed in wave 5, as none of the three prints them: dimensions in words, carcass, front, doors and drawers, handle and weight. A first maker that prints one adds it back
 
 Also uses: `formats` (size rows with a code per finish), `scope` (what is included, sold separately, shown).
 
 | Key | English label | Greek label | Value | As printed |
 |---|---|---|---|---|
-| `dimensions` | Dimensions | Διαστάσεις | text | As printed with unit and order (width, depth, height) |
-| `mounting` | Mounting | Τοποθέτηση | text | As printed: suspended, floor-standing |
-| `carcass` | Carcass | Σκελετός | text | As printed |
-| `front` | Front | Μέτωπο | text | As printed |
-| `top` | Top | Επιφάνεια | text | As printed |
-| `doorsDrawers` | Doors and drawers | Πόρτες και συρτάρια | text | As printed |
-| `handle` | Handle | Χειρολαβή | text | As printed |
-| `washbasin` | Washbasin | Νιπτήρας | text | As printed; whether it is included goes in scope |
-| `weight` | Weight | Βάρος | text | As printed with its unit |
+| `composition` | Composition | Σύνθεση | text | As printed: the composition a page describes, whole (Zebis «Περιγραφή επίπλου») |
+| `material` | Material | Υλικό | text | As printed, e.g. «Marble as per our samples or Moodlight.», MDF |
+| `top` | Top | Επιφάνεια | text | As printed, e.g. «SOLID 12mm», «Integrated washbasin tops» |
+| `washbasin` | Washbasin | Νιπτήρας | text | As printed, e.g. «ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046»; whether it is included goes in scope |
+| `washbasinSize` | Washbasin size | Διαστάσεις νιπτήρα | text | As printed with its unit and order; never converted |
+| `sinkPosition` | Sink position | Θέση νιπτήρα | text | As printed, e.g. «OFF CENTER SINK» |
+| `depth` | Depth | Βάθος | text | As printed, e.g. «prof. 40»; a unit the source does not print is not added |
+| `installation` | Installation | Τοποθέτηση | text | As printed, e.g. «IN NICCHIA / WITHIN WALLS», «FREE CONSOLE» |
+| `opening` | Opening | Άνοιγμα | text | As printed, e.g. «PUSH OPEN» |
+| `overflow` | Overflow | Υπερχείλιση | text | As printed, e.g. «NO» |
 
 ### Mirrors (`mirrors`)
 
-**Basis:** Proposed from the category: no supplier data yet, so a first real record should confirm or change these fields.
+**Basis:** Grounded in records already on the site or scraped from a supplier.
 
-- No supplier mirrors have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them
+- Antonio Lupi Collage, collected 2026-11-21 (scraping/ANTONIO-LUPI/COLLAGE): 21 model codes printed only in photograph captions; its technical sheet prints two builds («3 STRATI / 3 LAYERS», frame «5,4 cm» / «5.4 cm»; «2 STRATI / 2 LAYERS», frame «4,2 cm» / «4.2 cm»), «3 mm silver glass», a «bronze finish aluminum frame» and «Material: Aluminum»
+- Removed in wave 5, as Collage prints none of them: dimensions, shape (only the page's invisible meta description names one), lighting, power, protection rating, anti-fog and mounting. A first maker that prints one adds it back
 
 Also uses: `formats` (size rows with a code per finish).
 
 | Key | English label | Greek label | Value | As printed |
 |---|---|---|---|---|
-| `dimensions` | Dimensions | Διαστάσεις | text | As printed with unit and order |
-| `shape` | Shape | Σχήμα | text | As printed: round, rectangular, oval |
-| `frame` | Frame | Πλαίσιο | text | As printed |
-| `lighting` | Lighting | Φωτισμός | text | As printed, with colour temperature if printed |
-| `power` | Power | Ισχύς και τάση | text | As printed with units |
-| `protection` | Protection rating | Βαθμός προστασίας | text | As printed, e.g. IP44 |
-| `antiFog` | Anti-fog | Αντιθαμβωτικό | text | As printed |
-| `glass` | Glass | Κρύσταλλο | text | As printed, with thickness if printed |
-| `mounting` | Mounting | Τοποθέτηση | text | As printed |
+| `layers` | Layers | Στρώσεις | text | As printed, e.g. «3 STRATI / 3 LAYERS» |
+| `frame` | Frame | Πλαίσιο | text | As printed, e.g. «bronze finish aluminum frame» |
+| `frameThickness` | Frame thickness | Πάχος πλαισίου | text | As printed with its unit, e.g. «5,4 cm»; never converted |
+| `glass` | Glass | Κρύσταλλο | text | As printed, with its thickness, e.g. «3 mm silver glass» |
+| `material` | Material | Υλικό | text | As printed, e.g. «Aluminum» |
 
 ### Shower enclosures (`enclosures`)
 
@@ -235,20 +243,23 @@ Also uses: `formats` (size rows with a code per finish).
 
 ### Shading (celosias) (`shading`)
 
-**Basis:** Proposed from the category: no supplier data yet, so a first real record should confirm or change these fields.
+**Basis:** Grounded in records already on the site or scraped from a supplier.
 
-- No supplier shading products have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them
+- Mutina Emisferi, collected 2026-11-21 (scraping/MUTINA/EMISFERI): one 3D element in three colours, its page's specs «Production» (Artisanal), «Material» (Glazed ceramic produced by slip casting), «Nominal Sizes» («33·33·10 cm (13’’·13’’·4’’)»), «Thickness» («10 cm»), «Use», «calibers (real size)» and «complementary pieces» (two profiles and an adhesive), and an 11-row table to UNI EN 772
+- Removed in wave 5, as Emisferi prints none of them: system, slat, dimensions as ranges and operation (louvre words). A first maker that prints one adds it back
 
-Also uses: `formats` (size rows with a code per finish).
+Also uses: `formats` (size rows with a code per finish), `technical` (norm table).
 
 | Key | English label | Greek label | Value | As printed |
 |---|---|---|---|---|
-| `system` | System | Σύστημα | text | As printed: fixed, sliding, folding, pivoting |
-| `material` | Material | Υλικό | text | As printed |
-| `slat` | Slat | Πτερύγιο | text | As printed: profile and size |
-| `dimensions` | Dimensions | Διαστάσεις | text | As printed; ranges as printed |
-| `operation` | Operation | Χειρισμός | text | As printed: manual, motorised |
-| `mounting` | Mounting | Τοποθέτηση | text | As printed |
+| `production` | Production | Παραγωγή | text | As printed, e.g. Artisanal, Industrial |
+| `material` | Material | Υλικό | text | As printed, e.g. «Glazed ceramic produced by slip casting» |
+| `nominalSize` | Nominal size | Ονομαστικό μέγεθος | text | As printed with its unit, e.g. «33·33·10 cm (13’’·13’’·4’’)» |
+| `thickness` | Thickness | Πάχος | text | As printed with its unit, e.g. «10 cm»; never converted |
+| `realSize` | Real size | Πραγματικό μέγεθος | text | As printed, with its tolerance |
+| `use` | Use | Χρήση | text | As printed, e.g. «Wall – indoor, outdoor.» |
+| `mounting` | Mounting | Στερέωση | text | As printed |
+| `complementaryPieces` | Complementary pieces | Συμπληρωματικά τεμάχια | text | As printed, by name, e.g. «Linear profile 300, Top profile 300»; a piece with a record of its own is also related |
 
 ### Kitchens (`kitchens`)
 
@@ -275,22 +286,18 @@ Also uses: `scope` (what is included, sold separately, shown).
 
 ### Parquet (`parquet`)
 
-**Basis:** Proposed from the category: no supplier data yet, so a first real record should confirm or change these fields.
+**Basis:** Grounded in records already on the site or scraped from a supplier.
 
-- No supplier parquet has been uploaded or scraped. Fields are proposed from the category and the site's format shape (length, width, thickness with a code per finish) and need a first real record to confirm them
+- Original Parquet Impregnati, collected 2026-11-21 (scraping/ORIGINAL-PARQUET/IMPREGNATI): nine colours, nine formats each printed «Thickness mm. 15 (nobile 4 mm.)* – width … – length …» with the footnote «* Nominal top layer +/- 0.5 mm», «Wood Species: Oak» and two grades to UNI EN 13489 (Standard Prime, Rustic Select); no code, finish, construction, edge, installation, underfloor heating or technical value with a norm for the collection
+- Removed in wave 5, as Impregnati prints none of them for itself: construction, surface, edge, installation and underfloor heating (the brand's Surfaces & Finishes page names surfaces and finishes without tying them to a collection). A first maker that prints one adds it back
 
-Also uses: `formats` (size rows with a code per finish), `technical` (norm table).
+Also uses: `formats` (size rows with a code per finish).
 
 | Key | English label | Greek label | Value | As printed |
 |---|---|---|---|---|
-| `species` | Wood species | Είδος ξύλου | text | As printed |
-| `grade` | Grade | Ποιότητα | text | As printed |
-| `construction` | Construction | Κατασκευή | text | As printed: solid, engineered |
-| `wearLayer` | Wear layer | Στρώση φθοράς | text | As printed with its unit |
-| `surface` | Surface | Επιφάνεια | text | As printed: oiled, varnished, brushed |
-| `edge` | Edge | Ακμή | text | As printed: bevelled, square |
-| `installation` | Installation | Τοποθέτηση | text | As printed: glued, floating, nailed |
-| `underfloorHeating` | Underfloor heating | Ενδοδαπέδια θέρμανση | text | As printed |
+| `species` | Wood species | Είδος ξύλου | text | As printed, e.g. Oak |
+| `grade` | Grade | Ποιότητα | list | As printed, with its norm, e.g. Standard Prime, Rustic Select (UNI EN 13489) |
+| `topLayer` | Top layer | Στρώση ευγενούς ξύλου | text | As printed with its unit and tolerance, e.g. «nobile 4 mm.», «Nominal top layer +/- 0.5 mm» |
 
 ### Accessories (`accessories`)
 
@@ -310,3 +317,36 @@ No formats, technical table or scope.
 | `placement` | Placement | Τοποθέτηση | text | As printed: floor, wall, stand |
 | `fixing` | Fixing type | Στερέωση | text | As printed, e.g. for screwing |
 | `other` | Other information | Άλλες πληροφορίες | text | As printed: what the page adds, such as an optional insert with its article number |
+
+### Natural materials (`natural-materials`)
+
+**Basis:** Grounded in records already on the site or scraped from a supplier.
+
+- Euval Matheria, collected 2026-11-21 (scraping/EUVAL/MATHERIA): nine colours, each a code and a name («82.10 SIVAK»), its own page and its own one-page sheet of six values to EN 13748-1 and DIN 51130; Euval's general sizes, thicknesses (printed in cm) and surfaces are printed for its terrazzo in general, not tied to Matheria
+- Opificio Ceramico Beat, collected 2026-11-21 (scraping/OPIFICIO-CERAMICO/BEAT): «NeoClay™», one size «20x50» at «10 mm», two textures (Seed, Rain) in four colours (Snow, Stone, Clay, Ash), all eight pairs printed, an 11-row table to ISO 10545 and ASTM, the use «Wall (indoor and outdoor)»
+
+Also uses: `formats` (size rows with a code per finish), `technical` (norm table).
+
+| Key | English label | Greek label | Value | As printed |
+|---|---|---|---|---|
+| `material` | Material | Υλικό | text | As printed, e.g. «NeoClay™», terrazzo |
+| `surface` | Surface | Επιφάνεια | text | As printed, e.g. Seed, Rain, honed R9 |
+| `slipResistance` | Slip resistance | Αντιολισθητικότητα | text | As printed with its norm, e.g. R10 (DIN 51130) |
+| `applications` | Applications | Χρήσεις | list | One entry per use as printed: floor, wall, outdoor, pool, worktop |
+
+### Wall panels (`wall-panels`)
+
+**Basis:** Grounded in records already on the site or scraped from a supplier.
+
+- 4Design Decoratives, collected 2026-11-21 (scraping/4DESIGN/DECORATIVES): seven lines in two groups (Techno Veneers: Arch, Wave, Milled; Decorative lines: Geometric cover, Deco laser, Quadra, Bark), each printing its substrates («STANDARD MDF», «FIRE-RETARDANT MDF» …), its sizes by kind («SHEETS 3130 (GRAIN DIRECTION) × 1220 MM», «RIGID PANELS …»), a «MINIMUM BENDING RADIUS», its finish types, and 88 named patterns («ARCH S15P28») with, on the sheets, a finish thickness and a mill spacing; no article code
+
+Also uses: `formats` (size rows with a code per finish).
+
+| Key | English label | Greek label | Value | As printed |
+|---|---|---|---|---|
+| `substrate` | Substrates | Υποστρώματα | list | One entry per substrate as printed, e.g. «STANDARD MDF», «NON-WOVEN FABRIC (NWF)» |
+| `bendingRadius` | Minimum bending radius | Ελάχιστη ακτίνα κάμψης | text | As printed with its unit, e.g. «100 MM» |
+| `finishType` | Finish types | Τύποι φινιρίσματος | list | One entry per type as printed, e.g. «RECONSTITUTED WOOD VENEER» |
+| `finishThickness` | Finish thickness | Πάχος φινιρίσματος | text | As printed with its unit, e.g. «15,6 mm» |
+| `millSpacing` | Mill spacing | Απόσταση φρεζαρίσματος | text | As printed with its unit |
+| `supplied` | Supplied | Κατάσταση παράδοσης | text | As printed, e.g. «The panels are supplied unfinished and sanded, ready for painting» |

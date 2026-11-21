@@ -245,12 +245,93 @@ describe("a minimal collection: one captioned photograph and a use", () => {
   });
 });
 
+// Wave 5: a thickness the maker prints in another unit or in another order («10 cm», «mm. 15 (nobile 4 mm.)*») is stored
+// and shown as printed, never converted; one printed «N mm» is still stored as its number, as every record so far.
+describe("a thickness printed in another unit or order", () => {
+  it.each([["0,8 cm"], ["mm. 15 (nobile 4 mm.)*"], ["10 cm"]])("keeps %s as printed in the size row, the surface and the collection", (printed) => {
+    // The fixture's introduction quotes «8 mm», which these rows no longer print: it leaves the thickness out.
+    const site = edited(TILE_SIDECAR, (s) => Object.assign(s.copy, { intro: { el: s.copy.intro.el.replace(", πάχους 8 mm", ""), en: s.copy.intro.en.replace(", 8 mm thick", "") } }));
+    const { collection } = digestCollection(input(edited(TILE_COLLECTED, (c) => c.collection.sizes.forEach((row) => Object.assign(row, { thickness: printed }))), site));
+    const rows = Object.values(collection.formats).flat();
+    expect(rows.length).toBeGreaterThan(0);
+    for (const row of rows) expect(row.thickness).toBe(printed);
+    expect(collection.thickness).toEqual([printed]);
+    for (const surface of collection.surfaces) expect(surface.thickness.every((value) => value === printed)).toBe(true);
+    expect(() => CollectionSchema.parse(collection)).not.toThrow();
+  });
+
+  it("still stores one printed «N mm» as its number", () => {
+    const { collection } = tile();
+    expect(Object.values(collection.formats).flat().every((row) => typeof row.thickness === "number")).toBe(true);
+  });
+});
+
+// Wave 5 (Euval Matheria): a collected list printed for the maker's whole range, which no source ties to this collection,
+// is shown by nothing in the record; the sidecar names the list and the reason, which goes to the record's unknown.
+describe("lists printed for the maker's whole range", () => {
+  it("shows no size row and no surface of a list the sidecar names as the brand's, and says why in unknown", () => {
+    // The copy may not quote a brand-wide value either: the fixture's «8 mm» goes.
+    const site = edited(TILE_SIDECAR, (s) =>
+      Object.assign(s, {
+        surfaces: [],
+        optionImages: [],
+        copy: { ...s.copy, intro: { el: s.copy.intro.el.replace(", πάχους 8 mm", ""), en: s.copy.intro.en.replace(", 8 mm thick", "") } },
+        brandWide: { surfaces: "The maker's surfaces for all its terrazzo.", sizes: "The maker's sizes for all its terrazzo." },
+      }),
+    );
+    const { collection } = digestCollection(input(TILE_COLLECTED, site));
+    expect(collection.formats).toEqual({});
+    expect(collection.surfaces).toEqual([]);
+    expect(collection.thickness).toEqual([]);
+    expect(collection.unknown).toEqual(expect.arrayContaining(["The maker's surfaces for all its terrazzo.", "The maker's sizes for all its terrazzo."]));
+  });
+
+  it("refuses a brand-wide list collected.json does not print", () => {
+    const site = edited(MINIMAL_SIDECAR, (s) => Object.assign(s, { brandWide: { sizes: "None printed." } }));
+    expect(() => digestCollection(input(MINIMAL_COLLECTED, site))).toThrow(/site\.json: brandWide\.sizes: collected\.json prints no sizes/);
+  });
+});
+
+// Wave 5 (Original Parquet Impregnati): a size row the maker names («SUPERDOGHE 260») shows its name; a row whose own
+// sources disagree is withheld by name, the reason going to unknown; a footnote mark printed in the sizes is explained in
+// the format legend, in words collected.json prints.
+describe("named size rows, withheld formats and the format legend", () => {
+  const second = { size: "10x30 cm", thickness: "8 mm", realSize: null, surfaces: ["natural finish"], colours: ["Alba"], codes: {}, sourceUrl: "Journal.pdf#page=4" };
+  const named = edited(TILE_COLLECTED, (c) => {
+    Object.assign(c.collection.sizes[0]!, { name: "LISTELLO", size: "5x30 cm* - 2”x12”" });
+    c.collection.sizes.push({ ...second, name: "DOUBT" } as never);
+    Object.assign(c.collection, { formatNotes: { en: ["* Nominal size, test note"] } });
+  });
+  const site = (extra: object) => edited(TILE_SIDECAR, (s) => Object.assign(s, { leftOut: { ...(s as { leftOut?: Record<string, string> }).leftOut, "collection.formatNotes": "Shown as the format legend." } }, extra));
+
+  it("labels each row with its printed name and drops a withheld one, naming why in unknown", () => {
+    const { collection } = digestCollection(input(named, site({ withheldFormats: [{ name: "DOUBT", note: "Its length differs between the pages." }] })));
+    const rows = Object.values(collection.formats).flat();
+    expect(rows.map((row) => row.label)).toEqual(["LISTELLO", "LISTELLO"]);
+    expect(collection.unknown).toContain("Its length differs between the pages.");
+  });
+
+  it("explains a footnote mark of the sizes in the format legend", () => {
+    const legend = [{ badge: "*", meaning: { el: "Ονομαστικό μέγεθος, σημείωση δοκιμής", en: "Nominal size, test note" } }];
+    const { collection } = digestCollection(input(named, site({ withheldFormats: [{ name: "DOUBT", note: "x" }], formatLegend: legend })));
+    expect(collection.formatLegend).toEqual(legend);
+  });
+
+  it.each([
+    ["a withheld format no row names", { withheldFormats: [{ name: "NONE", note: "x" }] }, /site\.json: withheldFormats\[0\]\.name: no size row of collected\.json is named "NONE"/],
+    ["a legend mark no size prints", { formatLegend: [{ badge: "†", meaning: { el: "α", en: "Nominal size, test note" } }] }, /site\.json: formatLegend\[0\]\.badge: "†" is printed in no size or thickness/],
+    ["a legend meaning the source does not print", { formatLegend: [{ badge: "*", meaning: { el: "α", en: "Invented" } }] }, /site\.json: formatLegend\[0\]\.meaning\.en: "Invented" is not printed in collected\.json/],
+  ])("refuses %s", (_, extra, message) => {
+    expect(() => digestCollection(input(named, site(extra)))).toThrow(message);
+  });
+});
+
 describe("refusals: the digest stops, naming the file and the field", () => {
   const refuse = (collected: unknown, site: unknown) => () => digestCollection(input(collected, site));
 
   it.each([
     ["a code whose label names no colour × surface", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!.codes, { "Alba Lucida": "TS09" })), TILE_SIDECAR, /collected\.json: collection\.sizes\[0\]\.codes: "Alba Lucida" names no colour × surface/],
-    ["a thickness in another unit", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!, { thickness: "0,8 cm" })), TILE_SIDECAR, /collected\.json: collection\.sizes\[0\]\.thickness: "0,8 cm" is not printed in mm/],
+    ["a thickness with no unit", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!, { thickness: "15" })), TILE_SIDECAR, /collected\.json: collection\.sizes\[0\]\.thickness: "15" prints no unit \(mm or cm\)/],
     ["a technical table with no columns in the sidecar", edited(TILE_COLLECTED, (c) => Object.assign(c.collection, { technical: [{ label: "slip", value: "R10" }] })), TILE_SIDECAR, /site\.json: technical: collected\.json prints 1 technical row; give technical/],
     ["a decor with codes and no decorProducts", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.decors[0]!, { codes: { Alba: "D1" } })), TILE_SIDECAR, /collected\.json: collection\.decors\[0\]\.codes: .*give decorProducts/],
     ["an absolute image path outside the collection folder", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.images[0]!, { file: "C:/Users/x/images/t-p2-1.jpeg" })), TILE_SIDECAR, /collected\.json: collection\.images\[0\]\.file: .*not inside scraping\/BRAND-TEST\/TESSERA/],

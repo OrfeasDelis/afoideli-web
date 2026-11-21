@@ -183,26 +183,22 @@
             }
           ],
           "title": "Wood species",
-          "description": "As printed",
+          "description": "As printed, e.g. Oak",
           "x-label-el": "Είδος ξύλου",
           "x-site": "keyFacts"
         },
         "grade": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
           "title": "Grade",
-          "description": "As printed",
+          "description": "As printed, with its norm, e.g. Standard Prime, Rustic Select (UNI EN 13489)",
           "x-label-el": "Ποιότητα",
           "x-site": "keyFacts"
         },
-        "construction": {
+        "topLayer": {
           "anyOf": [
             {
               "type": "string",
@@ -212,96 +208,16 @@
               "type": "null"
             }
           ],
-          "title": "Construction",
-          "description": "As printed: solid, engineered",
-          "x-label-el": "Κατασκευή",
-          "x-site": "keyFacts"
-        },
-        "wearLayer": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Wear layer",
-          "description": "As printed with its unit",
-          "x-label-el": "Στρώση φθοράς",
-          "x-site": "keyFacts"
-        },
-        "surface": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Surface",
-          "description": "As printed: oiled, varnished, brushed",
-          "x-label-el": "Επιφάνεια",
-          "x-site": "keyFacts"
-        },
-        "edge": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Edge",
-          "description": "As printed: bevelled, square",
-          "x-label-el": "Ακμή",
-          "x-site": "keyFacts"
-        },
-        "installation": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Installation",
-          "description": "As printed: glued, floating, nailed",
-          "x-label-el": "Τοποθέτηση",
-          "x-site": "keyFacts"
-        },
-        "underfloorHeating": {
-          "anyOf": [
-            {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "title": "Underfloor heating",
-          "description": "As printed",
-          "x-label-el": "Ενδοδαπέδια θέρμανση",
+          "title": "Top layer",
+          "description": "As printed with its unit and tolerance, e.g. «nobile 4 mm.», «Nominal top layer +/- 0.5 mm»",
+          "x-label-el": "Στρώση ευγενούς ξύλου",
           "x-site": "keyFacts"
         }
       },
       "required": [
         "species",
         "grade",
-        "construction",
-        "wearLayer",
-        "surface",
-        "edge",
-        "installation",
-        "underfloorHeating"
+        "topLayer"
       ],
       "additionalProperties": false
     },
@@ -505,14 +421,22 @@
           "thickness": {
             "anyOf": [
               {
-                "type": "number",
-                "exclusiveMinimum": 0
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                ]
               },
               {
                 "type": "null"
               }
             ],
-            "description": "Millimetres, as the supplier prints it"
+            "description": "Millimetres where the supplier prints «N mm»; else the printed text, unchanged («10 cm», «mm. 15 (nobile 4 mm.)*»)"
           },
           "codes": {
             "type": "object",
@@ -564,78 +488,6 @@
         ],
         "additionalProperties": false
       }
-    },
-    "technical": {
-      "anyOf": [
-        {
-          "type": "object",
-          "properties": {
-            "columns": {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "pattern": "\\S"
-              }
-            },
-            "source": {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            "rows": {
-              "type": "array",
-              "items": {
-                "type": "object",
-                "properties": {
-                  "label": {
-                    "type": "string",
-                    "pattern": "\\S"
-                  },
-                  "norm": {
-                    "anyOf": [
-                      {
-                        "type": "string",
-                        "pattern": "\\S"
-                      },
-                      {
-                        "type": "null"
-                      }
-                    ]
-                  },
-                  "values": {
-                    "type": "array",
-                    "items": {
-                      "anyOf": [
-                        {
-                          "type": "string",
-                          "pattern": "\\S"
-                        },
-                        {
-                          "type": "null"
-                        }
-                      ]
-                    }
-                  }
-                },
-                "required": [
-                  "label",
-                  "norm",
-                  "values"
-                ],
-                "additionalProperties": false
-              }
-            }
-          },
-          "required": [
-            "columns",
-            "source",
-            "rows"
-          ],
-          "additionalProperties": false
-        },
-        {
-          "type": "null"
-        }
-      ]
     },
     "certifications": {
       "type": "array",
@@ -1205,7 +1057,6 @@
     "components",
     "finishes",
     "formats",
-    "technical",
     "certifications",
     "spareParts",
     "drawings",

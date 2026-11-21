@@ -45,6 +45,8 @@ const CollectedDocument = z.looseObject({ file: Maybe, url: Maybe, title: NonEmp
 const CollectedOption = z.looseObject({ name: NonEmpty, code: Maybe, codes: Codes.optional(), swatch: Maybe, sourceUrl: Reference });
 const CollectedSurface = z.looseObject({ name: NonEmpty, description: Maybe, swatch: Maybe, sourceUrl: Reference });
 const CollectedSize = z.looseObject({
+  /** The row's own name, where the maker names its formats («SUPERDOGHE 260»): shown as the row's label. */
+  name: Maybe,
   size: NonEmpty,
   thickness: z.string().nullable(),
   realSize: Maybe,
@@ -295,6 +297,12 @@ export const SiteSidecarSchema = z.strictObject({
       documentTitles: z.record(z.string(), NonEmpty).default({}),
     })
     .optional(),
+  /**
+   * Lists collected.json prints for the maker's whole range, which no source ties to this collection (round 17, wave 5:
+   * Euval's general sizes, thicknesses and surfaces beside Matheria's colours): the record shows none of their entries, and
+   * each reason goes to the record's unknown.
+   */
+  brandWide: z.strictObject({ surfaces: NonEmpty.optional(), sizes: NonEmpty.optional() }).optional(),
   /** Printed fields of collected.json the record does not show, by path ("collection.year", "products[].versions"), with the reason. */
   leftOut: z.record(z.string(), NonEmpty).default({}),
   /**
@@ -303,6 +311,14 @@ export const SiteSidecarSchema = z.strictObject({
    * code is dropped, and the note goes to the record's unknown.
    */
   withheld: z.array(z.strictObject({ code: NonEmpty, note: NonEmpty })).default([]),
+  /**
+   * Size rows printed without codes that the record does not show until a conflict between the maker's own sources is
+   * settled (round 17, wave 5: Impregnati's JUMBO SPINA 45° and SUPERDOGHE 260), by the row's printed name, each with the
+   * conflict, which goes to the record's unknown.
+   */
+  withheldFormats: z.array(z.strictObject({ name: NonEmpty, note: NonEmpty })).default([]),
+  /** What a mark printed in the sizes or thicknesses means («*»), in words collected.json prints, and their Greek. */
+  formatLegend: z.array(z.strictObject({ badge: NonEmpty, meaning: Copy })).default([]),
   enquiry: z.array(z.enum(ENQUIRY_TYPES)).min(1, { error: "names at least one request type" }),
   unknown: z.array(NonEmpty).default([]),
   flags: z.array(NonEmpty).default([]),

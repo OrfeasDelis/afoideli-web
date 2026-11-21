@@ -20,19 +20,13 @@
   "printedDescriptionEl": null,
   "specs": {
     "species": null,
-    "grade": null,
-    "construction": null,
-    "wearLayer": null,
-    "surface": null,
-    "edge": null,
-    "installation": null,
-    "underfloorHeating": null
+    "grade": [],
+    "topLayer": null
   },
   "features": [],
   "components": [],
   "finishes": [],
   "formats": [],
-  "technical": null,
   "certifications": [],
   "spareParts": [],
   "drawings": [],

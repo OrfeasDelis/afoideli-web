@@ -235,6 +235,20 @@ describe("collections", () => {
     expect((await production(files).getCollection("el", "brand-b-collection-1"))?.formats._?.[0]?.thickness).toBe(`8,5${NB}mm`);
   });
 
+  // Wave 5: a thickness the maker prints in another unit or order is stored as the printed text and shown unchanged in
+  // both languages: no unit is added, no comma turned into a point.
+  it("shows a thickness stored as printed text unchanged in both languages, in the row, the surface and the collection", async () => {
+    const printed = "mm. 15 (nobile 4 mm.)*";
+    let files = setIn(contentFiles("production"), "collections/brand-b-collection-1.json", ["status"], "published");
+    files = setIn(files, "collections/brand-b-collection-1.json", ["formats", "_", 0, "thickness"], printed);
+    files = setIn(files, "collections/brand-b-collection-1.json", ["thickness"], [printed, "10 cm"]);
+    for (const locale of ["el", "en"] as const) {
+      const collection = await production(files).getCollection(locale, "brand-b-collection-1");
+      expect(collection?.formats._?.[0]?.thickness).toBe(printed);
+      expect(collection?.thickness).toEqual([printed, "10 cm"]);
+    }
+  });
+
   it("returns null for a slug that names no collection", async () => {
     expect(await review().getCollection("el", "brand-a")).toBeNull();
   });
