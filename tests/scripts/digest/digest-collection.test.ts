@@ -292,6 +292,40 @@ describe("lists printed for the maker's whole range", () => {
   });
 });
 
+// Wave 5 (Original Parquet Impregnati): a size row the maker names («SUPERDOGHE 260») shows its name; a row whose own
+// sources disagree is withheld by name, the reason going to unknown; a footnote mark printed in the sizes is explained in
+// the format legend, in words collected.json prints.
+describe("named size rows, withheld formats and the format legend", () => {
+  const second = { size: "10x30 cm", thickness: "8 mm", realSize: null, surfaces: ["natural finish"], colours: ["Alba"], codes: {}, sourceUrl: "Journal.pdf#page=4" };
+  const named = edited(TILE_COLLECTED, (c) => {
+    Object.assign(c.collection.sizes[0]!, { name: "LISTELLO", size: "5x30 cm* - 2”x12”" });
+    c.collection.sizes.push({ ...second, name: "DOUBT" } as never);
+    Object.assign(c.collection, { formatNotes: { en: ["* Nominal size, test note"] } });
+  });
+  const site = (extra: object) => edited(TILE_SIDECAR, (s) => Object.assign(s, { leftOut: { ...(s as { leftOut?: Record<string, string> }).leftOut, "collection.formatNotes": "Shown as the format legend." } }, extra));
+
+  it("labels each row with its printed name and drops a withheld one, naming why in unknown", () => {
+    const { collection } = digestCollection(input(named, site({ withheldFormats: [{ name: "DOUBT", note: "Its length differs between the pages." }] })));
+    const rows = Object.values(collection.formats).flat();
+    expect(rows.map((row) => row.label)).toEqual(["LISTELLO", "LISTELLO"]);
+    expect(collection.unknown).toContain("Its length differs between the pages.");
+  });
+
+  it("explains a footnote mark of the sizes in the format legend", () => {
+    const legend = [{ badge: "*", meaning: { el: "Ονομαστικό μέγεθος, σημείωση δοκιμής", en: "Nominal size, test note" } }];
+    const { collection } = digestCollection(input(named, site({ withheldFormats: [{ name: "DOUBT", note: "x" }], formatLegend: legend })));
+    expect(collection.formatLegend).toEqual(legend);
+  });
+
+  it.each([
+    ["a withheld format no row names", { withheldFormats: [{ name: "NONE", note: "x" }] }, /site\.json: withheldFormats\[0\]\.name: no size row of collected\.json is named "NONE"/],
+    ["a legend mark no size prints", { formatLegend: [{ badge: "†", meaning: { el: "α", en: "Nominal size, test note" } }] }, /site\.json: formatLegend\[0\]\.badge: "†" is printed in no size or thickness/],
+    ["a legend meaning the source does not print", { formatLegend: [{ badge: "*", meaning: { el: "α", en: "Invented" } }] }, /site\.json: formatLegend\[0\]\.meaning\.en: "Invented" is not printed in collected\.json/],
+  ])("refuses %s", (_, extra, message) => {
+    expect(() => digestCollection(input(named, site(extra)))).toThrow(message);
+  });
+});
+
 describe("refusals: the digest stops, naming the file and the field", () => {
   const refuse = (collected: unknown, site: unknown) => () => digestCollection(input(collected, site));
 

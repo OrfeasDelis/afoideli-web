@@ -184,8 +184,32 @@ function withoutBrandWide(input: DigestInput, collected: DigestInput["collected"
   };
 }
 
+/** The collected file without the size rows the sidecar withholds by name (`withheldFormats`); a name no row prints stops the digest. */
+function withoutWithheldFormats(input: DigestInput, collected: DigestInput["collected"]): DigestInput["collected"] {
+  const withheld = input.site.withheldFormats;
+  if (withheld.length === 0) return collected;
+  const file = `${input.folder}/data/${input.sidecar ?? "site.json"}`;
+  withheld.forEach((entry, at) => {
+    if (!collected.collection.sizes.some((row) => row.name === entry.name)) refuse(file, `withheldFormats[${at}].name`, `no size row of collected.json is named "${entry.name}"`);
+  });
+  const names = new Set(withheld.map((entry) => entry.name));
+  return { ...collected, collection: { ...collected.collection, sizes: collected.collection.sizes.filter((row) => typeof row.name !== "string" || !names.has(row.name)) } };
+}
+
+/** The format legend: each mark printed in a size or thickness the record shows, its meaning in words collected.json prints. */
+function formatLegendOf(ctx: Context): SiteCollection["formatLegend"] {
+  const printed = ctx.collected.collection.sizes.flatMap((row) => [row.size, row.thickness ?? ""]);
+  const source = JSON.stringify(ctx.collected).replace(/\s+/g, " ");
+  return ctx.site.formatLegend.map((entry, at) => {
+    if (!printed.some((value) => value.includes(entry.badge))) refuse(ctx.files.site, `formatLegend[${at}].badge`, `"${entry.badge}" is printed in no size or thickness`);
+    if (!source.includes(entry.meaning.en.replace(/\s+/g, " "))) refuse(ctx.files.site, `formatLegend[${at}].meaning.en`, `"${entry.meaning.en}" is not printed in collected.json`);
+    return { badge: entry.badge, meaning: entry.meaning };
+  });
+}
+
 export function digestCollection(input: DigestInput): Digest {
-  const ctx = contextOf({ ...input, collected: withoutBrandWide(input, selected(input, relativePaths(input.collected, input.folder, `${input.folder}/data/collected.json`))) });
+  const chosen = selected(input, relativePaths(input.collected, input.folder, `${input.folder}/data/collected.json`));
+  const ctx = contextOf({ ...input, collected: withoutWithheldFormats(input, withoutBrandWide(input, chosen)) });
   checkPlace(ctx);
   const name = recordName(ctx);
   const range = mapRange(ctx);
@@ -205,7 +229,7 @@ export function digestCollection(input: DigestInput): Digest {
   const { site, collected } = ctx;
   checkWithheld(ctx);
   const wide = [site.brandWide?.surfaces, site.brandWide?.sizes].filter((note): note is string => note !== undefined);
-  const unknown = [...site.unknown, ...wide, ...ctx.site.withheld.map((entry) => entry.note), ...copyNote(ctx)];
+  const unknown = [...site.unknown, ...wide, ...ctx.site.withheld.map((entry) => entry.note), ...ctx.site.withheldFormats.map((entry) => entry.note), ...copyNote(ctx)];
   const designer = collected.collection.designer ?? null;
   const collection: SiteCollection = {
     id: site.slug,
@@ -229,7 +253,7 @@ export function digestCollection(input: DigestInput): Digest {
     colours: [...range.colours],
     surfaces: [...range.surfaces],
     formats: Object.fromEntries(Object.entries(range.formats).map(([key, rows]) => [key, [...rows]])),
-    formatLegend: [],
+    formatLegend: [...formatLegendOf(ctx)],
     material: range.material,
     applications,
     thickness: [...range.thickness],

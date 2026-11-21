@@ -219,7 +219,8 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
     const printed = options.some((option) => row.codes[template.replace("{colour}", option)] !== undefined);
     if (printed && Object.keys(codes).length === 0) dropped.add(name);
     const note = row.realSize == null ? {} : { note: { el: `Πραγματικό μέγεθος ${row.realSize}`, en: `Real size ${row.realSize}` } };
-    return [surface?.id ?? NO_SURFACE, { format: row.size, thickness, codes, ...note }] as const;
+    const label = typeof row.name === "string" && row.name.trim() !== "" ? { label: row.name } : {};
+    return [surface?.id ?? NO_SURFACE, { format: row.size, thickness, codes, ...label, ...note }] as const;
   });
   const unused = Object.keys(row.codes).find((key) => !used.has(key));
   if (unused !== undefined) refuse(ctx.files.collected, `${field}.codes`, `"${unused}" names no colour × surface; check the sidecar's codeKey`);
