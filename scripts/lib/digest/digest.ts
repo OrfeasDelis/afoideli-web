@@ -170,18 +170,22 @@ function selected(input: DigestInput, collected: DigestInput["collected"]): Dige
   return { ...collected, products };
 }
 
-/** The collected file without the lists the sidecar names as the maker's whole range (`brandWide`): no entry of them reaches the record. */
+/**
+ * The collected file without the lists the sidecar names as the maker's whole range (`brandWide`) or withholds while their
+ * sources disagree (`withheldLists`): no entry of them reaches the record.
+ */
 function withoutBrandWide(input: DigestInput, collected: DigestInput["collected"]): DigestInput["collected"] {
-  const wide = input.site.brandWide;
-  if (wide === undefined) return collected;
   const file = `${input.folder}/data/${input.sidecar ?? "site.json"}`;
-  for (const list of ["surfaces", "sizes"] as const) {
-    if (wide[list] !== undefined && collected.collection[list].length === 0) refuse(file, `brandWide.${list}`, `collected.json prints no ${list}`);
+  const emptied: Record<string, never[]> = {};
+  for (const [field, given] of [["brandWide", input.site.brandWide], ["withheldLists", input.site.withheldLists]] as const) {
+    for (const [list, note] of Object.entries(given ?? {})) {
+      if (note === undefined) continue;
+      const key = list as "surfaces" | "sizes" | "finishes";
+      if (collected.collection[key].length === 0) refuse(file, `${field}.${list}`, `collected.json prints no ${list}`);
+      emptied[key] = [];
+    }
   }
-  return {
-    ...collected,
-    collection: { ...collected.collection, ...(wide.surfaces === undefined ? {} : { surfaces: [] }), ...(wide.sizes === undefined ? {} : { sizes: [] }) },
-  };
+  return Object.keys(emptied).length === 0 ? collected : { ...collected, collection: { ...collected.collection, ...emptied } };
 }
 
 const LINE_CARRIED = ["name", "code", "pageUrl", "type", "specs"];
@@ -289,7 +293,7 @@ export function digestCollection(input: DigestInput): Digest {
   if (twice !== undefined) refuse(ctx.files.collected, "products", `two products would both be ${twice}: a product and a decor share a name`);
   const { site, collected } = ctx;
   checkWithheld(ctx);
-  const wide = [site.brandWide?.surfaces, site.brandWide?.sizes].filter((note): note is string => note !== undefined);
+  const wide = [site.brandWide?.surfaces, site.brandWide?.sizes, site.withheldLists?.finishes, site.withheldLists?.surfaces, site.withheldLists?.sizes].filter((note): note is string => note !== undefined);
   const unknown = [...site.unknown, ...wide, ...ctx.site.withheld.map((entry) => entry.note), ...ctx.site.withheldFormats.map((entry) => entry.note), ...copyNote(ctx)];
   const designer = collected.collection.designer ?? null;
   const collection: SiteCollection = {

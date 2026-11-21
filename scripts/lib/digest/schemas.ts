@@ -319,6 +319,8 @@ export const SiteSidecarSchema = z.strictObject({
    * each reason goes to the record's unknown.
    */
   brandWide: z.strictObject({ surfaces: NonEmpty.optional(), sizes: NonEmpty.optional() }).optional(),
+  /** Collected lists withheld whole while their own sources disagree (wave 5: 4Design's three finish lists), each with the conflict, which goes to unknown. */
+  withheldLists: z.strictObject({ finishes: NonEmpty.optional(), surfaces: NonEmpty.optional(), sizes: NonEmpty.optional() }).optional(),
   /** Printed fields of collected.json the record does not show, by path ("collection.year", "products[].versions"), with the reason. */
   leftOut: z.record(z.string(), NonEmpty).default({}),
   /**
