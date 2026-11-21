@@ -57,4 +57,12 @@ describe("the brand files", () => {
     }
     for (const brand of CONFIRMED_ON_2026_11_21) expect(brands, brand).toContain(brand);
   });
+
+  it("keep no sentence saying a file has no rights line, once it has one", async () => {
+    const { readdirSync, readFileSync, existsSync } = await import("node:fs");
+    for (const brand of readdirSync("scraping").filter((name) => existsSync(`scraping/${name}/brand.json`))) {
+      const file = JSON.parse(readFileSync(`scraping/${brand}/brand.json`, "utf8")) as { rights?: unknown; unknown?: string[] };
+      if (file.rights !== undefined) expect((file.unknown ?? []).filter((line) => /no rights line/u.test(line)), brand).toEqual([]);
+    }
+  });
 });
