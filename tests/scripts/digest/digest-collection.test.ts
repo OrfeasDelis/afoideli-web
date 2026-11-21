@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { BrandSchema, CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
 import { parseCollected, parseSiteSidecar } from "../../../scripts/lib/digest/schemas.ts";
-import { BRAND_SIDECAR, edited, input, MINIMAL_COLLECTED, MINIMAL_SIDECAR, NBSP, TILE_COLLECTED, TILE_SIDECAR } from "./fixtures.ts";
+import { BRAND_SIDECAR, edited, FAMILY_BRAND_SIDECAR, FAMILY_COLLECTED, FAMILY_SIDECAR, input, MINIMAL_COLLECTED, MINIMAL_SIDECAR, NBSP, TILE_COLLECTED, TILE_SIDECAR } from "./fixtures.ts";
 
 const tile = () => digestCollection(input(TILE_COLLECTED, TILE_SIDECAR));
 
@@ -323,6 +323,17 @@ describe("named size rows, withheld formats and the format legend", () => {
     ["a legend meaning the source does not print", { formatLegend: [{ badge: "*", meaning: { el: "α", en: "Invented" } }] }, /site\.json: formatLegend\[0\]\.meaning\.en: "Invented" is not printed in collected\.json/],
   ])("refuses %s", (_, extra, message) => {
     expect(() => digestCollection(input(named, site(extra)))).toThrow(message);
+  });
+});
+
+// Wave 5 (4Design): a collected list whose sources disagree (three finish lists) is withheld whole, the reason in unknown.
+describe("a list withheld while its sources disagree", () => {
+  it("shows no entry of the withheld list and says why in unknown", () => {
+    const collected = edited(FAMILY_COLLECTED, () => undefined);
+    const site = edited(FAMILY_SIDECAR, (s) => Object.assign(s, { optionImages: [], withheldLists: { finishes: "The three finish lists disagree." } }));
+    const { collection } = digestCollection(input(collected, site, FAMILY_BRAND_SIDECAR, "scraping/TAP-TEST/RIVO"));
+    expect(collection.colours).toEqual([]);
+    expect(collection.unknown).toContain("The three finish lists disagree.");
   });
 });
 

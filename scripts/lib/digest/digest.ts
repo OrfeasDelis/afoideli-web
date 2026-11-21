@@ -170,18 +170,98 @@ function selected(input: DigestInput, collected: DigestInput["collected"]): Dige
   return { ...collected, products };
 }
 
-/** The collected file without the lists the sidecar names as the maker's whole range (`brandWide`): no entry of them reaches the record. */
+/**
+ * The collected file without the lists the sidecar names as the maker's whole range (`brandWide`) or withholds while their
+ * sources disagree (`withheldLists`): no entry of them reaches the record.
+ */
 function withoutBrandWide(input: DigestInput, collected: DigestInput["collected"]): DigestInput["collected"] {
-  const wide = input.site.brandWide;
-  if (wide === undefined) return collected;
   const file = `${input.folder}/data/${input.sidecar ?? "site.json"}`;
-  for (const list of ["surfaces", "sizes"] as const) {
-    if (wide[list] !== undefined && collected.collection[list].length === 0) refuse(file, `brandWide.${list}`, `collected.json prints no ${list}`);
+  const emptied: Record<string, never[]> = {};
+  for (const [field, given] of [["brandWide", input.site.brandWide], ["withheldLists", input.site.withheldLists]] as const) {
+    for (const [list, note] of Object.entries(given ?? {})) {
+      if (note === undefined) continue;
+      const key = list as "surfaces" | "sizes" | "finishes";
+      if (collected.collection[key].length === 0) refuse(file, `${field}.${list}`, `collected.json prints no ${list}`);
+      emptied[key] = [];
+    }
   }
+  return Object.keys(emptied).length === 0 ? collected : { ...collected, collection: { ...collected.collection, ...emptied } };
+}
+
+const LINE_CARRIED = ["name", "code", "pageUrl", "type", "specs", "images", "documents"];
+const VARIANT_CARRIED = ["name", "image", "imageWidth", "imageHeight", "sourceUrl", "technicalSheet", "technicalSheetUrl", "sheet"];
+const SHEET_KNOWN = ["heading", "page", "sourceUrl"];
+
+const isPrinted = (value: unknown): boolean =>
+  !(value === null || value === undefined || value === "" || (Array.isArray(value) && value.length === 0) || (typeof value === "object" && !Array.isArray(value) && Object.keys(value as object).length === 0));
+
+/** A value of a variant's sheet by a dotted path, when it is printed text. */
+function sheetValue(sheet: unknown, path: string): string | null {
+  const value = path.split(".").reduce<unknown>((node, key) => (node !== null && typeof node === "object" ? (node as Readonly<Record<string, unknown>>)[key] : undefined), sheet);
+  return typeof value === "string" && value.trim() !== "" ? value : null;
+}
+
+/** The collected file with each selected line's variants as its products (`variantProducts`), the line itself as none. */
+function variantsAsProducts(input: DigestInput, collected: DigestInput["collected"]): DigestInput["collected"] {
+  const rule = input.site.variantProducts;
+  if (rule === undefined) return collected;
+  const file = `${input.folder}/data/${input.sidecar ?? "site.json"}`;
+  const lines = collected.products as unknown as readonly Readonly<Record<string, unknown>>[];
+  const variants = lines.flatMap((line) => (Array.isArray(line[rule.from]) ? (line[rule.from] as readonly Readonly<Record<string, unknown>>[]) : []).map((variant) => ({ line, variant })));
+  if (variants.length === 0) refuse(file, "variantProducts.from", `no selected product prints "${rule.from}"`);
+  const lineExtra = lines.flatMap((line) => Object.keys(line).filter((key) => key !== rule.from && !LINE_CARRIED.includes(key) && isPrinted(line[key])));
+  const strayLine = lineExtra.find((key) => rule.lineFields[key] === undefined);
+  if (strayLine !== undefined) refuse(file, "variantProducts.lineFields", `the line prints ${strayLine}, which no product carries; give the reason`);
+  const sheetPaths = new Set(Object.keys(rule.sheetSpecs).map((path) => path.split(".")[0]));
+  const variantExtra = variants.flatMap(({ variant }) => [
+    ...Object.keys(variant).filter((key) => !VARIANT_CARRIED.includes(key) && isPrinted(variant[key])),
+    ...(variant.sheet !== null && typeof variant.sheet === "object" ? Object.keys(variant.sheet).filter((key) => !SHEET_KNOWN.includes(key) && !sheetPaths.has(key) && isPrinted((variant.sheet as Readonly<Record<string, unknown>>)[key])).map((key) => `sheet.${key}`) : []),
+  ]);
+  const strayVariant = variantExtra.find((key) => rule.variantFields[key] === undefined);
+  if (strayVariant !== undefined) refuse(file, "variantProducts.variantFields", `a variant prints ${strayVariant}, which no product carries; give the reason`);
+  for (const path of Object.keys(rule.sheetSpecs)) {
+    if (!variants.some(({ variant }) => sheetValue(variant.sheet, path) !== null)) refuse(file, `variantProducts.sheetSpecs["${path}"]`, "no variant's sheet prints it");
+  }
+  const text = (value: unknown): string | null => (typeof value === "string" && value.trim() !== "" ? value : null);
+  const products = variants.map(({ line, variant }) => {
+    const sheet = variant.sheet as Readonly<Record<string, unknown>> | undefined;
+    const sheetSource = text(sheet?.sourceUrl);
+    const image = text(variant.image);
+    const document = text(variant.technicalSheet);
+    return {
+      name: String(variant.name),
+      code: null,
+      pageUrl: text(variant.sourceUrl) ?? text(line.pageUrl),
+      type: String(line.type),
+      description: null,
+      specs: [
+        ...((line.specs as readonly unknown[] | undefined) ?? []),
+        ...Object.entries(rule.sheetSpecs).flatMap(([path, label]) => {
+          const value = sheetValue(sheet, path);
+          return value === null ? [] : [{ label, value, sourceUrl: sheetSource }];
+        }),
+      ],
+      finishes: [],
+      images: image === null ? [] : [{ file: image, url: null, kind: "product", caption: null, width: variant.imageWidth ?? null, height: variant.imageHeight ?? null, sourceUrl: text(variant.sourceUrl) }],
+      documents: document === null ? [] : [{ file: document, url: text(variant.technicalSheetUrl), title: "Technical sheet", kind: "technical-sheet" }],
+    };
+  });
+  // The line is the record: its own pictures (not its variants') and files become the collection's, for its slots and downloads.
+  const variantFiles = new Set(variants.map(({ variant }) => text(variant.image)).filter((file): file is string => file !== null));
+  const lineImages = collected.products.flatMap((product) => product.images).filter((image) => !variantFiles.has(image.file));
+  const lineDocuments = collected.products.flatMap((product) => product.documents);
+  const known = (list: readonly { readonly file?: string | null }[], file: string | null | undefined) => list.some((entry) => entry.file === file);
   return {
     ...collected,
-    collection: { ...collected.collection, ...(wide.surfaces === undefined ? {} : { surfaces: [] }), ...(wide.sizes === undefined ? {} : { sizes: [] }) },
-  };
+    collection: {
+      ...collected.collection,
+      images: [...collected.collection.images, ...lineImages.filter((image) => !known(collected.collection.images, image.file))],
+      documents: [...collected.collection.documents, ...lineDocuments.filter((document) => document.file == null || !known(collected.collection.documents, document.file))],
+    },
+    products: products as unknown as DigestInput["collected"]["products"],
+    // The lines as printed, so that what the record's copy and facts quote of them is still found among the printed words.
+    variantLines: lines,
+  } as DigestInput["collected"];
 }
 
 /** The collected file without the size rows the sidecar withholds by name (`withheldFormats`); a name no row prints stops the digest. */
@@ -209,7 +289,7 @@ function formatLegendOf(ctx: Context): SiteCollection["formatLegend"] {
 
 export function digestCollection(input: DigestInput): Digest {
   const chosen = selected(input, relativePaths(input.collected, input.folder, `${input.folder}/data/collected.json`));
-  const ctx = contextOf({ ...input, collected: withoutWithheldFormats(input, withoutBrandWide(input, chosen)) });
+  const ctx = contextOf({ ...input, collected: variantsAsProducts(input, withoutWithheldFormats(input, withoutBrandWide(input, chosen))) });
   checkPlace(ctx);
   const name = recordName(ctx);
   const range = mapRange(ctx);
@@ -228,7 +308,7 @@ export function digestCollection(input: DigestInput): Digest {
   if (twice !== undefined) refuse(ctx.files.collected, "products", `two products would both be ${twice}: a product and a decor share a name`);
   const { site, collected } = ctx;
   checkWithheld(ctx);
-  const wide = [site.brandWide?.surfaces, site.brandWide?.sizes].filter((note): note is string => note !== undefined);
+  const wide = [site.brandWide?.surfaces, site.brandWide?.sizes, site.withheldLists?.finishes, site.withheldLists?.surfaces, site.withheldLists?.sizes].filter((note): note is string => note !== undefined);
   const unknown = [...site.unknown, ...wide, ...ctx.site.withheld.map((entry) => entry.note), ...ctx.site.withheldFormats.map((entry) => entry.note), ...copyNote(ctx)];
   const designer = collected.collection.designer ?? null;
   const collection: SiteCollection = {

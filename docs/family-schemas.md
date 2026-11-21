@@ -153,7 +153,7 @@ Beyond the facts: `formats` (size rows with a code per finish: the sizes table);
 
 Open: no sidecar maps `composition`, `material`, `top`, `washbasin`, `washbasinSize`, `sinkPosition`, `depth`, `installation`, `opening`, `overflow` yet; the evidence above says which of them an earlier record prints.
 
-### Mirrors · Καθρέφτες (`mirrors`)
+### Mirrors · Καθρέπτες (`mirrors`)
 
 Basis: grounded in collected or uploaded records.
 
@@ -174,7 +174,7 @@ Beyond the facts: `formats` (size rows with a code per finish: the sizes table).
 
 Open: no sidecar maps `layers`, `frame`, `frameThickness`, `glass`, `material` yet; the evidence above says which of them an earlier record prints.
 
-### Shower enclosures · Καμπίνες ντους (`enclosures`)
+### Shower enclosures · Καμπίνες (`enclosures`)
 
 Basis: proposed from the category; no collection has been collected for this family.
 
@@ -226,7 +226,7 @@ Beyond the facts: `scope` (what a set includes: the product's set block).
 
 Open: no sidecar maps `kind`, `capacity`, `voltage`, `jets`, `material`, `weight`, `installation`, `glass` yet; the evidence above says which of them an earlier record prints.
 
-### Radiators · Θερμαντικά σώματα (`radiators`)
+### Radiators · Καλοριφέρ (`radiators`)
 
 Basis: grounded in collected or uploaded records.
 
@@ -254,7 +254,7 @@ Beyond the facts: `formats` (size rows with a code per finish: the sizes table).
 
 Open: no sidecar maps `kind`, `heatOutput`, `centreDistance`, `connection`, `material`, `waterContent`, `maxPressure`, `maxTemperature` yet; the evidence above says which of them an earlier record prints.
 
-### Shading (celosias) · Σκίαση (celosias) (`shading`)
+### Celosias · Σκίαστρα (`shading`)
 
 Basis: grounded in collected or uploaded records.
 

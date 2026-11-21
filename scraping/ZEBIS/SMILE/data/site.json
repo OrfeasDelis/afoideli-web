@@ -1,0 +1,251 @@
+{
+  "slug": "zebis-smile",
+  "category": "furniture",
+  "sub": null,
+  "options": "finishes",
+  "copy": {
+    "summary": {
+      "el": "Ολοκληρωμένες συνθέσεις μπάνιου Zebis, μία ανά μοντέλο: βάση, νιπτήρας και καθρέπτης, σε κόντρα πλακέ, λάκα ή μελαμίνη.",
+      "en": "Complete Zebis bathroom compositions, one per model: a base, a washbasin and a mirror, in plywood, lacquer or melamine."
+    },
+    "intro": {
+      "el": "Η σειρά Smile της Zebis αποτελείται από είκοσι μοντέλα επίπλων μπάνιου, το καθένα με την περιγραφή της σύνθεσης που φωτογραφίζεται. Τα υλικά είναι κόντρα πλακέ, λάκα και μελαμίνη, και σε πολλά μοντέλα επιφάνειες.",
+      "en": "Zebis's Smile range is twenty bathroom furniture models, each with the description of the composition photographed. The materials are plywood, lacquer and melamine, and on many models surfaces."
+    },
+    "source": "Zebis, the Smile pages (Greek) and their material charts' names (Κόντρα Πλακέ, Λάκα, Μελαμίνη, Επιφάνειες), and the English catalogue's «BATHROOM FURNITURE»: the record's own words, since the range prints no introduction",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "20 μοντέλα",
+      "en": "20 models"
+    },
+    {
+      "el": "Παλέτα 53 κωδικών χρώματος",
+      "en": "A palette of 53 colour codes"
+    }
+  ],
+  "glossary": {
+    "BATHROOM FURNITURE": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ"
+  },
+  "applications": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "file": "images/smile-100__SMILE-100.jpg",
+      "alt": {
+        "el": "Έπιπλο μπάνιου SMILE 100 της Zebis",
+        "en": "A Zebis SMILE 100 bathroom unit"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/matrix-070__MATRIX-070.jpg",
+      "alt": {
+        "el": "Μπάνιο με το έπιπλο MATRIX 070 της Zebis",
+        "en": "A bathroom with the Zebis MATRIX 070 unit"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [],
+  "products": {
+    "imageMode": "context",
+    "slugPrefix": "zebis",
+    "englishDescription": "catalogueEn.description",
+    "items": {
+      "MATRIX 070": {
+        "slug": "matrix-070",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "MATRIX 090": {
+        "slug": "matrix-090",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SENTIMENTI 080": {
+        "slug": "sentimenti-080",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SMILE 050": {
+        "slug": "smile-050",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SMILE 050ME": {
+        "slug": "smile-050me",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SMILE 060": {
+        "slug": "smile-060",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SMILE 061": {
+        "slug": "smile-061",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SMILE 061E": {
+        "slug": "smile-061e",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SMILE 070": {
+        "slug": "smile-070",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SMILE 080E": {
+        "slug": "smile-080e",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SMILE 090": {
+        "slug": "smile-090",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SMILE 100": {
+        "slug": "smile-100",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SMILE 100Ε": {
+        "slug": "smile-100e",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown.",
+          "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E."
+        ]
+      },
+      "SMILE 120": {
+        "slug": "smile-120",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ],
+        "flags": [
+          "SMILE 120's lacquer: «ΛΑΚΑΣ 9003» on its page and in the Greek catalogue, «LACQUER COLOR 9005» in the English catalogue; the model is not published until Zebis confirms it."
+        ]
+      },
+      "SMILE 120Ε": {
+        "slug": "smile-120e",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown.",
+          "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E."
+        ]
+      },
+      "SMILE 140Ε": {
+        "slug": "smile-140e",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown.",
+          "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E."
+        ]
+      },
+      "SMILE 170Ε": {
+        "slug": "smile-170e",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown.",
+          "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E."
+        ]
+      },
+      "SYSTEMA 043": {
+        "slug": "systema-043",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SYSTEMA 060": {
+        "slug": "systema-060",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      },
+      "SYSTEMA 090": {
+        "slug": "systema-090",
+        "unknown": [
+          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
+          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+        ]
+      }
+    }
+  },
+  "enquiry": [
+    "info",
+    "showroom"
+  ],
+  "unknown": [
+    "The palette's 53 codes come from the catalogues' colour page; which codes each model is offered in is not printed.",
+    "The catalogues are price lists: nothing from their price columns is recorded, and neither is offered as a download.",
+    "The Greek catalogue's text layer is garbled; the Greek of the descriptions is the product pages', the English the English catalogue's.",
+    "Five models are printed only in the catalogues (SMILE 080, MATRIX 080, SYSTEMA 050, SYSTEMA 070, SENTIMENTI 100): they have no page and are not products.",
+    "The material charts (Κόντρα Πλακέ, Λάκα, Μελαμίνη, Επιφάνειες) are pictures, not read."
+  ],
+  "leftOut": {
+    "collection.language": "The pages' language, Greek: the English is the catalogue's.",
+    "collection.languageNote": "The collector's note that no English pages exist.",
+    "collection.finishesNote": "The collector's note on the palette (unknown).",
+    "collection.catalogueOnlyModels": "Models printed only in the catalogues (unknown).",
+    "collection.catalogueIndexNote": "The collector's note on the catalogues' indexes.",
+    "collection.materialCharts": "The material charts, pictures not read (unknown).",
+    "collection.variantTerms": "WordPress's terms for the charts, not printed.",
+    "collection.variantTermsSource": "Where the terms were read.",
+    "collection.collectionKind": "The collector's summary of the range.",
+    "collection.finishes[].group": "The palette's group of each code (lacquer, melamine …).",
+    "collection.finishes[].printedWith": "The palette's note printed with a code.",
+    "collection.images[].alt": "The page's alt text, which names only the collection or its colour; the record writes its own.",
+    "collection.images[].note": "The collector's note on a chart.",
+    "collection.documents[].sizeBytes": "The catalogue's file size.",
+    "collection.documents[].languages": "The languages each document prints.",
+    "collection.documents[].note": "The collector's note on a catalogue.",
+    "products[].descriptionLang": "The description's language, Greek: the summary's Greek as printed.",
+    "products[].descriptionLabel": "The page's label «Περιγραφή επίπλου».",
+    "products[].wpPostId": "WordPress's id of the page.",
+    "products[].wpModified": "WordPress's last-modified date.",
+    "products[].materialCharts": "The model's material charts, pictures not read.",
+    "products[].variantTerms": "WordPress's terms of the model's charts.",
+    "products[].cardThumbnail": "The range page's small card picture; the full photograph is shown.",
+    "products[].catalogueEn": "The English catalogue's page of the model, whose description lines are the summary's English.",
+    "products[].catalogueEl": "The Greek catalogue's page, garbled.",
+    "products[].washbasinInCatalogue": "The washbasin's sizes in the catalogue, printed without a unit (the product's unknown).",
+    "products[].nameCodePoints": "The collector's note on the Greek Epsilon (the product's unknown).",
+    "products[].flags": "SMILE 120's lacquer conflict, a flag of its product.",
+    "products[].images[].alt": "The page's alt text, the model's name."
+  },
+  "notes": [
+    "Built by /tmp/r17/build/w5/smile.py in wave 5, before any picture was on this machine; alt texts name the models as the pages' alts do and wait for the pictures."
+  ]
+}

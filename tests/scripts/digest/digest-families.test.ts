@@ -628,3 +628,94 @@ describe("a sidecar that selects part of the collected products", () => {
     expect(() => tap(collected, select("NONE"))).toThrow(/site\.json: select: no product of collected\.json prints series "NONE"/);
   });
 });
+
+// ---------------------------------------------------------------- variants as products (round 17, wave 5: 4Design)
+
+// A line prints its patterns as variants, each a name, a picture and, for some, a sheet: the sidecar makes each variant a
+// product of the selected line, named as printed, with the line's printed specs, the sheet values it names (by path) and
+// the sheet as its file. The collected file stays as the collector left it; every field of the line that no product
+// carries is named, with its reason.
+describe("variants as products", () => {
+  const withVariants = edited(FAMILY_COLLECTED, (c) => {
+    const line = c.products[0]! as Record<string, unknown>;
+    Object.assign(line, {
+      line: "Rivo",
+      substrates: ["MDF"],
+      sizes: [{ kind: "RIGID PANELS", size: "3000 × 600 MM" }],
+      variants: [
+        { name: "RIVO P10", image: "images/p10.jpg", imageWidth: 900, imageHeight: 1100, sourceUrl: "https://www.example.org/rivo", technicalSheet: "documents/p10.pdf", technicalSheetUrl: "https://www.example.org/p10.pdf", sheet: { heading: "RIVO P10", page: 3, millsSpacing: "10 mm", finishedThickness: { rigidPanel: "16 mm" }, sourceUrl: "https://www.example.org/sheet.pdf#page=3" } },
+        { name: "RIVO P20", image: "images/p20.jpg", imageWidth: 900, imageHeight: 1100, sourceUrl: "https://www.example.org/rivo", technicalSheet: null, technicalSheetNote: "No link." },
+      ],
+    });
+    c.products.splice(1, 1);
+  });
+  const site = (extra: object = {}) =>
+    edited(FAMILY_SIDECAR, (s) =>
+      Object.assign(s, {
+        select: { by: "line", value: "Rivo" },
+        glossary: { ...s.glossary, "Technical sheet": "Τεχνικό φύλλο" },
+        variantProducts: {
+          from: "variants",
+          sheetSpecs: { millsSpacing: "Mills spacing", "finishedThickness.rigidPanel": "Finished thickness, rigid panel" },
+          lineFields: { line: "The line is the record.", substrates: "Shown on the collection.", sizes: "Shown as a key fact.", description: "The line's description is the collection's introduction.", finishes: "x", images: "x", documents: "x" },
+          variantFields: { technicalSheetNote: "The page's note that the sheet has no link." },
+          unknown: ["The sheet values were read through a PDF parser."],
+        },
+        products: { ...s.products, specs: { ...s.products.specs, "Mills spacing": { key: "mounting" }, "Finished thickness, rigid panel": { key: "dimensions" } } },
+        ...extra,
+      }),
+    );
+
+  it("lets a key fact quote the line's printed size", () => {
+    const quoted = edited(site(), (s) => Object.assign(s, { keyFacts: [{ label: { el: "Μεγέθη", en: "Sizes" }, value: "3000 × 600 MM" }] }));
+    expect(tap(withVariants, quoted).collection.keyFacts.map((fact) => fact.label.en)).toContain("Sizes");
+  });
+
+  it("gives the record the line's own pictures and files, not its variants'", () => {
+    const { collection } = tap(withVariants, site());
+    expect(collection.downloads.length).toBeGreaterThan(0);
+  });
+
+  it("makes each variant a product named as printed, with its picture, its sheet values and its sheet, and the line's specs", () => {
+    const { products } = tap(withVariants, site());
+    expect(products.map((product) => product.name)).toEqual(["RIVO P10", "RIVO P20"]);
+    const [p10, p20] = products;
+    const values = (product: typeof p10) => (product?.keyFacts ?? []).map((fact) => String(fact.value).replace(new RegExp(NBSP, "g"), " "));
+    expect(values(p10)).toEqual(expect.arrayContaining(["5 l/min", "10 mm", "16 mm"]));
+    expect(p10?.unknown).toContain("The sheet values were read through a PDF parser.");
+    expect(p10?.downloads.length).toBe(1);
+    expect(values(p20)).toEqual(["5 l/min"]);
+    expect(p20?.downloads).toEqual([]);
+    for (const product of products) expect(() => ProductSchema.parse(product)).not.toThrow();
+  });
+
+  it.each([
+    ["a line field it neither carries nor names", { variantProducts: { from: "variants", sheetSpecs: {}, lineFields: { line: "x", sizes: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { technicalSheetNote: "x" }, unknown: [] } }, /site\.json: variantProducts\.lineFields: the line prints substrates, which no product carries/],
+    ["a sheet path no variant prints", { variantProducts: { from: "variants", sheetSpecs: { millsSpacing: "Mills spacing", nothing: "Nothing" }, lineFields: { line: "x", substrates: "x", sizes: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { technicalSheetNote: "x", "sheet.finishedThickness": "x" }, unknown: [] } }, /site\.json: variantProducts\.sheetSpecs\["nothing"\]: no variant's sheet prints it/],
+    ["a variant field it neither carries nor names", { variantProducts: { from: "variants", sheetSpecs: { millsSpacing: "Mills spacing" }, lineFields: { line: "x", substrates: "x", sizes: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { "sheet.finishedThickness": "x" }, unknown: [] } }, /site\.json: variantProducts\.variantFields: a variant prints technicalSheetNote, which no product carries/],
+  ])("refuses %s", (_, extra, message) => {
+    expect(() => tap(withVariants, site(extra))).toThrow(message);
+  });
+});
+
+// ---------------------------------------------------------------- a description printed in Greek (round 17, wave 5: Zebis)
+
+// A maker that prints its descriptions in Greek and their English in its catalogue: the Greek is the summary's Greek as
+// printed, and the English is the catalogue's, read from the path the sidecar names; neither is translated.
+describe("a product description printed in Greek, its English in another source", () => {
+  const greek = edited(FAMILY_COLLECTED, (c) => {
+    Object.assign(c.products[0]!, { description: "ΒΑΣΗ ΜΕ ΣΥΡΤΑΡΙ", descriptionLang: "el", catalogueEn: { description: ["BASE WITH DRAWER", "TOP 046 WASHBASIN"] } });
+    c.products.splice(1, 1);
+  });
+  const site = (englishDescription: string | undefined) =>
+    edited(FAMILY_SIDECAR, (s) => Object.assign(s, { leftOut: { "products[].descriptionLang": "x", "products[].catalogueEn": "x" }, products: { ...s.products, ...(englishDescription === undefined ? {} : { englishDescription }) } }));
+
+  it("shows the printed Greek and the catalogue's English, joined as printed lines", () => {
+    const { products } = tap(greek, site("catalogueEn.description"));
+    expect(products[0]?.summary).toEqual({ el: "ΒΑΣΗ ΜΕ ΣΥΡΤΑΡΙ", en: "BASE WITH DRAWER · TOP 046 WASHBASIN" });
+  });
+
+  it("refuses a Greek description with no English path", () => {
+    expect(() => tap(greek, site(undefined))).toThrow(/site\.json: products\.englishDescription: collected\.json prints the description of "Rivo basin mixer" in Greek; name the path of its printed English/);
+  });
+});

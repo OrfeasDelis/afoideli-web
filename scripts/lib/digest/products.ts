@@ -100,6 +100,16 @@ function documentTitle(ctx: Context, collected: string): string {
   return shown;
 }
 
+/** A description printed in Greek: the summary is it, and the English the product prints where the sidecar's path says. */
+function greekDescription(ctx: Context, product: CollectedProductEntry, description: string): SiteProduct["summary"] {
+  const path = ctx.site.products?.englishDescription;
+  if (path === undefined) refuse(ctx.files.site, "products.englishDescription", `collected.json prints the description of "${product.name}" in Greek; name the path of its printed English`);
+  const value = path.split(".").reduce<unknown>((node, key) => (node !== null && typeof node === "object" ? (node as Readonly<Record<string, unknown>>)[key] : undefined), product);
+  const lines = Array.isArray(value) ? value.filter((line): line is string => typeof line === "string" && line.trim() !== "") : typeof value === "string" && value.trim() !== "" ? [value] : [];
+  if (lines.length === 0) refuse(ctx.files.collected, `products["${product.name}"].${path}`, "prints no English for the Greek description");
+  return typeset({ el: description, en: lines.join(" · ") });
+}
+
 /** The summary: the sidecar's selection of whole printed sentences, else the printed description with the glossary's Greek. */
 function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, item: { readonly key: string; readonly item: ProductItemSidecar | undefined }): SiteProduct["summary"] {
   const printed = printedText(ctx);
@@ -114,6 +124,7 @@ function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, 
   }
   const description = product.description ?? null;
   if (description === null) return null;
+  if ((product as Readonly<Record<string, unknown>>).descriptionLang === "el") return greekDescription(ctx, product, description);
   const prestige = /\b(premium|luxury|luxurious|exclusive|exclusivity)\b/i.exec(description);
   if (prestige !== null) {
     refuse(ctx.files.collected, `products[${index}].description`, `"${prestige[0].toLowerCase()}" describes prestige; select a summary in products.items of data/site.json`);
@@ -237,6 +248,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     ...(unlabelled.length === 0 ? [] : [`${unlabelled.length} printed ${unlabelled.length === 1 ? "value has" : "values have"} no label and ${unlabelled.length === 1 ? "is" : "are"} not shown: ${unlabelled.join(", ")}`]),
     ...(codeLeftOut === undefined ? [] : [codeLeftOut]),
     ...(item.item?.unknown ?? []),
+    ...(ctx.site.variantProducts?.unknown ?? []),
     ...(ctx.site.copy.greek === "translated" ? [REVIEW] : []),
   ];
   const flags = item.item?.flags ?? [];

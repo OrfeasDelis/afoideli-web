@@ -1,0 +1,202 @@
+{
+  "slug": "4design-milled",
+  "category": "wall-panels",
+  "sub": null,
+  "select": {
+    "by": "line",
+    "value": "Milled"
+  },
+  "name": {
+    "use": "Milled",
+    "note": "The collected file holds the seven lines of 4Design's Decoratives page; this record is the line «Milled», as its page names it."
+  },
+  "withheldLists": {
+    "finishes": "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line."
+  },
+  "copy": {
+    "summary": {
+      "el": "Φρεζαρισμένα διακοσμητικά πάνελ για τοίχους, έπιπλα και επενδύσεις, σε 16 σχέδια.",
+      "en": "Milled decorative panels for walls, furniture and cladding, in 16 patterns."
+    },
+    "intro": {
+      "el": "Το Milled είναι συλλογή φρεζαρισμένων διακοσμητικών πάνελ για τοίχους, έπιπλα και επενδύσεις, με τρισδιάστατες επιφάνειες. Διαφορετικές διατάξεις φρεζαρίσματος δημιουργούν ρυθμό και βάθος.",
+      "en": "Milled is 4Design’s collection of milled decorative panels, designed for walls, furniture and cladding through precise geometries and three-dimensional surfaces. Different milling configurations create rhythm and depth."
+    },
+    "source": "4Design, Milled page (en): its description, shortened, without prestige wording",
+    "greek": "translated"
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υποστρώματα",
+        "en": "Substrates"
+      },
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · PLYWOOD · NON-WOVEN FABRIC (NWF)"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+    },
+    {
+      "label": {
+        "el": "Τύποι φινιρίσματος",
+        "en": "Finish types"
+      },
+      "value": "RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF"
+    }
+  ],
+  "glossary": {
+    "Techno Veneers": "Techno Veneers",
+    "Decorative lines": "Διακοσμητικές σειρές",
+    "Technical sheet": "Τεχνικό φύλλο"
+  },
+  "applications": [
+    {
+      "from": "interior design, contract, and hospitality projects (Arch)",
+      "as": []
+    },
+    {
+      "from": "architectural cladding, feature walls, and bespoke furnishing solutions (Wave)",
+      "as": []
+    },
+    {
+      "from": "walls, furniture and cladding; residential, hospitality, retail and contract interiors (Milled)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "walls, furniture, and cladding systems; residential, hospitality, retail, and office environments (Geometric cover)",
+      "as": []
+    },
+    {
+      "from": "walls, furniture, and cladding systems for residential, hospitality, retail, and contract applications (Deco laser)",
+      "as": []
+    },
+    {
+      "from": "walls and surfaces; interior design, hospitality, retail and contract projects (Quadra)",
+      "as": []
+    },
+    {
+      "from": "interior design, hospitality, retail and wellness spaces (Bark); «BARK is designed for wall coverings, furnishings and curved surfaces» (Bark sheet)",
+      "as": []
+    },
+    {
+      "from": "Pannelli decorativi per interni (Italian page's description: interiors)",
+      "as": []
+    }
+  ],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "file": "images/milled__copertina_milled_new.webp",
+      "alt": {
+        "el": "Πάνελ Milled της 4Design",
+        "en": "A 4Design Milled panel"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/milled__milled_copertina.webp",
+      "alt": {
+        "el": "Χώρος με πάνελ Milled της 4Design",
+        "en": "A space with 4Design Milled panels"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/MILLED.pdf",
+      "label": {
+        "el": "Τεχνικό φύλλο Milled",
+        "en": "Milled technical sheet"
+      }
+    }
+  ],
+  "variantProducts": {
+    "from": "variants",
+    "sheetSpecs": {
+      "finishThickness": "Finish thickness",
+      "millsSpacing": "Mills spacing"
+    },
+    "lineFields": {
+      "pageUrlIt": "The Italian page.",
+      "series": "The group the line belongs to (Techno Veneers or Decorative lines), shown as each product's type.",
+      "line": "The line is this record.",
+      "description": "The line's description, from which the record's copy is chosen.",
+      "substrates": "Shown as the collection's key fact «Υποστρώματα / Substrates».",
+      "sizes": "Shown as the collection's key fact «Μεγέθη / Sizes», but for what the record withholds (unknown).",
+      "finishTypes": "Shown as the collection's key fact «Τύποι φινιρίσματος / Finish types».",
+      "finishes": "The line's finish types again, as the collector listed them.",
+      "heroLabel": "The page's label on its opening photograph, which names a pattern.",
+      "sheetIntro": "The sheet's introduction, which repeats the page's.",
+      "modified": "The page's last-modified date, not printed.",
+      "sheetMaterials": "The sheets' materials page; its 1200 mm sheet width and its finish lists disagree with the pages (unknown), the rest is in the sheet offered for download."
+    },
+    "variantFields": {
+      "sheet.fabric": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.rigidSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.sheetSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.minimumRadius": "The sheet's minimum radius; the product shows the page's «MINIMUM BENDING RADIUS» of the line.",
+      "sheet.standardDimension": "The sheet's standard dimensions include the wooden sheet width of 1220 mm, which the sheets' materials page prints as 1200 mm: withheld (the collection's unknown).",
+      "sheet.flexibleSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.finishedThickness": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.balancingMaterial": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheetHeading": "The sheet's own form of the pattern's name (the product's unknown)."
+    },
+    "unknown": [
+      "Its sheet values (finish thickness, mill spacing) rest on the line's sheet read through a PDF parser (wave 5); they are provisional until checked on the rendered sheet."
+    ]
+  },
+  "products": {
+    "imageMode": "isolated",
+    "slugPrefix": "4design",
+    "specs": {
+      "MINIMUM BENDING RADIUS": {
+        "key": "bendingRadius"
+      },
+      "Finish thickness": {
+        "key": "finishThickness"
+      },
+      "Mills spacing": {
+        "key": "millSpacing"
+      }
+    },
+    "items": {
+      "MILLED P35F15 S.SLIM": {
+        "unknown": [
+          "The sheet and its file name print «MILLED P35F15 SUPER SLIM» where the page prints «MILLED P35F15 S.SLIM»."
+        ]
+      }
+    }
+  },
+  "enquiry": [
+    "samples",
+    "info",
+    "project"
+  ],
+  "unknown": [
+    "No article code is printed: each pattern's name is its only identifier.",
+    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line.",
+    "The wooden sheets are «3130 (GRAIN DIRECTION) × 1220 MM» on the product pages and the patterns' sheets but «3130 (vena/grain) x 1200 mm» on the sheets' materials page: the sheet size is not shown until 4Design confirms it.",
+    "The Techno Veneers sheets say «The panels are supplied unfinished and sanded, ready for painting», which is not shown until the rendered sheet is seen."
+  ],
+  "leftOut": {
+    "collection.nameIt": "The Italian name of the page.",
+    "collection.familyAsOwnerWrote": "The owner's family words, which the record states by its category.",
+    "collection.pageUrlIt": "The Italian page, compared by the collector; the record cites the English page.",
+    "collection.groups": "The two groups of lines; each product's type names its group.",
+    "collection.finishesNote": "The carousel's notes on its finishes, withheld with the finishes.",
+    "collection.intro[].role": "The collector's mark of the Italian meta description.",
+    "collection.documents[].label": "The printed link text; the downloads label each file.",
+    "collection.documents[].languages": "The languages each document prints."
+  },
+  "notes": [
+    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures."
+  ]
+}

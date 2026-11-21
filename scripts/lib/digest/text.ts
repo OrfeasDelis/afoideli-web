@@ -21,6 +21,15 @@ function normalised(text: string): string {
   return text.toLowerCase().replace(/[\s ]+/g, "").replace(/×/g, "x");
 }
 
+/** The printed sizes and description of each line the sidecar made into variant products. */
+function variantLineWords(ctx: Context): readonly string[] {
+  const lines = (ctx.collected as unknown as { readonly variantLines?: readonly Readonly<Record<string, unknown>>[] }).variantLines ?? [];
+  return lines.flatMap((line) => [
+    typeof line.description === "string" ? line.description : "",
+    ...(Array.isArray(line.sizes) ? (line.sizes as readonly Readonly<Record<string, unknown>>[]).map((size) => (typeof size.size === "string" ? size.size : "")) : []),
+  ]);
+}
+
 /** Everything collected.json prints that a measure in the copy may repeat, normalised once. */
 export function printedText(ctx: Context): string {
   const { collection, products } = ctx.collected;
@@ -32,6 +41,8 @@ export function printedText(ctx: Context): string {
     ...collection.surfaces.map((surface) => surface.description ?? ""),
     ...collection.technical.flatMap((row) => Object.values(row).filter((value): value is string => typeof value === "string")),
     ...products.flatMap((product) => [product.name, product.type, product.description ?? "", ...product.specs.map((spec) => spec.value)]),
+    // A line made into variant products (variantProducts): its printed sizes and description are still the source's words.
+    ...variantLineWords(ctx),
   ];
   return normalised(parts.join("|"));
 }

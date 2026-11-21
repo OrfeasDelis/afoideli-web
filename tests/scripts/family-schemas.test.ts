@@ -103,3 +103,15 @@ describe("the family field lists (scraping/schemas/categories.json)", () => {
     expect(family?.specs.map((field) => field.key)).toEqual(keys);
   });
 });
+
+// Wave 5, part 2: a family's label is the taxonomy's, which is the owner's menu («Καθρέπτες», not «Καθρέφτες»).
+describe("the family labels", () => {
+  it("are the taxonomy's labels, in both languages", () => {
+    const read = (path: string) => JSON.parse(readFileSync(path, "utf8")) as { id: string; label: { el: string; en: string } }[];
+    const taxonomy = new Map(read("content/taxonomy/categories.json").map((category) => [category.id, category.label]));
+    for (const family of read("scraping/schemas/categories.json")) {
+      const label = taxonomy.get(family.id);
+      if (label !== undefined) expect(family.label, family.id).toEqual(label);
+    }
+  });
+});

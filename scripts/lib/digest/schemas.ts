@@ -293,8 +293,29 @@ export const SiteSidecarSchema = z.strictObject({
        * them; a line not given here lists none, and the page groups it by its words.
        */
       uses: z.record(z.string(), Uses).default({}),
+      /**
+       * Where a product printed with its description in Greek (`descriptionLang` "el", wave 5: Zebis) prints its English: a
+       * dotted path on the product to a text or a list of printed lines. The summary is the Greek and that English, as printed.
+       */
+      englishDescription: NonEmpty.optional(),
       /** A file's collected title that carries the collector's remark, and the part of it the source prints, which the file is offered under. */
       documentTitles: z.record(z.string(), NonEmpty).default({}),
+    })
+    .optional(),
+  /**
+   * A line whose patterns the page prints as variants (round 17, wave 5: 4Design): each variant of the selected products'
+   * list `from` becomes a product of the record, named as printed, with its picture, the line's printed specs, the values of
+   * its sheet named in `sheetSpecs` (by path, with the label they are shown under) and its sheet as its file. `lineFields`
+   * and `variantFields` give the reason for every printed field of the line and of a variant that no product carries
+   * (a variant's sheet field as "sheet.<key>"); `unknown` goes to every such product.
+   */
+  variantProducts: z
+    .strictObject({
+      from: NonEmpty,
+      sheetSpecs: z.record(z.string(), NonEmpty).default({}),
+      lineFields: z.record(z.string(), NonEmpty).default({}),
+      variantFields: z.record(z.string(), NonEmpty).default({}),
+      unknown: z.array(NonEmpty).default([]),
     })
     .optional(),
   /**
@@ -303,6 +324,8 @@ export const SiteSidecarSchema = z.strictObject({
    * each reason goes to the record's unknown.
    */
   brandWide: z.strictObject({ surfaces: NonEmpty.optional(), sizes: NonEmpty.optional() }).optional(),
+  /** Collected lists withheld whole while their own sources disagree (wave 5: 4Design's three finish lists), each with the conflict, which goes to unknown. */
+  withheldLists: z.strictObject({ finishes: NonEmpty.optional(), surfaces: NonEmpty.optional(), sizes: NonEmpty.optional() }).optional(),
   /** Printed fields of collected.json the record does not show, by path ("collection.year", "products[].versions"), with the reason. */
   leftOut: z.record(z.string(), NonEmpty).default({}),
   /**
