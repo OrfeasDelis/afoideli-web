@@ -92,4 +92,15 @@ describe("sendEnquiry with mail settings", () => {
       await mail.close();
     }
   });
+
+  it.each([
+    ["a string", "a string"],
+    ["a number", 7],
+    ["an object", { name: "Ελένη" }],
+    ["null", null],
+    ["a map", new Map([["name", "Ελένη"]])],
+  ])("refuses an argument that is not form data, %s, without throwing (finding 5 of the security review)", async (_label, argument) => {
+    request.headers = new Headers({ "x-forwarded-for": "203.0.113.77" });
+    await expect(sendEnquiry(IDLE, argument as unknown as FormData)).resolves.toEqual({ outcome: "refused" });
+  });
 });

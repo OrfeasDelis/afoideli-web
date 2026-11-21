@@ -69,6 +69,9 @@ async function enquirySite(): Promise<EnquirySite> {
 }
 
 export async function sendEnquiry(_previous: EnquiryResult, data: FormData): Promise<EnquiryResult> {
+  // The argument's type is TypeScript's word only: a crafted request can hand the action a string, a number or an object
+  // (finding 5 of the security review). Anything but form data is not the form's, and is refused without a word more.
+  if (!((data as unknown) instanceof FormData)) return { outcome: "refused" };
   const request = await headers();
   const address = clientAddress(request);
   warnIfHidden(address, getEnv().SITE_URL);
