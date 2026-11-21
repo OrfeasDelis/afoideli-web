@@ -189,6 +189,12 @@ export function headFrame(image: Pick<ImageView, "width" | "height">): "3x2" | "
 export const HEAD_PHOTO_SIZES = "(min-width: 1560px) 592px, (min-width: 1051px) 38vw, (min-width: 600px) 94vw, calc(100vw - 36px)";
 
 /**
+ * Round 17: the slot of the photograph of a head that opens the page (no opener above it), which stands in two columns
+ * from 761px, as the standard head does since A-03, so that a 1024px window holds the photograph, the words and the action.
+ */
+export const HEAD_PHOTO_SIZES_FIRST = "(min-width: 1560px) 592px, (min-width: 761px) 38vw, calc(100vw - 36px)";
+
+/**
  * Whether the editorial's section shows its own photograph: not when the opener shows the same file, which keeps its
  * place at the top (as the tile layout's opener keeps a file its about split would repeat); the editorial's words then
  * stand alone, so that the page shows each file once. An editorial without a photograph keeps its frame, as before.

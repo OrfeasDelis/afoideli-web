@@ -10,6 +10,7 @@ import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { CollectionPage } from "@/components/floor-bath/collection";
+import { HEAD_PHOTO_SIZES_FIRST } from "@/components/floor-bath/collection/fittings/model";
 import type { CollectionView, OptionView } from "@/lib/content";
 import type { Lang } from "../fixtures/system-bundle.ts";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -112,6 +113,16 @@ describe("sanitary ware", () => {
     expect([...grid.children].map((child) => child.className.split(" ")[0])).toEqual(["fb-fit-head__title", "fb-tile-figure", "fb-fit-head__body"]);
     expect(grid.querySelector("figure img")).toHaveAttribute("alt", square.alt);
     expect(container.querySelectorAll("#photos li")).toHaveLength(3);
+  });
+
+  it("stands a head that opens the page in two columns from 761px, its photograph's slot drawn for it; a head under an opener as before", () => {
+    const square = photo("hero", { width: 1200, height: 1162 });
+    const first = render({ ...SANITARY_PAGE, media: { hero: square, card: photo("card", { width: 1200, height: 1586 }), portraits: [photo("p1"), photo("p2")] as const } });
+    expect(first.container.querySelector(".fb-fit-head")).toHaveClass("fb-fit-head--first");
+    expect(first.container.querySelector(".fb-fit-head__figure img")?.getAttribute("sizes")).toBe(HEAD_PHOTO_SIZES_FIRST);
+    cleanup();
+    const opened = render(SANITARY_PAGE);
+    expect(opened.container.querySelector(".fb-fit-head")).not.toHaveClass("fb-fit-head--first");
   });
 
   it("names the list by a note every finish shares, once, and repeats it under no finish", () => {

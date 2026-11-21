@@ -11,7 +11,7 @@ import { BrandKicker, FactList, NoteList } from "../HeadParts";
 import { CollectionFigure } from "../shared/CollectionFigure";
 import { FinishList } from "./FinishList";
 import { HeadActions } from "./HeadActions";
-import { HEAD_PHOTO_SIZES, headFrame, type FittingsStatements } from "./model";
+import { HEAD_PHOTO_SIZES, HEAD_PHOTO_SIZES_FIRST, headFrame, type FittingsStatements } from "./model";
 
 export interface FittingsHeadProps {
   readonly view: CollectionView;
@@ -32,13 +32,16 @@ const TITLE_ID = "collection-title";
 export function FittingsHead({ view, place, request, statements, note, photo, first = false }: FittingsHeadProps): ReactElement {
   const lead = view.intro === "" ? view.summary : view.intro;
   const designer = statements.designer;
-  const figure =
-    photo === null ? null : <CollectionFigure image={photo} ratio={headFrame(photo)} sizes={HEAD_PHOTO_SIZES} className="fb-fit-head__figure" eager={first} />;
   // Round 17: a head that opens the page, with no photograph above it, keeps its photograph under the name on a phone too,
-  // so that the first view holds one (Flaminia App); from 1051px the grid's areas place it there whatever its order.
-  const early = first && figure !== null;
+  // so that the first view holds one (Flaminia App), and stands in two columns from 761px (A-03's step), so that a 1024px
+  // window holds the photograph, the words and the action; the grid's areas place it whatever its order.
+  const early = first && photo !== null;
+  const figure =
+    photo === null ? null : (
+      <CollectionFigure image={photo} ratio={headFrame(photo)} sizes={early ? HEAD_PHOTO_SIZES_FIRST : HEAD_PHOTO_SIZES} className="fb-fit-head__figure" eager={first} />
+    );
   return (
-    <section className="fb-fit-head" aria-labelledby={TITLE_ID}>
+    <section className={early ? "fb-fit-head fb-fit-head--first" : "fb-fit-head"} aria-labelledby={TITLE_ID}>
       <div className="shell fb-fit-head__grid">
         <div className="fb-fit-head__title">
           <BrandKicker brand={view.brand} place={place} />
