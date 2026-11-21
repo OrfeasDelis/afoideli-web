@@ -96,10 +96,11 @@
     "** 15% circa tagliato in 2 pezzi"
    ],
    "sheet": [
-    "** nominale     0,5 mm.* (as the parser returned it)",
+    "* nominale ± 0,5 mm.",
     "** circa 15% tagliato in due parti"
    ],
-   "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+   "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+   "checked": "Read on the rendered pages 1 to 9 of impregnati.pdf (each page, under the colour picture, top right): «* nominale ± 0,5 mm.» and «** circa 15% tagliato in due parti». Corrected by Records on 2026-11-21 from the parser's «** nominale 0,5 mm.*»; the PDF's own text layer drops the ± sign."
   },
   "colours": [
    {
@@ -107,7 +108,7 @@
     "code": null,
     "swatch": "images/CorporateImprTintoNoceMiele.jpg",
     "roomPhoto": "images/tintonocemiele-ambientazione.jpg",
-    "printed": "«Tinto Noce Miele» (English page, slat caption); «Noce Miele» (English page, room caption); «Noce Miele» (Italian page); «NOCE MIELE» (technical sheet, PDF page 1)",
+    "printed": "«Tinto Noce Miele» (English page, slat caption); «Noce Miele» (English page, room caption); «Noce Miele» (Italian page); «NOCE MIELE» (technical sheet, PDF page 1); «NOCE MIELE» on the rendered page 1 of the sheet (checked by Records, 2026-11-21)",
     "technicalSheetPage": 1,
     "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
    },
@@ -209,7 +210,53 @@
     "codes": {},
     "printed": "Thickness mm. 15 (nobile 4 mm.)* – width 260 mm. – length 2.200 mm**",
     "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 260 mm. – lungh. 1.900/2.200 mm**",
-    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "printedSheet": {
+     "name": "Superdoghe 260",
+     "size": "mm. sp.15/4* x 260 x 1.900/2.200**",
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "pages": "1-9 (the same line on every colour's page)"
+    },
+    "sheetCodes": {
+     "grades": {
+      "STANDARD PRIME": {
+       "Noce Miele": "SD/RO/2/SX",
+       "Noce Chiaro": "SD/RO/H/SX",
+       "Terra di Siena": "SD/RO/TDS/SX",
+       "Cognac": "SD/RO/Q/SX",
+       "Fumo di Londra Light": "SD/RO/FLL/SX",
+       "Fumo di Londra": "SD/RO/F/SX",
+       "Milano Eleganza": "SD/RO/MIL/SX",
+       "Noce Scuro": "SD/RO/U/SX",
+       "Noce Coffee": "SD/RO/E/SX"
+      },
+      "SELECT RUSTICO": {
+       "Noce Miele": "SD/RO/2/RX",
+       "Noce Chiaro": "SD/RO/H/RX",
+       "Terra di Siena": "SD/RO/TDS/RX",
+       "Cognac": "SD/RO/Q/RX",
+       "Fumo di Londra Light": "SD/RO/FLL/RX",
+       "Fumo di Londra": "SD/RO/F/RX",
+       "Milano Eleganza": "SD/RO/MIL/RX",
+       "Noce Scuro": "SD/RO/U/RX",
+       "Noce Coffee": "SD/RO/E/RX"
+      }
+     },
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "note": "One code per colour (the colour's own page of the sheet: Noce Miele page 1 … Noce Coffee page 9) under each grade column («STANDARD PRIME △», «SELECT RUSTICO □»), read on the rendered pages and the PDF's text layer by Records on 2026-11-21. Each code has a two-digit figure in a box beside it, under no heading, the same for every colour: not recorded (it may be a price)."
+    },
+    "printedElsewhere": [
+     {
+      "text": "Superdoghe 260 / mm. sp.15/4* x 260 x 1.900/2.200**",
+      "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+      "where": "every colour's page (1 to 9), rendered"
+     },
+     {
+      "text": "SUPERDOGHE 260 / sp. mm. 15 (nobile 4 mm.*) - largh. 260 mm. - lungh. 2.200/1.900 mm**",
+      "sourceUrl": "https://originalparquet.com//PDF/sinottica.pdf",
+      "where": "the synoptic sheet's plank drawings (one page), rendered"
+     }
+    ]
    },
    {
     "name": "DOGHE TOSCANE 190",
@@ -233,7 +280,41 @@
     "codes": {},
     "printed": "Thickness mm. 15 (nobile 4 mm.)* – width 190 mm. – length 1.900 mm**",
     "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 190 mm. – lungh. 1.900 mm**",
-    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "printedSheet": {
+     "name": "Doghe Toscane 190",
+     "size": "mm. sp.15/4* x 190 x1.900**",
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "pages": "1-9 (the same line on every colour's page)"
+    },
+    "sheetCodes": {
+     "grades": {
+      "STANDARD PRIME": {
+       "Noce Miele": "DT/RO/2/SX",
+       "Noce Chiaro": "DT/RO/H/SX",
+       "Terra di Siena": "DT/RO/TDS/SX",
+       "Cognac": "DT/RO/Q/SX",
+       "Fumo di Londra Light": "DT/RO/FLL/SX",
+       "Fumo di Londra": "DT/RO/F/SX",
+       "Milano Eleganza": "DT/RO/MIL/SX",
+       "Noce Scuro": "DT/RO/U/SX",
+       "Noce Coffee": "DT/RO/E/SX"
+      },
+      "SELECT RUSTICO": {
+       "Noce Miele": "DT/RO/2/RX",
+       "Noce Chiaro": "DT/RO/H/RX",
+       "Terra di Siena": "DT/RO/TDS/RX",
+       "Cognac": "DT/RO/Q/RX",
+       "Fumo di Londra Light": "DT/RO/FLL/RX",
+       "Fumo di Londra": "DT/RO/F/RX",
+       "Milano Eleganza": "DT/RO/MIL/RX",
+       "Noce Scuro": "DT/RO/U/RX",
+       "Noce Coffee": "DT/RO/E/RX"
+      }
+     },
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "note": "One code per colour (the colour's own page of the sheet: Noce Miele page 1 … Noce Coffee page 9) under each grade column («STANDARD PRIME △», «SELECT RUSTICO □»), read on the rendered pages and the PDF's text layer by Records on 2026-11-21. Each code has a two-digit figure in a box beside it, under no heading, the same for every colour: not recorded (it may be a price)."
+    }
    },
    {
     "name": "DOGHE TOSCANE 90",
@@ -257,7 +338,41 @@
     "codes": {},
     "printed": "Thickness mm. 15 (nobile 4 mm.)* – width 90 mm.* – length 1.900 mm.**",
     "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 90 mm.* – lungh. 1.900 mm.**",
-    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "printedSheet": {
+     "name": "Doghe Toscane 90",
+     "size": "mm. sp. 15/4* x 90 x 1.900**",
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "pages": "1-9 (the same line on every colour's page)"
+    },
+    "sheetCodes": {
+     "grades": {
+      "STANDARD PRIME": {
+       "Noce Miele": "D90/RO/2/SX",
+       "Noce Chiaro": "D90/RO/H/SX",
+       "Terra di Siena": "D90/RO/TDS/SX",
+       "Cognac": "D90/RO/Q/SX",
+       "Fumo di Londra Light": "D90/RO/FLL/SX",
+       "Fumo di Londra": "D90/RO/F/SX",
+       "Milano Eleganza": "D90/RO/MIL/SX",
+       "Noce Scuro": "D90/RO/U/SX",
+       "Noce Coffee": "D90/RO/E/SX"
+      },
+      "SELECT RUSTICO": {
+       "Noce Miele": "D90/RO/2/RX",
+       "Noce Chiaro": "D90/RO/H/RX",
+       "Terra di Siena": "D90/RO/TDS/RX",
+       "Cognac": "D90/RO/Q/RX",
+       "Fumo di Londra Light": "D90/RO/FLL/RX",
+       "Fumo di Londra": "D90/RO/F/RX",
+       "Milano Eleganza": "D90/RO/MIL/RX",
+       "Noce Scuro": "D90/RO/U/RX",
+       "Noce Coffee": "D90/RO/E/RX"
+      }
+     },
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "note": "One code per colour (the colour's own page of the sheet: Noce Miele page 1 … Noce Coffee page 9) under each grade column («STANDARD PRIME △», «SELECT RUSTICO □»), read on the rendered pages and the PDF's text layer by Records on 2026-11-21. Each code has a two-digit figure in a box beside it, under no heading, the same for every colour: not recorded (it may be a price)."
+    }
    },
    {
     "name": "TRE FORMATI 260 – 90 – 190",
@@ -281,7 +396,44 @@
     "codes": {},
     "printed": "Thickness mm. 15 (nobile 4 mm.)* – width 260 – 90 – 190 mm. – length 1.900/2.200 mm.**",
     "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 260 – 90 -190 mm.* – lungh. 1.900/2.200 mm.**",
-    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "printedSheet": {
+     "name": "Tre Formati 260-90-190",
+     "size": "mm. sp. 15/4* x 90/190/260 x 1.900/2.200**",
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "pages": "1-9 (the same line on every colour's page)"
+    },
+    "sheetCodes": {
+     "grades": {
+      "STANDARD PRIME": {
+       "Noce Miele": "TR/RO/2/SX",
+       "Noce Chiaro": "TR/RO/H/SX",
+       "Terra di Siena": "TR/RO/TDS/SX",
+       "Cognac": "TR/RO/Q/SX",
+       "Fumo di Londra Light": "TR/RO/FLL/SX",
+       "Fumo di Londra": "TR/RO/F/SX",
+       "Milano Eleganza": "TR/RO/MIL/SX",
+       "Noce Scuro": "TR/RO/EU/SX",
+       "Noce Coffee": "TR/RO/E/SX"
+      },
+      "SELECT RUSTICO": {
+       "Noce Miele": "TR/RO/2/RX",
+       "Noce Chiaro": "TR/RO/H/RX",
+       "Terra di Siena": "TR/RO/TDS/RX",
+       "Cognac": "TR/RO/Q/RX",
+       "Fumo di Londra Light": "TR/RO/FLL/RX",
+       "Fumo di Londra": "TR/RO/F/RX",
+       "Milano Eleganza": "TR/RO/MIL/RX",
+       "Noce Scuro": "TR/RO/U/RX",
+       "Noce Coffee": "TR/RO/E/RX"
+      }
+     },
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "note": "One code per colour (the colour's own page of the sheet: Noce Miele page 1 … Noce Coffee page 9) under each grade column («STANDARD PRIME △», «SELECT RUSTICO □»), read on the rendered pages and the PDF's text layer by Records on 2026-11-21. Each code has a two-digit figure in a box beside it, under no heading, the same for every colour: not recorded (it may be a price).",
+     "irregular": [
+      "The Noce Scuro page (page 8) prints «TR/RO/EU/SX» for Tre Formati Standard Prime beside «TR/RO/U/RX» for Select Rustico; every other Noce Scuro code carries «U»."
+     ]
+    }
    },
    {
     "name": "SPINA ITALIANA 90°",
@@ -305,7 +457,41 @@
     "codes": {},
     "printed": "Thickness mm. 15 (nobile 4 mm.) – width 90 mm. – length 620 mm",
     "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 90 mm. – lungh. 620 mm",
-    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "printedSheet": {
+     "name": "Spina Italiana 90°",
+     "size": "mm. sp. 15/4* x 90 x 620",
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "pages": "1-9 (the same line on every colour's page)"
+    },
+    "sheetCodes": {
+     "grades": {
+      "STANDARD PRIME": {
+       "Noce Miele": "SPIT/RO/S90/2/SX",
+       "Noce Chiaro": "SPIT/RO/S90/H/SX",
+       "Terra di Siena": "SPIT/RO/S90/TDS/SX",
+       "Cognac": "SPIT/RO/S90/Q/SX",
+       "Fumo di Londra Light": "SPIT/RO/S90/FLL/SX",
+       "Fumo di Londra": "SPIT/RO/S90/F/SX",
+       "Milano Eleganza": "SPIT/RO/S90/MIL/SX",
+       "Noce Scuro": "SPIT/RO/S90/U/SX",
+       "Noce Coffee": "SPIT/RO/S90/E/SX"
+      },
+      "SELECT RUSTICO": {
+       "Noce Miele": "SPIT/RO/S90/2/RX",
+       "Noce Chiaro": "SPIT/RO/S90/H/RX",
+       "Terra di Siena": "SPIT/RO/S90/TDS/RX",
+       "Cognac": "SPIT/RO/S90/Q/RX",
+       "Fumo di Londra Light": "SPIT/RO/S90/FLL/RX",
+       "Fumo di Londra": "SPIT/RO/S90/F/RX",
+       "Milano Eleganza": "SPIT/RO/S90/MIL/RX",
+       "Noce Scuro": "SPIT/RO/S90/U/RX",
+       "Noce Coffee": "SPIT/RO/S90/E/RX"
+      }
+     },
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "note": "One code per colour (the colour's own page of the sheet: Noce Miele page 1 … Noce Coffee page 9) under each grade column («STANDARD PRIME △», «SELECT RUSTICO □»), read on the rendered pages and the PDF's text layer by Records on 2026-11-21. Each code has a two-digit figure in a box beside it, under no heading, the same for every colour: not recorded (it may be a price)."
+    }
    },
    {
     "name": "SPINA FRANCESE 45°",
@@ -329,7 +515,44 @@
     "codes": {},
     "printed": "Thickness mm. 15 (nobile 4 mm.) – width 90 mm. – length 580 mm",
     "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 90 mm. – lungh. 580 mm",
-    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "printedSheet": {
+     "name": "Spina Francese 45°",
+     "size": "mm. sp. 15/4* x 90 x 580",
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "pages": "1-9 (the same line on every colour's page)"
+    },
+    "sheetCodes": {
+     "grades": {
+      "STANDARD PRIME": {
+       "Noce Miele": "SPFR/RO/S45/2/SX",
+       "Noce Chiaro": "SPFR/RO/S45/H/SX",
+       "Terra di Siena": "SPFR/RO/S45/TDS/SX",
+       "Cognac": "SPFR/RO/S45/Q/SX",
+       "Fumo di Londra Light": "SPFR/RO/S45/FLL/SX",
+       "Fumo di Londra": "SPFR/RO/S45/F/SX",
+       "Milano Eleganza": "SPUN/RO/S45/MIL/SX",
+       "Noce Scuro": "SPFR/RO/S45/U/SX",
+       "Noce Coffee": "SPFR/RO/S45/E/SX"
+      },
+      "SELECT RUSTICO": {
+       "Noce Miele": "SPFR/RO/S45/2/RX",
+       "Noce Chiaro": "SPFR/RO/S45/H/RX",
+       "Terra di Siena": "SPFR/RO/S45/TDS/RX",
+       "Cognac": "SPFR/RO/S45/Q/RX",
+       "Fumo di Londra Light": "SPFR/RO/S45/FLL/RX",
+       "Fumo di Londra": "SPFR/RO/S45/F/RX",
+       "Milano Eleganza": "SPUN/RO/S45/MIL/RX",
+       "Noce Scuro": "SPFR/RO/S45/U/RX",
+       "Noce Coffee": "SPFR/RO/S45/E/RX"
+      }
+     },
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "note": "One code per colour (the colour's own page of the sheet: Noce Miele page 1 … Noce Coffee page 9) under each grade column («STANDARD PRIME △», «SELECT RUSTICO □»), read on the rendered pages and the PDF's text layer by Records on 2026-11-21. Each code has a two-digit figure in a box beside it, under no heading, the same for every colour: not recorded (it may be a price).",
+     "irregular": [
+      "The Milano Eleganza page (page 7) prints «SPUN/RO/S45/MIL/SX» and «SPUN/RO/S45/MIL/RX» for Spina Francese 45°; every other colour's page prints SPFR for Spina Francese 45° and SPUN for Spina Ungherese 30°."
+     ]
+    }
    },
    {
     "name": "SPINA UNGHERESE 30°",
@@ -353,7 +576,44 @@
     "codes": {},
     "printed": "Thickness mm. 15 (nobile 4 mm.) – width 90 mm. – length 590 mm",
     "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 90 mm. – lungh. 590 mm",
-    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "printedSheet": {
+     "name": "Spina Ungherese 30°",
+     "size": "mm. sp. 15/4* x 90 x 590",
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "pages": "1-9 (the same line on every colour's page)"
+    },
+    "sheetCodes": {
+     "grades": {
+      "STANDARD PRIME": {
+       "Noce Miele": "SPUN/RO/S30/2/SX",
+       "Noce Chiaro": "SPUN/RO/S30/H/SX",
+       "Terra di Siena": "SPUN/RO/S30/TDS/SX",
+       "Cognac": "SPUN/RO/S30/Q/SX",
+       "Fumo di Londra Light": "SPUN/RO/S30/FLL/SX",
+       "Fumo di Londra": "SPUN/RO/S30/F/SX",
+       "Milano Eleganza": "SPFR/RO/S30/MIL/SX",
+       "Noce Scuro": "SPUN/RO/S30/U/SX",
+       "Noce Coffee": "SPUN/RO/S30/E/SX"
+      },
+      "SELECT RUSTICO": {
+       "Noce Miele": "SPUN/RO/S30/2/RX",
+       "Noce Chiaro": "SPUN/RO/S30/H/RX",
+       "Terra di Siena": "SPUN/RO/S30/TDS/RX",
+       "Cognac": "SPUN/RO/S30/Q/RX",
+       "Fumo di Londra Light": "SPUN/RO/S30/FLL/RX",
+       "Fumo di Londra": "SPUN/RO/S30/F/RX",
+       "Milano Eleganza": "SPFR/RO/S30/MIL/RX",
+       "Noce Scuro": "SPUN/RO/S30/U/RX",
+       "Noce Coffee": "SPUN/RO/S30/E/RX"
+      }
+     },
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "note": "One code per colour (the colour's own page of the sheet: Noce Miele page 1 … Noce Coffee page 9) under each grade column («STANDARD PRIME △», «SELECT RUSTICO □»), read on the rendered pages and the PDF's text layer by Records on 2026-11-21. Each code has a two-digit figure in a box beside it, under no heading, the same for every colour: not recorded (it may be a price).",
+     "irregular": [
+      "The Milano Eleganza page (page 7) prints «SPFR/RO/S30/MIL/SX» and «SPFR/RO/S30/MIL/RX» for Spina Ungherese 30°; every other colour's page prints SPUN for Spina Ungherese 30° and SPFR for Spina Francese 45°."
+     ]
+    }
    },
    {
     "name": "JUMBO SPINA SMALL 38°",
@@ -377,7 +637,41 @@
     "codes": {},
     "printed": "Thickness mm. 15 (nobile 4 mm.) – width 190 mm. – length 380 mm",
     "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 190 mm. – lungh. 380 mm",
-    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "printedSheet": {
+     "name": "Jumbo Small",
+     "size": "mm. sp. 15/4* x 190 x 380",
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "pages": "1-9 (the same line on every colour's page)"
+    },
+    "sheetCodes": {
+     "grades": {
+      "STANDARD PRIME": {
+       "Noce Miele": "JSLL/RO/2/SX",
+       "Noce Chiaro": "JSLL/RO/H/SX",
+       "Terra di Siena": "JSLL/RO/TDS/SX",
+       "Cognac": "JSLL/RO/Q/SX",
+       "Fumo di Londra Light": "JSLL/RO/FLL/SX",
+       "Fumo di Londra": "JSLL/RO/F/SX",
+       "Milano Eleganza": "JSLL/RO/MIL/SX",
+       "Noce Scuro": "JSLL/RO/U/SX",
+       "Noce Coffee": "JSLL/RO/E/SX"
+      },
+      "SELECT RUSTICO": {
+       "Noce Miele": "JSLL/RO/2/RX",
+       "Noce Chiaro": "JSLL/RO/H/RX",
+       "Terra di Siena": "JSLL/RO/TDS/RX",
+       "Cognac": "JSLL/RO/Q/RX",
+       "Fumo di Londra Light": "JSLL/RO/FLL/RX",
+       "Fumo di Londra": "JSLL/RO/F/RX",
+       "Milano Eleganza": "JSLL/RO/MIL/RX",
+       "Noce Scuro": "JSLL/RO/U/RX",
+       "Noce Coffee": "JSLL/RO/E/RX"
+      }
+     },
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "note": "One code per colour (the colour's own page of the sheet: Noce Miele page 1 … Noce Coffee page 9) under each grade column («STANDARD PRIME △», «SELECT RUSTICO □»), read on the rendered pages and the PDF's text layer by Records on 2026-11-21. Each code has a two-digit figure in a box beside it, under no heading, the same for every colour: not recorded (it may be a price)."
+    }
    },
    {
     "name": "JUMBO SPINA 45°",
@@ -401,7 +695,58 @@
     "codes": {},
     "printed": "Thickness mm. 15 (nobile 4 mm.) – width 190 mm. – length 650 mm",
     "printedIt": "sp. mm. 15 (nobile 4 mm.)* – largh. 190 mm. – lungh. 650 mm",
-    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en"
+    "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+    "printedSheet": {
+     "name": "Jumbo Spina 38°",
+     "size": "mm. sp. 15/4* x 190 x 650",
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "pages": "1-9 (the same line on every colour's page)"
+    },
+    "sheetCodes": {
+     "grades": {
+      "STANDARD PRIME": {
+       "Noce Miele": "JS38/RO/2/SX",
+       "Noce Chiaro": "JS38/RO/H/SX",
+       "Terra di Siena": "JS38/RO/TDS/SX",
+       "Cognac": "JS38/RO/Q/SX",
+       "Fumo di Londra Light": "JS38/RO/FLL/SX",
+       "Fumo di Londra": "JS38/RO/F/SX",
+       "Milano Eleganza": "JS38/RO/MIL/SX",
+       "Noce Scuro": "JS38/RO/U/SX",
+       "Noce Coffee": "JS38/RO/E/SX"
+      },
+      "SELECT RUSTICO": {
+       "Noce Miele": "JS38/RO/2/RX",
+       "Noce Chiaro": "JS38/RO/H/RX",
+       "Terra di Siena": "JS38/RO/TDS/RX",
+       "Cognac": "JS38/RO/Q/RX",
+       "Fumo di Londra Light": "JS38/RO/FLL/RX",
+       "Fumo di Londra": "JS38/RO/F/RX",
+       "Milano Eleganza": "JS38/RO/MIL/RX",
+       "Noce Scuro": "JS38/RO/U/RX",
+       "Noce Coffee": "JS38/RO/E/RX"
+      }
+     },
+     "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+     "note": "One code per colour (the colour's own page of the sheet: Noce Miele page 1 … Noce Coffee page 9) under each grade column («STANDARD PRIME △», «SELECT RUSTICO □»), read on the rendered pages and the PDF's text layer by Records on 2026-11-21. Each code has a two-digit figure in a box beside it, under no heading, the same for every colour: not recorded (it may be a price)."
+    },
+    "printedElsewhere": [
+     {
+      "text": "Jumbo Spina 38° / mm. sp. 15/4* x 190 x 650",
+      "sourceUrl": "https://originalparquet.com/PDF/impregnati.pdf",
+      "where": "every colour's page (1 to 9), rendered"
+     },
+     {
+      "text": "JUMBO SPINA 38° / sp. mm. 15 (nobile 4 mm.*) / largh. 190 mm. - lungh. 650 mm.",
+      "sourceUrl": "https://originalparquet.com//PDF/sinottica.pdf",
+      "where": "the synoptic sheet's herringbone drawings (one page), rendered"
+     },
+     {
+      "text": "JUMBO SPINA 38°",
+      "sourceUrl": "https://originalparquet.com/formati/?lang=en",
+      "where": "the label in the formats drawing (images/OP-formati-CORPORATE.jpg) that the English Formats page shows under its own «JUMBO SPINA 45°»"
+     }
+    ]
    }
   ],
   "decors": [],
@@ -727,20 +1072,6 @@
     "notOnDownloadList": "Firecrawl refused it as larger than 50 MiB, and scraping/_fetch/fetch.py refuses files over 40 MB, so it is not on the download list; it is the corporate catalogue the Impregnati collection belongs to («CORPORATE PRODUCTS» in the menu) and was not read."
    }
   ],
-  "symbolsImageOcr": {
-   "image": "images/simboli-impregnati.png",
-   "ocr": [
-    "adatto a riscaldamento a pavimento",
-    "classe di emissione di formaldeide",
-    "classe di reazione al fuoco a richiest",
-    "resistenza agil agenti chimici a richMess",
-    "FSC",
-    "www.fsc.org FSC* C106780",
-    "PEFC/18-31-932",
-    "normativa 11622-1"
-   ],
-   "note": "Firecrawl's OCR of the symbols image, verbatim with its errors; no value is recorded from it until the file is seen."
-  },
   "brandSurfacesAndFinishes": {
    "sourceUrl": "https://originalparquet.com/superfici-e-finiture/?lang=en",
    "surfaceAspects": [
@@ -756,6 +1087,45 @@
     "UV VARNISHING (SATIN, SEMI-GLOSSY)"
    ],
    "note": "The «Surfaces & Finishes» page of the CORPORATE PRODUCTS prints these surface aspects and finishes; neither the Impregnati page nor its sheet says which of them Impregnati is offered in, so none is recorded as an Impregnati finish."
+  },
+  "symbolsImage": {
+   "image": "images/simboli-impregnati.png",
+   "sourceUrl": "https://originalparquet.com/legni-impregnati/?lang=en",
+   "printed": [
+    {
+     "mark": "French indoor-air emissions label",
+     "text": "ÉMISSIONS DANS L'AIR INTÉRIEUR* / A+ / A+ A B C (A+ marked)"
+    },
+    {
+     "mark": "underfloor heating",
+     "text": "adatto a riscaldamento a pavimento"
+    },
+    {
+     "mark": "formaldehyde",
+     "text": "E1 / HCHO / classe di emissione di formaldeide"
+    },
+    {
+     "mark": "fire",
+     "text": "Cfl-s1 / classe di reazione al fuoco a richiesta"
+    },
+    {
+     "mark": "chemical agents",
+     "text": "resistenza agli agenti chimici a richiesta"
+    },
+    {
+     "mark": "FSC",
+     "text": "FSC / www.fsc.org / FSC® C106780"
+    },
+    {
+     "mark": "PEFC",
+     "text": "PEFC / PEFC/18-31-932"
+    },
+    {
+     "mark": "UNI 11622-1",
+     "text": "ALTA MEDIA BASSA / normativa 11622-1 (no class marked)"
+    }
+   ],
+   "note": "Read on the picture itself (782×134 px) by Records on 2026-11-21, left to right, replacing the collector's OCR reading; the asterisk of the first mark refers to the French footnote the page prints (collection.features). The page shows the picture under «Wood Species» on the English and Italian Impregnati pages."
   }
  },
  "products": [],
@@ -766,13 +1136,14 @@
   "Formats: nine lines, each «Thickness mm. 15 (nobile 4 mm.)» with a width and a length. sizes[] keeps each printed line whole in «printed» and «printedIt», and splits only at the first « – » into thickness and size, both verbatim; the thickness is printed «mm. 15», unit first, so a digest that wants «15 mm» must take it from the owner or Records, not convert it.",
   "Conflict (English against Italian and the sheet): the 650 mm herringbone is «JUMBO SPINA 45°» on the English Impregnati and Formats pages, but «JUMBO SPINA 38°» on the Italian page and «Jumbo Spina 38°» on the sheet; the 380 mm one is «JUMBO SPINA SMALL 38°» in English, «JUMBO SMALL» in Italian and «Jumbo Small» on the sheet. Flag the angle until Original Parquet confirms.",
   "Conflict (English against Italian): SUPERDOGHE 260 is «length 2.200 mm**» on the English page and the English Formats page, «lungh. 1.900/2.200 mm**» on the Italian page.",
-  "Differences that change nothing a visitor reads, recorded as printed: the Italian page puts the footnote asterisk «*» after «(nobile 4 mm.)» on the herringbone lines and after the widths of TRE FORMATI, where the English page does not; the English TRE FORMATI line has soft hyphens between its two asterisks (U+00AD, invisible); the sheet writes «Doghe Toscano 190» and «Doghe Toscano 90» on some colour pages (and «Toscanе» with a Cyrillic «е» in the parser's text on others), the pages «DOGHE TOSCANE».",
-  "Combinations: each colour's sheet page prints the same nine format rows under STANDARD PRIME and SELECT RUSTICO with a figure in every cell, so sizes[] lists all nine colours on every format (no code proves more). The figures (56 to 73) are printed under a column whose heading the parser did not read; they are not recorded, as they may be list prices.",
+  "Differences that change nothing a visitor reads, recorded as printed: the Italian page puts the footnote asterisk «*» after «(nobile 4 mm.)» on the herringbone lines and after the widths of TRE FORMATI, where the English page does not; the English TRE FORMATI line has soft hyphens between its two asterisks (U+00AD, invisible); the sheet writes «Doghe Toscano 190» and «Doghe Toscano 90» on some colour pages (and «Toscanе» with a Cyrillic «е» in the parser's text on others), the pages «DOGHE TOSCANE». Records, 2026-11-21: every page of the rendered sheet and its text layer print «Doghe Toscane 190» and «Doghe Toscane 90»; «Toscano» and the Cyrillic «е» were the parser's.",
+  "Combinations: each colour's sheet page prints the same nine format rows under STANDARD PRIME and SELECT RUSTICO with a figure in every cell, so sizes[] lists all nine colours on every format (no code proves more). The figures (56 to 73) are printed under a column whose heading the parser did not read; they are not recorded, as they may be list prices. Records, 2026-11-21: the rendered sheet shows that each cell holds an article code (sizes[].sheetCodes) with a boxed two-digit figure beside it; the figure has no heading, is the same for every colour, and is not recorded.",
   "Not printed for Impregnati: codes, finishes (the page says «different finishes» and names none; the brand's Surfaces & Finishes page lists five surface aspects and three finishes without tying them to a collection), the board construction and support, the joint (the «JOINING SYSTEM – tongue&groove» news describes a 6.8 mm tongue for the planks in general), uses, underfloor heating (only the OCR of the symbols image reads «adatto a riscaldamento a pavimento»), technical values with norms, and the designer.",
   "Brand-wide statements on pages the collection page leads to, not tied to Impregnati: Certifications (FSC® C106780 since 2011, PEFC/18-31-932 since 2016, class E1 formaldehyde to UNI EN 14342 : 2013 EN 717-1, UNI 11622-1 «High attendance», French VOC Class A+, CAM, LEED v4.1, CFL-S1 under UNI EN 13501-1 «for all the wood floors in Oak with support in Fir, Birch and Poplar» on request, ASEPTICA® and MAX FORT on request with extra charge, ISO 9001, 14001, 45001); Company («The hardwood top layer of our planks, between 4 and 5 mm»); the installation page (humidity 45% to 65%, temperature 15° C to 24° C, floor heating checks). Records may use them only as brand statements.",
   "The corporate catalogue «CATALOGUE 2026» (https://originalparquet.com/PDF/corporate.pdf) is over 50 MiB: Firecrawl would not parse it and fetch.py refuses files over 40 MB, so it is in documents[] with no file and is not on the download list.",
   "Photographs: the opening photograph is 1400×388 (the page offers nothing larger); the nine slat pictures are 1000×227 and the nine room photographs about 900×1200 (742×994 for Milano Eleganza), all from the site's media records. None is captioned by format.",
   "The logo: the site serves only one logo file, a light (cream) wordmark on transparency, already on the earlier download list (scraping/_logos/original-parquet.png); no dark version is referenced on any page read.",
-  "Text: tags stripped, entities decoded; wording, case and punctuation as printed. No prices, stock or delivery data are recorded."
+  "Text: tags stripped, entities decoded; wording, case and punctuation as printed. No prices, stock or delivery data are recorded.",
+  "Records, 2026-11-21 (wave 5, downloaded files): every picture was viewed and every page of impregnati.pdf rendered (100 and 300 dpi) and compared with its text layer. The sheet prints the colour «NOCE MIELE», the formats' names and sizes (sizes[].printedSheet), the footnotes «* nominale ± 0,5 mm.» and «** circa 15% tagliato in due parti», and an article code for every colour, format and grade, 162 in all (sizes[].sheetCodes), of which five break the sheet's own pattern (sizes[].sheetCodes.irregular). The sheet, the synoptic sheet and the formats drawing print «Jumbo Spina 38°» and a Superdoghe 260 length of 1.900/2.200 (sizes[].printedElsewhere). The symbols picture was read on the picture (symbolsImage). The synoptic sheet (sinottica.pdf) is a poster of the maker's whole range of formats and collections; it was rendered and read only for Impregnati's formats."
  ]
 }
