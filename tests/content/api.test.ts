@@ -249,6 +249,39 @@ describe("collections", () => {
     }
   });
 
+  // Wave 5 (Antonio Lupi): the configuration table and the code list reach the page in its language, cells as printed,
+  // a photograph not on file left out of the code's pictures and counted as pending.
+  it("gives the page a configuration table and a code list in its language", async () => {
+    const copy = (text: string) => ({ el: `Κείμενο: ${text}`, en: text });
+    let files = setIn(contentFiles("production"), "collections/brand-b-collection-1.json", ["status"], "published");
+    files = setIn(files, "collections/brand-b-collection-1.json", ["configurations"], {
+      source: copy("Sheet"),
+      complete: false,
+      note: copy("Pages 41 to 46 unread"),
+      columns: [{ key: "article", label: copy("Articles") }, { key: "overflowEn", label: copy("Overflow") }],
+      rows: [{ cells: { article: "RIVA240 prof. 40", overflowEn: null } }],
+    });
+    files = setIn(files, "collections/brand-b-collection-1.json", ["codes"], {
+      source: copy("Captions"),
+      codes: [{ code: "riva225", photos: [{ src: null, width: null, height: null, alt: copy("riva225"), caption: copy("riva225 + riva227"), rights: "review" }] }],
+      builds: [{ name: copy("3 layers"), facts: [copy("Frame 5.4 cm")] }],
+    });
+    const greek = await production(files).getCollection("el", "brand-b-collection-1");
+    expect(greek?.configurations).toEqual({
+      source: "Κείμενο: Sheet",
+      complete: false,
+      note: "Κείμενο: Pages 41 to 46 unread",
+      columns: [{ key: "article", label: "Κείμενο: Articles" }, { key: "overflowEn", label: "Κείμενο: Overflow" }],
+      rows: [{ cells: { article: "RIVA240 prof. 40", overflowEn: null } }],
+    });
+    expect(greek?.codes).toEqual({
+      source: "Κείμενο: Captions",
+      note: null,
+      codes: [{ code: "riva225", images: [], pending: 1, captions: ["Κείμενο: riva225 + riva227"] }],
+      builds: [{ name: "Κείμενο: 3 layers", facts: ["Κείμενο: Frame 5.4 cm"] }],
+    });
+  });
+
   it("returns null for a slug that names no collection", async () => {
     expect(await review().getCollection("el", "brand-a")).toBeNull();
   });

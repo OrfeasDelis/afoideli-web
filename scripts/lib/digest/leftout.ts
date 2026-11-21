@@ -57,7 +57,8 @@ export function unmappedFields(ctx: Context): readonly string[] {
   const products = Array.isArray(raw.products) ? raw.products : [];
   const paths = [
     ...extra(raw, TOP, ""),
-    ...extra(collection, COLLECTION, "collection."),
+    // Street's configurations and Collage's codes and builds, when the sidecar maps them (tables.ts).
+    ...extra(collection, [...COLLECTION, ...(ctx.site.configurations === undefined ? [] : ["configurations"]), ...(ctx.site.codes === undefined ? [] : ["models", "versions"])], "collection."),
     ...extraIn(collection.intro, TEXT, "collection.intro"),
     ...extraIn(collection.features, TEXT, "collection.features"),
     ...extraIn(collection.colours, option, "collection.colours"),

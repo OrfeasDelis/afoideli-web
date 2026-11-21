@@ -38,6 +38,34 @@ export const BrandSchema = z.strictObject({
   media: z.strictObject({ card: ImageRef.optional(), hero: ImageRef.optional() }).optional(),
 });
 
+/**
+ * Round 17, wave 5 (Antonio Lupi Street): configurations as a sheet prints them, one row per configuration, each cell the
+ * printed value (null where the row prints none), in the columns named; `complete` false says rows are still unread, and
+ * the note says which.
+ */
+export const ConfigurationTable = z
+  .strictObject({
+    source: Localized,
+    complete: z.boolean(),
+    note: Localized.optional(),
+    columns: z.array(z.strictObject({ key: NonEmpty, label: Localized })).min(1),
+    rows: z.array(z.strictObject({ cells: z.record(z.string(), NonEmpty.nullable()) })),
+  })
+  .superRefine((table, ctx) => {
+    if (!table.complete && table.note === undefined) ctx.addIssue({ code: "custom", path: ["note"], message: "a table that is not complete says why" });
+  });
+
+/**
+ * Round 17, wave 5 (Antonio Lupi Collage): model codes a maker prints only in photograph captions, each as printed with the
+ * photographs whose caption names it (empty frames while they are not on file), and the builds its sheet prints.
+ */
+export const CodeList = z.strictObject({
+  source: Localized,
+  note: Localized.optional(),
+  codes: z.array(z.strictObject({ code: NonEmpty, photos: z.array(ImageRef) })),
+  builds: z.array(z.strictObject({ name: Localized, facts: z.array(Localized) })),
+});
+
 /** SITE_PLAN.md 2.4. `formats` and `material` are keyed by surface id, or "_" when there are no surfaces. */
 export const CollectionSchema = z.strictObject({
   ...metaShape,
@@ -60,6 +88,8 @@ export const CollectionSchema = z.strictObject({
   media: z.strictObject({ card: ImageRef, hero: ImageRef, portraits: ImagePair.optional(), wide: ImageRef.optional() }),
   editorial: EditorialBlock.optional(),
   technical: TechTable.optional(),
+  configurations: ConfigurationTable.optional(),
+  codes: CodeList.optional(),
   downloads: z.array(Download),
   enquiry: Enquiry,
 });

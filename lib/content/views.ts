@@ -258,6 +258,30 @@ export interface BrandView extends PageCommon {
   readonly enquiry: EnquiryView;
 }
 
+/**
+ * Configurations as a sheet prints them (round 17, wave 5: Antonio Lupi Street): the columns in the page's language, each
+ * row's cells by column key, as printed (null where the row prints none). `complete` false: rows are still unread, and
+ * `note` says which.
+ */
+export interface ConfigurationTableView {
+  readonly source: string;
+  readonly complete: boolean;
+  readonly note: string | null;
+  readonly columns: readonly { readonly key: string; readonly label: string }[];
+  readonly rows: readonly { readonly cells: Readonly<Record<string, string | null>> }[];
+}
+
+/**
+ * Model codes printed in photograph captions (round 17, wave 5: Antonio Lupi Collage): each code as printed, the photographs
+ * on file that show it, how many are not on file yet, and the printed captions of all of them; the builds of the sheet.
+ */
+export interface CodeListView {
+  readonly source: string;
+  readonly note: string | null;
+  readonly codes: readonly { readonly code: string; readonly images: readonly ImageView[]; readonly pending: number; readonly captions: readonly string[] }[];
+  readonly builds: readonly { readonly name: string; readonly facts: readonly string[] }[];
+}
+
 export interface CollectionView extends PageCommon {
   readonly id: string;
   readonly slug: string;
@@ -290,6 +314,8 @@ export interface CollectionView extends PageCommon {
   };
   readonly editorial?: EditorialView;
   readonly technical?: TechTableView;
+  readonly configurations?: ConfigurationTableView;
+  readonly codes?: CodeListView;
   readonly downloads: readonly DownloadView[];
   readonly enquiry: EnquiryView;
   readonly products: List<ProductCard>;
