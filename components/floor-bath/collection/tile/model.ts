@@ -143,19 +143,27 @@ export const SLAB_SIZES = "(max-width: 480px) 50vw, 216px";
 
 /**
  * The colours as slabs: on a chosen surface, each colour's material image for that pair (the close-up, else the pair's
- * swatch, else nothing, which the frame shows as missing); with no surface to choose, each colour's own swatch. The
- * record's three option states and notes stay with each colour.
+ * swatch), else the colour's own picture (round 17, wave 3: a colour that has a picture shows it, never an empty frame);
+ * with no surface to choose, each colour's own swatch. The record's three option states and notes stay with each colour.
+ * Round 17, wave 3: where the surface's sizes carry codes, a colour none of them names is not offered on that surface (the
+ * code table lists the combinations, CLAUDE.md), so its slab reads unavailable, with `notIn` naming the surface: the
+ * system's stroke and words, a cue that is not colour alone. A colour the record already marks keeps its own state.
  */
-export function slabOptions(view: CollectionView, surface: string | null): readonly SwatchOption[] {
+export function slabOptions(view: CollectionView, surface: string | null, notIn: (surface: string) => string = (name) => name): readonly SwatchOption[] {
+  const rows = surface === null ? [] : (view.formats[surface] ?? []);
+  const coded = new Set(rows.flatMap((row) => Object.entries(row.codes ?? {}).flatMap(([colour, code]) => (code ? [colour] : []))));
+  const surfaceName = view.surfaces.find((entry) => entry.id === surface)?.name ?? "";
   return view.colours.map((colour) => {
     const pair = surface === null ? undefined : view.material[colour.id]?.[surface];
-    const src = surface === null ? colour.swatch : (pair?.src ?? pair?.swatch ?? null);
+    const src = (surface === null ? null : (pair?.src ?? pair?.swatch ?? null)) ?? colour.swatch;
+    const offered = coded.size === 0 || coded.has(colour.id) || colour.status === "unavailable";
+    const note = offered ? colour.note : notIn(surfaceName);
     return {
       value: colour.id,
       name: colour.name,
       swatch: src === null ? null : { src, ...SLAB, alt: "" },
-      status: colour.status,
-      ...(colour.note === undefined ? {} : { note: colour.note }),
+      status: offered ? colour.status : "unavailable",
+      ...(note === undefined ? {} : { note }),
     };
   });
 }

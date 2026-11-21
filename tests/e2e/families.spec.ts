@@ -69,3 +69,43 @@ test("a radiator's products without a photograph are listed by name under their 
   // A group with some photographs: its lines stand under its cells, inside the group.
   await expect(page.locator("#products-other .fb-fit-grid + .fb-lines .fb-line").first()).toBeVisible();
 });
+
+/** Scrolls the page through so its lazy pictures load, then waits for every picture to finish. */
+async function loadAllPictures(page: import("@playwright/test").Page): Promise<void> {
+  await page.evaluate(async () => {
+    for (let y = 0; y < document.documentElement.scrollHeight; y += 500) {
+      window.scrollTo(0, y);
+      await new Promise((resolve) => setTimeout(resolve, 60));
+    }
+    const pending = [...document.images].filter((img) => !img.complete);
+    const settled = pending.map(
+      (img) =>
+        new Promise((resolve) => {
+          img.addEventListener("load", resolve, { once: true });
+          img.addEventListener("error", resolve, { once: true });
+        }),
+    );
+    await Promise.race([Promise.all(settled), new Promise((resolve) => setTimeout(resolve, 8000))]);
+    window.scrollTo(0, 0);
+  });
+}
+
+test("SensiTerre's colours band: every colour shows its picture in one frame, a colour the surface does not offer marked so", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/florim-sensiterre");
+  await loadAllPictures(page);
+  const slabs = page.locator("#range .fb-tile-slabs .ad-swatch");
+  await expect(slabs).toHaveCount(16);
+  await expect(page.locator("#range .fb-tile-slabs .ad-swatch__chip:not(:has(img))")).toHaveCount(0);
+  const heights = await page.locator("#range .fb-tile-slabs .ad-swatch__chip").evaluateAll((chips) => chips.map((chip) => Math.round(chip.getBoundingClientRect().height)));
+  expect(new Set(heights).size).toBe(1);
+  // Cotone Grana is made in the Grana surfaces only: under the first surface it is struck through and says so in words.
+  const grana = slabs.filter({ hasText: "Cotone Grana" });
+  await expect(grana).toHaveClass(/ad-swatch--unavailable/u);
+  await expect(grana).toHaveAttribute("aria-disabled", "true");
+  await expect(grana).toContainText("Όχι σε Matte - R10 + PTV");
+  // Choosing a Grana surface moves the choice to a colour it offers, and offers the Grana colours.
+  await page.locator("#range [role='radiogroup']").last().getByRole("radio", { name: /^Matte - R10$/u }).click();
+  await expect(slabs.filter({ hasText: "Cotone Grana" })).not.toHaveClass(/ad-swatch--unavailable/u);
+  await expect(page.locator("#range .fb-tile-slabs .ad-swatch[aria-checked='true']")).not.toHaveClass(/ad-swatch--unavailable/u);
+});

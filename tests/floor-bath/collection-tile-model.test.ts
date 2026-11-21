@@ -207,12 +207,28 @@ describe("slabOptions", () => {
   // The slab's own frame (13.5rem at 4:5), the largest it is drawn: the record gives no pixel size for a material image.
   const slab = (src: string) => ({ src, width: 216, height: 270, alt: "" });
 
-  it("shows each colour's material image on the chosen surface, and nothing in place of a pair without one", () => {
-    expect(slabOptions(TILE, "s1")).toEqual([
+  const notIn = (surface: string) => `Όχι σε ${surface}`;
+
+  it("shows each colour's material image on the chosen surface", () => {
+    expect(slabOptions(TILE, "s1", notIn)).toEqual([
       { value: "c1", name: "Option c1", swatch: slab("/media/test/m-c1-s1.webp"), status: "documented" },
       { value: "c2", name: "Option c2", swatch: slab("/media/test/m-c2-s1.webp"), status: "unknown" },
     ]);
-    expect(slabOptions(TILE, "s2").map((option) => option.swatch?.src ?? null)).toEqual(["/media/test/m-c1-s2.webp", null]);
+  });
+
+  it("shows a colour's own picture where the pair has none, and a colour the surface's codes leave out as not offered on it (round 17, wave 3)", () => {
+    // c2 has no code on s2: SensiTerre's Grana colours under Matte - R10 + PTV.
+    expect(slabOptions(TILE, "s2", notIn)).toEqual([
+      { value: "c1", name: "Option c1", swatch: slab("/media/test/m-c1-s2.webp"), status: "documented" },
+      { value: "c2", name: "Option c2", swatch: slab("/media/test/c2.webp"), status: "unavailable", note: "Όχι σε Surface Two" },
+    ]);
+  });
+
+  it("judges no colour by a surface whose sizes carry no codes, and keeps a colour the record already marks unavailable as it is", () => {
+    const uncoded = { ...TILE, formats: { s1: [{ format: "60×120", thickness: "6 mm", codes: {} }], s2: [] } };
+    expect(slabOptions(uncoded, "s2", notIn).map((option) => option.status)).toEqual(["documented", "unknown"]);
+    const marked = { ...TILE, colours: [TILE.colours[0], { ...TILE.colours[1], status: "unavailable" as const, note: "Εκτός παραγωγής" }] };
+    expect(slabOptions(marked, "s2", notIn)[1]).toMatchObject({ status: "unavailable", note: "Εκτός παραγωγής" });
   });
 
   it("shows each colour's own swatch when the slabs choose nothing, with the record's note", () => {

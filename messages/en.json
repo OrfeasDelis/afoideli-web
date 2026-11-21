@@ -573,7 +573,8 @@
       },
       "downloadCatalogue": "Download the catalogue",
       "finishesMore": "and {count} more",
-      "materialsText": "The {name} catalogue includes these door types: {types}. Finishes and dimensions are set together with the showroom's designers."
+      "materialsText": "The {name} catalogue includes these door types: {types}. Finishes and dimensions are set together with the showroom's designers.",
+      "notInSurface": "Not in {surface}"
     },
     "demo": {
       "sizes": "Sizes",

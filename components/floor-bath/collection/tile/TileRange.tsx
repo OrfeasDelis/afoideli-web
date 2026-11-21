@@ -41,9 +41,9 @@ function SlabList({ options }: { readonly options: readonly SwatchOption[] }): R
   );
 }
 
-/** Each surface's slabs, by the surface's id. */
-function slabsBySurface(view: CollectionView): Readonly<Record<string, readonly SwatchOption[]>> {
-  return Object.fromEntries(view.surfaces.map((surface) => [surface.id, slabOptions(view, surface.id)]));
+/** Each surface's slabs, by the surface's id; a colour the surface does not offer is named so (`notIn`). */
+function slabsBySurface(view: CollectionView, notIn: (surface: string) => string): Readonly<Record<string, readonly SwatchOption[]>> {
+  return Object.fromEntries(view.surfaces.map((surface) => [surface.id, slabOptions(view, surface.id, notIn)]));
 }
 
 interface PanelProps {
@@ -54,10 +54,11 @@ interface PanelProps {
 }
 
 function RangePanel({ id, view, family, legend }: PanelProps): ReactElement {
+  const t = useTranslations("site.collection");
   switch (id) {
     case "colours":
       return showsExplorer(view, family) ? (
-        <TileColours explorer={explorerProps(view)} slabs={slabsBySurface(view)} legend={legend} enquiryHref={view.enquiry.href} />
+        <TileColours explorer={explorerProps(view)} slabs={slabsBySurface(view, (surface) => t("notInSurface", { surface }))} legend={legend} enquiryHref={view.enquiry.href} />
       ) : (
         <SlabList options={slabOptions(view, null)} />
       );

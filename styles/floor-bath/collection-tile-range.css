@@ -74,12 +74,23 @@
   min-width: 0;
   max-width: 13.5rem;
 }
+/* Round 17, wave 3: a band of seven colours or more wraps, so it stands in equal columns of at least 9rem, and its last
+   row takes the frame of the rows above it instead of stretching wider (SensiTerre, Glam Luxe). A band of up to six keeps
+   its one row of slabs as wide as 13.5rem (Kore, Pierre Vive). */
+.fb-tile-slabs .ad-swatches:has(> :nth-child(7)),
+.fb-tile-slabs--show:has(> :nth-child(7)) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+}
 .site-frame .fb-tile-slabs .ad-swatch {
   gap: 10px;
 }
 .site-frame .fb-tile-slabs .ad-swatch__chip {
   width: 100%;
   height: auto;
+  /* Round 17, wave 3: every slab of a band takes the one frame, its picture covering it: a portrait picture (SensiTerre's
+     Rigatino) no longer stretches its chip, which the ratio's automatic minimum height let it do. */
+  min-height: 0;
   aspect-ratio: var(--aspect-gallery);
 }
 .site-frame .fb-tile-slabs :is(.ad-swatch__name, .fb-tile-slab__name) {
