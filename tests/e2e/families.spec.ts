@@ -147,3 +147,10 @@ test("SensiTerre's colours band: every colour shows its picture in one frame, a 
   await expect(slabs.filter({ hasText: "Cotone Grana" })).not.toHaveClass(/ad-swatch--unavailable/u);
   await expect(page.locator("#range .fb-tile-slabs .ad-swatch[aria-checked='true']")).not.toHaveClass(/ad-swatch--unavailable/u);
 });
+
+test("Itaca's eighteen cards read as one set: every render contained on the card's ground", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/ceramica-cielo-itaca");
+  await expect(page.locator("#products .fb-fit-cell")).toHaveCount(18);
+  await expect(page.locator("#products .fb-fit-cell .ad-media:not(.ad-media--contain)")).toHaveCount(0);
+});
