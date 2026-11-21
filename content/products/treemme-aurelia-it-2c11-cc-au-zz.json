@@ -82,17 +82,30 @@
       "info"
     ]
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "src": "/media/treemme/treemme-aurelia-it-2c11-cc-au-zz/drawing-it-2c11-cc-au-zz.webp",
+      "width": 1532,
+      "height": 1491,
+      "alt": {
+        "el": "Washbasin mixer 96, νιπτήρας: διαστασιολογημένο σχέδιο",
+        "en": "Washbasin mixer 96, washbasin: dimensioned drawing"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
   "media": {
     "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+      "src": "/media/treemme/treemme-aurelia-it-2c11-cc-au-zz/drawing-it-2c11-cc-au-zz.webp",
+      "width": 1532,
+      "height": 1491,
       "alt": {
-        "el": "Washbasin mixer 96, νιπτήρας",
-        "en": "Washbasin mixer 96, washbasin"
+        "el": "Washbasin mixer 96, νιπτήρας: διαστασιολογημένο σχέδιο",
+        "en": "Washbasin mixer 96, washbasin: dimensioned drawing"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

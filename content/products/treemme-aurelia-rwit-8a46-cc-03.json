@@ -82,17 +82,30 @@
       "info"
     ]
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "src": "/media/treemme/treemme-aurelia-rwit-8a46-cc-03/drawing-rwit-8a46-cc-03.webp",
+      "width": 1351,
+      "height": 1377,
+      "alt": {
+        "el": "Concealed thermostatic with 2 ways diverter, ντους: διαστασιολογημένο σχέδιο",
+        "en": "Concealed thermostatic with 2 ways diverter, shower: dimensioned drawing"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
   "media": {
     "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+      "src": "/media/treemme/treemme-aurelia-rwit-8a46-cc-03/drawing-rwit-8a46-cc-03.webp",
+      "width": 1351,
+      "height": 1377,
       "alt": {
-        "el": "Concealed thermostatic with 2 ways diverter, ντους",
-        "en": "Concealed thermostatic with 2 ways diverter, shower"
+        "el": "Concealed thermostatic with 2 ways diverter, ντους: διαστασιολογημένο σχέδιο",
+        "en": "Concealed thermostatic with 2 ways diverter, shower: dimensioned drawing"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

@@ -164,6 +164,13 @@ describe("a product family", () => {
     expect(family().products[0]?.gallery[0]?.rights).toBe("review");
   });
 
+  it("says in its alt text that a picture of kind «drawing» is the product's dimensioned drawing", () => {
+    const collected = edited(FAMILY_COLLECTED, (copy) => Object.assign(copy.products[0]?.images[0] ?? {}, { kind: "drawing" }));
+    const [mixer] = family(collected).products;
+
+    expect(mixer?.gallery[0]?.alt).toEqual({ el: "Rivo basin mixer, μπαταρία νιπτήρα: διαστασιολογημένο σχέδιο", en: "Rivo basin mixer, basin mixer: dimensioned drawing" });
+  });
+
   it("refuses a product type with no Greek, naming it", () => {
     const glossary = Object.fromEntries(Object.entries(FAMILY_SIDECAR.glossary).filter(([english]) => english !== "Spout"));
 
