@@ -227,7 +227,13 @@
             "el": "ARCH S11P37: σχέδιο της διατομής με διαστάσεις, φαρδιές στρογγυλεμένες ράχες με στρογγυλεμένες κοιλότητες ανάμεσα, ως φύλλο και άκαμπτο πάνελ",
             "en": "ARCH S11P37: dimensioned drawing of the profile, wide rounded ridges with rounded hollows between them, as a wooden sheet and a rigid panel"
           }
-        }
+        },
+        "leaveOut": [
+          "Finish thickness"
+        ],
+        "unknown": [
+          "Its sheet prints a finish thickness of «10,4 mm» (ARCH_S11P37_NEW.pdf, page 1, and ARCH_8SET.pdf, page 33, seen rendered), and its finished thicknesses of 26,4 and 10,7 mm follow from it; its drawing on the page prints the profile «11,2» high: the finish thickness is not shown until 4Design confirms it."
+        ]
       },
       "ARCH S10P15": {
         "alts": {
@@ -365,6 +371,7 @@
   },
   "notes": [
     "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
-    "Seen in wave 5 (downloaded files, Records E): the 18 pattern pictures are the maker's dimensioned profile drawings on a grey ground, each printing the height and spacing its sheet gives and drawn as the build-ups its sheet lists; each is tied by its place directly above the pattern's heading and by those printed dimensions. Every pattern's sheet (page 1) and the product sheet's page for it were read rendered; all values agree with collected.json. The card is a close view of horizontal flutes; the hero is the product sheet's cover, labelled «Arch S6P10 SP» on the page; the two portraits are the Decoratives page's project photographs captioned «arch s15p28» and «arch s6p30», each also page 2 of that pattern's own sheet. The render under «Product information» (arch__radius_render.webp, recorded as kind drawing) shows a fluted panel's corner and names no pattern: unused."
+    "Seen in wave 5 (downloaded files, Records E): the 18 pattern pictures are the maker's dimensioned profile drawings on a grey ground, each printing the height and spacing its sheet gives and drawn as the build-ups its sheet lists; each is tied by its place directly above the pattern's heading and by those printed dimensions. Every pattern's sheet (page 1) and the product sheet's page for it were read rendered; all values agree with collected.json. The card is a close view of horizontal flutes; the hero is the product sheet's cover, labelled «Arch S6P10 SP» on the page; the two portraits are the Decoratives page's project photographs captioned «arch s15p28» and «arch s6p30», each also page 2 of that pattern's own sheet. The render under «Product information» (arch__radius_render.webp, recorded as kind drawing) shows a fluted panel's corner and names no pattern: unused.",
+    "Each pattern's drawing was compared with its sheet: the height it prints is the sheet's finish thickness and the spacings it prints are the sheet's mill spacing, but for ARCH S11P37, whose drawing prints «11,2» against the sheet's «10,4 mm» (its finish thickness is withheld)."
   ]
 }

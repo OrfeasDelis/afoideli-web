@@ -12,6 +12,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its sheet prints a finish thickness of «10,4 mm» (ARCH_S11P37_NEW.pdf, page 1, and ARCH_8SET.pdf, page 33, seen rendered), and its finished thicknesses of 26,4 and 10,7 mm follow from it; its drawing on the page prints the profile «11,2» high: the finish thickness is not shown until 4Design confirms it.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "ARCH S11P37",
@@ -33,13 +34,6 @@
         "en": "Minimum bending radius"
       },
       "value": "100 MM"
-    },
-    {
-      "label": {
-        "el": "Πάχος φινιρίσματος",
-        "en": "Finish thickness"
-      },
-      "value": "10,4 mm"
     },
     {
       "label": {

@@ -12,6 +12,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its sheet prints the mill spacing «30 mm (14,8 vuoto + 15,2 pieno) / (14,8 empty + 15,2 full)» (WAVE_P30_NEW.pdf, page 1, and WAVE.pdf, page 27, seen rendered); its drawing on the page prints «15,3» and «14,9»: the mill spacing is not shown until 4Design confirms it.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "WAVE P30",
@@ -40,13 +41,6 @@
         "en": "Finish thickness"
       },
       "value": "5,2 mm"
-    },
-    {
-      "label": {
-        "el": "Απόσταση φρεζαρίσματος",
-        "en": "Mill spacing"
-      },
-      "value": "30 mm (14,8 vuoto + 15,2 pieno) / (14,8 empty + 15,2 full)"
     }
   ],
   "downloads": [
