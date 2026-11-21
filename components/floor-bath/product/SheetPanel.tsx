@@ -9,6 +9,8 @@ import { SaveToggle } from "@/components/ds/SaveButton";
 import { SetScope } from "@/components/ds/SetScope";
 import type { EnquiryType, ProductView } from "@/lib/content";
 import { bulletItems, finishGroups, sheetFacts, sizeLegend, sizeRows, type PanelBlock, type SizeRow } from "./model";
+import { finishAxes } from "./finish-axes";
+import { SheetAxes } from "./SheetAxes";
 import { SheetOptions } from "./SheetOptions";
 
 /** A fact's value, or its printed bullets each on a line of its own (round 17). */
@@ -96,12 +98,14 @@ function SizesTable({ rows, legend }: { readonly rows: readonly SizeRow[]; reado
 function OptionsBlock({ view }: { readonly view: ProductView }): ReactElement {
   const t = useTranslations("site.product");
   const rows = sizeRows(view);
+  // Round 17: finishes the maker names as pairs are chosen one part at a time (finish-axes.ts); any others, as a list.
+  const axes = finishAxes(view.finishes);
   return (
     <section className="fb-product-block" data-block="options" aria-labelledby="sheet-options-title">
       <h2 id="sheet-options-title" className="fb-product-subhead">
         {t("options")}
       </h2>
-      <SheetOptions groups={finishGroups(view.finishes, t)} />
+      {axes === null ? <SheetOptions groups={finishGroups(view.finishes, t)} /> : <SheetAxes model={axes} />}
       {rows.length === 0 ? null : <SizesTable rows={rows} legend={sizeLegend(view)} />}
     </section>
   );

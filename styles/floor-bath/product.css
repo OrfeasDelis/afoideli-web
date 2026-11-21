@@ -165,3 +165,13 @@
   padding: 0;
   list-style: none;
 }
+
+/* ---------- Round 17: finishes named as pairs, one choice per part, then the one line naming the finish chosen ---------- */
+.fb-product-axes {
+  display: grid;
+  gap: var(--fb-c-gap);
+}
+.fb-product-axes__readout {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
