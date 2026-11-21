@@ -2,13 +2,15 @@
 // or, when the image is missing, the system's dot grid with «Εικόνα σε αναμονή» / "Image pending". The image is
 // next/image with the file's intrinsic width and height (SITE_PLAN.md 4.1). next/image renders one bare <img>, so it
 // is the frame's direct child, as `.ad-media > img` needs: bundle.css then sizes it to the frame (cover, or contained
-// with the system's inset on stone). It loads lazily, as the template's images do, unless it is eager.
+// with the system's inset on stone). It loads lazily, as the template's images do, unless it is eager. Round 17, wave 3:
+// a contained picture of a large, light object on white keeps its own white ground (ContainedImage, light-object.ts).
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { cx } from "@/components/ds/html";
 import { Icon } from "@/components/ds/Icon";
 import type { ImageView } from "@/components/ds/types";
+import { ContainedImage } from "./ContainedImage";
 
 /** 4:5 collection cards and portraits, 1:1 model cards and close-ups, 3:2 editorial, wide (4:5, 21:9 from 1024px). */
 export type MediaRatio = "4x5" | "1x1" | "3x2" | "wide";
@@ -48,17 +50,15 @@ export function Media({ image, ratio, contain = false, eager = false, sizes }: M
       </div>
     );
   }
-  return (
-    <div className={frame}>
-      <Image
-        src={image.src}
-        alt={image.alt}
-        width={image.width}
-        height={image.height}
-        sizes={sizes ?? fileSizes(image.width)}
-        loading={eager ? "eager" : "lazy"}
-        style={image.position ? { objectPosition: image.position } : undefined}
-      />
-    </div>
-  );
+  const props = {
+    src: image.src,
+    alt: image.alt,
+    width: image.width,
+    height: image.height,
+    sizes: sizes ?? fileSizes(image.width),
+    loading: eager ? "eager" : "lazy",
+    style: image.position ? { objectPosition: image.position } : undefined,
+  } as const;
+  // Round 17, wave 3: a contained picture marks its frame when it is a large, light object on white (ContainedImage).
+  return <div className={frame}>{contain ? <ContainedImage {...props} /> : <Image {...props} alt={props.alt} />}</div>;
 }

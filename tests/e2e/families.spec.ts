@@ -112,6 +112,22 @@ for (const width of [390, 1024, 1440]) {
   });
 }
 
+test("a large, light product on white keeps its own white ground; a dark one and the taps' and sanitary packshots stay multiplied", async ({ page }) => {
+  test.setTimeout(150_000);
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/tubes-terre");
+  await loadAllPictures(page);
+  const frame = (name: string) => page.locator(".fb-fit-cell", { hasText: name }).locator(".ad-media--contain");
+  await expect(frame("WI-FI Thermostat Matt WHITE")).toHaveAttribute("data-light", "");
+  await expect(frame("WI-FI Thermostat Matt BLACK")).not.toHaveAttribute("data-light", "");
+  for (const path of ["/collections/fantini-nostromo", "/collections/zucchetti-octo-x", "/collections/ceramica-flaminia-app", "/collections/ceramica-cielo-itaca"]) {
+    await openHydrated(page, path);
+    await loadAllPictures(page);
+    await expect(page.locator(".ad-media--contain > img").first()).toBeVisible();
+    await expect(page.locator(".ad-media[data-light]")).toHaveCount(0);
+  }
+});
+
 test("SensiTerre's colours band: every colour shows its picture in one frame, a colour the surface does not offer marked so", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/collections/florim-sensiterre");
