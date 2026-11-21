@@ -58,6 +58,27 @@ export interface Family {
    * own photograph always takes 761px.
    */
   readonly headSplit: 761 | 1051;
+  /**
+   * Round 17, wave 5: the frame of the cells of a products' grid all of whose pictures are isolated renders: the model
+   * card's square (left out), or the editorial frame (bathroom furniture: Inda's washbasin tops, rendered far wider than
+   * tall in the middle of a large plain ground, sit small in a square), each render then trimmed of its own ground where
+   * the trim test finds only ground to trim (fittings/trim.ts), and contained otherwise. A grid of photographs keeps the
+   * square: a grid never mixes card sizes.
+   */
+  readonly renders?: "square" | "wide";
+  /**
+   * Round 17, wave 5: what a product finish's photograph shows: the product in that finish (left out: taps, sanitary ware,
+   * whose product page opens on its first finish's photograph), or a sample of the material (bathroom furniture: Inda's
+   * lacquers, woods, stones and ceramics, each a square sample), so that the page opens on the product's own first
+   * photograph, and a finish the record gives no swatch shows its sample in its chip.
+   */
+  readonly finishPhotos?: "product" | "sample";
+  /**
+   * Round 17, wave 5: a hero too narrow to open the page across the window stands in the head beside the name, so that the
+   * first view holds the series' room photograph (Zebis Smile), even where only the record's card is left over: the card is
+   * the picture of the collection's listings, and is not set alone in a row. Left out, such a hero joins the row as before.
+   */
+  readonly heroInHead?: boolean;
 }
 
 const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses", opens: true, pictureless: "lines", headSplit: 1051 };
@@ -85,6 +106,12 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // Round 17: kitchens take a layout of their own (kitchen/KitchenLayout.tsx), the tile layout's opener and parts in a
   // kitchen's order: the compositions first, then the door types and the collection's words.
   kitchens: { layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true, pictureless: "cells", headSplit: 1051 },
+  // Round 17, wave 5 (a draft awaiting the owner): bathroom furniture takes the fittings layout, as w5-design.md planned: the
+  // series' room photograph opens the page, or stands in the head when too narrow for the window; the head names the
+  // designer and the finishes the series prints; the pieces stand in one grid (Inda Testadura's washbasins, Zebis Smile's
+  // models), a grid of renders in the wide frame; a series the maker prints without pieces shows its sheet's
+  // configurations (Antonio Lupi Street). A piece's finish photograph is a sample, so its page opens on the piece.
+  furniture: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", headSplit: 761, renders: "wide", finishPhotos: "sample", heroInHead: true },
 };
 
 export function familyOf(category: string | null): Family {

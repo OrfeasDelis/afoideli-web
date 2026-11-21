@@ -11,7 +11,9 @@
 // band over it, its products at h3 under the section's heading. A product without a photograph is listed by name
 // (ProductLines) under its group's cells in the families that ask for it (`pictureless`), never as an empty frame (round
 // 17, wave 3: a group may have some photographs and lack others). The tile layout draws its products here too for a
-// family grouped by piece (radiators).
+// family grouped by piece (radiators). Round 17, wave 5: a family whose renders stand in the wide frame (bathroom furniture)
+// draws a grid of isolated renders in the editorial frame inside the trim test (TrimProbe); a type line every product of
+// the page shares is said by no cell.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { cx } from "@/components/ds/html";
@@ -23,7 +25,8 @@ import { byPicture, ProductLines } from "../shared/ProductLines";
 import { firstOf, ShowAllRest } from "../shared/ShowAllRest";
 import { productUnits, type Family } from "../model";
 import { FinishDots } from "./FinishDots";
-import { CELL_SIZES, FEW_CELL_SIZES, fewAcross, groupAnchor, groupSpan, type ProductGroup } from "./model";
+import { CELL_SIZES, FEW_CELL_SIZES, fewAcross, groupAnchor, groupSpan, sharedType, WIDE_CELL_SIZES, WIDE_RENDERS_RATIO, widensRenders, type ProductGroup } from "./model";
+import { TrimProbe } from "./TrimProbe";
 
 type Units = ReturnType<typeof productUnits>;
 
@@ -78,13 +81,15 @@ interface GridProps {
   readonly headingLevel: 3 | 4;
   /** Two or three across for a series of as many products (fewAcross); the grid's own columns otherwise. */
   readonly across?: 2 | 3 | null;
+  /** Round 17, wave 5: the cells stand in the wide frame (widensRenders). */
+  readonly wide?: boolean;
 }
 
-function Grid({ items, headingLevel, across = null }: GridProps): ReactElement {
+function Grid({ items, headingLevel, across = null, wide = false }: GridProps): ReactElement {
   return (
-    <ul className={across === null ? "fb-fit-grid" : `fb-fit-grid fb-fit-grid--${across}`}>
+    <ul className={cx("fb-fit-grid", across !== null && `fb-fit-grid--${across}`, wide && "fb-fit-grid--wide")}>
       {items.map((card) => (
-        <Cell key={card.id} card={card} headingLevel={headingLevel} sizes={across === null ? CELL_SIZES : FEW_CELL_SIZES[across]} />
+        <Cell key={card.id} card={card} headingLevel={headingLevel} sizes={wide ? WIDE_CELL_SIZES : across === null ? CELL_SIZES : FEW_CELL_SIZES[across]} />
       ))}
     </ul>
   );
@@ -95,27 +100,43 @@ function Grid({ items, headingLevel, across = null }: GridProps): ReactElement {
  * those with one as cells and those without as lines of names under them, each in the record's order, so that no frame
  * stands empty whether a group has every photograph, some or none; elsewhere every product as a cell, as round 15 drew it.
  */
-function Products({ items, family, headingLevel, few = false }: { readonly items: readonly ProductCard[]; readonly family: Family; readonly headingLevel: 3 | 4; readonly few?: boolean }): ReactElement {
+interface ProductsProps {
+  readonly items: readonly ProductCard[];
+  readonly family: Family;
+  readonly headingLevel: 3 | 4;
+  readonly few?: boolean;
+}
+
+function Products({ items, family, headingLevel, few = false }: ProductsProps): ReactElement {
   const { pictured, unpictured } = family.pictureless === "lines" ? byPicture(items) : { pictured: items, unpictured: [] };
   // Round 17, wave 4 (q-tall): the first eight cells, then the rest behind «Εμφάνιση όλων (n)», n every product of the group.
   const { first, rest } = firstOf(pictured);
-  return (
+  const across = few ? fewAcross(pictured.length) : null;
+  // Round 17, wave 5: renders far wider than tall stand in the wide frame, each trimmed of its own ground where it may be.
+  const wide = widensRenders(pictured, family.renders);
+  const products = (
     <>
-      {first.length === 0 ? null : <Grid items={first} headingLevel={headingLevel} across={few ? fewAcross(pictured.length) : null} />}
+      {first.length === 0 ? null : <Grid items={first} headingLevel={headingLevel} across={across} wide={wide} />}
       {rest.length === 0 ? null : (
         <ShowAllRest count={items.length}>
-          <Grid items={rest} headingLevel={headingLevel} across={few ? fewAcross(pictured.length) : null} />
+          <Grid items={rest} headingLevel={headingLevel} across={across} wide={wide} />
         </ShowAllRest>
       )}
       {unpictured.length === 0 ? null : <ProductLines items={unpictured} headingLevel={headingLevel} brandStated />}
     </>
   );
+  return wide ? <TrimProbe ratio={WIDE_RENDERS_RATIO}>{products}</TrimProbe> : products;
+}
+
+/** Round 17, wave 5: the products as the cells say them: without the type line every one of them shares (sharedType). */
+function unsaid(items: readonly ProductCard[], shared: string | undefined): readonly ProductCard[] {
+  return shared === undefined ? items : items.map((item) => ({ ...item, type: "" }));
 }
 
 /** Whether a group is only lines: none of its products has a photograph, and the family lists such products by name. */
 const listed = (items: readonly ProductCard[], family: Family): boolean => family.pictureless === "lines" && items.every((item) => item.image === null);
 
-function Group({ group, units, family, groups }: { readonly group: ProductGroup; readonly units: Units; readonly family: Family; readonly groups: number }): ReactElement {
+function Group({ group, units, family, groups, shared }: { readonly group: ProductGroup; readonly units: Units; readonly family: Family; readonly groups: number; readonly shared: string | undefined }): ReactElement {
   const anchor = groupAnchor(group.id);
   const cells = family.pictureless === "lines" ? byPicture(group.items).pictured.length : group.items.length;
   const span = groupSpan(cells, groups);
@@ -126,7 +147,7 @@ function Group({ group, units, family, groups }: { readonly group: ProductGroup;
         <h3 id={`${anchor}-title`}>{group.title}</h3>
         <p className="fb-fit-group__count">{countLabel(group.items.length, units)}</p>
       </div>
-      <Products items={group.items} family={family} headingLevel={4} />
+      <Products items={unsaid(group.items, shared)} family={family} headingLevel={4} />
     </section>
   );
 }
@@ -141,17 +162,18 @@ export interface FittingsProductsProps {
 export function FittingsProducts({ view, family, groups }: FittingsProductsProps): ReactElement {
   const units = productUnits(family, useTranslations("site.collection"), useTranslations("site.units"));
   const [only] = groups;
+  const shared = sharedType(view.products.items);
   return (
     <CollectionSection id="products" kicker={countLabel(view.products.total, units)} title={units.title} className="fb-fit-products">
       {family.groups === "none" && groups.length === 1 && only !== undefined ? (
         /* One grid with no band: the section's heading names it, and its products stand under it at h3. */
-        <Products items={only.items} family={family} headingLevel={3} few />
+        <Products items={unsaid(only.items, shared)} family={family} headingLevel={3} few />
       ) : (
         <>
           {groups.length > 1 ? <GroupIndex groups={groups} units={units} grouping={family.groups} /> : null}
           <div className="fb-fit-groups">
             {groups.map((group) => (
-              <Group key={group.id} group={group} units={units} family={family} groups={groups.length} />
+              <Group key={group.id} group={group} units={units} family={family} groups={groups.length} shared={shared} />
             ))}
           </div>
         </>

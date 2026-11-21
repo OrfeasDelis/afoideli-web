@@ -561,6 +561,17 @@
 :is(.fb-record-configurations, .fb-record-codes) .ad-notice {
   margin-bottom: var(--s-row);
 }
+/* A draft awaiting the owner: the columns that tell no configuration apart, said once above the table as the head's facts
+   are (configuration-layout.ts), the one row that prints otherwise named under its column's value in the muted ink. */
+.fb-config-shared {
+  margin-bottom: var(--s-row);
+}
+.fb-config-shared__except {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--fb-c-small);
+  color: var(--color-text-secondary);
+}
 .fb-record-source {
   margin-top: var(--s-row);
 }

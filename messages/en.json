@@ -585,6 +585,7 @@
       "notInSurface": "Not in {surface}",
       "configurations": "Configurations",
       "configurationsIncomplete": "The table is not complete.",
+      "configurationExcept": "In configuration {row}: {value}",
       "codes": "Codes"
     },
     "demo": {

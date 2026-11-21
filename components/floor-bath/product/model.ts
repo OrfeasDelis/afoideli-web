@@ -280,6 +280,37 @@ export function stagePictures(view: ProductView): StagePictures {
   };
 }
 
+/**
+ * Round 17, wave 5: where the stage opens. On the first finish's photograph (`finish`), where a finish's photograph shows
+ * the product in that finish; on the product's own first photograph (`product`) in a family whose finish photographs are
+ * samples of the material (Family.finishPhotos, bathroom furniture), so that a washbasin's page opens on the washbasin.
+ */
+export function stageOpening(view: Pick<ProductView, "category">): "finish" | "product" {
+  return familyOf(view.category ?? null).finishPhotos === "sample" ? "product" : "finish";
+}
+
+/**
+ * Round 17, wave 5: the finishes as the swatch group shows them. In a family whose finish photographs are samples of the
+ * material, a finish the record gives no swatch shows its own sample, the gallery picture its record ties it to, in its
+ * chip (CLAUDE.md: the manufacturer's material image, never a painted colour); every other finish stays as its record has it.
+ */
+export function sampledFinishes(view: Pick<ProductView, "category" | "finishes" | "gallery">): readonly OptionView[] {
+  if (stageOpening(view) !== "product") return view.finishes;
+  return view.finishes.map((finish) => {
+    const sample = finish.swatch === null && finish.image !== undefined ? view.gallery[finish.image] : null;
+    return sample === null || sample === undefined ? finish : { ...finish, swatch: sample.src };
+  });
+}
+
+/**
+ * Round 17, wave 5: whether the stage trims a render of its own ground: in a family whose renders stand in the wide frame
+ * (Family.renders, bathroom furniture), for a product drawn as isolated renders; each picture only where the trim test
+ * allows it (TrimProbe), so that a washbasin top rendered small in a large white ground fills the stage as it can.
+ */
+export function trimsStage(view: Pick<ProductView, "category" | "imageMode">): boolean {
+  return familyOf(view.category ?? null).renders === "wide" && view.imageMode === "isolated";
+}
+
 function stageMode(view: ProductView): StageMode {
   const count = view.gallery.filter((image) => image !== null).length;
   if (count === 0) return "pending";

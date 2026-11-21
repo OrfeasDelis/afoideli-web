@@ -8,7 +8,7 @@ import { EnquiryAction } from "@/components/ds/Button";
 import { SaveToggle } from "@/components/ds/SaveButton";
 import { SetScope } from "@/components/ds/SetScope";
 import type { EnquiryType, ProductView } from "@/lib/content";
-import { bulletItems, codePattern, finishGroups, sheetFacts, sizeLegend, sizeRows, type CodePart, type PanelBlock, type SizeRow, type VersionTable } from "./model";
+import { bulletItems, codePattern, finishGroups, sampledFinishes, sheetFacts, sizeLegend, sizeRows, type CodePart, type PanelBlock, type SizeRow, type VersionTable } from "./model";
 import { finishAxes } from "./finish-axes";
 import { SheetAxes } from "./SheetAxes";
 import { SheetOptions } from "./SheetOptions";
@@ -159,13 +159,15 @@ function OptionsBlock({ view }: { readonly view: ProductView }): ReactElement {
   const t = useTranslations("site.product");
   const rows = sizeRows(view);
   // Round 17: finishes the maker names as pairs are chosen one part at a time (finish-axes.ts); any others, as a list.
-  const axes = finishAxes(view.finishes);
+  // Wave 5: a furniture finish without a swatch shows its own sample in its chip (sampledFinishes).
+  const finishes = sampledFinishes(view);
+  const axes = finishAxes(finishes);
   return (
     <section className="fb-product-block" data-block="options" aria-labelledby="sheet-options-title">
       <h2 id="sheet-options-title" className="fb-product-subhead">
         {t("options")}
       </h2>
-      {axes === null ? <SheetOptions groups={finishGroups(view.finishes, t)} /> : <SheetAxes model={axes} parts={view.finishParts} />}
+      {axes === null ? <SheetOptions groups={finishGroups(finishes, t)} /> : <SheetAxes model={axes} parts={view.finishParts} />}
       {rows.length === 0 ? null : <SizesTable rows={rows} legend={sizeLegend(view)} />}
     </section>
   );

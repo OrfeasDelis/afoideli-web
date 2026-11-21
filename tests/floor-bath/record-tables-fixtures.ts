@@ -31,10 +31,10 @@ export const CODES: CodeListView = {
   ],
 };
 
-/** A record of a family with no layout of its own, no products, one opening photograph: the standard template. */
+/** A record of a family with no layout of its own (enclosures, since furniture and mirrors have theirs), no products, one opening photograph: the standard template. */
 export const PAGE: CollectionView = collection({
   name: "Σειρά χωρίς προϊόντα",
-  category: "furniture",
+  category: "enclosures",
   media: { hero: photo("hero"), card: photo("hero") },
   configurations: CONFIGURATIONS,
   codes: CODES,

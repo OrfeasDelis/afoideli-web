@@ -1,0 +1,75 @@
+// Round 17, wave 5 (a draft awaiting the owner): bathroom furniture in the browser. Each collection takes the fittings
+// layout by its category, has one h1 and does not scroll sideways on a phone, in Greek and in English; Inda Testadura's
+// washbasin renders stand in the wide frame, each trimmed of its own white ground; a washbasin's page opens on the
+// washbasin, its finishes' samples in their chips; Zebis Smile's models say no shared type line; Antonio Lupi Street's
+// columns that tell no configuration apart are said once above its table, which scrolls in its own region on a phone. No
+// colour literal appears in this file (npm run verify scans it).
+import { expect, test } from "@playwright/test";
+import { openHydrated } from "./hydration.ts";
+
+const COLLECTIONS: readonly string[] = ["/collections/inda-testadura", "/collections/zebis-smile", "/collections/antonio-lupi-street"];
+
+for (const path of COLLECTIONS) {
+  for (const address of [path, `/en${path}`]) {
+    test(`${address} takes the fittings layout, has one h1 and does not scroll sideways at 390px`, async ({ page }) => {
+      await page.setViewportSize({ width: 390, height: 844 });
+      await openHydrated(page, address);
+      await expect(page.locator("main.fb-collection--fittings")).toHaveCount(1);
+      await expect(page.locator("h1")).toHaveCount(1);
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      expect(overflow).toBeLessThanOrEqual(0);
+    });
+  }
+}
+
+test("Testadura's washbasin renders stand in the wide frame, each trimmed of its own ground, the product whole", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/inda-testadura");
+  // The first eight, before «Εμφάνιση όλων (21)».
+  const cells = page.locator("#products .fb-fit-grid--wide > .fb-fit-cell:visible");
+  await expect(cells).toHaveCount(8);
+  const pictures = page.locator("#products .fb-fit-grid--wide .ad-media--contain > img");
+  for (let index = 0; index < 8; index++) {
+    const picture = pictures.nth(index);
+    await picture.scrollIntoViewIfNeeded();
+    await expect(picture).toHaveAttribute("data-trim", "");
+    await expect(picture).toHaveCSS("object-fit", "cover");
+  }
+  const frame = await page.locator("#products .fb-fit-grid--wide .ad-media").first().boundingBox();
+  expect((frame?.width ?? 0) / (frame?.height ?? 1)).toBeCloseTo(1.5, 1);
+});
+
+test("a washbasin's page opens on the washbasin, its finishes' samples in their chips; a finish shows its sample", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/products/inda-testadura-alicudi");
+  const counter = page.locator(".ad-gallery__counter");
+  await expect(counter).toHaveText("1 / 7");
+  await expect(page.locator(".ad-gallery__stage > img")).toHaveAttribute("alt", /^ALICUDI: ο πάγκος/u);
+  await expect(page.locator("[data-block=options] .ad-swatch__chip img")).toHaveCount(2);
+  await page.getByRole("radio", { name: /White matt ceramic/u }).click();
+  await expect(counter).toHaveText("7 / 7");
+});
+
+test("Smile's head holds its room photograph, and no model's cell repeats the type line all twenty share", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/zebis-smile");
+  await expect(page.locator(".fb-fit-head__figure img")).toHaveCount(1);
+  await expect(page.locator("#photos")).toHaveCount(0);
+  await expect(page.locator("#products .fb-fit-cell:visible")).toHaveCount(8);
+  await expect(page.locator("#products")).not.toContainText("ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ");
+});
+
+test("Street's columns that tell no configuration apart are said once above the table, which scrolls in its own region on a phone", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await openHydrated(page, "/collections/antonio-lupi-street");
+  const shared = page.locator("#configurations .fb-config-shared");
+  await expect(shared.locator("dt")).toHaveText(["Υλικό", "Υπερχείλιση"]);
+  await expect(shared).toContainText("Στη διαμόρφωση STREET347");
+  const region = page.locator("#configurations .fb-config-table");
+  await expect(region).toHaveAttribute("role", "region");
+  await expect(region.locator("thead th")).toHaveCount(6);
+  await expect(region.locator("tbody tr")).toHaveCount(44);
+  const scrolls = await region.evaluate((element) => element.scrollWidth > element.clientWidth);
+  expect(scrolls).toBe(true);
+  await expect(page.locator(".fb-fit-head__note")).not.toContainText("κωδικοί");
+});

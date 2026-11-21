@@ -16,7 +16,9 @@ import { productRequestName } from "@/lib/mail/item-label";
 import { CollectionSection } from "../collection/CollectionSection";
 import type { ConfiguratorSlot } from "../collection/CollectionPage";
 import { DocumentsSection } from "../collection/DocumentsSection";
-import { sheetPlan, sheetRequest, stagePictures, type SheetSection } from "./model";
+import { WIDE_RENDERS_RATIO } from "../collection/fittings/model";
+import { TrimProbe } from "../collection/fittings/TrimProbe";
+import { sheetPlan, sheetRequest, stageOpening, stagePictures, trimsStage, type SheetSection } from "./model";
 import { RelatedSection } from "./RelatedSection";
 import { SheetPanel } from "./SheetPanel";
 import { SheetStage } from "./SheetStage";
@@ -59,11 +61,17 @@ export function ProductSheet({ product: view, configurator }: ProductSheetProps)
   return (
     <main id="main" className="site-main fb-product">
       <SheetTitle view={view} />
-      <FinishLinkProvider finishes={pictures.finishes}>
+      <FinishLinkProvider finishes={pictures.finishes} opens={stageOpening(view)}>
         <div className="shell fb-product-sheet" data-block="sheet">
           <div className="fb-product-stage">
             {plan.stage === "pending" ? null : <h2 className="ad-sr">{common("photos")}</h2>}
-            <SheetStage pictures={pictures.images} contain={view.imageMode === "isolated"} />
+            {trimsStage(view) ? (
+              <TrimProbe ratio={WIDE_RENDERS_RATIO}>
+                <SheetStage pictures={pictures.images} contain />
+              </TrimProbe>
+            ) : (
+              <SheetStage pictures={pictures.images} contain={view.imageMode === "isolated"} />
+            )}
           </div>
           <SheetPanel view={view} blocks={plan.panel} request={request} />
         </div>
