@@ -2,14 +2,14 @@
 // What the product sheet gains for the five families locked in round 17, each a part that shows only when the record has
 // data for it and keeps the sheet's one order: related products without a photograph as lines (a radiator's accessories,
 // a WC's seat); a fact printed as bullets, each on a line (sanitary ware's data sheets); finishes the maker names as pairs
-// («Crystal clear / Chrome»), chosen one part at a time. The same sheet in Greek and in English. Every value is a test
-// value, not a fact of any product.
+// («Crystal clear / Chrome»), chosen one part at a time; a code printed as a pattern («TE# 1400 tttt»), its parts to be
+// completed marked. The same sheet in Greek and in English. Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { ProductSheet } from "@/components/floor-bath/product";
 import { axisChoice, axisStates, finishAxes } from "@/components/floor-bath/product/finish-axes";
-import { bulletItems } from "@/components/floor-bath/product/model";
+import { bulletItems, codePattern } from "@/components/floor-bath/product/model";
 import type { ProductView } from "@/lib/content";
 import type { Lang } from "../fixtures/system-bundle.ts";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -201,5 +201,47 @@ describe("finishes named as pairs, on the sheet", () => {
     const { container } = render(product({ finishes: [option("x"), option("y")] }));
     expect(container.querySelector(".fb-product-axes")).toBeNull();
     expect(container.querySelectorAll('.fb-product-options [role="radio"]')).toHaveLength(2);
+  });
+});
+
+describe("a code printed as a pattern", () => {
+  it("splits a code fact into the parts it prints and those left to be completed, in Greek and in English labels", () => {
+    expect(codePattern("Κωδικός", "TE# 1400 tttt")).toEqual([
+      { text: "TE", slot: false },
+      { text: "#", slot: true },
+      { text: " 1400 ", slot: false },
+      { text: "tttt", slot: true },
+    ]);
+    expect(codePattern("Code", "ZATEPSG#P yyy")?.filter((part) => part.slot).map((part) => part.text)).toEqual(["#", "yyy"]);
+  });
+
+  it("leaves a code with nothing to complete, and any fact that is no code, as they are", () => {
+    expect(codePattern("Κωδικός", "ZRF082")).toBeNull();
+    expect(codePattern("Κωδικός", "AP118G.")).toBeNull();
+    expect(codePattern("Βάρος", "περίπου 30 kg")).toBeNull();
+    expect(codePattern("Σημείωση", "Seat # 3")).toBeNull();
+  });
+
+  it("marks the parts to be completed on the sheet, names them for assistive technology, and says once what they are", () => {
+    const view = product({ keyFacts: [{ label: "Κωδικός", value: "TE# 1400 tttt" }, { label: "Βάρος", value: "περίπου 30 kg" }] });
+    const { container } = render(view);
+    const slots = [...container.querySelectorAll(".fb-product-code-slot")];
+    expect(slots.map((slot) => slot.firstChild?.textContent)).toEqual(["#", "tttt"]);
+    expect(slots[1]).toHaveTextContent("tttt (συμπληρώνεται)");
+    expect(container.querySelector(".fb-product-code-note")).toHaveTextContent("Τα σημειωμένα μέρη του κωδικού συμπληρώνονται ανάλογα με τις επιλογές σας.");
+    expect(container.querySelectorAll(".fb-product-code-pattern")).toHaveLength(1);
+  });
+
+  it("says nothing of patterns for a product whose code is whole", () => {
+    const { container } = render(product({ keyFacts: [{ label: "Κωδικός", value: "ZRF082" }] }));
+    expect(container.querySelector(".fb-product-code-note")).toBeNull();
+    expect([...container.querySelectorAll(".fb-product-facts dd")].map((value) => value.innerHTML)).toContain("ZRF082");
+  });
+
+  it("is the same in English, in its own words", () => {
+    const view = product({ keyFacts: [{ label: "Code", value: "ZATEL# xxxx" }] });
+    const { container } = render(view, "en");
+    expect(container.querySelectorAll(".fb-product-code-slot")).toHaveLength(2);
+    expect(container.querySelector(".fb-product-code-note")).toHaveTextContent("The marked parts of the code are completed according to your choices.");
   });
 });

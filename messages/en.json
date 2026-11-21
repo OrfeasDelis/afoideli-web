@@ -292,7 +292,9 @@
       "fromCollection": "From the {name} collection",
       "models": "Models",
       "finishes": "Finishes",
-      "axis": "Choice {number}"
+      "axis": "Choice {number}",
+      "codeSlot": "(to be completed)",
+      "codePattern": "The marked parts of the code are completed according to your choices."
     },
     "showrooms": {
       "destinations": "Two Athens destinations",

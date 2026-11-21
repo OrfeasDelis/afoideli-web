@@ -175,3 +175,22 @@
   margin: 0;
   font-variant-numeric: tabular-nums;
 }
+
+/* ---------- Round 17: a code printed as a pattern, the parts left to be completed in a dashed outline ----------
+   The dashed outline is the system's cue for what is asked for (the unknown option's), here on the code's own letters. */
+.fb-product-code-pattern {
+  font-variant-numeric: tabular-nums;
+}
+.fb-product-code-slot {
+  display: inline-block;
+  margin-inline: 1px;
+  padding-inline: 3px;
+  border: 1px dashed var(--color-border-control);
+  border-radius: var(--radius-xs);
+}
+.fb-product-code-note {
+  margin: 0;
+  font-size: var(--fb-c-small);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}

@@ -8,13 +8,34 @@ import { EnquiryAction } from "@/components/ds/Button";
 import { SaveToggle } from "@/components/ds/SaveButton";
 import { SetScope } from "@/components/ds/SetScope";
 import type { EnquiryType, ProductView } from "@/lib/content";
-import { bulletItems, finishGroups, sheetFacts, sizeLegend, sizeRows, type PanelBlock, type SizeRow } from "./model";
+import { bulletItems, codePattern, finishGroups, sheetFacts, sizeLegend, sizeRows, type CodePart, type PanelBlock, type SizeRow } from "./model";
 import { finishAxes } from "./finish-axes";
 import { SheetAxes } from "./SheetAxes";
 import { SheetOptions } from "./SheetOptions";
 
-/** A fact's value, or its printed bullets each on a line of its own (round 17). */
-function FactValue({ value }: { readonly value: string }): ReactElement {
+/** A code printed as a pattern, the parts left to be completed marked, and named for assistive technology (round 17). */
+function CodeValue({ parts }: { readonly parts: readonly CodePart[] }): ReactElement {
+  const t = useTranslations("site.product");
+  return (
+    <span className="fb-product-code-pattern">
+      {parts.map((part, position) =>
+        part.slot ? (
+          <span key={`${position} ${part.text}`} className="fb-product-code-slot">
+            {part.text}
+            <span className="ad-sr">{` ${t("codeSlot")}`}</span>
+          </span>
+        ) : (
+          part.text
+        ),
+      )}
+    </span>
+  );
+}
+
+/** A fact's value, or its printed bullets each on a line of its own, or a code's pattern with its parts marked (round 17). */
+function FactValue({ label, value }: { readonly label: string; readonly value: string }): ReactElement {
+  const pattern = codePattern(label, value);
+  if (pattern !== null) return <CodeValue parts={pattern} />;
   const items = bulletItems(value);
   if (items === null) return <>{value}</>;
   return (
@@ -40,12 +61,13 @@ function FactsBlock({ view }: { readonly view: ProductView }): ReactElement {
             <div key={fact.label} className={fact.wide ? "fb-product-facts__wide" : undefined}>
               <dt>{fact.label}</dt>
               <dd>
-                <FactValue value={fact.value} />
+                <FactValue label={fact.label} value={fact.value} />
               </dd>
             </div>
           ))}
         </dl>
       )}
+      {facts.some((fact) => codePattern(fact.label, fact.value) !== null) ? <p className="fb-product-code-note">{t("codePattern")}</p> : null}
       {notes.length === 0 ? null : (
         <ul className="fb-product-notes">
           {notes.map((line, position) => (

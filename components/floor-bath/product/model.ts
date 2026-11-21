@@ -85,6 +85,35 @@ export function bulletItems(value: string): readonly string[] | null {
   return items.length >= 2 && value.trim().startsWith("•") ? items : null;
 }
 
+/** A part of a code fact's value: printed, or left by the maker to be completed. */
+export interface CodePart {
+  readonly text: string;
+  readonly slot: boolean;
+}
+
+/** The labels a record writes its code under, in Greek and in English. */
+const CODE_LABELS: readonly string[] = ["κωδικός", "κωδικοί", "code", "codes"];
+/** The parts a maker leaves to be completed in a code: «#», or a letter in lower case printed three times or more («tttt»). */
+const CODE_SLOT = /#+|([a-z])\1{2,}/gu;
+
+/**
+ * Round 17: a code printed as a pattern (Tubes's «TE# 1400 tttt», «ZATEL# xxxx»: the data sheet's «how to compose and
+ * complete the model code»), split into the parts it prints and those left to be completed, so the sheet can mark the
+ * latter; null for a fact that is no code, or a code with nothing to complete.
+ */
+export function codePattern(label: string, value: string): readonly CodePart[] | null {
+  if (!CODE_LABELS.includes(label.trim().toLocaleLowerCase("el"))) return null;
+  const parts: CodePart[] = [];
+  let last = 0;
+  for (const match of value.matchAll(CODE_SLOT)) {
+    if (match.index > last) parts.push({ text: value.slice(last, match.index), slot: false });
+    parts.push({ text: match[0], slot: true });
+    last = match.index + match[0].length;
+  }
+  if (last < value.length) parts.push({ text: value.slice(last), slot: false });
+  return parts.some((part) => part.slot) ? parts : null;
+}
+
 // ---------------------------------------------------------------- the options
 
 /** One option group: its legend and its options, in the record's order. */
