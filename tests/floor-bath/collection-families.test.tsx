@@ -4,8 +4,8 @@
 // English. Sanitary ware takes the fittings layout with its products grouped by piece and a long finish list shortened
 // to twelve; accessories take it with one grid as many across as the series has pieces, and the still life in the head;
 // radiators take the tile layout with their products grouped by piece, a group without photographs listed by name;
-// wellness takes the tile layout, its materials on the band and its models as cards. Every value is a test value, not
-// a fact of any product.
+// wellness takes the tile layout, its materials on the band and its models as cards; kitchens take a layout of their
+// own, the opener and the compositions first. Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -13,7 +13,7 @@ import { CollectionPage } from "@/components/floor-bath/collection";
 import type { CollectionView, OptionView } from "@/lib/content";
 import type { Lang } from "../fixtures/system-bundle.ts";
 import { renderClient } from "../behaviour/render-client.tsx";
-import { card, collection, FITTINGS, photo } from "./collection-fixtures";
+import { card, collection, FITTINGS, KITCHEN, photo } from "./collection-fixtures";
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
 class QuietObserver {
@@ -309,5 +309,42 @@ describe("wellness", () => {
     const el = sections(render(WELLNESS).container);
     cleanup();
     expect(sections(render(WELLNESS, "en").container)).toEqual(el);
+  });
+});
+
+/** A kitchen with a 2:1 hero, an editorial and a card photograph besides. */
+const KITCHEN_PAGE: CollectionView = {
+  ...KITCHEN,
+  media: { hero: photo("hero", { width: 1600, height: 800 }), card: photo("card", { width: 960, height: 1200 }) },
+  editorial: { title: "Τι είναι η κουζίνα δοκιμής;", body: "Κείμενο δοκιμής.", image: photo("ed", { width: 1200, height: 800 }) },
+};
+
+describe("kitchens", () => {
+  it("take the kitchen layout by their category: the hero across the window, the appointment in its panel", () => {
+    const { container } = render(KITCHEN_PAGE);
+    expect(container.querySelector("main.fb-collection--kitchen")).not.toBeNull();
+    expect(container.querySelector(".fb-tile-opener--wide")).not.toBeNull();
+    expect(container.querySelector(".fb-tile-opener__panel .ad-btn--primary")).toHaveTextContent("Κλείστε ραντεβού");
+    expect(container.querySelector(".fb-collection-head")).toBeNull();
+  });
+
+  it("put the compositions first, then the door types and the collection's words with its facts, the files, the enquiry last", () => {
+    const { container } = render(KITCHEN_PAGE);
+    const ids = [...container.querySelectorAll("main section[id]")].map((section) => section.id);
+    expect(ids).toEqual(["products", "range", "about", "documents", "showrooms", "enquiry"]);
+    expect([...container.querySelectorAll(".section-nav a")].map((link) => link.getAttribute("href"))).toEqual(["#products", "#range", "#about", "#documents"]);
+    expect(container.querySelector("#about h2")).toHaveTextContent("Τι είναι η κουζίνα δοκιμής;");
+    expect([...container.querySelectorAll("#about .fb-collection-facts dt")].map((term) => term.textContent)).toEqual(["Σχεδιασμός", "Συνθέσεις"]);
+    expect(container.querySelector("#comp-1 figcaption")).toHaveTextContent("Κουζίνα 1 — σύνθεση με νησίδα");
+    expect(container.querySelector("#range [role='radio']")).toBeNull();
+  });
+
+  it("make the same page in English", () => {
+    const sections = (container: HTMLElement) => [...container.querySelectorAll("main section[id]")].map((section) => section.id);
+    const el = sections(render(KITCHEN_PAGE).container);
+    cleanup();
+    const english = render(KITCHEN_PAGE, "en");
+    expect(sections(english.container)).toEqual(el);
+    expect(english.container.querySelector(".fb-tile-opener__panel .ad-btn--primary")).toHaveTextContent("Book");
   });
 });

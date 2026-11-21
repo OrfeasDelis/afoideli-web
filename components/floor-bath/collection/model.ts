@@ -17,7 +17,7 @@ import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView
  * Which page a family's collections take (round 15): the one template, or a family's own layout (CollectionPage.tsx
  * holds the registry). A new layout is a new member here, a family naming it in FAMILIES, and its entry in the registry.
  */
-export type CollectionLayout = "standard" | "tile" | "fittings";
+export type CollectionLayout = "standard" | "tile" | "fittings" | "kitchen";
 
 /**
  * How a family's products are grouped where its layout groups them (the fittings cells, round 15; round 17): by the use a
@@ -74,7 +74,9 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // models as cards of the maker's drawings; each model's versions and their measures are on its own page.
   wellness: { ...DEFAULT_FAMILY, layout: "tile", pictureless: "lines" },
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
-  kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true, pictureless: "cells" },
+  // Round 17: kitchens take a layout of their own (kitchen/KitchenLayout.tsx), the tile layout's opener and parts in a
+  // kitchen's order: the compositions first, then the door types and the collection's words.
+  kitchens: { layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true, pictureless: "cells" },
 };
 
 export function familyOf(category: string | null): Family {

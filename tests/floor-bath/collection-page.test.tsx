@@ -54,7 +54,6 @@ describe("the collection template, one order for every family", () => {
   it.each([
     ["a record with colours on surfaces, sizes and files", RANGED, ["range", "sizes", "documents"]],
     ["a product family", FURNITURE, ["range", "products"]],
-    ["a kitchen", KITCHEN, ["range", "products", "documents"]],
     ["a minimal record", MINIMAL, []],
   ] as const)("renders %s with only the sections its record has data for, in the one order", (_, view, expected) => {
     const { container } = render(view);
@@ -180,7 +179,8 @@ describe("the sections", () => {
     expect(container.querySelector("#comp-1 figcaption")).toHaveTextContent("Κουζίνα 1 — σύνθεση με νησίδα");
     expect(container.querySelector("#comp-1 figcaption")).toHaveTextContent("Πόρτες δοκιμής Ash");
     expect(container.querySelector(".fb-collection-notes")).toBeNull();
-    expect(container.querySelector(".fb-collection-head .ad-btn--primary")).toHaveTextContent("Κλείστε ραντεβού");
+    // Round 17: a kitchen takes the kitchen layout, whose opener's panel holds the one action.
+    expect(container.querySelector(".fb-tile-opener__panel .ad-btn--primary")).toHaveTextContent("Κλείστε ραντεβού");
   });
 
   it("lists the products as model cards, each linked by its name", () => {

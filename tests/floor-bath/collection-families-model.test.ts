@@ -5,6 +5,7 @@
 // count of the finishes the list names). Every value is a test value, not a fact of any product.
 import { describe, expect, it } from "vitest";
 import { fewAcross, fittingsPhotos, fittingsStatements, pieceOf, productGroups, sharedNote } from "@/components/floor-bath/collection/fittings/model";
+import { kitchenSections } from "@/components/floor-bath/collection/kitchen/model";
 import { familyOf } from "@/components/floor-bath/collection/model";
 import { siteTranslator } from "@/components/prototype/messages";
 import type { Application, ImageView, OptionView } from "@/lib/content";
@@ -35,9 +36,9 @@ describe("the registry, by the record's category", () => {
     expect(familyOf("wellness")).toMatchObject({ layout: "tile", products: "cards", groups: "uses" });
   });
 
-  it("keeps tiles, kitchens and a record with no category where they were", () => {
+  it("keeps tiles and a record with no category where they were, and gives kitchens a layout of their own", () => {
     expect(familyOf("tiles").layout).toBe("tile");
-    expect(familyOf("kitchens")).toMatchObject({ layout: "standard", products: "compositions" });
+    expect(familyOf("kitchens")).toMatchObject({ layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom" });
     expect(familyOf(null).layout).toBe("standard");
     expect(familyOf("parquet").layout).toBe("standard");
   });
@@ -174,5 +175,29 @@ describe("a series of few pieces", () => {
     const view = collection({ media: { hero: wide, card: wide } });
     expect(fittingsPhotos(view, false)).toEqual({ opener: null, head: wide, row: [] });
     expect(fittingsPhotos(view).opener).toEqual(wide);
+  });
+});
+
+describe("the kitchen page's index", () => {
+  const common = siteTranslator("el", "site.common");
+  const kitchen = collection({
+    category: "kitchens",
+    colours: [{ id: "d1", name: "Ash", swatch: null, status: "documented", group: "Πόρτα με ξύλινο πλαίσιο, πάχος 2,3 cm" }],
+    products: { items: [card("comp-1", { type: "Σύνθεση με νησίδα" })], total: 1 },
+    downloads: [{ label: "Κατάλογος", type: "PDF", size: "—", lang: "—", source: "Brand Test", status: "request", url: "" }],
+  });
+
+  it("names the compositions first, then the door types, the collection's words, the files and similar kitchens", () => {
+    expect(kitchenSections(kitchen, { about: true, photos: false, similar: true }, t, common).map((entry) => [entry.id, entry.label])).toEqual([
+      ["products", "Συνθέσεις"],
+      ["range", "Πόρτες και υλικά"],
+      ["about", "Η συλλογή"],
+      ["documents", "Αρχεία"],
+      ["similar", "Παρόμοιες συλλογές"],
+    ]);
+  });
+
+  it("leaves out what the record and the page do not have", () => {
+    expect(kitchenSections(collection({ category: "kitchens" }), { about: false, photos: false, similar: false }, t, common)).toEqual([]);
   });
 });

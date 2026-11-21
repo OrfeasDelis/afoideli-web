@@ -14,7 +14,7 @@ import { ShowroomsSection } from "@/components/floor-bath/home/ShowroomsSection"
 import type { CollectionView, ImageView } from "@/lib/content";
 import elMessages from "../../messages/el.json";
 import { renderClient } from "../behaviour/render-client.tsx";
-import { collection, FURNITURE, KITCHEN, MINIMAL, photo, TILE } from "./collection-fixtures";
+import { collection, FURNITURE, MINIMAL, photo, TILE } from "./collection-fixtures";
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
 class QuietObserver {
@@ -58,7 +58,7 @@ describe("which layout a record takes", () => {
   it("gives a tiles record the tile layout and every other family the standard template, by the record's category", () => {
     expect(render(PAGE).container.querySelector("main.fb-collection.fb-collection--tile")).not.toBeNull();
     cleanup();
-    for (const view of [FURNITURE, KITCHEN, MINIMAL]) {
+    for (const view of [FURNITURE, MINIMAL]) {
       const { container } = render(view);
       expect(container.querySelector(".fb-collection--tile")).toBeNull();
       expect(container.querySelector(".fb-collection-head")).not.toBeNull();
