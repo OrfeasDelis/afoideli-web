@@ -359,6 +359,54 @@ for (const [lang, words] of [
   });
 }
 
+type RangeWords = { readonly ds: { readonly colour: string; readonly surface: string; readonly save: string } };
+
+for (const [lang, words] of [
+  ["el", EL],
+  ["en", EN],
+] as const) {
+  const prefix = lang === "el" ? "" : "/en";
+  const range = (words as unknown as RangeWords).ds;
+
+  test(`two tile colours saved from Kore's band are two items, each named with its surface and code in the email (${lang})`, async ({ browser }) => {
+    const page = await visitor(browser);
+    await open(page, `${prefix}/collections/kronos-kore`);
+    const band = page.locator("#range");
+    for (const [colour, surface] of [["Kaolin", "GROOVE"], ["Forest", "GROOVE"]] as const) {
+      await band.getByRole("radiogroup", { name: range.surface }).getByRole("radio", { name: surface }).click();
+      await band.getByRole("radiogroup", { name: range.colour }).getByRole("radio", { name: new RegExp(`^${colour}`, "u") }).click();
+      await band.getByRole("button", { name: new RegExp(`^${range.save}(?:: Kore ${colour} ${surface})?$`, "u") }).click();
+    }
+    await open(page, `${prefix}/contact`);
+    const chips = page.locator("#enquiry .ad-chiprow").getByRole("button");
+    await expect(chips).toHaveCount(2);
+    await expect(chips.first()).toContainText("Kaolin · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO007");
+    await fill(page, words, { name: "Tile Visitor", email: "tiles@example.com", message: "Kore" });
+    const before = mail.received.length;
+    await page.locator("#enquiry form").getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
+    await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "", ANSWER);
+    expect(mail.received).toHaveLength(before + 1);
+    const at = `http://localhost:${PORT}${prefix}/collections/kronos-kore`;
+    expect(lastMail().body).toContain(
+      `Από τη λίστα επιλογών:\r\n- Kronos Kore · Kaolin · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO007 (${at}?col=kaolin&sur=groove)\r\n- Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO012 (${at}?col=forest&sur=groove)\r\nShowroom:`,
+    );
+    await page.context().close();
+  });
+
+  test(`a saved SensiTerre pair its code table rules out is refused, and nothing is sent (${lang})`, async ({ browser }) => {
+    const page = await visitor(browser);
+    const struck = [{ id: "sensiterre-cotone-grana-matte", kind: "selection", name: "SensiTerre Cotone Grana Matte - R10 + PTV", brand: "Florim", href: `${prefix}/collections/florim-sensiterre?col=cotone-grana&sur=matte-r10-ptv` }];
+    await page.addInitScript((list) => window.localStorage.setItem("afoideli:saved-list:v1", JSON.stringify(list)), struck);
+    await open(page, `${prefix}/contact`);
+    await fill(page, words, { name: "Struck Pair", email: "struck@example.com", message: "SensiTerre" });
+    const before = mail.received.length;
+    await page.locator("#enquiry form").getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
+    await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(words.site.enquiry.notSentTitle ?? "", ANSWER);
+    expect(mail.received).toHaveLength(before);
+    await page.context().close();
+  });
+}
+
 test("a record's band is compact: closed, it is what the request is about and the four types; the head's link lands on it open (A-06)", async ({ browser }) => {
   const page = await visitor(browser);
   await page.setViewportSize({ width: 1440, height: 900 });

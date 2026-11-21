@@ -7,6 +7,8 @@
 //     read again from the configurator's own data, exactly (exactItaca, exactOcto: a value the data does not hold, a key
 //     left out or one that does not apply names nothing, where the page would show its defaults; follow-up 3 of the
 //     security re-check), and named as its summary names it;
+//   - a tile selection, the collection's page with the colour and surface its range band saved (tile-selection.ts), named
+//     from the record's range data, read exactly;
 //   - a page the site serves without a record (Home, the indexes, Contact), with no words.
 // Anything else names nothing: the action then refuses the request (lib/mail/enquiry.ts). Each page also says what it is
 // whatever its language, by its Greek address, so the email lists a page once (follow-up 2 of the security re-check).
@@ -15,6 +17,7 @@ import { getBrand, getCollection, getProduct, getShowroom } from "@/lib/content"
 import { LOCALES, SERVED_PAGE_KEYS, type Locale, type RoutedType } from "@/lib/content/constants";
 import { pagePath, pathFor } from "@/lib/content/routes";
 import type { SitePage } from "@/lib/mail/enquiry";
+import { selectionHref } from "@/components/ds/RangeExplorer/selection";
 import { productLabel, recordLabel } from "@/lib/mail/item-label";
 import { isItemPath, isSitePath } from "@/lib/mail/rules";
 import { exactItaca, ITACA_KEYS, itacaSummary } from "./configurator/itaca";
@@ -24,6 +27,7 @@ import { octoXData } from "./configurator/octo-x-data";
 import type { Query } from "./configurator/query";
 import type { ConfiguratorText, SummaryView } from "./configurator/types";
 import { siteTranslator } from "./messages";
+import { exactTileSelection } from "./tile-selection";
 
 const TYPES: Readonly<Record<string, RoutedType>> = { brands: "brand", collections: "collection", products: "product", showrooms: "showroom" };
 const RECORD_PATH = /^\/(?:(en)\/)?(brands|collections|products|showrooms)\/([a-z0-9-]+)(?:\?(.+))?$/u;
@@ -74,11 +78,27 @@ async function recordWords(type: RoutedType, slug: string): Promise<string | nul
   }
 }
 
-/** A configurator's selection, named and addressed as its summary names it; null for a query the configurator does not read. */
-function selection(slug: string, query: string, locale: Locale): SitePage | null {
+/**
+ * A tile selection saved from the collection's range band, named from the record's own range data, read exactly
+ * (tile-selection.ts): the collection, the colour and the surface, the size, thickness and code where the choice names
+ * one, and the record's word for a question where it leaves the colour unknown.
+ */
+async function tileSelection(slug: string, params: URLSearchParams, locale: Locale): Promise<SitePage | null> {
+  const keys = [...params.keys()];
+  if (new Set(keys).size !== keys.length) return null;
+  const view = await getCollection("el", slug);
+  const choice = view === null ? null : exactTileSelection(view, Object.fromEntries(params));
+  if (view === null || choice === null) return null;
+  const { colour, surface, detail, question } = choice;
+  const words = [recordLabel({ name: view.name, brand: view.brand.name }), colour.name, surface.name, ...detail, ...(question ? [greekText().onRequest] : [])];
+  return { href: selectionHref(pathFor("collection", slug, locale), colour.id, surface.id), key: selectionHref(pathFor("collection", slug, "el"), colour.id, surface.id), label: words.join(" · ") };
+}
+
+/** A configurator's or a tile range's selection, named and addressed from its data; null for a query neither reads exactly. */
+async function selection(slug: string, query: string, locale: Locale): Promise<SitePage | null> {
   const configurator = CONFIGURATORS[slug];
-  if (configurator === undefined) return null;
   const params = new URLSearchParams(query);
+  if (configurator === undefined) return tileSelection(slug, params, locale);
   const keys = [...params.keys()];
   if (keys.some((key) => !configurator.keys.includes(key)) || new Set(keys).size !== keys.length) return null;
   try {
