@@ -17,7 +17,7 @@ import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { productUnits, type Family } from "../model";
 import { FinishDots } from "./FinishDots";
-import { CELL_SIZES, groupAnchor, type ProductGroup } from "./model";
+import { CELL_SIZES, FEW_CELL_SIZES, fewAcross, groupAnchor, type ProductGroup } from "./model";
 
 type Units = ReturnType<typeof productUnits>;
 
@@ -46,7 +46,7 @@ function GroupIndex({ groups, units, grouping }: { readonly groups: readonly Pro
   );
 }
 
-function Cell({ card, headingLevel }: { readonly card: ProductCard; readonly headingLevel: 3 | 4 }): ReactElement {
+function Cell({ card, headingLevel, sizes }: { readonly card: ProductCard; readonly headingLevel: 3 | 4; readonly sizes: string }): ReactElement {
   return (
     <li className="fb-fit-cell">
       <ModelCard
@@ -59,18 +59,25 @@ function Cell({ card, headingLevel }: { readonly card: ProductCard; readonly hea
         image={card.image}
         imageMode={card.imageMode}
         headingLevel={headingLevel}
-        sizes={CELL_SIZES}
+        sizes={sizes}
       />
       <FinishDots finishes={card.finishes ?? []} />
     </li>
   );
 }
 
-function Grid({ items, headingLevel }: { readonly items: readonly ProductCard[]; readonly headingLevel: 3 | 4 }): ReactElement {
+interface GridProps {
+  readonly items: readonly ProductCard[];
+  readonly headingLevel: 3 | 4;
+  /** Two or three across for a series of as many products (fewAcross); the grid's own columns otherwise. */
+  readonly across?: 2 | 3 | null;
+}
+
+function Grid({ items, headingLevel, across = null }: GridProps): ReactElement {
   return (
-    <ul className="fb-fit-grid">
+    <ul className={across === null ? "fb-fit-grid" : `fb-fit-grid fb-fit-grid--${across}`}>
       {items.map((card) => (
-        <Cell key={card.id} card={card} headingLevel={headingLevel} />
+        <Cell key={card.id} card={card} headingLevel={headingLevel} sizes={across === null ? CELL_SIZES : FEW_CELL_SIZES[across]} />
       ))}
     </ul>
   );
@@ -103,7 +110,7 @@ export function FittingsProducts({ view, family, groups }: FittingsProductsProps
     <CollectionSection id="products" kicker={countLabel(view.products.total, units)} title={units.title} className="fb-fit-products">
       {family.groups === "none" && groups.length === 1 && only !== undefined ? (
         /* One grid with no band: the section's heading names it, and its products stand under it at h3. */
-        <Grid items={only.items} headingLevel={3} />
+        <Grid items={only.items} headingLevel={3} across={fewAcross(only.items.length)} />
       ) : (
         <>
           {groups.length > 1 ? <GroupIndex groups={groups} units={units} grouping={family.groups} /> : null}

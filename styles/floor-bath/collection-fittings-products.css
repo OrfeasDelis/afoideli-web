@@ -174,6 +174,13 @@
   height: 100%;
   object-fit: cover;
 }
+/* Round 17: a product none of whose finishes has an image names how many it comes in, in the cell's small muted words. */
+.fb-fit-dots--count {
+  font-size: var(--fb-c-least);
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
 .fb-fit-dots__more {
   margin-left: 2px;
   font-size: var(--fb-c-least);
@@ -185,6 +192,10 @@
 @media (min-width: 761px) {
   .fb-fit-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  /* Round 17: a series of two or three products in one grid stands as many across, so its row has no empty cell. */
+  .fb-fit-grid.fb-fit-grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .fb-fit-dots {
     position: absolute;
@@ -201,6 +212,12 @@
 @media (min-width: 1051px) {
   .fb-fit-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .fb-fit-grid.fb-fit-grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .fb-fit-grid.fb-fit-grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

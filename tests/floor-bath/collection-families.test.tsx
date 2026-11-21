@@ -2,7 +2,8 @@
 // The five families locked in round 17, as their collection pages render: each record takes its family's layout by its
 // category alone (the registry), shows a section only when it has data for it, and makes the same page in Greek and in
 // English. Sanitary ware takes the fittings layout with its products grouped by piece and a long finish list shortened
-// to twelve. Every value is a test value, not a fact of any product.
+// to twelve; accessories take it with one grid as many across as the series has pieces, and the still life in the head.
+// Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -151,5 +152,62 @@ describe("sanitary ware", () => {
     expect(within(products(english.container)).getByRole("navigation", { name: "Products by type" })).toBeInTheDocument();
     expect(within(english.container.querySelector(".fb-fit-finishes") as HTMLElement).getByRole("button", { name: "Show all (27)" })).toBeInTheDocument();
     expect(products(english.container).querySelector("#products-wc h3")).toHaveTextContent("WC");
+  });
+});
+
+/** An accessories series: a still life as its hero and card, three pieces whose finishes have no image. */
+const SERIES: CollectionView = collection({
+  name: "SERIES",
+  category: "accessories",
+  intro: "Εισαγωγή της σειράς αξεσουάρ δοκιμής.",
+  facts: ["Υλικό δοκιμής", "3 προϊόντα"],
+  media: { hero: photo("still", { width: 1600, height: 1200 }), card: photo("still", { width: 1600, height: 1200 }) },
+  products: {
+    items: ["a", "b", "c"].map((id) =>
+      card(id, { name: `SERIES ${id.toUpperCase()}`, type: "Αξεσουάρ δοκιμής", imageMode: "isolated", finishes: [{ name: "Sand / White", swatch: null }, { name: "Black / Black", swatch: null }] }),
+    ),
+    total: 3,
+  },
+});
+
+describe("accessories", () => {
+  it("take the fittings layout by their category, the still life in the head beside the words, not across the window", () => {
+    const { container } = render(SERIES);
+    expect(container.querySelector("main.fb-collection--fittings")).not.toBeNull();
+    expect(container.querySelector(".fb-fit-opener")).toBeNull();
+    expect(container.querySelector(".fb-fit-head__figure img")).toHaveAttribute("alt", "Φωτογραφία δοκιμής still");
+    expect(container.querySelector("#photos")).toBeNull();
+  });
+
+  it("show the series in one grid, three across for three pieces, with no band, no index, the names at h3", () => {
+    const { container } = render(SERIES);
+    const grid = products(container).querySelector(".fb-fit-grid") as HTMLElement;
+    expect(grid).toHaveClass("fb-fit-grid--3");
+    expect(products(container).querySelector(".fb-fit-group, .fb-fit-index")).toBeNull();
+    expect([...grid.querySelectorAll("h3 a")].map((link) => link.textContent)).toEqual(["SERIES A", "SERIES B", "SERIES C"]);
+    expect(grid.querySelector("img")?.getAttribute("sizes")).toContain("32vw");
+  });
+
+  it("name how many finishes each piece comes in when none has an image", () => {
+    const { container } = render(SERIES);
+    expect([...products(container).querySelectorAll(".fb-fit-dots--count")].map((count) => count.textContent)).toEqual(["2 φινιρίσματα", "2 φινιρίσματα", "2 φινιρίσματα"]);
+  });
+
+  it("keep the grid's own columns for four pieces and more", () => {
+    const four = { ...SERIES, products: { items: ["a", "b", "c", "d"].map((id) => card(id)), total: 4 } };
+    expect(products(render(four).container).querySelector(".fb-fit-grid")).not.toHaveClass("fb-fit-grid--3");
+  });
+
+  it("make the same page in English", () => {
+    const shape = (container: HTMLElement) => ({
+      cells: products(container).querySelectorAll(".fb-fit-cell").length,
+      sections: [...container.querySelectorAll("main section[id]")].map((section) => section.id),
+      figure: container.querySelectorAll(".fb-fit-head__figure").length,
+    });
+    const el = shape(render(SERIES).container);
+    cleanup();
+    const english = render(SERIES, "en");
+    expect(shape(english.container)).toEqual(el);
+    expect(products(english.container).querySelector(".fb-fit-dots--count")).toHaveTextContent("2 finishes");
   });
 });

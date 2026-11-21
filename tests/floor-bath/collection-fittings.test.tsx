@@ -41,7 +41,7 @@ const PAGE: CollectionView = {
     items: [
       card("b1", { name: "B-001", type: "Μπαταρία νιπτήρα μίας οπής", imageMode: "isolated", finishes: finishes("f1", "f2", "f3", "f4", "f5", "f6") }),
       card("s1", { name: "S-001", type: "Εντοιχιζόμενη μπαταρία ντους", finishes: finishes("f1", "f2") }),
-      card("b2", { name: "B-002", type: "Στόμιο νιπτήρα", finishes: [{ name: "Finish x", swatch: null }] }),
+      card("b2", { name: "B-002", type: "Στόμιο νιπτήρα", finishes: [{ name: "Finish x", swatch: null }, ...finishes("f1")] }),
       card("o1", { name: "O-001", type: "Επιτραπέζια μπαταρία" }),
     ],
     total: 4,
@@ -286,6 +286,14 @@ describe("the products", () => {
 
     expect(cell(container, "B-002").querySelector(".fb-fit-dot.ad-media--empty")).not.toBeNull();
     expect(within(cell(container, "O-001")).queryByRole("list", { name: "Φινιρίσματα" })).toBeNull();
+  });
+
+  it("names how many finishes a product comes in when none of them has an image (round 17), with no empty placeholders", () => {
+    const imageless = { ...PAGE, products: { items: [card("x1", { name: "X-001", type: "Στόμιο νιπτήρα", finishes: [{ name: "A", swatch: null }, { name: "B", swatch: null }] })], total: 1 } };
+    const { container } = render(imageless);
+
+    expect(cell(container, "X-001").querySelector(".fb-fit-dot")).toBeNull();
+    expect(cell(container, "X-001").querySelector(".fb-fit-dots--count")).toHaveTextContent("2 φινιρίσματα");
   });
 
   it("names the groups at the level under the section's heading, and their products under the groups", () => {

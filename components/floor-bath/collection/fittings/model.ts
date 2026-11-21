@@ -160,11 +160,12 @@ export interface FittingsPhotos {
  * more form the row. No photograph is lost. Round 17: when nothing opens the page and three or more are left over (Flaminia
  * App's square hero and three others), the first stands in the head, so that the first view holds a photograph, and the
  * others, two or more, form the row; two left over still form the row, so that none stands alone. Every taps record opens
- * on its hero, so its photographs go where they went.
+ * on its hero, so its photographs go where they went. A family that does not open on its hero (`opens`, accessories) gives
+ * it to the head by the same rules.
  */
-export function fittingsPhotos(view: CollectionView): FittingsPhotos {
+export function fittingsPhotos(view: CollectionView, opens = true): FittingsPhotos {
   const hero = view.media.hero;
-  const opener = hero !== null && openerShape(hero) === "wide" ? hero : null;
+  const opener = opens && hero !== null && openerShape(hero) === "wide" ? hero : null;
   const editorial = view.editorial?.image ?? null;
   const rest = stageImages(view).filter((image) => image.src !== opener?.src && image.src !== editorial?.src);
   const [first, ...others] = rest;
@@ -298,6 +299,23 @@ export function finishesShown<T>(options: readonly T[], max: number = FINISHES_S
   if (!Number.isInteger(max) || max < 1) throw new RangeError(`The head shows a positive whole number of finishes, not ${max}`);
   return options.length <= max ? { shown: options, rest: [] } : { shown: options.slice(0, max), rest: options.slice(max) };
 }
+
+// ---------------------------------------------------------------- a series of few products in one grid (round 17)
+
+/**
+ * How many cells stand across in a grid with no group (`none`, a series of a few accessories): as many as it has
+ * products, two to four, so that a series of three fills its row with no empty cell and a series of two shows its
+ * packshots at half the page. Null for four and more: the grid's own two, three and four across.
+ */
+export function fewAcross(count: number): 2 | 3 | null {
+  return count === 2 || count === 3 ? count : null;
+}
+
+/** A cell's image slot in such a grid: the page's column shared by two or three cells from 761px, two below. */
+export const FEW_CELL_SIZES: Readonly<Record<2 | 3, string>> = {
+  2: "(min-width: 1560px) 735px, (min-width: 761px) 47vw, calc(50vw - 19px)",
+  3: "(min-width: 1560px) 490px, (min-width: 761px) 32vw, calc(50vw - 19px)",
+};
 
 // ---------------------------------------------------------------- a cell's finishes
 

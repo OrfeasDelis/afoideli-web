@@ -40,9 +40,14 @@ export interface Family {
   readonly sentences: boolean;
   /** How the products are grouped where the layout groups them. */
   readonly groups: ProductGrouping;
+  /**
+   * Whether a hero the window-wide frame suits opens the page across the window (round 15's openers); a family whose
+   * photographs are still lifes of its pieces on a plain ground (accessories) shows it in the head instead, whole.
+   */
+  readonly opens: boolean;
 }
 
-const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses" };
+const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses", opens: true };
 
 /** The families that differ from the default, by the record's category. */
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
@@ -53,8 +58,11 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // Round 17: sanitary ware takes the fittings layout (the audit's direction: the head with the designer and the finishes,
   // the products in cells with their finishes), its products grouped by the piece each is.
   sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces" },
+  // Round 17: accessories take the fittings layout too: a series of a few pieces in one grid of cells, each a packshot
+  // on the cell's ground, and the series' still life in the head beside the words, never cut to a band across the window.
+  accessories: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", opens: false },
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
-  kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none" },
+  kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true },
 };
 
 export function familyOf(category: string | null): Family {

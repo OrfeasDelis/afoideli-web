@@ -34,7 +34,7 @@ export function FittingsLayout({ collection: view, configurator, openIssues = []
   const { trail, place } = collectionTrail(view.category, view.sub, locale, common);
   const request = primaryRequest(view.enquiry.types, family);
   const statements = fittingsStatements(view, (application) => ds(`apps.${application}`), t);
-  const photos = fittingsPhotos(view);
+  const photos = fittingsPhotos(view, family.opens);
   const groups = productGroups(view.products.items, t, family.groups);
   const sections = fittingsSections(view, { photos: photos.row.length > 0, configurator: configurator !== undefined, similar: similar.length > 0 }, t, common);
   return (

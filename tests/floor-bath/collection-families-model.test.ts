@@ -4,7 +4,7 @@
 // line, in Greek and in English alike; the head leaves out what it already states (the designer's own credit line, a
 // count of the finishes the list names). Every value is a test value, not a fact of any product.
 import { describe, expect, it } from "vitest";
-import { fittingsPhotos, fittingsStatements, pieceOf, productGroups, sharedNote } from "@/components/floor-bath/collection/fittings/model";
+import { fewAcross, fittingsPhotos, fittingsStatements, pieceOf, productGroups, sharedNote } from "@/components/floor-bath/collection/fittings/model";
 import { familyOf } from "@/components/floor-bath/collection/model";
 import { siteTranslator } from "@/components/prototype/messages";
 import type { Application, ImageView, OptionView } from "@/lib/content";
@@ -19,6 +19,11 @@ describe("the registry, by the record's category", () => {
   it("gives sanitary ware the fittings layout with its products grouped by piece, and leaves taps grouped by use", () => {
     expect(familyOf("sanitary")).toMatchObject({ layout: "fittings", groups: "pieces", options: "finishes" });
     expect(familyOf("taps")).toMatchObject({ layout: "fittings", groups: "uses" });
+  });
+
+  it("gives accessories the fittings layout in one grid, opening on no photograph across the window", () => {
+    expect(familyOf("accessories")).toMatchObject({ layout: "fittings", groups: "none", opens: false });
+    expect(familyOf("taps").opens).toBe(true);
   });
 
   it("keeps tiles, kitchens and a record with no category where they were", () => {
@@ -147,5 +152,18 @@ describe("the head's finishes and photograph, for a family's records", () => {
     const photos = fittingsPhotos(view);
     expect(photos.head).toBeNull();
     expect(photos.row).toHaveLength(3);
+  });
+});
+
+describe("a series of few pieces", () => {
+  it("stands as many across as it has pieces, two or three, and in the grid's own columns from four", () => {
+    expect([1, 2, 3, 4, 9].map(fewAcross)).toEqual([null, 2, 3, null, null]);
+  });
+
+  it("gives its hero to the head when the family opens on no photograph across the window", () => {
+    const wide = photo("still", { width: 1600, height: 1200 });
+    const view = collection({ media: { hero: wide, card: wide } });
+    expect(fittingsPhotos(view, false)).toEqual({ opener: null, head: wide, row: [] });
+    expect(fittingsPhotos(view).opener).toEqual(wide);
   });
 });
