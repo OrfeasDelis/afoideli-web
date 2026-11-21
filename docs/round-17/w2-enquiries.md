@@ -798,3 +798,117 @@ still sends one message, and a burst from many networks still stops at 30 an hou
 requests: they cost the owner nothing and floods are the edge's to stop. Checks: vitest 4,426 passed, Chrome 358 passed of
 360 (2 skipped), build pass, verify check 3 failing on the same stylesheets as before. Open: the per-address window
 behind a carrier's shared address (Q1); saved tile colours named only by their collection (Q2).
+
+## Saved tile colours in the email
+
+The orchestrator's answer (b) to Q2 above. Branch `round-17/w4-enquiries` in `/home/claude/wt/w2-enquiries`, from
+`round-17/finalize` at `f01515e`. Two commits, nothing pushed, worktree clean. Ports 3500–3502 (Playwright), 3510 (my
+measurement server), 3519 (my fake mailbox); all stopped. Results in `/home/claude/round17/tools-enquiries-w3/out/`
+(`w4-tiles.txt` and `w4-tiles-mail/`, the logs `w4-*.log`).
+
+### 1. What I did
+
+| Commit | Step | What changed |
+|---|---|---|
+| `8f39ff0` | The saved item carries the choice | `selectionItem` (`components/ds/RangeExplorer/selection.ts`) saves the range's page with `?col=<colour id>&sur=<surface id>` (`selectionHref`, `SELECTION_KEYS`), in `isItemPath`'s grammar; a range with no page («#», the system's preview) keeps its own address. Its words (`sel`) add, where the surface has exactly one size row and that row gives the colour a code, the size, thickness, badges and code (`selectionDetail`). The id is unchanged. `TileColours.tsx` and `RangeExplorer.tsx` pass the surface's rows. |
+| `c759f5e` | The server names it | `components/prototype/tile-selection.ts` (new): `exactTileSelection` reads the query exactly against the record's range data; `enquiry-pages.ts` names the selection in the record's Greek words and builds its address and its language-independent key. |
+
+**What it does.**
+- Named: «Kronos Kore · Kaolin · Natural finish · 5x30 cm - 2”x12” · 8 mm · KO001» (the record's words; collection with
+  brand, colour, surface, then size, thickness and code only where the surface has one size row with a code for the
+  colour). A surface of several sizes names no size or code («Florim SensiTerre · Sabbia · Matte»), so a withheld code
+  (absent from the row: Pierre Vive's PV042, PV057) is never named. No word of the address reaches the email.
+- Refused (`unknownItem`, nothing sent, entries kept): a key missing, extra, doubled or in another case; an id the record
+  does not hold; a collection whose page has no range band; a pair the band strikes through. The band's own rule decides
+  (`slabOptions`): a colour the record marks unavailable, or one the surface's code table does not name (SensiTerre's
+  Cotone Grana on Matte - R10 + PTV, Glam Luxe's Dusty Rose on Grip).
+- Unknown: a colour the record leaves unknown is named with «Κατόπιν ερωτήματος» (tested on a modified Kore view; no
+  record has an unknown or unavailable colour today).
+- A list saved before (the collection's address alone) is named as the collection. Two colours are two items; the same
+  colour saved twice or from the Greek and the English page is one (the saved list's id is language-independent, and the
+  server's key is the Greek address with the choice).
+- The chip on Contact shows the saved words, now with the size, thickness and code where the choice names one, e.g.
+  «Kronos Kore Kaolin GROOVE · Kaolin · GROOVE · 5x30 cm - 2”x12” · 8 mm · KO007». The colour and surface appear twice:
+  `name` and `sel` keep the design system's wording («Pierre Vive Loire Noble», «Loire · Noble»), which its tests pin.
+
+**Tests first: not kept for this item.** The session was cut off after I had read the code and resumed with nothing
+written; I wrote the code, then the tests, and did not run the new tests against the base. The unit tests would fail
+there (the functions and the reader do not exist; the base names a tile query as nothing).
+
+### 2. How I checked it
+
+- Production build, scripted and without scripts, Greek and English Contact, every email read (`w4-tiles.txt`):
+  - Kore Kaolin on Natural: «… · KO001»; Forest on Natural: «… · KO006».
+  - SensiTerre Sabbia Cannettato on Canneté: «… · 60x120 cm · 9 mm · 781495»; Sabbia on Matte: no size or code; Cotone
+    Grana on Matte - R10 + PTV: `unknownItem`, with and without scripts.
+  - Pierre Vive Loire on Trace: «… · 60x120 - 24”x48” · 9 mm · PV016»; Orval on Ancienne: «Kronos Pierre Vive · Orval ·
+    Ancienne», no code.
+  - DIN Dark Blue on Matt: «Mutina DIN · Dark Blue · Matt».
+  - Glam Luxe Mahal on Grip: «… · Grip - R11 + PTV · 60x120 cm · 9 mm · 794009»; Dusty Rose on Grip: `unknownItem`.
+  - An invented colour: `unknownItem`. The collection alone: «Kronos Kore».
+  - Two Kore colours and Kaolin again from the English page: two lines, a confirmation of two.
+- Chrome (new in `enquiry.spec.ts`, Greek and English): two Kore colours chosen on the band (surface GROOVE) and saved
+  are two chips with their codes on Contact, and two lines in the email with their addresses; a struck-through SensiTerre
+  pair in the saved list is refused with no email.
+- `npm run lint`, `npm run typecheck`: pass. `npm run content:check`: 268 files, no problems. Whole unit suite: 288
+  files, 4,423 passed, 8 skipped. `npm run build`: pass. Chrome suite (`--project=chromium --project=controls`, Chrome): 368 passed, 2 skipped, 0 failed, 17.5 min.
+
+### 3. Not verified
+
+- A colour saved from the band's own page without scripts: saving needs scripts (the saved list is in the browser), so
+  the no-script path was checked with crafted posts only.
+- An unknown or unavailable colour on a real record (none exists); the rule is tested on a modified Kore view.
+- The band on the standard and kitchen layouts (`RangeExplorer`): no current record shows it; its save gives the same
+  address and words.
+- Firefox, WebKit, screen readers, a real mail server, merge with other wave 4 branches.
+
+### 4. Choices made on the owner's behalf
+
+1. The address keys are `col` and `sur`, distinct from the configurators' keys; a collection is read as a configurator
+   when it is one (by slug), otherwise as a tile range.
+2. Size and code are named only when the surface has exactly one size row and it gives the colour a code: the band does
+   not let the visitor choose a size, so on a surface of several sizes the choice names none.
+3. A pair on a surface whose rows carry no codes (DIN) is named as chosen, as the band offers it; the record neither lists
+   nor rules out the pair.
+4. The chip keeps the design system's saved words, so colour and surface repeat in it.
+
+### 5. Questions for the owner
+
+**Q3. The chip's wording.** (a) Keep it as built (colour and surface twice). (b) Change the saved words to
+«Kore» + «Kaolin · GROOVE · …» (changes the design system's save-button name and toast). Recommendation: (a) now; (b)
+with the design track if the owner finds it heavy.
+
+### 6. Found outside my task
+
+- The tile band's «Ζητήστε δείγματα» is a plain link: it does not attach the chosen colour to the enquiry band, as the
+  configurators' button does. Attaching it would reuse the same address (a choice item).
+
+### 7. Changes outside the Enquiries track's files
+
+- `components/ds/RangeExplorer/selection.ts` (`SELECTION_KEYS`, `selectionHref`, `selectionDetail`, `selectionItem`'s
+  fourth argument), `components/ds/RangeExplorer/RangeExplorer.tsx` (one line), `components/floor-bath/collection/tile/TileColours.tsx`
+  (one line): as the task allowed.
+- Imported, not changed: `explorerProps`, `familyOf`, `showsExplorer` (`components/floor-bath/collection/model.ts`) and
+  `slabOptions` (`tile/model.ts`), so the server judges a pair by the band's own rule.
+
+### 8. Message keys added
+
+None.
+
+### 9. For `DECISIONS.md`
+
+**Saved tile colours in the email (`8f39ff0`, `c759f5e`, branch `round-17/w4-enquiries`).** A colour saved from a tile
+range band carries its colour and surface in its address (`?col=…&sur=…`). The server reads it exactly against the
+collection's range data and names it in the record's words: collection, colour, surface, and size, thickness and code
+where the surface's one size row gives the colour one; a withheld code is never named. A pair the band strikes through,
+an id the record does not hold, or any other key answers unknownItem; a colour the record leaves unknown is named as a
+question. A list saved before is named as the collection. Two colours are two items; one colour from either language is
+one.
+
+### For the security re-check
+
+Worth attacking: the new reader (`tile-selection.ts`) and its dispatch in `enquiry-pages.ts` (configurator by slug, else
+tile range); queries with ids that exist in another collection, surfaces of another record, colour ids that are object
+keys (`toString`, `__proto__`: lookups use `find` on arrays, not object keys, except `explorerProps(view).formats[...]`,
+reached only after the surface id matched a record surface); long ids near `isItemPath`'s 60-character value limit; the
+chip words (client, visitor's storage) versus the email words (server, content).

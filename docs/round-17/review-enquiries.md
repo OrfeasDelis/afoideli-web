@@ -578,3 +578,74 @@ records.
   as a hidden field for the no-script form, de-duplicated items, configurator queries refused when the data lacks a value,
   the per-network window counting only valid requests. The production stage was not exercised: the content holds no
   published record.
+
+## Second re-check (c759f5e)
+
+Same reviewer, same rules. My worktree is detached at `c759f5e`; I changed no file of the repository. One production
+build of the review stage under the lock (pass). Attacks ran against a bare `next start` on 3700 with my STARTTLS mail
+server on 3712, with and without the site password; results in `/home/claude/round17/shots/review-enquiries/recheck2/`
+(scripts in `kit/`). The mutation check and the resolver probe ran in a scratch copy outside every worktree
+(`/home/claude/round17/shots/review-enquiries/scratch-c759/`, from `git archive c759f5e`). Every process of mine was
+stopped by PID after checking its working directory.
+
+### Each commit
+
+| Commit | Status | Evidence |
+| --- | --- | --- |
+| `7025409` hidden `page` field | **Holds** | `c759-items.txt` A: the field can name any page the stage serves, and nothing else. Seed slug, `/kitchens/…`, a query, a fragment, a Cyrillic letter, 301 characters, the field twice: refused. No field, or Contact, with the page's own item: `unknownItem`. `noref.txt`: without scripts and without a Referer a collection page now sends (on `df2bf3e` it gave `unknownItem`). |
+| `4e5b1c5` de-duplication | **Holds** | 50 copies listed once; 51 refused (every copy counts). Greek and English pages of one record, the page item with saved copies of it, and a tile selection with its keys in two orders: listed once each. A bad item among copies, first or last: `unknownItem` for the whole request, so dropping copies cannot hide a refused item or change which item is named. |
+| `466da93` exact configurator queries | **Holds** | A partial or invented query names nothing (`f2.txt`: the two Itaca cases now `unknownItem`). Selections saved by the live Itaca and Octo X pages in Chrome (`cfg-chrome.mjs`) still send, Greek and English, as saved or as choice items (`c759-real-selections.txt`). |
+| `7b59df5` limiter | **Holds** | `limits-c759.txt`: 20 parallel valid messages from one /24, each with its own token: 10 sent, 10 limited, and a 21st neighbour limited. One address's 7 refused requests: limited after 5, and its neighbour still sends. One address, 7 valid messages: 5 sent. Then 14 networks bring the site to 30 and a real visitor gets «busy». A token answered «busy» stays unspent and gets «busy» again; it would send once, when room opens. Network grouping on sent messages: IPv4-mapped IPv6 (decimal and hex mixed) and 11 /64s of one /48 each give 10 sent, then limited. `peek` returns what `hit` would (the same `counted` plus one), stores nothing; `full`, the token and `sending` run with no `await` between them. |
+| `8f39ff0` tile selection address | **Holds** | The live Kore band saves `/collections/kronos-kore?col=kaolin&sur=natural`. |
+| `c759f5e` tile selection named from data | **Holds** | Probe over every collection: 125 colour × surface pairs named, none that the band strikes through, no withheld code (PV042, PV057 are not in the record at all), every word the record's. Through the site: a struck pair, a colour of another collection, a tile query on a product page or on Itaca's page, a key twice: `unknownItem`; an empty value: refused. In Chrome, two saved tile items whose stored name, brand and selection were mine (a URL, markup, «PHISH»): the email and the notice carry only the record's words (`saved-tile-chrome.txt`). |
+
+### Is naming a different real page a problem?
+
+No. With the hidden field a visitor can make the email say «Σχετικά με: Florim SensiTerre, Σελίδα: …/collections/florim-sensiterre»
+while he wrote from Contact. That is the same as opening that page and writing from it; the words and the address are the
+site's, and only pages the stage serves can be named (in the review stage that includes the four flagged Treemme
+products, whose pages are served too).
+
+### Do the new tests bite?
+
+In the scratch copy, one loosening at a time, against 16 related test files (273 tests; `recheck/mutations.txt`):
+an unknown colour taking the first colour, a struck-through pair named (two ways), a repeated key, an extra key, Itaca or
+Octo X falling back to defaults, no de-duplication, a send not counted in the network, `full` ignoring the network, `peek`
+always saying room, the token taken before the windows are looked at, and the form writing no `page` field: **12 of 13
+caught** (1 to 22 failing tests each). **Not guarded:** dropping the "this collection shows a band" check in
+`exactTileSelection`. With today's content it changes nothing (the probe names the same 125 pairs either way), so it is
+a latent gap, not a live one; one test on a collection whose page has no band would close it.
+
+### Earlier demonstrations rerun
+
+Findings 2 and 7 (`f2.txt`): the same outcomes as on `df2bf3e`, apart from the two expected changes above (Pierre Vive is
+now a record; a partial Itaca query is refused). Finding 3 (`f3` output): the token race still sends once of 20; a forged
+well-formed token is still renewed (counted per address, as a page load would give one); 34 messages from 34 /24s with
+their own page loads: 28 sent and 2 earlier = 30, then «busy» for a real visitor. Refused requests no longer count in a
+network, by design. 15,000 requests from 15,000 /48s: 229 to 473 MB resident, as before.
+
+### New risk
+
+None found. What a sender can do is unchanged: one address sends 5 messages in 10 minutes; one /24 or /48 sends 10 an
+hour; three networks fill the site's 30 an hour and the form answers «busy» to everyone until the window turns. Closing
+a /24 to its neighbours now costs the attacker 10 delivered messages, where on `df2bf3e` ten refused requests did it.
+
+### Not exercised
+
+The production stage (the content still holds no published record, so the build refuses it, as on `df2bf3e`); `npm run
+serve` and the reverse proxy (unchanged by these commits); a real mail provider; Firefox and WebKit; the full test suite
+(I ran only the 16 related files).
+
+### Verdict on c759f5e's enquiry code
+
+**Merge.** One optional follow-up: a test for a collection whose page shows no range band.
+
+### For `DECISIONS.md`
+
+- **Second security re-check (`c759f5e`, 2026-11-21).** The page's address is the form's own hidden field (no Referer);
+  repeated items are listed once; configurator and tile selections are named only when their data holds every value as
+  given, and a pair the band strikes through names nothing; the network window counts only messages sent and is looked at
+  before the token is taken. The reviewer attacked each on a production build: nothing of the visitor's words reached the
+  email, no withheld code or struck pair was named, 20 parallel messages from one /24 sent exactly 10, and the
+  mutation check caught 12 of 13 loosenings (the band check is not guarded; it changes nothing with today's content).
+  Verdict: merge. Not exercised: the production stage, which the content does not yet allow.
