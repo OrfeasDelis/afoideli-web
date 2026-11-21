@@ -8,6 +8,12 @@
       "file": null,
       "url": "https://www.tubesradiatori.com/en/products/terre/",
       "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Tubes Radiatori, TERRE Accessories page: «Manuale di installazione» (PDF)",
+      "file": "scraping/TUBES/TERRE/documents/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN.pdf",
+      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN_.pdf",
+      "retrieved": "2026-11-21"
     }
   ],
   "unknown": [
@@ -37,23 +43,60 @@
       "value": "ZATEM# NEM"
     }
   ],
-  "downloads": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Οδηγίες εγκατάστασης αξεσουάρ TERRE (ιταλικά και αγγλικά)",
+        "en": "TERRE accessories installation manual (Italian and English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Tubes Radiatori S.r.l.",
+      "status": "request",
+      "file": null
+    }
+  ],
   "enquiry": {
     "types": [
       "info"
     ]
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "src": "/media/tubes/tubes-terre-shelf-marble-marquina-black/tubes-mensola-terre-marmo-nero-marquina-lr-02.webp",
+      "width": 1084,
+      "height": 1600,
+      "alt": {
+        "el": "Το ράφι TERRE από μαύρο μάρμαρο με λευκά νερά, γύρω από το σκούρο μπλε σώμα του θερμαντικού TERRE, σε κοντινό πλάνο",
+        "en": "The TERRE shelf in black marble with white veins around the dark blue body of a TERRE radiator, in close-up"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/tubes/tubes-terre-shelf-marble-marquina-black/tubes--mensola-terre-marmo-nero-marquina-ph-omar-sartor-lr-01.webp",
+      "width": 1084,
+      "height": 1600,
+      "alt": {
+        "el": "Το ράφι TERRE από μαύρο μάρμαρο γύρω από σκούρο μπλε σώμα θερμαντικού TERRE, με λευκά γυαλιά ηλίου πάνω του",
+        "en": "The TERRE shelf in black marble around a dark blue TERRE radiator body, with white sunglasses on it"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
   "media": {
     "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+      "src": "/media/tubes/tubes-terre-shelf-marble-marquina-black/tubes-mensola-terre-marmo-nero-marquina-lr-02.webp",
+      "width": 1084,
+      "height": 1600,
       "alt": {
-        "el": "SHELF - MARBLE finish Marquina Black, ράφι",
-        "en": "SHELF - MARBLE finish Marquina Black, shelf"
+        "el": "Το ράφι TERRE από μαύρο μάρμαρο με λευκά νερά, γύρω από το σκούρο μπλε σώμα του θερμαντικού TERRE, σε κοντινό πλάνο",
+        "en": "The TERRE shelf in black marble with white veins around the dark blue body of a TERRE radiator, in close-up"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

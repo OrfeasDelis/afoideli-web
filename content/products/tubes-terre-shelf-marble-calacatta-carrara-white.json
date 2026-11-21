@@ -8,6 +8,12 @@
       "file": null,
       "url": "https://www.tubesradiatori.com/en/products/terre/",
       "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Tubes Radiatori, TERRE Accessories page: «Manuale di installazione» (PDF)",
+      "file": "scraping/TUBES/TERRE/documents/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN.pdf",
+      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN_.pdf",
+      "retrieved": "2026-11-21"
     }
   ],
   "unknown": [
@@ -37,23 +43,49 @@
       "value": "ZATEM# BCO"
     }
   ],
-  "downloads": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Οδηγίες εγκατάστασης αξεσουάρ TERRE (ιταλικά και αγγλικά)",
+        "en": "TERRE accessories installation manual (Italian and English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Tubes Radiatori S.r.l.",
+      "status": "request",
+      "file": null
+    }
+  ],
   "enquiry": {
     "types": [
       "info"
     ]
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "src": "/media/tubes/tubes-terre-shelf-marble-calacatta-carrara-white/tubes-mensola-terre-marmo-bianco-calacatta-lr.webp",
+      "width": 1084,
+      "height": 1600,
+      "alt": {
+        "el": "Το ράφι TERRE από λευκό μάρμαρο με νερά, γύρω από το σώμα του θερμαντικού TERRE, σε κοντινό πλάνο",
+        "en": "The TERRE shelf in white veined marble around the body of a TERRE radiator, in close-up"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
   "media": {
     "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+      "src": "/media/tubes/tubes-terre-shelf-marble-calacatta-carrara-white/tubes-mensola-terre-marmo-bianco-calacatta-lr.webp",
+      "width": 1084,
+      "height": 1600,
       "alt": {
-        "el": "SHELF - MARBLE finish Calacatta Carrara White, ράφι",
-        "en": "SHELF - MARBLE finish Calacatta Carrara White, shelf"
+        "el": "Το ράφι TERRE από λευκό μάρμαρο με νερά, γύρω από το σώμα του θερμαντικού TERRE, σε κοντινό πλάνο",
+        "en": "The TERRE shelf in white veined marble around the body of a TERRE radiator, in close-up"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"
