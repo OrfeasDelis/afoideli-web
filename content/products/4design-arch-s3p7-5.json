@@ -1,0 +1,100 @@
+{
+  "id": "4design-arch-s3p7-5",
+  "slug": "4design-arch-s3p7-5",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/products/arch/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "ARCH S3P7.5",
+  "brand": "4design",
+  "collection": "4design-arch",
+  "category": "wall-panels",
+  "type": {
+    "el": "Techno Veneers",
+    "en": "Techno Veneers"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "100 MM"
+    },
+    {
+      "label": {
+        "el": "Πάχος φινιρίσματος",
+        "en": "Finish thickness"
+      },
+      "value": "2,6 mm"
+    },
+    {
+      "label": {
+        "el": "Απόσταση φρεζαρίσματος",
+        "en": "Mill spacing"
+      },
+      "value": "7,5 mm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/4design/4design-arch-s3p7-5/arch-s3p75.webp",
+      "width": 944,
+      "height": 1167,
+      "alt": {
+        "el": "ARCH S3P7.5: σχέδιο της διατομής με διαστάσεις, χαμηλές τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+        "en": "ARCH S3P7.5: dimensioned drawing of the profile, low arched ridges, as a wooden sheet, a flexible and a rigid panel"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/4design/4design-arch-s3p7-5/arch-s3p75.webp",
+      "width": 944,
+      "height": 1167,
+      "alt": {
+        "el": "ARCH S3P7.5: σχέδιο της διατομής με διαστάσεις, χαμηλές τοξωτές ράχες, ως φύλλο, εύκαμπτο και άκαμπτο πάνελ",
+        "en": "ARCH S3P7.5: dimensioned drawing of the profile, low arched ridges, as a wooden sheet, a flexible and a rigid panel"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "isolated"
+}

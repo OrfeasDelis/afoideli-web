@@ -1,0 +1,150 @@
+{
+  "id": "4design-bark",
+  "slug": "4design-bark",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, Download Techno Veneers Catalogue, catalogue (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4D_Cat_TV_2026_WEB_8set.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_Cat_TV_2026_WEB_8set.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, Technical sheet, technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/BARK_4DESIGN.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/BARK_4DESIGN.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/decoratives/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed: each pattern's name is its only identifier.",
+    "Bark's sizes differ between its page (sheets 3130 × 600, rigid panels 3000 × 600 and 3000 × 1200 mm) and its sheet (BARK_4DESIGN.pdf, pages 5 and 7, seen rendered: wooden sheets 3130 x 1220 and 3130 x 600 mm, no rigid panels): no size is shown until 4Design confirms them.",
+    "The sheet prints one build-up for all seven textures (BARK_4DESIGN.pdf, page 5, seen rendered: a 1,5 mm finish thickness on a 0,3 mm TNT support, 1,8 mm finished); no texture prints a value of its own, and the build-up is in the sheet offered with each texture.",
+    "The finishes are withheld: the product pages' carousel shows 13; the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and say «15 reconstituted veneer finishes and … ecrù bamboo»; the Techno Veneers catalogue shows the same 16 but says «14 reconstituted veneer finishes and in ecrù bamboo» (4D_Cat_TV_2026_WEB_8set.pdf, page 64); the Bark sheet lists 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo). None is shown until 4Design confirms which apply to this line.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Bark page (en): its description, shortened, without prestige wording) and awaits the owner's review."
+  ],
+  "name": "Bark",
+  "brand": "4design",
+  "category": "wall-panels",
+  "sub": null,
+  "summary": {
+    "el": "Διακοσμητικό πάνελ με υφή φλοιού, σε 7 ξύλα.",
+    "en": "A decorative panel with a bark-effect finish, in 7 woods."
+  },
+  "intro": {
+    "el": "Το Bark είναι διακοσμητικό πάνελ της 4Design με υφή φλοιού, εμπνευσμένη από τις ακανόνιστες υφές της φύσης. Η τρισδιάστατη επιφάνειά του δημιουργεί βάθος και διακυμάνσεις φωτός και σκιάς στον τοίχο.",
+    "en": "Bark is 4Design’s decorative panel with a bark-effect finish, inspired by the irregular textures and patterns found in nature. Its three-dimensional surface creates depth and variations of light and shadow on the wall."
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υποστρώματα",
+        "en": "Substrates"
+      },
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · NON-WOVEN FABRIC (NWF)"
+    },
+    {
+      "label": {
+        "el": "Τύποι φινιρίσματος",
+        "en": "Finish types"
+      },
+      "value": "RECONSTITUTED WOOD VENEER"
+    },
+    {
+      "label": {
+        "el": "Κατάσταση παράδοσης",
+        "en": "Supplied"
+      },
+      "value": {
+        "el": "Τα πάνελ παραδίδονται χωρίς τελικό φινίρισμα. Κάθε φινίρισμα, βαφή και βερνίκωμα γίνεται από τρίτους.",
+        "en": "The panels are supplied unfinished. All finishing, staining and lacquering by others."
+      }
+    }
+  ],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/4design/bark/bark-copertina-bark-new.webp",
+      "width": 1280,
+      "height": 1600,
+      "alt": {
+        "el": "Δύο πάνελ Bark δίπλα δίπλα: ανάγλυφη υφή φλοιού σε σκουρότερο και ανοιχτότερο καφέ ξύλο",
+        "en": "Two Bark panels side by side: a bark relief in darker and lighter brown wood"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "hero": {
+      "src": "/media/4design/bark/bark-bark-close-up-2.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Θέα προς τα πάνω σε δέντρο από καμπύλα ξύλινα πτερύγια BARK WILD OAK που απλώνονται σε πράσινη οροφή με μοτίβο φύλλων",
+        "en": "Looking up into a tree of curved wooden BARK WILD OAK fins spreading across a green ceiling with a leaf pattern"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "portraits": [
+      {
+        "src": "/media/4design/bark/project-bark-generale.webp",
+        "width": 1143,
+        "height": 1600,
+        "alt": {
+          "el": "Παιδικός χώρος ανάγνωσης γύρω από δέντρο από καμπύλα ξύλινα πτερύγια BARK WILD OAK, με κλαδιά σε πράσινη οροφή, παιδιά σε στρογγυλό τραπέζι, ξύλινο σπιτάκι και παράθυρα σε κήπο",
+          "en": "A children's reading area around a tree of curved wooden BARK WILD OAK fins branching across a green ceiling, with children at a round table, a wooden playhouse and windows onto a garden"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      },
+      {
+        "src": "/media/4design/bark/bark-copertina-bark-new.webp",
+        "width": 1280,
+        "height": 1600,
+        "alt": {
+          "el": "Δύο πάνελ Bark δίπλα δίπλα: ανάγλυφη υφή φλοιού σε σκουρότερο και ανοιχτότερο καφέ ξύλο",
+          "en": "Two Bark panels side by side: a bark relief in darker and lighter brown wood"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο Bark",
+        "en": "Bark technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  }
+}

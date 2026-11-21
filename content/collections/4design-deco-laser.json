@@ -1,0 +1,123 @@
+{
+  "id": "4design-deco-laser",
+  "slug": "4design-deco-laser",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, Download Techno Veneers Catalogue, catalogue (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4D_Cat_TV_2026_WEB_8set.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_Cat_TV_2026_WEB_8set.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, Technical sheet, catalogue (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4D_PIEGHEVOLE_bespoke_web.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_PIEGHEVOLE_bespoke_web.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/decoratives/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed: each pattern's name is its only identifier.",
+    "No pattern has a technical sheet: each pattern's «technical sheet» button on the page has no link, so no pattern prints a finish thickness, a mill spacing or a size of its own.",
+    "The page links the BESPOKE folder (4D_PIEGHEVOLE_bespoke_web.pdf) as Deco laser's «Technical sheet»; its six pages, seen rendered, show Bark, Quadra and Deco laser in photographs and print no technical value, so it is offered as the folder it is.",
+    "The finishes are withheld: the product pages' carousel shows 13; the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and say «15 reconstituted veneer finishes and … ecrù bamboo»; the Techno Veneers catalogue shows the same 16 but says «14 reconstituted veneer finishes and in ecrù bamboo» (4D_Cat_TV_2026_WEB_8set.pdf, page 64); the Bark sheet lists 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo). None is shown until 4Design confirms which apply to this line.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Deco laser page (en): its description, shortened, without prestige wording) and awaits the owner's review."
+  ],
+  "name": "Deco laser",
+  "brand": "4design",
+  "category": "wall-panels",
+  "sub": null,
+  "summary": {
+    "el": "Διακοσμητικό πάνελ με χαράξεις, υφές και μοτίβα λέιζερ, σε 16 σχέδια.",
+    "en": "A decorative panel with laser engravings, textures and patterns, in 16 patterns."
+  },
+  "intro": {
+    "el": "Το Deco Laser ερμηνεύει το διακοσμητικό πάνελ ως επιφάνεια που προσαρμόζεται κατά παραγγελία. Η επεξεργασία με λέιζερ δημιουργεί χαράξεις, υφές και μοτίβα σε τοίχους, έπιπλα και επενδύσεις.",
+    "en": "Deco Laser interprets the decorative panel as a highly customizable surface. Laser processing technologies enable the creation of bespoke engravings, textures, and patterns for walls, furniture, and cladding systems."
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υποστρώματα",
+        "en": "Substrates"
+      },
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · NON-WOVEN FABRIC (NWF)"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "SHEETS 3130 (GRAIN DIRECTION) × 600 MM · SHEETS 3130 (GRAIN DIRECTION) × 1200 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 600 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+    },
+    {
+      "label": {
+        "el": "Τύποι φινιρίσματος",
+        "en": "Finish types"
+      },
+      "value": "RECONSTITUTED WOOD VENEER"
+    }
+  ],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/4design/deco-laser/deco-laser-copertina-deco-laser-new.webp",
+      "width": 1281,
+      "height": 1600,
+      "alt": {
+        "el": "Κοντινή όψη πάνελ Deco laser: το σήμα της 4Design χαραγμένο σε σειρές σε ανοιχτόχρωμο ξύλο",
+        "en": "Close view of a Deco laser panel: the 4Design mark engraved in rows on light wood"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "hero": {
+      "src": "/media/4design/deco-laser/deco-laser-deco-laser-hero.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Ανοιχτόχρωμο ξύλο χαραγμένο με σειρές από το σήμα της 4Design, το μοτίβο LOGO, από κοντά",
+        "en": "Light wood engraved with rows of the 4Design mark, the LOGO pattern, seen close"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Φυλλάδιο BESPOKE (Bark, Quadra, Deco Laser)",
+        "en": "BESPOKE folder (Bark, Quadra, Deco Laser)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  }
+}

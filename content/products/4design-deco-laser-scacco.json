@@ -1,0 +1,73 @@
+{
+  "id": "4design-deco-laser-scacco",
+  "slug": "4design-deco-laser-scacco",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/products/deco-laser/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "SCACCO",
+  "brand": "4design",
+  "collection": "4design-deco-laser",
+  "category": "wall-panels",
+  "type": {
+    "el": "Διακοσμητικές σειρές",
+    "en": "Decorative lines"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "250 MM"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/4design/4design-deco-laser-scacco/deco-laser-geometrico-2.webp",
+      "width": 1528,
+      "height": 1570,
+      "alt": {
+        "el": "SCACCO: σχέδιο του μοτίβου χάραξης, καρό από μαύρα και λευκά ορθογώνια",
+        "en": "SCACCO: drawing of the engraved pattern, a check of black and white rectangles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/4design/4design-deco-laser-scacco/deco-laser-geometrico-2.webp",
+      "width": 1528,
+      "height": 1570,
+      "alt": {
+        "el": "SCACCO: σχέδιο του μοτίβου χάραξης, καρό από μαύρα και λευκά ορθογώνια",
+        "en": "SCACCO: drawing of the engraved pattern, a check of black and white rectangles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "isolated"
+}

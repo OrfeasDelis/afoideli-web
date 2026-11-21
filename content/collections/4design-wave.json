@@ -1,0 +1,260 @@
+{
+  "id": "4design-wave",
+  "slug": "4design-wave",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, Download Techno Veneers Catalogue, catalogue (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4D_Cat_TV_2026_WEB_8set.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_Cat_TV_2026_WEB_8set.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, Technical sheet, technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE PLUS), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_PLUS_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_PLUS_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P37), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P37_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P37_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P37.5), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P37_5_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P37_5_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P30R), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P30_R_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P30_R_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P30), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P30_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P30_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P25), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P25_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P25_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P23.5), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P23_5_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P23_5_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P23_3), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P23_3_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P23_3_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P22), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P22_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P22_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P20_3), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P20_3_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P20_3_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P20), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P20_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P20_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P17), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P17_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P17_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P16), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P16_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P16_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P12|19), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P1219_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P1219_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P9 SLIM), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P9_SLIM_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P9_SLIM_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P8), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P8_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P8_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (WAVE P6.8), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/WAVE_P6_8_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/WAVE_P6_8_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/decoratives/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed: each pattern's name is its only identifier.",
+    "The wooden sheets are «3130 (GRAIN DIRECTION) × 1220 MM» on the product page and «3130 (vena/grain) x 1220 mm» on every pattern's sheet, but «3130 (vena/grain) x 1200 mm» on the sheets' materials page (WAVE.pdf, page 37, seen rendered): the sheet size is not shown until 4Design confirms it. The Techno Veneers catalogue's materials page (4D_Cat_TV_2026_WEB_8set.pdf, page 64, seen rendered) prints 1200 mm too, beside a drawing marked «1200 / 1220 mm».",
+    "The Decoratives page captions one project photograph «wave p30,50», which is no pattern the Wave page or its sheets print, and no sheet shows it: the record names only the line on it.",
+    "The Decoratives page captions one project photograph «wave p30,50», which is no pattern the Wave page or its sheets print, and no sheet shows it: the record names only the line on it.",
+    "The finishes are withheld: the product pages' carousel shows 13; the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and say «15 reconstituted veneer finishes and … ecrù bamboo»; the Techno Veneers catalogue shows the same 16 but says «14 reconstituted veneer finishes and in ecrù bamboo» (4D_Cat_TV_2026_WEB_8set.pdf, page 64); the Bark sheet lists 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo). None is shown until 4Design confirms which apply to this line.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Wave page (en): its description, shortened, without prestige wording) and awaits the owner's review."
+  ],
+  "name": "Wave",
+  "brand": "4design",
+  "category": "wall-panels",
+  "sub": null,
+  "summary": {
+    "el": "Τρισδιάστατα διακοσμητικά πάνελ με συνεχή εναλλαγή πλήρους και κενού, σε 17 σχέδια.",
+    "en": "Three-dimensional decorative panels with a continuous alternation of solids and voids, in 17 patterns."
+  },
+  "intro": {
+    "el": "Το Wave είναι συλλογή τρισδιάστατων διακοσμητικών πάνελ με συνεχή εναλλαγή πλήρους και κενού. Οι κυματιστές γεωμετρίες χρησιμοποιούνται σε αρχιτεκτονικές επενδύσεις, τοίχους και έπιπλα κατά παραγγελία.",
+    "en": "Wave is a collection of three-dimensional decorative panels designed to create surfaces through a continuous alternation of solids and voids. The undulating geometries serve architectural cladding, feature walls, and bespoke furnishing solutions."
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υποστρώματα",
+        "en": "Substrates"
+      },
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · PLYWOOD · NON-WOVEN FABRIC (NWF)"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+    },
+    {
+      "label": {
+        "el": "Τύποι φινιρίσματος",
+        "en": "Finish types"
+      },
+      "value": "RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF"
+    },
+    {
+      "label": {
+        "el": "Κατάσταση παράδοσης",
+        "en": "Supplied"
+      },
+      "value": {
+        "el": "Τα πάνελ παραδίδονται χωρίς τελικό φινίρισμα και λειασμένα, έτοιμα για βαφή.",
+        "en": "The panels are supplied unfinished and sanded, ready for painting."
+      }
+    }
+  ],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/4design/wave/wave-copertina-wave.webp",
+      "width": 1280,
+      "height": 1600,
+      "alt": {
+        "el": "Κοντινή όψη πάνελ Wave: κάθετες στρογγυλεμένες ραβδώσεις σε ανοιχτόχρωμο ξύλο",
+        "en": "Close view of a Wave panel: vertical rounded flutes in light wood"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "hero": {
+      "src": "/media/4design/wave/wave-wave-hero-2.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πέρασμα με τοίχο από κάθετες ραβδώσεις WAVE PLUS σε καφέ ξύλο, δύο ταπετσαρισμένα παγκάκια με ξύλινα πόδια και παράθυρο με πράσινο",
+        "en": "A passage with a wall of vertical WAVE PLUS flutes in brown wood, two upholstered benches on wooden legs and a window onto greenery"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "portraits": [
+      {
+        "src": "/media/4design/wave/project-wave-p30r.webp",
+        "width": 1143,
+        "height": 1600,
+        "alt": {
+          "el": "Σαλόνι με πάνελ WAVE P30R: κυματιστή οροφή με λεπτές λευκές ραβδώσεις, ξύλινος τοίχος, μακριοί καναπέδες, πράσινα πουφ και παράθυρο με δέντρα",
+          "en": "A lounge with WAVE P30R panels: a wavy ceiling of fine white flutes, a wooden wall, long sofas, green poufs and a window onto trees"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      },
+      {
+        "src": "/media/4design/wave/project-wave-p30-50.webp",
+        "width": 1143,
+        "height": 1600,
+        "alt": {
+          "el": "Κουζίνα με καμπύλη νησίδα και ψηλό ντουλάπι επενδυμένα με κάθετες ξύλινες ραβδώσεις Wave, λευκά ντουλάπια τοίχου και μαύρη βρύση",
+          "en": "A kitchen whose curved island and tall cabinet are clad in vertical wooden Wave flutes, with white wall cabinets and a black tap"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο Wave",
+        "en": "Wave technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  }
+}

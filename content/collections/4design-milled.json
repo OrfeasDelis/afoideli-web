@@ -1,0 +1,252 @@
+{
+  "id": "4design-milled",
+  "slug": "4design-milled",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, Download Techno Veneers Catalogue, catalogue (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4D_Cat_TV_2026_WEB_8set.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_Cat_TV_2026_WEB_8set.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, Technical sheet, technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED PLUS), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_PLUS_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_PLUS_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P35F15), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P35F15_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P35F15_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P35F15 SLIM), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P35F15_SLIM_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P35F15_SLIM_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P35F15 S.SLIM), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P35F15_SUPER_SLIM_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P35F15_SUPER_SLIM_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P20F05), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P20F05_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P20F05_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P12F12), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P12F12_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P12F12_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P10F10), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P10F10_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P10F10_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P10F10 SLIM), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P10F10_SLIM_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P10F10_SLIM_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P6F06), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P6F06_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P6F06_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P6F06 SLIM), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P6F06_SLIM_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P6F06_SLIM_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P5F05), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P5F05_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P5F05_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P5F05 SLIM), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P5F05_SLIM_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P5F05_SLIM_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P4F04 SLIM), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P4F04_SLIM_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P4F04_SLIM_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P4F04), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P4F04_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P4F04_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P4|6|8|12), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P46812_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P46812_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, technical sheet (MILLED P3F03 SLIM), technical-sheet (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/MILLED_P3F03_SLIM_NEW.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/07/MILLED_P3F03_SLIM_NEW.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/decoratives/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed: each pattern's name is its only identifier.",
+    "The wooden sheets are «3130 (GRAIN DIRECTION) × 1220 MM» on the product page and «3130 (vena/grain) x 1220 mm» on every pattern's sheet, but «3130 (vena/grain) x 1200 mm» on the sheets' materials page (MILLED.pdf, page 35, seen rendered): the sheet size is not shown until 4Design confirms it. The Techno Veneers catalogue's materials page (4D_Cat_TV_2026_WEB_8set.pdf, page 64, seen rendered) prints 1200 mm too, beside a drawing marked «1200 / 1220 mm».",
+    "The finishes are withheld: the product pages' carousel shows 13; the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and say «15 reconstituted veneer finishes and … ecrù bamboo»; the Techno Veneers catalogue shows the same 16 but says «14 reconstituted veneer finishes and in ecrù bamboo» (4D_Cat_TV_2026_WEB_8set.pdf, page 64); the Bark sheet lists 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo). None is shown until 4Design confirms which apply to this line.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Milled page (en): its description, shortened, without prestige wording) and awaits the owner's review."
+  ],
+  "name": "Milled",
+  "brand": "4design",
+  "category": "wall-panels",
+  "sub": null,
+  "summary": {
+    "el": "Φρεζαρισμένα διακοσμητικά πάνελ για τοίχους, έπιπλα και επενδύσεις, σε 16 σχέδια.",
+    "en": "Milled decorative panels for walls, furniture and cladding, in 16 patterns."
+  },
+  "intro": {
+    "el": "Το Milled είναι συλλογή φρεζαρισμένων διακοσμητικών πάνελ για τοίχους, έπιπλα και επενδύσεις, με τρισδιάστατες επιφάνειες. Διαφορετικές διατάξεις φρεζαρίσματος δημιουργούν ρυθμό και βάθος.",
+    "en": "Milled is 4Design’s collection of milled decorative panels, designed for walls, furniture and cladding through precise geometries and three-dimensional surfaces. Different milling configurations create rhythm and depth."
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υποστρώματα",
+        "en": "Substrates"
+      },
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · PLYWOOD · NON-WOVEN FABRIC (NWF)"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+    },
+    {
+      "label": {
+        "el": "Τύποι φινιρίσματος",
+        "en": "Finish types"
+      },
+      "value": "RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF"
+    },
+    {
+      "label": {
+        "el": "Κατάσταση παράδοσης",
+        "en": "Supplied"
+      },
+      "value": {
+        "el": "Τα πάνελ παραδίδονται χωρίς τελικό φινίρισμα και λειασμένα, έτοιμα για βαφή.",
+        "en": "The panels are supplied unfinished and sanded, ready for painting."
+      }
+    }
+  ],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/4design/milled/milled-copertina-milled-new.webp",
+      "width": 1281,
+      "height": 1600,
+      "alt": {
+        "el": "Κοντινή όψη πάνελ Milled: λεπτά οριζόντια αυλάκια σε γκρι ξύλο",
+        "en": "Close view of a Milled panel: fine horizontal grooves in grey wood"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "hero": {
+      "src": "/media/4design/milled/milled-milled-copertina.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Διαχωριστικό μπάνιου από πάνελ MILLED P6F06 σε grey oak με λεπτά κάθετα αυλάκια, ξύλινο σκαμπό με κεριά και μαρμάρινο δάπεδο",
+        "en": "A bathroom partition of MILLED P6F06 panels in grey oak, with fine upright grooves, a wooden stool holding candles and a marble floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "portraits": [
+      {
+        "src": "/media/4design/milled/project-milled-p4f04.webp",
+        "width": 1143,
+        "height": 1600,
+        "alt": {
+          "el": "Χώρος με χαμηλό τοίχο από σκούρα πάνελ MILLED P4F04 με λεπτά κάθετα αυλάκια κάτω από πράσινο τοίχο, ταπετσαρισμένη πολυθρόνα, φωτιστικό δαπέδου και κάδρα",
+          "en": "A room with a dark wainscot of finely grooved MILLED P4F04 panels below a green wall, an upholstered armchair, a floor lamp and framed drawings"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      },
+      {
+        "src": "/media/4design/milled/project-milled-p35f15.webp",
+        "width": 1143,
+        "height": 1600,
+        "alt": {
+          "el": "Σαλόνι με γκρι γωνιακό καναπέ μπροστά σε αίθουσα συσκέψεων με γυάλινα τοιχώματα, πλαισιωμένη από τοίχους με κάθετα πάνελ MILLED P35F15, και κρεμαστό φωτιστικό",
+          "en": "A living area with a grey corner sofa before a glass-walled meeting room framed by walls of vertical MILLED P35F15 panels, under a pendant light"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο Milled",
+        "en": "Milled technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  }
+}

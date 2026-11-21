@@ -1,0 +1,73 @@
+{
+  "id": "4design-quadra-25-25",
+  "slug": "4design-quadra-25-25",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/products/quadra/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "QUADRA 25|25",
+  "brand": "4design",
+  "collection": "4design-quadra",
+  "category": "wall-panels",
+  "type": {
+    "el": "Διακοσμητικές σειρές",
+    "en": "Decorative lines"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "250 MM"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/4design/4design-quadra-25-25/quadra-quadra-25-25-new.webp",
+      "width": 1528,
+      "height": 1570,
+      "alt": {
+        "el": "QUADRA 25|25: σχέδιο με διαστάσεις, όψη και τομές, μικρές, πιο βαθιές ανάγλυφες τετράγωνες πυραμίδες",
+        "en": "QUADRA 25|25: dimensioned drawing, front view and sections, small, deeper raised square pyramids"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/4design/4design-quadra-25-25/quadra-quadra-25-25-new.webp",
+      "width": 1528,
+      "height": 1570,
+      "alt": {
+        "el": "QUADRA 25|25: σχέδιο με διαστάσεις, όψη και τομές, μικρές, πιο βαθιές ανάγλυφες τετράγωνες πυραμίδες",
+        "en": "QUADRA 25|25: dimensioned drawing, front view and sections, small, deeper raised square pyramids"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "isolated"
+}

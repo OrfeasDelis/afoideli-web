@@ -1,0 +1,100 @@
+{
+  "id": "4design-wave-p25",
+  "slug": "4design-wave-p25",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/products/wave/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "WAVE P25",
+  "brand": "4design",
+  "collection": "4design-wave",
+  "category": "wall-panels",
+  "type": {
+    "el": "Techno Veneers",
+    "en": "Techno Veneers"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "250 MM"
+    },
+    {
+      "label": {
+        "el": "Πάχος φινιρίσματος",
+        "en": "Finish thickness"
+      },
+      "value": "2,6 mm"
+    },
+    {
+      "label": {
+        "el": "Απόσταση φρεζαρίσματος",
+        "en": "Mill spacing"
+      },
+      "value": "24,5 mm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/4design/4design-wave-p25/wave-p25.webp",
+      "width": 944,
+      "height": 836,
+      "alt": {
+        "el": "WAVE P25: σχέδιο της διατομής με διαστάσεις, κεκλιμένες επιφάνειες σε πριονωτή διάταξη, ως φύλλο και άκαμπτο πάνελ",
+        "en": "WAVE P25: dimensioned drawing of the profile, sloping faces in a sawtooth, as a wooden sheet and a rigid panel"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/4design/4design-wave-p25/wave-p25.webp",
+      "width": 944,
+      "height": 836,
+      "alt": {
+        "el": "WAVE P25: σχέδιο της διατομής με διαστάσεις, κεκλιμένες επιφάνειες σε πριονωτή διάταξη, ως φύλλο και άκαμπτο πάνελ",
+        "en": "WAVE P25: dimensioned drawing of the profile, sloping faces in a sawtooth, as a wooden sheet and a rigid panel"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "4design-arch-s11p37",
+  "slug": "4design-arch-s11p37",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/products/arch/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its sheet prints a finish thickness of «10,4 mm» (ARCH_S11P37_NEW.pdf, page 1, and ARCH_8SET.pdf, page 33, seen rendered), and its finished thicknesses of 26,4 and 10,7 mm follow from it; its drawing on the page prints the profile «11,2» high: the finish thickness is not shown until 4Design confirms it.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "ARCH S11P37",
+  "brand": "4design",
+  "collection": "4design-arch",
+  "category": "wall-panels",
+  "type": {
+    "el": "Techno Veneers",
+    "en": "Techno Veneers"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "100 MM"
+    },
+    {
+      "label": {
+        "el": "Απόσταση φρεζαρίσματος",
+        "en": "Mill spacing"
+      },
+      "value": "37 mm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/4design/4design-arch-s11p37/arch-s11p37.webp",
+      "width": 943,
+      "height": 1167,
+      "alt": {
+        "el": "ARCH S11P37: σχέδιο της διατομής με διαστάσεις, φαρδιές στρογγυλεμένες ράχες με στρογγυλεμένες κοιλότητες ανάμεσα, ως φύλλο και άκαμπτο πάνελ",
+        "en": "ARCH S11P37: dimensioned drawing of the profile, wide rounded ridges with rounded hollows between them, as a wooden sheet and a rigid panel"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/4design/4design-arch-s11p37/arch-s11p37.webp",
+      "width": 943,
+      "height": 1167,
+      "alt": {
+        "el": "ARCH S11P37: σχέδιο της διατομής με διαστάσεις, φαρδιές στρογγυλεμένες ράχες με στρογγυλεμένες κοιλότητες ανάμεσα, ως φύλλο και άκαμπτο πάνελ",
+        "en": "ARCH S11P37: dimensioned drawing of the profile, wide rounded ridges with rounded hollows between them, as a wooden sheet and a rigid panel"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "isolated"
+}

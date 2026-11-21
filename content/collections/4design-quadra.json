@@ -1,0 +1,123 @@
+{
+  "id": "4design-quadra",
+  "slug": "4design-quadra",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, Download Techno Veneers Catalogue, catalogue (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4D_Cat_TV_2026_WEB_8set.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_Cat_TV_2026_WEB_8set.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, Technical sheet, catalogue (PDF)",
+      "file": "scraping/4DESIGN/DECORATIVES/documents/4D_PIEGHEVOLE_bespoke_web.pdf",
+      "url": "https://www.4designsrl.it/wp-content/uploads/2026/09/4D_PIEGHEVOLE_bespoke_web.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/decoratives/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed: each pattern's name is its only identifier.",
+    "No pattern has a technical sheet: each pattern's «technical sheet» button on the page has no link, so no pattern prints a finish thickness, a mill spacing or a size of its own; the drawings print their own dimensions.",
+    "The page links the BESPOKE folder (4D_PIEGHEVOLE_bespoke_web.pdf) as Quadra's «Technical sheet»; its six pages, seen rendered, show Bark, Quadra and Deco laser in photographs and print no technical value, so it is offered as the folder it is.",
+    "The finishes are withheld: the product pages' carousel shows 13; the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and say «15 reconstituted veneer finishes and … ecrù bamboo»; the Techno Veneers catalogue shows the same 16 but says «14 reconstituted veneer finishes and in ecrù bamboo» (4D_Cat_TV_2026_WEB_8set.pdf, page 64); the Bark sheet lists 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo). None is shown until 4Design confirms which apply to this line.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Quadra page (en): its description, shortened, without prestige wording) and awaits the owner's review."
+  ],
+  "name": "Quadra",
+  "brand": "4design",
+  "category": "wall-panels",
+  "sub": null,
+  "summary": {
+    "el": "Τρισδιάστατα διακοσμητικά πάνελ με σκαλισμένα γεωμετρικά μοτίβα, σε 7 σχέδια.",
+    "en": "Three-dimensional decorative panels with sculpted geometric patterns, in 7 patterns."
+  },
+  "intro": {
+    "el": "Το Quadra είναι συλλογή τρισδιάστατων διακοσμητικών πάνελ για τοίχους και επιφάνειες. Σκαλισμένα γεωμετρικά μοτίβα δημιουργούν βάθος και διακυμάνσεις φωτός και σκιάς.",
+    "en": "Quadra is 4Design’s collection of three-dimensional decorative panels, designed for walls and surfaces. Sculpted geometric patterns create depth and variations of light and shadow."
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υποστρώματα",
+        "en": "Substrates"
+      },
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · NON-WOVEN FABRIC (NWF)"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "SHEETS 3130 (GRAIN DIRECTION) × 600 MM · SHEETS 3130 (GRAIN DIRECTION) × 1200 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 600 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+    },
+    {
+      "label": {
+        "el": "Τύποι φινιρίσματος",
+        "en": "Finish types"
+      },
+      "value": "RECONSTITUTED WOOD VENEER"
+    }
+  ],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/4design/quadra/quadra-copertina-quadra-new.webp",
+      "width": 1281,
+      "height": 1600,
+      "alt": {
+        "el": "Κοντινή όψη πάνελ Quadra: ανάγλυφες τετράγωνες πυραμίδες σε μαύρο, με ανοιχτόχρωμο ξύλο στις ακμές",
+        "en": "Close view of a Quadra panel: raised square pyramids in black, with light wood showing at their edges"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "hero": {
+      "src": "/media/4design/quadra/quadra-quadra-hero.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Τρία πάνελ Quadra δίπλα δίπλα: μαύρα τετράγωνα με λευκό περίγραμμα, ανάγλυφες πυραμίδες σε ανοιχτόχρωμο και σε σκούρο καφέ ξύλο",
+        "en": "Three Quadra panels side by side: black squares framed in white, raised pyramids in light wood and in dark brown wood"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Φυλλάδιο BESPOKE (Bark, Quadra, Deco Laser)",
+        "en": "BESPOKE folder (Bark, Quadra, Deco Laser)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "4design-wave-p30",
+  "slug": "4design-wave-p30",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/products/wave/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its sheet prints the mill spacing «30 mm (14,8 vuoto + 15,2 pieno) / (14,8 empty + 15,2 full)» (WAVE_P30_NEW.pdf, page 1, and WAVE.pdf, page 27, seen rendered); its drawing on the page prints «15,3» and «14,9»: the mill spacing is not shown until 4Design confirms it.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "WAVE P30",
+  "brand": "4design",
+  "collection": "4design-wave",
+  "category": "wall-panels",
+  "type": {
+    "el": "Techno Veneers",
+    "en": "Techno Veneers"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "250 MM"
+    },
+    {
+      "label": {
+        "el": "Πάχος φινιρίσματος",
+        "en": "Finish thickness"
+      },
+      "value": "5,2 mm"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/4design/4design-wave-p30/wave-p30.webp",
+      "width": 943,
+      "height": 836,
+      "alt": {
+        "el": "WAVE P30: σχέδιο της διατομής με διαστάσεις, επίπεδες λωρίδες με ημικυκλικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+        "en": "WAVE P30: dimensioned drawing of the profile, flat strips with half-round grooves, as a wooden sheet and a rigid panel"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/4design/4design-wave-p30/wave-p30.webp",
+      "width": 943,
+      "height": 836,
+      "alt": {
+        "el": "WAVE P30: σχέδιο της διατομής με διαστάσεις, επίπεδες λωρίδες με ημικυκλικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+        "en": "WAVE P30: dimensioned drawing of the profile, flat strips with half-round grooves, as a wooden sheet and a rigid panel"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "isolated"
+}

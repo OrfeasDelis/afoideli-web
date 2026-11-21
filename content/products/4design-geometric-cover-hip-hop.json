@@ -1,0 +1,90 @@
+{
+  "id": "4design-geometric-cover-hip-hop",
+  "slug": "4design-geometric-cover-hip-hop",
+  "status": "review",
+  "sources": [
+    {
+      "label": "4Design, website",
+      "file": null,
+      "url": "https://www.4designsrl.it/en/products/geometric-cover/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its sheet (4Design_GEOMETRIC_COVER.pdf, seen rendered) prints the mill spacing «Vario» in Italian and «Varied» in English; the English is shown, its Greek translated.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "HIP HOP",
+  "brand": "4design",
+  "collection": "4design-geometric-cover",
+  "category": "wall-panels",
+  "type": {
+    "el": "Διακοσμητικές σειρές",
+    "en": "Decorative lines"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Απόσταση φρεζαρίσματος",
+        "en": "Mill spacing"
+      },
+      "value": {
+        "el": "Μεταβλητή",
+        "en": "Varied"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "4DESIGN SRL",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/4design/4design-geometric-cover-hip-hop/geometric-cover-hip-hop.webp",
+      "width": 1528,
+      "height": 1570,
+      "alt": {
+        "el": "HIP HOP: σχέδιο με διαστάσεις, τομή και όψη, αυλάκια που συναντώνται σε σχήμα Y",
+        "en": "HIP HOP: dimensioned drawing, section and front view, grooves meeting in a Y"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/4design/4design-geometric-cover-hip-hop/geometric-cover-hip-hop.webp",
+      "width": 1528,
+      "height": 1570,
+      "alt": {
+        "el": "HIP HOP: σχέδιο με διαστάσεις, τομή και όψη, αυλάκια που συναντώνται σε σχήμα Y",
+        "en": "HIP HOP: dimensioned drawing, section and front view, grooves meeting in a Y"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "isolated"
+}

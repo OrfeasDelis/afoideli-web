@@ -11,7 +11,7 @@
     "note": "The collected file holds the seven lines of 4Design's Decoratives page; this record is the line «Wave», as its page names it."
   },
   "withheldLists": {
-    "finishes": "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line."
+    "finishes": "The finishes are withheld: the product pages' carousel shows 13; the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and say «15 reconstituted veneer finishes and … ecrù bamboo»; the Techno Veneers catalogue shows the same 16 but says «14 reconstituted veneer finishes and in ecrù bamboo» (4D_Cat_TV_2026_WEB_8set.pdf, page 64); the Bark sheet lists 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo). None is shown until 4Design confirms which apply to this line."
   },
   "copy": {
     "summary": {
@@ -47,6 +47,16 @@
         "en": "Finish types"
       },
       "value": "RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF"
+    },
+    {
+      "label": {
+        "el": "Κατάσταση παράδοσης",
+        "en": "Supplied"
+      },
+      "value": {
+        "el": "Τα πάνελ παραδίδονται χωρίς τελικό φινίρισμα και λειασμένα, έτοιμα για βαφή.",
+        "en": "The panels are supplied unfinished and sanded, ready for painting."
+      }
     }
   ],
   "glossary": {
@@ -95,19 +105,37 @@
     "card": {
       "file": "images/wave__copertina_wave.webp",
       "alt": {
-        "el": "Πάνελ Wave της 4Design",
-        "en": "A 4Design Wave panel"
+        "el": "Κοντινή όψη πάνελ Wave: κάθετες στρογγυλεμένες ραβδώσεις σε ανοιχτόχρωμο ξύλο",
+        "en": "Close view of a Wave panel: vertical rounded flutes in light wood"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/wave__wave_hero_2.webp",
       "alt": {
-        "el": "Χώρος με πάνελ Wave της 4Design",
-        "en": "A space with 4Design Wave panels"
+        "el": "Πέρασμα με τοίχο από κάθετες ραβδώσεις WAVE PLUS σε καφέ ξύλο, δύο ταπετσαρισμένα παγκάκια με ξύλινα πόδια και παράθυρο με πράσινο",
+        "en": "A passage with a wall of vertical WAVE PLUS flutes in brown wood, two upholstered benches on wooden legs and a window onto greenery"
       },
       "caption": "none"
-    }
+    },
+    "portraits": [
+      {
+        "file": "images/project__Wave_P30R.webp",
+        "alt": {
+          "el": "Σαλόνι με πάνελ WAVE P30R: κυματιστή οροφή με λεπτές λευκές ραβδώσεις, ξύλινος τοίχος, μακριοί καναπέδες, πράσινα πουφ και παράθυρο με δέντρα",
+          "en": "A lounge with WAVE P30R panels: a wavy ceiling of fine white flutes, a wooden wall, long sofas, green poufs and a window onto trees"
+        },
+        "caption": "none"
+      },
+      {
+        "file": "images/project__WAVE_P30.50.webp",
+        "alt": {
+          "el": "Κουζίνα με καμπύλη νησίδα και ψηλό ντουλάπι επενδυμένα με κάθετες ξύλινες ραβδώσεις Wave, λευκά ντουλάπια τοίχου και μαύρη βρύση",
+          "en": "A kitchen whose curved island and tall cabinet are clad in vertical wooden Wave flutes, with white wall cabinets and a black tap"
+        },
+        "caption": "none"
+      }
+    ]
   },
   "downloads": [
     {
@@ -133,25 +161,23 @@
       "sizes": "Shown as the collection's key fact «Μεγέθη / Sizes», but for what the record withholds (unknown).",
       "finishTypes": "Shown as the collection's key fact «Τύποι φινιρίσματος / Finish types».",
       "finishes": "The line's finish types again, as the collector listed them.",
-      "heroLabel": "The page's label on its opening photograph, which names a pattern.",
+      "heroLabel": "The page's label on its opening photograph, which names a pattern: the hero's alt names it.",
       "sheetIntro": "The sheet's introduction, which repeats the page's.",
       "modified": "The page's last-modified date, not printed.",
-      "sheetMaterials": "The sheets' materials page; its 1200 mm sheet width and its finish lists disagree with the pages (unknown), the rest is in the sheet offered for download."
+      "sheetMaterials": "The sheets' materials page: its 1200 mm sheet width and its finish lists disagree with the pages (unknown); its supply sentence is the key fact «Κατάσταση παράδοσης / Supplied»; the rest is in the sheet offered for download."
     },
     "variantFields": {
-      "sheet.fabric": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.rigidSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.sheetSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.fabric": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.rigidSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.sheetSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
       "sheet.minimumRadius": "The sheet's minimum radius; the product shows the page's «MINIMUM BENDING RADIUS» of the line.",
       "sheet.standardDimension": "The sheet's standard dimensions include the wooden sheet width of 1220 mm, which the sheets' materials page prints as 1200 mm: withheld (the collection's unknown).",
-      "sheet.flexibleSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.finishedThickness": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.balancingMaterial": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.flexibleSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.finishedThickness": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.balancingMaterial": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
       "sheetHeading": "The sheet's own form of the pattern's name (the product's unknown)."
     },
-    "unknown": [
-      "Its sheet values (finish thickness, mill spacing) rest on the line's sheet read through a PDF parser (wave 5); they are provisional until checked on the rendered sheet."
-    ]
+    "unknown": []
   },
   "products": {
     "imageMode": "isolated",
@@ -170,18 +196,160 @@
     "items": {
       "WAVE P37.5": {
         "unknown": [
-          "The sheet's contents print «WAVE P37,5» where the page and the sheet's heading print «WAVE P37.5»."
-        ]
+          "Its sheet's heading (WAVE_P37_5_NEW.pdf, page 1, and WAVE.pdf, page 33) prints «WAVE P37.5», as the page does; the sheet's contents (WAVE.pdf, page 2) print «WAVE P37,5». Both seen rendered."
+        ],
+        "alts": {
+          "images/wave__P37_5.webp": {
+            "el": "WAVE P37.5: σχέδιο της διατομής με διαστάσεις, φαρδιά ρηχά κοίλα αυλάκια που συναντώνται σε ακμές, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P37.5: dimensioned drawing of the profile, wide shallow concave hollows meeting in ridges, as a wooden sheet and a rigid panel"
+          }
+        }
       },
       "WAVE P30R": {
         "unknown": [
-          "The sheet's heading prints «WAVE P30 R» where the page and the sheet's contents print «WAVE P30R»."
-        ]
+          "Its sheet's heading (WAVE_P30_R_NEW.pdf, page 1, and WAVE.pdf, page 29) prints «WAVE P30 R»; the page and the sheet's contents (WAVE.pdf, page 2) print «WAVE P30R». Both seen rendered."
+        ],
+        "alts": {
+          "images/wave__P30R.webp": {
+            "el": "WAVE P30R: σχέδιο της διατομής με διαστάσεις, κοίλα αυλάκια που συναντώνται σε ακμές, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P30R: dimensioned drawing of the profile, concave hollows meeting in ridges, as a wooden sheet and a rigid panel"
+          }
+        }
       },
       "WAVE P8": {
         "unknown": [
-          "The sheet prints a mill spacing of «8,4 mm» for P8."
+          "Its name says P8; its sheet (WAVE_P8_NEW.pdf, page 1, and WAVE.pdf, page 5, seen rendered) and its drawing print a mill spacing of «8,4 mm», which is shown as printed."
+        ],
+        "alts": {
+          "images/wave__P8.webp": {
+            "el": "WAVE P8: σχέδιο της διατομής με διαστάσεις, μικρές στρογγυλεμένες ράχες με κοίλα αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P8: dimensioned drawing of the profile, small rounded ridges with concave hollows, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE PLUS": {
+        "alts": {
+          "images/wave__PLUS_1.webp": {
+            "el": "WAVE PLUS: σχέδιο της διατομής με διαστάσεις, κοίλα αυλάκια διαφορετικού πλάτους, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE PLUS: dimensioned drawing of the profile, concave hollows of different widths, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P37": {
+        "alts": {
+          "images/wave__P37.webp": {
+            "el": "WAVE P37: σχέδιο της διατομής με διαστάσεις, στρογγυλεμένες ράχες με φαρδιά κοίλα αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P37: dimensioned drawing of the profile, rounded ridges with wide concave hollows, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P30": {
+        "alts": {
+          "images/wave__P30.webp": {
+            "el": "WAVE P30: σχέδιο της διατομής με διαστάσεις, επίπεδες λωρίδες με ημικυκλικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P30: dimensioned drawing of the profile, flat strips with half-round grooves, as a wooden sheet and a rigid panel"
+          }
+        },
+        "leaveOut": [
+          "Mills spacing"
+        ],
+        "unknown": [
+          "Its sheet prints the mill spacing «30 mm (14,8 vuoto + 15,2 pieno) / (14,8 empty + 15,2 full)» (WAVE_P30_NEW.pdf, page 1, and WAVE.pdf, page 27, seen rendered); its drawing on the page prints «15,3» and «14,9»: the mill spacing is not shown until 4Design confirms it."
         ]
+      },
+      "WAVE P25": {
+        "alts": {
+          "images/wave__P25.webp": {
+            "el": "WAVE P25: σχέδιο της διατομής με διαστάσεις, κεκλιμένες επιφάνειες σε πριονωτή διάταξη, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P25: dimensioned drawing of the profile, sloping faces in a sawtooth, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P23.5": {
+        "alts": {
+          "images/wave__P23_5.webp": {
+            "el": "WAVE P23.5: σχέδιο της διατομής με διαστάσεις, μικρά ημικυκλικά κορδόνια σε επίπεδη βάση, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P23.5: dimensioned drawing of the profile, small half-round beads on a flat ground, as a wooden sheet and a rigid panel"
+          }
+        },
+        "leaveOut": [
+          "Mills spacing"
+        ],
+        "unknown": [
+          "Its sheet prints the mill spacing «23,5 mm (17,6 vuoto + 6 pieno) / (17,6 empty + 6 full)» (WAVE_P23_5_NEW.pdf, page 1, and WAVE.pdf, page 23, both seen rendered), whose parts add up to 23,6 mm: it is not shown until 4Design confirms it."
+        ]
+      },
+      "WAVE P23_3": {
+        "alts": {
+          "images/wave__P23_3.webp": {
+            "el": "WAVE P23_3: σχέδιο της διατομής με διαστάσεις, κοίλα αυλάκια ανάμεσα σε στενές επίπεδες ράχες, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P23_3: dimensioned drawing of the profile, concave hollows between narrow flat ridges, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P22": {
+        "alts": {
+          "images/wave__P22.webp": {
+            "el": "WAVE P22: σχέδιο της διατομής με διαστάσεις, ρηχά κοίλα αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P22: dimensioned drawing of the profile, shallow concave hollows, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P20_3": {
+        "alts": {
+          "images/wave__P20_3.webp": {
+            "el": "WAVE P20_3: σχέδιο της διατομής με διαστάσεις, βαθιά κοίλα αυλάκια ανάμεσα σε στενές ράχες, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P20_3: dimensioned drawing of the profile, deep concave hollows between narrow ridges, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P20": {
+        "alts": {
+          "images/wave__P20.webp": {
+            "el": "WAVE P20: σχέδιο της διατομής με διαστάσεις, κοίλα αυλάκια ανάμεσα σε διπλές στρογγυλεμένες ράχες, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P20: dimensioned drawing of the profile, concave hollows between double rounded ridges, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P17": {
+        "alts": {
+          "images/wave__P17.webp": {
+            "el": "WAVE P17: σχέδιο της διατομής με διαστάσεις, κοίλα αυλάκια ανάμεσα σε στρογγυλεμένες ράχες, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P17: dimensioned drawing of the profile, concave hollows between rounded ridges, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P16": {
+        "alts": {
+          "images/wave__P16.webp": {
+            "el": "WAVE P16: σχέδιο της διατομής με διαστάσεις, στρογγυλεμένες ράχες που εναλλάσσονται με στρογγυλεμένα αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P16: dimensioned drawing of the profile, rounded ridges alternating with rounded hollows, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P12|19": {
+        "alts": {
+          "images/wave__P12_19.webp": {
+            "el": "WAVE P12|19: σχέδιο της διατομής με διαστάσεις, μικρές στρογγυλεμένες ράχες σε επίπεδη βάση, σε δύο αποστάσεις, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P12|19: dimensioned drawing of the profile, small rounded ridges on a flat ground, at two spacings, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P9 SLIM": {
+        "alts": {
+          "images/wave__P9-SLIM.webp": {
+            "el": "WAVE P9 SLIM: σχέδιο της διατομής με διαστάσεις, χαμηλές καμπύλες ράχες, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P9 SLIM: dimensioned drawing of the profile, low scalloped ridges, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "WAVE P6.8": {
+        "alts": {
+          "images/wave__P6_8.webp": {
+            "el": "WAVE P6.8: σχέδιο της διατομής με διαστάσεις, τριγωνικές ράχες, ως φύλλο και άκαμπτο πάνελ",
+            "en": "WAVE P6.8: dimensioned drawing of the profile, triangular ridges, as a wooden sheet and a rigid panel"
+          }
+        }
       }
     }
   },
@@ -192,9 +360,9 @@
   ],
   "unknown": [
     "No article code is printed: each pattern's name is its only identifier.",
-    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line.",
-    "The wooden sheets are «3130 (GRAIN DIRECTION) × 1220 MM» on the product pages and the patterns' sheets but «3130 (vena/grain) x 1200 mm» on the sheets' materials page: the sheet size is not shown until 4Design confirms it.",
-    "The Techno Veneers sheets say «The panels are supplied unfinished and sanded, ready for painting», which is not shown until the rendered sheet is seen."
+    "The wooden sheets are «3130 (GRAIN DIRECTION) × 1220 MM» on the product page and «3130 (vena/grain) x 1220 mm» on every pattern's sheet, but «3130 (vena/grain) x 1200 mm» on the sheets' materials page (WAVE.pdf, page 37, seen rendered): the sheet size is not shown until 4Design confirms it. The Techno Veneers catalogue's materials page (4D_Cat_TV_2026_WEB_8set.pdf, page 64, seen rendered) prints 1200 mm too, beside a drawing marked «1200 / 1220 mm».",
+    "The Decoratives page captions one project photograph «wave p30,50», which is no pattern the Wave page or its sheets print, and no sheet shows it: the record names only the line on it.",
+    "The Decoratives page captions one project photograph «wave p30,50», which is no pattern the Wave page or its sheets print, and no sheet shows it: the record names only the line on it."
   ],
   "leftOut": {
     "collection.nameIt": "The Italian name of the page.",
@@ -207,6 +375,8 @@
     "collection.documents[].languages": "The languages each document prints."
   },
   "notes": [
-    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures."
+    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
+    "Seen in wave 5 (downloaded files, Records E): the 17 pattern pictures are the maker's dimensioned profile drawings, each drawn as a wooden sheet and a rigid panel and printing the spacings its sheet gives; each is tied by its place directly above the pattern's heading and by those printed dimensions. Every pattern's sheet (page 1) and WAVE.pdf's page for it were read rendered; all values agree with collected.json. WAVE P23.5's mill spacing does not add up (withheld); WAVE P8's «8,4 mm» is printed on its sheet and drawn so (shown). The hero is page 2 of WAVE PLUS's sheet (WAVE.pdf, page 36), labelled «Wave Plus» on the page; the portrait «wave p30r» is page 2 of P30R's sheet (WAVE.pdf, page 30); the portrait «wave p30,50» matches no sheet photograph and names no printed pattern, so only the line is named on it. The render under «Product information» names no pattern: unused.",
+    "Each pattern's drawing was compared with its sheet: the height it prints is the sheet's finish thickness and the spacings it prints are the sheet's mill spacing, or the sheet's figures rounded (WAVE PLUS «5/10/11/12/13/16 mm» against the drawn 12,5, 16,1, 10,5, 5,1 and 10,2), but for WAVE P30, whose drawing prints «15,3» and «14,9» against the sheet's «14,8 vuoto + 15,2 pieno» (its mill spacing is withheld)."
   ]
 }
