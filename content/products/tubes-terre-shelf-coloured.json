@@ -8,17 +8,11 @@
       "file": null,
       "url": "https://www.tubesradiatori.com/en/products/terre/",
       "retrieved": "2026-11-14"
-    },
-    {
-      "label": "Tubes Radiatori, TERRE Accessories page: «Manuale di installazione» (PDF)",
-      "file": "scraping/TUBES/TERRE/documents/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN.pdf",
-      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN_.pdf",
-      "retrieved": "2026-11-21"
     }
   ],
   "unknown": [
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.",
-    "The card's colour is RAL 7044 by Tubes's file name, one of the four MDF colours the TERRE Accessories page lists; the picture does not print it."
+    "The picture's colour is RAL 7044 by Tubes's file name, one of the four MDF colours the TERRE Accessories page lists; the picture does not print it.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SHELF - COLOURED finish",
   "brand": "tubes",
@@ -88,8 +82,8 @@
   "downloads": [
     {
       "label": {
-        "el": "Οδηγίες εγκατάστασης αξεσουάρ TERRE (ιταλικά και αγγλικά)",
-        "en": "TERRE accessories installation manual (Italian and English)"
+        "el": "Οδηγίες εγκατάστασης",
+        "en": "Installation manual"
       },
       "type": "PDF",
       "sizeBytes": null,
@@ -110,8 +104,8 @@
       "width": 1084,
       "height": 1600,
       "alt": {
-        "el": "Το ράφι TERRE σε χρώμα, γύρω από το σώμα του θερμαντικού TERRE, σε κοντινό πλάνο",
-        "en": "The coloured TERRE shelf around the body of a TERRE radiator, in close-up"
+        "el": "Το ράφι TERRE σε χρώμα, γύρω από το σώμα θερμαντικού TERRE, σε κοντινή φωτογραφία στον χώρο",
+        "en": "The coloured TERRE shelf around the body of a TERRE radiator, in a close room photograph"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
@@ -123,12 +117,26 @@
       "width": 1084,
       "height": 1600,
       "alt": {
-        "el": "Το ράφι TERRE σε χρώμα, γύρω από το σώμα του θερμαντικού TERRE, σε κοντινό πλάνο",
-        "en": "The coloured TERRE shelf around the body of a TERRE radiator, in close-up"
+        "el": "Το ράφι TERRE σε χρώμα, γύρω από το σώμα θερμαντικού TERRE, σε κοντινή φωτογραφία στον χώρο",
+        "en": "The coloured TERRE shelf around the body of a TERRE radiator, in a close room photograph"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "isolated"
+  "imageMode": "context",
+  "related": [
+    {
+      "type": "product",
+      "id": "tubes-terre-electric-h140"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-bathroom-electric-h140-coloured-towel-rail"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-bathroom-electric-h140-galvanic-towel-rail"
+    }
+  ]
 }

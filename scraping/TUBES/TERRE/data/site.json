@@ -38,7 +38,8 @@
     "The use of Thermostats allows room temperature control, managing up to 5 radiators.": "Οι θερμοστάτες επιτρέπουν τον έλεγχο της θερμοκρασίας του χώρου και διαχειρίζονται έως 5 θερμαντικά σώματα.",
     "Electric": "Ηλεκτρικό",
     "220/240V heating element with a safety thermostat": "Θερμαντικό στοιχείο 220/240V με θερμοστάτη ασφαλείας",
-    "weighs about 30 kg": "περίπου 30 kg"
+    "weighs about 30 kg": "περίπου 30 kg",
+    "Installation manual": "Οδηγίες εγκατάστασης"
   },
   "optionImages": [
     {
@@ -198,6 +199,40 @@
         "slug": "electric-h140",
         "unknown": [
           "The connection cable is not shown: the data sheet prints «(W.150 cm)» beside it and the installation manual «CAVO/CABLE 180 cm» and «MAX 150 cm» near its wiring diagram, and neither says what the values measure."
+        ],
+        "related": [
+          {
+            "product": "ZATEM# BCO",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE ELECTRIC page: «How to compose and complete the model» lists the TOWEL RAIL and the SHELF with their codes; the rail's own line reads «TOWEL RAIL for TERRE Electric model supplied as an accessory»."
+          },
+          {
+            "product": "ZATEM# NEM",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE ELECTRIC page: «How to compose and complete the model» lists the TOWEL RAIL and the SHELF with their codes; the rail's own line reads «TOWEL RAIL for TERRE Electric model supplied as an accessory»."
+          },
+          {
+            "product": "ZATEL# xxxx",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE ELECTRIC page: «How to compose and complete the model» lists the TOWEL RAIL and the SHELF with their codes; the rail's own line reads «TOWEL RAIL for TERRE Electric model supplied as an accessory»."
+          },
+          {
+            "product": "ZATEPS#P xxxx",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE ELECTRIC page: «How to compose and complete the model» lists the TOWEL RAIL and the SHELF with their codes; the rail's own line reads «TOWEL RAIL for TERRE Electric model supplied as an accessory»."
+          },
+          {
+            "product": "ZATEPSG#P yyy",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE ELECTRIC page: «How to compose and complete the model» lists the TOWEL RAIL and the SHELF with their codes; the rail's own line reads «TOWEL RAIL for TERRE Electric model supplied as an accessory»."
+          },
+          {
+            "product": "ZRF081",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "ZRF082",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "ZRF007",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          }
         ]
       },
       "TERRE Bathroom Electric h.140 Coloured with Coloured Towel Rail": {
@@ -212,6 +247,32 @@
         },
         "unknown": [
           "Its glazes are printed only as «tttt colour code (see TERRE finishes page)» and its towel rail's colour or finish as a code (xxxx, yyy); collected.json lists no finish for it, so its page shows none."
+        ],
+        "related": [
+          {
+            "product": "ZATEM# BCO",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          },
+          {
+            "product": "ZATEM# NEM",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          },
+          {
+            "product": "ZATEL# xxxx",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          },
+          {
+            "product": "ZRF081",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "ZRF082",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "ZRF007",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          }
         ]
       },
       "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail": {
@@ -225,8 +286,42 @@
           "leaveOut": "The code is not shown: collected.json holds «tttt yyy», which is the data sheet's text layer, while the sheet's printed table (page 3, TERRE BATHROOM ELECTRIC) reads «TEBG# 1400 tttt PS yyy». It awaits a check against the sheet."
         },
         "unknown": [
-          "Its glazes are printed only as «tttt colour code (see TERRE finishes page)» and its towel rail's colour or finish as a code (xxxx, yyy); collected.json lists no finish for it, so its page shows none."
-        ]
+          "Its glazes are printed only as «tttt colour code (see TERRE finishes page)» and its towel rail's colour or finish as a code (xxxx, yyy); collected.json lists no finish for it, so its page shows none.",
+          "The picture is tied to the version with the galvanic towel rail by the rail's metallic finish, which it shows; its file name names no rail finish code, and this record lists no finish, so no finish is tied to it. The body's glaze is «Bianco Vetroso» by the file name only, so the alt text does not name it."
+        ],
+        "related": [
+          {
+            "product": "ZATEM# BCO",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          },
+          {
+            "product": "ZATEM# NEM",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          },
+          {
+            "product": "ZATEL# xxxx",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          },
+          {
+            "product": "ZRF081",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "ZRF082",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "ZRF007",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          }
+        ],
+        "imageMode": "context",
+        "alts": {
+          "images/TUBES_TERRE-Bathroom-con-mensola_Ph_Omar-Sartor_Bianco-Vetroso_LR-1.jpg": {
+            "el": "Λευκό θερμαντικό TERRE Bathroom σε τοίχο μπάνιου, με μεταλλική πετσετοκρεμάστρα, πετσέτα και ράφι, δίπλα σε ντους",
+            "en": "A white TERRE Bathroom radiator on a bathroom wall, with a metallic towel rail, a towel and a shelf, beside a shower"
+          }
+        }
       },
       "ZATEM# BCO": {
         "slug": "shelf-marble-calacatta-carrara-white",
@@ -234,6 +329,27 @@
         "summary": {
           "el": "Παρουσιάζεται εδώ ως εξάρτημα και παραγγέλνεται χωριστά.",
           "en": "It is shown here as an accessory and must be ordered separately."
+        },
+        "related": [
+          {
+            "product": "TE# 1400 tttt",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE ELECTRIC page: «How to compose and complete the model» lists the TOWEL RAIL and the SHELF with their codes; the rail's own line reads «TOWEL RAIL for TERRE Electric model supplied as an accessory»."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Coloured Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          }
+        ],
+        "imageMode": "context",
+        "alts": {
+          "images/TUBES_Mensola-TERRE_Marmo-Bianco-Calacatta_LR.jpg": {
+            "el": "Το ράφι TERRE από λευκό μάρμαρο με νερά, γύρω από το σώμα θερμαντικού TERRE, σε κοντινή φωτογραφία στον χώρο",
+            "en": "The TERRE shelf in white veined marble around the body of a TERRE radiator, in a close room photograph"
+          }
         }
       },
       "ZATEM# NEM": {
@@ -242,6 +358,31 @@
         "summary": {
           "el": "Παρουσιάζεται εδώ ως εξάρτημα και παραγγέλνεται χωριστά.",
           "en": "It is shown here as an accessory and must be ordered separately."
+        },
+        "related": [
+          {
+            "product": "TE# 1400 tttt",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE ELECTRIC page: «How to compose and complete the model» lists the TOWEL RAIL and the SHELF with their codes; the rail's own line reads «TOWEL RAIL for TERRE Electric model supplied as an accessory»."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Coloured Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          }
+        ],
+        "imageMode": "context",
+        "alts": {
+          "images/TUBES_Mensola-TERRE_Marmo-Nero-Marquina_LR_02.jpg": {
+            "el": "Το ράφι TERRE από μαύρο μάρμαρο με λευκά νερά, γύρω από το σκούρο μπλε σώμα θερμαντικού TERRE, σε κοντινή φωτογραφία στον χώρο",
+            "en": "The TERRE shelf in black marble with white veins around the dark blue body of a TERRE radiator, in a close room photograph"
+          },
+          "images/TUBES_-Mensola-TERRE-Marmo-Nero-Marquina_Ph_Omar-Sartor_LR_01.jpg": {
+            "el": "Το ράφι TERRE από μαύρο μάρμαρο γύρω από σκούρο μπλε σώμα θερμαντικού TERRE, με λευκά γυαλιά ηλίου πάνω του",
+            "en": "The TERRE shelf in black marble around a dark blue TERRE radiator body, with white sunglasses on it"
+          }
         }
       },
       "ZATEL# xxxx": {
@@ -250,27 +391,143 @@
         "summary": {
           "el": "Παρουσιάζεται εδώ ως εξάρτημα και παραγγέλνεται χωριστά.",
           "en": "It is shown here as an accessory and must be ordered separately."
-        }
+        },
+        "related": [
+          {
+            "product": "TE# 1400 tttt",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE ELECTRIC page: «How to compose and complete the model» lists the TOWEL RAIL and the SHELF with their codes; the rail's own line reads «TOWEL RAIL for TERRE Electric model supplied as an accessory»."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Coloured Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE BATHROOM ELECTRIC page: «How to compose and complete the code of the desired model» lists the SHELF, and «ATTENTION: the TERRE BATHROOM model does not include the Shelf»."
+          }
+        ],
+        "imageMode": "context",
+        "alts": {
+          "images/TUBES_Mensola-TERRE_RAL-7044_LR.jpg": {
+            "el": "Το ράφι TERRE σε χρώμα, γύρω από το σώμα θερμαντικού TERRE, σε κοντινή φωτογραφία στον χώρο",
+            "en": "The coloured TERRE shelf around the body of a TERRE radiator, in a close room photograph"
+          }
+        },
+        "unknown": [
+          "The picture's colour is RAL 7044 by Tubes's file name, one of the four MDF colours the TERRE Accessories page lists; the picture does not print it."
+        ]
       },
       "ZATEPS#P xxxx": {
         "slug": "towel-rail-coloured",
-        "type": "Towel rail with hooks"
+        "type": "Towel rail with hooks",
+        "related": [
+          {
+            "product": "TE# 1400 tttt",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE ELECTRIC page: «How to compose and complete the model» lists the TOWEL RAIL and the SHELF with their codes; the rail's own line reads «TOWEL RAIL for TERRE Electric model supplied as an accessory»."
+          }
+        ]
       },
       "ZATEPSG#P yyy": {
         "slug": "towel-rail-galvanic",
-        "type": "Towel rail with hooks"
+        "type": "Towel rail with hooks",
+        "related": [
+          {
+            "product": "TE# 1400 tttt",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), TERRE ELECTRIC page: «How to compose and complete the model» lists the TOWEL RAIL and the SHELF with their codes; the rail's own line reads «TOWEL RAIL for TERRE Electric model supplied as an accessory»."
+          }
+        ],
+        "imageMode": "context",
+        "alts": {
+          "images/TUBES_Portasalviette_TERRE-Bathroom_Ph_Omar-Sartor_NIS_LR-1.jpg": {
+            "el": "Η πετσετοκρεμάστρα TERRE σε G1-NIS Satin Nickel γύρω από λευκό σώμα θερμαντικού TERRE, σε κοντινή φωτογραφία",
+            "en": "The TERRE towel rail in G1-NIS Satin Nickel around a white TERRE radiator body, in a close photograph"
+          },
+          "images/TUBES_Portasalviette_TERRE-Bathroom_Ph_Omar-Sartor_NNO_LR.jpg": {
+            "el": "Η πετσετοκρεμάστρα TERRE σε G2-NNO Matt Black Nickel γύρω από ανοιχτόχρωμο σώμα θερμαντικού TERRE, σε κοντινή φωτογραφία",
+            "en": "The TERRE towel rail in G2-NNO Matt Black Nickel around a pale TERRE radiator body, in a close photograph"
+          }
+        },
+        "finishImages": [
+          {
+            "finish": "G1-NIS Satin Nickel",
+            "image": "images/TUBES_Portasalviette_TERRE-Bathroom_Ph_Omar-Sartor_NIS_LR-1.jpg",
+            "proof": "Tubes's file name carries «NIS» and the rail's finish list prints «G1-NIS Satin Nickel»; the photograph shows a satin metallic rail."
+          },
+          {
+            "finish": "G2-NNO Matt Black Nickel",
+            "image": "images/TUBES_Portasalviette_TERRE-Bathroom_Ph_Omar-Sartor_NNO_LR.jpg",
+            "proof": "Tubes's file name carries «NNO» and the rail's finish list prints «G2-NNO Matt Black Nickel»; the photograph shows a dark metallic rail."
+          }
+        ],
+        "unknown": [
+          "The two photographs are tied to G1-NIS Satin Nickel and G2-NNO Matt Black Nickel by the codes «NIS» and «NNO» in Tubes's file names, which the rail's finish list prints («G1-NIS Satin Nickel», «G2-NNO Matt Black Nickel»), and by the metallic finish each shows."
+        ]
       },
       "ZRF081": {
         "slug": "wi-fi-thermostat-matt-white",
-        "type": "Thermostat"
+        "type": "Thermostat",
+        "related": [
+          {
+            "product": "TE# 1400 tttt",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Coloured Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          }
+        ],
+        "alts": {
+          "images/Termostato-Wi-Fi-bianco-1-scaled.jpg": {
+            "el": "Ο λευκός θερμοστάτης Wi-Fi της Tubes με την οθόνη αναμμένη, σε λευκό φόντο",
+            "en": "The white Tubes Wi-Fi thermostat with its display lit, on a white ground"
+          }
+        }
       },
       "ZRF082": {
         "slug": "wi-fi-thermostat-matt-black",
-        "type": "Thermostat"
+        "type": "Thermostat",
+        "related": [
+          {
+            "product": "TE# 1400 tttt",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Coloured Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          }
+        ],
+        "alts": {
+          "images/Termostato-Wi-Fi-nero.jpg": {
+            "el": "Ο μαύρος θερμοστάτης Wi-Fi της Tubes με την οθόνη αναμμένη, σε λευκό φόντο",
+            "en": "The black Tubes Wi-Fi thermostat with its display lit, on a white ground"
+          }
+        }
       },
       "ZRF007": {
         "slug": "wireless-thermostat-matt-white",
-        "type": "Thermostat"
+        "type": "Thermostat",
+        "related": [
+          {
+            "product": "TE# 1400 tttt",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Coloured Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          },
+          {
+            "product": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail",
+            "proof": "The data sheet (TUBES_TERRE_EN.pdf), «ELECTRICAL CONNECTION DIAGRAMS TERRE & TERRE BATHROOM» and «ELECTRICAL CONTROLS WITH «ZRF» Thermostats» list ZRF081, ZRF082 and ZRF007 as the controls of TERRE and TERRE BATHROOM."
+          }
+        ]
       }
     }
   },

@@ -184,6 +184,14 @@ const ProductItem = z.strictObject({
    * order, each a word its type line, description or spec labels print (English, with its Greek), and where the source says so.
    */
   finishParts: z.strictObject({ names: z.array(Copy).min(1, { error: "names a part" }), proof: NonEmpty }).optional(),
+  /** The alt text of a picture it shows, by file, written once the picture was seen (the generic line names only the product). */
+  alts: z.record(z.string(), Copy).default({}),
+  /** A finish tied to its own picture, with the proof (the picture's page names the finish). */
+  finishImages: z.array(z.strictObject({ finish: NonEmpty, image: NonEmpty, proof: NonEmpty })).default([]),
+  /** Its image mode, when its pictures are not those of the collection's other products (a close room photograph: context). */
+  imageMode: z.enum(IMAGE_MODES).optional(),
+  /** The products a source says go with it (round 17, wave 4), by printed code or name, with the source. */
+  related: z.array(z.strictObject({ product: NonEmpty, proof: NonEmpty })).default([]),
   /** The uses its printed type line names, when they differ from the list `products.uses` gives that line (S-04). */
   use: Uses.optional(),
   /** The printed type line to show, when the collected one carries more than the source prints: part of it. */

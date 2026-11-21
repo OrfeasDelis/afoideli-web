@@ -8,17 +8,11 @@
       "file": null,
       "url": "https://www.tubesradiatori.com/en/products/terre/",
       "retrieved": "2026-11-14"
-    },
-    {
-      "label": "Tubes Radiatori, TERRE Accessories page: «Manuale di installazione» (PDF)",
-      "file": "scraping/TUBES/TERRE/documents/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN.pdf",
-      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN_.pdf",
-      "retrieved": "2026-11-21"
     }
   ],
   "unknown": [
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.",
-    "The card and the second picture are tied to the galvanic towel rail by their metallic finish, which the pictures show; Tubes's file names carry «NIS» and «NNO», which no collected source prints as finish names, so the finishes stay unnamed."
+    "The two photographs are tied to G1-NIS Satin Nickel and G2-NNO Matt Black Nickel by the codes «NIS» and «NNO» in Tubes's file names, which the rail's finish list prints («G1-NIS Satin Nickel», «G2-NNO Matt Black Nickel»), and by the metallic finish each shows.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "TOWEL RAIL with HOOKS - GALVANIC finish",
   "brand": "tubes",
@@ -53,7 +47,8 @@
       "note": {
         "el": "G1-NIS",
         "en": "G1-NIS"
-      }
+      },
+      "image": 0
     },
     {
       "id": "g5-014-14k-gold-finish",
@@ -83,7 +78,8 @@
       "note": {
         "el": "G2-NNO",
         "en": "G2-NNO"
-      }
+      },
+      "image": 1
     },
     {
       "id": "g3-oto-matt-brass",
@@ -128,8 +124,8 @@
   "downloads": [
     {
       "label": {
-        "el": "Οδηγίες εγκατάστασης αξεσουάρ TERRE (ιταλικά και αγγλικά)",
-        "en": "TERRE accessories installation manual (Italian and English)"
+        "el": "Οδηγίες εγκατάστασης",
+        "en": "Installation manual"
       },
       "type": "PDF",
       "sizeBytes": null,
@@ -150,8 +146,8 @@
       "width": 1084,
       "height": 1600,
       "alt": {
-        "el": "Η πετσετοκρεμάστρα TERRE σε ματ μεταλλικό φινίρισμα γύρω από λευκό σώμα θερμαντικού TERRE, σε κοντινό πλάνο",
-        "en": "The TERRE towel rail in a satin metallic finish around a white TERRE radiator body, in close-up"
+        "el": "Η πετσετοκρεμάστρα TERRE σε G1-NIS Satin Nickel γύρω από λευκό σώμα θερμαντικού TERRE, σε κοντινή φωτογραφία",
+        "en": "The TERRE towel rail in G1-NIS Satin Nickel around a white TERRE radiator body, in a close photograph"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
@@ -161,8 +157,8 @@
       "width": 1083,
       "height": 1600,
       "alt": {
-        "el": "Η πετσετοκρεμάστρα TERRE σε σκούρο μεταλλικό φινίρισμα γύρω από ανοιχτόχρωμο σώμα θερμαντικού TERRE, σε κοντινό πλάνο",
-        "en": "The TERRE towel rail in a dark metallic finish around a pale TERRE radiator body, in close-up"
+        "el": "Η πετσετοκρεμάστρα TERRE σε G2-NNO Matt Black Nickel γύρω από ανοιχτόχρωμο σώμα θερμαντικού TERRE, σε κοντινή φωτογραφία",
+        "en": "The TERRE towel rail in G2-NNO Matt Black Nickel around a pale TERRE radiator body, in a close photograph"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
@@ -174,12 +170,18 @@
       "width": 1084,
       "height": 1600,
       "alt": {
-        "el": "Η πετσετοκρεμάστρα TERRE σε ματ μεταλλικό φινίρισμα γύρω από λευκό σώμα θερμαντικού TERRE, σε κοντινό πλάνο",
-        "en": "The TERRE towel rail in a satin metallic finish around a white TERRE radiator body, in close-up"
+        "el": "Η πετσετοκρεμάστρα TERRE σε G1-NIS Satin Nickel γύρω από λευκό σώμα θερμαντικού TERRE, σε κοντινή φωτογραφία",
+        "en": "The TERRE towel rail in G1-NIS Satin Nickel around a white TERRE radiator body, in a close photograph"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "isolated"
+  "imageMode": "context",
+  "related": [
+    {
+      "type": "product",
+      "id": "tubes-terre-electric-h140"
+    }
+  ]
 }

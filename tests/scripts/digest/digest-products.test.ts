@@ -193,6 +193,38 @@ describe("a product family", () => {
     });
   });
 
+  describe("what the sidecar says of a product's pictures and companions (round 17, wave 4)", () => {
+    const collected = edited(FAMILY_COLLECTED, (copy) => {
+      (copy.products[0]?.images as object[] | undefined)?.push({ file: "images/rv100-b.jpg", url: null, pageUrl: null, kind: "product", caption: null, width: 1000, height: 1500 });
+    });
+    const site = (item: object, spout: object = {}) =>
+      edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { items: { "RV 100": item, "Rivo spout": spout } }));
+
+    it("gives a picture the alt text the sidecar writes for it, and a product its own image mode", () => {
+      const alt = { el: "Η μπαταρία σε κοντινό πλάνο", en: "The mixer in close-up" };
+      const [mixer, spout] = family(collected, site({ alts: { "images/rv100-b.jpg": alt }, imageMode: "context" })).products;
+      expect(mixer?.gallery.map((image) => image.alt)).toEqual([{ el: "Rivo basin mixer, μπαταρία νιπτήρα", en: "Rivo basin mixer, basin mixer" }, alt]);
+      expect(mixer?.imageMode).toBe("context");
+      expect(spout?.imageMode).toBe("isolated");
+    });
+
+    it("ties a finish to its own picture, and refuses a finish or a picture the product does not have", () => {
+      const tie = (finish: string, image: string) => site({ finishImages: [{ finish, image, proof: "The photograph's page names the finish." }] });
+      expect(family(collected, tie("Chrome", "images/rv100-b.jpg")).products[0]?.finishes[0]).toMatchObject({ name: "Chrome", image: 1 });
+      expect(() => family(collected, tie("Gold", "images/rv100-b.jpg"))).toThrow(/products\.items\["RV 100"\]\.finishImages\[0\]\.finish: "Gold" is not a finish of this product/);
+      expect(() => family(collected, tie("Chrome", "images/other.jpg"))).toThrow(/products\.items\["RV 100"\]\.finishImages\[0\]\.image: "images\/other\.jpg" is not a picture this product shows/);
+    });
+
+    it("lists the products a source says go with it as related, each way the sidecar states, and refuses one the collection lacks", () => {
+      const proof = "The data sheet's page for the mixer lists the spout.";
+      const [mixer, spout] = family(collected, site({ related: [{ product: "Rivo spout", proof }] }, { related: [{ product: "RV 100", proof }] })).products;
+      expect(mixer?.related).toEqual([{ type: "product", id: "tap-test-rivo-rivo-spout" }]);
+      expect(spout?.related).toEqual([{ type: "product", id: "tap-test-rivo-rv-100" }]);
+      expect(family(collected).products[0]).not.toHaveProperty("related");
+      expect(() => family(collected, site({ related: [{ product: "Rivo bidet", proof }] }))).toThrow(/products\.items\["RV 100"\]\.related\[0\]\.product: no product of collected\.json has the code or name "Rivo bidet"/);
+    });
+  });
+
   it("refuses a product type with no Greek, naming it", () => {
     const glossary = Object.fromEntries(Object.entries(FAMILY_SIDECAR.glossary).filter(([english]) => english !== "Spout"));
 
