@@ -87,7 +87,53 @@
     "surfaces": [],
     "sizes": [],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Solution 1",
+        "norm": null,
+        "labelIt": "Soluzione 1",
+        "prof40": "1 hole for remote handle. 1 hole for top-mounted spout.",
+        "prof47": "1 hole for remote handle. 1 hole for top-mounted spout.",
+        "textIt": "1 foro per comando remoto da piano. 1 foro per bocca d'erogazione da piano.",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=45"
+      },
+      {
+        "label": "Solution 2",
+        "norm": null,
+        "labelIt": "Soluzione 2",
+        "prof40": "1 hole for remote handle. 1 hole for wall-mounted spout.",
+        "prof47": "1 hole for remote handle. 1 hole for wall-mounted spout.",
+        "textIt": "1 foro per comando remoto da piano. 1 foro per bocca d'erogazione da parete.",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=45"
+      },
+      {
+        "label": "Solution 3",
+        "norm": null,
+        "labelIt": "Soluzione 3",
+        "prof40": "1 hole for mixer. 1 hole for wall-mounted spout.",
+        "prof47": "1 hole for mixer. 1 hole for wall-mounted spout.",
+        "textIt": "1 foro per acqua calda ed acqua fredda da parete. 1 foro per bocca d'erogazione da parete.",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=45"
+      },
+      {
+        "label": "Solution 4",
+        "norm": null,
+        "labelIt": "Soluzione 4",
+        "prof40": "2 holes for remote handles. 1 hole for spout.",
+        "prof47": "2 holes for remote handles. 1 hole for spout.",
+        "textIt": "2 fori per comando remoto da piano. 1 foro per bocca d'erogazione da piano.",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=46"
+      },
+      {
+        "label": "Solution 5",
+        "norm": null,
+        "labelIt": "Soluzione 5",
+        "prof40": "2 holes for remote handles. 1 hole for spout.",
+        "prof47": "2 holes for remote handles. 1 hole for spout.",
+        "textIt": "2 fori per comando remoto da piano. 1 foro per bocca d'erogazione da piano.",
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=46"
+      }
+    ],
     "applications": [],
     "configurations": [
       {
@@ -100,13 +146,14 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO",
-          "OFF CENTER SINK",
-          "IN NICCHIA",
-          "WITHIN WALLS",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO",
+        "typeEn": "OFF CENTER SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 153/162",
           "L min 108 - max 234"
@@ -123,10 +170,14 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO OFF CENTER SINK IN NICCHIA WITHIN WALLS",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO",
+        "typeEn": "OFF CENTER SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 153/162",
           "L min 108 - max 234"
@@ -136,17 +187,21 @@
       {
         "pdfPage": 3,
         "article": "STREET240 prof. 40 + STREET4072 prof. 40",
-        "articleEn": "</em> STREET240 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "STREET240 prof. 40 + STREET4072 prof. 40",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO OFF CENTER SINK IN NICCHIA WITHIN WALLS",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO",
+        "typeEn": "OFF CENTER SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 135",
           "L min 126 - max 234"
@@ -156,20 +211,21 @@
       {
         "pdfPage": 4,
         "article": "STREET247 prof. 47 + STREET4772 prof. 47",
-        "articleEn": "</em> STREET247 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "STREET247 prof. 47 + STREET4772 prof. 47",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO",
-          "OFF CENTER SINK",
-          "IN NICCHIA",
-          "WITHIN WALLS",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO",
+        "typeEn": "OFF CENTER SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 135",
           "L min 126 - max 234"
@@ -179,20 +235,21 @@
       {
         "pdfPage": 5,
         "article": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
-        "articleEn": "</em> STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "articleEn": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO",
-          "OFF CENTER SINK",
-          "CON FIANCHI DI CHIUSURA",
-          "WITH CLOSED SIDES",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO",
+        "typeEn": "OFF CENTER SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 153/162",
           "L min 108 - max 234"
@@ -209,13 +266,14 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO",
-          "OFF CENTER SINK",
-          "CON FIANCHI DI CHIUSURA",
-          "WITH CLOSED SIDES",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO",
+        "typeEn": "OFF CENTER SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 153/162",
           "L min 108 - max 234"
@@ -225,20 +283,21 @@
       {
         "pdfPage": 7,
         "article": "STREET140 prof. 40 + STREET4072 prof. 40",
-        "articleEn": "</em> STREET140 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "STREET140 prof. 40 + STREET4072 prof. 40",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO",
-          "OFF CENTER SINK",
-          "CON FIANCHI DI CHIUSURA",
-          "WITH CLOSED SIDES",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO",
+        "typeEn": "OFF CENTER SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 135",
           "L min 126 - max 234"
@@ -248,20 +307,21 @@
       {
         "pdfPage": 8,
         "article": "STREET147 prof. 47 + STREET4772 prof. 47",
-        "articleEn": "</em> STREET147 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "STREET147 prof. 47 + STREET4772 prof. 47",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO",
-          "OFF CENTER SINK",
-          "CON FIANCHI DI CHIUSURA",
-          "WITH CLOSED SIDES",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO",
+        "typeEn": "OFF CENTER SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 135",
           "L min 126 - max 234"
@@ -278,12 +338,14 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO",
-          "CENTERED SINK",
-          "IN NICCHIA",
-          "WITHIN WALLS"
-        ],
+        "type": "LAVABO CENTRATO",
+        "typeEn": "CENTERED SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 90/94",
           "L min 108 - max 234"
@@ -300,12 +362,14 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO",
-          "CENTERED SINK",
-          "IN NICCHIA",
-          "WITHIN WALLS"
-        ],
+        "type": "LAVABO CENTRATO",
+        "typeEn": "CENTERED SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 90/94",
           "L min 108 - max 234"
@@ -315,19 +379,21 @@
       {
         "pdfPage": 11,
         "article": "STREET240 prof. 40 + STREET4072 prof. 40",
-        "articleEn": "</em> STREET240 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "STREET240 prof. 40 + STREET4072 prof. 40",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO",
-          "CENTERED SINK",
-          "IN NICCHIA",
-          "WITHIN WALLS"
-        ],
+        "type": "LAVABO CENTRATO",
+        "typeEn": "CENTERED SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 81",
           "L min 126 - max 234"
@@ -337,19 +403,21 @@
       {
         "pdfPage": 12,
         "article": "STREET247 prof. 47 + STREET4772 prof. 47",
-        "articleEn": "</em> STREET247 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "STREET247 prof. 47 + STREET4772 prof. 47",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone.La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon.The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO",
-          "CENTERED SINK",
-          "IN NICCHIA",
-          "WITHIN WALLS"
-        ],
+        "type": "LAVABO CENTRATO",
+        "typeEn": "CENTERED SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 81",
           "L min 126 - max 234"
@@ -366,14 +434,17 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO",
-          "CENTERED SINK",
-          "CON FIANCHI DI CHIUSURA",
-          "WITH CLOSED SIDES"
-        ],
+        "type": "LAVABO CENTRATO",
+        "typeEn": "CENTERED SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 90/94"
+          "Min 27 - Max 90/94",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=13"
       },
@@ -387,33 +458,38 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO",
-          "CENTERED SINK",
-          "CON FIANCHI DI CHIUSURA",
-          "WITH CLOSED SIDES"
-        ],
+        "type": "LAVABO CENTRATO",
+        "typeEn": "CENTERED SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 90/94"
+          "Min 27 - Max 90/94",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=14"
       },
       {
         "pdfPage": 15,
         "article": "STREET140 prof. 40 + STREET4072 prof. 40",
-        "articleEn": "</em> STREET140 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "STREET140 prof. 40 + STREET4072 prof. 40",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO",
-          "CENTERED SINK",
-          "CON FIANCHI DI CHIUSURA",
-          "WITH CLOSED SIDES"
-        ],
+        "type": "LAVABO CENTRATO",
+        "typeEn": "CENTERED SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 81",
           "L min 126 - max 234"
@@ -423,19 +499,21 @@
       {
         "pdfPage": 16,
         "article": "STREET147 prof. 47 + STREET4772 prof. 47",
-        "articleEn": "</em> STREET147 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "STREET147 prof. 47 + STREET4772 prof. 47",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO",
-          "CENTERED SINK",
-          "CON FIANCHI DI CHIUSURA",
-          "WITH CLOSED SIDES"
-        ],
+        "type": "LAVABO CENTRATO",
+        "typeEn": "CENTERED SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
           "Min 27 - Max 81",
           "L min 126 - max 234"
@@ -452,13 +530,17 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO CON CANALE OFF CENTER SINK WITH CANAL IN NICCHIA WITHIN WALLS",
-          "OFF CENTER SINK �ITH CANAL",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO CON CANALE",
+        "typeEn": "OFF CENTER SINK WITH CANAL",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
-          "Min 27 - Max 153/162"
+          "Min 27 - Max 153/162",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=17"
       },
@@ -472,11 +554,14 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO CON CANALE OFF CENTER SINK WITH CANAL IN NICCHIA WITHIN WALLS",
-          "OFF CENTER SINK �ITH CANAL",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO CON CANALE",
+        "typeEn": "OFF CENTER SINK WITH CANAL",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
           "Min 27 - Max 135",
           "L min 126 - max 234"
@@ -493,16 +578,20 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO CON CANALE OFF CENTER SINK WITH CANAL CON FIANCHI DI CHIUSURA WITH CLOSED SIDES",
-          "OFF CENTER SINK �ITH CANAL",
-          "Versione sinistra - Left version",
-          "Left version"
-        ],
+        "type": "LAVABO DECENTRATO CON CANALE",
+        "typeEn": "OFF CENTER SINK WITH CANAL",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
-          "Min 27 - Max 153/162"
+          "Min 27 - Max 153/162",
+          "L max 234"
         ],
-        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=19"
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=19",
+        "versionNote": "Page 19 prints «Versione sinistra / Left version» a second time, as the caption of its Moodlight drawing."
       },
       {
         "pdfPage": 20,
@@ -514,11 +603,14 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DECENTRATO CON CANALE OFF CENTER SINK WITH CANAL CON FIANCHI DI CHIUSURA WITH CLOSED SIDES",
-          "OFF CENTER SINK �ITH CANAL",
-          "Versione sinistra - Left version"
-        ],
+        "type": "LAVABO DECENTRATO CON CANALE",
+        "typeEn": "OFF CENTER SINK WITH CANAL",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": "Versione sinistra",
+        "versionEn": "Left version",
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
           "Min 27 - Max 135",
           "L min 126 - max 234"
@@ -535,12 +627,17 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO CON CANALE CENTERED SINK WITH CANAL IN NICCHIA WITHIN WALLS",
-          "CENTERED SINK �ITH CANAL"
-        ],
+        "type": "LAVABO CENTRATO CON CANALE",
+        "typeEn": "CENTERED SINK WITH CANAL",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
-          "Min 27 - Max 90/94"
+          "Min 27 - Max 90/94",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=21"
       },
@@ -554,11 +651,18 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone.La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO CON CANALE CENTERED SINK WITH CANAL IN NICCHIA WITHIN WALLS",
-          "CENTERED SINK �ITH CANAL"
+        "type": "LAVABO CENTRATO CON CANALE",
+        "typeEn": "CENTERED SINK WITH CANAL",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
+        "drawingText": [
+          "Min 27 - Max 81",
+          "L min 126 - max 234"
         ],
-        "drawingText": [],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=22"
       },
       {
@@ -571,12 +675,17 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO CON CANALE CENTERED SINK WITH CANAL CON FIANCHI DI CHIUSURA WITH CLOSED SIDES",
-          "CENTERED SINK �ITH CANAL"
-        ],
+        "type": "LAVABO CENTRATO CON CANALE",
+        "typeEn": "CENTERED SINK WITH CANAL",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
-          "Min 27 - Max 90/94"
+          "Min 27 - Max 90/94",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=23"
       },
@@ -590,10 +699,14 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO CENTRATO CON CANALE CENTERED SINK WITH CANAL CON FIANCHI DI CHIUSURA WITH CLOSED SIDES",
-          "CENTERED SINK �ITH CANAL"
-        ],
+        "type": "LAVABO CENTRATO CON CANALE",
+        "typeEn": "CENTERED SINK WITH CANAL",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
           "Min 27 - Max 81",
           "L min 126 - max 234"
@@ -610,13 +723,17 @@
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight , con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight , with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO",
-          "DOUBLE SINK",
-          "IN NICCHIA"
-        ],
+        "type": "LAVABO DOPPIO",
+        "typeEn": "DOUBLE SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WHITINN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 72/90"
+          "Min 27 - Max 72/90",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=25"
       },
@@ -630,33 +747,41 @@
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO",
-          "DOUBLE SINK",
-          "IN NICCHIA"
-        ],
+        "type": "LAVABO DOPPIO",
+        "typeEn": "DOUBLE SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WHITINN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 72/90"
+          "Min 27 - Max 72/90",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=26"
       },
       {
         "pdfPage": 27,
         "article": "STREET240 prof. 40 + N°2 STREET4072 prof. 40",
-        "articleEn": "</em> STREET240 prof. 40 + N°2 STREET4072 prof. 40",
+        "articleEn": "STREET240 prof. 40 + N°2 STREET4072 prof. 40",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO",
-          "DOUBLE SINK",
-          "IN NICCHIA"
-        ],
+        "type": "LAVABO DOPPIO",
+        "typeEn": "DOUBLE SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WHITIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 36"
+          "Min 27 - Max 36",
+          "L min 126 - max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=27"
       },
@@ -670,13 +795,17 @@
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO",
-          "DOUBLE SINK",
-          "IN NICCHIA"
-        ],
+        "type": "LAVABO DOPPIO",
+        "typeEn": "DOUBLE SINK",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WHITIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 36"
+          "Min 27 - Max 36",
+          "L min 126 - max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=28"
       },
@@ -690,11 +819,17 @@
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight , con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO DOUBLE SINK CON FIANCHI DI CHIUSURA WITH CLOSED SIDES"
-        ],
+        "type": "LAVABO DOPPIO",
+        "typeEn": "DOUBLE SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 72/90"
+          "Min 27 - Max 72/90",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=29"
       },
@@ -708,30 +843,41 @@
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO",
-          "DOUBLE SINK"
-        ],
+        "type": "LAVABO DOPPIO",
+        "typeEn": "DOUBLE SINK",
+        "fitting": "TOP CON FIANCHI DI CHIUSURA",
+        "fittingEn": "TOP WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 72/90"
+          "Min 27 - Max 72/90",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=30"
       },
       {
         "pdfPage": 31,
         "article": "STREET140 prof. 40 + N°2 STREET4072 prof. 40",
-        "articleEn": "</em> STREET140 prof. 40 + N°2 STREET4072 prof. 40",
+        "articleEn": "STREET140 prof. 40 + N°2 STREET4072 prof. 40",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO DOUBLE SINK CON FIANCHI DI CHIUSURA WITH CLOSED SIDES"
-        ],
+        "type": "LAVABO DOPPIO",
+        "typeEn": "DOUBLE SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 36"
+          "Min 27 - Max 36",
+          "L min 126 - max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=31"
       },
@@ -745,11 +891,17 @@
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO DOUBLE SINK CON FIANCHI DI CHIUSURA WITH CLOSED SIDES"
-        ],
+        "type": "LAVABO DOPPIO",
+        "typeEn": "DOUBLE SINK",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 36"
+          "Min 27 - Max 36",
+          "L min 126 - max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=32"
       },
@@ -763,15 +915,17 @@
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO CON CANALE",
-          "DOUBLE SINK WITH CANAL",
-          "IN NICCHIA",
-          "WITHIN WALLS",
-          "DOUBLE SINK �ITH CANAL"
-        ],
+        "type": "LAVABO DOPPIO CON CANALE",
+        "typeEn": "DOUBLE SINK WITH CANAL",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
-          "Min 27 - Max 72/90"
+          "Min 27 - Max 72/90",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=33"
       },
@@ -785,15 +939,17 @@
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO CON CANALE",
-          "DOUBLE SINK WITH CANAL",
-          "IN NICCHIA",
-          "WITHIN WALLS",
-          "DOUBLE SINK �ITH CANAL"
-        ],
+        "type": "LAVABO DOPPIO CON CANALE",
+        "typeEn": "DOUBLE SINK WITH CANAL",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
-          "Min 27 - Max 36"
+          "Min 27 - Max 36",
+          "L min 225 - max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=34"
       },
@@ -807,15 +963,17 @@
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO CON CANALE",
-          "DOUBLE SINK WITH CANAL",
-          "CON FIANCHI DI CHIUSURA",
-          "WITH CLOSED SIDES",
-          "DOUBLE SINK �ITH CANAL"
-        ],
+        "type": "LAVABO DOPPIO CON CANALE",
+        "typeEn": "DOUBLE SINK WITH CANAL",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
-          "Min 27 - Max 72/90"
+          "Min 27 - Max 72/90",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=35"
       },
@@ -829,15 +987,17 @@
         "overflowEn": "NO",
         "description": "Top con doppio lavabo integrato in Marmo o Moodlight con canale posteriore, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with double integrated sink in Marble or Moodlight with back canal, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "LAVABO DOPPIO CON CANALE",
-          "DOUBLE SINK WITH CANAL",
-          "CON FIANCHI DI CHIUSURA",
-          "WITH CLOSED SIDES",
-          "DOUBLE SINK �ITH CANAL"
-        ],
+        "type": "LAVABO DOPPIO CON CANALE",
+        "typeEn": "DOUBLE SINK WITH CANAL",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": "Alimentazione elettrica DC 12V",
+        "powerEn": "Power supply DC 12V",
         "drawingText": [
-          "Min 27 - Max 36"
+          "Min 27 - Max 36",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=36"
       },
@@ -851,12 +1011,17 @@
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "IN NICCHIA",
-          "WITHIN WALLS"
-        ],
+        "type": "TOP CON ALZATA",
+        "typeEn": "TOP WITH BACKSPLASH",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 90/94"
+          "Min 27 - Max 90/94",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=37"
       },
@@ -869,56 +1034,167 @@
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
-        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon.",
-        "labels": [
-          "IN NICCHIA",
-          "WITHIN WALLS"
-        ],
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "type": "TOP CON ALZATA",
+        "typeEn": "TOP WITH BACKSPLASH",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 90/94"
+          "Min 27 - Max 90/94",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=38"
       },
       {
         "pdfPage": 39,
         "article": "STREET2040 prof. 40 + STREET4072 prof. 40",
-        "articleEn": "</em> STREET2040 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "STREET2040 prof. 40 + STREET4072 prof. 40",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "IN NICCHIA",
-          "WITHIN WALLS"
-        ],
+        "type": "TOP CON ALZATA",
+        "typeEn": "TOP WITH BACKSPLASH",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 81"
+          "Min 27 - Max 81",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=39"
       },
       {
         "pdfPage": 40,
         "article": "STREET2047 prof. 47 + STREET4772 prof. 47",
-        "articleEn": "</em> STREET2047 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "STREET2047 prof. 47 + STREET4772 prof. 47",
         "material": "Marmo come da nostro campionario o Moodlight.",
         "materialEn": "Marble as per our samples or Moodlight.",
         "overflow": "NO",
         "overflowEn": "NO",
         "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone.La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
         "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon.The Moodlight version features the drain system with an invisible automatic overflow.",
-        "labels": [
-          "IN NICCHIA",
-          "WITHIN WALLS"
-        ],
+        "type": "TOP CON ALZATA",
+        "typeEn": "TOP WITH BACKSPLASH",
+        "fitting": "IN NICCHIA",
+        "fittingEn": "WITHIN WALLS",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
         "drawingText": [
-          "Min 27 - Max 81"
+          "Min 27 - Max 81",
+          "L max 234"
         ],
         "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=40"
+      },
+      {
+        "pdfPage": 41,
+        "article": "STREET1040 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "articleEn": "STREET1040 prof. 40 + STREET4045/STREET4054 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "type": "TOP CON ALZATA",
+        "typeEn": "TOP WITH BACKSPLASH",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
+        "drawingText": [
+          "Min 27 - Max 90/94",
+          "L max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=41"
+      },
+      {
+        "pdfPage": 42,
+        "article": "STREET1047 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "articleEn": "STREET1047 prof. 47 + STREET4745/STREET4754 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "type": "TOP CON ALZATA",
+        "typeEn": "TOP WITH BACKSPLASH",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
+        "drawingText": [
+          "Min 27 - Max 90/94",
+          "L max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=42"
+      },
+      {
+        "pdfPage": 43,
+        "article": "STREET1040 prof. 40 + STREET4072 prof. 40",
+        "articleEn": "STREET1040 prof. 40 + STREET4072 prof. 40",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone. La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon. The Moodlight version features the drain system with an invisible automatic overflow.",
+        "type": "TOP CON ALZATA",
+        "typeEn": "TOP WITH BACKSPLASH",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
+        "drawingText": [
+          "Min 27 - Max 81",
+          "L max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=43"
+      },
+      {
+        "pdfPage": 44,
+        "article": "STREET1047 prof. 47 + STREET4772 prof. 47",
+        "articleEn": "STREET1047 prof. 47 + STREET4772 prof. 47",
+        "material": "Marmo come da nostro campionario o Moodlight.",
+        "materialEn": "Marble as per our samples or Moodlight.",
+        "overflow": "NO",
+        "overflowEn": "NO",
+        "description": "Top con lavabo integrato in Marmo o Moodlight, con sistema di scarico predisposto per sifone.La versione in Moodlight presenta il sistema di piletta con troppopieno invisibile.",
+        "descriptionEn": "Top with integrated sink in Marble or Moodlight, with drain prepared for siphon.The Moodlight version features the drain system with an invisible automatic overflow.",
+        "type": "TOP CON ALZATA",
+        "typeEn": "TOP WITH BACKSPLASH",
+        "fitting": "CON FIANCHI DI CHIUSURA",
+        "fittingEn": "WITH CLOSED SIDES",
+        "version": null,
+        "versionEn": null,
+        "power": null,
+        "powerEn": null,
+        "drawingText": [
+          "Min 27 - Max 81",
+          "L max 234"
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=44"
       }
     ],
-    "configurationsNote": "One entry per page of the technical data sheet read (pages 1 to 40 of 46): the article line (a console code with its depth, «prof. 40» or «prof. 47», plus one or two sink modules), material, overflow, description in Italian and English, the version labels as the parser read them, and the dimension strings the drawings carry. The drawings' units and axes are not in the text layer; the parser's tables headed «(mm)» are its own invention and are not copied. Pages 41 to 46 were not read.",
+    "configurationsNote": "Pages 1 to 44 of the technical data sheet (street_st_web, 46 pages) are one configuration each, read on the rendered pages (pdftoppm, 150 dpi; page 34's length at 300 dpi) on 2026-11-21 by the Records track, which replaced the 40 rows the PDF parser had read and added pages 41 to 44. Each row: the article line (the Italian «Articolo» and English «Article» lines print the same codes), material, overflow and description in Italian and English, the label block's two lines in each language (the type: «LAVABO DECENTRATO» / «OFF CENTER SINK» …; the fitting: «IN NICCHIA» / «WITHIN WALLS» …), the line «Versione sinistra - Left version» where printed (split at « - » into its two languages), the power-supply line where printed («Alimentazione elettrica DC 12V» / «Power supply DC 12V», with the sheet's green symbol) and the top drawing's two strings (no unit is printed; the drawings' other figures are not recorded). Printed as the sheet prints them, slips included: page 8 «integrato in o Moodlight»; pages 12, 22, 40 and 44 «sifone.La», pages 12, 40 and 44 «siphon.The»; pages 25 and 29 «Moodlight ,»; page 23's material «Marmo o Moodlight» / «Marble or Moodlight»; pages 25 and 26 «WHITINN WALLS» and pages 27 and 28 «WHITIN WALLS» (the other pages «WITHIN WALLS»); page 30 «TOP CON FIANCHI DI CHIUSURA» / «TOP WITH CLOSED SIDES». Every configuration page also prints the box «Troppopieno automatico invisibile / Automatic invisible Overflow» (collection.overflowNote). Pages 45 and 46 are not configurations: they print the tap holes of the consoles with backsplash (collection.technical).",
     "articleCodes": {
       "STREET240": [
         1,
@@ -935,7 +1211,10 @@
         13,
         25,
         29,
-        37
+        37,
+        41,
+        45,
+        46
       ],
       "STREET4054": [
         1,
@@ -944,7 +1223,10 @@
         13,
         25,
         29,
-        37
+        37,
+        41,
+        45,
+        46
       ],
       "STREET247": [
         2,
@@ -961,7 +1243,10 @@
         14,
         26,
         30,
-        38
+        38,
+        42,
+        45,
+        46
       ],
       "STREET4754": [
         2,
@@ -970,7 +1255,10 @@
         14,
         26,
         30,
-        38
+        38,
+        42,
+        45,
+        46
       ],
       "STREET4072": [
         3,
@@ -979,7 +1267,10 @@
         15,
         27,
         31,
-        39
+        39,
+        43,
+        45,
+        46
       ],
       "STREET4772": [
         4,
@@ -988,7 +1279,10 @@
         16,
         28,
         32,
-        40
+        40,
+        44,
+        45,
+        46
       ],
       "STREET140": [
         5,
@@ -1048,11 +1342,27 @@
       ],
       "STREET2040": [
         37,
-        39
+        39,
+        45,
+        46
       ],
       "STREET2047": [
         38,
-        40
+        40,
+        45,
+        46
+      ],
+      "STREET1040": [
+        41,
+        43,
+        45,
+        46
+      ],
+      "STREET1047": [
+        42,
+        44,
+        45,
+        46
       ]
     },
     "galleries": [
@@ -3726,7 +4036,8 @@
         "pages": 46,
         "textFile": "raw/street_st_web_1764249905846.pdf.md (parser output, git-ignored)",
         "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
-        "pagesRead": 40
+        "pagesRead": 46,
+        "note": "All 46 pages read on the rendered pages on 2026-11-21 (Records track): pages 1 to 44 one configuration each, pages 45 and 46 the tap holes."
       },
       {
         "file": null,
@@ -3743,27 +4054,30 @@
         "url": "https://www.antoniolupi.it/uploads/2025/10/8/street_sp_web_1759918287580.pdf",
         "title": "Product Sheets / STREET",
         "kind": "product-details",
-        "pages": null,
+        "pages": 3,
         "textFile": null,
-        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street"
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "note": "Read on the rendered pages on 2026-11-21 (Records track): Moodlight (pages 1 and 2) and natural marble and stone (page 3); collection.productSheet."
       },
       {
         "file": "documents/street_consolle_m_web_1781619316295.pdf",
         "url": "https://www.antoniolupi.it/uploads/2026/6/16/street_consolle_m_web_1781619316295.pdf",
         "title": "Manuals / STREET",
         "kind": "assembly-instructions",
-        "pages": null,
+        "pages": 24,
         "textFile": null,
-        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street"
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "note": "Read on 2026-11-21 (Records track): installation manual; the lines recorded are in collection.manuals."
       },
       {
         "file": "documents/bestreet_m_web_1773127506119.pdf",
         "url": "https://www.antoniolupi.it/uploads/2026/3/10/bestreet_m_web_1773127506119.pdf",
         "title": "Manuals / BESTREET",
         "kind": "assembly-instructions",
-        "pages": null,
+        "pages": 8,
         "textFile": null,
-        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street"
+        "sourceUrl": "https://www.antoniolupi.it/en/products/sinks/street",
+        "note": "Read on 2026-11-21 (Records track): the BESTREET cabinets' manual; the lines recorded are in collection.manuals."
       },
       {
         "file": null,
@@ -3776,7 +4090,94 @@
         "note": "a link in the product text to the site's download page for a catalogue; the page was not read (credits), so the file is not known"
       }
     ],
-    "collectionKind": "A modular system, «bath or living». The page leads with material photography: marbles and Moodlight, in rooms, captioned by version (STREET, H. 50, H. 65, H. 90, LIVING). Its technical sheet defines it as configurations of article codes: a console in depth 40 or 47 with one or two sink modules, the sink off-centre, centred, with canal or double, in a niche or with closed sides, and a left version. A visitor would choose the console and depth, the sink module and position, the fitting, and the material (marble from the maker's samples, or Moodlight)."
+    "collectionKind": "A modular system, «bath or living». The page leads with material photography: marbles and Moodlight, in rooms, captioned by version (STREET, H. 50, H. 65, H. 90, LIVING). Its technical sheet defines it as configurations of article codes: a console in depth 40 or 47 with one or two sink modules, the sink off-centre, centred, with canal or double, in a niche or with closed sides, and a left version. A visitor would choose the console and depth, the sink module and position, the fitting, and the material (marble from the maker's samples, or Moodlight).",
+    "technicalNote": "Pages 45 and 46 of the technical data sheet, read on the rendered pages: under «FORI RUBINETTERIA / TAP HOLES», for the article lines «STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40» and «STREET2047/STREET1047 prof. 47 + STREET4745/STREET4754/STREET4772 prof. 47» (printed together at the head of each page, in Italian «Articolo» and English «Article»), five solutions, each drawn at depth 40 and 47 (the drawings' figures carry no unit and are not recorded; «OPTIONAL» marks the remote handles' holes of solutions 4 and 5). Solutions 4 and 5 print the same words and differ only in their drawings. The rows' values under prof40 and prof47 are the same printed words: each solution is drawn for both article lines.",
+    "technicalArticles": [
+      "STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40",
+      "STREET2047/STREET1047 prof. 47 + STREET4745/STREET4754/STREET4772 prof. 47"
+    ],
+    "overflowNote": {
+      "it": "Troppopieno automatico invisibile Valido solo per la versione in Moodlight. La piletta si apre automaticamente al raggiungimento del livello di sicurezza PREDEFINITO, permettendo all'acqua di defluire.",
+      "en": "Automatic invisible Overflow Valid only for the Moodlight version. The drain opens automatically when the PRESET safety level is reached allowing the water to drain away.",
+      "sourceUrl": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf#page=1",
+      "note": "Printed in a box with two drawings on every configuration page (1 to 44); read on pages 1 and 19."
+    },
+    "productSheet": {
+      "title": "Product Sheets / STREET",
+      "pages": 3,
+      "moodlight": {
+        "en": [
+          "MOODLIGHT is a material composed for the most part from aluminum hydroxide and synthetic resins with low styrene content.",
+          "Sturdy, durable and hygienic material. Easy to maintain. Wide range of colors available.",
+          "It is a compact, non-porous, environmentally friendly, non-toxic and easily cleaned material that, precisely because of these characteristics, is proposed by antoniolupi for countertop surfaces, sinks and bathtubs."
+        ],
+        "it": [
+          "MOODLIGHT è un materiale composto per la maggior parte da idrossido di alluminio e resine sintetiche a basso contenuto di stirene.",
+          "Materiale robusto, resistente ed igienico. Facilità di manutenzione. Ampia gamma di colori disponibili."
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/10/8/street_sp_web_1759918287580.pdf#page=2",
+        "note": "Page 1 prints the Italian («SCHEDE PRODOTTO / MOODLIGHT»), page 2 the English («PRODUCT DESCRIPTION / MOODLIGHT»): materials used, cleaning («Clean with abrasive cleaners … the liquid detergent Art. CLEANSURFACE …»), toxicity, ecology, and figures A to C on keeping a top upright in its packaging and flattening it under weights."
+      },
+      "stone": {
+        "en": [
+          "Given the natural characteristics of marble and stone, each individual piece may have veining, differences in shade, mineral intrusions, unevenness, and grouting.",
+          "All our products are treated with stain protection",
+          "Treated surfaces are suitable for contact with food."
+        ],
+        "sourceUrl": "https://www.antoniolupi.it/uploads/2025/10/8/street_sp_web_1759918287580.pdf#page=3",
+        "note": "Page 3 prints «PIETRA» in Italian and «STONE» in English: «Natural Marble and Stone», the small holes called «tarolos», resined slabs and blocks, cleaning («Fila surface solution», «clean&shine», «marblerefresh FIla», «MP90ECO XTREME Fila»)."
+      }
+    },
+    "manuals": [
+      {
+        "title": "Manuals / STREET",
+        "pages": 24,
+        "printed": [
+          {
+            "en": "This product contains light sources of energy efficiency class <G>",
+            "it": "Questo prodotto contiene sorgenti luminose di classe di efficienza energetica < G >",
+            "sourceUrl": "https://www.antoniolupi.it/uploads/2026/6/16/street_consolle_m_web_1781619316295.pdf#page=21"
+          },
+          {
+            "en": "Any water stagnation that may form in the back channel where the LED is housed should be removed immediately.",
+            "it": "Eventuali ristagni di acqua che si potrebbero formare nel canale posteriore dove è alloggiato il led vanno rimossi immediatamente.",
+            "sourceUrl": "https://www.antoniolupi.it/uploads/2026/6/16/street_consolle_m_web_1781619316295.pdf#page=20"
+          },
+          {
+            "en": "Indoor use only. The installation of the top should be at not less than 0.6m from the shower enclosure or bathtub.",
+            "sourceUrl": "https://www.antoniolupi.it/uploads/2026/6/16/street_consolle_m_web_1781619316295.pdf#page=20"
+          },
+          {
+            "en": "Routine maintenance and replacement are not provided for the LED light source.",
+            "sourceUrl": "https://www.antoniolupi.it/uploads/2026/6/16/street_consolle_m_web_1781619316295.pdf#page=20"
+          },
+          {
+            "en": "the device is permanently connected to the electrical system, we recommend the installation of a double-pole switch to allow the electric sectioning of the circuit.",
+            "sourceUrl": "https://www.antoniolupi.it/uploads/2026/6/16/street_consolle_m_web_1781619316295.pdf#page=2"
+          }
+        ],
+        "note": "«Art. STREET CONSOLLE_STREET FURNITURE», installation manual in six languages: page 2 «ILLUMINAZIONE / LIGHTING - Schema elettrico - electrical diagram» (DC 12V from a 115V - 230V AC supply through the LED's power supply); pages 3 to 16 installation drawings and steps (articles named in their headings, e.g. «ART. STREET24754 PROF. 47»; drains «ART. MICRO», «ART. NANO», «ART. BRAGA»); pages 17 and 18 steps; pages 19 and 20 warnings; page 21 the energy class; pages 22 and 23 «NOTE»; page 24 the back cover. Only the lines above are recorded."
+      },
+      {
+        "title": "Manuals / BESTREET",
+        "pages": 8,
+        "printed": [
+          {
+            "article": "BARRALED",
+            "en": "LED bar complete with transformer for lighting under sink units and cabinets. The length of the led bar will be 9 cm less than the overall length of the composition.",
+            "validFor": "Valid for drawer sink unit, drawer cabinet and open cabinet 25 / 37.5 / 50 cm high",
+            "sourceUrl": "https://www.antoniolupi.it/uploads/2026/3/10/bestreet_m_web_1773127506119.pdf#page=2"
+          },
+          {
+            "article": "LED_IN",
+            "en": "Internal led lighting in sink units and cabinets complete with transformer.",
+            "validFor": "Valid for large drawer sink unit 25 / 37.5 / 50 cm high",
+            "sourceUrl": "https://www.antoniolupi.it/uploads/2026/3/10/bestreet_m_web_1773127506119.pdf#page=3"
+          }
+        ],
+        "note": "«BESTREET design AL Studio»: the cabinets' lighting (pages 2 and 3, «DC 12V») and the cabinets' assembly (pages 4 to 7); page 8 the back cover. BARRALED's page also prints a sentence on price, not recorded."
+      }
+    ]
   },
   "products": [],
   "notes": [
@@ -3784,12 +4185,12 @@
     "Photographs are printed at /resources/fullhd/<id>/uploads/<path>, resized copies under a path robots.txt closes to every AI agent it names (Claude's included). Nothing under /resources/ was opened. The download list gives the /uploads/<path> originals: the product page's og:image proves this for the opening photograph, and the downloads are served from /uploads/ too. That the other originals exist at those addresses is an inference from the same pattern; fetch.py will report a 404 if not.",
     "Each gallery slide prints three lines: the product line (STREET, STREET H. 50, STREET H. 65, STREET H. 90, STREET LIVING, STREET + PANTA REI, «Street», and once «MARBLE»), a heading, and a material. The materials are those photographed, not an option list. They are written as printed, in mixed languages and word orders («MARMO BOTTICINO» and «Rosso Levanto Marble»; «VERDE ALPI MARBLE» and «MARMO VERDE ALPI»; «BIANCO CARRARA MARBLE» and «MARBLE BIANCO CARRARA»). Gallery 1, slide 1 prints its heading in Italian («immagine assoluta») where the others print «absolute image».",
     "The heights «H. 50», «H. 65» and «H. 90» are printed only in caption lines: what they measure and in which unit is not printed. «STREET + PANTA REI» shows another product (Panta Rei), not collected.",
-    "Technical sheet: every page read is one configuration (collection.configurations): a console (STREET140, STREET147, STREET240, STREET247, STREET347, STREET447, STREET2040 or STREET2047, depth «prof. 40» or «prof. 47») with one or two sink modules (STREET4045/STREET4054, STREET4072, STREET4745/STREET4754, STREET4772, STREET24745/STREET24754, STREET24772). Its position labels read off-centre, centred, «CON CANALE» / «WITH CANAL», «LAVABO DOPPIO» / «DOUBLE SINK», «IN NICCHIA» / «WITHIN WALLS», «CON FIANCHI DI CHIUSURA» / «WITH CLOSED SIDES», and «Versione sinistra» / «Left version». Material is «Marble as per our samples or Moodlight», overflow NO, and the automatic invisible overflow is valid only for Moodlight. The drawings' numbers have no unit in the text layer; the strings «L min 108 - max 234», «Min 27 - Max 153/162» and so on are copied as printed. The parser garbled some labels («�ITH CANAL»); they are kept as read. What the codes mean (the console code's widths, the sink codes' 45/54/72) is not printed in words. Pages 41 to 46 were not read (credits).",
+    "Technical sheet: every page read is one configuration (collection.configurations): a console (STREET140, STREET147, STREET240, STREET247, STREET347, STREET447, STREET2040 or STREET2047, depth «prof. 40» or «prof. 47») with one or two sink modules (STREET4045/STREET4054, STREET4072, STREET4745/STREET4754, STREET4772, STREET24745/STREET24754, STREET24772). Its position labels read off-centre, centred, «CON CANALE» / «WITH CANAL», «LAVABO DOPPIO» / «DOUBLE SINK», «IN NICCHIA» / «WITHIN WALLS», «CON FIANCHI DI CHIUSURA» / «WITH CLOSED SIDES», and «Versione sinistra» / «Left version». Material is «Marble as per our samples or Moodlight», overflow NO, and the automatic invisible overflow is valid only for Moodlight. The drawings' numbers have no unit in the text layer; the strings «L min 108 - max 234», «Min 27 - Max 153/162» and so on are copied as printed. The parser garbled some labels («�ITH CANAL»); they are kept as read. What the codes mean (the console code's widths, the sink codes' 45/54/72) is not printed in words. Pages 41 to 46 were not read (credits). (Records track, 2026-11-21: all 46 pages read on the rendered sheet; see collection.configurationsNote.)",
     "Products: none is written. The maker prints the system as configurations of article codes, not as named products; the Records track decides whether a configuration, an article or the whole system is a product.",
     "No finish list, colour codes, prices or lead times are printed. The marble names are those of the captions (collection.captionMaterials, counted per photograph); the sheet's material line is «Marmo come da nostro campionario o Moodlight».",
-    "Not read (credits): the PDFs «Product Sheets / STREET», «Manuals / STREET» (street_consolle_m_web) and «Manuals / BESTREET», the catalogue download page linked from the text, the Italian product page, and the technical sheet's pages 41 to 46. The «2D Models / STREET» ZIP is not an image or a PDF.",
     "The product page also lists «Inside category Sinks» products (024, AMDL CIRCLE, ASTRO and AURA, Ago): not collected.",
     "The footer states «The contents of the site are the exclusive property of antoniolupi design spa»: every picture stays review material.",
-    "No login or form was used. No prices recorded."
+    "No login or form was used. No prices recorded.",
+    "Not read (credits): the catalogue download page linked from the text and the Italian product page. The technical sheet's 46 pages, the Product Sheet and both manuals were read from the downloaded files on 2026-11-21 by the Records track (rendered page by page)."
   ]
 }
