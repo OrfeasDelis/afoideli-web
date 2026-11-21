@@ -31,6 +31,10 @@ describe("the registry, by the record's category", () => {
     expect(familyOf("taps").pictureless).toBe("cells");
   });
 
+  it("gives wellness the tile layout, its models as cards", () => {
+    expect(familyOf("wellness")).toMatchObject({ layout: "tile", products: "cards", groups: "uses" });
+  });
+
   it("keeps tiles, kitchens and a record with no category where they were", () => {
     expect(familyOf("tiles").layout).toBe("tile");
     expect(familyOf("kitchens")).toMatchObject({ layout: "standard", products: "compositions" });

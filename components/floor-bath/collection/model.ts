@@ -70,6 +70,9 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // glazes as slabs on the band), their products grouped by piece, the radiators before their shelves, towel rails and
   // thermostats, and a group with no photograph listed by name.
   radiators: { ...DEFAULT_FAMILY, layout: "tile", groups: "pieces", pictureless: "lines" },
+  // Round 17: wellness takes the tile layout (the audit's direction): the opener, the materials as slabs on the band, the
+  // models as cards of the maker's drawings; each model's versions and their measures are on its own page.
+  wellness: { ...DEFAULT_FAMILY, layout: "tile", pictureless: "lines" },
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
   kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true, pictureless: "cells" },
 };

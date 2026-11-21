@@ -3,8 +3,9 @@
 // category alone (the registry), shows a section only when it has data for it, and makes the same page in Greek and in
 // English. Sanitary ware takes the fittings layout with its products grouped by piece and a long finish list shortened
 // to twelve; accessories take it with one grid as many across as the series has pieces, and the still life in the head;
-// radiators take the tile layout with their products grouped by piece, a group without photographs listed by name.
-// Every value is a test value, not a fact of any product.
+// radiators take the tile layout with their products grouped by piece, a group without photographs listed by name;
+// wellness takes the tile layout, its materials on the band and its models as cards. Every value is a test value, not
+// a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -274,5 +275,39 @@ describe("radiators", () => {
     const english = render(RADIATORS, "en");
     expect(shape(english.container)).toEqual(el);
     expect(products(english.container).querySelector("#products-radiator h3")).toHaveTextContent("Radiator");
+  });
+});
+
+/** A wellness collection: a near-square hero, materials, four models drawn on a plain ground. */
+const WELLNESS: CollectionView = collection({
+  name: "WELLNESS TEST",
+  category: "wellness",
+  intro: "Εισαγωγή της σειράς wellness δοκιμής.",
+  keyFacts: [{ label: "Σχεδιαστής", value: "Designer Test" }],
+  colours: ["m1", "m2"].map((id) => ({ id, name: `Material ${id}`, swatch: `/media/test/${id}.webp`, status: "documented" as const, group: "Υλικά" })),
+  media: { hero: photo("hero", { width: 1600, height: 1473 }), card: photo("hero", { width: 1600, height: 1473 }), portraits: [photo("p1", { width: 1150, height: 1600 }), photo("p2", { width: 1600, height: 1470 })] },
+  products: { items: ["h", "s", "sh", "spa"].map((id) => card(id, { name: `Model ${id.toUpperCase()}`, imageMode: "isolated" })), total: 4 },
+});
+
+describe("wellness", () => {
+  it("takes the tile layout by its category: a split opener for a near-square hero, carrying the facts", () => {
+    const { container } = render(WELLNESS);
+    expect(container.querySelector("main.fb-collection--tile")).not.toBeNull();
+    expect(container.querySelector(".fb-tile-opener--split .fb-collection-facts")).not.toBeNull();
+  });
+
+  it("shows its materials on the band under their own word, and its models as cards of four", () => {
+    const { container } = render(WELLNESS);
+    expect(container.querySelector("#range h2")).toHaveTextContent("Υλικά");
+    expect(container.querySelectorAll("#range .fb-tile-slab")).toHaveLength(2);
+    expect(products(container).querySelectorAll(".fb-collection-grid .ad-card")).toHaveLength(4);
+    expect(products(container).querySelector(".fb-fit-group")).toBeNull();
+  });
+
+  it("makes the same page in English", () => {
+    const sections = (container: HTMLElement) => [...container.querySelectorAll("main section[id]")].map((section) => section.id);
+    const el = sections(render(WELLNESS).container);
+    cleanup();
+    expect(sections(render(WELLNESS, "en").container)).toEqual(el);
   });
 });
