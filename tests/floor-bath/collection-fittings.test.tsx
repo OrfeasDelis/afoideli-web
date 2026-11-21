@@ -12,7 +12,7 @@ import { CollectionPage } from "@/components/floor-bath/collection";
 import { CELL_SIZES, HEAD_PHOTO_SIZES } from "@/components/floor-bath/collection/fittings/model";
 import type { CardFinishView, CollectionView, DownloadView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
-import { card, collection, FITTINGS, KITCHEN, MINIMAL, photo, SANITARY, TILE } from "./collection-fixtures";
+import { card, collection, FITTINGS, FURNITURE, KITCHEN, MINIMAL, photo, TILE } from "./collection-fixtures";
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
 class QuietObserver {
@@ -61,7 +61,7 @@ describe("which layout a record takes", () => {
     cleanup();
     expect(render(TILE).container.querySelector(".fb-collection--tile")).not.toBeNull();
     cleanup();
-    for (const view of [SANITARY, KITCHEN, MINIMAL]) {
+    for (const view of [FURNITURE, KITCHEN, MINIMAL]) {
       const { container } = render(view);
       expect(container.querySelector(".fb-collection--fittings")).toBeNull();
       expect(container.querySelector(".fb-collection-head")).not.toBeNull();
@@ -310,7 +310,7 @@ describe("the products", () => {
     expect(cells.map((image) => image.getAttribute("sizes"))).toEqual(cells.map(() => CELL_SIZES));
     expect(CELL_SIZES).not.toBe(SIZES_CARD_MODEL);
     cleanup();
-    const cards = [...render(SANITARY).container.querySelectorAll("#products .ad-card__media img")];
+    const cards = [...render(FURNITURE).container.querySelectorAll("#products .ad-card__media img")];
     expect(cards).toHaveLength(2);
     expect(cards.map((image) => image.getAttribute("sizes"))).toEqual([SIZES_CARD_MODEL, SIZES_CARD_MODEL]);
   });

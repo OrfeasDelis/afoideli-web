@@ -190,6 +190,11 @@
   border-style: dashed;
   border-color: var(--color-border-control);
 }
+/* Round 17: a list of more than twelve finishes shows twelve; the rest continue its columns once «Εμφάνιση όλων (n)»
+   under them shows them (FinishRest). */
+.fb-fit-finishes__more {
+  justify-self: start;
+}
 
 /* ---------- From 1051px: the wide opener, the head's two columns ---------- */
 @media (min-width: 1051px) {

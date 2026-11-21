@@ -531,12 +531,15 @@
         "view": "Photograph view"
       },
       "productsByUse": "Products by use",
+      "productsByPiece": "Products by type",
       "uses": {
         "basin": "Washbasin",
+        "wc": "WC",
         "bidet": "Bidet",
         "shower": "Shower",
         "bath": "Bath",
         "kitchen": "Kitchen",
+        "radiator": "Radiator",
         "other": "Other items"
       },
       "downloadCatalogue": "Download the catalogue",

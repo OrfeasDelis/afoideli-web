@@ -32,6 +32,11 @@ const TITLE_ID = "collection-title";
 export function FittingsHead({ view, place, request, statements, note, photo, first = false }: FittingsHeadProps): ReactElement {
   const lead = view.intro === "" ? view.summary : view.intro;
   const designer = statements.designer;
+  const figure =
+    photo === null ? null : <CollectionFigure image={photo} ratio={headFrame(photo)} sizes={HEAD_PHOTO_SIZES} className="fb-fit-head__figure" eager={first} />;
+  // Round 17: a head that opens the page, with no photograph above it, keeps its photograph under the name on a phone too,
+  // so that the first view holds one (Flaminia App); from 1051px the grid's areas place it there whatever its order.
+  const early = first && figure !== null;
   return (
     <section className="fb-fit-head" aria-labelledby={TITLE_ID}>
       <div className="shell fb-fit-head__grid">
@@ -45,6 +50,7 @@ export function FittingsHead({ view, place, request, statements, note, photo, fi
             </p>
           )}
         </div>
+        {early ? figure : null}
         <div className="fb-fit-head__body">
           {lead === "" ? null : <p className="fb-fit-head__lead">{lead}</p>}
           <NoteList notes={statements.notes} />
@@ -53,7 +59,7 @@ export function FittingsHead({ view, place, request, statements, note, photo, fi
           {note === undefined ? null : <p className="fb-fit-head__note">{note}</p>}
           <FinishList view={view} />
         </div>
-        {photo === null ? null : <CollectionFigure image={photo} ratio={headFrame(photo)} sizes={HEAD_PHOTO_SIZES} className="fb-fit-head__figure" eager={first} />}
+        {early ? null : figure}
       </div>
     </section>
   );

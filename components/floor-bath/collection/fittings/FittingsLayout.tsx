@@ -35,7 +35,7 @@ export function FittingsLayout({ collection: view, configurator, openIssues = []
   const request = primaryRequest(view.enquiry.types, family);
   const statements = fittingsStatements(view, (application) => ds(`apps.${application}`), t);
   const photos = fittingsPhotos(view);
-  const groups = productGroups(view.products.items, t);
+  const groups = productGroups(view.products.items, t, family.groups);
   const sections = fittingsSections(view, { photos: photos.row.length > 0, configurator: configurator !== undefined, similar: similar.length > 0 }, t, common);
   return (
     <main id="main" className="site-main fb-collection fb-collection--fittings">

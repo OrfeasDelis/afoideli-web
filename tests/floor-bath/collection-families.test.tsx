@@ -1,0 +1,155 @@
+// @vitest-environment jsdom
+// The five families locked in round 17, as their collection pages render: each record takes its family's layout by its
+// category alone (the registry), shows a section only when it has data for it, and makes the same page in Greek and in
+// English. Sanitary ware takes the fittings layout with its products grouped by piece and a long finish list shortened
+// to twelve. Every value is a test value, not a fact of any product.
+import "@testing-library/jest-dom/vitest";
+import { cleanup, fireEvent, within } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { CollectionPage } from "@/components/floor-bath/collection";
+import type { CollectionView, OptionView } from "@/lib/content";
+import type { Lang } from "../fixtures/system-bundle.ts";
+import { renderClient } from "../behaviour/render-client.tsx";
+import { card, collection, FITTINGS, photo } from "./collection-fixtures";
+
+/** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
+class QuietObserver {
+  observe(): void {}
+  unobserve(): void {}
+  disconnect(): void {}
+}
+
+beforeEach(() => {
+  vi.stubGlobal("IntersectionObserver", QuietObserver);
+});
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
+
+const finish = (id: string): OptionView => ({ id, name: `Finish ${id}`, swatch: `/media/test/${id}.webp`, status: "documented" });
+const finishes = (count: number): readonly OptionView[] => Array.from({ length: count }, (_, index) => finish(`c${index + 1}`));
+const render = (view: CollectionView, locale: Lang = "el") => renderClient(<CollectionPage collection={view} />, { locale });
+const products = (container: HTMLElement): HTMLElement => container.querySelector("#products") as HTMLElement;
+
+/** A sanitary record: a designer, 27 ceramic finishes, washbasins, WCs, a bidet and a cover. */
+const SANITARY_PAGE: CollectionView = collection({
+  name: "Σειρά υγιεινής δοκιμής",
+  category: "sanitary",
+  intro: "Εισαγωγή της σειράς υγιεινής δοκιμής.",
+  facts: ["Σχέδιο Designer Test"],
+  keyFacts: [
+    { label: "Σχεδιαστής", value: "Designer Test" },
+    { label: "Κεραμικά φινιρίσματα", value: "27" },
+  ],
+  colours: finishes(27),
+  media: { hero: photo("hero", { width: 2000, height: 1357 }), card: photo("card", { width: 1086, height: 1600 }) },
+  products: {
+    items: [
+      card("w1", { name: "Wall-hung toilet", type: "Κρεμαστές λεκάνες και μπιντέ" }),
+      card("b1", { name: "Wall-hung one hole bidet", type: "Κρεμαστές λεκάνες και μπιντέ" }),
+      card("n1", { name: "Countertop basin 62", type: "Επικαθήμενος νιπτήρας", imageMode: "isolated" }),
+      card("o1", { name: "Soft-close cover", type: "Κάλυμμα" }),
+    ],
+    total: 4,
+  },
+});
+
+describe("sanitary ware", () => {
+  it("takes the fittings layout by its category alone", () => {
+    const { container } = render(SANITARY_PAGE);
+    expect(container.querySelector("main.fb-collection.fb-collection--fittings")).not.toBeNull();
+    expect(container.querySelector(".fb-collection-head")).toBeNull();
+  });
+
+  it("groups the products by piece, washbasin, WC, bidet, the rest last, with jumps named by type", () => {
+    const { container } = render(SANITARY_PAGE);
+    const groups = [...products(container).querySelectorAll(".fb-fit-group")].map((group) => [group.id, group.querySelector("h3")?.textContent]);
+    expect(groups).toEqual([
+      ["products-basin", "Νιπτήρας"],
+      ["products-wc", "Λεκάνη"],
+      ["products-bidet", "Μπιντέ"],
+      ["products-other", "Άλλα είδη"],
+    ]);
+    expect(within(products(container)).getByRole("navigation", { name: "Προϊόντα ανά είδος" })).toBeInTheDocument();
+    expect(within(products(container).querySelector("#products-bidet") as HTMLElement).getByRole("link", { name: "Wall-hung one hole bidet" })).toBeInTheDocument();
+  });
+
+  it("states the designer once, under the name, and leaves the finishes' count to the list", () => {
+    const { container } = render(SANITARY_PAGE);
+    const head = container.querySelector(".fb-fit-head") as HTMLElement;
+    expect(head.querySelector(".fb-fit-head__designer")).toHaveTextContent("Designer Test");
+    expect(head.querySelector(".fb-collection-notes")).toBeNull();
+    expect([...head.querySelectorAll(".fb-collection-facts dt")].map((term) => term.textContent)).toEqual(["Προϊόντα"]);
+  });
+
+  it("lists the first twelve finishes and holds the rest behind «Εμφάνιση όλων (27)», which shows them in place", () => {
+    const { container } = render(SANITARY_PAGE);
+    const list = container.querySelector(".fb-fit-finishes") as HTMLElement;
+    const rest = list.querySelector(".fb-fit-finishes__rest") as HTMLElement;
+    const more = within(list).getByRole("button", { name: "Εμφάνιση όλων (27)" });
+
+    expect(list.querySelectorAll(".fb-fit-finishes__list:not(.fb-fit-finishes__rest) > li")).toHaveLength(12);
+    expect(rest.querySelectorAll("li")).toHaveLength(15);
+    expect(rest).not.toBeVisible();
+    expect(more).toHaveAttribute("aria-expanded", "false");
+    expect(more).toHaveAttribute("aria-controls", rest.id);
+
+    fireEvent.click(more);
+    expect(rest).toBeVisible();
+    expect(more).toHaveAttribute("aria-expanded", "true");
+  });
+
+  it("puts the head's photograph right under the name when nothing opens the page, so a phone's first view holds it", () => {
+    const square = photo("hero", { width: 1200, height: 1162 });
+    const view = { ...SANITARY_PAGE, media: { hero: square, card: photo("card", { width: 1200, height: 1586 }), portraits: [photo("p1"), photo("p2")] as const } };
+    const { container } = render(view);
+    const grid = container.querySelector(".fb-fit-head__grid") as HTMLElement;
+    expect(container.querySelector(".fb-fit-opener")).toBeNull();
+    expect([...grid.children].map((child) => child.className.split(" ")[0])).toEqual(["fb-fit-head__title", "fb-tile-figure", "fb-fit-head__body"]);
+    expect(grid.querySelector("figure img")).toHaveAttribute("alt", square.alt);
+    expect(container.querySelectorAll("#photos li")).toHaveLength(3);
+  });
+
+  it("names the list by a note every finish shares, once, and repeats it under no finish", () => {
+    const shared = "Φινιρίσματα κεραμικού νιπτήρα";
+    const { container } = render({ ...SANITARY_PAGE, colours: finishes(3).map((option) => ({ ...option, note: shared })) });
+    const list = container.querySelector(".fb-fit-finishes") as HTMLElement;
+    expect(list.querySelector("h2")).toHaveTextContent(shared);
+    expect(list.querySelectorAll(".fb-fit-finish__note")).toHaveLength(0);
+  });
+
+  it("lists twelve finishes or fewer whole, with no button: a taps head is drawn as before", () => {
+    const { container } = render({ ...SANITARY_PAGE, colours: finishes(12) });
+    expect(container.querySelectorAll(".fb-fit-finishes li")).toHaveLength(12);
+    expect(container.querySelector(".fb-fit-finishes__rest")).toBeNull();
+    expect(container.querySelector(".fb-fit-finishes__more")).toBeNull();
+    cleanup();
+    const taps = render(FITTINGS);
+    expect(taps.container.querySelector(".fb-fit-index")).toBeNull();
+    expect(taps.container.querySelector(".fb-fit-finishes__more")).toBeNull();
+  });
+
+  it("leaves out a section it has no data for: no finishes, no products", () => {
+    const { container } = render({ ...SANITARY_PAGE, colours: [], products: { items: [], total: 0 } });
+    expect(container.querySelector(".fb-fit-finishes")).toBeNull();
+    expect(container.querySelector("#products")).toBeNull();
+    expect(container.querySelector("main > :last-child")).toHaveAttribute("id", "enquiry");
+  });
+
+  it("makes the same page in English: the same groups, the same counts, its own words", () => {
+    const greek = render(SANITARY_PAGE);
+    const shape = (container: HTMLElement) => ({
+      groups: [...products(container).querySelectorAll(".fb-fit-group")].map((group) => [group.id, group.querySelectorAll(".fb-fit-cell").length]),
+      finishes: container.querySelectorAll(".fb-fit-finishes li").length,
+      sections: [...container.querySelectorAll("main section[id]:not(.fb-fit-group)")].map((section) => section.id),
+    });
+    const el = shape(greek.container);
+    cleanup();
+    const english = render(SANITARY_PAGE, "en");
+    expect(shape(english.container)).toEqual(el);
+    expect(within(products(english.container)).getByRole("navigation", { name: "Products by type" })).toBeInTheDocument();
+    expect(within(english.container.querySelector(".fb-fit-finishes") as HTMLElement).getByRole("button", { name: "Show all (27)" })).toBeInTheDocument();
+    expect(products(english.container).querySelector("#products-wc h3")).toHaveTextContent("WC");
+  });
+});

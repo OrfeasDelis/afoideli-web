@@ -6,7 +6,9 @@
 // system's model card (the product's image contained on the card ground with the system's inset, its code as the one
 // link stretched over the cell, its type line, its save toggle) with the finishes its record documents over its corner.
 // The page states the brand once, so the cells leave it out. Headings: the section's h2, each group's h3, each product's
-// h4 under its group.
+// h4 under its group. Round 17: a family may group its products by the piece each is (sanitary ware: «Νιπτήρας»,
+// «Λεκάνη»…), the jumps then named «Προϊόντα ανά είδος», or not at all (a series of a few accessories): one grid with no
+// band over it, its products at h3 under the section's heading.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ModelCard } from "@/components/ds/ModelCard";
@@ -19,11 +21,14 @@ import { CELL_SIZES, groupAnchor, type ProductGroup } from "./model";
 
 type Units = ReturnType<typeof productUnits>;
 
-function GroupIndex({ groups, units }: { readonly groups: readonly ProductGroup[]; readonly units: Units }): ReactElement {
+/** The jump links' own name, by what the groups are: uses (taps), or pieces. */
+const INDEX_LABELS: Readonly<Record<Family["groups"], string>> = { uses: "productsByUse", pieces: "productsByPiece", none: "productsByUse" };
+
+function GroupIndex({ groups, units, grouping }: { readonly groups: readonly ProductGroup[]; readonly units: Units; readonly grouping: Family["groups"] }): ReactElement {
   const t = useTranslations("site.collection");
   return (
     /* The jump links' own name: the page index above names the page's sections. */
-    <nav className="fb-fit-index" aria-label={t("productsByUse")}>
+    <nav className="fb-fit-index" aria-label={t(INDEX_LABELS[grouping])}>
       <ul>
         {groups.map((group) => (
           <li key={group.id}>
@@ -41,7 +46,7 @@ function GroupIndex({ groups, units }: { readonly groups: readonly ProductGroup[
   );
 }
 
-function Cell({ card }: { readonly card: ProductCard }): ReactElement {
+function Cell({ card, headingLevel }: { readonly card: ProductCard; readonly headingLevel: 3 | 4 }): ReactElement {
   return (
     <li className="fb-fit-cell">
       <ModelCard
@@ -53,11 +58,21 @@ function Cell({ card }: { readonly card: ProductCard }): ReactElement {
         facts={card.facts ?? []}
         image={card.image}
         imageMode={card.imageMode}
-        headingLevel={4}
+        headingLevel={headingLevel}
         sizes={CELL_SIZES}
       />
       <FinishDots finishes={card.finishes ?? []} />
     </li>
+  );
+}
+
+function Grid({ items, headingLevel }: { readonly items: readonly ProductCard[]; readonly headingLevel: 3 | 4 }): ReactElement {
+  return (
+    <ul className="fb-fit-grid">
+      {items.map((card) => (
+        <Cell key={card.id} card={card} headingLevel={headingLevel} />
+      ))}
+    </ul>
   );
 }
 
@@ -69,11 +84,7 @@ function Group({ group, units }: { readonly group: ProductGroup; readonly units:
         <h3 id={`${anchor}-title`}>{group.title}</h3>
         <p className="fb-fit-group__count">{countLabel(group.items.length, units)}</p>
       </div>
-      <ul className="fb-fit-grid">
-        {group.items.map((card) => (
-          <Cell key={card.id} card={card} />
-        ))}
-      </ul>
+      <Grid items={group.items} headingLevel={4} />
     </section>
   );
 }
@@ -87,14 +98,22 @@ export interface FittingsProductsProps {
 
 export function FittingsProducts({ view, family, groups }: FittingsProductsProps): ReactElement {
   const units = productUnits(family, useTranslations("site.collection"), useTranslations("site.units"));
+  const [only] = groups;
   return (
     <CollectionSection id="products" kicker={countLabel(view.products.total, units)} title={units.title} className="fb-fit-products">
-      {groups.length > 1 ? <GroupIndex groups={groups} units={units} /> : null}
-      <div className="fb-fit-groups">
-        {groups.map((group) => (
-          <Group key={group.id} group={group} units={units} />
-        ))}
-      </div>
+      {family.groups === "none" && groups.length === 1 && only !== undefined ? (
+        /* One grid with no band: the section's heading names it, and its products stand under it at h3. */
+        <Grid items={only.items} headingLevel={3} />
+      ) : (
+        <>
+          {groups.length > 1 ? <GroupIndex groups={groups} units={units} grouping={family.groups} /> : null}
+          <div className="fb-fit-groups">
+            {groups.map((group) => (
+              <Group key={group.id} group={group} units={units} />
+            ))}
+          </div>
+        </>
+      )}
     </CollectionSection>
   );
 }

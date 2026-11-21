@@ -9,8 +9,8 @@
 // line, a key fact's label and a document's name are read in Greek and in English alike, so a product joins the same
 // group on both pages; the page's own words are messages, given in the page's language.
 import type { Translate } from "@/components/site/i18n";
-import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView, ProductCard, SpecRowView } from "@/lib/content";
-import { documentsLabel, familyOf, headStatements, optionsWord, stageImages, type HeadStatements } from "../model";
+import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView, OptionView, ProductCard, SpecRowView } from "@/lib/content";
+import { documentsLabel, familyOf, headStatements, optionsWord, stageImages, type HeadStatements, type ProductGrouping } from "../model";
 import { openerShape } from "../shared/model";
 
 /** A text without its accents, in lower case and with one sigma, so that «ΜΠΑΤΑΡΙΑ ΝΙΠΤΗΡΑ» reads as «μπαταρία νιπτήρα» does. */
@@ -53,26 +53,76 @@ export function useGroupOf(type: string): UseGroupId {
   return USE_RULES.find((rule) => rule.word.test(text))?.id ?? OTHER.id;
 }
 
+// ---------------------------------------------------------------- the products by piece (round 17)
+
+/** The pieces a sanitary or radiator product can be, in the page's fixed order, then the group of those that name none. */
+export type PieceId = "basin" | "wc" | "bidet" | "shower" | "bath" | "kitchen" | "radiator" | "other";
+
+interface PieceRule {
+  readonly id: Exclude<PieceId, "other">;
+  /**
+   * The piece's word as a plain name or type line writes it, in Greek or in English: «νιπτήρας» or (wash)basin, «λεκάνη» or
+   * WC or toilet, «μπιντέ» or bidet, «ντους» or shower, «μπανιέρα» or bath (not bathroom), «κουζίνα» or kitchen and sink
+   * (as the uses read them, so that a use a record lists always has its group), «θερμαντικό σώμα» or radiator.
+   */
+  readonly word: RegExp;
+}
+
+const PIECE_RULES: readonly PieceRule[] = [
+  { id: "basin", word: /νιπτηρ|basin/u },
+  { id: "wc", word: /λεκαν|\bwc\b|toilet/u },
+  { id: "bidet", word: /μπιντε|bidet/u },
+  { id: "shower", word: /ντου[σζ]|shower/u },
+  { id: "bath", word: /μπανιερ|\bbath(?!room)/u },
+  { id: "kitchen", word: /κουζιν|kitchen|\bsink/u },
+  { id: "radiator", word: /θερμαντικ|radiator/u },
+];
+
+const firstPiece = (text: string): PieceId | undefined => PIECE_RULES.find((rule) => rule.word.test(plain(text)))?.id;
+
+/**
+ * The piece a product is: the first its name names, since a sanitary maker names the piece in the article's name («Back to
+ * wall one hole bidet») where its type line may name a shelf of two («floor mounted wc & bidet»); else the first its type
+ * line names; else «other». The name is the maker's in both languages and the type line is translated, so both pages read
+ * the same piece.
+ */
+export function pieceOf(item: Pick<ProductCard, "name" | "type">): PieceId {
+  return firstPiece(item.name) ?? firstPiece(item.type) ?? OTHER.id;
+}
+
+/** Every group a page can show: a use, a piece, or the one group of a page that groups nothing. */
+export type ProductGroupId = UseGroupId | PieceId | "all";
+
 export interface ProductGroup {
-  readonly id: UseGroupId;
+  readonly id: ProductGroupId;
   readonly title: string;
   readonly items: readonly ProductCard[];
 }
 
-/**
- * The products by the use their type names, in the fixed order with the rest last; each group keeps the record's order, and
- * a use no product names has none. `t` is the site.collection messages, which title the groups.
- */
-export function productGroups(items: readonly ProductCard[], t: Translate): readonly ProductGroup[] {
-  // S-04: a record's own list of uses puts the product in each of them; a record without one is read from its type line.
-  return [...USE_RULES, OTHER].flatMap(({ id }) => {
-    const members = items.filter((item) => (item.uses ?? [useGroupOf(item.type)]).some((use: UseGroupId) => use === id));
+/** The groups in their fixed order, each holding, in the record's order, the products `groupsOf` puts in it. */
+function grouped(items: readonly ProductCard[], order: readonly ProductGroupId[], groupsOf: (item: ProductCard) => readonly string[], t: Translate): readonly ProductGroup[] {
+  return order.flatMap((id) => {
+    const members = items.filter((item) => groupsOf(item).includes(id));
     return members.length === 0 ? [] : [{ id, title: t(`uses.${id}`), items: members }];
   });
 }
 
+/**
+ * The products by the use their type names, in the fixed order with the rest last; each group keeps the record's order, and
+ * a use no product names has none. `t` is the site.collection messages, which title the groups. Round 17: a family may
+ * group its products by the piece each is (sanitary ware, radiators: `pieceOf`), or not at all (one group, `all`). A
+ * record's own list of uses (S-04) puts the product in each of them, whichever the rule.
+ */
+export function productGroups(items: readonly ProductCard[], t: Translate, grouping: ProductGrouping = "uses"): readonly ProductGroup[] {
+  if (grouping === "none") return items.length === 0 ? [] : [{ id: "all", title: t("products"), items }];
+  if (grouping === "pieces") {
+    return grouped(items, [...PIECE_RULES.map((rule) => rule.id), OTHER.id], (item) => item.uses ?? [pieceOf(item)], t);
+  }
+  return grouped(items, [...USE_RULES.map((rule) => rule.id), OTHER.id], (item) => item.uses ?? [useGroupOf(item.type)], t);
+}
+
 /** A group's place on the page, which its jump link leads to. */
-export function groupAnchor(id: UseGroupId): string {
+export function groupAnchor(id: ProductGroupId): string {
   return `products-${id}`;
 }
 
@@ -107,15 +157,19 @@ export interface FittingsPhotos {
  * The hero opens the page when the window-wide frame suits it (openerShape, the tile layout's rule too); one it does
  * not suit, a portrait, a square or a small file, opens nothing and is the first of the record's other photographs. Those,
  * each once and without the editorial's own (its section shows it): one alone stands under the name in the head, two and
- * more form the row. No photograph is lost.
+ * more form the row. No photograph is lost. Round 17: when nothing opens the page and three or more are left over (Flaminia
+ * App's square hero and three others), the first stands in the head, so that the first view holds a photograph, and the
+ * others, two or more, form the row; two left over still form the row, so that none stands alone. Every taps record opens
+ * on its hero, so its photographs go where they went.
  */
 export function fittingsPhotos(view: CollectionView): FittingsPhotos {
   const hero = view.media.hero;
   const opener = hero !== null && openerShape(hero) === "wide" ? hero : null;
   const editorial = view.editorial?.image ?? null;
   const rest = stageImages(view).filter((image) => image.src !== opener?.src && image.src !== editorial?.src);
-  const [only] = rest;
-  return rest.length === 1 && only !== undefined ? { opener, head: only, row: [] } : { opener, head: null, row: rest };
+  const [first, ...others] = rest;
+  if (first !== undefined && (rest.length === 1 || (opener === null && others.length >= 2))) return { opener, head: first, row: others };
+  return { opener, head: null, row: rest };
 }
 
 /**
@@ -166,8 +220,32 @@ export function fittingsStatements(view: CollectionView, appLabel: (application:
   const { facts, notes } = headStatements(view, appLabel, t);
   const designer = designerOf(view);
   const listed = view.colours.length > 0 ? plain(optionsWord(view, familyOf(view.category), t)) : undefined;
-  const kept = facts.filter((fact) => plain(fact.label) !== listed && (designer === undefined || plain(fact.label) !== plain(designer.label)));
-  return designer === undefined ? { facts: kept, notes } : { designer, facts: kept, notes };
+  const kept = facts.filter(
+    (fact) => plain(fact.label) !== listed && !countsTheList(fact, listed, view.colours.length) && (designer === undefined || plain(fact.label) !== plain(designer.label)),
+  );
+  const said = designer === undefined ? notes : notes.filter((note) => !creditsOnly(note, designer.value));
+  return designer === undefined ? { facts: kept, notes: said } : { designer, facts: kept, notes: said };
+}
+
+/**
+ * Round 17: a fact whose label names the finishes in more words («Κεραμικά φινιρίσματα», "Ceramic finishes") and whose
+ * value is the number the finish list shows is the list's count, so the list says it; another number is the source's own
+ * and stays.
+ */
+function countsTheList(fact: SpecRowView, listed: string | undefined, count: number): boolean {
+  return listed !== undefined && plain(fact.label).includes(listed) && fact.value === String(count);
+}
+
+/**
+ * Round 17: a fact sentence that is only the designer's credit, the name and one word («Σχέδιο Karim Rashid», "Design
+ * Karim Rashid"), says what the head states under the name; a sentence that says more stays.
+ */
+function creditsOnly(note: string, designer: string): boolean {
+  const text = plain(note);
+  const name = plain(designer);
+  if (!text.includes(name)) return false;
+  const rest = text.replace(name, "").trim();
+  return rest !== "" && !/\s/u.test(rest);
 }
 
 /**
@@ -193,6 +271,32 @@ export function catalogueOf(downloads: readonly DownloadView[]): DownloadView | 
 export function headCatalogue(downloads: readonly DownloadView[]): DownloadView | undefined {
   const catalogue = catalogueOf(downloads);
   return catalogue !== undefined && catalogue.status === "available" && catalogue.url !== "" ? catalogue : undefined;
+}
+
+// ---------------------------------------------------------------- the head's finishes (round 17)
+
+/**
+ * The note every finish of the record shares, when it names the list rather than a finish: the same words under each,
+ * with no digit, so not a code (Itaca's 27 colours each read «Φινιρίσματα κεραμικού νιπτήρα»). The list then takes it as
+ * its title, said once, and no finish repeats it; undefined when the notes differ or any finish has none.
+ */
+export function sharedNote(options: readonly Pick<OptionView, "note">[]): string | undefined {
+  const [first] = options;
+  const note = first?.note;
+  if (note === undefined || note === "" || /\d/u.test(note)) return undefined;
+  return options.every((option) => option.note === note) ? note : undefined;
+}
+
+/**
+ * How many finishes the head lists before «Εμφάνιση όλων (n)»: twelve, two columns of six. Every taps record lists twelve or
+ * fewer (Nostromo 11, Aurelia 10, Octo X 6), so their heads are drawn as before; sanitary ware's ceramic colours run to 27.
+ */
+export const FINISHES_SHOWN = 12;
+
+/** The finishes the head shows at first, and the rest that «Εμφάνιση όλων (n)» shows: none held back for `max` or fewer. */
+export function finishesShown<T>(options: readonly T[], max: number = FINISHES_SHOWN): { readonly shown: readonly T[]; readonly rest: readonly T[] } {
+  if (!Number.isInteger(max) || max < 1) throw new RangeError(`The head shows a positive whole number of finishes, not ${max}`);
+  return options.length <= max ? { shown: options, rest: [] } : { shown: options.slice(0, max), rest: options.slice(max) };
 }
 
 // ---------------------------------------------------------------- a cell's finishes

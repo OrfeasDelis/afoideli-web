@@ -19,6 +19,13 @@ import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView
  */
 export type CollectionLayout = "standard" | "tile" | "fittings";
 
+/**
+ * How a family's products are grouped where its layout groups them (the fittings cells, round 15; round 17): by the use a
+ * tap's type line names, by the piece a product is (a washbasin, a WC, a bidet, a radiator: sanitary ware and radiators),
+ * or in one grid with no group (a series of a few accessories). fittings/model.ts, productGroups, holds the rules.
+ */
+export type ProductGrouping = "uses" | "pieces" | "none";
+
 /** How a family shows what the record holds: everything else is the same for every family. */
 export interface Family {
   /** The page the family's collections take. */
@@ -31,9 +38,11 @@ export interface Family {
   readonly prefers: EnquiryType;
   /** Whether the record's fact sentences show under the introduction (a kitchen's are door descriptions: no). */
   readonly sentences: boolean;
+  /** How the products are grouped where the layout groups them. */
+  readonly groups: ProductGrouping;
 }
 
-const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true };
+const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses" };
 
 /** The families that differ from the default, by the record's category. */
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
@@ -41,8 +50,11 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   tiles: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples" },
   // Round 15: taps take their own layout, after the reference collection page the user chose (components/floor-bath/collection/fittings).
   taps: { ...DEFAULT_FAMILY, layout: "fittings" },
+  // Round 17: sanitary ware takes the fittings layout (the audit's direction: the head with the designer and the finishes,
+  // the products in cells with their finishes), its products grouped by the piece each is.
+  sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces" },
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
-  kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false },
+  kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none" },
 };
 
 export function familyOf(category: string | null): Family {
