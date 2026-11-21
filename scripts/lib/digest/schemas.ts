@@ -295,6 +295,12 @@ export const SiteSidecarSchema = z.strictObject({
       documentTitles: z.record(z.string(), NonEmpty).default({}),
     })
     .optional(),
+  /**
+   * Lists collected.json prints for the maker's whole range, which no source ties to this collection (round 17, wave 5:
+   * Euval's general sizes, thicknesses and surfaces beside Matheria's colours): the record shows none of their entries, and
+   * each reason goes to the record's unknown.
+   */
+  brandWide: z.strictObject({ surfaces: NonEmpty.optional(), sizes: NonEmpty.optional() }).optional(),
   /** Printed fields of collected.json the record does not show, by path ("collection.year", "products[].versions"), with the reason. */
   leftOut: z.record(z.string(), NonEmpty).default({}),
   /**

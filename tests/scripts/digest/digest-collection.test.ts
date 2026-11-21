@@ -266,6 +266,32 @@ describe("a thickness printed in another unit or order", () => {
   });
 });
 
+// Wave 5 (Euval Matheria): a collected list printed for the maker's whole range, which no source ties to this collection,
+// is shown by nothing in the record; the sidecar names the list and the reason, which goes to the record's unknown.
+describe("lists printed for the maker's whole range", () => {
+  it("shows no size row and no surface of a list the sidecar names as the brand's, and says why in unknown", () => {
+    // The copy may not quote a brand-wide value either: the fixture's «8 mm» goes.
+    const site = edited(TILE_SIDECAR, (s) =>
+      Object.assign(s, {
+        surfaces: [],
+        optionImages: [],
+        copy: { ...s.copy, intro: { el: s.copy.intro.el.replace(", πάχους 8 mm", ""), en: s.copy.intro.en.replace(", 8 mm thick", "") } },
+        brandWide: { surfaces: "The maker's surfaces for all its terrazzo.", sizes: "The maker's sizes for all its terrazzo." },
+      }),
+    );
+    const { collection } = digestCollection(input(TILE_COLLECTED, site));
+    expect(collection.formats).toEqual({});
+    expect(collection.surfaces).toEqual([]);
+    expect(collection.thickness).toEqual([]);
+    expect(collection.unknown).toEqual(expect.arrayContaining(["The maker's surfaces for all its terrazzo.", "The maker's sizes for all its terrazzo."]));
+  });
+
+  it("refuses a brand-wide list collected.json does not print", () => {
+    const site = edited(MINIMAL_SIDECAR, (s) => Object.assign(s, { brandWide: { sizes: "None printed." } }));
+    expect(() => digestCollection(input(MINIMAL_COLLECTED, site))).toThrow(/site\.json: brandWide\.sizes: collected\.json prints no sizes/);
+  });
+});
+
 describe("refusals: the digest stops, naming the file and the field", () => {
   const refuse = (collected: unknown, site: unknown) => () => digestCollection(input(collected, site));
 
