@@ -1,0 +1,175 @@
+{
+  "slug": "4design-deco-laser",
+  "category": "wall-panels",
+  "sub": null,
+  "select": {
+    "by": "line",
+    "value": "Deco laser"
+  },
+  "name": {
+    "use": "Deco laser",
+    "note": "The collected file holds the seven lines of 4Design's Decoratives page; this record is the line «Deco laser», as its page names it."
+  },
+  "withheldLists": {
+    "finishes": "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line."
+  },
+  "copy": {
+    "summary": {
+      "el": "Διακοσμητικό πάνελ με χαράξεις, υφές και μοτίβα λέιζερ, σε 16 σχέδια.",
+      "en": "A decorative panel with laser engravings, textures and patterns, in 16 patterns."
+    },
+    "intro": {
+      "el": "Το Deco Laser ερμηνεύει το διακοσμητικό πάνελ ως επιφάνεια που προσαρμόζεται κατά παραγγελία. Η επεξεργασία με λέιζερ δημιουργεί χαράξεις, υφές και μοτίβα σε τοίχους, έπιπλα και επενδύσεις.",
+      "en": "Deco Laser interprets the decorative panel as a highly customizable surface. Laser processing technologies enable the creation of bespoke engravings, textures, and patterns for walls, furniture, and cladding systems."
+    },
+    "source": "4Design, Deco laser page (en): its description, shortened, without prestige wording",
+    "greek": "translated"
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υποστρώματα",
+        "en": "Substrates"
+      },
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · NON-WOVEN FABRIC (NWF)"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "SHEETS 3130 (GRAIN DIRECTION) × 600 MM · SHEETS 3130 (GRAIN DIRECTION) × 1200 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 600 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+    },
+    {
+      "label": {
+        "el": "Τύποι φινιρίσματος",
+        "en": "Finish types"
+      },
+      "value": "RECONSTITUTED WOOD VENEER"
+    }
+  ],
+  "glossary": {
+    "Techno Veneers": "Techno Veneers",
+    "Decorative lines": "Διακοσμητικές σειρές",
+    "Technical sheet": "Τεχνικό φύλλο"
+  },
+  "applications": [
+    {
+      "from": "interior design, contract, and hospitality projects (Arch)",
+      "as": []
+    },
+    {
+      "from": "architectural cladding, feature walls, and bespoke furnishing solutions (Wave)",
+      "as": []
+    },
+    {
+      "from": "walls, furniture and cladding; residential, hospitality, retail and contract interiors (Milled)",
+      "as": []
+    },
+    {
+      "from": "walls, furniture, and cladding systems; residential, hospitality, retail, and office environments (Geometric cover)",
+      "as": []
+    },
+    {
+      "from": "walls, furniture, and cladding systems for residential, hospitality, retail, and contract applications (Deco laser)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "walls and surfaces; interior design, hospitality, retail and contract projects (Quadra)",
+      "as": []
+    },
+    {
+      "from": "interior design, hospitality, retail and wellness spaces (Bark); «BARK is designed for wall coverings, furnishings and curved surfaces» (Bark sheet)",
+      "as": []
+    },
+    {
+      "from": "Pannelli decorativi per interni (Italian page's description: interiors)",
+      "as": []
+    }
+  ],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "file": "images/deco-laser__copertina_deco_laser_new.webp",
+      "alt": {
+        "el": "Πάνελ Deco laser της 4Design",
+        "en": "A 4Design Deco laser panel"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/deco-laser__deco_laser_hero.webp",
+      "alt": {
+        "el": "Χώρος με πάνελ Deco laser της 4Design",
+        "en": "A space with 4Design Deco laser panels"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/4D_PIEGHEVOLE_bespoke_web.pdf",
+      "label": {
+        "el": "Τεχνικό φύλλο Deco laser",
+        "en": "Deco laser technical sheet"
+      }
+    }
+  ],
+  "variantProducts": {
+    "from": "variants",
+    "sheetSpecs": {},
+    "lineFields": {
+      "pageUrlIt": "The Italian page.",
+      "series": "The group the line belongs to (Techno Veneers or Decorative lines), shown as each product's type.",
+      "line": "The line is this record.",
+      "description": "The line's description, from which the record's copy is chosen.",
+      "substrates": "Shown as the collection's key fact «Υποστρώματα / Substrates».",
+      "sizes": "Shown as the collection's key fact «Μεγέθη / Sizes», but for what the record withholds (unknown).",
+      "finishTypes": "Shown as the collection's key fact «Τύποι φινιρίσματος / Finish types».",
+      "finishes": "The line's finish types again, as the collector listed them.",
+      "heroLabel": "The page's label on its opening photograph, which names a pattern.",
+      "sheetIntro": "The sheet's introduction, which repeats the page's.",
+      "modified": "The page's last-modified date, not printed."
+    },
+    "variantFields": {
+      "technicalSheetNote": "The page's note that the pattern's «technical sheet» has no link."
+    },
+    "unknown": []
+  },
+  "products": {
+    "imageMode": "isolated",
+    "slugPrefix": "4design-deco-laser",
+    "specs": {
+      "MINIMUM BENDING RADIUS": {
+        "key": "bendingRadius"
+      }
+    },
+    "items": {}
+  },
+  "enquiry": [
+    "samples",
+    "info",
+    "project"
+  ],
+  "unknown": [
+    "No article code is printed: each pattern's name is its only identifier.",
+    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line.",
+    "Each pattern's picture is named for another word than the pattern (MORPH: «MARTELLATO»; HERBA: «CANNETO» …); each is tied by its place on the page, directly above the pattern's heading, until seen."
+  ],
+  "leftOut": {
+    "collection.nameIt": "The Italian name of the page.",
+    "collection.familyAsOwnerWrote": "The owner's family words, which the record states by its category.",
+    "collection.pageUrlIt": "The Italian page, compared by the collector; the record cites the English page.",
+    "collection.groups": "The two groups of lines; each product's type names its group.",
+    "collection.finishesNote": "The carousel's notes on its finishes, withheld with the finishes.",
+    "collection.intro[].role": "The collector's mark of the Italian meta description.",
+    "collection.documents[].label": "The printed link text; the downloads label each file.",
+    "collection.documents[].languages": "The languages each document prints."
+  },
+  "notes": [
+    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures."
+  ]
+}

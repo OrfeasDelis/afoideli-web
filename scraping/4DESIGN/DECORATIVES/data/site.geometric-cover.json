@@ -1,0 +1,184 @@
+{
+  "slug": "4design-geometric-cover",
+  "category": "wall-panels",
+  "sub": null,
+  "select": {
+    "by": "line",
+    "value": "Geometric cover"
+  },
+  "name": {
+    "use": "Geometric cover",
+    "note": "The collected file holds the seven lines of 4Design's Decoratives page; this record is the line «Geometric cover», as its page names it."
+  },
+  "withheldLists": {
+    "finishes": "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line."
+  },
+  "copy": {
+    "summary": {
+      "el": "Διακοσμητικό πάνελ με αυλακώσεις που σχηματίζουν γεωμετρικά σχέδια, σε 7 σχέδια.",
+      "en": "A decorative panel whose grooves form geometric designs, in 7 patterns."
+    },
+    "intro": {
+      "el": "Το Geometric Cover ερμηνεύει το διακοσμητικό πάνελ ως τρισδιάστατη γραφική επιφάνεια. Οι αυλακώσεις δημιουργούν γεωμετρικά σχέδια σε τοίχους, έπιπλα και επενδύσεις.",
+      "en": "Geometric Cover interprets the decorative panel as a three-dimensional graphic surface. The grooved patterns create geometric designs on walls, furniture, and cladding systems."
+    },
+    "source": "4Design, Geometric cover page (en): its description, shortened, without prestige wording",
+    "greek": "translated"
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υποστρώματα",
+        "en": "Substrates"
+      },
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "RIGID PANELS 3000 (GRAIN DIRECTION) × 600 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+    },
+    {
+      "label": {
+        "el": "Τύποι φινιρίσματος",
+        "en": "Finish types"
+      },
+      "value": "NATURAL WOOD VENEER · RECONSTITUTED WOOD VENEER · MELAMINE FINISH"
+    }
+  ],
+  "glossary": {
+    "Techno Veneers": "Techno Veneers",
+    "Decorative lines": "Διακοσμητικές σειρές",
+    "Technical sheet": "Τεχνικό φύλλο"
+  },
+  "applications": [
+    {
+      "from": "interior design, contract, and hospitality projects (Arch)",
+      "as": []
+    },
+    {
+      "from": "architectural cladding, feature walls, and bespoke furnishing solutions (Wave)",
+      "as": []
+    },
+    {
+      "from": "walls, furniture and cladding; residential, hospitality, retail and contract interiors (Milled)",
+      "as": []
+    },
+    {
+      "from": "walls, furniture, and cladding systems; residential, hospitality, retail, and office environments (Geometric cover)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "walls, furniture, and cladding systems for residential, hospitality, retail, and contract applications (Deco laser)",
+      "as": []
+    },
+    {
+      "from": "walls and surfaces; interior design, hospitality, retail and contract projects (Quadra)",
+      "as": []
+    },
+    {
+      "from": "interior design, hospitality, retail and wellness spaces (Bark); «BARK is designed for wall coverings, furnishings and curved surfaces» (Bark sheet)",
+      "as": []
+    },
+    {
+      "from": "Pannelli decorativi per interni (Italian page's description: interiors)",
+      "as": []
+    }
+  ],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "file": "images/geometric-cover__copertina_geometric_new.webp",
+      "alt": {
+        "el": "Πάνελ Geometric cover της 4Design",
+        "en": "A 4Design Geometric cover panel"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/geometric-cover__geometric-cover_hero.webp",
+      "alt": {
+        "el": "Χώρος με πάνελ Geometric cover της 4Design",
+        "en": "A space with 4Design Geometric cover panels"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/4Design_GEOMETRIC_COVER.pdf",
+      "label": {
+        "el": "Τεχνικό φύλλο Geometric cover",
+        "en": "Geometric cover technical sheet"
+      }
+    }
+  ],
+  "variantProducts": {
+    "from": "variants",
+    "sheetSpecs": {
+      "millSpacing": "Mill spacing"
+    },
+    "lineFields": {
+      "pageUrlIt": "The Italian page.",
+      "series": "The group the line belongs to (Techno Veneers or Decorative lines), shown as each product's type.",
+      "line": "The line is this record.",
+      "description": "The line's description, from which the record's copy is chosen.",
+      "substrates": "Shown as the collection's key fact «Υποστρώματα / Substrates».",
+      "sizes": "Shown as the collection's key fact «Μεγέθη / Sizes», but for what the record withholds (unknown).",
+      "finishTypes": "Shown as the collection's key fact «Τύποι φινιρίσματος / Finish types».",
+      "finishes": "The line's finish types again, as the collector listed them.",
+      "heroLabel": "The page's label on its opening photograph, which names a pattern.",
+      "modified": "The page's last-modified date, not printed."
+    },
+    "variantFields": {
+      "sheet.standardSize": "The sheet's standard size; the line's sizes are shown on the collection.",
+      "sheet.layers": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.description": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.availableFinishes": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.finishedThickness": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen."
+    },
+    "unknown": [
+      "Its sheet values (finish thickness, mill spacing) rest on the line's sheet read through a PDF parser (wave 5); they are provisional until checked on the rendered sheet."
+    ]
+  },
+  "products": {
+    "imageMode": "isolated",
+    "slugPrefix": "4design-geometric-cover",
+    "specs": {
+      "MINIMUM BENDING RADIUS": {
+        "key": "bendingRadius"
+      },
+      "Mill spacing": {
+        "key": "millSpacing"
+      }
+    },
+    "items": {}
+  },
+  "enquiry": [
+    "samples",
+    "info",
+    "project"
+  ],
+  "unknown": [
+    "No article code is printed: each pattern's name is its only identifier.",
+    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line."
+  ],
+  "leftOut": {
+    "collection.nameIt": "The Italian name of the page.",
+    "collection.familyAsOwnerWrote": "The owner's family words, which the record states by its category.",
+    "collection.pageUrlIt": "The Italian page, compared by the collector; the record cites the English page.",
+    "collection.groups": "The two groups of lines; each product's type names its group.",
+    "collection.finishesNote": "The carousel's notes on its finishes, withheld with the finishes.",
+    "collection.intro[].role": "The collector's mark of the Italian meta description.",
+    "collection.documents[].label": "The printed link text; the downloads label each file.",
+    "collection.documents[].languages": "The languages each document prints."
+  },
+  "notes": [
+    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures."
+  ]
+}
