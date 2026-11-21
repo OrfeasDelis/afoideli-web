@@ -45,7 +45,7 @@ const CollectedDocument = z.looseObject({ file: Maybe, url: Maybe, title: NonEmp
 const CollectedOption = z.looseObject({ name: NonEmpty, code: Maybe, codes: Codes.optional(), swatch: Maybe, sourceUrl: Reference });
 const CollectedSurface = z.looseObject({ name: NonEmpty, description: Maybe, swatch: Maybe, sourceUrl: Reference });
 const CollectedSize = z.looseObject({
-  /** The row's own name, where the maker names its formats («SUPERDOGHE 260»): shown as the row's label. */
+  /** The row's own name, where the maker names its formats («SUPERDOGHE 260»): shown before the row's size, as no legend badge. */
   name: Maybe,
   size: NonEmpty,
   thickness: z.string().nullable(),
