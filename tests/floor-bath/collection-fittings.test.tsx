@@ -12,7 +12,7 @@ import { CollectionPage } from "@/components/floor-bath/collection";
 import { CELL_SIZES, HEAD_PHOTO_SIZES } from "@/components/floor-bath/collection/fittings/model";
 import type { CardFinishView, CollectionView, DownloadView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
-import { card, collection, FITTINGS, KITCHEN, MINIMAL, photo, SANITARY, TILE } from "./collection-fixtures";
+import { card, collection, FITTINGS, FURNITURE, MINIMAL, photo, TILE } from "./collection-fixtures";
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
 class QuietObserver {
@@ -41,7 +41,7 @@ const PAGE: CollectionView = {
     items: [
       card("b1", { name: "B-001", type: "Μπαταρία νιπτήρα μίας οπής", imageMode: "isolated", finishes: finishes("f1", "f2", "f3", "f4", "f5", "f6") }),
       card("s1", { name: "S-001", type: "Εντοιχιζόμενη μπαταρία ντους", finishes: finishes("f1", "f2") }),
-      card("b2", { name: "B-002", type: "Στόμιο νιπτήρα", finishes: [{ name: "Finish x", swatch: null }] }),
+      card("b2", { name: "B-002", type: "Στόμιο νιπτήρα", finishes: [{ name: "Finish x", swatch: null }, ...finishes("f1")] }),
       card("o1", { name: "O-001", type: "Επιτραπέζια μπαταρία" }),
     ],
     total: 4,
@@ -61,7 +61,7 @@ describe("which layout a record takes", () => {
     cleanup();
     expect(render(TILE).container.querySelector(".fb-collection--tile")).not.toBeNull();
     cleanup();
-    for (const view of [SANITARY, KITCHEN, MINIMAL]) {
+    for (const view of [FURNITURE, MINIMAL]) {
       const { container } = render(view);
       expect(container.querySelector(".fb-collection--fittings")).toBeNull();
       expect(container.querySelector(".fb-collection-head")).not.toBeNull();
@@ -288,6 +288,14 @@ describe("the products", () => {
     expect(within(cell(container, "O-001")).queryByRole("list", { name: "Φινιρίσματα" })).toBeNull();
   });
 
+  it("names how many finishes a product comes in when none of them has an image (round 17), with no empty placeholders", () => {
+    const imageless = { ...PAGE, products: { items: [card("x1", { name: "X-001", type: "Στόμιο νιπτήρα", finishes: [{ name: "A", swatch: null }, { name: "B", swatch: null }] })], total: 1 } };
+    const { container } = render(imageless);
+
+    expect(cell(container, "X-001").querySelector(".fb-fit-dot")).toBeNull();
+    expect(cell(container, "X-001").querySelector(".fb-fit-dots--count")).toHaveTextContent("2 φινιρίσματα");
+  });
+
   it("names the groups at the level under the section's heading, and their products under the groups", () => {
     const { container } = render(PAGE);
     const products = container.querySelector("#products") as HTMLElement;
@@ -310,7 +318,7 @@ describe("the products", () => {
     expect(cells.map((image) => image.getAttribute("sizes"))).toEqual(cells.map(() => CELL_SIZES));
     expect(CELL_SIZES).not.toBe(SIZES_CARD_MODEL);
     cleanup();
-    const cards = [...render(SANITARY).container.querySelectorAll("#products .ad-card__media img")];
+    const cards = [...render(FURNITURE).container.querySelectorAll("#products .ad-card__media img")];
     expect(cards).toHaveLength(2);
     expect(cards.map((image) => image.getAttribute("sizes"))).toEqual([SIZES_CARD_MODEL, SIZES_CARD_MODEL]);
   });

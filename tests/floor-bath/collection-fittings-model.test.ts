@@ -16,6 +16,7 @@ import {
   groupAnchor,
   hasSizeRows,
   HEAD_PHOTO_SIZES,
+  HEAD_PHOTO_SIZES_EARLY,
   headCatalogue,
   headFrame,
   heroKeepsShape,
@@ -226,6 +227,9 @@ describe("the images' slots", () => {
   // the words from 1051px.
   const CELLS = [[390, 175.5], [760, 355.7], [761, 237.1], [800, 249.3], [1050, 327.6], [1051, 245.7], [1440, 337.1], [1560, 365.3], [1920, 363.7]] as const;
   const HEADS = [[390, 354], [600, 564], [1030, 968.2], [1050, 987], [1051, 398.5], [1440, 546], [1560, 591.5], [1920, 587.5]] as const;
+  // Round 17: a head that stands in two columns from 761px (one that opens the page, or sanitary ware's and accessories'),
+  // measured on Flaminia App's head.
+  const EARLY_HEADS = [[390, 354], [600, 564], [760, 714.4], [761, 288.5], [800, 303.3], [1030, 390.5], [1050, 398.1], [1051, 398.5], [1440, 546], [1560, 591.5], [1920, 587.5]] as const;
 
   it.each(CELLS)("declares a product cell's image at a %ipx window at least as wide as it is drawn, %fpx, and not much wider", (windowWidth, drawn) => {
     const slot = slotAt(CELL_SIZES, windowWidth);
@@ -236,6 +240,13 @@ describe("the images' slots", () => {
 
   it.each(HEADS)("declares the head's photograph at a %ipx window at least as wide as it is drawn, %fpx, and not much wider", (windowWidth, drawn) => {
     const slot = slotAt(HEAD_PHOTO_SIZES, windowWidth);
+
+    expect(slot).toBeGreaterThanOrEqual(drawn);
+    expect(slot).toBeLessThan(drawn * 1.05);
+  });
+
+  it.each(EARLY_HEADS)("declares an early-splitting head's photograph at a %ipx window at least as wide as it is drawn, %fpx, and not much wider", (windowWidth, drawn) => {
+    const slot = slotAt(HEAD_PHOTO_SIZES_EARLY, windowWidth);
 
     expect(slot).toBeGreaterThanOrEqual(drawn);
     expect(slot).toBeLessThan(drawn * 1.05);

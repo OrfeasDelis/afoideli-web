@@ -114,10 +114,10 @@ export const FITTINGS = collection({
 });
 
 /**
- * FITTINGS' data filed under sanitary ware: a product family that still takes the standard template (taps take the
- * fittings layout since round 15).
+ * FITTINGS' data filed under bathroom furniture: a product family that still takes the standard template (taps take the
+ * fittings layout since round 15, sanitary ware since round 17; bathroom furniture waits for its first collection).
  */
-export const SANITARY: CollectionView = { ...FITTINGS, category: "sanitary" };
+export const FURNITURE: CollectionView = { ...FITTINGS, category: "furniture" };
 
 /** A kitchen's record: door types as finish groups, compositions as products. */
 export const KITCHEN = collection({

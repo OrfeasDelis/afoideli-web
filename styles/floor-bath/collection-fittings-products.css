@@ -76,6 +76,16 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* Round 17: a group listed by name (no product of it has a photograph) keeps the band's frame around its lines. */
+.fb-fit-group--lines .fb-lines {
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  column-gap: 0;
+}
+.fb-fit-group--lines .fb-line {
+  padding-inline: 16px;
+}
+
 /* The grid: cells sharing hairlines (the grid draws the top and left ones, each cell its right and bottom), each a tile
    of the card ground on which the product is contained with the system's inset. Two across, three from 761px, four from
    1051px. The grid lies on the band's quiet ground, as the reference's does, so a last row that does not fill reads as
@@ -174,6 +184,13 @@
   height: 100%;
   object-fit: cover;
 }
+/* Round 17: a product none of whose finishes has an image names how many it comes in, in the cell's small muted words. */
+.fb-fit-dots--count {
+  font-size: var(--fb-c-least);
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
 .fb-fit-dots__more {
   margin-left: 2px;
   font-size: var(--fb-c-least);
@@ -185,6 +202,10 @@
 @media (min-width: 761px) {
   .fb-fit-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  /* Round 17: a series of two or three products in one grid stands as many across, so its row has no empty cell. */
+  .fb-fit-grid.fb-fit-grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .fb-fit-dots {
     position: absolute;
@@ -201,6 +222,12 @@
 @media (min-width: 1051px) {
   .fb-fit-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .fb-fit-grid.fb-fit-grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .fb-fit-grid.fb-fit-grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

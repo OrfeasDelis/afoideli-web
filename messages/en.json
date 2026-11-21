@@ -291,7 +291,12 @@
       "finish": "Finish",
       "fromCollection": "From the {name} collection",
       "models": "Models",
-      "finishes": "Finishes"
+      "finishes": "Finishes",
+      "axis": "Choice {number}",
+      "codeSlot": "(to be completed)",
+      "codePattern": "The marked parts of the code are completed according to your choices.",
+      "versions": "Versions",
+      "version": "Version"
     },
     "showrooms": {
       "destinations": "Two Athens destinations",
@@ -529,12 +534,15 @@
         "view": "Photograph view"
       },
       "productsByUse": "Products by use",
+      "productsByPiece": "Products by type",
       "uses": {
         "basin": "Washbasin",
+        "wc": "WC",
         "bidet": "Bidet",
         "shower": "Shower",
         "bath": "Bath",
         "kitchen": "Kitchen",
+        "radiator": "Radiator",
         "other": "Other items"
       },
       "downloadCatalogue": "Download the catalogue",

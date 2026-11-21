@@ -3,7 +3,8 @@
 // layer's CollectionView alone, as the standard template is. Order: the trail; the opener on the hero photograph; the page
 // index; the open issues; the about split; a landscape band; the row of photographs; the range band; the products; the
 // configurator slot; files and showrooms; similar collections; the enquiry. Each part shows only when the record has
-// data for it (tile/model.ts); nothing branches on a slug or a brand.
+// data for it (tile/model.ts); nothing branches on a slug or a brand. Round 17: a family grouped by piece (radiators) shows
+// its products grouped as the fittings layout does, a radiator's accessories apart from it, by name when unpictured.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
@@ -11,6 +12,8 @@ import { SectionNav } from "@/components/floor-bath/detail";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
 import { collectionTrail } from "@/components/prototype/trails";
 import { useSiteLocale } from "@/components/site/i18n";
+import { FittingsProducts } from "../fittings/FittingsProducts";
+import { productGroups } from "../fittings/model";
 import { familyOf, headStatements, missingNote, primaryRequest } from "../model";
 import { ProductsSection } from "../ProductsSection";
 import type { CollectionPageProps } from "../props";
@@ -53,7 +56,11 @@ export function TileLayout({ collection: view, configurator, openIssues = [], si
       {photos.band === null ? null : <TileBand image={photos.band} />}
       {photos.gallery.length === 0 ? null : <PhotoRow images={photos.gallery} />}
       {tabs.length === 0 ? null : <TileRange view={view} family={family} tabs={tabs} />}
-      {view.products.items.length === 0 ? null : <ProductsSection view={view} family={family} />}
+      {view.products.items.length === 0 ? null : family.groups === "pieces" ? (
+        <FittingsProducts view={view} family={family} groups={productGroups(view.products.items, t, family.groups)} />
+      ) : (
+        <ProductsSection view={view} family={family} />
+      )}
       {configurator === undefined ? null : <ConfiguratorSection slot={configurator} />}
       <FilesAndShowrooms view={view} />
       {similar.length === 0 ? null : <SimilarSection collections={similar} />}

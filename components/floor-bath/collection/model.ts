@@ -17,7 +17,14 @@ import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView
  * Which page a family's collections take (round 15): the one template, or a family's own layout (CollectionPage.tsx
  * holds the registry). A new layout is a new member here, a family naming it in FAMILIES, and its entry in the registry.
  */
-export type CollectionLayout = "standard" | "tile" | "fittings";
+export type CollectionLayout = "standard" | "tile" | "fittings" | "kitchen";
+
+/**
+ * How a family's products are grouped where its layout groups them (the fittings cells, round 15; round 17): by the use a
+ * tap's type line names, by the piece a product is (a washbasin, a WC, a bidet, a radiator: sanitary ware and radiators),
+ * or in one grid with no group (a series of a few accessories). fittings/model.ts, productGroups, holds the rules.
+ */
+export type ProductGrouping = "uses" | "pieces" | "none";
 
 /** How a family shows what the record holds: everything else is the same for every family. */
 export interface Family {
@@ -31,9 +38,28 @@ export interface Family {
   readonly prefers: EnquiryType;
   /** Whether the record's fact sentences show under the introduction (a kitchen's are door descriptions: no). */
   readonly sentences: boolean;
+  /** How the products are grouped where the layout groups them. */
+  readonly groups: ProductGrouping;
+  /**
+   * Whether a hero the window-wide frame suits opens the page across the window (round 15's openers); a family whose
+   * photographs are still lifes of its pieces on a plain ground (accessories) shows it in the head instead, whole.
+   */
+  readonly opens: boolean;
+  /**
+   * How a group none of whose products has a photograph is drawn where the layout groups them: as the cells of empty
+   * frames round 15 drew for taps, or as lines of names (shared/ProductLines.tsx), the families of round 17.
+   */
+  readonly pictureless: "cells" | "lines";
+  /**
+   * From which window width a fittings head with a photograph stands in two columns: 1051px, as round 15 drew taps; or
+   * 761px, as the standard head does since A-03, the families of round 17, so that a 1024px window holds the photograph,
+   * the words and the action and the photograph is not drawn a column wide under them. A head that opens the page with its
+   * own photograph always takes 761px.
+   */
+  readonly headSplit: 761 | 1051;
 }
 
-const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true };
+const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses", opens: true, pictureless: "cells", headSplit: 1051 };
 
 /** The families that differ from the default, by the record's category. */
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
@@ -41,8 +67,23 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   tiles: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples" },
   // Round 15: taps take their own layout, after the reference collection page the user chose (components/floor-bath/collection/fittings).
   taps: { ...DEFAULT_FAMILY, layout: "fittings" },
+  // Round 17: sanitary ware takes the fittings layout (the audit's direction: the head with the designer and the finishes,
+  // the products in cells with their finishes), its products grouped by the piece each is.
+  sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces", pictureless: "lines", headSplit: 761 },
+  // Round 17: accessories take the fittings layout too: a series of a few pieces in one grid of cells, each a packshot
+  // on the cell's ground, and the series' still life in the head beside the words, never cut to a band across the window.
+  accessories: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", opens: false, pictureless: "lines", headSplit: 761 },
+  // Round 17: radiators take the tile layout (the audit's direction: the opener, the about split with the designer, the
+  // glazes as slabs on the band), their products grouped by piece, the radiators before their shelves, towel rails and
+  // thermostats, and a group with no photograph listed by name.
+  radiators: { ...DEFAULT_FAMILY, layout: "tile", groups: "pieces", pictureless: "lines" },
+  // Round 17: wellness takes the tile layout (the audit's direction): the opener, the materials as slabs on the band, the
+  // models as cards of the maker's drawings; each model's versions and their measures are on its own page.
+  wellness: { ...DEFAULT_FAMILY, layout: "tile", pictureless: "lines" },
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
-  kitchens: { layout: "standard", products: "compositions", options: "door-types", prefers: "showroom", sentences: false },
+  // Round 17: kitchens take a layout of their own (kitchen/KitchenLayout.tsx), the tile layout's opener and parts in a
+  // kitchen's order: the compositions first, then the door types and the collection's words.
+  kitchens: { layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true, pictureless: "cells", headSplit: 1051 },
 };
 
 export function familyOf(category: string | null): Family {

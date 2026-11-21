@@ -6,7 +6,7 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { designerOf, fittingsStatements, productGroups } from "@/components/floor-bath/collection/fittings/model";
+import { designerOf, finishesShown, fittingsStatements, productGroups } from "@/components/floor-bath/collection/fittings/model";
 import { collectionSections, familyOf, headStatements, missingNote } from "@/components/floor-bath/collection/model";
 import { siteTranslator } from "@/components/prototype/messages";
 import { getCollection, listSlugs, type Application, type CollectionView } from "@/lib/content";
@@ -30,12 +30,15 @@ function shape(view: CollectionView, locale: Locale) {
     missing: missingNote(view, t, common) !== undefined,
     designer: designerOf(view)?.value ?? null,
     fittings: fittings === null ? null : { facts: fittings.facts.length, notes: fittings.notes.length },
-    groups: productGroups(view.products.items, t).map((group) => [group.id, group.items.map((item) => item.slug)]),
+    // Round 17: each family's own layout and grouping (sanitary ware by piece), and how many finishes its head shows first.
+    layout: familyOf(view.category).layout,
+    groups: productGroups(view.products.items, t, familyOf(view.category).groups).map((group) => [group.id, group.items.map((item) => item.slug)]),
+    finishesShown: finishesShown(view.colours).shown.length,
   };
 }
 
 describe("every collection record, in Greek and in English", () => {
-  it("makes the same page: sections, facts, sentences, the designer and the product groups", async () => {
+  it("makes the same page: the layout, sections, facts, sentences, the designer and the product groups", async () => {
     const slugs = (await listSlugs("collection")).filter((slug) => !slug.startsWith("brand-"));
     expect(slugs).toEqual(expect.arrayContaining(["treemme-aurelia", "effe-yoku", "tubes-terre", "decor-walther-brownie", "decor-walther-stone", "decor-walther-crystal", "florim-glam-luxe", "mutina-din"]));
     for (const slug of slugs) {

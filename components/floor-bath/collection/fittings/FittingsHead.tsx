@@ -11,7 +11,7 @@ import { BrandKicker, FactList, NoteList } from "../HeadParts";
 import { CollectionFigure } from "../shared/CollectionFigure";
 import { FinishList } from "./FinishList";
 import { HeadActions } from "./HeadActions";
-import { HEAD_PHOTO_SIZES, headFrame, type FittingsStatements } from "./model";
+import { HEAD_PHOTO_SIZES, HEAD_PHOTO_SIZES_EARLY, headFrame, type FittingsStatements } from "./model";
 
 export interface FittingsHeadProps {
   readonly view: CollectionView;
@@ -25,15 +25,27 @@ export interface FittingsHeadProps {
   readonly photo: ImageView | null;
   /** The head opens the page, with no photograph above it: its own loads at once. */
   readonly first?: boolean;
+  /** The family stands a head with a photograph in two columns from 761px (Family.headSplit). */
+  readonly splitEarly?: boolean;
 }
 
 const TITLE_ID = "collection-title";
 
-export function FittingsHead({ view, place, request, statements, note, photo, first = false }: FittingsHeadProps): ReactElement {
+export function FittingsHead({ view, place, request, statements, note, photo, first = false, splitEarly = false }: FittingsHeadProps): ReactElement {
   const lead = view.intro === "" ? view.summary : view.intro;
   const designer = statements.designer;
+  // Round 17: a head with a photograph stands in two columns from 761px (A-03's step) where it opens the page or its family
+  // asks (`splitEarly`), so that a 1024px window holds the photograph, the words and the action; a head that opens the
+  // page, with no photograph above it, keeps its photograph under the name on a phone too, so that the first view holds
+  // one (Flaminia App). The grid's areas place it whatever its order. Taps keep round 15's 1051px.
+  const early = first && photo !== null;
+  const splits = photo !== null && (first || splitEarly);
+  const figure =
+    photo === null ? null : (
+      <CollectionFigure image={photo} ratio={headFrame(photo)} sizes={splits ? HEAD_PHOTO_SIZES_EARLY : HEAD_PHOTO_SIZES} className="fb-fit-head__figure" eager={first} />
+    );
   return (
-    <section className="fb-fit-head" aria-labelledby={TITLE_ID}>
+    <section className={splits ? "fb-fit-head fb-fit-head--early" : "fb-fit-head"} aria-labelledby={TITLE_ID}>
       <div className="shell fb-fit-head__grid">
         <div className="fb-fit-head__title">
           <BrandKicker brand={view.brand} place={place} />
@@ -45,6 +57,7 @@ export function FittingsHead({ view, place, request, statements, note, photo, fi
             </p>
           )}
         </div>
+        {early ? figure : null}
         <div className="fb-fit-head__body">
           {lead === "" ? null : <p className="fb-fit-head__lead">{lead}</p>}
           <NoteList notes={statements.notes} />
@@ -53,7 +66,7 @@ export function FittingsHead({ view, place, request, statements, note, photo, fi
           {note === undefined ? null : <p className="fb-fit-head__note">{note}</p>}
           <FinishList view={view} />
         </div>
-        {photo === null ? null : <CollectionFigure image={photo} ratio={headFrame(photo)} sizes={HEAD_PHOTO_SIZES} className="fb-fit-head__figure" eager={first} />}
+        {early ? null : figure}
       </div>
     </section>
   );

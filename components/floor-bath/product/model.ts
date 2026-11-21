@@ -10,7 +10,7 @@ import type { SwatchOption } from "@/components/ds/Swatch";
 import type { FinishChoice } from "@/components/site/finish-link";
 import type { Translate } from "@/components/site/i18n";
 import { productPictures } from "@/components/site/product-pictures";
-import type { EnquiryType, OptionView, ProductView, SetScopeView } from "@/lib/content";
+import type { EnquiryType, OptionView, ProductView, SetScopeView, SpecRowView } from "@/lib/content";
 import { arrangeFacts, familyOf, gripName, legendLine, primaryRequest, swatchOption, type HeadFact } from "../collection/model";
 
 // ---------------------------------------------------------------- which blocks and sections
@@ -52,6 +52,8 @@ export interface SheetFacts {
   readonly notes: readonly string[];
   /** What a set includes, what is sold separately and what the photograph shows besides it. */
   readonly scope?: SetScopeView;
+  /** The model's versions and the measures the record prints for each (round 17). */
+  readonly versions?: VersionTable;
 }
 
 function statesType(view: ProductView): boolean {
@@ -62,13 +64,93 @@ function hasScope(scope: SetScopeView): boolean {
   return scope.included.length > 0 || scope.separate.length > 0 || scope.shown.length > 0;
 }
 
-/** The facts, the notes and the scope; `t` is the site.product messages, which name the type's label. */
+/** The facts, the notes, the scope and the versions; `t` is the site.product messages, which name the type's label. */
 export function sheetFacts(view: ProductView, t: Translate): SheetFacts {
-  const facts = arrangeFacts([...(statesType(view) ? [{ label: t("factType"), value: view.type }] : []), ...view.keyFacts]);
+  const versions = productVersions(view);
+  const own = versions === undefined ? view.keyFacts : view.keyFacts.filter((fact) => !versions.facts.includes(fact));
+  const facts = arrangeFacts([...(statesType(view) ? [{ label: t("factType"), value: view.type }] : []), ...own]);
   const stated = new Set([keyOf(view.summary), ...facts.flatMap((fact) => [keyOf(fact.value), keyOf(`${fact.label} ${fact.value}`)])]);
   const notes = view.features.filter((line) => !stated.has(keyOf(line)));
   const scope = view.scope !== undefined && hasScope(view.scope) ? view.scope : undefined;
-  return { facts, notes, ...(scope === undefined ? {} : { scope }) };
+  return { facts, notes, ...(scope === undefined ? {} : { scope }), ...(versions === undefined ? {} : { versions: versions.table }) };
+}
+
+// ---------------------------------------------------------------- a model's versions (round 17)
+
+/** A model's versions as a table: the measures it prints for each (the columns) and each version's values. */
+export interface VersionTable {
+  readonly columns: readonly string[];
+  readonly rows: readonly { readonly version: string; readonly values: readonly string[] }[];
+}
+
+/** A key fact printed for one version of the model: «Διαστάσεις, Yoku S 105», the measure, a comma, the version's name. */
+const PER_VERSION = /^(.+?),\s+(.+)$/u;
+
+/**
+ * Round 17: the key facts a record prints for each version of its model (Effe's Yoku S: «Διαστάσεις, Yoku S 105» to «…,
+ * Yoku S 45»), as a table of versions by measure; undefined unless two facts or more name a version, a version being
+ * named after the model (its name begins with the product's), so that «Ελάχιστη παροχή, δέσμη βροχής», a measure per
+ * jet, stays a fact. A version the record does not print a measure for leaves its cell empty, never filled.
+ */
+export function productVersions(view: Pick<ProductView, "name" | "keyFacts">): { readonly table: VersionTable; readonly facts: readonly SpecRowView[] } | undefined {
+  const model = view.name.toLocaleLowerCase("el");
+  const facts = view.keyFacts.flatMap((fact) => {
+    const match = PER_VERSION.exec(fact.label);
+    const measure = match?.[1]?.trim();
+    const version = match?.[2]?.trim();
+    return measure !== undefined && version !== undefined && version.toLocaleLowerCase("el").startsWith(model) ? [{ fact, measure, version }] : [];
+  });
+  if (facts.length < 2) return undefined;
+  const columns = [...new Set(facts.map((entry) => entry.measure))];
+  const versions = [...new Set(facts.map((entry) => entry.version))];
+  const rows = versions.map((version) => ({
+    version,
+    values: columns.map((measure) => facts.find((entry) => entry.version === version && entry.measure === measure)?.fact.value ?? ""),
+  }));
+  return { table: { columns, rows }, facts: facts.map((entry) => entry.fact) };
+}
+
+/**
+ * Round 17: a fact's value printed as bullets («•με υπερχείλιση •με πρόβλεψη για δύο/έξι οπές μπαταρίας», Flaminia's data
+ * sheets), each item as printed, so the sheet sets each on a line of its own; null for a value that is not two bullets or
+ * more, which stays as it is.
+ */
+export function bulletItems(value: string): readonly string[] | null {
+  if (!value.includes("•")) return null;
+  const items = value
+    .split("•")
+    .map((item) => item.trim())
+    .filter((item) => item !== "");
+  return items.length >= 2 && value.trim().startsWith("•") ? items : null;
+}
+
+/** A part of a code fact's value: printed, or left by the maker to be completed. */
+export interface CodePart {
+  readonly text: string;
+  readonly slot: boolean;
+}
+
+/** The labels a record writes its code under, in Greek and in English. */
+const CODE_LABELS: readonly string[] = ["κωδικός", "κωδικοί", "code", "codes"];
+/** The parts a maker leaves to be completed in a code: «#», or a letter in lower case printed three times or more («tttt»). */
+const CODE_SLOT = /#+|([a-z])\1{2,}/gu;
+
+/**
+ * Round 17: a code printed as a pattern (Tubes's «TE# 1400 tttt», «ZATEL# xxxx»: the data sheet's «how to compose and
+ * complete the model code»), split into the parts it prints and those left to be completed, so the sheet can mark the
+ * latter; null for a fact that is no code, or a code with nothing to complete.
+ */
+export function codePattern(label: string, value: string): readonly CodePart[] | null {
+  if (!CODE_LABELS.includes(label.trim().toLocaleLowerCase("el"))) return null;
+  const parts: CodePart[] = [];
+  let last = 0;
+  for (const match of value.matchAll(CODE_SLOT)) {
+    if (match.index > last) parts.push({ text: value.slice(last, match.index), slot: false });
+    parts.push({ text: match[0], slot: true });
+    last = match.index + match[0].length;
+  }
+  if (last < value.length) parts.push({ text: value.slice(last), slot: false });
+  return parts.some((part) => part.slot) ? parts : null;
 }
 
 // ---------------------------------------------------------------- the options
@@ -209,7 +291,7 @@ function stageMode(view: ProductView): StageMode {
 export function sheetPlan(view: ProductView, t: Translate, slots: SheetSlots = NO_SLOTS): SheetPlan {
   const facts = sheetFacts(view, t);
   const panel: Readonly<Record<PanelBlock, boolean>> = {
-    facts: facts.facts.length > 0 || facts.notes.length > 0 || facts.scope !== undefined,
+    facts: facts.facts.length > 0 || facts.notes.length > 0 || facts.scope !== undefined || facts.versions !== undefined,
     options: view.finishes.length > 0 || view.formats.length > 0,
     action: true,
   };
