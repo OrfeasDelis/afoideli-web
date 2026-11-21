@@ -32,14 +32,23 @@ describe("clearImageRights", () => {
   });
 });
 
+/**
+ * The makers collected after the owner's statement of 2026-11-20 (round 17, wave 5), whose permission he has not confirmed:
+ * their files state no permission, so a digest writes their pictures as review material. A name leaves this list when he
+ * confirms it, and its file then states his words.
+ */
+const AWAITING_THE_OWNER = ["4DESIGN", "OPIFICIO-CERAMICO", "ZEBIS"];
+
 describe("the brand files", () => {
-  it("each state the makers' permission in the owner's words, so a digest writes its pictures cleared", async () => {
+  it("each state the makers' permission in the owner's words, so a digest writes its pictures cleared, but for the makers he has not confirmed", async () => {
     const { readdirSync, readFileSync, existsSync } = await import("node:fs");
     const brands = readdirSync("scraping").filter((name) => existsSync(`scraping/${name}/brand.json`));
     expect(brands.length).toBeGreaterThan(5);
     for (const brand of brands) {
       const file = JSON.parse(readFileSync(`scraping/${brand}/brand.json`, "utf8")) as { rights?: { source: string } };
-      expect(file.rights?.source, brand).toBe(OWNER_RIGHTS_STATEMENT);
+      if (AWAITING_THE_OWNER.includes(brand)) expect(file.rights, brand).toBeUndefined();
+      else expect(file.rights?.source, brand).toBe(OWNER_RIGHTS_STATEMENT);
     }
+    for (const brand of AWAITING_THE_OWNER) expect(brands, brand).toContain(brand);
   });
 });
