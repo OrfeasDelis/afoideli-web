@@ -76,13 +76,21 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Round 17: a group listed by name (no product of it has a photograph) keeps the band's frame around its lines. */
-.fb-fit-group--lines .fb-lines {
+/* Round 17: a group listed by name (no product of it has a photograph) keeps the band's frame around its lines; wave 3:
+   so do the lines under a group's cells (some of its products have a photograph), which close the grid's frame, its last
+   hairline theirs, on the cells' own card ground. */
+.fb-fit-group--lines .fb-lines,
+.fb-fit-grid + .fb-lines {
   border: 1px solid var(--line);
   border-bottom: 0;
   column-gap: 0;
 }
-.fb-fit-group--lines .fb-line {
+.fb-fit-grid + .fb-lines {
+  border-top: 0;
+  background: var(--card-media-bg);
+}
+.fb-fit-group--lines .fb-line,
+.fb-fit-grid + .fb-lines .fb-line {
   padding-inline: 16px;
 }
 

@@ -58,9 +58,14 @@ test("a finish named as a pair is chosen one part at a time, and a pair the make
   await expect(glass.getByRole("radio", { checked: true })).toHaveText(/^Purple/u);
 });
 
-test("a radiator's accessories without a photograph are listed by name, with no empty frame", async ({ page }) => {
+test("a radiator's products without a photograph are listed by name under their group's cells, with no empty frame", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/collections/tubes-terre");
-  await expect(page.locator("#products-other .fb-line")).toHaveCount(8);
-  await expect(page.locator("#products .ad-media--empty")).toHaveCount(0);
+  const products = page.locator("#products");
+  // Every product of the record is a cell with its photograph or a line of its name; no frame stands empty.
+  await expect(products.locator(".ad-media--empty")).toHaveCount(0);
+  await expect(products.locator(".fb-fit-cell, .fb-line")).toHaveCount(11);
+  await expect(products.locator(".fb-fit-cell:not(:has(img))")).toHaveCount(0);
+  // A group with some photographs: its lines stand under its cells, inside the group.
+  await expect(page.locator("#products-other .fb-fit-grid + .fb-lines .fb-line").first()).toBeVisible();
 });

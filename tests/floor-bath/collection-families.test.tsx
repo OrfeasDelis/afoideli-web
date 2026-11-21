@@ -190,6 +190,15 @@ const SERIES: CollectionView = collection({
 });
 
 describe("accessories", () => {
+  it("set a series' pictured pieces as cells, as many across as they are, and a piece without a photograph as a line under them", () => {
+    const items = SERIES.products.items.map((item) => (item.id === "b" ? { ...item, image: null } : item));
+    const { container } = render({ ...SERIES, products: { items, total: 3 } });
+    expect(products(container).querySelector(".fb-fit-grid")).toHaveClass("fb-fit-grid--2");
+    expect([...products(container).querySelectorAll(".fb-fit-cell h3 a")].map((link) => link.textContent)).toEqual(["SERIES A", "SERIES C"]);
+    expect([...products(container).querySelectorAll(".fb-line h3 a")].map((link) => link.textContent)).toEqual(["SERIES B"]);
+    expect(products(container).querySelector(".ad-media--empty")).toBeNull();
+  });
+
   it("take the fittings layout by their category, the still life in the head beside the words, not across the window", () => {
     const { container } = render(SERIES);
     expect(container.querySelector("main.fb-collection--fittings")).not.toBeNull();
@@ -268,11 +277,23 @@ describe("radiators", () => {
     expect([...(groups[1]?.querySelectorAll(".fb-line h4 a") ?? [])].map((link) => link.textContent)).toEqual(["SHELF - test finish", "Thermostat test"]);
   });
 
-  it("draw a group as cells once one of its products has a photograph", () => {
-    const pictured = { ...RADIATORS, products: { items: RADIATORS.products.items.map((item) => (item.id === "radiator" ? { ...item, image: photo("radiator") } : item)), total: 3 } };
-    const { container } = render(pictured);
+  it("draw a mixed group's pictured products as cells and the rest as lines under them, each in the record's order, with no empty frame", () => {
+    const items = [
+      card("shelf", { name: "SHELF - test finish", type: "Ράφι", image: photo("shelf") }),
+      card("rail", { name: "TOWEL RAIL test", type: "Κρεμάστρα", image: null }),
+      card("radiator", { name: "RADIATOR TEST Electric h.140", type: "Ηλεκτρικό θερμαντικό σώμα", image: photo("radiator") }),
+      card("thermostat", { name: "Thermostat test", type: "Θερμοστάτης", image: photo("thermostat") }),
+      card("wireless", { name: "Wireless test", type: "Θερμοστάτης", image: null }),
+    ];
+    const { container } = render({ ...RADIATORS, products: { items, total: items.length } });
+    const other = products(container).querySelector("#products-other") as HTMLElement;
+    expect([...other.querySelectorAll(".fb-fit-cell h4 a")].map((link) => link.textContent)).toEqual(["SHELF - test finish", "Thermostat test"]);
+    expect([...other.querySelectorAll(".fb-line h4 a")].map((link) => link.textContent)).toEqual(["TOWEL RAIL test", "Wireless test"]);
+    // The lines stand under the cells, inside the group, whose count names every product.
+    expect(other.querySelector(".fb-fit-grid + .fb-lines")).not.toBeNull();
+    expect(other.querySelector(".fb-fit-group__count")).toHaveTextContent("4");
     expect(products(container).querySelector("#products-radiator .fb-fit-cell")).not.toBeNull();
-    expect(products(container).querySelector("#products-other .fb-line")).not.toBeNull();
+    expect(products(container).querySelector(".ad-media--empty")).toBeNull();
   });
 
   it("leave a tile record's products as cards", () => {

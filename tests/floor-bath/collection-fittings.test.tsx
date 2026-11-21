@@ -252,6 +252,15 @@ describe("the finishes", () => {
 });
 
 describe("the products", () => {
+  it("lists a tap without a photograph by name under its group's cells, never as an empty frame (round 17, wave 3)", () => {
+    const view: CollectionView = { ...FITTINGS, products: { items: [card("p1"), card("p2", { image: null })], total: 2 } };
+    const { container } = render(view);
+    const products = container.querySelector("#products") as HTMLElement;
+    expect(products.querySelector(".ad-media--empty")).toBeNull();
+    expect([...products.querySelectorAll(".fb-line a")].map((link) => link.getAttribute("href"))).toEqual([card("p2").href]);
+    expect(products.querySelectorAll(".fb-fit-cell")).toHaveLength(1);
+  });
+
   it("groups the products by the use their type names, under quiet bands, with a jump to each group", () => {
     const { container } = render(PAGE);
     const products = container.querySelector("#products") as HTMLElement;

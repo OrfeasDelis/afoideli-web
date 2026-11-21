@@ -46,8 +46,9 @@ export interface Family {
    */
   readonly opens: boolean;
   /**
-   * How a group none of whose products has a photograph is drawn where the layout groups them: as the cells of empty
-   * frames round 15 drew for taps, or as lines of names (shared/ProductLines.tsx), the families of round 17.
+   * How a product without a photograph is drawn where the layout groups the products: as a cell with the system's empty
+   * frame, as round 15 drew it, or as a line of its name under its group's cells (shared/ProductLines.tsx): every family
+   * with grouped cells since round 17, wave 3, taps included.
    */
   readonly pictureless: "cells" | "lines";
   /**
@@ -66,7 +67,7 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // Round 15: tiles take their own layout, after the reference collection page the user chose (components/floor-bath/collection/tile).
   tiles: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples" },
   // Round 15: taps take their own layout, after the reference collection page the user chose (components/floor-bath/collection/fittings).
-  taps: { ...DEFAULT_FAMILY, layout: "fittings" },
+  taps: { ...DEFAULT_FAMILY, layout: "fittings", pictureless: "lines" },
   // Round 17: sanitary ware takes the fittings layout (the audit's direction: the head with the designer and the finishes,
   // the products in cells with their finishes), its products grouped by the piece each is.
   sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces", pictureless: "lines", headSplit: 761 },
