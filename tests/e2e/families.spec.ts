@@ -164,3 +164,25 @@ test("a tile collection's product without a picture is a line of its name under 
   await expect(products.locator(".fb-collection-grid + .fb-lines .fb-line")).toHaveCount(1);
   await expect(products.locator(".fb-collection-grid .ad-card:not(:has(img))")).toHaveCount(0);
 });
+
+/** The computed blend of a product sheet's main picture, after every picture has loaded. */
+async function stageBlend(page: import("@playwright/test").Page, path: string): Promise<string> {
+  await openHydrated(page, path);
+  await loadAllPictures(page);
+  const picture = page.locator(":is(.fb-product-figure .ad-media--contain, .site-gallery--contain .ad-gallery__stage) img").first();
+  await expect(picture).toBeVisible();
+  return picture.evaluate((img) => getComputedStyle(img).mixBlendMode);
+}
+
+test("a white product keeps its own white ground on its own page too; tap and sanitary packshots there stay multiplied (A-04)", async ({ page }) => {
+  test.setTimeout(150_000);
+  await page.setViewportSize({ width: 1440, height: 900 });
+  expect(await stageBlend(page, "/products/tubes-terre-wi-fi-thermostat-matt-white")).toBe("normal");
+  expect(await stageBlend(page, "/products/tubes-terre-wi-fi-thermostat-matt-black")).toBe("multiply");
+  for (const path of ["/products/fantini-nostromo-5002e903wf", "/products/ceramica-flaminia-app-ap62a", "/products/zucchetti-r96545", "/products/ceramica-cielo-enjoy-ejbi"]) {
+    expect(await stageBlend(page, path)).toBe("multiply");
+    // Every thumbnail of a contained gallery stays multiplied as well.
+    const thumbs = await page.locator(".site-gallery--contain .ad-gallery__thumb img").evaluateAll((imgs) => imgs.map((img) => getComputedStyle(img).mixBlendMode));
+    expect(thumbs.every((blend) => blend === "multiply")).toBe(true);
+  }
+});

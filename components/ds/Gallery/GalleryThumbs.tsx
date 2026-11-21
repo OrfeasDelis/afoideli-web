@@ -1,12 +1,13 @@
 // The gallery's thumbnails, as tpl.gallery writes them (30-accessibility.md: «thumbnails are buttons with
 // aria-current»; bundle.css .ad-gallery__thumbs): a list of buttons, each named «Εικόνα 2 από 5: <alt text>», the
 // current one carrying aria-current="true", which bundle.css outlines in ink and brightens. The images are decorative,
-// since each button carries the name, and load lazily, as the template's do.
-import Image from "next/image";
+// since each button carries the name, and load lazily, as the template's do. Round 17, wave 4: each marks its button
+// data-light for a large, light object on white (ContainedImage), which a contained gallery keeps unblended.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ariaFlag } from "@/components/ds/html";
 import { SIZES_THUMB } from "@/components/ds/Media";
+import { ContainedImage } from "@/components/ds/Media/ContainedImage";
 import type { GalleryImage } from "./types";
 
 export interface GalleryThumbsProps {
@@ -31,7 +32,7 @@ export function GalleryThumbs({ images, current, onSelect }: GalleryThumbsProps)
             aria-label={t("imageLabel", { index: String(index + 1), total, alt: image.alt })}
             onClick={() => onSelect(index)}
           >
-            <Image src={image.src} alt="" width={image.width} height={image.height} sizes={SIZES_THUMB} loading="lazy" />
+            <ContainedImage src={image.src} alt="" width={image.width} height={image.height} sizes={SIZES_THUMB} loading="lazy" />
           </button>
         </div>
       ))}
