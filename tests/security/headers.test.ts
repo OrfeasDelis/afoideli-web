@@ -67,7 +67,7 @@ const DEVELOPMENT_POLICY = [
 
 /** The browser features the site never uses, each turned off for the page and for anything it could embed. */
 const PERMISSIONS = [
-  "accelerometer", "autoplay", "bluetooth", "browsing-topics", "camera", "captured-surface-control", "clipboard-read",
+  "accelerometer", "autoplay", "browsing-topics", "camera", "captured-surface-control", "clipboard-read",
   "clipboard-write", "compute-pressure", "digital-credentials-get", "display-capture", "encrypted-media", "fullscreen",
   "gamepad", "geolocation", "gyroscope", "hid", "identity-credentials-get", "idle-detection", "keyboard-map", "local-fonts",
   "magnetometer", "microphone", "midi", "otp-credentials", "payment", "picture-in-picture", "publickey-credentials-create",
@@ -192,9 +192,14 @@ describe("the headers of every response", () => {
     const features = value.split(", ");
     for (const feature of features) expect(feature).toMatch(/^[a-z-]+=\(\)$/u);
     expect(new Set(features).size).toBe(features.length);
-    for (const name of ["camera", "microphone", "geolocation", "payment", "usb", "serial", "hid", "bluetooth", "display-capture"]) {
+    for (const name of ["camera", "microphone", "geolocation", "payment", "usb", "serial", "hid", "display-capture"]) {
       expect(features).toContain(`${name}=()`);
     }
+  });
+
+  it("names no feature Chrome does not recognise, which it reports on every page (round 17, A-30)", () => {
+    const value = commonSecurityHeaders("production").find((header) => header.key === "Permissions-Policy")?.value ?? "";
+    expect(value.split(", ")).not.toContain("bluetooth=()");
   });
 });
 

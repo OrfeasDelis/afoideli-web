@@ -10,11 +10,17 @@ vi.mock("server-only", () => ({}));
 import { TapsListing } from "@/components/prototype/TapsListing";
 import { renderClient } from "../behaviour/render-client.tsx";
 
+async function listing(locale: "el" | "en"): Promise<ReturnType<typeof TapsListing> extends Promise<infer T> ? NonNullable<T> : never> {
+  const element = await TapsListing({ locale });
+  if (element === null) throw new Error("the taps listing holds nothing");
+  return element;
+}
+
 afterEach(cleanup);
 
 describe("TapsListing", () => {
   it("has one card in the collections row for each collection that has a page, and the count says so", async () => {
-    const { container } = renderClient(await TapsListing({ locale: "el" }));
+    const { container } = renderClient(await listing("el"));
 
     const row = container.querySelector('section[aria-labelledby="taps-collections"]');
 
@@ -26,7 +32,7 @@ describe("TapsListing", () => {
   });
 
   it("links to no shared page and no \"#\" anywhere in the listing", async () => {
-    const { container } = renderClient(await TapsListing({ locale: "el" }));
+    const { container } = renderClient(await listing("el"));
 
     const hrefs = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href"));
 
@@ -34,7 +40,7 @@ describe("TapsListing", () => {
   });
 
   it("is the same listing in English: the three cards, the count in English and every link to an English page (round 17)", async () => {
-    const { container } = renderClient(await TapsListing({ locale: "en" }), { locale: "en" });
+    const { container } = renderClient(await listing("en"), { locale: "en" });
     const row = container.querySelector('section[aria-labelledby="taps-collections"]');
     expect(row?.querySelectorAll("article")).toHaveLength(3);
     expect(row).toHaveTextContent("3 collections");

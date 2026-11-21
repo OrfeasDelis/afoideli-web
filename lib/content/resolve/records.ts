@@ -116,6 +116,7 @@ export function productView(ctx: Context, product: Product): ProductView {
     brand: card.brand,
     collection: card.collection,
     back: { label: parent.name, href: parent.href, external: false },
+    category: product.category ?? null,
     type: card.type,
     summary: product.summary?.[ctx.locale] ?? "",
     features: texts(ctx, product.features),

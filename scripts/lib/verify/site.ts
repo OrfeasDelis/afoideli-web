@@ -22,7 +22,19 @@ export interface Crawl {
   readonly pages: ReadonlyMap<string, string>;
   /** Each path that answered otherwise, with its status (0: no answer). */
   readonly failures: ReadonlyMap<string, number>;
+  /** Each path that answered a permanent redirect (301, 308) to a page of the site, with the path it leads to (round 17). */
+  readonly redirects: ReadonlyMap<string, string>;
   readonly truncated: boolean;
+}
+
+const PERMANENT = new Set([301, 308]);
+
+/** The path of the site a permanent redirect leads to, or null for another kind of answer or another site. */
+function movedTo(origin: string, response: Response | null): string | null {
+  const location = response !== null && PERMANENT.has(response.status) ? response.headers.get("location") : null;
+  if (location === null || !URL.canParse(location, origin)) return null;
+  const target = new URL(location, origin);
+  return target.origin === new URL(origin).origin ? target.pathname : null;
 }
 
 const READY_TIMEOUT_MS = 90_000;
@@ -84,6 +96,7 @@ export async function startSite(root: string): Promise<RunningSite> {
 export async function crawl(origin: string, seeds: readonly string[], options: CrawlOptions): Promise<Crawl> {
   const pages = new Map<string, string>();
   const failures = new Map<string, number>();
+  const redirects = new Map<string, string>();
   const seen = new Set<string>(seeds);
   const queue = [...seeds];
   let asked = 0;
@@ -100,6 +113,14 @@ export async function crawl(origin: string, seeds: readonly string[], options: C
       const html = response !== null && response.status === 200 && (response.headers.get("content-type") ?? "").includes("text/html") ? await response.text() : null;
       if (html === null) {
         failures.set(path, response?.status ?? 0);
+        const to = movedTo(origin, response);
+        if (to !== null) {
+          redirects.set(path, to);
+          if (!seen.has(to)) {
+            seen.add(to);
+            queue.push(to);
+          }
+        }
         continue;
       }
       pages.set(path, html);
@@ -112,5 +133,5 @@ export async function crawl(origin: string, seeds: readonly string[], options: C
   };
   // Workers that find the queue empty while others still run come back for what those add.
   while (queue.length > 0 && asked < options.maxPages) await Promise.all(Array.from({ length: options.concurrency }, () => work()));
-  return { pages, failures, truncated: queue.length > 0 };
+  return { pages, failures, redirects, truncated: queue.length > 0 };
 }

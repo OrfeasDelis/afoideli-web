@@ -10,6 +10,7 @@ import { SiteMain, SiteSectionHead } from "@/components/site/Rhythm";
 import { unitOf, useSiteLocale } from "@/components/site/i18n";
 import { countLabel, homeTrail } from "./trails";
 import { photoSources, type PhotoSource } from "./categories";
+import type { SubShown } from "./nav";
 
 /** An external link, opened as the category pages' own credit link opens. */
 function External({ href, children }: { readonly href: string; readonly children: string }): ReactElement {
@@ -38,13 +39,14 @@ function CreditEntry({ source, eager }: { readonly source: PhotoSource; readonly
   );
 }
 
-export function CreditsView(): ReactElement {
+/** shown: which sub-categories hold something (catalogue-records.ts, subShown); an empty Terrazzo links to its enquiry (D-07). */
+export function CreditsView({ shown }: { readonly shown?: SubShown } = {}): ReactElement {
   const t = useTranslations("site.creditsPage");
   const common = useTranslations("site.common");
   const nav = useTranslations("site.nav");
   const units = useTranslations("site.units");
   const locale = useSiteLocale();
-  const sources = photoSources(locale);
+  const sources = photoSources(locale, shown);
   return (
     <SiteMain>
       <PageHero trail={homeTrail(locale, common)} kicker={countLabel(sources.length, unitOf(units, "photos"))} title={nav("credits")} deck={t("intro")} />

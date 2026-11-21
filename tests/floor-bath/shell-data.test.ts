@@ -8,7 +8,6 @@ const LABELS: ShellLabels = {
   allCollections: "Όλες οι συλλογές",
   collections: "Συλλογές",
   brands: "Brands",
-  moodboard: "Moodboard",
   showrooms: "Showrooms",
   contact: "Επικοινωνία",
   library: "Βιβλιοθήκη",
@@ -36,7 +35,8 @@ describe("menuData", () => {
   });
 
   it("lists the library as the old header did, then the spaces, the showrooms' pages and the enquiry", () => {
-    expect(menu.library.links.map((link) => link.href)).toEqual(["/collections", "/brands", "/soon", "/showrooms", "/contact"]);
+    // Moodboard is built later (D-06, round 17): the library does not link it.
+    expect(menu.library.links.map((link) => link.href)).toEqual(["/collections", "/brands", "/showrooms", "/contact"]);
     expect(menu.spaces.links).toEqual([{ href: "/spaces/bathroom", label: "Μπάνιο" }]);
     expect(menu.showrooms.links).toEqual([
       { href: "/showrooms/peristeri", label: "Περιστέρι ↗" },
@@ -56,6 +56,10 @@ describe("footerColumns", () => {
 
   it("has the four columns: products, library, visit, contact", () => {
     expect(columns.map((column) => column.title)).toEqual(["Προϊόντα", "Βιβλιοθήκη", "Επίσκεψη", "Επικοινωνία"]);
+  });
+
+  it("lists the collections and the brands in the library, and no Moodboard, which is built later (D-06, round 17)", () => {
+    expect(columns[1].links.map((link) => link.href)).toEqual(["/collections", "/brands"]);
   });
 
   it("lists every category and then all products", () => {
@@ -86,7 +90,7 @@ describe("in English (round 17)", () => {
   const columns = footerColumns(LABELS, categoryNavLinks("en"), ROOMS, "afoideli.example", "en");
 
   it("leads every menu and footer link to the English page", () => {
-    expect(menu.library.links.map((link) => link.href)).toEqual(["/en/collections", "/en/brands", "/en/soon", "/en/showrooms", "/en/contact"]);
+    expect(menu.library.links.map((link) => link.href)).toEqual(["/en/collections", "/en/brands", "/en/showrooms", "/en/contact"]);
     expect(menu.showrooms.links.map((link) => link.href)).toEqual(["/en/showrooms/peristeri", "/en/showrooms/kolonaki"]);
     expect(menu.enquiry.href).toBe("/en/contact#enquiry");
     expect(menu.allProducts.href).toBe("/en#categories");

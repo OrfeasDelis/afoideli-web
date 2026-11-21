@@ -3,9 +3,10 @@ import type { ReactNode } from "react";
 import { setRequestLocale } from "next-intl/server";
 import { pageLocale } from "@/components/prototype/page-locale";
 import { Shell } from "@/components/prototype/Shell";
-import { siteTitle } from "@/components/prototype/page-titles";
+import { descriptionMeta, siteTitle } from "@/components/prototype/page-titles";
 import { getSite } from "@/lib/content";
 import { getEnv } from "@/lib/env";
+import { isIndexable } from "@/lib/indexing";
 // The prototype's pages sit on the Floor + Bath system (round 13): its generated stylesheet, the bridge that maps the old
 // tokens onto it, then the shell's own rules. Imported here and not in the locale layout, so the design-system preview
 // pages keep the old system untouched. They come after the locale layout's stylesheets.
@@ -34,14 +35,22 @@ import "@/styles/floor-bath/collection-fittings-products.css";
 import "@/styles/floor-bath/product.css";
 
 // Every tab reads «<page name> · <company name>» and Home the company name alone; the company name is the site record's, in
-// the page's language. The review stage (SITE_PLAN.md 1.3) keeps every page out of search engines: noindex, nofollow here,
-// and robots.ts. Each page names its canonical address and its language versions (page-titles.ts, pageMeta): relative
+// the page's language, and so is the title template once the record has one written (round 17). Search engines may index the pages only at the production stage with the site password off
+// (lib/indexing.ts, round 17, R-29): index, follow then, and noindex, nofollow in the review stage or behind the password,
+// as robots.ts and sitemap.ts say too. A page with no description of its own takes the site record's (R-30), never
+// placeholder copy. Each page names its canonical address and its language versions (page-titles.ts, pageMeta): relative
 // addresses, made absolute against SITE_URL once the site has one (required in the production stage, lib/env.ts).
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const locale = pageLocale((await params).locale);
   const site = await getSite(locale);
-  const { SITE_URL } = getEnv();
-  return { title: siteTitle(site.company.name), robots: { index: false, follow: false }, ...(SITE_URL === null ? {} : { metadataBase: new URL(SITE_URL) }) };
+  const env = getEnv();
+  const indexable = isIndexable(env);
+  return {
+    title: siteTitle(site.company.name, site.seo.titleTemplate),
+    ...descriptionMeta(site.seo.description),
+    robots: { index: indexable, follow: indexable },
+    ...(env.SITE_URL === null ? {} : { metadataBase: new URL(env.SITE_URL) }),
+  };
 }
 
 // Round 17: the site is Greek and English, Greek at the root and English under /en (i18n/routing.ts). Any other language

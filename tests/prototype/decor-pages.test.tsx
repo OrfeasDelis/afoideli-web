@@ -12,7 +12,8 @@ import { demo } from "@/components/ds-preview/demo/data";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
 import { ProductSheet } from "@/components/floor-bath/product";
 import { demoProductPage } from "@/components/prototype/demo-product-view";
-import { DECOR_PAGES, decorPage, isSoon, modelHref, searchHref } from "@/components/prototype/nav";
+import { DECOR_PAGES, decorPage, modelHref, searchHref } from "@/components/prototype/demo-addresses";
+import { isSoon } from "@/components/prototype/nav";
 import type { ProductView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

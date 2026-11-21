@@ -11,14 +11,16 @@ import { LOCALES } from "@/lib/content/constants";
 const homeIds = async (): Promise<readonly string[]> => (await categoryEntries("el")).map((entry) => entry.id);
 
 describe("the category list", () => {
-  it("has the same ids in the same order for the navigation and for Home", async () => {
-    expect(navCategories("el").map((entry) => entry.id)).toEqual(await homeIds());
-    expect(navCategories("en").map((entry) => entry.id)).toEqual(await homeIds());
+  // Round 17 (D-07): Home lists the same entries, those that hold something first (tests/prototype/empty-categories.test.tsx).
+  it("has the same ids for the navigation and for Home", async () => {
+    expect([...navCategories("el").map((entry) => entry.id)].sort()).toEqual([...(await homeIds())].sort());
+    expect(navCategories("en").map((entry) => entry.id)).toEqual(navCategories("el").map((entry) => entry.id));
   });
 
-  it.each(LOCALES)("gives the mobile navigation and the footer the same labels and addresses as Home, in that order, in %s", async (locale) => {
-    const entries = await categoryEntries(locale);
-    expect(categoryNavLinks(locale)).toEqual(entries.map(({ label, href }) => ({ label, href })));
+  it.each(LOCALES)("gives the mobile navigation and the footer the list's labels and addresses, in its order, in %s; Home the same labels", async (locale) => {
+    expect(categoryNavLinks(locale)).toEqual(navCategories(locale).map(({ label, href }) => ({ label, href })));
+    const labels = new Map((await categoryEntries(locale)).map((entry) => [entry.id, entry.label]));
+    for (const entry of navCategories(locale)) expect(labels.get(entry.id)).toBe(entry.label);
   });
 
   it("lists Terrazzo as an entry of its own, at the tile look's page, in both languages", () => {
@@ -36,9 +38,9 @@ describe("the category list", () => {
     expect(subCategoryLabel("sanitary", "wc", "en")).toBe("Toilets and bidets");
   });
 
-  it("gives the menu's panel every category once as a title, in its columns", async () => {
+  it("gives the menu's panel every category once as a title, in its columns", () => {
     const titles = productsPanelColumns("el").flatMap((column) => column.map((group) => group.id));
-    expect([...titles].sort()).toEqual([...(await homeIds())].sort());
+    expect([...titles].sort()).toEqual([...navCategories("el").map((entry) => entry.id)].sort());
   });
 
   it.each(LOCALES)("has no link in the panel or the category list that leads to the shared page, in %s", (locale) => {

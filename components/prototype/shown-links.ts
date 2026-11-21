@@ -6,7 +6,8 @@
 import { demo } from "@/components/ds-preview/demo/data";
 import type { ShownItem } from "@/components/ds/Shown";
 import type { Locale } from "@/lib/content/constants";
-import { collectionHref, isSoon } from "./nav";
+import { collectionHref } from "./demo-addresses";
+import { isSoon } from "./nav";
 
 /** The collections that have a page (a demo page, or the record's that replaced it), longest name first so that the most specific name wins. */
 const COLLECTION_PAGES = demo.collections

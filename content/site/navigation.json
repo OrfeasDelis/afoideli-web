@@ -21,16 +21,6 @@
       }
     },
     {
-      "id": "products",
-      "label": {
-        "el": "Προϊόντα",
-        "en": "Products"
-      },
-      "target": {
-        "page": "products"
-      }
-    },
-    {
       "id": "contact",
       "label": {
         "el": "Επικοινωνία",
@@ -38,16 +28,6 @@
       },
       "target": {
         "page": "contact"
-      }
-    },
-    {
-      "id": "moodboard",
-      "label": {
-        "el": "Moodboard",
-        "en": "Moodboard"
-      },
-      "target": {
-        "page": "moodboard"
       }
     },
     {
@@ -87,16 +67,6 @@
           "target": {
             "page": "collections"
           }
-        },
-        {
-          "id": "footer-products",
-          "label": {
-            "el": "Προϊόντα",
-            "en": "Products"
-          },
-          "target": {
-            "page": "products"
-          }
         }
       ]
     },
@@ -106,26 +76,6 @@
         "en": "Company"
       },
       "items": [
-        {
-          "id": "footer-about",
-          "label": {
-            "el": "Εταιρεία",
-            "en": "Company"
-          },
-          "target": {
-            "page": "about"
-          }
-        },
-        {
-          "id": "footer-moodboard",
-          "label": {
-            "el": "Moodboard",
-            "en": "Moodboard"
-          },
-          "target": {
-            "page": "moodboard"
-          }
-        },
         {
           "id": "footer-showrooms",
           "label": {

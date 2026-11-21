@@ -17,7 +17,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { PREVIEW_CATALOGUE } from "../../components/ds-preview/catalogue.ts";
 import { openHydrated } from "./hydration.ts";
-import { startServer } from "./next-server.ts";
+import { sidePort, startServer } from "./next-server.ts";
 import { SIDEWAYS_SCROLLERS, wideBoxes, type WideBox } from "./overflow-probe.ts";
 import { previewRouteBuilt } from "./preview-build.ts";
 
@@ -144,25 +144,28 @@ test("sends no address of the asset store with any page, in its markup or in wha
 });
 
 /** The port of the server whose environment turns the route off. */
-const MISMATCHED_PORT = 3102;
+const MISMATCHED_PORT = sidePort(3102);
 
-test("serves the route as built from a server whose environment turns it off: the switch is the build's", async ({
+// Round 17 (R-40): the switch is the build's, and a server whose environment says otherwise no longer serves the build as
+// it was made: it refuses to run (lib/stage-guard.ts, instrumentation.ts). Every address answers 500, none with a page,
+// and the server's error output names the difference.
+test("refuses to serve the build from a server whose environment turns the route off and names another stage", async ({
   browserName,
   playwright,
 }) => {
   test.skip(browserName !== "chromium", "Requests only: one server of its own is enough");
   test.setTimeout(180_000);
   expect(previewRouteBuilt(), "the build in .next has the preview route on").toBe("on");
-  const server = await startServer(MISMATCHED_PORT, { DS_PREVIEW: "false", SITE_STAGE: "production" });
+  const server = await startServer(MISMATCHED_PORT, { DS_PREVIEW: "false", SITE_STAGE: "production", SITE_URL: "https://www.example.test" });
   try {
     const request = await playwright.request.newContext({ baseURL: server.baseURL });
     try {
-      for (const address of ADDRESSES) {
+      for (const address of [...ADDRESSES, "/", "/en"]) {
         const response = await request.get(address, { maxRedirects: 0 });
-        expect(response.status(), address).toBe(200);
-        expect(await response.text(), address).toContain('<meta name="robots" content="noindex, nofollow"/>');
+        expect(response.status(), address).toBe(500);
+        expect(await response.text(), address).not.toContain("ad-preview");
       }
-      expect((await request.get("/ds-preview/[test]-none", { maxRedirects: 0 })).status()).toBe(404);
+      expect(server.errors()).toContain("The site refuses to run: the site was built for the review stage and runs in the production stage");
     } finally {
       await request.dispose();
     }

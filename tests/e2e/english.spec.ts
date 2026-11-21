@@ -41,12 +41,11 @@ const PAGES = [
   "/en/products/zucchetti-zox564",
   "/en/collections/zucchetti-octo-x",
   "/en/products/dave-cabinet-highline",
-  "/en/kitchens/kover-kitchen-outdoor",
+  "/en/categories/kitchens",
   "/en/showrooms",
   "/en/showrooms/kolonaki",
   "/en/contact",
   "/en/credits",
-  "/en/soon",
   // The import of round 17: the eight collections, a product of each that has products, the new brands and families.
   "/en/collections/effe-yoku",
   "/en/collections/tubes-terre",

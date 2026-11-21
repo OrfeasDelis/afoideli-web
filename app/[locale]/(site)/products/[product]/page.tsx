@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: ProductProps): Promise<Metada
   const { product } = await params;
   const locale = pageLocale((await params).locale);
   const page = await loadProductPage(product, locale);
-  return page === null ? {} : pageMeta(page.view.name, pathFor("product", page.view.slug, "el"), locale);
+  return page === null ? {} : pageMeta(page.view.name, pathFor("product", page.view.slug, "el"), locale, page.view.seo.description);
 }
 
 export default async function ProductPage({ params }: ProductProps) {
@@ -33,9 +33,10 @@ export default async function ProductPage({ params }: ProductProps) {
   const locale = pageLocale((await params).locale);
   setRequestLocale(locale);
   if (await isComposition(product)) permanentRedirect(compositionHref(product, locale));
-  // Octo X's configurator stands on its collection page (D-09): the product address leads to that section.
-  if (product === OCTO_X_SLUG) permanentRedirect(`${collectionPageHref(OCTO_X_SLUG, locale)}#configurator`);
   const page = await loadProductPage(product, locale);
   if (page === null) notFound();
+  // Octo X's configurator stands on its collection page (D-09): the product address leads to that section, and only
+  // while the collection is served, so a held-back Octo X answers Not found here as its collection page does.
+  if (product === OCTO_X_SLUG) permanentRedirect(`${collectionPageHref(OCTO_X_SLUG, locale)}#configurator`);
   return <ProductSheet product={page.view} configurator={page.slots.configurator} />;
 }

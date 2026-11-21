@@ -9,17 +9,17 @@
 // caption would, so the caption is not said twice. Pure: the route reads the record and the data, in the page's language.
 import type { CollectionView, ImageView, ProductView, RefView, ShownView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
-import { alternatesFor, ENQUIRY_ANCHOR } from "@/lib/content/routes";
+import { alternatesFor, ENQUIRY_ANCHOR, pathFor } from "@/lib/content/routes";
 import { OCTO_PATH, octoHref, resolveOcto, type OctoData } from "./configurator/octo-x";
 import { siteTranslator } from "./messages";
-import { brandHref, pageHref } from "./nav";
+import { pageHref } from "./nav";
 import { recordBack } from "./record-back";
 
 /** Octo X's address segment: its collection record's slug, whose page is this one. */
 export const OCTO_X_SLUG = "zucchetti-octo-x";
 
 /** The brand every Octo X product is (the configurator's summary names it too). */
-const brandOf = (locale: Locale): RefView => ({ slug: "zucchetti", name: "Zucchetti", href: brandHref("zucchetti", locale) });
+const brandOf = (locale: Locale): RefView => ({ slug: "zucchetti", name: "Zucchetti", href: pathFor("brand", "zucchetti", locale) });
 
 /** The products the opening photograph shows, as its record names them: each row leads to the configurator set to it. */
 const HERO_PRODUCTS = [
@@ -61,7 +61,8 @@ export function octoXProductView(record: CollectionView | null, data: OctoData, 
     brand,
     // Octo X is the collection: its page names no collection above it.
     collection: null,
-    back: { ...(recordBack(brand.slug, locale) ?? { href: pageHref("soon", locale), label: siteTranslator(locale, "site.common")("products") }), external: false },
+    back: { ...(recordBack(record?.category, locale) ?? { href: pageHref("soon", locale), label: siteTranslator(locale, "site.common")("products") }), external: false },
+    category: record?.category ?? null,
     // The data names no one type for the whole range; each model's is the configurator's.
     type: "",
     summary,

@@ -4,7 +4,7 @@
 import type { Trail } from "@/components/floor-bath/PageHero";
 import type { Translate } from "@/components/site/i18n";
 import type { Locale } from "@/lib/content/constants";
-import { CATEGORY_IDS, categoryHref, categoryLabel, hasCollectionPage, isSoon, pageHref, subCategoryHref, subCategoryLabel } from "./nav";
+import { categoryHref, categoryLabel, hasCollectionPage, isCategory, isSoon, pageHref, subCategoryHref, subCategoryLabel } from "./nav";
 
 /** The trail's words: the site.common messages (home, brands, showrooms, collections). */
 export type TrailWords = Translate;
@@ -44,7 +44,7 @@ export interface CollectionTrail {
   readonly place?: string;
 }
 
-/** A sub-category's label as the demo dataset's category list writes it, when it has a page. */
+/** A sub-category's label as the taxonomy writes it, when it has a page. */
 function subLabel(category: string, sub: string, locale: Locale): string | undefined {
   const label = subCategoryLabel(category, sub, locale);
   return label === undefined || isSoon(subCategoryHref(category, sub, locale)) ? undefined : label;
@@ -56,7 +56,7 @@ function subLabel(category: string, sub: string, locale: Locale): string | undef
  * through the Collections index instead.
  */
 export function collectionTrail(category: string | null, sub: string | null, locale: Locale, t: TrailWords): CollectionTrail {
-  if (category === null || !(CATEGORY_IDS as readonly string[]).includes(category)) {
+  if (category === null || !isCategory(category)) {
     return { trail: [...homeTrail(locale, t), { href: pageHref("collections", locale), label: t("collections") }] };
   }
   const parent = { href: categoryHref(category, locale), label: categoryLabel(category, locale) };

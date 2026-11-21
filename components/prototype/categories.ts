@@ -1,7 +1,7 @@
 // The product categories as the menu and the Home page show them: each with its address, the brands the business carries in
-// it, and a photograph of a real collection. A category the data has records for takes a photograph read from them through
-// the adapters, with the alternative text the data gives (a still-life of SensiTerre's tile shapes, an Itaca washbasin, the
-// Fantini Nostromo card image, Highline's vanity with open shelves, Poetica 6); the others take a photograph from the
+// it, and a photograph of a real collection. A category the data has records for takes a photograph read from them, with the
+// alternative text the data gives (an Itaca washbasin, the Fantini Nostromo card image, Poetica 6; in the review stage the
+// demo's still-life of SensiTerre's tile shapes and Highline's vanity, demo-catalogue.ts); the others take a photograph from the
 // brand's own site in public/categories/, fetched by scripts/fetch-category-photos.ts, each with its brand, collection and
 // source page in credits.json. These are supplier photographs, review material until their publication rights are confirmed
 // (CLAUDE.md 3); they stand in until the client's own photographs replace them. Terrazzo is the system's tile look «Όψη
@@ -9,26 +9,27 @@
 // crop position of the seven brand photographs are kept here, in one place, beside the file each names, the alternative
 // text in Greek and in English (round 17: a photograph's description, which names the product it shows, is content, not
 // interface; no record holds it yet, and credits.json is written whole by the fetch script).
-import { demoImage } from "@/components/ds-preview/demo/assets";
-import { demo, localize } from "@/components/ds-preview/demo/data";
 import type { ImageView } from "@/components/ds/types";
 import { getCollection, getProduct, listCollections } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
+import { contactPath } from "@/lib/content/routes";
 import credits from "@/public/categories/credits.json";
-import { CATEGORY_BRAND_LINES } from "./category-brands";
-import { navCategories, type NavCategoryId } from "./nav";
+import { categoryBrandLine } from "./brands";
+import { entryHolds } from "./catalogue-records";
+import { demoCategoryPhoto } from "./demo-catalogue";
+import { navCategories, promotedSubOf, type NavCategoryId, type SubShown } from "./nav";
 
 export interface CategoryEntry {
   readonly id: string;
   readonly label: string;
   readonly href: string;
-  /** The brands the business carries in the category, as the client names them; "" when none is named. */
+  /** The brands the business carries in the category, as the client names them, then those its records add; "" when none. */
   readonly line: string;
   /** What the category shows, or null for the system's missing-image placeholder. */
   readonly image: ImageView;
 }
 
-/** The entries are nav.ts's category list (the menu, the mobile navigation, the footer and Home read the same one). */
+/** The entries are nav.ts's category list (the menu, the mobile navigation, the footer and Home read the same one; D-07 orders Home's). */
 export type CategoryId = NavCategoryId;
 
 /** What each brand photograph shows, for its alternative text in each language, and where its crop sits in a frame. */
@@ -86,10 +87,6 @@ function webImage(id: CategoryId, locale: Locale): ImageView {
   return { src: `/categories/${credit.file}`, width: credit.width, height: credit.height, alt: photo.alt[locale], position: photo.position };
 }
 
-function demoPhoto(photo: { readonly src: string; readonly alt: { readonly el: string; readonly en: string } }, locale: Locale, position?: string): ImageView {
-  return demoImage(photo.src, localize(photo.alt, locale), position);
-}
-
 async function recordHero(slug: string, locale: Locale): Promise<ImageView> {
   return (await getCollection(locale, slug))?.media.hero ?? null;
 }
@@ -97,13 +94,6 @@ async function recordHero(slug: string, locale: Locale): Promise<ImageView> {
 /** The first photograph of a product record's gallery, or null when the record or the file is missing. */
 async function productFirstPhoto(slug: string, locale: Locale): Promise<ImageView> {
   return (await getProduct(locale, slug))?.gallery[0] ?? null;
-}
-
-/** The photograph of the demo model Highline at a position of its gallery, or null. */
-function highlinePhoto(index: number, locale: Locale): ImageView {
-  const model = demo.models.find((entry) => entry.id === "highline" && "gallery" in entry);
-  const photo = model !== undefined && "gallery" in model ? model.gallery?.[index] : undefined;
-  return photo === undefined ? null : demoPhoto(photo, locale);
 }
 
 /**
@@ -115,32 +105,46 @@ async function firstRecordCard(id: string, locale: Locale): Promise<ImageView> {
   return first === undefined ? null : ((await getCollection(locale, first.slug))?.media.card ?? null);
 }
 
-/** Each of the five data-backed photographs is read from its record; where the record lacks it, the category shows its earlier photograph. */
+/**
+ * Each of the data-backed photographs is read from its record; where the record lacks it, the category shows its earlier
+ * photograph. Πλακάκια and Έπιπλα μπάνιου show the demo's in the review stage, else their first record's card photograph.
+ */
 async function photographOf(id: CategoryId, locale: Locale): Promise<ImageView> {
+  const demoPhoto = demoCategoryPhoto(id, locale);
+  if (demoPhoto !== undefined) return demoPhoto;
   switch (id) {
-    case "tiles": {
-      const sensiTerre = demo.collections.find((entry) => entry.id === "sensiterre")?.media.configurations;
-      const hero = demo.collections.find((entry) => entry.id === "pierre-vive")?.media.hero;
-      if (sensiTerre !== undefined) return demoPhoto(sensiTerre, locale);
-      return hero === undefined || hero === null ? null : demoPhoto(hero, locale, "50% 62%");
-    }
+    case "tiles":
+    case "furniture":
+      return firstRecordCard(id, locale);
     case "sanitary":
       return (await productFirstPhoto("ceramica-cielo-itaca-round-freestanding-washbasin", locale)) ?? recordHero("ceramica-cielo-itaca", locale);
     case "taps":
       return (await getCollection(locale, "fantini-nostromo"))?.media.card ?? recordHero("zucchetti-octo-x", locale);
-    case "furniture":
-      return highlinePhoto(3, locale) ?? highlinePhoto(0, locale);
     case "kitchens":
-      return (await productFirstPhoto("scavolini-poetica-6", locale)) ?? demoPhoto(demo.kitchen.media.hero, locale, "50% 62%");
+      return (await productFirstPhoto("scavolini-poetica-6", locale)) ?? recordHero("scavolini-poetica", locale);
     default:
       return webImage(id, locale) ?? firstRecordCard(id, locale);
   }
 }
 
-/** The category list with each category's brands and photograph, in the page's language. */
+/**
+ * The category list with each category's brands and photograph, in the page's language, as Home, a space and an empty
+ * category's «see also» show it (round 17, D-07): the entries that hold something first, in the list's order, then those
+ * that hold nothing, each leading to the enquiry form preset for it. Terrazzo, a tile look that the list shows as an entry
+ * of its own and that the review of round 17 counted among the categories without a collection (R-20), is kept here as
+ * an empty main category is, while the menu and the footer leave it out as an empty sub-category (nav.ts).
+ */
 export async function categoryEntries(locale: Locale): Promise<readonly CategoryEntry[]> {
+  const listed = await Promise.all(navCategories(locale).map(async (entry) => ({ ...entry, held: await entryHolds(entry.id, locale) })));
+  const ordered = [...listed.filter((entry) => entry.held), ...listed.filter((entry) => !entry.held)];
   return Promise.all(
-    navCategories(locale).map(async ({ id, label, href }) => ({ id, label, href, line: CATEGORY_BRAND_LINES[id] ?? "", image: await photographOf(id, locale) })),
+    ordered.map(async ({ id, label, href, held }) => ({
+      id,
+      label,
+      href: held ? href : contactPath(locale, { type: "info", category: id }),
+      line: await categoryBrandLine(id),
+      image: await photographOf(id, locale),
+    })),
   );
 }
 
@@ -175,11 +179,17 @@ export interface PhotoSource {
   readonly sourceUrl: string;
 }
 
-/** The photographs of credits.json, in the order of the category list (the credits page prints one entry for each). */
-export function photoSources(locale: Locale): readonly PhotoSource[] {
+/**
+ * The photographs of credits.json, in the order of the category list (the credits page prints one entry for each). An entry
+ * that is a sub-category the catalogue does not show (an empty Terrazzo, D-07) has no page, and links to the enquiry form
+ * preset for it, as Home's tile does.
+ */
+export function photoSources(locale: Locale, shown: SubShown = () => true): readonly PhotoSource[] {
   return navCategories(locale).flatMap(({ id, label, href }) => {
     const credit = credits.find((entry) => entry.id === id);
     if (credit === undefined) return [];
-    return [{ id, label, href, image: webImage(id, locale), brand: credit.brand, collection: credit.collection, sourceUrl: credit.sourceUrl }];
+    const promoted = promotedSubOf(id);
+    const page = promoted === undefined || shown(promoted.category, promoted.sub) ? href : contactPath(locale, { type: "info", category: id });
+    return [{ id, label, href: page, image: webImage(id, locale), brand: credit.brand, collection: credit.collection, sourceUrl: credit.sourceUrl }];
   });
 }

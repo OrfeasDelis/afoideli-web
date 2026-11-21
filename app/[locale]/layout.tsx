@@ -5,6 +5,7 @@ import { setRequestLocale } from "next-intl/server";
 import { manrope } from "@/app/fonts";
 import { Toast } from "@/components/ds/Toast";
 import { routing } from "@/i18n/routing";
+import { assertBuiltStage } from "@/lib/stage-guard";
 // The three global stylesheets, imported once and in this order (SITE_PLAN.md 4.1): the tokens generated from
 // tokens.json, the design system's bundle.css unchanged, then the site's own rules.
 import "@/design-system/generated/tokens.css";
@@ -33,6 +34,9 @@ export default async function LocaleLayout({
   children: ReactNode;
   params: Promise<{ locale: string }>;
 }) {
+  // Round 17 (R-40): a server whose stage or preview switch is not its build's serves no page (lib/stage-guard.ts); it
+  // should not have started (instrumentation.ts), and this fails closed should it run anyway.
+  assertBuiltStage();
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);

@@ -1,14 +1,17 @@
 // The clickable prototype's addresses and category navigation (the user's change of plan, DECISIONS.md "Prototype").
-// Only the requested pages exist; every other link leads to one shared page. The prototype's own addresses are kept here
+// A page the site does not have is named by the address "/soon", which every list filters out (isSoon) and no page links
+// to: the shared «not built yet» page it once led to is gone since Moodboard, its last link, left the menu (round 17, D-06). The prototype's own addresses are kept here
 // in their Greek form and given in the page's language by lib/content/routes.ts (round 17: the site is Greek and English,
 // Greek at the root and English under /en), so a link inside an English page stays in English. Every builder takes the
-// page's language; none is assembled anywhere else.
+// page's language; none is assembled anywhere else. Round 17 (R-11): the categories, their labels and their sub-categories
+// are content/taxonomy/categories.json's (lib/content/taxonomy.ts), not the design system's demo dataset, so a category the
+// taxonomy adds has its page and its place in the lists with no code; the addresses of the pages built from the demo
+// dataset are demo-addresses.ts's.
 import type { ProductsPanelGroup } from "@/components/ds/SiteHeader";
-import { demo } from "@/components/ds-preview/demo/data";
 import type { LinkView } from "@/components/ds/types";
 import { LOCALES, type Locale } from "@/lib/content/constants";
 import { localizeHref } from "@/lib/content/routes";
-import { siteTranslator } from "./messages";
+import { category as taxonomyCategory, taxonomy } from "@/lib/content/taxonomy";
 
 /** The prototype's pages by name, at their Greek address; pageHref gives each in a language. */
 const PATHS = {
@@ -16,10 +19,6 @@ const PATHS = {
   tiles: "/categories/tiles",
   sanitary: "/categories/sanitary",
   taps: "/categories/taps",
-  pierreVive: "/collections/pierre-vive",
-  flow: "/products/flow",
-  highline: "/products/dave-cabinet-highline",
-  backwall: "/products/dave-cabinet-backwall",
   brands: "/brands",
   collections: "/collections",
   credits: "/credits",
@@ -27,7 +26,6 @@ const PATHS = {
   itaca: "/collections/ceramica-cielo-itaca",
   nostromo: "/collections/fantini-nostromo",
   poetica: "/collections/scavolini-poetica",
-  kitchen: "/kitchens/kover-kitchen-outdoor",
   contact: "/contact",
   enquiry: "/contact#enquiry",
   showrooms: "/showrooms",
@@ -55,68 +53,11 @@ export function showroomHref(id: string, locale: Locale): string {
   return at(`${PATHS.showrooms}/${id}`, locale);
 }
 
-/** The collections whose page is built from the demo dataset, by their id there (the address is /collections/<id>). */
-export const COLLECTION_IDS = ["pierre-vive", "sensiterre"] as const;
-
 /**
  * The demo collections that are now content records made by the digest step (round 13, task D), by their demo id: the
  * record's slug. Their one page is the record's; the old address leads there.
  */
 export const DEMO_COLLECTIONS_NOW_RECORDS: Readonly<Record<string, string>> = { kore: "kronos-kore", giant: "kronos-giant", crush: "kronos-crush" };
-
-/** A demo collection's page: its own, the record's that replaced it, or the shared page. */
-export function collectionHref(id: string, locale: Locale): string {
-  const record = DEMO_COLLECTIONS_NOW_RECORDS[id];
-  if (record !== undefined) return at(`/collections/${record}`, locale);
-  return (COLLECTION_IDS as readonly string[]).includes(id) ? at(`/collections/${id}`, locale) : pageHref("soon", locale);
-}
-
-/** A decor's page (round 11): the address names the collection and the decor, as the dataset's id writes it after its collection's prefix (pv-trace-mix). */
-export interface DecorPage {
-  readonly id: string;
-  /** The product address's last segment: `pierre-vive-trace-mix`. */
-  readonly slug: string;
-  /** The title the search lists it under: the collection's name, then the decor's. */
-  readonly searchName: string;
-}
-
-/** The decors of the collections that have a page, each with a thin product page of its own (/products/<slug>). */
-export const DECOR_PAGES: readonly DecorPage[] = demo.collections
-  .filter((collection) => (COLLECTION_IDS as readonly string[]).includes(collection.id))
-  .flatMap((collection) =>
-    (collection.decors ?? []).map((decor) => {
-      const slug = `${collection.id}-${decor.id.replace(/^[a-z]+-/, "")}`;
-      return { id: decor.id, slug, searchName: `${collection.name} ${decor.name}` };
-    }),
-  );
-
-/** The decor a product address (its last segment) names, or undefined. */
-export function decorPage(slug: string): DecorPage | undefined {
-  return DECOR_PAGES.find((page) => page.slug === slug);
-}
-
-/** The models that have a page, by their id in the demo dataset (the address names the product in full), and the decors. */
-const MODEL_PATHS: Readonly<Record<string, string>> = {
-  highline: PATHS.highline,
-  backwall: PATHS.backwall,
-  flow: PATHS.flow,
-  ...Object.fromEntries(DECOR_PAGES.map((page) => [page.id, `/products/${page.slug}`])),
-};
-
-export function modelHref(id: string, locale: Locale): string {
-  const path = MODEL_PATHS[id];
-  return path === undefined ? pageHref("soon", locale) : at(path, locale);
-}
-
-/** The brands whose page is built from the demo dataset (the address is /brands/<id>). */
-export const BRAND_IDS = ["kronos", "florim"] as const;
-
-/**
- * The brand records the synchronous links (brandHref) know of: the demo adapters' brands and the Brands list's. Since
- * round 17 the brand route serves every brand record (brand-pages.ts) and the list links them from the records
- * (brands.ts linkedBrands); this list no longer decides which brand has a page.
- */
-export const RECORD_BRAND_IDS = ["zucchetti", "ceramica-cielo", "fantini", "scavolini"] as const;
 
 /**
  * The collection addresses whose one canonical page stands elsewhere (CLAUDE.md: one canonical page per collection): Kore,
@@ -154,28 +95,47 @@ export function compositionHref(slug: string, locale: Locale): string {
   return at(`${PATHS.poetica}#${slug}`, locale);
 }
 
-export function brandHref(id: string, locale: Locale): string {
-  const hasPage = (BRAND_IDS as readonly string[]).includes(id) || (RECORD_BRAND_IDS as readonly string[]).includes(id);
-  return hasPage ? at(`${PATHS.brands}/${id}`, locale) : pageHref("soon", locale);
-}
+// ---------------------------------------------------------------- the categories (content/taxonomy/categories.json)
 
-/**
- * The eleven categories, in the system's order, then Αξεσουάρ, the family the owner added (round 17); each has a page in the
- * prototype (its records, or an empty one where the data has none).
- */
-export const CATEGORY_IDS = ["tiles", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "shading", "kitchens", "parquet", "accessories"] as const;
-export type CategoryId = (typeof CATEGORY_IDS)[number];
+/** A category's id; the taxonomy holds them, so any string may name one. */
+export type CategoryId = string;
+/** An entry of the category list: a category's id, or Terrazzo's. */
+export type NavCategoryId = string;
 
-/**
- * The categories as the menu, the mobile navigation, the footer and Home list them, in Home's order: the eleven with a page,
- * and Terrazzo, the tile look the business carries as a category of its own (Euval), at its look's page; then Αξεσουάρ
- * (round 17), last, so that the entries before it keep their places.
- */
-export const NAV_CATEGORY_IDS = ["tiles", "terrazzo", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "shading", "accessories"] as const;
-export type NavCategoryId = (typeof NAV_CATEGORY_IDS)[number];
+/** Terrazzo: the tile look the business carries as a category of its own (Euval), listed at its look's page. */
+const TERRAZZO = { id: "terrazzo", category: "tiles" } as const;
 
 /** Terrazzo's entry is named by the material, which both languages write so (the look itself is «Όψη terrazzo», «Terrazzo look»). */
-const TERRAZZO = "Terrazzo";
+const TERRAZZO_LABEL = "Terrazzo";
+
+/**
+ * The order the menu, the mobile navigation, the footer and Home list the categories in (the owner's, round 12), Terrazzo
+ * after Πλακάκια and Αξεσουάρ (round 17) last. It only orders: an entry the taxonomy lacks is left out, and a category the
+ * taxonomy adds later comes after these, in the taxonomy's order.
+ */
+const NAV_ORDER: readonly NavCategoryId[] = ["tiles", "terrazzo", "sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "kitchens", "parquet", "shading", "accessories"];
+
+/** The taxonomy's categories, in its order (each has a page, /categories/<id>). */
+export function categoryIds(): readonly CategoryId[] {
+  return taxonomy("el").map((entry) => entry.id);
+}
+
+/** Whether the taxonomy holds the category. */
+export function isCategory(id: string): boolean {
+  return taxonomyCategory(id, "el") !== undefined;
+}
+
+/** Whether Terrazzo's look is in the taxonomy, so that its entry has a page. */
+function hasTerrazzo(): boolean {
+  return taxonomyCategory(TERRAZZO.category, "el")?.subs.some((sub) => sub.id === TERRAZZO.id) === true;
+}
+
+/** The entries of the category list, in NAV_ORDER, then any category the taxonomy adds. */
+export function navCategoryIds(): readonly NavCategoryId[] {
+  const ids = categoryIds();
+  const known = NAV_ORDER.filter((id) => (id === TERRAZZO.id ? hasTerrazzo() : ids.includes(id)));
+  return [...known, ...ids.filter((id) => !NAV_ORDER.includes(id))];
+}
 
 /** The four spaces the catalogue can also be browsed by (spaces.ts holds their categories); the id is the slug. */
 export const SPACE_IDS = ["bathroom", "kitchen", "floors-walls", "outdoor"] as const;
@@ -185,17 +145,24 @@ export function spaceHref(id: SpaceId, locale: Locale): string {
   return at(`/spaces/${id}`, locale);
 }
 
-/** The sanitary ware sub-categories that have a page (Λεκάνες – Μπιντέ, Νιπτήρες, Μπανιέρες). */
-export const SANITARY_SUBS = ["wc", "washbasins", "baths"] as const;
-export type SanitarySub = (typeof SANITARY_SUBS)[number];
+/** The categories whose sub-categories have pages of their own: the tile looks and the sanitary ware's three. */
+const SUB_PAGE_CATEGORIES: ReadonlySet<string> = new Set(["tiles", "sanitary"]);
+
+/** A sanitary ware sub-category id (Λεκάνες – Μπιντέ, Νιπτήρες, Μπανιέρες, as the taxonomy names them). */
+export type SanitarySub = string;
+
+/** The sanitary ware's sub-categories, in the taxonomy's order. */
+export function sanitarySubs(): readonly SanitarySub[] {
+  return (taxonomyCategory("sanitary", "el")?.subs ?? []).map((sub) => sub.id);
+}
 
 export function sanitarySubHref(sub: SanitarySub, locale: Locale): string {
   return at(`${PATHS.sanitary}/${sub}`, locale);
 }
 
-/** A category's page, or the shared page when the prototype has none. */
+/** A category's page, or the shared page when the taxonomy has no such category. */
 export function categoryHref(id: string, locale: Locale): string {
-  return (CATEGORY_IDS as readonly string[]).includes(id) ? at(`/categories/${id}`, locale) : pageHref("soon", locale);
+  return isCategory(id) ? at(`/categories/${id}`, locale) : pageHref("soon", locale);
 }
 
 /** A tile look's page. */
@@ -203,17 +170,52 @@ export function tileSubHref(subId: string, locale: Locale): string {
   return at(`${PATHS.tiles}/${subId}`, locale);
 }
 
-/** A sub-category's page, or the shared page when the prototype has none. */
-export function subCategoryHref(categoryId: string, subId: string, locale: Locale): string {
-  if (categoryId === "tiles") return tileSubHref(subId, locale);
-  return categoryId === "sanitary" && (SANITARY_SUBS as readonly string[]).includes(subId) ? sanitarySubHref(subId as SanitarySub, locale) : pageHref("soon", locale);
+/** Whether the taxonomy files the sub-category under the category. */
+function isSub(categoryId: string, subId: string): boolean {
+  return taxonomyCategory(categoryId, "el")?.subs.some((sub) => sub.id === subId) === true;
 }
 
-/** The one category list: id, label and address, pure and synchronous (Home adds the photographs and brands to it). */
-export function navCategories(locale: Locale): readonly (LinkView & { readonly id: NavCategoryId })[] {
-  return NAV_CATEGORY_IDS.map((id) =>
-    id === "terrazzo" ? { id, label: TERRAZZO, href: tileSubHref("terrazzo", locale) } : { id, label: categoryLabel(id, locale), href: categoryHref(id, locale) },
-  );
+/** A sub-category's page, or the shared page when it has none (the faucet brands and uses, a sub the taxonomy lacks). */
+export function subCategoryHref(categoryId: string, subId: string, locale: Locale): string {
+  if (!SUB_PAGE_CATEGORIES.has(categoryId) || !isSub(categoryId, subId)) return pageHref("soon", locale);
+  return categoryId === "tiles" ? tileSubHref(subId, locale) : sanitarySubHref(subId, locale);
+}
+
+/** A category's label in the page's language, as the taxonomy writes it; throws, naming it, for an id the taxonomy lacks. */
+export function categoryLabel(id: string, locale: Locale): string {
+  const found = taxonomyCategory(id, locale);
+  if (found === undefined) throw new Error(`The taxonomy has no category ${id}`);
+  return found.label;
+}
+
+/** A sub-category's label in the page's language, as the taxonomy writes it; undefined when the category has no such sub-category. */
+export function subCategoryLabel(categoryId: string, subId: string, locale: Locale): string | undefined {
+  return taxonomyCategory(categoryId, locale)?.subs.find((sub) => sub.id === subId)?.label;
+}
+
+/** An entry of the category list: id, label and address, pure and synchronous (Home adds the photographs and brands to it). */
+export type NavCategory = LinkView & { readonly id: NavCategoryId };
+
+/** One entry of the list in the page's language. */
+function navCategory(id: NavCategoryId, locale: Locale): NavCategory {
+  return id === TERRAZZO.id
+    ? { id, label: TERRAZZO_LABEL, href: tileSubHref(TERRAZZO.id, locale) }
+    : { id, label: categoryLabel(id, locale), href: categoryHref(id, locale) };
+}
+
+/** The one category list: id, label and address, in the list's order. */
+export function navCategories(locale: Locale): readonly NavCategory[] {
+  return navCategoryIds().map((id) => navCategory(id, locale));
+}
+
+/** Whether an entry of the list is a sub-category shown as an entry of its own (Terrazzo), not a category. */
+export function isPromotedSub(id: NavCategoryId): boolean {
+  return id === TERRAZZO.id;
+}
+
+/** The category and sub-category an entry that is a sub-category stands for (Terrazzo: tiles, terrazzo); undefined for a category. */
+export function promotedSubOf(id: NavCategoryId): { readonly category: string; readonly sub: string } | undefined {
+  return id === TERRAZZO.id ? { category: TERRAZZO.category, sub: TERRAZZO.id } : undefined;
 }
 
 /**
@@ -225,41 +227,31 @@ export function labelInSentence(label: string, locale: Locale): string {
   return /^[A-Za-z]/.test(label) ? label : label.toLocaleLowerCase("el");
 }
 
-/** The same list as plain links, for the mobile navigation and the footer. */
-export function categoryNavLinks(locale: Locale): readonly LinkView[] {
-  return navCategories(locale).map(({ label, href }) => ({ label, href }));
+/**
+ * Which sub-categories the menu and the footer show (round 17, D-07): those that hold something, which
+ * catalogue-records.ts's subShown reads from the catalogue. Every one when none is given.
+ */
+export type SubShown = (category: string, sub: string) => boolean;
+
+const EVERY_SUB: SubShown = () => true;
+
+/** Whether an entry of the list is shown: every category, and an entry that is a sub-category (Terrazzo) while it is. */
+function entryShown(entry: NavCategory, shown: SubShown): boolean {
+  const promoted = promotedSubOf(entry.id);
+  return promoted === undefined || shown(promoted.category, promoted.sub);
 }
 
-/** The demo's category, found by id; throws, naming it, when the dataset lacks it. */
-function category(id: string): (typeof demo.categories)[number] {
-  const found = demo.categories.find((candidate) => candidate.id === id);
-  if (found === undefined) throw new Error(`The demo dataset has no category ${id}`);
-  return found;
-}
-
-/** A demo label without the asterisk the system uses to mark a proposed Greek label. */
-export function cleanLabel(label: string): string {
-  return label.replace(/\*$/, "");
+/** The same list as plain links, for the mobile navigation and the footer, without the empty sub-categories when told which are. */
+export function categoryNavLinks(locale: Locale, shown: SubShown = EVERY_SUB): readonly LinkView[] {
+  return navCategories(locale)
+    .filter((entry) => entryShown(entry, shown))
+    .map(({ label, href }) => ({ label, href }));
 }
 
 /**
- * The categories the owner added after the design system's eleven, which its demo dataset lacks (round 17: Αξεσουάρ). Their
- * names are messages, site.categories, in both languages (content/taxonomy/categories.json writes the same pair).
+ * The products panel's columns, as the system lays the categories out (tpl.megaMenu); Terrazzo is a title of its own under
+ * Πλακάκια's column of floors. A category the taxonomy adds later joins the last column.
  */
-const OWNER_CATEGORIES: ReadonlySet<string> = new Set(["accessories"]);
-
-/** A category's label in the page's language: as the demo dataset writes it, or a category the owner added, as its message. */
-export function categoryLabel(id: string, locale: Locale): string {
-  return OWNER_CATEGORIES.has(id) ? siteTranslator(locale, "site.categories")(id) : category(id)[locale];
-}
-
-/** A sub-category's label in the page's language, as the demo dataset writes it; undefined when the category has no such sub-category. */
-export function subCategoryLabel(categoryId: string, subId: string, locale: Locale): string | undefined {
-  const sub = demo.categories.find((candidate) => candidate.id === categoryId)?.subs.find((candidate) => candidate.id === subId);
-  return sub === undefined ? undefined : cleanLabel(sub[locale]);
-}
-
-/** The products panel's columns, as the system lays the categories out (tpl.megaMenu); Terrazzo is a title of its own under Πλακάκια. */
 const PANEL_COLUMNS: readonly (readonly NavCategoryId[])[] = [
   ["tiles"],
   ["sanitary", "furniture", "mirrors", "enclosures", "accessories"],
@@ -270,45 +262,38 @@ const PANEL_COLUMNS: readonly (readonly NavCategoryId[])[] = [
 /** The sub-category whose photograph the panel shows while its link is hovered, as the preview of its own id (Terrazzo). */
 const SUB_PREVIEWS: ReadonlySet<string> = new Set(["terrazzo"]);
 
-/** A category's sub-links that have a page: the faucet brands and uses have none yet and are left off. */
-function panelLinks(id: NavCategoryId, locale: Locale): ProductsPanelGroup["links"] {
-  const subs = demo.categories.find((candidate) => candidate.id === id)?.subs ?? [];
+/**
+ * A category's sub-links that have a page and are shown, in the taxonomy's order: the faucet brands and uses have no page
+ * yet and are left off, and so is a sub-category that holds nothing (D-07).
+ */
+function panelLinks(id: NavCategoryId, locale: Locale, shown: SubShown): ProductsPanelGroup["links"] {
+  const subs = isPromotedSub(id) ? [] : (taxonomyCategory(id, locale)?.subs ?? []).filter((sub) => shown(id, sub.id));
   return subs
-    .map((sub) => ({ href: subCategoryHref(id, sub.id, locale), label: cleanLabel(sub[locale]), ...(SUB_PREVIEWS.has(sub.id) ? { previewId: sub.id } : {}) }))
+    .map((sub) => ({ href: subCategoryHref(id, sub.id, locale), label: sub.label, ...(SUB_PREVIEWS.has(sub.id) ? { previewId: sub.id } : {}) }))
     .filter((link) => !isSoon(link.href));
 }
 
-export function productsPanelColumns(locale: Locale): readonly (readonly ProductsPanelGroup[])[] {
-  const entries = new Map(navCategories(locale).map((entry) => [entry.id, entry]));
-  return PANEL_COLUMNS.map((ids) =>
-    ids.map((id) => {
-      const entry = entries.get(id);
-      if (entry === undefined) throw new Error(`The category list has no ${id}`);
-      return { id, title: { href: entry.href, label: entry.label }, links: panelLinks(id, locale) };
+/** The panel's columns of the given entries, in the system's layout, each entry once; an entry no column names joins the last. */
+export function panelColumnsOf(entries: readonly NavCategory[], locale: Locale, shown: SubShown = EVERY_SUB): readonly (readonly ProductsPanelGroup[])[] {
+  const byId = new Map(entries.map((entry) => [entry.id, entry]));
+  const placed = new Set(PANEL_COLUMNS.flat());
+  const extra = entries.map((entry) => entry.id).filter((id) => !placed.has(id));
+  const columns = PANEL_COLUMNS.map((ids, index) => (index === PANEL_COLUMNS.length - 1 ? [...ids, ...extra] : ids));
+  return columns.map((ids) =>
+    ids.flatMap((id) => {
+      const entry = byId.get(id);
+      return entry === undefined ? [] : [{ id, title: { href: entry.href, label: entry.label }, links: panelLinks(id, locale, shown) }];
     }),
   );
 }
 
-/** The prototype page a search result leads to, by the record's name: its Greek address. */
-const SEARCH_TARGETS: Readonly<Record<string, string>> = {
-  ...Object.fromEntries(DECOR_PAGES.map((page) => [page.searchName, `/products/${page.slug}`])),
-  "Pierre Vive": PATHS.pierreVive,
-  SensiTerre: "/collections/sensiterre",
-  Kore: COLLECTION_PAGES_ELSEWHERE.kore ?? PATHS.soon,
-  Giant: COLLECTION_PAGES_ELSEWHERE.giant ?? PATHS.soon,
-  Crush: COLLECTION_PAGES_ELSEWHERE.crush ?? PATHS.soon,
-  "Dave Cabinet Highline": PATHS.highline,
-  "Dave Cabinet Backwall": PATHS.backwall,
-  Flow: PATHS.flow,
-  "Kover Kitchen Outdoor": PATHS.kitchen,
-  Kronos: `${PATHS.brands}/kronos`,
-  Florim: `${PATHS.brands}/florim`,
-};
-
-/** A search result's page in the page's language, or undefined when the prototype has none: such a result is left out of the index, never sent to the shared page. */
-export function searchHref(name: string, locale: Locale): string | undefined {
-  const path = Object.hasOwn(SEARCH_TARGETS, name) ? SEARCH_TARGETS[name] : undefined;
-  return path === undefined ? undefined : at(path, locale);
+/** The products panel's columns, without the empty sub-categories when told which are (D-07). */
+export function productsPanelColumns(locale: Locale, shown: SubShown = EVERY_SUB): readonly (readonly ProductsPanelGroup[])[] {
+  return panelColumnsOf(
+    navCategories(locale).filter((entry) => entryShown(entry, shown)),
+    locale,
+    shown,
+  );
 }
 
 /**

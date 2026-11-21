@@ -1,19 +1,21 @@
 // The prototype's frame around every page: the Floor + Bath header and menu panel, the sitemap footer, and the saved list's
 // drawer (round 13, task 1; the system's _ds_nav.js, ported in components/floor-bath). The menu's categories, library and
-// showrooms, and the footer's columns, come from the site's navigation lists and the seed content through @/lib/content; the
-// search index is the demo dataset's, with every result leading to a prototype page. Everything is in the page's language
-// (round 17): its words from messages, its addresses from nav.ts. The old header, footer, mobile navigation and search drawer
+// showrooms, and the footer's columns, come from the site's navigation lists and the content records through @/lib/content;
+// the search index holds the brands, collections and products the content layer serves at this stage, and in the review
+// stage the demo's pages before them (round 17, R-12). Everything is in the page's language: its words from messages, its
+// addresses from nav.ts. The old header, footer, mobile navigation and search drawer
 // stay in components/ds for the design-system preview.
 import { getTranslations } from "next-intl/server";
 import type { ReactElement, ReactNode } from "react";
-import { demoSearchIndex } from "@/components/ds-preview/demo/search";
 import { SaveMarkProvider } from "@/components/ds/SaveButton";
 import { Shortlist } from "@/components/ds/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
 import { getSearchIndex, getSite, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
+import { subShown } from "./catalogue-records";
+import { demoSearchEntries } from "./demo-catalogue";
 import { FrameNav } from "./FrameNav";
-import { categoryNavLinks, pageHref, productsPanelColumns, searchHref, spaceHref } from "./nav";
+import { categoryNavLinks, pageHref, productsPanelColumns, spaceHref } from "./nav";
 import { mergeSearchIndex } from "./search-index";
 import { footerColumns, menuData, type ShellLabels } from "./shell-data";
 import { SiteFrame } from "./SiteFrame";
@@ -27,13 +29,13 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
   const shell = await getTranslations({ locale, namespace: "site.shell" });
   const header = await getTranslations({ locale, namespace: "tpl.header" });
   const spaces = await getTranslations({ locale, namespace: "site.spaces" });
-  const [site, showrooms, records] = await Promise.all([getSite(locale), listShowrooms(locale), getSearchIndex(locale)]);
+  // Round 17 (D-07): the menu and the footer leave out a sub-category that holds nothing.
+  const [site, showrooms, records, shown] = await Promise.all([getSite(locale), listShowrooms(locale), getSearchIndex(locale), subShown(locale)]);
   const labels: ShellLabels = {
     allProducts: ds("allProducts"),
     allCollections: nav("allCollections"),
     collections: nav("collections"),
     brands: ds("brands"),
-    moodboard: ds("moodboard"),
     showrooms: ds("showrooms"),
     contact: ds("contact"),
     library: shell("library"),
@@ -47,13 +49,9 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
   };
   const rooms = showrooms.items.map((room) => ({ id: room.id, name: room.name, address: room.address }));
   const spaceLinks = SPACES.map((space) => ({ href: spaceHref(space.id, locale), label: spaceLabel(space, spaces) }));
-  // A result whose page the prototype has not built is left out: none leads to the shared page. Round 17: the content
-  // layer's records follow, in the page's language, each page once, so a new record is found with no code.
-  const demoIndex = demoSearchIndex(locale).flatMap((entry) => {
-    const href = searchHref(entry.name, locale);
-    return href === undefined ? [] : [{ ...entry, href }];
-  });
-  const index = mergeSearchIndex(demoIndex, records);
+  // The demo's results lead to its pages, in the review stage only; the content layer's records follow, in the page's
+  // language, each page once, so a new record is found with no code and a hidden one is not.
+  const index = mergeSearchIndex(demoSearchEntries(locale), records);
 
   return (
     <SaveMarkProvider mark="plus">
@@ -62,10 +60,10 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
         <a className="ad-skip" href="#main">
           {header("skipLink")}
         </a>
-        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale), spaceLinks, rooms, locale)} searchIndex={index} />
+        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, shown), spaceLinks, rooms, locale)} searchIndex={index} />
         {children}
         <Footer
-          columns={footerColumns(labels, categoryNavLinks(locale), rooms, site.company.web, locale)}
+          columns={footerColumns(labels, categoryNavLinks(locale, shown), rooms, site.company.web, locale)}
           year={new Date().getFullYear()}
           company={site.company.name}
         />

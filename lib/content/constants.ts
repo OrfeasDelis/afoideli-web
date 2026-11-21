@@ -32,6 +32,14 @@ export const ENTITY_FOLDERS: Readonly<Record<EntityType, string>> = {
 export const PAGE_KEYS = ["home", "brands", "collections", "products", "moodboard", "showrooms", "about", "contact"] as const;
 export type PageKey = (typeof PAGE_KEYS)[number];
 
+/**
+ * The pages the site serves whether or not content/ holds their record (round 17): Home, the Brands, Collections and
+ * Showrooms indexes and Contact are built from the records of other types and the site's messages. A link to one of them
+ * resolves without a page record; the other keys (Products, Moodboard, About) have no page until their record and template
+ * exist (SITE_PLAN.md 2.6).
+ */
+export const SERVED_PAGE_KEYS: readonly PageKey[] = ["home", "brands", "collections", "showrooms", "contact"];
+
 export const ENQUIRY_TYPES = ["info", "samples", "project", "showroom"] as const;
 export type EnquiryType = (typeof ENQUIRY_TYPES)[number];
 

@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: CollectionProps): Promise<Met
   const { collection } = await params;
   const locale = pageLocale((await params).locale);
   const page = await loadCollectionPage(collection, locale);
-  return page === null ? {} : pageMeta(page.view.name, collectionPageHref(collection, "el"), locale);
+  return page === null ? {} : pageMeta(page.view.name, collectionPageHref(collection, "el"), locale, page.view.seo.description);
 }
 
 export default async function CollectionPage({ params }: CollectionProps) {

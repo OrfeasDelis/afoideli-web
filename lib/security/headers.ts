@@ -52,9 +52,11 @@ const HSTS_MAX_AGE_SECONDS = 63_072_000;
 /**
  * The powerful browser features the site never uses, each turned off for its pages and anything they could embed. Only
  * names Chromium recognises (document.featurePolicy.features() in Chromium 153), since it reports any other as an error.
+ * Round 17 (A-30): "bluetooth" is left out, since the Chrome this site is checked in reports it as an unrecognised
+ * feature on every page; a feature the browser does not recognise is one the policy cannot turn off there either.
  */
 const UNUSED_FEATURES: readonly string[] = [
-  "accelerometer", "autoplay", "bluetooth", "browsing-topics", "camera", "captured-surface-control", "clipboard-read",
+  "accelerometer", "autoplay", "browsing-topics", "camera", "captured-surface-control", "clipboard-read",
   "clipboard-write", "compute-pressure", "digital-credentials-get", "display-capture", "encrypted-media", "fullscreen",
   "gamepad", "geolocation", "gyroscope", "hid", "identity-credentials-get", "idle-detection", "keyboard-map", "local-fonts",
   "magnetometer", "microphone", "midi", "otp-credentials", "payment", "picture-in-picture", "publickey-credentials-create",

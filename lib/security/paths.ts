@@ -22,8 +22,8 @@ export function isApiPath(pathname: string): boolean {
   return pathname === "/api" || pathname.startsWith("/api/");
 }
 
-/** The dotted addresses a route of app/ answers, served as files are: app/robots.ts. */
-export const ROUTE_FILES: readonly string[] = ["/robots.txt"];
+/** The dotted addresses a route of app/ answers, served as files are: app/robots.ts and, since round 17, app/sitemap.ts. */
+export const ROUTE_FILES: readonly string[] = ["/robots.txt", "/sitemap.xml"];
 
 /**
  * Whether a path is a file's, which passes the proxy untouched (no page policy, no language handling): Next.js's own

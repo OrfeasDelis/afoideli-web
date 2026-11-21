@@ -1,6 +1,8 @@
+import { join } from "node:path";
 import { NextResponse, type NextRequest } from "next/server";
 import createMiddleware from "next-intl/middleware";
 import { routing } from "./i18n/routing";
+import { redirectTable, redirectsIn, type RedirectTable } from "./lib/content/redirects";
 import { parseSiteAccessEnv } from "./lib/env";
 import { API_CONTENT_SECURITY_POLICY, CONTENT_SECURITY_POLICY, contentSecurityPolicy, createNonce, runtimeMode } from "./lib/security/headers";
 import { isOptimizableImagePath } from "./lib/security/images";
@@ -28,6 +30,28 @@ let gate: SiteGate | null = null;
 function siteGate(): SiteGate {
   gate ??= siteGateFromEnv(parseSiteAccessEnv(process.env));
   return gate;
+}
+
+let moved: RedirectTable | null = null;
+
+/**
+ * The site's redirects (content/site/redirects.json, lib/content/redirects.ts; round 17, R-31), read once per server
+ * process, as the content is. An invalid list fails every request rather than send visitors astray; content:check
+ * refuses it first.
+ */
+function redirects(): RedirectTable {
+  moved ??= redirectTable(redirectsIn(join(process.cwd(), "content")));
+  return moved;
+}
+
+/**
+ * 308 to the page an old address now stands at, loading nothing. Next.js sends the address relative to the request's
+ * own (adapter.js), so the redirect holds behind a front proxy that names another scheme.
+ */
+function redirected(request: NextRequest, to: string): NextResponse {
+  const response = NextResponse.redirect(new URL(to, request.url), 308);
+  response.headers.set(CONTENT_SECURITY_POLICY, API_CONTENT_SECURITY_POLICY);
+  return response;
 }
 
 /** 401 with the Basic challenge, or 429 for an address locked out: plain text, never cached, loading nothing. */
@@ -80,6 +104,9 @@ export default function proxy(request: NextRequest): NextResponse {
   const { pathname, searchParams } = request.nextUrl;
   const decision = siteGate().check({ method: request.method, pathname, searchParams, headers: request.headers });
   if (decision.kind !== "pass") return refused(decision);
+  // An address of the current site that the new one does not serve leads to its new page, before any routing.
+  const to = redirects().lookup(pathname, request.nextUrl.search);
+  if (to !== null) return redirected(request, to);
   // A file's path written with escapes (/%6Dedia/…) is a file's path too, and answers 400 in passFile.
   if (isFilePath(pathname) || isFilePath(decodedOrSame(pathname))) return passFile(pathname, searchParams);
   const policy = contentSecurityPolicy(MODE, createNonce());
