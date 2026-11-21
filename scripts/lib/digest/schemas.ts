@@ -298,6 +298,22 @@ export const SiteSidecarSchema = z.strictObject({
     })
     .optional(),
   /**
+   * A line whose patterns the page prints as variants (round 17, wave 5: 4Design): each variant of the selected products'
+   * list `from` becomes a product of the record, named as printed, with its picture, the line's printed specs, the values of
+   * its sheet named in `sheetSpecs` (by path, with the label they are shown under) and its sheet as its file. `lineFields`
+   * and `variantFields` give the reason for every printed field of the line and of a variant that no product carries
+   * (a variant's sheet field as "sheet.<key>"); `unknown` goes to every such product.
+   */
+  variantProducts: z
+    .strictObject({
+      from: NonEmpty,
+      sheetSpecs: z.record(z.string(), NonEmpty).default({}),
+      lineFields: z.record(z.string(), NonEmpty).default({}),
+      variantFields: z.record(z.string(), NonEmpty).default({}),
+      unknown: z.array(NonEmpty).default([]),
+    })
+    .optional(),
+  /**
    * Lists collected.json prints for the maker's whole range, which no source ties to this collection (round 17, wave 5:
    * Euval's general sizes, thicknesses and surfaces beside Matheria's colours): the record shows none of their entries, and
    * each reason goes to the record's unknown.

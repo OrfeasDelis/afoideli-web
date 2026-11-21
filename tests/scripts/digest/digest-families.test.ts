@@ -628,3 +628,61 @@ describe("a sidecar that selects part of the collected products", () => {
     expect(() => tap(collected, select("NONE"))).toThrow(/site\.json: select: no product of collected\.json prints series "NONE"/);
   });
 });
+
+// ---------------------------------------------------------------- variants as products (round 17, wave 5: 4Design)
+
+// A line prints its patterns as variants, each a name, a picture and, for some, a sheet: the sidecar makes each variant a
+// product of the selected line, named as printed, with the line's printed specs, the sheet values it names (by path) and
+// the sheet as its file. The collected file stays as the collector left it; every field of the line that no product
+// carries is named, with its reason.
+describe("variants as products", () => {
+  const withVariants = edited(FAMILY_COLLECTED, (c) => {
+    const line = c.products[0]! as Record<string, unknown>;
+    Object.assign(line, {
+      line: "Rivo",
+      substrates: ["MDF"],
+      variants: [
+        { name: "RIVO P10", image: "images/p10.jpg", imageWidth: 900, imageHeight: 1100, sourceUrl: "https://www.example.org/rivo", technicalSheet: "documents/p10.pdf", technicalSheetUrl: "https://www.example.org/p10.pdf", sheet: { heading: "RIVO P10", page: 3, millsSpacing: "10 mm", finishedThickness: { rigidPanel: "16 mm" }, sourceUrl: "https://www.example.org/sheet.pdf#page=3" } },
+        { name: "RIVO P20", image: "images/p20.jpg", imageWidth: 900, imageHeight: 1100, sourceUrl: "https://www.example.org/rivo", technicalSheet: null, technicalSheetNote: "No link." },
+      ],
+    });
+    c.products.splice(1, 1);
+  });
+  const site = (extra: object = {}) =>
+    edited(FAMILY_SIDECAR, (s) =>
+      Object.assign(s, {
+        select: { by: "line", value: "Rivo" },
+        glossary: { ...s.glossary, "Technical sheet": "Τεχνικό φύλλο" },
+        variantProducts: {
+          from: "variants",
+          sheetSpecs: { millsSpacing: "Mills spacing", "finishedThickness.rigidPanel": "Finished thickness, rigid panel" },
+          lineFields: { line: "The line is the record.", substrates: "Shown on the collection.", description: "The line's description is the collection's introduction.", finishes: "x", images: "x", documents: "x" },
+          variantFields: { technicalSheetNote: "The page's note that the sheet has no link." },
+          unknown: ["The sheet values were read through a PDF parser."],
+        },
+        products: { ...s.products, specs: { ...s.products.specs, "Mills spacing": { key: "mounting" }, "Finished thickness, rigid panel": { key: "dimensions" } } },
+        ...extra,
+      }),
+    );
+
+  it("makes each variant a product named as printed, with its picture, its sheet values and its sheet, and the line's specs", () => {
+    const { products } = tap(withVariants, site());
+    expect(products.map((product) => product.name)).toEqual(["RIVO P10", "RIVO P20"]);
+    const [p10, p20] = products;
+    const values = (product: typeof p10) => (product?.keyFacts ?? []).map((fact) => String(fact.value).replace(new RegExp(NBSP, "g"), " "));
+    expect(values(p10)).toEqual(expect.arrayContaining(["5 l/min", "10 mm", "16 mm"]));
+    expect(p10?.unknown).toContain("The sheet values were read through a PDF parser.");
+    expect(p10?.downloads.length).toBe(1);
+    expect(values(p20)).toEqual(["5 l/min"]);
+    expect(p20?.downloads).toEqual([]);
+    for (const product of products) expect(() => ProductSchema.parse(product)).not.toThrow();
+  });
+
+  it.each([
+    ["a line field it neither carries nor names", { variantProducts: { from: "variants", sheetSpecs: {}, lineFields: { line: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { technicalSheetNote: "x" }, unknown: [] } }, /site\.json: variantProducts\.lineFields: the line prints substrates, which no product carries/],
+    ["a sheet path no variant prints", { variantProducts: { from: "variants", sheetSpecs: { millsSpacing: "Mills spacing", nothing: "Nothing" }, lineFields: { line: "x", substrates: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { technicalSheetNote: "x", "sheet.finishedThickness": "x" }, unknown: [] } }, /site\.json: variantProducts\.sheetSpecs\["nothing"\]: no variant's sheet prints it/],
+    ["a variant field it neither carries nor names", { variantProducts: { from: "variants", sheetSpecs: { millsSpacing: "Mills spacing" }, lineFields: { line: "x", substrates: "x", description: "x", finishes: "x", images: "x", documents: "x" }, variantFields: { "sheet.finishedThickness": "x" }, unknown: [] } }, /site\.json: variantProducts\.variantFields: a variant prints technicalSheetNote, which no product carries/],
+  ])("refuses %s", (_, extra, message) => {
+    expect(() => tap(withVariants, site(extra))).toThrow(message);
+  });
+});
