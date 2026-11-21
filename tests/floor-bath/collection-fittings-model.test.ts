@@ -24,62 +24,25 @@ import {
   useGroupOf,
 } from "@/components/floor-bath/collection/fittings/model";
 import { siteTranslator } from "@/components/prototype/messages";
-import type {
-  Application,
-  CardFinishView,
-  CollectionView,
-  DownloadView,
-  EditorialView,
-  ImageView,
-} from "@/lib/content";
-import {
-  card,
-  collection,
-  FITTINGS,
-  MINIMAL,
-  photo,
-} from "./collection-fixtures";
+import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView } from "@/lib/content";
+import { card, collection, FITTINGS, MINIMAL, photo } from "./collection-fixtures";
 
 const t = siteTranslator("el", "site.collection");
 const common = siteTranslator("el", "site.common");
 
 const NB = " ";
 const appLabel = (application: Application): string => application;
-const srcs = (images: readonly ImageView[]): string[] =>
-  images.map((image) =>
-    image.src.replace("/media/test/", "").replace(".webp", ""),
-  );
-const download = (
-  label: string,
-  extra: Partial<DownloadView> = {},
-): DownloadView => ({
-  label,
-  type: "PDF",
-  size: "—",
-  lang: "—",
-  source: "Brand Test",
-  status: "request",
-  url: "",
-  ...extra,
-});
-const finish = (id: string): CardFinishView => ({
-  name: `Finish ${id}`,
-  swatch: `/media/test/${id}.webp`,
-});
+const srcs = (images: readonly ImageView[]): string[] => images.map((image) => image.src.replace("/media/test/", "").replace(".webp", ""));
+const download = (label: string, extra: Partial<DownloadView> = {}): DownloadView => ({ label, type: "PDF", size: "—", lang: "—", source: "Brand Test", status: "request", url: "", ...extra });
+const finish = (id: string): CardFinishView => ({ name: `Finish ${id}`, swatch: `/media/test/${id}.webp` });
 /** A hero the window-wide frame does not suit: taller than wide. */
-const portrait = (name: string): ImageView =>
-  photo(name, { width: 1123, height: 1600 });
+const portrait = (name: string): ImageView => photo(name, { width: 1123, height: 1600 });
 
 /** A length of a `sizes` value at a window this wide, in px: «366px», «24vw» or «calc(50vw - 19px)». */
 function lengthAt(value: string, windowWidth: number): number {
   const calc = /^calc\((\S+) - (\S+)\)$/u.exec(value);
-  if (calc !== null)
-    return (
-      lengthAt(calc[1] ?? "", windowWidth) -
-      lengthAt(calc[2] ?? "", windowWidth)
-    );
-  if (value.endsWith("vw"))
-    return (Number.parseFloat(value) * windowWidth) / 100;
+  if (calc !== null) return lengthAt(calc[1] ?? "", windowWidth) - lengthAt(calc[2] ?? "", windowWidth);
+  if (value.endsWith("vw")) return (Number.parseFloat(value) * windowWidth) / 100;
   if (value.endsWith("px")) return Number.parseFloat(value);
   throw new Error(`no length in «${value}»`);
 }
@@ -89,8 +52,7 @@ function slotAt(sizes: string, windowWidth: number): number {
   for (const entry of sizes.split(", ")) {
     const condition = /^\(min-width: (\d+)px\) (.+)$/u.exec(entry);
     if (condition === null) return lengthAt(entry, windowWidth);
-    if (windowWidth >= Number(condition[1]))
-      return lengthAt(condition[2] ?? "", windowWidth);
+    if (windowWidth >= Number(condition[1])) return lengthAt(condition[2] ?? "", windowWidth);
   }
   throw new Error(`«${sizes}» gives no slot at ${windowWidth}px`);
 }
@@ -104,10 +66,7 @@ describe("useGroupOf", () => {
     ["Χωνευτή μπαταρία μπιντέ με στόμιο στο πλάι του πάγκου", "bidet"],
     ["Εντοιχιζόμενη μπαταρία ντους", "shower"],
     ["Χωνευτή μπαταρία μπάνιου-ντους με μία λαβή", "shower"],
-    [
-      "Χωνευτή θερμοστατική μπαταρία ντους με διακόπτη εκτροπής 2/3 οδών",
-      "shower",
-    ],
+    ["Χωνευτή θερμοστατική μπαταρία ντους με διακόπτη εκτροπής 2/3 οδών", "shower"],
     ["Επίτοιχη βάση ντουζιού", "shower"],
     ["Μπαταρία μπανιέρας πέντε οπών", "bath"],
     ["Μπαταρία κουζίνας με ψηλό στόμιο", "kitchen"],
@@ -116,9 +75,7 @@ describe("useGroupOf", () => {
   });
 
   it("files a type that names two uses under the first of the fixed order: a WC and bidet spray is a bidet product", () => {
-    expect(
-      useGroupOf("Ντουζ υγιεινής WC/μπιντέ (hydrobrush) με χωνευτή μπαταρία"),
-    ).toBe("bidet");
+    expect(useGroupOf("Ντουζ υγιεινής WC/μπιντέ (hydrobrush) με χωνευτή μπαταρία")).toBe("bidet");
     expect(useGroupOf("Μπαταρία νιπτήρα και μπιντέ")).toBe("basin");
   });
 
@@ -128,12 +85,7 @@ describe("useGroupOf", () => {
     expect(useGroupOf("Αξεσουάρ μπάνιου")).toBe("other");
   });
 
-  it.each([
-    "Επιτραπέζια μπαταρία",
-    "Διακόπτης εκτροπής 2 / 3 οδών",
-    "Βαλβίδα τοίχου",
-    "",
-  ])("files «%s», which names no use, with the rest", (type) => {
+  it.each(["Επιτραπέζια μπαταρία", "Διακόπτης εκτροπής 2 / 3 οδών", "Βαλβίδα τοίχου", ""])("files «%s», which names no use, with the rest", (type) => {
     expect(useGroupOf(type)).toBe("other");
   });
 });
@@ -150,13 +102,7 @@ describe("productGroups", () => {
   it("groups the products by use in the fixed order, the rest last, each keeping the record's order", () => {
     const groups = productGroups(items, t);
 
-    expect(
-      groups.map((group) => [
-        group.id,
-        group.title,
-        group.items.map((item) => item.id),
-      ]),
-    ).toEqual([
+    expect(groups.map((group) => [group.id, group.title, group.items.map((item) => item.id)])).toEqual([
       ["basin", "Νιπτήρας", ["c", "e"]],
       ["shower", "Ντους", ["b"]],
       ["bath", "Μπανιέρα", ["d"]],
@@ -165,30 +111,18 @@ describe("productGroups", () => {
   });
 
   it("leaves out a use no product names, and gives no group for no products", () => {
-    expect(
-      productGroups([card("x", { type: "Μπαταρία μπιντέ" })], t).map(
-        (group) => group.id,
-      ),
-    ).toEqual(["bidet"]);
+    expect(productGroups([card("x", { type: "Μπαταρία μπιντέ" })], t).map((group) => group.id)).toEqual(["bidet"]);
     expect(productGroups([], t)).toEqual([]);
   });
 
   it("puts a product whose record lists its uses in each of them, and reads the type line only when it lists none (S-04)", () => {
     const listed = [
       card("p", { type: "Νιπτήρας, μπανιέρα", uses: ["basin", "bath"] }),
-      card("q", {
-        type: "Χωνευτή μπαταρία μπάνιου-ντους",
-        uses: ["bath", "shower"],
-      }),
+      card("q", { type: "Χωνευτή μπαταρία μπάνιου-ντους", uses: ["bath", "shower"] }),
       card("r", { type: "Μπαταρία νιπτήρα" }),
     ];
 
-    expect(
-      productGroups(listed, t).map((group) => [
-        group.id,
-        group.items.map((item) => item.id),
-      ]),
-    ).toEqual([
+    expect(productGroups(listed, t).map((group) => [group.id, group.items.map((item) => item.id)])).toEqual([
       ["basin", ["p", "r"]],
       ["shower", ["q"]],
       ["bath", ["p", "q"]],
@@ -202,9 +136,7 @@ describe("productGroups", () => {
 
 describe("fittingsPhotos", () => {
   it("opens with the hero and gives a single photograph left over to the head", () => {
-    const photos = fittingsPhotos(
-      collection({ media: { hero: photo("hero"), card: photo("card") } }),
-    );
+    const photos = fittingsPhotos(collection({ media: { hero: photo("hero"), card: photo("card") } }));
 
     expect(photos.opener?.src).toBe("/media/test/hero.webp");
     expect(photos.head?.src).toBe("/media/test/card.webp");
@@ -212,14 +144,7 @@ describe("fittingsPhotos", () => {
   });
 
   it("puts two and more photographs left over in the row, each once, and none in the head", () => {
-    const view = collection({
-      media: {
-        hero: photo("hero"),
-        card: photo("p1"),
-        portraits: [photo("p1"), photo("p2")],
-        wide: photo("w"),
-      },
-    });
+    const view = collection({ media: { hero: photo("hero"), card: photo("p1"), portraits: [photo("p1"), photo("p2")], wide: photo("w") } });
     const photos = fittingsPhotos(view);
 
     expect(photos.head).toBeNull();
@@ -227,25 +152,12 @@ describe("fittingsPhotos", () => {
   });
 
   it("leaves the editorial's photograph to the editorial, and a card that repeats the hero out", () => {
-    const view = collection({
-      media: {
-        hero: photo("hero"),
-        card: photo("hero"),
-        portraits: [photo("ed"), null],
-      },
-      editorial: { title: "Τ", body: "Κ", image: photo("ed") },
-    });
-    expect(fittingsPhotos(view)).toEqual({
-      opener: photo("hero"),
-      head: null,
-      row: [],
-    });
+    const view = collection({ media: { hero: photo("hero"), card: photo("hero"), portraits: [photo("ed"), null] }, editorial: { title: "Τ", body: "Κ", image: photo("ed") } });
+    expect(fittingsPhotos(view)).toEqual({ opener: photo("hero"), head: null, row: [] });
   });
 
   it("opens without a photograph when the record has no hero, and keeps its other photographs for the page", () => {
-    const photos = fittingsPhotos(
-      collection({ media: { hero: null, card: photo("card") } }),
-    );
+    const photos = fittingsPhotos(collection({ media: { hero: null, card: photo("card") } }));
 
     expect(photos.opener).toBeNull();
     expect(photos.head?.src).toBe("/media/test/card.webp");
@@ -253,22 +165,16 @@ describe("fittingsPhotos", () => {
 
   it("opens with a 2:1 hero of 1200 pixels across the window, as before", () => {
     const hero = photo("hero", { width: 1200, height: 600 });
-    expect(
-      fittingsPhotos(collection({ media: { hero, card: photo("card") } })),
-    ).toEqual({ opener: hero, head: photo("card"), row: [] });
+    expect(fittingsPhotos(collection({ media: { hero, card: photo("card") } }))).toEqual({ opener: hero, head: photo("card"), row: [] });
   });
 
   it("opens with no photograph for a hero the window-wide frame does not suit, which stands alone in the head", () => {
     const hero = portrait("hero");
-    expect(fittingsPhotos(collection({ media: { hero, card: hero } }))).toEqual(
-      { opener: null, head: hero, row: [] },
-    );
+    expect(fittingsPhotos(collection({ media: { hero, card: hero } }))).toEqual({ opener: null, head: hero, row: [] });
   });
 
   it("leads the row with such a hero when the record has other photographs, so that none stands alone and each shows once", () => {
-    const photos = fittingsPhotos(
-      collection({ media: { hero: portrait("hero"), card: photo("card") } }),
-    );
+    const photos = fittingsPhotos(collection({ media: { hero: portrait("hero"), card: photo("card") } }));
 
     expect(photos.opener).toBeNull();
     expect(photos.head).toBeNull();
@@ -277,22 +183,13 @@ describe("fittingsPhotos", () => {
 
   it("keeps a landscape hero too small for the window out of the opener", () => {
     const hero = photo("hero", { width: 900, height: 450 });
-    expect(fittingsPhotos(collection({ media: { hero, card: hero } }))).toEqual(
-      { opener: null, head: hero, row: [] },
-    );
+    expect(fittingsPhotos(collection({ media: { hero, card: hero } }))).toEqual({ opener: null, head: hero, row: [] });
   });
 
   it("leaves such a hero to the editorial's section when it is the editorial's own photograph", () => {
     const hero = portrait("ed");
-    const view = collection({
-      media: { hero, card: photo("card") },
-      editorial: { title: "Τ", body: "Κ", image: hero },
-    });
-    expect(fittingsPhotos(view)).toEqual({
-      opener: null,
-      head: photo("card"),
-      row: [],
-    });
+    const view = collection({ media: { hero, card: photo("card") }, editorial: { title: "Τ", body: "Κ", image: hero } });
+    expect(fittingsPhotos(view)).toEqual({ opener: null, head: photo("card"), row: [] });
   });
 });
 
@@ -305,22 +202,13 @@ describe("headFrame", () => {
 });
 
 describe("editorialShowsPhoto", () => {
-  const editorial = (image: ImageView | null): EditorialView => ({
-    title: "Τ",
-    body: "Κ",
-    image,
-  });
+  const editorial = (image: ImageView | null): EditorialView => ({ title: "Τ", body: "Κ", image });
 
   it("leaves the editorial's photograph out when the opener shows the same file, so that the page shows it once", () => {
     const hero = photo("hero", { width: 1200, height: 600 });
-    const view = collection({
-      media: { hero, card: photo("card") },
-      editorial: editorial(hero),
-    });
+    const view = collection({ media: { hero, card: photo("card") }, editorial: editorial(hero) });
 
-    expect(editorialShowsPhoto(editorial(hero), fittingsPhotos(view))).toBe(
-      false,
-    );
+    expect(editorialShowsPhoto(editorial(hero), fittingsPhotos(view))).toBe(false);
   });
 
   it("shows it anywhere else, and keeps the frame's placeholder for an editorial without one, as before", () => {
@@ -328,9 +216,7 @@ describe("editorialShowsPhoto", () => {
 
     expect(editorialShowsPhoto(editorial(photo("card")), wide)).toBe(true);
     expect(editorialShowsPhoto(editorial(null), wide)).toBe(true);
-    expect(
-      editorialShowsPhoto(editorial(portrait("hero")), { opener: null }),
-    ).toBe(true);
+    expect(editorialShowsPhoto(editorial(portrait("hero")), { opener: null })).toBe(true);
   });
 });
 
@@ -339,226 +225,99 @@ describe("the images' slots", () => {
   // overlay one; a classic scrollbar makes each a little narrower): a product cell is a half, a third or a quarter of the
   // page's column less the grid's hairlines; the head's photograph is the column to 1050px, five twelfths of it beside
   // the words from 1051px.
-  const CELLS = [
-    [390, 175.5],
-    [760, 355.7],
-    [761, 237.1],
-    [800, 249.3],
-    [1050, 327.6],
-    [1051, 245.7],
-    [1440, 337.1],
-    [1560, 365.3],
-    [1920, 363.7],
-  ] as const;
-  const HEADS = [
-    [390, 354],
-    [600, 564],
-    [1030, 968.2],
-    [1050, 987],
-    [1051, 398.5],
-    [1440, 546],
-    [1560, 591.5],
-    [1920, 587.5],
-  ] as const;
+  const CELLS = [[390, 175.5], [760, 355.7], [761, 237.1], [800, 249.3], [1050, 327.6], [1051, 245.7], [1440, 337.1], [1560, 365.3], [1920, 363.7]] as const;
+  const HEADS = [[390, 354], [600, 564], [1030, 968.2], [1050, 987], [1051, 398.5], [1440, 546], [1560, 591.5], [1920, 587.5]] as const;
   // Round 17: a head that stands in two columns from 761px (one that opens the page, or sanitary ware's and accessories'),
   // measured on Flaminia App's head.
-  const EARLY_HEADS = [
-    [390, 354],
-    [600, 564],
-    [760, 714.4],
-    [761, 288.5],
-    [800, 303.3],
-    [1030, 390.5],
-    [1050, 398.1],
-    [1051, 398.5],
-    [1440, 546],
-    [1560, 591.5],
-    [1920, 587.5],
-  ] as const;
+  const EARLY_HEADS = [[390, 354], [600, 564], [760, 714.4], [761, 288.5], [800, 303.3], [1030, 390.5], [1050, 398.1], [1051, 398.5], [1440, 546], [1560, 591.5], [1920, 587.5]] as const;
 
-  it.each(CELLS)(
-    "declares a product cell's image at a %ipx window at least as wide as it is drawn, %fpx, and not much wider",
-    (windowWidth, drawn) => {
-      const slot = slotAt(CELL_SIZES, windowWidth);
+  it.each(CELLS)("declares a product cell's image at a %ipx window at least as wide as it is drawn, %fpx, and not much wider", (windowWidth, drawn) => {
+    const slot = slotAt(CELL_SIZES, windowWidth);
 
-      expect(slot).toBeGreaterThanOrEqual(drawn);
-      expect(slot).toBeLessThan(drawn * 1.05);
-    },
-  );
+    expect(slot).toBeGreaterThanOrEqual(drawn);
+    expect(slot).toBeLessThan(drawn * 1.05);
+  });
 
-  it.each(HEADS)(
-    "declares the head's photograph at a %ipx window at least as wide as it is drawn, %fpx, and not much wider",
-    (windowWidth, drawn) => {
-      const slot = slotAt(HEAD_PHOTO_SIZES, windowWidth);
+  it.each(HEADS)("declares the head's photograph at a %ipx window at least as wide as it is drawn, %fpx, and not much wider", (windowWidth, drawn) => {
+    const slot = slotAt(HEAD_PHOTO_SIZES, windowWidth);
 
-      expect(slot).toBeGreaterThanOrEqual(drawn);
-      expect(slot).toBeLessThan(drawn * 1.05);
-    },
-  );
+    expect(slot).toBeGreaterThanOrEqual(drawn);
+    expect(slot).toBeLessThan(drawn * 1.05);
+  });
 
-  it.each(EARLY_HEADS)(
-    "declares an early-splitting head's photograph at a %ipx window at least as wide as it is drawn, %fpx, and not much wider",
-    (windowWidth, drawn) => {
-      const slot = slotAt(HEAD_PHOTO_SIZES_EARLY, windowWidth);
+  it.each(EARLY_HEADS)("declares an early-splitting head's photograph at a %ipx window at least as wide as it is drawn, %fpx, and not much wider", (windowWidth, drawn) => {
+    const slot = slotAt(HEAD_PHOTO_SIZES_EARLY, windowWidth);
 
-      expect(slot).toBeGreaterThanOrEqual(drawn);
-      expect(slot).toBeLessThan(drawn * 1.05);
-    },
-  );
+    expect(slot).toBeGreaterThanOrEqual(drawn);
+    expect(slot).toBeLessThan(drawn * 1.05);
+  });
 });
 
 describe("the head's statements", () => {
   it("takes the designer from the key facts, to state once under the name, and leaves the rest for the list", () => {
     const statements = fittingsStatements(FITTINGS, appLabel, t);
 
-    expect(statements.designer).toEqual({
-      label: "Σχεδιαστής",
-      value: "Designer Test",
-    });
-    expect(statements.facts.map((fact) => [fact.label, fact.value])).toEqual([
-      ["Προϊόντα", "2"],
-    ]);
-    expect(statements.notes).toEqual([
-      "Όλα τα είδη της σειράς δοκιμής έχουν περιοριστή παροχής",
-    ]);
+    expect(statements.designer).toEqual({ label: "Σχεδιαστής", value: "Designer Test" });
+    expect(statements.facts.map((fact) => [fact.label, fact.value])).toEqual([["Προϊόντα", "2"]]);
+    expect(statements.notes).toEqual(["Όλα τα είδη της σειράς δοκιμής έχουν περιοριστή παροχής"]);
   });
 
   it("knows the designer by the record's label, in any case and in the plural", () => {
-    expect(
-      designerOf(
-        collection({
-          keyFacts: [{ label: "ΣΧΕΔΙΑΣΤΕΣ", value: "Two Designers" }],
-        }),
-      )?.value,
-    ).toBe("Two Designers");
-    expect(
-      designerOf(
-        collection({
-          keyFacts: [{ label: "Σχεδιασμός", value: "Studio Test" }],
-        }),
-      )?.value,
-    ).toBe("Studio Test");
-    expect(
-      designerOf(
-        collection({ keyFacts: [{ label: "Υλικό", value: "Ορείχαλκος" }] }),
-      ),
-    ).toBeUndefined();
+    expect(designerOf(collection({ keyFacts: [{ label: "ΣΧΕΔΙΑΣΤΕΣ", value: "Two Designers" }] }))?.value).toBe("Two Designers");
+    expect(designerOf(collection({ keyFacts: [{ label: "Σχεδιασμός", value: "Studio Test" }] }))?.value).toBe("Studio Test");
+    expect(designerOf(collection({ keyFacts: [{ label: "Υλικό", value: "Ορείχαλκος" }] }))).toBeUndefined();
   });
 
   it("states every fact in the list when the record names no designer", () => {
-    const view = collection({
-      keyFacts: [{ label: "Υλικό", value: "Ορείχαλκος" }],
-      thickness: [`6${NB}mm`],
-    });
+    const view = collection({ keyFacts: [{ label: "Υλικό", value: "Ορείχαλκος" }], thickness: [`6${NB}mm`] });
     const statements = fittingsStatements(view, appLabel, t);
 
     expect(statements.designer).toBeUndefined();
-    expect(statements.facts.map((fact) => fact.label)).toEqual([
-      "Υλικό",
-      "Πάχος",
-    ]);
+    expect(statements.facts.map((fact) => fact.label)).toEqual(["Υλικό", "Πάχος"]);
   });
 
   it("leaves the finishes' count to the finish list that shows them under it, and keeps it when there is no list", () => {
-    const counted = {
-      ...FITTINGS,
-      keyFacts: [...FITTINGS.keyFacts, { label: "Φινιρίσματα", value: "3" }],
-    };
+    const counted = { ...FITTINGS, keyFacts: [...FITTINGS.keyFacts, { label: "Φινιρίσματα", value: "3" }] };
 
-    expect(
-      fittingsStatements(counted, appLabel, t).facts.map((fact) => fact.label),
-    ).toEqual(["Προϊόντα"]);
-    expect(
-      fittingsStatements({ ...counted, colours: [] }, appLabel, t).facts.map(
-        (fact) => fact.label,
-      ),
-    ).toEqual(["Φινιρίσματα", "Προϊόντα"]);
+    expect(fittingsStatements(counted, appLabel, t).facts.map((fact) => fact.label)).toEqual(["Προϊόντα"]);
+    expect(fittingsStatements({ ...counted, colours: [] }, appLabel, t).facts.map((fact) => fact.label)).toEqual(["Φινιρίσματα", "Προϊόντα"]);
   });
 });
 
 describe("headCatalogue", () => {
   it("offers the head a catalogue only as a file to open: one sent on request is the files list's to ask for", () => {
-    const hosted = download("Κατάλογος", {
-      status: "available",
-      url: "/downloads/test/catalogue.pdf",
-    });
+    const hosted = download("Κατάλογος", { status: "available", url: "/downloads/test/catalogue.pdf" });
 
-    expect(headCatalogue([download("Τεχνικό εγχειρίδιο"), hosted])).toEqual(
-      hosted,
-    );
+    expect(headCatalogue([download("Τεχνικό εγχειρίδιο"), hosted])).toEqual(hosted);
     expect(headCatalogue([download("Κατάλογος")])).toBeUndefined();
-    expect(
-      headCatalogue([download("Κατάλογος", { status: "available", url: "" })]),
-    ).toBeUndefined();
-    expect(
-      headCatalogue([
-        download("Τεχνικό εγχειρίδιο", {
-          status: "available",
-          url: "/downloads/test/manual.pdf",
-        }),
-      ]),
-    ).toBeUndefined();
+    expect(headCatalogue([download("Κατάλογος", { status: "available", url: "" })])).toBeUndefined();
+    expect(headCatalogue([download("Τεχνικό εγχειρίδιο", { status: "available", url: "/downloads/test/manual.pdf" })])).toBeUndefined();
   });
 
   it("never offers a hosted price list or list of spare parts as the catalogue", () => {
-    expect(
-      headCatalogue([
-        download("Τιμοκατάλογος 2025", {
-          status: "available",
-          url: "/downloads/test/prices.pdf",
-        }),
-      ]),
-    ).toBeUndefined();
-    expect(
-      headCatalogue([
-        download("Κατάλογος ανταλλακτικών", {
-          status: "available",
-          url: "/downloads/test/parts.pdf",
-        }),
-      ]),
-    ).toBeUndefined();
+    expect(headCatalogue([download("Τιμοκατάλογος 2025", { status: "available", url: "/downloads/test/prices.pdf" })])).toBeUndefined();
+    expect(headCatalogue([download("Κατάλογος ανταλλακτικών", { status: "available", url: "/downloads/test/parts.pdf" })])).toBeUndefined();
   });
 });
 
 describe("heroKeepsShape", () => {
   it("keeps a hero wider than the system's 3:2 in its own shape, so nothing at its sides is cut", () => {
     expect(heroKeepsShape(photo("h", { width: 1200, height: 600 }))).toBe(true);
-    expect(heroKeepsShape(photo("h", { width: 1200, height: 800 }))).toBe(
-      false,
-    );
-    expect(heroKeepsShape(photo("h", { width: 800, height: 1000 }))).toBe(
-      false,
-    );
+    expect(heroKeepsShape(photo("h", { width: 1200, height: 800 }))).toBe(false);
+    expect(heroKeepsShape(photo("h", { width: 800, height: 1000 }))).toBe(false);
   });
 });
 
 describe("catalogueOf", () => {
   it("finds the first document the record names a catalogue, in Greek or as the source writes it", () => {
-    expect(
-      catalogueOf([
-        download("Τεχνικό εγχειρίδιο"),
-        download("Κατάλογος"),
-        download("Κατάλογος 2025"),
-      ])?.label,
-    ).toBe("Κατάλογος");
-    expect(catalogueOf([download("Κατάλογος News 2024")])?.label).toBe(
-      "Κατάλογος News 2024",
-    );
-    expect(catalogueOf([download("Λήψη του καταλόγου")])?.label).toBe(
-      "Λήψη του καταλόγου",
-    );
-    expect(catalogueOf([download("Catalogue Octo X")])?.label).toBe(
-      "Catalogue Octo X",
-    );
+    expect(catalogueOf([download("Τεχνικό εγχειρίδιο"), download("Κατάλογος"), download("Κατάλογος 2025")])?.label).toBe("Κατάλογος");
+    expect(catalogueOf([download("Κατάλογος News 2024")])?.label).toBe("Κατάλογος News 2024");
+    expect(catalogueOf([download("Λήψη του καταλόγου")])?.label).toBe("Λήψη του καταλόγου");
+    expect(catalogueOf([download("Catalogue Octo X")])?.label).toBe("Catalogue Octo X");
   });
 
   it("finds none among documents that are not a catalogue", () => {
-    expect(
-      catalogueOf([
-        download("Τεχνικό εγχειρίδιο"),
-        download("Φύλλο δεδομένων"),
-      ]),
-    ).toBeUndefined();
+    expect(catalogueOf([download("Τεχνικό εγχειρίδιο"), download("Φύλλο δεδομένων")])).toBeUndefined();
     expect(catalogueOf([])).toBeUndefined();
   });
 
@@ -567,39 +326,23 @@ describe("catalogueOf", () => {
     expect(catalogueOf([download("Κατάλογος ανταλλακτικών")])).toBeUndefined();
     expect(catalogueOf([download("Κατάλογος τιμών")])).toBeUndefined();
     expect(catalogueOf([download("Spare parts catalogue")])).toBeUndefined();
-    expect(
-      catalogueOf([
-        download("Τιμοκατάλογος 2025"),
-        download("Κατάλογος ανταλλακτικών"),
-        download("Κατάλογος 2025"),
-      ])?.label,
-    ).toBe("Κατάλογος 2025");
+    expect(catalogueOf([download("Τιμοκατάλογος 2025"), download("Κατάλογος ανταλλακτικών"), download("Κατάλογος 2025")])?.label).toBe("Κατάλογος 2025");
   });
 });
 
 describe("finishDots", () => {
-  const eleven = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k"].map(
-    finish,
-  );
+  const eleven = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k"].map(finish);
 
   it("shows four finishes, then counts the rest", () => {
     expect(FINISH_DOTS).toBe(4);
     const dots = finishDots(eleven);
 
-    expect(dots.shown.map((dot) => dot.name)).toEqual([
-      "Finish a",
-      "Finish b",
-      "Finish c",
-      "Finish d",
-    ]);
+    expect(dots.shown.map((dot) => dot.name)).toEqual(["Finish a", "Finish b", "Finish c", "Finish d"]);
     expect(dots.rest).toBe(7);
   });
 
   it("shows every finish when there are no more than the limit, and nothing for none", () => {
-    expect(finishDots(eleven.slice(0, 4))).toEqual({
-      shown: eleven.slice(0, 4),
-      rest: 0,
-    });
+    expect(finishDots(eleven.slice(0, 4))).toEqual({ shown: eleven.slice(0, 4), rest: 0 });
     expect(finishDots([])).toEqual({ shown: [], rest: 0 });
     expect(finishDots(eleven, 2).rest).toBe(9);
   });
@@ -613,15 +356,7 @@ describe("finishDots", () => {
 describe("hasSizeRows", () => {
   it("says whether the record states a size row, on a surface or without one", () => {
     expect(hasSizeRows(FITTINGS)).toBe(false);
-    expect(
-      hasSizeRows(
-        collection({
-          formats: {
-            _: [{ format: "30×60", thickness: `8${NB}mm`, codes: {} }],
-          },
-        }),
-      ),
-    ).toBe(true);
+    expect(hasSizeRows(collection({ formats: { _: [{ format: "30×60", thickness: `8${NB}mm`, codes: {} }] } }))).toBe(true);
     expect(hasSizeRows(collection({ formats: { s1: [] } }))).toBe(false);
   });
 });
@@ -633,11 +368,7 @@ describe("fittingsSections", () => {
     const view: CollectionView = {
       ...FITTINGS,
       formats: { _: [{ format: "30×60", thickness: `8${NB}mm`, codes: {} }] },
-      editorial: {
-        title: "Η σειρά δοκιμής",
-        body: "Κείμενο δοκιμής.",
-        image: null,
-      },
+      editorial: { title: "Η σειρά δοκιμής", body: "Κείμενο δοκιμής.", image: null },
       downloads: [download("Κατάλογος")],
     };
 
@@ -653,22 +384,8 @@ describe("fittingsSections", () => {
   });
 
   it("lists only what the record and the page have", () => {
-    expect(
-      fittingsSections(
-        FITTINGS,
-        { photos: false, configurator: false, similar: false },
-        t,
-        common,
-      ),
-    ).toEqual([{ id: "products", label: "Προϊόντα" }]);
-    expect(
-      fittingsSections(
-        MINIMAL,
-        { photos: false, configurator: false, similar: false },
-        t,
-        common,
-      ),
-    ).toEqual([]);
+    expect(fittingsSections(FITTINGS, { photos: false, configurator: false, similar: false }, t, common)).toEqual([{ id: "products", label: "Προϊόντα" }]);
+    expect(fittingsSections(MINIMAL, { photos: false, configurator: false, similar: false }, t, common)).toEqual([]);
   });
 });
 
@@ -687,13 +404,7 @@ describe("in English (round 17)", () => {
       card("g", { type: "Sink mixer" }),
       card("h", { type: "Bathroom accessory" }),
     ];
-    expect(
-      productGroups(items, en).map((group) => [
-        group.id,
-        group.title,
-        group.items.map((item) => item.id),
-      ]),
-    ).toEqual([
+    expect(productGroups(items, en).map((group) => [group.id, group.title, group.items.map((item) => item.id)])).toEqual([
       ["basin", "Washbasin", ["c", "e"]],
       ["bidet", "Bidet", ["f"]],
       ["shower", "Shower", ["b"]],
@@ -704,31 +415,10 @@ describe("in English (round 17)", () => {
   });
 
   it("knows the designer by an English label too, and labels the page index in English", () => {
-    expect(
-      designerOf(
-        collection({
-          keyFacts: [{ label: "Designers", value: "Two Designers" }],
-        }),
-      )?.value,
-    ).toBe("Two Designers");
-    expect(
-      designerOf(
-        collection({ keyFacts: [{ label: "Design", value: "Studio Test" }] }),
-      )?.value,
-    ).toBe("Studio Test");
-    expect(
-      fittingsStatements(FITTINGS, appLabel, en).facts.map(
-        (fact) => fact.label,
-      ),
-    ).toEqual(["Products"]);
-    expect(
-      fittingsSections(
-        FITTINGS,
-        { photos: true, configurator: true, similar: true },
-        en,
-        enCommon,
-      ).map((entry) => entry.label),
-    ).toEqual([
+    expect(designerOf(collection({ keyFacts: [{ label: "Designers", value: "Two Designers" }] }))?.value).toBe("Two Designers");
+    expect(designerOf(collection({ keyFacts: [{ label: "Design", value: "Studio Test" }] }))?.value).toBe("Studio Test");
+    expect(fittingsStatements(FITTINGS, appLabel, en).facts.map((fact) => fact.label)).toEqual(["Products"]);
+    expect(fittingsSections(FITTINGS, { photos: true, configurator: true, similar: true }, en, enCommon).map((entry) => entry.label)).toEqual([
       "Photographs",
       "Products",
       "Configuration",

@@ -11,12 +11,7 @@ import { BrandKicker, FactList, NoteList } from "../HeadParts";
 import { CollectionFigure } from "../shared/CollectionFigure";
 import { FinishList } from "./FinishList";
 import { HeadActions } from "./HeadActions";
-import {
-  HEAD_PHOTO_SIZES,
-  HEAD_PHOTO_SIZES_EARLY,
-  headFrame,
-  type FittingsStatements,
-} from "./model";
+import { HEAD_PHOTO_SIZES, HEAD_PHOTO_SIZES_EARLY, headFrame, type FittingsStatements } from "./model";
 
 export interface FittingsHeadProps {
   readonly view: CollectionView;
@@ -36,16 +31,7 @@ export interface FittingsHeadProps {
 
 const TITLE_ID = "collection-title";
 
-export function FittingsHead({
-  view,
-  place,
-  request,
-  statements,
-  note,
-  photo,
-  first = false,
-  splitEarly = false,
-}: FittingsHeadProps): ReactElement {
+export function FittingsHead({ view, place, request, statements, note, photo, first = false, splitEarly = false }: FittingsHeadProps): ReactElement {
   const lead = view.intro === "" ? view.summary : view.intro;
   const designer = statements.designer;
   // Round 17: a head with a photograph stands in two columns from 761px (A-03's step) where it opens the page or its family
@@ -56,19 +42,10 @@ export function FittingsHead({
   const splits = photo !== null && (first || splitEarly);
   const figure =
     photo === null ? null : (
-      <CollectionFigure
-        image={photo}
-        ratio={headFrame(photo)}
-        sizes={splits ? HEAD_PHOTO_SIZES_EARLY : HEAD_PHOTO_SIZES}
-        className="fb-fit-head__figure"
-        eager={first}
-      />
+      <CollectionFigure image={photo} ratio={headFrame(photo)} sizes={splits ? HEAD_PHOTO_SIZES_EARLY : HEAD_PHOTO_SIZES} className="fb-fit-head__figure" eager={first} />
     );
   return (
-    <section
-      className={splits ? "fb-fit-head fb-fit-head--early" : "fb-fit-head"}
-      aria-labelledby={TITLE_ID}
-    >
+    <section className={splits ? "fb-fit-head fb-fit-head--early" : "fb-fit-head"} aria-labelledby={TITLE_ID}>
       <div className="shell fb-fit-head__grid">
         <div className="fb-fit-head__title">
           <BrandKicker brand={view.brand} place={place} />
@@ -86,9 +63,7 @@ export function FittingsHead({
           <NoteList notes={statements.notes} />
           <FactList facts={statements.facts} />
           <HeadActions view={view} request={request} />
-          {note === undefined ? null : (
-            <p className="fb-fit-head__note">{note}</p>
-          )}
+          {note === undefined ? null : <p className="fb-fit-head__note">{note}</p>}
           <FinishList view={view} />
         </div>
         {early ? null : figure}

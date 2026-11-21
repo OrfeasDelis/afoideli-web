@@ -9,41 +9,17 @@
 // line, a key fact's label and a document's name are read in Greek and in English alike, so a product joins the same
 // group on both pages; the page's own words are messages, given in the page's language.
 import type { Translate } from "@/components/site/i18n";
-import type {
-  Application,
-  CardFinishView,
-  CollectionView,
-  DownloadView,
-  EditorialView,
-  ImageView,
-  OptionView,
-  ProductCard,
-  SpecRowView,
-} from "@/lib/content";
-import {
-  documentsLabel,
-  familyOf,
-  headStatements,
-  optionsWord,
-  stageImages,
-  type HeadStatements,
-  type ProductGrouping,
-} from "../model";
+import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView, OptionView, ProductCard, SpecRowView } from "@/lib/content";
+import { documentsLabel, familyOf, headStatements, optionsWord, stageImages, type HeadStatements, type ProductGrouping } from "../model";
 import { openerShape } from "../shared/model";
 
 /** A text without its accents, in lower case and with one sigma, so that «ΜΠΑΤΑΡΙΑ ΝΙΠΤΗΡΑ» reads as «μπαταρία νιπτήρα» does. */
-const plain = (text: string): string =>
-  text
-    .normalize("NFD")
-    .replace(/\p{M}/gu, "")
-    .toLocaleLowerCase("el")
-    .replace(/ς/gu, "σ");
+const plain = (text: string): string => text.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("el").replace(/ς/gu, "σ");
 
 // ---------------------------------------------------------------- the products by use
 
 /** The uses a type line can name, in the page's fixed order, then the group of the types that name none. */
-export type UseGroupId =
-  "basin" | "bidet" | "shower" | "bath" | "kitchen" | "other";
+export type UseGroupId = "basin" | "bidet" | "shower" | "bath" | "kitchen" | "other";
 
 interface UseRule {
   readonly id: Exclude<UseGroupId, "other">;
@@ -80,15 +56,7 @@ export function useGroupOf(type: string): UseGroupId {
 // ---------------------------------------------------------------- the products by piece (round 17)
 
 /** The pieces a sanitary or radiator product can be, in the page's fixed order, then the group of those that name none. */
-export type PieceId =
-  | "basin"
-  | "wc"
-  | "bidet"
-  | "shower"
-  | "bath"
-  | "kitchen"
-  | "radiator"
-  | "other";
+export type PieceId = "basin" | "wc" | "bidet" | "shower" | "bath" | "kitchen" | "radiator" | "other";
 
 interface PieceRule {
   readonly id: Exclude<PieceId, "other">;
@@ -110,8 +78,7 @@ const PIECE_RULES: readonly PieceRule[] = [
   { id: "radiator", word: /θερμαντικ|radiator/u },
 ];
 
-const firstPiece = (text: string): PieceId | undefined =>
-  PIECE_RULES.find((rule) => rule.word.test(plain(text)))?.id;
+const firstPiece = (text: string): PieceId | undefined => PIECE_RULES.find((rule) => rule.word.test(plain(text)))?.id;
 
 /**
  * The piece a product is: the first its name names, since a sanitary maker names the piece in the article's name («Back to
@@ -133,17 +100,10 @@ export interface ProductGroup {
 }
 
 /** The groups in their fixed order, each holding, in the record's order, the products `groupsOf` puts in it. */
-function grouped(
-  items: readonly ProductCard[],
-  order: readonly ProductGroupId[],
-  groupsOf: (item: ProductCard) => readonly string[],
-  t: Translate,
-): readonly ProductGroup[] {
+function grouped(items: readonly ProductCard[], order: readonly ProductGroupId[], groupsOf: (item: ProductCard) => readonly string[], t: Translate): readonly ProductGroup[] {
   return order.flatMap((id) => {
     const members = items.filter((item) => groupsOf(item).includes(id));
-    return members.length === 0
-      ? []
-      : [{ id, title: t(`uses.${id}`), items: members }];
+    return members.length === 0 ? [] : [{ id, title: t(`uses.${id}`), items: members }];
   });
 }
 
@@ -153,29 +113,12 @@ function grouped(
  * group its products by the piece each is (sanitary ware, radiators: `pieceOf`), or not at all (one group, `all`). A
  * record's own list of uses (S-04) puts the product in each of them, whichever the rule.
  */
-export function productGroups(
-  items: readonly ProductCard[],
-  t: Translate,
-  grouping: ProductGrouping = "uses",
-): readonly ProductGroup[] {
-  if (grouping === "none")
-    return items.length === 0
-      ? []
-      : [{ id: "all", title: t("products"), items }];
+export function productGroups(items: readonly ProductCard[], t: Translate, grouping: ProductGrouping = "uses"): readonly ProductGroup[] {
+  if (grouping === "none") return items.length === 0 ? [] : [{ id: "all", title: t("products"), items }];
   if (grouping === "pieces") {
-    return grouped(
-      items,
-      [...PIECE_RULES.map((rule) => rule.id), OTHER.id],
-      (item) => item.uses ?? [pieceOf(item)],
-      t,
-    );
+    return grouped(items, [...PIECE_RULES.map((rule) => rule.id), OTHER.id], (item) => item.uses ?? [pieceOf(item)], t);
   }
-  return grouped(
-    items,
-    [...USE_RULES.map((rule) => rule.id), OTHER.id],
-    (item) => item.uses ?? [useGroupOf(item.type)],
-    t,
-  );
+  return grouped(items, [...USE_RULES.map((rule) => rule.id), OTHER.id], (item) => item.uses ?? [useGroupOf(item.type)], t);
 }
 
 /** A group's place on the page, which its jump link leads to. */
@@ -188,8 +131,7 @@ export function groupAnchor(id: ProductGroupId): string {
  * it) shared by two cells to 760px, three from 761px and four from 1051px (collection-fittings-products.css), less the
  * grid's hairlines; at most 366px, four across in the widest column (1560px). The widths Chromium draws, rounded up.
  */
-export const CELL_SIZES =
-  "(min-width: 1560px) 366px, (min-width: 1051px) 24vw, (min-width: 761px) 32vw, calc(50vw - 19px)";
+export const CELL_SIZES = "(min-width: 1560px) 366px, (min-width: 1051px) 24vw, (min-width: 761px) 32vw, calc(50vw - 19px)";
 
 // ---------------------------------------------------------------- the photographs
 
@@ -197,9 +139,7 @@ export const CELL_SIZES =
 const EDITORIAL_RATIO = 3 / 2;
 
 /** Whether the hero is wider than that frame: it then keeps its own shape there, so nothing at its sides is cut. */
-export function heroKeepsShape(
-  image: Pick<ImageView, "width" | "height">,
-): boolean {
+export function heroKeepsShape(image: Pick<ImageView, "width" | "height">): boolean {
   return image.width > image.height * EDITORIAL_RATIO;
 }
 
@@ -223,23 +163,13 @@ export interface FittingsPhotos {
  * on its hero, so its photographs go where they went. A family that does not open on its hero (`opens`, accessories) gives
  * it to the head by the same rules.
  */
-export function fittingsPhotos(
-  view: CollectionView,
-  opens = true,
-): FittingsPhotos {
+export function fittingsPhotos(view: CollectionView, opens = true): FittingsPhotos {
   const hero = view.media.hero;
-  const opener =
-    opens && hero !== null && openerShape(hero) === "wide" ? hero : null;
+  const opener = opens && hero !== null && openerShape(hero) === "wide" ? hero : null;
   const editorial = view.editorial?.image ?? null;
-  const rest = stageImages(view).filter(
-    (image) => image.src !== opener?.src && image.src !== editorial?.src,
-  );
+  const rest = stageImages(view).filter((image) => image.src !== opener?.src && image.src !== editorial?.src);
   const [first, ...others] = rest;
-  if (
-    first !== undefined &&
-    (rest.length === 1 || (opener === null && others.length >= 2))
-  )
-    return { opener, head: first, row: others };
+  if (first !== undefined && (rest.length === 1 || (opener === null && others.length >= 2))) return { opener, head: first, row: others };
   return { opener, head: null, row: rest };
 }
 
@@ -247,9 +177,7 @@ export function fittingsPhotos(
  * The frame of the head's photograph: the head's own 3:2 for a landscape one; the system's 4:5 for a square or portrait
  * one, such as a hero that does not open the page, so that it is not cut to a strip of its middle.
  */
-export function headFrame(
-  image: Pick<ImageView, "width" | "height">,
-): "3x2" | "4x5" {
+export function headFrame(image: Pick<ImageView, "width" | "height">): "3x2" | "4x5" {
   return image.width > image.height ? "3x2" : "4x5";
 }
 
@@ -258,47 +186,31 @@ export function headFrame(
  * 1050px; from 1051px five of its twelve columns, less a gap, beside the words (collection-fittings.css); at most 592px,
  * in the widest column (1560px). The widths Chromium draws, rounded up.
  */
-export const HEAD_PHOTO_SIZES =
-  "(min-width: 1560px) 592px, (min-width: 1051px) 38vw, (min-width: 600px) 94vw, calc(100vw - 36px)";
+export const HEAD_PHOTO_SIZES = "(min-width: 1560px) 592px, (min-width: 1051px) 38vw, (min-width: 600px) 94vw, calc(100vw - 36px)";
 
 /**
  * Round 17: the slot of the photograph of a head that stands in two columns from 761px (a head that opens the page, or a
  * family's whose `headSplit` is 761), as the standard head does since A-03.
  */
-export const HEAD_PHOTO_SIZES_EARLY =
-  "(min-width: 1560px) 592px, (min-width: 761px) 38vw, calc(100vw - 36px)";
+export const HEAD_PHOTO_SIZES_EARLY = "(min-width: 1560px) 592px, (min-width: 761px) 38vw, calc(100vw - 36px)";
 
 /**
  * Whether the editorial's section shows its own photograph: not when the opener shows the same file, which keeps its
  * place at the top (as the tile layout's opener keeps a file its about split would repeat); the editorial's words then
  * stand alone, so that the page shows each file once. An editorial without a photograph keeps its frame, as before.
  */
-export function editorialShowsPhoto(
-  editorial: Pick<EditorialView, "image">,
-  photos: Pick<FittingsPhotos, "opener">,
-): boolean {
+export function editorialShowsPhoto(editorial: Pick<EditorialView, "image">, photos: Pick<FittingsPhotos, "opener">): boolean {
   return editorial.image === null || editorial.image.src !== photos.opener?.src;
 }
 
 // ---------------------------------------------------------------- the head
 
 /** The labels of a designer's key fact, plain, as Greek and English records write them. */
-const DESIGNER_LABELS: readonly string[] = [
-  "σχεδιαστησ",
-  "σχεδιαστεσ",
-  "σχεδιασμοσ",
-  "designer",
-  "designers",
-  "design",
-];
+const DESIGNER_LABELS: readonly string[] = ["σχεδιαστησ", "σχεδιαστεσ", "σχεδιασμοσ", "designer", "designers", "design"];
 
 /** The record's designer, from its key facts, or undefined. */
-export function designerOf(
-  view: Pick<CollectionView, "keyFacts">,
-): SpecRowView | undefined {
-  return view.keyFacts.find((fact) =>
-    DESIGNER_LABELS.includes(plain(fact.label)),
-  );
+export function designerOf(view: Pick<CollectionView, "keyFacts">): SpecRowView | undefined {
+  return view.keyFacts.find((fact) => DESIGNER_LABELS.includes(plain(fact.label)));
 }
 
 /** What the head states: the designer under the name, the facts and the fact sentences beside it. */
@@ -311,30 +223,15 @@ export interface FittingsStatements extends HeadStatements {
  * The head's statements (headStatements): the designer taken out of the facts to stand under the name, and the count of
  * finishes left to the finish list, which names each of them right under the facts.
  */
-export function fittingsStatements(
-  view: CollectionView,
-  appLabel: (application: Application) => string,
-  t: Translate,
-): FittingsStatements {
+export function fittingsStatements(view: CollectionView, appLabel: (application: Application) => string, t: Translate): FittingsStatements {
   const { facts, notes } = headStatements(view, appLabel, t);
   const designer = designerOf(view);
-  const listed =
-    view.colours.length > 0
-      ? plain(optionsWord(view, familyOf(view.category), t))
-      : undefined;
+  const listed = view.colours.length > 0 ? plain(optionsWord(view, familyOf(view.category), t)) : undefined;
   const kept = facts.filter(
-    (fact) =>
-      plain(fact.label) !== listed &&
-      !countsTheList(fact, listed, view.colours.length) &&
-      (designer === undefined || plain(fact.label) !== plain(designer.label)),
+    (fact) => plain(fact.label) !== listed && !countsTheList(fact, listed, view.colours.length) && (designer === undefined || plain(fact.label) !== plain(designer.label)),
   );
-  const said =
-    designer === undefined
-      ? notes
-      : notes.filter((note) => !creditsOnly(note, designer.value));
-  return designer === undefined
-    ? { facts: kept, notes: said }
-    : { designer, facts: kept, notes: said };
+  const said = designer === undefined ? notes : notes.filter((note) => !creditsOnly(note, designer.value));
+  return designer === undefined ? { facts: kept, notes: said } : { designer, facts: kept, notes: said };
 }
 
 /**
@@ -342,16 +239,8 @@ export function fittingsStatements(
  * value is the number the finish list shows is the list's count, so the list says it; another number is the source's own
  * and stays.
  */
-function countsTheList(
-  fact: SpecRowView,
-  listed: string | undefined,
-  count: number,
-): boolean {
-  return (
-    listed !== undefined &&
-    plain(fact.label).includes(listed) &&
-    fact.value === String(count)
-  );
+function countsTheList(fact: SpecRowView, listed: string | undefined, count: number): boolean {
+  return listed !== undefined && plain(fact.label).includes(listed) && fact.value === String(count);
 }
 
 /**
@@ -375,9 +264,7 @@ const CATALOGUE = /(?:^|[^\p{L}])(?:καταλογ|catalog)/u;
 const PRICES_OR_PARTS = /(?:^|[^\p{L}])(?:τιμ|ανταλλακτικ|price|spare)/u;
 
 /** The record's catalogue: the first document it names one, not a list of prices or of spare parts; undefined when it has none. */
-export function catalogueOf(
-  downloads: readonly DownloadView[],
-): DownloadView | undefined {
+export function catalogueOf(downloads: readonly DownloadView[]): DownloadView | undefined {
   return downloads.find((download) => {
     const label = plain(download.label);
     return CATALOGUE.test(label) && !PRICES_OR_PARTS.test(label);
@@ -388,15 +275,9 @@ export function catalogueOf(
  * The catalogue the head offers: only one that is a file to open. One the source sends on request is asked for through
  * the enquiry form, as the primary action is, so the head leaves it to the files list.
  */
-export function headCatalogue(
-  downloads: readonly DownloadView[],
-): DownloadView | undefined {
+export function headCatalogue(downloads: readonly DownloadView[]): DownloadView | undefined {
   const catalogue = catalogueOf(downloads);
-  return catalogue !== undefined &&
-    catalogue.status === "available" &&
-    catalogue.url !== ""
-    ? catalogue
-    : undefined;
+  return catalogue !== undefined && catalogue.status === "available" && catalogue.url !== "" ? catalogue : undefined;
 }
 
 // ---------------------------------------------------------------- the head's finishes (round 17)
@@ -406,9 +287,7 @@ export function headCatalogue(
  * with no digit, so not a code (Itaca's 27 colours each read «Φινιρίσματα κεραμικού νιπτήρα»). The list then takes it as
  * its title, said once, and no finish repeats it; undefined when the notes differ or any finish has none.
  */
-export function sharedNote(
-  options: readonly Pick<OptionView, "note">[],
-): string | undefined {
+export function sharedNote(options: readonly Pick<OptionView, "note">[]): string | undefined {
   const [first] = options;
   const note = first?.note;
   if (note === undefined || note === "" || /\d/u.test(note)) return undefined;
@@ -422,17 +301,9 @@ export function sharedNote(
 export const FINISHES_SHOWN = 12;
 
 /** The finishes the head shows at first, and the rest that «Εμφάνιση όλων (n)» shows: none held back for `max` or fewer. */
-export function finishesShown<T>(
-  options: readonly T[],
-  max: number = FINISHES_SHOWN,
-): { readonly shown: readonly T[]; readonly rest: readonly T[] } {
-  if (!Number.isInteger(max) || max < 1)
-    throw new RangeError(
-      `The head shows a positive whole number of finishes, not ${max}`,
-    );
-  return options.length <= max
-    ? { shown: options, rest: [] }
-    : { shown: options.slice(0, max), rest: options.slice(max) };
+export function finishesShown<T>(options: readonly T[], max: number = FINISHES_SHOWN): { readonly shown: readonly T[]; readonly rest: readonly T[] } {
+  if (!Number.isInteger(max) || max < 1) throw new RangeError(`The head shows a positive whole number of finishes, not ${max}`);
+  return options.length <= max ? { shown: options, rest: [] } : { shown: options.slice(0, max), rest: options.slice(max) };
 }
 
 // ---------------------------------------------------------------- a series of few products in one grid (round 17)
@@ -463,14 +334,8 @@ export interface FinishDots {
   readonly rest: number;
 }
 
-export function finishDots(
-  finishes: readonly CardFinishView[],
-  max: number = FINISH_DOTS,
-): FinishDots {
-  if (!Number.isInteger(max) || max < 1)
-    throw new RangeError(
-      `A cell shows a positive whole number of finishes, not ${max}`,
-    );
+export function finishDots(finishes: readonly CardFinishView[], max: number = FINISH_DOTS): FinishDots {
+  if (!Number.isInteger(max) || max < 1) throw new RangeError(`A cell shows a positive whole number of finishes, not ${max}`);
   const shown = finishes.slice(0, max);
   return { shown, rest: finishes.length - shown.length };
 }
@@ -482,25 +347,10 @@ export function hasSizeRows(view: Pick<CollectionView, "formats">): boolean {
   return Object.values(view.formats).some((rows) => rows.length > 0);
 }
 
-export type FittingsSectionId =
-  | "photos"
-  | "products"
-  | "sizes"
-  | "configurator"
-  | "editorial"
-  | "documents"
-  | "similar";
+export type FittingsSectionId = "photos" | "products" | "sizes" | "configurator" | "editorial" | "documents" | "similar";
 
 /** The fittings page's sections, in its one order, after the head and before the enquiry band. */
-export const FITTINGS_SECTION_ORDER: readonly FittingsSectionId[] = [
-  "photos",
-  "products",
-  "sizes",
-  "configurator",
-  "editorial",
-  "documents",
-  "similar",
-];
+export const FITTINGS_SECTION_ORDER: readonly FittingsSectionId[] = ["photos", "products", "sizes", "configurator", "editorial", "documents", "similar"];
 
 export interface FittingsSectionEntry {
   readonly id: FittingsSectionId;
@@ -515,28 +365,15 @@ export interface FittingsPresence {
 }
 
 /** The sections the page shows, in the one order, with the page index's labels (site.collection and site.common messages). */
-export function fittingsSections(
-  view: CollectionView,
-  presence: FittingsPresence,
-  t: Translate,
-  common: Translate,
-): readonly FittingsSectionEntry[] {
+export function fittingsSections(view: CollectionView, presence: FittingsPresence, t: Translate, common: Translate): readonly FittingsSectionEntry[] {
   const compositions = familyOf(view.category).products === "compositions";
   const labels: Readonly<Record<FittingsSectionId, string | null>> = {
     photos: presence.photos ? common("photos") : null,
-    products:
-      view.products.items.length > 0
-        ? compositions
-          ? t("compositions")
-          : t("products")
-        : null,
+    products: view.products.items.length > 0 ? (compositions ? t("compositions") : t("products")) : null,
     sizes: hasSizeRows(view) ? t("sizes") : null,
     configurator: presence.configurator ? common("configuration") : null,
     editorial: view.editorial === undefined ? null : common("theCollection"),
-    documents:
-      view.downloads.length > 0 || view.technical !== undefined
-        ? documentsLabel(view, t)
-        : null,
+    documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view, t) : null,
     similar: presence.similar ? t("similar") : null,
   };
   return FITTINGS_SECTION_ORDER.flatMap((id) => {
