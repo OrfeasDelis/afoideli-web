@@ -1,0 +1,626 @@
+{
+  "id": "zebis-smile",
+  "slug": "zebis-smile",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zebis, Κατάλογος (flipbook «catalogue»), catalogue (PDF)",
+      "file": "scraping/ZEBIS/SMILE/documents/zebis_catalogue_2026_final_compressed.pdf",
+      "url": "https://zebis.gr/wp-content/uploads/2026/06/zebis_catalogue_2026_final_compressed.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Zebis, Catalogue (flipbook «catalogue»), catalogue (PDF)",
+      "file": "scraping/ZEBIS/SMILE/documents/zebis_catalogue_2026_EN-ok-compressed.pdf",
+      "url": "https://zebis.gr/wp-content/uploads/2026/07/zebis_catalogue_2026_EN-ok-compressed.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Zebis, website",
+      "file": null,
+      "url": "https://zebis.gr/category/smile/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The palette's 53 codes come from the catalogues' colour page; which codes each model is offered in is not printed.",
+    "The catalogues are price lists: nothing from their price columns is recorded, and neither is offered as a download.",
+    "The Greek catalogue's text layer is garbled; the Greek of the descriptions is the product pages', the English the English catalogue's.",
+    "Five models are printed only in the catalogues (SMILE 080, MATRIX 080, SYSTEMA 050, SYSTEMA 070, SENTIMENTI 100): they have no page and are not products.",
+    "The four colour charts are pictures (480×1045 px). Read from the pictures on 2026-11-21, they print the same 53 codes as the catalogues' palette, under their Greek headings; the record shows the codes as names, and has no place for the chart pictures themselves.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Zebis, the Smile pages (Greek), their four colour charts (pictures, read on 2026-11-21) and the English catalogue's «BATHROOM FURNITURE»: the record's own words, since the range prints no introduction) and awaits the owner's review."
+  ],
+  "name": "Smile",
+  "brand": "zebis",
+  "category": "furniture",
+  "sub": null,
+  "summary": {
+    "el": "Ολοκληρωμένες συνθέσεις μπάνιου Zebis, μία ανά μοντέλο: βάση, νιπτήρας και καθρέπτης, σε κόντρα πλακέ, λάκα ή μελαμίνη.",
+    "en": "Complete Zebis bathroom compositions, one per model: a base, a washbasin and a mirror, in plywood, lacquer or melamine."
+  },
+  "intro": {
+    "el": "Η σειρά Smile της Zebis αποτελείται από είκοσι μοντέλα επίπλων μπάνιου, το καθένα μια σύνθεση από βάση, νιπτήρα και καθρέπτη, όπως την περιγράφει η σελίδα του. Τα χρωματολόγια κάθε μοντέλου είναι κόντρα πλακέ, λάκα και μελαμίνη, και δεκαπέντε μοντέλων επιπλέον κεραμικές και λευκές επιφάνειες.",
+    "en": "Zebis's Smile range is twenty bathroom furniture models, each a composition of a base, a washbasin and a mirror, as its page describes it. Every model's colour charts are plywood, lacquer and melamine, and fifteen models add ceramic and white surfaces."
+  },
+  "facts": [
+    {
+      "el": "20 μοντέλα",
+      "en": "20 models"
+    },
+    {
+      "el": "Χρωματολόγια: κόντρα πλακέ με επένδυση δρυός (14 κωδικοί), λάκα σε γυαλιστερό ή ματ (15), μελαμίνες (11), κεραμικές επιφάνειες (10), λευκές επιφάνειες (3)",
+      "en": "Colour charts: oak-veneered plywood (14 codes), lacquer in glossy or matt (15), melamines (11), ceramic surfaces (10), white surfaces (3)"
+    }
+  ],
+  "keyFacts": [],
+  "colours": [
+    {
+      "id": "l1013",
+      "name": "L1013",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L1013",
+        "en": "L1013"
+      }
+    },
+    {
+      "id": "l1015",
+      "name": "L1015",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L1015",
+        "en": "L1015"
+      }
+    },
+    {
+      "id": "l1019",
+      "name": "L1019",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L1019",
+        "en": "L1019"
+      }
+    },
+    {
+      "id": "l3015",
+      "name": "L3015",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L3015",
+        "en": "L3015"
+      }
+    },
+    {
+      "id": "l5000",
+      "name": "L5000",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L5000",
+        "en": "L5000"
+      }
+    },
+    {
+      "id": "l5024",
+      "name": "L5024",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L5024",
+        "en": "L5024"
+      }
+    },
+    {
+      "id": "l6013",
+      "name": "L6013",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L6013",
+        "en": "L6013"
+      }
+    },
+    {
+      "id": "l6019",
+      "name": "L6019",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L6019",
+        "en": "L6019"
+      }
+    },
+    {
+      "id": "l7035",
+      "name": "L7035",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L7035",
+        "en": "L7035"
+      }
+    },
+    {
+      "id": "l7036",
+      "name": "L7036",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L7036",
+        "en": "L7036"
+      }
+    },
+    {
+      "id": "l7046",
+      "name": "L7046",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L7046",
+        "en": "L7046"
+      }
+    },
+    {
+      "id": "l7047",
+      "name": "L7047",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L7047",
+        "en": "L7047"
+      }
+    },
+    {
+      "id": "l9002",
+      "name": "L9002",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L9002",
+        "en": "L9002"
+      }
+    },
+    {
+      "id": "l9003",
+      "name": "L9003",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L9003",
+        "en": "L9003"
+      }
+    },
+    {
+      "id": "l9005",
+      "name": "L9005",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "L9005",
+        "en": "L9005"
+      }
+    },
+    {
+      "id": "m1010",
+      "name": "M1010",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M1010",
+        "en": "M1010"
+      }
+    },
+    {
+      "id": "m2600",
+      "name": "M2600",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M2600",
+        "en": "M2600"
+      }
+    },
+    {
+      "id": "m3230",
+      "name": "M3230",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M3230",
+        "en": "M3230"
+      }
+    },
+    {
+      "id": "m3510",
+      "name": "M3510",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M3510",
+        "en": "M3510"
+      }
+    },
+    {
+      "id": "m3800",
+      "name": "M3800",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M3800",
+        "en": "M3800"
+      }
+    },
+    {
+      "id": "m3980",
+      "name": "M3980",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M3980",
+        "en": "M3980"
+      }
+    },
+    {
+      "id": "m3990",
+      "name": "M3990",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M3990",
+        "en": "M3990"
+      }
+    },
+    {
+      "id": "m4200",
+      "name": "M4200",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M4200",
+        "en": "M4200"
+      }
+    },
+    {
+      "id": "m5230",
+      "name": "M5230",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M5230",
+        "en": "M5230"
+      }
+    },
+    {
+      "id": "m5250",
+      "name": "M5250",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M5250",
+        "en": "M5250"
+      }
+    },
+    {
+      "id": "m7180",
+      "name": "M7180",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "M7180",
+        "en": "M7180"
+      }
+    },
+    {
+      "id": "d1001",
+      "name": "D1001",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1001",
+        "en": "D1001"
+      }
+    },
+    {
+      "id": "d1002",
+      "name": "D1002",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1002",
+        "en": "D1002"
+      }
+    },
+    {
+      "id": "d1003",
+      "name": "D1003",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1003",
+        "en": "D1003"
+      }
+    },
+    {
+      "id": "d1004",
+      "name": "D1004",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1004",
+        "en": "D1004"
+      }
+    },
+    {
+      "id": "d1005",
+      "name": "D1005",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1005",
+        "en": "D1005"
+      }
+    },
+    {
+      "id": "d1006",
+      "name": "D1006",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1006",
+        "en": "D1006"
+      }
+    },
+    {
+      "id": "d1007",
+      "name": "D1007",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1007",
+        "en": "D1007"
+      }
+    },
+    {
+      "id": "d1008",
+      "name": "D1008",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1008",
+        "en": "D1008"
+      }
+    },
+    {
+      "id": "d1009",
+      "name": "D1009",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1009",
+        "en": "D1009"
+      }
+    },
+    {
+      "id": "d1010",
+      "name": "D1010",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1010",
+        "en": "D1010"
+      }
+    },
+    {
+      "id": "d1011",
+      "name": "D1011",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1011",
+        "en": "D1011"
+      }
+    },
+    {
+      "id": "d1012",
+      "name": "D1012",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1012",
+        "en": "D1012"
+      }
+    },
+    {
+      "id": "d1013",
+      "name": "D1013",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1013",
+        "en": "D1013"
+      }
+    },
+    {
+      "id": "d1014",
+      "name": "D1014",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "D1014",
+        "en": "D1014"
+      }
+    },
+    {
+      "id": "e2000",
+      "name": "E2000",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "E2000",
+        "en": "E2000"
+      }
+    },
+    {
+      "id": "e2100",
+      "name": "E2100",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "E2100",
+        "en": "E2100"
+      }
+    },
+    {
+      "id": "e2200",
+      "name": "E2200",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "E2200",
+        "en": "E2200"
+      }
+    },
+    {
+      "id": "e2300",
+      "name": "E2300",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "E2300",
+        "en": "E2300"
+      }
+    },
+    {
+      "id": "e2400",
+      "name": "E2400",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "E2400",
+        "en": "E2400"
+      }
+    },
+    {
+      "id": "e2500",
+      "name": "E2500",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "E2500",
+        "en": "E2500"
+      }
+    },
+    {
+      "id": "e2600",
+      "name": "E2600",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "E2600",
+        "en": "E2600"
+      }
+    },
+    {
+      "id": "e2700",
+      "name": "E2700",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "E2700",
+        "en": "E2700"
+      }
+    },
+    {
+      "id": "e2800",
+      "name": "E2800",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "E2800",
+        "en": "E2800"
+      }
+    },
+    {
+      "id": "e2900",
+      "name": "E2900",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "E2900",
+        "en": "E2900"
+      }
+    },
+    {
+      "id": "s1000",
+      "name": "S1000",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "S1000",
+        "en": "S1000"
+      }
+    },
+    {
+      "id": "y1000",
+      "name": "Y1000",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "Y1000",
+        "en": "Y1000"
+      }
+    },
+    {
+      "id": "t1100",
+      "name": "T1100",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "T1100",
+        "en": "T1100"
+      }
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/zebis/smile/smile-100-smile-100.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το SMILE 100 σε μπάνιο: κρεμαστή βάση σε όψη ξύλου με δύο μέτωπα, πλαϊνό ντουλάπι και ενσωματωμένο νιπτήρα, κάτω από καθρέπτη-ερμάριο",
+        "en": "SMILE 100 in a bathroom: a wall-hung wood-look base with two fronts, a side unit and an integrated basin, below a mirror cabinet"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    "hero": {
+      "src": "/media/zebis/smile/matrix-070-matrix-070.webp",
+      "width": 1600,
+      "height": 1273,
+      "alt": {
+        "el": "Το MATRIX 070 σε μπάνιο: κρεμαστή γκρι βάση με ένα συρτάρι, λευκή επιφάνεια με οβάλ επικαθήμενο νιπτήρα και στρογγυλός καθρέπτης με φωτισμό",
+        "en": "MATRIX 070 in a bathroom: a wall-hung grey base with one drawer, a white top with an oval vessel basin and a round backlit mirror"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  }
+}

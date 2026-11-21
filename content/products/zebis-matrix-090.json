@@ -1,0 +1,90 @@
+{
+  "id": "zebis-matrix-090",
+  "slug": "zebis-matrix-090",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zebis, website",
+      "file": null,
+      "url": "https://zebis.gr/smile/matrix-090/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+    "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "MATRIX 090",
+  "brand": "zebis",
+  "collection": "zebis-smile",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
+    "en": "BATHROOM FURNITURE"
+  },
+  "summary": {
+    "el": "ΒΑΣΗ ME ΣΥΡΤΑΡΙ PUSH OPEN ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΕΣΩΤΕΡΙΚΑ ΣΕ ΠΛΑΙΣΙΟ ΑΠO ΧΡΩΜΑ ΜΕΛΑΜΙΝΗΣ Μ5230 -ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ MATRIX 090 ΜΕ ΦΩΤΙΣΤΙΚΟ",
+    "en": "BASE WITH PUSH-TO-OPEN DRAWER AND MIRROR IN INTERNAL FRAME IN MELAMINE COLOR M5230 · MATRIX 090 PORCELAIN WASHBASIN WITH LIGHT"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zebis/zebis-matrix-090/matrix-090-matrix-090.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το MATRIX 090 σε μπάνιο: κρεμαστή γκρι βάση με ένα συρτάρι και ενσωματωμένο νιπτήρα, καθρέπτης σε πλαίσιο με φωτιστικό, σε τοίχο με σκούρο μπλε ψηφιδωτό",
+        "en": "MATRIX 090 in a bathroom: a wall-hung grey base with one drawer and an integrated basin, a framed mirror with a light, on a dark blue mosaic wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    {
+      "src": "/media/zebis/zebis-matrix-090/matrix-090-matrix-090-detail.webp",
+      "width": 1416,
+      "height": 1499,
+      "alt": {
+        "el": "MATRIX 090: ο ενσωματωμένος νιπτήρας πορσελάνης πάνω στη γκρι βάση",
+        "en": "MATRIX 090: the integrated porcelain basin on the grey base"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    {
+      "src": "/media/zebis/zebis-matrix-090/matrix-090-sxedio-matrix090.webp",
+      "width": 1600,
+      "height": 1418,
+      "alt": {
+        "el": "MATRIX 090: διαστασιολογημένο σχέδιο της σύνθεσης",
+        "en": "MATRIX 090: dimensioned drawing of the composition"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zebis/zebis-matrix-090/matrix-090-matrix-090.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το MATRIX 090 σε μπάνιο: κρεμαστή γκρι βάση με ένα συρτάρι και ενσωματωμένο νιπτήρα, καθρέπτης σε πλαίσιο με φωτιστικό, σε τοίχο με σκούρο μπλε ψηφιδωτό",
+        "en": "MATRIX 090 in a bathroom: a wall-hung grey base with one drawer and an integrated basin, a framed mirror with a light, on a dark blue mosaic wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "context"
+}

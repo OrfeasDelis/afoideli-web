@@ -1,0 +1,94 @@
+{
+  "id": "zebis-smile-120",
+  "slug": "zebis-smile-120",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zebis, website",
+      "file": null,
+      "url": "https://zebis.gr/smile/smile-120/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+    "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
+    "Its photograph shows a black base and black cabinet interiors; Zebis's lacquer chart (a picture) shows L9003 as white and L9005 as black. A photograph is not a proof of the code: the flag stays until Zebis confirms.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "flags": [
+    "SMILE 120's lacquer: «ΛΑΚΑΣ 9003» on its page and in the Greek catalogue, «LACQUER COLOR 9005» in the English catalogue; the model is not published until Zebis confirms it."
+  ],
+  "name": "SMILE 120",
+  "brand": "zebis",
+  "collection": "zebis-smile",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
+    "en": "BATHROOM FURNITURE"
+  },
+  "summary": {
+    "el": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ/ΣΥΡΤΑΡΙ ΚΑΙ ΠΛΑΙΝΗ ΠΟΡΤΑ ΜΕ ΡΑΦΙ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ ΑΠO MDF ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ 9003-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 120.",
+    "en": "MDF BASE WITH TILT/DRAWER AND SIDE DOOR WITH SHELF AND MDF MIRROR CABINET IN LACQUER COLOR 9005 · SMILE 120 PORCELAIN WASHBASIN"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zebis/zebis-smile-120/smile-120-smile-120.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το SMILE 120 σε μπάνιο: κρεμαστή μαύρη βάση με δύο μέτωπα και πλαϊνή πόρτα, ενσωματωμένος νιπτήρας και καθρέπτης-ερμάριο, σε πέτρινο τοίχο",
+        "en": "SMILE 120 in a bathroom: a wall-hung black base with two fronts and a side door, an integrated basin and a mirror cabinet, on a stone wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    {
+      "src": "/media/zebis/zebis-smile-120/smile-120-smile-120-detail.webp",
+      "width": 1416,
+      "height": 1499,
+      "alt": {
+        "el": "SMILE 120: οι πόρτες του καθρέπτη-ερμαρίου ανοιχτές πάνω από τον νιπτήρα",
+        "en": "SMILE 120: the mirror cabinet's doors open over the basin"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    {
+      "src": "/media/zebis/zebis-smile-120/smile-120-sxedio-smile120.webp",
+      "width": 1600,
+      "height": 1418,
+      "alt": {
+        "el": "SMILE 120: διαστασιολογημένο σχέδιο της σύνθεσης",
+        "en": "SMILE 120: dimensioned drawing of the composition"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zebis/zebis-smile-120/smile-120-smile-120.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το SMILE 120 σε μπάνιο: κρεμαστή μαύρη βάση με δύο μέτωπα και πλαϊνή πόρτα, ενσωματωμένος νιπτήρας και καθρέπτης-ερμάριο, σε πέτρινο τοίχο",
+        "en": "SMILE 120 in a bathroom: a wall-hung black base with two fronts and a side door, an integrated basin and a mirror cabinet, on a stone wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "context"
+}

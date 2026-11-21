@@ -9,10 +9,10 @@
       "en": "Complete Zebis bathroom compositions, one per model: a base, a washbasin and a mirror, in plywood, lacquer or melamine."
     },
     "intro": {
-      "el": "Η σειρά Smile της Zebis αποτελείται από είκοσι μοντέλα επίπλων μπάνιου, το καθένα με την περιγραφή της σύνθεσης που φωτογραφίζεται. Τα υλικά είναι κόντρα πλακέ, λάκα και μελαμίνη, και σε πολλά μοντέλα επιφάνειες.",
-      "en": "Zebis's Smile range is twenty bathroom furniture models, each with the description of the composition photographed. The materials are plywood, lacquer and melamine, and on many models surfaces."
+      "el": "Η σειρά Smile της Zebis αποτελείται από είκοσι μοντέλα επίπλων μπάνιου, το καθένα μια σύνθεση από βάση, νιπτήρα και καθρέπτη, όπως την περιγράφει η σελίδα του. Τα χρωματολόγια κάθε μοντέλου είναι κόντρα πλακέ, λάκα και μελαμίνη, και δεκαπέντε μοντέλων επιπλέον κεραμικές και λευκές επιφάνειες.",
+      "en": "Zebis's Smile range is twenty bathroom furniture models, each a composition of a base, a washbasin and a mirror, as its page describes it. Every model's colour charts are plywood, lacquer and melamine, and fifteen models add ceramic and white surfaces."
     },
-    "source": "Zebis, the Smile pages (Greek) and their material charts' names (Κόντρα Πλακέ, Λάκα, Μελαμίνη, Επιφάνειες), and the English catalogue's «BATHROOM FURNITURE»: the record's own words, since the range prints no introduction",
+    "source": "Zebis, the Smile pages (Greek), their four colour charts (pictures, read on 2026-11-21) and the English catalogue's «BATHROOM FURNITURE»: the record's own words, since the range prints no introduction",
     "greek": "translated"
   },
   "facts": [
@@ -21,8 +21,8 @@
       "en": "20 models"
     },
     {
-      "el": "Παλέτα 53 κωδικών χρώματος",
-      "en": "A palette of 53 colour codes"
+      "el": "Χρωματολόγια: κόντρα πλακέ με επένδυση δρυός (14 κωδικοί), λάκα σε γυαλιστερό ή ματ (15), μελαμίνες (11), κεραμικές επιφάνειες (10), λευκές επιφάνειες (3)",
+      "en": "Colour charts: oak-veneered plywood (14 codes), lacquer in glossy or matt (15), melamines (11), ceramic surfaces (10), white surfaces (3)"
     }
   ],
   "glossary": {
@@ -34,16 +34,16 @@
     "card": {
       "file": "images/smile-100__SMILE-100.jpg",
       "alt": {
-        "el": "Έπιπλο μπάνιου SMILE 100 της Zebis",
-        "en": "A Zebis SMILE 100 bathroom unit"
+        "el": "Το SMILE 100 σε μπάνιο: κρεμαστή βάση σε όψη ξύλου με δύο μέτωπα, πλαϊνό ντουλάπι και ενσωματωμένο νιπτήρα, κάτω από καθρέπτη-ερμάριο",
+        "en": "SMILE 100 in a bathroom: a wall-hung wood-look base with two fronts, a side unit and an integrated basin, below a mirror cabinet"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/matrix-070__MATRIX-070.jpg",
       "alt": {
-        "el": "Μπάνιο με το έπιπλο MATRIX 070 της Zebis",
-        "en": "A bathroom with the Zebis MATRIX 070 unit"
+        "el": "Το MATRIX 070 σε μπάνιο: κρεμαστή γκρι βάση με ένα συρτάρι, λευκή επιφάνεια με οβάλ επικαθήμενο νιπτήρα και στρογγυλός καθρέπτης με φωτισμό",
+        "en": "MATRIX 070 in a bathroom: a wall-hung grey base with one drawer, a white top with an oval vessel basin and a round backlit mirror"
       },
       "caption": "none"
     }
@@ -57,149 +57,430 @@
       "MATRIX 070": {
         "slug": "matrix-070",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/matrix-070__MATRIX-070.jpg": {
+            "el": "Το MATRIX 070 σε μπάνιο: κρεμαστή γκρι βάση με ένα συρτάρι, λευκή επιφάνεια με οβάλ επικαθήμενο νιπτήρα και στρογγυλός καθρέπτης με φωτισμό",
+            "en": "MATRIX 070 in a bathroom: a wall-hung grey base with one drawer, a white top with an oval vessel basin and a round backlit mirror"
+          },
+          "images/matrix-070__MATRIX-070-Detail.jpg": {
+            "el": "MATRIX 070: το συρτάρι ανοιχτό κάτω από τη λευκή επιφάνεια και τον επικαθήμενο νιπτήρα",
+            "en": "MATRIX 070: the drawer open under the white top and the vessel basin"
+          },
+          "images/matrix-070__sxedio_matrix070.png": {
+            "el": "MATRIX 070: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "MATRIX 070: dimensioned drawing of the composition"
+          }
+        }
       },
       "MATRIX 090": {
         "slug": "matrix-090",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/matrix-090__MATRIX-090.jpg": {
+            "el": "Το MATRIX 090 σε μπάνιο: κρεμαστή γκρι βάση με ένα συρτάρι και ενσωματωμένο νιπτήρα, καθρέπτης σε πλαίσιο με φωτιστικό, σε τοίχο με σκούρο μπλε ψηφιδωτό",
+            "en": "MATRIX 090 in a bathroom: a wall-hung grey base with one drawer and an integrated basin, a framed mirror with a light, on a dark blue mosaic wall"
+          },
+          "images/matrix-090__MATRIX-090-Detail.jpg": {
+            "el": "MATRIX 090: ο ενσωματωμένος νιπτήρας πορσελάνης πάνω στη γκρι βάση",
+            "en": "MATRIX 090: the integrated porcelain basin on the grey base"
+          },
+          "images/matrix-090__sxedio_matrix090.png": {
+            "el": "MATRIX 090: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "MATRIX 090: dimensioned drawing of the composition"
+          }
+        }
       },
       "SENTIMENTI 080": {
         "slug": "sentimenti-080",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/sentimenti-080__SENTIMENTI-080.jpg": {
+            "el": "Το SENTIMENTI 080 σε μπάνιο: κρεμαστή γκρι βάση με δύο συρτάρια και ενσωματωμένο νιπτήρα, καθρέπτης-ερμάριο με ανοιχτό ράφι και φωτιστικό",
+            "en": "SENTIMENTI 080 in a bathroom: a wall-hung grey base with two drawers and an integrated basin, a mirror cabinet with an open shelf and a light"
+          },
+          "images/sentimenti-080__SENTIMENTI-080-Detail.jpg": {
+            "el": "SENTIMENTI 080: ο καθρέπτης ανοιγμένος προς τα πάνω, πάνω από τα ράφια του ερμαρίου",
+            "en": "SENTIMENTI 080: the mirror tilted up over the cabinet's shelves"
+          },
+          "images/sentimenti-080__sxedio_sentimenti080.png": {
+            "el": "SENTIMENTI 080: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SENTIMENTI 080: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 050": {
         "slug": "smile-050",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/smile-050__SMILE-050.jpg": {
+            "el": "Το SMILE 050 σε μπάνιο: μικρή κρεμαστή ανοιχτόγκριζη βάση με δύο μέτωπα και ενσωματωμένο νιπτήρα, καθρέπτης-ερμάριο με φωτιστικό",
+            "en": "SMILE 050 in a bathroom: a small wall-hung light grey base with two fronts and an integrated basin, a mirror cabinet with a light"
+          },
+          "images/smile-050__SMILE-050-Detail.jpg": {
+            "el": "SMILE 050: ο ενσωματωμένος νιπτήρας πορσελάνης πάνω στην ανοιχτόγκριζη βάση",
+            "en": "SMILE 050: the integrated porcelain basin on the light grey base"
+          },
+          "images/smile-050__sxedio_smile050.jpg": {
+            "el": "SMILE 050: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 050: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 050ME": {
         "slug": "smile-050me",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/smile-050me__SMILE-050ME.jpg": {
+            "el": "Το SMILE 050ME σε μπάνιο: μικρή κρεμαστή βάση σε όψη ξύλου με δύο συρτάρια, στρογγυλός επικαθήμενος νιπτήρας και καθρέπτης με φωτιστικό",
+            "en": "SMILE 050ME in a bathroom: a small wall-hung wood-look base with two drawers, a round vessel basin and a mirror with a light"
+          },
+          "images/smile-050me__SMILE-050ME-Detail.jpg": {
+            "el": "SMILE 050ME: ο στρογγυλός επικαθήμενος νιπτήρας πάνω στη βάση σε όψη ξύλου, με μαύρη μπαταρία",
+            "en": "SMILE 050ME: the round vessel basin on the wood-look base, with a black tap"
+          },
+          "images/smile-050me__sxedio_smile050me.png": {
+            "el": "SMILE 050ME: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 050ME: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 060": {
         "slug": "smile-060",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/smile-060__SMILE-060.jpg": {
+            "el": "Το SMILE 060 σε μπάνιο: κρεμαστή γκρι βάση με δύο μέτωπα και ενσωματωμένο νιπτήρα, καθρέπτης-ερμάριο με φωτιστικό",
+            "en": "SMILE 060 in a bathroom: a wall-hung grey base with two fronts and an integrated basin, a mirror cabinet with a light"
+          },
+          "images/smile-060__SMILE-060-Detail.jpg": {
+            "el": "SMILE 060: το ανακλινόμενο μέτωπο και το συρτάρι ανοιχτά κάτω από τον νιπτήρα",
+            "en": "SMILE 060: the tilting front and the drawer open under the basin"
+          },
+          "images/smile-060__sxedio_smile060.png": {
+            "el": "SMILE 060: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 060: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 061": {
         "slug": "smile-061",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/smile-061__SMILE-061.jpg": {
+            "el": "Το SMILE 061 σε μπάνιο: κρεμαστή βάση σε όψη ξύλου με ενσωματωμένο νιπτήρα, καθρέπτης με γυάλινη εταζέρα και φωτιστικό",
+            "en": "SMILE 061 in a bathroom: a wall-hung wood-look base with an integrated basin, a mirror with a glass shelf and a light"
+          },
+          "images/smile-061__SMILE-061-Detail.jpg": {
+            "el": "SMILE 061: το ανακλινόμενο μέτωπο ανοιχτό κάτω από τον νιπτήρα",
+            "en": "SMILE 061: the tilting front open under the basin"
+          },
+          "images/smile-061__sxedio_smile061.png": {
+            "el": "SMILE 061: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 061: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 061E": {
         "slug": "smile-061e",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/smile-061e__SMILE-061E.jpg": {
+            "el": "Το SMILE 061E σε μπάνιο: κρεμαστή ξύλινη βάση με ένα συρτάρι, λευκή επιφάνεια με στρογγυλό επικαθήμενο νιπτήρα και στρογγυλός καθρέπτης με φωτισμό σε μαύρο πλαίσιο",
+            "en": "SMILE 061E in a bathroom: a wall-hung wood base with one drawer, a white top with a round vessel basin and a round backlit mirror in a black frame"
+          },
+          "images/smile-061e__SMILE-061E-Detail.jpg": {
+            "el": "SMILE 061E: το συρτάρι ανοιχτό κάτω από τη λευκή επιφάνεια και τον επικαθήμενο νιπτήρα",
+            "en": "SMILE 061E: the drawer open under the white top and the vessel basin"
+          },
+          "images/smile-061e__sxedio_smile061e.png": {
+            "el": "SMILE 061E: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 061E: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 070": {
         "slug": "smile-070",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/smile-070__SMILE-070.jpg": {
+            "el": "Το SMILE 070 σε μπάνιο: κρεμαστή σκούρα γκρι βάση με δύο μέτωπα και ενσωματωμένο νιπτήρα, καθρέπτης-ερμάριο με φωτιστικό",
+            "en": "SMILE 070 in a bathroom: a wall-hung dark grey base with two fronts and an integrated basin, a mirror cabinet with a light"
+          },
+          "images/smile-070__SMILE-070-Detail.jpg": {
+            "el": "SMILE 070: το ανακλινόμενο μέτωπο και το συρτάρι ανοιχτά κάτω από τον νιπτήρα",
+            "en": "SMILE 070: the tilting front and the drawer open under the basin"
+          },
+          "images/smile-070__sxedio_smile070.png": {
+            "el": "SMILE 070: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 070: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 080E": {
         "slug": "smile-080e",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/smile-080e__SMILE-080E.jpg": {
+            "el": "Το SMILE 080E σε μπάνιο: κρεμαστή λευκή βάση με δύο συρτάρια, λευκή επιφάνεια με επικαθήμενο νιπτήρα και καθρέπτης σε λευκό πλαίσιο με φωτιστικό",
+            "en": "SMILE 080E in a bathroom: a wall-hung white base with two drawers, a white top with a vessel basin and a white-framed mirror with a light"
+          },
+          "images/smile-080e__SMILE-080E-Detail.jpg": {
+            "el": "SMILE 080E: ο επικαθήμενος νιπτήρας πάνω στη λευκή επιφάνεια της βάσης",
+            "en": "SMILE 080E: the vessel basin on the white top of the base"
+          },
+          "images/smile-080e__sxedio_smile080e.png": {
+            "el": "SMILE 080E: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 080E: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 090": {
         "slug": "smile-090",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/smile-090__SMILE-090.jpg": {
+            "el": "Το SMILE 090 σε μπάνιο: κρεμαστή βάση σε όψη ξύλου με δύο μέτωπα και ενσωματωμένο νιπτήρα, καθρέπτης-ερμάριο σε όψη ξύλου με φωτιστικό",
+            "en": "SMILE 090 in a bathroom: a wall-hung wood-look base with two fronts and an integrated basin, a wood-look mirror cabinet with a light"
+          },
+          "images/smile-090__SMILE-090-Detail.jpg": {
+            "el": "SMILE 090: ο καθρέπτης-ερμάριο ανοιχτός, με γεμάτα ράφια",
+            "en": "SMILE 090: the mirror cabinet open, its shelves filled"
+          },
+          "images/smile-090__sxedio_smile090.png": {
+            "el": "SMILE 090: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 090: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 100": {
         "slug": "smile-100",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/smile-100__SMILE-100.jpg": {
+            "el": "Το SMILE 100 σε μπάνιο: κρεμαστή βάση σε όψη ξύλου με δύο μέτωπα, πλαϊνό ντουλάπι και ενσωματωμένο νιπτήρα, κάτω από καθρέπτη-ερμάριο",
+            "en": "SMILE 100 in a bathroom: a wall-hung wood-look base with two fronts, a side unit and an integrated basin, below a mirror cabinet"
+          },
+          "images/smile-100__SMILE-100-Detail.jpg": {
+            "el": "SMILE 100: το ανακλινόμενο μέτωπο και το συρτάρι ανοιχτά κάτω από τον ενσωματωμένο νιπτήρα",
+            "en": "SMILE 100: the tilting front and the drawer open under the integrated basin"
+          },
+          "images/smile-100__sxedio_smile100.png": {
+            "el": "SMILE 100: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 100: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 100Ε": {
         "slug": "smile-100e",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown.",
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
           "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E."
-        ]
+        ],
+        "alts": {
+          "images/smile-100e__SMILE-100E.jpg": {
+            "el": "Το SMILE 100Ε σε μπάνιο: κρεμαστή ξύλινη βάση με δύο συρτάρια και πλαϊνή πόρτα, γκρι επιφάνεια με επικαθήμενο νιπτήρα, καθρέπτης με φωτισμό και μεγεθυντικό καθρέπτη",
+            "en": "SMILE 100Ε in a bathroom: a wall-hung wood base with two drawers and a side door, a grey top with a vessel basin, a backlit mirror with a magnifying mirror"
+          },
+          "images/smile-100e__SMILE-100E-Detail-1.jpg": {
+            "el": "SMILE 100Ε: η πλαϊνή πόρτα ανοιχτή δίπλα στα συρτάρια, κάτω από τη γκρι επιφάνεια και τον επικαθήμενο νιπτήρα",
+            "en": "SMILE 100Ε: the side door open beside the drawers, under the grey top and the vessel basin"
+          },
+          "images/smile-100e__sxedio_smile100e-1.png": {
+            "el": "SMILE 100Ε: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 100Ε: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 120": {
         "slug": "smile-120",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
+          "Its photograph shows a black base and black cabinet interiors; Zebis's lacquer chart (a picture) shows L9003 as white and L9005 as black. A photograph is not a proof of the code: the flag stays until Zebis confirms."
         ],
         "flags": [
           "SMILE 120's lacquer: «ΛΑΚΑΣ 9003» on its page and in the Greek catalogue, «LACQUER COLOR 9005» in the English catalogue; the model is not published until Zebis confirms it."
-        ]
+        ],
+        "alts": {
+          "images/smile-120__SMILE-120.jpg": {
+            "el": "Το SMILE 120 σε μπάνιο: κρεμαστή μαύρη βάση με δύο μέτωπα και πλαϊνή πόρτα, ενσωματωμένος νιπτήρας και καθρέπτης-ερμάριο, σε πέτρινο τοίχο",
+            "en": "SMILE 120 in a bathroom: a wall-hung black base with two fronts and a side door, an integrated basin and a mirror cabinet, on a stone wall"
+          },
+          "images/smile-120__SMILE-120-Detail.jpg": {
+            "el": "SMILE 120: οι πόρτες του καθρέπτη-ερμαρίου ανοιχτές πάνω από τον νιπτήρα",
+            "en": "SMILE 120: the mirror cabinet's doors open over the basin"
+          },
+          "images/smile-120__sxedio_smile120.jpg": {
+            "el": "SMILE 120: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 120: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 120Ε": {
         "slug": "smile-120e",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown.",
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
           "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E."
-        ]
+        ],
+        "alts": {
+          "images/smile-120e__SMILE-120E.jpg": {
+            "el": "Το SMILE 120Ε σε μπάνιο: κρεμαστή γκρι βάση με δύο συρτάρια και πλαϊνό ντουλάπι, γκρι επιφάνεια με οβάλ επικαθήμενο νιπτήρα και δύο επικαλυπτόμενοι στρογγυλοί καθρέπτες με φωτισμό",
+            "en": "SMILE 120Ε in a bathroom: a wall-hung grey base with two drawers and a side unit, a grey top with an oval vessel basin and two overlapping round backlit mirrors"
+          },
+          "images/smile-120e__SMILE-120E-Detail-1.jpg": {
+            "el": "SMILE 120Ε: τα δύο συρτάρια ανοιχτά κάτω από τη γκρι επιφάνεια και τον επικαθήμενο νιπτήρα",
+            "en": "SMILE 120Ε: the two drawers open under the grey top and the vessel basin"
+          },
+          "images/smile-120e__sxedio_smile120e-1.png": {
+            "el": "SMILE 120Ε: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 120Ε: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 140Ε": {
         "slug": "smile-140e",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown.",
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
           "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E."
-        ]
+        ],
+        "alts": {
+          "images/smile-140e__SMILE-140E.jpg": {
+            "el": "Το SMILE 140Ε σε μπάνιο: κρεμαστή ανοιχτόγκριζη βάση με τέσσερα συρτάρια, δρύινη επιφάνεια με επικαθήμενο νιπτήρα, οβάλ καθρέπτης με φωτισμό σε μαύρο πλαίσιο και δύο ξύλινες εταζέρες",
+            "en": "SMILE 140Ε in a bathroom: a wall-hung light grey base with four drawers, an oak top with a vessel basin, an oval backlit mirror in a black frame and two wooden shelves"
+          },
+          "images/smile-140e__SMILE-140E-Detail.jpg": {
+            "el": "SMILE 140Ε: δύο συρτάρια ανοιχτά κάτω από τη δρύινη επιφάνεια και τον επικαθήμενο νιπτήρα",
+            "en": "SMILE 140Ε: two drawers open under the oak top and the vessel basin"
+          },
+          "images/smile-140e__sxedio_smile140e-1.png": {
+            "el": "SMILE 140Ε: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 140Ε: dimensioned drawing of the composition"
+          }
+        }
       },
       "SMILE 170Ε": {
         "slug": "smile-170e",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown.",
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
           "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E."
-        ]
+        ],
+        "alts": {
+          "images/smile-170e__SMILE-170E.jpg": {
+            "el": "Το SMILE 170Ε σε μπάνιο: μακριά κρεμαστή βάση σε ανοιχτή όψη ξύλου με τέσσερα συρτάρια και κεντρικό ντουλάπι, σκούρα επιφάνεια με δύο τετράγωνους επικαθήμενους νιπτήρες, δύο καθρέπτες σε μαύρο πλαίσιο με φωτιστικά και ψηλό ντουλάπι ανάμεσά τους",
+            "en": "SMILE 170Ε in a bathroom: a long wall-hung light wood-look base with four drawers and a central cabinet, a dark top with two square vessel basins, two black-framed mirrors with lights and a tall cabinet between them"
+          },
+          "images/smile-170e__SMILE-170E-Detail.jpg": {
+            "el": "SMILE 170Ε: η κεντρική πόρτα ανοιχτή στο συρόμενο καλάθι απλύτων",
+            "en": "SMILE 170Ε: the central door open on the sliding laundry basket"
+          },
+          "images/smile-170e__sxedio_smile170e-1.png": {
+            "el": "SMILE 170Ε: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SMILE 170Ε: dimensioned drawing of the composition"
+          }
+        }
       },
       "SYSTEMA 043": {
         "slug": "systema-043",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/systema-043__SYSTEMA-043.jpg": {
+            "el": "Το SYSTEMA 043 σε μπάνιο: μικρή κρεμαστή λευκή βάση με πόρτα και ανοιχτά ράφια, ενσωματωμένος νιπτήρας, καθρέπτης-ερμάριο με ανοιχτό ράφι και φωτιστικό",
+            "en": "SYSTEMA 043 in a bathroom: a small wall-hung white base with a door and open shelves, an integrated basin, a mirror cabinet with an open shelf and a light"
+          },
+          "images/systema-043__SYSTEMA-043-Detail.jpg": {
+            "el": "SYSTEMA 043: τα ανοιχτά ράφια δίπλα στη βάση, κάτω από τον νιπτήρα",
+            "en": "SYSTEMA 043: the open shelves beside the base, under the basin"
+          },
+          "images/systema-043__sxedio_systema043.png": {
+            "el": "SYSTEMA 043: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SYSTEMA 043: dimensioned drawing of the composition"
+          }
+        }
       },
       "SYSTEMA 060": {
         "slug": "systema-060",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/systema-060__SYSTEMA-060.jpg": {
+            "el": "Το SYSTEMA 060 σε μπάνιο: κρεμαστή βάση σε όψη ξύλου με συρτάρι και ανοιχτά ράφια, λευκός νιπτήρας και καθρέπτης-ερμάριο με ανοιχτό ράφι και φωτιστικό, σε τοίχο χρώματος τερακότας",
+            "en": "SYSTEMA 060 in a bathroom: a wall-hung wood-look base with a drawer and open shelves, a white basin and a mirror cabinet with an open shelf and a light, on a terracotta wall"
+          },
+          "images/systema-060__SYSTEMA-060-Detail.jpg": {
+            "el": "SYSTEMA 060: το συρτάρι ανοιχτό κάτω από τον λευκό νιπτήρα, δίπλα στα ανοιχτά ράφια",
+            "en": "SYSTEMA 060: the drawer open under the white basin, beside the open shelves"
+          },
+          "images/systema-060__sxedio_systema060.png": {
+            "el": "SYSTEMA 060: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SYSTEMA 060: dimensioned drawing of the composition"
+          }
+        }
       },
       "SYSTEMA 090": {
         "slug": "systema-090",
         "unknown": [
-          "No code per model is printed, nor which palette colours each model is offered in; its material charts are pictures, not read.",
-          "Its sizes are printed only in its drawing (a picture) and, for its washbasin, in the catalogue without a unit; none is shown."
-        ]
+          "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+          "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
+        ],
+        "alts": {
+          "images/systema-090__SYSTEMA-090.jpg": {
+            "el": "Το SYSTEMA 090 σε μπάνιο: κρεμαστή ξύλινη βάση με συρτάρι και ανοιχτά ράφια, λευκός νιπτήρας και καθρέπτης-ερμάριο με ανοιχτό ράφι και φωτιστικό, σε πράσινο τοίχο",
+            "en": "SYSTEMA 090 in a bathroom: a wall-hung wood base with a drawer and open shelves, a white basin and a mirror cabinet with an open shelf and a light, on a green wall"
+          },
+          "images/systema-090__SYSTEMA-090-Detail.jpg": {
+            "el": "SYSTEMA 090: το συρτάρι ανοιχτό κάτω από τον λευκό νιπτήρα, από ψηλά",
+            "en": "SYSTEMA 090: the drawer open under the white basin, seen from above"
+          },
+          "images/systema-090__sxedio_systema090.jpg": {
+            "el": "SYSTEMA 090: διαστασιολογημένο σχέδιο της σύνθεσης",
+            "en": "SYSTEMA 090: dimensioned drawing of the composition"
+          }
+        }
       }
     }
   },
@@ -212,7 +493,7 @@
     "The catalogues are price lists: nothing from their price columns is recorded, and neither is offered as a download.",
     "The Greek catalogue's text layer is garbled; the Greek of the descriptions is the product pages', the English the English catalogue's.",
     "Five models are printed only in the catalogues (SMILE 080, MATRIX 080, SYSTEMA 050, SYSTEMA 070, SENTIMENTI 100): they have no page and are not products.",
-    "The material charts (Κόντρα Πλακέ, Λάκα, Μελαμίνη, Επιφάνειες) are pictures, not read."
+    "The four colour charts are pictures (480×1045 px). Read from the pictures on 2026-11-21, they print the same 53 codes as the catalogues' palette, under their Greek headings; the record shows the codes as names, and has no place for the chart pictures themselves."
   ],
   "leftOut": {
     "collection.language": "The pages' language, Greek: the English is the catalogue's.",
@@ -220,7 +501,7 @@
     "collection.finishesNote": "The collector's note on the palette (unknown).",
     "collection.catalogueOnlyModels": "Models printed only in the catalogues (unknown).",
     "collection.catalogueIndexNote": "The collector's note on the catalogues' indexes.",
-    "collection.materialCharts": "The material charts, pictures not read (unknown).",
+    "collection.materialCharts": "The four colour charts, read from their pictures (readFromPicture): their 53 codes are the record's finishes, their groups a fact; the record has no place for the chart pictures.",
     "collection.variantTerms": "WordPress's terms for the charts, not printed.",
     "collection.variantTermsSource": "Where the terms were read.",
     "collection.collectionKind": "The collector's summary of the range.",
@@ -246,6 +527,7 @@
     "products[].images[].alt": "The page's alt text, the model's name."
   },
   "notes": [
-    "Built by /tmp/r17/build/w5/smile.py in wave 5, before any picture was on this machine; alt texts name the models as the pages' alts do and wait for the pictures."
+    "Built by /tmp/r17/build/w5/smile.py in wave 5, before any picture was on this machine; on 2026-11-21 the Records track viewed all 64 pictures and wrote each model's alt texts from them (/tmp/r17b/scripts/smile.py).",
+    "A light is named in an alt text only where the model's description prints one (SMILE 100 and SMILE 120 print none, though a light shows in their photographs)."
   ]
 }

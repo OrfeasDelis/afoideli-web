@@ -1,0 +1,90 @@
+{
+  "id": "zebis-systema-043",
+  "slug": "zebis-systema-043",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zebis, website",
+      "file": null,
+      "url": "https://zebis.gr/smile/systema-043/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+    "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "SYSTEMA 043",
+  "brand": "zebis",
+  "collection": "zebis-smile",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
+    "en": "BATHROOM FURNITURE"
+  },
+  "summary": {
+    "el": "ΒΑΣΗ ΜΕ ΑΝΟΙΓΟΜΕΝΗ ΠΟΡΤΑ ΚΑΙ ΡΑΦΙΕΡΑ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SYSTEMA 043 -ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ-ΧΡΩΜΑ ΛΑΚΑΣ ΛΕΥΚΗ ΜΑΤ ΑΠO MDF ΜΕ ΦΩΤΙΣΤΙΚΟ",
+    "en": "BASE WITH HINGED DOOR AND SHELVING UNIT · SYSTEMA 043 PORCELAIN WASHBASIN · MIRROR WITH CABINET · MDF IN MATT WHITE LACQUER WITH LIGHT"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zebis/zebis-systema-043/systema-043-systema-043.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το SYSTEMA 043 σε μπάνιο: μικρή κρεμαστή λευκή βάση με πόρτα και ανοιχτά ράφια, ενσωματωμένος νιπτήρας, καθρέπτης-ερμάριο με ανοιχτό ράφι και φωτιστικό",
+        "en": "SYSTEMA 043 in a bathroom: a small wall-hung white base with a door and open shelves, an integrated basin, a mirror cabinet with an open shelf and a light"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    {
+      "src": "/media/zebis/zebis-systema-043/systema-043-systema-043-detail.webp",
+      "width": 1416,
+      "height": 1499,
+      "alt": {
+        "el": "SYSTEMA 043: τα ανοιχτά ράφια δίπλα στη βάση, κάτω από τον νιπτήρα",
+        "en": "SYSTEMA 043: the open shelves beside the base, under the basin"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    {
+      "src": "/media/zebis/zebis-systema-043/systema-043-sxedio-systema043.webp",
+      "width": 1600,
+      "height": 1418,
+      "alt": {
+        "el": "SYSTEMA 043: διαστασιολογημένο σχέδιο της σύνθεσης",
+        "en": "SYSTEMA 043: dimensioned drawing of the composition"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zebis/zebis-systema-043/systema-043-systema-043.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το SYSTEMA 043 σε μπάνιο: μικρή κρεμαστή λευκή βάση με πόρτα και ανοιχτά ράφια, ενσωματωμένος νιπτήρας, καθρέπτης-ερμάριο με ανοιχτό ράφι και φωτιστικό",
+        "en": "SYSTEMA 043 in a bathroom: a small wall-hung white base with a door and open shelves, an integrated basin, a mirror cabinet with an open shelf and a light"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "context"
+}

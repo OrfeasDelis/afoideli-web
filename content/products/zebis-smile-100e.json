@@ -1,0 +1,91 @@
+{
+  "id": "zebis-smile-100e",
+  "slug": "zebis-smile-100e",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zebis, website",
+      "file": null,
+      "url": "https://zebis.gr/smile/smile-100%ce%b5/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+    "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
+    "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "SMILE 100Ε",
+  "brand": "zebis",
+  "collection": "zebis-smile",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
+    "en": "BATHROOM FURNITURE"
+  },
+  "summary": {
+    "el": "ΒΑΣΗ ΜΕ 2 ΣΥΡΤΑΡΙΑ ΑΠO ΚΟΝ/ΚΕ ΔΡΥΣ ΧΡΩΜΑΤΟΣ D1009-ΕΠΙΦΑΝΕΙΑ ΚΕΡΑΜΙΚΗ SLATE GREY 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 062-ΚΑΘΡΕΠΤΗΣ ΦΩΤΙΖΟΜΕΝΟΣ ΜΕ ΡΥΘΜΙΣΕΙΣ ΚΑΙ ΜΕΓΕΘΥΝΤΙΚΟ ΚΑΘΡΕΠΤΗ ΦΩΤΙΖΟΜΕΝΟ.",
+    "en": "OAK PLYWOOD BASE IN COLOR D1009 WITH TWO DRAWERS · SLATE GREY CERAMIC SURFACE 12mm · TOP 062 PORCELAIN WASHBASIN · ILLUMINATED MIRROR WITH ADJUSTABLE SETTINGS AND ILLUMINATED · MAGNIFYING MIRROR"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zebis/zebis-smile-100e/smile-100e-smile-100e.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το SMILE 100Ε σε μπάνιο: κρεμαστή ξύλινη βάση με δύο συρτάρια και πλαϊνή πόρτα, γκρι επιφάνεια με επικαθήμενο νιπτήρα, καθρέπτης με φωτισμό και μεγεθυντικό καθρέπτη",
+        "en": "SMILE 100Ε in a bathroom: a wall-hung wood base with two drawers and a side door, a grey top with a vessel basin, a backlit mirror with a magnifying mirror"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    {
+      "src": "/media/zebis/zebis-smile-100e/smile-100e-smile-100e-detail-1.webp",
+      "width": 1416,
+      "height": 1499,
+      "alt": {
+        "el": "SMILE 100Ε: η πλαϊνή πόρτα ανοιχτή δίπλα στα συρτάρια, κάτω από τη γκρι επιφάνεια και τον επικαθήμενο νιπτήρα",
+        "en": "SMILE 100Ε: the side door open beside the drawers, under the grey top and the vessel basin"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    {
+      "src": "/media/zebis/zebis-smile-100e/smile-100e-sxedio-smile100e-1.webp",
+      "width": 1600,
+      "height": 1418,
+      "alt": {
+        "el": "SMILE 100Ε: διαστασιολογημένο σχέδιο της σύνθεσης",
+        "en": "SMILE 100Ε: dimensioned drawing of the composition"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zebis/zebis-smile-100e/smile-100e-smile-100e.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το SMILE 100Ε σε μπάνιο: κρεμαστή ξύλινη βάση με δύο συρτάρια και πλαϊνή πόρτα, γκρι επιφάνεια με επικαθήμενο νιπτήρα, καθρέπτης με φωτισμό και μεγεθυντικό καθρέπτη",
+        "en": "SMILE 100Ε in a bathroom: a wall-hung wood base with two drawers and a side door, a grey top with a vessel basin, a backlit mirror with a magnifying mirror"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "context"
+}

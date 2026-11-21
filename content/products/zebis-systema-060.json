@@ -1,0 +1,90 @@
+{
+  "id": "zebis-systema-060",
+  "slug": "zebis-systema-060",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zebis, website",
+      "file": null,
+      "url": "https://zebis.gr/smile/systema-060/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
+    "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "SYSTEMA 060",
+  "brand": "zebis",
+  "collection": "zebis-smile",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
+    "en": "BATHROOM FURNITURE"
+  },
+  "summary": {
+    "el": "ΒΑΣΗ ΜΕ ΣΥΡΤΑΡΙ ΚΑΙ ΡΑΦΙΕΡΑ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ ISVEA 060 -ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ-ΧΡΩΜΑ ΣΕ ΜΕΛΑΜΙΝΗ Μ3800 ΜΕ ΦΩΤΙΣΤΙΚΟ",
+    "en": "BASE WITH DRAWER AND SHELVING UNIT · ISVEA 060 PORCELAIN WASHBASIN · MIRROR WITH CABINET · MELAMINE COLOR M3800 WITH LIGHT"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zebis/zebis-systema-060/systema-060-systema-060.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το SYSTEMA 060 σε μπάνιο: κρεμαστή βάση σε όψη ξύλου με συρτάρι και ανοιχτά ράφια, λευκός νιπτήρας και καθρέπτης-ερμάριο με ανοιχτό ράφι και φωτιστικό, σε τοίχο χρώματος τερακότας",
+        "en": "SYSTEMA 060 in a bathroom: a wall-hung wood-look base with a drawer and open shelves, a white basin and a mirror cabinet with an open shelf and a light, on a terracotta wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    {
+      "src": "/media/zebis/zebis-systema-060/systema-060-systema-060-detail.webp",
+      "width": 1416,
+      "height": 1499,
+      "alt": {
+        "el": "SYSTEMA 060: το συρτάρι ανοιχτό κάτω από τον λευκό νιπτήρα, δίπλα στα ανοιχτά ράφια",
+        "en": "SYSTEMA 060: the drawer open under the white basin, beside the open shelves"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    },
+    {
+      "src": "/media/zebis/zebis-systema-060/systema-060-sxedio-systema060.webp",
+      "width": 1600,
+      "height": 1418,
+      "alt": {
+        "el": "SYSTEMA 060: διαστασιολογημένο σχέδιο της σύνθεσης",
+        "en": "SYSTEMA 060: dimensioned drawing of the composition"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zebis/zebis-systema-060/systema-060-systema-060.webp",
+      "width": 1600,
+      "height": 1297,
+      "alt": {
+        "el": "Το SYSTEMA 060 σε μπάνιο: κρεμαστή βάση σε όψη ξύλου με συρτάρι και ανοιχτά ράφια, λευκός νιπτήρας και καθρέπτης-ερμάριο με ανοιχτό ράφι και φωτιστικό, σε τοίχο χρώματος τερακότας",
+        "en": "SYSTEMA 060 in a bathroom: a wall-hung wood-look base with a drawer and open shelves, a white basin and a mirror cabinet with an open shelf and a light, on a terracotta wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+    }
+  },
+  "imageMode": "context"
+}
