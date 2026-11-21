@@ -41,7 +41,17 @@
     "FROST RESISTANCE": "Αντοχή στον παγετό",
     "NO DAMAGE": "Καμία φθορά",
     "COMPLIES WITH STANDARDS": "Συμμορφώνεται με τα πρότυπα",
-    "CLASSE 5": "Κλάση 5"
+    "CLASSE 5": "Κλάση 5",
+    "CHEMICAL RESISTANCE": "Αντοχή σε χημικά",
+    "SLIP RESISTANCE": "Αντιολισθηρότητα",
+    "DYNAMIC COEFFICIENT OF FRICTION": "Δυναμικός συντελεστής τριβής",
+    "BENDING STRENGTH": "Αντοχή σε κάμψη",
+    "BREAKING STRENGTH": "Αντοχή στη θραύση",
+    "RESISTANCE TO DEEP ABRASION": "Αντοχή σε βαθιά τριβή",
+    "THICKNESS DEVIATION": "Απόκλιση πάχους",
+    "LENGTH & WIDTH": "Μήκος και πλάτος",
+    "RELEASE OF HAZARDOUS SUBSTANCES": "Έκλυση επικίνδυνων ουσιών",
+    "COMPLIES WITH STANDARDS, NO VARIATIONS": "Συμμορφώνεται με τα πρότυπα, χωρίς μεταβολές"
   },
   "surfaces": [
     {
@@ -240,18 +250,18 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "images/PierreVive_1.jpg",
+      "file": "images/PierreVive_6.jpg",
       "alt": {
-        "el": "Pierre Vive της Kronos, φωτογραφία από τη σελίδα της συλλογής",
-        "en": "Pierre Vive by Kronos, a photograph from the collection page"
+        "el": "Κουζίνα με νησίδα και ξύλινα σκαμπό κάτω από ξύλινα δοκάρια, με δάπεδο Pierre Vive σε μεγάλα πλακίδια όψης πέτρας",
+        "en": "A kitchen with an island and wooden stools under timber beams, its floor in Pierre Vive large stone-look tiles"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/PierreVive_9.jpg",
       "alt": {
-        "el": "Pierre Vive της Kronos, φωτογραφία από τη σελίδα της συλλογής",
-        "en": "Pierre Vive by Kronos, a photograph from the collection page"
+        "el": "Στεγασμένη πισίνα με δάπεδο και τοίχους Pierre Vive όψης πέτρας και ανοιχτή θέα σε κήπο",
+        "en": "A covered pool with Pierre Vive stone-look floor and walls, open to a garden"
       },
       "caption": "none"
     }
@@ -267,24 +277,49 @@
   ],
   "technical": {
     "source": {
-      "el": "Kronos, κατάλογος PIERRE VIVE TIMELESS NATURE, σελίδα PDF 69: μόνο οι τιμές που ο πίνακας δίνει ίδιες για όλα τα πάχη",
-      "en": "Kronos, catalogue PIERRE VIVE TIMELESS NATURE, PDF page 69: only the values the table gives alike for every thickness"
+      "el": "Kronos, κατάλογος PIERRE VIVE TIMELESS NATURE, σελίδα PDF 69 (σελίδα 135 του καταλόγου)",
+      "en": "Kronos, catalogue PIERRE VIVE TIMELESS NATURE, PDF page 69 (catalogue page 135)"
     },
     "columns": [
       {
-        "heading": "6mm 120x280 · 9mm · 9mm GRIP · SKE 2.0",
+        "heading": "6mm 120x280",
         "value": "value",
         "rows": {
           "sheet": [
+            "6mm 120x280",
             "all"
           ]
         }
-      }
-    ],
-    "leaveOut": [
+      },
       {
-        "label": "RELEASE OF HAZARDOUS SUBSTANCES",
-        "note": "The text read prints the norm as «DM-1-2-2007-Reg-CE 193-2004», which is garbled (the regulation is 1935/2004); the row waits for the rendered page."
+        "heading": "9mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "9mm",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "9mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "9mm GRIP",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "SKE 2.0",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "SKE 2.0",
+            "all"
+          ]
+        }
       }
     ]
   },
@@ -389,15 +424,15 @@
     "info"
   ],
   "unknown": [
-    "The alt text of the card and opening photographs names the collection only: the files were not downloaded and the page prints no captions, so the scenes are to be described when the files are seen.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
     "Trace is a surface in the catalogue (PDF pages 3 and 64) and a decor in the website's «Decors» table; the record follows the catalogue.",
     "Trace Mix is printed 40x30 - 16\"x12\" in the catalogue and 30x40 - 12\"x16\" on the website; the record shows the catalogue's line.",
-    "The rows of the technical table that depend on the thickness (6 mm 120x280, 9 mm, 9 mm GRIP, SKE 2.0) were read with errors and are not shown; slip resistance and packaging are not shown either.",
+    "The technical table was read on the rendered catalogue page 69; its pendulum (PTV) rows, the rows printed «-» in every column and the SKE 2.0 load rows are not shown, nor is the packaging table.",
     "The twelve trim codes of the catalogue (Battiscopa and Close) are not on the website.",
     "No designer is printed.",
     "No price, stock or delivery data is shown."
   ],
   "notes": [
-    "Built by /tmp/r17/build/pv.py in round 17 (wave 2): option images and decor images checked against collected.json."
+    "Built by /tmp/r17/build/pv.py in round 17 (waves 2 and 3; the photographs were seen in wave 3): option images and decor images checked against collected.json."
   ]
 }

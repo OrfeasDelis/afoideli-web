@@ -48,7 +48,9 @@ describe("a record's or a listing's address", () => {
     // A record brand's page is the record's (brands.ts, linkedBrands); the demo's links know only its own two (round 17).
     expect(brandHref("zucchetti", "el")).toBe("/soon");
     expect(modelHref("flow", "en")).toBe("/en/products/flow");
-    expect(collectionHref("pierre-vive", "en")).toBe("/en/collections/pierre-vive");
+    // Pierre Vive and SensiTerre are their makers' records since round 17, wave 3: the demo's address leads there.
+    expect(collectionHref("pierre-vive", "en")).toBe("/en/collections/kronos-pierre-vive");
+    expect(collectionHref("sensiterre", "el")).toBe("/collections/florim-sensiterre");
     expect(collectionPageHref("fantini-nostromo", "en")).toBe("/en/collections/fantini-nostromo");
     expect(compositionHref("scavolini-poetica-1", "en")).toBe("/en/collections/scavolini-poetica#scavolini-poetica-1");
   });
@@ -68,18 +70,15 @@ describe("a record's or a listing's address", () => {
     expect(modelHref("nowhere", "el")).toBe("/soon");
   });
 
-  it("gives every decor a product page in both languages", () => {
-    expect(DECOR_PAGES.length).toBeGreaterThan(0);
-    for (const page of DECOR_PAGES) {
-      expect(modelHref(page.id, "el")).toBe(`/products/${page.slug}`);
-      expect(modelHref(page.id, "en")).toBe(`/en/products/${page.slug}`);
-    }
+  it("has no demo decor page left: Pierre Vive's decors are its record's products (round 17, wave 3)", () => {
+    expect(DECOR_PAGES).toEqual([]);
   });
 });
 
 describe("a search result's page", () => {
   it("is in the page's language, and none for a name the prototype has no page for", () => {
-    expect(searchHref("Pierre Vive", "en")).toBe("/en/collections/pierre-vive");
+    // The records give Pierre Vive and SensiTerre their search entries; the demo's no longer do (round 17, wave 3).
+    expect(searchHref("Pierre Vive", "en")).toBeUndefined();
     expect(searchHref("Kore", "en")).toBe("/en/collections/kronos-kore");
     expect(searchHref("Florim", "en")).toBe("/en/brands/florim");
     // Kover Kitchen Outdoor is retired (round 17, A-22): no result leads to it.

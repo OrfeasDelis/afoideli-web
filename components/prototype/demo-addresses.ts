@@ -11,8 +11,13 @@ import { COLLECTION_PAGES_ELSEWHERE, DEMO_COLLECTIONS_NOW_RECORDS, pageHref } fr
 /** A path of the prototype, written in Greek, in the page's language. */
 const at = (path: string, locale: Locale): string => localizeHref(path, locale);
 
-/** The collections whose page is built from the demo dataset, by their id there (the address is /collections/<id>). */
-export const COLLECTION_IDS = ["pierre-vive", "sensiterre"] as const;
+/**
+ * The collections whose page is built from the demo dataset, by their id there (the address is /collections/<id>). None
+ * since round 17, wave 3: Pierre Vive and SensiTerre are their makers' records (kronos-pierre-vive, florim-sensiterre;
+ * nav.ts's DEMO_COLLECTIONS_NOW_RECORDS sends the old addresses there), and so the six Pierre Vive decor pages, which this
+ * list gave, are gone too (content/site/redirects.json sends their addresses to the records' decor products).
+ */
+export const COLLECTION_IDS: readonly string[] = [];
 
 /** A demo collection's page: its own, the record's that replaced it, or the shared page. */
 export function collectionHref(id: string, locale: Locale): string {
@@ -70,8 +75,6 @@ export function brandHref(id: string, locale: Locale): string {
 /** The page a demo search result leads to, by the entry's name: its Greek address. */
 const SEARCH_TARGETS: Readonly<Record<string, string>> = {
   ...Object.fromEntries(DECOR_PAGES.map((page) => [page.searchName, `/products/${page.slug}`])),
-  "Pierre Vive": "/collections/pierre-vive",
-  SensiTerre: "/collections/sensiterre",
   Kore: COLLECTION_PAGES_ELSEWHERE.kore ?? "/soon",
   Giant: COLLECTION_PAGES_ELSEWHERE.giant ?? "/soon",
   Crush: COLLECTION_PAGES_ELSEWHERE.crush ?? "/soon",

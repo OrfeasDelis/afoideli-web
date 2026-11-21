@@ -1,0 +1,168 @@
+{
+  "id": "florim-sensiterre-cubo",
+  "slug": "florim-sensiterre-cubo",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, SensiTerre - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Aggiornamento_06_2026_CATALOGO-SENSI-TERRE.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2c340e6-3b08-480b-894e-ba8f8f7440e7/pdf/Aggiornamento_06_2026_CATALOGO%20SENSI%20TERRE.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, SENSITERRE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/SENSITERRE-Technical-Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/031fc71f-f7fa-45d4-b381-decb141eec5e/pdf/SENSITERRE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3, 4",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, LEED SensiTerre 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Sensi-Terre-9-mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b06e4d76-27e6-45a5-b986-6693b99aede7/pdf/Sensi%20Terre%20%289%20mm%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, LEED SensiTerre 20mm, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Sensi-Terre-20-mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/df5b5b23-a82d-4639-9297-d7acd323872f/pdf/Sensi%20Terre%20%2820%20mm%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, LEED SensiTerre 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Sensi-Terre-6-mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a91c9d88-6f22-4545-9a24-f14b01ceccac/pdf/Sensi%20Terre%20%286%20mm%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, Declaration of performance (CE) |SensiTerre, SensiColore - 014, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/DoP-FLORIM-014-EN-rev.0-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3922519c-aa0a-4e4e-a0d3-7d637c709123/pdf/DoP%20FLORIM%20014%20EN%20rev.0%20%282026%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, Declaration of performance (CE) | SensiTerre, SensiColore - 013, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/DoP-FLORIM-013-EN-rev.0-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7a83f5a-a450-4302-b1bf-cb213fd45d53/pdf/DoP%20FLORIM%20013%20EN%20rev.0%20%282026%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/sensiterre",
+      "retrieved": "2026-11-20"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Cubo",
+  "brand": "florim",
+  "collection": "florim-sensiterre",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "37x46",
+      "thickness": 9,
+      "codes": {
+        "cotone-rosato-mattone": "781840",
+        "rosato-amaranto-carbone": "781841"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cotone-rosato-mattone",
+      "name": "Cotone-Rosato-Mattone",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "781840",
+        "en": "781840"
+      },
+      "image": 0
+    },
+    {
+      "id": "rosato-amaranto-carbone",
+      "name": "Rosato-Amaranto-Carbone",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "781841",
+        "en": "781841"
+      },
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "37x46"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-sensiterre-cubo/781840.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Cubo Cotone-Rosato-Mattone, διακοσμητικό",
+        "en": "Cubo Cotone-Rosato-Mattone, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensiterre-cubo/781841.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Cubo Rosato-Amaranto-Carbone, διακοσμητικό",
+        "en": "Cubo Rosato-Amaranto-Carbone, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-sensiterre-cubo/781840.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Cubo Cotone-Rosato-Mattone, διακοσμητικό",
+        "en": "Cubo Cotone-Rosato-Mattone, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

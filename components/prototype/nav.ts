@@ -57,7 +57,13 @@ export function showroomHref(id: string, locale: Locale): string {
  * The demo collections that are now content records made by the digest step (round 13, task D), by their demo id: the
  * record's slug. Their one page is the record's; the old address leads there.
  */
-export const DEMO_COLLECTIONS_NOW_RECORDS: Readonly<Record<string, string>> = { kore: "kronos-kore", giant: "kronos-giant", crush: "kronos-crush" };
+export const DEMO_COLLECTIONS_NOW_RECORDS: Readonly<Record<string, string>> = {
+  kore: "kronos-kore",
+  giant: "kronos-giant",
+  crush: "kronos-crush",
+  "pierre-vive": "kronos-pierre-vive",
+  sensiterre: "florim-sensiterre",
+};
 
 /**
  * The collection addresses whose one canonical page stands elsewhere (CLAUDE.md: one canonical page per collection): Kore,

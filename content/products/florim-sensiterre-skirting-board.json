@@ -1,0 +1,304 @@
+{
+  "id": "florim-sensiterre-skirting-board",
+  "slug": "florim-sensiterre-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, SensiTerre - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Aggiornamento_06_2026_CATALOGO-SENSI-TERRE.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2c340e6-3b08-480b-894e-ba8f8f7440e7/pdf/Aggiornamento_06_2026_CATALOGO%20SENSI%20TERRE.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, SENSITERRE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/SENSITERRE-Technical-Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/031fc71f-f7fa-45d4-b381-decb141eec5e/pdf/SENSITERRE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3, 4",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, LEED SensiTerre 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Sensi-Terre-9-mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b06e4d76-27e6-45a5-b986-6693b99aede7/pdf/Sensi%20Terre%20%289%20mm%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, LEED SensiTerre 20mm, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Sensi-Terre-20-mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/df5b5b23-a82d-4639-9297-d7acd323872f/pdf/Sensi%20Terre%20%2820%20mm%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, LEED SensiTerre 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Sensi-Terre-6-mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a91c9d88-6f22-4545-9a24-f14b01ceccac/pdf/Sensi%20Terre%20%286%20mm%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, Declaration of performance (CE) |SensiTerre, SensiColore - 014, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/DoP-FLORIM-014-EN-rev.0-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3922519c-aa0a-4e4e-a0d3-7d637c709123/pdf/DoP%20FLORIM%20014%20EN%20rev.0%20%282026%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, Declaration of performance (CE) | SensiTerre, SensiColore - 013, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/DoP-FLORIM-013-EN-rev.0-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7a83f5a-a450-4302-b1bf-cb213fd45d53/pdf/DoP%20FLORIM%20013%20EN%20rev.0%20%282026%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/sensiterre",
+      "retrieved": "2026-11-20"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-sensiterre",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x120",
+      "thickness": 9,
+      "codes": {
+        "amaranto-matte-naturale": "781872",
+        "amaranto-grana-grip": "781878",
+        "carbone-matte-naturale": "781873",
+        "carbone-grana-grip": "781879",
+        "cotone-matte-naturale": "781868",
+        "cotone-grana-grip": "781874",
+        "mattone-matte-naturale": "781871",
+        "mattone-grana-grip": "781877",
+        "rosato-matte-naturale": "781870",
+        "rosato-grana-grip": "781876",
+        "sabbia-matte-naturale": "781869",
+        "sabbia-grana-grip": "781875"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "amaranto-matte-naturale",
+      "name": "Amaranto",
+      "swatch": "/media/florim/sensiterre/781534-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781872",
+        "en": "781872"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "amaranto-grana-grip",
+      "name": "Amaranto Grana",
+      "swatch": "/media/florim/sensiterre/782420-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781878",
+        "en": "781878"
+      },
+      "group": {
+        "el": "Grip",
+        "en": "Grip"
+      }
+    },
+    {
+      "id": "carbone-matte-naturale",
+      "name": "Carbone",
+      "swatch": "/media/florim/sensiterre/781535.webp",
+      "status": "documented",
+      "note": {
+        "el": "781873",
+        "en": "781873"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "carbone-grana-grip",
+      "name": "Carbone Grana",
+      "swatch": "/media/florim/sensiterre/782421-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781879",
+        "en": "781879"
+      },
+      "group": {
+        "el": "Grip",
+        "en": "Grip"
+      }
+    },
+    {
+      "id": "cotone-matte-naturale",
+      "name": "Cotone",
+      "swatch": "/media/florim/sensiterre/781530-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781868",
+        "en": "781868"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "cotone-grana-grip",
+      "name": "Cotone Grana",
+      "swatch": "/media/florim/sensiterre/782416-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781874",
+        "en": "781874"
+      },
+      "group": {
+        "el": "Grip",
+        "en": "Grip"
+      }
+    },
+    {
+      "id": "mattone-matte-naturale",
+      "name": "Mattone",
+      "swatch": "/media/florim/sensiterre/781533-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781871",
+        "en": "781871"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "mattone-grana-grip",
+      "name": "Mattone Grana",
+      "swatch": "/media/florim/sensiterre/782419-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781877",
+        "en": "781877"
+      },
+      "group": {
+        "el": "Grip",
+        "en": "Grip"
+      }
+    },
+    {
+      "id": "rosato-matte-naturale",
+      "name": "Rosato",
+      "swatch": "/media/florim/sensiterre/781532-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781870",
+        "en": "781870"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "rosato-grana-grip",
+      "name": "Rosato Grana",
+      "swatch": "/media/florim/sensiterre/782418-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781876",
+        "en": "781876"
+      },
+      "group": {
+        "el": "Grip",
+        "en": "Grip"
+      }
+    },
+    {
+      "id": "sabbia-matte-naturale",
+      "name": "Sabbia",
+      "swatch": "/media/florim/sensiterre/781531-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781869",
+        "en": "781869"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "sabbia-grana-grip",
+      "name": "Sabbia Grana",
+      "swatch": "/media/florim/sensiterre/782417-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "781875",
+        "en": "781875"
+      },
+      "group": {
+        "el": "Grip",
+        "en": "Grip"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x120"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-sensiterre-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-sensiterre-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

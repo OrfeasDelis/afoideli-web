@@ -101,7 +101,6 @@ describe("the product route", () => {
     ["a furniture model", "dave-cabinet-highline", "Dave Cabinet Highline"],
     ["a thin model", "flow", "Flow"],
     ["a thin model of a programme", "dave-cabinet-backwall", "Dave Cabinet Backwall"],
-    ["a decor", "pierre-vive-vestige", "Vestige"],
   ])("renders %s of the demo dataset through the same sheet: %s", async (_, slug, name) => {
     const container = await renderRoute(slug);
 

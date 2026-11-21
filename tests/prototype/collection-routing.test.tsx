@@ -47,12 +47,10 @@ afterEach(cleanup);
 const params = (collection: string) => ({ params: Promise.resolve({ locale: "el", collection }) });
 
 describe("the collection route", () => {
-  it("builds a page for every served collection record and every demo collection, the new record among them", async () => {
+  it("builds a page for every served collection record, the new record among them; the demo keeps none since round 17, wave 3", async () => {
     const slugs = (await generateStaticParams()).map((entry) => entry.collection);
 
     expect(slugs).toEqual([
-      "pierre-vive",
-      "sensiterre",
       "brand-a-collection-1",
       "brand-b-collection-1",
       "brand-b-new-collection",
@@ -60,6 +58,8 @@ describe("the collection route", () => {
       "kore",
       "giant",
       "crush",
+      "pierre-vive",
+      "sensiterre",
     ]);
   });
 
@@ -76,13 +76,13 @@ describe("the collection route", () => {
     expect((await generateMetadata(params("brand-b-new-collection"))).title).toBe("New Collection");
   });
 
-  it("gives a tiles page the other tile collections, read from the records and the demo dataset, its own left out", async () => {
-    const page = (await CollectionRoute(params("sensiterre"))) as ReactElement;
+  it("gives a tiles page the other tile collections, read from the records, its own left out", async () => {
+    const page = (await CollectionRoute(params("brand-b-new-collection"))) as ReactElement;
     const { container } = renderClient(page);
     const hrefs = [...container.querySelectorAll("#similar .ad-card__name a")].map((link) => link.getAttribute("href"));
 
     expect(container.querySelector("main.fb-collection--tile")).not.toBeNull();
-    expect(hrefs).toEqual(["/collections/pierre-vive", "/collections/brand-a-collection-1", "/collections/brand-b-new-collection"]);
+    expect(hrefs).toEqual(["/collections/brand-a-collection-1"]);
   });
 
   it("opens a tiles record without a hero photograph on the page's ground", async () => {
@@ -93,18 +93,12 @@ describe("the collection route", () => {
     expect(container.querySelector(".fb-tile-opener__media")).toBeNull();
   });
 
-  it("renders a demo collection through the same template", async () => {
-    const page = (await CollectionRoute(params("sensiterre"))) as ReactElement;
-    const { container } = renderClient(page);
-
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("SensiTerre");
-    expect(container.querySelector("main.fb-collection")).not.toBeNull();
-  });
-
   it.each([
     ["kore", "/collections/kronos-kore"],
     ["giant", "/collections/kronos-giant"],
     ["crush", "/collections/kronos-crush"],
+    ["pierre-vive", "/collections/kronos-pierre-vive"],
+    ["sensiterre", "/collections/florim-sensiterre"],
   ])("leads the old demo address /collections/%s to its record's page, %s", async (old, address) => {
     await expect(CollectionRoute(params(old))).rejects.toThrow(`NEXT_REDIRECT;${address}`);
   });

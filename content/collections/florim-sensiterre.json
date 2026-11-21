@@ -1,0 +1,1103 @@
+{
+  "id": "florim-sensiterre",
+  "slug": "florim-sensiterre",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, SensiTerre - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Aggiornamento_06_2026_CATALOGO-SENSI-TERRE.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2c340e6-3b08-480b-894e-ba8f8f7440e7/pdf/Aggiornamento_06_2026_CATALOGO%20SENSI%20TERRE.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, SENSITERRE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/SENSITERRE-Technical-Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/031fc71f-f7fa-45d4-b381-decb141eec5e/pdf/SENSITERRE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3, 4",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, LEED SensiTerre 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Sensi-Terre-9-mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b06e4d76-27e6-45a5-b986-6693b99aede7/pdf/Sensi%20Terre%20%289%20mm%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, LEED SensiTerre 20mm, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Sensi-Terre-20-mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/df5b5b23-a82d-4639-9297-d7acd323872f/pdf/Sensi%20Terre%20%2820%20mm%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, LEED SensiTerre 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/Sensi-Terre-6-mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a91c9d88-6f22-4545-9a24-f14b01ceccac/pdf/Sensi%20Terre%20%286%20mm%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, Declaration of performance (CE) |SensiTerre, SensiColore - 014, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/DoP-FLORIM-014-EN-rev.0-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3922519c-aa0a-4e4e-a0d3-7d637c709123/pdf/DoP%20FLORIM%20014%20EN%20rev.0%20%282026%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, Declaration of performance (CE) | SensiTerre, SensiColore - 013, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSITERRE/documents/DoP-FLORIM-013-EN-rev.0-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7a83f5a-a450-4302-b1bf-cb213fd45d53/pdf/DoP%20FLORIM%20013%20EN%20rev.0%20%282026%29.pdf",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/sensiterre",
+      "retrieved": "2026-11-20"
+    }
+  ],
+  "unknown": [
+    "A photograph names a product only where Florim's list for that photograph names it (Sabbia 120x120 cm Matte for the card and the opening photograph).",
+    "The technical table was checked on the rendered sheet: each page prints its thickness (6, 8,5, 9 and 20 mm). Not shown: the 9 mm page's per-surface friction, ramp and pendulum rows, the ramp rows of the 6 mm page (not collected), the 8,5 mm page's per-colour surface abrasion and the 20 mm page's deep abrasion, printed «140 N/mm3».",
+    "The page prints four awards; the record does not list them.",
+    "The collection sits under Florim's Creative Design line, which the page prints; the record names the brand only.",
+    "No price, stock or delivery data is shown.",
+    "787112 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6).",
+    "787113 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6).",
+    "787114 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6).",
+    "787115 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6).",
+    "787117 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6).",
+    "787118 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, SensiTerre collection page (en): its second and sixth sentences, the second shortened) and awaits the owner's review."
+  ],
+  "name": "SensiTerre",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "terracotta",
+  "summary": {
+    "el": "Πορσελανάτο εμπνευσμένο από τον κόσμο του πηλού, σε έξι ζεστά χρώματα και τέσσερις επιφάνειες, Naturale, Grana, Rigatino και Cannettato.",
+    "en": "Porcelain stoneware inspired by the world of clay, in six warm colours and four surfaces, Naturale, Grana, Rigatino and Cannettato."
+  },
+  "intro": {
+    "el": "Το SensiTerre είναι ένα έργο επιφανειών που ερμηνεύει ξανά τον κόσμο του πηλού, συνδυάζοντας την τεχνική παράδοση με την τεχνολογική καινοτομία. Τα ζεστά χρώματα και οι ανάγλυφες επιφάνειες του πηλού ορίζουν τον σχεδιασμό της συλλογής.",
+    "en": "SensiTerre is a surface project that reinterprets the world of clays, blending artisanal tradition with technological innovation. The varied warm colors and textured surfaces of clay define the design measure of the SensiTerre collection."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "6 mm, 9 mm και 20 mm",
+      "en": "6 mm, 9 mm and 20 mm"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Matteo Thun & Partners"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x120 cm · 30x60 cm · 60x60 cm · 60x120 cm · 80x80 cm · 20x20 cm · 15x30 cm · Esagono 22x20 cm · 120x240 cm · 5,7x23,2 cm"
+    }
+  ],
+  "colours": [
+    {
+      "id": "cotone",
+      "name": "Cotone",
+      "swatch": "/media/florim/sensiterre/781530-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cotone-grana",
+      "name": "Cotone Grana",
+      "swatch": "/media/florim/sensiterre/782416-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sabbia",
+      "name": "Sabbia",
+      "swatch": "/media/florim/sensiterre/781531-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sabbia-grana",
+      "name": "Sabbia Grana",
+      "swatch": "/media/florim/sensiterre/782417-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sabbia-rigatino",
+      "name": "Sabbia Rigatino",
+      "swatch": "/media/florim/sensiterre/781497.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sabbia-cannettato",
+      "name": "Sabbia Cannettato",
+      "swatch": "/media/florim/sensiterre/781495.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rosato",
+      "name": "Rosato",
+      "swatch": "/media/florim/sensiterre/781532-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rosato-grana",
+      "name": "Rosato Grana",
+      "swatch": "/media/florim/sensiterre/782418-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mattone",
+      "name": "Mattone",
+      "swatch": "/media/florim/sensiterre/781533-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mattone-grana",
+      "name": "Mattone Grana",
+      "swatch": "/media/florim/sensiterre/782419-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mattone-rigatino",
+      "name": "Mattone Rigatino",
+      "swatch": "/media/florim/sensiterre/781498.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mattone-cannettato",
+      "name": "Mattone Cannettato",
+      "swatch": "/media/florim/sensiterre/781496.webp",
+      "status": "documented"
+    },
+    {
+      "id": "amaranto",
+      "name": "Amaranto",
+      "swatch": "/media/florim/sensiterre/781534-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "amaranto-grana",
+      "name": "Amaranto Grana",
+      "swatch": "/media/florim/sensiterre/782420-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "carbone",
+      "name": "Carbone",
+      "swatch": "/media/florim/sensiterre/781535.webp",
+      "status": "documented"
+    },
+    {
+      "id": "carbone-grana",
+      "name": "Carbone Grana",
+      "swatch": "/media/florim/sensiterre/782421-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10-ptv",
+      "name": "Matte - R10 + PTV",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    },
+    {
+      "id": "smart-in-out",
+      "name": "Smart In&Out",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "cannete",
+      "name": "Canneté",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-silk",
+      "name": "Matte Silk",
+      "thickness": []
+    }
+  ],
+  "formats": {
+    "matte-r10-ptv": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone": "781530",
+          "sabbia": "781531",
+          "rosato": "781532",
+          "mattone": "781533",
+          "amaranto": "781534",
+          "carbone": "781535"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone": "781505",
+          "sabbia": "781507",
+          "rosato": "781508",
+          "mattone": "781509",
+          "amaranto": "781510",
+          "carbone": "781511"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone": "781499",
+          "sabbia": "781500",
+          "rosato": "781501",
+          "mattone": "781502",
+          "amaranto": "781503",
+          "carbone": "781504"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone": "781483",
+          "sabbia": "781484",
+          "sabbia-rigatino": "781497",
+          "rosato": "781485",
+          "mattone": "781486",
+          "mattone-rigatino": "781498",
+          "amaranto": "781487",
+          "carbone": "781488"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone": "781524",
+          "sabbia": "781525",
+          "rosato": "781526",
+          "mattone": "781527",
+          "amaranto": "781528",
+          "carbone": "781529"
+        }
+      }
+    ],
+    "matte": [
+      {
+        "format": "20x20 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone": "781792",
+          "sabbia": "781793",
+          "rosato": "781794",
+          "mattone": "781795",
+          "amaranto": "781796",
+          "carbone": "781797"
+        }
+      },
+      {
+        "format": "15x30 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone": "781783",
+          "sabbia": "781853",
+          "rosato": "781784",
+          "mattone": "781785",
+          "amaranto": "781786",
+          "carbone": "781787"
+        }
+      },
+      {
+        "format": "Esagono 22x20 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone": "781804",
+          "sabbia": "781806",
+          "rosato": "781805",
+          "mattone": "781807",
+          "amaranto": "781808",
+          "carbone": "781809"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone-grana": "781536",
+          "sabbia-grana": "781537",
+          "rosato-grana": "781538",
+          "mattone-grana": "781539",
+          "amaranto-grana": "781540",
+          "carbone-grana": "781541"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone-grana": "781489",
+          "sabbia-grana": "781490",
+          "rosato-grana": "781491",
+          "mattone-grana": "781492",
+          "amaranto-grana": "781493",
+          "carbone-grana": "781494"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone-grana": "781518",
+          "sabbia-grana": "781519",
+          "rosato-grana": "781520",
+          "mattone-grana": "781521",
+          "amaranto-grana": "781522",
+          "carbone-grana": "781523"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone-grana": "781512",
+          "sabbia-grana": "781513",
+          "rosato-grana": "781514",
+          "mattone-grana": "781515",
+          "amaranto-grana": "781516",
+          "carbone-grana": "781517"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 20,
+        "codes": {
+          "cotone-grana": "781542",
+          "sabbia-grana": "781543",
+          "rosato-grana": "781544",
+          "mattone-grana": "781546"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "cotone-grana": "781548",
+          "sabbia-grana": "781549",
+          "rosato-grana": "781550",
+          "mattone-grana": "781551"
+        }
+      }
+    ],
+    "smart-in-out": [
+      {
+        "format": "15x30 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone-grana": "781788",
+          "sabbia-grana": "781855",
+          "rosato-grana": "781854",
+          "mattone-grana": "781789",
+          "amaranto-grana": "781790",
+          "carbone-grana": "781791"
+        }
+      },
+      {
+        "format": "20x20 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone-grana": "781798",
+          "sabbia-grana": "781799",
+          "rosato-grana": "781800",
+          "mattone-grana": "781801",
+          "amaranto-grana": "781802",
+          "carbone-grana": "781803"
+        }
+      },
+      {
+        "format": "Esagono 22x20 cm",
+        "thickness": 9,
+        "codes": {
+          "cotone-grana": "781810",
+          "sabbia-grana": "781812",
+          "rosato-grana": "781811",
+          "mattone-grana": "781813",
+          "amaranto-grana": "781814",
+          "carbone-grana": "781815"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cotone-grana": "782416",
+          "sabbia-grana": "782417",
+          "rosato-grana": "782418",
+          "mattone-grana": "782419",
+          "amaranto-grana": "782420",
+          "carbone-grana": "782421"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "cotone-grana": "782422",
+          "sabbia-grana": "782423",
+          "rosato-grana": "782424",
+          "mattone-grana": "782425",
+          "amaranto-grana": "782426",
+          "carbone-grana": "782427"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cotone-grana": "782410",
+          "sabbia-grana": "782411",
+          "rosato-grana": "782412",
+          "mattone-grana": "782413",
+          "amaranto-grana": "782414",
+          "carbone-grana": "782415"
+        }
+      }
+    ],
+    "cannete": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "sabbia-cannettato": "781495",
+          "mattone-cannettato": "781496"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "cotone": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/sensiterre/781530-01.webp",
+        "swatch": "/media/florim/sensiterre/781530-01.webp"
+      }
+    },
+    "cotone-grana": {
+      "matte-r10": {
+        "src": "/media/florim/sensiterre/782416-01.webp",
+        "swatch": "/media/florim/sensiterre/782416-01.webp"
+      }
+    },
+    "sabbia": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/sensiterre/781531-01.webp",
+        "swatch": "/media/florim/sensiterre/781531-01.webp"
+      }
+    },
+    "sabbia-grana": {
+      "matte-r10": {
+        "src": "/media/florim/sensiterre/782417-01.webp",
+        "swatch": "/media/florim/sensiterre/782417-01.webp"
+      }
+    },
+    "sabbia-rigatino": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/sensiterre/781497.webp",
+        "swatch": "/media/florim/sensiterre/781497.webp"
+      }
+    },
+    "sabbia-cannettato": {
+      "cannete": {
+        "src": "/media/florim/sensiterre/781495.webp",
+        "swatch": "/media/florim/sensiterre/781495.webp"
+      }
+    },
+    "rosato": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/sensiterre/781532-01.webp",
+        "swatch": "/media/florim/sensiterre/781532-01.webp"
+      }
+    },
+    "rosato-grana": {
+      "matte-r10": {
+        "src": "/media/florim/sensiterre/782418-01.webp",
+        "swatch": "/media/florim/sensiterre/782418-01.webp"
+      }
+    },
+    "mattone": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/sensiterre/781533-01.webp",
+        "swatch": "/media/florim/sensiterre/781533-01.webp"
+      }
+    },
+    "mattone-grana": {
+      "matte-r10": {
+        "src": "/media/florim/sensiterre/782419-01.webp",
+        "swatch": "/media/florim/sensiterre/782419-01.webp"
+      }
+    },
+    "mattone-rigatino": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/sensiterre/781498.webp",
+        "swatch": "/media/florim/sensiterre/781498.webp"
+      }
+    },
+    "mattone-cannettato": {
+      "cannete": {
+        "src": "/media/florim/sensiterre/781496.webp",
+        "swatch": "/media/florim/sensiterre/781496.webp"
+      }
+    },
+    "amaranto": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/sensiterre/781534-01.webp",
+        "swatch": "/media/florim/sensiterre/781534-01.webp"
+      }
+    },
+    "amaranto-grana": {
+      "matte-r10": {
+        "src": "/media/florim/sensiterre/782420-01.webp",
+        "swatch": "/media/florim/sensiterre/782420-01.webp"
+      }
+    },
+    "carbone": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/sensiterre/781535.webp",
+        "swatch": "/media/florim/sensiterre/781535.webp"
+      }
+    },
+    "carbone-grana": {
+      "matte-r10": {
+        "src": "/media/florim/sensiterre/782421-01.webp",
+        "swatch": "/media/florim/sensiterre/782421-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "pool",
+    "worktop"
+  ],
+  "thickness": [
+    9,
+    20,
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/sensiterre/gallery-13.webp",
+      "width": 1066,
+      "height": 1600,
+      "alt": {
+        "el": "Τραπεζαρία κάτω από ξύλινη δίρριχτη οροφή, μακρύ τραπέζι με ξύλινες καρέκλες μπροστά σε τζαμαρία προς τον κήπο, με δάπεδο SensiTerre Sabbia 120x120 cm Matte",
+        "en": "A dining room under a pitched timber ceiling, a long table with wooden chairs before a glazed wall to the garden, the floor in SensiTerre Sabbia 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/sensiterre/gallery-14.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Τραπεζαρία και καθιστικό κάτω από ξύλινη οροφή, με τζαμαρίες προς τον κήπο, οβάλ τραπέζι, πράσινο καναπέ και δάπεδο SensiTerre Sabbia 120x120 cm Matte",
+        "en": "A dining and living room under a timber ceiling, glazed to the garden, with an oval table, a green sofa and a floor in SensiTerre Sabbia 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm",
+      "8,5 mm",
+      "9 mm",
+      "20 mm"
+    ],
+    "source": {
+      "el": "Florim, SENSITERRE – Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 8,5 mm (MATTE SILK)· σελίδα 3, 9 mm (MATTE, CANNETÉ, GRIP, κοινές τιμές)· σελίδα 4, 20 mm (GRIP)",
+      "en": "Florim, SENSITERRE – Technical Features: page 1, 6 mm (MATTE); page 2, 8,5 mm (MATTE SILK); page 3, 9 mm (MATTE, CANNETÉ, GRIP, values printed across the three); page 4, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0.15%",
+          "± 0,15%",
+          "± 0,15%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile from the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresponding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0.10%",
+          "± 0,10%",
+          "± 0,10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0.20%",
+          "± 0,20%",
+          "± 0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null,
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          null,
+          null,
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          null,
+          null,
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Συνιστώμενος αρμός",
+          "en": "Recommended joint"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm 1/12\" όταν τοποθετείται ένα μέγεθος και 3 mm 1/8\" όταν συνδυάζονται μεγέθη.",
+            "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+          },
+          {
+            "el": "Η κατάταξη PEI δεν ισχύει για τη δομή «ONDA». Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+            "en": "The PEI rating does not apply to the \"ONDA\" structure. For optimal installation results, Florim recommends maintaining a 2 mm grout joint for single-format installations and a 3 mm grout joint when combining different formats."
+          },
+          {
+            "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm 1/12\" όταν τοποθετείται ένα μέγεθος και 3 mm 1/8\" όταν συνδυάζονται μεγέθη.",
+            "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+          },
+          {
+            "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm 1/12\" όταν τοποθετείται ένα μέγεθος και 3 mm 1/8\" όταν συνδυάζονται μεγέθη.",
+            "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          null,
+          "HA",
+          "HA",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          null,
+          null,
+          null,
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          null,
+          null,
+          null,
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          null,
+          null,
+          null,
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος SensiTerre",
+        "en": "SensiTerre catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά SensiTerre (αγγλικά)",
+        "en": "SensiTerre technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

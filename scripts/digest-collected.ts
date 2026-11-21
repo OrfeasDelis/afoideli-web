@@ -21,6 +21,7 @@ import { BrandSchema, CollectionSchema, ProductSchema } from "../lib/content/sch
 import { brandRecordOf } from "./lib/digest/brand.ts";
 import { digestCollection, type Digest, type FamilyField, type TaxonomyCategory } from "./lib/digest/digest.ts";
 import { MAX_SIDE, type PictureJob } from "./lib/digest/media.ts";
+import { unmeasured, withPixelSizes, type PixelSizes } from "./lib/digest/measure.ts";
 import { relativePaths } from "./lib/digest/paths.ts";
 import { DigestError, parseBrandSidecar, parseCollected, parseSiteSidecar, type Collected } from "./lib/digest/schemas.ts";
 
@@ -74,6 +75,19 @@ function documentTexts(folder: string, collected: Collected): Readonly<Record<st
   const documents = [...relative.collection.documents, ...relative.products.flatMap((product) => product.documents)];
   const files = [...new Set(documents.flatMap((document) => (typeof document.textFile === "string" ? [document.textFile] : [])))];
   return Object.fromEntries(files.flatMap((file) => (existsSync(join(ROOT, folder, file)) ? [[file, readFileSync(join(ROOT, folder, file), "utf8")]] : [])));
+}
+
+/** The pixel size of each listed file that exists, read from the file (the collector recorded none). */
+async function measureFiles(folder: string, files: readonly string[]): Promise<PixelSizes> {
+  const entries = await Promise.all(
+    files.map(async (file) => {
+      const path = join(ROOT, folder, file);
+      if (!existsSync(path)) return [];
+      const { width, height } = await sharp(path).metadata();
+      return width === undefined || height === undefined ? [] : [[file, { width, height }] as const];
+    }),
+  );
+  return Object.fromEntries(entries.flat());
 }
 
 /** Every planned picture exists, and its pixel size is the one collected.json records. */
@@ -145,7 +159,8 @@ export function sidecarNames(files: readonly string[]): readonly string[] {
 export async function digestFolder(argument: string, sidecar = "site.json"): Promise<DigestResult> {
   const folder = collectionFolder(argument);
   const brandFolder = folder.split("/").slice(0, 2).join("/");
-  const collected = parseCollected(readJson(`${folder}/data/collected.json`), `${folder}/data/collected.json`);
+  const parsed = parseCollected(readJson(`${folder}/data/collected.json`), `${folder}/data/collected.json`);
+  const collected = withPixelSizes(parsed, await measureFiles(folder, unmeasured(parsed)));
   const digest: Digest = digestCollection({
     folder,
     brandFolder,

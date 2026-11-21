@@ -1,0 +1,175 @@
+{
+  "id": "kronos-pierre-vive-trace-mix",
+  "slug": "kronos-pierre-vive-trace-mix",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, PIERRE VIVE TIMELESS NATURE, catalogue (PDF)",
+      "file": "scraping/KRONOS/PIERRE-VIVE/documents/pierre-vive.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2026/08/pierre-vive.pdf",
+      "page": "PDF pages 3, 4, 5, 6, 8, 9, 11, 13, 21, 24, 32, 34, 35, 37, 43, 46, 64, 65, 66, 67, 69",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/pierre-vive/",
+      "retrieved": "2026-11-20"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Trace Mix",
+  "brand": "kronos",
+  "collection": "kronos-pierre-vive",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "40x30 - 16\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "loire": "PV146",
+        "orval": "PV147",
+        "morvan": "PV148",
+        "brionne": "PV149"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "loire",
+      "name": "Loire",
+      "swatch": "/media/kronos/pierre-vive/loirenoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV146",
+        "en": "PV146"
+      },
+      "image": 0
+    },
+    {
+      "id": "orval",
+      "name": "Orval",
+      "swatch": "/media/kronos/pierre-vive/orvalnoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV147",
+        "en": "PV147"
+      },
+      "image": 1
+    },
+    {
+      "id": "morvan",
+      "name": "Morvan",
+      "swatch": "/media/kronos/pierre-vive/morvannoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV148",
+        "en": "PV148"
+      },
+      "image": 2
+    },
+    {
+      "id": "brionne",
+      "name": "Brionne",
+      "swatch": "/media/kronos/pierre-vive/brionnenoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV149",
+        "en": "PV149"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "40x30 - 16\"x12\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Noble"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-pierre-vive-trace-mix/pv146.webp",
+      "width": 1442,
+      "height": 900,
+      "alt": {
+        "el": "Trace Mix Loire, ψηφιδωτό",
+        "en": "Trace Mix Loire, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-pierre-vive-trace-mix/pv147.webp",
+      "width": 1442,
+      "height": 900,
+      "alt": {
+        "el": "Trace Mix Orval, ψηφιδωτό",
+        "en": "Trace Mix Orval, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-pierre-vive-trace-mix/pv148.webp",
+      "width": 1442,
+      "height": 900,
+      "alt": {
+        "el": "Trace Mix Morvan, ψηφιδωτό",
+        "en": "Trace Mix Morvan, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-pierre-vive-trace-mix/pv149.webp",
+      "width": 1442,
+      "height": 900,
+      "alt": {
+        "el": "Trace Mix Brionne, ψηφιδωτό",
+        "en": "Trace Mix Brionne, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-pierre-vive-trace-mix/pv146.webp",
+      "width": 1442,
+      "height": 900,
+      "alt": {
+        "el": "Trace Mix Loire, ψηφιδωτό",
+        "en": "Trace Mix Loire, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

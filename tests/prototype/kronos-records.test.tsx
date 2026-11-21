@@ -131,15 +131,15 @@ describe("Crush", () => {
 });
 
 describe("the pages that list them", () => {
-  it("puts the three records on the Kronos brand page after Pierre Vive, each card at its record's address", async () => {
+  it("puts Kronos's records on its brand page, Pierre Vive among them since round 17, wave 3, each card at its record's address", async () => {
     const { container } = renderClient((await BrandView({ id: "kronos", locale: "el" })) as ReactElement);
     const section = container.querySelector('[aria-labelledby="brand-collections"]') as HTMLElement;
 
     expect([...section.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual([
-      "/collections/pierre-vive",
       "/collections/kronos-crush",
       "/collections/kronos-giant",
       "/collections/kronos-kore",
+      "/collections/kronos-pierre-vive",
     ]);
     expect(section).toHaveTextContent("8 υφές");
     expect(section).toHaveTextContent("6 χρώματα");
@@ -149,13 +149,13 @@ describe("the pages that list them", () => {
     const items = await tileItems("el");
 
     expect(items.map(cardHref)).toEqual([
-      "/collections/pierre-vive",
-      "/collections/sensiterre",
       "/collections/kronos-crush",
       "/collections/mutina-din",
       "/collections/kronos-giant",
       "/collections/florim-glam-luxe",
       "/collections/kronos-kore",
+      "/collections/kronos-pierre-vive",
+      "/collections/florim-sensiterre",
     ]);
     expect(items.find((item) => item.id === "kronos-kore")?.values).toEqual({ brand: ["kronos"], look: ["bricklane"], app: ["floor", "wall", "pool", "outdoor"], group: ["brick"], thk: ["8"] });
     expect(items.find((item) => item.id === "kronos-giant")?.values).toMatchObject({ app: ["worktop"], group: ["slab"], thk: ["12"] });

@@ -53,10 +53,10 @@ describe("the review stage", () => {
 });
 
 describe("the pages the site serves (the sitemap's list, empty in this stage)", () => {
-  it("lists every page by its Greek path once, the demo's pages among them in review", async () => {
+  it("lists every page by its Greek path once, the demo's remaining pages among them in review", async () => {
     const paths = await servedPagePaths();
     expect(new Set(paths).size).toBe(paths.length);
-    expect(paths).toEqual(expect.arrayContaining(["/", "/brands", "/collections", "/showrooms", "/contact", "/credits", "/collections/pierre-vive"]));
+    expect(paths).toEqual(expect.arrayContaining(["/", "/brands", "/collections", "/showrooms", "/contact", "/credits", "/collections/kronos-pierre-vive", "/products/flow"]));
     for (const path of paths) expect(path.startsWith("/en")).toBe(false);
   });
 

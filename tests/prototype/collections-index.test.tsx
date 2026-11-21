@@ -21,13 +21,13 @@ const LABELS = { brand: "Brand", category: "Κατηγορία" };
  * Round 17 adds each imported collection here.
  */
 const COLLECTIONS: readonly (readonly [key: string, category: string, href: string])[] = [
-  ["pierre-vive", "tiles", "/collections/pierre-vive"],
-  ["sensiterre", "tiles", "/collections/sensiterre"],
   ["kronos-crush", "tiles", "/collections/kronos-crush"],
   ["mutina-din", "tiles", "/collections/mutina-din"],
   ["kronos-giant", "tiles", "/collections/kronos-giant"],
   ["florim-glam-luxe", "tiles", "/collections/florim-glam-luxe"],
   ["kronos-kore", "tiles", "/collections/kronos-kore"],
+  ["kronos-pierre-vive", "tiles", "/collections/kronos-pierre-vive"],
+  ["florim-sensiterre", "tiles", "/collections/florim-sensiterre"],
   ["ceramica-flaminia-app", "sanitary", "/collections/ceramica-flaminia-app"],
   ["ceramica-cielo-enjoy", "sanitary", "/collections/ceramica-cielo-enjoy"],
   ["ceramica-cielo-itaca", "sanitary", pageHref("itaca", "el")],
