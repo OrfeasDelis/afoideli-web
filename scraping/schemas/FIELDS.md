@@ -241,7 +241,7 @@ Also uses: `formats` (size rows with a code per finish).
 | `maxPressure` | Maximum pressure | Μέγιστη πίεση | text | As printed with its unit |
 | `maxTemperature` | Maximum temperature | Μέγιστη θερμοκρασία | text | As printed with its unit |
 
-### Shading (celosias) (`shading`)
+### Celosias (`shading`)
 
 **Basis:** Grounded in records already on the site or scraped from a supplier.
 

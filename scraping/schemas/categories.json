@@ -111,7 +111,7 @@
   },
   {
     "id": "mirrors",
-    "label": { "el": "Καθρέφτες", "en": "Mirrors" },
+    "label": { "el": "Καθρέπτες", "en": "Mirrors" },
     "basis": "uploaded",
     "evidence": [
       "Antonio Lupi Collage, collected 2026-11-21 (scraping/ANTONIO-LUPI/COLLAGE): 21 model codes printed only in photograph captions; its technical sheet prints two builds («3 STRATI / 3 LAYERS», frame «5,4 cm» / «5.4 cm»; «2 STRATI / 2 LAYERS», frame «4,2 cm» / «4.2 cm»), «3 mm silver glass», a «bronze finish aluminum frame» and «Material: Aluminum»",
@@ -130,7 +130,7 @@
   },
   {
     "id": "enclosures",
-    "label": { "el": "Καμπίνες ντους", "en": "Shower enclosures" },
+    "label": { "el": "Καμπίνες", "en": "Shower enclosures" },
     "basis": "proposed",
     "evidence": ["No supplier enclosures have been uploaded or scraped. Fields are proposed from the category and need a first real record to confirm them"],
     "formats": true,
@@ -174,7 +174,7 @@
   },
   {
     "id": "radiators",
-    "label": { "el": "Θερμαντικά σώματα", "en": "Radiators" },
+    "label": { "el": "Καλοριφέρ", "en": "Radiators" },
     "basis": "uploaded",
     "evidence": ["Tubes TERRE, collected 2026-11-14 (scraping/TUBES/TERRE): an electric radiator and its bathroom version, whose page and data sheet print the operation mode, height and width in centimetres (the bathroom width including the towel rail), the heating element's resistance in watts, the heating element and its safety thermostat, the weight and the connection cable, and the glazes with codes; its shelves, towel rails and thermostats are printed as accessories with codes and finishes. No heat output, centre distance, water content, pressure or temperature is printed for this electric model, so those fields stay unconfirmed"],
     "formats": true,
@@ -198,7 +198,7 @@
   },
   {
     "id": "shading",
-    "label": { "el": "Σκίαση (celosias)", "en": "Shading (celosias)" },
+    "label": { "el": "Σκίαστρα", "en": "Celosias" },
     "basis": "uploaded",
     "evidence": [
       "Mutina Emisferi, collected 2026-11-21 (scraping/MUTINA/EMISFERI): one 3D element in three colours, its page's specs «Production» (Artisanal), «Material» (Glazed ceramic produced by slip casting), «Nominal Sizes» («33·33·10 cm (13’’·13’’·4’’)»), «Thickness» («10 cm»), «Use», «calibers (real size)» and «complementary pieces» (two profiles and an adhesive), and an 11-row table to UNI EN 772",
