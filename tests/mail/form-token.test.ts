@@ -37,3 +37,20 @@ describe("checkFormToken", () => {
     expect(checkFormToken(issueFormToken(T), T + MIN_FILL_MS)).toBe("ok");
   });
 });
+
+describe("spent tokens (finding 3 of the security review)", () => {
+  it("takes a token once, until its day is over, and keeps at most its bound", async () => {
+    const { createSpentTokens, isTokenShaped } = await import("@/lib/mail/form-token");
+    const spent = createSpentTokens({ max: 2, maxAgeMs: 1000 });
+    expect(spent.take("a", 0)).toBe(true);
+    expect(spent.take("a", 10)).toBe(false);
+    expect(spent.take("a", 1001)).toBe(true);
+    expect(spent.take("b", 1002)).toBe(true);
+    expect(spent.take("c", 1003)).toBe(true);
+    // The bound dropped the oldest.
+    expect(spent.take("a", 1004)).toBe(true);
+    expect(isTokenShaped("x")).toBe(false);
+    expect(isTokenShaped("")).toBe(false);
+    expect(isTokenShaped(`mwq8iiwt.${"A".repeat(43)}`)).toBe(true);
+  });
+});

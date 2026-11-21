@@ -6,7 +6,7 @@
 import { describe, expect, it } from "vitest";
 import type { MailEnv } from "@/lib/env";
 import { handleEnquiry, refererPath, type EnquiryDeps, type EnquirySite, type SitePage } from "@/lib/mail/enquiry";
-import { issueFormToken } from "@/lib/mail/form-token";
+import { createSpentTokens, issueFormToken } from "@/lib/mail/form-token";
 import { createEnquiryLimits, ENQUIRY_LIMITS } from "@/lib/mail/limits";
 import { bodyOf, decodeWords, headerOf } from "@/lib/mail/message";
 import { SmtpError, type SmtpEnvelope } from "@/lib/mail/smtp";
@@ -81,6 +81,7 @@ function setup(overrides: Partial<EnquiryDeps> & { readonly fail?: Error } = {})
     mail: MAIL,
     transport: fakeTransport(sent, overrides.fail ?? null),
     limits: createEnquiryLimits({ now: () => NOW }),
+    spent: createSpentTokens(),
     site: async () => SITE,
     now: () => NOW,
     tokenKey: KEY,
@@ -128,7 +129,7 @@ describe("an enquiry the form sends", () => {
     const run = setup();
     const result = await handleEnquiry(form(VALID), FACTS, run.deps);
 
-    expect(result).toEqual({ outcome: "sent", sent: { type: "samples", items: ["Kronos Kore", "Kore · Pietra · Matt · 60×120 cm", "Zucchetti ZOX5515"] } });
+    expect(result).toEqual({ outcome: "sent", sent: { type: "samples", items: ["Kronos Kore", "Kore · Pietra · Matt · 60×120 cm", "Zucchetti ZOX5515"] }, token: issueFormToken(NOW, KEY) });
     expect(run.sent).toHaveLength(1);
     const [{ envelope, message } = { envelope: null, message: "" }] = run.sent;
     expect(envelope).toEqual({ from: "site@afoideli.test", to: ["owner@afoideli.test", "kolonaki@afoideli.test"] });
@@ -331,7 +332,7 @@ describe("attached items and the page, named from the site's content only (findi
     const run = setup();
     const noScript = { ...VALID, page: "", item: [] };
     await handleEnquiry(form(noScript), { ...FACTS, referer: "https://www.afoideli.test/collections/no-such-collection" }, run.deps);
-    await handleEnquiry(form(noScript), { ...FACTS, address: "203.0.113.10", referer: "https://www.afoideli.test/collections/kronos-kore" }, run.deps);
+    await handleEnquiry(form({ ...noScript, token: issueFormToken(NOW - 61_000, KEY) }), { ...FACTS, address: "203.0.113.10", referer: "https://www.afoideli.test/collections/kronos-kore" }, run.deps);
     const [first, second] = run.sent.map((one) => bodyOf(one.message));
     expect(first).not.toContain("Σελίδα:");
     expect(second).toContain("Σελίδα: https://www.afoideli.test/collections/kronos-kore\r\n");
@@ -388,13 +389,56 @@ describe("an enquiry that is refused", () => {
     ["older than a day", issueFormToken(NOW - 25 * 60 * 60 * 1000, KEY)],
     ["signed by another server process", issueFormToken(NOW - 60_000, Buffer.alloc(32, 8))],
     ["forged with a time of its own", `${(NOW - 60_000).toString(36)}.${"A".repeat(43)}`],
-    ["missing", ""],
   ])("answers a form whose token is %s with a new token, and sends nothing", async (_label, token) => {
     const run = setup();
     const result = await handleEnquiry(form({ ...VALID, token }), FACTS, run.deps);
     expect(result.outcome).toBe("expired");
     expect(result.token).toBe(issueFormToken(NOW, KEY));
     expect(run.sent).toEqual([]);
+  });
+
+  it.each([
+    ["missing", ""],
+    ["not a token at all", "x"],
+  ])("refuses a form whose token is %s, with no new token (finding 3: no minting from nothing)", async (_label, token) => {
+    const run = setup();
+    const result = await handleEnquiry(form({ ...VALID, token }), FACTS, run.deps);
+    expect(result.outcome).toBe("refused");
+    expect(result.token).toBeUndefined();
+    expect(run.sent).toEqual([]);
+  });
+
+  it("sends one message per token (finding 3): the same token again is answered as an old form, with a new token", async () => {
+    const run = setup();
+    const first = await handleEnquiry(form(VALID), FACTS, run.deps);
+    const again = await handleEnquiry(form(VALID), { ...FACTS, address: "198.51.200.9" }, run.deps);
+    expect(first.outcome).toBe("sent");
+    expect(first.token).toBe(issueFormToken(NOW, KEY));
+    expect(again.outcome).toBe("expired");
+    expect(run.sent).toHaveLength(1);
+    // The token the answer gave sends, once.
+    const next = await handleEnquiry(form({ ...VALID, token: issueFormToken(NOW - 4_000, KEY) }), { ...FACTS, address: "198.51.201.9" }, run.deps);
+    expect(next.outcome).toBe("sent");
+  });
+
+  it("refuses more requests from one network than its limit, however many addresses it takes there (finding 3)", async () => {
+    const run = setup();
+    const limit = ENQUIRY_LIMITS.network[0]?.limit ?? 0;
+    const outcomes: string[] = [];
+    for (let count = 0; count <= limit; count += 1) {
+      const token = issueFormToken(NOW - 60_000 - count, KEY);
+      outcomes.push((await handleEnquiry(form({ ...VALID, token }), { ...FACTS, address: `203.0.113.${count + 1}` }, run.deps)).outcome);
+    }
+    expect(outcomes.filter((outcome) => outcome === "sent")).toHaveLength(limit);
+    expect(outcomes.at(-1)).toBe("limited");
+    // Another /24 is not held back; IPv6 counts by its /48.
+    expect((await handleEnquiry(form({ ...VALID, token: issueFormToken(NOW - 70_000, KEY) }), { ...FACTS, address: "203.0.114.1" }, run.deps)).outcome).toBe("sent");
+    const v6: string[] = [];
+    for (let count = 0; count <= limit; count += 1) {
+      const token = issueFormToken(NOW - 80_000 - count, KEY);
+      v6.push((await handleEnquiry(form({ ...VALID, token }), { ...FACTS, address: `2001:db8:aa:${(count + 1).toString(16)}::1` }, run.deps)).outcome);
+    }
+    expect(v6.at(-1)).toBe("limited");
   });
 
   it("refuses more requests from one address than its limit, whether they were valid or not", async () => {
@@ -414,10 +458,12 @@ describe("an enquiry that is refused", () => {
   it("refuses more messages than the site's limit, from however many addresses", async () => {
     const run = setup();
     const limit = ENQUIRY_LIMITS.site[0]?.limit ?? 0;
+    // Each request from a network of its own, with a page's token of its own.
     for (let count = 0; count < limit; count += 1) {
-      expect((await handleEnquiry(form(VALID), { ...FACTS, address: `198.51.100.${count + 1}` }, run.deps)).outcome).toBe("sent");
+      const token = issueFormToken(NOW - 60_000 - count, KEY);
+      expect((await handleEnquiry(form({ ...VALID, token }), { ...FACTS, address: `198.51.${count + 1}.1` }, run.deps)).outcome).toBe("sent");
     }
-    const result = await handleEnquiry(form(VALID), { ...FACTS, address: "192.0.2.200" }, run.deps);
+    const result = await handleEnquiry(form({ ...VALID, token: issueFormToken(NOW - 90_000, KEY) }), { ...FACTS, address: "192.0.2.200" }, run.deps);
 
     expect(result.outcome).toBe("busy");
     expect(run.sent).toHaveLength(limit);
@@ -461,7 +507,8 @@ describe("when the message cannot be sent", () => {
     const run = setup({ fail: new SmtpError("auth", 535, "the server refused") });
     const result = await handleEnquiry(form(VALID), FACTS, run.deps);
 
-    expect(result).toEqual({ outcome: "failed", values: expect.objectContaining({ email: "eleni@example.com", message: VALID.message }) });
+    // The token is spent; the answer gives the next one, so that the visitor can try again.
+    expect(result).toEqual({ outcome: "failed", values: expect.objectContaining({ email: "eleni@example.com", message: VALID.message }), token: issueFormToken(NOW, KEY) });
     expect(run.logged).toEqual(["enquiry: not sent: the mail server failed at auth (535)"]);
     const log = run.logged.join("\n");
     for (const value of [VALID.name, VALID.email, VALID.phone, VALID.area, "δείγματα", "owner@afoideli.test"]) expect(log).not.toContain(value);

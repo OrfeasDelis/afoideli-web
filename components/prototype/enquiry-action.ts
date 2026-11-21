@@ -14,6 +14,7 @@ import { getEnv } from "@/lib/env";
 import { hidesVisitors, LOOPBACK_WARNING, NONE_SEEN, seenAfter, type AddressesSeen } from "@/lib/mail/address-warning";
 import { handleEnquiry, type EnquirySite } from "@/lib/mail/enquiry";
 import { MAIL_WORDS } from "@/lib/mail/enquiry-mail";
+import { createSpentTokens, type SpentTokens } from "@/lib/mail/form-token";
 import { createEnquiryLimits, type EnquiryLimits } from "@/lib/mail/limits";
 import type { EnquiryResult } from "@/lib/mail/result";
 import { smtpTransport } from "@/lib/mail/transport";
@@ -32,6 +33,15 @@ function warnIfHidden(address: string, siteUrl: string | null): void {
   const store = globalThis as typeof globalThis & { [SEEN]?: AddressesSeen };
   store[SEEN] = seenAfter(store[SEEN] ?? NONE_SEEN, hidesVisitors(address, siteUrl));
   if (store[SEEN].warn) console.warn(LOOPBACK_WARNING);
+}
+
+const SPENT = Symbol.for("afoideli.enquiry.spent-tokens");
+
+/** The tokens this process has sent with (lib/mail/form-token.ts), shared like the limits. */
+function processSpent(): SpentTokens {
+  const store = globalThis as typeof globalThis & { [SPENT]?: SpentTokens };
+  store[SPENT] ??= createSpentTokens();
+  return store[SPENT];
 }
 
 function processLimits(): EnquiryLimits {
@@ -69,6 +79,7 @@ export async function sendEnquiry(_previous: EnquiryResult, data: FormData): Pro
       mail: getEnv().MAIL,
       transport: smtpTransport,
       limits: processLimits(),
+      spent: processSpent(),
       site: enquirySite,
       now: Date.now,
       // A send's failure, by its stage and code: never a word of the request (lib/mail/enquiry.ts).

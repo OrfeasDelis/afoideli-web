@@ -16,9 +16,8 @@
 // the request. Everything it needs comes in through EnquiryDeps, so the tests run it with a fake transport and clock.
 import type { Locale } from "../content/constants.ts";
 import type { MailEnv } from "../env.ts";
-import { limitKeyOf } from "../security/client-address.ts";
 import { enquirySubject, enquiryText } from "./enquiry-mail.ts";
-import { checkFormToken, issueFormToken } from "./form-token.ts";
+import { checkFormToken, isTokenShaped, issueFormToken, type SpentTokens } from "./form-token.ts";
 import type { EnquiryLimits } from "./limits.ts";
 import { renderMessage } from "./message.ts";
 import { readEnquiry, type AttachedItem, type ItemRef } from "./request.ts";
@@ -67,6 +66,8 @@ export interface EnquiryDeps {
   readonly mail: MailEnv | null;
   readonly transport: (mail: MailEnv) => MailTransport;
   readonly limits: EnquiryLimits;
+  /** The tokens this process has sent with: each token sends one message. */
+  readonly spent: SpentTokens;
   readonly site: () => Promise<EnquirySite>;
   readonly now: () => number;
   /** The token key; this process's own when not given. */
@@ -120,14 +121,17 @@ function failureNote(error: unknown): string {
 
 export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: EnquiryDeps): Promise<EnquiryResult> {
   const now = deps.now();
-  if (!deps.limits.fromAddress(limitKeyOf(facts.address))) return { outcome: "limited", values: enteredValues(data) };
+  if (!deps.limits.fromAddress(facts.address)) return { outcome: "limited", values: enteredValues(data) };
   const site = await deps.site();
   const read = readEnquiry(data, new Set(site.showrooms.keys()), new Set(site.categories.keys()));
   if (read.kind === "malformed") return { outcome: "refused" };
   const values = read.kind === "ok" ? enteredValues(data) : read.values;
   if (read.trap !== "") return { outcome: "refused", values };
+  // A value that is no token at all is not the form's: refused, with no new token to send again with.
+  if (!isTokenShaped(read.token)) return { outcome: "refused", values };
   const age = checkFormToken(read.token, now, deps.tokenKey);
   if (age === "early") return { outcome: "early", values };
+  // A token too old, or another process's, is renewed once per counted request: no cheaper than loading the page.
   if (age === "expired") return { outcome: "expired", values, token: issueFormToken(now, deps.tokenKey) };
   if (read.kind === "invalid") return { outcome: "invalid", problems: read.problems, values };
   const { request } = read;
@@ -138,7 +142,9 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
   const items = await attachedItems(request.items, page, site.resolve);
   if (items === null) return { outcome: "unknownItem", values };
   if (deps.mail === null) return { outcome: "unconfigured", values };
-  if (!deps.limits.toSend()) return { outcome: "busy", values };
+  // One message per token (finding 3): a token that already sent one is answered as an old form is.
+  if (!deps.spent.take(read.token, now)) return { outcome: "expired", values, token: issueFormToken(now, deps.tokenKey) };
+  if (!deps.limits.toSend()) return { outcome: "busy", values, token: issueFormToken(now, deps.tokenKey) };
 
   const text = enquiryText(
     { ...request, items, page: page?.href ?? null },
@@ -162,7 +168,7 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
     await deps.transport(deps.mail).send({ from: deps.mail.ENQUIRY_FROM, to: deps.mail.ENQUIRY_TO }, message);
   } catch (error) {
     deps.log(failureNote(error));
-    return { outcome: "failed", values };
+    return { outcome: "failed", values, token: issueFormToken(now, deps.tokenKey) };
   }
-  return { outcome: "sent", sent: { type: request.type, items: items.map((item) => item.label) } };
+  return { outcome: "sent", sent: { type: request.type, items: items.map((item) => item.label) }, token: issueFormToken(now, deps.tokenKey) };
 }

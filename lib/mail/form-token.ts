@@ -39,6 +39,11 @@ export function issueFormToken(now: number, key: Buffer = processKey()): string 
   return `${issued}.${signature(key, issued)}`;
 }
 
+/** Whether a value has a token's shape at all: one the form never sends (a script's «x») is refused, not renewed. */
+export function isTokenShaped(token: string): boolean {
+  return TOKEN.test(token);
+}
+
 /** Whether a form with this token may be sent at `now`. */
 export function checkFormToken(token: string, now: number, key: Buffer = processKey(), limits: TokenLimits = TOKEN_LIMITS): TokenCheck {
   const match = TOKEN.exec(token);
@@ -50,4 +55,34 @@ export function checkFormToken(token: string, now: number, key: Buffer = process
   const age = now - Number.parseInt(issued, 36);
   if (age > limits.maxMs || age < -limits.maxMs) return "expired";
   return age < limits.minMs ? "early" : "ok";
+}
+
+/**
+ * The tokens this process has already sent a message with (finding 3 of the security review): a token is good for one
+ * message, so a page's token cannot be replayed in a burst. Kept in memory until each token's day is over, at most `max`
+ * of them (the oldest goes first; the site's own limit sends far fewer in a day). Behind npm run serve two server processes
+ * take turns, each with its own key: a token from the other one already reads as expired, so it cannot be replayed there
+ * either; a restart forgets the spent tokens together with the key that signed them.
+ */
+export interface SpentTokens {
+  /** Marks the token spent at `now`; false when it already was. */
+  take(token: string, now: number): boolean;
+}
+
+export function createSpentTokens(options: { readonly max?: number; readonly maxAgeMs?: number } = {}): SpentTokens {
+  const max = options.max ?? 5000;
+  const maxAgeMs = options.maxAgeMs ?? MAX_FORM_AGE_MS;
+  const spent = new Map<string, number>();
+  return {
+    take(token, now) {
+      for (const [old, until] of spent) {
+        if (until > now) break;
+        spent.delete(old);
+      }
+      if (spent.has(token)) return false;
+      if (spent.size >= max) spent.delete(spent.keys().next().value ?? "");
+      spent.set(token, now + maxAgeMs);
+      return true;
+    },
+  };
 }
