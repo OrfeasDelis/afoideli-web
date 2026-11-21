@@ -245,12 +245,33 @@ describe("a minimal collection: one captioned photograph and a use", () => {
   });
 });
 
+// Wave 5: a thickness the maker prints in another unit or in another order («10 cm», «mm. 15 (nobile 4 mm.)*») is stored
+// and shown as printed, never converted; one printed «N mm» is still stored as its number, as every record so far.
+describe("a thickness printed in another unit or order", () => {
+  it.each([["0,8 cm"], ["mm. 15 (nobile 4 mm.)*"], ["10 cm"]])("keeps %s as printed in the size row, the surface and the collection", (printed) => {
+    // The fixture's introduction quotes «8 mm», which these rows no longer print: it leaves the thickness out.
+    const site = edited(TILE_SIDECAR, (s) => Object.assign(s.copy, { intro: { el: s.copy.intro.el.replace(", πάχους 8 mm", ""), en: s.copy.intro.en.replace(", 8 mm thick", "") } }));
+    const { collection } = digestCollection(input(edited(TILE_COLLECTED, (c) => c.collection.sizes.forEach((row) => Object.assign(row, { thickness: printed }))), site));
+    const rows = Object.values(collection.formats).flat();
+    expect(rows.length).toBeGreaterThan(0);
+    for (const row of rows) expect(row.thickness).toBe(printed);
+    expect(collection.thickness).toEqual([printed]);
+    for (const surface of collection.surfaces) expect(surface.thickness.every((value) => value === printed)).toBe(true);
+    expect(() => CollectionSchema.parse(collection)).not.toThrow();
+  });
+
+  it("still stores one printed «N mm» as its number", () => {
+    const { collection } = tile();
+    expect(Object.values(collection.formats).flat().every((row) => typeof row.thickness === "number")).toBe(true);
+  });
+});
+
 describe("refusals: the digest stops, naming the file and the field", () => {
   const refuse = (collected: unknown, site: unknown) => () => digestCollection(input(collected, site));
 
   it.each([
     ["a code whose label names no colour × surface", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!.codes, { "Alba Lucida": "TS09" })), TILE_SIDECAR, /collected\.json: collection\.sizes\[0\]\.codes: "Alba Lucida" names no colour × surface/],
-    ["a thickness in another unit", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!, { thickness: "0,8 cm" })), TILE_SIDECAR, /collected\.json: collection\.sizes\[0\]\.thickness: "0,8 cm" is not printed in mm/],
+    ["a thickness with no unit", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!, { thickness: "15" })), TILE_SIDECAR, /collected\.json: collection\.sizes\[0\]\.thickness: "15" prints no unit \(mm or cm\)/],
     ["a technical table with no columns in the sidecar", edited(TILE_COLLECTED, (c) => Object.assign(c.collection, { technical: [{ label: "slip", value: "R10" }] })), TILE_SIDECAR, /site\.json: technical: collected\.json prints 1 technical row; give technical/],
     ["a decor with codes and no decorProducts", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.decors[0]!, { codes: { Alba: "D1" } })), TILE_SIDECAR, /collected\.json: collection\.decors\[0\]\.codes: .*give decorProducts/],
     ["an absolute image path outside the collection folder", edited(TILE_COLLECTED, (c) => Object.assign(c.collection.images[0]!, { file: "C:/Users/x/images/t-p2-1.jpeg" })), TILE_SIDECAR, /collected\.json: collection\.images\[0\]\.file: .*not inside scraping\/BRAND-TEST\/TESSERA/],

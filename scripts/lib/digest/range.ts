@@ -105,11 +105,17 @@ function printedOptions(ctx: Context, mode: OptionsMode): readonly PrintedOption
   });
 }
 
-/** A size or thickness in millimetres, as printed: "8 mm" is 8, "8,5 mm" is 8.5; any other unit stops the digest. */
-export function millimetres(ctx: Context, field: string, printed: string): number {
-  const match = /^(\d+(?:[.,]\d+)?)\s?mm$/.exec(printed.trim());
-  if (match?.[1] === undefined) return refuse(ctx.files.collected, field, `"${printed}" is not printed in mm; the digest converts no unit`);
-  return Number(match[1].replace(",", "."));
+/**
+ * A thickness as printed: "8 mm" is 8 and "8,5 mm" is 8.5, as every record so far stores it; one printed in another unit
+ * or order («10 cm», «mm. 15 (nobile 4 mm.)*», wave 5) is kept as the printed text, never converted. A value that names
+ * no unit (mm or cm) stops the digest: the page could not say what it measures.
+ */
+export function printedThickness(ctx: Context, field: string, printed: string): number | string {
+  const text = printed.trim();
+  const match = /^(\d+(?:[.,]\d+)?)\s?mm$/.exec(text);
+  if (match?.[1] !== undefined) return Number(match[1].replace(",", "."));
+  if (!/\d/.test(text) || !/(?:^|[^a-z])(?:mm|cm)(?![a-z])/i.test(text)) return refuse(ctx.files.collected, field, `"${printed}" prints no unit (mm or cm); the digest converts no value and adds no unit`);
+  return text;
 }
 
 export interface RangeParts {
@@ -117,7 +123,7 @@ export interface RangeParts {
   readonly surfaces: readonly Surface[];
   readonly formats: Readonly<Record<string, readonly FormatRow[]>>;
   readonly material: SiteCollection["material"];
-  readonly thickness: readonly number[];
+  readonly thickness: readonly (number | string)[];
   readonly jobs: readonly PictureJob[];
 }
 
@@ -187,7 +193,7 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
   const { ctx, mode, optionIds, surfaces } = rc;
   const field = `collection.sizes[${index}]`;
   if (row.thickness === null) refuse(ctx.files.collected, `${field}.thickness`, "a size row without a thickness is not mapped yet: the page would show a placeholder");
-  const thickness = millimetres(ctx, `${field}.thickness`, row.thickness);
+  const thickness = printedThickness(ctx, `${field}.thickness`, row.thickness);
   const options = mode === "surfaces" ? row.surfaces : row.colours;
   const stray = options.find((name) => !optionIds.has(name));
   if (stray !== undefined) refuse(ctx.files.collected, field, `"${stray}" is not an option of the collection (${listed([...optionIds.keys()])})`);
@@ -271,11 +277,11 @@ export function mapRange(ctx: Context): RangeParts {
       id: surface.id,
       name: surface.label ?? surface.name,
       ...(surface.desc === undefined ? {} : { desc: surface.desc }),
-      thickness: [...unique((formats[surface.id] ?? []).map((row) => row.thickness).filter((value): value is number => value !== null))],
+      thickness: [...unique((formats[surface.id] ?? []).map((row) => row.thickness).filter((value): value is number | string => value !== null))],
     })),
     formats,
     material,
-    thickness: [...unique(rows.map(([, row]) => row.thickness).filter((value): value is number => value !== null))],
+    thickness: [...unique(rows.map(([, row]) => row.thickness).filter((value): value is number | string => value !== null))],
     jobs,
   };
 }

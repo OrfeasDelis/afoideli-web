@@ -128,8 +128,13 @@ export function optionView(ctx: Context, option: Option | ProductOption): Option
   return "image" in option && option.image !== undefined ? { ...view, image: option.image } : view;
 }
 
-export function thicknessList(ctx: Context, values: readonly number[]): string[] {
-  return values.map((value) => formatMeasure(value, "mm", ctx.locale));
+/** A stored thickness in the page's language: a number of millimetres with its unit, or the text the supplier printed, unchanged. */
+export function thicknessText(ctx: Context, value: number | string): string {
+  return typeof value === "string" ? value : formatMeasure(value, "mm", ctx.locale);
+}
+
+export function thicknessList(ctx: Context, values: readonly (number | string)[]): string[] {
+  return values.map((value) => thicknessText(ctx, value));
 }
 
 export function surfaceView(ctx: Context, surface: Surface): SurfaceView {
@@ -139,7 +144,7 @@ export function surfaceView(ctx: Context, surface: Surface): SurfaceView {
 export function formatRowView(ctx: Context, row: FormatRow): FormatRowView {
   return {
     format: row.format,
-    thickness: row.thickness === null ? PLACEHOLDER : formatMeasure(row.thickness, "mm", ctx.locale),
+    thickness: row.thickness === null ? PLACEHOLDER : thicknessText(ctx, row.thickness),
     codes: Object.fromEntries(Object.entries(row.codes).map(([option, code]) => [option, code ?? PLACEHOLDER])),
     grip: row.grip,
     label: row.label,

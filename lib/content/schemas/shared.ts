@@ -40,6 +40,20 @@ export const HttpUrl = z.url({ protocol: /^https?$/, error: "must be an http or 
 /** A measurement as the supplier prints it, in millimetres: positive, never rounded. */
 export const Measure = z.number().positive();
 
+/**
+ * A thickness as the supplier prints it (round 17, wave 5): a number of millimetres where it prints «N mm», else the
+ * printed text itself where it prints another unit or another order («10 cm», «mm. 15 (nobile 4 mm.)*»). The text is
+ * shown unchanged in both languages: never converted, never re-punctuated.
+ */
+export const Thickness = z.union([
+  Measure,
+  z
+    .string()
+    .trim()
+    .min(1)
+    .refine((text) => !/^\d+(?:[.,]\d+)?\s?mm$/.test(text), { error: "a thickness printed «N mm» is stored as its number of millimetres" }),
+]);
+
 // ---------------------------------------------------------------- records and references
 
 export const Source = z.strictObject({
@@ -138,7 +152,7 @@ export const Surface = z.strictObject({
   id: LocalId,
   name: NonEmpty,
   desc: Localized.optional(),
-  thickness: z.array(Measure),
+  thickness: z.array(Thickness),
 });
 
 export const MaterialImage = z.strictObject({ src: PublicPath.nullable(), swatch: z.string().nullable() });
@@ -147,7 +161,7 @@ export const MaterialImage = z.strictObject({ src: PublicPath.nullable(), swatch
 
 export const FormatRow = z.strictObject({
   format: NonEmpty,
-  thickness: Measure.nullable(),
+  thickness: Thickness.nullable(),
   codes: z.record(z.string(), z.string().nullable()),
   grip: z.boolean().optional(),
   label: NonEmpty.optional(),
