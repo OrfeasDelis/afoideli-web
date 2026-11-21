@@ -3,6 +3,10 @@
   "category": "natural-materials",
   "sub": "natural-terrazzo",
   "options": "colours",
+  "optionsGroup": {
+    "el": "Χρώματα",
+    "en": "Colours"
+  },
   "copy": {
     "summary": {
       "el": "Συλλογή terrazzo με μεγαλύτερες ψηφίδες, σε εννέα χρώματα, το καθένα με κωδικό και όνομα.",
@@ -118,24 +122,25 @@
     }
   ],
   "brandWide": {
-    "surfaces": "Euval prints its surfaces (honed R9, honed R10, sandblasted R11, brushed, polished) for all its terrazzo; no page or sheet read ties one to a Matheria colour, so the record shows none. Its own pages also disagree on the slip class of «polished».",
+    "surfaces": "Euval prints its surfaces (honed R9, honed R10, sandblasted R11, brushed, polished) for all its terrazzo; no page or sheet read ties one to a Matheria colour, so the record shows none. Its own sources also disagree on the slip class of «polished»: the specification (page 2) and the catalogue (page 38), seen rendered, and the Slabs page give it no class and pair R10 with «honed R10», while the Terrazzo technical specifications page prints «polished R10».",
     "sizes": "Euval prints its slab, tile, stair and skirting sizes and thicknesses (in cm) for all its terrazzo; no page or sheet read ties one to a Matheria colour, so the record shows none, and its own pages disagree on several of them."
   },
   "media": {
     "card": {
       "file": "images/83.10-KOREN-still.jpg",
       "alt": {
-        "el": "Πλάκα terrazzo 83.10 KOREN της συλλογής Matheria της Euval, με δείγματα υφάσματος και πέτρας",
-        "en": "Euval Matheria terrazzo slab 83.10 KOREN, with fabric and stone samples"
+        "el": "Τετράγωνο δείγμα terrazzo Matheria σε 83.10 KOREN πάνω σε δίχρωμο γκριζομπέζ φόντο, με δείγμα υφαντού υφάσματος, κομμάτι καφέ πέτρας και ένα μακρύ πράσινο φύλλο",
+        "en": "A square sample of Matheria terrazzo in 83.10 KOREN on a two-tone taupe ground, with a woven fabric swatch, a piece of brown stone and a long green leaf"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "images/83.10-KORENlastra.jpg",
+      "file": "images/83.10-KOREN-still.jpg",
       "alt": {
-        "el": "Πλάκα terrazzo Matheria 83.10 KOREN",
-        "en": "A Matheria terrazzo slab in 83.10 KOREN"
+        "el": "Τετράγωνο δείγμα terrazzo Matheria σε 83.10 KOREN πάνω σε δίχρωμο γκριζομπέζ φόντο, με δείγμα υφαντού υφάσματος, κομμάτι καφέ πέτρας και ένα μακρύ πράσινο φύλλο",
+        "en": "A square sample of Matheria terrazzo in 83.10 KOREN on a two-tone taupe ground, with a woven fabric swatch, a piece of brown stone and a long green leaf"
       },
+      "position": "50% 40%",
       "caption": "none"
     }
   },
@@ -527,6 +532,18 @@
         "use": "A1fl NOT FLAMMABLE",
         "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
       }
+    ],
+    "blanks": [
+      {
+        "label": "Classification of anti slip properties",
+        "column": "Value required",
+        "note": "Every colour sheet prints the anti-slip row's «NORMWERTE / Norm required values» cell empty (seen on the nine rendered sheets, 2026-11-21)."
+      },
+      {
+        "label": "Specific gravity",
+        "column": "Value required",
+        "note": "Every colour sheet prints the specific gravity row's «NORMWERTE / Norm required values» cell empty, and its norm cell too (seen on the nine rendered sheets, 2026-11-21)."
+      }
     ]
   },
   "leftOut": {
@@ -544,13 +561,13 @@
     "collection.colours[].printed": "The collector's record of where each colour's name and code are printed.",
     "collection.colours[].subtitle": "Each colour page's subtitle, which carries prestige words («Sophisticated», «Refined», «Elegant»).",
     "collection.colours[].description": "Each colour page's description, which carries prestige words («timeless elegance», «sumptuous», «luxury»).",
-    "collection.colours[].pagePhoto": "Each colour page's photograph, of a kind the page does not state (unseen); no slot uses it but KOREN's.",
+    "collection.colours[].pagePhoto": "Each colour page's photograph: the colour's slab standing on a rail cart in Euval's production hall (seen); the record shows none.",
     "collection.colours[].colourPage": "Each colour's own page, cited in the swatches' proofs.",
     "collection.colours[].colourPageIt": "The Italian colour pages.",
     "collection.colours[].technicalSheet": "Each colour's sheet, offered among the downloads under its code and name.",
     "collection.colours[].webTechnical": "Each colour page's own technical list, which agrees with its sheet; the table shows the sheet.",
     "collection.colours[].inCatalogue2025": "Whether the 2025 catalogue prints the colour (unknown).",
-    "collection.colours[].still": "The 83.xx colour pages' still-life photographs; no slot uses them but KOREN's.",
+    "collection.colours[].still": "The 83.xx colour pages' still lifes (a sample of the colour with other materials, seen); the record's photograph is KOREN's.",
     "collection.technical[].code": "The colour's code, named in the table's column headings.",
     "collection.documents[].label": "The printed link text; the downloads give each file its label in both languages.",
     "collection.documents[].languages": "The languages each sheet prints."
@@ -561,14 +578,16 @@
   ],
   "unknown": [
     "No article code is printed for a size, thickness or surface: the codes 82.10 to 83.20 are the colours' (mixes').",
-    "Every value of the technical table rests on the colour sheets read through a PDF parser (wave 5); they are provisional until checked on the rendered sheets after the download.",
     "Euval's 2025 catalogue prints six Matheria colours (the 82.xx); the three 83.xx colours were published on the site after it.",
     "The colour pages print a compressive strength («from 70 to 100 N/mm²») that no sheet prints; it is not shown.",
-    "The collection page has no opening photograph: the record's opening is a colour's slab photograph."
+    "The collection page has no opening photograph: it shows its title, one sentence and the nine colours' cards. The record's photograph is the still life of the 83.10 KOREN colour page; each colour page also shows its slab standing in Euval's production hall, which the record does not use."
   ],
   "notes": [
-    "Built by /tmp/r17/build/w5/matheria.py in wave 5, before any picture or PDF was on this machine.",
-    "Card: the 83.10 KOREN still was seen in round 17 as the category photograph (public/categories/terrazzo-matheria.jpg, the 1536 px copy of the same file). Hero alt: Written before the picture was seen (wave 5: no picture is on this machine yet); to be checked against the picture and rewritten after the download.",
+    "Built by /tmp/r17/build/w5/matheria.py in wave 5, before any picture or PDF was on this machine; revised by Records D on 2026-11-21 after the download (scripts in /home/claude/round17/tools-w5e-woodstone/).",
+    "Pictures viewed on 2026-11-21: the nine cards (2200×2200 for the 82.xx, 2048×2048 WebP for the 83.xx) are square close-ups of each colour's surface, each matching its page's description; the nine colour-page photographs (1800×1200) each show that colour's slab standing on a rail cart in Euval's production hall, under yellow cranes marked «EUVAL BETONWERKSTEIN»; the three 83.xx stills (1800×1800) show a sample of the colour with other materials (NUREK: a wooden board, a ribbed vase of dried grass, a fringed cloth; KOREN: a woven fabric, a brown stone, a leaf; TAKAI: two samples on paper with black brush strokes). The three drawings (Formati-pavimenti.jpg, the two stair-skirting types) are Euval's general ones.",
+    "Photographs: the hero and the card are the KOREN still (seen in round 17 as the category photograph, public/categories/terrazzo-matheria.jpg). The earlier hero, the KOREN slab photograph, shows a factory hall, so it is not the page's lead picture.",
+    "Technical table: checked on the nine rendered sheets and their text layers on 2026-11-21; every value agrees, the units now carry their printed superscripts.",
+    "Options group: Euval calls its terrazzo's variants colours («EUVAL® terrazzo offers a wide range of colors», catalogue 2025; «the choice of sizes, colors, finishes», Slabs page).",
     "The colours' descriptions carry prestige words («sumptuous», «luxury», «refined»): none is used."
   ]
 }

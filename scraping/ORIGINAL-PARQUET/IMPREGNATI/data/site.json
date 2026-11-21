@@ -3,6 +3,10 @@
   "category": "parquet",
   "sub": null,
   "options": "colours",
+  "optionsGroup": {
+    "el": "Χρώματα",
+    "en": "Colours"
+  },
   "copy": {
     "summary": {
       "el": "Φυσική δρυς επεξεργασμένη με χρώματα που αποδίδουν τους τόνους ξύλων όπως η καρυδιά ή το wengé, σε εννέα χρώματα.",
@@ -23,6 +27,18 @@
     {
       "el": "Ποιότητες Standard Prime και Rustic Select, κατά UNI EN 13489",
       "en": "Grades Standard Prime and Rustic Select, to UNI EN 13489"
+    },
+    {
+      "el": "Κατάλληλο για ενδοδαπέδια θέρμανση",
+      "en": "Suitable for underfloor heating"
+    },
+    {
+      "el": "Κλάση εκπομπής φορμαλδεΰδης E1",
+      "en": "Formaldehyde emission class E1"
+    },
+    {
+      "el": "Κλάση A+ στις εκπομπές πτητικών ουσιών στον εσωτερικό αέρα (κλίμακα A+ έως C)",
+      "en": "Class A+ for emissions of volatile substances into indoor air (scale A+ to C)"
     }
   ],
   "keyFacts": [
@@ -34,6 +50,16 @@
       "value": {
         "el": "Δρυς (Oak)",
         "en": "Oak"
+      }
+    },
+    {
+      "label": {
+        "el": "Κωδικοί",
+        "en": "Codes"
+      },
+      "value": {
+        "el": "Ανά χρώμα, μέγεθος και ποιότητα, στις τεχνικές προδιαγραφές",
+        "en": "Per colour, format and grade, in the technical specifications"
       }
     }
   ],
@@ -88,11 +114,11 @@
   "withheldFormats": [
     {
       "name": "JUMBO SPINA 45°",
-      "note": "The 650 mm herringbone is «JUMBO SPINA 45°» on the English Impregnati and Formats pages but «JUMBO SPINA 38°» on the Italian page and «Jumbo Spina 38°» on the sheet: the format is not shown until Original Parquet confirms its angle."
+      "note": "The 650 mm herringbone is «JUMBO SPINA 45°» in the text of the English Impregnati and Formats pages, but «JUMBO SPINA 38°» on the Italian page, on every page of the technical sheet, in the synoptic sheet and in the formats drawing the English Formats page shows: the format is not shown until Original Parquet confirms its angle."
     },
     {
       "name": "SUPERDOGHE 260",
-      "note": "SUPERDOGHE 260 is «length 2.200 mm» on the English pages but «lungh. 1.900/2.200 mm» on the Italian page: the format is not shown until Original Parquet confirms its length."
+      "note": "SUPERDOGHE 260 is «length 2.200 mm» on the English pages, but «lungh. 1.900/2.200 mm» on the Italian page, «260 x 1.900/2.200» on every page of the technical sheet and «lungh. 2.200/1.900 mm» in the synoptic sheet: the format is not shown until Original Parquet confirms its length."
     }
   ],
   "formatLegend": [
@@ -115,17 +141,18 @@
     "card": {
       "file": "images/tintonocemiele-ambientazione.jpg",
       "alt": {
-        "el": "Δάπεδο Impregnati σε Noce Miele",
-        "en": "An Impregnati floor in Noce Miele"
+        "el": "Δάπεδο Impregnati από δρυ σε Noce Miele, από ψηλά, με παλιό πήλινο αμφορέα, ένα κουβάρι ξερά κλαδιά και δύο τσίγκινα ποτιστήρια",
+        "en": "An Impregnati oak floor in Noce Miele seen from above, with a weathered clay amphora, a tangle of dried twigs and two zinc watering cans"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "images/impregnati_top.jpg",
+      "file": "images/tintonocemiele-ambientazione.jpg",
       "alt": {
-        "el": "Ξύλινο δάπεδο Impregnati της Original Parquet",
-        "en": "An Original Parquet Impregnati wooden floor"
+        "el": "Δάπεδο Impregnati από δρυ σε Noce Miele, από ψηλά, με παλιό πήλινο αμφορέα",
+        "en": "An Impregnati oak floor in Noce Miele seen from above, with a weathered clay amphora"
       },
+      "position": "50% 80%",
       "caption": "none"
     }
   },
@@ -152,7 +179,6 @@
     "collection.woodSpecies": "Shown as the key fact «Είδος ξύλου / Wood species».",
     "collection.grades": "Shown as a fact: the two grades and their norm.",
     "collection.formatNotes": "Shown as the format legend («*», «**»).",
-    "collection.symbolsImageOcr": "An OCR reading of the certification symbols, not stated until the picture is seen (unknown).",
     "collection.brandSurfacesAndFinishes": "The brand's surfaces and finishes, not tied to Impregnati (unknown).",
     "collection.colours[].roomPhoto": "Each colour's room photograph; the card uses Noce Miele's.",
     "collection.colours[].printed": "The collector's record of where each colour's name is printed.",
@@ -165,23 +191,31 @@
     "collection.images[].mediaTitle": "WordPress's title of the file, not printed on the page.",
     "collection.documents[].label": "The printed link text; the downloads give each file its label in both languages.",
     "collection.documents[].languages": "The languages each document prints.",
-    "collection.documents[].notOnDownloadList": "The collector's note on the catalogue over the download limit, which is not offered."
+    "collection.documents[].notOnDownloadList": "The collector's note on the catalogue over the download limit, which is not offered.",
+    "collection.symbolsImage": "The page's symbols picture as read on it: the record states three of its marks as facts (underfloor heating, formaldehyde class E1, indoor-air emission class A+) and names the others in unknown.",
+    "collection.sizes[].printedSheet": "The sheet's own line for each format; the row shows the English page's line, and the two the sheet contradicts are withheld.",
+    "collection.sizes[].sheetCodes": "The sheet's article codes by grade and colour: the record has no place for a grade, so it shows none and its key fact says where they are printed (unknown)."
   },
   "enquiry": [
     "samples",
     "info"
   ],
   "unknown": [
-    "No article code is printed for a colour, format or grade.",
+    "The technical sheet prints an article code for every colour, format and grade (for example «SD/RO/2/SX», Superdoghe 260 in Noce Miele, Standard Prime); the record has no place for the grade, so no code is shown here: they are in the technical specifications.",
+    "Five of the sheet's codes break its own pattern, so they would be withheld if the codes were shown: on the Milano Eleganza page, Spina Francese 45° prints «SPUN/RO/S45/MIL/SX» and «SPUN/RO/S45/MIL/RX» and Spina Ungherese 30° prints «SPFR/RO/S30/MIL/SX» and «SPFR/RO/S30/MIL/RX», where the other eight colours print SPFR for the first and SPUN for the second; on the Noce Scuro page, Tre Formati prints «TR/RO/EU/SX» beside «TR/RO/U/RX».",
+    "Each code on the sheet has a two-digit figure beside it (54 to 73), the same for every colour, printed under no heading; it may be a list price and is neither recorded nor shown.",
     "No finish is stated: the page says «different finishes» and names none; the brand's Surfaces & Finishes page lists surface aspects and finishes without tying them to Impregnati.",
     "The page prints each format's size in English words («width 190 mm. – length 1.900 mm»): the Greek page shows them as printed.",
-    "The certification symbols are a picture whose text was read only by OCR (underfloor heating, formaldehyde class, FSC, PEFC); nothing is stated from it until the picture is seen.",
-    "The sheet prints a figure in every colour, format and grade cell under a heading the parser did not read; the figures may be list prices and are not shown.",
-    "The English page captions one slat «Tinto Noce Miele»; the Italian page and the sheet name the colour «Noce Miele», the name the record uses.",
-    "The slat picture of Milano Eleganza is named «JumboSpina_milanoeleganza» and may show a herringbone rather than a plank (not seen)."
+    "The page's symbols picture also prints a fire reaction class «Cfl-s1» and resistance to chemical agents, each «a richiesta» (on request), the FSC® C106780 and PEFC/18-31-932 marks, which the page says cannot both be attributed to one product, and «normativa 11622-1» with its three classes unmarked: none of them is stated here.",
+    "The English page captions one slat «Tinto Noce Miele»; the Italian page, the room photograph's caption and the technical sheet (its page 1, seen rendered) name the colour «Noce Miele», the name the record uses."
   ],
   "notes": [
-    "Built by /tmp/r17/build/w5/impregnati.py in wave 5, before any picture or PDF was on this machine.",
-    "Alt texts: Written from the maker's caption before the picture was seen (wave 5); to be checked against the picture and rewritten after the download."
+    "Built by /tmp/r17/build/w5/impregnati.py in wave 5, before any picture or PDF was on this machine; revised by Records D on 2026-11-21 after the download (scripts in /home/claude/round17/tools-w5e-woodstone/).",
+    "Pictures viewed on 2026-11-21: the nine colour pictures are 1000×227 close-ups of an oak surface filling the frame, grain running lengthwise, with no edge, joint or bevel in view; each shows the tone its caption names. Milano Eleganza's («JumboSpina_milanoeleganza») is the same kind of picture, straight grain and no herringbone. The nine room photographs (900×1200, 901×1200, 1000×1333 for Cognac, 742×994 for Milano Eleganza) show a plank floor from above with objects on it, each in the tone its caption names.",
+    "The opener impregnati_top.jpg (1400×388) is a detail of the Noce Miele room photograph, the same amphora and floor: OpenCV template matching finds it at 63 % scale with a correlation of 0.895, against 0.28 to 0.55 for the other room photographs. The record therefore shows the whole photograph once, as hero and card, and leaves the strip out, so that the stage does not show one photograph twice.",
+    "Options group: the page heads its slat gallery «Colors» («Colori» on the Italian page).",
+    "Brand-wide pictures not used: OP-formati-CORPORATE.jpg (1800×2341, the nine formats drawn as laid, natural oak), grading-criteria.jpg (1000×838, the grade criteria table) and standardprime.jpg and rusticaselect.jpg (400×908, natural oak floors illustrating the two grades).",
+    "The two size rows withheld by name carry printedElsewhere in collected.json (what the sheet, the synoptic sheet and the formats drawing print for them); the digest drops withheld rows before it checks leftOut, so leftOut does not name it.",
+    "The hero is the same photograph as the card, framed on the floor and the amphora (the head's frame is 3:2, the photograph 3:4), so its alt text names what that frame shows; the card's names the whole scene."
   ]
 }

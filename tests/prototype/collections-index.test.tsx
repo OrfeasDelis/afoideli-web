@@ -28,6 +28,7 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["kronos-kore", "tiles", "/collections/kronos-kore"],
   ["kronos-pierre-vive", "tiles", "/collections/kronos-pierre-vive"],
   ["florim-sensiterre", "tiles", "/collections/florim-sensiterre"],
+  ["euval-matheria", "natural-materials", "/collections/euval-matheria"],
   ["ceramica-flaminia-app", "sanitary", "/collections/ceramica-flaminia-app"],
   ["ceramica-cielo-enjoy", "sanitary", "/collections/ceramica-cielo-enjoy"],
   ["ceramica-cielo-itaca", "sanitary", pageHref("itaca", "el")],
@@ -37,6 +38,7 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["effe-yoku", "wellness", "/collections/effe-yoku"],
   ["tubes-terre", "radiators", "/collections/tubes-terre"],
   ["scavolini-poetica", "kitchens", pageHref("poetica", "el")],
+  ["original-parquet-impregnati", "parquet", "/collections/original-parquet-impregnati"],
   ["4design-arch", "wall-panels", "/collections/4design-arch"],
   ["4design-bark", "wall-panels", "/collections/4design-bark"],
   ["4design-deco-laser", "wall-panels", "/collections/4design-deco-laser"],
@@ -52,8 +54,8 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
 const KEYS = COLLECTIONS.map(([key]) => key);
 const COUNT = COLLECTIONS.length;
 /** The category facet's options: the categories of the index, each once, in the category list's order. */
-const CATEGORY_LABELS = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Πάνελ τοίχου", "Σκίαστρα", "Αξεσουάρ"];
-const CATEGORY_LABELS_EN = ["Tiles", "Sanitary ware", "Taps", "Wellness", "Radiators", "Kitchens", "Wall panels", "Celosias", "Accessories"];
+const CATEGORY_LABELS = ["Πλακάκια", "Φυσικά υλικά", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Παρκέ", "Πάνελ τοίχου", "Σκίαστρα", "Αξεσουάρ"];
+const CATEGORY_LABELS_EN = ["Tiles", "Natural materials", "Sanitary ware", "Taps", "Wellness", "Radiators", "Kitchens", "Parquet", "Wall panels", "Celosias", "Accessories"];
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {

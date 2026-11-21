@@ -503,7 +503,7 @@
     "name": "honed R10",
     "description": null,
     "swatch": null,
-    "printedElsewhere": "«Honed R10» (Slabs page, catalogue); the Terrazzo technical specifications page prints «polished R10» against R10 instead",
+    "printedElsewhere": "«Honed R10» (Slabs page, catalogue); the Terrazzo technical specifications page prints «polished R10» against R10 instead; seen rendered by Records on 2026-11-21: «honed R10» in the specification (Specification-en.pdf page 2) and «Honed R10 - Sandblasted R11» in the catalogue (Catalog-2025-EURAGGLO-INGLESE.pdf, PDF page 38, «FINISHES»)",
     "placeOfUse": [
      {
       "text": "Toilets, changing rooms, kitchen, laundry",
@@ -542,7 +542,7 @@
     "name": "polished",
     "description": null,
     "swatch": null,
-    "printedElsewhere": "«Polished» with no class (Slabs page, catalogue); «polished R10» (technical specifications page)",
+    "printedElsewhere": "«Polished» with no class (Slabs page, catalogue); «polished R10» (technical specifications page); seen rendered by Records on 2026-11-21: «polished» with no class in the specification (page 2) and «Honed R9 - Brushed R9 - Polished» in the catalogue (PDF page 38); only the Terrazzo technical specifications web page prints «polished R10»",
     "placeOfUse": [
      {
       "text": "Entrance, stairs and tiles of schools, hotels, public buildings",
@@ -758,8 +758,8 @@
     "code": "82.10",
     "label": "Flexion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≥ 5 N/mm2",
-    "value": "7,6 N/mm2",
+    "requirement": "≥ 5 N/mm²",
+    "value": "7,6 N/mm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf"
    },
    {
@@ -767,8 +767,8 @@
     "code": "82.10",
     "label": "Abrasion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≤ 30 cm3/50 cm2",
-    "value": "16,5 cm3/50 cm2",
+    "requirement": "≤ 30 cm³/ 50 cm²",
+    "value": "16,5 cm³/ 50 cm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf"
    },
    {
@@ -804,7 +804,7 @@
     "label": "Specific gravity",
     "norm": null,
     "requirement": null,
-    "value": "2.600 kg/m3",
+    "value": "2.600 kg/m³",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf"
    },
    {
@@ -812,8 +812,8 @@
     "code": "82.20",
     "label": "Flexion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≥ 5 N/mm2",
-    "value": "7,2 N/mm2",
+    "requirement": "≥ 5 N/mm²",
+    "value": "7,2 N/mm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf"
    },
    {
@@ -821,8 +821,8 @@
     "code": "82.20",
     "label": "Abrasion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≤ 30 cm3/50 cm2",
-    "value": "13,1 cm3/50 cm2",
+    "requirement": "≤ 30 cm³/ 50 cm²",
+    "value": "13,1 cm³/ 50 cm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf"
    },
    {
@@ -858,7 +858,7 @@
     "label": "Specific gravity",
     "norm": null,
     "requirement": null,
-    "value": "2.600 kg/m3",
+    "value": "2.600 kg/m³",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf"
    },
    {
@@ -866,8 +866,8 @@
     "code": "82.30",
     "label": "Flexion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≥ 5 N/mm2",
-    "value": "7,2 N/mm2",
+    "requirement": "≥ 5 N/mm²",
+    "value": "7,2 N/mm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.30-Medas.pdf"
    },
    {
@@ -875,8 +875,8 @@
     "code": "82.30",
     "label": "Abrasion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≤ 30 cm3/50 cm2",
-    "value": "14,5 cm3/50 cm2",
+    "requirement": "≤ 30 cm³/ 50 cm²",
+    "value": "14,5 cm³/ 50 cm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.30-Medas.pdf"
    },
    {
@@ -912,7 +912,7 @@
     "label": "Specific gravity",
     "norm": null,
     "requirement": null,
-    "value": "2.600 kg/m3",
+    "value": "2.600 kg/m³",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.30-Medas.pdf"
    },
    {
@@ -920,8 +920,8 @@
     "code": "82.40",
     "label": "Flexion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≥ 5 N/mm2",
-    "value": "7,3 N/mm2",
+    "requirement": "≥ 5 N/mm²",
+    "value": "7,3 N/mm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf"
    },
    {
@@ -929,8 +929,8 @@
     "code": "82.40",
     "label": "Abrasion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≤ 30 cm3/50 cm2",
-    "value": "16,4 cm3/50 cm2",
+    "requirement": "≤ 30 cm³/ 50 cm²",
+    "value": "16,4 cm³/ 50 cm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf"
    },
    {
@@ -966,7 +966,7 @@
     "label": "Specific gravity",
     "norm": null,
     "requirement": null,
-    "value": "2.600 kg/m3",
+    "value": "2.600 kg/m³",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf"
    },
    {
@@ -974,8 +974,8 @@
     "code": "82.50",
     "label": "Flexion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≥ 5 N/mm2",
-    "value": "7,5 N/mm2",
+    "requirement": "≥ 5 N/mm²",
+    "value": "7,5 N/mm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.50-Argor.pdf"
    },
    {
@@ -983,8 +983,8 @@
     "code": "82.50",
     "label": "Abrasion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≤ 30 cm3/50 cm2",
-    "value": "17,5 cm3/50 cm2",
+    "requirement": "≤ 30 cm³/ 50 cm²",
+    "value": "17,5 cm³/ 50 cm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.50-Argor.pdf"
    },
    {
@@ -1020,7 +1020,7 @@
     "label": "Specific gravity",
     "norm": null,
     "requirement": null,
-    "value": "2.600 kg/m3",
+    "value": "2.600 kg/m³",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.50-Argor.pdf"
    },
    {
@@ -1028,8 +1028,8 @@
     "code": "82.60",
     "label": "Flexion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≥ 5 N/mm2",
-    "value": "7 N/mm2",
+    "requirement": "≥ 5 N/mm²",
+    "value": "7 N/mm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf"
    },
    {
@@ -1037,8 +1037,8 @@
     "code": "82.60",
     "label": "Abrasion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≤ 30 cm3/50 cm2",
-    "value": "14,2 cm3/50 cm2",
+    "requirement": "≤ 30 cm³/ 50 cm²",
+    "value": "14,2 cm³/ 50 cm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf"
    },
    {
@@ -1074,7 +1074,7 @@
     "label": "Specific gravity",
     "norm": null,
     "requirement": null,
-    "value": "2.600 kg/m3",
+    "value": "2.600 kg/m³",
     "sourceUrl": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf"
    },
    {
@@ -1082,8 +1082,8 @@
     "code": "83.00",
     "label": "Flexion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≥ 5 N/mm2",
-    "value": "7,5 N/mm2",
+    "requirement": "≥ 5 N/mm²",
+    "value": "7,5 N/mm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf"
    },
    {
@@ -1091,8 +1091,8 @@
     "code": "83.00",
     "label": "Abrasion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≤ 30 cm3/50 cm2",
-    "value": "16,5 cm3/50 cm2",
+    "requirement": "≤ 30 cm³/ 50 cm²",
+    "value": "16,5 cm³/ 50 cm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf"
    },
    {
@@ -1128,7 +1128,7 @@
     "label": "Specific gravity",
     "norm": null,
     "requirement": null,
-    "value": "2.600 kg/m3",
+    "value": "2.600 kg/m³",
     "sourceUrl": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf"
    },
    {
@@ -1136,8 +1136,8 @@
     "code": "83.10",
     "label": "Flexion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≥ 5 N/mm2",
-    "value": "7,7 N/mm2",
+    "requirement": "≥ 5 N/mm²",
+    "value": "7,7 N/mm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/83.10-Koren.pdf"
    },
    {
@@ -1145,8 +1145,8 @@
     "code": "83.10",
     "label": "Abrasion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≤ 30 cm3/50 cm2",
-    "value": "16,3 cm3/50 cm2",
+    "requirement": "≤ 30 cm³/ 50 cm²",
+    "value": "16,3 cm³/ 50 cm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/83.10-Koren.pdf"
    },
    {
@@ -1182,7 +1182,7 @@
     "label": "Specific gravity",
     "norm": null,
     "requirement": null,
-    "value": "2.600 kg/m3",
+    "value": "2.600 kg/m³",
     "sourceUrl": "https://euval.com/wp-content/uploads/83.10-Koren.pdf"
    },
    {
@@ -1190,8 +1190,8 @@
     "code": "83.20",
     "label": "Flexion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≥ 5 N/mm2",
-    "value": "7,7 N/mm2",
+    "requirement": "≥ 5 N/mm²",
+    "value": "7,7 N/mm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/83.20-Takai.pdf"
    },
    {
@@ -1199,8 +1199,8 @@
     "code": "83.20",
     "label": "Abrasion resistance",
     "norm": "EN 13748-1",
-    "requirement": "≤ 30 cm3/50 cm2",
-    "value": "14,8 cm3/50 cm2",
+    "requirement": "≤ 30 cm³/ 50 cm²",
+    "value": "14,8 cm³/ 50 cm²",
     "sourceUrl": "https://euval.com/wp-content/uploads/83.20-Takai.pdf"
    },
    {
@@ -1236,7 +1236,7 @@
     "label": "Specific gravity",
     "norm": null,
     "requirement": null,
-    "value": "2.600 kg/m3",
+    "value": "2.600 kg/m³",
     "sourceUrl": "https://euval.com/wp-content/uploads/83.20-Takai.pdf"
    }
   ],
@@ -1286,8 +1286,8 @@
     "sourceUrl": "https://euval.com/en/collections/matheria/",
     "kind": "swatch",
     "caption": "82.10 SIVAK",
-    "width": 1800,
-    "height": 1800
+    "width": 2200,
+    "height": 2200
    },
    {
     "file": "images/82.10-SIVAK-1.jpg",
@@ -1306,8 +1306,8 @@
     "sourceUrl": "https://euval.com/en/collections/matheria/",
     "kind": "swatch",
     "caption": "82.20 NAZAN",
-    "width": 1800,
-    "height": 1800
+    "width": 2200,
+    "height": 2200
    },
    {
     "file": "images/82.20-NAZAN-1.jpg",
@@ -1326,8 +1326,8 @@
     "sourceUrl": "https://euval.com/en/collections/matheria/",
     "kind": "swatch",
     "caption": "82.30 MEDAS",
-    "width": 1800,
-    "height": 1800
+    "width": 2200,
+    "height": 2200
    },
    {
     "file": "images/82.30-MEDAS-1.jpg",
@@ -1346,8 +1346,8 @@
     "sourceUrl": "https://euval.com/en/collections/matheria/",
     "kind": "swatch",
     "caption": "82.40 KODRA",
-    "width": 1800,
-    "height": 1800
+    "width": 2200,
+    "height": 2200
    },
    {
     "file": "images/Kodra.jpg",
@@ -1366,8 +1366,8 @@
     "sourceUrl": "https://euval.com/en/collections/matheria/",
     "kind": "swatch",
     "caption": "82.50 ARGOR",
-    "width": 1800,
-    "height": 1800
+    "width": 2200,
+    "height": 2200
    },
    {
     "file": "images/82.50-ARGOR-1.jpg",
@@ -1386,8 +1386,8 @@
     "sourceUrl": "https://euval.com/en/collections/matheria/",
     "kind": "swatch",
     "caption": "82.60 MAVEL",
-    "width": 1800,
-    "height": 1800
+    "width": 2200,
+    "height": 2200
    },
    {
     "file": "images/82.60-MAVEL-1.jpg",
@@ -1773,14 +1773,14 @@
     [
      "FLEXION RESISTANCE",
      "EN 13748-1",
-     "≥ 5 N/mm2",
-     "9 N/mm2"
+     "≥ 5 N/mm²",
+     "9 N/mm²"
     ],
     [
      "ABRASION RESISTANCE",
      "EN 13748-1",
-     "≤ 30 cm3/ 50 cm2",
-     "17,8 cm3/ 50 cm2"
+     "≤ 30 cm³/ 50 cm²",
+     "17,8 cm³/ 50 cm²"
     ],
     [
      "WATER ABSORPTION",
@@ -1804,7 +1804,7 @@
      "SPECIFIC GRAVITY",
      null,
      null,
-     "2.600 kg/m3"
+     "2.600 kg/m³"
     ]
    ],
    "note": "EUVAL® averages across its terrazzo, not Matheria's: the colour sheets print Matheria's own values (technical[])."
@@ -1897,6 +1897,7 @@
   "Prestige wording in the maker's descriptions (82.60 MAVEL «sumptuous», «luxury»; «sophisticated», «refined») is kept verbatim in colours[].description for the record; the content rules keep it off the site's copy.",
   "Photographs: every colour has a square card (1800×1800 JPG for the 82.xx, 2048×2048 WebP for the 83.xx, the largest in each srcset) and one uncaptioned 1800×1200 photograph on its page; the 83.xx pages add an uncaptioned square «still» (1800×1800). The collection page has no opening photograph; nothing on the pages read is 2,400 px wide. The project photographs on the colour pages («Last projects») name no Matheria colour and are not listed.",
   "Grout, packaging, prices, stock and delivery are not printed for Matheria and not collected. The logo is already on the earlier download list (scraping/_logos/euval.webp).",
-  "Text: tags stripped, entities decoded, line breaks inside a paragraph read as spaces (NUREK, KOREN and TAKAI descriptions); wording, case and punctuation as printed."
+  "Text: tags stripped, entities decoded, line breaks inside a paragraph read as spaces (NUREK, KOREN and TAKAI descriptions); wording, case and punctuation as printed.",
+  "Records, 2026-11-21 (wave 5, downloaded files): every picture was viewed and measured; the six 82.xx cards at the listed addresses are 2200×2200 files (images[] corrected from 1800×1800, the largest size of the page's srcset). The nine colour sheets were rendered (100 dpi) and compared with their text layers: all 54 rows (six per colour) print the norm, the required value and the value technical[] holds; the units print superscripts («N/mm²», «cm³/ 50 cm²», «kg/m³»), now written as printed in technical[] and brandMediumValues (the specification's page 4, seen rendered); the fire cell prints «A1fl» with «NICHT BRENNBAR / Not flammable / Non infiammabile / Non inflammable / No inflamable», of which technical[] keeps the German and English. The specification's page 2 and the catalogue's PDF pages 9, 29 and 38 were seen rendered: the R10 surface is «honed R10» in both documents and «polished» carries no class in either (surfaces[]); the catalogue's «MATHERIA COLLECTION» (PDF page 29) shows the six 82.xx colours."
  ]
 }

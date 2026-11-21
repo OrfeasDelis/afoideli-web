@@ -1,0 +1,604 @@
+{
+  "id": "euval-matheria",
+  "slug": "euval-matheria",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Euval, Technical data sheet, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/82.10-Sivak.pdf",
+      "url": "https://euval.com/wp-content/uploads/82.10-Sivak.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Technical data sheet, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/82.20-Nazan.pdf",
+      "url": "https://euval.com/wp-content/uploads/82.20-Nazan.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Technical data sheet, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/82.30-Medas.pdf",
+      "url": "https://euval.com/wp-content/uploads/82.30-Medas.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Technical data sheet, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/82.40-Kodra.pdf",
+      "url": "https://euval.com/wp-content/uploads/82.40-Kodra.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Technical data sheet, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/82.50-Argor.pdf",
+      "url": "https://euval.com/wp-content/uploads/82.50-Argor.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Technical data sheet, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/82.60-Mavel.pdf",
+      "url": "https://euval.com/wp-content/uploads/82.60-Mavel.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Technical data sheet, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/83.00-Nurek.pdf",
+      "url": "https://euval.com/wp-content/uploads/83.00-Nurek.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Technical data sheet, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/83.10-Koren.pdf",
+      "url": "https://euval.com/wp-content/uploads/83.10-Koren.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Technical data sheet, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/83.20-Takai.pdf",
+      "url": "https://euval.com/wp-content/uploads/83.20-Takai.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Specification, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/Specification-en.pdf",
+      "url": "https://euval.com/wp-content/uploads/Specification-en.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Scarica il capitolato, technical (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/Voci-di-capitolato.pdf",
+      "url": "https://euval.com/wp-content/uploads/Voci-di-capitolato.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Laying instructions, assembly-instructions (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/laying-instruction-v-01-21-1.pdf",
+      "url": "https://euval.com/wp-content/uploads/laying-instruction-v-01-21-1.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Care and maintainance, care (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/care-and-maintenance-v-01-21.pdf",
+      "url": "https://euval.com/wp-content/uploads/care-and-maintenance-v-01-21.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Catalogue 2025, catalogue (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/Catalog-2025-EURAGGLO-INGLESE.pdf",
+      "url": "https://euval.com/wp-content/uploads/Catalog-2025-EURAGGLO-INGLESE.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Download FILA care and maintainance, care (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/FILA-Care-and-maintenance-sheet-for-EUVAL-terrazzo-EN-1.pdf",
+      "url": "https://euval.com/wp-content/uploads/FILA-Care-and-maintenance-sheet-for-EUVAL-terrazzo-EN-1.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, Download MÖLLER CHEMIE care and maintainance, care (PDF)",
+      "file": "scraping/EUVAL/MATHERIA/documents/Moller-stone-Care-Terrazzo-EN-1.pdf",
+      "url": "https://euval.com/wp-content/uploads/Moller-stone-Care-Terrazzo-EN-1.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Euval, website",
+      "file": null,
+      "url": "https://euval.com/en/collections/matheria/",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed for a size, thickness or surface: the codes 82.10 to 83.20 are the colours' (mixes').",
+    "Euval's 2025 catalogue prints six Matheria colours (the 82.xx); the three 83.xx colours were published on the site after it.",
+    "The colour pages print a compressive strength («from 70 to 100 N/mm²») that no sheet prints; it is not shown.",
+    "The collection page has no opening photograph: it shows its title, one sentence and the nine colours' cards. The record's photograph is the still life of the 83.10 KOREN colour page; each colour page also shows its slab standing in Euval's production hall, which the record does not use.",
+    "Euval prints its surfaces (honed R9, honed R10, sandblasted R11, brushed, polished) for all its terrazzo; no page or sheet read ties one to a Matheria colour, so the record shows none. Its own sources also disagree on the slip class of «polished»: the specification (page 2) and the catalogue (page 38), seen rendered, and the Slabs page give it no class and pair R10 with «honed R10», while the Terrazzo technical specifications page prints «polished R10».",
+    "Euval prints its slab, tile, stair and skirting sizes and thicknesses (in cm) for all its terrazzo; no page or sheet read ties one to a Matheria colour, so the record shows none, and its own pages disagree on several of them.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Euval, Matheria collection page (en), its sentence without «innovative» and «modern concept of design», with the colours it lists; and the Care and maintainance page's first sentence on EUVAL® terrazzo) and awaits the owner's review."
+  ],
+  "name": "Matheria",
+  "brand": "euval",
+  "category": "natural-materials",
+  "sub": "natural-terrazzo",
+  "summary": {
+    "el": "Συλλογή terrazzo με μεγαλύτερες ψηφίδες, σε εννέα χρώματα, το καθένα με κωδικό και όνομα.",
+    "en": "A terrazzo collection developed with bigger chips, in nine colours, each a code and a name."
+  },
+  "intro": {
+    "el": "Συλλογή terrazzo με μεγαλύτερες ψηφίδες, σε εννέα χρώματα, από το 82.10 SIVAK ως το 83.20 TAKAI. Το EUVAL® είναι terrazzo από μαρμάρινες ψηφίδες και λευκό τσιμέντο.",
+    "en": "A terrazzo collection developed with bigger chips, in nine colours, from 82.10 SIVAK to 83.20 TAKAI. EUVAL® is a terrazzo produced with marble grits and white cement."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    }
+  ],
+  "keyFacts": [],
+  "colours": [
+    {
+      "id": "sivak",
+      "name": "SIVAK",
+      "swatch": "/media/euval/matheria/82-10-sivak.webp",
+      "status": "documented",
+      "note": {
+        "el": "82.10",
+        "en": "82.10"
+      },
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "nazan",
+      "name": "NAZAN",
+      "swatch": "/media/euval/matheria/82-20-nazan.webp",
+      "status": "documented",
+      "note": {
+        "el": "82.20",
+        "en": "82.20"
+      },
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "medas",
+      "name": "MEDAS",
+      "swatch": "/media/euval/matheria/82-30-medas.webp",
+      "status": "documented",
+      "note": {
+        "el": "82.30",
+        "en": "82.30"
+      },
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "kodra",
+      "name": "KODRA",
+      "swatch": "/media/euval/matheria/82-40-kodra.webp",
+      "status": "documented",
+      "note": {
+        "el": "82.40",
+        "en": "82.40"
+      },
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "argor",
+      "name": "ARGOR",
+      "swatch": "/media/euval/matheria/82-50-argor.webp",
+      "status": "documented",
+      "note": {
+        "el": "82.50",
+        "en": "82.50"
+      },
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "mavel",
+      "name": "MAVEL",
+      "swatch": "/media/euval/matheria/82-60-mavel.webp",
+      "status": "documented",
+      "note": {
+        "el": "82.60",
+        "en": "82.60"
+      },
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "nurek",
+      "name": "NUREK",
+      "swatch": "/media/euval/matheria/83-00-nurek-2048x2048.webp",
+      "status": "documented",
+      "note": {
+        "el": "83.00",
+        "en": "83.00"
+      },
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "koren",
+      "name": "KOREN",
+      "swatch": "/media/euval/matheria/83-10-koren-2048x2048.webp",
+      "status": "documented",
+      "note": {
+        "el": "83.10",
+        "en": "83.10"
+      },
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "takai",
+      "name": "TAKAI",
+      "swatch": "/media/euval/matheria/83-20-takai-2048x2048.webp",
+      "status": "documented",
+      "note": {
+        "el": "83.20",
+        "en": "83.20"
+      },
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "floor"
+  ],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/euval/matheria/83-10-koren-still.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Τετράγωνο δείγμα terrazzo Matheria σε 83.10 KOREN πάνω σε δίχρωμο γκριζομπέζ φόντο, με δείγμα υφαντού υφάσματος, κομμάτι καφέ πέτρας και ένα μακρύ πράσινο φύλλο",
+        "en": "A square sample of Matheria terrazzo in 83.10 KOREN on a two-tone taupe ground, with a woven fabric swatch, a piece of brown stone and a long green leaf"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/euval/matheria/83-10-koren-still.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Τετράγωνο δείγμα terrazzo Matheria σε 83.10 KOREN πάνω σε δίχρωμο γκριζομπέζ φόντο, με δείγμα υφαντού υφάσματος, κομμάτι καφέ πέτρας και ένα μακρύ πράσινο φύλλο",
+        "en": "A square sample of Matheria terrazzo in 83.10 KOREN on a two-tone taupe ground, with a woven fabric swatch, a piece of brown stone and a long green leaf"
+      },
+      "position": "50% 40%",
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Value required",
+      "82.10 SIVAK",
+      "82.20 NAZAN",
+      "82.30 MEDAS",
+      "82.40 KODRA",
+      "82.50 ARGOR",
+      "82.60 MAVEL",
+      "83.00 NUREK",
+      "83.10 KOREN",
+      "83.20 TAKAI"
+    ],
+    "source": {
+      "el": "Euval, τα τεχνικά φυλλάδια των εννέα χρωμάτων Matheria (ένα ανά χρώμα)",
+      "en": "Euval, the technical data sheets of the nine Matheria colours (one per colour)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Flexion resistance"
+        },
+        "norm": "EN 13748-1",
+        "values": [
+          "≥ 5 N/mm²",
+          "7,6 N/mm²",
+          "7,2 N/mm²",
+          "7,2 N/mm²",
+          "7,3 N/mm²",
+          "7,5 N/mm²",
+          "7 N/mm²",
+          "7,5 N/mm²",
+          "7,7 N/mm²",
+          "7,7 N/mm²"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasion resistance"
+        },
+        "norm": "EN 13748-1",
+        "values": [
+          "≤ 30 cm³/ 50 cm²",
+          "16,5 cm³/ 50 cm²",
+          "13,1 cm³/ 50 cm²",
+          "14,5 cm³/ 50 cm²",
+          "16,4 cm³/ 50 cm²",
+          "17,5 cm³/ 50 cm²",
+          "14,2 cm³/ 50 cm²",
+          "16,5 cm³/ 50 cm²",
+          "16,3 cm³/ 50 cm²",
+          "14,8 cm³/ 50 cm²"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "EN 13748-1",
+        "values": [
+          "≤ 8 %",
+          "3,5 %",
+          "4,2 %",
+          "4,1 %",
+          "3,5 %",
+          "3,9 %",
+          "4,5 %",
+          "4,2 %",
+          "3,7 %",
+          "3,3 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Κατάταξη αντιολισθητικότητας",
+          "en": "Classification of anti slip properties"
+        },
+        "norm": "DIN 51130",
+        "values": [
+          "",
+          "R9 - R10 - R11",
+          "R9 - R10 - R11",
+          "R9 - R10 - R11",
+          "R9 - R10 - R11",
+          "R9 - R10 - R11",
+          "R9 - R10 - R11",
+          "R9 - R10 - R11",
+          "R9 - R10 - R11",
+          "R9 - R10 - R11"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντίδραση στη φωτιά",
+          "en": "Fire resistance"
+        },
+        "norm": "EN 13748-1",
+        "values": [
+          {
+            "el": "A1fl Μη εύφλεκτο",
+            "en": "A1fl NOT FLAMMABLE"
+          },
+          {
+            "el": "A1fl Μη εύφλεκτο",
+            "en": "A1fl NOT FLAMMABLE"
+          },
+          {
+            "el": "A1fl Μη εύφλεκτο",
+            "en": "A1fl NOT FLAMMABLE"
+          },
+          {
+            "el": "A1fl Μη εύφλεκτο",
+            "en": "A1fl NOT FLAMMABLE"
+          },
+          {
+            "el": "A1fl Μη εύφλεκτο",
+            "en": "A1fl NOT FLAMMABLE"
+          },
+          {
+            "el": "A1fl Μη εύφλεκτο",
+            "en": "A1fl NOT FLAMMABLE"
+          },
+          {
+            "el": "A1fl Μη εύφλεκτο",
+            "en": "A1fl NOT FLAMMABLE"
+          },
+          {
+            "el": "A1fl Μη εύφλεκτο",
+            "en": "A1fl NOT FLAMMABLE"
+          },
+          {
+            "el": "A1fl Μη εύφλεκτο",
+            "en": "A1fl NOT FLAMMABLE"
+          },
+          {
+            "el": "A1fl Μη εύφλεκτο",
+            "en": "A1fl NOT FLAMMABLE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ειδικό βάρος",
+          "en": "Specific gravity"
+        },
+        "norm": null,
+        "values": [
+          "",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.10 SIVAK",
+        "en": "Technical data sheet 82.10 SIVAK"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.20 NAZAN",
+        "en": "Technical data sheet 82.20 NAZAN"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.30 MEDAS",
+        "en": "Technical data sheet 82.30 MEDAS"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.40 KODRA",
+        "en": "Technical data sheet 82.40 KODRA"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.50 ARGOR",
+        "en": "Technical data sheet 82.50 ARGOR"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.60 MAVEL",
+        "en": "Technical data sheet 82.60 MAVEL"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 83.00 NUREK",
+        "en": "Technical data sheet 83.00 NUREK"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 83.10 KOREN",
+        "en": "Technical data sheet 83.10 KOREN"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 83.20 TAKAI",
+        "en": "Technical data sheet 83.20 TAKAI"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Προδιαγραφές terrazzo EUVAL®",
+        "en": "EUVAL® terrazzo specification"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Κατάλογος Euval 2025",
+        "en": "Euval catalogue 2025"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Euragglo s.r.l.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

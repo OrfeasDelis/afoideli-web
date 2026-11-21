@@ -1,0 +1,324 @@
+{
+  "id": "original-parquet-impregnati",
+  "slug": "original-parquet-impregnati",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Original Parquet, Technical Specifications, technical (PDF)",
+      "file": "scraping/ORIGINAL-PARQUET/IMPREGNATI/documents/impregnati.pdf",
+      "url": "https://originalparquet.com/PDF/impregnati.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Original Parquet, SYNOPTIC 2025, other (PDF)",
+      "file": "scraping/ORIGINAL-PARQUET/IMPREGNATI/documents/sinottica.pdf",
+      "url": "https://originalparquet.com//PDF/sinottica.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Original Parquet, CLEANING AND MAINTENANCE MANUAL, care (PDF)",
+      "file": "scraping/ORIGINAL-PARQUET/IMPREGNATI/documents/Manuale-Manutenzione.pdf",
+      "url": "https://originalparquet.com/wp-content/uploads/2019/Manuale-Manutenzione.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Original Parquet, CATALOGUE 2026, catalogue (PDF)",
+      "file": null,
+      "url": "https://originalparquet.com/PDF/corporate.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Original Parquet, website",
+      "file": null,
+      "url": "https://originalparquet.com/legni-impregnati/?lang=en",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The technical sheet prints an article code for every colour, format and grade (for example «SD/RO/2/SX», Superdoghe 260 in Noce Miele, Standard Prime); the record has no place for the grade, so no code is shown here: they are in the technical specifications.",
+    "Five of the sheet's codes break its own pattern, so they would be withheld if the codes were shown: on the Milano Eleganza page, Spina Francese 45° prints «SPUN/RO/S45/MIL/SX» and «SPUN/RO/S45/MIL/RX» and Spina Ungherese 30° prints «SPFR/RO/S30/MIL/SX» and «SPFR/RO/S30/MIL/RX», where the other eight colours print SPFR for the first and SPUN for the second; on the Noce Scuro page, Tre Formati prints «TR/RO/EU/SX» beside «TR/RO/U/RX».",
+    "Each code on the sheet has a two-digit figure beside it (54 to 73), the same for every colour, printed under no heading; it may be a list price and is neither recorded nor shown.",
+    "No finish is stated: the page says «different finishes» and names none; the brand's Surfaces & Finishes page lists surface aspects and finishes without tying them to Impregnati.",
+    "The page prints each format's size in English words («width 190 mm. – length 1.900 mm»): the Greek page shows them as printed.",
+    "The page's symbols picture also prints a fire reaction class «Cfl-s1» and resistance to chemical agents, each «a richiesta» (on request), the FSC® C106780 and PEFC/18-31-932 marks, which the page says cannot both be attributed to one product, and «normativa 11622-1» with its three classes unmarked: none of them is stated here.",
+    "The English page captions one slat «Tinto Noce Miele»; the Italian page, the room photograph's caption and the technical sheet (its page 1, seen rendered) name the colour «Noce Miele», the name the record uses.",
+    "The 650 mm herringbone is «JUMBO SPINA 45°» in the text of the English Impregnati and Formats pages, but «JUMBO SPINA 38°» on the Italian page, on every page of the technical sheet, in the synoptic sheet and in the formats drawing the English Formats page shows: the format is not shown until Original Parquet confirms its angle.",
+    "SUPERDOGHE 260 is «length 2.200 mm» on the English pages, but «lungh. 1.900/2.200 mm» on the Italian page, «260 x 1.900/2.200» on every page of the technical sheet and «lungh. 2.200/1.900 mm» in the synoptic sheet: the format is not shown until Original Parquet confirms its length.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Original Parquet, Impregnati page (en), its two sentences without «one of the foundations of the company range», «a trend of the moment» and «different finishes», which it names nowhere) and awaits the owner's review."
+  ],
+  "name": "Impregnati",
+  "brand": "original-parquet",
+  "category": "parquet",
+  "sub": null,
+  "summary": {
+    "el": "Φυσική δρυς επεξεργασμένη με χρώματα που αποδίδουν τους τόνους ξύλων όπως η καρυδιά ή το wengé, σε εννέα χρώματα.",
+    "en": "Natural oak treated with colours created to reproduce the tones of essences such as Walnut or Wenge, in nine colours."
+  },
+  "intro": {
+    "el": "Στη συλλογή Impregnati η φυσική δρυς επεξεργάζεται με χρώματα που δημιουργήθηκαν ειδικά για να αποδίδουν τους τόνους ορισμένων ξύλων, όπως η καρυδιά ή το wengé, ή για να επιτρέπουν την επιλογή ξύλινου δαπέδου σε χρώμα σχεδιασμού. Η συλλογή διατίθεται σε πολλά μεγέθη.",
+    "en": "In the Impregnati collection natural oak is treated with colours created specifically to reproduce the tones of certain essences such as Walnut or Wenge, or to give the possibility to choose a wooden floor with a design colour. The collection is available in many formats."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Ποιότητες Standard Prime και Rustic Select, κατά UNI EN 13489",
+      "en": "Grades Standard Prime and Rustic Select, to UNI EN 13489"
+    },
+    {
+      "el": "Κατάλληλο για ενδοδαπέδια θέρμανση",
+      "en": "Suitable for underfloor heating"
+    },
+    {
+      "el": "Κλάση εκπομπής φορμαλδεΰδης E1",
+      "en": "Formaldehyde emission class E1"
+    },
+    {
+      "el": "Κλάση A+ στις εκπομπές πτητικών ουσιών στον εσωτερικό αέρα (κλίμακα A+ έως C)",
+      "en": "Class A+ for emissions of volatile substances into indoor air (scale A+ to C)"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "width 190 mm. – length 1.900 mm** · width 90 mm.* – length 1.900 mm.** · width 260 – 90 – 190 mm. – length 1.900/2.200 mm.** · width 90 mm. – length 620 mm · width 90 mm. – length 580 mm · width 90 mm. – length 590 mm · width 190 mm. – length 380 mm"
+    },
+    {
+      "label": {
+        "el": "Είδος ξύλου",
+        "en": "Wood species"
+      },
+      "value": {
+        "el": "Δρυς (Oak)",
+        "en": "Oak"
+      }
+    },
+    {
+      "label": {
+        "el": "Κωδικοί",
+        "en": "Codes"
+      },
+      "value": {
+        "el": "Ανά χρώμα, μέγεθος και ποιότητα, στις τεχνικές προδιαγραφές",
+        "en": "Per colour, format and grade, in the technical specifications"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "noce-miele",
+      "name": "Noce Miele",
+      "swatch": "/media/original-parquet/impregnati/corporateimprtintonocemiele.webp",
+      "status": "documented",
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "noce-chiaro",
+      "name": "Noce Chiaro",
+      "swatch": "/media/original-parquet/impregnati/doga-impregnato-nocechiaro.webp",
+      "status": "documented",
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "terra-di-siena",
+      "name": "Terra di Siena",
+      "swatch": "/media/original-parquet/impregnati/tintoterradisiena-doga.webp",
+      "status": "documented",
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "cognac",
+      "name": "Cognac",
+      "swatch": "/media/original-parquet/impregnati/corporateimprtintocognac.webp",
+      "status": "documented",
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "fumo-di-londra-light",
+      "name": "Fumo di Londra Light",
+      "swatch": "/media/original-parquet/impregnati/fumodilondralight-doga.webp",
+      "status": "documented",
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "fumo-di-londra",
+      "name": "Fumo di Londra",
+      "swatch": "/media/original-parquet/impregnati/corporateimprtintofumodilondra.webp",
+      "status": "documented",
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "milano-eleganza",
+      "name": "Milano Eleganza",
+      "swatch": "/media/original-parquet/impregnati/jumbospina-milanoeleganza.webp",
+      "status": "documented",
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "noce-scuro",
+      "name": "Noce Scuro",
+      "swatch": "/media/original-parquet/impregnati/doga-nocescuro.webp",
+      "status": "documented",
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    },
+    {
+      "id": "noce-coffee",
+      "name": "Noce Coffee",
+      "swatch": "/media/original-parquet/impregnati/doga-impregnato-nocecoffee-1.webp",
+      "status": "documented",
+      "group": {
+        "el": "Χρώματα",
+        "en": "Colours"
+      }
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**",
+        "thickness": "mm. 15 (nobile 4 mm.)*",
+        "codes": {}
+      },
+      {
+        "format": "DOGHE TOSCANE 90: width 90 mm.* – length 1.900 mm.**",
+        "thickness": "mm. 15 (nobile 4 mm.)*",
+        "codes": {}
+      },
+      {
+        "format": "TRE FORMATI 260 – 90 – 190: width 260 – 90 – 190 mm. – length 1.900/2.200 mm.**",
+        "thickness": "mm. 15 (nobile 4 mm.)*",
+        "codes": {}
+      },
+      {
+        "format": "SPINA ITALIANA 90°: width 90 mm. – length 620 mm",
+        "thickness": "mm. 15 (nobile 4 mm.)",
+        "codes": {}
+      },
+      {
+        "format": "SPINA FRANCESE 45°: width 90 mm. – length 580 mm",
+        "thickness": "mm. 15 (nobile 4 mm.)",
+        "codes": {}
+      },
+      {
+        "format": "SPINA UNGHERESE 30°: width 90 mm. – length 590 mm",
+        "thickness": "mm. 15 (nobile 4 mm.)",
+        "codes": {}
+      },
+      {
+        "format": "JUMBO SPINA SMALL 38°: width 190 mm. – length 380 mm",
+        "thickness": "mm. 15 (nobile 4 mm.)",
+        "codes": {}
+      }
+    ]
+  },
+  "formatLegend": [
+    {
+      "badge": "**",
+      "meaning": {
+        "el": "Περίπου 15% κομμένο σε 2 τεμάχια",
+        "en": "About 15% cut into 2 pieces"
+      }
+    },
+    {
+      "badge": "*",
+      "meaning": {
+        "el": "Ονομαστικό πάχος ευγενούς στρώσης +/- 0,5 mm",
+        "en": "Nominal top layer +/- 0.5 mm"
+      }
+    }
+  ],
+  "material": {},
+  "applications": [],
+  "thickness": [
+    "mm. 15 (nobile 4 mm.)*",
+    "mm. 15 (nobile 4 mm.)"
+  ],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/original-parquet/impregnati/tintonocemiele-ambientazione.webp",
+      "width": 900,
+      "height": 1200,
+      "alt": {
+        "el": "Δάπεδο Impregnati από δρυ σε Noce Miele, από ψηλά, με παλιό πήλινο αμφορέα, ένα κουβάρι ξερά κλαδιά και δύο τσίγκινα ποτιστήρια",
+        "en": "An Impregnati oak floor in Noce Miele seen from above, with a weathered clay amphora, a tangle of dried twigs and two zinc watering cans"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/original-parquet/impregnati/tintonocemiele-ambientazione.webp",
+      "width": 900,
+      "height": 1200,
+      "alt": {
+        "el": "Δάπεδο Impregnati από δρυ σε Noce Miele, από ψηλά, με παλιό πήλινο αμφορέα",
+        "en": "An Impregnati oak floor in Noce Miele seen from above, with a weathered clay amphora"
+      },
+      "position": "50% 80%",
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικές προδιαγραφές Impregnati",
+        "en": "Impregnati technical specifications"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Original Parquet SpA",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Εγχειρίδιο καθαρισμού και συντήρησης",
+        "en": "Cleaning and maintenance manual"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Original Parquet SpA",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

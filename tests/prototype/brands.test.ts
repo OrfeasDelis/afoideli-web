@@ -6,7 +6,7 @@ import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
 import { isSoon } from "@/components/prototype/nav";
 
 /** The brands whose page is served in the review stage: the demo's two, those of the client's list with a record, and the brands with a record he did not list (S-02). */
-const WITH_PAGE = ["kronos", "florim", "zucchetti", "ceramica-cielo", "fantini", "scavolini", "treemme", "effe", "tubes", "ceramica-flaminia", "decor-walther", "mutina", "4design"];
+const WITH_PAGE = ["kronos", "florim", "zucchetti", "ceramica-cielo", "fantini", "scavolini", "treemme", "effe", "tubes", "ceramica-flaminia", "decor-walther", "mutina", "4design", "original-parquet", "euval"];
 
 describe("the brand list", () => {
   test("holds the seventeen brands in order, with unique ids", () => {

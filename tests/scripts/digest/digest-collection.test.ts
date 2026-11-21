@@ -304,11 +304,20 @@ describe("named size rows, withheld formats and the format legend", () => {
   });
   const site = (extra: object) => edited(TILE_SIDECAR, (s) => Object.assign(s, { leftOut: { ...(s as { leftOut?: Record<string, string> }).leftOut, "collection.formatNotes": "Shown as the format legend." } }, extra));
 
-  it("labels each row with its printed name and drops a withheld one, naming why in unknown", () => {
+  // A row's label is a badge of the format legend (SITE_PLAN.md 2.8, integrity rule 3): a printed name is no badge, so it
+  // leads the row's size instead (round 17, wave 5, Records D).
+  it("puts each row's printed name before its size, never in its label, and drops a withheld one, naming why in unknown", () => {
     const { collection } = digestCollection(input(named, site({ withheldFormats: [{ name: "DOUBT", note: "Its length differs between the pages." }] })));
     const rows = Object.values(collection.formats).flat();
-    expect(rows.map((row) => row.label)).toEqual(["LISTELLO", "LISTELLO"]);
+    expect(rows.map((row) => row.format)).toEqual(["LISTELLO: 5x30 cm* - 2”x12”", "LISTELLO: 5x30 cm* - 2”x12”"]);
+    expect(rows.map((row) => row.label)).toEqual([undefined, undefined]);
     expect(collection.unknown).toContain("Its length differs between the pages.");
+  });
+
+  it("states the sizes as printed in the size key fact, without the rows' names", () => {
+    const { collection } = digestCollection(input(named, site({ withheldFormats: [{ name: "DOUBT", note: "x" }] })));
+    const value = collection.keyFacts.find((fact) => fact.label.en === "Size")?.value;
+    expect(typeof value === "string" ? value.replace(/\u00a0/g, " ") : value).toBe("5x30 cm* - 2”x12”");
   });
 
   it("explains a footnote mark of the sizes in the format legend", () => {
