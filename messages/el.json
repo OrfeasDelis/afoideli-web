@@ -375,6 +375,14 @@
       "thicknesses": {
         "one": "πάχος",
         "other": "πάχη"
+      },
+      "configurations": {
+        "one": "διαμόρφωση",
+        "other": "διαμορφώσεις"
+      },
+      "codes": {
+        "one": "κωδικός",
+        "other": "κωδικοί"
       }
     },
     "spaces": {
@@ -574,7 +582,10 @@
       "downloadCatalogue": "Κατεβάστε τον κατάλογο",
       "finishesMore": "και {count} ακόμη",
       "materialsText": "Ο κατάλογος της {name} περιλαμβάνει τους εξής τύπους πόρτας: {types}. Τα φινιρίσματα και οι διαστάσεις ορίζονται μαζί με τους σχεδιαστές του showroom.",
-      "notInSurface": "Όχι σε {surface}"
+      "notInSurface": "Όχι σε {surface}",
+      "configurations": "Διαμορφώσεις",
+      "configurationsIncomplete": "Ο πίνακας δεν είναι πλήρης.",
+      "codes": "Κωδικοί"
     },
     "demo": {
       "sizes": "Μεγέθη",

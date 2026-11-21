@@ -25,6 +25,8 @@ import { TileAbout } from "./TileAbout";
 import { TileBand } from "./TileBand";
 import { splitStatements, TileOpener } from "./TileOpener";
 import { TileRange } from "./TileRange";
+import { CodesSection } from "../CodesSection";
+import { ConfigurationsSection } from "../ConfigurationsSection";
 
 export function TileLayout({ collection: view, configurator, openIssues = [], similar = [] }: CollectionPageProps): ReactElement {
   const ds = useTranslations("ds");
@@ -61,6 +63,8 @@ export function TileLayout({ collection: view, configurator, openIssues = [], si
       ) : (
         <ProductsSection view={view} family={family} />
       )}
+      {view.configurations === undefined ? null : <ConfigurationsSection view={view} table={view.configurations} />}
+      {view.codes === undefined ? null : <CodesSection list={view.codes} />}
       {configurator === undefined ? null : <ConfiguratorSection slot={configurator} />}
       <FilesAndShowrooms view={view} />
       {similar.length === 0 ? null : <SimilarSection collections={similar} />}

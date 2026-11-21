@@ -5,10 +5,10 @@ import type { Translate } from "@/components/site/i18n";
 import type { CollectionView } from "@/lib/content";
 import { documentsLabel, familyOf, optionsWord, showsRange } from "../model";
 
-export type KitchenSectionId = "products" | "range" | "about" | "photos" | "documents" | "similar";
+export type KitchenSectionId = "products" | "configurations" | "codes" | "range" | "about" | "photos" | "documents" | "similar";
 
 /** The kitchen page's sections, in its one order, after the opener and before the enquiry band. */
-export const KITCHEN_SECTION_ORDER: readonly KitchenSectionId[] = ["products", "range", "about", "photos", "documents", "similar"];
+export const KITCHEN_SECTION_ORDER: readonly KitchenSectionId[] = ["products", "configurations", "codes", "range", "about", "photos", "documents", "similar"];
 
 export interface KitchenSectionEntry {
   readonly id: KitchenSectionId;
@@ -26,6 +26,8 @@ export function kitchenSections(view: CollectionView, presence: KitchenPresence,
   const family = familyOf(view.category);
   const labels: Readonly<Record<KitchenSectionId, string | null>> = {
     products: view.products.items.length > 0 ? t("compositions") : null,
+    configurations: view.configurations === undefined ? null : t("configurations"),
+    codes: view.codes === undefined ? null : t("codes"),
     range: showsRange(view, family) ? optionsWord(view, family, t) : null,
     about: presence.about ? common("theCollection") : null,
     photos: presence.photos ? common("photos") : null,

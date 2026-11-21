@@ -93,10 +93,10 @@ export function familyOf(category: string | null): Family {
 
 // ---------------------------------------------------------------- which sections
 
-export type SectionId = "range" | "sizes" | "products" | "configurator" | "editorial" | "documents";
+export type SectionId = "range" | "sizes" | "products" | "configurations" | "codes" | "configurator" | "editorial" | "documents";
 
 /** The one order of every collection page, after the head and the section nav and before the enquiry band. */
-export const SECTION_ORDER: readonly SectionId[] = ["range", "sizes", "products", "configurator", "editorial", "documents"];
+export const SECTION_ORDER: readonly SectionId[] = ["range", "sizes", "products", "configurations", "codes", "configurator", "editorial", "documents"];
 
 export interface SectionEntry {
   readonly id: SectionId;
@@ -198,6 +198,9 @@ export function collectionSections(view: CollectionView, slots: PageSlots, t: Tr
     range: showsRange(view, family) ? optionsWord(view, family, t) : null,
     sizes: showsSizes(view, family) ? t("sizes") : null,
     products: view.products.items.length > 0 ? (family.products === "compositions" ? t("compositions") : t("products")) : null,
+    // Round 17, wave 5: a sheet's configurations and a list of codes as printed (ConfigurationsSection.tsx, CodesSection.tsx).
+    configurations: view.configurations === undefined ? null : t("configurations"),
+    codes: view.codes === undefined ? null : t("codes"),
     configurator: slots.configurator ? common("configuration") : null,
     editorial: view.editorial === undefined ? null : common("theCollection"),
     documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view, t) : null,

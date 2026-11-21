@@ -542,3 +542,70 @@
     --fb-c-name: calc(var(--t-section) * 0.82);
   }
 }
+
+/* ---------- Round 17, wave 5: a sheet's configurations and a list of codes as printed (ConfigurationsSection.tsx, CodesSection.tsx) ----------
+   The configuration table is the system's technical table (bundle.css .ad-tablewrap, .ad-table): a table at every width,
+   scrolling in its labelled region, the rows' headers pinned. Its cells are long printed lines (Street's «Version»): each
+   column holds at least 9rem and wraps past 13.5rem; the pinned column wraps too, so that it never covers a phone's width.
+   A notice, the table, the source line and the request follow one another a row's step apart. */
+.fb-config-table .ad-table {
+  min-width: 100%;
+  width: max-content;
+}
+.fb-config-table .ad-table :is(td, tbody th) {
+  min-width: 9rem;
+  max-width: 13.5rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+:is(.fb-record-configurations, .fb-record-codes) .ad-notice {
+  margin-bottom: var(--s-row);
+}
+.fb-record-source {
+  margin-top: var(--s-row);
+}
+.fb-record-configurations .fb-actions {
+  margin-top: var(--s-row);
+}
+/* The builds, side by side from 761px, each its name and its facts, hairlines between the facts as between lines. */
+.fb-code-builds {
+  display: grid;
+  gap: var(--s-row) var(--gap);
+  margin-bottom: var(--s-block);
+}
+.site-frame .fb-code-build h3 {
+  margin: 0 0 8px;
+  font-size: var(--t-lead);
+  font-weight: var(--weight-medium);
+  line-height: 1.3;
+}
+.fb-code-build ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.fb-code-build li {
+  padding-block: 10px;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fb-c-read);
+}
+/* A code with a photograph: the photograph, then the code and the captions, as a card's words stand under its picture. */
+.fb-code-cards {
+  margin: 0 0 var(--s-row);
+  padding: 0;
+  list-style: none;
+}
+.fb-code-card {
+  display: grid;
+  gap: 4px;
+  align-content: start;
+}
+.site-frame .fb-code-card .fb-line__name {
+  margin-top: 10px;
+}
+@media (min-width: 761px) {
+  .fb-code-builds {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -18,6 +18,8 @@ import { collectionSections, familyOf, headStatements, missingNote, primaryReque
 import { ProductsSection } from "./ProductsSection";
 import type { CollectionPageProps, ConfiguratorSlot } from "./props";
 import { RangeSection } from "./RangeSection";
+import { CodesSection } from "./CodesSection";
+import { ConfigurationsSection } from "./ConfigurationsSection";
 import { EditorialSection, SizesSection } from "./RecordSections";
 import { ConfiguratorSection, OpenIssues } from "./SlotSections";
 
@@ -36,6 +38,10 @@ function Section({ id, view, family, configurator }: SectionProps): ReactElement
       return <SizesSection view={view} />;
     case "products":
       return <ProductsSection view={view} family={family} />;
+    case "configurations":
+      return view.configurations === undefined ? null : <ConfigurationsSection view={view} table={view.configurations} />;
+    case "codes":
+      return view.codes === undefined ? null : <CodesSection list={view.codes} />;
     case "configurator":
       return configurator === undefined ? null : <ConfiguratorSection slot={configurator} />;
     case "editorial":
