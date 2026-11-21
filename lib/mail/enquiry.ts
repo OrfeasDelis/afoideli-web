@@ -115,6 +115,7 @@ export function refererPath(facts: Pick<RequestFacts, "referer" | "host">): stri
 
 /** The failure's stage and code, which say what went wrong without a word of the request. */
 function failureNote(error: unknown): string {
+  if (error instanceof SmtpError && error.stage === "message" && error.code === null) return "enquiry: may have been sent: the mail server took the message and did not answer";
   if (error instanceof SmtpError) return `enquiry: not sent: the mail server failed at ${error.stage}${error.code === null ? "" : ` (${error.code})`}`;
   return `enquiry: not sent: ${error instanceof Error ? error.name : "unknown error"}`;
 }
@@ -168,7 +169,10 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
     await deps.transport(deps.mail).send({ from: deps.mail.ENQUIRY_FROM, to: deps.mail.ENQUIRY_TO }, message);
   } catch (error) {
     deps.log(failureNote(error));
-    return { outcome: "failed", values, token: issueFormToken(now, deps.tokenKey) };
+    // After the whole message was written, a server that closes or stays silent may still hold it (note 10 of the
+    // security review): the visitor is told exactly that, and given the phones, so as not to send it twice.
+    const uncertain = error instanceof SmtpError && error.stage === "message" && error.code === null;
+    return { outcome: uncertain ? "uncertain" : "failed", values, token: issueFormToken(now, deps.tokenKey) };
   }
   return { outcome: "sent", sent: { type: request.type, items: items.map((item) => item.label) }, token: issueFormToken(now, deps.tokenKey) };
 }

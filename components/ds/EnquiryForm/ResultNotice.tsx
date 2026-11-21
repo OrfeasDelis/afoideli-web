@@ -22,10 +22,11 @@ const TONES: Readonly<Record<Shown, NoticeTone>> = {
   limited: "error",
   busy: "error",
   unknownItem: "error",
+  uncertain: "neutral",
 };
 
 /** The outcomes after which a visitor is shown another way to reach the business. */
-const WITH_CONTACTS: ReadonlySet<Shown> = new Set(["unconfigured", "failed", "refused", "limited", "busy"]);
+const WITH_CONTACTS: ReadonlySet<Shown> = new Set(["unconfigured", "failed", "refused", "limited", "busy", "uncertain"]);
 
 function Contacts({ contacts }: { readonly contacts: EnquiryContacts }): ReactElement {
   const t = useTranslations("site.enquiry");
@@ -82,7 +83,7 @@ export function ResultNotice({ result, shown, noticeRef }: ResultNoticeProps): R
   return (
     <Notice
       tone={TONES[outcome]}
-      title={t(outcome === "sent" ? "sentTitle" : "notSentTitle")}
+      title={t(outcome === "sent" ? "sentTitle" : outcome === "uncertain" ? "uncertainTitle" : "notSentTitle")}
       role="status"
       hidden={!visible}
       tabIndex={result.outcome === "idle" ? undefined : -1}

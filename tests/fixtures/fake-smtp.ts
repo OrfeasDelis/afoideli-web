@@ -16,7 +16,7 @@ export interface ReceivedMail {
   readonly commands: readonly string[];
 }
 
-export type FakeStage = "greeting" | "ehlo" | "starttls" | "auth" | "mail" | "rcpt" | "data" | "message";
+export type FakeStage = "greeting" | "ehlo" | "starttls" | "auth" | "mail" | "rcpt" | "data" | "message" | "quit";
 
 export interface FakeSmtpOptions {
   /** Offer STARTTLS (answered 220, then the conversation goes on in plain text: the test's connector pretends). */
@@ -156,7 +156,7 @@ export async function startFakeSmtp(options: FakeSmtpOptions = {}): Promise<Fake
           session.data = "";
           socket.write("354 end with <CRLF>.<CRLF>\r\n");
         } else if (verb === "QUIT") {
-          socket.end("221 bye\r\n");
+          if (once.silence !== "quit") socket.end("221 bye\r\n");
         } else if (verb === "RSET" || verb === "NOOP") {
           socket.write("250 ok\r\n");
         } else socket.write("500 unknown command\r\n");

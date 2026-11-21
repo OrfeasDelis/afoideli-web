@@ -503,6 +503,16 @@ describe("an enquiry that is refused", () => {
 });
 
 describe("when the message cannot be sent", () => {
+  it("says the request may have been sent when the server took the message and never answered (note 10 of the review)", async () => {
+    const run = setup({ fail: new SmtpError("message", null, "the server did not answer in time") });
+    const result = await handleEnquiry(form(VALID), FACTS, run.deps);
+    expect(result.outcome).toBe("uncertain");
+    expect(run.logged).toEqual(["enquiry: may have been sent: the mail server took the message and did not answer"]);
+    // A refusal of the message, with its code, is a plain failure.
+    const refused = setup({ fail: new SmtpError("message", 554, "the server refused") });
+    expect((await handleEnquiry(form(VALID), FACTS, refused.deps)).outcome).toBe("failed");
+  });
+
   it("says it failed, keeps what was entered, and logs the stage and code with no word of the request", async () => {
     const run = setup({ fail: new SmtpError("auth", 535, "the server refused") });
     const result = await handleEnquiry(form(VALID), FACTS, run.deps);

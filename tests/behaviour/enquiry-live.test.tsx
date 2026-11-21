@@ -259,6 +259,16 @@ describe("a submit", () => {
     ]);
   });
 
+  it("says that a request may have been sent when the mail server never confirmed it (note 10 of the review)", async () => {
+    await renderPage(liveForm(fakeAction([{ outcome: "uncertain" }], { data: [] })));
+    const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
+    await fillValid(user);
+    await user.click(submitButton());
+    await act(async () => vi.advanceTimersByTime(MIN_FILL_MS));
+    expect(notice()).toHaveTextContent(`${MESSAGES.el.site.enquiry.uncertainTitle}${MESSAGES.el.site.enquiry.uncertain}`);
+    expect(notice()).not.toHaveTextContent(MESSAGES.el.site.enquiry.notSentTitle);
+  });
+
   it("speaks English on an English page", async () => {
     await renderPage(liveForm(fakeAction([{ outcome: "failed" }], { data: [] }), { lang: "en" }), "en");
     const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });

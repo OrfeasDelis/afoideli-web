@@ -97,14 +97,22 @@ const NEVER = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F\u202A-\u202E
 const LINE_BREAK = /[\r\n\u2028\u2029\u0085]/u;
 /** The tab, which a one-line field never holds either. */
 const TAB = /\t/u;
+/**
+ * Invisible format characters (Unicode's Cf: zero-width space, LRM and RLM, the Arabic letter mark, the BOM, the soft
+ * hyphen, tag characters, interlinear annotation), which a one-line field never needs (finding 11 of the security
+ * review). The zero-width non-joiner and joiner (U+200C, U+200D) are kept: some scripts' words need them.
+ */
+const INVISIBLE = /(?![\u200C\u200D])\p{Cf}/u;
+/** Every format character, to judge whether a field holds anything visible at all. */
+const FORMAT = /\p{Cf}/gu;
 
 export function isEmailAddress(value: string): boolean {
   return value.length <= FIELD_LIMITS.email && EMAIL_ADDRESS.test(value);
 }
 
-/** Whether text holds a character that cannot be sent; a one-line field also refuses line breaks and tabs. */
+/** Whether text holds a character that cannot be sent; a one-line field also refuses line breaks, tabs and invisible characters. */
 export function hasUnsendableCharacter(value: string, multiline: boolean): boolean {
-  return NEVER.test(value) || (!multiline && (LINE_BREAK.test(value) || TAB.test(value)));
+  return NEVER.test(value) || (!multiline && (LINE_BREAK.test(value) || TAB.test(value) || INVISIBLE.test(value)));
 }
 
 /** Whether a field must be filled in: the name and the email address. */
@@ -112,9 +120,12 @@ export function isRequired(field: TextField): boolean {
   return field === "name" || field === "email";
 }
 
-/** A text field's problem with what it holds, or null when it is fine. Spaces alone are no value. */
+/** A text field's problem with what it holds, or null when it is fine. Spaces and invisible characters alone are no value. */
 export function textProblem(field: TextField, value: string): Problem | null {
-  if (value.trim() === "") return isRequired(field) ? "required" : null;
+  if (value.replace(FORMAT, "").trim() === "") {
+    if (isRequired(field)) return "required";
+    return value.trim() === "" ? null : "characters";
+  }
   if (value.length > FIELD_LIMITS[field]) return "long";
   if (hasUnsendableCharacter(value, field === "message")) return "characters";
   if (field === "email" && !isEmailAddress(value)) return "email";

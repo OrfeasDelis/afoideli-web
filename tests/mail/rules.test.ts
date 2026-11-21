@@ -89,3 +89,18 @@ describe("isItemPath", () => {
     }
   });
 });
+
+describe("invisible characters (finding 11 of the security review)", () => {
+  it("make no name: a name of zero-width or other invisible characters alone is required", () => {
+    for (const name of ["\u200B", "\u200B\u200B ", "\u200E\u200F", "\uFEFF", "\u00AD", "\u200D", "\u{E0041}"]) expect(textProblem("name", name), JSON.stringify(name)).toBe("required");
+  });
+
+  it("are refused in a one-line field, but for the joiner and non-joiner some scripts need", () => {
+    for (const value of ["Ελένη\u200B", "Ελ\u200Eένη", "Ελένη\u061C", "\uFEFFΕλένη", "Ελέ\u00ADνη", "Ελένη\u{E0041}", "Ελένη\uFFF9"]) {
+      expect(textProblem("name", value), JSON.stringify(value)).toBe("characters");
+    }
+    expect(textProblem("name", "می\u200Cخواهم")).toBeNull();
+    expect(textProblem("area", "\u200B")).toBe("characters");
+    expect(textProblem("area", "")).toBeNull();
+  });
+});

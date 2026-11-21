@@ -5,7 +5,7 @@
 import { connect, type Socket } from "node:net";
 import type { Duplex } from "node:stream";
 import { afterEach, describe, expect, it } from "vitest";
-import { dataOf, sendMail, SmtpError, type SmtpConnector, type SmtpServer } from "@/lib/mail/smtp";
+import { dataOf, QUIT_TIMEOUT_MS, sendMail, SmtpError, type SmtpConnector, type SmtpServer } from "@/lib/mail/smtp";
 import { startFakeSmtp, type FakeSmtpOptions, type FakeSmtpServer } from "../fixtures/fake-smtp.ts";
 
 let fake: FakeSmtpServer | null = null;
@@ -220,5 +220,21 @@ describe("sendMail", () => {
       expect([error.stage, error.code]).toEqual(["greeting", null]);
       await new Promise<void>((resolve) => raw.close(() => resolve()));
     }
+  });
+
+  it("counts a message as sent when the server accepts it, without waiting more than QUIT_TIMEOUT_MS on QUIT (note 9 of the review)", async () => {
+    const mail = await serve();
+    mail.silenceNext("quit");
+    const started = Date.now();
+    await sendMail(server(mail.port), ENVELOPE, MESSAGE, { helo: "afoideli.test", connector: pretendConnector(), replyTimeoutMs: 10_000 });
+    expect(Date.now() - started).toBeLessThan(QUIT_TIMEOUT_MS + 1000);
+    expect(mail.received).toHaveLength(1);
+  });
+
+  it("names a message whose answer never came by its stage and no code, so that the action can say it may have been sent", async () => {
+    const mail = await serve();
+    mail.silenceNext("message");
+    const error = await failure(sendMail(server(mail.port), ENVELOPE, MESSAGE, { helo: "afoideli.test", connector: pretendConnector(), replyTimeoutMs: 200 }));
+    expect([error.stage, error.code]).toEqual(["message", null]);
   });
 });

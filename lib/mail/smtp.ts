@@ -73,6 +73,8 @@ interface Reply {
 
 const REPLY_TIMEOUT_MS = 20_000;
 const DEADLINE_MS = 45_000;
+/** How long a sent message waits for the answer to QUIT. */
+export const QUIT_TIMEOUT_MS = 2000;
 /** RFC 5321 keeps a reply line within 512 octets; this allows four times that, and no more. */
 const MAX_LINE = 2048;
 const MAX_REPLY_LINES = 100;
@@ -275,10 +277,10 @@ class Exchange {
     this.#replyTimeoutMs = replyTimeoutMs;
   }
 
-  async expect(stage: SmtpStage, accepted: readonly number[]): Promise<Reply> {
+  async expect(stage: SmtpStage, accepted: readonly number[], timeoutMs = this.#replyTimeoutMs): Promise<Reply> {
     let reply: Reply;
     try {
-      reply = await this.#reader.next(this.#replyTimeoutMs);
+      reply = await this.#reader.next(timeoutMs);
     } catch (error) {
       throw new SmtpError(stage, null, error instanceof Error ? error.message : "the connection failed");
     }
@@ -286,10 +288,10 @@ class Exchange {
     return reply;
   }
 
-  async command(stage: SmtpStage, line: string, accepted: readonly number[]): Promise<Reply> {
+  async command(stage: SmtpStage, line: string, accepted: readonly number[], timeoutMs?: number): Promise<Reply> {
     if (/[\r\n]/u.test(line)) throw new SmtpError(stage, null, "a command holds a line break");
     this.#socket.write(`${line}\r\n`);
-    return this.expect(stage, accepted);
+    return this.expect(stage, accepted, timeoutMs);
   }
 
   async write(stage: SmtpStage, data: string, accepted: readonly number[]): Promise<Reply> {
@@ -373,8 +375,9 @@ export async function sendMail(server: SmtpServer, envelope: SmtpEnvelope, messa
     for (const recipient of envelope.to) await current.command("recipient", `RCPT TO:<${recipient}>`, [250, 251]);
     await current.command("data", "DATA", [354]);
     await current.write("message", dataOf(message), [250]);
-    // The message is accepted: QUIT is a courtesy, and its failure changes nothing.
-    await current.command("message", "QUIT", [221]).catch(() => undefined);
+    // The message is accepted: QUIT is a courtesy, its failure changes nothing, and the visitor does not wait on it for
+    // more than QUIT_TIMEOUT_MS (note 9 of the security review: a server that never answered QUIT held "sent" 20 s).
+    await current.command("message", "QUIT", [221], QUIT_TIMEOUT_MS).catch(() => undefined);
   } finally {
     clearTimeout(timer);
     exchange?.close();
