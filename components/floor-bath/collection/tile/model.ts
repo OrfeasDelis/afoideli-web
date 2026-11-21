@@ -179,10 +179,10 @@ export function tabKeyTarget(key: string, index: number, count: number): number 
 
 // ---------------------------------------------------------------- the page index
 
-export type TileSectionId = "about" | "photos" | "range" | "products" | "configurator" | "documents" | "similar";
+export type TileSectionId = "about" | "photos" | "range" | "products" | "configurations" | "codes" | "configurator" | "documents" | "similar";
 
 /** The tile page's sections, in its one order, after the opener and before the enquiry band. */
-export const TILE_SECTION_ORDER: readonly TileSectionId[] = ["about", "photos", "range", "products", "configurator", "documents", "similar"];
+export const TILE_SECTION_ORDER: readonly TileSectionId[] = ["about", "photos", "range", "products", "configurations", "codes", "configurator", "documents", "similar"];
 
 export interface TileSectionEntry {
   readonly id: TileSectionId;
@@ -207,6 +207,8 @@ export function tileSections(view: CollectionView, presence: TilePresence, words
     photos: presence.photos ? common("photos") : null,
     range: range === undefined ? null : range.label,
     products: view.products.items.length > 0 ? (family.products === "compositions" ? t("compositions") : t("products")) : null,
+    configurations: view.configurations === undefined ? null : t("configurations"),
+    codes: view.codes === undefined ? null : t("codes"),
     configurator: presence.configurator ? common("configuration") : null,
     documents: view.downloads.length > 0 || view.technical !== undefined ? documentsLabel(view, t) : null,
     similar: presence.similar ? t("similar") : null,

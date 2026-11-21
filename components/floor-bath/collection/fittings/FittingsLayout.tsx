@@ -24,6 +24,8 @@ import { FittingsHead } from "./FittingsHead";
 import { FittingsOpener } from "./FittingsOpener";
 import { FittingsProducts } from "./FittingsProducts";
 import { editorialShowsPhoto, fittingsPhotos, fittingsSections, fittingsStatements, hasSizeRows, productGroups } from "./model";
+import { CodesSection } from "../CodesSection";
+import { ConfigurationsSection } from "../ConfigurationsSection";
 
 export function FittingsLayout({ collection: view, configurator, openIssues = [], similar = [] }: CollectionPageProps): ReactElement {
   const ds = useTranslations("ds");
@@ -48,6 +50,8 @@ export function FittingsLayout({ collection: view, configurator, openIssues = []
       <OpenIssues issues={openIssues} />
       {photos.row.length === 0 ? null : <PhotoRow images={photos.row} />}
       {groups.length === 0 ? null : <FittingsProducts view={view} family={family} groups={groups} />}
+      {view.configurations === undefined ? null : <ConfigurationsSection view={view} table={view.configurations} />}
+      {view.codes === undefined ? null : <CodesSection list={view.codes} />}
       {hasSizeRows(view) ? <SizesSection view={view} /> : null}
       {configurator === undefined ? null : <ConfiguratorSection slot={configurator} />}
       {view.editorial === undefined ? null : <EditorialSection editorial={view.editorial} photo={editorialShowsPhoto(view.editorial, photos)} />}

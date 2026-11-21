@@ -357,10 +357,10 @@ export function hasSizeRows(view: Pick<CollectionView, "formats">): boolean {
   return Object.values(view.formats).some((rows) => rows.length > 0);
 }
 
-export type FittingsSectionId = "photos" | "products" | "sizes" | "configurator" | "editorial" | "documents" | "similar";
+export type FittingsSectionId = "photos" | "products" | "configurations" | "codes" | "sizes" | "configurator" | "editorial" | "documents" | "similar";
 
 /** The fittings page's sections, in its one order, after the head and before the enquiry band. */
-export const FITTINGS_SECTION_ORDER: readonly FittingsSectionId[] = ["photos", "products", "sizes", "configurator", "editorial", "documents", "similar"];
+export const FITTINGS_SECTION_ORDER: readonly FittingsSectionId[] = ["photos", "products", "configurations", "codes", "sizes", "configurator", "editorial", "documents", "similar"];
 
 export interface FittingsSectionEntry {
   readonly id: FittingsSectionId;
@@ -380,6 +380,8 @@ export function fittingsSections(view: CollectionView, presence: FittingsPresenc
   const labels: Readonly<Record<FittingsSectionId, string | null>> = {
     photos: presence.photos ? common("photos") : null,
     products: view.products.items.length > 0 ? (compositions ? t("compositions") : t("products")) : null,
+    configurations: view.configurations === undefined ? null : t("configurations"),
+    codes: view.codes === undefined ? null : t("codes"),
     sizes: hasSizeRows(view) ? t("sizes") : null,
     configurator: presence.configurator ? common("configuration") : null,
     editorial: view.editorial === undefined ? null : common("theCollection"),

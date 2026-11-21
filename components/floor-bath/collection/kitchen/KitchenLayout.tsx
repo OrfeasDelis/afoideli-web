@@ -24,6 +24,8 @@ import { TileAbout } from "../tile/TileAbout";
 import { TileBand } from "../tile/TileBand";
 import { splitStatements, TileOpener } from "../tile/TileOpener";
 import { kitchenSections } from "./model";
+import { CodesSection } from "../CodesSection";
+import { ConfigurationsSection } from "../ConfigurationsSection";
 
 export function KitchenLayout({ collection: view, openIssues = [], similar = [] }: CollectionPageProps): ReactElement {
   const ds = useTranslations("ds");
@@ -51,6 +53,8 @@ export function KitchenLayout({ collection: view, openIssues = [], similar = [] 
       <SectionNav sections={sections} />
       <OpenIssues issues={openIssues} />
       {view.products.items.length === 0 ? null : <ProductsSection view={view} family={family} />}
+      {view.configurations === undefined ? null : <ConfigurationsSection view={view} table={view.configurations} />}
+      {view.codes === undefined ? null : <CodesSection list={view.codes} />}
       {showsRange(view, family) ? <RangeSection view={view} family={family} /> : null}
       {about ? <TileAbout view={view} photos={photos.about} statements={aboutStatements} {...(aboutNote === undefined ? {} : { note: aboutNote })} /> : null}
       {photos.band === null ? null : <TileBand image={photos.band} />}
