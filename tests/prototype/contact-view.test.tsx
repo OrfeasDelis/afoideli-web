@@ -38,7 +38,9 @@ describe("ContactView", () => {
     const { container } = renderClient(<ContactView showrooms={rooms} company={{ email: "a@b.gr", web: "example.gr" }} />);
     const blocks = [...container.querySelectorAll("#showrooms .site-contactgroup")];
     expect(blocks.map((block) => block.querySelector("h3 a")?.getAttribute("href"))).toEqual(["/showrooms/peristeri", "/showrooms/kolonaki"]);
-    expect(blocks.map((block) => block.querySelector("h3")?.textContent)).toEqual(["Περιστέρι ↗", "Κολωνάκι ↗"]);
+    // The name, then the site's one mark for a link that leads elsewhere (A-23: the Go piece, its glyph from --fb-go-mark).
+    expect(blocks.map((block) => block.querySelector("h3")?.textContent?.trim())).toEqual(["Περιστέρι", "Κολωνάκι"]);
+    for (const block of blocks) expect(block.querySelector("h3 a .fb-go[aria-hidden='true']")).not.toBeNull();
     expect(blocks.map((block) => block.querySelector("address")?.textContent)).toEqual(["Οδός 1", "Οδός 1"]);
     expect(blocks.map((block) => [...block.querySelectorAll('a[href^="tel:"]')].map((link) => link.textContent))).toEqual([["210 1111111"], ["210 2222222"]]);
     const aside = container.querySelector("#enquiry aside");

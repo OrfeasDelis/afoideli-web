@@ -11,6 +11,7 @@ import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroo
 import { EnquiryForm } from "@/components/ds/EnquiryForm";
 import { Icon } from "@/components/ds/Icon";
 import { AddressLines } from "@/components/ds/ShowroomCard";
+import { Go } from "@/components/floor-bath/Mark";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";
@@ -57,8 +58,7 @@ export function ContactView({ showrooms, company }: ContactViewProps): ReactElem
                 <div key={room.id} className="site-contactgroup">
                   <h3 className="ad-h3">
                     <Link href={showroomHref(room.id, locale)}>
-                      {room.name}
-                      <span aria-hidden="true"> ↗</span>
+                      {room.name} <Go />
                     </Link>
                   </h3>
                   <address>
