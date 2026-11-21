@@ -95,16 +95,16 @@
     "card": {
       "file": "images/deco-laser__copertina_deco_laser_new.webp",
       "alt": {
-        "el": "Πάνελ Deco laser της 4Design",
-        "en": "A 4Design Deco laser panel"
+        "el": "Κοντινή όψη πάνελ Deco laser: το σήμα της 4Design χαραγμένο σε σειρές σε ανοιχτόχρωμο ξύλο",
+        "en": "Close view of a Deco laser panel: the 4Design mark engraved in rows on light wood"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/deco-laser__deco_laser_hero.webp",
       "alt": {
-        "el": "Χώρος με πάνελ Deco laser της 4Design",
-        "en": "A space with 4Design Deco laser panels"
+        "el": "Ανοιχτόχρωμο ξύλο χαραγμένο με σειρές από το σήμα της 4Design, το μοτίβο LOGO, από κοντά",
+        "en": "Light wood engraved with rows of the 4Design mark, the LOGO pattern, seen close"
       },
       "caption": "none"
     }
@@ -113,8 +113,8 @@
     {
       "document": "documents/4D_PIEGHEVOLE_bespoke_web.pdf",
       "label": {
-        "el": "Τεχνικό φύλλο Deco laser",
-        "en": "Deco laser technical sheet"
+        "el": "Φυλλάδιο BESPOKE (Bark, Quadra, Deco Laser)",
+        "en": "BESPOKE folder (Bark, Quadra, Deco Laser)"
       }
     }
   ],
@@ -130,7 +130,7 @@
       "sizes": "Shown as the collection's key fact «Μεγέθη / Sizes», but for what the record withholds (unknown).",
       "finishTypes": "Shown as the collection's key fact «Τύποι φινιρίσματος / Finish types».",
       "finishes": "The line's finish types again, as the collector listed them.",
-      "heroLabel": "The page's label on its opening photograph, which names a pattern.",
+      "heroLabel": "The page's label on its opening photograph («logo 4d»): the hero's alt names the LOGO pattern it shows.",
       "sheetIntro": "The sheet's introduction, which repeats the page's.",
       "modified": "The page's last-modified date, not printed."
     },
@@ -147,7 +147,136 @@
         "key": "bendingRadius"
       }
     },
-    "items": {}
+    "items": {
+      "MATRIX": {
+        "alts": {
+          "images/deco-laser__MATRIX.webp": {
+            "el": "MATRIX: σχέδιο του μοτίβου χάραξης, κυματιστά περιγράμματα που πλέκονται σε πλέγμα",
+            "en": "MATRIX: drawing of the engraved pattern, wavy outlines interlocking in a lattice"
+          }
+        }
+      },
+      "KALEIDO": {
+        "alts": {
+          "images/deco-laser__KALEIDO.webp": {
+            "el": "KALEIDO: σχέδιο του μοτίβου χάραξης, πυκνός κάναβος από τετράγωνα με διαγώνιες",
+            "en": "KALEIDO: drawing of the engraved pattern, a dense grid of squares with diagonals"
+          }
+        }
+      },
+      "TRACE": {
+        "alts": {
+          "images/deco-laser__GROVIGLIO.webp": {
+            "el": "TRACE: σχέδιο του μοτίβου χάραξης, κουβάρι από ακανόνιστες γραμμές",
+            "en": "TRACE: drawing of the engraved pattern, a tangle of irregular lines"
+          }
+        }
+      },
+      "TRAMA": {
+        "alts": {
+          "images/deco-laser__TRAMA.webp": {
+            "el": "TRAMA: σχέδιο του μοτίβου χάραξης, λεπτή πλέξη σαν ύφανση",
+            "en": "TRAMA: drawing of the engraved pattern, a fine woven pattern"
+          }
+        }
+      },
+      "MORPH": {
+        "alts": {
+          "images/deco-laser__MARTELLATO.webp": {
+            "el": "MORPH: σχέδιο του μοτίβου χάραξης, σφυρήλατη υφή από ακανόνιστα κελιά",
+            "en": "MORPH: drawing of the engraved pattern, a hammered texture of irregular cells"
+          }
+        }
+      },
+      "SCACCO": {
+        "alts": {
+          "images/deco-laser__GEOMETRICO-2.webp": {
+            "el": "SCACCO: σχέδιο του μοτίβου χάραξης, καρό από μαύρα και λευκά ορθογώνια",
+            "en": "SCACCO: drawing of the engraved pattern, a check of black and white rectangles"
+          }
+        }
+      },
+      "GRID": {
+        "alts": {
+          "images/deco-laser__GEOMETRICO-1.webp": {
+            "el": "GRID: σχέδιο του μοτίβου χάραξης, κάναβος από τετράγωνα περιγράμματα με κόμβους",
+            "en": "GRID: drawing of the engraved pattern, a grid of square outlines with nodes"
+          }
+        }
+      },
+      "HERBA": {
+        "alts": {
+          "images/deco-laser__CANNETO.webp": {
+            "el": "HERBA: σχέδιο του μοτίβου χάραξης, καλάμια και χόρτα",
+            "en": "HERBA: drawing of the engraved pattern, reeds and grasses"
+          }
+        }
+      },
+      "FOREST": {
+        "alts": {
+          "images/deco-laser__BOSCO.webp": {
+            "el": "FOREST: σχέδιο του μοτίβου χάραξης, πυκνό φύλλωμα δέντρων",
+            "en": "FOREST: drawing of the engraved pattern, dense tree foliage"
+          }
+        }
+      },
+      "FLORA": {
+        "alts": {
+          "images/deco-laser__ANEMONE.webp": {
+            "el": "FLORA: σχέδιο του μοτίβου χάραξης, λουλούδια ανάμεσα σε χόρτα",
+            "en": "FLORA: drawing of the engraved pattern, flowers among grasses"
+          }
+        }
+      },
+      "ARCHI": {
+        "alts": {
+          "images/deco-laser__ARCHI.webp": {
+            "el": "ARCHI: σχέδιο του μοτίβου χάραξης, ομόκεντρα τόξα σε σειρές",
+            "en": "ARCHI: drawing of the engraved pattern, rows of concentric arches"
+          }
+        }
+      },
+      "PRISMA": {
+        "alts": {
+          "images/deco-laser__PRISMA.webp": {
+            "el": "PRISMA: σχέδιο του μοτίβου χάραξης, τριγωνικό πλέγμα",
+            "en": "PRISMA: drawing of the engraved pattern, a triangular lattice"
+          }
+        }
+      },
+      "CUBO": {
+        "alts": {
+          "images/deco-laser__CUBO-1.webp": {
+            "el": "CUBO: σχέδιο του μοτίβου χάραξης, κύβοι σε προοπτική",
+            "en": "CUBO: drawing of the engraved pattern, cubes in perspective"
+          }
+        }
+      },
+      "LOGO": {
+        "alts": {
+          "images/deco-laser__4D.webp": {
+            "el": "LOGO: σχέδιο του μοτίβου χάραξης, το σήμα της 4Design σε σειρές",
+            "en": "LOGO: drawing of the engraved pattern, the 4Design mark in rows"
+          }
+        }
+      },
+      "IVY": {
+        "alts": {
+          "images/deco-laser__ABSTRACT.webp": {
+            "el": "IVY: σχέδιο του μοτίβου χάραξης, κλαδιά και φύλλα αναρριχητικού",
+            "en": "IVY: drawing of the engraved pattern, climbing branches and leaves"
+          }
+        }
+      },
+      "OPTICAL": {
+        "alts": {
+          "images/deco-laser__OPTICAL.webp": {
+            "el": "OPTICAL: σχέδιο του μοτίβου χάραξης, ασπρόμαυρος κάναβος που φουσκώνει σε σφαίρα",
+            "en": "OPTICAL: drawing of the engraved pattern, a black and white grid bulging into a sphere"
+          }
+        }
+      }
+    }
   },
   "enquiry": [
     "samples",
@@ -156,8 +285,8 @@
   ],
   "unknown": [
     "No article code is printed: each pattern's name is its only identifier.",
-    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line.",
-    "Each pattern's picture is named for another word than the pattern (MORPH: «MARTELLATO»; HERBA: «CANNETO» …); each is tied by its place on the page, directly above the pattern's heading, until seen."
+    "No pattern has a technical sheet: each pattern's «technical sheet» button on the page has no link, so no pattern prints a finish thickness, a mill spacing or a size of its own.",
+    "The page links the BESPOKE folder (4D_PIEGHEVOLE_bespoke_web.pdf) as Deco laser's «Technical sheet»; its six pages, seen rendered, show Bark, Quadra and Deco laser in photographs and print no technical value, so it is offered as the folder it is."
   ],
   "leftOut": {
     "collection.nameIt": "The Italian name of the page.",
@@ -170,6 +299,7 @@
     "collection.documents[].languages": "The languages each document prints."
   },
   "notes": [
-    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures."
+    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
+    "Seen in wave 5 (downloaded files, Records E): the 16 pattern pictures are the maker's line drawings of the engraved patterns. Nine files are named for another word than their pattern (TRACE: GROVIGLIO, MORPH: MARTELLATO, SCACCO: GEOMETRICO-2, GRID: GEOMETRICO-1, HERBA: CANNETO, FOREST: BOSCO, FLORA: ANEMONE, LOGO: 4D, IVY: ABSTRACT). Each is tied: in the saved page's HTML every pattern is one loop item holding its picture, its heading and its «technical sheet» button, and each picture shows what its heading names (a check for SCACCO, a grid for GRID, reeds for HERBA, foliage for FOREST, flowers for FLORA, the 4Design mark for LOGO, a vine for IVY, a tangle of lines for TRACE, a hammered relief for MORPH). None is left untied. The card and the hero (the page's «logo 4d») show the LOGO engraving on light wood. Unused: the close-up under «Product information» (a blue panel with engraved arcs beside an oak one), which names no pattern."
   ]
 }
