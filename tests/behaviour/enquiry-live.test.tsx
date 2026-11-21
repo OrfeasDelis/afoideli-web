@@ -81,7 +81,7 @@ describe("the site's form carries", () => {
 
     expect(form.querySelector('input[type="hidden"][name="lang"]')).toHaveValue("el");
     expect(form.querySelector('input[type="hidden"][name="token"]')).toHaveValue("token-1");
-    expect([...form.querySelectorAll<HTMLInputElement>('input[type="hidden"][name="item"]')].map((input) => JSON.parse(input.value))).toEqual([{ kind: "page", label: "Kronos Kore" }]);
+    expect([...form.querySelectorAll<HTMLInputElement>('input[type="hidden"][name="item"]')].map((input) => JSON.parse(input.value))).toEqual([{ kind: "page" }]);
     const trap = form.querySelector<HTMLInputElement>('input[name="website"]');
     expect(trap).toHaveAttribute("tabindex", "-1");
     expect(trap).toHaveAttribute("autocomplete", "off");
@@ -152,7 +152,7 @@ describe("a submit", () => {
       consent: "on",
       lang: "el",
       token: "token-1",
-      item: JSON.stringify({ kind: "page", label: "Kronos Kore" }),
+      item: JSON.stringify({ kind: "page" }),
       website: "",
       page: "/collections/kronos-kore",
     });
@@ -246,15 +246,16 @@ describe("a submit", () => {
   it("attaches what an enquiry action carries as a choice made on the page, and sends it", async () => {
     const calls: Calls = { data: [] };
     await renderPage(liveForm(fakeAction([{ outcome: "sent" }], calls)));
-    act(() => prefillEnquiry({ type: "info", context: [{ id: "octo", label: "Octo X · ZOX379 · Chrome" }], focus: true }));
+    act(() => prefillEnquiry({ type: "info", context: [{ id: "octo", label: "Octo X · ZOX379 · Chrome", href: "/collections/zucchetti-octo-x?fn=basin&g=a&m=ZOX379&f=chrome" }], focus: true }));
     const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
     await fillValid(user);
     await user.click(submitButton());
     await act(async () => vi.advanceTimersByTime(MIN_FILL_MS));
 
     expect(calls.data[0]?.getAll("item").map((value) => JSON.parse(String(value)))).toEqual([
-      { kind: "page", label: "Kronos Kore" },
-      { kind: "choice", label: "Octo X · ZOX379 · Chrome" },
+      // What it is and its address, never its words: the server names it from content (finding 2 of the security review).
+      { kind: "page" },
+      { kind: "choice", href: "/collections/zucchetti-octo-x?fn=basin&g=a&m=ZOX379&f=chrome" },
     ]);
   });
 

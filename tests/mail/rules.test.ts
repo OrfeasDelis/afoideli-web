@@ -1,7 +1,7 @@
 // lib/mail/rules.ts: the rules the form shows and the server applies. Required fields, lengths, the characters that can be
 // sent, the email address a reply can be sent to, and the paths of this site.
 import { describe, expect, it } from "vitest";
-import { FIELD_LIMITS, hasUnsendableCharacter, isEmailAddress, isSitePath, textProblem } from "@/lib/mail/rules";
+import { FIELD_LIMITS, hasUnsendableCharacter, isEmailAddress, isItemPath, isSitePath, textProblem } from "@/lib/mail/rules";
 
 describe("textProblem", () => {
   it("asks for the name and the email address, and nothing else", () => {
@@ -60,14 +60,32 @@ describe("isEmailAddress", () => {
   });
 });
 
-describe("isSitePath", () => {
+describe("isSitePath (finding 7 of the security review: the site's own address grammar)", () => {
   it("takes the site's own paths", () => {
-    for (const path of ["/", "/contact", "/en/collections/kronos-kore", "/products/zucchetti-zox5515", "/collections/a%20b"]) expect(isSitePath(path)).toBe(true);
+    for (const path of ["/", "/en", "/contact", "/en/collections/kronos-kore", "/products/zucchetti-zox5515"]) expect(isSitePath(path), path).toBe(true);
   });
 
-  it("refuses another host, a backslash, a space, a control character, quotes and angle brackets", () => {
-    for (const path of ["//evil.test", "/\\evil.test", "https://evil.test/", "evil", "/a b", "/a\tb", '/a"b', "/a'b", "/a<b", "/a>b", "/a`b", `/${"a".repeat(300)}`]) {
-      expect(isSitePath(path)).toBe(false);
+  it("refuses another host, a query, an encoded or look-alike slash, overrides, zero-width and other characters", () => {
+    const refused = [
+      "//evil.test", "/\\evil.test", "https://evil.test/", "evil", "/a b", "/a\tb", '/a"b', "/a'b", "/a<b", "/a>b", "/a`b",
+      "/collections/a%20b", "/%2F%2Fevil.example", "/@evil.example", "/javascript:alert(1)", "/)(https://afoideli-pay.example/login",
+      "/\u2215\u2215evil.example", "/kronos\u202Ekore", "/kronos\u200Bkore", "/Contact", "/contact/", "/contact?x=1", "/contact#enquiry",
+      "/a..b/../c", `/${"a".repeat(300)}`,
+    ];
+    for (const path of refused) expect(isSitePath(path), JSON.stringify(path)).toBe(false);
+  });
+});
+
+describe("isItemPath", () => {
+  it("takes a record's page in either language, and a configurator's query of short keys and plain values", () => {
+    for (const path of ["/collections/kronos-kore", "/en/products/fantini-nostromo-24028436", "/brands/fantini", "/showrooms/kolonaki", "/collections/ceramica-cielo-itaca?t=cabinet&c=floor&w=90"]) {
+      expect(isItemPath(path), path).toBe(true);
+    }
+  });
+
+  it("refuses a page that is no record's, a query with a link or markup, and anything isSitePath refuses", () => {
+    for (const path of ["/contact", "/", "/collections", "/collections/kronos-kore/x", "/collections/kronos-kore?u=https://evil.test", "/collections/kronos-kore?t=<b>", "/collections/kronos-kore?toolong=1", "/)(https://afoideli-pay.example/login", "/products/a%20b"]) {
+      expect(isItemPath(path), path).toBe(false);
     }
   });
 });

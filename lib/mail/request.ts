@@ -3,8 +3,10 @@
 //   - a field a person filled in breaks a rule (empty, too long, a character that cannot be sent, not an address, a
 //     choice the form does not offer, the box left unticked): the form says which and how to fix it;
 //   - the data is not what the form sends (a key it never writes, a key twice, a file, an item that is not one, more
-//     items than the form attaches, an address that is not on this site, a language the site does not have): it is
+//     items than the form attaches, an address outside the site's own grammar, a language the site does not have): it is
 //     refused whole, and the answer says nothing more.
+// An attached item carries no words, only what it is and its address (lib/mail/rules.ts, CarriedItem); the action looks
+// each one up in content and writes the record's own words (lib/mail/enquiry.ts; finding 2 of the security review).
 // The token and the honeypot are read here and judged by the action (lib/mail/enquiry.ts).
 import { z } from "zod";
 import { isLocale, type Locale } from "../content/constants.ts";
@@ -16,9 +18,8 @@ import {
   ENQUIRY_FIELDS,
   ENQUIRY_ROLES,
   ENQUIRY_TYPES,
-  ITEM_KINDS,
   TEXT_FIELDS,
-  hasUnsendableCharacter,
+  isItemPath,
   isSitePath,
   textProblem,
   type EnquiryField,
@@ -28,10 +29,18 @@ import {
   type ItemKind,
 } from "./rules.ts";
 
+/** An attached item as the request names it: what it is, and the address of a choice or a saved item. */
+export interface ItemRef {
+  readonly kind: ItemKind;
+  /** A choice's or a saved item's address (isItemPath); null for the page's own record. */
+  readonly href: string | null;
+}
+
+/** An attached item as the email writes it: the words and the address the site's content gives the record. */
 export interface AttachedItem {
   readonly kind: ItemKind;
   readonly label: string;
-  /** The item's page on this site, a path. */
+  /** The item's page on this site, a path the site builds. */
   readonly href: string | null;
 }
 
@@ -46,7 +55,7 @@ export interface EnquiryRequest {
   readonly phone: string;
   readonly area: string;
   readonly message: string;
-  readonly items: readonly AttachedItem[];
+  readonly items: readonly ItemRef[];
   /** The path of the page the visitor wrote from, when the form sent it. */
   readonly page: string | null;
   /** The category the request is about (Home's empty categories, D-07), by its id; one the site names, else refused. */
@@ -62,15 +71,10 @@ export type ReadEnquiry =
 /** The longest a carried value may be: an item's JSON, the token, the honeypot. */
 const CARRIED_LIMITS = { item: 1000, token: 200, trap: 1000 } as const;
 
-const ItemSchema = z.strictObject({
-  kind: z.enum(ITEM_KINDS),
-  label: z
-    .string()
-    .min(1)
-    .max(ATTACHMENT_LIMITS.label)
-    .refine((label) => label.trim() !== "" && !hasUnsendableCharacter(label, false)),
-  href: z.string().refine(isSitePath).optional(),
-});
+const ItemSchema = z.union([
+  z.strictObject({ kind: z.literal("page") }),
+  z.strictObject({ kind: z.enum(["choice", "saved"]), href: z.string().refine(isItemPath) }),
+]);
 
 const SINGLE_KEYS: ReadonlySet<string> = new Set([...ENQUIRY_FIELDS, CARRIED.page, CARRIED.lang, CARRIED.token, CARRIED.trap, CARRIED.category]);
 
@@ -88,10 +92,10 @@ function single(data: FormData, key: string, limit = Number.POSITIVE_INFINITY): 
   return value;
 }
 
-function items(data: FormData): readonly AttachedItem[] {
+function items(data: FormData): readonly ItemRef[] {
   const raw = data.getAll(CARRIED.item);
   if (raw.length > ATTACHMENT_LIMITS.items) throw new Malformed();
-  return raw.map((entry) => {
+  const read = raw.map((entry): ItemRef => {
     if (typeof entry !== "string" || entry.length > CARRIED_LIMITS.item) throw new Malformed();
     let parsed: unknown;
     try {
@@ -101,8 +105,11 @@ function items(data: FormData): readonly AttachedItem[] {
     }
     const result = ItemSchema.safeParse(parsed);
     if (!result.success) throw new Malformed();
-    return { kind: result.data.kind, label: result.data.label, href: result.data.href ?? null };
+    return { kind: result.data.kind, href: "href" in result.data ? result.data.href : null };
   });
+  // One page has one record: the form attaches it once.
+  if (read.filter((item) => item.kind === "page").length > 1) throw new Malformed();
+  return read;
 }
 
 function choice<T extends string>(field: EnquiryField, value: string, allowed: readonly T[], problems: FieldProblem[]): T | null {

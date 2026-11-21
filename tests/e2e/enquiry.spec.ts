@@ -99,7 +99,8 @@ test("a Greek collection page's form sends one email to the owner's address, in 
   expect(sent.to).toEqual(["owner@afoideli.test"]);
   expect(sent.replyTo).toBe("<eleni@example.com>");
   expect(sent.subject).toMatch(/^Αίτημα από τον ιστότοπο: /u);
-  expect(sent.body).toContain("Σχετικά με: Kore\r\n");
+  // The record's own words from content, its brand before its name (finding 2 of the security review).
+  expect(sent.body).toContain("Σχετικά με: Kronos Kore\r\n");
   expect(sent.body).toContain(`Σελίδα: http://localhost:${PORT}/collections/kronos-kore\r\n`);
   expect(sent.body).toContain("Ονοματεπώνυμο: Ελένη Δοκιμή\r\n");
   expect(sent.body).toContain("Μήνυμα:\r\nΚαλησπέρα,\r\nθα ήθελα δείγματα.\r\n");

@@ -15,8 +15,9 @@ import type { EnquiryType, FieldProblem } from "./rules.ts";
  * - busy: too many requests to the site lately.
  * - early: sent sooner after the page was opened than a person can fill in the form.
  * - expired: the form is older than its token allows, or from before the server restarted (token holds a new one).
+ * - unknownItem: an attached item names no record the site serves (a saved item whose page has gone): nothing was sent.
  */
-export type EnquiryOutcome = "idle" | "sent" | "invalid" | "unconfigured" | "failed" | "refused" | "limited" | "busy" | "early" | "expired";
+export type EnquiryOutcome = "idle" | "sent" | "invalid" | "unconfigured" | "failed" | "refused" | "limited" | "busy" | "early" | "expired" | "unknownItem";
 
 /** What the visitor had entered, as the form gives it back after a submit that sent nothing. */
 export interface SubmittedValues {

@@ -1,0 +1,31 @@
+// The server's lookup of the site's pages for an enquiry (finding 2): against the site's own content, each path named by
+// the record's words and the address the site builds, and everything else named by nothing.
+import { describe, expect, it, vi } from "vitest";
+vi.mock("server-only", () => ({}));
+
+const { sitePage } = await import("@/components/prototype/enquiry-pages");
+
+describe("sitePage", () => {
+  it("names a record's page by the record's own words, in Greek, in either language's address", async () => {
+    expect(await sitePage("/products/fantini-nostromo-24028436")).toEqual({ href: "/products/fantini-nostromo-24028436", label: "Fantini Nostromo 24028436" });
+    expect(await sitePage("/en/products/ceramica-cielo-enjoy-ejbi")).toEqual({ href: "/en/products/ceramica-cielo-enjoy-ejbi", label: "Ceramica Cielo Back to wall one hole bidet" });
+    expect((await sitePage("/collections/kronos-kore"))?.label).toBe("Kronos Kore");
+    expect((await sitePage("/showrooms/kolonaki"))?.label).toBe("Κολωνάκι");
+  });
+
+  it("names a configurator's selection as its summary does, at the address the configurator builds", async () => {
+    const found = await sitePage("/collections/ceramica-cielo-itaca?t=on-top");
+    expect(found?.label).toMatch(/^Itaca · /u);
+    expect(found?.href).toMatch(/^\/collections\/ceramica-cielo-itaca\?t=on-top&/u);
+    expect(await sitePage("/collections/ceramica-cielo-itaca?zz=1")).toBeNull();
+    expect(await sitePage("/collections/kronos-kore?t=on-top")).toBeNull();
+  });
+
+  it("gives a page of the site's own no words, and names nothing else", async () => {
+    expect(await sitePage("/contact")).toEqual({ href: "/contact", label: null });
+    expect(await sitePage("/en/contact")).toEqual({ href: "/en/contact", label: null });
+    for (const path of ["/collections/no-such-collection", "/)(https://evil.test", "/products/brand-a-product-1", "/about", "/categories/mirrors", "//evil.test"]) {
+      expect(await sitePage(path), path).toBeNull();
+    }
+  });
+});

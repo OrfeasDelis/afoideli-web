@@ -12,6 +12,7 @@ import type { ReactElement } from "react";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
 import { FinishLinkProvider } from "@/components/site/FinishLink";
 import type { ProductView } from "@/lib/content";
+import { productRequestName } from "@/lib/mail/item-label";
 import { CollectionSection } from "../collection/CollectionSection";
 import type { ConfiguratorSlot } from "../collection/CollectionPage";
 import { DocumentsSection } from "../collection/DocumentsSection";
@@ -70,7 +71,7 @@ export function ProductSheet({ product: view, configurator }: ProductSheetProps)
       {plan.sections.map((section) => (
         <Section key={section} id={section} view={view} configurator={configurator} />
       ))}
-      <EnquirySection name={view.name} type={request} />
+      <EnquirySection name={productRequestName({ name: view.name, brand: view.brand.name, collection: view.collection?.name ?? null })} type={request} />
     </main>
   );
 }

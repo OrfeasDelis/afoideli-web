@@ -355,7 +355,8 @@ export function itacaSummary(data: ItacaData, resolved: ItacaResolved, text: Con
       sel: selection,
       href: itacaHref(selectionOf(resolved), path),
     },
-    enquiry: { id, label: `${data.name} · ${product.name} · ${selection}${code === null ? "" : ` · ${code}`}` },
+    // The selection's address goes with the request; the server names the selection from this data (finding 2).
+    enquiry: { id, label: `${data.name} · ${product.name} · ${selection}${code === null ? "" : ` · ${code}`}`, href: itacaHref(selectionOf(resolved), path) },
     sourceUrl: product.sourceUrl,
   };
 }

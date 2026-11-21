@@ -208,7 +208,8 @@ export function octoSummary(data: OctoData, resolved: OctoResolved, text: Config
       sel: selection,
       href: octoHref({ fn: resolved.fn, g: resolved.g, m: resolved.m, f: resolved.f }, path),
     },
-    enquiry: { id, label: `${data.name} · ${model.code} · ${selection}` },
+    // The selection's address goes with the request; the server names the selection from this data (finding 2).
+    enquiry: { id, label: `${data.name} · ${model.code} · ${selection}`, href: octoHref({ fn: resolved.fn, g: resolved.g, m: resolved.m, f: resolved.f }, path) },
     sourceUrl: model.sourceUrl,
   };
 }

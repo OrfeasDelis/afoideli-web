@@ -2,8 +2,8 @@
 // The enquiry forms' Server Action (step 8; D-04, R-26): what every form on the site posts to, with its page's scripts or
 // without them. It hands lib/mail/enquiry.ts the request's client address (lib/security/client-address.ts, the last
 // X-Forwarded-For entry, which npm run serve's front proxy sets), its Referer and host, the mail settings of this
-// server's environment (lib/env.ts), the showrooms, the consent line and the categories (taxonomy) from content, and the
-// SMTP transport. The limits are kept per server process, on globalThis so that every copy of this module shares them. It
+// server's environment (lib/env.ts), the showrooms, the consent line and the categories (taxonomy) from content, the
+// lookup of the site's pages that names every attached item from content (enquiry-pages.ts), and the SMTP transport. The limits are kept per server process, on globalThis so that every copy of this module shares them. It
 // is reached only through the page's own address, so the site password (proxy.ts) and the page policy cover it as they
 // cover the page.
 // "use server" keeps the module on the server: a page's scripts hold a reference to the action, never its code. The
@@ -43,6 +43,7 @@ function processLimits(): EnquiryLimits {
 async function enquirySite(): Promise<EnquirySite> {
   const { getPage, getSite, listShowrooms } = await import("@/lib/content");
   const { enquiryCategoryNames } = await import("./enquiry-category");
+  const { sitePage } = await import("./enquiry-pages");
   const [el, en, showrooms, privacyEl, privacyEn] = await Promise.all([getSite("el"), getSite("en"), listShowrooms("el"), getPage("el", "privacy"), getPage("en", "privacy")]);
   return {
     url: getEnv().SITE_URL,
@@ -53,6 +54,7 @@ async function enquirySite(): Promise<EnquirySite> {
       en: consentText(en.enquiry.consent, privacyLink(privacyEn, siteTranslator("en", "ds")("privacy"))),
     },
     sender: `${MAIL_WORDS.sender} ${el.company.name}`,
+    resolve: sitePage,
   };
 }
 

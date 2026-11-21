@@ -59,8 +59,8 @@ describe("the saved list on Contact", () => {
 
     expect(chips()).toEqual(["Zucchetti ZOX5515", "Kronos Pierre Vive · Loire · Noble · 120×280 cm"]);
     expect(carried()).toEqual([
-      { kind: "saved", label: "Zucchetti ZOX5515", href: "/products/zucchetti-zox5515" },
-      { kind: "saved", label: "Kronos Pierre Vive · Loire · Noble · 120×280 cm", href: "/collections/pierre-vive" },
+      { kind: "saved", href: "/products/zucchetti-zox5515" },
+      { kind: "saved", href: "/collections/pierre-vive" },
     ]);
     const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
     await user.type(named("name"), "Ελένη");
@@ -68,7 +68,7 @@ describe("the saved list on Contact", () => {
     await user.click(named("consent"));
     await user.click(submitButton());
     await act(async () => vi.advanceTimersByTime(MIN_FILL_MS));
-    expect(calls[0]?.getAll("item").map((value) => JSON.parse(String(value)).label)).toEqual(["Zucchetti ZOX5515", "Kronos Pierre Vive · Loire · Noble · 120×280 cm"]);
+    expect(calls[0]?.getAll("item").map((value) => JSON.parse(String(value)).href)).toEqual(["/products/zucchetti-zox5515", "/collections/pierre-vive"]);
   });
 
   it("keeps an item removed from the request out of it, and in the list, while the list changes", async () => {
@@ -123,10 +123,12 @@ describe("a saved item as the request attaches it", () => {
     expect(savedLabel({ brand: "", name: "Kore", sel: " " })).toBe("Kore");
   });
 
-  it("is not attached when the server would refuse its words, and loses an address that is not a plain path of this site", () => {
+  it("is not attached when the server would refuse its words, or when its address is not a record's page of this site", () => {
     expect(savedContextItem({ ...ZOX, name: "α".repeat(ATTACHMENT_LIMITS.label) })).toBeNull();
     expect(savedContextItem({ ...ZOX, name: "ZOX\u2028" })).toBeNull();
-    expect(savedContextItem({ ...ZOX, href: "/a b" })).toEqual({ id: "saved:zucchetti-zox5515", label: "Zucchetti ZOX5515", kind: "saved" });
+    expect(savedContextItem({ ...ZOX, href: "/a b" })).toBeNull();
+    expect(savedContextItem({ ...ZOX, href: "/contact" })).toBeNull();
+    expect(savedContextItem(ZOX)).toEqual({ id: "saved:zucchetti-zox5515", label: "Zucchetti ZOX5515", kind: "saved", href: "/products/zucchetti-zox5515" });
   });
 });
 

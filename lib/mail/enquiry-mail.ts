@@ -8,6 +8,9 @@
 import el from "@/messages/el.json";
 import type { Locale } from "../content/constants.ts";
 import type { AttachedItem, EnquiryRequest } from "./request.ts";
+
+/** The request as the email writes it: each attached item with the words and the address content gives it. */
+export type MailRequest = Omit<EnquiryRequest, "items"> & { readonly items: readonly AttachedItem[] };
 import { ANY_SHOWROOM, type EnquiryRole, type EnquiryType } from "./rules.ts";
 
 const FORM = el.tpl.enquiryForm;
@@ -86,7 +89,7 @@ function receivedAt(date: Date): string {
 }
 
 /** The email's text: every line ends in a newline; the message keeps its own line breaks. */
-export function enquiryText(request: EnquiryRequest, context: MailContext): string {
+export function enquiryText(request: MailRequest, context: MailContext): string {
   const about = request.items.filter((item) => item.kind === "page");
   const showroom = request.showroom === ANY_SHOWROOM ? FORM.showroomAny : (context.showroomName(request.showroom) ?? request.showroom);
   const category = request.category === null ? null : context.categoryName(request.category);

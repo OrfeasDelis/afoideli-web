@@ -26,10 +26,13 @@ export const CARRIED = { item: "item", page: "page", lang: "lang", token: "token
 export const ITEM_KINDS = ["page", "choice", "saved"] as const;
 export type ItemKind = (typeof ITEM_KINDS)[number];
 
-/** An attached item as the form sends it, one JSON object per item: its words, and its page on this site if it has one. */
+/**
+ * An attached item as the form sends it, one JSON object per item: what it is, and, for a choice or a saved item, its
+ * address on this site (isItemPath). The page's own record has no address: it is the record of the page the request came
+ * from. No words travel: the server writes each item's words from content (finding 2 of the security review).
+ */
 export interface CarriedItem {
   readonly kind: ItemKind;
-  readonly label: string;
   readonly href?: string;
 }
 
@@ -119,12 +122,25 @@ export function textProblem(field: TextField, value: string): Problem | null {
 }
 
 /**
- * A path on this site as an address may hold it: one leading slash and not two, at most ATTACHMENT_LIMITS.path long,
- * with no backslash, space, control character, quote or angle bracket. A URL parser reads "//host" and "/\host" as
- * another host; the rest can never be part of an address the site writes.
+ * A page's path in the site's own address grammar (finding 7 of the security review): one leading slash, then segments of
+ * lower-case Latin letters, digits and hyphens, as content's slugs are (lib/content/schemas/shared.ts), with /en/ before
+ * an English page's; at most ATTACHMENT_LIMITS.path long. No query, no fragment, no percent sign, no dot, no other script:
+ * nothing a mail program could read as another host or link.
  */
 export function isSitePath(value: string): boolean {
-  return value.length <= ATTACHMENT_LIMITS.path && /^\/(?![/\\])[^\s\\\p{Cc}"'<>`]*$/u.test(value);
+  return value.length <= ATTACHMENT_LIMITS.path && /^\/(?:[a-z0-9-]+(?:\/[a-z0-9-]+)*)?$/u.test(value);
+}
+
+/**
+ * An attached item's address: a record's page (a brand, collection, product or showroom, in either language), and, for a
+ * configurator's selection, its query of short keys and plain values («?t=cabinet&c=floor&w=90»). The server reads the
+ * record and the selection from content and writes their own words and address; an address that names none is refused.
+ */
+export function isItemPath(value: string): boolean {
+  return (
+    value.length <= ATTACHMENT_LIMITS.path &&
+    /^\/(?:en\/)?(?:brands|collections|products|showrooms)\/[a-z0-9-]+(?:\?[a-z]{1,3}=[A-Za-z0-9._-]{1,60}(?:&[a-z]{1,3}=[A-Za-z0-9._-]{1,60}){0,9})?$/u.test(value)
+  );
 }
 
 /**

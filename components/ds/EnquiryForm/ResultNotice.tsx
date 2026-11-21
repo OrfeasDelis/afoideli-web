@@ -21,6 +21,7 @@ const TONES: Readonly<Record<Shown, NoticeTone>> = {
   refused: "error",
   limited: "error",
   busy: "error",
+  unknownItem: "error",
 };
 
 /** The outcomes after which a visitor is shown another way to reach the business. */

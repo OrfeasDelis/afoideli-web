@@ -488,6 +488,7 @@
       "busy": "The site is receiving many enquiries right now. Try again later.",
       "early": "It was sent too quickly. Wait a few seconds and press “{submit}” again.",
       "expired": "The form was open for a long time. Press “{submit}” again.",
+      "unknownItem": "One of the attached items matches no page of the site, perhaps because its page is gone. Remove it and press “{submit}” again.",
       "contactUs": "You can call or write to us:",
       "errorType": "Choose what you need.",
       "errorLong": "{field}: {max} characters at most. Shorten the text.",

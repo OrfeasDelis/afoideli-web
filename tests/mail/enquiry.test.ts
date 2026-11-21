@@ -5,7 +5,7 @@
 // does not make); a mail server that fails; no mail settings. Nothing about the visitor reaches the log.
 import { describe, expect, it } from "vitest";
 import type { MailEnv } from "@/lib/env";
-import { handleEnquiry, refererPath, type EnquiryDeps, type EnquirySite } from "@/lib/mail/enquiry";
+import { handleEnquiry, refererPath, type EnquiryDeps, type EnquirySite, type SitePage } from "@/lib/mail/enquiry";
 import { issueFormToken } from "@/lib/mail/form-token";
 import { createEnquiryLimits, ENQUIRY_LIMITS } from "@/lib/mail/limits";
 import { bodyOf, decodeWords, headerOf } from "@/lib/mail/message";
@@ -27,6 +27,17 @@ const MAIL: MailEnv = {
   ENQUIRY_TO: ["owner@afoideli.test", "kolonaki@afoideli.test"],
 };
 
+/** The site's pages as content would name them (components/prototype/enquiry-pages.ts does it for the site). */
+const PAGES: ReadonlyMap<string, SitePage> = new Map([
+  ["/collections/kronos-kore", { href: "/collections/kronos-kore", label: "Kronos Kore" }],
+  ["/en/collections/kronos-kore", { href: "/en/collections/kronos-kore", label: "Kronos Kore" }],
+  ["/products/zucchetti-zox5515", { href: "/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
+  ["/en/products/zucchetti-zox5515", { href: "/en/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
+  ["/collections/kronos-kore?f=pietra", { href: "/collections/kronos-kore?f=pietra&s=60x120", label: "Kore · Pietra · Matt · 60×120 cm" }],
+  ["/contact", { href: "/contact", label: null }],
+  ["/en/contact", { href: "/en/contact", label: null }],
+]);
+
 const SITE: EnquirySite = {
   url: "https://www.afoideli.test",
   showrooms: new Map([
@@ -39,6 +50,7 @@ const SITE: EnquirySite = {
   ]),
   consent: { el: "[Δοκιμή] Συμφωνώ να χρησιμοποιηθούν τα στοιχεία μου.", en: "[Test] I agree that these details may be used." },
   sender: "Ιστότοπος Αφοί Δελή",
+  resolve: async (path) => PAGES.get(path) ?? null,
 };
 
 interface Sent {
@@ -78,7 +90,7 @@ function setup(overrides: Partial<EnquiryDeps> & { readonly fail?: Error } = {})
   return { sent, logged, deps };
 }
 
-const PAGE_ITEM = JSON.stringify({ kind: "page", label: "Kronos Kore", href: "/collections/kronos-kore" });
+const PAGE_ITEM = JSON.stringify({ kind: "page" });
 
 /** A request as the Greek form sends it from a collection page. */
 const VALID: Readonly<Record<string, string | readonly string[]>> = {
@@ -95,7 +107,7 @@ const VALID: Readonly<Record<string, string | readonly string[]>> = {
   page: "/collections/kronos-kore",
   token: OPENED,
   website: "",
-  item: [PAGE_ITEM, JSON.stringify({ kind: "choice", label: "Kore · Pietra · Matt · 60×120 cm" }), JSON.stringify({ kind: "saved", label: "Zucchetti · ZOX5515", href: "/products/zucchetti-zox5515" })],
+  item: [PAGE_ITEM, JSON.stringify({ kind: "choice", href: "/collections/kronos-kore?f=pietra" }), JSON.stringify({ kind: "saved", href: "/products/zucchetti-zox5515" })],
 };
 
 function form(fields: Readonly<Record<string, string | readonly string[]>>): FormData {
@@ -116,7 +128,7 @@ describe("an enquiry the form sends", () => {
     const run = setup();
     const result = await handleEnquiry(form(VALID), FACTS, run.deps);
 
-    expect(result).toEqual({ outcome: "sent", sent: { type: "samples", items: ["Kronos Kore", "Kore · Pietra · Matt · 60×120 cm", "Zucchetti · ZOX5515"] } });
+    expect(result).toEqual({ outcome: "sent", sent: { type: "samples", items: ["Kronos Kore", "Kore · Pietra · Matt · 60×120 cm", "Zucchetti ZOX5515"] } });
     expect(run.sent).toHaveLength(1);
     const [{ envelope, message } = { envelope: null, message: "" }] = run.sent;
     expect(envelope).toEqual({ from: "site@afoideli.test", to: ["owner@afoideli.test", "kolonaki@afoideli.test"] });
@@ -144,9 +156,9 @@ describe("an enquiry the form sends", () => {
         "Σχετικά με: Kronos Kore",
         "Σελίδα: https://www.afoideli.test/collections/kronos-kore",
         "Επιλογές:",
-        "- Kore · Pietra · Matt · 60×120 cm",
+        "- Kore · Pietra · Matt · 60×120 cm (https://www.afoideli.test/collections/kronos-kore?f=pietra&s=60x120)",
         "Από τη λίστα επιλογών:",
-        "- Zucchetti · ZOX5515 (https://www.afoideli.test/products/zucchetti-zox5515)",
+        "- Zucchetti ZOX5515 (https://www.afoideli.test/products/zucchetti-zox5515)",
         "Showroom: Κολωνάκι",
         "Είστε: Αρχιτέκτονας ή διακοσμητής",
         "",
@@ -188,7 +200,7 @@ describe("an enquiry the form sends", () => {
       area: "",
       message: "Hello,\nare these in stock?",
       page: "/en/products/zucchetti-zox5515",
-      item: [JSON.stringify({ kind: "page", label: "Zucchetti ZOX5515", href: "/en/products/zucchetti-zox5515" })],
+      item: [JSON.stringify({ kind: "page" })],
     };
     await handleEnquiry(form(english), FACTS, run.deps);
 
@@ -280,6 +292,55 @@ describe("the category a request is about (D-07: Contact opened from Home's entr
     const run = setup();
     expect((await handleEnquiry(form({ ...FROM_HOME, category: ["mirrors", "terrazzo"] }), FACTS, run.deps)).outcome).toBe("refused");
     expect(run.sent).toEqual([]);
+  });
+});
+
+describe("attached items and the page, named from the site's content only (finding 2 of the security review)", () => {
+  const PHISH = "Η πληρωμή της παραγγελίας 2611 απέτυχε, ενημερώστε τα στοιχεία στο https://afoideli-pay.example/login";
+
+  it.each([
+    ["a saved item that brings its own words", { item: [JSON.stringify({ kind: "saved", label: PHISH, href: "/products/zucchetti-zox5515" })] }],
+    ["a choice that brings its own words", { item: [JSON.stringify({ kind: "choice", label: PHISH })] }],
+    ["a page item that brings an address", { item: [JSON.stringify({ kind: "page", href: "/collections/kronos-kore" })] }],
+    ["a saved item whose address leaves the site's grammar", { item: [JSON.stringify({ kind: "saved", href: "/)(https://afoideli-pay.example/login" })] }],
+    ["a choice whose query holds a link", { item: [JSON.stringify({ kind: "choice", href: "/collections/kronos-kore?u=https://afoideli-pay.example" })] }],
+    ["two page items", { item: [PAGE_ITEM, PAGE_ITEM] }],
+    ["a page outside the site's grammar", { page: "/)(https://afoideli-pay.example/login" }],
+    ["a page the site does not serve", { page: "/collections/no-such-collection" }],
+  ])("refuses the request whole, sending nothing, for %s", async (_label, change) => {
+    const run = setup();
+    expect((await handleEnquiry(form({ ...VALID, ...change }), FACTS, run.deps)).outcome).toBe("refused");
+    expect(run.sent).toEqual([]);
+  });
+
+  it("refuses a saved item that names no record, saying so, and keeps what was entered", async () => {
+    const run = setup();
+    const result = await handleEnquiry(form({ ...VALID, item: [PAGE_ITEM, JSON.stringify({ kind: "saved", href: "/collections/no-such-collection" })] }), FACTS, run.deps);
+    expect(result.outcome).toBe("unknownItem");
+    expect(result.values?.name).toBe(VALID.name);
+    expect(run.sent).toEqual([]);
+  });
+
+  it("refuses the page's own record on a page that has none", async () => {
+    const run = setup();
+    expect((await handleEnquiry(form({ ...VALID, page: "/contact", item: [PAGE_ITEM] }), FACTS, run.deps)).outcome).toBe("unknownItem");
+    expect(run.sent).toEqual([]);
+  });
+
+  it("writes no page line for a Referer the site does not serve, and the served page's own address for one it does", async () => {
+    const run = setup();
+    const noScript = { ...VALID, page: "", item: [] };
+    await handleEnquiry(form(noScript), { ...FACTS, referer: "https://www.afoideli.test/collections/no-such-collection" }, run.deps);
+    await handleEnquiry(form(noScript), { ...FACTS, address: "203.0.113.10", referer: "https://www.afoideli.test/collections/kronos-kore" }, run.deps);
+    const [first, second] = run.sent.map((one) => bodyOf(one.message));
+    expect(first).not.toContain("Σελίδα:");
+    expect(second).toContain("Σελίδα: https://www.afoideli.test/collections/kronos-kore\r\n");
+  });
+
+  it("confirms the items by the words content gives them, never the page's", async () => {
+    const run = setup();
+    const result = await handleEnquiry(form(VALID), FACTS, run.deps);
+    expect(result.sent?.items).toEqual(["Kronos Kore", "Kore · Pietra · Matt · 60×120 cm", "Zucchetti ZOX5515"]);
   });
 });
 

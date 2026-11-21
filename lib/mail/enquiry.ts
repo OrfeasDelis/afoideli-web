@@ -4,9 +4,13 @@
 //   2. the data read with the form's rules (lib/mail/request.ts): a request the form does not make is refused whole;
 //   3. the honeypot, which only a script fills in, and the token that dates the form (lib/mail/form-token.ts);
 //   4. the fields: a broken rule goes back to the form, which says how to fix it;
-//   5. with no mail settings (this machine, the review copy), nothing is sent, and the form says so;
-//   6. the site's limit on messages sent;
-//   7. one email to the addresses of the settings, never to an address from the request, with the visitor's address as
+//   5. the page and each attached item looked up in the site's content (EnquirySite.resolve): the email writes only the
+//      words and addresses content gives them, never words the request carries (finding 2 of the security review); a
+//      page the form names that the site does not serve is refused, and an item that names no record is refused with a
+//      notice that says so;
+//   6. with no mail settings (this machine, the review copy), nothing is sent, and the form says so;
+//   7. the site's limit on messages sent;
+//   8. one email to the addresses of the settings, never to an address from the request, with the visitor's address as
 //      Reply-To and nowhere else in a header; "sent" only once the mail server has accepted it.
 // The only line this writes to a log is a send's failure, by its stage and code: never a name, an address or a word of
 // the request. Everything it needs comes in through EnquiryDeps, so the tests run it with a fake transport and clock.
@@ -17,7 +21,7 @@ import { enquirySubject, enquiryText } from "./enquiry-mail.ts";
 import { checkFormToken, issueFormToken } from "./form-token.ts";
 import type { EnquiryLimits } from "./limits.ts";
 import { renderMessage } from "./message.ts";
-import { readEnquiry } from "./request.ts";
+import { readEnquiry, type AttachedItem, type ItemRef } from "./request.ts";
 import type { EnquiryResult, SubmittedValues } from "./result.ts";
 import { isSitePath } from "./rules.ts";
 import { SmtpError } from "./smtp.ts";
@@ -35,6 +39,27 @@ export interface EnquirySite {
   readonly consent: Readonly<Record<Locale, string>>;
   /** The name the email comes from: the site's, never the visitor's. */
   readonly sender: string;
+  /**
+   * A path of the site as content serves it, or null: a record's page (with a configurator's query, its selection) with
+   * the record's words in Greek and the address the site builds for it; a page of the site's own (Contact) with no words.
+   */
+  readonly resolve: (path: string) => Promise<SitePage | null>;
+}
+
+/** A page of the site as content gives it: the address the site builds, and a record's words (null for a page of the site's own). */
+export interface SitePage {
+  readonly href: string;
+  readonly label: string | null;
+}
+
+/** Each item as content names it, in the request's order; null as soon as one names no record of the site. */
+async function attachedItems(items: readonly ItemRef[], page: SitePage | null, resolve: EnquirySite["resolve"]): Promise<readonly AttachedItem[] | null> {
+  const found = await Promise.all(items.map(async (item) => (item.kind === "page" || item.href === null ? page : resolve(item.href))));
+  const attached = items.flatMap((item, index) => {
+    const record = found[index];
+    return record === null || record === undefined || record.label === null ? [] : [{ kind: item.kind, label: record.label, href: record.href }];
+  });
+  return attached.length === items.length ? attached : null;
 }
 
 export interface EnquiryDeps {
@@ -105,13 +130,18 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
   if (age === "early") return { outcome: "early", values };
   if (age === "expired") return { outcome: "expired", values, token: issueFormToken(now, deps.tokenKey) };
   if (read.kind === "invalid") return { outcome: "invalid", problems: read.problems, values };
+  const { request } = read;
+  const pagePath = request.page ?? refererPath(facts);
+  const page = pagePath === null ? null : await site.resolve(pagePath);
+  // The form sends the address of the page it stands on: one the site does not serve is not the form's.
+  if (request.page !== null && page === null) return { outcome: "refused", values };
+  const items = await attachedItems(request.items, page, site.resolve);
+  if (items === null) return { outcome: "unknownItem", values };
   if (deps.mail === null) return { outcome: "unconfigured", values };
   if (!deps.limits.toSend()) return { outcome: "busy", values };
 
-  const { request } = read;
-  const page = request.page ?? refererPath(facts);
   const text = enquiryText(
-    { ...request, page },
+    { ...request, items, page: page?.href ?? null },
     {
       siteUrl: site.url,
       showroomName: (id) => site.showrooms.get(id) ?? null,
@@ -134,5 +164,5 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
     deps.log(failureNote(error));
     return { outcome: "failed", values };
   }
-  return { outcome: "sent", sent: { type: request.type, items: request.items.map((item) => item.label) } };
+  return { outcome: "sent", sent: { type: request.type, items: items.map((item) => item.label) } };
 }
