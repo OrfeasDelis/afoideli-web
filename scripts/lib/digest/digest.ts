@@ -14,6 +14,7 @@ import { relativePaths } from "./paths.ts";
 import { mapProducts, requestDownload } from "./products.ts";
 import { decorFacts, mapApplications, mapRange, printedFinishesDocument, sizeFact } from "./range.ts";
 import { refuse } from "./schemas.ts";
+import { mapCodes, mapConfigurations } from "./tables.ts";
 import { mapTechnical } from "./technical.ts";
 import { checkCopy, checkIntro, checkWords, printedText, typeset } from "./text.ts";
 
@@ -296,6 +297,8 @@ export function digestCollection(input: DigestInput): Digest {
   const decors = decorFacts(ctx);
   const applications = mapApplications(ctx);
   const technical = mapTechnical(ctx);
+  const configurations = mapConfigurations(ctx);
+  const codes = mapCodes(ctx);
   checkLeftOut(ctx);
   checkSidecarWords(ctx);
   const media = mapMedia(ctx);
@@ -340,6 +343,8 @@ export function digestCollection(input: DigestInput): Digest {
     formatGroups: [...site.formatGroups],
     media: media.media,
     ...(technical === undefined ? {} : { technical }),
+    ...(configurations === undefined ? {} : { configurations }),
+    ...(codes === undefined ? {} : { codes }),
     downloads: downloads(ctx),
     enquiry: { types: [...site.enquiry] },
   };

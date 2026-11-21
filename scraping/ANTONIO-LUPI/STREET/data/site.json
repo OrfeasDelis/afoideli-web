@@ -1,0 +1,164 @@
+{
+  "slug": "antonio-lupi-street",
+  "category": "furniture",
+  "sub": null,
+  "copy": {
+    "summary": {
+      "el": "Σύστημα νιπτήρα από μάρμαρο ή Moodlight, ενσωματωμένο σε εσοχή ή στον τοίχο, με ντουλάπι ή κρεμαστό.",
+      "en": "A sink system in marble or Moodlight, integrated in a niche or placed on the wall, with a cabinet or suspended."
+    },
+    "intro": {
+      "el": "Δύο παράλληλες ευθείες ορίζουν τον χώρο του νερού και διακόπτονται μόνο από τις αλλαγές ύψους της επιφάνειας, σε μια σειρά από λεκάνες και πάγκους. Το Street ενσωματώνεται σε εσοχή ή τοποθετείται στον τοίχο, με ντουλάπι ή κρεμαστό.",
+      "en": "Two parallel straight lines draw the space of water, interrupted only by the changes in height of the top, in a modular sequence of basins and countertops. Street can be integrated in a niche or placed on the wall, in the version with cabinet or suspended."
+    },
+    "source": "Antonio Lupi, Street product page (en): its first paragraph's last two sentences, shortened, without «perfect», «sophisticated and elegant aesthetic» and «material excellence»",
+    "greek": "translated"
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Μάρμαρο από το δειγματολόγιο της Antonio Lupi ή Moodlight (Marble as per our samples or Moodlight.)",
+        "en": "Marble as per our samples or Moodlight."
+      }
+    }
+  ],
+  "applications": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "file": "images/street-collection__orizzontale_opt_1717765431930.jpg",
+      "alt": {
+        "el": "Νιπτήρας Street της Antonio Lupi",
+        "en": "An Antonio Lupi Street sink"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/street-hero__al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_04_ric_w_1794475999973.jpg",
+      "alt": {
+        "el": "Νιπτήρας Street της Antonio Lupi σε μπάνιο",
+        "en": "An Antonio Lupi Street sink in a bathroom"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/street_st_web_1764249905846.pdf",
+      "label": {
+        "el": "Τεχνικό φύλλο Street",
+        "en": "Street technical data sheet"
+      }
+    },
+    {
+      "document": "documents/street_sp_web_1759918287580.pdf",
+      "label": {
+        "el": "Φύλλο προϊόντος Street",
+        "en": "Street product sheet"
+      }
+    },
+    {
+      "document": "documents/street_consolle_m_web_1781619316295.pdf",
+      "label": {
+        "el": "Οδηγίες Street",
+        "en": "Street manual"
+      }
+    },
+    {
+      "document": "documents/bestreet_m_web_1773127506119.pdf",
+      "label": {
+        "el": "Οδηγίες BESTREET",
+        "en": "BESTREET manual"
+      }
+    }
+  ],
+  "configurations": {
+    "source": {
+      "el": "Antonio Lupi, τεχνικό φύλλο Street (street_st_web), σελίδες 1 έως 40, μία διάταξη ανά σελίδα",
+      "en": "Antonio Lupi, Street technical data sheet (street_st_web), pages 1 to 40, one configuration per page"
+    },
+    "complete": false,
+    "note": {
+      "el": "Ο πίνακας δεν είναι πλήρης: οι σελίδες 41 έως 46 του φύλλου δεν έχουν διαβαστεί, και οι τιμές προέρχονται από ανάγνωση PDF που θα ελεγχθεί στο φύλλο.",
+      "en": "The table is not complete: pages 41 to 46 of the sheet are not read yet, and the values come from a PDF reading still to be checked on the sheet."
+    },
+    "columns": [
+      {
+        "value": "pdfPage",
+        "label": {
+          "el": "Σελίδα φύλλου",
+          "en": "Sheet page"
+        }
+      },
+      {
+        "value": "article",
+        "label": {
+          "el": "Κωδικοί",
+          "en": "Articles"
+        }
+      },
+      {
+        "value": "labels",
+        "label": {
+          "el": "Εκδοχή",
+          "en": "Version"
+        }
+      },
+      {
+        "value": "materialEn",
+        "label": {
+          "el": "Υλικό",
+          "en": "Material"
+        }
+      },
+      {
+        "value": "overflowEn",
+        "label": {
+          "el": "Υπερχείλιση",
+          "en": "Overflow"
+        }
+      }
+    ]
+  },
+  "enquiry": [
+    "info",
+    "showroom",
+    "project"
+  ],
+  "unknown": [
+    "No finish list with codes is printed: the material is «Marble as per our samples or Moodlight.»; the page's captions name the marbles photographed, which are not offered as options.",
+    "The sheet's drawings carry their sizes without a unit («L min 108 - max 234»); no size is shown.",
+    "Each configuration's description is the same on every page read («Top with integrated sink in Marble or Moodlight, with drain prepared for siphon.») and is not repeated in the table.",
+    "What H. 50, H. 65 and H. 90, and the codes' numbers, measure is not printed.",
+    "Antonio Lupi's gallery photographs are not on file (its site closes their folder to automated readers): the record shows its two opening photographs until the owner obtains the rest."
+  ],
+  "leftOut": {
+    "collection.identifiedAs": "The collector's note that the owner's address is this collection.",
+    "collection.productPage": "The product page that prints the collection's content, cited as its source.",
+    "collection.designerPrinted": "The page's form «Design AL Studio».",
+    "collection.metaDescription": "The page's invisible meta description, not printed text.",
+    "collection.materials": "Shown as the key fact «Υλικό / Material».",
+    "collection.materialsNote": "The collector's note on the material line.",
+    "collection.captionMaterials": "The marbles the captions name, not offered as options (unknown).",
+    "collection.captionLines": "The product lines the captions name (H. 50, H. 65 …; unknown).",
+    "collection.configurationsNote": "The collector's note on the configurations, restated in the table's note.",
+    "collection.articleCodes": "The pages each article code is printed on; the table shows each page's codes.",
+    "collection.galleries": "The page's galleries; their photographs are not on file (unknown).",
+    "collection.collectionKind": "The collector's summary of the collection.",
+    "collection.images[].printedUrl": "The address the page prints the picture at, closed to automated readers.",
+    "collection.images[].role": "The collector's mark of a picture's role.",
+    "collection.images[].gallery": "The picture's gallery.",
+    "collection.images[].slide": "The picture's slide.",
+    "collection.images[].captionParts": "The caption's three printed lines.",
+    "collection.documents[].pagesRead": "How many of the sheet's pages were read (the table's note).",
+    "collection.documents[].note": "The collector's note on a document."
+  },
+  "notes": [
+    "Built by /tmp/r17/build/w5/street.py in wave 5, before any picture or PDF was on this machine."
+  ]
+}

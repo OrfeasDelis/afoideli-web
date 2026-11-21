@@ -3,7 +3,7 @@
 import type { EnquiryType, RoutedType } from "../constants.ts";
 import { ENQUIRY_ANCHOR, alternatesFor, contactPath, pagePath, pathFor } from "../routes.ts";
 import type { Brand, Collection, Localized, MoodboardStory, Product, Showroom } from "../schemas/index.ts";
-import type { BrandView, CollectionView, EnquiryView, PageCommon, ProductView, ShowroomView, StoryView } from "../views.ts";
+import type { BrandView, CodeListView, CollectionView, ConfigurationTableView, EnquiryView, PageCommon, ProductView, ShowroomView, StoryView } from "../views.ts";
 import { brandCard, collectionCard, collectionProductCard, collectionsOf, listOf, productCard, productsOf } from "./cards.ts";
 import {
   downloadView,
@@ -67,6 +67,33 @@ export function brandView(ctx: Context, brand: Brand): BrandView {
   };
 }
 
+function configurationsView(ctx: Context, table: NonNullable<Collection["configurations"]>): ConfigurationTableView {
+  return {
+    source: table.source[ctx.locale],
+    complete: table.complete,
+    note: table.note?.[ctx.locale] ?? null,
+    columns: table.columns.map((column) => ({ key: column.key, label: column.label[ctx.locale] })),
+    rows: table.rows.map((row) => ({ cells: { ...row.cells } })),
+  };
+}
+
+function codesView(ctx: Context, list: NonNullable<Collection["codes"]>): CodeListView {
+  return {
+    source: list.source[ctx.locale],
+    note: list.note?.[ctx.locale] ?? null,
+    codes: list.codes.map((entry) => {
+      const images = entry.photos.map((photo) => imageView(ctx, photo));
+      return {
+        code: entry.code,
+        images: images.filter((image): image is NonNullable<typeof image> => image !== null),
+        pending: images.filter((image) => image === null).length,
+        captions: entry.photos.flatMap((photo) => (photo.caption === undefined ? [] : [photo.caption[ctx.locale]])),
+      };
+    }),
+    builds: list.builds.map((build) => ({ name: build.name[ctx.locale], facts: build.facts.map((fact) => fact[ctx.locale]) })),
+  };
+}
+
 export function collectionView(ctx: Context, collection: Collection): CollectionView {
   const card = collectionCard(ctx, collection);
   const formats = Object.fromEntries(Object.entries(collection.formats).map(([key, rows]) => [key, rows.map((row) => formatRowView(ctx, row))]));
@@ -99,6 +126,8 @@ export function collectionView(ctx: Context, collection: Collection): Collection
     },
     editorial: collection.editorial ? editorialView(ctx, collection.editorial) : undefined,
     technical: techTableView(ctx, collection.technical),
+    ...(collection.configurations === undefined ? {} : { configurations: configurationsView(ctx, collection.configurations) }),
+    ...(collection.codes === undefined ? {} : { codes: codesView(ctx, collection.codes) }),
     downloads: collection.downloads.map((download) => downloadView(ctx, download)),
     enquiry: enquiry(collection.enquiry.types),
     products: listOf(productsOf(ctx, (item) => item.collection === collection.id).map((item) => collectionProductCard(ctx, item))),

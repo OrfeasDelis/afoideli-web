@@ -275,6 +275,28 @@ export const SiteSidecarSchema = z.strictObject({
   media: z.strictObject({ card: Picture, hero: Picture, portraits: z.tuple([Picture, Picture]).optional(), wide: Picture.optional() }),
   downloads: z.array(z.strictObject({ document: NonEmpty, label: Copy })).default([]),
   technical: TechnicalMap.optional(),
+  /** The configurations collected.json prints (Street's sheet): the columns shown, by the row key holding each value, and whether every row has been read. */
+  configurations: z
+    .strictObject({
+      source: Copy,
+      complete: z.boolean(),
+      note: Copy.optional(),
+      columns: z.array(z.strictObject({ value: NonEmpty, label: Copy })).min(1, { error: "names at least one column" }),
+    })
+    .optional(),
+  /**
+   * The model codes collected.json prints in captions (`collection.models`) and the builds it prints (`collection.versions`):
+   * each code's photographs are empty frames while they are "pending" (not on file); each build by its printed name, with
+   * its facts in words collected.json prints.
+   */
+  codes: z
+    .strictObject({
+      source: Copy,
+      note: Copy.optional(),
+      photos: z.literal("pending"),
+      builds: z.array(z.strictObject({ version: NonEmpty, name: Copy, facts: z.array(Copy).default([]) })).default([]),
+    })
+    .optional(),
   decorProducts: DecorProducts.optional(),
   /** The lead of a decor line printed without codes, for one decor and for several (default: «Διακοσμητικό», «Διακοσμητικά»). */
   decorLines: z.strictObject({ one: Copy, other: Copy }).optional(),
