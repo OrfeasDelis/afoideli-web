@@ -35,3 +35,18 @@ describe("a saved tile selection", () => {
     expect(selectionItem({ ...RANGE, href: "/collections/kronos-kore" }, choice, null, ONE).id).toBe(english.id);
   });
 });
+
+describe("the band's samples request (round 17, wave 5)", () => {
+  const choice = { colour: { id: "kaolin", name: "Kaolin" }, surface: { id: "natural", name: "Natural finish", description: "" } };
+
+  it("attaches the chosen colour and surface at the address a saved selection has, with the same words", async () => {
+    const { selectionEnquiry } = await import("@/components/ds/RangeExplorer/selection");
+    expect(selectionEnquiry({ ...RANGE, href: "/collections/kronos-kore" }, choice, ONE)).toEqual({
+      id: "choice:kronos-kore-kaolin-natural",
+      kind: "choice",
+      label: "Kronos Kore · Kaolin · Natural finish · 5x30 cm - 2”x12” · 8 mm · KO001",
+      href: "/collections/kronos-kore?col=kaolin&sur=natural",
+    });
+    expect(selectionEnquiry(RANGE, { ...choice, colour: { id: "shell", name: "Shell" } }, TWO).label).toBe("Kronos Kore · Shell · Natural finish");
+  });
+});

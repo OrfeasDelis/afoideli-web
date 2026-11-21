@@ -15,4 +15,12 @@ describe("exactTileSelection", () => {
     expect(exactTileSelection(marked, { col: "shell", sur: "natural" })).toBeNull();
     expect(exactTileSelection(marked, { col: "desert", sur: "natural" })).toMatchObject({ question: false });
   });
+
+  it("names nothing on a collection whose page shows no range band, though its colours and surfaces exist", async () => {
+    const kore = await getCollection("el", "kronos-kore");
+    if (kore === null) throw new Error("no Kore record");
+    expect(exactTileSelection(kore, { col: "kaolin", sur: "natural" })).not.toBeNull();
+    // Without material images the page draws the colours as a list, with no band and no save: no selection exists.
+    expect(exactTileSelection({ ...kore, material: {} }, { col: "kaolin", sur: "natural" })).toBeNull();
+  });
 });
