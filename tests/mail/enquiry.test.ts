@@ -5,7 +5,7 @@
 // does not make); a mail server that fails; no mail settings. Nothing about the visitor reaches the log.
 import { describe, expect, it } from "vitest";
 import type { MailEnv } from "@/lib/env";
-import { handleEnquiry, refererPath, type EnquiryDeps, type EnquirySite, type SitePage } from "@/lib/mail/enquiry";
+import { handleEnquiry, type EnquiryDeps, type EnquirySite, type SitePage } from "@/lib/mail/enquiry";
 import { createSpentTokens, issueFormToken } from "@/lib/mail/form-token";
 import { createEnquiryLimits, ENQUIRY_LIMITS } from "@/lib/mail/limits";
 import { bodyOf, decodeWords, headerOf } from "@/lib/mail/message";
@@ -119,7 +119,7 @@ function form(fields: Readonly<Record<string, string | readonly string[]>>): For
   return data;
 }
 
-const FACTS = { address: "203.0.113.9", referer: null, host: "www.afoideli.test" } as const;
+const FACTS = { address: "203.0.113.9" } as const;
 
 /** The message with its random Message-ID left out, for an exact comparison. */
 const withoutId = (message: string): string => message.replace(/^Message-ID: <[^>]+>\r\n/mu, "Message-ID: <id>\r\n");
@@ -237,20 +237,20 @@ describe("an enquiry the form sends", () => {
     );
   });
 
-  it("takes the page's address from a Referer of this site when the form came without its scripts", async () => {
+  it("knows the page only from the form's own page field (follow-up 1): without one, no page line, and the page's own record names nothing", async () => {
     const run = setup();
     const withoutPage = Object.fromEntries(Object.entries(VALID).filter(([key]) => key !== "page"));
-    await handleEnquiry(form(withoutPage), { ...FACTS, referer: "https://www.afoideli.test/collections/kronos-kore?x=1#enquiry" }, run.deps);
-    expect(bodyOf(run.sent[0]?.message ?? "")).toContain("Σελίδα: https://www.afoideli.test/collections/kronos-kore\r\n");
+    expect((await handleEnquiry(form(withoutPage), FACTS, run.deps)).outcome).toBe("unknownItem");
+    const plain = await handleEnquiry(form({ ...withoutPage, item: [], token: issueFormToken(NOW - 61_000, KEY) }), { address: "203.0.113.10" }, run.deps);
+    expect(plain.outcome).toBe("sent");
+    expect(bodyOf(run.sent[0]?.message ?? "")).not.toContain("Σελίδα:");
   });
 
-  it("reads no page from another site's Referer, nor from one that is not a path of this site", () => {
-    expect(refererPath({ referer: "https://evil.test/collections/x", host: "www.afoideli.test" })).toBeNull();
-    expect(refererPath({ referer: "javascript:alert(1)", host: "www.afoideli.test" })).toBeNull();
-    expect(refererPath({ referer: "not an address", host: "www.afoideli.test" })).toBeNull();
-    expect(refererPath({ referer: "https://www.afoideli.test//evil.test/x", host: "www.afoideli.test" })).toBeNull();
-    expect(refererPath({ referer: "https://www.afoideli.test/contact", host: null })).toBeNull();
-    expect(refererPath({ referer: "https://www.afoideli.test/contact", host: "www.afoideli.test" })).toBe("/contact");
+  it("writes the address the site builds for the page the field names, and the record's words, never the field's own text", async () => {
+    const run = setup({ site: async () => ({ ...SITE, resolve: async (path) => (path === "/en/brands/effe" ? { href: "/en/brands/effe-built-by-the-site", label: "Effe" } : null) }) });
+    const result = await handleEnquiry(form({ ...VALID, page: "/en/brands/effe", item: [PAGE_ITEM] }), FACTS, run.deps);
+    expect(result.outcome).toBe("sent");
+    expect(bodyOf(run.sent[0]?.message ?? "")).toContain("Σχετικά με: Effe\r\nΣελίδα: https://www.afoideli.test/en/brands/effe-built-by-the-site\r\n");
   });
 
   it("sends to the settings' addresses only, whatever the data names", async () => {
@@ -326,16 +326,6 @@ describe("attached items and the page, named from the site's content only (findi
     const run = setup();
     expect((await handleEnquiry(form({ ...VALID, page: "/contact", item: [PAGE_ITEM] }), FACTS, run.deps)).outcome).toBe("unknownItem");
     expect(run.sent).toEqual([]);
-  });
-
-  it("writes no page line for a Referer the site does not serve, and the served page's own address for one it does", async () => {
-    const run = setup();
-    const noScript = { ...VALID, page: "", item: [] };
-    await handleEnquiry(form(noScript), { ...FACTS, referer: "https://www.afoideli.test/collections/no-such-collection" }, run.deps);
-    await handleEnquiry(form({ ...noScript, token: issueFormToken(NOW - 61_000, KEY) }), { ...FACTS, address: "203.0.113.10", referer: "https://www.afoideli.test/collections/kronos-kore" }, run.deps);
-    const [first, second] = run.sent.map((one) => bodyOf(one.message));
-    expect(first).not.toContain("Σελίδα:");
-    expect(second).toContain("Σελίδα: https://www.afoideli.test/collections/kronos-kore\r\n");
   });
 
   it("confirms the items by the words content gives them, never the page's", async () => {

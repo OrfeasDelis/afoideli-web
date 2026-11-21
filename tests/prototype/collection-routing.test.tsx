@@ -17,6 +17,8 @@ const navigation = vi.hoisted(() => ({
   permanentRedirect: vi.fn((to: string): never => {
     throw new Error(`NEXT_REDIRECT;${to}`);
   }),
+  // The enquiry form reads the page's address (components/ds/EnquiryForm/page-path.ts); outside a router there is none.
+  usePathname: (): string | null => null,
 }));
 vi.mock("next/navigation", () => navigation);
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));

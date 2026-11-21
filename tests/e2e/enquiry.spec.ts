@@ -2,8 +2,8 @@
 // spec's own, whose mail settings point at the fake mail server of tests/fixtures/fake-smtp.ts on this machine (no TLS,
 // which the settings allow for a relay on this machine only). Greek and English, with the page's scripts and without
 // them, a mail server that refuses, and the email the fake server received, read as the owner would. Each test comes
-// from an address of its own (X-Forwarded-For, which the server reads as the front proxy would set it), so the
-// per-address limit, which the unit tests cover, does not stop the next test.
+// from a network of its own (an X-Forwarded-For address in a /24 of its own, which the server reads as the front proxy
+// would set it), so neither the per-address limit nor the per-network one, which the unit tests cover, stops the next test.
 import { expect, test, type Browser, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -48,17 +48,31 @@ test.afterAll(async () => {
   await mail?.close();
 });
 
-/** A page of a browser of its own, from an address of its own; without scripts when asked. */
-async function visitor(browser: Browser, options: { readonly scripts?: boolean } = {}): Promise<Page> {
+/** The headers a post leaves with when the browser sends no Referer: Playwright sets the host and the body's length. */
+const WITHOUT_REFERER = new Set(["referer", "host", "content-length"]);
+
+/**
+ * A page of a browser of its own, from a network of its own; without scripts when asked, and, when asked, a browser that
+ * sends no Referer (a privacy setting or an extension can make one): its posts are made again without the header.
+ */
+async function visitor(browser: Browser, options: { readonly scripts?: boolean; readonly referer?: boolean } = {}): Promise<Page> {
   address += 1;
   const context = await browser.newContext({
     baseURL: server.baseURL,
     javaScriptEnabled: options.scripts ?? true,
-    extraHTTPHeaders: { "x-forwarded-for": `198.51.100.${address}` },
+    extraHTTPHeaders: { "x-forwarded-for": `198.18.${address}.1` },
     // The page scrolls smoothly (floor-bath.css), which keeps a control moving while Playwright scrolls to it again and
     // again; the site turns smooth scrolling off for reduced motion.
     reducedMotion: "reduce",
   });
+  if (options.referer === false) {
+    await context.route("**/*", async (route) => {
+      const request = route.request();
+      if (request.method() !== "POST") return route.continue();
+      const headers = Object.fromEntries(Object.entries(await request.allHeaders()).filter(([name]) => !WITHOUT_REFERER.has(name)));
+      return route.fulfill({ response: await route.fetch({ headers }) });
+    });
+  }
   return context.newPage();
 }
 
@@ -154,10 +168,43 @@ test("without the page's scripts the form still sends, and the page that answers
   expect(mail.received).toHaveLength(before + 1);
   const sent = lastMail();
   expect(sent.replyTo).toBe("<noscript@example.com>");
-  // Without scripts the form cannot send the page's address: the server reads it from the Referer of its own site.
+  // Without scripts the form sends the page's address from its own markup, which the server wrote (follow-up 1).
   expect(sent.body).toContain(`Σελίδα: http://localhost:${PORT}/contact\r\n`);
   await page.context().close();
 });
+
+/** A page of each kind that has a form, with what the email names it «Σχετικά με» (a showroom's band attaches nothing). */
+const RECORD_PAGES = [
+  { kind: "brand", path: "/brands/effe", about: "Effe" },
+  { kind: "showroom", path: "/showrooms/kolonaki", about: null },
+  { kind: "collection", path: "/collections/kronos-kore", about: "Kronos Kore" },
+  { kind: "product", path: "/products/fantini-nostromo-24028436", about: "Fantini Nostromo 24028436" },
+] as const;
+
+for (const { kind, path, about } of RECORD_PAGES) {
+  for (const [lang, words] of [
+    ["el", EL],
+    ["en", EN],
+  ] as const) {
+    const at = lang === "el" ? path : `/en${path}`;
+    test(`without scripts and without a Referer, a ${kind} page's form sends and the email names the page (${lang}, follow-up 1)`, async ({ browser }) => {
+      const page = await visitor(browser, { scripts: false, referer: false });
+      await open(page, at, false);
+      const form = page.locator("#enquiry form");
+      await expect(form.locator("input[type='hidden'][name='page']")).toHaveValue(at);
+      const before = mail.received.length;
+      await fill(page, words, { name: "Χωρίς Referer", email: "noreferer@example.com", message: "Χωρίς σενάρια, χωρίς Referer" });
+      await page.waitForTimeout(3_200);
+      await form.getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
+      await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "");
+      expect(mail.received).toHaveLength(before + 1);
+      const body = lastMail().body;
+      expect(body).toContain(`Σελίδα: http://localhost:${PORT}${at}\r\n`);
+      if (about !== null) expect(body).toContain(`Σχετικά με: ${about}\r\n`);
+      await page.context().close();
+    });
+  }
+}
 
 /** The taxonomy's Greek label for an entry of the category list: a category's, or a sub-category's after its category. */
 function greekCategory(id: string): string {

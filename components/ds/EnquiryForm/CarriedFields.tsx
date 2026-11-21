@@ -1,9 +1,10 @@
 // What the site's form sends beside the visitor's fields (lib/mail/rules.ts, CARRIED): the page's language, the token
-// that dates the form, each attached item as JSON (what it is, and a choice's or a saved item's page on this site), the
-// category the request is about as its id (D-07), and the honeypot. The
+// that dates the form, the page's own address (page-path.ts), each attached item as JSON (what it is, and a choice's or
+// a saved item's page on this site), the category the request is about as its id (D-07), and the honeypot. The
 // honeypot is a text field that people never see or reach (visually hidden, out of the tab order, hidden from assistive
 // technology, autocomplete off) and that a script filling in every field fills in; the server refuses a request that
-// has it filled. These are in the page's markup, so a submit made before the page's scripts run sends them too.
+// has it filled. These are in the page's markup, so a submit made before the page's scripts run, or without them and
+// without a Referer, sends them too.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import type { Locale } from "@/lib/content/constants";
@@ -13,6 +14,8 @@ import type { EnquiryContextItem } from "./types";
 export interface CarriedFieldsProps {
   readonly lang: Locale;
   readonly token: string;
+  /** The page's own address (page-path.ts); null writes none. */
+  readonly page: string | null;
   readonly items: readonly EnquiryContextItem[];
   /** The honeypot's id, for its label. */
   readonly trapId: string;
@@ -38,12 +41,13 @@ function isSendable(item: EnquiryContextItem): boolean {
   return item.kind === undefined || item.kind === "page" || item.kind === "category" || item.href !== undefined;
 }
 
-export function CarriedFields({ lang, token, items, trapId }: CarriedFieldsProps): ReactElement {
+export function CarriedFields({ lang, token, page, items, trapId }: CarriedFieldsProps): ReactElement {
   const t = useTranslations("site.enquiry");
   return (
     <>
       <input type="hidden" name={CARRIED.lang} value={lang} />
       <input type="hidden" name={CARRIED.token} value={token} />
+      {page === null ? null : <input type="hidden" name={CARRIED.page} value={page} />}
       {items.filter(isSendable).map((item) =>
         isCategory(item) ? (
           <input key={item.id} type="hidden" name={CARRIED.category} value={item.ref ?? ""} />

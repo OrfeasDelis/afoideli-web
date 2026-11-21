@@ -3,8 +3,8 @@
 // changes sending needs, each made here and nowhere else:
 //   - the form's action is the Server Action (through useActionState), so a submit made before the page's scripts run, or
 //     without them, posts to it and the page answers at #enquiry with the result; it posts (React sets the method);
-//   - beside the fields go the page's language, the token that dates the form, the attached items and the honeypot
-//     (CarriedFields);
+//   - beside the fields go the page's language, the token that dates the form, the page's own address (page-path.ts),
+//     the attached items and the honeypot (CarriedFields);
 //   - every field carries its longest length, and keeps what was entered on a page rendered after a submit without
 //     scripts; every field is checked, with the rules the server applies again (live-checks.ts), and the roles send
 //     their ids;
@@ -24,6 +24,7 @@ import type { EnquiryFormProps } from "./EnquiryForm";
 import { fieldState } from "./form-state";
 import { FormErrorSummary } from "./FormNotices";
 import { controlPart } from "./live-checks";
+import { useFormPage } from "./page-path";
 import { RequestTypes } from "./RequestTypes";
 import { ResultNotice } from "./ResultNotice";
 import { SelectFields } from "./SelectFields";
@@ -59,6 +60,7 @@ export function LiveEnquiryForm(given: LiveEnquiryFormProps): ReactElement {
   const noticeRef = useRef<HTMLDivElement>(null);
   const contextRef = useRef<HTMLUListElement>(null);
   const form = useLiveEnquiryForm(props, live, formId, { formRef, titleRef, summaryRef, noticeRef, contextRef });
+  const page = useFormPage(live.lang);
   const { state, result } = form;
   const values = result.values;
   const id = (part: string): string => partId(formId, part);
@@ -89,7 +91,7 @@ export function LiveEnquiryForm(given: LiveEnquiryFormProps): ReactElement {
       </h2>
       {compact ? context : types}
       {compact ? types : context}
-      <CarriedFields lang={live.lang} token={form.token} items={state.context} trapId={id("website")} />
+      <CarriedFields lang={live.lang} token={form.token} page={page} items={state.context} trapId={id("website")} />
       {/* The fields: in the compact band, shown once a request type is chosen (styles/floor-bath/enquiry.css). */}
       <div className="site-enquiry__fields">
         <SelectFields

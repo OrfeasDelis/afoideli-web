@@ -7,7 +7,8 @@
 //   5. the page and each attached item looked up in the site's content (EnquirySite.resolve): the email writes only the
 //      words and addresses content gives them, never words the request carries (finding 2 of the security review); a
 //      page the form names that the site does not serve is refused, and an item that names no record is refused with a
-//      notice that says so;
+//      notice that says so. The page is the form's own field, which the server writes in the form's markup, so a form
+//      sent without scripts and without a Referer names it too (follow-up 1 of the re-check); no header names it;
 //   6. with no mail settings (this machine, the review copy), nothing is sent, and the form says so;
 //   7. the site's limit on messages sent;
 //   8. one email to the addresses of the settings, never to an address from the request, with the visitor's address as
@@ -22,7 +23,6 @@ import type { EnquiryLimits } from "./limits.ts";
 import { renderMessage } from "./message.ts";
 import { readEnquiry, type AttachedItem, type ItemRef } from "./request.ts";
 import type { EnquiryResult, SubmittedValues } from "./result.ts";
-import { isSitePath } from "./rules.ts";
 import { SmtpError } from "./smtp.ts";
 import type { MailTransport } from "./transport.ts";
 
@@ -80,10 +80,6 @@ export interface EnquiryDeps {
 export interface RequestFacts {
   /** The client's address (lib/security/client-address.ts). */
   readonly address: string;
-  /** The Referer header: the page's address when the form was sent without the page's scripts. */
-  readonly referer: string | null;
-  /** The host the request was made to (X-Forwarded-Host, else Host), to read only a Referer from this site. */
-  readonly host: string | null;
 }
 
 /** What the visitor entered, read leniently for a form that is answered before its data is checked. */
@@ -103,14 +99,6 @@ function enteredValues(data: FormData): SubmittedValues {
     message: text("message"),
     consent: data.get("consent") === "on",
   };
-}
-
-/** The page's path from a Referer of this site, for a form sent without scripts; null for any other. */
-export function refererPath(facts: Pick<RequestFacts, "referer" | "host">): string | null {
-  if (facts.referer === null || facts.host === null || !URL.canParse(facts.referer)) return null;
-  const url = new URL(facts.referer);
-  if (url.host !== facts.host || (url.protocol !== "https:" && url.protocol !== "http:")) return null;
-  return isSitePath(url.pathname) ? url.pathname : null;
 }
 
 /** The failure's stage and code, which say what went wrong without a word of the request. */
@@ -136,8 +124,7 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
   if (age === "expired") return { outcome: "expired", values, token: issueFormToken(now, deps.tokenKey) };
   if (read.kind === "invalid") return { outcome: "invalid", problems: read.problems, values };
   const { request } = read;
-  const pagePath = request.page ?? refererPath(facts);
-  const page = pagePath === null ? null : await site.resolve(pagePath);
+  const page = request.page === null ? null : await site.resolve(request.page);
   // The form sends the address of the page it stands on: one the site does not serve is not the form's.
   if (request.page !== null && page === null) return { outcome: "refused", values };
   const items = await attachedItems(request.items, page, site.resolve);
