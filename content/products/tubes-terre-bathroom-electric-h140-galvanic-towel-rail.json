@@ -13,8 +13,8 @@
   "unknown": [
     "The code is not shown: collected.json holds «tttt yyy», which is the data sheet's text layer, while the sheet's printed table (page 3, TERRE BATHROOM ELECTRIC) reads «TEBG# 1400 tttt PS yyy». It awaits a check against the sheet.",
     "Its glazes are printed only as «tttt colour code (see TERRE finishes page)» and its towel rail's colour or finish as a code (xxxx, yyy); collected.json lists no finish for it, so its page shows none.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.",
-    "The card is tied to the version with the galvanic towel rail by the rail's metallic finish, which the picture shows; Tubes's page does not say which rail it is. The body's glaze is «Bianco Vetroso» by the file name only, so the alt text does not name it."
+    "The picture is tied to the version with the galvanic towel rail by the rail's metallic finish, which it shows; its file name names no rail finish code, and this record lists no finish, so no finish is tied to it. The body's glaze is «Bianco Vetroso» by the file name only, so the alt text does not name it.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail",
   "brand": "tubes",
@@ -96,5 +96,31 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "isolated"
+  "imageMode": "context",
+  "related": [
+    {
+      "type": "product",
+      "id": "tubes-terre-shelf-marble-calacatta-carrara-white"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-shelf-marble-marquina-black"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-shelf-coloured"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-wi-fi-thermostat-matt-white"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-wi-fi-thermostat-matt-black"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-wireless-thermostat-matt-white"
+    }
+  ]
 }

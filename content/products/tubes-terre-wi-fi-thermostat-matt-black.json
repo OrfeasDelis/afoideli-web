@@ -69,5 +69,19 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "isolated"
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "tubes-terre-electric-h140"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-bathroom-electric-h140-coloured-towel-rail"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-bathroom-electric-h140-galvanic-towel-rail"
+    }
+  ]
 }

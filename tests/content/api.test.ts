@@ -340,6 +340,13 @@ describe("products", () => {
     }
   });
 
+  it("names the parts of a combined finish in the page's language, and none when the record names none (q-axis-names)", async () => {
+    const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["finishParts"], [{ el: "Γυαλί", en: "Glass" }, { el: "Λαβή", en: "Handle" }]);
+    expect((await review(files).getProduct("en", "brand-a-product-1"))?.finishParts).toEqual(["Glass", "Handle"]);
+    expect((await review(files).getProduct("el", "brand-a-product-1"))?.finishParts).toEqual(["Γυαλί", "Λαβή"]);
+    expect(await review().getProduct("el", "brand-a-product-1")).not.toHaveProperty("finishParts");
+  });
+
   it("carries a finish's image position into the product page, and leaves a finish without one bare", async () => {
     const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["finishes", 1, "image"], 1);
     const product = await review(files).getProduct("el", "brand-a-product-1");

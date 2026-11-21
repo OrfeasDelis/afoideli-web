@@ -82,5 +82,31 @@
       "rights": "review"
     }
   },
-  "imageMode": "isolated"
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "tubes-terre-shelf-marble-calacatta-carrara-white"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-shelf-marble-marquina-black"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-shelf-coloured"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-wi-fi-thermostat-matt-white"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-wi-fi-thermostat-matt-black"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-wireless-thermostat-matt-white"
+    }
+  ]
 }

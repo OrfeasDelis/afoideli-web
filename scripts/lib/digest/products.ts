@@ -132,6 +132,22 @@ const USE_WORDS: Readonly<Record<ProductUse, RegExp>> = {
   kitchen: /kitchen|\bsink/iu,
 };
 
+/** The names of a product's finish parts the sidecar gives: as many as its finishes' parts, each printed in its own text. */
+function finishPartsOf(ctx: Context, product: CollectedProductEntry, item: ItemMatch): SiteProduct["finishParts"] {
+  const given = item.item?.finishParts;
+  if (given === undefined) return undefined;
+  const field = `products.items["${item.key}"].finishParts`;
+  const counts = [...new Set(product.finishes.map((finish) => finish.name.split(" / ").length))];
+  const [count] = counts;
+  if (counts.length !== 1 || count === undefined || count < 2) refuse(ctx.files.site, field, "the product's finishes are not named in parts alike («A / B»)");
+  if (given.names.length !== count) refuse(ctx.files.site, `${field}.names`, `${given.names.length} ${given.names.length === 1 ? "name" : "names"} for finishes of ${count} parts`);
+  const text = [product.type, product.description ?? "", ...product.specs.flatMap((spec) => (spec.label === null ? [] : [spec.label]))].join(" ").toLowerCase();
+  given.names.forEach((name, at) => {
+    if (!text.includes(name.en.toLowerCase())) refuse(ctx.files.site, `${field}.names[${at}]`, `"${name.en}" is printed nowhere in this product's type, description or spec labels`);
+  });
+  return given.names.map((name) => typeset(name));
+}
+
 /** The uses a product lists: its item's own, else its printed type line's; each a use that line names. */
 function usesOf(ctx: Context, product: CollectedProductEntry, item: ItemMatch): readonly ProductUse[] | undefined {
   const own = item.item?.use;
@@ -159,6 +175,25 @@ function confirmedCode(ctx: Context, product: CollectedProductEntry, key: string
   };
 }
 
+/** A product's address after the collection's (or the sidecar's prefix): its item's slug, else its shown code, else its name. */
+function productSlug(ctx: Context, product: CollectedProductEntry): string {
+  const item = itemOf(ctx, product);
+  const entry = item.item?.code;
+  const code = entry !== undefined && "confirmed" in entry ? entry.confirmed.code : entry !== undefined && "leaveOut" in entry ? null : (product.code ?? null);
+  return `${ctx.site.products?.slugPrefix ?? ctx.site.slug}-${item.item?.slug ?? slugify(code ?? product.name)}`;
+}
+
+/** The products a source says go with this one (round 17, wave 4: TERRE's shelves, rails and thermostats), by their address. */
+function relatedOf(ctx: Context, item: ItemMatch): SiteProduct["related"] {
+  const listed = item.item?.related ?? [];
+  if (listed.length === 0) return undefined;
+  return listed.map((entry, at) => {
+    const other = ctx.collected.products.find((candidate) => candidate.code === entry.product || candidate.name === entry.product);
+    if (other === undefined) refuse(ctx.files.site, `products.items["${item.key}"].related[${at}].product`, `no product of collected.json has the code or name "${entry.product}"`);
+    return { type: "product" as const, id: productSlug(ctx, other) };
+  });
+}
+
 function mapProduct(ctx: Context, product: CollectedProductEntry, index: number, sources: readonly Source[]): { readonly record: SiteProduct; readonly jobs: readonly PictureJob[] } {
   const field = `products[${index}]`;
   const products = ctx.site.products ?? refuse(ctx.files.site, "products", "give products.imageMode");
@@ -168,7 +203,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   if (codeLeftOut !== undefined && product.code == null) refuse(ctx.files.site, `products.items["${item.key}"].code`, "this product prints no code");
   const confirmation = codeEntry !== undefined && "confirmed" in codeEntry ? confirmedCode(ctx, product, item.key, codeEntry.confirmed) : null;
   const code = confirmation?.code ?? (codeLeftOut === undefined ? (product.code ?? null) : null);
-  const slug = `${products.slugPrefix ?? ctx.site.slug}-${item.item?.slug ?? slugify(code ?? product.name)}`;
+  const slug = productSlug(ctx, product);
   const typeEn = item.item?.type ?? product.type;
   if (!product.type.includes(typeEn)) refuse(ctx.files.site, `products.items["${item.key}"].type`, `"${typeEn}" is not in the printed type "${product.type}"`);
   const type = { el: greek(ctx, typeEn), en: typeEn };
@@ -180,8 +215,20 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     if (image.width == null || image.height == null) refuse(ctx.files.collected, `${field}.images[${at}]`, `${image.file} has no pixel size`);
     // A dimensioned drawing (cut from the maker's data sheet) says so, so that no one reads it as a photograph.
     const drawing = image.kind === "drawing" ? { el: `${alt.el}: διαστασιολογημένο σχέδιο`, en: `${alt.en}: dimensioned drawing` } : alt;
-    return { src: picturePath(ctx, image.file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: drawing, ...imageRights(ctx) };
+    // The sidecar's own words for a picture it has seen, where the generic line would not say what it shows.
+    const own = item.item?.alts[image.file];
+    return { src: picturePath(ctx, image.file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: own === undefined ? drawing : typeset(own), ...imageRights(ctx) };
   });
+  const finishImages = new Map(
+    (item.item?.finishImages ?? []).map((entry, at) => {
+      const at_ = `products.items["${item.key}"].finishImages[${at}]`;
+      if (!product.finishes.some((finish) => finish.name === entry.finish)) refuse(ctx.files.site, `${at_}.finish`, `"${entry.finish}" is not a finish of this product`);
+      const picture = shown.findIndex((image) => image.file === entry.image);
+      if (picture === -1) refuse(ctx.files.site, `${at_}.image`, `"${entry.image}" is not a picture this product shows`);
+      return [entry.finish, picture] as const;
+    }),
+  );
+  const related = relatedOf(ctx, item);
   const cardFile = item.item?.card;
   const cardAt = cardFile === undefined ? 0 : shown.findIndex((image) => image.file === cardFile);
   if (cardAt === -1) refuse(ctx.files.site, `products.items["${item.key}"].card`, `"${cardFile}" is not a photograph this product shows`);
@@ -194,6 +241,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   ];
   const flags = item.item?.flags ?? [];
   const uses = usesOf(ctx, product, item);
+  const parts = finishPartsOf(ctx, product, item);
   const record: SiteProduct = {
     id: slug,
     slug,
@@ -211,6 +259,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     type,
     ...(uses === undefined ? {} : { use: [...uses] }),
     summary: summaryOf(ctx, product, index, item),
+    ...(parts === undefined ? {} : { finishParts: parts }),
     formats: [],
     formatLegend: [],
     finishes: product.finishes.map((finish) => {
@@ -221,6 +270,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
         swatch: swatch === null ? null : picturePath(ctx, swatch),
         status: "documented" as const,
         ...(finish.code == null ? {} : { note: { el: finish.code, en: finish.code } }),
+        ...(finishImages.has(finish.name) ? { image: finishImages.get(finish.name) } : {}),
       };
     }),
     keyFacts: [...(code === null ? [] : [{ label: { ...CODE }, value: code }]), ...specFacts(ctx, product, index, item)],
@@ -231,7 +281,8 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     enquiry: { types: [...ctx.site.enquiry] },
     gallery,
     media: { card: gallery[cardAt] ?? { src: null, width: null, height: null, alt, rights: "review" } },
-    imageMode: products.imageMode,
+    imageMode: item.item?.imageMode ?? products.imageMode,
+    ...(related === undefined ? {} : { related }),
   };
   return { record, jobs: shown.map((image) => pictureJob(ctx, image.file, slug, image)) };
 }

@@ -207,6 +207,124 @@
       "Dimensions": {
         "key": "dimensions"
       }
+    },
+    "items": {
+      "EJBI": {
+        "card": "images/enjoy-ejbi__20230227-5687-bidet-terra.webp",
+        "alts": {
+          "images/enjoy-ejbi__20230227-5687-bidet-terra.webp": {
+            "el": "Ο επιδαπέδιος μπιντές Enjoy EJBI με μαύρη μπαταρία, σε γκρι φόντο",
+            "en": "The Enjoy EJBI back-to-wall bidet with a black mixer, on a grey ground"
+          }
+        },
+        "imageMode": "isolated"
+      },
+      "EJBS": {
+        "card": "images/enjoy-ejbs__20230227-5683-bidet-sosp.webp",
+        "alts": {
+          "images/enjoy-ejbs__20230227-5683-bidet-sosp.webp": {
+            "el": "Ο κρεμαστός μπιντές Enjoy EJBS με μαύρη μπαταρία, σε γκρι φόντο",
+            "en": "The Enjoy EJBS wall-hung bidet with a black mixer, on a grey ground"
+          }
+        },
+        "imageMode": "isolated"
+      },
+      "EJLASIQ": {
+        "card": "images/enjoy-ejlasiq__20230227-5678-semincasso-quad.webp",
+        "alts": {
+          "images/enjoy-ejlasiq__20230227-5678-semincasso-quad.webp": {
+            "el": "Ο ημιεντοιχιζόμενος τετράγωνος νιπτήρας Enjoy EJLASIQ σε πάγκο, με επίτοιχη μπαταρία, σε γκρι φόντο",
+            "en": "The Enjoy EJLASIQ semi-recessed square washbasin in a counter, with a wall-mounted mixer, on a grey ground"
+          }
+        },
+        "imageMode": "isolated"
+      },
+      "EJLASIT": {
+        "card": "images/enjoy-ejlasit__20230227-5677-semincasso-tondo.webp",
+        "alts": {
+          "images/enjoy-ejlasit__20230227-5677-semincasso-tondo.webp": {
+            "el": "Ο ημιεντοιχιζόμενος στρογγυλός νιπτήρας Enjoy EJLASIT σε πάγκο, με επίτοιχη μπαταρία, σε γκρι φόντο",
+            "en": "The Enjoy EJLASIT semi-recessed round washbasin in a counter, with a wall-mounted mixer, on a grey ground"
+          }
+        },
+        "imageMode": "isolated"
+      },
+      "EJLASPO": {
+        "card": "images/enjoy-ejlaspo__20230404-6686-sottopiano-ovale.webp",
+        "alts": {
+          "images/enjoy-ejlaspo__20230404-6686-sottopiano-ovale.webp": {
+            "el": "Ο υποκαθήμενος οβάλ νιπτήρας Enjoy EJLASPO κάτω από πάγκο, με επίτοιχη μπαταρία, σε γκρι φόντο",
+            "en": "The Enjoy EJLASPO undercounter oval washbasin below a counter, with a wall-mounted mixer, on a grey ground"
+          }
+        },
+        "imageMode": "isolated"
+      },
+      "EJLASPR": {
+        "card": "images/enjoy-ejlaspr__20230404-6687-sottopiano-rettangolare.webp",
+        "alts": {
+          "images/enjoy-ejlaspr__20230404-6687-sottopiano-rettangolare.webp": {
+            "el": "Ο υποκαθήμενος ορθογώνιος νιπτήρας Enjoy EJLASPR κάτω από πάγκο, με επίτοιχη μπαταρία, σε γκρι φόντο",
+            "en": "The Enjoy EJLASPR undercounter rectangular washbasin below a counter, with a wall-mounted mixer, on a grey ground"
+          }
+        },
+        "imageMode": "isolated"
+      },
+      "EJVA": {
+        "card": "images/enjoy-ejva__20230227-5686-wc-terra.webp",
+        "alts": {
+          "images/enjoy-ejva__20230227-5686-wc-terra.webp": {
+            "el": "Η επιδαπέδια λεκάνη Enjoy EJVA, με το καπάκι κλειστό, σε γκρι φόντο",
+            "en": "The Enjoy EJVA back-to-wall WC, its lid closed, on a grey ground"
+          }
+        },
+        "imageMode": "isolated"
+      },
+      "EJVS": {
+        "card": "images/enjoy-ejvs__20230515-6932-wc-sosp.webp",
+        "alts": {
+          "images/enjoy-ejvs__20230515-6932-wc-sosp.webp": {
+            "el": "Η κρεμαστή λεκάνη Enjoy EJVS, με το καπάκι κλειστό, σε γκρι φόντο",
+            "en": "The Enjoy EJVS wall-hung WC, its lid closed, on a grey ground"
+          }
+        },
+        "imageMode": "isolated",
+        "unknown": [
+          "The card is the picture Cielo's collection list links to EJVS; it looks like EJVSK's (the rimless bowl is not visible), so the tie rests on that link."
+        ]
+      },
+      "EJVSK": {
+        "card": "images/enjoy-ejvsk__20230515-6933-wc-sosp.webp",
+        "alts": {
+          "images/enjoy-ejvsk__20230515-6933-wc-sosp.webp": {
+            "el": "Η κρεμαστή λεκάνη Enjoy EJVSK χωρίς χείλος, με το καπάκι κλειστό, σε γκρι φόντο",
+            "en": "The Enjoy EJVSK wall-hung rimless WC, its lid closed, on a grey ground"
+          }
+        },
+        "imageMode": "isolated",
+        "unknown": [
+          "The card is the picture Cielo's collection list links to EJVSK; it looks like EJVS's (the rimless bowl is not visible), so the tie rests on that link."
+        ]
+      },
+      "EJVSKR": {
+        "card": "images/enjoy-ejvskr__20230516-6946-wc-sosp.webp",
+        "alts": {
+          "images/enjoy-ejvskr__20230516-6946-wc-sosp.webp": {
+            "el": "Η κρεμαστή λεκάνη Enjoy EJVSKR 48 χωρίς χείλος, με το καπάκι κλειστό, σε γκρι φόντο",
+            "en": "The Enjoy EJVSKR wall-hung WC 48, rimless, its lid closed, on a grey ground"
+          }
+        },
+        "imageMode": "isolated"
+      },
+      "EJLA50 - wall-hung": {
+        "unknown": [
+          "Cielo's collection list links a picture to this washbasin (20230227-5674-appoggio50) that shows it on top of a counter («appoggio»), while the record's code line is «EJLA50 - wall-hung»; the picture contradicts the code line, so it is not tied, and the card keeps the earlier photograph."
+        ]
+      },
+      "EJLA60 - wall-hung": {
+        "unknown": [
+          "Cielo's collection list links a picture to this washbasin (20230227-5675-appoggio60) that shows it on top of a counter («appoggio»), while the record's code line is «EJLA60 - wall-hung»; the picture contradicts the code line, so it is not tied, and the card keeps the earlier photograph."
+        ]
+      }
     }
   },
   "leftOut": {},

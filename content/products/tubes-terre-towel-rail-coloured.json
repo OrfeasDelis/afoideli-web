@@ -8,12 +8,6 @@
       "file": null,
       "url": "https://www.tubesradiatori.com/en/products/terre/",
       "retrieved": "2026-11-14"
-    },
-    {
-      "label": "Tubes Radiatori, TERRE Accessories page: «Manuale di installazione» (PDF)",
-      "file": "scraping/TUBES/TERRE/documents/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN.pdf",
-      "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_INSTALLATION_MANUAL_TERRE_ACCESSORIES_IT_EN_.pdf",
-      "retrieved": "2026-11-21"
     }
   ],
   "unknown": [
@@ -46,8 +40,8 @@
   "downloads": [
     {
       "label": {
-        "el": "Οδηγίες εγκατάστασης αξεσουάρ TERRE (ιταλικά και αγγλικά)",
-        "en": "TERRE accessories installation manual (Italian and English)"
+        "el": "Οδηγίες εγκατάστασης",
+        "en": "Installation manual"
       },
       "type": "PDF",
       "sizeBytes": null,
@@ -75,5 +69,11 @@
       "rights": "review"
     }
   },
-  "imageMode": "isolated"
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "tubes-terre-electric-h140"
+    }
+  ]
 }

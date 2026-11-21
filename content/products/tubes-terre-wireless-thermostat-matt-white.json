@@ -8,12 +8,6 @@
       "file": null,
       "url": "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_EN_.pdf",
       "retrieved": "2026-11-14"
-    },
-    {
-      "label": "Tubes Radiatori, Wireless Thermostat page: «Installation manual» (PDF)",
-      "file": "scraping/TUBES/TERRE/documents/EN_USER-MANUAL_WIRELESS-THERMOSTAT-ZRF007.pdf",
-      "url": "https://www.tubesradiatori.com/contrib/uploads/EN_USER-MANUAL_WIRELESS-THERMOSTAT-ZRF007.pdf",
-      "retrieved": "2026-11-21"
     }
   ],
   "unknown": [
@@ -46,8 +40,8 @@
   "downloads": [
     {
       "label": {
-        "el": "Εγχειρίδιο χρήσης θερμοστάτη ασύρματης σύνδεσης ZRF007 (αγγλικά)",
-        "en": "Wireless thermostat ZRF007 user manual (English)"
+        "el": "Οδηγίες εγκατάστασης",
+        "en": "Installation manual"
       },
       "type": "PDF",
       "sizeBytes": null,
@@ -75,5 +69,19 @@
       "rights": "review"
     }
   },
-  "imageMode": "isolated"
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "tubes-terre-electric-h140"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-bathroom-electric-h140-coloured-towel-rail"
+    },
+    {
+      "type": "product",
+      "id": "tubes-terre-bathroom-electric-h140-galvanic-towel-rail"
+    }
+  ]
 }
