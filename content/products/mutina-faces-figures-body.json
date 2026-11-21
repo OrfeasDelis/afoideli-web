@@ -1,0 +1,205 @@
+{
+  "id": "mutina-faces-figures-body",
+  "slug": "mutina-faces-figures-body",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Mutina, website",
+      "file": null,
+      "url": "https://www.mutina.it/en/3d-elements/body-by-faye-toogood",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "Body's size is printed in six forms: «9,5·18·9 cm (3,8”·7,3”·3,5\")» (the collection page), «9,5·18,5·9 cm (3,8’’·17,3’’·43,5’)» (Body's page), «9,5·18,5 cm (3,8”·7,3”)» with thickness «9 cm» (both catalogues), «9,5·h.18,5·9 cm (3,8”·h.7,3”·3,5)» (both technical sheets, page 8 of Body's), and «9,5 x 19,5cm x 9cm» for Chalk and «9,5 x 18,5cm x 9cm» for Cotto (the site's data). No nominal size is shown until Mutina confirms it; the thickness, «9 cm», which every source prints, and the sheets' real size are shown.",
+    "Body's production is «Artisanal» on its technical sheets (page 8), both catalogues and its own page, and «Industrial» in the collection page's one block for all products; it is not shown until Mutina confirms it.",
+    "The three shapes form one item, sold as a set of 6 pieces, not singly.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Body",
+  "brand": "mutina",
+  "collection": "mutina-faces-figures",
+  "category": "tiles",
+  "type": {
+    "el": "Χειροποίητο τρισδιάστατο στοιχείο της Faye Toogood",
+    "en": "Handcrafted 3D element by Faye Toogood"
+  },
+  "summary": {
+    "el": "Κάθε τεμάχιο είναι σκόπιμα μοναδικό, με λεπτές διαφορές στο σχήμα που σπάνε την ακαμψία της συμβατικής κατασκευής και εισάγουν μια πιο ελεύθερη, πιο υλική έκφραση.",
+    "en": "Each piece is intentionally unique, characterised by subtle variations in shape that break the rigidity of conventional construction and introduce a freer, more material expression."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "swatch": null,
+      "status": "documented",
+      "image": 0
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": null,
+      "status": "documented",
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Τερακότα χωρίς εφυάλωση, παραγόμενη με υγρή συμπίεση",
+        "en": "Unglazed Terracotta produced by wet pressing"
+      }
+    },
+    {
+      "label": {
+        "el": "Πάχος",
+        "en": "Thickness"
+      },
+      "value": "9 cm"
+    },
+    {
+      "label": {
+        "el": "Πραγματικό μέγεθος",
+        "en": "Real size"
+      },
+      "value": {
+        "el": "9.5 x 18.5 x 9 cm με ανοχή +-5mm (χειροποίητο προϊόν)",
+        "en": "9.5 x 18.5 x 9 cm with a tolerance of +-5mm (artisanal product)"
+      }
+    },
+    {
+      "label": {
+        "el": "Χρήση",
+        "en": "Use"
+      },
+      "value": {
+        "el": "Τοίχος, εσωτερικοί και εξωτερικοί χώροι",
+        "en": "Wall indoor and outdoor"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
+        "en": "Technical Features, Laying and maintenance tips"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Κατάλογος",
+        "en": "Catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
+        "en": "Technical Features, Laying and maintenance tips"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Κατάλογος",
+        "en": "Catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/mutina/mutina-faces-figures-body/swatch-17189-17952-z-body-chalk-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα τρία σχήματα του Body σε Chalk, το ένα πάνω από το άλλο, σε ανοιχτόχρωμο φόντο",
+        "en": "The three Body shapes in Chalk, one above another, on a pale ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-body/swatch-17190-17953-z-body-cotto-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα τρία σχήματα του Body σε Cotto, το ένα πάνω από το άλλο, σε ανοιχτόχρωμο φόντο",
+        "en": "The three Body shapes in Cotto, one above another, on a pale ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-body/ambient-09-17839-z-26176-mtn-tst-brick-amb02-01-co-v-2640.webp",
+      "width": 1257,
+      "height": 1600,
+      "alt": {
+        "el": "Διάτρητος τοίχος από τούβλα Body σε Chalk μπροστά σε κήπο, ένας άνθρωπος που περνά, θολός, και φως σε κηλίδες στο δάπεδο",
+        "en": "An openwork wall of Body bricks in Chalk before a garden, a person walking past, blurred, and dappled light on the floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-body/ambient-11-17774-z-pic-260902-mutina106963-2640.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "el": "Τούβλα Body σε μπεζ δάπεδο μπροστά σε λαδί τοίχο: δύο στοίβες από λευκά τούβλα, δύο και τρία, και ένα κεραμιδί τούβλο ανάμεσά τους",
+        "en": "Body bricks on a beige floor before an olive wall: two stacks of white bricks, of two and three, and one reddish-brown brick between them"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/mutina/mutina-faces-figures-body/swatch-17189-17952-z-body-chalk-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα τρία σχήματα του Body σε Chalk, το ένα πάνω από το άλλο, σε ανοιχτόχρωμο φόντο",
+        "en": "The three Body shapes in Chalk, one above another, on a pale ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

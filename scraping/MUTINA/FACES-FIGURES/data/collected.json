@@ -177,6 +177,11 @@
     "text": "** Where not specified, the values are valid for both finishes (matt and glossy).",
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
     "section": "EN part, under the «Technical features» table"
+   },
+   {
+    "text": "15x15 cm, 15x30 cm, 30x30 cm",
+    "sourceUrl": "https://www.mutina.it/downloads/17059/1828/Mutina_FACES_AND_FIGURES_digital.pdf",
+    "section": "the PLAIN TILES page (page 35), the line under the heading; read on the rendered page by Records on 2026-11-21"
    }
   ],
   "colours": [
@@ -274,40 +279,43 @@
     "size": "15·15 cm (7”·7”)",
     "sizeDocuments": "15·15 cm (6”·6”)",
     "thickness": "10 mm",
-    "realSize": "147x147 mm with +2mm tolerance",
+    "realSize": "147x147 mm with +-2mm tolerance",
     "group": "Plain Tiles",
     "surfaces": [],
     "colours": [],
     "codes": {},
     "statement": "The collection includes field tiles in 15×15, 15×30 and 30×30 cm formats, available in four earth-inspired colours–Chalk, Sand, Clay and Mud–and in both glossy and matt finishes.",
     "sourceUrl": "https://www.mutina.it/en/collection/facesfigures-by-faye-toogood",
-    "proof": "The page prints the size; the catalogue's PLAIN TILES page and the technical sheet print the same size with other inch values («15·15 cm (6”·6”)»); the real size is the sheet's («calibers (real size)»). No code or availability table ties a colour or a finish to this size: the page and the sheet print one sentence for all sizes («statement»), so colours and surfaces are left empty."
+    "proof": "The page prints the size; the catalogue's PLAIN TILES page and the technical sheet print the same size with other inch values («15·15 cm (6”·6”)»); the real size is the sheet's («calibers (real size)»). No code or availability table ties a colour or a finish to this size: the page and the sheet print one sentence for all sizes («statement»), so colours and surfaces are left empty.",
+    "checked": "Read «+-2mm» (a plus sign and a hyphen) on the rendered page 19 of TechnicalFeatures_FacesandFigures.pdf (English «Laying and maintenance tips», «calibers (real size)»), as the PDF's text layer holds it. Corrected by Records on 2026-11-21 from «+2mm»."
    },
    {
     "size": "15·30 cm (7”·12”)",
     "sizeDocuments": "15·30 cm (6”·12”)",
     "thickness": "10 mm",
-    "realSize": "298x147 mm with +2mm tolerance",
+    "realSize": "298x147 mm with +-2mm tolerance",
     "group": "Plain Tiles",
     "surfaces": [],
     "colours": [],
     "codes": {},
     "statement": "The collection includes field tiles in 15×15, 15×30 and 30×30 cm formats, available in four earth-inspired colours–Chalk, Sand, Clay and Mud–and in both glossy and matt finishes.",
     "sourceUrl": "https://www.mutina.it/en/collection/facesfigures-by-faye-toogood",
-    "proof": "The page prints the size; the catalogue's PLAIN TILES page and the technical sheet print the same size with other inch values («15·30 cm (6”·12”)»); the real size is the sheet's («calibers (real size)»). No code or availability table ties a colour or a finish to this size: the page and the sheet print one sentence for all sizes («statement»), so colours and surfaces are left empty."
+    "proof": "The page prints the size; the catalogue's PLAIN TILES page and the technical sheet print the same size with other inch values («15·30 cm (6”·12”)»); the real size is the sheet's («calibers (real size)»). No code or availability table ties a colour or a finish to this size: the page and the sheet print one sentence for all sizes («statement»), so colours and surfaces are left empty.",
+    "checked": "Read «+-2mm» (a plus sign and a hyphen) on the rendered page 19 of TechnicalFeatures_FacesandFigures.pdf (English «Laying and maintenance tips», «calibers (real size)»), as the PDF's text layer holds it. Corrected by Records on 2026-11-21 from «+2mm»."
    },
    {
     "size": "30·30 cm (12”·12”)",
     "sizeDocuments": "30·30 cm (12”·12”)",
     "thickness": "10 mm",
-    "realSize": "298x298 mm with +2mm tolerance",
+    "realSize": "298x298 mm with +-2mm tolerance",
     "group": "Plain Tiles",
     "surfaces": [],
     "colours": [],
     "codes": {},
     "statement": "The collection includes field tiles in 15×15, 15×30 and 30×30 cm formats, available in four earth-inspired colours–Chalk, Sand, Clay and Mud–and in both glossy and matt finishes.",
     "sourceUrl": "https://www.mutina.it/en/collection/facesfigures-by-faye-toogood",
-    "proof": "The page prints the size; the catalogue's PLAIN TILES page and the technical sheet print the same size with other inch values («30·30 cm (12”·12”)»); the real size is the sheet's («calibers (real size)»). No code or availability table ties a colour or a finish to this size: the page and the sheet print one sentence for all sizes («statement»), so colours and surfaces are left empty."
+    "proof": "The page prints the size; the catalogue's PLAIN TILES page and the technical sheet print the same size with other inch values («30·30 cm (12”·12”)»); the real size is the sheet's («calibers (real size)»). No code or availability table ties a colour or a finish to this size: the page and the sheet print one sentence for all sizes («statement»), so colours and surfaces are left empty.",
+    "checked": "Read «+-2mm» (a plus sign and a hyphen) on the rendered page 19 of TechnicalFeatures_FacesandFigures.pdf (English «Laying and maintenance tips», «calibers (real size)»), as the PDF's text layer holds it. Corrected by Records on 2026-11-21 from «+2mm»."
    }
   ],
   "decors": [],
@@ -378,19 +386,21 @@
     "sheet": "FACES & FIGURES",
     "label": "slip resistance",
     "norm": "DIN 51130-04",
-    "required": "-",
+    "required": "–",
     "value": "R11 Matt",
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-    "section": "EN part, «Technical features» (columns STANDARD, FEATURES, VALUE REQUIRED, FACES & FIGURES)"
+    "section": "EN part, «Technical features» (columns STANDARD, FEATURES, VALUE REQUIRED, FACES & FIGURES)",
+    "checked": "Read «–» (an en dash, as the PDF's text layer holds it) in the «VALUE REQUIRED» column on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf (English «Technical features»). Corrected by Records on 2026-11-21 from «-»."
    },
    {
     "sheet": "FACES & FIGURES",
     "label": "slip resistance",
     "norm": "DIN 51097",
-    "required": "-",
+    "required": "–",
     "value": "C Matt",
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-    "section": "EN part, «Technical features» (columns STANDARD, FEATURES, VALUE REQUIRED, FACES & FIGURES)"
+    "section": "EN part, «Technical features» (columns STANDARD, FEATURES, VALUE REQUIRED, FACES & FIGURES)",
+    "checked": "Read «–» (an en dash, as the PDF's text layer holds it) in the «VALUE REQUIRED» column on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf (English «Technical features»). Corrected by Records on 2026-11-21 from «-»."
    },
    {
     "sheet": "FACES & FIGURES",
@@ -498,10 +508,11 @@
     "label": "content of active soluble salts",
     "norm": "UNI EN 772-5:2016",
     "required": "to declare",
-    "value": "SO",
+    "value": "S0",
     "sourceUrl": "https://www.mutina.it/downloads/17090/1844/TechnicalFeatures_Body.pdf",
     "alsoPrinted": "TechnicalFeatures_FacesandFigures.pdf, the Body part, EN «Technical features»",
-    "section": "EN part, «Technical features» (columns STANDARD, FEATURES, VALUE REQUIRED, FACES & FIGURES BODY)"
+    "section": "EN part, «Technical features» (columns STANDARD, FEATURES, VALUE REQUIRED, FACES & FIGURES BODY)",
+    "checked": "Read «S0» (S zero) on the rendered page 10 of TechnicalFeatures_Body.pdf (English «Technical features»), whose second glyph is the same narrow zero as the «0» of «>10%» above it in that column, not Futura's round O; page 30 of TechnicalFeatures_FacesandFigures.pdf is the same page, pixel for pixel at 400 dpi, and both PDFs' text layers hold «S0» in all four languages. Corrected by Records on 2026-11-21 from «SO», the parser's reading."
    },
    {
     "sheet": "FACES & FIGURES BODY",
@@ -581,7 +592,8 @@
      },
      {
       "label": "calibers (real size)",
-      "value": "298x298 mm with +2mm tolerance 298x147 mm with +2mm tolerance 147x147 mm with +2mm tolerance"
+      "value": "298x298 mm with +-2mm tolerance 298x147 mm with +-2mm tolerance 147x147 mm with +-2mm tolerance",
+      "checked": "Read on the rendered page 19 of TechnicalFeatures_FacesandFigures.pdf, English «calibers (real size)», as printed (the sheet spells «tolerence» on page 24), and as the PDF's text layer holds it. Corrected by Records on 2026-11-21 from «+2mm»."
      }
     ],
     "alsoPrinted": [
@@ -617,7 +629,8 @@
      },
      {
       "label": "calibers (real size)",
-      "value": "219x302 - 192x302 with ± 2mm tolerance."
+      "value": "219x302 - 192x302 with +- 2mm tolerance.",
+      "checked": "Read on the rendered page 20 of TechnicalFeatures_FacesandFigures.pdf, English «calibers (real size)», as printed (the sheet spells «tolerence» on page 24), and as the PDF's text layer holds it. Corrected by Records on 2026-11-21 from «± 2mm»."
      }
     ],
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
@@ -650,7 +663,8 @@
      },
      {
       "label": "calibers (real size)",
-      "value": "298x147 mm with +2mm tolerance 147x147 mm with +2mm tolerance"
+      "value": "298x147 mm with +-2mm tolerence 147x147 mm with +-2mm tolerence",
+      "checked": "Read on the rendered page 24 of TechnicalFeatures_FacesandFigures.pdf, English «calibers (real size)», as printed (the sheet spells «tolerence» on page 24), and as the PDF's text layer holds it. Corrected by Records on 2026-11-21 from «+2mm tolerance»."
      }
     ],
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
@@ -684,8 +698,9 @@
      },
      {
       "label": "calibers (real size)",
-      "value": "9.5 x 18.5 x 9 cm with a tolerance of ± 5mm (artisanal product)",
-      "it": "9.5 x 18.5 x 9 con una tolleranza di +5mm (prodotto artigianale)"
+      "value": "9.5 x 18.5 x 9 cm with a tolerance of +-5mm (artisanal product)",
+      "it": "9.5 x 18.5 x 9 con una tolleranza di +-5mm (prodotto artigianale)",
+      "checked": "Read on the rendered page 9 of TechnicalFeatures_Body.pdf (page 29 of TechnicalFeatures_FacesandFigures.pdf is the same page), English «calibers (real size)», as printed (the sheet spells «tolerence» on page 24), and as the PDF's text layer holds it. Corrected by Records on 2026-11-21 from «± 5mm». The Italian line reads «+-5mm» on the rendered page 4 of TechnicalFeatures_Body.pdf, the Spanish one on page 14, the French one (page 19) in the PDF's text layer; corrected from «+5mm»."
      }
     ],
     "sourceUrl": "https://www.mutina.it/downloads/17090/1844/TechnicalFeatures_Body.pdf",
@@ -701,7 +716,7 @@
       "15x30 50%",
       "30x30 25%"
      ],
-     "labelFrom": "catalogue"
+     "labelFrom": "catalogue and sheet"
     },
     {
      "name": "LAYOUT 2",
@@ -709,7 +724,7 @@
       "15x15 11%",
       "15x30 89%"
      ],
-     "labelFrom": "catalogue"
+     "labelFrom": "catalogue and sheet"
     },
     {
      "name": "LAYOUT 3",
@@ -725,7 +740,7 @@
       "15x30 20%",
       "30x30 80%"
      ],
-     "labelFrom": "sheet (the catalogue prints the mix without its label)"
+     "labelFrom": "catalogue and sheet"
     },
     {
      "name": "LAYOUT 5",
@@ -742,7 +757,7 @@
       "15x15 20%",
       "30x30 80%"
      ],
-     "labelFrom": "sheet only"
+     "labelFrom": "catalogue and sheet"
     }
    ],
    "figure": {
@@ -761,11 +776,11 @@
    "heading": "LAYOUT SUGGESTIONS (for plain tiles)",
    "sourceUrl": "https://www.mutina.it/downloads/17059/1828/Mutina_FACES_AND_FIGURES_digital.pdf",
    "alsoPrinted": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-   "note": "Each mix is tied to its layout name by the reading order of the two text layers; labels 1 and 2 are only in the catalogue's text, 4 and 6 only in the sheet's. Check on the rendered pages."
+   "note": "Each mix is printed under its own label, LAYOUT 1 to LAYOUT 6, on the rendered page 40 of the catalogue and page 21 of the technical sheet (English part), the same in both; seen by Records on 2026-11-21, which corrects the collector's reading that some labels were in one document only."
   },
   "packing": [
    {
-    "size": "30-30 cm",
+    "size": "30·30 cm",
     "PCS-SQM": "11,11",
     "PCS-BOX": "12",
     "SQM-BOX": "1,08",
@@ -774,10 +789,11 @@
     "KG-PAL": "981,20",
     "SQM-PAL": "47,52",
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-    "section": "EN part, «Packing»"
+    "section": "EN part, «Packing»",
+    "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as the PDF's text layer holds it: the size with a middle dot and «1set» without spaces. Corrected by Records on 2026-11-21 from «30-30 cm»."
    },
    {
-    "size": "15-30 cm",
+    "size": "15·30 cm",
     "PCS-SQM": "22,22",
     "PCS-BOX": "15",
     "SQM-BOX": "0,68",
@@ -786,10 +802,11 @@
     "KG-PAL": "714",
     "SQM-PAL": "34,68",
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-    "section": "EN part, «Packing»"
+    "section": "EN part, «Packing»",
+    "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as the PDF's text layer holds it: the size with a middle dot and «1set» without spaces. Corrected by Records on 2026-11-21 from «15-30 cm»."
    },
    {
-    "size": "15-15 cm",
+    "size": "15·15 cm",
     "PCS-SQM": "44,44",
     "PCS-BOX": "30",
     "SQM-BOX": "0,68",
@@ -798,7 +815,8 @@
     "KG-PAL": "714",
     "SQM-PAL": "34,68",
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-    "section": "EN part, «Packing»"
+    "section": "EN part, «Packing»",
+    "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as the PDF's text layer holds it: the size with a middle dot and «1set» without spaces. Corrected by Records on 2026-11-21 from «15-15 cm»."
    },
    {
     "size": "FIGURE",
@@ -815,50 +833,54 @@
    {
     "size": "EYES, MOUTHS, NIPPLES",
     "PCS-SQM": "5,56 set",
-    "PCS-BOX": "1 set = 6 pcs",
+    "PCS-BOX": "1set = 6pcs",
     "SQM-BOX": "0,18",
     "BOX-PAL": "30",
     "KG-BOX": "3,75",
     "KG-PAL": "112,50",
     "SQM-PAL": "5,40",
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-    "section": "EN part, «Packing»"
+    "section": "EN part, «Packing»",
+    "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as the PDF's text layer holds it: the size with a middle dot and «1set» without spaces. Corrected by Records on 2026-11-21 from «1 set = 6 pcs»."
    },
    {
     "size": "NOSES, EARS",
     "PCS-SQM": "4,41 set",
-    "PCS-BOX": "1 set = 6 pcs",
+    "PCS-BOX": "1set = 6pcs",
     "SQM-BOX": "0,23",
     "BOX-PAL": "30",
     "KG-BOX": "4,79",
     "KG-PAL": "143,70",
     "SQM-PAL": "6,90",
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-    "section": "EN part, «Packing»"
+    "section": "EN part, «Packing»",
+    "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as the PDF's text layer holds it: the size with a middle dot and «1set» without spaces. Corrected by Records on 2026-11-21 from «1 set = 6 pcs»."
    },
    {
     "size": "FACE",
     "PCS-SQM": "3,33 set",
-    "PCS-BOX": "1 set = 8 pcs",
+    "PCS-BOX": "1set = 8pcs",
     "SQM-BOX": "0,30",
     "BOX-PAL": "30",
     "KG-BOX": "6,07",
     "KG-PAL": "182,10",
     "SQM-PAL": "9",
     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-    "section": "EN part, «Packing»"
+    "section": "EN part, «Packing»",
+    "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as the PDF's text layer holds it: the size with a middle dot and «1set» without spaces. Corrected by Records on 2026-11-21 from «1 set = 8 pcs»."
    },
    {
-    "size": "18,5.9,5 cm",
+    "size": "18,5·9,5 cm",
     "PCS-SQM": "9,48 set",
-    "PCS-BOX": "1 set = 6pz",
+    "PCS-BOX": "1set = 6pz",
     "SQM-BOX": "0,11",
     "BOX-PAL": "64",
     "KG-BOX": "6,40",
     "KG-PAL": "409,60",
     "SQM-PAL": "7,04",
     "sourceUrl": "https://www.mutina.it/downloads/17090/1844/TechnicalFeatures_Body.pdf",
-    "section": "EN part, «Packing»"
+    "section": "EN part, «Packing»",
+    "checked": "Read on the rendered page 10 of TechnicalFeatures_Body.pdf («Packing»), as the PDF's text layer holds it: the size with a middle dot and «1set» without spaces. Corrected by Records on 2026-11-21 from «18,5.9,5 cm» and «1 set = 6pz»."
    }
   ],
   "applications": [
@@ -1673,10 +1695,18 @@
      "section": "the FIGURE technical page"
     },
     {
-     "label": "calibers (real size)",
-     "value": "219x302 - 192x302 with ± 2mm tolerance.",
+     "label": "nominal sizes",
+     "value": "20·30 cm (8”·12”)",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, Figure, «Laying and maintenance tips»"
+     "section": "EN part, page 20, «General information», «nominal sizes»",
+     "checked": "Added by Records on 2026-11-21 from the rendered page; the collector's parser had garbled this cell."
+    },
+    {
+     "label": "calibers (real size)",
+     "value": "219x302 - 192x302 with +- 2mm tolerance.",
+     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
+     "section": "EN part, Figure, «Laying and maintenance tips»",
+     "checked": "Read on the rendered page 20 of TechnicalFeatures_FacesandFigures.pdf, «calibers (real size)», as printed. Corrected by Records on 2026-11-21 from «± 2mm»."
     },
     {
      "label": "specification",
@@ -1907,10 +1937,18 @@
      "sourceUrl": "https://www.mutina.it/downloads/17059/1828/Mutina_FACES_AND_FIGURES_digital.pdf"
     },
     {
-     "label": "calibers (real size)",
-     "value": "298x147 mm with +2mm tolerance 147x147 mm with +2mm tolerance",
+     "label": "nominal sizes",
+     "value": "15·30 - 15·15 cm (6”·12” - 6”·6”)",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, Eyes … Face, «Laying and maintenance tips»"
+     "section": "EN part, page 22, «General information» of «Eyes, Mouths, Nipples, Noses, Ears, Face», «nominal sizes»",
+     "checked": "Added by Records on 2026-11-21 from the rendered page; the collector's parser had garbled this cell."
+    },
+    {
+     "label": "calibers (real size)",
+     "value": "298x147 mm with +-2mm tolerence 147x147 mm with +-2mm tolerence",
+     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
+     "section": "EN part, Eyes … Face, «Laying and maintenance tips»",
+     "checked": "Read on the rendered page 24 of TechnicalFeatures_FacesandFigures.pdf, «calibers (real size)», as printed. Corrected by Records on 2026-11-21 from «+2mm tolerance»."
     },
     {
      "label": "specification",
@@ -1926,9 +1964,10 @@
     },
     {
      "label": "PCS-BOX",
-     "value": "1 set = 6 pcs",
+     "value": "1set = 6pcs",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, «Packing», row EYES, MOUTHS, NIPPLES"
+     "section": "EN part, «Packing», row EYES, MOUTHS, NIPPLES",
+     "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as printed. Corrected by Records on 2026-11-21 from «1 set = 6 pcs»."
     }
    ],
    "features": [
@@ -2078,10 +2117,18 @@
      "sourceUrl": "https://www.mutina.it/downloads/17059/1828/Mutina_FACES_AND_FIGURES_digital.pdf"
     },
     {
-     "label": "calibers (real size)",
-     "value": "298x147 mm with +2mm tolerance 147x147 mm with +2mm tolerance",
+     "label": "nominal sizes",
+     "value": "15·30 - 15·15 cm (6”·12” - 6”·6”)",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, Eyes … Face, «Laying and maintenance tips»"
+     "section": "EN part, page 22, «General information» of «Eyes, Mouths, Nipples, Noses, Ears, Face», «nominal sizes»",
+     "checked": "Added by Records on 2026-11-21 from the rendered page; the collector's parser had garbled this cell."
+    },
+    {
+     "label": "calibers (real size)",
+     "value": "298x147 mm with +-2mm tolerence 147x147 mm with +-2mm tolerence",
+     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
+     "section": "EN part, Eyes … Face, «Laying and maintenance tips»",
+     "checked": "Read on the rendered page 24 of TechnicalFeatures_FacesandFigures.pdf, «calibers (real size)», as printed. Corrected by Records on 2026-11-21 from «+2mm tolerance»."
     },
     {
      "label": "specification",
@@ -2097,9 +2144,10 @@
     },
     {
      "label": "PCS-BOX",
-     "value": "1 set = 6 pcs",
+     "value": "1set = 6pcs",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, «Packing», row NOSES, EARS"
+     "section": "EN part, «Packing», row NOSES, EARS",
+     "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as printed. Corrected by Records on 2026-11-21 from «1 set = 6 pcs»."
     }
    ],
    "features": [
@@ -2249,10 +2297,18 @@
      "sourceUrl": "https://www.mutina.it/downloads/17059/1828/Mutina_FACES_AND_FIGURES_digital.pdf"
     },
     {
-     "label": "calibers (real size)",
-     "value": "298x147 mm with +2mm tolerance 147x147 mm with +2mm tolerance",
+     "label": "nominal sizes",
+     "value": "15·30 - 15·15 cm (6”·12” - 6”·6”)",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, Eyes … Face, «Laying and maintenance tips»"
+     "section": "EN part, page 22, «General information» of «Eyes, Mouths, Nipples, Noses, Ears, Face», «nominal sizes»",
+     "checked": "Added by Records on 2026-11-21 from the rendered page; the collector's parser had garbled this cell."
+    },
+    {
+     "label": "calibers (real size)",
+     "value": "298x147 mm with +-2mm tolerence 147x147 mm with +-2mm tolerence",
+     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
+     "section": "EN part, Eyes … Face, «Laying and maintenance tips»",
+     "checked": "Read on the rendered page 24 of TechnicalFeatures_FacesandFigures.pdf, «calibers (real size)», as printed. Corrected by Records on 2026-11-21 from «+2mm tolerance»."
     },
     {
      "label": "specification",
@@ -2268,9 +2324,10 @@
     },
     {
      "label": "PCS-BOX",
-     "value": "1 set = 6 pcs",
+     "value": "1set = 6pcs",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, «Packing», row EYES, MOUTHS, NIPPLES"
+     "section": "EN part, «Packing», row EYES, MOUTHS, NIPPLES",
+     "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as printed. Corrected by Records on 2026-11-21 from «1 set = 6 pcs»."
     }
    ],
    "features": [
@@ -2431,10 +2488,18 @@
      "sourceUrl": "https://www.mutina.it/downloads/17059/1828/Mutina_FACES_AND_FIGURES_digital.pdf"
     },
     {
-     "label": "calibers (real size)",
-     "value": "298x147 mm with +2mm tolerance 147x147 mm with +2mm tolerance",
+     "label": "nominal sizes",
+     "value": "15·30 - 15·15 cm (6”·12” - 6”·6”)",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, Eyes … Face, «Laying and maintenance tips»"
+     "section": "EN part, page 22, «General information» of «Eyes, Mouths, Nipples, Noses, Ears, Face», «nominal sizes»",
+     "checked": "Added by Records on 2026-11-21 from the rendered page; the collector's parser had garbled this cell."
+    },
+    {
+     "label": "calibers (real size)",
+     "value": "298x147 mm with +-2mm tolerence 147x147 mm with +-2mm tolerence",
+     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
+     "section": "EN part, Eyes … Face, «Laying and maintenance tips»",
+     "checked": "Read on the rendered page 24 of TechnicalFeatures_FacesandFigures.pdf, «calibers (real size)», as printed. Corrected by Records on 2026-11-21 from «+2mm tolerance»."
     },
     {
      "label": "specification",
@@ -2450,9 +2515,10 @@
     },
     {
      "label": "PCS-BOX",
-     "value": "1 set = 6 pcs",
+     "value": "1set = 6pcs",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, «Packing», row NOSES, EARS"
+     "section": "EN part, «Packing», row NOSES, EARS",
+     "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as printed. Corrected by Records on 2026-11-21 from «1 set = 6 pcs»."
     }
    ],
    "features": [
@@ -2629,10 +2695,18 @@
      "sourceUrl": "https://www.mutina.it/downloads/17059/1828/Mutina_FACES_AND_FIGURES_digital.pdf"
     },
     {
-     "label": "calibers (real size)",
-     "value": "298x147 mm with +2mm tolerance 147x147 mm with +2mm tolerance",
+     "label": "nominal sizes",
+     "value": "15·30 - 15·15 cm (6”·12” - 6”·6”)",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, Eyes … Face, «Laying and maintenance tips»"
+     "section": "EN part, page 22, «General information» of «Eyes, Mouths, Nipples, Noses, Ears, Face», «nominal sizes»",
+     "checked": "Added by Records on 2026-11-21 from the rendered page; the collector's parser had garbled this cell."
+    },
+    {
+     "label": "calibers (real size)",
+     "value": "298x147 mm with +-2mm tolerence 147x147 mm with +-2mm tolerence",
+     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
+     "section": "EN part, Eyes … Face, «Laying and maintenance tips»",
+     "checked": "Read on the rendered page 24 of TechnicalFeatures_FacesandFigures.pdf, «calibers (real size)», as printed. Corrected by Records on 2026-11-21 from «+2mm tolerance»."
     },
     {
      "label": "specification",
@@ -2648,9 +2722,10 @@
     },
     {
      "label": "PCS-BOX",
-     "value": "1 set = 6 pcs",
+     "value": "1set = 6pcs",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, «Packing», row EYES, MOUTHS, NIPPLES"
+     "section": "EN part, «Packing», row EYES, MOUTHS, NIPPLES",
+     "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as printed. Corrected by Records on 2026-11-21 from «1 set = 6 pcs»."
     }
    ],
    "features": [
@@ -2800,16 +2875,25 @@
      "sourceUrl": "https://www.mutina.it/downloads/17059/1828/Mutina_FACES_AND_FIGURES_digital.pdf"
     },
     {
-     "label": "calibers (real size)",
-     "value": "298x147 mm with +2mm tolerance 147x147 mm with +2mm tolerance",
+     "label": "nominal sizes",
+     "value": "15·30 - 15·15 cm (6”·12” - 6”·6”)",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, Eyes … Face, «Laying and maintenance tips»"
+     "section": "EN part, page 22, «General information» of «Eyes, Mouths, Nipples, Noses, Ears, Face», «nominal sizes»",
+     "checked": "Added by Records on 2026-11-21 from the rendered page; the collector's parser had garbled this cell."
+    },
+    {
+     "label": "calibers (real size)",
+     "value": "298x147 mm with +-2mm tolerence 147x147 mm with +-2mm tolerence",
+     "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
+     "section": "EN part, Eyes … Face, «Laying and maintenance tips»",
+     "checked": "Read on the rendered page 24 of TechnicalFeatures_FacesandFigures.pdf, «calibers (real size)», as printed. Corrected by Records on 2026-11-21 from «+2mm tolerance»."
     },
     {
      "label": "PCS-BOX",
-     "value": "1 set = 8 pcs",
+     "value": "1set = 8pcs",
      "sourceUrl": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
-     "section": "EN part, «Packing», row FACE"
+     "section": "EN part, «Packing», row FACE",
+     "checked": "Read on the rendered page 25 of TechnicalFeatures_FacesandFigures.pdf («Packing»), as printed. Corrected by Records on 2026-11-21 from «1 set = 8 pcs»."
     }
    ],
    "features": [
@@ -2984,16 +3068,25 @@
      "sourceUrl": "https://www.mutina.it/downloads/17090/1842/Mutina_BODY_digital.pdf"
     },
     {
-     "label": "calibers (real size)",
-     "value": "9.5 x 18.5 x 9 cm with a tolerance of ± 5mm (artisanal product)",
+     "label": "nominal sizes",
+     "value": "9,5·h.18,5·9 cm (3,8”·h.7,3”·3,5)",
      "sourceUrl": "https://www.mutina.it/downloads/17090/1844/TechnicalFeatures_Body.pdf",
-     "section": "EN part, «Laying and maintenance tips»"
+     "section": "EN part, page 8, «General information», «nominal sizes» (page 28 of TechnicalFeatures_FacesandFigures.pdf is the same page; the IT, ES and FR parts, pages 3, 13 and 18, print the same in the PDF's text layer)",
+     "checked": "Added by Records on 2026-11-21 from the rendered page; the collector's parser had garbled this cell."
+    },
+    {
+     "label": "calibers (real size)",
+     "value": "9.5 x 18.5 x 9 cm with a tolerance of +-5mm (artisanal product)",
+     "sourceUrl": "https://www.mutina.it/downloads/17090/1844/TechnicalFeatures_Body.pdf",
+     "section": "EN part, «Laying and maintenance tips»",
+     "checked": "Read on the rendered page 9 of TechnicalFeatures_Body.pdf (page 29 of TechnicalFeatures_FacesandFigures.pdf is the same page), «calibers (real size)», as printed. Corrected by Records on 2026-11-21 from «± 5mm»."
     },
     {
      "label": "PCS-BOX",
-     "value": "1 set = 6pz",
+     "value": "1set = 6pz",
      "sourceUrl": "https://www.mutina.it/downloads/17090/1844/TechnicalFeatures_Body.pdf",
-     "section": "EN part, «Packing»"
+     "section": "EN part, «Packing»",
+     "checked": "Read on the rendered page 10 of TechnicalFeatures_Body.pdf («Packing»), as printed. Corrected by Records on 2026-11-21 from «1 set = 6pz»."
     }
    ],
    "features": [
@@ -3195,12 +3288,12 @@
   "Not recorded: the site data's price, stock, isPurchasable, hasValidEcommerceConfiguration and wishlist fields (every item prints «€ -1»). The packing tables are recorded as printed (collection.packing); they hold no price.",
   "Colours and finishes, as the site's data and the sheet print them: Plain tiles eight items, Chalk, Sand, Clay and Mud each Glossy and Matt; Figure four colours, Matt only (sheet «4 colours in matt finish», press release «Available exclusively in a matt finish and in the collection’s four colours»; the data titles them «Chalk», «Sand», «Clay», «Mud» and their images are named matt); Eyes, Ears, Mouths, Noses, Nipples and Face Chalk only, Matt and Glossy (the data titles them «Eyes Matt», «Eyes Glossy»…; the sheet lists «Chalk Matt», «Chalk Glossy» under each); Body Chalk and Cotto. Finish names in products are the sheet's; the data's titles are kept as «siteTitle».",
   "Combinations: colour × finish of the plain tiles is proved by the site's data (eight items) and the sheet's colour list (eight names). Size × colour × finish is not: no code or availability table ties a colour or a finish to a size. The page prints «The collection includes field tiles in 15×15, 15×30 and 30×30 cm formats, available in four earth-inspired colours–Chalk, Sand, Clay and Mud–and in both glossy and matt finishes.», kept as each size row's «statement»; the rows carry no colours and no surfaces. For the figurative elements and Face, which pieces come in 15·15 and which in 15·30 is not printed in text (the drawings are graphics).",
-  "Conflict, sizes in inches: the page prints «15·15 cm (7”·7”)», «15·30 cm (7”·12”)» for the plain tiles, the elements and Face; the catalogue's technical pages and the sheet print «15·15 cm (6”·6”)», «15·30 cm (6”·12”)» (sheet: «15.15 cm (6\".6\")», «15.30 cm (6\".12\")»). Both are recorded (size and sizeDocuments; «Nominal Sizes» and «SIZES»). The cm values agree.",
-  "Conflict, Body's size: the collection page prints «9,5·18·9 cm (3,8”·7,3”·3,5\")» (the Italian page adds a stray «\")»); Body's own page «9,5·18,5·9 cm (3,8’’·17,3’’·43,5’)»; the catalogues «9,5·18,5 cm (3,8”·7,3”)» with thickness «9 cm»; the sheet's real size «9.5 x 18.5 x 9 cm with a tolerance of ± 5mm (artisanal product)» (IT and ES «+5mm»); the site's data «9,5 x 19,5cm x 9cm» for Chalk and «9,5 x 18,5cm x 9cm» for Cotto. All are recorded with their sources (Body's specs and finishes). The sheets' «nominal sizes» cells read differently in the two PDFs (×9 and .9) and are not recorded.",
+  "Conflict, sizes in inches: the page prints «15·15 cm (7”·7”)», «15·30 cm (7”·12”)» for the plain tiles, the elements and Face; the catalogue's technical pages (pages 35, 37 and 38) and the technical sheet (page 18: «30·30 cm (12”·12”) – 15·30 cm (6”·12”) – 15·15 cm (6”·6”)»; page 22: «15·30 - 15·15 cm (6”·12” - 6”·6”)») print 6”, seen on the rendered pages. Both are recorded (size and sizeDocuments; «Nominal Sizes», «SIZES» and «nominal sizes»). The cm values agree, and the catalogue's PLAIN TILES page prints them alone under its heading: «15x15 cm, 15x30 cm, 30x30 cm» (a feature).",
+  "Conflict, Body's size: the collection page prints «9,5·18·9 cm (3,8”·7,3”·3,5\")» (the Italian page adds a stray «\")»); Body's own page «9,5·18,5·9 cm (3,8’’·17,3’’·43,5’)»; the catalogues «9,5·18,5 cm (3,8”·7,3”)» with thickness «9 cm» (page 39 of the collection's, page 8 of Body's); the sheets' nominal size «9,5·h.18,5·9 cm (3,8”·h.7,3”·3,5)» (rendered page 8 of Body's sheet and page 28 of the collection's; the IT, ES and FR pages print the same in the PDF's text layer) and real size «9.5 x 18.5 x 9 cm with a tolerance of +-5mm (artisanal product)» («+-5mm» on the rendered EN, IT and ES pages and in the FR text layer); the site's data «9,5 x 19,5cm x 9cm» for Chalk and «9,5 x 18,5cm x 9cm» for Cotto. All are recorded with their sources (Body's specs and finishes).",
   "Conflict, a size in the site's data: item 17319 «Nipples Matt» prints the size «36cm x 20cm»; no other item prints a size, and every document gives the elements 15·15 and 15·30 cm.",
   "Conflict, material: the English page prints the glossy line in Italian («Glossy: Gres porcellanato smaltato non rettificato»); the press release says all systems are «Made from glazed porcelain stoneware with coloured bodies», while the sheet and the catalogues print matt pieces unglazed and Body unglazed terracotta. Recorded as printed.",
   "Conflict, production: the collection page prints «Production: Industrial» once for the whole collection, Body included; Body's page, its sheet and both catalogues print «Artisanal» for Body, and the site's data «Handcrafted 3D element by Faye Toogood». Body's specs carry «Artisanal» from its catalogue.",
-  "Conflict, a picture: the site's data gives item 17186 «Noses Glossy» an 880 px image named «Nipples_glossy» (17949_z_Nipples_glossy_880.jpg) and a 440 px image named «Noses_glossy». Both are listed; view the 880 px file before using it.",
+  "Conflict, a picture: the site's data gives item 17186 «Noses Glossy» an 880 px image named «Nipples_glossy» (17949_z_Nipples_glossy_880.jpg) and a 440 px image named «Noses_glossy». Both are listed. Seen after the download (Records, 2026-11-21): the 880 px file is byte for byte the «Nipples Glossy» picture (17948) and shows three nipple tiles; the 440 px file shows three nose tiles, glossy, as the technical sheet's page 23 shows NOSES Chalk Glossy.",
   "The figurative elements: the English page says «Each element is developed in 3 designs», the Italian page and catalogue «Ciascun soggetto è composto da 3 elementi», the sheet «Each set is composed by 6 pieces not singularly sold and already included in one single package.» Face: «The FACE item consists exclusively of the following 8 elements, available in Chalk Matt or Chalk Glossy.», a set of 8 pieces; three layout suggestions by Faye Toogood are drawings. Figure: two shapes, real sizes «219x302 - 192x302 with ± 2mm tolerance.»; whether a box holds both shapes is not printed (PCS-BOX «16»). Body: «The 3 shapes compose one single item.», sets of 6 pieces.",
   "Technical tables: two, kept apart by «sheet»: «FACES & FIGURES» (17 rows, ISO 10545 and slip-resistance norms, for the porcelain pieces; «Where not specified, the values are valid for both finishes (matt and glossy).») and «FACES & FIGURES BODY» (8 rows, UNI EN 772 norms; printed in Body's own sheet and in the Body part of the collection's sheet, identical). Slip resistance, DCOF and pendulum values are printed for matt only. The DCOF row prints no feature (label null).",
   "Firecrawl's PDF parser invents text on picture-only pages; none of it is recorded. In the catalogue's reading: a table in Chinese, «CASA DI MARE», «MATRIX», «KOHLE», «SUNSHINE BATH», «MATRIX TILES», «MATTE TILES», «Ceramic Tile», «SHA», «Cotto Chall»; in the sheets' readings: «MATTHEW HARRIS» (three times under Body's colours), «MARCO BALZANO», «MADRID, ESPAÑA» and a Spanish paragraph about a building in Madrid, «HOME», «MARBLE», «MARBLE TILES», «Shell Melt Shell Clay». The word «Brown» after «Cotto» under Body's colours, in all four languages, is not recorded either: the specification says «2 colours: Chalk, Cotto», as the pages and the data do. The catalogue's photograph index (lines such as «Sand Matt + Face Glossy (Suggestion 2)») sits among invented lines and ties to no listed file, so it is not recorded.",
@@ -3210,6 +3303,7 @@
   "Not read: the Italian Body data (lg=1; the collection's Italian data holds the same two Body items), the journal page /en/mutina-new-collections-faces-figures-by-faye-toogood-and-otto-by-mutina, the designer page, the Italian press release, the ZIP archives (textures, 3D CAD library, press images). The sheet's ES and FR parts were read with the IT and EN ones and are cited only where they differ.",
   "As printed, spellings kept: the Italian page and catalogue print the plain tiles' colours as «Chalk, and, Clay, Mud» («and» for Sand); the Body sheet's EN part prints «FyeToogood»; the English sheet's material cell joins two lines without a space («…(matt)Glazed…») and its category cell («…GLMatt…»), so the catalogue's two lines and the Italian part's cell are used for those two values.",
   "Brand: scraping/MUTINA/brand.json exists and is unchanged; Mutina's logo is already on disk (scraping/_logos/mutina.svg, fill #1d1d1b, dark on light), so this list adds no logo line.",
-  "Page numbers: Firecrawl's reading of these PDFs gives no reliable page numbers (the collection sheet has 60 pages in four languages and five parts), so a value from a PDF cites its part and section heading instead."
+  "Page numbers: Firecrawl's reading of these PDFs gives no reliable page numbers (the collection sheet has 60 pages in four languages and five parts), so a value from a PDF cites its part and section heading instead.",
+  "2026-11-21, Records (wave 5, downloaded files): every listed picture was viewed; the five PDFs were rendered page by page (pdftoppm, 100 to 400 dpi where a glyph decides) and read beside their own text layers. Corrected from the rendered pages, each with a «checked» note: Body's soluble-salts value «S0»; the en dash of the two DIN rows' required value; every real size («+-2mm», «+- 2mm», «+-2mm tolerence», «+-5mm»); the packing table's sizes and sets; the layout labels. Added from the rendered pages: each product's «nominal sizes» from the sheets, and the catalogue's line «15x15 cm, 15x30 cm, 30x30 cm». Every other value of the two technical tables, the catalogue's technical pages (35 to 39) and Body's catalogue (page 8) agrees with this file. The photograph captioned «Figure Mud» on the page (17756) shows tiles of the Clay picture's colour."
  ]
 }

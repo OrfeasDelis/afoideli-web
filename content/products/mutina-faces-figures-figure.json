@@ -1,0 +1,252 @@
+{
+  "id": "mutina-faces-figures-figure",
+  "slug": "mutina-faces-figures-figure",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Mutina, website",
+      "file": null,
+      "url": "https://www.mutina.it/en/collection/facesfigures-by-faye-toogood",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "Figure is printed in matt only, in the collection's four colours.",
+    "Mutina's page captions the photograph of a Figure floor beside a bathtub «Figure Mud»; seen, its tiles have the colour of the Clay picture, not of Mud (the bathtub's white matches the pictures' white): its alt names no colour.",
+    "Whether a box holds both shapes is not printed; the technical sheet's packing table gives 16 pieces a box.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Figure",
+  "brand": "mutina",
+  "collection": "mutina-faces-figures",
+  "category": "tiles",
+  "type": {
+    "el": "Figure",
+    "en": "Figure"
+  },
+  "summary": {
+    "el": "Δύο οργανικά σχήματα σε μέγεθος 20×30 cm συνδυάζονται σε επενδύσεις δαπέδου και τοίχου που κινούνται διαρκώς ανάμεσα στην παράσταση και την αφαίρεση.",
+    "en": "Two organic shapes in the 20×30 cm format combine to create floor and wall coverings that constantly oscillate between figuration and abstraction."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chalk-matt",
+      "name": "Chalk Matt",
+      "swatch": null,
+      "status": "documented",
+      "image": 0
+    },
+    {
+      "id": "sand-matt",
+      "name": "Sand Matt",
+      "swatch": null,
+      "status": "documented",
+      "image": 1
+    },
+    {
+      "id": "clay-matt",
+      "name": "Clay Matt",
+      "swatch": null,
+      "status": "documented",
+      "image": 2
+    },
+    {
+      "id": "mud-matt",
+      "name": "Mud Matt",
+      "swatch": null,
+      "status": "documented",
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο χωρίς εφυάλωση, χωρίς ρεκτιφιέ",
+        "en": "Unglazed and not rectified porcelain stoneware"
+      }
+    },
+    {
+      "label": {
+        "el": "Παραγωγή",
+        "en": "Production"
+      },
+      "value": {
+        "el": "Βιομηχανική",
+        "en": "Industrial"
+      }
+    },
+    {
+      "label": {
+        "el": "Ονομαστικό μέγεθος",
+        "en": "Nominal size"
+      },
+      "value": "20·30 cm (8”·12”)"
+    },
+    {
+      "label": {
+        "el": "Πάχος",
+        "en": "Thickness"
+      },
+      "value": "10 mm"
+    },
+    {
+      "label": {
+        "el": "Πραγματικό μέγεθος",
+        "en": "Real size"
+      },
+      "value": {
+        "el": "219x302 - 192x302 με ανοχή +- 2mm.",
+        "en": "219x302 - 192x302 with +- 2mm tolerance."
+      }
+    },
+    {
+      "label": {
+        "el": "Χρήση",
+        "en": "Use"
+      },
+      "value": {
+        "el": "Δάπεδο, τοίχος - εσωτερικοί και εξωτερικοί χώροι",
+        "en": "Floor, Wall - indoor and outdoor"
+      }
+    },
+    {
+      "label": {
+        "el": "Κατάταξη",
+        "en": "Classification"
+      },
+      "value": "UNI EN 14411 App G (Bla group) UGL"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
+        "en": "Technical Features, Laying and maintenance tips"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Κατάλογος",
+        "en": "Catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/mutina/mutina-faces-figures-figure/swatch-17179-17942-z-chalk-matt-20x30-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα δύο σχήματα του Figure σε Chalk Matt, δίπλα δίπλα σε λευκό φόντο",
+        "en": "The two Figure shapes in Chalk Matt, side by side on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-figure/swatch-17180-17943-z-sand-matt-30x20-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα δύο σχήματα του Figure σε Sand Matt, δίπλα δίπλα σε λευκό φόντο",
+        "en": "The two Figure shapes in Sand Matt, side by side on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-figure/swatch-17181-17944-z-clay-matt-30x20-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα δύο σχήματα του Figure σε Clay Matt, δίπλα δίπλα σε λευκό φόντο",
+        "en": "The two Figure shapes in Clay Matt, side by side on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-figure/swatch-17182-17945-z-figure-mud-matt-30x20-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα δύο σχήματα του Figure σε Mud Matt, δίπλα δίπλα σε λευκό φόντο",
+        "en": "The two Figure shapes in Mud Matt, side by side on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-figure/ambient-06-17756-z-pic-260902-mutina105971-2640.webp",
+      "width": 1257,
+      "height": 1600,
+      "alt": {
+        "el": "Δάπεδο από πλακίδια Figure, τα δύο σχήματα το ένα δίπλα στο άλλο με ανοιχτόχρωμους αρμούς, κάτω από την άκρη λευκής μπανιέρας",
+        "en": "A floor of Figure tiles, the two shapes fitted together with pale joints, under the edge of a white bathtub"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-figure/ambient-12-17775-z-pic-260902-mutina106337-2640.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "el": "Πλακίδια Figure σε τέσσερα χρώματα, από λευκό ως σκούρο καφέ, σκόρπια σε γκρι επιφάνεια",
+        "en": "Figure tiles in four colours, from white to dark brown, scattered on a grey surface"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-figure/ambient-15-17781-z-pic-260902-mutina106045-2640.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "el": "Δάπεδο από πλακίδια Figure σε Chalk, με τρία διάτρητα τούβλα ακουμπισμένα επάνω, δύο λευκά και ένα κεραμιδί",
+        "en": "A floor of Figure tiles in Chalk, with three openwork bricks resting on it, two white and one reddish-brown"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/mutina/mutina-faces-figures-figure/swatch-17179-17942-z-chalk-matt-20x30-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα δύο σχήματα του Figure σε Chalk Matt, δίπλα δίπλα σε λευκό φόντο",
+        "en": "The two Figure shapes in Chalk Matt, side by side on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

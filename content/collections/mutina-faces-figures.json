@@ -1,0 +1,672 @@
+{
+  "id": "mutina-faces-figures",
+  "slug": "mutina-faces-figures",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Mutina, Catalogue, catalogue (PDF)",
+      "file": "scraping/MUTINA/FACES-FIGURES/documents/Mutina_FACES_AND_FIGURES_digital.pdf",
+      "url": "https://www.mutina.it/downloads/17059/1828/Mutina_FACES_AND_FIGURES_digital.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Mutina, Technical Features, Laying and maintenance tips, technical (PDF)",
+      "file": "scraping/MUTINA/FACES-FIGURES/documents/TechnicalFeatures_FacesandFigures.pdf",
+      "url": "https://www.mutina.it/downloads/17059/1830/TechnicalFeatures_FacesandFigures.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Mutina, Catalogue, catalogue (PDF)",
+      "file": "scraping/MUTINA/FACES-FIGURES/documents/Mutina_BODY_digital.pdf",
+      "url": "https://www.mutina.it/downloads/17090/1842/Mutina_BODY_digital.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Mutina, Technical Features, Laying and maintenance tips, technical (PDF)",
+      "file": "scraping/MUTINA/FACES-FIGURES/documents/TechnicalFeatures_Body.pdf",
+      "url": "https://www.mutina.it/downloads/17090/1844/TechnicalFeatures_Body.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Mutina, FACES&FIGURES PRESS RELEASE EN, other (PDF)",
+      "file": "scraping/MUTINA/FACES-FIGURES/documents/Mutina_FacesandFigures_by_FayeToogood_press_release.pdf",
+      "url": "https://www.mutina.it/downloads/17414/1869/Mutina_FacesandFigures%20by%20FayeToogood_press_release.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Mutina, website",
+      "file": null,
+      "url": "https://www.mutina.it/en/collection/facesfigures-by-faye-toogood",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No article code is printed for a size, colour, finish or element.",
+    "No code or availability table ties a plain tile colour or finish to a size: the page prints one sentence for all sizes, so every size of every colour and finish is «on request».",
+    "The layout suggestions, the laying advice and the packing tables are printed in the catalogue and sheets, offered among the downloads, and not shown.",
+    "Mutina prints the plain tiles' sizes with two sets of inch values: «15·15 cm (7”·7”)», «15·30 cm (7”·12”)», «30·30 cm (12”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)», «30·30 cm (12”·12”)» in the catalogue (page 35) and the technical sheet (page 18), seen on the rendered pages. The size rows are not shown until Mutina confirms the inch values; the sizes are stated in centimetres as the catalogue's PLAIN TILES page prints them alone, «15x15 cm, 15x30 cm, 30x30 cm».",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, Faces & Figures page (en): its first sentence, and its sentence on the plain tiles without «earth-inspired») and awaits the owner's review."
+  ],
+  "name": "Faces & Figures",
+  "brand": "mutina",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακίδια από πορσελανάτο σε τέσσερα χρώματα, ματ και γυαλιστερά, με ανάγλυφα παραστατικά στοιχεία και ένα τούβλο από τερακότα, σχέδιο της Faye Toogood για τη Mutina.",
+    "en": "Porcelain stoneware tiles in four colours, matt and glossy, with high-relief figurative elements and a terracotta brick, designed by Faye Toogood for Mutina."
+  },
+  "intro": {
+    "el": "Το Faces & Figures γεννιέται από τη συνάντηση του σώματος με τον πηλό. Η συλλογή περιλαμβάνει πλακίδια σε μεγέθη 15×15, 15×30 και 30×30 cm, σε τέσσερα χρώματα, Chalk, Sand, Clay και Mud, σε γυαλιστερό και ματ φινίρισμα.",
+    "en": "Faces & Figures is born from the encounter between the body and clay. The collection includes field tiles in 15×15, 15×30 and 30×30 cm formats, in four colours, Chalk, Sand, Clay and Mud, and in both glossy and matt finishes."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα, ματ και γυαλιστερό",
+      "en": "4 colours, matt and glossy"
+    },
+    {
+      "el": "Figure, 5 παραστατικά στοιχεία, Face και Body",
+      "en": "Figure, 5 figurative elements, Face and Body"
+    },
+    {
+      "el": "Απλά πλακίδια: ματ για δάπεδο και τοίχο, σε εσωτερικούς και εξωτερικούς χώρους· γυαλιστερά για τοίχο σε εσωτερικούς και εξωτερικούς χώρους και για δάπεδο σε εσωτερικούς χώρους, μόνο σε κατοικίες.",
+      "en": "Plain tiles: matt for floor and wall, indoor and outdoor; glossy for wall indoor and outdoor, and for floor indoor, in residential use only."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Faye Toogood"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη απλών πλακιδίων",
+        "en": "Plain tile sizes"
+      },
+      "value": "15x15 cm, 15x30 cm, 30x30 cm"
+    },
+    {
+      "label": {
+        "el": "Πάχος πλακιδίων",
+        "en": "Tile thickness"
+      },
+      "value": "10 mm"
+    }
+  ],
+  "colours": [
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "swatch": "/media/mutina/faces-figures/swatch-17175-17938-z-chalk-glossy-30x30-880.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/mutina/faces-figures/swatch-17176-17939-z-sand-glossy-30x30-880.webp",
+      "status": "documented"
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "swatch": "/media/mutina/faces-figures/swatch-17177-17940-z-clay-glossy-30x30-880.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mud",
+      "name": "Mud",
+      "swatch": "/media/mutina/faces-figures/swatch-17178-17941-z-mud-glossy-30x30-880.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "desc": {
+        "el": "Πορσελανάτο χωρίς εφυάλωση, χωρίς ρεκτιφιέ",
+        "en": "Unglazed and not rectified porcelain stoneware"
+      },
+      "thickness": []
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "desc": {
+        "el": "Εφυαλωμένο πορσελανάτο, χωρίς ρεκτιφιέ",
+        "en": "Glazed and not rectified porcelain stoneware"
+      },
+      "thickness": []
+    }
+  ],
+  "formats": {},
+  "formatLegend": [],
+  "material": {
+    "chalk": {
+      "glossy": {
+        "src": "/media/mutina/faces-figures/swatch-17175-17938-z-chalk-glossy-30x30-880.webp",
+        "swatch": "/media/mutina/faces-figures/swatch-17175-17938-z-chalk-glossy-30x30-880.webp"
+      },
+      "matt": {
+        "src": "/media/mutina/faces-figures/swatch-17313-18117-z-chalk-matt-30x30-880.webp",
+        "swatch": "/media/mutina/faces-figures/swatch-17313-18117-z-chalk-matt-30x30-880.webp"
+      }
+    },
+    "sand": {
+      "glossy": {
+        "src": "/media/mutina/faces-figures/swatch-17176-17939-z-sand-glossy-30x30-880.webp",
+        "swatch": "/media/mutina/faces-figures/swatch-17176-17939-z-sand-glossy-30x30-880.webp"
+      },
+      "matt": {
+        "src": "/media/mutina/faces-figures/swatch-17314-18118-z-sand-matt-30x30-880.webp",
+        "swatch": "/media/mutina/faces-figures/swatch-17314-18118-z-sand-matt-30x30-880.webp"
+      }
+    },
+    "clay": {
+      "glossy": {
+        "src": "/media/mutina/faces-figures/swatch-17177-17940-z-clay-glossy-30x30-880.webp",
+        "swatch": "/media/mutina/faces-figures/swatch-17177-17940-z-clay-glossy-30x30-880.webp"
+      },
+      "matt": {
+        "src": "/media/mutina/faces-figures/swatch-17315-18119-z-clay-matt-30x30-880.webp",
+        "swatch": "/media/mutina/faces-figures/swatch-17315-18119-z-clay-matt-30x30-880.webp"
+      }
+    },
+    "mud": {
+      "glossy": {
+        "src": "/media/mutina/faces-figures/swatch-17178-17941-z-mud-glossy-30x30-880.webp",
+        "swatch": "/media/mutina/faces-figures/swatch-17178-17941-z-mud-glossy-30x30-880.webp"
+      },
+      "matt": {
+        "src": "/media/mutina/faces-figures/swatch-17316-18120-z-mud-matt-30x30-880.webp",
+        "swatch": "/media/mutina/faces-figures/swatch-17316-18120-z-mud-matt-30x30-880.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/mutina/faces-figures/ambient-07-18106-z-pic-260902-mutina105638-2640.webp",
+      "width": 1257,
+      "height": 1600,
+      "alt": {
+        "el": "Τοίχος από απλά πλακίδια Chalk, γυαλιστερά και ματ, σε μεικτά μεγέθη, με ανάγλυφα διακοσμητικά στοιχεία, αυτιά, μάτια, μύτες, στόματα και θηλές, και λευκό βάζο με αποξηραμένα ροζ λουλούδια σε γκρι δάπεδο",
+        "en": "A wall of Chalk plain tiles, glossy and matt, in mixed sizes, with decorative elements in relief, ears, eyes, noses, mouths and nipples, and a white vase of dried pink flowers on a grey floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/mutina/faces-figures/ambient-01-17754-z-pic-260902-mutina106097-2640.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "el": "Κομμάτια του Faces & Figures σε λευκό, όρθια σε σειρά πάνω σε λευκό ράφι μπροστά σε ανοιχτόχρωμο τοίχο: διάτρητα τούβλα το ένα πάνω στο άλλο, απλά πλακίδια, πλακίδια με ανάγλυφο αυτί, στόμα, μύτη, μάτια και θηλή, και δύο καμπύλα πλακίδια",
+        "en": "Faces & Figures pieces in white standing in a row on a white shelf before a pale wall: stacked openwork bricks, plain tiles, tiles with an ear, a mouth, a nose, eyes and a nipple in relief, and two curved tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "portraits": [
+      {
+        "src": "/media/mutina/faces-figures/ambient-16-18236-z-26176-mtn-tst-fef-amb04-lobby-01-co-v-2640.webp",
+        "width": 1257,
+        "height": 1600,
+        "alt": {
+          "el": "Χώρος υποδοχής: πίσω τοίχος από λευκά πλακίδια με ανάγλυφα παραστατικά στοιχεία, πάγκος και δάπεδο από απλά πλακίδια Mud Matt, ένα φωτιστικό αναμμένο στον πάγκο και ένας άνθρωπος που περνά, θολός",
+          "en": "A reception area: a back wall of white tiles with figurative elements in relief, a counter and floor in Mud Matt plain tiles, a lamp glowing on the counter and a person passing, blurred"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+      },
+      {
+        "src": "/media/mutina/faces-figures/ambient-18-18238-z-pic-260902-mutina105554-2640.webp",
+        "width": 1257,
+        "height": 1600,
+        "alt": {
+          "el": "Τοίχος από απλά πλακίδια Clay, γυαλιστερά επάνω και ματ από κάτω, με χαμηλό κρεμ τραπέζι και ένα μαύρο γλυπτό επάνω του",
+          "en": "A wall of Clay plain tiles, glossy above and matt below, with a low cream table and a black sculpture on it"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+      }
+    ],
+    "wide": {
+      "src": "/media/mutina/faces-figures/ambient-10-17769-z-pic-260902-mutina106306-2640.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "el": "Απλά πλακίδια Faces & Figures σε λευκό, ανοιχτό κίτρινο, ανοιχτό καφέ και σκούρο καφέ, ματ και γυαλιστερά, τετράγωνα και ορθογώνια, απλωμένα σε γκρι επιφάνεια, ένα λευκό όρθιο",
+        "en": "Faces & Figures plain tiles in white, pale yellow, light brown and dark brown, matt and glossy, square and oblong, laid on a grey surface, one white tile standing"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Value required",
+      "Faces & Figures",
+      "Body"
+    ],
+    "source": {
+      "el": "Mutina, Technical Features των Faces & Figures (σελίδα 25) και του Body (σελίδα 10), αγγλικά μέρη",
+      "en": "Mutina, Technical Features of Faces & Figures (page 25) and of Body (page 10), English parts"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "water absorption"
+        },
+        "norm": "ISO 10545/3",
+        "values": [
+          "< 0,5%",
+          "0,1%",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση",
+          "en": "breaking strength"
+        },
+        "norm": "ISO 10545/4",
+        "values": [
+          "Sp> 7,5 min 1100",
+          {
+            "el": "ανθεκτικό",
+            "en": "resistant"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "thermal shock resistance"
+        },
+        "norm": "ISO 10545/9",
+        "values": [
+          {
+            "el": "καμία ορατή αλλοίωση",
+            "en": "no visible alteration"
+          },
+          {
+            "el": "ανθεκτικό",
+            "en": "resistant"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "frost resistance"
+        },
+        "norm": "ISO 10545/12",
+        "values": [
+          {
+            "el": "καμία ορατή αλλοίωση",
+            "en": "no visible alteration"
+          },
+          {
+            "el": "ανθεκτικό",
+            "en": "resistant"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικές προσβολές",
+          "en": "resistance to chemical attacks"
+        },
+        "norm": "ISO 10545/13",
+        "values": [
+          "min B",
+          "A",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε λεκέδες",
+          "en": "stains resistance"
+        },
+        "norm": "ISO 10545/14",
+        "values": [
+          {
+            "el": "κλάση 3",
+            "en": "class 3"
+          },
+          {
+            "el": "κλάση 5",
+            "en": "class 5"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "slip resistance"
+        },
+        "norm": "DIN 51130-04",
+        "values": [
+          "–",
+          {
+            "el": "R11 ματ",
+            "en": "R11 Matt"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "slip resistance"
+        },
+        "norm": "DIN 51097",
+        "values": [
+          "–",
+          {
+            "el": "C ματ",
+            "en": "C Matt"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "DCOF",
+          "en": "DCOF"
+        },
+        "norm": null,
+        "values": [
+          ">= 0,42",
+          {
+            "el": "0,78 ματ",
+            "en": "0,78 matt"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Εκκρεμές (English pendulum)",
+          "en": "english pendulum"
+        },
+        "norm": "BS EN 16165:2021 Annex C",
+        "values": [
+          "PTV > 36",
+          {
+            "el": "65 στεγνό – ματ 60 υγρό – ματ",
+            "en": "65 dry – matt 60 wet – matt"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Εκπομπή VOC",
+          "en": "VOC Emission"
+        },
+        "norm": null,
+        "values": [
+          "",
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          },
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δήλωση περιεχομένου",
+          "en": "Declaration of Contents"
+        },
+        "norm": null,
+        "values": [
+          "",
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          },
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "EPD",
+          "en": "EPD"
+        },
+        "norm": null,
+        "values": [
+          "",
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "SDS",
+          "en": "SDS"
+        },
+        "norm": null,
+        "values": [
+          "",
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          },
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Red List Building Materials",
+          "en": "Red List Building Materials"
+        },
+        "norm": null,
+        "values": [
+          "",
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "BPD3",
+          "en": "BPD3"
+        },
+        "norm": null,
+        "values": [
+          "",
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "HPD",
+          "en": "HPD"
+        },
+        "norm": null,
+        "values": [
+          "",
+          {
+            "el": "διαθέσιμο κατόπιν αιτήματος",
+            "en": "available upon request"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαστάσεις",
+          "en": "dimensions"
+        },
+        "norm": "UNI EN 772-16",
+        "values": [
+          {
+            "el": "προς δήλωση",
+            "en": "to declare"
+          },
+          "",
+          "T2-R2"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "water absorption"
+        },
+        "norm": "UNI EN 772-21:2011",
+        "values": [
+          {
+            "el": "προς δήλωση",
+            "en": "to declare"
+          },
+          "",
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Περιεκτικότητα σε ενεργά διαλυτά άλατα",
+          "en": "content of active soluble salts"
+        },
+        "norm": "UNI EN 772-5:2016",
+        "values": [
+          {
+            "el": "προς δήλωση",
+            "en": "to declare"
+          },
+          "",
+          "S0"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε ψύξη-απόψυξη",
+          "en": "freeze-thaw resistance"
+        },
+        "norm": "UNI EN CEN/TS 772-22:2006",
+        "values": [
+          {
+            "el": "προς δήλωση",
+            "en": "to declare"
+          },
+          "",
+          {
+            "el": "F2 - ακραία έκθεση",
+            "en": "F2 - extreme exposure"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Προσδιορισμός οριζόντιων μεταβλητών φορτίων",
+          "en": "determination of horizontal variable loads"
+        },
+        "norm": "D.M. 1401/2008",
+        "values": [
+          {
+            "el": "προς δήλωση",
+            "en": "to declare"
+          },
+          "",
+          "C2"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Faces & Figures",
+        "en": "Faces & Figures catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
+        "en": "Technical features, laying and maintenance tips"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Κατάλογος Body",
+        "en": "Body catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Body: τεχνικά χαρακτηριστικά",
+        "en": "Body: technical features"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  }
+}

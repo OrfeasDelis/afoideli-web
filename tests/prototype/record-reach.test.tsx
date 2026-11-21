@@ -34,8 +34,8 @@ describe("a category with no view of its own", () => {
     const { container } = await renderPage(RecordsCategoryView({ id: "tiles", locale: "el" }));
     const cards = [...container.querySelectorAll("article")];
 
-    expect(cards).toHaveLength(7);
-    expect(container).toHaveTextContent("7 συλλογές");
+    expect(cards).toHaveLength(8);
+    expect(container).toHaveTextContent("8 συλλογές");
     expect(hrefsIn(container)).toEqual(
       expect.arrayContaining(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush", "/collections/florim-glam-luxe", "/collections/mutina-din"]),
     );
@@ -59,6 +59,7 @@ describe("categoryCollections", () => {
     expect(await cardHrefs("tiles", "el")).toEqual([
       "/collections/kronos-crush",
       "/collections/mutina-din",
+      "/collections/mutina-faces-figures",
       "/collections/kronos-giant",
       "/collections/florim-glam-luxe",
       "/collections/kronos-kore",
