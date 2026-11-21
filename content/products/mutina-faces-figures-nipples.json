@@ -1,0 +1,191 @@
+{
+  "id": "mutina-faces-figures-nipples",
+  "slug": "mutina-faces-figures-nipples",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Mutina, website",
+      "file": null,
+      "url": "https://www.mutina.it/en/collection/facesfigures-by-faye-toogood",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "Mutina prints these sizes with two sets of inch values: «15·15 cm (7”·7”), 15·30 cm (7”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)» in the catalogue (page 37) and «15·30 - 15·15 cm (6”·12” - 6”·6”)» in the technical sheet (page 22), seen on the rendered pages. No nominal size is shown until Mutina confirms the inch values; the sheet's real size is shown.",
+    "Which of the element's 3 designs comes in 15·15 cm and which in 15·30 cm is not printed in words.",
+    "Each element is sold as a set of 6 pieces, not singly.",
+    "The site's data prints «Nipples Matt» with the size «36cm x 20cm», which no other source prints.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Nipples",
+  "brand": "mutina",
+  "collection": "mutina-faces-figures",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικά στοιχεία",
+    "en": "Decorative Elements"
+  },
+  "summary": {
+    "el": "Η συλλογή συμπληρώνεται από πέντε ανάγλυφα παραστατικά στοιχεία που απεικονίζουν μέρη του σώματος να αναδύονται από την επιφάνεια σαν αρχαιολογικά θραύσματα ή αρχαία αναθήματα: Eyes, Ears, Mouths, Noses και Nipples.",
+    "en": "The collection is complemented by five high-relief figurative elements depicting parts of the body emerging from the surface like archaeological fragments or ancient ex-votos—Eyes, Ears, Mouths, Noses and Nipples."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chalk-matt",
+      "name": "Chalk Matt",
+      "swatch": null,
+      "status": "documented",
+      "image": 0
+    },
+    {
+      "id": "chalk-glossy",
+      "name": "Chalk Glossy",
+      "swatch": null,
+      "status": "documented",
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο χωρίς εφυάλωση, χωρίς ρεκτιφιέ (ματ)\nΕφυαλωμένο πορσελανάτο, χωρίς ρεκτιφιέ (γυαλιστερό)",
+        "en": "Unglazed and not rectified porcelain stoneware (matt)\nGlazed and not rectified porcelain stoneware (glossy)"
+      }
+    },
+    {
+      "label": {
+        "el": "Παραγωγή",
+        "en": "Production"
+      },
+      "value": {
+        "el": "Βιομηχανική",
+        "en": "Industrial"
+      }
+    },
+    {
+      "label": {
+        "el": "Πάχος",
+        "en": "Thickness"
+      },
+      "value": "10 mm"
+    },
+    {
+      "label": {
+        "el": "Πραγματικό μέγεθος",
+        "en": "Real size"
+      },
+      "value": {
+        "el": "298x147 mm με ανοχή +-2mm 147x147 mm με ανοχή +-2mm",
+        "en": "298x147 mm with +-2mm tolerence 147x147 mm with +-2mm tolerence"
+      }
+    },
+    {
+      "label": {
+        "el": "Χρήση",
+        "en": "Use"
+      },
+      "value": {
+        "el": "Τοίχος - εσωτερικοί και εξωτερικοί χώροι",
+        "en": "Wall - indoor and outdoor"
+      }
+    },
+    {
+      "label": {
+        "el": "Κατάταξη",
+        "en": "Classification"
+      },
+      "value": {
+        "el": "Γυαλιστερό: UNI EN 14411 App G (Bla group) GL Ματ: UNI EN 14411 App G (Bla group) UGL",
+        "en": "Glossy: UNI EN 14411 App G (Bla group) GL Matt: UNI EN 14411 App G (Bla group) UGL"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
+        "en": "Technical Features, Laying and maintenance tips"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Κατάλογος",
+        "en": "Catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/mutina/mutina-faces-figures-nipples/swatch-17319-18123-z-nipples-matt-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τρία πλακίδια Nipples σε Chalk Matt σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο, το καθένα με ανάγλυφη θηλή",
+        "en": "Three Nipples tiles in Chalk Matt on a white ground, two square and one oblong, each with a nipple in relief"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-nipples/swatch-17185-17948-z-nipples-glossy-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τρία πλακίδια Nipples σε Chalk Glossy σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο, το καθένα με ανάγλυφη θηλή",
+        "en": "Three Nipples tiles in Chalk Glossy on a white ground, two square and one oblong, each with a nipple in relief"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-nipples/ambient-13-17779-z-pic-260902-mutina106371-2640.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "el": "Λευκά πλακίδια, ματ και γυαλιστερά, με ανάγλυφα μάτια, αυτιά, μύτες, στόματα και θηλές, απλωμένα σε μπεζ επιφάνεια",
+        "en": "White tiles, matt and glossy, with eyes, ears, noses, mouths and nipples in relief, laid out on a beige surface"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/mutina/mutina-faces-figures-nipples/swatch-17319-18123-z-nipples-matt-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τρία πλακίδια Nipples σε Chalk Matt σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο, το καθένα με ανάγλυφη θηλή",
+        "en": "Three Nipples tiles in Chalk Matt on a white ground, two square and one oblong, each with a nipple in relief"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

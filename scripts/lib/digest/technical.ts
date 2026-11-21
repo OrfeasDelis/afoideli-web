@@ -101,7 +101,10 @@ function valueOf(ctx: Context, value: string): TechRow["values"][number] {
   return own === undefined ? typeset({ el: value, en: value }).el : textValue(typeset({ el: own, en: value }));
 }
 
-/** The cells the source prints blank, kept blank (""): each must be a cell of the table that holds no value. */
+/**
+ * The cells the source prints blank, kept blank (""): each must be a cell of the table that holds no value. A blank may name
+ * its row's norm too (round 17, wave 5), where two rows share a label under different norms (Faces & Figures' two sheets).
+ */
 function withBlanks(ctx: Context, rows: readonly TechRow[]): TechRow[] {
   const map = ctx.site.technical;
   const headings = map?.columns.map((column) => column.heading) ?? [];
@@ -110,11 +113,12 @@ function withBlanks(ctx: Context, rows: readonly TechRow[]): TechRow[] {
     const column = headings.indexOf(blank.column);
     if (column === -1) refuse(ctx.files.site, `${field}.column`, `"${blank.column}" is not a column (${listed(headings)})`);
     const label = typeset({ el: blank.label, en: blank.label }).en;
-    const found = table.filter((row) => row.label.en === label);
-    if (found.length === 0) refuse(ctx.files.site, field, `no row "${blank.label}" matches`);
+    const isRow = (row: TechRow): boolean => row.label.en === label && (blank.norm === undefined || row.norm === blank.norm);
+    const found = table.filter(isRow);
+    if (found.length === 0) refuse(ctx.files.site, field, `no row "${blank.label}"${blank.norm === undefined ? "" : ` (${blank.norm})`} matches`);
     const held = found.map((row) => row.values[column]).find((value) => value !== null && value !== undefined);
     if (held !== undefined) refuse(ctx.files.site, field, `"${blank.label}" holds "${typeof held === "string" ? held : held.en}" in "${blank.column}"`);
-    return table.map((row) => (row.label.en === label ? { ...row, values: row.values.map((value, index) => (index === column ? "" : value)) } : row));
+    return table.map((row) => (isRow(row) ? { ...row, values: row.values.map((value, index) => (index === column ? "" : value)) } : row));
   }, [...rows]);
 }
 

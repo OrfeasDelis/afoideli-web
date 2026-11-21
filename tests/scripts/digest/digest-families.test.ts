@@ -223,6 +223,34 @@ describe("a technical table", () => {
     expect(() => tile(TECH_COLLECTED, site, TECH_TEXTS)).toThrow(message);
   });
 
+  describe("a blank in one of two rows of the same label under different norms (round 17, wave 5)", () => {
+    const collected = edited(TECH_COLLECTED, (c) =>
+      (c.collection.technical as object[]).push(
+        { sheet: "6 mm", label: "Slip resistance", norm: "DIN 51130", value: "R10" },
+        { sheet: "9 mm", label: "Slip resistance", norm: "DIN 51097", value: "A" },
+      ),
+    );
+    const blanked = (blank: object) =>
+      edited(TECH_SIDECAR, (s) => {
+        Object.assign((s as unknown as { technical: object }).technical, { blanks: [{ label: "Slip resistance", column: "9 mm", note: "The 9 mm sheet prints no such row.", ...blank }] });
+        Object.assign(s.glossary, { "Slip resistance": "Αντιολισθητικότητα" });
+      });
+
+    it("is kept blank in the row of the norm it names, the other row untouched", () => {
+      const rows = tile(collected, blanked({ norm: "DIN 51130" }), TECH_TEXTS).collection.technical?.rows ?? [];
+
+      expect(rows.filter((row) => row.label.en === "Slip resistance").map((row) => [row.norm, row.values])).toEqual([
+        ["DIN 51130", ["R10", ""]],
+        ["DIN 51097", [null, "A"]],
+      ]);
+    });
+
+    it("is refused without a norm where the other row holds the cell, and with a norm no row of the label prints", () => {
+      expect(() => tile(collected, blanked({}), TECH_TEXTS)).toThrow(/site\.json: technical\.blanks\[0\]: "Slip resistance" holds "A" in "9 mm"/);
+      expect(() => tile(collected, blanked({ norm: "DIN 99" }), TECH_TEXTS)).toThrow(/site\.json: technical\.blanks\[0\]: no row "Slip resistance" \(DIN 99\) matches/);
+    });
+  });
+
   it("refuses two values for one cell", () => {
     const twice = edited(TECH_COLLECTED, (c) => (c.collection.technical as object[]).push({ sheet: "6 mm", label: "Water absorption", norm: null, value: "0,1%" }));
 

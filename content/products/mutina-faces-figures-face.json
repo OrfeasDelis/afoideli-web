@@ -1,0 +1,190 @@
+{
+  "id": "mutina-faces-figures-face",
+  "slug": "mutina-faces-figures-face",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Mutina, website",
+      "file": null,
+      "url": "https://www.mutina.it/en/collection/facesfigures-by-faye-toogood",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "Mutina prints these sizes with two sets of inch values: «15·15 cm (7”·7”), 15·30 cm (7”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)» in the catalogue (page 38) and «15·30 - 15·15 cm (6”·12” - 6”·6”)» in the technical sheet (page 22), seen on the rendered pages. No nominal size is shown until Mutina confirms the inch values; the sheet's real size is shown.",
+    "Face is one item of the 8 elements shown, packed as a set of 8 pieces.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Face",
+  "brand": "mutina",
+  "collection": "mutina-faces-figures",
+  "category": "tiles",
+  "type": {
+    "el": "Face",
+    "en": "Face"
+  },
+  "summary": {
+    "el": "Το Face είναι μια σύνθεση από 8 παραστατικά στοιχεία, που συνδυάζονται σε πολλά πρόσωπα, τα οποία ποτέ δεν αποδίδονται κυριολεκτικά αλλά υπονοούνται από την παράθεση των επιμέρους χαρακτηριστικών.",
+    "en": "Face is a special composition consisting of a mix of 8 figurative elements, combined to form multiple faces that are never represented literally, but rather suggested through the juxtaposition of individual features."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chalk-matt",
+      "name": "Chalk Matt",
+      "swatch": null,
+      "status": "documented",
+      "image": 0
+    },
+    {
+      "id": "chalk-glossy",
+      "name": "Chalk Glossy",
+      "swatch": null,
+      "status": "documented",
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο χωρίς εφυάλωση, χωρίς ρεκτιφιέ (ματ)\nΕφυαλωμένο πορσελανάτο, χωρίς ρεκτιφιέ (γυαλιστερό)",
+        "en": "Unglazed and not rectified porcelain stoneware (matt)\nGlazed and not rectified porcelain stoneware (glossy)"
+      }
+    },
+    {
+      "label": {
+        "el": "Παραγωγή",
+        "en": "Production"
+      },
+      "value": {
+        "el": "Βιομηχανική",
+        "en": "Industrial"
+      }
+    },
+    {
+      "label": {
+        "el": "Πάχος",
+        "en": "Thickness"
+      },
+      "value": "10 mm"
+    },
+    {
+      "label": {
+        "el": "Πραγματικό μέγεθος",
+        "en": "Real size"
+      },
+      "value": {
+        "el": "298x147 mm με ανοχή +-2mm 147x147 mm με ανοχή +-2mm",
+        "en": "298x147 mm with +-2mm tolerence 147x147 mm with +-2mm tolerence"
+      }
+    },
+    {
+      "label": {
+        "el": "Χρήση",
+        "en": "Use"
+      },
+      "value": {
+        "el": "Τοίχος - εσωτερικοί και εξωτερικοί χώροι",
+        "en": "Wall - indoor and outdoor"
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
+        "en": "Technical Features, Laying and maintenance tips"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Κατάλογος",
+        "en": "Catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Mutina S.p.a.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/mutina/mutina-faces-figures-face/swatch-17323-18154-z-face-matt-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα οκτώ στοιχεία του Face σε Chalk Matt, απλωμένα σε λευκό φόντο: ένα μάτι, δύο στόματα, μια μύτη, δύο αυτιά και δύο θηλές",
+        "en": "The eight Face elements in Chalk Matt laid out on a white ground: an eye, two mouths, a nose, two ears and two nipples"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-face/swatch-17188-18155-z-face-glossy-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα οκτώ στοιχεία του Face σε Chalk Glossy, απλωμένα σε λευκό φόντο: ένα μάτι, δύο στόματα, μια μύτη, δύο αυτιά και δύο θηλές",
+        "en": "The eight Face elements in Chalk Glossy laid out on a white ground: an eye, two mouths, a nose, two ears and two nipples"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-face/ambient-08-18105-z-26176-mtn-tst-fef-amb07-ingresso-01-co-v-2640.webp",
+      "width": 1257,
+      "height": 1600,
+      "alt": {
+        "el": "Από ανοιχτή πόρτα, τοίχος από απλά πλακίδια Chalk Matt με τα ανάγλυφα στοιχεία του Face Matt και ξύλινος πάγκος με σκούρο μαξιλάρι μπροστά του",
+        "en": "Through an open doorway, a wall of Chalk Matt plain tiles with the Face Matt elements in relief, and a wooden bench with a dark cushion before it"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/mutina/mutina-faces-figures-face/ambient-14-17780-z-pic-260902-mutina105672-2640.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "el": "Τοίχος από απλά πλακίδια Chalk Matt σε μεικτά μεγέθη με τα οκτώ ανάγλυφα στοιχεία του Face",
+        "en": "A wall of Chalk Matt plain tiles in mixed sizes with the eight Face elements in relief"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/mutina/mutina-faces-figures-face/swatch-17323-18154-z-face-matt-880.webp",
+      "width": 880,
+      "height": 880,
+      "alt": {
+        "el": "Τα οκτώ στοιχεία του Face σε Chalk Matt, απλωμένα σε λευκό φόντο: ένα μάτι, δύο στόματα, μια μύτη, δύο αυτιά και δύο θηλές",
+        "en": "The eight Face elements in Chalk Matt laid out on a white ground: an eye, two mouths, a nose, two ears and two nipples"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

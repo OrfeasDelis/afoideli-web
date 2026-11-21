@@ -151,6 +151,7 @@ describe("the pages that list them", () => {
     expect(items.map(cardHref)).toEqual([
       "/collections/kronos-crush",
       "/collections/mutina-din",
+      "/collections/mutina-faces-figures",
       "/collections/kronos-giant",
       "/collections/florim-glam-luxe",
       "/collections/kronos-kore",

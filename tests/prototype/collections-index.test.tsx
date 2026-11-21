@@ -23,6 +23,7 @@ const LABELS = { brand: "Brand", category: "Κατηγορία" };
 const COLLECTIONS: readonly (readonly [key: string, category: string, href: string])[] = [
   ["kronos-crush", "tiles", "/collections/kronos-crush"],
   ["mutina-din", "tiles", "/collections/mutina-din"],
+  ["mutina-faces-figures", "tiles", "/collections/mutina-faces-figures"],
   ["kronos-giant", "tiles", "/collections/kronos-giant"],
   ["florim-glam-luxe", "tiles", "/collections/florim-glam-luxe"],
   ["kronos-kore", "tiles", "/collections/kronos-kore"],

@@ -2,16 +2,20 @@
   "slug": "mutina-faces-figures",
   "category": "tiles",
   "sub": null,
+  "name": {
+    "use": "Faces & Figures",
+    "note": "The page title adds the designer («Faces & Figures by Faye Toogood»); the record names the collection Faces & Figures, as its introduction, catalogue and sheets print it, and states the designer as a fact of its own."
+  },
   "options": "colours",
   "coloursBySurface": true,
   "copy": {
     "summary": {
-      "el": "Πλακίδια από πορσελανάτο σε τέσσερα χρώματα, ματ και γυαλιστερά, με ανάγλυφα παραστατικά στοιχεία, σχέδιο της Faye Toogood για τη Mutina.",
-      "en": "Porcelain stoneware tiles in four colours, matt and glossy, with high-relief figurative elements, designed by Faye Toogood for Mutina."
+      "el": "Πλακίδια από πορσελανάτο σε τέσσερα χρώματα, ματ και γυαλιστερά, με ανάγλυφα παραστατικά στοιχεία και ένα τούβλο από τερακότα, σχέδιο της Faye Toogood για τη Mutina.",
+      "en": "Porcelain stoneware tiles in four colours, matt and glossy, with high-relief figurative elements and a terracotta brick, designed by Faye Toogood for Mutina."
     },
     "intro": {
-      "el": "Το Faces & Figures γεννιέται από τη συνάντηση του σώματος με τον πηλό. Η συλλογή περιλαμβάνει πλακίδια σε μεγέθη 15·15, 15·30 και 30·30 cm, σε τέσσερα χρώματα, Chalk, Sand, Clay και Mud, σε γυαλιστερό και ματ φινίρισμα.",
-      "en": "Faces & Figures is born from the encounter between the body and clay. The collection includes field tiles in 15·15, 15·30 and 30·30 cm formats, in four colours, Chalk, Sand, Clay and Mud, and in both glossy and matt finishes."
+      "el": "Το Faces & Figures γεννιέται από τη συνάντηση του σώματος με τον πηλό. Η συλλογή περιλαμβάνει πλακίδια σε μεγέθη 15×15, 15×30 και 30×30 cm, σε τέσσερα χρώματα, Chalk, Sand, Clay και Mud, σε γυαλιστερό και ματ φινίρισμα.",
+      "en": "Faces & Figures is born from the encounter between the body and clay. The collection includes field tiles in 15×15, 15×30 and 30×30 cm formats, in four colours, Chalk, Sand, Clay and Mud, and in both glossy and matt finishes."
     },
     "source": "Mutina, Faces & Figures page (en): its first sentence, and its sentence on the plain tiles without «earth-inspired»",
     "greek": "translated"
@@ -24,13 +28,24 @@
     {
       "el": "Figure, 5 παραστατικά στοιχεία, Face και Body",
       "en": "Figure, 5 figurative elements, Face and Body"
+    },
+    {
+      "el": "Απλά πλακίδια: ματ για δάπεδο και τοίχο, σε εσωτερικούς και εξωτερικούς χώρους· γυαλιστερά για τοίχο σε εσωτερικούς και εξωτερικούς χώρους και για δάπεδο σε εσωτερικούς χώρους, μόνο σε κατοικίες.",
+      "en": "Plain tiles: matt for floor and wall, indoor and outdoor; glossy for wall indoor and outdoor, and for floor indoor, in residential use only."
     }
   ],
   "keyFacts": [
     {
       "label": {
-        "el": "Πάχος",
-        "en": "Thickness"
+        "el": "Μεγέθη απλών πλακιδίων",
+        "en": "Plain tile sizes"
+      },
+      "value": "15x15 cm, 15x30 cm, 30x30 cm"
+    },
+    {
+      "label": {
+        "el": "Πάχος πλακιδίων",
+        "en": "Tile thickness"
       },
       "value": "10 mm"
     }
@@ -75,7 +90,18 @@
     "Industrial": "Βιομηχανική",
     "Artisanal": "Χειροποίητη",
     "Technical Features, Laying and maintenance tips": "Τεχνικά χαρακτηριστικά, τοποθέτηση και συντήρηση",
-    "Catalogue": "Κατάλογος"
+    "Catalogue": "Κατάλογος",
+    "content of active soluble salts": "Περιεκτικότητα σε ενεργά διαλυτά άλατα",
+    "Unglazed and not rectified porcelain stoneware": "Πορσελανάτο χωρίς εφυάλωση, χωρίς ρεκτιφιέ",
+    "Unglazed and not rectified porcelain stoneware (matt)\nGlazed and not rectified porcelain stoneware (glossy)": "Πορσελανάτο χωρίς εφυάλωση, χωρίς ρεκτιφιέ (ματ)\nΕφυαλωμένο πορσελανάτο, χωρίς ρεκτιφιέ (γυαλιστερό)",
+    "Unglazed Terracotta produced by wet pressing": "Τερακότα χωρίς εφυάλωση, παραγόμενη με υγρή συμπίεση",
+    "Floor, Wall - indoor and outdoor": "Δάπεδο, τοίχος - εσωτερικοί και εξωτερικοί χώροι",
+    "Wall - indoor and outdoor": "Τοίχος - εσωτερικοί και εξωτερικοί χώροι",
+    "Wall indoor and outdoor": "Τοίχος, εσωτερικοί και εξωτερικοί χώροι",
+    "219x302 - 192x302 with +- 2mm tolerance.": "219x302 - 192x302 με ανοχή +- 2mm.",
+    "298x147 mm with +-2mm tolerence 147x147 mm with +-2mm tolerence": "298x147 mm με ανοχή +-2mm 147x147 mm με ανοχή +-2mm",
+    "9.5 x 18.5 x 9 cm with a tolerance of +-5mm (artisanal product)": "9.5 x 18.5 x 9 cm με ανοχή +-5mm (χειροποίητο προϊόν)",
+    "Glossy: UNI EN 14411 App G (Bla group) GL Matt: UNI EN 14411 App G (Bla group) UGL": "Γυαλιστερό: UNI EN 14411 App G (Bla group) GL Ματ: UNI EN 14411 App G (Bla group) UGL"
   },
   "surfaces": [
     {
@@ -104,7 +130,7 @@
       "surfaces": [
         "Glossy"
       ],
-      "proof": "The site's Faces & Figures data lists item 17175 «Chalk Glossy» in its group «Plain tiles» with this file as its picture (imgHd)."
+      "proof": "The site's Faces & Figures data lists item 17175 «Chalk Glossy» in its group «Plain tiles» with this file as its picture (imgHd). Seen on 2026-11-21: one tile in the colour, glossy, filling the frame."
     },
     {
       "option": "Sand",
@@ -112,7 +138,7 @@
       "surfaces": [
         "Glossy"
       ],
-      "proof": "The site's Faces & Figures data lists item 17176 «Sand Glossy» in its group «Plain tiles» with this file as its picture (imgHd)."
+      "proof": "The site's Faces & Figures data lists item 17176 «Sand Glossy» in its group «Plain tiles» with this file as its picture (imgHd). Seen on 2026-11-21: one tile in the colour, glossy, filling the frame."
     },
     {
       "option": "Clay",
@@ -120,7 +146,7 @@
       "surfaces": [
         "Glossy"
       ],
-      "proof": "The site's Faces & Figures data lists item 17177 «Clay Glossy» in its group «Plain tiles» with this file as its picture (imgHd)."
+      "proof": "The site's Faces & Figures data lists item 17177 «Clay Glossy» in its group «Plain tiles» with this file as its picture (imgHd). Seen on 2026-11-21: one tile in the colour, glossy, filling the frame."
     },
     {
       "option": "Mud",
@@ -128,7 +154,7 @@
       "surfaces": [
         "Glossy"
       ],
-      "proof": "The site's Faces & Figures data lists item 17178 «Mud Glossy» in its group «Plain tiles» with this file as its picture (imgHd)."
+      "proof": "The site's Faces & Figures data lists item 17178 «Mud Glossy» in its group «Plain tiles» with this file as its picture (imgHd). Seen on 2026-11-21: one tile in the colour, glossy, filling the frame."
     },
     {
       "option": "Chalk",
@@ -136,7 +162,7 @@
       "surfaces": [
         "Matt"
       ],
-      "proof": "The site's Faces & Figures data lists item 17313 «Chalk Matt» in its group «Plain tiles» with this file as its picture (imgHd)."
+      "proof": "The site's Faces & Figures data lists item 17313 «Chalk Matt» in its group «Plain tiles» with this file as its picture (imgHd). Seen on 2026-11-21: one tile in the colour, matt, filling the frame."
     },
     {
       "option": "Sand",
@@ -144,7 +170,7 @@
       "surfaces": [
         "Matt"
       ],
-      "proof": "The site's Faces & Figures data lists item 17314 «Sand Matt» in its group «Plain tiles» with this file as its picture (imgHd)."
+      "proof": "The site's Faces & Figures data lists item 17314 «Sand Matt» in its group «Plain tiles» with this file as its picture (imgHd). Seen on 2026-11-21: one tile in the colour, matt, filling the frame."
     },
     {
       "option": "Clay",
@@ -152,7 +178,7 @@
       "surfaces": [
         "Matt"
       ],
-      "proof": "The site's Faces & Figures data lists item 17315 «Clay Matt» in its group «Plain tiles» with this file as its picture (imgHd)."
+      "proof": "The site's Faces & Figures data lists item 17315 «Clay Matt» in its group «Plain tiles» with this file as its picture (imgHd). Seen on 2026-11-21: one tile in the colour, matt, filling the frame."
     },
     {
       "option": "Mud",
@@ -160,7 +186,7 @@
       "surfaces": [
         "Matt"
       ],
-      "proof": "The site's Faces & Figures data lists item 17316 «Mud Matt» in its group «Plain tiles» with this file as its picture (imgHd)."
+      "proof": "The site's Faces & Figures data lists item 17316 «Mud Matt» in its group «Plain tiles» with this file as its picture (imgHd). Seen on 2026-11-21: one tile in the colour, matt, filling the frame."
     }
   ],
   "applications": [
@@ -200,18 +226,44 @@
   ],
   "media": {
     "card": {
-      "file": "images/ambient-05-17786_z_Pic_260902_Mutina105344_2640.jpg",
+      "file": "images/ambient-07-18106_z_Pic_260902_Mutina105638_2640.jpg",
       "alt": {
-        "el": "Πλακίδια Faces & Figures σε Mud, γυαλιστερά και ματ",
-        "en": "Faces & Figures plain tiles in Mud, glossy and matt"
+        "el": "Τοίχος από απλά πλακίδια Chalk, γυαλιστερά και ματ, σε μεικτά μεγέθη, με ανάγλυφα διακοσμητικά στοιχεία, αυτιά, μάτια, μύτες, στόματα και θηλές, και λευκό βάζο με αποξηραμένα ροζ λουλούδια σε γκρι δάπεδο",
+        "en": "A wall of Chalk plain tiles, glossy and matt, in mixed sizes, with decorative elements in relief, ears, eyes, noses, mouths and nipples, and a white vase of dried pink flowers on a grey floor"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/ambient-01-17754_z_Pic_260902_Mutina106097_2640.jpg",
       "alt": {
-        "el": "Χώρος με πλακίδια Faces & Figures της Mutina",
-        "en": "A space in Mutina Faces & Figures tiles"
+        "el": "Κομμάτια του Faces & Figures σε λευκό, όρθια σε σειρά πάνω σε λευκό ράφι μπροστά σε ανοιχτόχρωμο τοίχο: διάτρητα τούβλα το ένα πάνω στο άλλο, απλά πλακίδια, πλακίδια με ανάγλυφο αυτί, στόμα, μύτη, μάτια και θηλή, και δύο καμπύλα πλακίδια",
+        "en": "Faces & Figures pieces in white standing in a row on a white shelf before a pale wall: stacked openwork bricks, plain tiles, tiles with an ear, a mouth, a nose, eyes and a nipple in relief, and two curved tiles"
+      },
+      "caption": "none"
+    },
+    "portraits": [
+      {
+        "file": "images/ambient-16-18236_z_26176-MTN-TST-FeF-AMB04-LOBBY-01-co-v_2640.jpg",
+        "alt": {
+          "el": "Χώρος υποδοχής: πίσω τοίχος από λευκά πλακίδια με ανάγλυφα παραστατικά στοιχεία, πάγκος και δάπεδο από απλά πλακίδια Mud Matt, ένα φωτιστικό αναμμένο στον πάγκο και ένας άνθρωπος που περνά, θολός",
+          "en": "A reception area: a back wall of white tiles with figurative elements in relief, a counter and floor in Mud Matt plain tiles, a lamp glowing on the counter and a person passing, blurred"
+        },
+        "caption": "none"
+      },
+      {
+        "file": "images/ambient-18-18238_z_Pic_260902_Mutina105554_2640.jpg",
+        "alt": {
+          "el": "Τοίχος από απλά πλακίδια Clay, γυαλιστερά επάνω και ματ από κάτω, με χαμηλό κρεμ τραπέζι και ένα μαύρο γλυπτό επάνω του",
+          "en": "A wall of Clay plain tiles, glossy above and matt below, with a low cream table and a black sculpture on it"
+        },
+        "caption": "none"
+      }
+    ],
+    "wide": {
+      "file": "images/ambient-10-17769_z_Pic_260902_Mutina106306_2640.jpg",
+      "alt": {
+        "el": "Απλά πλακίδια Faces & Figures σε λευκό, ανοιχτό κίτρινο, ανοιχτό καφέ και σκούρο καφέ, ματ και γυαλιστερά, τετράγωνα και ορθογώνια, απλωμένα σε γκρι επιφάνεια, ένα λευκό όρθιο",
+        "en": "Faces & Figures plain tiles in white, pale yellow, light brown and dark brown, matt and glossy, square and oblong, laid on a grey surface, one white tile standing"
       },
       "caption": "none"
     }
@@ -248,8 +300,8 @@
   ],
   "technical": {
     "source": {
-      "el": "Mutina, Technical Features των Faces & Figures και του Body, αγγλικά μέρη",
-      "en": "Mutina, Technical Features of Faces & Figures and of Body, English parts"
+      "el": "Mutina, Technical Features των Faces & Figures (σελίδα 25) και του Body (σελίδα 10), αγγλικά μέρη",
+      "en": "Mutina, Technical Features of Faces & Figures (page 25) and of Body (page 10), English parts"
     },
     "columns": [
       {
@@ -275,15 +327,138 @@
         }
       }
     ],
-    "leaveOut": [
+    "blanks": [
+      {
+        "label": "VOC Emission",
+        "column": "Value required",
+        "note": "The technical sheets print this row with its «VALUE REQUIRED» cell empty (page 25 of the collection's sheet; page 10 of Body's, for the rows it prints)."
+      },
+      {
+        "label": "Declaration of Contents",
+        "column": "Value required",
+        "note": "The technical sheets print this row with its «VALUE REQUIRED» cell empty (page 25 of the collection's sheet; page 10 of Body's, for the rows it prints)."
+      },
+      {
+        "label": "EPD",
+        "column": "Value required",
+        "note": "The technical sheets print this row with its «VALUE REQUIRED» cell empty (page 25 of the collection's sheet; page 10 of Body's, for the rows it prints)."
+      },
+      {
+        "label": "SDS",
+        "column": "Value required",
+        "note": "The technical sheets print this row with its «VALUE REQUIRED» cell empty (page 25 of the collection's sheet; page 10 of Body's, for the rows it prints)."
+      },
+      {
+        "label": "Red List Building Materials",
+        "column": "Value required",
+        "note": "The technical sheets print this row with its «VALUE REQUIRED» cell empty (page 25 of the collection's sheet; page 10 of Body's, for the rows it prints)."
+      },
+      {
+        "label": "BPD3",
+        "column": "Value required",
+        "note": "The technical sheets print this row with its «VALUE REQUIRED» cell empty (page 25 of the collection's sheet; page 10 of Body's, for the rows it prints)."
+      },
+      {
+        "label": "HPD",
+        "column": "Value required",
+        "note": "The technical sheets print this row with its «VALUE REQUIRED» cell empty (page 25 of the collection's sheet; page 10 of Body's, for the rows it prints)."
+      },
+      {
+        "label": "water absorption",
+        "norm": "ISO 10545/3",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "breaking strength",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "thermal shock resistance",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "frost resistance",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "resistance to chemical attacks",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "stains resistance",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "slip resistance",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "DCOF",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "english pendulum",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "EPD",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "Red List Building Materials",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "BPD3",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "HPD",
+        "column": "Body",
+        "note": "Body's technical sheet (page 10) prints no such row: Body's values are its own UNI EN 772 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "water absorption",
+        "norm": "UNI EN 772-21:2011",
+        "column": "Faces & Figures",
+        "note": "The collection's technical sheet (page 25) prints no such row for the porcelain pieces, whose values are their own ISO 10545 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "dimensions",
+        "column": "Faces & Figures",
+        "note": "The collection's technical sheet (page 25) prints no such row for the porcelain pieces, whose values are their own ISO 10545 rows. The cell is known to be empty, not unread."
+      },
       {
         "label": "content of active soluble salts",
-        "note": "The value reads «SO» as a PDF parser read the sheet, where Mutina's other sheets print «S0» in some languages; the row is not shown until the rendered sheet is seen."
+        "column": "Faces & Figures",
+        "note": "The collection's technical sheet (page 25) prints no such row for the porcelain pieces, whose values are their own ISO 10545 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "freeze-thaw resistance",
+        "column": "Faces & Figures",
+        "note": "The collection's technical sheet (page 25) prints no such row for the porcelain pieces, whose values are their own ISO 10545 rows. The cell is known to be empty, not unread."
+      },
+      {
+        "label": "determination of horizontal variable loads",
+        "column": "Faces & Figures",
+        "note": "The collection's technical sheet (page 25) prints no such row for the porcelain pieces, whose values are their own ISO 10545 rows. The cell is known to be empty, not unread."
       }
     ]
   },
   "products": {
-    "imageMode": "context",
+    "imageMode": "isolated",
     "specs": {
       "SIZES": {
         "key": "nominalSize"
@@ -317,6 +492,9 @@
       },
       "PCS-BOX": {
         "leaveOut": "Packing: the sets are stated in the products' unknown; the packing table is not shown."
+      },
+      "nominal sizes": {
+        "key": "nominalSize"
       }
     },
     "items": {
@@ -330,27 +508,59 @@
           {
             "finish": "Chalk Matt",
             "image": "images/swatch-17179-17942_z_chalk_matt_20x30_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17179 «Chalk» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17179 «Chalk» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: the two Figure shapes in Chalk Matt, side by side on white, as the technical sheet's page 20 shows them."
           },
           {
             "finish": "Sand Matt",
             "image": "images/swatch-17180-17943_z_sand_matt_30x20_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17180 «Sand» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17180 «Sand» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: the two Figure shapes in Sand Matt, side by side on white, as the technical sheet's page 20 shows them."
           },
           {
             "finish": "Clay Matt",
             "image": "images/swatch-17181-17944_z_clay_matt_30x20_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17181 «Clay» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17181 «Clay» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: the two Figure shapes in Clay Matt, side by side on white, as the technical sheet's page 20 shows them."
           },
           {
             "finish": "Mud Matt",
             "image": "images/swatch-17182-17945_z_figure_mud_matt_30x20_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17182 «Mud» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17182 «Mud» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: the two Figure shapes in Mud Matt, side by side on white, as the technical sheet's page 20 shows them."
           }
         ],
         "unknown": [
-          "Figure is printed in matt only, in the collection's four colours."
-        ]
+          "Figure is printed in matt only, in the collection's four colours.",
+          "Mutina's page captions the photograph of a Figure floor beside a bathtub «Figure Mud»; seen, its tiles have the colour of the Clay picture, not of Mud (the bathtub's white matches the pictures' white): its alt names no colour.",
+          "Whether a box holds both shapes is not printed; the technical sheet's packing table gives 16 pieces a box."
+        ],
+        "alts": {
+          "images/swatch-17179-17942_z_chalk_matt_20x30_880.jpg": {
+            "el": "Τα δύο σχήματα του Figure σε Chalk Matt, δίπλα δίπλα σε λευκό φόντο",
+            "en": "The two Figure shapes in Chalk Matt, side by side on a white ground"
+          },
+          "images/swatch-17180-17943_z_sand_matt_30x20_880.jpg": {
+            "el": "Τα δύο σχήματα του Figure σε Sand Matt, δίπλα δίπλα σε λευκό φόντο",
+            "en": "The two Figure shapes in Sand Matt, side by side on a white ground"
+          },
+          "images/swatch-17181-17944_z_clay_matt_30x20_880.jpg": {
+            "el": "Τα δύο σχήματα του Figure σε Clay Matt, δίπλα δίπλα σε λευκό φόντο",
+            "en": "The two Figure shapes in Clay Matt, side by side on a white ground"
+          },
+          "images/swatch-17182-17945_z_figure_mud_matt_30x20_880.jpg": {
+            "el": "Τα δύο σχήματα του Figure σε Mud Matt, δίπλα δίπλα σε λευκό φόντο",
+            "en": "The two Figure shapes in Mud Matt, side by side on a white ground"
+          },
+          "images/ambient-06-17756_z_Pic_260902_Mutina105971_2640.jpg": {
+            "el": "Δάπεδο από πλακίδια Figure, τα δύο σχήματα το ένα δίπλα στο άλλο με ανοιχτόχρωμους αρμούς, κάτω από την άκρη λευκής μπανιέρας",
+            "en": "A floor of Figure tiles, the two shapes fitted together with pale joints, under the edge of a white bathtub"
+          },
+          "images/ambient-12-17775_z_Pic_260902_Mutina106337_2640.jpg": {
+            "el": "Πλακίδια Figure σε τέσσερα χρώματα, από λευκό ως σκούρο καφέ, σκόρπια σε γκρι επιφάνεια",
+            "en": "Figure tiles in four colours, from white to dark brown, scattered on a grey surface"
+          },
+          "images/ambient-15-17781_z_Pic_260902_Mutina106045_2640.jpg": {
+            "el": "Δάπεδο από πλακίδια Figure σε Chalk, με τρία διάτρητα τούβλα ακουμπισμένα επάνω, δύο λευκά και ένα κεραμιδί",
+            "en": "A floor of Figure tiles in Chalk, with three openwork bricks resting on it, two white and one reddish-brown"
+          }
+        }
       },
       "Face": {
         "slug": "face",
@@ -362,20 +572,41 @@
           {
             "finish": "Chalk Matt",
             "image": "images/swatch-17323-18154_z_Face_MATT_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17323 «Face Matt» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17323 «Face Matt» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: the eight Face elements in Chalk Matt, as the technical sheet's page 23 shows them."
           },
           {
             "finish": "Chalk Glossy",
             "image": "images/swatch-17188-18155_z_Face_GLOSSY_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17188 «Face Glossy» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17188 «Face Glossy» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: the eight Face elements in Chalk Glossy, as the technical sheet's page 23 shows them."
           }
         ],
         "leaveOut": [
-          "SIZES"
+          "SIZES",
+          "Nominal Sizes",
+          "nominal sizes"
         ],
         "unknown": [
-          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown."
-        ]
+          "Mutina prints these sizes with two sets of inch values: «15·15 cm (7”·7”), 15·30 cm (7”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)» in the catalogue (page 38) and «15·30 - 15·15 cm (6”·12” - 6”·6”)» in the technical sheet (page 22), seen on the rendered pages. No nominal size is shown until Mutina confirms the inch values; the sheet's real size is shown.",
+          "Face is one item of the 8 elements shown, packed as a set of 8 pieces."
+        ],
+        "alts": {
+          "images/swatch-17323-18154_z_Face_MATT_880.jpg": {
+            "el": "Τα οκτώ στοιχεία του Face σε Chalk Matt, απλωμένα σε λευκό φόντο: ένα μάτι, δύο στόματα, μια μύτη, δύο αυτιά και δύο θηλές",
+            "en": "The eight Face elements in Chalk Matt laid out on a white ground: an eye, two mouths, a nose, two ears and two nipples"
+          },
+          "images/swatch-17188-18155_z_Face_GLOSSY_880.jpg": {
+            "el": "Τα οκτώ στοιχεία του Face σε Chalk Glossy, απλωμένα σε λευκό φόντο: ένα μάτι, δύο στόματα, μια μύτη, δύο αυτιά και δύο θηλές",
+            "en": "The eight Face elements in Chalk Glossy laid out on a white ground: an eye, two mouths, a nose, two ears and two nipples"
+          },
+          "images/ambient-08-18105_z_26176-MTN-TST-FeF-AMB07-INGRESSO-01-co-v_2640.jpg": {
+            "el": "Από ανοιχτή πόρτα, τοίχος από απλά πλακίδια Chalk Matt με τα ανάγλυφα στοιχεία του Face Matt και ξύλινος πάγκος με σκούρο μαξιλάρι μπροστά του",
+            "en": "Through an open doorway, a wall of Chalk Matt plain tiles with the Face Matt elements in relief, and a wooden bench with a dark cushion before it"
+          },
+          "images/ambient-14-17780_z_Pic_260902_Mutina105672_2640.jpg": {
+            "el": "Τοίχος από απλά πλακίδια Chalk Matt σε μεικτά μεγέθη με τα οκτώ ανάγλυφα στοιχεία του Face",
+            "en": "A wall of Chalk Matt plain tiles in mixed sizes with the eight Face elements in relief"
+          }
+        }
       },
       "Body": {
         "slug": "body",
@@ -387,25 +618,45 @@
           {
             "finish": "Chalk",
             "image": "images/swatch-17189-17952_z_body_chalk_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17189 «Chalk» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17189 «Chalk» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: the three Body shapes in Chalk, as Body's technical sheet's page 9 shows them."
           },
           {
             "finish": "Cotto",
             "image": "images/swatch-17190-17953_z_body_cotto_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17190 «Cotto» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17190 «Cotto» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: the three Body shapes in Cotto, as Body's technical sheet's page 9 shows them."
           }
         ],
         "leaveOut": [
           "SIZES",
           "Nominal Sizes",
           "Nominal Sizes (Body page)",
+          "nominal sizes",
           "PRODUCTION"
         ],
         "unknown": [
-          "Body's size is printed five ways: «9,5·18,5 cm» (technical sheet), «9,5·18·9 cm» (collection page), «9,5·18,5·9 cm (3,8’’·17,3’’·43,5’)» (Body page), and «9,5 x 19,5cm x 9cm» and «9,5 x 18,5cm x 9cm» for its two colours in the site's data; no size is shown until Mutina confirms it. The real size of the sheet («9.5 x 18.5 x 9 cm with a tolerance of ± 5mm») is shown.",
-          "Body's production is «Artisanal» on its own sheet and «Industrial» in the collection page's one block for all products; it is not shown until Mutina confirms it.",
+          "Body's size is printed in six forms: «9,5·18·9 cm (3,8”·7,3”·3,5\")» (the collection page), «9,5·18,5·9 cm (3,8’’·17,3’’·43,5’)» (Body's page), «9,5·18,5 cm (3,8”·7,3”)» with thickness «9 cm» (both catalogues), «9,5·h.18,5·9 cm (3,8”·h.7,3”·3,5)» (both technical sheets, page 8 of Body's), and «9,5 x 19,5cm x 9cm» for Chalk and «9,5 x 18,5cm x 9cm» for Cotto (the site's data). No nominal size is shown until Mutina confirms it; the thickness, «9 cm», which every source prints, and the sheets' real size are shown.",
+          "Body's production is «Artisanal» on its technical sheets (page 8), both catalogues and its own page, and «Industrial» in the collection page's one block for all products; it is not shown until Mutina confirms it.",
           "The three shapes form one item, sold as a set of 6 pieces, not singly."
-        ]
+        ],
+        "alts": {
+          "images/swatch-17189-17952_z_body_chalk_880.jpg": {
+            "el": "Τα τρία σχήματα του Body σε Chalk, το ένα πάνω από το άλλο, σε ανοιχτόχρωμο φόντο",
+            "en": "The three Body shapes in Chalk, one above another, on a pale ground"
+          },
+          "images/swatch-17190-17953_z_body_cotto_880.jpg": {
+            "el": "Τα τρία σχήματα του Body σε Cotto, το ένα πάνω από το άλλο, σε ανοιχτόχρωμο φόντο",
+            "en": "The three Body shapes in Cotto, one above another, on a pale ground"
+          },
+          "images/ambient-09-17839_z_26176-MTN-TST-BRICK-AMB02-01-co-v_2640.jpg": {
+            "el": "Διάτρητος τοίχος από τούβλα Body σε Chalk μπροστά σε κήπο, ένας άνθρωπος που περνά, θολός, και φως σε κηλίδες στο δάπεδο",
+            "en": "An openwork wall of Body bricks in Chalk before a garden, a person walking past, blurred, and dappled light on the floor"
+          },
+          "images/ambient-11-17774_z_Pic_260902_Mutina106963_2640.jpg": {
+            "el": "Τούβλα Body σε μπεζ δάπεδο μπροστά σε λαδί τοίχο: δύο στοίβες από λευκά τούβλα, δύο και τρία, και ένα κεραμιδί τούβλο ανάμεσά τους",
+            "en": "Body bricks on a beige floor before an olive wall: two stacks of white bricks, of two and three, and one reddish-brown brick between them"
+          }
+        },
+        "ownFinishes": "Body's Chalk and Cotto are colours of terracotta (its sheet, «2 colours: Chalk, Cotto»); the plain tiles' Chalk is a colour of porcelain stoneware, whose pictures are not Body's swatch."
       },
       "Eyes": {
         "slug": "eyes",
@@ -417,21 +668,38 @@
           {
             "finish": "Chalk Matt",
             "image": "images/swatch-17317-18121_z_eyes_matt_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17317 «Eyes Matt» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17317 «Eyes Matt» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: three Eyes tiles in a matt finish, as the technical sheet's pages 22 and 23 show EYES Chalk Matt."
           },
           {
             "finish": "Chalk Glossy",
             "image": "images/swatch-17183-17946_z_Eyes_Glossy_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17183 «Eyes Glossy» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17183 «Eyes Glossy» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: three Eyes tiles in a glossy finish, as the technical sheet's pages 22 and 23 show EYES Chalk Glossy."
           }
         ],
         "leaveOut": [
-          "SIZES"
+          "SIZES",
+          "Nominal Sizes",
+          "nominal sizes"
         ],
         "unknown": [
-          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown.",
+          "Mutina prints these sizes with two sets of inch values: «15·15 cm (7”·7”), 15·30 cm (7”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)» in the catalogue (page 37) and «15·30 - 15·15 cm (6”·12” - 6”·6”)» in the technical sheet (page 22), seen on the rendered pages. No nominal size is shown until Mutina confirms the inch values; the sheet's real size is shown.",
+          "Which of the element's 3 designs comes in 15·15 cm and which in 15·30 cm is not printed in words.",
           "Each element is sold as a set of 6 pieces, not singly."
-        ]
+        ],
+        "alts": {
+          "images/swatch-17317-18121_z_eyes_matt_880.jpg": {
+            "el": "Τρία πλακίδια Eyes σε Chalk Matt σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο, το καθένα με ανάγλυφο μάτι",
+            "en": "Three Eyes tiles in Chalk Matt on a white ground, two square and one oblong, each with an eye in relief"
+          },
+          "images/swatch-17183-17946_z_Eyes_Glossy_880.jpg": {
+            "el": "Τρία πλακίδια Eyes σε Chalk Glossy σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο, το καθένα με ανάγλυφο μάτι",
+            "en": "Three Eyes tiles in Chalk Glossy on a white ground, two square and one oblong, each with an eye in relief"
+          },
+          "images/ambient-13-17779_z_Pic_260902_Mutina106371_2640.jpg": {
+            "el": "Λευκά πλακίδια, ματ και γυαλιστερά, με ανάγλυφα μάτια, αυτιά, μύτες, στόματα και θηλές, απλωμένα σε μπεζ επιφάνεια",
+            "en": "White tiles, matt and glossy, with eyes, ears, noses, mouths and nipples in relief, laid out on a beige surface"
+          }
+        }
       },
       "Ears": {
         "slug": "ears",
@@ -443,21 +711,38 @@
           {
             "finish": "Chalk Matt",
             "image": "images/swatch-17321-18125_z_Ears_Matt_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17321 «Ears Matt» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17321 «Ears Matt» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: three Ears tiles in a matt finish, as the technical sheet's pages 22 and 23 show EARS Chalk Matt."
           },
           {
             "finish": "Chalk Glossy",
             "image": "images/swatch-17187-17950_z_Ears_Glossy_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17187 «Ears Glossy» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17187 «Ears Glossy» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: three Ears tiles in a glossy finish, as the technical sheet's pages 22 and 23 show EARS Chalk Glossy."
           }
         ],
         "leaveOut": [
-          "SIZES"
+          "SIZES",
+          "Nominal Sizes",
+          "nominal sizes"
         ],
         "unknown": [
-          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown.",
+          "Mutina prints these sizes with two sets of inch values: «15·15 cm (7”·7”), 15·30 cm (7”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)» in the catalogue (page 37) and «15·30 - 15·15 cm (6”·12” - 6”·6”)» in the technical sheet (page 22), seen on the rendered pages. No nominal size is shown until Mutina confirms the inch values; the sheet's real size is shown.",
+          "Which of the element's 3 designs comes in 15·15 cm and which in 15·30 cm is not printed in words.",
           "Each element is sold as a set of 6 pieces, not singly."
-        ]
+        ],
+        "alts": {
+          "images/swatch-17321-18125_z_Ears_Matt_880.jpg": {
+            "el": "Τρία πλακίδια Ears σε Chalk Matt σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο όρθιο, το καθένα με ανάγλυφο αυτί",
+            "en": "Three Ears tiles in Chalk Matt on a white ground, two square and one upright oblong, each with an ear in relief"
+          },
+          "images/swatch-17187-17950_z_Ears_Glossy_880.jpg": {
+            "el": "Τρία πλακίδια Ears σε Chalk Glossy σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο όρθιο, το καθένα με ανάγλυφο αυτί",
+            "en": "Three Ears tiles in Chalk Glossy on a white ground, two square and one upright oblong, each with an ear in relief"
+          },
+          "images/ambient-13-17779_z_Pic_260902_Mutina106371_2640.jpg": {
+            "el": "Λευκά πλακίδια, ματ και γυαλιστερά, με ανάγλυφα μάτια, αυτιά, μύτες, στόματα και θηλές, απλωμένα σε μπεζ επιφάνεια",
+            "en": "White tiles, matt and glossy, with eyes, ears, noses, mouths and nipples in relief, laid out on a beige surface"
+          }
+        }
       },
       "Mouths": {
         "slug": "mouths",
@@ -469,21 +754,42 @@
           {
             "finish": "Chalk Matt",
             "image": "images/swatch-17318-18122_z_Mouths_Matt_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17318 «Mouths Matt» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17318 «Mouths Matt» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: three Mouths tiles in a matt finish, as the technical sheet's pages 22 and 23 show MOUTHS Chalk Matt."
           },
           {
             "finish": "Chalk Glossy",
             "image": "images/swatch-17184-17947_z_Mouths_glossy_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17184 «Mouths Glossy» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17184 «Mouths Glossy» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: three Mouths tiles in a glossy finish, as the technical sheet's pages 22 and 23 show MOUTHS Chalk Glossy."
           }
         ],
         "leaveOut": [
-          "SIZES"
+          "SIZES",
+          "Nominal Sizes",
+          "nominal sizes"
         ],
         "unknown": [
-          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown.",
+          "Mutina prints these sizes with two sets of inch values: «15·15 cm (7”·7”), 15·30 cm (7”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)» in the catalogue (page 37) and «15·30 - 15·15 cm (6”·12” - 6”·6”)» in the technical sheet (page 22), seen on the rendered pages. No nominal size is shown until Mutina confirms the inch values; the sheet's real size is shown.",
+          "Which of the element's 3 designs comes in 15·15 cm and which in 15·30 cm is not printed in words.",
           "Each element is sold as a set of 6 pieces, not singly."
-        ]
+        ],
+        "alts": {
+          "images/swatch-17318-18122_z_Mouths_Matt_880.jpg": {
+            "el": "Τρία πλακίδια Mouths σε Chalk Matt σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο, το καθένα με ανάγλυφο στόμα",
+            "en": "Three Mouths tiles in Chalk Matt on a white ground, two square and one oblong, each with a mouth in relief"
+          },
+          "images/swatch-17184-17947_z_Mouths_glossy_880.jpg": {
+            "el": "Τρία πλακίδια Mouths σε Chalk Glossy σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο, το καθένα με ανάγλυφο στόμα",
+            "en": "Three Mouths tiles in Chalk Glossy on a white ground, two square and one oblong, each with a mouth in relief"
+          },
+          "images/ambient-13-17779_z_Pic_260902_Mutina106371_2640.jpg": {
+            "el": "Λευκά πλακίδια, ματ και γυαλιστερά, με ανάγλυφα μάτια, αυτιά, μύτες, στόματα και θηλές, απλωμένα σε μπεζ επιφάνεια",
+            "en": "White tiles, matt and glossy, with eyes, ears, noses, mouths and nipples in relief, laid out on a beige surface"
+          },
+          "images/ambient-20-17771_z_26176-MTN-TST-FeF-AMB05-CUCINA-01-co-v_2640.jpg": {
+            "el": "Τοίχος κουζίνας από γυαλιστερά απλά πλακίδια Chalk Glossy και πλακίδια Mouths, πάνω από μαύρο νεροχύτη με μπαταρία και ξύλινα ντουλάπια",
+            "en": "A kitchen wall of Chalk Glossy plain tiles and Mouths tiles above a black sink with a mixer and wooden cabinets"
+          }
+        }
       },
       "Noses": {
         "slug": "noses",
@@ -495,16 +801,47 @@
           {
             "finish": "Chalk Matt",
             "image": "images/swatch-17320-18124_z_Noses_Matt_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17320 «Noses Matt» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17320 «Noses Matt» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: three Noses tiles in a matt finish, as the technical sheet's pages 22 and 23 show NOSES Chalk Matt."
+          },
+          {
+            "finish": "Chalk Glossy",
+            "image": "images/swatch-17186-17949_n_Noses_glossy_440.jpg",
+            "proof": "The site's Faces & Figures data lists item 17186 «Noses Glossy» with this 440 px file as its picture (img). Seen on 2026-11-21: three nose tiles in a glossy finish, the same three the technical sheet's page 23 shows as NOSES Chalk Glossy. The item's 880 px file is the Nipples Glossy picture (untied)."
           }
         ],
         "leaveOut": [
-          "SIZES"
+          "SIZES",
+          "Nominal Sizes",
+          "nominal sizes"
         ],
         "unknown": [
-          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown.",
-          "Each element is sold as a set of 6 pieces, not singly.",
-          "The glossy picture the site's data gives Noses («17949_z_Nipples_glossy_880.jpg») is named for Nipples, while its smaller copy is named for Noses: neither is shown until seen."
+          "Mutina prints these sizes with two sets of inch values: «15·15 cm (7”·7”), 15·30 cm (7”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)» in the catalogue (page 37) and «15·30 - 15·15 cm (6”·12” - 6”·6”)» in the technical sheet (page 22), seen on the rendered pages. No nominal size is shown until Mutina confirms the inch values; the sheet's real size is shown.",
+          "Which of the element's 3 designs comes in 15·15 cm and which in 15·30 cm is not printed in words.",
+          "Each element is sold as a set of 6 pieces, not singly."
+        ],
+        "alts": {
+          "images/swatch-17320-18124_z_Noses_Matt_880.jpg": {
+            "el": "Τρία πλακίδια Noses σε Chalk Matt σε λευκό φόντο, ένα τετράγωνο και δύο ορθογώνια όρθια, το καθένα με ανάγλυφη μύτη",
+            "en": "Three Noses tiles in Chalk Matt on a white ground, one square and two upright oblongs, each with a nose in relief"
+          },
+          "images/swatch-17186-17949_n_Noses_glossy_440.jpg": {
+            "el": "Τρία πλακίδια Noses σε Chalk Glossy σε λευκό φόντο, ένα τετράγωνο και δύο ορθογώνια όρθια, το καθένα με ανάγλυφη μύτη",
+            "en": "Three Noses tiles in Chalk Glossy on a white ground, one square and two upright oblongs, each with a nose in relief"
+          },
+          "images/ambient-13-17779_z_Pic_260902_Mutina106371_2640.jpg": {
+            "el": "Λευκά πλακίδια, ματ και γυαλιστερά, με ανάγλυφα μάτια, αυτιά, μύτες, στόματα και θηλές, απλωμένα σε μπεζ επιφάνεια",
+            "en": "White tiles, matt and glossy, with eyes, ears, noses, mouths and nipples in relief, laid out on a beige surface"
+          },
+          "images/ambient-21-17776_z_26176-MTN-TST-FeF-AMB06-NEGOZIO-01-co-v_2640.jpg": {
+            "el": "Τοίχος από απλά πλακίδια Sand Matt με δύο εσοχές, ντυμένες με πλακίδια Noses, και μπουκάλια αρώματος στα ράφια τους",
+            "en": "A wall of Sand Matt plain tiles with two niches lined with Noses tiles, perfume bottles on their shelves"
+          }
+        },
+        "untied": [
+          {
+            "image": "images/swatch-17186-17949_z_Nipples_glossy_880.jpg",
+            "note": "The 880 px picture Mutina's data gives «Noses Glossy» (17949_z_Nipples_glossy_880.jpg) is byte for byte the «Nipples Glossy» picture and shows three nipple tiles: it is not shown. The glossy finish shows the item's 440 px picture, which shows noses."
+          }
         ]
       },
       "Nipples": {
@@ -517,22 +854,39 @@
           {
             "finish": "Chalk Matt",
             "image": "images/swatch-17319-18123_z_Nipples_Matt_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17319 «Nipples Matt» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17319 «Nipples Matt» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: three Nipples tiles in a matt finish, as the technical sheet's pages 22 and 23 show NIPPLES Chalk Matt."
           },
           {
             "finish": "Chalk Glossy",
             "image": "images/swatch-17185-17948_z_Nipples_glossy_880.jpg",
-            "proof": "The site's Faces & Figures data lists item 17185 «Nipples Glossy» in the product's group with this file as its picture (imgHd)."
+            "proof": "The site's Faces & Figures data lists item 17185 «Nipples Glossy» in the product's group with this file as its picture (imgHd). Seen on 2026-11-21: three Nipples tiles in a glossy finish, as the technical sheet's pages 22 and 23 show NIPPLES Chalk Glossy."
           }
         ],
         "leaveOut": [
-          "SIZES"
+          "SIZES",
+          "Nominal Sizes",
+          "nominal sizes"
         ],
         "unknown": [
-          "The technical sheet and the catalogue print the sizes with other inch values («15·15 cm (6”·6”)») than the page («15·15 cm (7”·7”)»); the page's line is shown.",
+          "Mutina prints these sizes with two sets of inch values: «15·15 cm (7”·7”), 15·30 cm (7”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)» in the catalogue (page 37) and «15·30 - 15·15 cm (6”·12” - 6”·6”)» in the technical sheet (page 22), seen on the rendered pages. No nominal size is shown until Mutina confirms the inch values; the sheet's real size is shown.",
+          "Which of the element's 3 designs comes in 15·15 cm and which in 15·30 cm is not printed in words.",
           "Each element is sold as a set of 6 pieces, not singly.",
           "The site's data prints «Nipples Matt» with the size «36cm x 20cm», which no other source prints."
-        ]
+        ],
+        "alts": {
+          "images/swatch-17319-18123_z_Nipples_Matt_880.jpg": {
+            "el": "Τρία πλακίδια Nipples σε Chalk Matt σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο, το καθένα με ανάγλυφη θηλή",
+            "en": "Three Nipples tiles in Chalk Matt on a white ground, two square and one oblong, each with a nipple in relief"
+          },
+          "images/swatch-17185-17948_z_Nipples_glossy_880.jpg": {
+            "el": "Τρία πλακίδια Nipples σε Chalk Glossy σε λευκό φόντο, δύο τετράγωνα και ένα ορθογώνιο, το καθένα με ανάγλυφη θηλή",
+            "en": "Three Nipples tiles in Chalk Glossy on a white ground, two square and one oblong, each with a nipple in relief"
+          },
+          "images/ambient-13-17779_z_Pic_260902_Mutina106371_2640.jpg": {
+            "el": "Λευκά πλακίδια, ματ και γυαλιστερά, με ανάγλυφα μάτια, αυτιά, μύτες, στόματα και θηλές, απλωμένα σε μπεζ επιφάνεια",
+            "en": "White tiles, matt and glossy, with eyes, ears, noses, mouths and nipples in relief, laid out on a beige surface"
+          }
+        }
       }
     }
   },
@@ -554,10 +908,6 @@
     "collection.colours[].group": "The site data's group of each colour, which the record's grouping states.",
     "collection.colours[].printed": "The collector's record of where each colour's name is printed.",
     "collection.surfaces[].pagePrinted": "The page's form of the finish's description.",
-    "collection.sizes[].sizeDocuments": "The sheets' form of the size, with other inch values (the products' unknown).",
-    "collection.sizes[].group": "The products the size row belongs to: the plain tiles.",
-    "collection.sizes[].statement": "The page's one sentence for all sizes, quoted in the introduction; it proves no combination.",
-    "collection.sizes[].proof": "The collector's proof that every colour exists in the size, which the range states.",
     "collection.technical[].section": "The collector's note of where in the sheet the row is printed.",
     "collection.technical[].alsoPrinted": "The other document that prints the same row.",
     "collection.applications[].appliesTo": "The products the use applies to, which their own records state.",
@@ -590,7 +940,9 @@
     "products[].documents[].labelIt": "The Italian link text.",
     "products[].documents[].languages": "The languages each document prints.",
     "products[].images[].note": "The collector's note on a picture (the Noses picture's file name, in the product's unknown).",
-    "products[].finishes[].siteSize": "The size the site data prints for each Body colour (the product's unknown)."
+    "products[].finishes[].siteSize": "The size the site data prints for each Body colour (the product's unknown).",
+    "collection.technical[].checked": "Records' note of the rendered-page check of a value.",
+    "products[].specs[].checked": "Records' note of the rendered-page check of a value."
   },
   "enquiry": [
     "samples",
@@ -600,12 +952,15 @@
   "unknown": [
     "No article code is printed for a size, colour, finish or element.",
     "No code or availability table ties a plain tile colour or finish to a size: the page prints one sentence for all sizes, so every size of every colour and finish is «on request».",
-    "The technical table, the products' sizes and their uses rest on the catalogue and sheets read through a PDF parser (wave 5); they are provisional until the rendered pages are seen.",
     "The layout suggestions, the laying advice and the packing tables are printed in the catalogue and sheets, offered among the downloads, and not shown."
   ],
   "notes": [
-    "Built by /tmp/r17/build/w5/faces.py in wave 5, before any picture or PDF was on this machine.",
+    "Built by /tmp/r17/build/w5/faces.py in wave 5, before any picture or PDF was on this machine; rebuilt after the download by /tmp/r17c/tools/build_site.py.",
     "Plain tiles are the collection's range (colours by finish, and sizes), not a product: a product page would repeat the range.",
-    "Alt texts: Written from the maker's caption before the picture was seen (wave 5); to be checked against the picture and rewritten after the download."
-  ]
+    "Pictures viewed on 2026-11-21 (wave 5, downloaded files): the eight plain-tile pictures each show one tile in its colour and finish; Figure's four show its two shapes on white; each element's two show its three tiles; Face's two its eight elements; Body's two its three shapes. The data's 880 px «Noses Glossy» file is the Nipples Glossy picture (untied); its 440 px file shows noses. The photographs match their captions but one: «Figure Mud» shows tiles of the Clay picture's colour. The two editorial pictures (a hand pressing clay, clay studies) and the other photographs not placed are left unused.",
+    "PDFs rendered page by page: the technical sheet's pages 18 to 30, Body's sheet's pages 3 to 14, the catalogue's pages 35 to 40, Body's catalogue's page 8 and the press release. Corrections are in collected.json, each with a «checked» note."
+  ],
+  "withheldLists": {
+    "sizes": "Mutina prints the plain tiles' sizes with two sets of inch values: «15·15 cm (7”·7”)», «15·30 cm (7”·12”)», «30·30 cm (12”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)», «30·30 cm (12”·12”)» in the catalogue (page 35) and the technical sheet (page 18), seen on the rendered pages. The size rows are not shown until Mutina confirms the inch values; the sizes are stated in centimetres as the catalogue's PLAIN TILES page prints them alone, «15x15 cm, 15x30 cm, 30x30 cm»."
+  }
 }

@@ -194,6 +194,32 @@ function productSlug(ctx: Context, product: CollectedProductEntry): string {
   return `${ctx.site.products?.slugPrefix ?? ctx.site.slug}-${item.item?.slug ?? slugify(code ?? product.name)}`;
 }
 
+/**
+ * The pictures the sidecar keeps off a product (round 17, wave 5): each one collected.json gives the product, seen not to
+ * show it. The digest stops on one the product does not have.
+ */
+function untiedPictures(ctx: Context, product: CollectedProductEntry, item: ItemMatch): ReadonlySet<string> {
+  const entries = item.item?.untied ?? [];
+  entries.forEach((entry, at) => {
+    if (!product.images.some((image) => image.file === entry.image)) {
+      refuse(ctx.files.site, `products.items["${item.key}"].untied[${at}].image`, `"${entry.image}" is not a picture of this product`);
+    }
+  });
+  return new Set(entries.map((entry) => entry.image));
+}
+
+/**
+ * Whether the sidecar says the product's finishes are its own (round 17, wave 5), so that none takes the picture of a
+ * collection option of the same name; the digest stops where no finish shares such a name, so the word never outlives its need.
+ */
+function hasOwnFinishes(ctx: Context, product: CollectedProductEntry, item: ItemMatch): boolean {
+  if (item.item?.ownFinishes === undefined) return false;
+  if (!product.finishes.some((finish) => provedImage(ctx, finish.name) !== null)) {
+    refuse(ctx.files.site, `products.items["${item.key}"].ownFinishes`, "no finish of this product is named like an option of the collection with a picture");
+  }
+  return true;
+}
+
 /** The products a source says go with this one (round 17, wave 4: TERRE's shelves, rails and thermostats), by their address. */
 function relatedOf(ctx: Context, item: ItemMatch): SiteProduct["related"] {
   const listed = item.item?.related ?? [];
@@ -220,7 +246,9 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   const type = { el: greek(ctx, typeEn), en: typeEn };
   const unlabelled = product.specs.filter((spec) => spec.label === null).map((spec) => spec.value);
   const kinds = products.imageKinds;
-  const shown = product.images.filter((image) => kinds === undefined || kinds.includes(image.kind ?? ""));
+  const untied = untiedPictures(ctx, product, item);
+  const ownFinishes = hasOwnFinishes(ctx, product, item);
+  const shown = product.images.filter((image) => (kinds === undefined || kinds.includes(image.kind ?? "")) && !untied.has(image.file));
   const alt = { el: `${product.name}, ${lowerFirst(type.el)}`, en: `${product.name}, ${lowerFirst(type.en)}` };
   const gallery = shown.map((image, at) => {
     if (image.width == null || image.height == null) refuse(ctx.files.collected, `${field}.images[${at}]`, `${image.file} has no pixel size`);
@@ -248,6 +276,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     ...(unlabelled.length === 0 ? [] : [`${unlabelled.length} printed ${unlabelled.length === 1 ? "value has" : "values have"} no label and ${unlabelled.length === 1 ? "is" : "are"} not shown: ${unlabelled.join(", ")}`]),
     ...(codeLeftOut === undefined ? [] : [codeLeftOut]),
     ...(item.item?.unknown ?? []),
+    ...(item.item?.untied ?? []).map((entry) => entry.note),
     ...(ctx.site.variantProducts?.unknown ?? []),
     ...(ctx.site.copy.greek === "translated" ? [REVIEW] : []),
   ];
@@ -275,7 +304,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     formats: [],
     formatLegend: [],
     finishes: product.finishes.map((finish) => {
-      const swatch = provedImage(ctx, finish.name);
+      const swatch = ownFinishes ? null : provedImage(ctx, finish.name);
       return {
         id: slugify(finish.name),
         name: finish.name,
