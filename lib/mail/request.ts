@@ -49,6 +49,8 @@ export interface EnquiryRequest {
   readonly items: readonly AttachedItem[];
   /** The path of the page the visitor wrote from, when the form sent it. */
   readonly page: string | null;
+  /** The category the request is about (Home's empty categories, D-07), by its id; one the site names, else refused. */
+  readonly category: string | null;
   readonly lang: Locale;
 }
 
@@ -70,7 +72,7 @@ const ItemSchema = z.strictObject({
   href: z.string().refine(isSitePath).optional(),
 });
 
-const SINGLE_KEYS: ReadonlySet<string> = new Set([...ENQUIRY_FIELDS, CARRIED.page, CARRIED.lang, CARRIED.token, CARRIED.trap]);
+const SINGLE_KEYS: ReadonlySet<string> = new Set([...ENQUIRY_FIELDS, CARRIED.page, CARRIED.lang, CARRIED.token, CARRIED.trap, CARRIED.category]);
 
 /** Next.js's own keys of a form posted to a Server Action before the page's scripts run ($ACTION_ID_…, $ACTION_KEY). */
 const isFrameworkKey = (key: string): boolean => key.startsWith("$ACTION");
@@ -114,10 +116,11 @@ function choice<T extends string>(field: EnquiryField, value: string, allowed: r
 }
 
 /**
- * The enquiry the data holds. `showrooms` are the ids the form offers; ANY_SHOWROOM is always offered. The consent box
- * sends "on", as a checkbox with no value does.
+ * The enquiry the data holds. `showrooms` are the ids the form offers; ANY_SHOWROOM is always offered. `categories` are
+ * the ids a request may name as what it is about; any other is a request the form does not make. The consent box sends
+ * "on", as a checkbox with no value does.
  */
-export function readEnquiry(data: FormData, showrooms: ReadonlySet<string>): ReadEnquiry {
+export function readEnquiry(data: FormData, showrooms: ReadonlySet<string>, categories: ReadonlySet<string> = new Set()): ReadEnquiry {
   try {
     for (const key of new Set(data.keys())) {
       if (!SINGLE_KEYS.has(key) && key !== CARRIED.item && !isFrameworkKey(key)) throw new Malformed();
@@ -126,6 +129,8 @@ export function readEnquiry(data: FormData, showrooms: ReadonlySet<string>): Rea
     if (!isLocale(lang)) throw new Malformed();
     const page = single(data, CARRIED.page);
     if (page !== "" && !isSitePath(page)) throw new Malformed();
+    const category = single(data, CARRIED.category);
+    if (category !== "" && !categories.has(category)) throw new Malformed();
     const consentValue = single(data, "consent");
     if (consentValue !== "" && consentValue !== "on") throw new Malformed();
     const token = single(data, CARRIED.token, CARRIED_LIMITS.token);
@@ -149,7 +154,7 @@ export function readEnquiry(data: FormData, showrooms: ReadonlySet<string>): Rea
     }
     return {
       kind: "ok",
-      request: { type, showroom, role, ...text, items: attached, page: page === "" ? null : page, lang },
+      request: { type, showroom, role, ...text, items: attached, page: page === "" ? null : page, category: category === "" ? null : category, lang },
       token,
       trap,
     };

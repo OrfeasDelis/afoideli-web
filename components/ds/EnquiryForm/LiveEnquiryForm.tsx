@@ -38,7 +38,15 @@ export interface LiveEnquiryFormProps extends EnquiryFormProps {
   readonly live: EnquiryLive;
 }
 
-export function LiveEnquiryForm(props: LiveEnquiryFormProps): ReactElement {
+/** The form's props with the category the request is about (D-07) as its first chip. */
+function withCategory(props: LiveEnquiryFormProps): LiveEnquiryFormProps {
+  const { category } = props.live;
+  if (category === undefined) return props;
+  return { ...props, context: [{ id: `category:${category.id}`, label: category.label, kind: "category", ref: category.id }, ...(props.context ?? [])] };
+}
+
+export function LiveEnquiryForm(given: LiveEnquiryFormProps): ReactElement {
+  const props = withCategory(given);
   const { title, showrooms, message, live } = props;
   const t = useTranslations("tpl.enquiryForm");
   const words = useTranslations("site.enquiry");

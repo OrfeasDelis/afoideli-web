@@ -33,6 +33,10 @@ const SITE: EnquirySite = {
     ["peristeri", "Περιστέρι"],
     ["kolonaki", "Κολωνάκι"],
   ]),
+  categories: new Map([
+    ["mirrors", "Καθρέπτες"],
+    ["terrazzo", "Πλακάκια · Όψη terrazzo"],
+  ]),
   consent: { el: "[Δοκιμή] Συμφωνώ να χρησιμοποιηθούν τα στοιχεία μου.", en: "[Test] I agree that these details may be used." },
   sender: "Ιστότοπος Αφοί Δελή",
 };
@@ -240,6 +244,41 @@ describe("an enquiry the form sends", () => {
     const run = setup();
     const result = await handleEnquiry(form({ ...VALID, to: "stranger@elsewhere.test", bcc: "stranger@elsewhere.test" }), FACTS, run.deps);
     expect(result.outcome).toBe("refused");
+    expect(run.sent).toEqual([]);
+  });
+});
+
+describe("the category a request is about (D-07: Contact opened from Home's entry for an empty category)", () => {
+  const FROM_HOME = { ...VALID, type: "info", page: "/contact", item: [], category: "mirrors" };
+
+  it("writes the category's label from the taxonomy under the request type, never the address's text", async () => {
+    const run = setup();
+    expect((await handleEnquiry(form(FROM_HOME), FACTS, run.deps)).outcome).toBe("sent");
+    const body = bodyOf(run.sent[0]?.message ?? "");
+    expect(body).toContain("Αίτημα: Πληροφορίες\r\nΚατηγορία: Καθρέπτες\r\nΣελίδα: https://www.afoideli.test/contact\r\n");
+    expect(body).not.toContain("mirrors");
+  });
+
+  it("names a sub-category the list shows as an entry of its own after its category", async () => {
+    const run = setup();
+    await handleEnquiry(form({ ...FROM_HOME, category: "terrazzo" }), FACTS, run.deps);
+    expect(bodyOf(run.sent[0]?.message ?? "")).toContain("Κατηγορία: Πλακάκια · Όψη terrazzo\r\n");
+  });
+
+  it.each([
+    ["a category the site does not name", "garden"],
+    ["words in place of an id", "Καθρέπτες"],
+    ["a line break after an id", "mirrors\r\nBcc: stranger@elsewhere.test"],
+    ["an object's own key", "__proto__"],
+  ])("refuses the request whole, sending nothing, for %s", async (_label, category) => {
+    const run = setup();
+    expect((await handleEnquiry(form({ ...FROM_HOME, category }), FACTS, run.deps)).outcome).toBe("refused");
+    expect(run.sent).toEqual([]);
+  });
+
+  it("refuses a category given twice", async () => {
+    const run = setup();
+    expect((await handleEnquiry(form({ ...FROM_HOME, category: ["mirrors", "terrazzo"] }), FACTS, run.deps)).outcome).toBe("refused");
     expect(run.sent).toEqual([]);
   });
 });

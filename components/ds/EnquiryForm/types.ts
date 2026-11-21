@@ -34,11 +34,14 @@ export interface EnquiryContextItem {
   readonly label: string;
   /**
    * What the item is, as the site's form sends it (lib/mail/rules.ts): the page's own record (the page's items), a choice
-   * made on the page (what an enquiry action attaches), or a saved-list item. The system's form has no such notion.
+   * made on the page (what an enquiry action attaches), or a saved-list item; or the category the request is about (D-07),
+   * which the form sends as its id (CarriedFields). The system's form has no such notion.
    */
-  readonly kind?: ItemKind;
+  readonly kind?: ItemKind | "category";
   /** The item's page on this site, which the email links. */
   readonly href?: string;
+  /** A category item's id in the taxonomy. */
+  readonly ref?: string;
 }
 
 /** A showroom the visitor may choose: its record's id and its name. */
@@ -80,6 +83,12 @@ export interface EnquiryLive {
   readonly lang: Locale;
   /** Attaches the saved list's items, each a removable chip (Contact, R-27). */
   readonly attachSaved?: boolean;
+  /**
+   * The category the request is about, when Contact was opened from Home's entry for a category that holds nothing yet
+   * (D-07, /contact?type=info&category=<id>): its id and its label in the page's language, from the taxonomy. It shows as
+   * a removable chip, and the form sends its id; the server writes the category's label in the email.
+   */
+  readonly category?: { readonly id: string; readonly label: string };
   /**
    * The compact band of a record's page (A-06): what the request is about and the four request types first, none
    * chosen; the fields show once a type is chosen, or the page's own type when one of its enquiry links is followed.

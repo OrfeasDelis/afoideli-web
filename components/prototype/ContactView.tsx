@@ -9,6 +9,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { EnquiryForm } from "@/components/ds/EnquiryForm";
+import type { EnquiryType } from "@/components/ds/EnquiryForm/types";
 import { Icon } from "@/components/ds/Icon";
 import { AddressLines } from "@/components/ds/ShowroomCard";
 import { Go } from "@/components/floor-bath/Mark";
@@ -16,6 +17,7 @@ import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { ShowroomView } from "@/lib/content";
+import type { EnquiryCategory } from "./enquiry-category";
 import { prototypeEnquiryFormProps } from "./enquiry-consent";
 import { liveEnquiry } from "./enquiry-live";
 import { showroomHref } from "./nav";
@@ -23,17 +25,29 @@ import { homeTrail } from "./trails";
 // Contact's own rules (A-27) and the form's (styles/floor-bath/enquiry.css), after the site's stylesheets.
 import "@/styles/floor-bath/enquiry.css";
 
+/**
+ * What the address Contact was opened at presets (SITE_PLAN.md 1.3; contactPath): the request type, the showroom (a
+ * showroom's booking link) and the category the request is about (Home's empty categories, D-07), each checked by the page
+ * against what the site offers.
+ */
+export interface ContactPreset {
+  readonly type?: EnquiryType;
+  readonly showroom?: string;
+  readonly category?: EnquiryCategory;
+}
+
 interface ContactViewProps {
   readonly showrooms: readonly ShowroomView[];
   readonly company: { readonly email: string; readonly web: string };
+  readonly preset?: ContactPreset;
 }
 
-export function ContactView({ showrooms, company }: ContactViewProps): ReactElement {
+export function ContactView({ showrooms, company, preset = {} }: ContactViewProps): ReactElement {
   const t = useTranslations("site.contactPage");
   const common = useTranslations("site.common");
   const ds = useTranslations("ds");
   const locale = useSiteLocale();
-  const form = prototypeEnquiryFormProps([{ lang: locale, type: "info", title: common("yourEnquiry") }]);
+  const form = prototypeEnquiryFormProps([{ lang: locale, type: preset.type ?? "info", title: common("yourEnquiry") }]);
   const email = emailLink(company.email);
   return (
     <SiteMain>
@@ -76,7 +90,12 @@ export function ContactView({ showrooms, company }: ContactViewProps): ReactElem
               ))}
             </div>
           </aside>
-          <EnquiryForm {...form} showrooms={showrooms.map((room) => ({ id: room.id, name: room.name }))} live={{ ...liveEnquiry(locale), attachSaved: true }} />
+          <EnquiryForm
+            {...form}
+            showrooms={showrooms.map((room) => ({ id: room.id, name: room.name }))}
+            {...(preset.showroom === undefined ? {} : { showroom: preset.showroom })}
+            live={{ ...liveEnquiry(locale), attachSaved: true, ...(preset.category === undefined ? {} : { category: preset.category }) }}
+          />
         </div>
       </section>
     </SiteMain>

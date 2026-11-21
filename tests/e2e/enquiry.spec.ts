@@ -158,6 +158,54 @@ test("without the page's scripts the form still sends, and the page that answers
   await page.context().close();
 });
 
+/** The taxonomy's Greek label for an entry of the category list: a category's, or a sub-category's after its category. */
+function greekCategory(id: string): string {
+  type Category = { readonly id: string; readonly label: { readonly el: string }; readonly subs: readonly { readonly id: string; readonly label: { readonly el: string } }[] };
+  const categories = JSON.parse(readFileSync(fileURLToPath(new URL("../../content/taxonomy/categories.json", import.meta.url)), "utf8")) as readonly Category[];
+  const own = categories.find((category) => category.id === id);
+  if (own !== undefined) return own.label.el;
+  const parent = categories.find((category) => category.subs.some((sub) => sub.id === id));
+  const sub = parent?.subs.find((one) => one.id === id);
+  if (parent === undefined || sub === undefined) throw new Error(`the taxonomy names no ${id}`);
+  return `${parent.label.el} · ${sub.label.el}`;
+}
+
+test("Home's entry for a category that holds nothing opens Contact about it, and the email names it from the taxonomy (D-07)", async ({ browser }) => {
+  const page = await visitor(browser);
+  await open(page, "/en");
+  const entry = page.locator("a[href*='/contact?'][href*='category=']").first();
+  const href = (await entry.getAttribute("href")) ?? "";
+  const id = new URL(href, server.baseURL).searchParams.get("category") ?? "";
+  await entry.click();
+  await expect(page).toHaveURL(/\/en\/contact\?type=info&category=[a-z0-9-]+#enquiry$/u);
+  const form = page.locator("#enquiry form");
+  await expect(form.getByRole("radio", { name: new RegExp(EN.tpl.enquiryForm.typeInfo ?? "", "u") })).toBeChecked();
+  await expect(form.locator(`input[type='hidden'][name='category']`)).toHaveValue(id);
+  const before = mail.received.length;
+  await fill(page, EN, { name: "Category Visitor", email: "category@example.com", message: "What do you carry?" });
+  await form.getByRole("button", { name: EN.tpl.enquiryForm.submit }).click();
+  await expect(form.locator(".ad-notice[role='status']")).toContainText(EN.site.enquiry.sentTitle ?? "", ANSWER);
+  expect(mail.received).toHaveLength(before + 1);
+  expect(lastMail().body).toContain(`Αίτημα: Πληροφορίες\r\nΚατηγορία: ${greekCategory(id)}\r\n`);
+  await page.context().close();
+});
+
+test("without the page's scripts Contact keeps the category its address names, and refuses one the site does not", async ({ browser }) => {
+  const page = await visitor(browser, { scripts: false });
+  await open(page, "/contact?type=info&category=terrazzo", false);
+  const before = mail.received.length;
+  await fill(page, EL, { name: "Χωρίς Σενάρια", email: "terrazzo@example.com", message: "Όψη terrazzo;" });
+  await page.waitForTimeout(3_200);
+  await page.locator("#enquiry form").getByRole("button", { name: EL.tpl.enquiryForm.submit }).click();
+  await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(EL.site.enquiry.sentTitle ?? "");
+  expect(mail.received).toHaveLength(before + 1);
+  expect(lastMail().body).toContain(`Κατηγορία: ${greekCategory("terrazzo")}\r\n`);
+  // An id the category list does not hold presets nothing: the form has no category to send.
+  await open(page, "/contact?type=info&category=Καθρέπτες", false);
+  await expect(page.locator("#enquiry input[name='category']")).toHaveCount(0);
+  await page.context().close();
+});
+
 test("without the page's scripts a refused field comes back named, with what the visitor wrote kept", async ({ browser }) => {
   const page = await visitor(browser, { scripts: false });
   await open(page, "/en/contact", false);

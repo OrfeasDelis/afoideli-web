@@ -34,6 +34,7 @@ export const MAIL_WORDS = {
   subject: "Αίτημα από τον ιστότοπο",
   heading: "Νέο αίτημα από τον ιστότοπο",
   request: "Αίτημα",
+  category: "Κατηγορία",
   page: "Σελίδα",
   choices: "Επιλογές",
   saved: "Από τη λίστα επιλογών",
@@ -51,6 +52,8 @@ export interface MailContext {
   readonly siteUrl: string | null;
   /** The showroom's name by its id, in Greek. */
   readonly showroomName: (id: string) => string | null;
+  /** The category's label by its id, in Greek, as the taxonomy writes it; never the id itself. */
+  readonly categoryName: (id: string) => string | null;
   /** The consent sentence as the visitor read it, in the page's language. */
   readonly consent: string;
   readonly receivedAt: Date;
@@ -86,10 +89,12 @@ function receivedAt(date: Date): string {
 export function enquiryText(request: EnquiryRequest, context: MailContext): string {
   const about = request.items.filter((item) => item.kind === "page");
   const showroom = request.showroom === ANY_SHOWROOM ? FORM.showroomAny : (context.showroomName(request.showroom) ?? request.showroom);
+  const category = request.category === null ? null : context.categoryName(request.category);
   const lines = [
     MAIL_WORDS.heading,
     "",
     line(MAIL_WORDS.request, TYPE_WORDS[request.type]),
+    ...(category === null ? [] : [line(MAIL_WORDS.category, category)]),
     ...about.map((item) => line(FORM.about, item.label)),
     ...(request.page === null ? [] : [line(MAIL_WORDS.page, address(request.page, context.siteUrl))]),
     ...listed(MAIL_WORDS.choices, request.items.filter((item) => item.kind === "choice"), context.siteUrl),

@@ -16,10 +16,11 @@ export const ANY_SHOWROOM = "any";
 
 /**
  * The names the form gives what travels beside the visitor's fields: each attached item (one per item, its JSON), the
- * page's address, the page's language, the token that dates the form (lib/mail/form-token.ts) and the field people never
- * see and bots fill in (the honeypot).
+ * page's address, the page's language, the token that dates the form (lib/mail/form-token.ts), the field people never
+ * see and bots fill in (the honeypot), and the category the request is about, by its id, when Contact was opened from an
+ * empty category's entry on Home (D-07: /contact?type=info&category=<id>).
  */
-export const CARRIED = { item: "item", page: "page", lang: "lang", token: "token", trap: "website" } as const;
+export const CARRIED = { item: "item", page: "page", lang: "lang", token: "token", trap: "website", category: "category" } as const;
 
 /** What an attached item is: the page's own record, a choice made on the page (a configurator's), a saved-list item. */
 export const ITEM_KINDS = ["page", "choice", "saved"] as const;

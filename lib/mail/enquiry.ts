@@ -29,6 +29,8 @@ export interface EnquirySite {
   readonly url: string | null;
   /** Each showroom the form offers: its id and its Greek name. */
   readonly showrooms: ReadonlyMap<string, string>;
+  /** Each category a request may be about (Contact opened from Home's empty categories): its id and its Greek label, from the taxonomy. */
+  readonly categories: ReadonlyMap<string, string>;
   /** The consent sentence as each language's form shows it. */
   readonly consent: Readonly<Record<Locale, string>>;
   /** The name the email comes from: the site's, never the visitor's. */
@@ -95,7 +97,7 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
   const now = deps.now();
   if (!deps.limits.fromAddress(limitKeyOf(facts.address))) return { outcome: "limited", values: enteredValues(data) };
   const site = await deps.site();
-  const read = readEnquiry(data, new Set(site.showrooms.keys()));
+  const read = readEnquiry(data, new Set(site.showrooms.keys()), new Set(site.categories.keys()));
   if (read.kind === "malformed") return { outcome: "refused" };
   const values = read.kind === "ok" ? enteredValues(data) : read.values;
   if (read.trap !== "") return { outcome: "refused", values };
@@ -113,6 +115,7 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
     {
       siteUrl: site.url,
       showroomName: (id) => site.showrooms.get(id) ?? null,
+      categoryName: (id) => site.categories.get(id) ?? null,
       consent: site.consent[request.lang],
       receivedAt: new Date(now),
     },
