@@ -102,13 +102,13 @@ Basis: grounded in collected or uploaded records.
 - Mutina Faces & Figures, collected 2026-11-21 (scraping/MUTINA/FACES-FIGURES): eight products (Figure, five figurative elements, Face, Body) whose technical pages print «PRODUCTION», «Nominal Sizes», «THICKNESS» (Body: «9 cm»), «calibers (real size)», «USE» and «category» (UNI EN 14411), the fields added in wave 5
 - Mutina DIN, collected 2026-11-14 (scraping/MUTINA/DIN): 8 colours printed per finish (16 colour-finish swatches), 2 surfaces, 4 sizes with thickness and real size and no article codes, 6 special pieces printed without codes, a technical table of norm, value required and result, rows named only by their norm, and one application phrase
 
-Collections digested from a sidecar: florim-glam-luxe, florim-sensiterre, kronos-crush, kronos-giant, kronos-kore, kronos-pierre-vive, mutina-din.
+Collections digested from a sidecar: florim-glam-luxe, florim-sensiterre, kronos-crush, kronos-giant, kronos-kore, kronos-pierre-vive, mutina-din, mutina-faces-figures.
 
 Beyond the facts: `formats` (size rows with a code per finish: the sizes table); `technical` (a norm or measurement table: the technical table).
 
 | Field | English · Greek label | As printed | Required | Sidecars mapping it |
 |---|---|---|---|---|
-| `material` | Material · Υλικό | As printed, e.g. porcelain stoneware | optional | none yet |
+| `material` | Material · Υλικό | As printed, e.g. porcelain stoneware | optional | mutina-faces-figures |
 | `look` | Look · Όψη | As printed, e.g. concrete, wood, marble | optional | none yet |
 | `surface` | Surface · Επιφάνεια | As printed, e.g. matt, polished, structured | optional | none yet |
 | `edge` | Edge · Ακμή | As printed, e.g. rectified | optional | none yet |
@@ -116,14 +116,14 @@ Beyond the facts: `formats` (size rows with a code per finish: the sizes table);
 | `slipResistance` | Slip resistance · Αντιολισθητικότητα | As printed with its norm, e.g. R10 | optional | none yet |
 | `waterAbsorption` | Water absorption · Απορρόφηση νερού | As printed with its norm | optional | none yet |
 | `applications` | Applications · Χρήσεις | One entry per use as printed: floor, wall, outdoor, pool, worktop | optional | none yet |
-| `production` | Production · Παραγωγή | As printed, e.g. Industrial, Artisanal | optional | none yet |
-| `nominalSize` | Nominal size · Ονομαστικό μέγεθος | As printed with its units, e.g. «15·15 cm (7”·7”)» | optional | none yet |
-| `thickness` | Thickness · Πάχος | As printed with its unit; never converted | optional | none yet |
-| `realSize` | Real size · Πραγματικό μέγεθος | As printed, with its tolerance | optional | none yet |
-| `use` | Use · Χρήση | As printed, as one line, e.g. «Wall - indoor and outdoor» | optional | none yet |
-| `classification` | Classification · Κατάταξη | As printed with its norm, e.g. «UNI EN 14411 App G (Bla group) UGL» | optional | none yet |
+| `production` | Production · Παραγωγή | As printed, e.g. Industrial, Artisanal | optional | mutina-faces-figures |
+| `nominalSize` | Nominal size · Ονομαστικό μέγεθος | As printed with its units, e.g. «15·15 cm (7”·7”)» | optional | mutina-faces-figures |
+| `thickness` | Thickness · Πάχος | As printed with its unit; never converted | optional | mutina-faces-figures |
+| `realSize` | Real size · Πραγματικό μέγεθος | As printed, with its tolerance | optional | mutina-faces-figures |
+| `use` | Use · Χρήση | As printed, as one line, e.g. «Wall - indoor and outdoor» | optional | mutina-faces-figures |
+| `classification` | Classification · Κατάταξη | As printed with its norm, e.g. «UNI EN 14411 App G (Bla group) UGL» | optional | mutina-faces-figures |
 
-Open: no sidecar maps `material`, `look`, `surface`, `edge`, `shadeVariation`, `slipResistance`, `waterAbsorption`, `applications`, `production`, `nominalSize`, `thickness`, `realSize`, `use`, `classification` yet; the evidence above says which of them an earlier record prints.
+Open: no sidecar maps `look`, `surface`, `edge`, `shadeVariation`, `slipResistance`, `waterAbsorption`, `applications` yet; the evidence above says which of them an earlier record prints.
 
 ### Bathroom furniture · Έπιπλα μπάνιου (`furniture`)
 
@@ -134,7 +134,7 @@ Basis: grounded in collected or uploaded records.
 - Antonio Lupi Street, collected 2026-11-21 (scraping/ANTONIO-LUPI/STREET): 40 configurations on its technical sheet, each a console code with its depth («prof. 40»), one or two sink modules, the sink's place («OFF CENTER SINK»), the fitting («IN NICCHIA / WITHIN WALLS», «Versione sinistra - Left version»), the material («Marble as per our samples or Moodlight.») and the overflow («NO»); drawing strings without a unit
 - Removed in wave 5, as none of the three prints them: dimensions in words, carcass, front, doors and drawers, handle and weight. A first maker that prints one adds it back
 
-Collections digested from a sidecar: none yet.
+Collections digested from a sidecar: antonio-lupi-street, inda-testadura, zebis-smile.
 
 Beyond the facts: `formats` (size rows with a code per finish: the sizes table); `scope` (what a set includes: the product's set block).
 
@@ -160,7 +160,7 @@ Basis: grounded in collected or uploaded records.
 - Antonio Lupi Collage, collected 2026-11-21 (scraping/ANTONIO-LUPI/COLLAGE): 21 model codes printed only in photograph captions; its technical sheet prints two builds («3 STRATI / 3 LAYERS», frame «5,4 cm» / «5.4 cm»; «2 STRATI / 2 LAYERS», frame «4,2 cm» / «4.2 cm»), «3 mm silver glass», a «bronze finish aluminum frame» and «Material: Aluminum»
 - Removed in wave 5, as Collage prints none of them: dimensions, shape (only the page's invisible meta description names one), lighting, power, protection rating, anti-fog and mounting. A first maker that prints one adds it back
 
-Collections digested from a sidecar: none yet.
+Collections digested from a sidecar: antonio-lupi-collage.
 
 Beyond the facts: `formats` (size rows with a code per finish: the sizes table).
 
@@ -261,22 +261,22 @@ Basis: grounded in collected or uploaded records.
 - Mutina Emisferi, collected 2026-11-21 (scraping/MUTINA/EMISFERI): one 3D element in three colours, its page's specs «Production» (Artisanal), «Material» (Glazed ceramic produced by slip casting), «Nominal Sizes» («33·33·10 cm (13’’·13’’·4’’)»), «Thickness» («10 cm»), «Use», «calibers (real size)» and «complementary pieces» (two profiles and an adhesive), and an 11-row table to UNI EN 772
 - Removed in wave 5, as Emisferi prints none of them: system, slat, dimensions as ranges and operation (louvre words). A first maker that prints one adds it back
 
-Collections digested from a sidecar: none yet.
+Collections digested from a sidecar: mutina-emisferi.
 
 Beyond the facts: `formats` (size rows with a code per finish: the sizes table); `technical` (a norm or measurement table: the technical table).
 
 | Field | English · Greek label | As printed | Required | Sidecars mapping it |
 |---|---|---|---|---|
-| `production` | Production · Παραγωγή | As printed, e.g. Artisanal, Industrial | optional | none yet |
-| `material` | Material · Υλικό | As printed, e.g. «Glazed ceramic produced by slip casting» | optional | none yet |
-| `nominalSize` | Nominal size · Ονομαστικό μέγεθος | As printed with its unit, e.g. «33·33·10 cm (13’’·13’’·4’’)» | optional | none yet |
-| `thickness` | Thickness · Πάχος | As printed with its unit, e.g. «10 cm»; never converted | optional | none yet |
-| `realSize` | Real size · Πραγματικό μέγεθος | As printed, with its tolerance | optional | none yet |
-| `use` | Use · Χρήση | As printed, e.g. «Wall – indoor, outdoor.» | optional | none yet |
+| `production` | Production · Παραγωγή | As printed, e.g. Artisanal, Industrial | optional | mutina-emisferi |
+| `material` | Material · Υλικό | As printed, e.g. «Glazed ceramic produced by slip casting» | optional | mutina-emisferi |
+| `nominalSize` | Nominal size · Ονομαστικό μέγεθος | As printed with its unit, e.g. «33·33·10 cm (13’’·13’’·4’’)» | optional | mutina-emisferi |
+| `thickness` | Thickness · Πάχος | As printed with its unit, e.g. «10 cm»; never converted | optional | mutina-emisferi |
+| `realSize` | Real size · Πραγματικό μέγεθος | As printed, with its tolerance | optional | mutina-emisferi |
+| `use` | Use · Χρήση | As printed, e.g. «Wall – indoor, outdoor.» | optional | mutina-emisferi |
 | `mounting` | Mounting · Στερέωση | As printed | optional | none yet |
-| `complementaryPieces` | Complementary pieces · Συμπληρωματικά τεμάχια | As printed, by name, e.g. «Linear profile 300, Top profile 300»; a piece with a record of its own is also related | optional | none yet |
+| `complementaryPieces` | Complementary pieces · Συμπληρωματικά τεμάχια | As printed, by name, e.g. «Linear profile 300, Top profile 300»; a piece with a record of its own is also related | optional | mutina-emisferi |
 
-Open: no sidecar maps `production`, `material`, `nominalSize`, `thickness`, `realSize`, `use`, `mounting`, `complementaryPieces` yet; the evidence above says which of them an earlier record prints.
+Open: no sidecar maps `mounting` yet; the evidence above says which of them an earlier record prints.
 
 ### Kitchens · Κουζίνες (`kitchens`)
 
@@ -312,7 +312,7 @@ Basis: grounded in collected or uploaded records.
 - Original Parquet Impregnati, collected 2026-11-21 (scraping/ORIGINAL-PARQUET/IMPREGNATI): nine colours, nine formats each printed «Thickness mm. 15 (nobile 4 mm.)* – width … – length …» with the footnote «* Nominal top layer +/- 0.5 mm», «Wood Species: Oak» and two grades to UNI EN 13489 (Standard Prime, Rustic Select); no code, finish, construction, edge, installation, underfloor heating or technical value with a norm for the collection
 - Removed in wave 5, as Impregnati prints none of them for itself: construction, surface, edge, installation and underfloor heating (the brand's Surfaces & Finishes page names surfaces and finishes without tying them to a collection). A first maker that prints one adds it back
 
-Collections digested from a sidecar: none yet.
+Collections digested from a sidecar: original-parquet-impregnati.
 
 Beyond the facts: `formats` (size rows with a code per finish: the sizes table).
 
@@ -354,7 +354,7 @@ Basis: grounded in collected or uploaded records.
 - Euval Matheria, collected 2026-11-21 (scraping/EUVAL/MATHERIA): nine colours, each a code and a name («82.10 SIVAK»), its own page and its own one-page sheet of six values to EN 13748-1 and DIN 51130; Euval's general sizes, thicknesses (printed in cm) and surfaces are printed for its terrazzo in general, not tied to Matheria
 - Opificio Ceramico Beat, collected 2026-11-21 (scraping/OPIFICIO-CERAMICO/BEAT): «NeoClay™», one size «20x50» at «10 mm», two textures (Seed, Rain) in four colours (Snow, Stone, Clay, Ash), all eight pairs printed, an 11-row table to ISO 10545 and ASTM, the use «Wall (indoor and outdoor)»
 
-Collections digested from a sidecar: none yet.
+Collections digested from a sidecar: euval-matheria.
 
 Beyond the facts: `formats` (size rows with a code per finish: the sizes table); `technical` (a norm or measurement table: the technical table).
 
@@ -373,17 +373,17 @@ Basis: grounded in collected or uploaded records.
 
 - 4Design Decoratives, collected 2026-11-21 (scraping/4DESIGN/DECORATIVES): seven lines in two groups (Techno Veneers: Arch, Wave, Milled; Decorative lines: Geometric cover, Deco laser, Quadra, Bark), each printing its substrates («STANDARD MDF», «FIRE-RETARDANT MDF» …), its sizes by kind («SHEETS 3130 (GRAIN DIRECTION) × 1220 MM», «RIGID PANELS …»), a «MINIMUM BENDING RADIUS», its finish types, and 88 named patterns («ARCH S15P28») with, on the sheets, a finish thickness and a mill spacing; no article code
 
-Collections digested from a sidecar: none yet.
+Collections digested from a sidecar: 4design-arch, 4design-bark, 4design-deco-laser, 4design-geometric-cover, 4design-milled, 4design-quadra, 4design-wave.
 
 Beyond the facts: `formats` (size rows with a code per finish: the sizes table).
 
 | Field | English · Greek label | As printed | Required | Sidecars mapping it |
 |---|---|---|---|---|
 | `substrate` | Substrates · Υποστρώματα | One entry per substrate as printed, e.g. «STANDARD MDF», «NON-WOVEN FABRIC (NWF)» | optional | none yet |
-| `bendingRadius` | Minimum bending radius · Ελάχιστη ακτίνα κάμψης | As printed with its unit, e.g. «100 MM» | optional | none yet |
+| `bendingRadius` | Minimum bending radius · Ελάχιστη ακτίνα κάμψης | As printed with its unit, e.g. «100 MM» | optional | 4design-arch, 4design-bark, 4design-deco-laser, 4design-geometric-cover, 4design-milled, 4design-quadra, 4design-wave |
 | `finishType` | Finish types · Τύποι φινιρίσματος | One entry per type as printed, e.g. «RECONSTITUTED WOOD VENEER» | optional | none yet |
-| `finishThickness` | Finish thickness · Πάχος φινιρίσματος | As printed with its unit, e.g. «15,6 mm» | optional | none yet |
-| `millSpacing` | Mill spacing · Απόσταση φρεζαρίσματος | As printed with its unit | optional | none yet |
+| `finishThickness` | Finish thickness · Πάχος φινιρίσματος | As printed with its unit, e.g. «15,6 mm» | optional | 4design-arch, 4design-milled, 4design-wave |
+| `millSpacing` | Mill spacing · Απόσταση φρεζαρίσματος | As printed with its unit | optional | 4design-arch, 4design-geometric-cover, 4design-milled, 4design-wave |
 | `supplied` | Supplied · Κατάσταση παράδοσης | As printed, e.g. «The panels are supplied unfinished and sanded, ready for painting» | optional | none yet |
 
-Open: no sidecar maps `substrate`, `bendingRadius`, `finishType`, `finishThickness`, `millSpacing`, `supplied` yet; the evidence above says which of them an earlier record prints.
+Open: no sidecar maps `substrate`, `finishType`, `supplied` yet; the evidence above says which of them an earlier record prints.
