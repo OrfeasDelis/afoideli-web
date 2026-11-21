@@ -123,6 +123,7 @@ export function productView(ctx: Context, product: Product): ProductView {
     formats: product.formats.map((row) => formatRowView(ctx, row)),
     formatLegend: legendView(ctx, product.formatLegend),
     finishes: product.finishes.map((finish) => optionView(ctx, finish)),
+    ...(product.finishParts === undefined ? {} : { finishParts: product.finishParts.map((part) => part[ctx.locale]) }),
     keyFacts: specRows(ctx, product.keyFacts),
     technical: techTableView(ctx, product.technical),
     scope: scopeView(ctx, product.scope),

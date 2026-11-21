@@ -198,6 +198,14 @@ describe("finishes named as pairs, on the sheet", () => {
     expect([...container.querySelectorAll(".fb-product-axes legend")].map((legend) => legend.textContent)).toEqual(["Choice 1 Clear", "Choice 2 Chrome"]);
   });
 
+  it("names each part as the record names it, and keeps «Επιλογή n» where the record names none (q-axis-names)", () => {
+    const named = render(product({ finishes: PAIRS, finishParts: ["Γυαλί", "Λαβή"] })).container;
+    expect([...named.querySelectorAll(".fb-product-axes legend")].map((legend) => legend.textContent)).toEqual(["Γυαλί Clear", "Λαβή Chrome"]);
+    cleanup();
+    const short = render(product({ finishes: PAIRS, finishParts: ["Γυαλί"] })).container;
+    expect([...short.querySelectorAll(".fb-product-axes legend")].map((legend) => legend.textContent)).toEqual(["Επιλογή 1 Clear", "Επιλογή 2 Chrome"]);
+  });
+
   it("keeps the list for finishes that are not pairs", () => {
     const { container } = render(product({ finishes: [option("x"), option("y")] }));
     expect(container.querySelector(".fb-product-axes")).toBeNull();

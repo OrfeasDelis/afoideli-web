@@ -84,6 +84,11 @@ export const ProductSchema = z.strictObject({
     .refine((uses) => new Set(uses).size === uses.length, { error: "lists each use once" })
     .optional(),
   features: z.array(Localized).optional(),
+  /**
+   * The name of each part of a combined finish («Crystal clear / Chrome»: glass, handle), in the parts' order (q-axis-names),
+   * as the maker's text says what each part is; absent when no source names them, and the sheet then says «Επιλογή n».
+   */
+  finishParts: z.array(Localized).min(2, { error: "names two parts or more" }).optional(),
   formats: z.array(FormatRow),
   formatLegend: z.array(FormatLegend),
   finishes: z.array(ProductOption),

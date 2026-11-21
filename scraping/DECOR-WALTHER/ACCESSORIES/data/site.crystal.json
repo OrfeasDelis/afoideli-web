@@ -126,6 +126,19 @@
         ],
         "code": {
           "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        },
+        "finishParts": {
+          "names": [
+            {
+              "el": "Γυαλί",
+              "en": "Glass"
+            },
+            {
+              "el": "Λαβή",
+              "en": "Handle"
+            }
+          ],
+          "proof": "The product page's type line prints «Tray made of brilliant crystal glass, Handles in various colors»: the first part of each finish («Crystal clear», «Pink» …) is the glass's colour, the second («Chrome» …) the handles'."
         }
       },
       "KR BMD": {

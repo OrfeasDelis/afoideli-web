@@ -165,7 +165,7 @@ function OptionsBlock({ view }: { readonly view: ProductView }): ReactElement {
       <h2 id="sheet-options-title" className="fb-product-subhead">
         {t("options")}
       </h2>
-      {axes === null ? <SheetOptions groups={finishGroups(view.finishes, t)} /> : <SheetAxes model={axes} />}
+      {axes === null ? <SheetOptions groups={finishGroups(view.finishes, t)} /> : <SheetAxes model={axes} parts={view.finishParts} />}
       {rows.length === 0 ? null : <SizesTable rows={rows} legend={sizeLegend(view)} />}
     </section>
   );

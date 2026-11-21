@@ -1,7 +1,7 @@
 "use client";
 // Finishes the maker names as pairs or triples, chosen one part at a time (round 17; finish-axes.ts holds the rules): one
-// system swatch group per part, its values by name (the parts have no material image of their own), legend «Επιλογή 1»,
-// «Επιλογή 2» (the record does not name what each part is: Decor Walther's glass colour and handle), each a radio group
+// system swatch group per part, its values by name (the parts have no material image of their own), its legend the part's
+// name where the record gives one for every part («Γυαλί», «Λαβή»; q-axis-names), else «Επιλογή 1», «Επιλογή 2», each a radio group
 // with a roving tabindex and its legend repeating the choice. A value the maker does not list with the other parts as
 // chosen reads «Κατόπιν ερωτήματος», with the system's dashed outline, and stays choosable. One status line under the
 // groups names the finish chosen and its note (the article number), or the pair the maker does not list as asked for. A
@@ -19,7 +19,7 @@ interface Pending {
   readonly from: string | null;
 }
 
-export function SheetAxes({ model }: { readonly model: FinishAxes }): ReactElement {
+export function SheetAxes({ model, parts }: { readonly model: FinishAxes; readonly parts?: readonly string[] }): ReactElement {
   const t = useTranslations("site.product");
   const ds = useTranslations("ds");
   const { link, chooseFinish } = useFinishLink();
@@ -45,7 +45,7 @@ export function SheetAxes({ model }: { readonly model: FinishAxes }): ReactEleme
       {model.axes.map((_, axis) => (
         <SwatchGroup
           key={axis}
-          legend={t("axis", { number: String(axis + 1) })}
+          legend={parts?.length === model.axes.length ? (parts[axis] ?? t("axis", { number: String(axis + 1) })) : t("axis", { number: String(axis + 1) })}
           options={(states[axis] ?? []).map((value) => ({ value: value.value, name: value.value, swatch: null, status: value.status }))}
           value={choice[axis] ?? null}
           onValueChange={(value) => choose(axis, value)}

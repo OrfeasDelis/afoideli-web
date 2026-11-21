@@ -311,6 +311,8 @@ export interface ProductView extends PageCommon {
   readonly formats: readonly FormatRowView[];
   readonly formatLegend: readonly FormatLegendView[];
   readonly finishes: readonly OptionView[];
+  /** The name of each part of a combined finish, in the page's language (q-axis-names); left out when the record names none. */
+  readonly finishParts?: readonly string[];
   readonly keyFacts: readonly SpecRowView[];
   readonly technical?: TechTableView;
   readonly scope?: SetScopeView;

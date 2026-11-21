@@ -120,6 +120,23 @@
         ],
         "code": {
           "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        },
+        "finishParts": {
+          "names": [
+            {
+              "el": "Ορυκτό υλικό",
+              "en": "Mineral material"
+            },
+            {
+              "el": "Ράβδος πετσετών",
+              "en": "Towel rail"
+            },
+            {
+              "el": "Πλάτος",
+              "en": "Width"
+            }
+          ],
+          "proof": "The product page's type line prints «100% recyclable mineral material» and its description «The towel rail is made of high-quality polished stainless steel»; its spec label «Width» prints the third part's values (30 cm …). So each finish «Matte White / Chrome / 30 cm» is the mineral material's colour, the towel rail's metal and the width."
         }
       },
       "STONE BER": {

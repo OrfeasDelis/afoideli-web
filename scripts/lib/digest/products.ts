@@ -132,6 +132,22 @@ const USE_WORDS: Readonly<Record<ProductUse, RegExp>> = {
   kitchen: /kitchen|\bsink/iu,
 };
 
+/** The names of a product's finish parts the sidecar gives: as many as its finishes' parts, each printed in its own text. */
+function finishPartsOf(ctx: Context, product: CollectedProductEntry, item: ItemMatch): SiteProduct["finishParts"] {
+  const given = item.item?.finishParts;
+  if (given === undefined) return undefined;
+  const field = `products.items["${item.key}"].finishParts`;
+  const counts = [...new Set(product.finishes.map((finish) => finish.name.split(" / ").length))];
+  const [count] = counts;
+  if (counts.length !== 1 || count === undefined || count < 2) refuse(ctx.files.site, field, "the product's finishes are not named in parts alike («A / B»)");
+  if (given.names.length !== count) refuse(ctx.files.site, `${field}.names`, `${given.names.length} ${given.names.length === 1 ? "name" : "names"} for finishes of ${count} parts`);
+  const text = [product.type, product.description ?? "", ...product.specs.flatMap((spec) => (spec.label === null ? [] : [spec.label]))].join(" ").toLowerCase();
+  given.names.forEach((name, at) => {
+    if (!text.includes(name.en.toLowerCase())) refuse(ctx.files.site, `${field}.names[${at}]`, `"${name.en}" is printed nowhere in this product's type, description or spec labels`);
+  });
+  return given.names.map((name) => typeset(name));
+}
+
 /** The uses a product lists: its item's own, else its printed type line's; each a use that line names. */
 function usesOf(ctx: Context, product: CollectedProductEntry, item: ItemMatch): readonly ProductUse[] | undefined {
   const own = item.item?.use;
@@ -194,6 +210,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   ];
   const flags = item.item?.flags ?? [];
   const uses = usesOf(ctx, product, item);
+  const parts = finishPartsOf(ctx, product, item);
   const record: SiteProduct = {
     id: slug,
     slug,
@@ -211,6 +228,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     type,
     ...(uses === undefined ? {} : { use: [...uses] }),
     summary: summaryOf(ctx, product, index, item),
+    ...(parts === undefined ? {} : { finishParts: parts }),
     formats: [],
     formatLegend: [],
     finishes: product.finishes.map((finish) => {

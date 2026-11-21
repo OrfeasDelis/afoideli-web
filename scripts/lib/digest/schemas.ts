@@ -179,6 +179,11 @@ const Uses = z
 
 /** What the sidecar says of one product, found by its printed code, else its name. */
 const ProductItem = z.strictObject({
+  /**
+   * The name of each part of its combined finishes («Crystal clear / Chrome»: glass, handle; q-axis-names), in the parts'
+   * order, each a word its type line, description or spec labels print (English, with its Greek), and where the source says so.
+   */
+  finishParts: z.strictObject({ names: z.array(Copy).min(1, { error: "names a part" }), proof: NonEmpty }).optional(),
   /** The uses its printed type line names, when they differ from the list `products.uses` gives that line (S-04). */
   use: Uses.optional(),
   /** The printed type line to show, when the collected one carries more than the source prints: part of it. */

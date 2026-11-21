@@ -171,6 +171,28 @@ describe("a product family", () => {
     expect(mixer?.gallery[0]?.alt).toEqual({ el: "Rivo basin mixer, μπαταρία νιπτήρα: διαστασιολογημένο σχέδιο", en: "Rivo basin mixer, basin mixer: dimensioned drawing" });
   });
 
+  describe("the parts of a combined finish (q-axis-names)", () => {
+    const collected = edited(FAMILY_COLLECTED, (copy) =>
+      Object.assign(copy.products[0] ?? {}, { finishes: [{ name: "Chrome / Lever A", code: "A1" }, { name: "Matt Black / Lever B", code: "A2" }] }),
+    );
+    const named = (names: readonly object[]) =>
+      edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { items: { "RV 100": { finishParts: { names, proof: "The type line prints «Basin mixer»; the description «Single-lever»." } } } }));
+
+    it("are the names the sidecar gives, each a word the product's own text prints, in the order of the finish's parts", () => {
+      const [mixer, spout] = family(collected, named([{ el: "Νιπτήρας", en: "Basin" }, { el: "Λαβή", en: "Lever" }])).products;
+      expect(mixer?.finishParts).toEqual([{ el: "Νιπτήρας", en: "Basin" }, { el: "Λαβή", en: "Lever" }]);
+      expect(spout?.finishParts).toBeUndefined();
+      expect(family(collected).products[0]?.finishParts).toBeUndefined();
+    });
+
+    it.each([
+      ["a name the product's text does not print", [{ el: "Γυαλί", en: "Glass" }, { el: "Λαβή", en: "Lever" }], /products\.items\["RV 100"\]\.finishParts\.names\[0\]: "Glass" is printed nowhere in this product's type, description or spec labels/],
+      ["a count that is not the number of parts", [{ el: "Λαβή", en: "Lever" }], /products\.items\["RV 100"\]\.finishParts\.names: 1 name for finishes of 2 parts/],
+    ])("refuse %s", (_, names, message) => {
+      expect(() => family(collected, named(names))).toThrow(message);
+    });
+  });
+
   it("refuses a product type with no Greek, naming it", () => {
     const glossary = Object.fromEntries(Object.entries(FAMILY_SIDECAR.glossary).filter(([english]) => english !== "Spout"));
 
