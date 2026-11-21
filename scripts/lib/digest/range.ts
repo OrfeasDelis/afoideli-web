@@ -269,7 +269,8 @@ export function mapRange(ctx: Context): RangeParts {
         name,
         swatch: image === null ? null : picturePath(ctx, image),
         status: "documented" as const,
-        ...(code === null ? {} : { note: { el: code, en: code } }),
+        // A code printed as the option's name (a palette of codes only) is not repeated beside it.
+        ...(code === null || code === name ? {} : { note: { el: code, en: code } }),
         ...(ctx.site.optionsGroup === undefined ? {} : { group: ctx.site.optionsGroup }),
       };
     }),

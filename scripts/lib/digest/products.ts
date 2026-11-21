@@ -281,7 +281,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
         name: finish.name,
         swatch: swatch === null ? null : picturePath(ctx, swatch),
         status: "documented" as const,
-        ...(finish.code == null ? {} : { note: { el: finish.code, en: finish.code } }),
+        ...(finish.code == null || finish.code === finish.name ? {} : { note: { el: finish.code, en: finish.code } }),
         ...(finishImages.has(finish.name) ? { image: finishImages.get(finish.name) } : {}),
       };
     }),
