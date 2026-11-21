@@ -719,3 +719,29 @@ describe("a product description printed in Greek, its English in another source"
     expect(() => tap(greek, site(undefined))).toThrow(/site\.json: products\.englishDescription: collected\.json prints the description of "Rivo basin mixer" in Greek; name the path of its printed English/);
   });
 });
+
+// Round 17, wave 5 (Zebis Smile): a palette that prints only codes names each option by its code. The code is the
+// option's name, so it is not repeated beside it as a note («L1013 · L1013»); any other code still is.
+describe("an option whose printed name is its code", () => {
+  const palette = edited(FAMILY_COLLECTED, (c) => {
+    c.collection.finishes = [
+      { name: "L1013", code: "L1013", swatch: null, sourceUrl: "https://www.example.org/rivo" },
+      { name: "Matt Black", code: "NO", swatch: null, sourceUrl: "https://www.example.org/rivo" },
+    ];
+    c.products[0]!.finishes = [{ name: "RV 100 CR", code: "RV 100 CR" }];
+  });
+  const sidecar = edited(FAMILY_SIDECAR, (s) => {
+    (s as { optionImages: unknown[] }).optionImages = [];
+  });
+
+  it("states the code once, as the option's name, on the collection and on a product", () => {
+    const { collection, products } = digestCollection(input(palette, sidecar, FAMILY_BRAND_SIDECAR));
+    expect(collection.colours.map((option) => [option.name, option.note ?? null])).toEqual([
+      ["L1013", null],
+      ["Matt Black", { el: "NO", en: "NO" }],
+    ]);
+    expect(products[0]?.finishes.map((finish) => [finish.name, finish.note ?? null])).toEqual([["RV 100 CR", null]]);
+    expect(() => CollectionSchema.parse(collection)).not.toThrow();
+    expect(() => ProductSchema.parse(products[0])).not.toThrow();
+  });
+});

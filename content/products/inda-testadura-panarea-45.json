@@ -1,0 +1,134 @@
+{
+  "id": "inda-testadura-panarea-45",
+  "slug": "inda-testadura-panarea-45",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/panarea-45",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 8 codes by width as printed above each drawing (61 · 71 · 81 · 101 · 91 · 121 · 141; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "flags": [
+    "The Testadura page lists PANAREA 45 among the series' washbasins, but its technical sheet's note (page 2) reads «For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only»: whether it is offered with Testadura is not settled; ask Inda."
+  ],
+  "name": "PANAREA 45",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ ΚΕΡΑΜΙΚΟ",
+    "en": "INTEGRATED WHITE CERAMIC WASHBASIN"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-ceramic",
+      "name": "White ceramic",
+      "swatch": null,
+      "status": "documented",
+      "image": 4
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-panarea-45/panarea-45-01-1602163850.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "PANAREA 45: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "PANAREA 45: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-panarea-45/panarea-45-02-1597326885.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "PANAREA 45 σε μπάνιο: κοντινό στη λεκάνη με επιχρωμιωμένη μπαταρία",
+        "en": "PANAREA 45 in a bathroom: a close view of the basin with a chrome tap"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-panarea-45/panarea-45-03-1602163864.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "PANAREA 45: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "PANAREA 45: the integrated washbasin top seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-panarea-45/panarea-45-04-1602163873.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "PANAREA 45: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "PANAREA 45: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-panarea-45/swatch-1597161303-white-ceramic.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "PANAREA 45: το δείγμα του φινιρίσματος «White ceramic»",
+        "en": "PANAREA 45: the finish sample «White ceramic»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-panarea-45/panarea-45-01-1602163850.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "PANAREA 45: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "PANAREA 45: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

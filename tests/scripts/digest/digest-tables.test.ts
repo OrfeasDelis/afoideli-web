@@ -51,6 +51,47 @@ describe("a table of configurations", () => {
   });
 });
 
+// Street's sheet misprints its English fitting on four of 44 pages («WHITINN WALLS», «WHITIN WALLS») and prints «WITHIN
+// WALLS» on the others: the cell shows the maker's own spelling from another row, and the record's unknown says so.
+describe("a misprinted cell of a table of configurations", () => {
+  const FITTED = [
+    { pdfPage: 1, article: "RIVA240 prof. 40", fittingEn: "WITHIN WALLS" },
+    { pdfPage: 2, article: "RIVA247 prof. 47", fittingEn: "WHITINN WALLS" },
+    { pdfPage: 3, article: "RIVA140 prof. 40", fittingEn: "WITH CLOSED SIDES" },
+  ];
+  const NOTE = "Sheet page 2 prints «WHITINN WALLS»; the table shows «WITHIN WALLS», printed on page 1.";
+  const withFitted = edited(MINIMAL_COLLECTED, (c) => Object.assign(c.collection, { configurations: FITTED }));
+  const fitted = (fixes: object[]) =>
+    edited(MINIMAL_SIDECAR, (s) =>
+      Object.assign(s, {
+        configurations: {
+          source: CONFIGURATIONS.source,
+          complete: true,
+          columns: [
+            { value: "article", label: { el: "Κωδικοί", en: "Articles" } },
+            { value: "fittingEn", label: { el: "Τοποθέτηση", en: "Installation" } },
+          ],
+          fixes,
+        },
+      }),
+    );
+
+  it("shows the maker's own spelling printed in that column on another row, and puts the note in unknown", () => {
+    const { collection } = digestCollection(input(withFitted, fitted([{ value: "fittingEn", printed: "WHITINN WALLS", use: "WITHIN WALLS", note: NOTE }])));
+    expect(collection.configurations?.rows.map((row) => row.cells.fittingEn)).toEqual(["WITHIN WALLS", "WITHIN WALLS", "WITH CLOSED SIDES"]);
+    expect(collection.unknown).toContain(NOTE);
+    expect(() => CollectionSchema.parse(collection)).not.toThrow();
+  });
+
+  it.each([
+    ["a column the table does not show", { value: "pdfPage", printed: "2", use: "1", note: NOTE }, /site\.json: configurations\.fixes\[0\]\.value: "pdfPage" is not a column of the table/],
+    ["a printed text no row holds", { value: "fittingEn", printed: "WHITIN WALLS", use: "WITHIN WALLS", note: NOTE }, /site\.json: configurations\.fixes\[0\]\.printed: no configuration prints "WHITIN WALLS" under "fittingEn"/],
+    ["a replacement no other row prints there", { value: "fittingEn", printed: "WHITINN WALLS", use: "IN A NICHE", note: NOTE }, /site\.json: configurations\.fixes\[0\]\.use: no configuration prints "IN A NICHE" under "fittingEn"/],
+  ])("refuses %s", (_, fix, message) => {
+    expect(() => digestCollection(input(withFitted, fitted([fix])))).toThrow(message);
+  });
+});
+
 const MODELS = [
   { code: "RIVA353W", images: ["images/r-p10-1.jpeg"] },
   { code: "riva225", images: [] },

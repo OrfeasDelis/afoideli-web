@@ -1,0 +1,149 @@
+{
+  "id": "inda-testadura-galileo-rettangolo",
+  "slug": "inda-testadura-galileo-rettangolo",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/galileo-rettangolo",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 56 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "GALILEO RETTANGOLO",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΛΕΥΚΟΣ ΝΙΠΤΗΡΑΣ",
+    "en": "INTEGRATED WASHBASIN WHITE"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "glossy-mineral-marble",
+      "name": "Glossy mineral marble",
+      "swatch": null,
+      "status": "documented",
+      "image": 4
+    },
+    {
+      "id": "matt-mineral-marble",
+      "name": "Matt mineral marble",
+      "swatch": null,
+      "status": "documented",
+      "image": 5
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-galileo-rettangolo/galileo-rettangolo-01-1602149601.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "GALILEO RETTANGOLO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "GALILEO RETTANGOLO: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-galileo-rettangolo/galileo-rettangolo-02-1602149688.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "GALILEO RETTANGOLO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "GALILEO RETTANGOLO: the integrated washbasin top seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-galileo-rettangolo/galileo-rettangolo-03-1618490223.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "GALILEO RETTANGOLO σε μπάνιο: ο λευκός πάγκος με τη λεκάνη του πάνω σε γκρι βάση",
+        "en": "GALILEO RETTANGOLO in a bathroom: the white top with its basin over a grey base"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-galileo-rettangolo/galileo-rettangolo-04-1618490249.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "GALILEO RETTANGOLO σε μπάνιο: ο λευκός πάγκος με δύο λεκάνες πάνω σε γκρι βάσεις",
+        "en": "GALILEO RETTANGOLO in a bathroom: the white top with two basins over grey bases"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-galileo-rettangolo/swatch-1597224004-glossy-mineral-marble.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "GALILEO RETTANGOLO: το δείγμα του φινιρίσματος «Glossy mineral marble»",
+        "en": "GALILEO RETTANGOLO: the finish sample «Glossy mineral marble»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-galileo-rettangolo/swatch-1597222706-matt-mineral-marble.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "GALILEO RETTANGOLO: το δείγμα του φινιρίσματος «Matt mineral marble»",
+        "en": "GALILEO RETTANGOLO: the finish sample «Matt mineral marble»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-galileo-rettangolo/galileo-rettangolo-01-1602149601.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "GALILEO RETTANGOLO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "GALILEO RETTANGOLO: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

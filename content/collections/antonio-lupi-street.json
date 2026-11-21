@@ -1,0 +1,902 @@
+{
+  "id": "antonio-lupi-street",
+  "slug": "antonio-lupi-street",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Antonio Lupi, Technical Data Sheets / STREET, technical (PDF)",
+      "file": "scraping/ANTONIO-LUPI/STREET/documents/street_st_web_1764249905846.pdf",
+      "url": "https://www.antoniolupi.it/uploads/2025/11/27/street_st_web_1764249905846.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Antonio Lupi, 2D Models / STREET, cad-2d (ZIP)",
+      "file": null,
+      "url": "https://www.antoniolupi.it/uploads/2024/2/5/al_street_1707125058065.zip",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Antonio Lupi, Product Sheets / STREET, product-details (PDF)",
+      "file": "scraping/ANTONIO-LUPI/STREET/documents/street_sp_web_1759918287580.pdf",
+      "url": "https://www.antoniolupi.it/uploads/2025/10/8/street_sp_web_1759918287580.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Antonio Lupi, Manuals / STREET, assembly-instructions (PDF)",
+      "file": "scraping/ANTONIO-LUPI/STREET/documents/street_consolle_m_web_1781619316295.pdf",
+      "url": "https://www.antoniolupi.it/uploads/2026/6/16/street_consolle_m_web_1781619316295.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Antonio Lupi, Manuals / BESTREET, assembly-instructions (PDF)",
+      "file": "scraping/ANTONIO-LUPI/STREET/documents/bestreet_m_web_1773127506119.pdf",
+      "url": "https://www.antoniolupi.it/uploads/2026/3/10/bestreet_m_web_1773127506119.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Antonio Lupi, DOWNLOAD CATALOGUE, catalogue",
+      "file": null,
+      "url": "https://www.antoniolupi.it/en/download/5e6f469f66d10a004db40cee",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Antonio Lupi, website",
+      "file": null,
+      "url": "https://www.antoniolupi.it/en/collections/666305094c9a14d4fdbae57c",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No finish list with codes is printed: the material is «Marble as per our samples or Moodlight.»; the page's captions name the marbles photographed, which are not offered as options.",
+    "The sheet's drawings carry their sizes without a unit («L min 108 - max 234»); no size is shown.",
+    "What H. 50, H. 65 and H. 90, and the codes' numbers, measure is not printed.",
+    "The off-centre sinks' pages (1 to 8 and 17 to 20) print «Versione sinistra - Left version» under their drawings; no page prints a right version.",
+    "Antonio Lupi's 135 gallery photographs are not on file: the product page prints them under a path Antonio Lupi's robots.txt closes to AI agents, so they wait until the owner obtains them from Antonio Lupi. The record shows its two opening photographs, which are on file.",
+    "Sheet pages 25 and 26 print the English fitting «WHITINN WALLS» under «IN NICCHIA»; the table shows «WITHIN WALLS», which the sheet prints under «IN NICCHIA» on pages 1 to 4, 9 to 12, 17, 18, 21, 22, 33, 34 and 37 to 40.",
+    "Sheet pages 27 and 28 print the English fitting «WHITIN WALLS» under «IN NICCHIA»; the table shows «WITHIN WALLS», which the sheet prints under «IN NICCHIA» on the other niche pages.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Antonio Lupi, Street product page (en): its first paragraph's last two sentences, shortened, without «perfect», «sophisticated and elegant aesthetic» and «material excellence») and awaits the owner's review."
+  ],
+  "name": "Street",
+  "brand": "antonio-lupi",
+  "category": "furniture",
+  "sub": null,
+  "summary": {
+    "el": "Σύστημα νιπτήρα από μάρμαρο ή Moodlight, ενσωματωμένο σε εσοχή ή στον τοίχο, με ντουλάπι ή κρεμαστό.",
+    "en": "A sink system in marble or Moodlight, integrated in a niche or placed on the wall, with a cabinet or suspended."
+  },
+  "intro": {
+    "el": "Δύο παράλληλες ευθείες ορίζουν τον χώρο του νερού και διακόπτονται μόνο από τις αλλαγές ύψους της επιφάνειας, σε μια σειρά από λεκάνες και πάγκους. Το Street ενσωματώνεται σε εσοχή ή τοποθετείται στον τοίχο, με ντουλάπι ή κρεμαστό.",
+    "en": "Two parallel straight lines draw the space of water, interrupted only by the changes in height of the top, in a modular sequence of basins and countertops. Street can be integrated in a niche or placed on the wall, in the version with cabinet or suspended."
+  },
+  "facts": [
+    {
+      "el": "Moodlight: υλικό που αποτελείται κατά κύριο λόγο από υδροξείδιο του αργιλίου και συνθετικές ρητίνες με χαμηλή περιεκτικότητα σε στυρένιο.",
+      "en": "Moodlight: a material composed for the most part from aluminum hydroxide and synthetic resins with low styrene content."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "AL Studio"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Μάρμαρο από το δειγματολόγιο της Antonio Lupi ή Moodlight (Marble as per our samples or Moodlight.)",
+        "en": "Marble as per our samples or Moodlight."
+      }
+    },
+    {
+      "label": {
+        "el": "Υπερχείλιση",
+        "en": "Overflow"
+      },
+      "value": {
+        "el": "Όχι· η εκδοχή σε Moodlight έχει αόρατη αυτόματη υπερχείλιση",
+        "en": "NO; the Moodlight version has an automatic invisible overflow"
+      }
+    },
+    {
+      "label": {
+        "el": "Φωτισμός",
+        "en": "Lighting"
+      },
+      "value": {
+        "el": "Εκδοχές με κανάλι: LED στο πίσω κανάλι, τροφοδοσία DC 12V· πηγές φωτός ενεργειακής κλάσης G",
+        "en": "Versions with canal: LED in the back channel, power supply DC 12V; light sources of energy efficiency class G"
+      }
+    }
+  ],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/antonio-lupi/street/street-collection-orizzontale-opt-1717765431930.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Το Street από ψηλά: μακρύς πάγκος από σκούρο μάρμαρο με φλέβες, με δύο νιπτήρες, πάνω από σκούρα ξύλινα φύλλα, ανάμεσα σε δύο τοίχους",
+        "en": "Street seen from above: a long top in dark veined marble with two sinks over dark wood doors, between two walls"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/antonio-lupi/street/street-hero-al-salone-del-mobile-2026-04-20-box-10-street-specchio-obliquo-04-ric-w-1794475999973.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "el": "Κοντινό σε πάγκο Street από ανοιχτόχρωμο μάρμαρο με φλέβες: ο ενσωματωμένος νιπτήρας, το υπερυψωμένο ράφι του και ένα στόμιο τοίχου, πάνω από ανοιχτόχρωμα ξύλινα φύλλα",
+        "en": "Close view of a Street top in pale veined marble: the integrated sink, its raised shelf and a wall spout, over light wood doors"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40",
+      "STREET2047/STREET1047 prof. 47 + STREET4745/STREET4754/STREET4772 prof. 47"
+    ],
+    "source": {
+      "el": "Antonio Lupi, τεχνικό φύλλο Street, σελίδες 45 και 46: οπές μπαταρίας (TAP HOLES) των πάγκων με πλάτη, σχεδιασμένες σε βάθος 40 και 47",
+      "en": "Antonio Lupi, Street technical data sheet, pages 45 and 46: tap holes (TAP HOLES) of the tops with backsplash, drawn at depth 40 and 47"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Λύση 1",
+          "en": "Solution 1"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "1 οπή για απομακρυσμένο χειριστήριο. 1 οπή για στόμιο πάγκου.",
+            "en": "1 hole for remote handle. 1 hole for top-mounted spout."
+          },
+          {
+            "el": "1 οπή για απομακρυσμένο χειριστήριο. 1 οπή για στόμιο πάγκου.",
+            "en": "1 hole for remote handle. 1 hole for top-mounted spout."
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Λύση 2",
+          "en": "Solution 2"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "1 οπή για απομακρυσμένο χειριστήριο. 1 οπή για στόμιο τοίχου.",
+            "en": "1 hole for remote handle. 1 hole for wall-mounted spout."
+          },
+          {
+            "el": "1 οπή για απομακρυσμένο χειριστήριο. 1 οπή για στόμιο τοίχου.",
+            "en": "1 hole for remote handle. 1 hole for wall-mounted spout."
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Λύση 3",
+          "en": "Solution 3"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "1 οπή για μίκτη. 1 οπή για στόμιο τοίχου.",
+            "en": "1 hole for mixer. 1 hole for wall-mounted spout."
+          },
+          {
+            "el": "1 οπή για μίκτη. 1 οπή για στόμιο τοίχου.",
+            "en": "1 hole for mixer. 1 hole for wall-mounted spout."
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Λύση 4",
+          "en": "Solution 4"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "2 οπές για απομακρυσμένα χειριστήρια. 1 οπή για στόμιο.",
+            "en": "2 holes for remote handles. 1 hole for spout."
+          },
+          {
+            "el": "2 οπές για απομακρυσμένα χειριστήρια. 1 οπή για στόμιο.",
+            "en": "2 holes for remote handles. 1 hole for spout."
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Λύση 5",
+          "en": "Solution 5"
+        },
+        "norm": null,
+        "values": [
+          {
+            "el": "2 οπές για απομακρυσμένα χειριστήρια. 1 οπή για στόμιο.",
+            "en": "2 holes for remote handles. 1 hole for spout."
+          },
+          {
+            "el": "2 οπές για απομακρυσμένα χειριστήρια. 1 οπή για στόμιο.",
+            "en": "2 holes for remote handles. 1 hole for spout."
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "configurations": {
+    "source": {
+      "el": "Antonio Lupi, τεχνικό φύλλο Street (street_st_web), σελίδες 1 έως 44, μία διάταξη ανά σελίδα· κάθε τιμή όπως την τυπώνει το φύλλο στα αγγλικά",
+      "en": "Antonio Lupi, Street technical data sheet (street_st_web), pages 1 to 44, one configuration per page; each value as the sheet prints it in English"
+    },
+    "complete": true,
+    "columns": [
+      {
+        "key": "article",
+        "label": {
+          "el": "Κωδικοί",
+          "en": "Articles"
+        }
+      },
+      {
+        "key": "pdfPage",
+        "label": {
+          "el": "Σελίδα φύλλου",
+          "en": "Sheet page"
+        }
+      },
+      {
+        "key": "typeEn",
+        "label": {
+          "el": "Τύπος",
+          "en": "Type"
+        }
+      },
+      {
+        "key": "fittingEn",
+        "label": {
+          "el": "Τοποθέτηση",
+          "en": "Installation"
+        }
+      },
+      {
+        "key": "versionEn",
+        "label": {
+          "el": "Εκδοχή",
+          "en": "Version"
+        }
+      },
+      {
+        "key": "powerEn",
+        "label": {
+          "el": "Τροφοδοσία",
+          "en": "Power"
+        }
+      },
+      {
+        "key": "materialEn",
+        "label": {
+          "el": "Υλικό",
+          "en": "Material"
+        }
+      },
+      {
+        "key": "overflowEn",
+        "label": {
+          "el": "Υπερχείλιση",
+          "en": "Overflow"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "cells": {
+          "article": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "pdfPage": "1",
+          "typeEn": "OFF CENTER SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": "Left version",
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "pdfPage": "2",
+          "typeEn": "OFF CENTER SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": "Left version",
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET240 prof. 40 + STREET4072 prof. 40",
+          "pdfPage": "3",
+          "typeEn": "OFF CENTER SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": "Left version",
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET247 prof. 47 + STREET4772 prof. 47",
+          "pdfPage": "4",
+          "typeEn": "OFF CENTER SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": "Left version",
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "pdfPage": "5",
+          "typeEn": "OFF CENTER SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": "Left version",
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "pdfPage": "6",
+          "typeEn": "OFF CENTER SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": "Left version",
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET140 prof. 40 + STREET4072 prof. 40",
+          "pdfPage": "7",
+          "typeEn": "OFF CENTER SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": "Left version",
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET147 prof. 47 + STREET4772 prof. 47",
+          "pdfPage": "8",
+          "typeEn": "OFF CENTER SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": "Left version",
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "pdfPage": "9",
+          "typeEn": "CENTERED SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "pdfPage": "10",
+          "typeEn": "CENTERED SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET240 prof. 40 + STREET4072 prof. 40",
+          "pdfPage": "11",
+          "typeEn": "CENTERED SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET247 prof. 47 + STREET4772 prof. 47",
+          "pdfPage": "12",
+          "typeEn": "CENTERED SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "pdfPage": "13",
+          "typeEn": "CENTERED SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "pdfPage": "14",
+          "typeEn": "CENTERED SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET140 prof. 40 + STREET4072 prof. 40",
+          "pdfPage": "15",
+          "typeEn": "CENTERED SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET147 prof. 47 + STREET4772 prof. 47",
+          "pdfPage": "16",
+          "typeEn": "CENTERED SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47",
+          "pdfPage": "17",
+          "typeEn": "OFF CENTER SINK WITH CANAL",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": "Left version",
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET447 prof. 47 + STREET24772 prof. 47",
+          "pdfPage": "18",
+          "typeEn": "OFF CENTER SINK WITH CANAL",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": "Left version",
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47",
+          "pdfPage": "19",
+          "typeEn": "OFF CENTER SINK WITH CANAL",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": "Left version",
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET347 prof. 47 + STREET24772 prof. 47",
+          "pdfPage": "20",
+          "typeEn": "OFF CENTER SINK WITH CANAL",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": "Left version",
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47",
+          "pdfPage": "21",
+          "typeEn": "CENTERED SINK WITH CANAL",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET447 prof. 47 + STREET24772 prof. 47",
+          "pdfPage": "22",
+          "typeEn": "CENTERED SINK WITH CANAL",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47",
+          "pdfPage": "23",
+          "typeEn": "CENTERED SINK WITH CANAL",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble or Moodlight",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET347 prof. 47 + STREET24772 prof. 47",
+          "pdfPage": "24",
+          "typeEn": "CENTERED SINK WITH CANAL",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET240 prof. 40 + N°2 STREET4045/STREET4054 prof. 40",
+          "pdfPage": "25",
+          "typeEn": "DOUBLE SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET247 prof. 47 + N°2 STREET4745/STREET4754 prof. 47",
+          "pdfPage": "26",
+          "typeEn": "DOUBLE SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET240 prof. 40 + N°2 STREET4072 prof. 40",
+          "pdfPage": "27",
+          "typeEn": "DOUBLE SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET247 prof. 47 + N°2 STREET4772 prof. 47",
+          "pdfPage": "28",
+          "typeEn": "DOUBLE SINK",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET140 prof. 40 + N°2 STREET4045/STREET4054 prof. 40",
+          "pdfPage": "29",
+          "typeEn": "DOUBLE SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET147 prof. 47 + N°2 STREET4745/STREET4754 prof. 47",
+          "pdfPage": "30",
+          "typeEn": "DOUBLE SINK",
+          "fittingEn": "TOP WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET140 prof. 40 + N°2 STREET4072 prof. 40",
+          "pdfPage": "31",
+          "typeEn": "DOUBLE SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET147 prof. 47 + N°2 STREET4772 prof. 47",
+          "pdfPage": "32",
+          "typeEn": "DOUBLE SINK",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET447 prof. 47 + N°2 STREET24745/STREET24754 prof. 47",
+          "pdfPage": "33",
+          "typeEn": "DOUBLE SINK WITH CANAL",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET447 prof. 47 + N°2 STREET24772 prof. 47",
+          "pdfPage": "34",
+          "typeEn": "DOUBLE SINK WITH CANAL",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET347 prof. 47 + N°2 STREET24745/STREET24754 prof. 47",
+          "pdfPage": "35",
+          "typeEn": "DOUBLE SINK WITH CANAL",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET347 prof. 47 + N°2 STREET24772 prof. 47",
+          "pdfPage": "36",
+          "typeEn": "DOUBLE SINK WITH CANAL",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": "Power supply DC 12V",
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET2040 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "pdfPage": "37",
+          "typeEn": "TOP WITH BACKSPLASH",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET2047 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "pdfPage": "38",
+          "typeEn": "TOP WITH BACKSPLASH",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET2040 prof. 40 + STREET4072 prof. 40",
+          "pdfPage": "39",
+          "typeEn": "TOP WITH BACKSPLASH",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET2047 prof. 47 + STREET4772 prof. 47",
+          "pdfPage": "40",
+          "typeEn": "TOP WITH BACKSPLASH",
+          "fittingEn": "WITHIN WALLS",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET1040 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "pdfPage": "41",
+          "typeEn": "TOP WITH BACKSPLASH",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET1047 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "pdfPage": "42",
+          "typeEn": "TOP WITH BACKSPLASH",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET1040 prof. 40 + STREET4072 prof. 40",
+          "pdfPage": "43",
+          "typeEn": "TOP WITH BACKSPLASH",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      },
+      {
+        "cells": {
+          "article": "STREET1047 prof. 47 + STREET4772 prof. 47",
+          "pdfPage": "44",
+          "typeEn": "TOP WITH BACKSPLASH",
+          "fittingEn": "WITH CLOSED SIDES",
+          "versionEn": null,
+          "powerEn": null,
+          "materialEn": "Marble as per our samples or Moodlight.",
+          "overflowEn": "NO"
+        }
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο Street",
+        "en": "Street technical data sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Antonio Lupi Design S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Φύλλο προϊόντος Street",
+        "en": "Street product sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Antonio Lupi Design S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες Street",
+        "en": "Street manual"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Antonio Lupi Design S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες BESTREET",
+        "en": "BESTREET manual"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Antonio Lupi Design S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  }
+}

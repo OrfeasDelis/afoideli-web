@@ -1,0 +1,161 @@
+{
+  "id": "inda-testadura-alicudi",
+  "slug": "inda-testadura-alicudi",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/alicudi",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its name, its glossy or matt white ceramic (the page's type line writes «GLOSSYOR MATTE», the sheet «GLOSSY OR MATT») and its two finishes, so they are no longer provisional.",
+    "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 36 codes by width as printed above each drawing (61 · 71 · 81 · 91 · 101 · 121; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "ALICUDI",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ Ή ΜΑΤ ΚΕΡΑΜΙΚΟ",
+    "en": "INTEGRATED WASHBASIN GLOSSYOR MATTE CERAMIC"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-ceramic",
+      "name": "White ceramic",
+      "swatch": null,
+      "status": "documented",
+      "image": 5
+    },
+    {
+      "id": "white-matt-ceramic",
+      "name": "White matt ceramic",
+      "swatch": null,
+      "status": "documented",
+      "image": 6
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-alicudi/alicudi-01-1731588629.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "ALICUDI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "ALICUDI: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-alicudi/alicudi-02-1731594556.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "ALICUDI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "ALICUDI: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-alicudi/alicudi-03-1731594541.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "ALICUDI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "ALICUDI: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-alicudi/alicudi-04-1731594576.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "ALICUDI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "ALICUDI: the integrated washbasin top seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-alicudi/alicudi-05-1731589905.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "ALICUDI σε μπάνιο: ο πάγκος και η λεκάνη του πάνω σε βάση από ανοιχτόχρωμο ξύλο, με μπαταρία τοίχου",
+        "en": "ALICUDI in a bathroom: the top and its basin over a light wood base, with wall taps"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-alicudi/swatch-1597161303-white-ceramic.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "ALICUDI: το δείγμα του φινιρίσματος «White ceramic»",
+        "en": "ALICUDI: the finish sample «White ceramic»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-alicudi/swatch-1663852018-white-matt-ceramic.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "ALICUDI: το δείγμα του φινιρίσματος «White matt ceramic»",
+        "en": "ALICUDI: the finish sample «White matt ceramic»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-alicudi/alicudi-01-1731588629.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "ALICUDI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "ALICUDI: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

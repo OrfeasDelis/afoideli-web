@@ -1,0 +1,115 @@
+{
+  "id": "inda-testadura-giotto-bianco",
+  "slug": "inda-testadura-giotto-bianco",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/giotto-bianco",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its page prints no technical sheet.",
+    "No code, size or dimension is printed for it: its page prints no technical sheet.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "GIOTTO BIANCO",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ ΛΕΥΚΟ MINERALGUSS",
+    "en": "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "glossy-mineral-marble",
+      "name": "Glossy mineral marble",
+      "swatch": null,
+      "status": "documented",
+      "image": 2
+    },
+    {
+      "id": "matt-mineral-marble",
+      "name": "Matt mineral marble",
+      "swatch": null,
+      "status": "documented",
+      "image": 3
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-giotto-bianco/giotto-bianco-01-1773652659.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "GIOTTO BIANCO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "GIOTTO BIANCO: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-giotto-bianco/giotto-bianco-02-1773652691.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "GIOTTO BIANCO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "GIOTTO BIANCO: the integrated washbasin top seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-giotto-bianco/swatch-1597224004-glossy-mineral-marble.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "GIOTTO BIANCO: το δείγμα του φινιρίσματος «Glossy mineral marble»",
+        "en": "GIOTTO BIANCO: the finish sample «Glossy mineral marble»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-giotto-bianco/swatch-1597222706-matt-mineral-marble.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "GIOTTO BIANCO: το δείγμα του φινιρίσματος «Matt mineral marble»",
+        "en": "GIOTTO BIANCO: the finish sample «Matt mineral marble»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-giotto-bianco/giotto-bianco-01-1773652659.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "GIOTTO BIANCO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "GIOTTO BIANCO: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -14,7 +14,12 @@
     "source": "Antonio Lupi, Street product page (en): its first paragraph's last two sentences, shortened, without «perfect», «sophisticated and elegant aesthetic» and «material excellence»",
     "greek": "translated"
   },
-  "facts": [],
+  "facts": [
+    {
+      "el": "Moodlight: υλικό που αποτελείται κατά κύριο λόγο από υδροξείδιο του αργιλίου και συνθετικές ρητίνες με χαμηλή περιεκτικότητα σε στυρένιο.",
+      "en": "Moodlight: a material composed for the most part from aluminum hydroxide and synthetic resins with low styrene content."
+    }
+  ],
   "keyFacts": [
     {
       "label": {
@@ -25,6 +30,26 @@
         "el": "Μάρμαρο από το δειγματολόγιο της Antonio Lupi ή Moodlight (Marble as per our samples or Moodlight.)",
         "en": "Marble as per our samples or Moodlight."
       }
+    },
+    {
+      "label": {
+        "el": "Υπερχείλιση",
+        "en": "Overflow"
+      },
+      "value": {
+        "el": "Όχι· η εκδοχή σε Moodlight έχει αόρατη αυτόματη υπερχείλιση",
+        "en": "NO; the Moodlight version has an automatic invisible overflow"
+      }
+    },
+    {
+      "label": {
+        "el": "Φωτισμός",
+        "en": "Lighting"
+      },
+      "value": {
+        "el": "Εκδοχές με κανάλι: LED στο πίσω κανάλι, τροφοδοσία DC 12V· πηγές φωτός ενεργειακής κλάσης G",
+        "en": "Versions with canal: LED in the back channel, power supply DC 12V; light sources of energy efficiency class G"
+      }
     }
   ],
   "applications": [],
@@ -33,16 +58,16 @@
     "card": {
       "file": "images/street-collection__orizzontale_opt_1717765431930.jpg",
       "alt": {
-        "el": "Νιπτήρας Street της Antonio Lupi",
-        "en": "An Antonio Lupi Street sink"
+        "el": "Το Street από ψηλά: μακρύς πάγκος από σκούρο μάρμαρο με φλέβες, με δύο νιπτήρες, πάνω από σκούρα ξύλινα φύλλα, ανάμεσα σε δύο τοίχους",
+        "en": "Street seen from above: a long top in dark veined marble with two sinks over dark wood doors, between two walls"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/street-hero__al_salone_del_mobile_2026_04_20_box_10_street___specchio_obliquo_04_ric_w_1794475999973.jpg",
       "alt": {
-        "el": "Νιπτήρας Street της Antonio Lupi σε μπάνιο",
-        "en": "An Antonio Lupi Street sink in a bathroom"
+        "el": "Κοντινό σε πάγκο Street από ανοιχτόχρωμο μάρμαρο με φλέβες: ο ενσωματωμένος νιπτήρας, το υπερυψωμένο ράφι του και ένα στόμιο τοίχου, πάνω από ανοιχτόχρωμα ξύλινα φύλλα",
+        "en": "Close view of a Street top in pale veined marble: the integrated sink, its raised shelf and a wall spout, over light wood doors"
       },
       "caption": "none"
     }
@@ -79,22 +104,11 @@
   ],
   "configurations": {
     "source": {
-      "el": "Antonio Lupi, τεχνικό φύλλο Street (street_st_web), σελίδες 1 έως 40, μία διάταξη ανά σελίδα",
-      "en": "Antonio Lupi, Street technical data sheet (street_st_web), pages 1 to 40, one configuration per page"
+      "el": "Antonio Lupi, τεχνικό φύλλο Street (street_st_web), σελίδες 1 έως 44, μία διάταξη ανά σελίδα· κάθε τιμή όπως την τυπώνει το φύλλο στα αγγλικά",
+      "en": "Antonio Lupi, Street technical data sheet (street_st_web), pages 1 to 44, one configuration per page; each value as the sheet prints it in English"
     },
-    "complete": false,
-    "note": {
-      "el": "Ο πίνακας δεν είναι πλήρης: οι σελίδες 41 έως 46 του φύλλου δεν έχουν διαβαστεί, και οι τιμές προέρχονται από ανάγνωση PDF που θα ελεγχθεί στο φύλλο.",
-      "en": "The table is not complete: pages 41 to 46 of the sheet are not read yet, and the values come from a PDF reading still to be checked on the sheet."
-    },
+    "complete": true,
     "columns": [
-      {
-        "value": "pdfPage",
-        "label": {
-          "el": "Σελίδα φύλλου",
-          "en": "Sheet page"
-        }
-      },
       {
         "value": "article",
         "label": {
@@ -103,10 +117,38 @@
         }
       },
       {
-        "value": "labels",
+        "value": "pdfPage",
+        "label": {
+          "el": "Σελίδα φύλλου",
+          "en": "Sheet page"
+        }
+      },
+      {
+        "value": "typeEn",
+        "label": {
+          "el": "Τύπος",
+          "en": "Type"
+        }
+      },
+      {
+        "value": "fittingEn",
+        "label": {
+          "el": "Τοποθέτηση",
+          "en": "Installation"
+        }
+      },
+      {
+        "value": "versionEn",
         "label": {
           "el": "Εκδοχή",
           "en": "Version"
+        }
+      },
+      {
+        "value": "powerEn",
+        "label": {
+          "el": "Τροφοδοσία",
+          "en": "Power"
         }
       },
       {
@@ -123,6 +165,20 @@
           "en": "Overflow"
         }
       }
+    ],
+    "fixes": [
+      {
+        "value": "fittingEn",
+        "printed": "WHITINN WALLS",
+        "use": "WITHIN WALLS",
+        "note": "Sheet pages 25 and 26 print the English fitting «WHITINN WALLS» under «IN NICCHIA»; the table shows «WITHIN WALLS», which the sheet prints under «IN NICCHIA» on pages 1 to 4, 9 to 12, 17, 18, 21, 22, 33, 34 and 37 to 40."
+      },
+      {
+        "value": "fittingEn",
+        "printed": "WHITIN WALLS",
+        "use": "WITHIN WALLS",
+        "note": "Sheet pages 27 and 28 print the English fitting «WHITIN WALLS» under «IN NICCHIA»; the table shows «WITHIN WALLS», which the sheet prints under «IN NICCHIA» on the other niche pages."
+      }
     ]
   },
   "enquiry": [
@@ -133,9 +189,9 @@
   "unknown": [
     "No finish list with codes is printed: the material is «Marble as per our samples or Moodlight.»; the page's captions name the marbles photographed, which are not offered as options.",
     "The sheet's drawings carry their sizes without a unit («L min 108 - max 234»); no size is shown.",
-    "Each configuration's description is the same on every page read («Top with integrated sink in Marble or Moodlight, with drain prepared for siphon.») and is not repeated in the table.",
     "What H. 50, H. 65 and H. 90, and the codes' numbers, measure is not printed.",
-    "Antonio Lupi's gallery photographs are not on file (its site closes their folder to automated readers): the record shows its two opening photographs until the owner obtains the rest."
+    "The off-centre sinks' pages (1 to 8 and 17 to 20) print «Versione sinistra - Left version» under their drawings; no page prints a right version.",
+    "Antonio Lupi's 135 gallery photographs are not on file: the product page prints them under a path Antonio Lupi's robots.txt closes to AI agents, so they wait until the owner obtains them from Antonio Lupi. The record shows its two opening photographs, which are on file."
   ],
   "leftOut": {
     "collection.identifiedAs": "The collector's note that the owner's address is this collection.",
@@ -156,9 +212,48 @@
     "collection.images[].slide": "The picture's slide.",
     "collection.images[].captionParts": "The caption's three printed lines.",
     "collection.documents[].pagesRead": "How many of the sheet's pages were read (the table's note).",
-    "collection.documents[].note": "The collector's note on a document."
+    "collection.documents[].note": "The collector's note on a document.",
+    "collection.overflowNote": "The box every configuration page prints on Moodlight's automatic invisible overflow: shown in the key fact «Υπερχείλιση / Overflow».",
+    "collection.technicalNote": "How pages 45 and 46 were read (the technical table's source line says which pages).",
+    "collection.technicalArticles": "The two article lines of pages 45 and 46: the technical table's column headings.",
+    "collection.technical[].labelIt": "The Italian label of each tap-hole solution; the table shows the English with its Greek.",
+    "collection.technical[].textIt": "The Italian words of each tap-hole solution; the table shows the English with its Greek.",
+    "collection.productSheet": "Moodlight's composition is a fact of the record; the rest of the product sheet (Moodlight's care, natural marble and stone) is the sheet itself, offered on request.",
+    "collection.manuals": "The lighting lines are in the key fact «Φωτισμός / Lighting»; the installation warnings and BESTREET's cabinet lighting (BARRALED, LED_IN) are in the two manuals, offered on request."
   },
   "notes": [
-    "Built by /tmp/r17/build/w5/street.py in wave 5, before any picture or PDF was on this machine."
-  ]
+    "Built by /tmp/r17/build/w5/street.py in wave 5, before any picture or PDF was on this machine; corrected on 2026-11-21 by the Records track from the downloaded files (/tmp/r17b/scripts/street_site.py).",
+    "All 46 pages of the technical sheet were rendered and read: the table's 44 rows are pages 1 to 44 as printed, so it is complete; pages 45 and 46 (tap holes) are the technical table.",
+    "The descriptions are not the same on every page: they say «double» and «with back canal» where the type line says so; the table shows the type line instead. Page 23 prints the material «Marble or Moodlight», the others «Marble as per our samples or Moodlight.».",
+    "The marble names of the captions and the H. lines are review notes for when the gallery photographs arrive.",
+    "Alt texts written from the two opening photographs as seen (2026-11-21); neither caption names its marble, so no marble name is given.",
+    "Column order (the designer's request, 2026-11-21): the articles first, as the pinned column that names each configuration, then the sheet page. The material column is kept although 43 of 44 pages print the same line (page 23 prints «Marble or Moodlight»), and the overflow column although all 44 print «NO»: whether a column the same in every row becomes one line above the table is the designer's and the owner's question."
+  ],
+  "glossary": {
+    "Solution 1": "Λύση 1",
+    "Solution 2": "Λύση 2",
+    "Solution 3": "Λύση 3",
+    "Solution 4": "Λύση 4",
+    "Solution 5": "Λύση 5",
+    "1 hole for remote handle. 1 hole for top-mounted spout.": "1 οπή για απομακρυσμένο χειριστήριο. 1 οπή για στόμιο πάγκου.",
+    "1 hole for remote handle. 1 hole for wall-mounted spout.": "1 οπή για απομακρυσμένο χειριστήριο. 1 οπή για στόμιο τοίχου.",
+    "1 hole for mixer. 1 hole for wall-mounted spout.": "1 οπή για μίκτη. 1 οπή για στόμιο τοίχου.",
+    "2 holes for remote handles. 1 hole for spout.": "2 οπές για απομακρυσμένα χειριστήρια. 1 οπή για στόμιο."
+  },
+  "technical": {
+    "source": {
+      "el": "Antonio Lupi, τεχνικό φύλλο Street, σελίδες 45 και 46: οπές μπαταρίας (TAP HOLES) των πάγκων με πλάτη, σχεδιασμένες σε βάθος 40 και 47",
+      "en": "Antonio Lupi, Street technical data sheet, pages 45 and 46: tap holes (TAP HOLES) of the tops with backsplash, drawn at depth 40 and 47"
+    },
+    "columns": [
+      {
+        "heading": "STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40",
+        "value": "prof40"
+      },
+      {
+        "heading": "STREET2047/STREET1047 prof. 47 + STREET4745/STREET4754/STREET4772 prof. 47",
+        "value": "prof47"
+      }
+    ]
+  }
 }

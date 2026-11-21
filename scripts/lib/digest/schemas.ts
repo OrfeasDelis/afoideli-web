@@ -282,6 +282,11 @@ export const SiteSidecarSchema = z.strictObject({
       complete: z.boolean(),
       note: Copy.optional(),
       columns: z.array(z.strictObject({ value: NonEmpty, label: Copy })).min(1, { error: "names at least one column" }),
+      /**
+       * A cell the maker misprinted («WHITINN WALLS»), shown as the maker's own words printed under the same column on
+       * another row («WITHIN WALLS»); the note, saying which pages print what, goes to the record's unknown.
+       */
+      fixes: z.array(z.strictObject({ value: NonEmpty, printed: NonEmpty, use: NonEmpty, note: NonEmpty })).default([]),
     })
     .optional(),
   /**

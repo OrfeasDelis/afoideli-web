@@ -1,0 +1,132 @@
+{
+  "id": "inda-testadura-kos",
+  "slug": "inda-testadura-kos",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/kos",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 3 codes by width as printed above each drawing (81 · 101; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "Its sheet prints «101» above the drawing of code V004414 (page 2, right half) while its own note says «Basin L 121 code V004414».",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "KOS",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ ΚΕΡΑΜΙΚΟ",
+    "en": "INTEGRATED WASHBASIN GLOSSY CERAMICS"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-ceramic",
+      "name": "White ceramic",
+      "swatch": null,
+      "status": "documented",
+      "image": 4
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-kos/kos-01-1618236260.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "KOS: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "KOS: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kos/kos-02-1618236238.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "KOS: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "KOS: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kos/kos-03-1618236284.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "KOS: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "KOS: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kos/kos-04-1618236306.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "KOS σε μπάνιο: ο λευκός πάγκος και η λεκάνη του από ψηλά, δίπλα σε σκούρο τοίχο",
+        "en": "KOS in a bathroom: the white top and its basin seen from above, beside a dark wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-kos/swatch-1597161303-white-ceramic.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "KOS: το δείγμα του φινιρίσματος «White ceramic»",
+        "en": "KOS: the finish sample «White ceramic»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-kos/kos-01-1618236260.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "KOS: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+        "en": "KOS: the integrated washbasin top seen from above, one basin, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

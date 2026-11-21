@@ -36,12 +36,22 @@ export function mapConfigurations(ctx: Context): SiteCollection["configurations"
   map.columns.forEach((column, at) => {
     if (!rows.some((row) => cell(row[column.value]) !== null)) refuse(ctx.files.site, `configurations.columns[${at}].value`, `no configuration prints "${column.value}"`);
   });
+  // A misprinted cell is shown as the maker's own words printed under the same column on another row, never as new words.
+  map.fixes.forEach((fix, at) => {
+    const field = `configurations.fixes[${at}]`;
+    if (!map.columns.some((column) => column.value === fix.value)) refuse(ctx.files.site, `${field}.value`, `"${fix.value}" is not a column of the table`);
+    const cells = rows.map((row) => cell(row[fix.value]));
+    if (!cells.includes(fix.printed)) refuse(ctx.files.site, `${field}.printed`, `no configuration prints "${fix.printed}" under "${fix.value}"`);
+    if (!cells.includes(fix.use)) refuse(ctx.files.site, `${field}.use`, `no configuration prints "${fix.use}" under "${fix.value}"`);
+  });
+  const shown = (key: string, value: string | null): string | null =>
+    value === null ? null : (map.fixes.find((fix) => fix.value === key && fix.printed === value)?.use ?? value);
   return {
     source: map.source,
     complete: map.complete,
     ...(map.note === undefined ? {} : { note: map.note }),
     columns: map.columns.map((column) => ({ key: column.value, label: column.label })),
-    rows: rows.map((row) => ({ cells: Object.fromEntries(map.columns.map((column) => [column.value, cell(row[column.value])])) })),
+    rows: rows.map((row) => ({ cells: Object.fromEntries(map.columns.map((column) => [column.value, shown(column.value, cell(row[column.value]))])) })),
   };
 }
 

@@ -339,7 +339,7 @@
         "printedWith": "(TECHNOGRANITE 20mm)"
       }
     ],
-    "finishesNote": "The colour palette the catalogues print on their page «XPΩМАТОЛΟГЮ 233» / «COLOUR PALETTE 233» (PDF page 117), codes only, in the English catalogue's wording and order (the Greek file prints the same codes; its headings are garbled). The site prints no colour list: its «Χρωματολόγιο» popup shows the material charts as pictures (products[].materialCharts), not read. Which palette entries each model offers is not printed. The English page ends «*pictures may not represent the true colours of the final product».",
+    "finishesNote": "The colour palette the catalogues print on their page «XPΩМАТОЛΟГЮ 233» / «COLOUR PALETTE 233» (PDF page 117), codes only, in the English catalogue's wording and order (the Greek file prints the same codes; its headings are garbled). The site prints no colour list: its «Χρωματολόγιο» popup shows the material charts as pictures (products[].materialCharts); read from the pictures on 2026-11-21, they print the same 53 codes under their Greek headings (collection.materialCharts[].readFromPicture). Which palette entries each model offers is not printed. The English page ends «*pictures may not represent the true colours of the final product».",
     "surfaces": [],
     "colours": [],
     "sizes": [],
@@ -357,7 +357,7 @@
         "alt": "Κόντρα Πλακέ",
         "width": null,
         "height": null,
-        "note": "material chart shown in the «Χρωματολόγιο» popup of 20 of the 20 product pages"
+        "note": "material chart shown in the «Χρωματολόγιο» popup of 20 of the 20 product pages Read from the picture on 2026-11-21: see collection.materialCharts."
       },
       {
         "file": "images/chart__laka.jpg",
@@ -369,7 +369,7 @@
         "alt": "Λάκα",
         "width": null,
         "height": null,
-        "note": "material chart shown in the «Χρωματολόγιο» popup of 20 of the 20 product pages"
+        "note": "material chart shown in the «Χρωματολόγιο» popup of 20 of the 20 product pages Read from the picture on 2026-11-21: see collection.materialCharts."
       },
       {
         "file": "images/chart__melamini.jpg",
@@ -381,7 +381,7 @@
         "alt": "Μελαμίνη",
         "width": null,
         "height": null,
-        "note": "material chart shown in the «Χρωματολόγιο» popup of 20 of the 20 product pages"
+        "note": "material chart shown in the «Χρωματολόγιο» popup of 20 of the 20 product pages Read from the picture on 2026-11-21: see collection.materialCharts."
       },
       {
         "file": "images/chart__epifaneies.jpg",
@@ -393,7 +393,7 @@
         "alt": "Επιφάνειες",
         "width": null,
         "height": null,
-        "note": "material chart shown in the «Χρωματολόγιο» popup of 15 of the 20 product pages"
+        "note": "material chart shown in the «Χρωματολόγιο» popup of 15 of the 20 product pages Read from the picture on 2026-11-21: see collection.materialCharts."
       }
     ],
     "documents": [
@@ -465,25 +465,125 @@
         "name": "Κόντρα Πλακέ",
         "file": "images/chart__kontra.jpg",
         "url": "https://zebis.gr/wp-content/uploads/2026/06/kontra.jpg",
-        "products": 20
+        "products": 20,
+        "readFromPicture": {
+          "headings": [
+            "ΧΡΩΜΑΤΑ ΑΠΟ ΚΟΝ/ΚΕ ΜΕ ΕΠΕΝΔΥΣΗ ΔΡΥΣ ΙΣΟΒΕΝΟ",
+            "ΕΠΙΠΛΩΝ,ΕΠΙΦΑΝΕΙΩΝ ΚΑΙ ΕΠΕΝΔΥΣΕΩΝ LINEA/WAVE/STRIPES",
+            "(ΔΥΝΑΤΟΤΗΤΑ ΕΠΙΛΟΓΗΣ ΚΑΙ ΑΠΟ ΚΟΝ/ΚΕ ΜΕ ΕΠΕΝΔΥΣΗ ΔΡΥΣ ΡΟΥΣΤΙΚ)"
+          ],
+          "codes": [
+            "D1001",
+            "D1002",
+            "D1003",
+            "D1004",
+            "D1005",
+            "D1006",
+            "D1007",
+            "D1008",
+            "D1009",
+            "D1010",
+            "D1011",
+            "D1012",
+            "D1013",
+            "D1014"
+          ],
+          "shows": "14 wood-grain swatches, each with its code",
+          "note": "read from the picture by the Records track on 2026-11-21 (480×1045 px, plainly legible); every code is one of the 53 the catalogues' palette prints (collection.finishes)."
+        }
       },
       {
         "name": "Λάκα",
         "file": "images/chart__laka.jpg",
         "url": "https://zebis.gr/wp-content/uploads/2026/06/laka.jpg",
-        "products": 20
+        "products": 20,
+        "readFromPicture": {
+          "headings": [
+            "ΧΡΩΜΑΤΑ ΛΑΚΑΣ",
+            "ΕΠΙΠΛΩΝ ΚΑΙ ΕΠΙΦΑΝΕΙΩΝ ΣΕ ΓΥΑΛΙΣΤΕΡΟ Ή ΜΑΤ"
+          ],
+          "codes": [
+            "L1013",
+            "L1015",
+            "L1019",
+            "L3015",
+            "L5000",
+            "L5024",
+            "L6013",
+            "L6019",
+            "L7035",
+            "L7036",
+            "L7046",
+            "L7047",
+            "L9002",
+            "L9003",
+            "L9005"
+          ],
+          "shows": "15 plain colour bands, each with its code; L9003 is a white band with an outline, L9005 a black band",
+          "note": "read from the picture by the Records track on 2026-11-21 (480×1045 px, plainly legible); every code is one of the 53 the catalogues' palette prints (collection.finishes)."
+        }
       },
       {
         "name": "Μελαμίνη",
         "file": "images/chart__melamini.jpg",
         "url": "https://zebis.gr/wp-content/uploads/2026/06/melamini.jpg",
-        "products": 20
+        "products": 20,
+        "readFromPicture": {
+          "headings": [
+            "ΜΕΛΑΜΙΝΕΣ",
+            "ΕΠΙΠΛΩΝ ΚΑΙ ΕΠΙΦΑΝΕΙΩΝ"
+          ],
+          "codes": [
+            "M1010",
+            "M2600",
+            "M3230",
+            "M3510",
+            "M3800",
+            "M3980",
+            "M3990",
+            "M4200",
+            "M5230",
+            "M5250",
+            "M7180"
+          ],
+          "shows": "11 bands, each with its code: M1010 white, wood grains, and M5230 and M5250 plain greys",
+          "note": "read from the picture by the Records track on 2026-11-21 (480×1045 px, plainly legible); every code is one of the 53 the catalogues' palette prints (collection.finishes)."
+        }
       },
       {
         "name": "Επιφάνειες",
         "file": "images/chart__epifaneies.jpg",
         "url": "https://zebis.gr/wp-content/uploads/2026/06/epifaneies.jpg",
-        "products": 15
+        "products": 15,
+        "readFromPicture": {
+          "headings": [
+            "ΚΕΡΑΜΙΚΑ ΧΡΩΜΑΤΑ",
+            "ΕΠΙΦΑΝΕΙΩΝ ΚΑΙ ΝΙΠΤΗΡΩΝ",
+            "ΛΕΥΚΕΣ ΕΠΙΦΑΝΕΙΕΣ ΕΠΙΠΛΩΝ"
+          ],
+          "codes": [
+            "E2000",
+            "E2100",
+            "E2200",
+            "E2300",
+            "E2400",
+            "E2500",
+            "E2600",
+            "E2700",
+            "E2800",
+            "E2900",
+            "S1000",
+            "Y1000",
+            "T1100"
+          ],
+          "printedWith": {
+            "S1000": "(SOLID 12mm)",
+            "Y1000": "(ΥΑΛΟΜΑΡΜΑΡΟ 12mm)",
+            "T1100": "(ΤΕΧΝΟΓΡΑΝΙΤΗΣ 20mm)"
+          },
+          "shows": "10 stone-look ceramic swatches with their codes, then a photograph of a white top with a basin above the three white surfaces' codes",
+          "note": "read from the picture by the Records track on 2026-11-21 (480×1045 px, plainly legible); every code is one of the 53 the catalogues' palette prints (collection.finishes)."
+        }
       }
     ],
     "variantTerms": [
@@ -2917,6 +3017,7 @@
     "Not collected: the catalogue's mirrors (printed pages 216-219), lamps (220), cabinets (215) and tops (228-229, whose material lines are in raw/). The category page's 380×310 card thumbnails are not listed; the full-size photographs are.",
     "Logo: two files, logo_y.png (header, alt «logo», 300×60) and logo_g.png (footer and company page, empty alt, 300×60). Which is dark-on-light is not stated; both are listed.",
     "The maker states «Πώληση μόνο χονδρική» / «Wholesale sales only» (catalogue and company pages).",
-    "No login or form was used. No prices recorded."
+    "No login or form was used. No prices recorded.",
+    "Records track, 2026-11-21: all 64 pictures viewed. Each model's photograph, detail and drawing show the composition its page describes (the drawings' widths match the model numbers: 71 for 070, 91 for 090 …). The four charts print the palette's 53 codes, plainly legible; the lacquer chart shows L9003 white and L9005 black, and SMILE 120's photograph shows a black base and black cabinet interiors."
   ]
 }

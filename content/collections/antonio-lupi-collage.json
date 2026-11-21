@@ -1,0 +1,675 @@
+{
+  "id": "antonio-lupi-collage",
+  "slug": "antonio-lupi-collage",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Antonio Lupi, Technical Data Sheets / COLLAGE, technical (PDF)",
+      "file": "scraping/ANTONIO-LUPI/COLLAGE/documents/collage_t_web_1704902882479.pdf",
+      "url": "https://www.antoniolupi.it/uploads/2024/1/10/collage_t_web_1704902882479.pdf",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Antonio Lupi, Manuals / COLLAGE, assembly-instructions (ZIP)",
+      "file": null,
+      "url": "https://www.antoniolupi.it/uploads/2023/9/28/collage_web_1695888758599.zip",
+      "retrieved": "2026-11-21"
+    },
+    {
+      "label": "Antonio Lupi, website",
+      "file": null,
+      "url": "https://www.antoniolupi.it/en/products/mirrors-lamps/collage-mirrors",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "No size, shape, lighting figure, protection rating or mounting is printed for Collage, nor which build each code has.",
+    "Gallery 1 prints «COLLAGE353W + COLLAGE354W» in capitals with a W, gallery 4 «collage353 + collage354»: whether W is another version is not printed; both are kept as printed.",
+    "The codes' photographs are not on file: the page prints them under a path Antonio Lupi's robots.txt closes to AI agents, so they wait until the owner obtains them from Antonio Lupi. Each code shows its printed captions and no picture.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Antonio Lupi, Collage technical data sheet (the two builds, shortened) and the Collage page's text on the idea) and awaits the owner's review."
+  ],
+  "name": "Collage",
+  "brand": "antonio-lupi",
+  "category": "mirrors",
+  "sub": null,
+  "summary": {
+    "el": "Καθρέπτες από στρώσεις κρυστάλλου με τυπωμένα αρχιτεκτονικά κολάζ του Luca Galofaro, σε πλαίσιο αλουμινίου.",
+    "en": "Mirrors of layered glass with printed architectural collages by Luca Galofaro, in an aluminium frame."
+  },
+  "intro": {
+    "el": "Οι καθρέπτες Collage αποτελούνται από στρώσεις κρυστάλλου μέσα σε πλαίσιο αλουμινίου σε φινίρισμα μπρούντζου: η πρώτη είναι διάφανη με τον καθρέπτη, οι επόμενες φέρουν τυπωμένη εικόνα. Η ιδέα είναι να μεταφερθεί μια εικόνα που χρησιμοποιείται για να σκεφτόμαστε την αρχιτεκτονική σε ένα αντικείμενο της καθημερινής ζωής.",
+    "en": "The Collage mirrors consist of layers of glass inserted in a bronze finish aluminum frame: the first is transparent, with the mirror, the next carry a printed image. The idea consists of transferring an image used to think of architecture to an item of everyday life."
+  },
+  "facts": [
+    {
+      "el": "21 κωδικοί, όπως τυπώνονται στις λεζάντες των φωτογραφιών",
+      "en": "21 codes, as the photographs' captions print them"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Luca Galofaro"
+    }
+  ],
+  "colours": [],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/antonio-lupi/collage/collage-opening-1607350168917-home-page.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Δύο καθρέπτες Collage με τυπωμένα κολάζ από κλασικά κεφάλια, σε σκούρο τοίχο",
+        "en": "Two Collage mirrors with printed collages of classical heads, on a dark wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/antonio-lupi/collage/collage-opening-1607350168917-home-page.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Δύο καθρέπτες Collage με τυπωμένα κολάζ από κλασικά κεφάλια σε σκούρο τοίχο, πάνω από δύο επιδαπέδιους νιπτήρες με νευρώσεις",
+        "en": "Two Collage mirrors with printed collages of classical heads on a dark wall, above two ribbed freestanding washbasins"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "codes": {
+    "source": {
+      "el": "Antonio Lupi, σελίδα Collage: οι κωδικοί όπως τυπώνονται στις λεζάντες των φωτογραφιών· τεχνικό φύλλο Collage: οι δύο κατασκευές",
+      "en": "Antonio Lupi, Collage page: the codes as the photographs' captions print them; Collage technical data sheet: the two builds"
+    },
+    "note": {
+      "el": "Οι φωτογραφίες κάθε κωδικού δεν εμφανίζονται ακόμη. Δεν τυπώνεται ποια κατασκευή, μέγεθος, σχήμα ή φωτισμός αντιστοιχεί σε κάθε κωδικό.",
+      "en": "The photographs of each code are not shown yet. Which build, size, shape or lighting each code has is not printed."
+    },
+    "codes": [
+      {
+        "code": "collage212",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage212",
+              "en": "Antonio Lupi collage212"
+            },
+            "caption": {
+              "el": "collage212",
+              "en": "collage212"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage213",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage213",
+              "en": "Antonio Lupi collage213"
+            },
+            "caption": {
+              "el": "collage213",
+              "en": "collage213"
+            },
+            "rights": "review"
+          },
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage213",
+              "en": "Antonio Lupi collage213"
+            },
+            "caption": {
+              "el": "collage213",
+              "en": "collage213"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage221",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage221",
+              "en": "Antonio Lupi collage221"
+            },
+            "caption": {
+              "el": "collage221",
+              "en": "collage221"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage225",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage225",
+              "en": "Antonio Lupi collage225"
+            },
+            "caption": {
+              "el": "collage225 + collage227 + collage305",
+              "en": "collage225 + collage227 + collage305"
+            },
+            "rights": "review"
+          },
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage225",
+              "en": "Antonio Lupi collage225"
+            },
+            "caption": {
+              "el": "collage225 + collage227",
+              "en": "collage225 + collage227"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage227",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage227",
+              "en": "Antonio Lupi collage227"
+            },
+            "caption": {
+              "el": "collage225 + collage227 + collage305",
+              "en": "collage225 + collage227 + collage305"
+            },
+            "rights": "review"
+          },
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage227",
+              "en": "Antonio Lupi collage227"
+            },
+            "caption": {
+              "el": "collage225 + collage227",
+              "en": "collage225 + collage227"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage252",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage252",
+              "en": "Antonio Lupi collage252"
+            },
+            "caption": {
+              "el": "collage252 + collage252b",
+              "en": "collage252 + collage252b"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage252b",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage252b",
+              "en": "Antonio Lupi collage252b"
+            },
+            "caption": {
+              "el": "collage252 + collage252b",
+              "en": "collage252 + collage252b"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage305",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage305",
+              "en": "Antonio Lupi collage305"
+            },
+            "caption": {
+              "el": "collage225 + collage227 + collage305",
+              "en": "collage225 + collage227 + collage305"
+            },
+            "rights": "review"
+          },
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage305",
+              "en": "Antonio Lupi collage305"
+            },
+            "caption": {
+              "el": "collage305",
+              "en": "collage305"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage307",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage307",
+              "en": "Antonio Lupi collage307"
+            },
+            "caption": {
+              "el": "collage318 + collage307",
+              "en": "collage318 + collage307"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage309",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage309",
+              "en": "Antonio Lupi collage309"
+            },
+            "caption": {
+              "el": "collage309",
+              "en": "collage309"
+            },
+            "rights": "review"
+          },
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage309",
+              "en": "Antonio Lupi collage309"
+            },
+            "caption": {
+              "el": "collage309",
+              "en": "collage309"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage314a",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage314a",
+              "en": "Antonio Lupi collage314a"
+            },
+            "caption": {
+              "el": "collage314a + collage314c",
+              "en": "collage314a + collage314c"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage314c",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage314c",
+              "en": "Antonio Lupi collage314c"
+            },
+            "caption": {
+              "el": "collage314a + collage314c",
+              "en": "collage314a + collage314c"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage317",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage317",
+              "en": "Antonio Lupi collage317"
+            },
+            "caption": {
+              "el": "collage317",
+              "en": "collage317"
+            },
+            "rights": "review"
+          },
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage317",
+              "en": "Antonio Lupi collage317"
+            },
+            "caption": {
+              "el": "collage317",
+              "en": "collage317"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage318",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage318",
+              "en": "Antonio Lupi collage318"
+            },
+            "caption": {
+              "el": "collage318 + collage307",
+              "en": "collage318 + collage307"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage350",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage350",
+              "en": "Antonio Lupi collage350"
+            },
+            "caption": {
+              "el": "collage350",
+              "en": "collage350"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage353",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage353",
+              "en": "Antonio Lupi collage353"
+            },
+            "caption": {
+              "el": "collage353 + collage354",
+              "en": "collage353 + collage354"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "COLLAGE353W",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi COLLAGE353W",
+              "en": "Antonio Lupi COLLAGE353W"
+            },
+            "caption": {
+              "el": "COLLAGE353W + COLLAGE354W",
+              "en": "COLLAGE353W + COLLAGE354W"
+            },
+            "rights": "review"
+          },
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi COLLAGE353W",
+              "en": "Antonio Lupi COLLAGE353W"
+            },
+            "caption": {
+              "el": "COLLAGE353W + COLLAGE354W",
+              "en": "COLLAGE353W + COLLAGE354W"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage354",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage354",
+              "en": "Antonio Lupi collage354"
+            },
+            "caption": {
+              "el": "collage353 + collage354",
+              "en": "collage353 + collage354"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "COLLAGE354W",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi COLLAGE354W",
+              "en": "Antonio Lupi COLLAGE354W"
+            },
+            "caption": {
+              "el": "COLLAGE353W + COLLAGE354W",
+              "en": "COLLAGE353W + COLLAGE354W"
+            },
+            "rights": "review"
+          },
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi COLLAGE354W",
+              "en": "Antonio Lupi COLLAGE354W"
+            },
+            "caption": {
+              "el": "COLLAGE353W + COLLAGE354W",
+              "en": "COLLAGE353W + COLLAGE354W"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage356",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage356",
+              "en": "Antonio Lupi collage356"
+            },
+            "caption": {
+              "el": "collage356",
+              "en": "collage356"
+            },
+            "rights": "review"
+          }
+        ]
+      },
+      {
+        "code": "collage365",
+        "photos": [
+          {
+            "src": null,
+            "width": null,
+            "height": null,
+            "alt": {
+              "el": "Antonio Lupi collage365",
+              "en": "Antonio Lupi collage365"
+            },
+            "caption": {
+              "el": "collage365",
+              "en": "collage365"
+            },
+            "rights": "review"
+          }
+        ]
+      }
+    ],
+    "builds": [
+      {
+        "name": {
+          "el": "3 στρώσεις",
+          "en": "3 layers"
+        },
+        "facts": [
+          {
+            "el": "Πάχος πλαισίου 5,4 cm",
+            "en": "Frame thickness 5.4 cm"
+          },
+          {
+            "el": "Καθρέπτης από επαργυρωμένο κρύσταλλο 3 mm",
+            "en": "3 mm silver glass"
+          },
+          {
+            "el": "Πλαίσιο αλουμινίου σε φινίρισμα μπρούντζου",
+            "en": "Bronze finish aluminum frame"
+          }
+        ]
+      },
+      {
+        "name": {
+          "el": "2 στρώσεις",
+          "en": "2 layers"
+        },
+        "facts": [
+          {
+            "el": "Πάχος πλαισίου 4,2 cm",
+            "en": "Frame thickness 4.2 cm"
+          },
+          {
+            "el": "Καθρέπτης από επαργυρωμένο κρύσταλλο 3 mm",
+            "en": "3 mm silver glass"
+          },
+          {
+            "el": "Πλαίσιο αλουμινίου σε φινίρισμα μπρούντζου",
+            "en": "Bronze finish aluminum frame"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο Collage",
+        "en": "Collage technical data sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Antonio Lupi Design S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  }
+}

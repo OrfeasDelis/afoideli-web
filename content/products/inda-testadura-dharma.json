@@ -1,0 +1,321 @@
+{
+  "id": "inda-testadura-dharma",
+  "slug": "inda-testadura-dharma",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/dharma",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The page was served in an Italian fallback: its finish names are Italian and its finish tiles show no swatch; its type line is the English its technical sheet prints beside the page's Italian line («LAVABO INTEGRATO VETRO»); to be read again.",
+    "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 74 made-to-measure codes by width range («Dim. cm») and depth (P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "Its sheet's cover prints the 19 colours of its 38 web finishes (each lacquered and frosted), and the English type line «INTEGRATED WASHBASIN GLASS».",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "DHARMA",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΓΥΑΛΙΝΟΣ ΝΙΠΤΗΡΑΣ",
+    "en": "INTEGRATED WASHBASIN GLASS"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "vetro-bianco",
+      "name": "Vetro Bianco",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-bianco",
+      "name": "Vetro satinato Bianco",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-perla",
+      "name": "Vetro laccato Perla",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-perla",
+      "name": "Vetro satinato Perla",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-cemento",
+      "name": "Vetro laccato Cemento",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-cemento",
+      "name": "Vetro satinato Cemento",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-seta",
+      "name": "Vetro laccato Seta",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-seta",
+      "name": "Vetro satinato Seta",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-bianco-latte",
+      "name": "Vetro laccato Bianco latte",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-bianco-latte",
+      "name": "Vetro satinato Bianco latte",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-avorio",
+      "name": "Vetro laccato Avorio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-avorio",
+      "name": "Vetro satinato Avorio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-platino",
+      "name": "Vetro laccato Platino",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-platino",
+      "name": "Vetro satinato Platino",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-creta",
+      "name": "Vetro Creta",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-creta",
+      "name": "Vetro satinato Creta",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-terra-di-luna",
+      "name": "Vetro Terra di luna",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-terra-di-luna",
+      "name": "Vetro satinato Terra di luna",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-visone",
+      "name": "Vetro laccato Visone",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-visone",
+      "name": "Vetro satinato Visone",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-avana",
+      "name": "Vetro Avana",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-avana",
+      "name": "Vetro satinato Avana",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-ambra",
+      "name": "Vetro laccato Ambra",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-ambra",
+      "name": "Vetro satinato Ambra",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-camoscio",
+      "name": "Vetro laccato Camoscio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-camoscio",
+      "name": "Vetro satinato Camoscio",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-porcellana",
+      "name": "Vetro laccato Porcellana",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-porcellana",
+      "name": "Vetro satinato Porcellana",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-cipria",
+      "name": "Vetro laccato Cipria",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-cipria",
+      "name": "Vetro satinato Cipria",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-blu-denim",
+      "name": "Vetro laccato Blu denim",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-blu-denim",
+      "name": "Vetro satinato Blu denim",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-giada",
+      "name": "Vetro laccato Giada",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-giada",
+      "name": "Vetro satinato Giada",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-azzurro-capri",
+      "name": "Vetro laccato Azzurro capri",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-azzurro-capri",
+      "name": "Vetro satinato Azzurro capri",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-laccato-verde-salvia",
+      "name": "Vetro laccato Verde salvia",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "vetro-satinato-verde-salvia",
+      "name": "Vetro satinato Verde salvia",
+      "swatch": null,
+      "status": "documented"
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Scheda Tecnica"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-dharma/dharma-01-1773412401.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "DHARMA: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι γυαλί από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "DHARMA: the integrated washbasin top in grey glass seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-dharma/dharma-02-1773412428.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "DHARMA: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι γυαλί από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "DHARMA: the integrated washbasin top in grey glass seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-dharma/dharma-01-1773412401.webp",
+      "width": 1600,
+      "height": 1428,
+      "alt": {
+        "el": "DHARMA: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι γυαλί από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "DHARMA: the integrated washbasin top in grey glass seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

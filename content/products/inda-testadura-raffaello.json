@@ -1,0 +1,550 @@
+{
+  "id": "inda-testadura-raffaello",
+  "slug": "inda-testadura-raffaello",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Inda, website",
+      "file": null,
+      "url": "https://www.inda.net/en/products/furniture/testadura/raffaello",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 232 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "RAFFAELLO",
+  "brand": "inda",
+  "collection": "inda-testadura",
+  "category": "furniture",
+  "type": {
+    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ GRES",
+    "en": "INTEGRATED WASHBASIN GRES"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "matt-gres-bianco-statuario",
+      "name": "Matt gres Bianco statuario",
+      "swatch": null,
+      "status": "documented",
+      "image": 11
+    },
+    {
+      "id": "matt-gres-bianco-naturale-fusion",
+      "name": "Matt gres Bianco naturale fusion",
+      "swatch": null,
+      "status": "documented",
+      "image": 12
+    },
+    {
+      "id": "matt-gres-cristallo-oro",
+      "name": "Matt gres Cristallo oro",
+      "swatch": null,
+      "status": "documented",
+      "image": 13
+    },
+    {
+      "id": "matt-gres-travertino-bianco-opaco",
+      "name": "Matt gres Travertino bianco opaco",
+      "swatch": null,
+      "status": "documented",
+      "image": 14
+    },
+    {
+      "id": "matt-gres-travertino-argento",
+      "name": "Matt gres Travertino argento",
+      "swatch": null,
+      "status": "documented",
+      "image": 15
+    },
+    {
+      "id": "matt-gres-crema-diamante",
+      "name": "Matt gres Crema diamante",
+      "swatch": null,
+      "status": "documented",
+      "image": 16
+    },
+    {
+      "id": "matt-gres-calce",
+      "name": "Matt Gres Calce",
+      "swatch": null,
+      "status": "documented",
+      "image": 17
+    },
+    {
+      "id": "matt-gres-terra-di-siena",
+      "name": "Matt gres Terra di Siena",
+      "swatch": null,
+      "status": "documented",
+      "image": 18
+    },
+    {
+      "id": "matt-gres-pietra-naturale",
+      "name": "Matt gres Pietra naturale",
+      "swatch": null,
+      "status": "documented",
+      "image": 19
+    },
+    {
+      "id": "matt-gres-pietra-d-iseo",
+      "name": "Matt gres Pietra d'Iseo",
+      "swatch": null,
+      "status": "documented",
+      "image": 20
+    },
+    {
+      "id": "matt-gres-pietra-grigia",
+      "name": "Matt gres Pietra grigia",
+      "swatch": null,
+      "status": "documented",
+      "image": 21
+    },
+    {
+      "id": "matt-gres-nero-greco",
+      "name": "Matt gres Nero greco",
+      "swatch": null,
+      "status": "documented",
+      "image": 22
+    },
+    {
+      "id": "matt-gres-nero-agadez",
+      "name": "Matt gres Nero agadez",
+      "swatch": null,
+      "status": "documented",
+      "image": 23
+    },
+    {
+      "id": "glossy-gres-calacatta-viola",
+      "name": "Glossy gres Calacatta viola",
+      "swatch": null,
+      "status": "documented",
+      "image": 24
+    },
+    {
+      "id": "glossy-gres-bianco-statuario",
+      "name": "Glossy gres Bianco statuario",
+      "swatch": null,
+      "status": "documented",
+      "image": 25
+    },
+    {
+      "id": "glossy-gres-cristallo-oro",
+      "name": "Glossy gres Cristallo oro",
+      "swatch": null,
+      "status": "documented",
+      "image": 26
+    },
+    {
+      "id": "glossy-gres-crema-diamante",
+      "name": "Glossy gres Crema Diamante",
+      "swatch": null,
+      "status": "documented",
+      "image": 27
+    },
+    {
+      "id": "glossy-gres-onice",
+      "name": "Glossy gres Onice",
+      "swatch": null,
+      "status": "documented",
+      "image": 28
+    },
+    {
+      "id": "glossy-gres-pietra-grigia",
+      "name": "Glossy gres Pietra grigia",
+      "swatch": null,
+      "status": "documented",
+      "image": 29
+    },
+    {
+      "id": "glossy-gres-verde-alpino",
+      "name": "Glossy gres Verde alpino",
+      "swatch": null,
+      "status": "documented",
+      "image": 30
+    }
+  ],
+  "keyFacts": [],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "INDA S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom",
+      "project"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-01-1618582705.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη γκρι πέτρας από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "RAFFAELLO: the integrated washbasin top in a grey stone look seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-02-1618582631.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη terrazzo από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "RAFFAELLO: the integrated washbasin top in a terrazzo look seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-03-1618582663.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη μαύρου μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "RAFFAELLO: the integrated washbasin top in a black marble look seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-04-1618582724.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη λευκού μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "RAFFAELLO: the integrated washbasin top in a white marble look seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-05-1663935345.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη λευκού μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "RAFFAELLO: the integrated washbasin top in a white marble look seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-06-1663935369.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη λευκού μαρμάρου από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "RAFFAELLO: the integrated washbasin top in a white marble look seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-07-1663935313.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO σε μπάνιο: πάγκος σε όψη terrazzo με τη λεκάνη του πάνω σε σκούρα ξύλινη βάση",
+        "en": "RAFFAELLO in a bathroom: a terrazzo-look top with its basin over a dark wood base"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-08-1663935393.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO σε μπάνιο: πάγκος σε όψη μαύρου μαρμάρου με τη λεκάνη του και μαύρη μπαταρία τοίχου",
+        "en": "RAFFAELLO in a bathroom: a black marble-look top with its basin and a black wall tap"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-09-1618582451.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη λευκού μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "RAFFAELLO: the integrated washbasin top in a white marble look seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-10-1618582474.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη λευκού μαρμάρου από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+        "en": "RAFFAELLO: the integrated washbasin top in a white marble look seen from above, two basins, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-11-1618582592.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη ανοιχτόχρωμης πέτρας από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "RAFFAELLO: the integrated washbasin top in a light stone look seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1732549321-matt-gres-bianco-statuario.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Bianco statuario»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Bianco statuario»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1732549209-matt-gres-bianco-naturale-fusion.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Bianco naturale fusion»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Bianco naturale fusion»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1732549556-matt-gres-cristallo-oro.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Cristallo oro»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Cristallo oro»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1732549838-matt-gres-travertino-bianco-opaco.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Travertino bianco opaco»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Travertino bianco opaco»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1732549991-matt-gres-travertino-argento.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Travertino argento»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Travertino argento»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1732550342-matt-gres-crema-diamante.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Crema diamante»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Crema diamante»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1771578034-matt-gres-calce.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt Gres Calce»",
+        "en": "RAFFAELLO: the finish sample «Matt Gres Calce»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1771578206-matt-gres-terra-di-siena.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Terra di Siena»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Terra di Siena»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1617963493-matt-gres-pietra-naturale.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Pietra naturale»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Pietra naturale»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1617963875-matt-gres-pietra-d-iseo.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Pietra d'Iseo»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Pietra d'Iseo»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1617963706-matt-gres-pietra-grigia.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Pietra grigia»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Pietra grigia»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1732551071-matt-gres-nero-greco.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Nero greco»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Nero greco»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1617963928-matt-gres-nero-agadez.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Nero agadez»",
+        "en": "RAFFAELLO: the finish sample «Matt gres Nero agadez»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1771578848-glossy-gres-calacatta-viola.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Calacatta viola»",
+        "en": "RAFFAELLO: the finish sample «Glossy gres Calacatta viola»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1617963241-glossy-gres-bianco-statuario.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Bianco statuario»",
+        "en": "RAFFAELLO: the finish sample «Glossy gres Bianco statuario»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1745842807-glossy-gres-cristallo-oro.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Cristallo oro»",
+        "en": "RAFFAELLO: the finish sample «Glossy gres Cristallo oro»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1744979104-glossy-gres-crema-diamante.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Crema Diamante»",
+        "en": "RAFFAELLO: the finish sample «Glossy gres Crema Diamante»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1745402203-glossy-gres-onice.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Onice»",
+        "en": "RAFFAELLO: the finish sample «Glossy gres Onice»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1663847539-glossy-gres-pietra-grigia.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Pietra grigia»",
+        "en": "RAFFAELLO: the finish sample «Glossy gres Pietra grigia»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1745402161-glossy-gres-verde-alpino.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Verde alpino»",
+        "en": "RAFFAELLO: the finish sample «Glossy gres Verde alpino»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-01-1618582705.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη γκρι πέτρας από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+        "en": "RAFFAELLO: the integrated washbasin top in a grey stone look seen from above, one basin to one side, on a light ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

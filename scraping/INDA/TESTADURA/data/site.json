@@ -27,11 +27,8 @@
   ],
   "glossary": {
     "INTEGRATED WASHBASIN GLOSSYOR MATTE CERAMIC": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ Ή ΜΑΤ ΚΕΡΑΜΙΚΟ",
-    "LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ ΛΕΥΚΟ MINERALGUSS",
     "HIGH-PRESSURE LAMINATE (HPL) TOP WITH INTEGRATED MATT CERAMIC BASIN": "ΠΑΓΚΟΣ ΑΠΟ HPL ΜΕ ΕΝΣΩΜΑΤΩΜΕΝΟ ΝΙΠΤΗΡΑ ΑΠΟ ΜΑΤ ΚΕΡΑΜΙΚΟ",
-    "LAVABO INTEGRATO MINERALGUSS BIANCO": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ MINERALGUSS",
     "QUARTZ AGGLOMERATE BASIN": "ΝΙΠΤΗΡΑΣ ΑΠΟ ΣΥΜΠΙΕΣΜΕΝΟ ΧΑΛΑΖΙΑ",
-    "LAVABO INTEGRATO VETRO": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΓΥΑΛΙΝΟΣ ΝΙΠΤΗΡΑΣ",
     "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ ΛΕΥΚΟ MINERALGUSS",
     "INTEGRATED WASHBASIN IN SOLID SURFACE": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ SOLID SURFACE",
     "INTEGRATED WASHBASIN GLOSSY": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΓΥΑΛΙΣΤΕΡΟΣ ΝΙΠΤΗΡΑΣ",
@@ -45,7 +42,9 @@
     "INTEGRATED WASHBASIN WHITE CERAMIC": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ ΚΕΡΑΜΙΚΟ",
     "INTEGRATED WHITE CERAMIC WASHBASIN": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ ΚΕΡΑΜΙΚΟ",
     "Technical sheet": "Τεχνικό φύλλο",
-    "Scheda Tecnica": "Τεχνικό φύλλο"
+    "Scheda Tecnica": "Τεχνικό φύλλο",
+    "INTEGRATED WASHBASIN GLASS": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΓΥΑΛΙΝΟΣ ΝΙΠΤΗΡΑΣ",
+    "INTEGRATED WASHBASIN WHITE MINERAL MARBLE": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ MINERAL MARBLE"
   },
   "applications": [],
   "formatGroups": [],
@@ -53,30 +52,30 @@
     "card": {
       "file": "images/testadura-gallery-02__1764938568.jpg",
       "alt": {
-        "el": "Έπιπλο μπάνιου Testadura της Inda",
-        "en": "An Inda Testadura bathroom unit"
+        "el": "Κρεμαστό έπιπλο Testadura με ραβδωτά μέτωπα σε ανοιχτό ξύλο και λευκή επιφάνεια, κάτω από στρογγυλό καθρέπτη με φωτισμό, δίπλα σε μεγάλο παράθυρο",
+        "en": "A wall-hung Testadura unit with fluted light wood fronts and a white top, under a round backlit mirror, beside a large window"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/testadura-gallery-01__1774434481.jpg",
       "alt": {
-        "el": "Μπάνιο με έπιπλα Testadura της Inda",
-        "en": "A bathroom with Inda Testadura furniture"
+        "el": "Μπάνιο με κρεμαστό έπιπλο Testadura σε ανοιχτό ξύλο κάτω από οβάλ καθρέπτη με φωτισμό, χαμηλό ξύλινο έπιπλο με ραβδωτά μέτωπα, ντουζιέρα και ελεύθερη μπανιέρα",
+        "en": "A bathroom with a wall-hung Testadura unit in light wood under an oval backlit mirror, a low fluted wood unit, a shower and a freestanding bath"
       },
       "caption": "none"
     }
   },
   "downloads": [],
   "products": {
-    "imageMode": "context",
+    "imageMode": "isolated",
     "slugPrefix": "inda-testadura",
     "items": {
       "ALICUDI": {
         "slug": "alicudi",
         "unknown": [
-          "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
-          "No code, size or dimension is printed for it."
+          "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its name, its glossy or matt white ceramic (the page's type line writes «GLOSSYOR MATTE», the sheet «GLOSSY OR MATT») and its two finishes, so they are no longer provisional.",
+          "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 36 codes by width as printed above each drawing (61 · 71 · 81 · 91 · 101 · 121; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -89,25 +88,64 @@
             "image": "images/swatch__1663852018__white-matt-ceramic.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/alicudi-01__1731588629.jpg": {
+            "el": "ALICUDI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "ALICUDI: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/alicudi-02__1731594556.jpg": {
+            "el": "ALICUDI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "ALICUDI: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/alicudi-03__1731594541.jpg": {
+            "el": "ALICUDI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "ALICUDI: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/alicudi-04__1731594576.jpg": {
+            "el": "ALICUDI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "ALICUDI: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/alicudi-05__1731589905.jpg": {
+            "el": "ALICUDI σε μπάνιο: ο πάγκος και η λεκάνη του πάνω σε βάση από ανοιχτόχρωμο ξύλο, με μπαταρία τοίχου",
+            "en": "ALICUDI in a bathroom: the top and its basin over a light wood base, with wall taps"
+          },
+          "images/swatch__1597161303__white-ceramic.jpg": {
+            "el": "ALICUDI: το δείγμα του φινιρίσματος «White ceramic»",
+            "en": "ALICUDI: the finish sample «White ceramic»"
+          },
+          "images/swatch__1663852018__white-matt-ceramic.jpg": {
+            "el": "ALICUDI: το δείγμα του φινιρίσματος «White matt ceramic»",
+            "en": "ALICUDI: the finish sample «White matt ceramic»"
+          }
+        }
       },
       "TIZIANO BIANCO": {
         "slug": "tiziano-bianco",
         "unknown": [
-          "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
-          "The page was served in an Italian fallback: its type line and finish names are Italian and its finish tiles show no swatch; to be read again.",
-          "No code, size or dimension is printed for it."
+          "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its name, its Italian type line word for word and its matt finish, so they are no longer provisional.",
+          "The page was served in an Italian fallback: its finish names are Italian and its finish tiles show no swatch; its type line is the English its technical sheet prints beside the page's Italian line («LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO»); to be read again.",
+          "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 226 made-to-measure codes by width range («Dim. cm») and depth (P 40, P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+          "Its sheet settles the page's glossy type line against its matt finish: it prints a glossy white Mineralguss version (page 2, «INTEGRATED GLOSSY WHITE MINERALGUSS BASIN», codes …M0 to …MI) and a matt white Solid Surface version (page 3, «INTEGRATED WASHBASIN WHITE SOLID SURFACE», «matt finish», codes …S0 to …SI), under the cover's «Glossy or matt mineral marble»; Inda names Solid Surface «mineral marble» on Mantegna's sheet too. The page shows the glossy type line and the matt finish as printed; the glossy finish is printed only on the sheet."
         ],
         "finishImages": [],
-        "flags": [
-          "Its type line says glossy («LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO») while its only finish is «Mineralguss bianco opaco» (matt)."
-        ]
+        "alts": {
+          "images/tiziano-bianco-01__1732552013.jpg": {
+            "el": "TIZIANO BIANCO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "TIZIANO BIANCO: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+          },
+          "images/tiziano-bianco-02__1732552050.jpg": {
+            "el": "TIZIANO BIANCO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "TIZIANO BIANCO: the integrated washbasin top seen from above, two basins, on a light ground"
+          }
+        }
       },
       "LEONARDO FUSION": {
         "slug": "leonardo-fusion",
         "unknown": [
-          "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
-          "No code, size or dimension is printed for it."
+          "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its name, its type line word for word and its five named finishes (Geo, Yule, Calacatta, Fenix® bianco, and the Bianco basin), so they are no longer provisional.",
+          "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 51 made-to-measure codes by width range («Dim. cm») and depth (P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+          "The HPL finishes' codes (HP 195, HP 192, HP 182, HP 196) come from the sheet's combination table (page 3), which pairs Geo with a Travertino basin, Yule with Carparo, Calacatta and Fenix® bianco with Bianco. The page's two unnamed tiles are likely the Travertino and Carparo basins, which its cover names; no label ties them, so they stay out."
         ],
         "finishImages": [
           {
@@ -135,23 +173,69 @@
             "image": "images/swatch__1625058664__bianco.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/leonardo-fusion-01__1769588884.jpg": {
+            "el": "LEONARDO FUSION: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη ανοιχτόχρωμου μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "LEONARDO FUSION: the integrated washbasin top in a pale marble look seen from above, one basin to one side, on a light ground"
+          },
+          "images/leonardo-fusion-02__1769530247.jpg": {
+            "el": "LEONARDO FUSION: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη ανοιχτόχρωμου μαρμάρου από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "LEONARDO FUSION: the integrated washbasin top in a pale marble look seen from above, two basins, on a light ground"
+          },
+          "images/leonardo-fusion-03__1769586077.jpg": {
+            "el": "LEONARDO FUSION: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη ανοιχτόχρωμου μαρμάρου υπό γωνία, σε ανοιχτόχρωμο φόντο",
+            "en": "LEONARDO FUSION: the integrated washbasin top in a pale marble look seen at an angle, on a light ground"
+          },
+          "images/swatch__1732546359__hpl-geo.jpg": {
+            "el": "LEONARDO FUSION: το δείγμα του φινιρίσματος «HPL Geo»",
+            "en": "LEONARDO FUSION: the finish sample «HPL Geo»"
+          },
+          "images/swatch__1617956049__hpl-yule.jpg": {
+            "el": "LEONARDO FUSION: το δείγμα του φινιρίσματος «HPL Yule»",
+            "en": "LEONARDO FUSION: the finish sample «HPL Yule»"
+          },
+          "images/swatch__1593625040__hpl-calacatta.jpg": {
+            "el": "LEONARDO FUSION: το δείγμα του φινιρίσματος «HPL Calacatta»",
+            "en": "LEONARDO FUSION: the finish sample «HPL Calacatta»"
+          },
+          "images/swatch__1769589152__hp-fenix-bianco.jpg": {
+            "el": "LEONARDO FUSION: το δείγμα του φινιρίσματος «HP Fenix bianco»",
+            "en": "LEONARDO FUSION: the finish sample «HP Fenix bianco»"
+          },
+          "images/swatch__1625058664__bianco.jpg": {
+            "el": "LEONARDO FUSION: το δείγμα του φινιρίσματος «Bianco»",
+            "en": "LEONARDO FUSION: the finish sample «Bianco»"
+          }
+        }
       },
       "SALINA": {
         "slug": "salina",
         "unknown": [
-          "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
-          "The page was served in an Italian fallback: its type line and finish names are Italian and its finish tiles show no swatch; to be read again.",
-          "No code, size or dimension is printed for it."
+          "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its name, its Italian type line word for word and its glossy and matt white, so they are no longer provisional.",
+          "The page was served in an Italian fallback: its finish names are Italian and its finish tiles show no swatch; its type line is the English its technical sheet prints beside the page's Italian line («LAVABO INTEGRATO MINERALGUSS BIANCO»); to be read again.",
+          "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 18 codes by width as printed above each drawing (120,4 · 140,4 · 160,4; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+          "Its sheet's cover prints «Glossy or matt mineral marble» in «BIANCO», as its two web finishes say, and the English type line «INTEGRATED WASHBASIN WHITE MINERAL MARBLE»."
         ],
-        "finishImages": []
+        "finishImages": [],
+        "alts": {
+          "images/salina-01__1773047512.jpg": {
+            "el": "SALINA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "SALINA: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/salina-02__1773047547.jpg": {
+            "el": "SALINA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "SALINA: the integrated washbasin top seen from above, one basin, on a light ground"
+          }
+        }
       },
       "CARAVAGGIO FREE": {
         "slug": "caravaggio-free",
         "unknown": [
-          "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
-          "The series page's card names this washbasin «CARAVAGGIO» and links to this page, titled «CARAVAGGIO FREE»; the page's name is used.",
-          "No code, size or dimension is printed for it."
+          "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its type line and the names of its ten finishes (six quartz, four basin colours), but calls the basin colours' material «Mineralguss / Mineral marble» where the page writes «Matt lacquered»: that material word stays provisional until the page is read again.",
+          "The series page's card names this washbasin «CARAVAGGIO» and links to this page, titled «CARAVAGGIO FREE»; its sheet prints «CARAVAGGIO» on pages 1 and 2 and «CARAVAGGIO FREE» on page 3, and says nothing of the difference. The page's name is used.",
+          "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 64 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+          "The quartz finishes' codes (QZ 001 to QZ 006) come from the sheet's combination table (page 3), which pairs each quartz top with a basin colour (Bianco, Seta, Nero, Terra di luna); the pairs are not shown."
         ],
         "finishImages": [
           {
@@ -204,21 +288,86 @@
             "image": "images/swatch__1593624851__matt-lacquered-terra-di-luna.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/caravaggio-01__1773311372.jpg": {
+            "el": "CARAVAGGIO FREE: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι χαλαζία από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "CARAVAGGIO FREE: the integrated washbasin top in grey quartz seen from above, one basin to one side, on a light ground"
+          },
+          "images/caravaggio-02__1773311654.jpg": {
+            "el": "CARAVAGGIO FREE: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι χαλαζία από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "CARAVAGGIO FREE: the integrated washbasin top in grey quartz seen from above, two basins, on a light ground"
+          },
+          "images/caravaggio-03__1773311679.jpg": {
+            "el": "CARAVAGGIO FREE: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι χαλαζία υπό γωνία, σε ανοιχτόχρωμο φόντο",
+            "en": "CARAVAGGIO FREE: the integrated washbasin top in grey quartz seen at an angle, on a light ground"
+          },
+          "images/swatch__1745402478__quartz-sabbia.jpg": {
+            "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Sabbia»",
+            "en": "CARAVAGGIO FREE: the finish sample «Quartz Sabbia»"
+          },
+          "images/swatch__1745402525__quartz-bianco-nuvola.jpg": {
+            "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Bianco nuvola»",
+            "en": "CARAVAGGIO FREE: the finish sample «Quartz Bianco nuvola»"
+          },
+          "images/swatch__1745402591__quartz-grigio-nuvola.jpg": {
+            "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Grigio nuvola»",
+            "en": "CARAVAGGIO FREE: the finish sample «Quartz Grigio nuvola»"
+          },
+          "images/swatch__1745402651__quartz-nuvola-scuro.jpg": {
+            "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Nuvola scuro»",
+            "en": "CARAVAGGIO FREE: the finish sample «Quartz Nuvola scuro»"
+          },
+          "images/swatch__1745402699__quartz-beige-chiaro.jpg": {
+            "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Beige chiaro»",
+            "en": "CARAVAGGIO FREE: the finish sample «Quartz Beige chiaro»"
+          },
+          "images/swatch__1745402749__quartz-marmo-nero.jpg": {
+            "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Quartz Marmo nero»",
+            "en": "CARAVAGGIO FREE: the finish sample «Quartz Marmo nero»"
+          },
+          "images/swatch__1593624722__matt-lacquered-bianco.jpg": {
+            "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Matt lacquered Bianco»",
+            "en": "CARAVAGGIO FREE: the finish sample «Matt lacquered Bianco»"
+          },
+          "images/swatch__1709107946__matt-lacquered-seta.jpg": {
+            "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Matt lacquered Seta»",
+            "en": "CARAVAGGIO FREE: the finish sample «Matt lacquered Seta»"
+          },
+          "images/swatch__1593624839__matt-lacquered-nero.jpg": {
+            "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Matt lacquered Nero»",
+            "en": "CARAVAGGIO FREE: the finish sample «Matt lacquered Nero»"
+          },
+          "images/swatch__1593624851__matt-lacquered-terra-di-luna.jpg": {
+            "el": "CARAVAGGIO FREE: το δείγμα του φινιρίσματος «Matt lacquered Terra di Luna»",
+            "en": "CARAVAGGIO FREE: the finish sample «Matt lacquered Terra di Luna»"
+          }
+        }
       },
       "DHARMA": {
         "slug": "dharma",
         "unknown": [
-          "The page was served in an Italian fallback: its type line and finish names are Italian and its finish tiles show no swatch; to be read again.",
-          "No code, size or dimension is printed for it."
+          "The page was served in an Italian fallback: its finish names are Italian and its finish tiles show no swatch; its type line is the English its technical sheet prints beside the page's Italian line («LAVABO INTEGRATO VETRO»); to be read again.",
+          "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 74 made-to-measure codes by width range («Dim. cm») and depth (P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+          "Its sheet's cover prints the 19 colours of its 38 web finishes (each lacquered and frosted), and the English type line «INTEGRATED WASHBASIN GLASS»."
         ],
-        "finishImages": []
+        "finishImages": [],
+        "alts": {
+          "images/dharma-01__1773412401.jpg": {
+            "el": "DHARMA: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι γυαλί από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "DHARMA: the integrated washbasin top in grey glass seen from above, one basin to one side, on a light ground"
+          },
+          "images/dharma-02__1773412428.jpg": {
+            "el": "DHARMA: ο πάγκος με ενσωματωμένο νιπτήρα από γκρι γυαλί από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "DHARMA: the integrated washbasin top in grey glass seen from above, two basins, on a light ground"
+          }
+        }
       },
       "GIOTTO BIANCO": {
         "slug": "giotto-bianco",
         "unknown": [
           "Its page prints no technical sheet.",
-          "No code, size or dimension is printed for it."
+          "No code, size or dimension is printed for it: its page prints no technical sheet."
         ],
         "finishImages": [
           {
@@ -231,12 +380,30 @@
             "image": "images/swatch__1597222706__matt-mineral-marble.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/giotto-bianco-01__1773652659.jpg": {
+            "el": "GIOTTO BIANCO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "GIOTTO BIANCO: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+          },
+          "images/giotto-bianco-02__1773652691.jpg": {
+            "el": "GIOTTO BIANCO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "GIOTTO BIANCO: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/swatch__1597224004__glossy-mineral-marble.jpg": {
+            "el": "GIOTTO BIANCO: το δείγμα του φινιρίσματος «Glossy mineral marble»",
+            "en": "GIOTTO BIANCO: the finish sample «Glossy mineral marble»"
+          },
+          "images/swatch__1597222706__matt-mineral-marble.jpg": {
+            "el": "GIOTTO BIANCO: το δείγμα του φινιρίσματος «Matt mineral marble»",
+            "en": "GIOTTO BIANCO: the finish sample «Matt mineral marble»"
+          }
+        }
       },
       "MANTEGNA": {
         "slug": "mantegna",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (4 pages, read on the rendered pages on 2026-11-21) prints 228 made-to-measure codes by width range («Dim. cm») and depth (P 40, P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -244,13 +411,27 @@
             "image": "images/swatch__1597222706__matt-mineral-marble.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/mantegna-01__1773657443.jpg": {
+            "el": "MANTEGNA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "MANTEGNA: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+          },
+          "images/mantegna-02__1773657480.jpg": {
+            "el": "MANTEGNA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "MANTEGNA: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/swatch__1597222706__matt-mineral-marble.jpg": {
+            "el": "MANTEGNA: το δείγμα του φινιρίσματος «Matt mineral marble»",
+            "en": "MANTEGNA: the finish sample «Matt mineral marble»"
+          }
+        }
       },
       "BOTTICELLI": {
         "slug": "botticelli",
         "unknown": [
           "Its page prints no technical sheet.",
-          "No code, size or dimension is printed for it."
+          "No code, size or dimension is printed for it: its page prints no technical sheet."
         ],
         "finishImages": [
           {
@@ -258,12 +439,27 @@
             "image": "images/swatch__1597222706__matt-mineral-marble.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/botticelli-01__1773665404.jpg": {
+            "el": "BOTTICELLI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "BOTTICELLI: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+          },
+          "images/botticelli-02__1773665446.jpg": {
+            "el": "BOTTICELLI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "BOTTICELLI: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/swatch__1597222706__matt-mineral-marble.jpg": {
+            "el": "BOTTICELLI: το δείγμα του φινιρίσματος «Matt mineral marble»",
+            "en": "BOTTICELLI: the finish sample «Matt mineral marble»"
+          }
+        }
       },
       "CRETA": {
         "slug": "creta",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 4 codes by width as printed above each drawing (61 · 71 · 101 · 121; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+          "Its sheet prints T249060 under both «61» and «101» and T249080 under both «71» and «121» (page 2), while its lower drawings are labelled 61, 81, 101 and 121: the codes by width contradict each other."
         ],
         "finishImages": [
           {
@@ -271,12 +467,37 @@
             "image": "images/swatch__1597161303__white-ceramic.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
+        ],
+        "alts": {
+          "images/creta-01__1779884278.jpg": {
+            "el": "CRETA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "CRETA: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/creta-02__1773675854.jpg": {
+            "el": "CRETA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "CRETA: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/creta-03__1779883738.jpg": {
+            "el": "CRETA σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε σκούρα πράσινη βάση, υπό γωνία",
+            "en": "CRETA in a bathroom: the white top and its basin over a dark green base, seen at an angle"
+          },
+          "images/creta-04__1779883826.jpg": {
+            "el": "CRETA σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε σκούρα πράσινη βάση",
+            "en": "CRETA in a bathroom: the white top and its basin over a dark green base"
+          },
+          "images/swatch__1597161303__white-ceramic.jpg": {
+            "el": "CRETA: το δείγμα του φινιρίσματος «White ceramic»",
+            "en": "CRETA: the finish sample «White ceramic»"
+          }
+        },
+        "flags": [
+          "The Testadura page lists CRETA among the series' washbasins, but its technical sheet's note (page 2) reads «For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only»: whether it is offered with Testadura is not settled; ask Inda."
         ]
       },
       "GORGONA": {
         "slug": "gorgona",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 12 codes by width as printed above each drawing (61 · 81 · 101 · 121 · 141; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -284,12 +505,30 @@
             "image": "images/swatch__1597161303__white-ceramic.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/gorgona-01__1773735296.jpg": {
+            "el": "GORGONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "GORGONA: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/gorgona-02__1773735325.jpg": {
+            "el": "GORGONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "GORGONA: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/gorgona-03__1773735365.jpg": {
+            "el": "GORGONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "GORGONA: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/swatch__1597161303__white-ceramic.jpg": {
+            "el": "GORGONA: το δείγμα του φινιρίσματος «White ceramic»",
+            "en": "GORGONA: the finish sample «White ceramic»"
+          }
+        }
       },
       "RAFFAELLO": {
         "slug": "raffaello",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 232 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -392,12 +631,138 @@
             "image": "images/swatch__1745402161__glossy-gres-verde-alpino.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/raffaello-01__1618582705.jpg": {
+            "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη γκρι πέτρας από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "RAFFAELLO: the integrated washbasin top in a grey stone look seen from above, one basin to one side, on a light ground"
+          },
+          "images/raffaello-02__1618582631.jpg": {
+            "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη terrazzo από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "RAFFAELLO: the integrated washbasin top in a terrazzo look seen from above, one basin to one side, on a light ground"
+          },
+          "images/raffaello-03__1618582663.jpg": {
+            "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη μαύρου μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "RAFFAELLO: the integrated washbasin top in a black marble look seen from above, one basin to one side, on a light ground"
+          },
+          "images/raffaello-04__1618582724.jpg": {
+            "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη λευκού μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "RAFFAELLO: the integrated washbasin top in a white marble look seen from above, one basin to one side, on a light ground"
+          },
+          "images/raffaello-05__1663935345.jpg": {
+            "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη λευκού μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "RAFFAELLO: the integrated washbasin top in a white marble look seen from above, one basin to one side, on a light ground"
+          },
+          "images/raffaello-06__1663935369.jpg": {
+            "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη λευκού μαρμάρου από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "RAFFAELLO: the integrated washbasin top in a white marble look seen from above, two basins, on a light ground"
+          },
+          "images/raffaello-07__1663935313.jpg": {
+            "el": "RAFFAELLO σε μπάνιο: πάγκος σε όψη terrazzo με τη λεκάνη του πάνω σε σκούρα ξύλινη βάση",
+            "en": "RAFFAELLO in a bathroom: a terrazzo-look top with its basin over a dark wood base"
+          },
+          "images/raffaello-08__1663935393.jpg": {
+            "el": "RAFFAELLO σε μπάνιο: πάγκος σε όψη μαύρου μαρμάρου με τη λεκάνη του και μαύρη μπαταρία τοίχου",
+            "en": "RAFFAELLO in a bathroom: a black marble-look top with its basin and a black wall tap"
+          },
+          "images/raffaello-09__1618582451.jpg": {
+            "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη λευκού μαρμάρου από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "RAFFAELLO: the integrated washbasin top in a white marble look seen from above, one basin to one side, on a light ground"
+          },
+          "images/raffaello-10__1618582474.jpg": {
+            "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη λευκού μαρμάρου από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "RAFFAELLO: the integrated washbasin top in a white marble look seen from above, two basins, on a light ground"
+          },
+          "images/raffaello-11__1618582592.jpg": {
+            "el": "RAFFAELLO: ο πάγκος με ενσωματωμένο νιπτήρα σε όψη ανοιχτόχρωμης πέτρας από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "RAFFAELLO: the integrated washbasin top in a light stone look seen from above, one basin to one side, on a light ground"
+          },
+          "images/swatch__1732549321__matt-gres-bianco-statuario.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Bianco statuario»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Bianco statuario»"
+          },
+          "images/swatch__1732549209__matt-gres-bianco-naturale-fusion.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Bianco naturale fusion»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Bianco naturale fusion»"
+          },
+          "images/swatch__1732549556__matt-gres-cristallo-oro.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Cristallo oro»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Cristallo oro»"
+          },
+          "images/swatch__1732549838__matt-gres-travertino-bianco-opaco.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Travertino bianco opaco»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Travertino bianco opaco»"
+          },
+          "images/swatch__1732549991__matt-gres-travertino-argento.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Travertino argento»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Travertino argento»"
+          },
+          "images/swatch__1732550342__matt-gres-crema-diamante.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Crema diamante»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Crema diamante»"
+          },
+          "images/swatch__1771578034__matt-gres-calce.png": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt Gres Calce»",
+            "en": "RAFFAELLO: the finish sample «Matt Gres Calce»"
+          },
+          "images/swatch__1771578206__matt-gres-terra-di-siena.png": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Terra di Siena»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Terra di Siena»"
+          },
+          "images/swatch__1617963493__matt-gres-pietra-naturale.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Pietra naturale»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Pietra naturale»"
+          },
+          "images/swatch__1617963875__matt-gres-pietra-d-iseo.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Pietra d'Iseo»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Pietra d'Iseo»"
+          },
+          "images/swatch__1617963706__matt-gres-pietra-grigia.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Pietra grigia»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Pietra grigia»"
+          },
+          "images/swatch__1732551071__matt-gres-nero-greco.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Nero greco»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Nero greco»"
+          },
+          "images/swatch__1617963928__matt-gres-nero-agadez.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Matt gres Nero agadez»",
+            "en": "RAFFAELLO: the finish sample «Matt gres Nero agadez»"
+          },
+          "images/swatch__1771578848__glossy-gres-calacatta-viola.png": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Calacatta viola»",
+            "en": "RAFFAELLO: the finish sample «Glossy gres Calacatta viola»"
+          },
+          "images/swatch__1617963241__glossy-gres-bianco-statuario.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Bianco statuario»",
+            "en": "RAFFAELLO: the finish sample «Glossy gres Bianco statuario»"
+          },
+          "images/swatch__1745842807__glossy-gres-cristallo-oro.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Cristallo oro»",
+            "en": "RAFFAELLO: the finish sample «Glossy gres Cristallo oro»"
+          },
+          "images/swatch__1744979104__glossy-gres-crema-diamante.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Crema Diamante»",
+            "en": "RAFFAELLO: the finish sample «Glossy gres Crema Diamante»"
+          },
+          "images/swatch__1745402203__glossy-gres-onice.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Onice»",
+            "en": "RAFFAELLO: the finish sample «Glossy gres Onice»"
+          },
+          "images/swatch__1663847539__glossy-gres-pietra-grigia.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Pietra grigia»",
+            "en": "RAFFAELLO: the finish sample «Glossy gres Pietra grigia»"
+          },
+          "images/swatch__1745402161__glossy-gres-verde-alpino.jpg": {
+            "el": "RAFFAELLO: το δείγμα του φινιρίσματος «Glossy gres Verde alpino»",
+            "en": "RAFFAELLO: the finish sample «Glossy gres Verde alpino»"
+          }
+        }
       },
       "GALILEO OVALE": {
         "slug": "galileo-ovale",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 60 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -410,12 +775,38 @@
             "image": "images/swatch__1597222706__matt-mineral-marble.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/galileo-ovale---single-washbasin-01__1618487808.jpg": {
+            "el": "GALILEO OVALE: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "GALILEO OVALE: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+          },
+          "images/galileo-ovale---single-washbasin-02__1618487934.jpg": {
+            "el": "GALILEO OVALE: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "GALILEO OVALE: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/galileo-ovale---single-washbasin-03__1618488484.jpg": {
+            "el": "GALILEO OVALE σε μπάνιο: ο λευκός πάγκος με την οβάλ λεκάνη του πάνω σε γκρι βάση με συρτάρια",
+            "en": "GALILEO OVALE in a bathroom: the white top with its oval basin over a grey drawer base"
+          },
+          "images/galileo-ovale---single-washbasin-04__1618488510.jpg": {
+            "el": "GALILEO OVALE σε μπάνιο: ο λευκός πάγκος με δύο οβάλ λεκάνες πάνω σε γκρι βάση με συρτάρια",
+            "en": "GALILEO OVALE in a bathroom: the white top with two oval basins over a grey drawer base"
+          },
+          "images/swatch__1597224004__glossy-mineral-marble.jpg": {
+            "el": "GALILEO OVALE: το δείγμα του φινιρίσματος «Glossy mineral marble»",
+            "en": "GALILEO OVALE: the finish sample «Glossy mineral marble»"
+          },
+          "images/swatch__1597222706__matt-mineral-marble.jpg": {
+            "el": "GALILEO OVALE: το δείγμα του φινιρίσματος «Matt mineral marble»",
+            "en": "GALILEO OVALE: the finish sample «Matt mineral marble»"
+          }
+        }
       },
       "GALILEO RETTANGOLO": {
         "slug": "galileo-rettangolo",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 56 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -428,12 +819,39 @@
             "image": "images/swatch__1597222706__matt-mineral-marble.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/galileo-rettangolo-01__1602149601.jpg": {
+            "el": "GALILEO RETTANGOLO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "GALILEO RETTANGOLO: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+          },
+          "images/galileo-rettangolo-02__1602149688.jpg": {
+            "el": "GALILEO RETTANGOLO: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "GALILEO RETTANGOLO: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/galileo-rettangolo-03__1618490223.jpg": {
+            "el": "GALILEO RETTANGOLO σε μπάνιο: ο λευκός πάγκος με τη λεκάνη του πάνω σε γκρι βάση",
+            "en": "GALILEO RETTANGOLO in a bathroom: the white top with its basin over a grey base"
+          },
+          "images/galileo-rettangolo-04__1618490249.jpg": {
+            "el": "GALILEO RETTANGOLO σε μπάνιο: ο λευκός πάγκος με δύο λεκάνες πάνω σε γκρι βάσεις",
+            "en": "GALILEO RETTANGOLO in a bathroom: the white top with two basins over grey bases"
+          },
+          "images/swatch__1597224004__glossy-mineral-marble.jpg": {
+            "el": "GALILEO RETTANGOLO: το δείγμα του φινιρίσματος «Glossy mineral marble»",
+            "en": "GALILEO RETTANGOLO: the finish sample «Glossy mineral marble»"
+          },
+          "images/swatch__1597222706__matt-mineral-marble.jpg": {
+            "el": "GALILEO RETTANGOLO: το δείγμα του φινιρίσματος «Matt mineral marble»",
+            "en": "GALILEO RETTANGOLO: the finish sample «Matt mineral marble»"
+          }
+        }
       },
       "KOS": {
         "slug": "kos",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 3 codes by width as printed above each drawing (81 · 101; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+          "Its sheet prints «101» above the drawing of code V004414 (page 2, right half) while its own note says «Basin L 121 code V004414»."
         ],
         "finishImages": [
           {
@@ -441,12 +859,34 @@
             "image": "images/swatch__1597161303__white-ceramic.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/kos-01__1618236260.jpg": {
+            "el": "KOS: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "KOS: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/kos-02__1618236238.jpg": {
+            "el": "KOS: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "KOS: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/kos-03__1618236284.jpg": {
+            "el": "KOS: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "KOS: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/kos-04__1618236306.jpg": {
+            "el": "KOS σε μπάνιο: ο λευκός πάγκος και η λεκάνη του από ψηλά, δίπλα σε σκούρο τοίχο",
+            "en": "KOS in a bathroom: the white top and its basin seen from above, beside a dark wall"
+          },
+          "images/swatch__1597161303__white-ceramic.jpg": {
+            "el": "KOS: το δείγμα του φινιρίσματος «White ceramic»",
+            "en": "KOS: the finish sample «White ceramic»"
+          }
+        }
       },
       "PANAREA 40": {
         "slug": "panarea-40",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 4 codes by width as printed above each drawing (61 · 81 · 101 · 121,5; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -454,12 +894,30 @@
             "image": "images/swatch__1597161303__white-ceramic.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/panarea-40-01__1618234744.jpg": {
+            "el": "PANAREA 40: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "PANAREA 40: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/panarea-40-02__1618234962.jpg": {
+            "el": "PANAREA 40: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "PANAREA 40: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/panarea-40-03__1618235084.jpg": {
+            "el": "PANAREA 40 σε μπάνιο: ο λευκός πάγκος με δύο λεκάνες πάνω σε βάση από ανοιχτόχρωμο ξύλο",
+            "en": "PANAREA 40 in a bathroom: the white top with two basins over a light wood base"
+          },
+          "images/swatch__1597161303__white-ceramic.jpg": {
+            "el": "PANAREA 40: το δείγμα του φινιρίσματος «White ceramic»",
+            "en": "PANAREA 40: the finish sample «White ceramic»"
+          }
+        }
       },
       "PANAREA 50": {
         "slug": "panarea-50",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 3 codes by width as printed above each drawing (81 · 101 · 121; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -467,12 +925,29 @@
             "image": "images/swatch__1597161303__white-ceramic.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
+        ],
+        "alts": {
+          "images/panarea-50-01__1602159368.jpg": {
+            "el": "PANAREA 50: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "PANAREA 50: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/panarea-50-02__1619078332.jpg": {
+            "el": "PANAREA 50 σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε βάση σε όψη ανοιχτόχρωμου ξύλου",
+            "en": "PANAREA 50 in a bathroom: the white top and its basin over a light wood-look base"
+          },
+          "images/swatch__1597161303__white-ceramic.jpg": {
+            "el": "PANAREA 50: το δείγμα του φινιρίσματος «White ceramic»",
+            "en": "PANAREA 50: the finish sample «White ceramic»"
+          }
+        },
+        "flags": [
+          "The Testadura page lists PANAREA 50 among the series' washbasins, but its technical sheet's note (page 2) reads «For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only»: whether it is offered with Testadura is not settled; ask Inda."
         ]
       },
       "PANAREA CC": {
         "slug": "panarea-cc",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 20 codes by width as printed above each drawing (61 · 91 · 120 · 71 · 81 · 101 · 121 · 141; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -480,12 +955,38 @@
             "image": "images/swatch__1597161303__white-ceramic.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/panarea-cc-01__1602153287.jpg": {
+            "el": "PANAREA CC: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "PANAREA CC: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/panarea-cc-02__1597314924.jpg": {
+            "el": "PANAREA CC σε μπάνιο: κοντινό στον λευκό πάγκο και τη λεκάνη του",
+            "en": "PANAREA CC in a bathroom: a close view of the white top and its basin"
+          },
+          "images/panarea-cc-03__1602153298.jpg": {
+            "el": "PANAREA CC: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "PANAREA CC: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/panarea-cc-04__1602153312.jpg": {
+            "el": "PANAREA CC: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "PANAREA CC: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/panarea-cc-05__1602153321.jpg": {
+            "el": "PANAREA CC: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "PANAREA CC: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/swatch__1597161303__white-ceramic.jpg": {
+            "el": "PANAREA CC: το δείγμα του φινιρίσματος «White ceramic»",
+            "en": "PANAREA CC: the finish sample «White ceramic»"
+          }
+        }
       },
       "GHIBLI": {
         "slug": "ghibli",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 24 codes by width as printed above each drawing (61 · 71 · 81 · 91 · 101 · 121 · 141; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -498,12 +999,46 @@
             "image": "images/swatch__1597222706__matt-mineral-marble.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
-        ]
+        ],
+        "alts": {
+          "images/ghibli-01__1602163345.jpg": {
+            "el": "GHIBLI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "GHIBLI: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+          },
+          "images/ghibli-02__1602163356.jpg": {
+            "el": "GHIBLI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "GHIBLI: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/ghibli-03__1597326308.jpg": {
+            "el": "GHIBLI σε μπάνιο: κοντινό στη λεκάνη με μαύρη μπαταρία",
+            "en": "GHIBLI in a bathroom: a close view of the basin with a black tap"
+          },
+          "images/ghibli-04__1597326328.jpg": {
+            "el": "GHIBLI σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε ξύλινη βάση",
+            "en": "GHIBLI in a bathroom: the white top and its basin over a wood base"
+          },
+          "images/ghibli-05__1597326348.jpg": {
+            "el": "GHIBLI σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε ανοιχτόγκριζη βάση, υπό γωνία",
+            "en": "GHIBLI in a bathroom: the white top and its basin over a light grey base, seen at an angle"
+          },
+          "images/ghibli-06__1602163170.jpg": {
+            "el": "GHIBLI: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "GHIBLI: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/swatch__1597224004__glossy-mineral-marble.jpg": {
+            "el": "GHIBLI: το δείγμα του φινιρίσματος «Glossy mineral marble»",
+            "en": "GHIBLI: the finish sample «Glossy mineral marble»"
+          },
+          "images/swatch__1597222706__matt-mineral-marble.jpg": {
+            "el": "GHIBLI: το δείγμα του φινιρίσματος «Matt mineral marble»",
+            "en": "GHIBLI: the finish sample «Matt mineral marble»"
+          }
+        }
       },
       "KONA": {
         "slug": "kona",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 12 codes by width as printed above each drawing (61 · 71 · 101 · 81 · 91 · 121 · 141; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -511,12 +1046,53 @@
             "image": "images/swatch__1597161303__white-ceramic.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
+        ],
+        "alts": {
+          "images/kona-01__1602164249.jpg": {
+            "el": "KONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "KONA: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+          },
+          "images/kona-02__1597326600.jpg": {
+            "el": "KONA σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε ξύλινη βάση",
+            "en": "KONA in a bathroom: the white top and its basin over a wood base"
+          },
+          "images/kona-03__1597326625.jpg": {
+            "el": "KONA σε μπάνιο: κοντινό στη λεκάνη με επιχρωμιωμένη μπαταρία",
+            "en": "KONA in a bathroom: a close view of the basin with a chrome tap"
+          },
+          "images/kona-04__1597326658.jpg": {
+            "el": "KONA σε μπάνιο: κοντινό στη λεκάνη με μαύρη μπαταρία",
+            "en": "KONA in a bathroom: a close view of the basin with a black tap"
+          },
+          "images/kona-05__1597326686.jpg": {
+            "el": "KONA σε μπάνιο: ο λευκός πάγκος και η λεκάνη του πάνω σε ξύλινη βάση",
+            "en": "KONA in a bathroom: the white top and its basin over a wood base"
+          },
+          "images/kona-06__1602164259.jpg": {
+            "el": "KONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "KONA: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/kona-07__1602164269.jpg": {
+            "el": "KONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη στη μία πλευρά, σε ανοιχτόχρωμο φόντο",
+            "en": "KONA: the integrated washbasin top seen from above, one basin to one side, on a light ground"
+          },
+          "images/kona-08__1602164278.jpg": {
+            "el": "KONA: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "KONA: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/swatch__1597161303__white-ceramic.jpg": {
+            "el": "KONA: το δείγμα του φινιρίσματος «White ceramic»",
+            "en": "KONA: the finish sample «White ceramic»"
+          }
+        },
+        "flags": [
+          "The Testadura page lists KONA among the series' washbasins, but its technical sheet's note (page 2) reads «For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only»: whether it is offered with Testadura is not settled; ask Inda."
         ]
       },
       "PANAREA 45": {
         "slug": "panarea-45",
         "unknown": [
-          "No code, size or dimension is printed for it."
+          "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 8 codes by width as printed above each drawing (61 · 71 · 81 · 101 · 91 · 121 · 141; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown."
         ],
         "finishImages": [
           {
@@ -524,6 +1100,31 @@
             "image": "images/swatch__1597161303__white-ceramic.jpg",
             "proof": "The finish tile prints this name under its picture (<small>) and as the picture's alt text, which agree."
           }
+        ],
+        "alts": {
+          "images/panarea-45-01__1602163850.jpg": {
+            "el": "PANAREA 45: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "PANAREA 45: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/panarea-45-02__1597326885.jpg": {
+            "el": "PANAREA 45 σε μπάνιο: κοντινό στη λεκάνη με επιχρωμιωμένη μπαταρία",
+            "en": "PANAREA 45 in a bathroom: a close view of the basin with a chrome tap"
+          },
+          "images/panarea-45-03__1602163864.jpg": {
+            "el": "PANAREA 45: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, δύο λεκάνες, σε ανοιχτόχρωμο φόντο",
+            "en": "PANAREA 45: the integrated washbasin top seen from above, two basins, on a light ground"
+          },
+          "images/panarea-45-04__1602163873.jpg": {
+            "el": "PANAREA 45: ο πάγκος με ενσωματωμένο νιπτήρα από ψηλά, μία λεκάνη, σε ανοιχτόχρωμο φόντο",
+            "en": "PANAREA 45: the integrated washbasin top seen from above, one basin, on a light ground"
+          },
+          "images/swatch__1597161303__white-ceramic.jpg": {
+            "el": "PANAREA 45: το δείγμα του φινιρίσματος «White ceramic»",
+            "en": "PANAREA 45: the finish sample «White ceramic»"
+          }
+        },
+        "flags": [
+          "The Testadura page lists PANAREA 45 among the series' washbasins, but its technical sheet's note (page 2) reads «For model PROGETTO FILO - PROGETTO ALU - PROGETTO PUSH - PERFETTO only»: whether it is offered with Testadura is not settled; ask Inda."
         ]
       }
     }
@@ -536,7 +1137,7 @@
   "unknown": [
     "The series page was read through a proxy mode the reading tool switched to by itself; its finishes, types and copy are provisional until it is read again normally.",
     "The series' 56 finishes are names only: their tiles show the site's placeholder in the served page, so no swatch is shown.",
-    "No code, module, width, drawer, door, handle or top thickness is printed for the series.",
+    "No code, module, width, drawer, door, handle or top thickness is printed for the series as a whole; each washbasin's own sheet prints its codes and widths (in its product's unknown).",
     "The series' technical sheet link (Inda's Box account) answers «removed or unavailable»: no sheet is offered for the series.",
     "Two washbasins, GIGLIO and LEONARDO, were not read: they are not products yet.",
     "The optional cladding prints 42 finishes of its own, names only, not shown until the page is read again."
@@ -559,9 +1160,15 @@
     "products[].readVia": "How the page was read (the stealth reads are in each product's unknown).",
     "products[].servedIn": "The Italian fallback (in the product's unknown).",
     "products[].unnamedFinishSwatches": "Two finish tiles with a picture and no name: no finish can be named from them.",
-    "products[].finishes[].swatch": "Each finish's swatch, tied in the sidecar's finishImages."
+    "products[].finishes[].swatch": "Each finish's swatch, tied in the sidecar's finishImages.",
+    "products[].sheet": "Each washbasin's technical sheet as read on its rendered pages (cover, type lines, codes by width, made-to-measure tables, notes, combinations): the product page has no place for a code table yet; each product's unknown says what its sheet prints, and the sheet is offered on request.",
+    "products[].finishes[].codeSource": "Where a finish's code is printed: the sheet's combination table (Caravaggio, Leonardo Fusion).",
+    "products[].typeServed": "The Italian type line the page was served with; the sheet prints it beside the English shown.",
+    "products[].typeSource": "Where the English type line of a page served in Italian is printed: its technical sheet."
   },
   "notes": [
-    "Built by /tmp/r17/build/w5/testadura.py in wave 5, before any picture or PDF was on this machine; alt texts are generic and wait for the pictures."
+    "Built by /tmp/r17/build/w5/testadura.py in wave 5, before any picture or PDF was on this machine; on 2026-11-21 the Records track read the 19 sheets on their rendered pages, viewed the 149 pictures and wrote the alt texts from them (/tmp/r17b/scripts/testadura_sheets.py, testadura_site.py).",
+    "Image mode isolated: every washbasin's first picture is a render on a light ground; its room photographs follow in its gallery.",
+    "Tiziano Bianco's flag is cleared: its sheet prints both the glossy and the matt version (its unknown says how). Creta, Kona, Panarea 45 and Panarea 50 are flagged: their sheets say they are for other Inda models only."
   ]
 }

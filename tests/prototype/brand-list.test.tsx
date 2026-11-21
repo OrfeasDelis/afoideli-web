@@ -18,7 +18,7 @@ import { renderClient } from "../behaviour/render-client.tsx";
 afterEach(cleanup);
 
 const OWNER = BRANDS.map((brand) => brand.name);
-const EXTRA = ["4Design", "Ceramica Flaminia", "Decor Walther", "Mutina"];
+const EXTRA = ["4Design", "Ceramica Flaminia", "Decor Walther", "Mutina", "Zebis"];
 
 describe("the brand list", () => {
   it("is the owner's seventeen in his order, then each brand that has a record and is not among them", async () => {
@@ -47,7 +47,7 @@ describe("the brand list", () => {
 });
 
 describe("the Brands index", () => {
-  it.each(["el", "en"] as const)("lists the twenty brands, counts them and links each added one to its page (%s)", async (locale) => {
+  it.each(["el", "en"] as const)("lists every brand, counts them and links each added one to its page (%s)", async (locale) => {
     const page = (await BrandsIndexView({ locale })) as ReactElement;
     const { container } = renderClient(page, { locale });
     const prefix = locale === "el" ? "" : "/en";
