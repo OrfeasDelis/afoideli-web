@@ -188,7 +188,7 @@ function withoutBrandWide(input: DigestInput, collected: DigestInput["collected"
   return Object.keys(emptied).length === 0 ? collected : { ...collected, collection: { ...collected.collection, ...emptied } };
 }
 
-const LINE_CARRIED = ["name", "code", "pageUrl", "type", "specs"];
+const LINE_CARRIED = ["name", "code", "pageUrl", "type", "specs", "images", "documents"];
 const VARIANT_CARRIED = ["name", "image", "imageWidth", "imageHeight", "sourceUrl", "technicalSheet", "technicalSheetUrl", "sheet"];
 const SHEET_KNOWN = ["heading", "page", "sourceUrl"];
 
@@ -246,7 +246,20 @@ function variantsAsProducts(input: DigestInput, collected: DigestInput["collecte
       documents: document === null ? [] : [{ file: document, url: text(variant.technicalSheetUrl), title: "Technical sheet", kind: "technical-sheet" }],
     };
   });
-  return { ...collected, products: products as unknown as DigestInput["collected"]["products"] };
+  // The line is the record: its own pictures (not its variants') and files become the collection's, for its slots and downloads.
+  const variantFiles = new Set(variants.map(({ variant }) => text(variant.image)).filter((file): file is string => file !== null));
+  const lineImages = collected.products.flatMap((product) => product.images).filter((image) => !variantFiles.has(image.file));
+  const lineDocuments = collected.products.flatMap((product) => product.documents);
+  const known = (list: readonly { readonly file?: string | null }[], file: string | null | undefined) => list.some((entry) => entry.file === file);
+  return {
+    ...collected,
+    collection: {
+      ...collected.collection,
+      images: [...collected.collection.images, ...lineImages.filter((image) => !known(collected.collection.images, image.file))],
+      documents: [...collected.collection.documents, ...lineDocuments.filter((document) => document.file == null || !known(collected.collection.documents, document.file))],
+    },
+    products: products as unknown as DigestInput["collected"]["products"],
+  };
 }
 
 /** The collected file without the size rows the sidecar withholds by name (`withheldFormats`); a name no row prints stops the digest. */

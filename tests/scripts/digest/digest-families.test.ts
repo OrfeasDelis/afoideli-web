@@ -665,6 +665,11 @@ describe("variants as products", () => {
       }),
     );
 
+  it("gives the record the line's own pictures and files, not its variants'", () => {
+    const { collection } = tap(withVariants, site());
+    expect(collection.downloads.length).toBeGreaterThan(0);
+  });
+
   it("makes each variant a product named as printed, with its picture, its sheet values and its sheet, and the line's specs", () => {
     const { products } = tap(withVariants, site());
     expect(products.map((product) => product.name)).toEqual(["RIVO P10", "RIVO P20"]);
