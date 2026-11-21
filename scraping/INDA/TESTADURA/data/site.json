@@ -27,11 +27,8 @@
   ],
   "glossary": {
     "INTEGRATED WASHBASIN GLOSSYOR MATTE CERAMIC": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ Ή ΜΑΤ ΚΕΡΑΜΙΚΟ",
-    "LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ ΛΕΥΚΟ MINERALGUSS",
     "HIGH-PRESSURE LAMINATE (HPL) TOP WITH INTEGRATED MATT CERAMIC BASIN": "ΠΑΓΚΟΣ ΑΠΟ HPL ΜΕ ΕΝΣΩΜΑΤΩΜΕΝΟ ΝΙΠΤΗΡΑ ΑΠΟ ΜΑΤ ΚΕΡΑΜΙΚΟ",
-    "LAVABO INTEGRATO MINERALGUSS BIANCO": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ MINERALGUSS",
     "QUARTZ AGGLOMERATE BASIN": "ΝΙΠΤΗΡΑΣ ΑΠΟ ΣΥΜΠΙΕΣΜΕΝΟ ΧΑΛΑΖΙΑ",
-    "LAVABO INTEGRATO VETRO": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΓΥΑΛΙΝΟΣ ΝΙΠΤΗΡΑΣ",
     "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ ΛΕΥΚΟ MINERALGUSS",
     "INTEGRATED WASHBASIN IN SOLID SURFACE": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ SOLID SURFACE",
     "INTEGRATED WASHBASIN GLOSSY": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΓΥΑΛΙΣΤΕΡΟΣ ΝΙΠΤΗΡΑΣ",
@@ -45,7 +42,9 @@
     "INTEGRATED WASHBASIN WHITE CERAMIC": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ ΚΕΡΑΜΙΚΟ",
     "INTEGRATED WHITE CERAMIC WASHBASIN": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ ΚΕΡΑΜΙΚΟ",
     "Technical sheet": "Τεχνικό φύλλο",
-    "Scheda Tecnica": "Τεχνικό φύλλο"
+    "Scheda Tecnica": "Τεχνικό φύλλο",
+    "INTEGRATED WASHBASIN GLASS": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΓΥΑΛΙΝΟΣ ΝΙΠΤΗΡΑΣ",
+    "INTEGRATED WASHBASIN WHITE MINERAL MARBLE": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ MINERAL MARBLE"
   },
   "applications": [],
   "formatGroups": [],
@@ -125,7 +124,7 @@
         "slug": "tiziano-bianco",
         "unknown": [
           "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
-          "The page was served in an Italian fallback: its type line and finish names are Italian and its finish tiles show no swatch; to be read again.",
+          "The page was served in an Italian fallback: its finish names are Italian and its finish tiles show no swatch; its type line is the English its technical sheet prints beside the page's Italian line («LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO»); to be read again.",
           "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 226 made-to-measure codes by width range («Dim. cm») and depth (P 40, P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
           "Its sheet settles the page's glossy type line against its matt finish: it prints a glossy white Mineralguss version (page 2, «INTEGRATED GLOSSY WHITE MINERALGUSS BASIN», codes …M0 to …MI) and a matt white Solid Surface version (page 3, «INTEGRATED WASHBASIN WHITE SOLID SURFACE», «matt finish», codes …S0 to …SI), under the cover's «Glossy or matt mineral marble»; Inda names Solid Surface «mineral marble» on Mantegna's sheet too. The page shows the glossy type line and the matt finish as printed; the glossy finish is printed only on the sheet."
         ],
@@ -214,7 +213,7 @@
         "slug": "salina",
         "unknown": [
           "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its values are provisional until the page is read again normally.",
-          "The page was served in an Italian fallback: its type line and finish names are Italian and its finish tiles show no swatch; to be read again.",
+          "The page was served in an Italian fallback: its finish names are Italian and its finish tiles show no swatch; its type line is the English its technical sheet prints beside the page's Italian line («LAVABO INTEGRATO MINERALGUSS BIANCO»); to be read again.",
           "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 18 codes by width as printed above each drawing (120,4 · 140,4 · 160,4; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
           "Its sheet's cover prints «Glossy or matt mineral marble» in «BIANCO», as its two web finishes say, and the English type line «INTEGRATED WASHBASIN WHITE MINERAL MARBLE»."
         ],
@@ -348,7 +347,7 @@
       "DHARMA": {
         "slug": "dharma",
         "unknown": [
-          "The page was served in an Italian fallback: its type line and finish names are Italian and its finish tiles show no swatch; to be read again.",
+          "The page was served in an Italian fallback: its finish names are Italian and its finish tiles show no swatch; its type line is the English its technical sheet prints beside the page's Italian line («LAVABO INTEGRATO VETRO»); to be read again.",
           "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 74 made-to-measure codes by width range («Dim. cm») and depth (P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
           "Its sheet's cover prints the 19 colours of its 38 web finishes (each lacquered and frosted), and the English type line «INTEGRATED WASHBASIN GLASS»."
         ],
@@ -1163,7 +1162,9 @@
     "products[].unnamedFinishSwatches": "Two finish tiles with a picture and no name: no finish can be named from them.",
     "products[].finishes[].swatch": "Each finish's swatch, tied in the sidecar's finishImages.",
     "products[].sheet": "Each washbasin's technical sheet as read on its rendered pages (cover, type lines, codes by width, made-to-measure tables, notes, combinations): the product page has no place for a code table yet; each product's unknown says what its sheet prints, and the sheet is offered on request.",
-    "products[].finishes[].codeSource": "Where a finish's code is printed: the sheet's combination table (Caravaggio, Leonardo Fusion)."
+    "products[].finishes[].codeSource": "Where a finish's code is printed: the sheet's combination table (Caravaggio, Leonardo Fusion).",
+    "products[].typeServed": "The Italian type line the page was served with; the sheet prints it beside the English shown.",
+    "products[].typeSource": "Where the English type line of a page served in Italian is printed: its technical sheet."
   },
   "notes": [
     "Built by /tmp/r17/build/w5/testadura.py in wave 5, before any picture or PDF was on this machine; on 2026-11-21 the Records track read the 19 sheets on their rendered pages, viewed the 149 pictures and wrote the alt texts from them (/tmp/r17b/scripts/testadura_sheets.py, testadura_site.py).",

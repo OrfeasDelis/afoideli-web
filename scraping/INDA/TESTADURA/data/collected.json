@@ -1477,8 +1477,8 @@
       "cardName": "TIZIANO BIANCO",
       "code": null,
       "pageUrl": "https://www.inda.net/en/products/furniture/testadura/tiziano-bianco",
-      "type": "LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO",
-      "typeLang": "it",
+      "type": "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN",
+      "typeLang": "en",
       "description": null,
       "specs": [],
       "finishes": [
@@ -2248,7 +2248,9 @@
           }
         ],
         "notes": []
-      }
+      },
+      "typeServed": "LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO",
+      "typeSource": "The page was served in an Italian fallback with the type line «LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO»; its technical sheet prints that same Italian line with its English «INTEGRATED GLOSSY WHITE MINERALGUSS BASIN» (page 2, https://admin.inda.net/media/1772805068.pdf#page=2), which is the type line here (Records track, 2026-11-21)."
     },
     {
       "name": "LEONARDO FUSION",
@@ -2687,8 +2689,8 @@
       "cardName": "SALINA",
       "code": null,
       "pageUrl": "https://www.inda.net/en/products/furniture/testadura/salina",
-      "type": "LAVABO INTEGRATO MINERALGUSS BIANCO",
-      "typeLang": "it",
+      "type": "INTEGRATED WASHBASIN WHITE MINERAL MARBLE",
+      "typeLang": "en",
       "description": null,
       "specs": [],
       "finishes": [
@@ -2917,7 +2919,9 @@
           }
         ],
         "bandNote": "Page 2's left half prints two bands of codes (T268/T269 and T278/T279) with the same widths, drawings and row labels; nothing printed tells them apart."
-      }
+      },
+      "typeServed": "LAVABO INTEGRATO MINERALGUSS BIANCO",
+      "typeSource": "The page was served in an Italian fallback with the type line «LAVABO INTEGRATO MINERALGUSS BIANCO»; its technical sheet prints that same Italian line with its English «INTEGRATED WASHBASIN WHITE MINERAL MARBLE» (page 2, https://admin.inda.net/media/1773048452.pdf#page=2), which is the type line here (Records track, 2026-11-21)."
     },
     {
       "name": "CARAVAGGIO FREE",
@@ -3428,8 +3432,8 @@
       "cardName": "DHARMA",
       "code": null,
       "pageUrl": "https://www.inda.net/en/products/furniture/testadura/dharma",
-      "type": "LAVABO INTEGRATO VETRO",
-      "typeLang": "it",
+      "type": "INTEGRATED WASHBASIN GLASS",
+      "typeLang": "en",
       "description": null,
       "specs": [],
       "finishes": [
@@ -3965,7 +3969,9 @@
             "sourceUrl": "https://admin.inda.net/media/1773412074.pdf#page=2"
           }
         ]
-      }
+      },
+      "typeServed": "LAVABO INTEGRATO VETRO",
+      "typeSource": "The page was served in an Italian fallback with the type line «LAVABO INTEGRATO VETRO»; its technical sheet prints that same Italian line with its English «INTEGRATED WASHBASIN GLASS» (page 2, https://admin.inda.net/media/1773412074.pdf#page=2), which is the type line here (Records track, 2026-11-21)."
     },
     {
       "name": "GIOTTO BIANCO",
