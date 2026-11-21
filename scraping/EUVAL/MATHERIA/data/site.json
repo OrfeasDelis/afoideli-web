@@ -1,0 +1,574 @@
+{
+  "slug": "euval-matheria",
+  "category": "natural-materials",
+  "sub": "natural-terrazzo",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Συλλογή terrazzo με μεγαλύτερες ψηφίδες, σε εννέα χρώματα, το καθένα με κωδικό και όνομα.",
+      "en": "A terrazzo collection developed with bigger chips, in nine colours, each a code and a name."
+    },
+    "intro": {
+      "el": "Συλλογή terrazzo με μεγαλύτερες ψηφίδες, σε εννέα χρώματα, από το 82.10 SIVAK ως το 83.20 TAKAI. Το EUVAL® είναι terrazzo από μαρμάρινες ψηφίδες και λευκό τσιμέντο.",
+      "en": "A terrazzo collection developed with bigger chips, in nine colours, from 82.10 SIVAK to 83.20 TAKAI. EUVAL® is a terrazzo produced with marble grits and white cement."
+    },
+    "source": "Euval, Matheria collection page (en), its sentence without «innovative» and «modern concept of design», with the colours it lists; and the Care and maintainance page's first sentence on EUVAL® terrazzo",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    }
+  ],
+  "glossary": {
+    "Flexion resistance": "Αντοχή σε κάμψη",
+    "Abrasion resistance": "Αντοχή σε τριβή",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Classification of anti slip properties": "Κατάταξη αντιολισθητικότητας",
+    "Fire resistance": "Αντίδραση στη φωτιά",
+    "Specific gravity": "Ειδικό βάρος",
+    "A1fl NOT FLAMMABLE": "A1fl Μη εύφλεκτο"
+  },
+  "optionImages": [
+    {
+      "option": "SIVAK",
+      "image": "images/82.10-SIVAK.jpg",
+      "proof": "The collection page's link to the colour's own page (https://euval.com/en/collections/matheria/82-10-sivak/) holds this picture under the heading «82.10 SIVAK»; the colour page shows the same file as its card."
+    },
+    {
+      "option": "NAZAN",
+      "image": "images/82.20-NAZAN.jpg",
+      "proof": "The collection page's link to the colour's own page (https://euval.com/en/collections/matheria/82-20-nazan/) holds this picture under the heading «82.20 NAZAN»; the colour page shows the same file as its card."
+    },
+    {
+      "option": "MEDAS",
+      "image": "images/82.30-MEDAS.jpg",
+      "proof": "The collection page's link to the colour's own page (https://euval.com/en/collections/matheria/82-30-medas/) holds this picture under the heading «82.30 MEDAS»; the colour page shows the same file as its card."
+    },
+    {
+      "option": "KODRA",
+      "image": "images/82.40-KODRA.jpg",
+      "proof": "The collection page's link to the colour's own page (https://euval.com/en/collections/matheria/82-40-kodra/) holds this picture under the heading «82.40 KODRA»; the colour page shows the same file as its card."
+    },
+    {
+      "option": "ARGOR",
+      "image": "images/82.50-ARGOR.jpg",
+      "proof": "The collection page's link to the colour's own page (https://euval.com/en/collections/matheria/82-50-argor/) holds this picture under the heading «82.50 ARGOR»; the colour page shows the same file as its card."
+    },
+    {
+      "option": "MAVEL",
+      "image": "images/82.60-MAVEL.jpg",
+      "proof": "The collection page's link to the colour's own page (https://euval.com/en/collections/matheria/82-60-mavel/) holds this picture under the heading «82.60 MAVEL»; the colour page shows the same file as its card."
+    },
+    {
+      "option": "NUREK",
+      "image": "images/83.00-NUREK-2048x2048.webp",
+      "proof": "The collection page's link to the colour's own page (https://euval.com/en/collections/matheria/83-00-nurek/) holds this picture under the heading «83.00 NUREK»; the colour page shows the same file as its card."
+    },
+    {
+      "option": "KOREN",
+      "image": "images/83.10-KOREN-2048x2048.webp",
+      "proof": "The collection page's link to the colour's own page (https://euval.com/en/collections/matheria/83-10-koren/) holds this picture under the heading «83.10 KOREN»; the colour page shows the same file as its card."
+    },
+    {
+      "option": "TAKAI",
+      "image": "images/83.20-TAKAI-2048x2048.webp",
+      "proof": "The collection page's link to the colour's own page (https://euval.com/en/collections/matheria/83-20-takai/) holds this picture under the heading «83.20 TAKAI»; the colour page shows the same file as its card."
+    }
+  ],
+  "applications": [
+    {
+      "from": "floor tiles, stairs, windowsills, Facades and wallcoverings",
+      "as": []
+    },
+    {
+      "from": "slabs, tiles, stairs, windowsills, facade and wall covering in indoor areas",
+      "as": []
+    },
+    {
+      "from": "Floor tiles / Stairs / Skirtings and stairs-skirtings / Slabs («Find out how to customize your project», every colour page)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Honed R9, Brushed R9, Polished: Entrance, stairs and tiles of schools, hotels, public buildings",
+      "as": []
+    },
+    {
+      "from": "Honed R10: Toilets, changing rooms, kitchen, laundry",
+      "as": []
+    },
+    {
+      "from": "Sandblasted R11: building site, parking lots",
+      "as": []
+    },
+    {
+      "from": "R9 (honed R9, brush R9): entrances, stairs and floors of public areas",
+      "as": []
+    },
+    {
+      "from": "R10 (polished R10): Kitchens, toilets, changing rooms and laundries",
+      "as": []
+    },
+    {
+      "from": "R11 (sandblasted R11): Warehouses and parking lots",
+      "as": []
+    }
+  ],
+  "brandWide": {
+    "surfaces": "Euval prints its surfaces (honed R9, honed R10, sandblasted R11, brushed, polished) for all its terrazzo; no page or sheet read ties one to a Matheria colour, so the record shows none. Its own pages also disagree on the slip class of «polished».",
+    "sizes": "Euval prints its slab, tile, stair and skirting sizes and thicknesses (in cm) for all its terrazzo; no page or sheet read ties one to a Matheria colour, so the record shows none, and its own pages disagree on several of them."
+  },
+  "media": {
+    "card": {
+      "file": "images/83.10-KOREN-still.jpg",
+      "alt": {
+        "el": "Πλάκα terrazzo 83.10 KOREN της συλλογής Matheria της Euval, με δείγματα υφάσματος και πέτρας",
+        "en": "Euval Matheria terrazzo slab 83.10 KOREN, with fabric and stone samples"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/83.10-KORENlastra.jpg",
+      "alt": {
+        "el": "Πλάκα terrazzo Matheria 83.10 KOREN",
+        "en": "A Matheria terrazzo slab in 83.10 KOREN"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/82.10-Sivak.pdf",
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.10 SIVAK",
+        "en": "Technical data sheet 82.10 SIVAK"
+      }
+    },
+    {
+      "document": "documents/82.20-Nazan.pdf",
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.20 NAZAN",
+        "en": "Technical data sheet 82.20 NAZAN"
+      }
+    },
+    {
+      "document": "documents/82.30-Medas.pdf",
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.30 MEDAS",
+        "en": "Technical data sheet 82.30 MEDAS"
+      }
+    },
+    {
+      "document": "documents/82.40-Kodra.pdf",
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.40 KODRA",
+        "en": "Technical data sheet 82.40 KODRA"
+      }
+    },
+    {
+      "document": "documents/82.50-Argor.pdf",
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.50 ARGOR",
+        "en": "Technical data sheet 82.50 ARGOR"
+      }
+    },
+    {
+      "document": "documents/82.60-Mavel.pdf",
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 82.60 MAVEL",
+        "en": "Technical data sheet 82.60 MAVEL"
+      }
+    },
+    {
+      "document": "documents/83.00-Nurek.pdf",
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 83.00 NUREK",
+        "en": "Technical data sheet 83.00 NUREK"
+      }
+    },
+    {
+      "document": "documents/83.10-Koren.pdf",
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 83.10 KOREN",
+        "en": "Technical data sheet 83.10 KOREN"
+      }
+    },
+    {
+      "document": "documents/83.20-Takai.pdf",
+      "label": {
+        "el": "Τεχνικό φυλλάδιο 83.20 TAKAI",
+        "en": "Technical data sheet 83.20 TAKAI"
+      }
+    },
+    {
+      "document": "documents/Specification-en.pdf",
+      "label": {
+        "el": "Προδιαγραφές terrazzo EUVAL®",
+        "en": "EUVAL® terrazzo specification"
+      }
+    },
+    {
+      "document": "documents/Catalog-2025-EURAGGLO-INGLESE.pdf",
+      "label": {
+        "el": "Κατάλογος Euval 2025",
+        "en": "Euval catalogue 2025"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Euval, τα τεχνικά φυλλάδια των εννέα χρωμάτων Matheria (ένα ανά χρώμα)",
+      "en": "Euval, the technical data sheets of the nine Matheria colours (one per colour)"
+    },
+    "columns": [
+      {
+        "heading": "Value required",
+        "value": "requirement"
+      },
+      {
+        "heading": "82.10 SIVAK",
+        "value": "value",
+        "rows": {
+          "colour": [
+            "SIVAK"
+          ]
+        }
+      },
+      {
+        "heading": "82.20 NAZAN",
+        "value": "value",
+        "rows": {
+          "colour": [
+            "NAZAN"
+          ]
+        }
+      },
+      {
+        "heading": "82.30 MEDAS",
+        "value": "value",
+        "rows": {
+          "colour": [
+            "MEDAS"
+          ]
+        }
+      },
+      {
+        "heading": "82.40 KODRA",
+        "value": "value",
+        "rows": {
+          "colour": [
+            "KODRA"
+          ]
+        }
+      },
+      {
+        "heading": "82.50 ARGOR",
+        "value": "value",
+        "rows": {
+          "colour": [
+            "ARGOR"
+          ]
+        }
+      },
+      {
+        "heading": "82.60 MAVEL",
+        "value": "value",
+        "rows": {
+          "colour": [
+            "MAVEL"
+          ]
+        }
+      },
+      {
+        "heading": "83.00 NUREK",
+        "value": "value",
+        "rows": {
+          "colour": [
+            "NUREK"
+          ]
+        }
+      },
+      {
+        "heading": "83.10 KOREN",
+        "value": "value",
+        "rows": {
+          "colour": [
+            "KOREN"
+          ]
+        }
+      },
+      {
+        "heading": "83.20 TAKAI",
+        "value": "value",
+        "rows": {
+          "colour": [
+            "TAKAI"
+          ]
+        }
+      }
+    ],
+    "fixes": [
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "SIVAK"
+          ]
+        },
+        "field": "requirement",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "SIVAK"
+          ]
+        },
+        "field": "value",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "NAZAN"
+          ]
+        },
+        "field": "requirement",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "NAZAN"
+          ]
+        },
+        "field": "value",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "MEDAS"
+          ]
+        },
+        "field": "requirement",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "MEDAS"
+          ]
+        },
+        "field": "value",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "KODRA"
+          ]
+        },
+        "field": "requirement",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "KODRA"
+          ]
+        },
+        "field": "value",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "ARGOR"
+          ]
+        },
+        "field": "requirement",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "ARGOR"
+          ]
+        },
+        "field": "value",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "MAVEL"
+          ]
+        },
+        "field": "requirement",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "MAVEL"
+          ]
+        },
+        "field": "value",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "NUREK"
+          ]
+        },
+        "field": "requirement",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "NUREK"
+          ]
+        },
+        "field": "value",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "KOREN"
+          ]
+        },
+        "field": "requirement",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "KOREN"
+          ]
+        },
+        "field": "value",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "TAKAI"
+          ]
+        },
+        "field": "requirement",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      },
+      {
+        "label": "Fire resistance",
+        "rows": {
+          "colour": [
+            "TAKAI"
+          ]
+        },
+        "field": "value",
+        "printed": "A1fl NICHT BRENNBAR Not flammable",
+        "use": "A1fl NOT FLAMMABLE",
+        "note": "The sheet prints the class in German and English («NICHT BRENNBAR Not flammable»); the record shows it as Euval's English specification prints the same class, «A1fl NOT FLAMMABLE»."
+      }
+    ]
+  },
+  "leftOut": {
+    "collection.familyAsOwnerWrote": "The owner's family words, which the record states by its category and sub-category.",
+    "collection.pageUrlIt": "The Italian page, compared by the collector; the record cites the English page.",
+    "collection.printedName": "The forms the name is printed in; the record names it «Matheria».",
+    "collection.brandMediumValues": "Euval's medium values for all its terrazzo; the table shows Matheria's own sheets.",
+    "collection.weightByThickness": "Euval's weight per thickness for all its terrazzo (brandWide sizes).",
+    "collection.tolerances": "Euval's tolerances for its floor tiles and stairs in general (brandWide sizes).",
+    "collection.laying": "Euval's laying advice for all its terrazzo, in its laying instructions.",
+    "collection.care": "Euval's care advice for all its terrazzo, in its care sheet.",
+    "collection.brandRanges": "Euval's ranges for all its terrazzo; Matheria's sheets print values outside them, and the table shows the sheets.",
+    "collection.intro[].role": "The collector's mark that the first line is the page's subtitle («Trendy terrazzo surfaces»), which the copy does not use.",
+    "collection.features[].scope": "The collector's note that these sentences describe EUVAL® terrazzo in general.",
+    "collection.colours[].printed": "The collector's record of where each colour's name and code are printed.",
+    "collection.colours[].subtitle": "Each colour page's subtitle, which carries prestige words («Sophisticated», «Refined», «Elegant»).",
+    "collection.colours[].description": "Each colour page's description, which carries prestige words («timeless elegance», «sumptuous», «luxury»).",
+    "collection.colours[].pagePhoto": "Each colour page's photograph, of a kind the page does not state (unseen); no slot uses it but KOREN's.",
+    "collection.colours[].colourPage": "Each colour's own page, cited in the swatches' proofs.",
+    "collection.colours[].colourPageIt": "The Italian colour pages.",
+    "collection.colours[].technicalSheet": "Each colour's sheet, offered among the downloads under its code and name.",
+    "collection.colours[].webTechnical": "Each colour page's own technical list, which agrees with its sheet; the table shows the sheet.",
+    "collection.colours[].inCatalogue2025": "Whether the 2025 catalogue prints the colour (unknown).",
+    "collection.colours[].still": "The 83.xx colour pages' still-life photographs; no slot uses them but KOREN's.",
+    "collection.technical[].code": "The colour's code, named in the table's column headings.",
+    "collection.documents[].label": "The printed link text; the downloads give each file its label in both languages.",
+    "collection.documents[].languages": "The languages each sheet prints."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No article code is printed for a size, thickness or surface: the codes 82.10 to 83.20 are the colours' (mixes').",
+    "Every value of the technical table rests on the colour sheets read through a PDF parser (wave 5); they are provisional until checked on the rendered sheets after the download.",
+    "Euval's 2025 catalogue prints six Matheria colours (the 82.xx); the three 83.xx colours were published on the site after it.",
+    "The colour pages print a compressive strength («from 70 to 100 N/mm²») that no sheet prints; it is not shown.",
+    "The collection page has no opening photograph: the record's opening is a colour's slab photograph."
+  ],
+  "notes": [
+    "Built by /tmp/r17/build/w5/matheria.py in wave 5, before any picture or PDF was on this machine.",
+    "Card: the 83.10 KOREN still was seen in round 17 as the category photograph (public/categories/terrazzo-matheria.jpg, the 1536 px copy of the same file). Hero alt: Written before the picture was seen (wave 5: no picture is on this machine yet); to be checked against the picture and rewritten after the download.",
+    "The colours' descriptions carry prestige words («sumptuous», «luxury», «refined»): none is used."
+  ]
+}
