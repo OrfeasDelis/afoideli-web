@@ -186,3 +186,26 @@ test("a white product keeps its own white ground on its own page too; tap and sa
     expect(thumbs.every((blend) => blend === "multiply")).toBe(true);
   }
 });
+
+test("small groups stand side by side in one row, in the page's order (q-small-groups)", async ({ page }) => {
+  for (const width of [1440, 1024, 390]) {
+    await page.setViewportSize({ width, height: 900 });
+    await openHydrated(page, "/collections/ceramica-flaminia-app");
+    const boxes = await page.locator("#products .fb-fit-group").evaluateAll((groups) =>
+      groups.map((group) => {
+        const box = group.getBoundingClientRect();
+        return { id: group.id, top: Math.round(box.top + window.scrollY), left: Math.round(box.left), width: Math.round(box.width) };
+      }),
+    );
+    // The page's order is the reading order: each group starts below the one before it, or beside it in the same row.
+    for (let index = 1; index < boxes.length; index++) {
+      const [before, after] = [boxes[index - 1], boxes[index]];
+      expect(after.top > before.top || (after.top === before.top && after.left > before.left)).toBe(true);
+    }
+    // The bidet and the other piece, one product each, share a row.
+    const bidet = boxes.find((box) => box.id === "products-bidet");
+    const other = boxes.find((box) => box.id === "products-other");
+    expect(bidet?.top).toBe(other?.top);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
+  }
+});

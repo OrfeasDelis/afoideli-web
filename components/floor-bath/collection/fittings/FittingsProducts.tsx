@@ -14,6 +14,7 @@
 // family grouped by piece (radiators).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
+import { cx } from "@/components/ds/html";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { countLabel } from "@/components/prototype/count-label";
 import type { CollectionView, ProductCard } from "@/lib/content";
@@ -21,7 +22,7 @@ import { CollectionSection } from "../CollectionSection";
 import { byPicture, ProductLines } from "../shared/ProductLines";
 import { productUnits, type Family } from "../model";
 import { FinishDots } from "./FinishDots";
-import { CELL_SIZES, FEW_CELL_SIZES, fewAcross, groupAnchor, type ProductGroup } from "./model";
+import { CELL_SIZES, FEW_CELL_SIZES, fewAcross, groupAnchor, groupSpan, type ProductGroup } from "./model";
 
 type Units = ReturnType<typeof productUnits>;
 
@@ -105,10 +106,13 @@ function Products({ items, family, headingLevel, few = false }: { readonly items
 /** Whether a group is only lines: none of its products has a photograph, and the family lists such products by name. */
 const listed = (items: readonly ProductCard[], family: Family): boolean => family.pictureless === "lines" && items.every((item) => item.image === null);
 
-function Group({ group, units, family }: { readonly group: ProductGroup; readonly units: Units; readonly family: Family }): ReactElement {
+function Group({ group, units, family, groups }: { readonly group: ProductGroup; readonly units: Units; readonly family: Family; readonly groups: number }): ReactElement {
   const anchor = groupAnchor(group.id);
+  const cells = family.pictureless === "lines" ? byPicture(group.items).pictured.length : group.items.length;
+  const span = groupSpan(cells, groups);
+  const className = cx("fb-fit-group", listed(group.items, family) && "fb-fit-group--lines", span !== null && `fb-fit-group--span-${span}`);
   return (
-    <section className={listed(group.items, family) ? "fb-fit-group fb-fit-group--lines" : "fb-fit-group"} id={anchor} aria-labelledby={`${anchor}-title`}>
+    <section className={className} id={anchor} aria-labelledby={`${anchor}-title`}>
       <div className="fb-fit-group__band">
         <h3 id={`${anchor}-title`}>{group.title}</h3>
         <p className="fb-fit-group__count">{countLabel(group.items.length, units)}</p>
@@ -138,7 +142,7 @@ export function FittingsProducts({ view, family, groups }: FittingsProductsProps
           {groups.length > 1 ? <GroupIndex groups={groups} units={units} grouping={family.groups} /> : null}
           <div className="fb-fit-groups">
             {groups.map((group) => (
-              <Group key={group.id} group={group} units={units} family={family} />
+              <Group key={group.id} group={group} units={units} family={family} groups={groups.length} />
             ))}
           </div>
         </>

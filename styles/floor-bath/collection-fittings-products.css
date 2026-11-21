@@ -43,12 +43,34 @@
   color: var(--color-text-secondary);
   font-variant-numeric: tabular-nums;
 }
+/* Round 17, wave 4 (the owner's answer q-small-groups): the groups stand in the cells' columns, two across, three from
+   761px, four from 1051px. A group takes the whole row; a group of one or two cells takes as many columns, so that small
+   groups stand side by side, in the page's order, each with its band, its count and its lines under its cells. A small
+   group that does not fit the row's rest starts the next row. */
 .fb-fit-groups {
   display: grid;
-  gap: var(--s-row);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-row) var(--fb-c-gap);
 }
 .fb-fit-group {
+  grid-column: 1 / -1;
+  min-width: 0;
   scroll-margin-top: calc(var(--header-h) + 44px);
+}
+.fb-fit-group--span-1 {
+  grid-column: span 1;
+}
+.fb-fit-group--span-2 {
+  grid-column: span 2;
+}
+.fb-fit-group--span-1 > .fb-fit-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+.fb-fit-group--span-2 > .fb-fit-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+:is(.fb-fit-group--span-1, .fb-fit-group--span-2) .fb-lines {
+  grid-template-columns: minmax(0, 1fr);
 }
 /* The band: the system's light surface, framed by the grid's own hairlines. */
 .fb-fit-group__band {
@@ -208,6 +230,9 @@
 
 /* ---------- From 761px: three cells across, the finishes over each cell's corner ---------- */
 @media (min-width: 761px) {
+  .fb-fit-groups {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
   .fb-fit-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -237,6 +262,9 @@
 
 /* ---------- From 1051px: four cells across ---------- */
 @media (min-width: 1051px) {
+  .fb-fit-groups {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
   .fb-fit-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
