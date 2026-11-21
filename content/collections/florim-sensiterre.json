@@ -102,7 +102,7 @@
         "el": "Μεγέθη",
         "en": "Sizes"
       },
-      "value": "120x120 cm · 30x60 cm · 60x60 cm · 60x120 cm · 80x80 cm · 20x20 cm · 15x30 cm · Esagono 22x20 cm · 120x240 cm · 5,7x23,2 cm"
+      "value": "120x120 cm · 30x60 cm · 60x60 cm · 60x120 cm · 80x80 cm · 20x20 cm · 15x30 cm · Esagono 22x20 cm · 120x240 cm"
     }
   ],
   "colours": [
@@ -246,11 +246,6 @@
       "thickness": [
         9
       ]
-    },
-    {
-      "id": "matte-silk",
-      "name": "Matte Silk",
-      "thickness": []
     }
   ],
   "formats": {

@@ -220,6 +220,13 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
   return rows.filter((_, at) => !dropped.has(keys[at] ?? null));
 }
 
+/** Whether every size row that prints a surface has all its codes withheld. */
+function printedOnlyOnWithheld(ctx: Context, surface: string): boolean {
+  const withheld = new Set(ctx.site.withheld.map((entry) => entry.code));
+  const rows = ctx.collected.collection.sizes.filter((row) => row.surfaces.includes(surface));
+  return rows.length > 0 && rows.every((row) => Object.values(row.codes).length > 0 && Object.values(row.codes).every((code) => code !== null && withheld.has(code)));
+}
+
 /** The proved image of an option (its first proof), or none: an unproved tie stays untied. */
 export function provedImage(ctx: Context, name: string): string | null {
   return ctx.site.optionImages.find((entry) => entry.option === name)?.image ?? null;
@@ -259,7 +266,8 @@ export function mapRange(ctx: Context): RangeParts {
         ...(ctx.site.optionsGroup === undefined ? {} : { group: ctx.site.optionsGroup }),
       };
     }),
-    surfaces: surfaces.map((surface) => ({
+    // A surface printed only on rows whose every code is withheld (SensiTerre's brick, Matte Silk) has no row to show.
+    surfaces: surfaces.filter((surface) => (formats[surface.id] ?? []).length > 0 || !printedOnlyOnWithheld(ctx, surface.name)).map((surface) => ({
       id: surface.id,
       name: surface.label ?? surface.name,
       ...(surface.desc === undefined ? {} : { desc: surface.desc }),
@@ -289,7 +297,13 @@ const plural = (count: number, one: Words, other: Words): Words => (count === 1 
 
 /** The printed sizes as one key fact: Μέγεθος for one, Μεγέθη for several, as printed, each once. */
 export function sizeFact(ctx: Context): readonly SiteCollection["keyFacts"][number][] {
-  const sizes = unique(ctx.collected.collection.sizes.map((row) => row.size));
+  // A row whose every printed code is withheld is not shown (rowsOf), so its size is not stated either.
+  const withheld = new Set(ctx.site.withheld.map((entry) => entry.code));
+  const shown = ctx.collected.collection.sizes.filter((row) => {
+    const codes = Object.values(row.codes);
+    return codes.length === 0 || codes.some((code) => code === null || !withheld.has(code));
+  });
+  const sizes = unique(shown.map((row) => row.size));
   if (sizes.length === 0) return [];
   const label = plural(sizes.length, { el: "Μέγεθος", en: "Size" }, { el: "Μεγέθη", en: "Sizes" });
   return [{ label, value: typeset({ el: sizes.join(" · "), en: sizes.join(" · ") }).el }];

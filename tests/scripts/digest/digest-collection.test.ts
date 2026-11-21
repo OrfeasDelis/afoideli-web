@@ -51,6 +51,27 @@ describe("a tile collection: colours × surfaces × codes", () => {
     expect(() => digestCollection(input(TILE_COLLECTED, withheld(["TS99"])))).toThrow(/site\.json: withheld\[0\]\.code: "TS99" is printed in no size or decor row/);
   });
 
+  it("leaves a size row whose every code is withheld out of the sizes fact too", () => {
+    const collected = edited(TILE_COLLECTED, (c) =>
+      (c.collection.sizes as object[]).push({ size: "10x10 cm", thickness: "8 mm", realSize: null, surfaces: ["natural finish"], colours: ["Alba", "Notte"], codes: { Alba: "TS05", Notte: "TS06" }, sourceUrl: "Journal.pdf#page=4" }),
+    );
+    const site = { ...TILE_SIDECAR, withheld: ["TS05", "TS06"].map((code) => ({ code, note: `${code} is disputed.` })) };
+
+    expect(digestCollection(input(collected, TILE_SIDECAR)).collection.keyFacts[0]?.value).toBe(`5x30${NBSP}cm - 2”x12” · 10x10${NBSP}cm`);
+    expect(digestCollection(input(collected, site)).collection.keyFacts[0]).toEqual({ label: { el: "Μέγεθος", en: "Size" }, value: `5x30${NBSP}cm - 2”x12”` });
+  });
+
+  it("leaves out a surface whose every size row is withheld", () => {
+    const collected = edited(TILE_COLLECTED, (c) => {
+      const [row] = c.collection.sizes as { surfaces: string[]; codes: Record<string, string> }[];
+      Object.assign(row ?? {}, { surfaces: ["natural finish"], codes: { Alba: "TS01", Notte: "TS02" } });
+      (c.collection.sizes as object[]).push({ size: "10x10 cm", thickness: "8 mm", realSize: null, surfaces: ["RIGATA"], colours: ["Alba", "Notte"], codes: { "Alba Rigata": "TS05", "Notte Rigata": "TS06" }, sourceUrl: "Journal.pdf#page=4" });
+    });
+    const withheld = ["TS05", "TS06"].map((code) => ({ code, note: `${code} is disputed.` }));
+    expect(digestCollection(input(collected, TILE_SIDECAR)).collection.surfaces.map((surface) => surface.id)).toEqual(["natural", "rigata"]);
+    expect(digestCollection(input(collected, { ...TILE_SIDECAR, withheld })).collection.surfaces.map((surface) => surface.id)).toEqual(["natural"]);
+  });
+
   it("ties a material image only to the colour and surfaces the sidecar proves", () => {
     const image = { src: "/media/brand-test/tessera/t-p4-1.webp", swatch: "/media/brand-test/tessera/t-p4-1.webp" };
     expect(tile().collection.material).toEqual({ alba: { natural: image, rigata: image } });
