@@ -47,6 +47,16 @@
         "en": "Finish types"
       },
       "value": "RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF"
+    },
+    {
+      "label": {
+        "el": "Κατάσταση παράδοσης",
+        "en": "Supplied"
+      },
+      "value": {
+        "el": "Τα πάνελ παραδίδονται χωρίς τελικό φινίρισμα και λειασμένα, έτοιμα για βαφή.",
+        "en": "The panels are supplied unfinished and sanded, ready for painting."
+      }
     }
   ],
   "glossary": {
@@ -95,19 +105,37 @@
     "card": {
       "file": "images/milled__copertina_milled_new.webp",
       "alt": {
-        "el": "Πάνελ Milled της 4Design",
-        "en": "A 4Design Milled panel"
+        "el": "Κοντινή όψη πάνελ Milled: λεπτά οριζόντια αυλάκια σε γκρι ξύλο",
+        "en": "Close view of a Milled panel: fine horizontal grooves in grey wood"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/milled__milled_copertina.webp",
       "alt": {
-        "el": "Χώρος με πάνελ Milled της 4Design",
-        "en": "A space with 4Design Milled panels"
+        "el": "Διαχωριστικό μπάνιου από πάνελ MILLED P6F06 σε grey oak με λεπτά κάθετα αυλάκια, ξύλινο σκαμπό με κεριά και μαρμάρινο δάπεδο",
+        "en": "A bathroom partition of MILLED P6F06 panels in grey oak, with fine upright grooves, a wooden stool holding candles and a marble floor"
       },
       "caption": "none"
-    }
+    },
+    "portraits": [
+      {
+        "file": "images/project__MILLED_P4F04.webp",
+        "alt": {
+          "el": "Χώρος με χαμηλό τοίχο από σκούρα πάνελ MILLED P4F04 με λεπτά κάθετα αυλάκια κάτω από πράσινο τοίχο, ταπετσαρισμένη πολυθρόνα, φωτιστικό δαπέδου και κάδρα",
+          "en": "A room with a dark wainscot of finely grooved MILLED P4F04 panels below a green wall, an upholstered armchair, a floor lamp and framed drawings"
+        },
+        "caption": "none"
+      },
+      {
+        "file": "images/project__MILLED-P35F15.webp",
+        "alt": {
+          "el": "Σαλόνι με γκρι γωνιακό καναπέ μπροστά σε αίθουσα συσκέψεων με γυάλινα τοιχώματα, πλαισιωμένη από τοίχους με κάθετα πάνελ MILLED P35F15, και κρεμαστό φωτιστικό",
+          "en": "A living area with a grey corner sofa before a glass-walled meeting room framed by walls of vertical MILLED P35F15 panels, under a pendant light"
+        },
+        "caption": "none"
+      }
+    ]
   },
   "downloads": [
     {
@@ -133,25 +161,23 @@
       "sizes": "Shown as the collection's key fact «Μεγέθη / Sizes», but for what the record withholds (unknown).",
       "finishTypes": "Shown as the collection's key fact «Τύποι φινιρίσματος / Finish types».",
       "finishes": "The line's finish types again, as the collector listed them.",
-      "heroLabel": "The page's label on its opening photograph, which names a pattern.",
+      "heroLabel": "The page's label on its opening photograph, which names a pattern and its finish: the hero's alt names them.",
       "sheetIntro": "The sheet's introduction, which repeats the page's.",
       "modified": "The page's last-modified date, not printed.",
-      "sheetMaterials": "The sheets' materials page; its 1200 mm sheet width and its finish lists disagree with the pages (unknown), the rest is in the sheet offered for download."
+      "sheetMaterials": "The sheets' materials page: its 1200 mm sheet width and its finish lists disagree with the pages (unknown); its supply sentence is the key fact «Κατάσταση παράδοσης / Supplied»; the rest is in the sheet offered for download."
     },
     "variantFields": {
-      "sheet.fabric": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.rigidSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.sheetSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.fabric": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.rigidSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.sheetSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
       "sheet.minimumRadius": "The sheet's minimum radius; the product shows the page's «MINIMUM BENDING RADIUS» of the line.",
       "sheet.standardDimension": "The sheet's standard dimensions include the wooden sheet width of 1220 mm, which the sheets' materials page prints as 1200 mm: withheld (the collection's unknown).",
-      "sheet.flexibleSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.finishedThickness": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
-      "sheet.balancingMaterial": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, and provisional until seen.",
+      "sheet.flexibleSupport": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.finishedThickness": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
+      "sheet.balancingMaterial": "A layer or build value of the sheet (supports, fabric, balancing, finished thickness per panel kind, layers, finishes) that the wall-panel fields do not hold; it is in the sheet offered with the product, read on the rendered sheet in wave 5.",
       "sheetHeading": "The sheet's own form of the pattern's name (the product's unknown)."
     },
-    "unknown": [
-      "Its sheet values (finish thickness, mill spacing) rest on the line's sheet read through a PDF parser (wave 5); they are provisional until checked on the rendered sheet."
-    ]
+    "unknown": []
   },
   "products": {
     "imageMode": "isolated",
@@ -170,8 +196,134 @@
     "items": {
       "MILLED P35F15 S.SLIM": {
         "unknown": [
-          "The sheet and its file name print «MILLED P35F15 SUPER SLIM» where the page prints «MILLED P35F15 S.SLIM»."
-        ]
+          "Its sheet's heading (MILLED_P35F15_SUPER_SLIM_NEW.pdf, page 1, and MILLED.pdf, page 31), the sheet's contents (MILLED.pdf, page 2) and the sheet's file name print «MILLED P35F15 SUPER SLIM», all seen rendered; the page prints «MILLED P35F15 S.SLIM»."
+        ],
+        "alts": {
+          "images/milled__P35F15-SUPER-SLIM_1.webp": {
+            "el": "MILLED P35F15 S.SLIM: σχέδιο της διατομής με διαστάσεις, φαρδιές πολύ χαμηλές επίπεδες ράχες με τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P35F15 S.SLIM: dimensioned drawing of the profile, wide, very low flat ridges with square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED PLUS": {
+        "alts": {
+          "images/milled__PLUS.webp": {
+            "el": "MILLED PLUS: σχέδιο της διατομής με διαστάσεις, επίπεδες ράχες και τετραγωνικά αυλάκια διαφορετικού πλάτους, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED PLUS: dimensioned drawing of the profile, flat ridges and square grooves of different widths, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P35F15": {
+        "alts": {
+          "images/milled__P35F15_1.webp": {
+            "el": "MILLED P35F15: σχέδιο της διατομής με διαστάσεις, φαρδιές επίπεδες ράχες με τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P35F15: dimensioned drawing of the profile, wide flat ridges with square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P35F15 SLIM": {
+        "alts": {
+          "images/milled__P35F15-SLIM_1.webp": {
+            "el": "MILLED P35F15 SLIM: σχέδιο της διατομής με διαστάσεις, φαρδιές χαμηλές επίπεδες ράχες με τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P35F15 SLIM: dimensioned drawing of the profile, wide, low flat ridges with square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P20F05": {
+        "alts": {
+          "images/milled__P20F05_1.webp": {
+            "el": "MILLED P20F05: σχέδιο της διατομής με διαστάσεις, φαρδιές χαμηλές επίπεδες ράχες με στενά τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P20F05: dimensioned drawing of the profile, wide, low flat ridges with narrow square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P12F12": {
+        "alts": {
+          "images/milled__P12F12_1.webp": {
+            "el": "MILLED P12F12: σχέδιο της διατομής με διαστάσεις, επίπεδες ράχες και τετραγωνικά αυλάκια ίδιου πλάτους, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P12F12: dimensioned drawing of the profile, flat ridges and square grooves of equal width, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P10F10": {
+        "alts": {
+          "images/milled__P10F10_1.webp": {
+            "el": "MILLED P10F10: σχέδιο της διατομής με διαστάσεις, επίπεδες ράχες και τετραγωνικά αυλάκια ίδιου πλάτους, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P10F10: dimensioned drawing of the profile, flat ridges and square grooves of equal width, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P10F10 SLIM": {
+        "alts": {
+          "images/milled__P10F10-SLIM_1.webp": {
+            "el": "MILLED P10F10 SLIM: σχέδιο της διατομής με διαστάσεις, χαμηλές επίπεδες ράχες και τετραγωνικά αυλάκια σχεδόν ίδιου πλάτους, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P10F10 SLIM: dimensioned drawing of the profile, low flat ridges and square grooves of nearly equal width, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P6F06": {
+        "alts": {
+          "images/milled__P6F06_1.webp": {
+            "el": "MILLED P6F06: σχέδιο της διατομής με διαστάσεις, στενές επίπεδες ράχες με τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P6F06: dimensioned drawing of the profile, narrow flat ridges with square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P6F06 SLIM": {
+        "alts": {
+          "images/milled__P6F06-SLIM_1.webp": {
+            "el": "MILLED P6F06 SLIM: σχέδιο της διατομής με διαστάσεις, στενές χαμηλές επίπεδες ράχες με τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P6F06 SLIM: dimensioned drawing of the profile, narrow, low flat ridges with square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P5F05": {
+        "alts": {
+          "images/milled__P5F05_1.webp": {
+            "el": "MILLED P5F05: σχέδιο της διατομής με διαστάσεις, στενές επίπεδες ράχες με τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P5F05: dimensioned drawing of the profile, narrow flat ridges with square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P5F05 SLIM": {
+        "alts": {
+          "images/milled__P5F05-SLIM_1.webp": {
+            "el": "MILLED P5F05 SLIM: σχέδιο της διατομής με διαστάσεις, στενές χαμηλές επίπεδες ράχες με τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P5F05 SLIM: dimensioned drawing of the profile, narrow, low flat ridges with square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P4F04 SLIM": {
+        "alts": {
+          "images/milled__P4F04-SLIM_1.webp": {
+            "el": "MILLED P4F04 SLIM: σχέδιο της διατομής με διαστάσεις, πολύ στενές χαμηλές επίπεδες ράχες με τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P4F04 SLIM: dimensioned drawing of the profile, very narrow, low flat ridges with square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P4F04": {
+        "alts": {
+          "images/milled__P4F04_1.webp": {
+            "el": "MILLED P4F04: σχέδιο της διατομής με διαστάσεις, πολύ στενές επίπεδες ράχες με τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P4F04: dimensioned drawing of the profile, very narrow flat ridges with square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P4|6|8|12": {
+        "alts": {
+          "images/milled__P4_6_8_12_1.webp": {
+            "el": "MILLED P4|6|8|12: σχέδιο της διατομής με διαστάσεις, επίπεδες ράχες και τετραγωνικά αυλάκια διαφορετικού πλάτους, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P4|6|8|12: dimensioned drawing of the profile, flat ridges and square grooves of different widths, as a wooden sheet and a rigid panel"
+          }
+        }
+      },
+      "MILLED P3F03 SLIM": {
+        "alts": {
+          "images/milled__P3F03-SLIM_1.webp": {
+            "el": "MILLED P3F03 SLIM: σχέδιο της διατομής με διαστάσεις, πολύ στενές χαμηλές επίπεδες ράχες με τετραγωνικά αυλάκια, ως φύλλο και άκαμπτο πάνελ",
+            "en": "MILLED P3F03 SLIM: dimensioned drawing of the profile, very narrow, low flat ridges with square grooves, as a wooden sheet and a rigid panel"
+          }
+        }
       }
     }
   },
@@ -182,9 +334,7 @@
   ],
   "unknown": [
     "No article code is printed: each pattern's name is its only identifier.",
-    "The finishes are withheld: the product pages' carousel shows 13, the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and the Bark sheet 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo); none is shown until 4Design confirms which apply to this line.",
-    "The wooden sheets are «3130 (GRAIN DIRECTION) × 1220 MM» on the product pages and the patterns' sheets but «3130 (vena/grain) x 1200 mm» on the sheets' materials page: the sheet size is not shown until 4Design confirms it.",
-    "The Techno Veneers sheets say «The panels are supplied unfinished and sanded, ready for painting», which is not shown until the rendered sheet is seen."
+    "The wooden sheets are «3130 (GRAIN DIRECTION) × 1220 MM» on the product page and «3130 (vena/grain) x 1220 mm» on every pattern's sheet, but «3130 (vena/grain) x 1200 mm» on the sheets' materials page (MILLED.pdf, page 35, seen rendered): the sheet size is not shown until 4Design confirms it."
   ],
   "leftOut": {
     "collection.nameIt": "The Italian name of the page.",
@@ -197,6 +347,8 @@
     "collection.documents[].languages": "The languages each document prints."
   },
   "notes": [
-    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures."
+    "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
+    "Seen in wave 5 (downloaded files, Records E): the 16 pattern pictures are the maker's dimensioned profile drawings, each drawn as a wooden sheet and a rigid panel; each is tied by its place directly above the pattern's heading and by the widths it prints. Every pattern's sheet (page 1) and MILLED.pdf's page for it were read rendered; all values agree with collected.json. The hero is page 2 of P6F06's sheet (MILLED.pdf, page 16), labelled «milled P6F06 - grey oak finish» on the page; the portraits «Milled p4f04» and «milled p35f15» are page 2 of those patterns' sheets (MILLED.pdf, pages 8 and 28). The render under «Product information» names no pattern: unused.",
+    "Each pattern's drawing was compared with its sheet: the height it prints is the sheet's finish thickness and the widths it prints are the sheet's mill spacing parts, or those parts as the sheet rounds them (MILLED P20F05: drawn 15 and 5,1, printed «5 vuoto + 15 pieno»; MILLED P5F05: drawn 5,15 and 4,85, printed «4,8 vuoto + 5,2 pieno»); no value disagrees."
   ]
 }
