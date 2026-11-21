@@ -11,7 +11,8 @@
     }
   ],
   "unknown": [
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.",
+    "The card is the picture Cielo's collection list links to EJVS; it looks like EJVSK's (the rimless bowl is not visible), so the tie rests on that link."
   ],
   "name": "Wall-hung toilet",
   "brand": "ceramica-cielo",
@@ -186,6 +187,17 @@
   },
   "gallery": [
     {
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejvs/20230515-6932-wc-sosp.webp",
+      "width": 1000,
+      "height": 750,
+      "alt": {
+        "el": "Η κρεμαστή λεκάνη Enjoy EJVS, με το καπάκι κλειστό, σε γκρι φόντο",
+        "en": "The Enjoy EJVS wall-hung WC, its lid closed, on a grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
       "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejvs/20180607-1623-wc-sospeso-top.webp",
       "width": 1160,
       "height": 638,
@@ -210,16 +222,16 @@
   ],
   "media": {
     "card": {
-      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejvs/20180607-1623-wc-sospeso-top.webp",
-      "width": 1160,
-      "height": 638,
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejvs/20230515-6932-wc-sosp.webp",
+      "width": 1000,
+      "height": 750,
       "alt": {
-        "el": "Wall-hung toilet, κρεμαστές λεκάνες και μπιντέ",
-        "en": "Wall-hung toilet, wall hung wc & bidet"
+        "el": "Η κρεμαστή λεκάνη Enjoy EJVS, με το καπάκι κλειστό, σε γκρι φόντο",
+        "en": "The Enjoy EJVS wall-hung WC, its lid closed, on a grey ground"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "context"
+  "imageMode": "isolated"
 }

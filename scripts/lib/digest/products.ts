@@ -178,7 +178,9 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   const alt = { el: `${product.name}, ${lowerFirst(type.el)}`, en: `${product.name}, ${lowerFirst(type.en)}` };
   const gallery = shown.map((image, at) => {
     if (image.width == null || image.height == null) refuse(ctx.files.collected, `${field}.images[${at}]`, `${image.file} has no pixel size`);
-    return { src: picturePath(ctx, image.file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt, ...imageRights(ctx) };
+    // A dimensioned drawing (cut from the maker's data sheet) says so, so that no one reads it as a photograph.
+    const drawing = image.kind === "drawing" ? { el: `${alt.el}: διαστασιολογημένο σχέδιο`, en: `${alt.en}: dimensioned drawing` } : alt;
+    return { src: picturePath(ctx, image.file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: drawing, ...imageRights(ctx) };
   });
   const cardFile = item.item?.card;
   const cardAt = cardFile === undefined ? 0 : shown.findIndex((image) => image.file === cardFile);

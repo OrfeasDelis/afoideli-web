@@ -21,7 +21,8 @@
     "Article codes: the page prints none for this product (codes appear only in the technical-sheet file name)",
     "A product image for each colour: Cielo's per-colour renders are in its configurator, which forbids crawlers (robots.txt), so only the photographs the main site captions with a colour are used",
     "The finish shown in the uncaptioned photographs is not stated",
-    "Technical data beyond the printed dimensions is in the supplier's technical sheet (PDF), which has not been read"
+    "Technical data beyond the printed dimensions is in the supplier's technical sheet (PDF), which has not been read",
+    "The card shows the fitting mounted on the pedestal washbasin, not on its own."
   ],
   "name": "Fitting for Itaca oval washbasin",
   "brand": "ceramica-cielo",
@@ -203,6 +204,17 @@
   },
   "gallery": [
     {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-fitting-oval-washbasin/20250225-7835-colonna-accessorio-sx.webp",
+      "width": 1000,
+      "height": 750,
+      "alt": {
+        "el": "Το εξάρτημα για τον οβάλ νιπτήρα Itaca, μαύρο ράφι στερεωμένο στον νιπτήρα με κολόνα, σε γκρι φόντο",
+        "en": "The fitting for the Itaca oval washbasin, a black shelf, shown mounted on the pedestal washbasin, on a grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
       "src": "/media/ceramica-cielo/ceramica-cielo-itaca-fitting-oval-washbasin/20241001-7653-itaca4.webp",
       "width": 2000,
       "height": 1125,
@@ -220,18 +232,18 @@
   ],
   "media": {
     "card": {
-      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-fitting-oval-washbasin/20241001-7653-itaca4.webp",
-      "width": 2000,
-      "height": 1125,
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-fitting-oval-washbasin/20250225-7835-colonna-accessorio-sx.webp",
+      "width": 1000,
+      "height": 750,
       "alt": {
-        "el": "Itaca, αξεσουάρ για οβάλ νιπτήρα",
-        "en": "Itaca, fitting for oval washbasin"
+        "el": "Το εξάρτημα για τον οβάλ νιπτήρα Itaca, μαύρο ράφι στερεωμένο στον νιπτήρα με κολόνα, σε γκρι φόντο",
+        "en": "The fitting for the Itaca oval washbasin, a black shelf, shown mounted on the pedestal washbasin, on a grey ground"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "context",
+  "imageMode": "isolated",
   "related": [
     {
       "type": "product",

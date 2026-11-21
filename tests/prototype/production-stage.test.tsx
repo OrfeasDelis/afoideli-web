@@ -96,7 +96,7 @@ describe("the production stage", () => {
     expect(demoShown()).toBe(false);
     expect((await allCollections("el")).map(({ view }) => view.slug).sort()).toEqual(PUBLISHED_COLLECTIONS);
     expect([...(await brandPageSlugs())].sort()).toEqual(["kronos", "tubes", "zucchetti"]);
-    expect((await collectionPageSlugs()).filter((slug) => !["kore", "giant", "crush"].includes(slug)).sort()).toEqual(PUBLISHED_COLLECTIONS);
+    expect((await collectionPageSlugs()).filter((slug) => !["kore", "giant", "crush", "pierre-vive", "sensiterre"].includes(slug)).sort()).toEqual(PUBLISHED_COLLECTIONS);
     const products = await productPageSlugs();
     for (const slug of [...HELD_BACK, "flow", "dave-cabinet-highline", "pierre-vive-vestige", "fantini-nostromo-24028436"]) expect(products).not.toContain(slug);
     expect(products).toContain("zucchetti-zox564");
@@ -131,7 +131,9 @@ describe("the production stage", () => {
   it("renders the published records' pages and answers Not found for every other address", async () => {
     const page = (collection: string) => CollectionRoute({ params: Promise.resolve({ locale: "el", collection }) });
     expect((await route(page("tubes-terre"))).querySelector("h1")).toHaveTextContent("TERRE");
-    for (const hidden of ["fantini-nostromo", "ceramica-cielo-itaca", "pierre-vive", "sensiterre"]) await expect(page(hidden)).rejects.toThrow(/404/u);
+    for (const hidden of ["fantini-nostromo", "ceramica-cielo-itaca", "kronos-pierre-vive", "florim-sensiterre"]) await expect(page(hidden)).rejects.toThrow(/404/u);
+    // The demo's old addresses lead to the records that replaced them (round 17, wave 3), which this stage holds back.
+    await expect(page("pierre-vive")).rejects.toThrow("NEXT_REDIRECT;permanent;/collections/kronos-pierre-vive");
     const product = (slug: string) => ProductRoute({ params: Promise.resolve({ locale: "en", product: slug }) });
     expect((await route(product("zucchetti-zox564"), "en")).querySelector("h1")).toHaveTextContent("ZOX564");
     // Octo X's configurator stands on its collection page (D-09): its product address leads there while the collection is served.

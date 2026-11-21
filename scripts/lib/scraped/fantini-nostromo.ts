@@ -168,8 +168,9 @@ export const FANTINI_NOSTROMO: SupplierCopy = {
     },
     hero: {
       file: "images/series/concept-00-24299-FTI-CGS-NOSTROMO-N1-01-co-o_result.jpg",
-      width: 1200,
-      height: 600,
+      // Round 17 (A-15): cut at 2400×1200 from the 2560×1600 photograph, the same centred crop as the earlier 1200×600.
+      width: 2400,
+      height: 1200,
       position: "centre",
       alt: {
         el: "Μπάνιο με τοίχους σε χρώμα τερακότα: ντους Nostromo στα αριστερά και δύο μπαταρίες νιπτήρα Nostromo πάνω σε διπλό νιπτήρα",

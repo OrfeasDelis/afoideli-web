@@ -8,16 +8,17 @@
 // The page states the brand once, so the cells leave it out. Headings: the section's h2, each group's h3, each product's
 // h4 under its group. Round 17: a family may group its products by the piece each is (sanitary ware: «Νιπτήρας»,
 // «Λεκάνη»…), the jumps then named «Προϊόντα ανά είδος», or not at all (a series of a few accessories): one grid with no
-// band over it, its products at h3 under the section's heading. A group none of whose products has a photograph is listed
-// by name (ProductLines) in the families that ask for it (`pictureless`), never as a grid of empty frames; taps keep
-// round 15's cells. The tile layout draws its products here too for a family grouped by piece (radiators).
+// band over it, its products at h3 under the section's heading. A product without a photograph is listed by name
+// (ProductLines) under its group's cells in the families that ask for it (`pictureless`), never as an empty frame (round
+// 17, wave 3: a group may have some photographs and lack others). The tile layout draws its products here too for a
+// family grouped by piece (radiators).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ModelCard } from "@/components/ds/ModelCard";
 import { countLabel } from "@/components/prototype/count-label";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
-import { ProductLines } from "../shared/ProductLines";
+import { byPicture, ProductLines } from "../shared/ProductLines";
 import { productUnits, type Family } from "../model";
 import { FinishDots } from "./FinishDots";
 import { CELL_SIZES, FEW_CELL_SIZES, fewAcross, groupAnchor, type ProductGroup } from "./model";
@@ -86,7 +87,22 @@ function Grid({ items, headingLevel, across = null }: GridProps): ReactElement {
   );
 }
 
-/** Whether a group is listed by name: none of its products has a photograph, and the family lists such groups (round 17). */
+/**
+ * A group's products (round 17, wave 3): in a family that lists products without a photograph by name (`pictureless`),
+ * those with one as cells and those without as lines of names under them, each in the record's order, so that no frame
+ * stands empty whether a group has every photograph, some or none; elsewhere every product as a cell, as round 15 drew it.
+ */
+function Products({ items, family, headingLevel, few = false }: { readonly items: readonly ProductCard[]; readonly family: Family; readonly headingLevel: 3 | 4; readonly few?: boolean }): ReactElement {
+  const { pictured, unpictured } = family.pictureless === "lines" ? byPicture(items) : { pictured: items, unpictured: [] };
+  return (
+    <>
+      {pictured.length === 0 ? null : <Grid items={pictured} headingLevel={headingLevel} across={few ? fewAcross(pictured.length) : null} />}
+      {unpictured.length === 0 ? null : <ProductLines items={unpictured} headingLevel={headingLevel} brandStated />}
+    </>
+  );
+}
+
+/** Whether a group is only lines: none of its products has a photograph, and the family lists such products by name. */
 const listed = (items: readonly ProductCard[], family: Family): boolean => family.pictureless === "lines" && items.every((item) => item.image === null);
 
 function Group({ group, units, family }: { readonly group: ProductGroup; readonly units: Units; readonly family: Family }): ReactElement {
@@ -97,7 +113,7 @@ function Group({ group, units, family }: { readonly group: ProductGroup; readonl
         <h3 id={`${anchor}-title`}>{group.title}</h3>
         <p className="fb-fit-group__count">{countLabel(group.items.length, units)}</p>
       </div>
-      {listed(group.items, family) ? <ProductLines items={group.items} headingLevel={4} brandStated /> : <Grid items={group.items} headingLevel={4} />}
+      <Products items={group.items} family={family} headingLevel={4} />
     </section>
   );
 }
@@ -116,11 +132,7 @@ export function FittingsProducts({ view, family, groups }: FittingsProductsProps
     <CollectionSection id="products" kicker={countLabel(view.products.total, units)} title={units.title} className="fb-fit-products">
       {family.groups === "none" && groups.length === 1 && only !== undefined ? (
         /* One grid with no band: the section's heading names it, and its products stand under it at h3. */
-        listed(only.items, family) ? (
-          <ProductLines items={only.items} headingLevel={3} brandStated />
-        ) : (
-          <Grid items={only.items} headingLevel={3} across={fewAcross(only.items.length)} />
-        )
+        <Products items={only.items} family={family} headingLevel={3} few />
       ) : (
         <>
           {groups.length > 1 ? <GroupIndex groups={groups} units={units} grouping={family.groups} /> : null}

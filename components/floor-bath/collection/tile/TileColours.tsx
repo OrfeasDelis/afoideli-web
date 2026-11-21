@@ -34,7 +34,14 @@ export function TileColours({ explorer, slabs, legend, enquiryHref }: TileColour
   const [surfaceId, setSurfaceId] = useState(explorer.surfaces[0]?.id ?? "");
   const options = slabs[surfaceId] ?? [];
   const [colourId, setColourId] = useState(firstChoice(options) ?? explorer.colours[0]?.id ?? "");
-  const surfaces = useRovingRadioGroup({ options: explorer.surfaces.map((surface) => ({ value: surface.id })), value: surfaceId, onValueChange: setSurfaceId });
+  // Round 17, wave 3: a surface that does not offer the chosen colour moves the choice to the first colour it offers, so
+  // that the chosen slab is never one marked unavailable.
+  const chooseSurface = (next: string): void => {
+    setSurfaceId(next);
+    const nextOptions = slabs[next] ?? [];
+    if (nextOptions.find((option) => option.value === colourId)?.status === "unavailable") setColourId(firstChoice(nextOptions) ?? colourId);
+  };
+  const surfaces = useRovingRadioGroup({ options: explorer.surfaces.map((surface) => ({ value: surface.id })), value: surfaceId, onValueChange: chooseSurface });
   const choice = choiceOf(explorer.colours, explorer.surfaces, colourId, surfaceId);
   const swatch = explorer.material[colourId]?.[surfaceId]?.swatch ?? null;
   return (

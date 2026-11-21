@@ -187,7 +187,7 @@ describe("mapCollection", () => {
 
   it("gives the card and the hero their own paths and sizes, with alt text in both languages and review rights", () => {
     expect(record.media.card).toMatchObject({ src: "/media/fantini/nostromo/card.webp", width: 1200, height: 1000, rights: "review" });
-    expect(record.media.hero).toMatchObject({ src: "/media/fantini/nostromo/hero.webp", width: 1200, height: 600, rights: "review" });
+    expect(record.media.hero).toMatchObject({ src: "/media/fantini/nostromo/hero.webp", width: 2400, height: 1200, rights: "review" });
     expect(record.media.card.alt.el).toMatch(/Nostromo/);
     expect(record.media.hero.alt.en).toMatch(/Nostromo/);
   });
@@ -351,7 +351,7 @@ describe("planMedia", () => {
       "/media/fantini/nostromo/card.webp",
       "/media/fantini/nostromo/hero.webp",
     ].sort((a, b) => a.localeCompare(b)));
-    expect(jobs.find((job) => job.to.endsWith("hero.webp"))).toMatchObject({ fit: "cover", width: 1200, height: 600 });
+    expect(jobs.find((job) => job.to.endsWith("hero.webp"))).toMatchObject({ fit: "cover", width: 2400, height: 1200 });
     expect(jobs.find((job) => job.to.endsWith("02-chrome.webp"))).toMatchObject({ fit: "cover", width: 300, height: 300 });
     expect(jobs.find((job) => job.to.endsWith("other-main.webp"))).toMatchObject({ fit: "inside", width: 1200 });
   });

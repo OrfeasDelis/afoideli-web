@@ -58,9 +58,99 @@ test("a finish named as a pair is chosen one part at a time, and a pair the make
   await expect(glass.getByRole("radio", { checked: true })).toHaveText(/^Purple/u);
 });
 
-test("a radiator's accessories without a photograph are listed by name, with no empty frame", async ({ page }) => {
+test("a radiator's products without a photograph are listed by name under their group's cells, with no empty frame", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/collections/tubes-terre");
-  await expect(page.locator("#products-other .fb-line")).toHaveCount(8);
-  await expect(page.locator("#products .ad-media--empty")).toHaveCount(0);
+  const products = page.locator("#products");
+  // Every product of the record is a cell with its photograph or a line of its name; no frame stands empty.
+  await expect(products.locator(".ad-media--empty")).toHaveCount(0);
+  await expect(products.locator(".fb-fit-cell, .fb-line")).toHaveCount(11);
+  await expect(products.locator(".fb-fit-cell:not(:has(img))")).toHaveCount(0);
+  // A group with some photographs: its lines stand under its cells, inside the group.
+  await expect(page.locator("#products-other .fb-fit-grid + .fb-lines .fb-line").first()).toBeVisible();
+});
+
+/** Scrolls the page through so its lazy pictures load, then waits for every picture to finish. */
+async function loadAllPictures(page: import("@playwright/test").Page): Promise<void> {
+  await page.evaluate(async () => {
+    for (let y = 0; y < document.documentElement.scrollHeight; y += 500) {
+      window.scrollTo(0, y);
+      await new Promise((resolve) => setTimeout(resolve, 60));
+    }
+    const pending = [...document.images].filter((img) => !img.complete);
+    const settled = pending.map(
+      (img) =>
+        new Promise((resolve) => {
+          img.addEventListener("load", resolve, { once: true });
+          img.addEventListener("error", resolve, { once: true });
+        }),
+    );
+    await Promise.race([Promise.all(settled), new Promise((resolve) => setTimeout(resolve, 8000))]);
+    window.scrollTo(0, 0);
+  });
+}
+
+for (const width of [390, 1024, 1440]) {
+  test(`a card's count of finishes is read in full under its words, never over its picture, at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await openHydrated(page, "/collections/tubes-terre");
+    await loadAllPictures(page);
+    const counts = page.locator("#products .fb-fit-dots--count");
+    expect(await counts.count()).toBeGreaterThan(0);
+    const overlaps = await counts.evaluateAll((nodes) =>
+      nodes.map((node) => {
+        const cell = node.closest(".fb-fit-cell") as HTMLElement;
+        const text = node.getBoundingClientRect();
+        const picture = cell.querySelector("img")?.getBoundingClientRect();
+        const box = cell.getBoundingClientRect();
+        const crosses = picture !== undefined && text.top < picture.bottom && text.bottom > picture.top && text.left < picture.right && text.right > picture.left;
+        const inside = text.left >= box.left && text.right <= box.right && text.top >= box.top && text.bottom <= box.bottom;
+        return { crosses, inside, clipped: node.scrollWidth > node.clientWidth };
+      }),
+    );
+    for (const overlap of overlaps) expect(overlap).toEqual({ crosses: false, inside: true, clipped: false });
+  });
+}
+
+test("a large, light product on white keeps its own white ground; a dark one and the taps' and sanitary packshots stay multiplied", async ({ page }) => {
+  test.setTimeout(150_000);
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/tubes-terre");
+  await loadAllPictures(page);
+  const frame = (name: string) => page.locator(".fb-fit-cell", { hasText: name }).locator(".ad-media--contain");
+  await expect(frame("WI-FI Thermostat Matt WHITE")).toHaveAttribute("data-light", "");
+  await expect(frame("WI-FI Thermostat Matt BLACK")).not.toHaveAttribute("data-light", "");
+  for (const path of ["/collections/fantini-nostromo", "/collections/zucchetti-octo-x", "/collections/ceramica-flaminia-app", "/collections/ceramica-cielo-itaca"]) {
+    await openHydrated(page, path);
+    await loadAllPictures(page);
+    await expect(page.locator(".ad-media--contain > img").first()).toBeVisible();
+    await expect(page.locator(".ad-media[data-light]")).toHaveCount(0);
+  }
+});
+
+test("SensiTerre's colours band: every colour shows its picture in one frame, a colour the surface does not offer marked so", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/florim-sensiterre");
+  await loadAllPictures(page);
+  const slabs = page.locator("#range .fb-tile-slabs .ad-swatch");
+  await expect(slabs).toHaveCount(16);
+  await expect(page.locator("#range .fb-tile-slabs .ad-swatch__chip:not(:has(img))")).toHaveCount(0);
+  const heights = await page.locator("#range .fb-tile-slabs .ad-swatch__chip").evaluateAll((chips) => chips.map((chip) => Math.round(chip.getBoundingClientRect().height)));
+  expect(new Set(heights).size).toBe(1);
+  // Cotone Grana is made in the Grana surfaces only: under the first surface it is struck through and says so in words.
+  const grana = slabs.filter({ hasText: "Cotone Grana" });
+  await expect(grana).toHaveClass(/ad-swatch--unavailable/u);
+  await expect(grana).toHaveAttribute("aria-disabled", "true");
+  await expect(grana).toContainText("Όχι σε Matte - R10 + PTV");
+  // Choosing a Grana surface moves the choice to a colour it offers, and offers the Grana colours.
+  await page.locator("#range [role='radiogroup']").last().getByRole("radio", { name: /^Matte - R10$/u }).click();
+  await expect(slabs.filter({ hasText: "Cotone Grana" })).not.toHaveClass(/ad-swatch--unavailable/u);
+  await expect(page.locator("#range .fb-tile-slabs .ad-swatch[aria-checked='true']")).not.toHaveClass(/ad-swatch--unavailable/u);
+});
+
+test("Itaca's eighteen cards read as one set: every render contained on the card's ground", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/ceramica-cielo-itaca");
+  await expect(page.locator("#products .fb-fit-cell")).toHaveCount(18);
+  await expect(page.locator("#products .fb-fit-cell .ad-media:not(.ad-media--contain)")).toHaveCount(0);
 });

@@ -131,7 +131,7 @@ describe("demoProductView, a furniture model with sizes", () => {
     expect(view.gallery.map((image) => image?.alt)).toEqual(["Φωτογραφία δοκιμής Α", "Φωτογραφία δοκιμής Β"]);
     expect(view.gallery[0]?.shown).toEqual([
       { role: "washbasin", product: "Φινίρισμα δοκιμής", size: null },
-      { role: "wall", product: "Pierre Vive Morvan Noble", size: "120×280", href: "/collections/pierre-vive" },
+      { role: "wall", product: "Pierre Vive Morvan Noble", size: "120×280", href: "/collections/kronos-pierre-vive" },
     ]);
     expect(view.gallery[1]?.shown).toBeUndefined();
     expect(view.media.card).toEqual(view.gallery[0]);
@@ -215,11 +215,11 @@ describe("the dataset's products", () => {
     return view;
   };
 
-  it("are the three models with a page and the six Pierre Vive decors, each at the address the listings link to", () => {
-    expect(DEMO_PRODUCT_SLUGS).toEqual(["dave-cabinet-highline", "dave-cabinet-backwall", "flow", ...DECOR_PAGES.map((decor) => decor.slug)]);
-    expect(DEMO_PRODUCT_SLUGS).toHaveLength(9);
+  it("are the three models with a page, each at the address the listings link to; Pierre Vive's decors are its record's products since round 17, wave 3", () => {
+    expect(DEMO_PRODUCT_SLUGS).toEqual(["dave-cabinet-highline", "dave-cabinet-backwall", "flow"]);
+    expect(DECOR_PAGES).toEqual([]);
     for (const id of ["highline", "backwall", "flow"]) expect(DEMO_PRODUCT_SLUGS.map((slug) => page(slug).href)).toContain(modelHref(id, "el"));
-    for (const decor of DECOR_PAGES) expect(page(decor.slug).href).toBe(modelHref(decor.id, "el"));
+    expect(demoProductPage("pierre-vive-vestige", "el")).toBeNull();
   });
 
   it("answer nothing for a slug no demo product has", () => {
@@ -256,19 +256,6 @@ describe("the dataset's products", () => {
     expect(view.gallery[0]?.caption).toBe("Στη φωτογραφία: Pierre Vive Brionne Noble");
     expect(page("flow").back).toEqual({ href: "/categories/sanitary", label: "Είδη υγιεινής", external: false });
   });
-
-  it("put each decor under Pierre Vive and Πλακάκια, with the collection's other decors beside it", () => {
-    const view = page("pierre-vive-vestige");
-    expect(view.collection).toEqual(PIERRE_VIVE);
-    expect(view.back).toEqual({ href: "/categories/tiles", label: "Πλακάκια", external: false });
-    expect(facts(view)).toEqual([
-      ["Μέγεθος", `60×120${NB}cm`],
-      ["Πάχος", `9${NB}mm`],
-      ["Κωδικοί", "PV136–PV139"],
-    ]);
-    expect(view.related.map((card) => card.href)).toEqual(DECOR_PAGES.filter((decor) => decor.id !== "pv-vestige").map((decor) => modelHref(decor.id, "el")));
-    expect(facts(page("pierre-vive-mosaico-3x3")).map(([label]) => label)).toEqual(["Μέγεθος", "Κωδικοί"]);
-  });
 });
 
 describe("the demo products in English (round 17)", () => {
@@ -283,13 +270,11 @@ describe("the demo products in English (round 17)", () => {
     expect(view.gallery.map((image) => image?.alt)).toEqual(["Test Decor, Test decor (Pierre Vive)"]);
   });
 
-  it("link the dataset's products in English: the way back, the collection and the related products", () => {
-    const view = demoProductPage("pierre-vive-vestige", "en");
-    expect(view?.href).toBe("/en/products/pierre-vive-vestige");
-    expect(view?.back).toEqual({ href: "/en/categories/tiles", label: "Tiles", external: false });
-    expect(view?.collection?.href).toBe("/en/collections/pierre-vive");
-    expect(view?.related.every((card) => card.href.startsWith("/en/products/"))).toBe(true);
-    expect(view?.keyFacts.map((fact) => fact.label)).toEqual(["Size", "Thickness", "Codes"]);
+  it("link the dataset's products in English: the way back and the related products", () => {
+    const view = demoProductPage("dave-cabinet-highline", "en");
+    expect(view?.href).toBe("/en/products/dave-cabinet-highline");
+    expect(view?.back.href).toBe("/en/categories/furniture");
+    expect(view?.related.map((card) => card.href)).toEqual(["/en/products/dave-cabinet-backwall"]);
     expect(demoProductPage("no-such", "en")).toBeNull();
   });
 });

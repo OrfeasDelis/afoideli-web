@@ -82,17 +82,30 @@
       "info"
     ]
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "src": "/media/treemme/treemme-aurelia-rwit-2cd7-cc-01/drawing-rwit-2cd7-cc-01.webp",
+      "width": 1600,
+      "height": 753,
+      "alt": {
+        "el": "Concealed bath/shower mixer, μπανιέρα: διαστασιολογημένο σχέδιο",
+        "en": "Concealed bath/shower mixer, bathtub: dimensioned drawing"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
   "media": {
     "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+      "src": "/media/treemme/treemme-aurelia-rwit-2cd7-cc-01/drawing-rwit-2cd7-cc-01.webp",
+      "width": 1600,
+      "height": 753,
       "alt": {
-        "el": "Concealed bath/shower mixer, μπανιέρα",
-        "en": "Concealed bath/shower mixer, bathtub"
+        "el": "Concealed bath/shower mixer, μπανιέρα: διαστασιολογημένο σχέδιο",
+        "en": "Concealed bath/shower mixer, bathtub: dimensioned drawing"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

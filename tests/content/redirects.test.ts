@@ -8,6 +8,23 @@ import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { redirectTable, redirectsIn } from "@/lib/content/redirects";
 
+/** The demo's six Pierre Vive decor pages, gone since the collection is its maker's record (round 17, wave 3), and where they lead now. */
+const PIERRE_VIVE_DECOR_REDIRECTS = [
+  ...[
+    ["vestige", "kronos-pierre-vive-vestige"],
+    ["collage", "kronos-pierre-vive-collage-a-b"],
+    ["trace-mix", "kronos-pierre-vive-trace-mix"],
+    ["papillon", "kronos-pierre-vive-papillon"],
+    ["mosaico-35x15", "kronos-pierre-vive-mosaico-3-5x15"],
+  ].flatMap(([old, record]) => [
+    { from: `/products/pierre-vive-${old}`, to: `/products/${record}` },
+    { from: `/en/products/pierre-vive-${old}`, to: `/en/products/${record}` },
+  ]),
+  { from: "/products/pierre-vive-mosaico-3x3", to: "/collections/kronos-pierre-vive" },
+  { from: "/en/products/pierre-vive-mosaico-3x3", to: "/en/collections/kronos-pierre-vive" },
+];
+
+
 const table = redirectTable([
   { from: "/proionta/plakakia/", to: "/categories/tiles" },
   { from: "/?page_id=12", to: "/showrooms/peristeri" },
@@ -86,6 +103,7 @@ describe("redirectsIn", () => {
     expect(redirectsIn(join(import.meta.dirname, "..", "..", "content"))).toEqual([
       { from: "/collections/decor-walther-accessories", to: "/categories/accessories" },
       { from: "/en/collections/decor-walther-accessories", to: "/en/categories/accessories" },
+      ...PIERRE_VIVE_DECOR_REDIRECTS,
     ]);
   });
 });

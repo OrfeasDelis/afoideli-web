@@ -1,0 +1,194 @@
+{
+  "id": "kronos-pierre-vive-battiscopa",
+  "slug": "kronos-pierre-vive-battiscopa",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, PIERRE VIVE TIMELESS NATURE, catalogue (PDF)",
+      "file": "scraping/KRONOS/PIERRE-VIVE/documents/pierre-vive.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2026/08/pierre-vive.pdf",
+      "page": "PDF pages 3, 4, 5, 6, 8, 9, 11, 13, 21, 24, 32, 34, 35, 37, 43, 46, 64, 65, 66, 67, 69",
+      "retrieved": "2026-11-20"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/pierre-vive/",
+      "retrieved": "2026-11-20"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Battiscopa",
+  "brand": "kronos",
+  "collection": "kronos-pierre-vive",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60 - 1¾\"x24\"",
+      "thickness": 9,
+      "codes": {
+        "loire-noble": "PV181",
+        "orval-noble": "PV182",
+        "morvan-noble": "PV183",
+        "brionne-noble": "PV184",
+        "loire-ancienne": "PV126",
+        "orval-ancienne": "PV127",
+        "morvan-ancienne": "PV128",
+        "brionne-ancienne": "PV129"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "loire-noble",
+      "name": "Loire",
+      "swatch": "/media/kronos/pierre-vive/loirenoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV181",
+        "en": "PV181"
+      },
+      "group": {
+        "el": "Noble",
+        "en": "Noble"
+      }
+    },
+    {
+      "id": "orval-noble",
+      "name": "Orval",
+      "swatch": "/media/kronos/pierre-vive/orvalnoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV182",
+        "en": "PV182"
+      },
+      "group": {
+        "el": "Noble",
+        "en": "Noble"
+      }
+    },
+    {
+      "id": "morvan-noble",
+      "name": "Morvan",
+      "swatch": "/media/kronos/pierre-vive/morvannoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV183",
+        "en": "PV183"
+      },
+      "group": {
+        "el": "Noble",
+        "en": "Noble"
+      }
+    },
+    {
+      "id": "brionne-noble",
+      "name": "Brionne",
+      "swatch": "/media/kronos/pierre-vive/brionnenoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV184",
+        "en": "PV184"
+      },
+      "group": {
+        "el": "Noble",
+        "en": "Noble"
+      }
+    },
+    {
+      "id": "loire-ancienne",
+      "name": "Loire",
+      "swatch": "/media/kronos/pierre-vive/loirenoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV126",
+        "en": "PV126"
+      },
+      "group": {
+        "el": "Ancienne",
+        "en": "Ancienne"
+      }
+    },
+    {
+      "id": "orval-ancienne",
+      "name": "Orval",
+      "swatch": "/media/kronos/pierre-vive/orvalnoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV127",
+        "en": "PV127"
+      },
+      "group": {
+        "el": "Ancienne",
+        "en": "Ancienne"
+      }
+    },
+    {
+      "id": "morvan-ancienne",
+      "name": "Morvan",
+      "swatch": "/media/kronos/pierre-vive/morvannoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV128",
+        "en": "PV128"
+      },
+      "group": {
+        "el": "Ancienne",
+        "en": "Ancienne"
+      }
+    },
+    {
+      "id": "brionne-ancienne",
+      "name": "Brionne",
+      "swatch": "/media/kronos/pierre-vive/brionnenoble-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "PV129",
+        "en": "PV129"
+      },
+      "group": {
+        "el": "Ancienne",
+        "en": "Ancienne"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60 - 1¾\"x24\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Battiscopa, σοβατεπί",
+        "en": "Battiscopa, skirting board"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

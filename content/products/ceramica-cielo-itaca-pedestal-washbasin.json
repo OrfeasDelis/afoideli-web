@@ -390,6 +390,17 @@
   },
   "gallery": [
     {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20250225-7834-colonna.webp",
+      "width": 1000,
+      "height": 750,
+      "alt": {
+        "el": "Ο νιπτήρας με κολόνα Itaca, με επίτοιχη μπαταρία, σε γκρι φόντο",
+        "en": "The Itaca pedestal washbasin, with a wall-mounted mixer, on a grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
       "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20240930-7571-itaca1.webp",
       "width": 2000,
       "height": 1125,
@@ -452,18 +463,18 @@
   ],
   "media": {
     "card": {
-      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20240930-7571-itaca1.webp",
-      "width": 2000,
-      "height": 1125,
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-pedestal-washbasin/20250225-7834-colonna.webp",
+      "width": 1000,
+      "height": 750,
       "alt": {
-        "el": "Itaca, νιπτήρας με κολώνα",
-        "en": "Itaca, pedestal washbasin"
+        "el": "Ο νιπτήρας με κολόνα Itaca, με επίτοιχη μπαταρία, σε γκρι φόντο",
+        "en": "The Itaca pedestal washbasin, with a wall-mounted mixer, on a grey ground"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "context",
+  "imageMode": "isolated",
   "related": [
     {
       "type": "product",

@@ -107,7 +107,7 @@ describe("the range band", () => {
     }
   });
 
-  it("shows each slab in the chosen surface's material image, and none for a pair without one", () => {
+  it("shows each slab in the chosen surface's material image, else the colour's own, a colour the surface's codes leave out marked unavailable", () => {
     const { container } = render(PAGE);
     const panel = rangePanel(container);
     const images = (): (string | null)[] => [...panel.querySelectorAll(".ad-swatch")].map((swatch) => swatch.querySelector("img")?.getAttribute("src") ?? null);
@@ -115,8 +115,20 @@ describe("the range band", () => {
     expect(images().map((src) => src?.includes("m-c1-s1") || src?.includes("m-c2-s1"))).toEqual([true, true]);
     fireEvent.click(within(panel).getByRole("radio", { name: "Surface Two" }));
     expect(images()[0]).toContain("m-c1-s2");
-    expect(images()[1]).toBeNull();
+    expect(images()[1]).toContain("c2.webp");
+    const second = panel.querySelectorAll(".ad-swatch")[1];
+    expect(second).toHaveClass("ad-swatch--unavailable");
+    expect(second).toHaveTextContent("Όχι σε Surface Two");
     expect(panel.querySelector(".ad-formatlist")).toHaveTextContent("T-003");
+  });
+
+  it("moves the choice to a colour the newly chosen surface offers, so the chosen slab is never one marked unavailable", () => {
+    const { container } = render(PAGE);
+    const panel = rangePanel(container);
+    fireEvent.click(within(panel).getByRole("radio", { name: /^Option c2/u }));
+    expect(panel.querySelector(".ad-swatch[aria-checked='true']")).toHaveTextContent("Option c2");
+    fireEvent.click(within(panel).getByRole("radio", { name: "Surface Two" }));
+    expect(panel.querySelector(".ad-swatch[aria-checked='true']")).toHaveTextContent("Option c1");
   });
 
   it("shows the colours as plain slabs and the surfaces in their own tab when no material image ties them", () => {

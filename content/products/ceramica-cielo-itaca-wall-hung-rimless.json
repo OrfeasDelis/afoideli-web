@@ -330,6 +330,17 @@
   },
   "gallery": [
     {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-wall-hung-rimless/20241001-7605-wc-sosp.webp",
+      "width": 1000,
+      "height": 750,
+      "alt": {
+        "el": "Η κρεμαστή λεκάνη Itaca χωρίς χείλος, με το καπάκι κλειστό, σε γκρι φόντο",
+        "en": "The Itaca wall-hung rimless WC, its lid closed, on a grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
       "src": "/media/ceramica-cielo/ceramica-cielo-itaca-wall-hung-rimless/20241001-7604-itaca5.webp",
       "width": 2000,
       "height": 1125,
@@ -377,18 +388,18 @@
   ],
   "media": {
     "card": {
-      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-wall-hung-rimless/20241001-7604-itaca5.webp",
-      "width": 2000,
-      "height": 1125,
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-wall-hung-rimless/20241001-7605-wc-sosp.webp",
+      "width": 1000,
+      "height": 750,
       "alt": {
-        "el": "Itaca, κρεμαστή λεκάνη, rimless",
-        "en": "Itaca, wall-hung WC, rimless"
+        "el": "Η κρεμαστή λεκάνη Itaca χωρίς χείλος, με το καπάκι κλειστό, σε γκρι φόντο",
+        "en": "The Itaca wall-hung rimless WC, its lid closed, on a grey ground"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "context",
+  "imageMode": "isolated",
   "related": [
     {
       "type": "product",

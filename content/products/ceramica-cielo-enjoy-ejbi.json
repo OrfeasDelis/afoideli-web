@@ -132,6 +132,17 @@
   },
   "gallery": [
     {
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejbi/20230227-5687-bidet-terra.webp",
+      "width": 1000,
+      "height": 750,
+      "alt": {
+        "el": "Ο επιδαπέδιος μπιντές Enjoy EJBI με μαύρη μπαταρία, σε γκρι φόντο",
+        "en": "The Enjoy EJBI back-to-wall bidet with a black mixer, on a grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
       "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejbi/20180601-1521-ejbi-top.webp",
       "width": 1160,
       "height": 638,
@@ -156,16 +167,16 @@
   ],
   "media": {
     "card": {
-      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejbi/20180601-1521-ejbi-top.webp",
-      "width": 1160,
-      "height": 638,
+      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejbi/20230227-5687-bidet-terra.webp",
+      "width": 1000,
+      "height": 750,
       "alt": {
-        "el": "Back to wall one hole bidet, λεκάνες και μπιντέ δαπέδου",
-        "en": "Back to wall one hole bidet, floor mounted wc & bidet"
+        "el": "Ο επιδαπέδιος μπιντές Enjoy EJBI με μαύρη μπαταρία, σε γκρι φόντο",
+        "en": "The Enjoy EJBI back-to-wall bidet with a black mixer, on a grey ground"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "context"
+  "imageMode": "isolated"
 }

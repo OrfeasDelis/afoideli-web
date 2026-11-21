@@ -21,7 +21,8 @@
     "Article codes: the page prints none for this product (codes appear only in the technical-sheet file name)",
     "A product image for each colour: Cielo's per-colour renders are in its configurator, which forbids crawlers (robots.txt), so only the photographs the main site captions with a colour are used",
     "The finish shown in the uncaptioned photographs is not stated",
-    "Technical data beyond the printed dimensions is in the supplier's technical sheet (PDF), which has not been read"
+    "Technical data beyond the printed dimensions is in the supplier's technical sheet (PDF), which has not been read",
+    "The card shows the cabinet to the right of the washbasin (Cielo's file name says «dx»); the record offers it on the right or the left."
   ],
   "name": "Itaca freestanding washbasin with suspended cabinet 128",
   "brand": "ceramica-cielo",
@@ -596,6 +597,17 @@
   },
   "gallery": [
     {
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-suspended-cabinet-128/20250723-7997-mobile-lungo-sosp-dx.webp",
+      "width": 1000,
+      "height": 750,
+      "alt": {
+        "el": "Ο ελεύθερος νιπτήρας Itaca με κρεμαστό έπιπλο 128, το έπιπλο δεξιά του νιπτήρα, σε γκρι φόντο",
+        "en": "The Itaca freestanding washbasin with suspended cabinet 128, the cabinet to the right of the washbasin, on a grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
       "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-suspended-cabinet-128/20241001-7642-itac10.webp",
       "width": 2000,
       "height": 1125,
@@ -613,18 +625,18 @@
   ],
   "media": {
     "card": {
-      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-suspended-cabinet-128/20241001-7642-itac10.webp",
-      "width": 2000,
-      "height": 1125,
+      "src": "/media/ceramica-cielo/ceramica-cielo-itaca-washbasin-suspended-cabinet-128/20250723-7997-mobile-lungo-sosp-dx.webp",
+      "width": 1000,
+      "height": 750,
       "alt": {
-        "el": "Itaca, ελεύθερος νιπτήρας με κρεμαστό έπιπλο 128",
-        "en": "Itaca, freestanding washbasin with suspended cabinet 128"
+        "el": "Ο ελεύθερος νιπτήρας Itaca με κρεμαστό έπιπλο 128, το έπιπλο δεξιά του νιπτήρα, σε γκρι φόντο",
+        "en": "The Itaca freestanding washbasin with suspended cabinet 128, the cabinet to the right of the washbasin, on a grey ground"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
-  "imageMode": "context",
+  "imageMode": "isolated",
   "related": [
     {
       "type": "product",

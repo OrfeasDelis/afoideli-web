@@ -70,17 +70,30 @@
       "info"
     ]
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "src": "/media/treemme/treemme-aurelia-it-rtbr-364-cc/drawing-it-rtbr-364-cc.webp",
+      "width": 1600,
+      "height": 1065,
+      "alt": {
+        "el": "Concealed shower-head, κεφαλές ντους: διαστασιολογημένο σχέδιο",
+        "en": "Concealed shower-head, shower heads: dimensioned drawing"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
   "media": {
     "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+      "src": "/media/treemme/treemme-aurelia-it-rtbr-364-cc/drawing-it-rtbr-364-cc.webp",
+      "width": 1600,
+      "height": 1065,
       "alt": {
-        "el": "Concealed shower-head, κεφαλές ντους",
-        "en": "Concealed shower-head, shower heads"
+        "el": "Concealed shower-head, κεφαλές ντους: διαστασιολογημένο σχέδιο",
+        "en": "Concealed shower-head, shower heads: dimensioned drawing"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

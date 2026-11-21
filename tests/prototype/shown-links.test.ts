@@ -8,8 +8,8 @@ import { productPageHref, withPageLinks } from "@/components/prototype/shown-lin
 
 describe("productPageHref", () => {
   it("leads a colour and surface of a collection to the collection's page", () => {
-    expect(productPageHref("Pierre Vive Morvan Noble", "el")).toBe("/collections/pierre-vive");
-    expect(productPageHref("Pierre Vive Morvan Noble 2.0", "el")).toBe("/collections/pierre-vive");
+    expect(productPageHref("Pierre Vive Morvan Noble", "el")).toBe("/collections/kronos-pierre-vive");
+    expect(productPageHref("Pierre Vive Morvan Noble 2.0", "el")).toBe("/collections/kronos-pierre-vive");
   });
 
   it("matches the whole name of a collection, not a longer word that starts with it, leading Kore and Crush to their records' pages", () => {
@@ -33,7 +33,7 @@ describe("withPageLinks", () => {
 
     const linked = withPageLinks(rows, "el");
 
-    expect(linked[0]).toEqual({ role: "wall", product: "Pierre Vive Loire Noble", size: "120×280", href: "/collections/pierre-vive" });
+    expect(linked[0]).toEqual({ role: "wall", product: "Pierre Vive Loire Noble", size: "120×280", href: "/collections/kronos-pierre-vive" });
     expect(linked[1]).not.toHaveProperty("href");
     expect(linked[1]).toMatchObject({ role: "bench", product: "Some Other Product" });
   });
@@ -53,7 +53,7 @@ describe("withPageLinks", () => {
       ["floor", "Kore Umber", ""],
     ]);
 
-    const linked = withPageLinks(rows, "el", { href: "/collections/pierre-vive", anchor: "#range" });
+    const linked = withPageLinks(rows, "el", { href: "/collections/kronos-pierre-vive", anchor: "#range" });
 
     expect(linked.map((row) => row.href)).toEqual(["#range", "/collections/kronos-kore"]);
   });
@@ -69,12 +69,12 @@ describe("withPageLinks", () => {
 
 describe("in English (round 17)", () => {
   it("leads a row to the collection's English page, and the page's own collection to its range", () => {
-    expect(productPageHref("Pierre Vive Morvan Noble", "en")).toBe("/en/collections/pierre-vive");
+    expect(productPageHref("Pierre Vive Morvan Noble", "en")).toBe("/en/collections/kronos-pierre-vive");
     expect(productPageHref("Crush · Nativa Aurum", "en")).toBe("/en/collections/kronos-crush");
     const rows = shownItems([
       ["wall", "Pierre Vive Loire Noble", ""],
       ["floor", "Kore Umber", ""],
     ]);
-    expect(withPageLinks(rows, "en", { href: "/en/collections/pierre-vive", anchor: "#range" }).map((row) => row.href)).toEqual(["#range", "/en/collections/kronos-kore"]);
+    expect(withPageLinks(rows, "en", { href: "/en/collections/kronos-pierre-vive", anchor: "#range" }).map((row) => row.href)).toEqual(["#range", "/en/collections/kronos-kore"]);
   });
 });

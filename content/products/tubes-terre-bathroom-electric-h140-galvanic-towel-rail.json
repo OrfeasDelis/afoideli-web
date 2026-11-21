@@ -13,7 +13,8 @@
   "unknown": [
     "The code is not shown: collected.json holds «tttt yyy», which is the data sheet's text layer, while the sheet's printed table (page 3, TERRE BATHROOM ELECTRIC) reads «TEBG# 1400 tttt PS yyy». It awaits a check against the sheet.",
     "Its glazes are printed only as «tttt colour code (see TERRE finishes page)» and its towel rail's colour or finish as a code (xxxx, yyy); collected.json lists no finish for it, so its page shows none.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.",
+    "The card is tied to the version with the galvanic towel rail by the rail's metallic finish, which the picture shows; Tubes's page does not say which rail it is. The body's glaze is «Bianco Vetroso» by the file name only, so the alt text does not name it."
   ],
   "name": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail",
   "brand": "tubes",
@@ -69,17 +70,30 @@
       "info"
     ]
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "src": "/media/tubes/tubes-terre-bathroom-electric-h140-galvanic-towel-rail/tubes-terre-bathroom-con-mensola-ph-omar-sartor-bianco-vetroso-lr-1.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": {
+        "el": "Λευκό θερμαντικό TERRE Bathroom σε τοίχο μπάνιου, με μεταλλική πετσετοκρεμάστρα, πετσέτα και ράφι, δίπλα σε ντους",
+        "en": "A white TERRE Bathroom radiator on a bathroom wall, with a metallic towel rail, a towel and a shelf, beside a shower"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
   "media": {
     "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+      "src": "/media/tubes/tubes-terre-bathroom-electric-h140-galvanic-towel-rail/tubes-terre-bathroom-con-mensola-ph-omar-sartor-bianco-vetroso-lr-1.webp",
+      "width": 1200,
+      "height": 1600,
       "alt": {
-        "el": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail, ηλεκτρικό θερμαντικό σώμα design από αλουμίνιο και τερακότα",
-        "en": "TERRE Bathroom Electric h.140 Coloured with Galvanic Towel Rail, electric DESIGN radiator in ALUMINIUM and TERRACOTTA"
+        "el": "Λευκό θερμαντικό TERRE Bathroom σε τοίχο μπάνιου, με μεταλλική πετσετοκρεμάστρα, πετσέτα και ράφι, δίπλα σε ντους",
+        "en": "A white TERRE Bathroom radiator on a bathroom wall, with a metallic towel rail, a towel and a shelf, beside a shower"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

@@ -29,7 +29,8 @@ describe("the registry, by the record's category", () => {
 
   it("gives radiators the tile layout with their products grouped by piece, and lists a group without photographs by name", () => {
     expect(familyOf("radiators")).toMatchObject({ layout: "tile", groups: "pieces", pictureless: "lines" });
-    expect(familyOf("taps").pictureless).toBe("cells");
+    expect(familyOf("taps").pictureless).toBe("lines");
+    expect(familyOf("tiles").pictureless).toBe("cells");
   });
 
   it("gives wellness the tile layout, its models as cards", () => {

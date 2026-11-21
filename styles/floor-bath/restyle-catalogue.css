@@ -376,6 +376,12 @@
 .site-frame .ad-swatches:has(.ad-swatch__chip[data-cutout]) .ad-swatch__chip[data-ground] img {
   mix-blend-mode: multiply;
 }
+/* Round 17, wave 3: a contained picture of a large, light object on white (components/ds/Media/light-object.ts, Tubes'
+   WI-FI Thermostat Matt WHITE) keeps its own white ground: multiplied, it would take the stone's colour and merge with
+   the frame. Every other contained picture keeps the system's multiply (bundle.css .ad-media--contain, A-04). */
+.site-frame .ad-media--contain[data-light] > img {
+  mix-blend-mode: normal;
+}
 .site-frame .ad-swatch__name {
   font-size: var(--label-size);
   line-height: 1.25;

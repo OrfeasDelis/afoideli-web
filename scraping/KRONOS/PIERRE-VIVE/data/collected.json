@@ -1414,7 +1414,7 @@
     "sourceUrl": "pierre-vive.pdf#page=69"
    },
    {
-    "sheet": "all",
+    "sheet": "6mm 120x280",
     "label": "STAIN RESISTANCE",
     "norm": "ISO 10545-14",
     "requirement": "DECLARED VALUE",
@@ -1422,11 +1422,259 @@
     "sourceUrl": "pierre-vive.pdf#page=69"
    },
    {
+    "sheet": "9mm",
+    "label": "STAIN RESISTANCE",
+    "norm": "ISO 10545-14",
+    "requirement": "DECLARED VALUE",
+    "value": "CLASSE 5",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm GRIP",
+    "label": "STAIN RESISTANCE",
+    "norm": "ISO 10545-14",
+    "requirement": "DECLARED VALUE",
+    "value": "CLASSE 5",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "SKE 2.0",
+    "label": "STAIN RESISTANCE",
+    "norm": "ISO 10545-14",
+    "requirement": "DECLARED VALUE",
+    "value": "CLASSE 5",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "6mm 120x280",
+    "label": "CHEMICAL RESISTANCE",
+    "norm": "ISO 10545-13",
+    "requirement": "UB MIN.",
+    "value": "UA ULA",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm",
+    "label": "CHEMICAL RESISTANCE",
+    "norm": "ISO 10545-13",
+    "requirement": "UB MIN.",
+    "value": "UA ULA UHA",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm GRIP",
+    "label": "CHEMICAL RESISTANCE",
+    "norm": "ISO 10545-13",
+    "requirement": "UB MIN.",
+    "value": "UA ULA UHA",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "SKE 2.0",
+    "label": "CHEMICAL RESISTANCE",
+    "norm": "ISO 10545-13",
+    "requirement": "UB MIN.",
+    "value": "UA ULA UHA",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "6mm 120x280",
+    "label": "SLIP RESISTANCE",
+    "norm": "DIN EN 16165: 2021 ANNEX B",
+    "requirement": null,
+    "value": "R10",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm",
+    "label": "SLIP RESISTANCE",
+    "norm": "DIN EN 16165: 2021 ANNEX B",
+    "requirement": null,
+    "value": "R10",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm GRIP",
+    "label": "SLIP RESISTANCE",
+    "norm": "DIN EN 16165: 2021 ANNEX B",
+    "requirement": null,
+    "value": "R11",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "SKE 2.0",
+    "label": "SLIP RESISTANCE",
+    "norm": "DIN EN 16165: 2021 ANNEX B",
+    "requirement": null,
+    "value": "R11",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "6mm 120x280",
+    "label": "SLIP RESISTANCE",
+    "norm": "DIN EN 16165: 2021 ANNEX A",
+    "requirement": null,
+    "value": "-",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm",
+    "label": "SLIP RESISTANCE",
+    "norm": "DIN EN 16165: 2021 ANNEX A",
+    "requirement": null,
+    "value": "B",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm GRIP",
+    "label": "SLIP RESISTANCE",
+    "norm": "DIN EN 16165: 2021 ANNEX A",
+    "requirement": null,
+    "value": "C",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "SKE 2.0",
+    "label": "SLIP RESISTANCE",
+    "norm": "DIN EN 16165: 2021 ANNEX A",
+    "requirement": null,
+    "value": "C",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "6mm 120x280",
+    "label": "DYNAMIC COEFFICIENT OF FRICTION",
+    "norm": "ANSI A326.3 DCOF BOT 3000",
+    "requirement": "WET ≥ 0,42",
+    "value": "≥ 0,42",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm",
+    "label": "DYNAMIC COEFFICIENT OF FRICTION",
+    "norm": "ANSI A326.3 DCOF BOT 3000",
+    "requirement": "WET ≥ 0,42",
+    "value": "≥ 0,42",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm GRIP",
+    "label": "DYNAMIC COEFFICIENT OF FRICTION",
+    "norm": "ANSI A326.3 DCOF BOT 3000",
+    "requirement": "WET ≥ 0,42",
+    "value": "≥ 0,42",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "SKE 2.0",
+    "label": "DYNAMIC COEFFICIENT OF FRICTION",
+    "norm": "ANSI A326.3 DCOF BOT 3000",
+    "requirement": "WET ≥ 0,42",
+    "value": "≥ 0,42",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "6mm 120x280",
+    "label": "BENDING STRENGTH",
+    "norm": "ISO 10545-4",
+    "requirement": "≥ 35 N/mm²",
+    "value": "52 N/mm²",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm",
+    "label": "BENDING STRENGTH",
+    "norm": "ISO 10545-4",
+    "requirement": "≥ 35 N/mm²",
+    "value": "50 N/mm²",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm GRIP",
+    "label": "BENDING STRENGTH",
+    "norm": "ISO 10545-4",
+    "requirement": "≥ 35 N/mm²",
+    "value": "50 N/mm²",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "SKE 2.0",
+    "label": "BENDING STRENGTH",
+    "norm": "ISO 10545-4",
+    "requirement": "≥ 35 N/mm²",
+    "value": "52 N/mm²",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "6mm 120x280",
+    "label": "BREAKING STRENGTH",
+    "norm": "ISO 10545-4",
+    "requirement": "≥ 700 N (sp < 7,5mm); ≥ 1300 N (sp ≥ 7,5mm)",
+    "value": "1350 N",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm",
+    "label": "BREAKING STRENGTH",
+    "norm": "ISO 10545-4",
+    "requirement": "≥ 700 N (sp < 7,5mm); ≥ 1300 N (sp ≥ 7,5mm)",
+    "value": "2200 N",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm GRIP",
+    "label": "BREAKING STRENGTH",
+    "norm": "ISO 10545-4",
+    "requirement": "≥ 700 N (sp < 7,5mm); ≥ 1300 N (sp ≥ 7,5mm)",
+    "value": "2200 N",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "SKE 2.0",
+    "label": "BREAKING STRENGTH",
+    "norm": "ISO 10545-4",
+    "requirement": "≥ 700 N (sp < 7,5mm); ≥ 1300 N (sp ≥ 7,5mm)",
+    "value": "12000 N",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
     "sheet": "all",
     "label": "WATER ABSORPTION",
     "norm": "ISO 10545-3",
-    "requirement": "≤ 0.5 %",
+    "requirement": "≤ 0,5 %",
     "value": "0,08 %",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "6mm 120x280",
+    "label": "RESISTANCE TO DEEP ABRASION",
+    "norm": "ISO 10545-6",
+    "requirement": "≤ 175 mm³",
+    "value": "139 mm³",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm",
+    "label": "RESISTANCE TO DEEP ABRASION",
+    "norm": "ISO 10545-6",
+    "requirement": "≤ 175 mm³",
+    "value": "140 mm³",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "9mm GRIP",
+    "label": "RESISTANCE TO DEEP ABRASION",
+    "norm": "ISO 10545-6",
+    "requirement": "≤ 175 mm³",
+    "value": "140 mm³",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "SKE 2.0",
+    "label": "RESISTANCE TO DEEP ABRASION",
+    "norm": "ISO 10545-6",
+    "requirement": "≤ 175 mm³",
+    "value": "140 mm³",
     "sourceUrl": "pierre-vive.pdf#page=69"
    },
    {
@@ -1441,31 +1689,47 @@
     "sheet": "all",
     "label": "SURFACE QUALITY",
     "norm": "ISO 10545-2",
-    "requirement": null,
+    "requirement": "≥95% TILES FREE FROM VISIBLE DEFECTS",
     "value": "COMPLIES WITH STANDARDS",
     "sourceUrl": "pierre-vive.pdf#page=69"
    },
    {
     "sheet": "all",
     "label": "STRAIGHTNESS DEVIATION",
-    "norm": null,
-    "requirement": "≤ 0.5 % ± 1.5 mm",
+    "norm": "ISO 10545-2",
+    "requirement": "± 0,5 % ± 1,5 mm",
+    "value": "COMPLIES WITH STANDARDS",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "all",
+    "label": "THICKNESS DEVIATION",
+    "norm": "ISO 10545-2",
+    "requirement": "± 0,5 % ± 0,5 mm",
     "value": "COMPLIES WITH STANDARDS",
     "sourceUrl": "pierre-vive.pdf#page=69"
    },
    {
     "sheet": "all",
     "label": "SQUARENESS DEVIATION",
-    "norm": null,
-    "requirement": "≤ 0.5 % ± 2.0 mm",
+    "norm": "ISO 10545-2",
+    "requirement": "± 0,5 % ± 2,0 mm",
     "value": "COMPLIES WITH STANDARDS",
     "sourceUrl": "pierre-vive.pdf#page=69"
    },
    {
     "sheet": "all",
     "label": "FLATNESS",
-    "norm": null,
-    "requirement": "≤ 0.5 % ± 2.0 mm",
+    "norm": "ISO 10545-2",
+    "requirement": "± 0,5 % ± 2,0 mm",
+    "value": "COMPLIES WITH STANDARDS",
+    "sourceUrl": "pierre-vive.pdf#page=69"
+   },
+   {
+    "sheet": "all",
+    "label": "LENGTH & WIDTH",
+    "norm": "ISO 10545-2",
+    "requirement": "± 0,6 % ± 2,0 mm",
     "value": "COMPLIES WITH STANDARDS",
     "sourceUrl": "pierre-vive.pdf#page=69"
    },
@@ -8811,13 +9075,13 @@
   "articles[]: one entry per code (176): «web» is the website's row and its embedded article data, read from the English collection page (its «View Image» file is the images[] entry with the same code); «catalogue» is the code table's label and the size line printed above it, with the PDF page. The 12 trim codes have no «web» entry. thicknessInch «3/9\"» is printed so in the page's data for every 9 mm article.",
   "Sizes: one row per printed size line, thickness and surface, built only from printed rows: 35 rows, 140 codes (4 colours × 35). Size strings are the catalogue's (inch marks as the PDF text prints them, ”); grip rows use the colour plates' form «120x120 - 48”x48” Grip» (pages 52, 55, 58, 61) and the Modulo headings «MODULO 80 GRIP» / «MODULO 120 GRIP» (page 66). The Modulo rows carry their two printed pieces in «pieces» (page 66: «50x80 - 19<sup>3</sup>/4”x32”» is written 19³/4”). The 20 mm rows are SKE 2.0 (page 64 to 66 headings «SKE 2.0 / 20 mm»).",
   "Decors: 36 rows from the code table on PDF page 67: Vestige and Collage A/B (decors, 60x120, 9 mm), Trace Mix and Papillon (mosaics, under the NOBLE heading), Mosaico 3,5x15 and Mosaico 3x3 (mosaics, under ANCIENNE), Battiscopa twice (PV181 to PV184 read after the NOBLE heading, PV126 to PV129 after ANCIENNE) and Close (PV226 to PV229, surface not printed beside it; the page 43 caption pairs it with Loire Noble). Names are the family as the captions and packaging table write it, then the colour, in the website's order («vestige loire 60x120»); printedWeb and printedCatalogue keep each source's own line. The surfaces of Trace Mix, Papillon and the two mosaics agree with the website (noble and ancienne groups); the two Battiscopa surfaces come only from the reading order of page 67 and must be checked on the rendered page. The trims have no image on the website.",
-  "Technical table (PDF page 69): the parser read the table with OCR-like errors and five value cells under four printed column headings («6mm 120x280 | 9mm | 9mm GRIP | SKE 2.0»). Only rows whose value does not depend on the column were recorded: one value for all thicknesses, or the same value in every cell (stain resistance, CLASSE 5). Left out because their cells cannot be tied to columns from this text: chemical resistance (UA ULA / UA ULA UHA), slip resistance DIN EN 16165 Annex B and Annex A, the PTV and DCOF rows, bending strength (52, 50, 50, 52, 52 N/mm2), breaking strength (1350, 2200, 2200, 12000, 12000 N), deep abrasion (139, 140, 140, 140, 140 mm2), length and width; and the SKE 2.0 rows (EN 12825 loads, EN 1339) whose labels are garbled. Labels and values are the English part of the printed IT/EN/FR/DE cells. The norms of the three deviation rows are not readable. Read page 69 on the downloaded PDF before any of these is shown.",
   "Slip resistance and shade variation per article: the website's article data prints slip_resistance «R10 A» (6 mm), «R10 B» (9 mm Natural), «R11 C» (grip and 20 mm), and chromatic_variation «V2» (noble) and «v4» (ancienne); the catalogue prints «Noble V2 slight variation» on page 69. Both are in articles[] and shadeVariation[].",
   "Packaging (pieces, m² and kg per box, boxes per pallet) is printed on page 69 and is not collected. No prices, stock or delivery data are printed or collected.",
   "Documents: the page's two «Scarica la scheda tecnica» links are other collections' files: materia-st.pdf is the technical sheet of Materia (its first page reads «MATERIA ELEGANT . CONCRETE», with other values), and Terra-Crea.pdf answered with a robot-check page; neither is collected. There is no Pierre Vive technical sheet on the English or Italian page: the catalogue's page 69 is the only technical source.",
   "Photographs: the page's gallery (15 photographs, 600 to 1297 px wide, 800 px high) and opening photograph (555×671) print no captions; they are listed with their pixel sizes from the site's media records but not tied to any colour. The catalogue's photographs are captioned by role (catalogueCaptions[], the clean captions of PDF pages 6 to 48); they are inside the PDF and were not extracted. Captions on PDF pages 8 («Brianne»), 9 (first half), 23 («Mosalco»), 31 and 49 are garbled in the text that was read and are not recorded.",
   "The colour images: each heading («loire noble» … «brionne ancienne») has an image whose crop is the circle beside it (images/<colour><surface>_1.jpg, 900×900), two or three more images in its lightbox gallery, and a laying-pattern image; only the circle image sits beside its printed name, so only it carries a caption.",
   "Text: tags stripped, entities decoded, non-breaking spaces read as spaces; wording as printed. The page-3 thickness labels («Ancienne 4 mm / 20 mm», «Noble 6 mm / 95 mm / 28 mm») are garbled in the text that was read and are not recorded.",
-  "Designer and year are not printed."
+  "Designer and year are not printed.",
+  "Technical table, round 17 wave 3: the rows were re-read from the rendered catalogue page 69 (PDF page 69, printed page 135), which prints four value columns «6mm 120x280», «9mm», «9mm GRIP», «SKE 2.0»; a value printed once across the four columns has sheet «all». The English part of each multilingual label is kept. Not recorded: the PTV pendulum rows (BS-7976 4S and TRL, wet and dry, «on request» in some columns), the AS/NZ 4586, UNE 41901 and BFU rows (printed «-» in every column) and the SKE 2.0 load rows (EN 12825, EN 1339). The norm «DM-1-2-2007-Reg-CE 193-2004» is printed so."
  ]
 }

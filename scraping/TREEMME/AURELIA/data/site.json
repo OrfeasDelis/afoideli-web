@@ -65,10 +65,6 @@
     {
       "el": "Μονής λαβής, από ορείχαλκο",
       "en": "Single-lever, brass"
-    },
-    {
-      "el": "12 φινιρίσματα",
-      "en": "12 finishes"
     }
   ],
   "glossary": {
@@ -155,8 +151,8 @@
     "info"
   ],
   "unknown": [
-    "The collection page says «available in 12 finishes» and loads the list from its API, which robots.txt disallows; the photographic catalogue (the same file under each product, PDF pages 5 and 7) prints 10 finishes with their codes, and those are shown. The other two are named in no collected source.",
-    "No product photograph is in the pages' HTML (the Photographic catalog PDFs hold them, not extracted), so every product shows the placeholder.",
+    "The number of finishes is withheld: the collection page says «available in 12 finishes» (loaded from its API, which robots.txt disallows), while the photographic catalogue (PDF pages 5 and 7) prints ten, with their codes; Treemme has been asked. The ten printed finishes are listed; the other two are named in no collected source.",
+    "No product photograph could be collected (Treemme's image host refused the download), so each product shows the dimensioned line drawing of its own data sheet, cut from page 1, which its alt text names as a drawing.",
     "The product pages print no description, so no product has a summary line (S-03).",
     "The product pages print their characteristics as icon values without labels (spare part codes, flow rates such as 5 l/min, cartridge codes); the products do not show them.",
     "Twelve of the 44 Aurelia products in the site's sitemap were collected.",
