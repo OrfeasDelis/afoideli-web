@@ -8,16 +8,24 @@
       "file": null,
       "url": "https://www.rubinetterie3m.it/en/design/aurelia",
       "retrieved": "2026-11-14"
+    },
+    {
+      "label": "Rubinetterie Treemme, Photographic catalog (PDF): finishes",
+      "file": "scraping/TREEMME/AURELIA/documents/photo-catalog-it-2c11-cc-au-zz.pdf",
+      "url": "https://www.rubinetterie3m.it/en/prd-photo-catalog/9323/photo-catalog-it-2c11-cc-au-zz.pdf?v=1770032923",
+      "page": "PDF pages 5 and 7 (the finish line under the photographs of the mixers in each finish)",
+      "retrieved": "2026-11-14"
     }
   ],
   "unknown": [
-    "The 12 finishes are not listed in the page's HTML: the site loads them from its API, which robots.txt disallows, so no finish is shown.",
+    "The collection page says «available in 12 finishes» and loads the list from its API, which robots.txt disallows; the photographic catalogue (the same file under each product, PDF pages 5 and 7) prints 10 finishes with their codes, and those are shown. The other two are named in no collected source.",
     "No product photograph is in the pages' HTML (the Photographic catalog PDFs hold them, not extracted), so every product shows the placeholder.",
-    "The product pages print no description, so each product's summary is the labelled placeholder.",
+    "The product pages print no description, so no product has a summary line (S-03).",
     "The product pages print their characteristics as icon values without labels (spare part codes, flow rates such as 5 l/min, cartridge codes); the products do not show them.",
     "Twelve of the 44 Aurelia products in the site's sitemap were collected.",
     "Exploded views, 3D, DXF and DWG files are behind a lock on the site and were not downloaded.",
     "No price, stock or delivery data is shown.",
+    "The catalogue photographs each finish on a mixer but ties no photograph to a product; no finish has a picture, and the catalogue does not say which product is made in which finish.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Rubinetterie Treemme, Aurelia collection page (en): the first sentence of its first paragraph, shortened, and the first sentence of its second) and awaits the owner's review."
   ],
   "name": "Aurelia",
@@ -51,7 +59,108 @@
       "value": "Danilo Fedeli"
     }
   ],
-  "colours": [],
+  "colours": [
+    {
+      "id": "matt-black",
+      "name": "matt black",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "NN",
+        "en": "NN"
+      }
+    },
+    {
+      "id": "brushed-brass",
+      "name": "brushed brass",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "UZ",
+        "en": "UZ"
+      }
+    },
+    {
+      "id": "brushed-rose-gold",
+      "name": "brushed rose gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "SZ",
+        "en": "SZ"
+      }
+    },
+    {
+      "id": "chrome",
+      "name": "chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CC",
+        "en": "CC"
+      }
+    },
+    {
+      "id": "brushed-gold",
+      "name": "brushed gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "DZ",
+        "en": "DZ"
+      }
+    },
+    {
+      "id": "brushed-nickel",
+      "name": "brushed nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "NF",
+        "en": "NF"
+      }
+    },
+    {
+      "id": "brushed-black-chrome",
+      "name": "brushed black chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CZ",
+        "en": "CZ"
+      }
+    },
+    {
+      "id": "polished-black-chrome",
+      "name": "polished black chrome",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HH",
+        "en": "HH"
+      }
+    },
+    {
+      "id": "gold",
+      "name": "gold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "DD",
+        "en": "DD"
+      }
+    },
+    {
+      "id": "polished-nickel",
+      "name": "polished nickel",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "NL",
+        "en": "NL"
+      }
+    }
+  ],
   "surfaces": [],
   "formats": {},
   "formatLegend": [],
@@ -68,7 +177,8 @@
         "el": "Ψηλή μπαταρία νιπτήρα Aurelia σε μαύρο ματ, δίπλα σε λευκό επικαθήμενο νιπτήρα σε καφέ μάρμαρο",
         "en": "A tall Aurelia washbasin mixer in matt black beside a white countertop basin on brown marble"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     "hero": {
       "src": "/media/treemme/aurelia/aurelia-ambient-01.webp",
@@ -79,7 +189,8 @@
         "en": "A bathroom with Aurelia mixers: a floor-standing mixer beside a freestanding bath and two wall-mounted washbasin mixers below round mirrors, an arched door open to a garden"
       },
       "position": "50% 55%",
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     "portraits": [
       {
@@ -90,7 +201,8 @@
           "el": "Επίτοιχη μπαταρία νιπτήρα Aurelia σε χρυσαφί απόχρωση, με ορθογώνια πλάκα, πάνω από λευκό νιπτήρα",
           "en": "An Aurelia wall-mounted washbasin mixer in a gold colour, with a rectangular plate, above a white basin"
         },
-        "rights": "review"
+        "rights": "cleared",
+        "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
       },
       {
         "src": "/media/treemme/aurelia/aurelia-ambient-05.webp",
@@ -100,7 +212,8 @@
           "el": "Εντοιχισμένη μπαταρία μπανιέρας-ντους Aurelia με τηλέφωνο ντους, σε τοίχο στο χρώμα της πέτρας, πάνω από λευκή μπανιέρα",
           "en": "An Aurelia concealed bath and shower mixer with a hand shower on a stone-coloured wall, above a white bath"
         },
-        "rights": "review"
+        "rights": "cleared",
+        "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
       }
     ]
   },

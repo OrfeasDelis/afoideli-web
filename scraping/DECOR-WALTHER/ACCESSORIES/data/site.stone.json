@@ -1,0 +1,179 @@
+{
+  "slug": "decor-walther-stone",
+  "category": "accessories",
+  "sub": null,
+  "name": {
+    "use": "STONE",
+    "note": "The series' name as Decor Walther's English series page heads it; the collected file holds the three series in one selection."
+  },
+  "copy": {
+    "summary": {
+      "el": "Αξεσουάρ μπάνιου από 100% ανακυκλώσιμο υλικό solid surface με μη πορώδη επιφάνεια.",
+      "en": "Bathroom accessories in 100% recyclable solid surface material with a non-porous surface."
+    },
+    "intro": {
+      "el": "Η σειρά STONE θυμίζει βότσαλα της όχθης, λειασμένα από το νερό, με απλή γλυπτική γραμμή. Είναι από 100% ανακυκλώσιμο υλικό solid surface με μη πορώδη επιφάνεια.",
+      "en": "STONE recalls pebbles on the lakeshore, smoothed by the water, in a simple sculptural line. It is made from 100% recyclable solid surface material with a non-porous surface."
+    },
+    "source": "Decor Walther, STONE series page (en), its description, shortened",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "Solid surface",
+      "en": "Solid surface"
+    },
+    {
+      "el": "3 προϊόντα",
+      "en": "3 products"
+    }
+  ],
+  "glossary": {
+    "Soap dispenser": "Δοχείο κρεμοσάπουνου",
+    "Soap dish": "Σαπουνοθήκη",
+    "Toilet Brush Set": "Σετ πιγκάλ",
+    "Trash can": "Κάδος απορριμμάτων",
+    "Towel bar": "Κρεμάστρα πετσετών",
+    "Toothbrush cup": "Ποτήρι οδοντόβουρτσας",
+    "Towel rack with 3 shelves": "Πετσετοθήκη με 3 ράφια",
+    "Kleenex box": "Θήκη χαρτομάντιλων",
+    "Tray": "Δίσκος",
+    "Utensil container": "Δοχείο για μικροαντικείμενα",
+    "Stand": "Ελεύθερη τοποθέτηση",
+    "for screwing": "Βιδώνεται",
+    "optional acrylic inner container (Art.:0006089)": "προαιρετικό ακρυλικό εσωτερικό δοχείο (Art.:0006089)",
+    "Towel ladder, for screwing": "Σκάλα πετσετών, βιδώνεται",
+    "Manufacturer's certificate": "Πιστοποιητικό κατασκευαστή",
+    "Dimensional drawing": "Σχέδιο διαστάσεων",
+    "0940xxx Brownie SBG dimensional drawing": "Σχέδιο διαστάσεων 0940xxx Brownie SBG",
+    "0942xxx KR TAB Dimension drawing": "Σχέδιο διαστάσεων 0942xxx KR TAB",
+    "20220216 Brownie AWB": "20220216 Brownie AWB",
+    "20220216 Brownie AWB (002)": "20220216 Brownie AWB (002)"
+  },
+  "media": {
+    "card": {
+      "file": "images/stone-hte-16.jpg",
+      "alt": {
+        "el": "Λευκά αξεσουάρ STONE σε ανοιχτό γκρι φόντο, ανάμεσά τους θήκη πιγκάλ, δοχεία με καπάκι, στρογγυλός κάδος, δίσκος, θήκη χαρτομάντιλων και δύο σαπουνοθήκες",
+        "en": "White STONE accessories on a pale grey ground, among them a toilet brush holder, lidded containers, a round bin, a tray, a tissue box and two soap dishes"
+      }
+    },
+    "hero": {
+      "file": "images/stone-hte-16.jpg",
+      "alt": {
+        "el": "Λευκά αξεσουάρ STONE σε ανοιχτό γκρι φόντο, ανάμεσά τους θήκη πιγκάλ, δοχεία με καπάκι, στρογγυλός κάδος, δίσκος, θήκη χαρτομάντιλων και δύο σαπουνοθήκες",
+        "en": "White STONE accessories on a pale grey ground, among them a toilet brush holder, lidded containers, a round bin, a tray, a tissue box and two soap dishes"
+      },
+      "position": "50% 60%"
+    }
+  },
+  "products": {
+    "imageMode": "isolated",
+    "imageKinds": [
+      "product"
+    ],
+    "specs": {
+      "Diameter (cm)": {
+        "key": "diameter"
+      },
+      "EAN": {
+        "leaveOut": "One finish's barcode only: each finish has its own EAN (collected.json notes)."
+      },
+      "Customs tariff number": {
+        "leaveOut": "A customs classification for trade, not a property of the piece."
+      },
+      "Width": {
+        "key": "width"
+      },
+      "Height": {
+        "key": "height"
+      },
+      "Depth": {
+        "key": "depth"
+      },
+      "Fill volume": {
+        "key": "capacity"
+      },
+      "Floor / Wall": {
+        "key": "placement"
+      },
+      "Fixing type": {
+        "key": "fixing"
+      },
+      "Other information": {
+        "key": "other"
+      }
+    },
+    "items": {
+      "STONE HTE": {
+        "type": "Towel bar",
+        "summary": {
+          "en": "The specially processed solid surface material, which is dyed throughout, stands out for its low-maintenance properties, making it particularly well-suited for the bathroom.",
+          "el": "Το ειδικά επεξεργασμένο υλικό solid surface, βαμμένο σε όλη του τη μάζα, θέλει ελάχιστη φροντίδα και γι' αυτό ταιριάζει ιδιαίτερα στο μπάνιο."
+        },
+        "leaveOut": [
+          "Diameter (cm)",
+          "Width"
+        ],
+        "unknown": [
+          "The width differs by variant (30, 45, 60 and 80 cm, as the finishes' names print them); the page's one width, 30 cm, is not shown as the product's."
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "STONE BER": {
+        "type": "Toothbrush cup",
+        "summary": {
+          "en": "This naturally shaped cup, made of smooth mineral cast, resembles a smooth, rounded stone from the sea.",
+          "el": "Το ποτήρι, με φυσικό σχήμα από λείο ορυκτό χυτό υλικό, θυμίζει λείο, στρογγυλεμένο βότσαλο της θάλασσας."
+        },
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      },
+      "STONE HTLA": {
+        "type": "Towel rack with 3 shelves",
+        "summary": {
+          "en": "The 5-step towel ladder is mounted directly on the wall, ensuring it stands securely and cannot tip over.",
+          "el": "Η σκάλα πετσετών με 5 σκαλιά στερεώνεται απευθείας στον τοίχο, ώστε να στέκεται σταθερά και να μην ανατρέπεται."
+        },
+        "leaveOut": [
+          "Diameter (cm)"
+        ],
+        "unknown": [
+          "The dimensional drawing prints 59,5 . 180 . 33,5 cm; the page's 60, 180 and 34 cm are shown."
+        ],
+        "code": {
+          "leaveOut": "The product's printed code is its first finish's article number; each finish's own article number is shown with the finish, so the product shows no code of its own."
+        }
+      }
+    },
+    "documentTitles": {
+      "Manufacturer's certificate (PDF)": "Manufacturer's certificate",
+      "Dimensional drawing (PDF)": "Dimensional drawing"
+    },
+    "slugPrefix": "decor-walther-accessories"
+  },
+  "leftOut": {
+    "collection.series": "Each series' description gives its own record's introduction; the other two series are records of their own.",
+    "products[].series": "Selects this record's products (select)."
+  },
+  "enquiry": [
+    "info"
+  ],
+  "unknown": [
+    "Decor Walther presents BROWNIE, STONE and CRYSTAL as series of its accessories; the collector gathered ten of their pieces in one file, and each series is a record of its own (S-01).",
+    "Each finish has its own article number and EAN; the EANs and the customs tariff numbers are not shown.",
+    "No price, stock or delivery data is shown."
+  ],
+  "notes": [
+    "Photographs: the four collection photographs are the products' context photographs (kind ambient), none captioned; each alt text names the series by the photograph's file name on the supplier's server (EMO_BROWNIE…, EMO_STONE…, the KR KB and KR TAB pages). The products show their isolated photographs only (imageKinds), none tied to a finish: collected.json ties none.",
+    "Codes: each product's code in collected.json is its first finish's article number, so every item leaves it out (code.leaveOut).",
+    "Split from the one Accessories record in round 17, wave 2 (S-01): the products keep their addresses under decor-walther-accessories (products.slugPrefix)."
+  ],
+  "select": {
+    "by": "series",
+    "value": "STONE"
+  }
+}

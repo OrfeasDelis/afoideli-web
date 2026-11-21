@@ -39,6 +39,8 @@ const PLAIN_FIELDS: readonly { readonly files: RegExp; readonly fields: readonly
     fields: ["header[].label.el", "header[].label.en", "footer[].title.el", "footer[].title.en", "footer[].items[].label.el", "footer[].items[].label.en"],
   },
   { files: /^site\/settings\.json$/, fields: ["company.name.el", "company.name.en", "company.email", "company.web"] },
+  // Round 17, wave 2 (S-01): the one Decor Walther collection became three; its old address leads to their category.
+  { files: /^site\/redirects\.json$/, fields: ["[].from", "[].to"] },
   {
     files: /^showrooms\//,
     fields: [
@@ -57,29 +59,15 @@ function nav(el: string, en: string, page: string) {
  * word «Προϊόντα», and its company column, titled «Εταιρεία», whose first item is the About page. English is the
  * system's dictionary (Products, Company, Contact) and «Συλλογές» / Collections.
  */
+/**
+ * SITE_PLAN.md 1.2's navigation, trimmed to the pages the site serves (round 17): Moodboard is built later (D-06), and the
+ * Products and Company (About) pages do not exist (R-17).
+ */
 const NAVIGATION = {
-  header: [
-    nav("Brands", "Brands", "brands"),
-    nav("Συλλογές", "Collections", "collections"),
-    nav("Προϊόντα", "Products", "products"),
-    nav("Επικοινωνία", "Contact", "contact"),
-    nav("Moodboard", "Moodboard", "moodboard"),
-    nav("Showrooms", "Showrooms", "showrooms"),
-  ],
+  header: [nav("Brands", "Brands", "brands"), nav("Συλλογές", "Collections", "collections"), nav("Επικοινωνία", "Contact", "contact"), nav("Showrooms", "Showrooms", "showrooms")],
   footer: [
-    {
-      title: { el: "Προϊόντα", en: "Products" },
-      items: [nav("Brands", "Brands", "brands"), nav("Συλλογές", "Collections", "collections"), nav("Προϊόντα", "Products", "products")],
-    },
-    {
-      title: { el: "Εταιρεία", en: "Company" },
-      items: [
-        nav("Εταιρεία", "Company", "about"),
-        nav("Moodboard", "Moodboard", "moodboard"),
-        nav("Showrooms", "Showrooms", "showrooms"),
-        nav("Επικοινωνία", "Contact", "contact"),
-      ],
-    },
+    { title: { el: "Προϊόντα", en: "Products" }, items: [nav("Brands", "Brands", "brands"), nav("Συλλογές", "Collections", "collections")] },
+    { title: { el: "Εταιρεία", en: "Company" }, items: [nav("Showrooms", "Showrooms", "showrooms"), nav("Επικοινωνία", "Contact", "contact")] },
   ],
 };
 
@@ -194,10 +182,9 @@ describe("the seed of SITE_PLAN.md 2.10", () => {
     expect(seed.problems).toEqual([]);
   });
 
-  it("keeps the 3 brands, 6 collections, 18 products, 4 stories and 9 pages placeholders without a source", () => {
+  it("keeps the 3 brands, 6 collections, 18 products, 4 stories and 8 pages placeholders without a source", () => {
     const records = placeholderRecords();
-    // Nine pages: the Privacy page (round 17) holds no section until the owner supplies the notice.
-    expect(records).toHaveLength(3 + 6 + 18 + 4 + 9);
+    expect(records).toHaveLength(3 + 6 + 18 + 4 + 8);
     for (const [file, data] of records) expect(data, file).toMatchObject({ status: "placeholder", sources: [] });
   });
 });

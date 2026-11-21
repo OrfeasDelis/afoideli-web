@@ -10,7 +10,6 @@ import type { ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { demo } from "@/components/ds-preview/demo/data";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
 import { CollectionPage } from "@/components/floor-bath/collection";
 import { ProductSheet } from "@/components/floor-bath/product";
@@ -18,8 +17,8 @@ import { ContactView } from "@/components/prototype/ContactView";
 import { DEMO_COLLECTION_IDS, demoCollectionPage } from "@/components/prototype/demo-collection-view";
 import { DEMO_PRODUCT_SLUGS } from "@/components/prototype/demo-product-view";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
-import { KitchenView } from "@/components/prototype/KitchenView";
-import { isSoon, modelHref, pageHref, searchHref } from "@/components/prototype/nav";
+import { modelHref, searchHref } from "@/components/prototype/demo-addresses";
+import { isSoon, pageHref } from "@/components/prototype/nav";
 import { loadProductPage, productPageSlugs, type ProductPageData } from "@/components/prototype/product-pages";
 import { getCollection, listProducts, listSlugs, type ShowroomView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
@@ -105,8 +104,8 @@ describe("the «Στη φωτογραφία» rows", () => {
     expect(container.querySelector("#range")).not.toBeNull();
   });
 
-  it.each(LOCALES)("have no dead link on the collection page, the kitchen page and the Highline page, and none to the other language (%s)", async (locale) => {
-    const pages = [<PierreVive key="pv" locale={locale} />, <KitchenView key="kitchen" locale={locale} />, <ProductPageOf key="highline" page={await productPage("dave-cabinet-highline", locale)} />];
+  it.each(LOCALES)("have no dead link on the collection page and the Highline page, and none to the other language (%s)", async (locale) => {
+    const pages = [<PierreVive key="pv" locale={locale} />, <ProductPageOf key="highline" page={await productPage("dave-cabinet-highline", locale)} />];
     for (const page of pages) {
       expect(deadLinks(page, locale)).toEqual([]);
       cleanup();
@@ -115,15 +114,6 @@ describe("the «Στη φωτογραφία» rows", () => {
     }
   });
 
-  it.each(LOCALES)("link the kitchen's rows to the collection page and leave rows without a collection as text (%s)", (locale) => {
-    const { container } = renderClient(<KitchenView locale={locale} />, { locale });
-    const rows = container.querySelectorAll(".ad-shown li");
-    expect(rows.length).toBe(demo.kitchen.shown.length);
-    for (const row of rows) {
-      const link = row.querySelector("a");
-      if (link !== null) expect(link.getAttribute("href")).toBe(locale === "el" ? "/collections/pierre-vive" : "/en/collections/pierre-vive");
-    }
-  });
 });
 
 describe("the product pages", () => {

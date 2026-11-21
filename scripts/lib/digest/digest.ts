@@ -6,12 +6,13 @@
 import type { z } from "zod";
 import type { BrandSchema, CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { contextOf, documentPath, listed, pageReference, type Context, type DigestInput } from "./context.ts";
+import { brandRecordOf } from "./brand.ts";
 import { mapDecorProducts } from "./decor-products.ts";
 import { checkLeftOut } from "./leftout.ts";
 import { mapMedia, uniqueJobs, type PictureJob } from "./media.ts";
 import { relativePaths } from "./paths.ts";
 import { mapProducts, requestDownload } from "./products.ts";
-import { decorFacts, mapApplications, mapRange, sizeFact } from "./range.ts";
+import { decorFacts, mapApplications, mapRange, printedFinishesDocument, sizeFact } from "./range.ts";
 import { refuse } from "./schemas.ts";
 import { mapTechnical } from "./technical.ts";
 import { checkCopy, checkIntro, checkWords, printedText, typeset } from "./text.ts";
@@ -48,7 +49,7 @@ function recordName(ctx: Context): string {
   const chosen = ctx.site.name;
   if (chosen === undefined) return ctx.collected.collection.name;
   const { collection } = ctx.collected;
-  const printed = [collection.name, ...collection.intro.map((text) => text.text), ...collection.features.map((text) => text.text)];
+  const printed = [collection.name, ...collection.intro.map((text) => text.text), ...collection.features.map((text) => text.text), ...(ctx.site.select === undefined ? [] : [ctx.site.select.value])];
   if (!printed.some((text) => text.includes(chosen.use))) refuse(ctx.files.site, "name.use", `"${chosen.use}" is not printed in collected.json (the collection's name, introduction or features)`);
   return chosen.use;
 }
@@ -80,6 +81,21 @@ function pagesRead(ctx: Context): ReadonlyMap<string, readonly number[]> {
 const isWeb = (address: string | null | undefined): address is string => /^https?:\/\//.test(address ?? "");
 const extensionOf = (address: string): string => /\.([a-z0-9]+)$/i.exec(address)?.[1]?.toUpperCase() ?? "";
 
+/** Each withheld code is one a size or decor row prints. */
+function checkWithheld(ctx: Context): void {
+  const { sizes, decors } = ctx.collected.collection;
+  const printed = new Set([...sizes.flatMap((row) => Object.values(row.codes)), ...decors.flatMap((decor) => [decor.code, ...Object.values(decor.codes)])]);
+  ctx.site.withheld.forEach((entry, at) => {
+    if (!printed.has(entry.code)) refuse(ctx.files.site, `withheld[${at}].code`, `"${entry.code}" is printed in no size or decor row`);
+  });
+}
+
+/** « (PDF)» for a document whose address ends in a file extension, else nothing. */
+function documentExtension(document: { readonly file?: string | null; readonly url?: string | null }): string {
+  const extension = extensionOf((document.file ?? document.url ?? "").split(/[?#]/)[0] ?? "");
+  return extension === "" ? "" : ` (${extension})`;
+}
+
 /** The collection's sources: each collected document with the pages read, and the collection's web page. */
 function collectionSources(ctx: Context): readonly Source[] {
   const { collected } = ctx;
@@ -99,33 +115,25 @@ function collectionSources(ctx: Context): readonly Source[] {
   });
   const page = collected.collection.pageUrl;
   const web: readonly Source[] = isWeb(page) ? [{ label: `${collected.brand.name}, website`, file: null, url: page, retrieved: collected.retrieved }] : [];
-  const sources = [...documents, ...web];
+  const finishes = printedFinishesDocument(ctx);
+  const finishSource: readonly Source[] =
+    finishes === null || ctx.site.printedFinishes === undefined
+      ? []
+      : [
+          {
+            label: `${collected.brand.name}, ${finishes.document.title}${documentExtension(finishes.document)}: finishes`,
+            file: documentPath(ctx, ctx.site.printedFinishes.document),
+            ...(isWeb(finishes.document.url) ? { url: finishes.document.url } : {}),
+            page: ctx.site.printedFinishes.page,
+            retrieved: collected.retrieved,
+          },
+        ];
+  const sources = [...documents, ...web, ...finishSource];
   return sources.length > 0 ? sources : refuse(ctx.files.collected, "collection.documents", "the collection names no source document and no web page");
 }
 
 function brandRecord(ctx: Context): SiteBrand {
-  const { brand } = ctx;
-  return {
-    id: brand.slug,
-    slug: brand.slug,
-    status: brand.status,
-    sources: brand.sources.map((source, index) => {
-      const mapped = source.document === undefined ? null : brand.documents[source.document];
-      if (mapped === undefined) refuse(ctx.files.brand, `sources[${index}].document`, `"${source.document}" is not one of the brand's documents (${listed(Object.keys(brand.documents))})`);
-      return {
-        label: source.label,
-        file: mapped === null ? null : `${ctx.input.brandFolder}/${mapped}`,
-        ...(source.url === undefined ? {} : { url: source.url }),
-        ...(source.page === undefined ? {} : { page: source.page }),
-        retrieved: ctx.collected.retrieved,
-      };
-    }),
-    ...(brand.unknown.length === 0 ? {} : { unknown: [...brand.unknown] }),
-    name: brand.name,
-    ...(brand.legal === undefined ? {} : { legal: brand.legal }),
-    ...(brand.website === undefined ? {} : { website: brand.website }),
-    summary: brand.summary,
-  };
+  return brandRecordOf(ctx.brand, ctx.input.brandFolder, ctx.collected.retrieved);
 }
 
 /** The sidecar's words, checked: two sentences of introduction at most, no prestige, no measure the source does not print. */
@@ -153,8 +161,17 @@ function downloads(ctx: Context): SiteCollection["downloads"] {
   });
 }
 
+/** The collected products the sidecar selects, when it selects (one collected file, several collections); all of them otherwise. */
+function selected(input: DigestInput, collected: DigestInput["collected"]): DigestInput["collected"] {
+  const choice = input.site.select;
+  if (choice === undefined) return collected;
+  const products = collected.products.filter((product) => (product as Readonly<Record<string, unknown>>)[choice.by] === choice.value);
+  if (products.length === 0) refuse(`${input.folder}/data/${input.sidecar ?? "site.json"}`, "select", `no product of collected.json prints ${choice.by} "${choice.value}"`);
+  return { ...collected, products };
+}
+
 export function digestCollection(input: DigestInput): Digest {
-  const ctx = contextOf({ ...input, collected: relativePaths(input.collected, input.folder, `${input.folder}/data/collected.json`) });
+  const ctx = contextOf({ ...input, collected: selected(input, relativePaths(input.collected, input.folder, `${input.folder}/data/collected.json`)) });
   checkPlace(ctx);
   const name = recordName(ctx);
   const range = mapRange(ctx);
@@ -172,7 +189,8 @@ export function digestCollection(input: DigestInput): Digest {
   const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);
   if (twice !== undefined) refuse(ctx.files.collected, "products", `two products would both be ${twice}: a product and a decor share a name`);
   const { site, collected } = ctx;
-  const unknown = [...site.unknown, ...copyNote(ctx)];
+  checkWithheld(ctx);
+  const unknown = [...site.unknown, ...ctx.site.withheld.map((entry) => entry.note), ...copyNote(ctx)];
   const designer = collected.collection.designer ?? null;
   const collection: SiteCollection = {
     id: site.slug,

@@ -7,15 +7,16 @@
 import type { ReactElement } from "react";
 import { SiteMain } from "@/components/site/Rhythm";
 import type { Translate } from "@/components/site/i18n";
-import { BRANDS, brandPageHref, linkedBrands, type BrandEntry } from "@/components/prototype/brands";
+import { brandPageHref, linkedBrands, type BrandEntry } from "@/components/prototype/brands";
 import { categoryEntries, type CategoryEntry } from "@/components/prototype/categories";
 import { siteTranslator } from "@/components/prototype/messages";
-import { pageHref, showroomHref } from "@/components/prototype/nav";
+import { pageHref, showroomHref, spaceHref } from "@/components/prototype/nav";
+import { SPACES, spaceLabel } from "@/components/prototype/spaces";
 import { brandLogos } from "@/lib/brand-logos";
 import { getSite, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { showroomPhoto } from "@/lib/showroom-photos";
-import { CategoriesSection } from "./CategoriesSection";
+import { CategoriesSection, type CategoryTile } from "./CategoriesSection";
 import { CompanyBand, type BandBrand } from "./CompanyBand";
 import { Hero, type HeroWorld } from "./Hero";
 import { ServicesSection } from "./ServicesSection";
@@ -57,6 +58,26 @@ function bandBrands(brands: readonly BrandEntry[], locale: Locale): readonly Ban
   });
 }
 
+/**
+ * The four spaces as tiles (A-17): each named in the page's language, leading to its page, with the first three of its
+ * categories as its line and the photograph of its first category that has one, so no picture stands for a space it
+ * does not show.
+ */
+function spaceTiles(entries: readonly CategoryEntry[], locale: Locale): readonly CategoryTile[] {
+  const names = siteTranslator(locale, "site.spaces");
+  return SPACES.map((space) => {
+    const own = space.categoryIds.flatMap((id) => entries.filter((entry) => entry.id === id));
+    const photographed = own.find((entry) => entry.image !== null);
+    return {
+      id: `space-${space.id}`,
+      label: spaceLabel(space, names),
+      href: spaceHref(space.id, locale),
+      line: own.slice(0, 3).map((entry) => entry.label).join(" · "),
+      image: photographed?.image ?? null,
+    };
+  });
+}
+
 export async function HomePage({ locale }: { readonly locale: Locale }): Promise<ReactElement> {
   const [entries, site, showrooms, brands] = await Promise.all([categoryEntries(locale), getSite(locale), listShowrooms(locale), linkedBrands()]);
   const t = siteTranslator(locale, "site.home");
@@ -70,11 +91,11 @@ export async function HomePage({ locale }: { readonly locale: Locale }): Promise
           { label: t("seeCategories"), href: "#categories" },
         ]}
       />
-      <CategoriesSection categories={entries} allHref={pageHref("collections", locale)} />
+      <CategoriesSection categories={entries} spaces={spaceTiles(entries, locale)} allHref={pageHref("collections", locale)} />
       <CompanyBand
         showroomCount={showrooms.items.length}
         categoryCount={entries.length}
-        brandCount={BRANDS.length}
+        brandCount={brands.length}
         brands={bandBrands(brands, locale)}
         partnersHref={pageHref("brands", locale)}
       />

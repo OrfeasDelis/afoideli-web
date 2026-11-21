@@ -8,6 +8,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useState, type CSSProperties, type ReactElement } from "react";
+import { withGo } from "@/components/floor-bath/Mark";
 
 export interface HeroWorld {
   readonly id: string;
@@ -77,10 +78,10 @@ export function Hero({ title, worlds, links }: HeroProps): ReactElement {
         </nav>
         <div className="fb-home-hero__links">
           <Link href={first.href} className="fb-home-hero__link fb-home-hero__link--first">
-            {first.label}
+            {withGo(first.label)}
           </Link>
           <a href={second.href} className="fb-home-hero__link fb-home-hero__link--second">
-            {second.label}
+            {withGo(second.label)}
           </a>
         </div>
       </div>

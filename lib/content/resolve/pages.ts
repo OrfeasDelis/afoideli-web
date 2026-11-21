@@ -56,7 +56,7 @@ function featureView(ctx: Context, feature: HomePage["feature"]): FeatureView {
         })()
       : (() => {
           const product = record(ctx, "product", id);
-          return { name: product.name, lead: product.summary[ctx.locale], facts: specRows(ctx, product.keyFacts) };
+          return { name: product.name, lead: product.summary?.[ctx.locale] ?? "", facts: specRows(ctx, product.keyFacts) };
         })();
   return {
     title: feature.title[ctx.locale],

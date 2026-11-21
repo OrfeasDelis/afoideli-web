@@ -43,6 +43,9 @@
     "el": "Μπαταρία νιπτήρα μίας οπής",
     "en": "Single-hole washbasin mixer"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Μπαταρία νιπτήρα μίας οπής, προβολή στομίου 13 cm.",
     "en": "Single-hole washbasin mixer, spout projection 13 cm."
@@ -307,7 +310,8 @@
         "el": "42 02 1804WF: Chrome",
         "en": "42 02 1804WF: Chrome"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   ],
   "media": {
@@ -319,7 +323,8 @@
         "el": "42021804WF, μπαταρία νιπτήρα μίας οπής, φινίρισμα Chrome",
         "en": "42021804WF, single-hole washbasin mixer, Chrome finish"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

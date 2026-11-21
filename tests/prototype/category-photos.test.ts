@@ -122,7 +122,7 @@ describe("categoryEntries", () => {
   });
 
   it("takes accessories, which has no brand photograph, from the card of its first collection record", async () => {
-    const collection = await getCollection("el", "decor-walther-accessories");
+    const collection = await getCollection("el", "decor-walther-brownie");
     const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "accessories");
     expect(collection?.media.card).not.toBeNull();
     expect(entry?.image).toMatchObject({ src: collection?.media.card?.src, alt: collection?.media.card?.alt });

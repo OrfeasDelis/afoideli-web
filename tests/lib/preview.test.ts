@@ -1,6 +1,7 @@
 // Step 1.9: the preview route's switch (SITE_PLAN.md 4.3: DS_PREVIEW is on in development and review builds). The
-// route renders unless SITE_STAGE is production or DS_PREVIEW is "false"; an empty variable counts as unset, and any
-// other value stops with the variable's name, so a mistyped switch never silently turns the route on or off. The
+// route renders unless SITE_STAGE is production or DS_PREVIEW is off; an empty variable counts as unset, DS_PREVIEW is
+// read as lib/env.ts reads it (round 17: on, off, true, false, 1 and 0, so that the value the deployment uses never stops
+// the build), and any other value stops with the variable's name, so a mistyped switch never silently turns the route on or off. The
 // switch is the build's (step 1.10, DECISIONS.md 1.10): next.config.ts hands both variables to the build through `env`,
 // and Next.js writes their values in place of each literal process.env.NAME read, so lib/preview.ts reads them in no
 // other form.
@@ -8,7 +9,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import ts from "typescript";
 import { describe, expect, it } from "vitest";
-import { isPreviewEnabled } from "@/lib/preview";
+import { isPreviewEnabled, switchStage } from "@/lib/preview";
 
 const PREVIEW_FILE = join(import.meta.dirname, "..", "..", "lib", "preview.ts");
 
@@ -37,6 +38,7 @@ describe("isPreviewEnabled", () => {
     ["nothing set: a review build, the default stage", {}],
     ["the review stage", { SITE_STAGE: "review" }],
     ["DS_PREVIEW true in review", { SITE_STAGE: "review", DS_PREVIEW: "true" }],
+    ["DS_PREVIEW on, as lib/env.ts reads it", { DS_PREVIEW: "On" }],
     ["empty variables, read as unset", { SITE_STAGE: "", DS_PREVIEW: "" }],
   ])("is on for %s", (_label, env) => {
     expect(isPreviewEnabled(env)).toBe(true);
@@ -47,16 +49,24 @@ describe("isPreviewEnabled", () => {
     ["the production stage, even with DS_PREVIEW true", { SITE_STAGE: "production", DS_PREVIEW: "true" }],
     ["DS_PREVIEW false", { DS_PREVIEW: "false" }],
     ["DS_PREVIEW false in review", { SITE_STAGE: "review", DS_PREVIEW: "false" }],
+    ["DS_PREVIEW off, the deployment's value", { DS_PREVIEW: "off" }],
+    ["DS_PREVIEW 0", { DS_PREVIEW: "0" }],
   ])("is off for %s", (_label, env) => {
     expect(isPreviewEnabled(env)).toBe(false);
   });
 
   it.each([
-    ["DS_PREVIEW", { DS_PREVIEW: "off" }],
-    ["DS_PREVIEW", { DS_PREVIEW: "0" }],
+    ["DS_PREVIEW", { DS_PREVIEW: "maybe" }],
+    ["DS_PREVIEW", { DS_PREVIEW: "yes" }],
     ["SITE_STAGE", { SITE_STAGE: "staging" }],
   ])("refuses an unknown value of %s, naming it", (name, env) => {
     expect(() => isPreviewEnabled(env)).toThrow(name);
+  });
+
+  it("names the stage the switch was built for, review when none is named", () => {
+    expect(switchStage({})).toBe("review");
+    expect(switchStage({ SITE_STAGE: " " })).toBe("review");
+    expect(switchStage({ SITE_STAGE: "production" })).toBe("production");
   });
 
   it("reads the process environment by default", () => {

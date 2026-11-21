@@ -21,6 +21,7 @@ import type {
   ImageMode,
   OptionStatus,
   PageKey,
+  ProductUse,
   RoutedType,
 } from "./constants.ts";
 import type { Alternates } from "./routes.ts";
@@ -38,6 +39,8 @@ export interface ListQuery {
   readonly collection?: string;
   readonly category?: string;
   readonly sort?: "recommended" | "az";
+  /** Products only: each card with the finishes its record documents, as its collection's page lists them (round 17). */
+  readonly finishes?: boolean;
 }
 
 // ---------------------------------------------------------------- parts
@@ -225,6 +228,8 @@ export interface ProductCard {
   readonly summary: string;
   /** The facts that tell the product apart, as a source states them; the content records give none yet. */
   readonly facts?: readonly string[];
+  /** The uses the product's record lists (S-04), in its order; left out when it lists none. */
+  readonly uses?: readonly ProductUse[];
   /**
    * On its collection's page only (round 15, the fittings layout's cells): the finishes the product's own record
    * documents, in its order; left out when it documents none, and on every other card.
@@ -298,6 +303,8 @@ export interface ProductView extends PageCommon {
   readonly collection: RefView | null;
   /** To the collection, or to the brand when the product has none. */
   readonly back: LinkView;
+  /** The taxonomy category the record names, or null (round 17: the sheet's trail leads through its page). */
+  readonly category?: string | null;
   readonly type: string;
   readonly summary: string;
   readonly features: readonly string[];

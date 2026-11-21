@@ -17,6 +17,7 @@
     }
   ],
   "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
     "The article page, datasheet and catalogue print no description of the article",
     "The catalogue does not list this article",
     "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
@@ -35,10 +36,10 @@
     "el": "Ψηλή μπαταρία νιπτήρα μίας οπής",
     "en": "Single-hole high washbasin mixer"
   },
-  "summary": {
-    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
-    "en": "[PLACEHOLDER] Product description"
-  },
+  "use": [
+    "basin"
+  ],
+  "summary": null,
   "features": [
     {
       "el": "Ύψος 26,1 cm",
@@ -327,7 +328,8 @@
         "el": "50 02 E805WF: Chrome",
         "en": "50 02 E805WF: Chrome"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   ],
   "media": {
@@ -339,7 +341,8 @@
         "el": "5002E805WF, ψηλή μπαταρία νιπτήρα μίας οπής, φινίρισμα Chrome",
         "en": "5002E805WF, single-hole high washbasin mixer, Chrome finish"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

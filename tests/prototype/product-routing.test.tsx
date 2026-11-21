@@ -8,7 +8,7 @@
 import "@testing-library/jest-dom/vitest";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
-import { cleanup, screen, within } from "@testing-library/react";
+import { cleanup, screen } from "@testing-library/react";
 import type { ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
@@ -35,7 +35,13 @@ vi.mock("@/lib/content/sources/json", async () => {
   // A kitchen composition, as the importer writes Poetica's: a product record of the kitchens category.
   const kitchen = { ...template, id: "brand-b-kitchen-1", slug: "brand-b-kitchen-1", brand: "brand-b", category: "kitchens" };
   const withKitchens = withFile(files, "taxonomy/categories.json", [...taxonomy, { id: "kitchens", label: { el: "Κουζίνες", en: "Kitchens" }, subs: [] }]);
-  return { createJsonSource: () => createMemorySource(withFile(withKitchens, "products/brand-b-kitchen-1.json", kitchen)) };
+  // Octo X's configurator page stands on its collection record (round 17: none while the record is not served).
+  const collection = files["collections/brand-a-collection-1.json"] as Readonly<Record<string, unknown>>;
+  const brand = files["brands/brand-a.json"] as Readonly<Record<string, unknown>>;
+  const octo = { ...collection, id: "zucchetti-octo-x", slug: "zucchetti-octo-x", brand: "zucchetti", name: "Octo X" };
+  const withZucchetti = withFile(withKitchens, "brands/zucchetti.json", { ...brand, id: "zucchetti", slug: "zucchetti", name: "Zucchetti" });
+  const withOcto = withFile(withZucchetti, "collections/zucchetti-octo-x.json", octo);
+  return { createJsonSource: () => createMemorySource(withFile(withOcto, "products/brand-b-kitchen-1.json", kitchen)) };
 });
 
 import ProductRoute, { generateMetadata, generateStaticParams } from "@/app/[locale]/(site)/products/[product]/page";
@@ -103,15 +109,8 @@ describe("the product route", () => {
     expect((await generateMetadata(params(slug))).title).toBe(name);
   });
 
-  it("renders Octo X through the sheet, its configurator in the sheet's slot after the photograph and facts", async () => {
-    const container = await renderRoute("zucchetti-octo-x");
-    const configurator = container.querySelector("#configurator") as HTMLElement;
-
-    expectSheet(container, "Octo X");
-    expect(within(configurator).getByRole("heading", { level: 2, name: "Επιλέξτε μοντέλο και φινίρισμα" })).toBeInTheDocument();
-    expect(configurator.querySelector(".site-config")).not.toBeNull();
-    expect(container.querySelector(".fb-product-sheet")?.compareDocumentPosition(configurator)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
-    expect((await generateMetadata(params("zucchetti-octo-x"))).title).toBe("Octo X");
+  it("leads Octo X's product address to the configurator on its collection page, with a permanent redirect (D-09)", async () => {
+    await expect(ProductRoute(params("zucchetti-octo-x"))).rejects.toThrow(/^NEXT_REDIRECT;permanent;\/collections\/zucchetti-octo-x#configurator$/u);
   });
 
   it("answers Not found for a slug that names no product", async () => {

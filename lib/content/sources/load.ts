@@ -2,7 +2,7 @@
 // schema, require the files the site cannot do without, then run the integrity pass and the gates of the stage.
 // Problems are collected, never thrown one by one. loadContent fails once, with all of them, and deep-freezes the
 // result. `npm run content:check` calls checkContent directly.
-import { ENTITY_TYPES, OPTIONAL_PAGE_KEYS, PAGE_KEYS } from "../constants.ts";
+import { ENTITY_TYPES, PAGE_KEYS } from "../constants.ts";
 import type { EntityType, PageKey, Stage } from "../constants.ts";
 import { deepFreeze } from "../freeze.ts";
 import { NO_PUBLIC_FILES } from "../integrity/files.ts";
@@ -39,12 +39,19 @@ export interface CheckResult {
   readonly fileCount: number;
 }
 
-/** The files without which no page can render: the site and the eight page records (SITE_PLAN.md 2.9); not the optional ones. */
-export const REQUIRED_FILES: readonly string[] = [
-  "site/settings.json",
-  "site/navigation.json",
-  ...PAGE_KEYS.filter((key) => !OPTIONAL_PAGE_KEYS.includes(key)).map((key) => `pages/${key}.json`),
-];
+/**
+ * The files without which no page can render, which the loader requires: the site's two (SITE_PLAN.md 2.9). Since round 17
+ * a page record is optional: the seed's eight placeholder page records are test fixtures (R-14), and the pages the site
+ * serves are built from the records of other types; a page record, once written, gives its page what it holds.
+ */
+export const SITE_FILES: readonly string[] = ["site/settings.json", "site/navigation.json"];
+
+/**
+ * The files the agent API never deletes (lib/agent-api/overlay.ts, docs/agent-api.md): the site's two and the places of the
+ * page records, the eight SITE_PLAN.md 2.9 named and the Privacy page's (R-35). Kept as it was: round 17 leaves the agent
+ * API unchanged, and a page record is optional to the loader alone.
+ */
+export const REQUIRED_FILES: readonly string[] = [...SITE_FILES, ...PAGE_KEYS.map((key) => `pages/${key}.json`)];
 
 interface Parsed {
   readonly file: string;
@@ -63,7 +70,7 @@ function parseFiles(files: ContentFiles): { parsed: Parsed[]; problems: Problem[
       const validation = validateFile(file, kind, value);
       return validation.ok ? { parsed: { file, kind, data: validation.data }, problems: [] } : { problems: validation.problems };
     });
-  const missing = REQUIRED_FILES.filter((file) => !(file in files)).map((file) => problem(file, [], "file", "required file is missing"));
+  const missing = SITE_FILES.filter((file) => !(file in files)).map((file) => problem(file, [], "file", "required file is missing"));
   return {
     parsed: results.flatMap((result) => (result.parsed ? [result.parsed] : [])),
     problems: [...results.flatMap((result) => result.problems), ...missing],

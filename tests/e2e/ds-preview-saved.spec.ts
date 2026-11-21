@@ -35,11 +35,23 @@ const OWN_FIRST_SELECTION = /^Loire · Noble · 120×280\scm · 6\smm$/;
 /** Where a static import serves a vendored image. */
 const SERVED_IMAGE = /^\/_next\/static\/media\//;
 
-/** The page's console errors and page errors from now on. */
+/**
+ * The browser asks every site for /favicon.ico, and the site has none yet: the owner supplies it (SITE_PLAN.md section 7).
+ * It goes at app/favicon.ico, with "/favicon.ico" added to ROUTE_FILES in lib/security/paths.ts (tests/security/proxy.test.ts
+ * asks for both); then the browser's 404 for it ends, and so can this exception (round 17, R-50).
+ */
+const FAVICON = "/favicon.ico";
+
+/** Whether a console message is the browser's report of the missing favicon. */
+function isFaviconMiss(url: string): boolean {
+  return URL.canParse(url) && new URL(url).pathname === FAVICON;
+}
+
+/** The page's console errors and page errors from now on, but the missing favicon's. */
 function errorsOf(page: Page): readonly string[] {
   const errors: string[] = [];
   page.on("console", (message) => {
-    if (message.type() === "error") errors.push(`console: ${message.text()} (${message.location().url})`);
+    if (message.type() === "error" && !isFaviconMiss(message.location().url)) errors.push(`console: ${message.text()} (${message.location().url})`);
   });
   page.on("pageerror", (error) => {
     errors.push(`page: ${error.message}`);

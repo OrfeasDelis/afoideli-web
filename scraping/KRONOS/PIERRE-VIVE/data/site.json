@@ -1,0 +1,403 @@
+{
+  "slug": "kronos-pierre-vive",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πλακίδια με την όψη και την υφή της φυσικής πέτρας, σε τέσσερα χρώματα και τρεις επιφάνειες, για εσωτερικούς και εξωτερικούς χώρους.",
+      "en": "Tiles with the look and texture of natural stone, in four colours and three surfaces, for indoor and outdoor spaces."
+    },
+    "intro": {
+      "el": "Το PIERRE VIVE είναι ένας φόρος τιμής στη φυσική πέτρα, με την αυθεντική της υφή. Δύο γραφικά ύφη ορίζουν τη συλλογή, το Noble, μινιμαλιστικό και σύγχρονο, και το Ancienne, με παλαιωμένη και φθαρμένη όψη, και το Trace προσθέτει μια ανάγλυφη επιφάνεια.",
+      "en": "PIERRE VIVE is a homage to natural stone, with the authentic texture of stone. Two graphic styles define the collection, ‘Noble’, minimalist, modern and contemporary, and ‘Ancienne’, with its antique, weathered and distressed look, and Trace introduces a structured surface."
+    },
+    "source": "Kronos Ceramiche, Pierre Vive collection page (en): the first sentences of its introduction and of its graphic styles paragraph, shortened",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "6 mm, 9 mm και 20 mm",
+      "en": "6 mm, 9 mm and 20 mm"
+    }
+  ],
+  "glossary": {
+    "Noble": "Noble",
+    "Ancienne": "Ancienne",
+    "Trace": "Trace",
+    "Ancienne Vintage": "Ancienne Vintage",
+    "COMPLIANT WITH STANDARDS": "Συμμόρφωση με πρότυπα",
+    "STAIN RESISTANCE": "Αντοχή στους λεκέδες",
+    "WATER ABSORPTION": "Υδαταπορρόφηση",
+    "THERMAL SHOCK RESISTANCE": "Αντοχή σε θερμικό σοκ",
+    "SURFACE QUALITY": "Ποιότητα επιφάνειας",
+    "STRAIGHTNESS DEVIATION": "Απόκλιση ευθύτητας",
+    "SQUARENESS DEVIATION": "Απόκλιση ορθογωνιότητας",
+    "FLATNESS": "Επιπεδότητα",
+    "FROST RESISTANCE": "Αντοχή στον παγετό",
+    "NO DAMAGE": "Καμία φθορά",
+    "COMPLIES WITH STANDARDS": "Συμμορφώνεται με τα πρότυπα",
+    "CLASSE 5": "Κλάση 5"
+  },
+  "surfaces": [
+    {
+      "name": "Noble",
+      "id": "noble",
+      "desc": {
+        "el": "Μινιμαλιστικό, μοντέρνο και σύγχρονο",
+        "en": "Minimalist, modern and contemporary"
+      }
+    },
+    {
+      "name": "Trace",
+      "id": "trace",
+      "desc": {
+        "el": "Ανάγλυφη επιφάνεια που αναδεικνύει την απτική ποιότητα του υλικού",
+        "en": "A structured surface that enhances the tactile quality of the material"
+      }
+    },
+    {
+      "name": "Ancienne",
+      "id": "ancienne",
+      "desc": {
+        "el": "Παλαιωμένη και φθαρμένη όψη",
+        "en": "Antique, weathered and distressed look"
+      }
+    },
+    {
+      "name": "Ancienne Vintage",
+      "id": "ancienne-vintage"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Loire",
+      "image": "images/loirenoble_1.jpg",
+      "surfaces": [
+        "Noble"
+      ],
+      "proof": "Collection page: the circle image beside the heading «loire noble» of the colour tables (its caption in collected.json); only the circle image sits beside its printed name."
+    },
+    {
+      "option": "Loire",
+      "image": "images/loireancienne_1.jpg",
+      "surfaces": [
+        "Ancienne"
+      ],
+      "proof": "Collection page: the circle image beside the heading «loire ancienne» of the colour tables (its caption in collected.json); only the circle image sits beside its printed name."
+    },
+    {
+      "option": "Orval",
+      "image": "images/orvalnoble_1.jpg",
+      "surfaces": [
+        "Noble"
+      ],
+      "proof": "Collection page: the circle image beside the heading «orval noble» of the colour tables (its caption in collected.json); only the circle image sits beside its printed name."
+    },
+    {
+      "option": "Orval",
+      "image": "images/orvalancienne_1.jpg",
+      "surfaces": [
+        "Ancienne"
+      ],
+      "proof": "Collection page: the circle image beside the heading «orval ancienne» of the colour tables (its caption in collected.json); only the circle image sits beside its printed name."
+    },
+    {
+      "option": "Morvan",
+      "image": "images/morvannoble_1.jpg",
+      "surfaces": [
+        "Noble"
+      ],
+      "proof": "Collection page: the circle image beside the heading «morvan noble» of the colour tables (its caption in collected.json); only the circle image sits beside its printed name."
+    },
+    {
+      "option": "Morvan",
+      "image": "images/morvanancienne_1.jpg",
+      "surfaces": [
+        "Ancienne"
+      ],
+      "proof": "Collection page: the circle image beside the heading «morvan ancienne» of the colour tables (its caption in collected.json); only the circle image sits beside its printed name."
+    },
+    {
+      "option": "Brionne",
+      "image": "images/brionnenoble_1.jpg",
+      "surfaces": [
+        "Noble"
+      ],
+      "proof": "Collection page: the circle image beside the heading «brionne noble» of the colour tables (its caption in collected.json); only the circle image sits beside its printed name."
+    },
+    {
+      "option": "Brionne",
+      "image": "images/brionneancienne_1.jpg",
+      "surfaces": [
+        "Ancienne"
+      ],
+      "proof": "Collection page: the circle image beside the heading «brionne ancienne» of the colour tables (its caption in collected.json); only the circle image sits beside its printed name."
+    }
+  ],
+  "applications": [
+    {
+      "from": "FLOOR (caption)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "STAIRCASES (caption)",
+      "as": []
+    },
+    {
+      "from": "OUTDOOR WALL (caption)",
+      "as": [
+        "wall",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "K-LIGHT (caption)",
+      "as": []
+    },
+    {
+      "from": "INDOOR FLOOR (caption)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "OUTDOOR FLOOR (caption)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "WASHBASIN (caption)",
+      "as": []
+    },
+    {
+      "from": "KITCHEN (caption)",
+      "as": []
+    },
+    {
+      "from": "BENCH (caption)",
+      "as": []
+    },
+    {
+      "from": "KITCHEN WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "KITCHEN MODULE (caption)",
+      "as": []
+    },
+    {
+      "from": "WALKWAY (caption)",
+      "as": []
+    },
+    {
+      "from": "NICHE (caption)",
+      "as": []
+    },
+    {
+      "from": "SHOWER TRAY (caption)",
+      "as": []
+    },
+    {
+      "from": "CLOSE (caption)",
+      "as": []
+    },
+    {
+      "from": "SHOWER WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "both indoor and outdoor spaces (text)",
+      "as": [
+        "floor",
+        "wall",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "images/PierreVive_1.jpg",
+      "alt": {
+        "el": "Pierre Vive της Kronos, φωτογραφία από τη σελίδα της συλλογής",
+        "en": "Pierre Vive by Kronos, a photograph from the collection page"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/PierreVive_9.jpg",
+      "alt": {
+        "el": "Pierre Vive της Kronos, φωτογραφία από τη σελίδα της συλλογής",
+        "en": "Pierre Vive by Kronos, a photograph from the collection page"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/pierre-vive.pdf",
+      "label": {
+        "el": "Κατάλογος Pierre Vive",
+        "en": "Pierre Vive catalogue"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Kronos, κατάλογος PIERRE VIVE TIMELESS NATURE, σελίδα PDF 69: μόνο οι τιμές που ο πίνακας δίνει ίδιες για όλα τα πάχη",
+      "en": "Kronos, catalogue PIERRE VIVE TIMELESS NATURE, PDF page 69: only the values the table gives alike for every thickness"
+    },
+    "columns": [
+      {
+        "heading": "6mm 120x280 · 9mm · 9mm GRIP · SKE 2.0",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "all"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "RELEASE OF HAZARDOUS SUBSTANCES",
+        "note": "The text read prints the norm as «DM-1-2-2007-Reg-CE 193-2004», which is garbled (the regulation is 1935/2004); the row waits for the rendered page."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Vestige": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Collage A/B": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Trace Mix": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Papillon": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico 3,5x15": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Battiscopa": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Close": {
+        "el": "Τελείωμα",
+        "en": "Trim"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The website's colour tables give each decor and mosaic article a «View Image» file whose name is the article's code (collected as images/<code>.jpg or .webp, the image of the decor row with that code); checked for every row by this sidecar's build script."
+  },
+  "withheld": [
+    {
+      "code": "PV042",
+      "note": "PV042 is not shown: the website prints it as Orval Ancienne 40x80, the catalogue's code table (PDF page 64) as LOIRE; it waits for Kronos's answer (collect-samples question 1)."
+    },
+    {
+      "code": "PV057",
+      "note": "PV057 is not shown: the website prints it as Orval Ancienne grip 60x60, the catalogue's code table as LOIRE GRIP; it waits for Kronos's answer (collect-samples question 1)."
+    },
+    {
+      "code": "PV186",
+      "note": "PV186 is not shown: the catalogue prints Mosaico 3x3 at 3 mm on its decor plate (PDF page 62) and at 9 mm in its code and packaging tables; it waits for a check of the rendered pages."
+    },
+    {
+      "code": "PV187",
+      "note": "PV187 is not shown: the catalogue prints Mosaico 3x3 at 3 mm on its decor plate (PDF page 62) and at 9 mm in its code and packaging tables; it waits for a check of the rendered pages."
+    },
+    {
+      "code": "PV188",
+      "note": "PV188 is not shown: the catalogue prints Mosaico 3x3 at 3 mm on its decor plate (PDF page 62) and at 9 mm in its code and packaging tables; it waits for a check of the rendered pages."
+    },
+    {
+      "code": "PV189",
+      "note": "PV189 is not shown: the catalogue prints Mosaico 3x3 at 3 mm on its decor plate (PDF page 62) and at 9 mm in its code and packaging tables; it waits for a check of the rendered pages."
+    },
+    {
+      "code": "PV226",
+      "note": "PV226 is not shown: the catalogue's code table prints Close as 6x60 - 2¾\"x24\", its packaging table and the caption on PDF page 43 as 2 3/8 inches; it waits for a check of the rendered pages."
+    },
+    {
+      "code": "PV227",
+      "note": "PV227 is not shown: the catalogue's code table prints Close as 6x60 - 2¾\"x24\", its packaging table and the caption on PDF page 43 as 2 3/8 inches; it waits for a check of the rendered pages."
+    },
+    {
+      "code": "PV228",
+      "note": "PV228 is not shown: the catalogue's code table prints Close as 6x60 - 2¾\"x24\", its packaging table and the caption on PDF page 43 as 2 3/8 inches; it waits for a check of the rendered pages."
+    },
+    {
+      "code": "PV229",
+      "note": "PV229 is not shown: the catalogue's code table prints Close as 6x60 - 2¾\"x24\", its packaging table and the caption on PDF page 43 as 2 3/8 inches; it waits for a check of the rendered pages."
+    }
+  ],
+  "leftOut": {
+    "collection.shadeVariation": "The shade variation (V2 for Noble, v4 for Ancienne) is printed per surface; the record has no field for it yet.",
+    "collection.catalogueCaptions": "The catalogue's captions describe its own photographs, which were not extracted.",
+    "collection.articles": "One entry per code as each source prints it, kept for checking; the size rows carry the codes.",
+    "collection.colours[].printed": "Where each source prints the colour's name; the record names it as the catalogue's text does.",
+    "collection.decors[].kind": "Whether a row is a decor, a mosaic or a trim; each family's product names its type.",
+    "collection.decors[].printedWeb": "The website's line for the row, kept for checking.",
+    "collection.decors[].printedCatalogue": "The catalogue's line for the row, kept for checking.",
+    "collection.technical[].requirement": "The requirement column is not shown: the table shows the declared values only.",
+    "collection.documents[].label": "The link's text on the page («Download Catalog»); the download is labelled by the sidecar.",
+    "collection.documents[].languages": "The catalogue's languages are not shown.",
+    "collection.sizes[].pieces": "The pieces of a Modulo pattern (60x90 and 60x30, …) are printed under its heading; the size row shows the module's name only, and the pieces wait for a field of their own.",
+    "collection.images[].code": "The article code a website photograph is named by; the decor rows tie their own.",
+    "collection.images[].group": "The colour heading a gallery image sits under; only the circle images are tied, by their caption."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "The alt text of the card and opening photographs names the collection only: the files were not downloaded and the page prints no captions, so the scenes are to be described when the files are seen.",
+    "Trace is a surface in the catalogue (PDF pages 3 and 64) and a decor in the website's «Decors» table; the record follows the catalogue.",
+    "Trace Mix is printed 40x30 - 16\"x12\" in the catalogue and 30x40 - 12\"x16\" on the website; the record shows the catalogue's line.",
+    "The rows of the technical table that depend on the thickness (6 mm 120x280, 9 mm, 9 mm GRIP, SKE 2.0) were read with errors and are not shown; slip resistance and packaging are not shown either.",
+    "The twelve trim codes of the catalogue (Battiscopa and Close) are not on the website.",
+    "No designer is printed.",
+    "No price, stock or delivery data is shown."
+  ],
+  "notes": [
+    "Built by /tmp/r17/build/pv.py in round 17 (wave 2): option images and decor images checked against collected.json."
+  ]
+}

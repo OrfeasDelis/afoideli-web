@@ -2,6 +2,53 @@
   "slug": "treemme-aurelia",
   "category": "taps",
   "sub": "treemme",
+  "options": "finishes",
+  "printedFinishes": {
+    "document": "documents/photo-catalog-it-2c11-cc-au-zz.pdf",
+    "page": "PDF pages 5 and 7 (the finish line under the photographs of the mixers in each finish)",
+    "finishes": [
+      {
+        "code": "NN",
+        "name": "matt black"
+      },
+      {
+        "code": "UZ",
+        "name": "brushed brass"
+      },
+      {
+        "code": "SZ",
+        "name": "brushed rose gold"
+      },
+      {
+        "code": "CC",
+        "name": "chrome"
+      },
+      {
+        "code": "DZ",
+        "name": "brushed gold"
+      },
+      {
+        "code": "NF",
+        "name": "brushed nickel"
+      },
+      {
+        "code": "CZ",
+        "name": "brushed black chrome"
+      },
+      {
+        "code": "HH",
+        "name": "polished black chrome"
+      },
+      {
+        "code": "DD",
+        "name": "gold"
+      },
+      {
+        "code": "NL",
+        "name": "polished nickel"
+      }
+    ]
+  },
   "copy": {
     "summary": {
       "el": "Μπαταρίες μονής λαβής από ορείχαλκο, σχέδιο του Danilo Fedeli, για νιπτήρα, μπιντέ, μπανιέρα και ντους.",
@@ -77,6 +124,30 @@
           "The page's heading and its file names print the article code RWIT 2C03 CC 50; its meta description prints RWIT 2C03 CC 01. Confirm the code before publishing."
         ]
       }
+    },
+    "uses": {
+      "Washbasin": [
+        "basin"
+      ],
+      "Built-in washbasin": [
+        "basin"
+      ],
+      "Bidet": [
+        "bidet"
+      ],
+      "Washbasin, Bathtub": [
+        "basin",
+        "bath"
+      ],
+      "Bathtub": [
+        "bath"
+      ],
+      "Shower heads": [
+        "shower"
+      ],
+      "Shower": [
+        "shower"
+      ]
     }
   },
   "leftOut": {},
@@ -84,13 +155,14 @@
     "info"
   ],
   "unknown": [
-    "The 12 finishes are not listed in the page's HTML: the site loads them from its API, which robots.txt disallows, so no finish is shown.",
+    "The collection page says «available in 12 finishes» and loads the list from its API, which robots.txt disallows; the photographic catalogue (the same file under each product, PDF pages 5 and 7) prints 10 finishes with their codes, and those are shown. The other two are named in no collected source.",
     "No product photograph is in the pages' HTML (the Photographic catalog PDFs hold them, not extracted), so every product shows the placeholder.",
-    "The product pages print no description, so each product's summary is the labelled placeholder.",
+    "The product pages print no description, so no product has a summary line (S-03).",
     "The product pages print their characteristics as icon values without labels (spare part codes, flow rates such as 5 l/min, cartridge codes); the products do not show them.",
     "Twelve of the 44 Aurelia products in the site's sitemap were collected.",
     "Exploded views, 3D, DXF and DWG files are behind a lock on the site and were not downloaded.",
-    "No price, stock or delivery data is shown."
+    "No price, stock or delivery data is shown.",
+    "The catalogue photographs each finish on a mixer but ties no photograph to a product; no finish has a picture, and the catalogue does not say which product is made in which finish."
   ],
   "notes": [
     "Groups on the collection page (fittings layout, by the Greek type): Νιπτήρας 6 (IT 2C11, IT 2C18, RWIT 2CA5, RWIT 2C14, IT 2C61, RWIT 2C68, the last typed «Washbasin, Bathtub»), Μπιντέ 1 (IT 2C22), Ντους 2 (IT RTBR 364, RWIT 8A46), Μπανιέρα 3 (RWIT 2CD7, IT 2C68, RWIT 2C03).",

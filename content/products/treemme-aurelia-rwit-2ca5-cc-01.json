@@ -11,6 +11,7 @@
     }
   ],
   "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
     "9 printed values have no label and are not shown: ITRTVT254ZZ, ITRTAE145ZZ, ITRTAT118ZZ, RWIT51C5ZZ90, 6 l/min, C3, 1,5 CM --> RWIT51A5ZZ80, 3 CM --> RWIT51A5ZZ85, 5 CM --> RWIT51A5ZZ90",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
@@ -22,10 +23,10 @@
     "el": "Νιπτήρας εντοιχισμού",
     "en": "Built-in washbasin"
   },
-  "summary": {
-    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
-    "en": "[PLACEHOLDER] Product description"
-  },
+  "summary": null,
+  "use": [
+    "basin"
+  ],
   "formats": [],
   "formatLegend": [],
   "finishes": [],

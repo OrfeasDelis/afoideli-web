@@ -227,6 +227,24 @@
   min-width: 0;
 }
 
+/* ---------- One or two similar collections: horizontal cards, two across from 761px (A-21) ----------
+   The card's 4:5 photograph 160px wide beside its brand, name, line and facts, so a lone card no longer stands in a row
+   built for four. */
+@media (min-width: 761px) {
+  .site-frame .fb-tile-similar__grid--few .ad-card {
+    display: grid;
+    grid-template-columns: 10rem minmax(0, 1fr);
+    column-gap: var(--fb-c-gap);
+    align-items: start;
+  }
+  .site-frame .fb-tile-similar__grid--few .ad-card__body {
+    padding-top: 0;
+  }
+  .site-frame .fb-tile-similar__grid.fb-tile-similar__grid--few {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 /* ---------- From 761px: the about split side by side, two across ---------- */
 @media (min-width: 761px) {
   .fb-tile-photos {

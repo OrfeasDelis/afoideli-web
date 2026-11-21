@@ -3,7 +3,8 @@
 // opposite of the build's (DECISIONS.md 1.10: the preview route's switch is the build's). Playwright's own web server
 // (playwright.config.ts) inherits the run's environment instead. The server is one Node process, the Next.js CLI run
 // directly rather than through npm, so stop() ends it whole; a test stops it in a finally block, and no process
-// outlives the run. Ports 3101 to 3149 are free for this; Playwright's server uses 3100.
+// outlives the run. Ports 3101 to 3149 are free for this; Playwright's server uses 3100. Round 17: E2E_OWN_PORT names
+// another port for a run that may use only some (sidePort), and errors() gives what the server wrote to its error output.
 import { spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
@@ -17,6 +18,14 @@ export interface TestServer {
   readonly baseURL: string;
   /** Ends the server and waits until its process has exited. */
   stop(): Promise<void>;
+  /** The end of what the server wrote to its error output so far. */
+  errors(): string;
+}
+
+/** The port a test's own server takes: its own, or E2E_OWN_PORT's when the run names one. */
+export function sidePort(port: number): number {
+  const named = Number(process.env.E2E_OWN_PORT ?? "");
+  return Number.isInteger(named) && named > 0 ? named : port;
 }
 
 function pause(ms: number): Promise<void> {
@@ -47,7 +56,7 @@ export async function startServer(port: number, env: Readonly<Record<string, str
     }
     try {
       await fetch(baseURL, { redirect: "manual" });
-      return { baseURL, stop };
+      return { baseURL, stop, errors: () => errorOutput };
     } catch {
       await pause(POLL_INTERVAL_MS);
     }

@@ -8,7 +8,7 @@ import { getEnv } from "../env.ts";
 import type { Env } from "../env.ts";
 import { createContentApi } from "./api.ts";
 import type { ContentApi } from "./api.ts";
-import type { Locale, PageKey, RoutedType } from "./constants.ts";
+import type { Locale, PageKey, RoutedType, Stage } from "./constants.ts";
 import type { ContentSource } from "./source.ts";
 import { createJsonSource } from "./sources/json.ts";
 import type {
@@ -29,7 +29,7 @@ import type {
 } from "./views.ts";
 
 export type * from "./views.ts";
-export type { Application, EnquiryType, EntityType, ImageMode, Locale, OptionStatus, PageKey, RoutedType } from "./constants.ts";
+export type { Application, EnquiryType, EntityType, ImageMode, Locale, OptionStatus, PageKey, ProductUse, RoutedType } from "./constants.ts";
 
 let api: ContentApi | null = null;
 
@@ -47,6 +47,15 @@ function content(): ContentApi {
     api = createContentApi(createSource(env), { stage: env.SITE_STAGE });
   }
   return api;
+}
+
+/**
+ * The stage the site serves (SITE_PLAN.md 2.8; round 17): review renders every record, production published records
+ * alone. What the content layer serves is decided by it; the prototype's own lists that are no records (the design
+ * system's demo pages) read it too, so that they never outlast the review stage.
+ */
+export function getStage(): Stage {
+  return getEnv().SITE_STAGE;
 }
 
 export async function getSite(locale: Locale): Promise<SiteView> {

@@ -74,14 +74,18 @@ export function storyPath(id: string, locale: Locale): string {
   return `${pagePath("moodboard", locale)}#${assertSlug(id, "story id")}`;
 }
 
-/** Contact with the request type and showroom preset (SITE_PLAN.md 1.3): /contact?type=…&showroom=…#enquiry. */
-export function contactPath(locale: Locale, preset: { readonly type?: EnquiryType; readonly showroom?: string } = {}): string {
+/**
+ * Contact with the request type and showroom preset (SITE_PLAN.md 1.3): /contact?type=…&showroom=…#enquiry; since round 17
+ * (D-07) also the category an enquiry is about, &category=…, which Home's empty categories send.
+ */
+export function contactPath(locale: Locale, preset: { readonly type?: EnquiryType; readonly showroom?: string; readonly category?: string } = {}): string {
   if (preset.type !== undefined && !(ENQUIRY_TYPES as readonly string[]).includes(preset.type)) {
     throw new RangeError(`routes: "${preset.type}" is not a request type (${ENQUIRY_TYPES.join(", ")})`);
   }
   const query = [
     ...(preset.type === undefined ? [] : [`type=${preset.type}`]),
     ...(preset.showroom === undefined ? [] : [`showroom=${assertSlug(preset.showroom, "showroom id")}`]),
+    ...(preset.category === undefined ? [] : [`category=${assertSlug(preset.category, "category id")}`]),
   ].join("&");
   return `${pagePath("contact", locale)}${query ? `?${query}` : ""}${ENQUIRY_ANCHOR}`;
 }

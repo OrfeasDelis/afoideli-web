@@ -44,6 +44,9 @@
     "el": "Ηλεκτρονική μπαταρία νιπτήρα μίας οπής",
     "en": "Single-hole electronic washbasin mixer"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Ηλεκτρονική μπαταρία νιπτήρα μίας οπής, προβολή στομίου 11,5 cm.",
     "en": "Single-hole electronic washbasin mixer, spout projection 11,5 cm."
@@ -340,7 +343,8 @@
         "el": "50 02 2504WF: Chrome",
         "en": "50 02 2504WF: Chrome"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   ],
   "media": {
@@ -352,7 +356,8 @@
         "el": "50022504WF, ηλεκτρονική μπαταρία νιπτήρα μίας οπής, φινίρισμα Chrome",
         "en": "50022504WF, single-hole electronic washbasin mixer, Chrome finish"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

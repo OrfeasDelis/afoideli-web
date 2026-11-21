@@ -171,17 +171,28 @@ function categoryText(category) {
     .join("\n");
 }
 
-/** Every sidecar of the supplier folders: scraping/<BRAND>/<COLLECTION>/data/site.json, in folder order. */
+/**
+ * Every digested sidecar of the supplier folders: scraping/<BRAND>/<COLLECTION>/data/site.json, or each
+ * data/site.<name>.json of a folder that holds several collections (Decor Walther), in folder order; a sidecar whose
+ * collection has no record in content/collections yet (written, not digested) is not listed.
+ */
 function sidecars() {
   const scraping = `${root}/scraping`;
   const folders = readdirSync(scraping, { withFileTypes: true }).filter((entry) => entry.isDirectory() && entry.name !== "schemas");
   return folders.flatMap((brand) =>
     readdirSync(`${scraping}/${brand.name}`, { withFileTypes: true })
       .filter((entry) => entry.isDirectory())
-      .map((collection) => `${scraping}/${brand.name}/${collection.name}/data/site.json`)
-      .filter((file) => existsSync(file))
+      .flatMap((collection) => {
+        const data = `${scraping}/${brand.name}/${collection.name}/data`;
+        if (!existsSync(data)) return [];
+        return readdirSync(data)
+          .filter((name) => /^site(\.[a-z0-9-]+)?\.json$/.test(name))
+          .sort()
+          .map((name) => `${data}/${name}`);
+      })
       .sort()
-      .map((file) => JSON.parse(readFileSync(file, "utf8"))),
+      .map((file) => JSON.parse(readFileSync(file, "utf8")))
+      .filter((sidecar) => existsSync(`${root}/content/collections/${sidecar.slug}.json`)),
   );
 }
 

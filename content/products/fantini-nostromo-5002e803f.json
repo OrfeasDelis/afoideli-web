@@ -43,6 +43,9 @@
     "el": "Μπαταρία νιπτήρα μίας οπής με επιμηκυμένο στόμιο",
     "en": "Single-hole washbasin mixer with extended spout"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Μπαταρία νιπτήρα μίας οπής με επιμηκυμένο στόμιο, προβολή στομίου 14,5 cm.",
     "en": "Single-hole washbasin mixer with extended spout, spout projection 14,5 cm."
@@ -385,7 +388,8 @@
         "el": "50 02 E803F: Chrome",
         "en": "50 02 E803F: Chrome"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   ],
   "media": {
@@ -397,7 +401,8 @@
         "el": "5002E803F, μπαταρία νιπτήρα μίας οπής με επιμηκυμένο στόμιο, φινίρισμα Chrome",
         "en": "5002E803F, single-hole washbasin mixer with extended spout, Chrome finish"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

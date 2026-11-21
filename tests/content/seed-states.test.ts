@@ -13,6 +13,9 @@ import { createMemorySource } from "@/lib/content/sources/memory";
 import { readSeed } from "./seed-files";
 import type { Seed } from "./seed-files";
 
+/** The seed's page records: SITE_PLAN.md 2.9's eight. The Privacy page (round 17, R-35) has none until the owner's notice. */
+const SEED_PAGE_KEYS = PAGE_KEYS.filter((key) => key !== "privacy");
+
 const BRANDS = ["brand-a", "brand-b", "brand-c"] as const;
 
 /** SITE_PLAN.md 2.9 with the counts of 2.10. */
@@ -21,7 +24,7 @@ const FILES = [
   "site/navigation.json",
   "site/redirects.json",
   "taxonomy/categories.json",
-  ...PAGE_KEYS.map((key) => `pages/${key}.json`),
+  ...SEED_PAGE_KEYS.map((key) => `pages/${key}.json`),
   ...BRANDS.map((brand) => `brands/${brand}.json`),
   ...BRANDS.flatMap((brand) => [1, 2].map((n) => `collections/${brand}-collection-${n}.json`)),
   ...BRANDS.flatMap((brand) => [1, 2, 3, 4, 5, 6].map((n) => `products/${brand}-product-${n}.json`)),
@@ -120,9 +123,12 @@ function home(): HomePage {
 }
 
 describe("the seed's files", () => {
-  it("are those of SITE_PLAN.md 2.9, with the counts of 2.10 and no redirect", () => {
+  it("are those of SITE_PLAN.md 2.9, with the counts of 2.10, and the redirects of the one record split since (S-01)", () => {
     expect(Object.keys(seed.files).sort()).toEqual([...FILES].sort());
-    expect(seed.files["site/redirects.json"]).toEqual([]);
+    expect(seed.files["site/redirects.json"]).toEqual([
+      { from: "/collections/decor-walther-accessories", to: "/categories/accessories" },
+      { from: "/en/collections/decor-walther-accessories", to: "/en/categories/accessories" },
+    ]);
   });
 
   it("write each placeholder of a record in Greek and in English, so a page in the wrong language shows", () => {
@@ -246,8 +252,9 @@ describe("through the data layer", () => {
       showroom: api.getShowroom,
     };
     for (const locale of LOCALES) {
-      expect((await api.getSite(locale)).navigation.header).toHaveLength(6);
-      for (const key of PAGE_KEYS) expect(await api.getPage(locale, key), `${locale} ${key}`).not.toBeNull();
+      // SITE_PLAN.md 1.2's six, but Moodboard (D-06), Products and Company, which have no page (R-17, round 17).
+      expect((await api.getSite(locale)).navigation.header).toHaveLength(4);
+      for (const key of SEED_PAGE_KEYS) expect(await api.getPage(locale, key), `${locale} ${key}`).not.toBeNull();
       for (const type of ROUTED_TYPES) {
         for (const slug of await api.listSlugs(type)) expect(await getters[type](locale, slug), `${locale} ${type} ${slug}`).not.toBeNull();
       }

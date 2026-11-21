@@ -1,4 +1,5 @@
-// lib/content/index.ts (SITE_PLAN.md 2.11): what templates import. It exports exactly the fourteen functions of 2.11,
+// lib/content/index.ts (SITE_PLAN.md 2.11): what templates import. It exports exactly the fourteen functions of 2.11 and,
+// since round 17, getStage (the stage the site serves, which the prototype's demo pages read),
 // binds them to the adapter CONTENT_SOURCE names (json: content/ and public/ under the working folder) at the stage
 // SITE_STAGE names, creates that adapter once, and answers null for a record that does not exist.
 import { join } from "node:path";
@@ -34,6 +35,7 @@ const FUNCTIONS = [
   "getSearchIndex",
   "listSlugs",
   "listRoutes",
+  "getStage",
 ];
 
 beforeEach(() => {
@@ -45,7 +47,7 @@ afterEach(() => {
 });
 
 describe("@/lib/content", () => {
-  it("exports exactly the functions of SITE_PLAN.md 2.11", async () => {
+  it("exports exactly the functions of SITE_PLAN.md 2.11, and the stage", async () => {
     const content = await import("@/lib/content");
     expect(Object.keys(content).sort()).toEqual([...FUNCTIONS].sort());
     for (const name of FUNCTIONS) expect(typeof content[name as keyof typeof content], name).toBe("function");
@@ -83,12 +85,15 @@ describe("@/lib/content", () => {
     expect(created).toHaveLength(1);
   });
 
-  it("passes the stage SITE_STAGE names to the adapter", async () => {
+  it("passes the stage SITE_STAGE names to the adapter, and names it", async () => {
     vi.stubEnv("SITE_STAGE", "production");
     vi.stubEnv("SITE_URL", "https://www.example.test");
     const content = await import("@/lib/content");
     await content.listBrands("el");
     expect(created[0]?.stage).toBe("production");
+    expect(content.getStage()).toBe("production");
+    vi.stubEnv("SITE_STAGE", "");
+    expect(content.getStage()).toBe("review");
   });
 
   it("rejects with the environment's error when it is invalid", async () => {

@@ -7,6 +7,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import type { FooterColumn, NavLink } from "@/components/floor-bath/types";
 import { FooterLanguages } from "./FooterLanguages";
+import { withGo } from "@/components/floor-bath/Mark";
 
 export interface FooterProps {
   readonly columns: readonly FooterColumn[];
@@ -21,7 +22,7 @@ export interface FooterProps {
 function FooterLink({ link }: { readonly link: NavLink }): ReactElement {
   const content = (
     <>
-      {link.label}
+      {withGo(link.label)}
       {link.meta === undefined ? null : <small>{link.meta}</small>}
     </>
   );

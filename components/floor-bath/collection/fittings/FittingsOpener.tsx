@@ -10,14 +10,14 @@ import Image from "next/image";
 import type { ReactElement } from "react";
 import { Shown } from "@/components/ds/Shown";
 import type { ImageView } from "@/lib/content";
-import { heroRatio } from "../shared/hero-ratio";
+import { heroRatio, heroWidth } from "../shared/hero-ratio";
 import { heroKeepsShape } from "./model";
 
 export function FittingsOpener({ image }: { readonly image: ImageView }): ReactElement {
   const shown = image.shown ?? [];
   return (
     <figure className="fb-fit-opener">
-      <div className="fb-fit-opener__media" style={heroKeepsShape(image) ? heroRatio(image) : undefined}>
+      <div className="fb-fit-opener__media" style={{ ...(heroKeepsShape(image) ? heroRatio(image) : {}), ...heroWidth(image) }}>
         <Image src={image.src} alt={image.alt} fill preload sizes="100vw" style={image.position === undefined ? undefined : { objectPosition: image.position }} />
       </div>
       {image.caption === undefined && shown.length === 0 ? null : (

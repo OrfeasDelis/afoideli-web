@@ -126,6 +126,34 @@ describe("rule 2: references resolve", () => {
   });
 });
 
+describe("rule 2: a page target (round 17)", () => {
+  /** The fixture without its page records, as content/ holds none since the seed became test fixtures (R-14). */
+  const withoutPages = (files: Files): Files =>
+    ["home", "brands", "collections", "products", "moodboard", "showrooms", "about", "contact"].reduce((all, key) => withoutFile(all, `pages/${key}.json`), files);
+  /** A navigation of one header item, to the page named. */
+  const navigationTo = (files: Files, page: string): Files =>
+    setIn(setIn(files, "site/navigation.json", ["header"], [{ id: "item", label: { el: "Σελίδα", en: "Page" }, target: { page } }]), "site/navigation.json", ["footer"], []);
+  /** Records that point at the page records the fixture no longer has: Home's tiles, the stories' related entries. */
+  const bare = (files: Files): Files => withoutFile(withoutFile(withoutFile(withoutFile(withoutFile(files, "moodboard/story-1.json"), "moodboard/story-2.json"), "moodboard/story-3.json"), "moodboard/story-4.json"), "pages/home.json");
+
+  it("resolves to a page the site serves whether or not content/ holds its record: Home, Brands, Collections, Showrooms, Contact", () => {
+    for (const page of ["home", "brands", "collections", "showrooms", "contact"]) {
+      expect(found(navigationTo(bare(withoutPages(contentFiles())), page)), page).toEqual([]);
+    }
+  });
+
+  it("does not resolve to a page the site has not built and content/ holds no record of", () => {
+    for (const page of ["products", "moodboard", "about"]) {
+      expect(found(navigationTo(bare(withoutPages(contentFiles())), page)), page).toEqual([{ file: "site/navigation.json", path: "header[0].target", rule: "rule-2" }]);
+    }
+  });
+
+  it("is never hidden at the production stage when the site serves the page without a record", () => {
+    const files = navigationTo(bare(withoutPages(contentFiles("production"))), "brands");
+    expect(found(files, { stage: "production" })).toEqual([]);
+  });
+});
+
 describe("rule 3: keys inside a record", () => {
   it("keys codes by the record's options, formats and material by its surfaces, material by its colours", () => {
     let files = setIn(contentFiles(), COLLECTION, ["formats", "surface-1", 0, "codes", "colour-9"], null);
@@ -379,7 +407,8 @@ describe("production gates", () => {
     const files = setIn(withCard(live()), BRAND, ["media", "card", "rights"], "review");
     const publicFiles = memoryPublicFiles({ [CARD]: { size: 2048, width: 800, height: 1000 } });
     expect(found(files, { ...production, publicFiles })).toEqual([{ file: BRAND, path: "media.card.rights", rule: "gate-published" }]);
-    expect(found(setIn(files, BRAND, ["media", "card", "rights"], "cleared"), { ...production, publicFiles })).toEqual([]);
+    const cleared = setIn(setIn(files, BRAND, ["media", "card", "rights"], "cleared"), BRAND, ["media", "card", "rightsSource"], "The owner's statement");
+    expect(found(cleared, { ...production, publicFiles })).toEqual([]);
   });
 
   it("allow no null inside a declared row of a published record", () => {

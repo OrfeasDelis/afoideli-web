@@ -43,6 +43,9 @@
     "el": "Ηλεκτρονική επίτοιχη μπαταρία νιπτήρα",
     "en": "Electronic wall-mounted basin mixer"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Ηλεκτρονική επίτοιχη μπαταρία νιπτήρα, προβολή στομίου 20 cm.",
     "en": "Electronic wall-mounted basin mixer, spout projection 20 cm."
@@ -353,7 +356,8 @@
         "el": "50 02 G311B: Chrome",
         "en": "50 02 G311B: Chrome"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   ],
   "media": {
@@ -365,7 +369,8 @@
         "el": "5002G311B+4400M012A, ηλεκτρονική επίτοιχη μπαταρία νιπτήρα, φινίρισμα Chrome",
         "en": "5002G311B+4400M012A, electronic wall-mounted basin mixer, Chrome finish"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

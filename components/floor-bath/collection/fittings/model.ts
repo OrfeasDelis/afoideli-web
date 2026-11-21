@@ -64,8 +64,9 @@ export interface ProductGroup {
  * a use no product names has none. `t` is the site.collection messages, which title the groups.
  */
 export function productGroups(items: readonly ProductCard[], t: Translate): readonly ProductGroup[] {
+  // S-04: a record's own list of uses puts the product in each of them; a record without one is read from its type line.
   return [...USE_RULES, OTHER].flatMap(({ id }) => {
-    const members = items.filter((item) => useGroupOf(item.type) === id);
+    const members = items.filter((item) => (item.uses ?? [useGroupOf(item.type)]).some((use: UseGroupId) => use === id));
     return members.length === 0 ? [] : [{ id, title: t(`uses.${id}`), items: members }];
   });
 }

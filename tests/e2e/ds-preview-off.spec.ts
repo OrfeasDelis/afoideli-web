@@ -6,13 +6,13 @@
 //   DS_PREVIEW=false npm run build
 //   npx playwright test tests/e2e/ds-preview-off.spec.ts
 // Playwright's web server runs in the run's environment, whatever it holds, and one test starts a server of its own
-// whose environment turns the route on; each address is asked twice, since a page rendered on demand answers the
+// whose environment turns the route on, which refuses to run since round 17 (R-40); each address is asked twice, since a page rendered on demand answers the
 // second request from what the first rendered. This file runs only against a build with the route off, read from the
 // build itself (preview-build.ts); the other specs assume the route on. No colour or font literal appears in this
 // file: npm run verify scans it.
 import { expect, test, type APIRequestContext } from "@playwright/test";
 import { PREVIEW_CATALOGUE } from "../../components/ds-preview/catalogue.ts";
-import { startServer } from "./next-server.ts";
+import { sidePort, startServer } from "./next-server.ts";
 import { previewRouteBuilt } from "./preview-build.ts";
 
 test.skip(previewRouteBuilt() !== "off", "The switched-off route is checked only against a build made with DS_PREVIEW off");
@@ -23,7 +23,7 @@ const ADDRESSES = ["", ...PREVIEW_CATALOGUE.map(({ name }) => `/${name}`), "/[te
 ]);
 
 /** The port of the server whose environment turns the route on. */
-const MISMATCHED_PORT = 3101;
+const MISMATCHED_PORT = sidePort(3101);
 
 /** Expects every preview address to answer Not found twice, without a preview, and the site's own pages to answer. */
 async function expectRouteOff(request: APIRequestContext): Promise<void> {
@@ -43,7 +43,9 @@ test(`answers Not found at all ${ADDRESSES.length} preview addresses, and the si
   await expectRouteOff(request);
 });
 
-test("answers Not found from a server whose environment turns the route on: the switch is the build's", async ({
+// Round 17 (R-40): a server whose environment turns the route on, against a build made with it off, refuses to run
+// (lib/stage-guard.ts): every address answers 500, none with a preview, and its error output names the difference.
+test("refuses to serve the build from a server whose environment turns the route on: the switch is the build's", async ({
   browserName,
   playwright,
 }) => {
@@ -53,7 +55,12 @@ test("answers Not found from a server whose environment turns the route on: the 
   try {
     const request = await playwright.request.newContext({ baseURL: server.baseURL });
     try {
-      await expectRouteOff(request);
+      for (const address of [...ADDRESSES, "/", "/en"]) {
+        const response = await request.get(address, { maxRedirects: 0 });
+        expect(response.status(), address).toBe(500);
+        expect(await response.text(), address).not.toContain("ad-preview");
+      }
+      expect(server.errors()).toContain("The site refuses to run: the site was built with the preview route off");
     } finally {
       await request.dispose();
     }

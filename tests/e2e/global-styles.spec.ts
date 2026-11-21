@@ -119,8 +119,12 @@ for (const { lang, path } of PAGES) {
   });
 }
 
+// Round 17 (R-50): measured on the preview route's index, which carries the system's stylesheets alone. Since round 13 the
+// site's own pages add the Floor + Bath layer (app/[locale]/(site)/layout.tsx), whose .ad-wrap pads by its own rule.
+const SYSTEM_PAGE = "/ds-preview";
+
 test("container rules switch at 600 and 1024px: .ad-wrap takes the layout margin tokens", async ({ page }) => {
-  await openHydrated(page, "/");
+  await openHydrated(page, SYSTEM_PAGE);
   const breakpoints = await page.evaluate(() => {
     const root = getComputedStyle(document.documentElement);
     return [root.getPropertyValue("--layout-bp-md").trim(), root.getPropertyValue("--layout-bp-lg").trim()];
@@ -206,8 +210,10 @@ test("Greek and Latin text in .ad-page renders in the next/font Manrope face at 
   }
 });
 
+// Round 17 (R-50): on the preview route's index too, which carries the system's stylesheets alone; Home has the Floor +
+// Bath layer's own header and menu.
 test("the system's drawers and toast stay fixed to the window when the page scrolls", async ({ page }) => {
-  await openHydrated(page, "/");
+  await openHydrated(page, SYSTEM_PAGE);
   await page.evaluate(
     ({ html, spacerHeight }) => {
       const host = document.querySelector("body > div.ad-page");
@@ -219,10 +225,16 @@ test("the system's drawers and toast stay fixed to the window when the page scro
     },
     { html: overlayFixture(), spacerHeight: SPACER_HEIGHT },
   );
-  // The system's slide-in and rise animations move the panels while they run: measure once they have ended.
-  await page.evaluate(async () => {
-    await Promise.all(document.getAnimations().map((animation) => animation.finished));
-  });
+  // The system's slide-in and rise animations move the panels while they run: measure once they have ended. Only the
+  // overlays' own, so that an animation that never ends elsewhere on a page (Home's line of brands) cannot hold the test.
+  await page.evaluate(async (selectors) => {
+    const overlays = Object.values(selectors).flatMap((selector) => Array.from(document.querySelectorAll(selector)));
+    const own = document.getAnimations().filter((animation) => {
+      const target = animation.effect instanceof KeyframeEffect ? animation.effect.target : null;
+      return target !== null && overlays.some((overlay) => overlay.contains(target));
+    });
+    await Promise.all(own.map((animation) => animation.finished));
+  }, OVERLAYS);
 
   const before = await measureOverlays(page);
   const scrolled = await page.evaluate((top) => {

@@ -4,6 +4,7 @@
 // stage a null inside a declared row reads [PLACEHOLDER] (2.8, Rendering).
 import { describe, expect, it, vi } from "vitest";
 import { createContentApi } from "@/lib/content/api";
+import { ProductSchema } from "@/lib/content/schemas/records";
 import type { Locale } from "@/lib/content/constants";
 import type { ContentSource } from "@/lib/content/source";
 import { createMemorySource } from "@/lib/content/sources/memory";
@@ -307,6 +308,36 @@ describe("products", () => {
     const bare = await api.getProduct("en", "brand-a-product-2");
     expect(bare).toMatchObject({ collection: null, back: { label: `${P} Brand A`, href: "/en/brands/brand-a" }, related: [], features: [] });
     expect(await api.getProduct("el", "brand-a-product-9")).toBeNull();
+  });
+
+  it("gives a product whose maker prints no description an empty summary, and its type as the page's description (S-03)", async () => {
+    const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["summary"], null);
+    const api = createContentApi(createMemorySource(files), { stage: "review" });
+    const product = await api.getProduct("en", "brand-a-product-1");
+    expect(product?.summary).toBe("");
+    expect(product?.seo.description).toBe(`${P} Product function line`);
+    const cards = await api.listProducts("en", { collection: "brand-a-collection-1" });
+    expect(cards.items.find((card) => card.id === "brand-a-product-1")?.summary).toBe("");
+  });
+
+  it("carries a product's uses into its cards, in its order, and leaves a card without them when the record lists none (S-04)", async () => {
+    const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["use"], ["basin", "bath"]);
+    const cards = await review(files).listProducts("en", { collection: "brand-a-collection-1" });
+    expect(cards.items.find((card) => card.id === "brand-a-product-1")?.uses).toEqual(["basin", "bath"]);
+    const collection = await review(files).getCollection("el", "brand-a-collection-1");
+    expect(collection?.products.items.find((card) => card.id === "brand-a-product-1")?.uses).toEqual(["basin", "bath"]);
+    const others = (await review(files).listProducts("en")).items.filter((card) => card.id !== "brand-a-product-1");
+    expect(others.length).toBeGreaterThan(0);
+    for (const card of others) expect(card).not.toHaveProperty("uses");
+  });
+
+  it("refuses a use outside the fixed list, and a use listed twice (S-04)", async () => {
+    const record = contentFiles()["products/brand-a-product-1.json"] as Record<string, unknown>;
+    expect(ProductSchema.safeParse({ ...record, use: ["basin", "bath"] }).success).toBe(true);
+    for (const use of [["sauna"], ["basin", "basin"], []]) {
+      const parsed = ProductSchema.safeParse({ ...record, use });
+      expect(parsed.error?.issues.map((issue) => issue.path.join("."))).toEqual(["use" + (use[0] === "sauna" ? ".0" : "")]);
+    }
   });
 
   it("carries a finish's image position into the product page, and leaves a finish without one bare", async () => {

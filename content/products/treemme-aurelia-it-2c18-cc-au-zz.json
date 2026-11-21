@@ -11,6 +11,7 @@
     }
   ],
   "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
     "5 printed values have no label and are not shown: ITRTVT255ZZ, ITRTAE137ZZ, ITRTAT105ZZ, 5 l/min, CCS",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
@@ -22,10 +23,10 @@
     "el": "Νιπτήρας",
     "en": "Washbasin"
   },
-  "summary": {
-    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
-    "en": "[PLACEHOLDER] Product description"
-  },
+  "summary": null,
+  "use": [
+    "basin"
+  ],
   "formats": [],
   "formatLegend": [],
   "finishes": [],

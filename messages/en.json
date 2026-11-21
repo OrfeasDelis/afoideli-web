@@ -421,7 +421,10 @@
         }
       },
       "showroomsTitle": "See the material at full scale.",
-      "showroomsText": "Both showrooms offer consultation, samples and a direct route into the complete product library."
+      "showroomsText": "Both showrooms offer consultation, samples and a direct route into the complete product library.",
+      "browseLabel": "Browse the products",
+      "byType": "By type",
+      "bySpace": "By space"
     },
     "listing": {
       "notListed": "The products of this category are not listed on the site yet.",
@@ -435,7 +438,9 @@
       "groups": {
         "washbasin": "Washbasins",
         "wc": "Toilets",
-        "bidet": "Bidets"
+        "bidet": "Bidets",
+        "bath": "Bathtubs",
+        "other": "Other items"
       },
       "noEntriesTitle": "No entries yet",
       "noEntriesText": "The manufacturer's data we hold has no products in this subcategory. We do not place products by guesswork.",
@@ -444,7 +449,8 @@
         "category": "Category",
         "function": "Function",
         "installation": "Installation",
-        "finish": "Finish"
+        "finish": "Finish",
+        "collection": "Collection"
       }
     },
     "brandsPage": {
@@ -499,11 +505,6 @@
     "notFound": {
       "title": "Page not found",
       "deck": "The address does not match a page of the site."
-    },
-    "notYet": {
-      "title": "This page is being prepared",
-      "kicker": "Prototype",
-      "deck": "This page is not in the prototype yet."
     },
     "kitchen": {
       "compositionTitle": "Composition and elevation"
@@ -631,6 +632,11 @@
     },
     "categories": {
       "accessories": "Accessories"
+    },
+    "error": {
+      "title": "The page did not load",
+      "deck": "An error occurred while loading the page. Try again, or go back to the home page.",
+      "retry": "Try again"
     }
   }
 }

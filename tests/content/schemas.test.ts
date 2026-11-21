@@ -35,19 +35,20 @@ describe("content files", () => {
     }
   });
 
-  it("reports an unexpected file, invalid JSON and each missing required file", () => {
+  it("reports an unexpected file, invalid JSON and each missing required file, a page record being optional (round 17)", () => {
     let files = withFile(contentFiles(), "brand/brand-c.json", {});
     files = withFile(files, "brands/brand-c.json", new InvalidJson("Unexpected token } in JSON at position 9"));
-    files = withoutFile(withoutFile(files, "site/navigation.json"), "pages/about.json");
+    files = withoutFile(withoutFile(files, "site/navigation.json"), "site/settings.json");
     const problems = checkContent(files).problems;
     expect(problems.map(({ file, path, rule }) => ({ file, path, rule }))).toEqual([
       { file: "brand/brand-c.json", path: "", rule: "file" },
       { file: "brands/brand-c.json", path: "", rule: "file" },
-      { file: "pages/about.json", path: "", rule: "file" },
       { file: "site/navigation.json", path: "", rule: "file" },
+      { file: "site/settings.json", path: "", rule: "file" },
     ]);
     expect(problems[1]?.message).toContain("invalid JSON");
     expect(problems[2]?.message).toBe("required file is missing");
+    expect(checkContent(withoutFile(contentFiles(), "pages/brands.json")).problems).toEqual([]);
   });
 
   it("does not run the integrity pass while a file fails its schema", () => {
@@ -73,6 +74,14 @@ describe("schemas", () => {
       { file: "brands/brand-a.json", path: "summary", rule: "schema", message: "required" },
       { file: COLLECTION, path: "formats.surface-1[0].thickness", rule: "schema", message: "required" },
     ]);
+  });
+
+  it("require the source of an image's cleared rights, and take one only with cleared rights", () => {
+    const SOURCE = "The owner's statement of 2026-11-20 (D-02, I-01)";
+    const cleared = setIn(setIn(contentFiles(), COLLECTION, ["media", "hero", "rights"], "cleared"), COLLECTION, ["media", "hero", "rightsSource"], SOURCE);
+    expect(problemsOf(cleared)).toEqual([]);
+    expect(problemsOf(setIn(contentFiles(), COLLECTION, ["media", "hero", "rights"], "cleared"))).toEqual([{ file: COLLECTION, path: "media.hero.rightsSource", rule: "schema" }]);
+    expect(problemsOf(setIn(contentFiles(), COLLECTION, ["media", "hero", "rightsSource"], SOURCE))).toEqual([{ file: COLLECTION, path: "media.hero.rightsSource", rule: "schema" }]);
   });
 
   it("name a wrong type deep inside a list", () => {

@@ -21,7 +21,8 @@ const none = (finish: string): string => words.none.replace("{finish}", finish);
 
 const ZUCCHETTI = "/products/zucchetti-zox564";
 const CIELO = "/products/ceramica-cielo-itaca-oval-washbasin";
-const OCTO_X = "/products/zucchetti-octo-x";
+/** Octo X's configurator stands on its collection page (D-09); the product address leads there. */
+const OCTO_X = "/collections/zucchetti-octo-x";
 
 /** The page's console errors and page errors from now on. */
 function errorsOf(page: Page): readonly string[] {
@@ -101,20 +102,22 @@ test.describe("a product page's finishes and photographs", () => {
   }
 });
 
-test.describe("the Octo X page's configurator, in the sheet's slot", () => {
+test.describe("the Octo X configurator, on its collection page (D-09)", () => {
   /** The model the configurator's summary names. */
   const model = (page: Page) => page.locator("#configurator .site-config__id .type-h2");
 
-  test("follows a «Στη φωτογραφία» row into the address, and restores the choice from the address", async ({ page }) => {
+  test("is where the product address leads, keeps a choice in the address, and restores it from the address", async ({ page }) => {
     const errors = errorsOf(page);
-    await openHydrated(page, OCTO_X);
-    await page.locator(".fb-product-stage .ad-shown a", { hasText: "ZOX5516" }).click();
-    await expect(page).toHaveURL(/[?&]m=ZOX5516&f=xp41/u);
-    await expect(model(page)).toHaveText("ZOX5516");
+    await openHydrated(page, "/products/zucchetti-octo-x");
+    await expect(page).toHaveURL(new RegExp(`${OCTO_X}#configurator$`, "u"));
+    // A choice in the configurator enters the collection page's address, and the address restores it.
+    await page.locator("#configurator [role=radio]:not([aria-disabled=true])").nth(2).click();
+    await expect(page).toHaveURL(new RegExp(`${OCTO_X}\\?.*m=[A-Z0-9]+`, "u"));
+    const chosen = await model(page).innerText();
     const address = new URL(page.url());
     await openHydrated(page, `${address.pathname}${address.search}`);
-    await expect(model(page)).toHaveText("ZOX5516");
-    await expect(page.locator("#configurator").getByRole("radio", { name: /PVD Brushed Gold/ })).toHaveAttribute("aria-checked", "true");
+    await expect(model(page)).toHaveText(chosen);
     expect(errors).toEqual([]);
   });
 });
+

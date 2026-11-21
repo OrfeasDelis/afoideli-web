@@ -202,6 +202,27 @@ describe("a technical table", () => {
     expect(() => tile(TECH_COLLECTED, site, TECH_TEXTS)).toThrow(message);
   });
 
+  it("keeps a cell the source prints blank as blank, and leaves a cell no one read unknown (null)", () => {
+    const site = edited(TECH_SIDECAR, (s) =>
+      Object.assign((s as unknown as { technical: object }).technical, { blanks: [{ label: "DCOF", column: "6 mm", note: "The sheet prints the 6 mm cell of DCOF empty (page 11)." }] }),
+    );
+    const rows = tile(TECH_COLLECTED, site, TECH_TEXTS).collection.technical?.rows ?? [];
+
+    expect(rows.find((row) => row.label.en === "DCOF")?.values).toEqual(["", "> 0,42"]);
+    expect(technical()?.rows.find((row) => row.label.en === "DCOF")?.values).toEqual([null, "> 0,42"]);
+    expect(() => CollectionSchema.parse(tile(TECH_COLLECTED, site, TECH_TEXTS).collection)).not.toThrow();
+  });
+
+  it.each([
+    ["a blank cell of a row the table does not hold", { label: "Slip", column: "6 mm" }, /site\.json: technical\.blanks\[0\]: no row "Slip" matches/],
+    ["a blank cell of a column the table does not have", { label: "DCOF", column: "12 mm" }, /site\.json: technical\.blanks\[0\]\.column: "12 mm" is not a column \(6 mm, 9 mm\)/],
+    ["a blank cell that holds a value", { label: "DCOF", column: "9 mm" }, /site\.json: technical\.blanks\[0\]: "DCOF" holds "> 0,42" in "9 mm"/],
+  ])("refuses %s", (_, blank, message) => {
+    const site = edited(TECH_SIDECAR, (s) => Object.assign((s as unknown as { technical: object }).technical, { blanks: [{ ...blank, note: "Printed empty." }] }));
+
+    expect(() => tile(TECH_COLLECTED, site, TECH_TEXTS)).toThrow(message);
+  });
+
   it("refuses two values for one cell", () => {
     const twice = edited(TECH_COLLECTED, (c) => (c.collection.technical as object[]).push({ sheet: "6 mm", label: "Water absorption", norm: null, value: "0,1%" }));
 
@@ -297,6 +318,7 @@ describe("decors printed with codes", () => {
       expect(step.gallery).toMatchObject([{ src: "/media/brand-test/brand-test-tessera-step/step-drawing.webp", alt: { el: "Step, σκαλοπάτι", en: "Step, step" } }]);
       expect(step.finishes.every((finish) => !("image" in finish))).toBe(true);
       expect(step.unknown).toContain(REASON);
+      expect(step.summary).toBeNull();
       expect(() => ProductSchema.parse(step)).not.toThrow();
     });
 
@@ -317,6 +339,36 @@ describe("decors printed with codes", () => {
       expect(() => tile(DECOR_COLLECTED, shared({ Groove: REASON }))).toThrow(/site\.json: decorProducts\.shared\["Groove"\]: its rows print 2 different photographs/);
       expect(() => tile(collected, shared({ Plinth: REASON }))).toThrow(/site\.json: decorProducts\.shared\["Plinth"\]: no decor row prints this family \(Groove, Step\)/);
     });
+  });
+
+  it("give a row printed in two or three of the collection's colours, with one code, one finish named by them as printed", () => {
+    const collected = edited(DECOR_COLLECTED, (c) => {
+      (c.collection.decors as object[]).push(
+        { name: "Groove Alba-Notte - Rigata", size: "60x120", thickness: "9 mm", surface: "RIGATA", code: "TG03", image: null, family: "Groove", sourceUrl: "Journal.pdf#page=6" },
+        { name: "Groove Notte-Alba - Rigata", size: "60x120", thickness: "9 mm", surface: "RIGATA", code: "TG04", image: null, family: "Groove", sourceUrl: "Journal.pdf#page=6" },
+      );
+    });
+    const [groove] = tile(collected, DECOR_SIDECAR).products;
+
+    expect(() => ProductSchema.parse(groove)).not.toThrow();
+    expect(groove?.finishes.slice(2)).toEqual([
+      { id: "alba-notte", name: "Alba-Notte", swatch: null, status: "documented", note: { el: "TG03", en: "TG03" } },
+      { id: "notte-alba", name: "Notte-Alba", swatch: null, status: "documented", note: { el: "TG04", en: "TG04" } },
+    ]);
+    expect(groove?.formats[0]?.codes).toEqual({ alba: "TG01", notte: "TG02", "alba-notte": "TG03", "notte-alba": "TG04" });
+  });
+
+  it("leave out a withheld code's row, and a family left with none", () => {
+    const site = (codes: readonly string[]) => edited(DECOR_SIDECAR, (s) => Object.assign(s, { withheld: codes.map((code) => ({ code, note: "Disputed." })) }));
+
+    expect(tile(DECOR_COLLECTED, site(["TG02"])).products[0]?.finishes.map((finish) => finish.id)).toEqual(["alba"]);
+    expect(tile(DECOR_COLLECTED, site(["TS11", "TS12"])).products.map((product) => product.name)).toEqual(["Groove"]);
+  });
+
+  it("refuse a row whose colours are not printed together, one beside the other", () => {
+    const collected = edited(DECOR_COLLECTED, (c) => Object.assign((c.collection.decors as object[])[0]!, { name: "Groove Alba Rigata Notte" }));
+
+    expect(() => tile(collected, DECOR_SIDECAR)).toThrow(/collected\.json: collection\.decors\[0\]\.name: "Groove Alba Rigata Notte" names two colours \(Alba, Notte\) of the collection apart/);
   });
 
   it.each([
@@ -543,5 +595,36 @@ describe("the collection's photographs", () => {
 
     expect(collection.media.card).toMatchObject({ src: "/media/tap-test/rivo/rv100.webp", width: 1500, height: 1500 });
     expect(pictures.map((picture) => picture.to)).toContain("/media/tap-test/rivo/rv100.webp");
+  });
+});
+
+// ---------------------------------------------------------------- one collected selection, several records
+
+describe("a sidecar that selects part of the collected products", () => {
+  const collected = edited(FAMILY_COLLECTED, (c) => {
+    const [first] = c.products as unknown as Record<string, unknown>[];
+    c.products.push({ ...(first as object), name: "Rivo bidet mixer", code: "RV 200" } as never);
+    const all = c.products as unknown as Record<string, unknown>[];
+    all.forEach((product, at) => Object.assign(product, { series: at === all.length - 1 ? "ONDA" : "RIVO" }));
+  });
+  const select = (value: string, extra: object = {}) =>
+    edited(FAMILY_SIDECAR, (s) => Object.assign(s, { select: { by: "series", value }, name: { use: value, note: "The series the products print." }, leftOut: { ...(s as { leftOut?: object }).leftOut, "products[].series": "Selects the record's products." } }, extra));
+
+  it("makes a record of the products whose key holds the value, named by it", () => {
+    const { collection, products } = tap(collected, select("ONDA"));
+
+    expect(collection.name).toBe("ONDA");
+    expect(products.map((product) => product.name)).toEqual(["Rivo bidet mixer"]);
+  });
+
+  it("keeps the products' addresses under another collection's slug when the sidecar names it", () => {
+    const site = select("RIVO", {});
+    Object.assign((site as unknown as { products: object }).products, { slugPrefix: "tap-test-old" });
+
+    expect(tap(collected, site).products[0]?.slug).toMatch(/^tap-test-old-/);
+  });
+
+  it("refuses a value no product prints", () => {
+    expect(() => tap(collected, select("NONE"))).toThrow(/site\.json: select: no product of collected\.json prints series "NONE"/);
   });
 });

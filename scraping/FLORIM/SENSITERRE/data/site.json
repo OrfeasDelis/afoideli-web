@@ -1,0 +1,878 @@
+{
+  "slug": "florim-sensiterre",
+  "category": "tiles",
+  "sub": "terracotta",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πορσελανάτο εμπνευσμένο από τον κόσμο του πηλού, σε έξι ζεστά χρώματα και τέσσερις επιφάνειες, Naturale, Grana, Rigatino και Cannettato.",
+      "en": "Porcelain stoneware inspired by the world of clay, in six warm colours and four surfaces, Naturale, Grana, Rigatino and Cannettato."
+    },
+    "intro": {
+      "el": "Το SensiTerre είναι ένα έργο επιφανειών που ερμηνεύει ξανά τον κόσμο του πηλού, συνδυάζοντας την τεχνική παράδοση με την τεχνολογική καινοτομία. Τα ζεστά χρώματα και οι ανάγλυφες επιφάνειες του πηλού ορίζουν τον σχεδιασμό της συλλογής.",
+      "en": "SensiTerre is a surface project that reinterprets the world of clays, blending artisanal tradition with technological innovation. The varied warm colors and textured surfaces of clay define the design measure of the SensiTerre collection."
+    },
+    "source": "Florim, SensiTerre collection page (en): its second and sixth sentences, the second shortened",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "6 mm, 9 mm και 20 mm",
+      "en": "6 mm, 9 mm and 20 mm"
+    }
+  ],
+  "glossary": {
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Recommended joint": "Συνιστώμενος αρμός",
+    "Resistant": "Ανθεκτικό",
+    "Compliant": "Συμμορφώνεται",
+    "Class 5": "Κλάση 5",
+    "Class 4": "Κλάση 4",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm 1/12\" όταν τοποθετείται ένα μέγεθος και 3 mm 1/8\" όταν συνδυάζονται μεγέθη.",
+    "The PEI rating does not apply to the \"ONDA\" structure. For optimal installation results, Florim recommends maintaining a 2 mm grout joint for single-format installations and a 3 mm grout joint when combining different formats.": "Η κατάταξη PEI δεν ισχύει για τη δομή «ONDA». Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Average value 140 N/mm3": "Μέση τιμή 140 N/mm3",
+    "Matte": "Ματ",
+    "Matte Silk": "Matte Silk",
+    "Mix": "Mix",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Grip": "Grip"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R10 + PTV",
+      "id": "matte-r10-ptv"
+    },
+    {
+      "name": "Matte",
+      "id": "matte"
+    },
+    {
+      "name": "Smart In&Out - R11 + PTV",
+      "id": "smart-in-out-r11-ptv"
+    },
+    {
+      "name": "Smart In&Out",
+      "id": "smart-in-out"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10"
+    },
+    {
+      "name": "Canneté",
+      "id": "cannete"
+    },
+    {
+      "name": "Matte Silk",
+      "id": "matte-silk"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Cotone",
+      "image": "images/781530_01.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Cotone» shows this image, titled «SensiTerre Cotone 120x120 Naturale 9 mm - 781530»; 781530 is the size table's 120x120 cm 9 mm Matte - R10 + PTV code of Cotone. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Cotone Grana",
+      "image": "images/782416_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cotone Grana» shows this image, titled «SensiTerre Cotone Grana 120x120 Naturale 6 mm - 782416»; 782416 is the size table's 120x120 cm 6 mm Matte - R10 code of Cotone Grana. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Sabbia",
+      "image": "images/781531_01.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Sabbia» shows this image, titled «SensiTerre Sabbia 120x120 Naturale 9 mm - 781531»; 781531 is the size table's 120x120 cm 9 mm Matte - R10 + PTV code of Sabbia. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Sabbia Grana",
+      "image": "images/782417_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Sabbia Grana» shows this image, titled «SensiTerre Sabbia Grana 120x120 Naturale 6 mm - 782417»; 782417 is the size table's 120x120 cm 6 mm Matte - R10 code of Sabbia Grana. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Sabbia Rigatino",
+      "image": "images/781497.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Sabbia Rigatino» shows this image, titled «SensiTerre Sabbia 60X120 Rigatino 9mm - 781497»; 781497 is the size table's 60x120 cm 9 mm Matte - R10 + PTV code of Sabbia Rigatino. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Sabbia Cannettato",
+      "image": "images/781495.jpg",
+      "surfaces": [
+        "Canneté"
+      ],
+      "proof": "Collection page data: the colour card «Sabbia Cannettato» shows this image, titled «SensiTerre Sabbia 60X120 Cannettato 9mm - 781495»; 781495 is the size table's 60x120 cm 9 mm Canneté code of Sabbia Cannettato. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Rosato",
+      "image": "images/781532_01.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Rosato» shows this image, titled «SensiTerre Rosato 120x120 Naturale 9 mm - 781532»; 781532 is the size table's 120x120 cm 9 mm Matte - R10 + PTV code of Rosato. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Rosato Grana",
+      "image": "images/782418_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Rosato Grana» shows this image, titled «SensiTerre Rosato Grana 120x120 Naturale 6 mm - 782418»; 782418 is the size table's 120x120 cm 6 mm Matte - R10 code of Rosato Grana. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Mattone",
+      "image": "images/781533_01.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Mattone» shows this image, titled «SensiTerre Mattone 120x120 Naturale 9 mm - 781533»; 781533 is the size table's 120x120 cm 9 mm Matte - R10 + PTV code of Mattone. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Mattone Grana",
+      "image": "images/782419_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Mattone Grana» shows this image, titled «SensiTerre Mattone Grana 120x120 Naturale 6 mm - 782419»; 782419 is the size table's 120x120 cm 6 mm Matte - R10 code of Mattone Grana. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Mattone Rigatino",
+      "image": "images/781498.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Mattone Rigatino» shows this image, titled «SensiTerre Mattone 60X120 Rigatino 9mm - 781498»; 781498 is the size table's 60x120 cm 9 mm Matte - R10 + PTV code of Mattone Rigatino. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Mattone Cannettato",
+      "image": "images/781496.jpg",
+      "surfaces": [
+        "Canneté"
+      ],
+      "proof": "Collection page data: the colour card «Mattone Cannettato» shows this image, titled «SensiTerre Mattone 60X120 Cannettato 9mm - 781496»; 781496 is the size table's 60x120 cm 9 mm Canneté code of Mattone Cannettato. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Amaranto",
+      "image": "images/781534_01.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Amaranto» shows this image, titled «SensiTerre Amaranto 120x120 Naturale 9 mm - 781534»; 781534 is the size table's 120x120 cm 9 mm Matte - R10 + PTV code of Amaranto. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Amaranto Grana",
+      "image": "images/782420_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Amaranto Grana» shows this image, titled «SensiTerre Amaranto Grana 120x120 Naturale 6 mm - 782420»; 782420 is the size table's 120x120 cm 6 mm Matte - R10 code of Amaranto Grana. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Carbone",
+      "image": "images/781535.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Carbone» shows this image, titled «SensiTerre Carbone 120X120 Naturale 9mm - 781535»; 781535 is the size table's 120x120 cm 9 mm Matte - R10 + PTV code of Carbone. Checked by this sidecar's build script."
+    },
+    {
+      "option": "Carbone Grana",
+      "image": "images/782421_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Carbone Grana» shows this image, titled «SensiTerre Carbone Grana 120x120 Naturale 6 mm - 782421»; 782421 is the size table's 120x120 cm 6 mm Matte - R10 code of Carbone Grana. Checked by this sidecar's build script."
+    }
+  ],
+  "applications": [
+    {
+      "from": "MATTE: R10 — Floor / Wall (surfaces table)",
+      "as": [
+        "floor",
+        "wall"
+      ]
+    },
+    {
+      "from": "GRANA — GRIP: R11 — Floor / Wall (surfaces table)",
+      "as": [
+        "floor",
+        "wall"
+      ]
+    },
+    {
+      "from": "GRANA — MATTE: R10 — Floor / Wall (surfaces table)",
+      "as": [
+        "floor",
+        "wall"
+      ]
+    },
+    {
+      "from": "RIGATINO: R10 — Floor / Wall (surfaces table)",
+      "as": [
+        "floor",
+        "wall"
+      ]
+    },
+    {
+      "from": "CANNETTATO: Rivestimento / Wall (surfaces table)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Wall (caption, «PRODUCT INFO» pages)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Floor (caption, «PRODUCT INFO» pages)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Staircase (caption, «PRODUCT INFO» pages)",
+      "as": []
+    },
+    {
+      "from": "Floor/Pool (caption, «PRODUCT INFO» pages)",
+      "as": [
+        "floor",
+        "pool"
+      ]
+    },
+    {
+      "from": "Pool (caption, «PRODUCT INFO» pages)",
+      "as": [
+        "pool"
+      ]
+    },
+    {
+      "from": "Table (caption, «PRODUCT INFO» pages)",
+      "as": []
+    },
+    {
+      "from": "Table top (caption, «PRODUCT INFO» pages)",
+      "as": [
+        "worktop"
+      ]
+    },
+    {
+      "from": "Washbasin (caption, «PRODUCT INFO» pages)",
+      "as": []
+    },
+    {
+      "from": "Backsplash (caption, «PRODUCT INFO» pages)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Kitchen top (caption, «PRODUCT INFO» pages)",
+      "as": [
+        "worktop"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "images/gallery-03.jpg",
+      "alt": {
+        "el": "SensiTerre Rosato 120x120 cm Matte, Tavella Amaranto 15x30 cm και Listel Carbone, όπως τα αναφέρει η Florim για τη φωτογραφία",
+        "en": "SensiTerre Rosato 120x120 cm Matte, Tavella Amaranto 15x30 cm and Listel Carbone, as Florim lists them for the photograph"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/gallery-12.jpg",
+      "alt": {
+        "el": "SensiTerre Sabbia 120x120 cm Matte, όπως το αναφέρει η Florim για τη φωτογραφία",
+        "en": "SensiTerre Sabbia 120x120 cm Matte, as Florim lists it for the photograph"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/Aggiornamento_06_2026_CATALOGO-SENSI-TERRE.pdf",
+      "label": {
+        "el": "Κατάλογος SensiTerre",
+        "en": "SensiTerre catalogue"
+      }
+    },
+    {
+      "document": "documents/SENSITERRE-Technical-Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά SensiTerre (αγγλικά)",
+        "en": "SensiTerre technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, SENSITERRE – Technical Features: σελίδα 1 (MATTE), σελίδα 2 (MATTE SILK), σελίδα 4 (GRIP)",
+      "en": "Florim, SENSITERRE – Technical Features: page 1 (MATTE), page 2 (MATTE SILK), page 4 (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ]
+        }
+      },
+      {
+        "heading": "MATTE SILK",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        }
+      },
+      {
+        "heading": "GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 4"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ]
+        },
+        "note": "The heading line's group is read as «Bla UGL / Bla GL», which the rendered sheet must confirm."
+      },
+      {
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Thickness: deviation of the average thickness of each tile from the work size thickness",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Straightness: maximum deviation to the corresponding work sizes",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ]
+        },
+        "note": "Printed for GL surfaces intended for countertop applications, on page 1 only; it waits for the rendered sheet."
+      },
+      {
+        "label": "Quality specifications, according to control tests of",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The heading line's group is read as «Bla UGL / Bla GL», which the rendered sheet must confirm."
+      },
+      {
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Thickness: deviation of the average thickness of each tile from the work size thickness",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Straightness: maximum deviation to the corresponding work sizes",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Resistance to surface abrasion",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The value is printed per colour and read as «MATTTONE»; it waits for the rendered sheet."
+      },
+      {
+        "label": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Thickness: deviation of the average thickness of each tile from the work size thickness",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Straightness: maximum deviation to the corresponding work sizes",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Surface quality",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Water absorption, percent mass fraction",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Bending strength in N/mm2",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Thermal shock resistance",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Resistance to staining",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Resistance to low concentrations of acids and alkali",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Frost resistance",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Recommended joint",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "Page 3 of the sheet prints these values under MATTE with CANNETÉ and GRIP empty, and the text read does not say whether they span the three columns, nor which thickness the page covers; the page waits for the rendered sheet."
+      },
+      {
+        "label": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of",
+        "rows": {
+          "sheet": [
+            "page 4"
+          ]
+        },
+        "note": "The heading line's group is read as «Bla UGL / Bla GL», which the rendered sheet must confirm."
+      },
+      {
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "rows": {
+          "sheet": [
+            "page 4"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Thickness: deviation of the average thickness of each tile from the work size thickness",
+        "rows": {
+          "sheet": [
+            "page 4"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Straightness: maximum deviation to the corresponding work sizes",
+        "rows": {
+          "sheet": [
+            "page 4"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "rows": {
+          "sheet": [
+            "page 4"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "rows": {
+          "sheet": [
+            "page 4"
+          ]
+        },
+        "note": "The dimensional rows print a requirement per tile class and a mm requirement the text reads garbled on page 2; they wait for the rendered sheet."
+      },
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 4"
+          ]
+        },
+        "note": "The value is read as «Average value 140 N/mm3», a unit that does not fit the row; it waits for the rendered sheet."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Modulo listello": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Intreccio": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Onda 5": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Onda 7": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Spina": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Tappeto": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Cubo": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Tavella e listello": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "L-Shaped Element": {
+        "el": "Γωνιακό τεμάχιο",
+        "en": "L-shaped element"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own main image, titled with the article's colour, size, surface and code (e.g. «SensiTerre Amaranto 30x30 Naturale 9 mm - 781830»), collected as the row's image; checked for every decor row by this sidecar's build script.",
+    "shared": {
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "L-Shaped Element": "Every L-Shaped Element row prints the same drawing (elemento-elle.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "withheld": [
+    {
+      "code": "787112",
+      "note": "787112 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6)."
+    },
+    {
+      "code": "787113",
+      "note": "787113 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6)."
+    },
+    {
+      "code": "787114",
+      "note": "787114 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6)."
+    },
+    {
+      "code": "787115",
+      "note": "787115 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6)."
+    },
+    {
+      "code": "787117",
+      "note": "787117 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6)."
+    },
+    {
+      "code": "787118",
+      "note": "787118 is not shown: the brick is printed «5,7x23,2» in the size field and the catalogue but titled «57x232 cm» with a matching inch size and image names; it waits for Florim's answer (collect-samples question 6)."
+    }
+  ],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under Florim's Creative Design line; the record names the brand only.",
+    "collection.articles": "One entry per code as each source prints it, kept for checking; the size and decor rows carry the codes.",
+    "collection.colours[].group": "The colour heading a card sits under (Cotone, Sabbia …); each card is one colour of the record.",
+    "collection.colours[].colourPage": "Florim's page for the colour; the record links the collection page.",
+    "collection.sizes[].sizeInch": "The inch size is printed beside the cm size; the record shows the cm size as the size field prints it.",
+    "collection.decors[].sizeInch": "The inch size is printed beside the cm size; the record shows the cm size as the size field prints it.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece; each family's product names its type.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for the multi-colour decors); the finish is named by the colours the row's name prints.",
+    "collection.images[].shown": "Florim's list of the products each gallery photograph shows; the alt texts of the chosen photographs name them.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].code": "The article code an image is named by; the decor rows tie their own.",
+    "collection.images[].codes": "The article codes an image is named by; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a drawing belongs to; the decor products show it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for; those rows are not shown.",
+    "collection.technical[].column": "The test-result column a value is printed under; the record's columns are the sheet's pages.",
+    "collection.technical[].requirement": "The requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The mm requirement of a dimensional row; those rows are not shown."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "The alt text of the card and opening photographs names what Florim lists for each photograph: the files were not downloaded, so the scenes are to be described when the files are seen.",
+    "Page 3 of the technical sheet, its dimensional rows, its heading's group, its per-colour surface abrasion and page 4's deep abrasion are not shown: the text read is garbled or does not say which column or thickness a value belongs to.",
+    "The sheet does not say which thickness each page covers.",
+    "The page prints four awards; the record does not list them.",
+    "The collection sits under Florim's Creative Design line, which the page prints; the record names the brand only.",
+    "No price, stock or delivery data is shown."
+  ],
+  "notes": [
+    "Built by /tmp/r17/build/st.py in round 17 (wave 2): option images, decor images and the technical rows checked against collected.json."
+  ]
+}

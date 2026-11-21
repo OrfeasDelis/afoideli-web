@@ -12,22 +12,26 @@
     {
       "label": "Florim, website, Legal notices",
       "url": "https://www.florim.com/en/legal-notices",
-      "page": "«This website is managed by Florim S.p.A. SB»"
+      "page": "«This website is managed by Florim S.p.A. SB»",
+      "retrieved": "2026-11-20"
     },
     {
       "label": "Florim, website, home page: title",
       "url": "https://www.florim.com/en/",
-      "page": "«Porcelain stoneware and ceramic tiles and slabs | Florim»"
+      "page": "«Porcelain stoneware and ceramic tiles and slabs | Florim»",
+      "retrieved": "2026-11-20"
     },
     {
       "label": "Florim, GLAM LUXE – Technical Features (PDF): footer",
       "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf",
-      "page": "Copyright © 2025 Florim S.p.A. SB a socio unico. Sede Legale: Via Canaletto 24, 41042 Fiorano Modenese"
+      "page": "Copyright © 2025 Florim S.p.A. SB a socio unico. Sede Legale: Via Canaletto 24, 41042 Fiorano Modenese",
+      "retrieved": "2026-11-14"
     },
     {
       "label": "Florim, SensiTerre - Catalog (PDF): back cover",
       "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2c340e6-3b08-480b-894e-ba8f8f7440e7/pdf/Aggiornamento_06_2026_CATALOGO%20SENSI%20TERRE.pdf",
-      "page": "Florim Ceramiche S.p.A. SB Via Canaletto, 24 /41042 Fiorano Modenese (MO) / T. +39 0536 840111 / florim.com"
+      "page": "Florim Ceramiche S.p.A. SB Via Canaletto, 24 /41042 Fiorano Modenese (MO) / T. +39 0536 840111 / florim.com",
+      "retrieved": "2026-11-20"
     }
   ],
   "unknown": [
@@ -37,5 +41,8 @@
     "The design system's demo dataset has its own Florim brand page: while the demo data is kept, /brands/florim is the demo's page, which lists this record's collections after its own.",
     "The home page's description adds «wide range of high-quality» and «Ideal for any setting»; the summary keeps its factual words only.",
     "The Greek summary translates the English and awaits the owner's review."
-  ]
+  ],
+  "rights": {
+    "source": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+  }
 }

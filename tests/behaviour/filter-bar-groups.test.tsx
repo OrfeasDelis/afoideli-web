@@ -103,4 +103,29 @@ describe("an ungrouped FilterBar", () => {
     expect(page.querySelectorAll(".site-group")).toHaveLength(0);
     expect(page.querySelectorAll(".ad-grid")).toHaveLength(1);
   });
+
+  it("shows a group's first eight cards the filters leave, then «Εμφάνιση όλων (n)» opens the rest (A-07)", async () => {
+    const many = Array.from({ length: 11 }, (_, index) => item(`P${index + 1}`, index % 2 === 0 ? "steel" : "gold", BASIN));
+    const page = renderListing([...many, item("B1", "steel", BIDET)]);
+    const basin = within(page.querySelector<HTMLElement>(`#${BASIN.id}`) as HTMLElement);
+    const shown = (): number => basin.getAllByRole("article", { hidden: true }).filter((card) => card.closest("[hidden]") === null).length;
+    expect(shown()).toBe(8);
+    const more = basin.getByRole("button", { name: "Εμφάνιση όλων (11)" });
+    expect(more).toHaveAttribute("aria-expanded", "false");
+    await userEvent.setup().click(more);
+    expect(more).toHaveAttribute("aria-expanded", "true");
+    expect(shown()).toBe(11);
+    // A group of eight or fewer has no button.
+    expect(within(page.querySelector<HTMLElement>(`#${BIDET.id}`) as HTMLElement).queryByRole("button")).toBeNull();
+  });
+
+  it("counts the first eight among the cards the filters leave, not by position", async () => {
+    const many = Array.from({ length: 11 }, (_, index) => item(`P${index + 1}`, index < 6 ? "gold" : "steel", BASIN));
+    const page = renderListing(many);
+    await tickFinish(/Ατσάλι/);
+    const basin = page.querySelector<HTMLElement>(`#${BASIN.id}`) as HTMLElement;
+    const visible = [...basin.querySelectorAll(".ad-grid > *")].filter((card) => !card.hasAttribute("hidden")).map((card) => card.textContent);
+    expect(visible).toEqual(["P7", "P8", "P9", "P10", "P11"]);
+    expect(within(basin).queryByRole("button", { name: /Εμφάνιση όλων/ })).toBeNull();
+  });
 });

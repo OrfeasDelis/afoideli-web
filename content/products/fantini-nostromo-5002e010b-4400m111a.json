@@ -43,6 +43,9 @@
     "el": "Επίτοιχη μπαταρία νιπτήρα",
     "en": "Wall-mount washbasin mixer"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Επίτοιχη μπαταρία νιπτήρα, προβολή στομίου 15 cm.",
     "en": "Wall-mount washbasin mixer, spout projection 15 cm."
@@ -411,7 +414,8 @@
         "el": "50 02 E010B: Chrome",
         "en": "50 02 E010B: Chrome"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   ],
   "media": {
@@ -423,7 +427,8 @@
         "el": "5002E010B+4400M111A, επίτοιχη μπαταρία νιπτήρα, φινίρισμα Chrome",
         "en": "5002E010B+4400M111A, wall-mount washbasin mixer, Chrome finish"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

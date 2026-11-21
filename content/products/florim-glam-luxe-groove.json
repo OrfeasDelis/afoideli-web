@@ -29,6 +29,7 @@
     }
   ],
   "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
   "name": "Groove",
@@ -39,10 +40,7 @@
     "el": "Διακοσμητικό",
     "en": "Decor"
   },
-  "summary": {
-    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
-    "en": "[PLACEHOLDER] Product description"
-  },
+  "summary": null,
   "formats": [
     {
       "format": "60x120",
@@ -206,7 +204,8 @@
         "el": "Groove Apuano Oro, διακοσμητικό",
         "en": "Groove Apuano Oro, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
       "src": "/media/florim/florim-glam-luxe-groove/decor-groove-baroque-red-cannet.webp",
@@ -216,7 +215,8 @@
         "el": "Groove Baroque Red, διακοσμητικό",
         "en": "Groove Baroque Red, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
       "src": "/media/florim/florim-glam-luxe-groove/decor-groove-calcarea-greige-cannet.webp",
@@ -226,7 +226,8 @@
         "el": "Groove Calcarea Greige, διακοσμητικό",
         "en": "Groove Calcarea Greige, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
       "src": "/media/florim/florim-glam-luxe-groove/decor-groove-coral-reef-cannet.webp",
@@ -236,7 +237,8 @@
         "el": "Groove Coral Reef, διακοσμητικό",
         "en": "Groove Coral Reef, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
       "src": "/media/florim/florim-glam-luxe-groove/decor-groove-forest-green-cannet.webp",
@@ -246,7 +248,8 @@
         "el": "Groove Forest Green, διακοσμητικό",
         "en": "Groove Forest Green, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
       "src": "/media/florim/florim-glam-luxe-groove/decor-groove-mahal-cannet.webp",
@@ -256,7 +259,8 @@
         "el": "Groove Mahal, διακοσμητικό",
         "en": "Groove Mahal, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
       "src": "/media/florim/florim-glam-luxe-groove/decor-groove-muted-sand-cannet.webp",
@@ -266,7 +270,8 @@
         "el": "Groove Muted Sand, διακοσμητικό",
         "en": "Groove Muted Sand, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
       "src": "/media/florim/florim-glam-luxe-groove/decor-groove-orobic-wave-cannet.webp",
@@ -276,7 +281,8 @@
         "el": "Groove Orobic Wave, διακοσμητικό",
         "en": "Groove Orobic Wave, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
       "src": "/media/florim/florim-glam-luxe-groove/decor-groove-orosei-crust-cannet.webp",
@@ -286,7 +292,8 @@
         "el": "Groove Orosei Crust, διακοσμητικό",
         "en": "Groove Orosei Crust, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
       "src": "/media/florim/florim-glam-luxe-groove/decor-groove-persian-greige-cannet.webp",
@@ -296,7 +303,8 @@
         "el": "Groove Persian Greige, διακοσμητικό",
         "en": "Groove Persian Greige, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   ],
   "media": {
@@ -308,7 +316,8 @@
         "el": "Groove Apuano Oro, διακοσμητικό",
         "en": "Groove Apuano Oro, decor"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "context"

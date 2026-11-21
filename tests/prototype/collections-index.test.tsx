@@ -1,16 +1,14 @@
 // @vitest-environment jsdom
-// The Collections index (round 11, task 4): one list of every collection built from the spaces' references, the cards the
-// listings draw, the FilterBar with its two facets, and the navigation that leads to it; in Greek and, since round 17, in
+// The Collections index (round 11, task 4): one list of every collection the catalogue lists (round 17: from the records, and
+// the demo's in review), the cards the listings draw, the FilterBar with its two facets, and the navigation that leads to it; in Greek and, since round 17, in
 // English, with every imported collection.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { loadRecordCollectionRefs } from "@/components/prototype/CollectionCards";
 import { CollectionsView, collectionFacets, loadCollectionEntries } from "@/components/prototype/CollectionsView";
 import { pageHref } from "@/components/prototype/nav";
-import { allCollectionRefs, collectionCategoryId } from "@/components/prototype/spaces";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
@@ -23,24 +21,25 @@ const LABELS = { brand: "Brand", category: "Κατηγορία" };
  * Round 17 adds each imported collection here.
  */
 const COLLECTIONS: readonly (readonly [key: string, category: string, href: string])[] = [
-  ["tile:pierre-vive", "tiles", "/collections/pierre-vive"],
-  ["tile:sensiterre", "tiles", "/collections/sensiterre"],
-  ["record:kronos-crush", "tiles", "/collections/kronos-crush"],
-  ["record:mutina-din", "tiles", "/collections/mutina-din"],
-  ["record:kronos-giant", "tiles", "/collections/kronos-giant"],
-  ["record:florim-glam-luxe", "tiles", "/collections/florim-glam-luxe"],
-  ["record:kronos-kore", "tiles", "/collections/kronos-kore"],
-  ["record:ceramica-flaminia-app", "sanitary", "/collections/ceramica-flaminia-app"],
-  ["record:ceramica-cielo-enjoy", "sanitary", "/collections/ceramica-cielo-enjoy"],
-  ["record:ceramica-cielo-itaca", "sanitary", pageHref("itaca", "el")],
-  ["record:treemme-aurelia", "taps", "/collections/treemme-aurelia"],
-  ["record:fantini-nostromo", "taps", pageHref("nostromo", "el")],
-  ["record:zucchetti-octo-x", "taps", "/collections/zucchetti-octo-x"],
-  ["record:effe-yoku", "wellness", "/collections/effe-yoku"],
-  ["record:tubes-terre", "radiators", "/collections/tubes-terre"],
-  ["kitchen:kover-kitchen-outdoor", "kitchens", pageHref("kitchen", "el")],
-  ["record:scavolini-poetica", "kitchens", pageHref("poetica", "el")],
-  ["record:decor-walther-accessories", "accessories", "/collections/decor-walther-accessories"],
+  ["pierre-vive", "tiles", "/collections/pierre-vive"],
+  ["sensiterre", "tiles", "/collections/sensiterre"],
+  ["kronos-crush", "tiles", "/collections/kronos-crush"],
+  ["mutina-din", "tiles", "/collections/mutina-din"],
+  ["kronos-giant", "tiles", "/collections/kronos-giant"],
+  ["florim-glam-luxe", "tiles", "/collections/florim-glam-luxe"],
+  ["kronos-kore", "tiles", "/collections/kronos-kore"],
+  ["ceramica-flaminia-app", "sanitary", "/collections/ceramica-flaminia-app"],
+  ["ceramica-cielo-enjoy", "sanitary", "/collections/ceramica-cielo-enjoy"],
+  ["ceramica-cielo-itaca", "sanitary", pageHref("itaca", "el")],
+  ["treemme-aurelia", "taps", "/collections/treemme-aurelia"],
+  ["fantini-nostromo", "taps", pageHref("nostromo", "el")],
+  ["zucchetti-octo-x", "taps", "/collections/zucchetti-octo-x"],
+  ["effe-yoku", "wellness", "/collections/effe-yoku"],
+  ["tubes-terre", "radiators", "/collections/tubes-terre"],
+  ["scavolini-poetica", "kitchens", pageHref("poetica", "el")],
+  ["decor-walther-brownie", "accessories", "/collections/decor-walther-brownie"],
+  ["decor-walther-crystal", "accessories", "/collections/decor-walther-crystal"],
+  ["decor-walther-stone", "accessories", "/collections/decor-walther-stone"],
 ];
 const KEYS = COLLECTIONS.map(([key]) => key);
 const COUNT = COLLECTIONS.length;
@@ -57,16 +56,16 @@ describe("nav addresses", () => {
   });
 });
 
-describe("allCollectionRefs", () => {
+describe("the index's collections", () => {
   it("holds every collection once, in the order of the category list, the records read with their categories", async () => {
-    const keys = allCollectionRefs(await loadRecordCollectionRefs()).map((ref) => `${ref.kind}:${ref.id}`);
+    const ids = (await loadCollectionEntries("el")).map((entry) => entry.id);
 
-    expect(keys).toEqual(KEYS);
-    expect(new Set(keys).size).toBe(keys.length);
+    expect(ids).toEqual(KEYS);
+    expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it("puts each collection in the category of its own page, a record in the category its record names", async () => {
-    const categories = allCollectionRefs(await loadRecordCollectionRefs()).map((ref) => collectionCategoryId(ref));
+  it("puts each collection in the category its record names", async () => {
+    const categories = (await loadCollectionEntries("el")).map((entry) => entry.categoryId);
 
     expect(categories).toEqual(COLLECTIONS.map(([, category]) => category));
   });
@@ -131,7 +130,7 @@ describe("CollectionsView", () => {
 describe("the Collections index in English (round 17)", () => {
   it("has the same cards at their English addresses, its title, counts and facets in English", async () => {
     const entries = await loadCollectionEntries("en");
-    expect(entries.map((entry) => `${entry.ref.kind}:${entry.ref.id}`)).toEqual((await loadCollectionEntries("el")).map((entry) => `${entry.ref.kind}:${entry.ref.id}`));
+    expect(entries.map((entry) => entry.id)).toEqual((await loadCollectionEntries("el")).map((entry) => entry.id));
     expect(entries.map((entry) => entry.card.props.href).sort()).toEqual(COLLECTIONS.map(([, , href]) => `/en${href}`).sort());
     expect(collectionFacets(entries, "en", { brand: "Brand", category: "Category" })[1]?.options.map((option) => option.label)).toEqual(CATEGORY_LABELS_EN);
 

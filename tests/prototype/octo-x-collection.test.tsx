@@ -2,7 +2,7 @@
 // Octo X's collection page (round 15, review): the user's reference for the faucets page is Octo X's own collection page,
 // so on this draft branch /collections/zucchetti-octo-x is served from its record through the fittings layout, no longer
 // redirected to the configurator's product page. Every card that stands for the collection leads there (the Collections
-// index, the Μπαταρίες listing and the space pages share octoCollectionCard; the Zucchetti brand page), and its
+// index, the Μπαταρίες listing and the space pages share the catalogue's card, round 17; the Zucchetti brand page), and its
 // products' pages name it in their trail and title. The configurator's page, /products/zucchetti-octo-x, is served as
 // before (tests/prototype/product-routing.test.tsx). The content layer reads the real records.
 import "@testing-library/jest-dom/vitest";
@@ -27,8 +27,7 @@ import { ProductSheet } from "@/components/floor-bath/product";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
 import { collectionPageHref, hasCollectionPage } from "@/components/prototype/nav";
 import { loadProductPage } from "@/components/prototype/product-pages";
-import { octoCollectionCard } from "@/components/prototype/TapsListing";
-import { getCollection } from "@/lib/content";
+import { categoryCollections } from "@/components/prototype/catalogue-records";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 /** The section nav and the configurator's selection bar watch the page with an IntersectionObserver, which jsdom lacks. */
@@ -62,10 +61,22 @@ describe("Octo X's collection page", () => {
     expect(hasCollectionPage(SLUG)).toBe(true);
   });
 
+  it("holds the configurator after the products, as Itaca's page does, in both languages (D-09)", async () => {
+    for (const [locale, title] of [["el", "Επιλέξτε μοντέλο και φινίρισμα"], ["en", null]] as const) {
+      const page = (await CollectionRoute({ params: Promise.resolve({ locale, collection: SLUG }) })) as ReactElement;
+      const { container } = renderClient(page, { locale });
+      const configurator = container.querySelector("#configurator") as HTMLElement;
+      expect(configurator.querySelector(".site-config")).not.toBeNull();
+      if (title !== null) expect(within(configurator).getByRole("heading", { level: 2, name: title })).toBeInTheDocument();
+      expect(container.querySelector("#products")?.compareDocumentPosition(configurator)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+      cleanup();
+    }
+  });
+
   it("is where the collection's card leads, in the listings and on the brand page", async () => {
-    const record = await getCollection("el", SLUG);
-    if (record === null) throw new Error("no Octo X record");
-    expect((octoCollectionCard(record, "el") as ReactElement<{ readonly href: string }>).props.href).toBe(PAGE);
+    const listed = (await categoryCollections("taps", "el")).find(({ view }) => view.slug === SLUG);
+    if (listed === undefined) throw new Error("no Octo X record");
+    expect((listed.card(true) as ReactElement<{ readonly href: string }>).props.href).toBe(PAGE);
 
     const { container } = renderClient((await BrandRecordView({ id: "zucchetti", locale: "el" })) as ReactElement);
     expect(within(container).getByRole("link", { name: "Octo X" })).toHaveAttribute("href", PAGE);
@@ -89,9 +100,9 @@ describe("Octo X's collection page in English (round 17)", () => {
     expect(container.querySelector(".crumb a")).toHaveTextContent("Home");
     cleanup();
 
-    const record = await getCollection("en", SLUG);
-    if (record === null) throw new Error("no Octo X record");
-    expect((octoCollectionCard(record, "en") as ReactElement<{ readonly href: string }>).props.href).toBe(`/en${PAGE}`);
+    const listed = (await categoryCollections("taps", "en")).find(({ view }) => view.slug === SLUG);
+    if (listed === undefined) throw new Error("no Octo X record");
+    expect((listed.card(true) as ReactElement<{ readonly href: string }>).props.href).toBe(`/en${PAGE}`);
     const brand = renderClient((await BrandRecordView({ id: "zucchetti", locale: "en" })) as ReactElement, { locale: "en" });
     expect(within(brand.container).getByRole("link", { name: "Octo X" })).toHaveAttribute("href", `/en${PAGE}`);
     cleanup();

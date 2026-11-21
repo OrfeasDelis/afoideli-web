@@ -80,16 +80,17 @@ describe("Fantini Nostromo", () => {
 });
 
 describe("Zucchetti Octo X", () => {
-  it("groups its 31 products by use, the diverters and the wall valve, whose types name no use, with the rest", async () => {
+  it("groups its 31 products by use, a bath-shower mixer under both (S-04), the diverters and the wall valve, whose types name no use, with the rest", async () => {
     const container = await page("zucchetti-octo-x");
 
     expect(bands(container)).toEqual([
       ["Νιπτήρας", "12 προϊόντα"],
       ["Μπιντέ", "3 προϊόντα"],
       ["Ντους", "11 προϊόντα"],
-      ["Μπανιέρα", "2 προϊόντα"],
+      ["Μπανιέρα", "6 προϊόντα"],
       ["Άλλα είδη", "3 προϊόντα"],
     ]);
+    expect(codes(container, "bath")).toEqual(["ZOX508", "ZOX5511", "ZOX5695", "ZOX775", "ZOX776", "ZOX778"]);
     expect(codes(container, "bidet")).toEqual(["ZOX379", "ZOX417", "ZOX5737"]);
     expect(codes(container, "other")).toEqual(["Z94636", "Z94637", "ZOX5729"]);
   });

@@ -109,15 +109,16 @@ export function productView(ctx: Context, product: Product): ProductView {
   const card = productCard(ctx, product);
   const parent = card.collection ?? card.brand;
   return {
-    ...pageCommon(ctx, "product", product.slug, product, product.name, product.summary[ctx.locale]),
+    ...pageCommon(ctx, "product", product.slug, product, product.name, product.summary?.[ctx.locale] ?? product.type[ctx.locale]),
     id: product.id,
     slug: product.slug,
     name: product.name,
     brand: card.brand,
     collection: card.collection,
     back: { label: parent.name, href: parent.href, external: false },
+    category: product.category ?? null,
     type: card.type,
-    summary: product.summary[ctx.locale],
+    summary: product.summary?.[ctx.locale] ?? "",
     features: texts(ctx, product.features),
     formats: product.formats.map((row) => formatRowView(ctx, row)),
     formatLegend: legendView(ctx, product.formatLegend),

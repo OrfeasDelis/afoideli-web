@@ -3,12 +3,12 @@
 // (app/[locale]/(site)/not-found.tsx gives it the assist copy of the site record), in the language of the address asked for.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Assist } from "@/components/ds/Assist";
 import { Button } from "@/components/ds/Button";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";
 import { pageHref } from "./nav";
+import { SiteAssist } from "./SiteAssist";
 
 export function NotFoundView({ assist }: { readonly assist: { readonly title: string; readonly body: string } }): ReactElement {
   const t = useTranslations("site.notFound");
@@ -27,9 +27,7 @@ export function NotFoundView({ assist }: { readonly assist: { readonly title: st
           </Button>
         </div>
       </div>
-      <div className="ad-wrap">
-        <Assist title={assist.title} body={assist.body} visitHref={pageHref("contact", locale)} />
-      </div>
+      <SiteAssist assist={assist} visitHref={pageHref("contact", locale)} />
     </SiteMain>
   );
 }

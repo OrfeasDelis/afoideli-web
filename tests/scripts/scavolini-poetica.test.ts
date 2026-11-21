@@ -160,7 +160,7 @@ describe("mapProduct", () => {
   });
 
   it("translates every caption the page prints in English, and keeps names and codes as printed", () => {
-    expect(named("Poetica 1")?.summary.el).toBe("Σύνθεση με νησίδα, ξύλινες πόρτες με πλαίσιο Pecan Ash και πόρτες PET microdecor Space Black");
+    expect(named("Poetica 1")?.summary?.el).toBe("Σύνθεση με νησίδα, ξύλινες πόρτες με πλαίσιο Pecan Ash και πόρτες PET microdecor Space Black");
     expect(named("Poetica 1")?.type).toEqual({ el: "Σύνθεση με νησίδα", en: "Composition with island" });
     expect(named("Poetica 7")?.type.el).toBe("Σύνθεση σχήματος Π");
   });
@@ -209,8 +209,8 @@ describe("mapProduct", () => {
 
   it("uses the Greek the supplier prints for a caption when it differs from the English, and translates when it repeats it", () => {
     const source = onlyProduct();
-    expect(mapProduct({ ...source, printedDescriptionEl: "Σύνθεση με νησίδα της Scavolini" }, context).summary.el).toBe("Σύνθεση με νησίδα της Scavolini");
-    expect(mapProduct({ ...source, printedDescriptionEl: source.printedDescription }, context).summary.el).toMatch(/^Σύνθεση με νησίδα/);
+    expect(mapProduct({ ...source, printedDescriptionEl: "Σύνθεση με νησίδα της Scavolini" }, context).summary?.el).toBe("Σύνθεση με νησίδα της Scavolini");
+    expect(mapProduct({ ...source, printedDescriptionEl: source.printedDescription }, context).summary?.el).toMatch(/^Σύνθεση με νησίδα/);
   });
 
   it("stops on a caption, a legend value or a part the wording lacks", () => {

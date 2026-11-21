@@ -5,7 +5,7 @@
 //   <BRAND>/brand.json   the brand's own values, once per brand folder
 // A value of the wrong form stops the digest with "<file>: <field>: <problem>", every problem on its own line.
 import { z } from "zod";
-import { APPLICATIONS, ENQUIRY_TYPES, FORMAT_GROUPS, IMAGE_MODES, SLUG_PATTERN, STATUSES } from "../../../lib/content/constants.ts";
+import { APPLICATIONS, ENQUIRY_TYPES, FORMAT_GROUPS, IMAGE_MODES, PRODUCT_USES, SLUG_PATTERN, STATUSES } from "../../../lib/content/constants.ts";
 import { HttpUrl, NonEmpty } from "../../../lib/content/schemas/shared.ts";
 
 export class DigestError extends Error {
@@ -149,6 +149,11 @@ const TechnicalMap = z.strictObject({
     .default([]),
   /** Rows the record does not show, with the reason. */
   leaveOut: z.array(z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), note: NonEmpty })).default([]),
+  /**
+   * Cells the source prints blank, by row label and column heading, with where it prints them so: kept blank (""), not
+   * unknown (null), which is a cell no one has read.
+   */
+  blanks: z.array(z.strictObject({ label: NonEmpty, column: NonEmpty, note: NonEmpty })).default([]),
 });
 
 /** Decors printed with codes: one product of the collection per value of the decor rows' key `by` (a family of decors). */
@@ -166,8 +171,16 @@ const DecorProducts = z.strictObject({
 /** Where one printed label of a product's specs goes: a field of the family (with the label shown, if not the field's), or nowhere, with the reason. */
 const SpecTarget = z.union([z.strictObject({ key: NonEmpty, label: Copy.optional() }), z.strictObject({ leaveOut: NonEmpty })]);
 
+/** The uses a printed type line names (S-04), each once. */
+const Uses = z
+  .array(z.enum(PRODUCT_USES))
+  .min(1, { error: "lists at least one use" })
+  .refine((uses) => new Set(uses).size === uses.length, { error: "lists each use once" });
+
 /** What the sidecar says of one product, found by its printed code, else its name. */
 const ProductItem = z.strictObject({
+  /** The uses its printed type line names, when they differ from the list `products.uses` gives that line (S-04). */
+  use: Uses.optional(),
   /** The printed type line to show, when the collected one carries more than the source prints: part of it. */
   type: NonEmpty.optional(),
   /** The summary: whole sentences of the printed description in English, and their Greek. */
@@ -176,8 +189,19 @@ const ProductItem = z.strictObject({
   slug: Slug.optional(),
   /** The photograph its card shows, one of its own. */
   card: NonEmpty.optional(),
-  /** A printed code the collector read short or wrong: not shown, and the reason goes to the product's unknown. */
-  code: z.strictObject({ leaveOut: NonEmpty }).optional(),
+  /**
+   * A printed code the collector read short or wrong: not shown, and the reason goes to the product's unknown; or a code
+   * the owner confirmed against the printed sheet (S-05): shown in place of the collected one, the sheet (one of the
+   * product's printed files), its page and the confirmation's date cited in the record's sources.
+   */
+  code: z
+    .union([
+      z.strictObject({ leaveOut: NonEmpty }),
+      z.strictObject({
+        confirmed: z.strictObject({ code: NonEmpty, document: NonEmpty, page: NonEmpty, date: z.iso.date({ error: "must be a date written YYYY-MM-DD" }) }),
+      }),
+    ])
+    .optional(),
   /** Printed labels this product does not show (the reason is in notes). */
   leaveOut: z.array(NonEmpty).default([]),
   unknown: z.array(NonEmpty).default([]),
@@ -188,10 +212,24 @@ export const SiteSidecarSchema = z.strictObject({
   slug: Slug,
   category: NonEmpty,
   sub: z.string().nullable().default(null),
+  /** The products this record takes, when one collected file holds several collections: those whose key `by` holds `value`. */
+  select: z.strictObject({ by: NonEmpty, value: NonEmpty }).optional(),
   /** The record's name when collected.json's carries a remark of the collector: a name collected.json prints. */
   name: z.strictObject({ use: NonEmpty, note: NonEmpty }).optional(),
   /** Which collected list is the record's options: its colours (with its surfaces), its surfaces alone, or its finishes. */
   options: z.enum(["colours", "surfaces", "finishes"]).optional(),
+  /**
+   * Finishes a collected document prints and the page does not (Aurelia's photographic catalogue): each printed code and
+   * name, the document (one of collected.json's, with its extracted text, which must print both) and the page they are
+   * on. They are the collection's finishes; no picture is tied to them. Refused beside finishes collected.json prints.
+   */
+  printedFinishes: z
+    .strictObject({
+      document: NonEmpty,
+      page: NonEmpty,
+      finishes: z.array(z.strictObject({ code: NonEmpty, name: NonEmpty })).min(1, { error: "names at least one finish" }),
+    })
+    .optional(),
   /** Each collected colour is one colour in one surface, named by that surface's codeKey («White Matt»): the record's colours are the names it wraps. */
   coloursBySurface: z.boolean().default(false),
   /** What the source calls the options when it is not the family's word («Υφές» for textures): each option's group. */
@@ -228,17 +266,30 @@ export const SiteSidecarSchema = z.strictObject({
   products: z
     .strictObject({
       imageMode: z.enum(IMAGE_MODES),
+      /** The slug the products' addresses start with, when not the collection's: kept when a collection is split (Decor Walther). */
+      slugPrefix: Slug.optional(),
       /** The collected kinds of photograph a product shows (all when absent). */
       imageKinds: z.array(NonEmpty).min(1).optional(),
       /** Every printed label of the products' specs: the family's field it goes to, or left out with the reason. */
       specs: z.record(z.string(), SpecTarget).default({}),
       items: z.record(z.string(), ProductItem).default({}),
+      /**
+       * The uses each printed type line names (S-04), by the line as collected.json prints it: a product of that line lists
+       * them; a line not given here lists none, and the page groups it by its words.
+       */
+      uses: z.record(z.string(), Uses).default({}),
       /** A file's collected title that carries the collector's remark, and the part of it the source prints, which the file is offered under. */
       documentTitles: z.record(z.string(), NonEmpty).default({}),
     })
     .optional(),
   /** Printed fields of collected.json the record does not show, by path ("collection.year", "products[].versions"), with the reason. */
   leftOut: z.record(z.string(), NonEmpty).default({}),
+  /**
+   * Printed codes the record does not show until a conflict between sources is settled (round 17: Pierre Vive's PV042
+   * and PV057, SensiTerre's brick), each with the conflict: its cell is left out, a size row or decor family left with no
+   * code is dropped, and the note goes to the record's unknown.
+   */
+  withheld: z.array(z.strictObject({ code: NonEmpty, note: NonEmpty })).default([]),
   enquiry: z.array(z.enum(ENQUIRY_TYPES)).min(1, { error: "names at least one request type" }),
   unknown: z.array(NonEmpty).default([]),
   flags: z.array(NonEmpty).default([]),
@@ -260,8 +311,21 @@ export const BrandSidecarSchema = z.strictObject({
   summary: Copy,
   /** A document's file name and its one copy in the brand folder, for collections that cite it without holding it. */
   documents: z.record(z.string(), NonEmpty).default({}),
-  sources: z.array(z.strictObject({ label: NonEmpty, document: NonEmpty.optional(), url: HttpUrl.optional(), page: NonEmpty.optional() })).min(1, { error: "names at least one source" }),
+  sources: z
+    .array(
+      z.strictObject({
+        label: NonEmpty,
+        document: NonEmpty.optional(),
+        url: HttpUrl.optional(),
+        page: NonEmpty.optional(),
+        /** The date the source was read; a collection's digest dates an undated one by its own retrieval. */
+        retrieved: z.iso.date({ error: "must be a date written YYYY-MM-DD" }).optional(),
+      }),
+    )
+    .min(1, { error: "names at least one source" }),
   unknown: z.array(NonEmpty).default([]),
+  /** The maker's permission to publish its photographs, and who states it: the digest writes them cleared, naming the source. */
+  rights: z.strictObject({ source: NonEmpty }).optional(),
 });
 export type BrandSidecar = z.output<typeof BrandSidecarSchema>;
 

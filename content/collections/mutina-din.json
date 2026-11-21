@@ -327,7 +327,8 @@
         "el": "Γωνιά καφέ σε DIN Light Green Matt, Light Green Glossy και Dark Green Matt, σε διάφορα μεγέθη και ειδικά τεμάχια, με μαρμάρινο τραπέζι και τσαγιέρα",
         "en": "A café corner in DIN Light Green Matt, Light Green Glossy and Dark Green Matt, in different sizes and special pieces, with a marble table and a teapot"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     "hero": {
       "src": "/media/mutina/din/ambient-13-6992-z-01-din-bagno-dark-blue-2640x1650.webp",
@@ -337,7 +338,8 @@
         "el": "Μπάνιο σε DIN Dark Blue Glossy, Light Blue Matt και Dark Blue Matt, σε διάφορα μεγέθη, με ελεύθερη μπανιέρα και επίτοιχη μπαταρία",
         "en": "A bathroom in DIN Dark Blue Glossy, Light Blue Matt and Dark Blue Matt, in different sizes, with a freestanding bath and a wall-mounted mixer"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     "portraits": [
       {
@@ -348,7 +350,8 @@
           "el": "Καθιστικό με δάπεδο DIN Red Matt, κίτρινη πολυθρόνα και γυάλινο φωτιστικό δαπέδου",
           "en": "A living room floored in DIN Red Matt, with a yellow armchair and a glass floor lamp"
         },
-        "rights": "review"
+        "rights": "cleared",
+        "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
       },
       {
         "src": "/media/mutina/din/ambient-05-6881-z-01-din-bagno-white-black-2074x2640.webp",
@@ -358,7 +361,8 @@
           "el": "Μπάνιο σε DIN White Matt και Black Matt, σε διάφορα μεγέθη και ειδικά τεμάχια, με επενδυμένο πάγκο νιπτήρα και καθρέπτη με μαύρο πλαίσιο",
           "en": "A bathroom in DIN White Matt and Black Matt, in different sizes and special pieces, with a tiled washbasin counter and a black-framed mirror"
         },
-        "rights": "review"
+        "rights": "cleared",
+        "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
       }
     ],
     "wide": {
@@ -369,7 +373,8 @@
         "el": "Τραπεζαρία σε DIN Light Green Matt, White Glossy, Red Matt και Dark Blue Matt, σε διάφορα μεγέθη και ειδικά τεμάχια, με στρογγυλό μαρμάρινο τραπέζι μπροστά σε τοξωτά παράθυρα",
         "en": "A dining room in DIN Light Green Matt, White Glossy, Red Matt and Dark Blue Matt, in different sizes and special pieces, with a round marble table before arched windows"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "technical": {
@@ -498,7 +503,7 @@
         },
         "norm": null,
         "values": [
-          null,
+          "",
           "> 0,77 matt"
         ]
       },
@@ -509,7 +514,7 @@
         },
         "norm": null,
         "values": [
-          null,
+          "",
           "53 asciutto/dry - Matt; 38 bagnato/wet - Matt"
         ]
       },
@@ -520,7 +525,7 @@
         },
         "norm": null,
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request / disponibile su richiesta"
@@ -534,7 +539,7 @@
         },
         "norm": null,
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request / disponibile su richiesta"
@@ -548,7 +553,7 @@
         },
         "norm": null,
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request / disponibile su richiesta"
@@ -562,7 +567,7 @@
         },
         "norm": null,
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request / disponibile su richiesta"
@@ -576,7 +581,7 @@
         },
         "norm": null,
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request / disponibile su richiesta"
@@ -590,7 +595,7 @@
         },
         "norm": null,
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request / disponibile su richiesta"
@@ -604,7 +609,7 @@
         },
         "norm": null,
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request / disponibile su richiesta"

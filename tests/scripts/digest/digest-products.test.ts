@@ -3,7 +3,7 @@
 import { describe, expect, it } from "vitest";
 import { CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
-import { FAMILY_BRAND_SIDECAR, FAMILY_COLLECTED, FAMILY_SIDECAR, input, NBSP } from "./fixtures.ts";
+import { edited, FAMILY_BRAND_SIDECAR, FAMILY_COLLECTED, FAMILY_SIDECAR, input, NBSP } from "./fixtures.ts";
 
 const FOLDER = "scraping/TAP-TEST/RIVO";
 const family = (collected: unknown = FAMILY_COLLECTED, site: unknown = FAMILY_SIDECAR) => digestCollection(input(collected, site, FAMILY_BRAND_SIDECAR, FOLDER));
@@ -54,7 +54,8 @@ describe("a product family", () => {
       "1 printed value has no label and is not shown: XX12",
       "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.",
     ]);
-    expect(spout?.summary).toEqual({ el: "[PLACEHOLDER] Περιγραφή προϊόντος", en: "[PLACEHOLDER] Product description" });
+    expect(spout?.summary).toBeNull();
+    expect(spout?.unknown).toContain("The maker prints no description of this product, so it has no summary line (S-03).");
     expect(spout?.media.card).toMatchObject({ src: null, width: null, height: null });
   });
 
@@ -64,6 +65,103 @@ describe("a product family", () => {
       "/media/tap-test/rivo/swatch-chrome.webp",
       "/media/tap-test/tap-test-rivo-rv-100/rv100.webp",
     ]);
+  });
+
+  it("lists a product's uses from its printed type line, an item's own list first, and none when the sidecar gives none (S-04)", () => {
+    const collected = edited(FAMILY_COLLECTED, (copy) => Object.assign(copy.products[1] ?? {}, { type: "Basin and bath spout" }));
+    const site = edited(FAMILY_SIDECAR, (copy) => {
+      Object.assign(copy.glossary, { "Basin and bath spout": "Στόμιο νιπτήρα και μπανιέρας" });
+      Object.assign(copy.products, { uses: { "Basin mixer": ["basin"], "Basin and bath spout": ["basin"] }, items: { "Rivo spout": { use: ["basin", "bath"] } } });
+    });
+    const [mixer, spout] = family(collected, site).products;
+
+    expect(mixer?.use).toEqual(["basin"]);
+    expect(spout?.use).toEqual(["basin", "bath"]);
+    for (const product of family().products) expect(product.use).toBeUndefined();
+  });
+
+  it("refuses a use whose word the printed type line does not hold, and a type line no product prints (S-04)", () => {
+    const wrong = edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { uses: { "Basin mixer": ["basin", "shower"] } }));
+    const stray = edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { uses: { "Bath mixer": ["bath"] } }));
+
+    expect(() => family(FAMILY_COLLECTED, wrong)).toThrow(/site\.json: products\.uses\["Basin mixer"\]: the printed type "Basin mixer" names no shower/);
+    expect(() => family(FAMILY_COLLECTED, stray)).toThrow(/site\.json: products\.uses\["Bath mixer"\]: no product of collected\.json prints the type "Bath mixer"/);
+  });
+
+  it("shows a code the owner confirmed against the printed sheet, citing the sheet's page and the confirmation's date (S-05)", () => {
+    const confirmed = { code: "RV 100/A", document: "documents/rv100-sheet.pdf", page: "1", date: "2026-11-20" };
+    const site = edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { items: { "RV 100": { code: { confirmed } } } }));
+    const [mixer] = family(FAMILY_COLLECTED, site).products;
+
+    expect(() => ProductSchema.parse(mixer)).not.toThrow();
+    expect(mixer?.keyFacts[0]).toEqual({ label: { el: "Κωδικός", en: "Code" }, value: "RV 100/A" });
+    expect(mixer?.sources).toContainEqual({
+      label: "The owner's confirmation of the code RV 100/A against the printed sheet «Data sheet», on 2026-11-20",
+      file: `${FOLDER}/documents/rv100-sheet.pdf`,
+      page: "1",
+    });
+  });
+
+  it("refuses a confirmed code whose sheet is not one of the product's printed files, or whose date is not a date (S-05)", () => {
+    const confirm = (extra: object) =>
+      edited(FAMILY_SIDECAR, (copy) =>
+        Object.assign(copy.products, { items: { "RV 100": { code: { confirmed: { code: "RV 100", document: "documents/rv100-sheet.pdf", page: "1", date: "2026-11-20", ...extra } } } } }),
+      );
+
+    expect(() => family(FAMILY_COLLECTED, confirm({ document: "documents/other.pdf" }))).toThrow(
+      /site\.json: products\.items\["RV 100"\]\.code\.confirmed\.document: "documents\/other\.pdf" is not a printed file of this product \(documents\/rv100-sheet\.pdf\)/,
+    );
+    expect(() => family(FAMILY_COLLECTED, confirm({ date: "20 November" }))).toThrow(/date/);
+  });
+
+  describe("finishes printed in a collected document, not on the page", () => {
+    const TEXT = "Finishes  CR          NO\nchrome   matt black\n";
+    const collected = edited(FAMILY_COLLECTED, (copy) => {
+      copy.collection.finishes = [];
+      Object.assign(copy.products[0]?.documents[0] ?? {}, { textFile: "documents/text/rv100-sheet.txt" });
+    });
+    const printed = (finishes: readonly object[], document = "documents/rv100-sheet.pdf") =>
+      edited(FAMILY_SIDECAR, (copy) => Object.assign(copy, { optionImages: [], printedFinishes: { document, page: "PDF page 1", finishes } }));
+    const digest = (site: unknown) => digestCollection(input(collected, site, FAMILY_BRAND_SIDECAR, FOLDER, { "documents/text/rv100-sheet.txt": TEXT }));
+
+    it("become the collection's options, named and coded as the document prints them, the document's page as their source", () => {
+      const { collection } = digest(printed([{ code: "CR", name: "chrome" }, { code: "NO", name: "matt black" }]));
+
+      expect(() => CollectionSchema.parse(collection)).not.toThrow();
+      expect(collection.colours).toEqual([
+        { id: "chrome", name: "chrome", swatch: null, status: "documented", note: { el: "CR", en: "CR" } },
+        { id: "matt-black", name: "matt black", swatch: null, status: "documented", note: { el: "NO", en: "NO" } },
+      ]);
+      expect(collection.sources).toContainEqual({ label: "Tap Test, Data sheet (PDF): finishes", file: `${FOLDER}/documents/rv100-sheet.pdf`, page: "PDF page 1", retrieved: "2026-11-15" });
+    });
+
+    it.each([
+      ["a finish the document does not print", printed([{ code: "CR", name: "polished chrome" }]), /site\.json: printedFinishes\.finishes\[0\]: "polished chrome" is not printed in documents\/rv100-sheet\.pdf/],
+      ["a code the document does not print", printed([{ code: "XX", name: "chrome" }]), /site\.json: printedFinishes\.finishes\[0\]: "XX" is not printed in documents\/rv100-sheet\.pdf/],
+      ["a document that is not collected, or has no text", printed([{ code: "CR", name: "chrome" }], "documents/other.pdf"), /site\.json: printedFinishes\.document: "documents\/other\.pdf" is not a collected document with extracted text/],
+    ])("refuse %s", (_, site, message) => {
+      expect(() => digest(site)).toThrow(message);
+    });
+
+    it("refuse a list beside the finishes collected.json prints", () => {
+      const site = printed([{ code: "CR", name: "chrome" }]);
+      expect(() => digestCollection(input(FAMILY_COLLECTED, site, FAMILY_BRAND_SIDECAR, FOLDER, { "documents/text/rv100-sheet.txt": TEXT }))).toThrow(
+        /site\.json: printedFinishes: collected\.json prints the finishes already/,
+      );
+    });
+  });
+
+  it("writes its pictures cleared, naming the source, when the brand file states the maker's permission; an empty frame stays under review", () => {
+    const brand = { ...FAMILY_BRAND_SIDECAR, rights: { source: "The owner's statement of 2026-11-20 (D-02, I-01)" } };
+    const { collection, products } = digestCollection(input(FAMILY_COLLECTED, FAMILY_SIDECAR, brand, FOLDER));
+    const [mixer, spout] = products;
+
+    expect(collection.media.hero).toMatchObject({ rights: "cleared", rightsSource: "The owner's statement of 2026-11-20 (D-02, I-01)" });
+    expect(mixer?.gallery[0]).toMatchObject({ rights: "cleared", rightsSource: "The owner's statement of 2026-11-20 (D-02, I-01)" });
+    expect(spout?.media.card).toEqual({ src: null, width: null, height: null, alt: expect.anything(), rights: "review" });
+    for (const product of products) expect(() => ProductSchema.parse(product)).not.toThrow();
+    expect(() => CollectionSchema.parse(collection)).not.toThrow();
+    expect(family().products[0]?.gallery[0]?.rights).toBe("review");
   });
 
   it("refuses a product type with no Greek, naming it", () => {

@@ -27,7 +27,8 @@ const ENQUIRY_TYPES = ["info", "showroom"] as const;
 const DESIGNER: L = { el: "Σχεδιαστής", en: "Designer" };
 const MATERIAL: L = { el: "Υλικό", en: "Material" };
 const FINISHES: L = { el: "Φινιρίσματα", en: "Finishes" };
-const NO_DESCRIPTION: L = { el: "[PLACEHOLDER] Περιγραφή προϊόντος", en: "[PLACEHOLDER] Product description" };
+/** The `unknown` sentence of a product whose supplier prints no description: it has no summary line (S-03). */
+const NO_DESCRIPTION = "The maker prints no description of this product, so it has no summary line (S-03).";
 
 // ---------------------------------------------------------------- shared pieces
 
@@ -208,9 +209,9 @@ function mapFeatures(product: ScrapedProduct, ctx: MapContext): L[] {
 }
 
 /** The description: the Greek the supplier prints when it differs from the English, else the English translated. */
-function mapSummary(product: ScrapedProduct, ctx: MapContext): L {
+function mapSummary(product: ScrapedProduct, ctx: MapContext): L | null {
   const printed = product.printedDescription;
-  if (printed === null) return NO_DESCRIPTION;
+  if (printed === null) return null;
   const printedEl = product.printedDescriptionEl;
   const el = printedEl != null && printedEl !== printed ? printedEl : translate(ctx.copy.descriptions, printed, `description of ${product.slug}`);
   return { el: nbsp(el), en: nbsp(printed) };
@@ -225,7 +226,7 @@ function mapShown(product: ScrapedProduct, composition: CompositionCopy): NonNul
   });
 }
 
-function mapGallery(product: ScrapedProduct, type: L, summary: L, ctx: MapContext): Image[] {
+function mapGallery(product: ScrapedProduct, type: L, summary: L | null, ctx: MapContext): Image[] {
   const roles = productImageRoles(ctx.copy);
   const composition = ctx.copy.composition;
   const files = [...new Set(product.images.filter((image) => roles.includes(image.role)).map((image) => image.file))];
@@ -236,6 +237,7 @@ function mapGallery(product: ScrapedProduct, type: L, summary: L, ctx: MapContex
     const size = fitInside(image.width, image.height, PRODUCT_MAX);
     if (composition !== undefined) {
       // A composition's scene photograph: the alternative text names the composition and what the caption lists; the caption is that list.
+      if (summary === null) throw new Error(`Import: ${product.slug}: a composition prints its description, which its photograph's caption is`);
       return {
         src: productImagePath(product.brand, product.slug, file),
         ...size,
@@ -314,7 +316,7 @@ export function mapProduct(product: ScrapedProduct, ctx: MapContext): SiteProduc
   if (first === undefined) throw new Error(`Import: ${product.slug} has no product photograph`);
   const features = mapFeatures(product, ctx);
   return {
-    ...meta(product, ctx.folder),
+    ...meta(product, ctx.folder, summary === null ? [NO_DESCRIPTION, ...product.unknown] : product.unknown),
     name: product.name,
     brand: product.brand,
     collection: product.collection,

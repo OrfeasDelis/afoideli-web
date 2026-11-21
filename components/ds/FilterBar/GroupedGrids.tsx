@@ -5,7 +5,13 @@
 // a group with no card left shows nothing, heading included. Groups keep the order in which they first appear in the
 // listing; inside a group the cards keep the listing's order, or A–Z when the sort says so. A prototype piece
 // (DECISIONS.md, round 6): the system has no grouped listing, and a page index (.site-pagenav) jumps to each group.
-import { Fragment, type ReactElement } from "react";
+// Round 17 (A-07): a group of products shows its first eight cards the filters leave, then the system's «Εμφάνιση όλων (n)»
+// (the swatch group's own button and words), which shows and hides the rest. Before hydration the stylesheet hides the
+// same cards by position (.site-group__grid--rest), so the page does not shrink when the script takes over.
+import { Fragment, useLayoutEffect, useMemo, type ReactElement } from "react";
+import { useTranslations } from "next-intl";
+import { useDisclosure } from "@/components/ds/behaviour/useDisclosure";
+import { Button } from "@/components/ds/Button";
 import { PageNav } from "@/components/ds/PageNav";
 import { PAGE_NAV_CLASS } from "@/components/site/Rhythm/classes";
 import type { FilterItem } from "./FilterBar";
@@ -34,9 +40,28 @@ interface GroupSectionProps {
   readonly countUnit: CountUnit;
 }
 
+/** How many product cards a group shows before «Εμφάνιση όλων» (A-07, the owner's choice). */
+export const GROUP_FIRST = 8;
+
+/** The items a group shows: those the filters leave, the first GROUP_FIRST of them while the rest is closed. */
+export function shownInGroup(items: readonly FilterItem[], visible: ReadonlySet<string>, open: boolean): ReadonlySet<string> {
+  const kept = items.filter((item) => visible.has(item.id)).map((item) => item.id);
+  return new Set(open ? kept : kept.slice(0, GROUP_FIRST));
+}
+
 function GroupSection({ group, items, visible, grid, countUnit }: GroupSectionProps): ReactElement {
-  const gridRef = useHiddenCards(items, visible);
+  const t = useTranslations("tpl.swatchGroup");
+  const rest = useDisclosure();
+  const { "aria-expanded": expanded, onClick } = rest.buttonProps;
+  const limited = grid === "models";
+  const shown = useMemo(() => (limited ? shownInGroup(items, visible, rest.open) : visible), [limited, items, visible, rest.open]);
+  const gridRef = useHiddenCards(items, shown);
+  // From here the hidden attributes rule, not the stylesheet's count by position (which cannot see the filters).
+  useLayoutEffect(() => {
+    gridRef.current?.setAttribute("data-ready", "");
+  }, [gridRef]);
   const count = items.filter((item) => visible.has(item.id)).length;
+  const hasRest = limited && count > GROUP_FIRST;
   return (
     <section className="site-group" id={group.id} aria-labelledby={`${group.id}-title`} hidden={count === 0}>
       <div className="site-headrow">
@@ -48,11 +73,16 @@ function GroupSection({ group, items, visible, grid, countUnit }: GroupSectionPr
           {` ${count === 1 ? countUnit.one : countUnit.other}`}
         </p>
       </div>
-      <div ref={gridRef} className={`ad-grid ad-grid--${grid}`}>
+      <div ref={gridRef} className={`ad-grid ad-grid--${grid}${limited ? " site-group__grid--rest" : ""}`}>
         {items.map((item) => (
           <Fragment key={item.id}>{item.card}</Fragment>
         ))}
       </div>
+      {hasRest ? (
+        <Button variant="ghost" className="site-group__more" behaviour={{ "aria-expanded": expanded, onClick }}>
+          {t("showAll", { count: String(count) })}
+        </Button>
+      ) : null}
     </section>
   );
 }

@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 // Round 17: a collection record reaches its category page, its brand page, the Collections index and the search with no
 // code. A category with no view of its own lists its collection records (or says it has none); the sanitary and tap pages
-// add the records they do not draw themselves; every brand with a record has a page, which lists its collections; the
+// list every record of theirs (R-11); every brand with a record has a page, which lists its collections; the
 // header's search holds the content layer's records beside the demo's entries, each page once, and no placeholder seed.
 // In both languages since the merge with the English pages (round 17): each card and page at its English address there.
 import "@testing-library/jest-dom/vitest";
@@ -13,7 +13,7 @@ vi.mock("server-only", () => ({}));
 import { brandPageSlugs } from "@/components/prototype/brand-pages";
 import { BRANDS, brandPageHref, linkedBrands } from "@/components/prototype/brands";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { categoryRecordCards } from "@/components/prototype/category-records";
+import { categoryCollections } from "@/components/prototype/catalogue-records";
 import { RecordsCategoryView } from "@/components/prototype/CategoryViews";
 import { mergeSearchIndex } from "@/components/prototype/search-index";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -30,12 +30,12 @@ async function renderPage(page: Promise<ReactElement>, locale: "el" | "en" = "el
 }
 
 describe("a category with no view of its own", () => {
-  it("lists its collection records as cards leading to their pages, with their count", async () => {
+  it("lists its collection records as cards leading to their pages, with their count (the demo's two in review)", async () => {
     const { container } = await renderPage(RecordsCategoryView({ id: "tiles", locale: "el" }));
     const cards = [...container.querySelectorAll("article")];
 
-    expect(cards).toHaveLength(5);
-    expect(container).toHaveTextContent("5 συλλογές");
+    expect(cards).toHaveLength(7);
+    expect(container).toHaveTextContent("7 συλλογές");
     expect(hrefsIn(container)).toEqual(
       expect.arrayContaining(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush", "/collections/florim-glam-luxe", "/collections/mutina-din"]),
     );
@@ -49,18 +49,24 @@ describe("a category with no view of its own", () => {
   });
 });
 
-describe("categoryRecordCards", () => {
-  it("draws the category's records but those a listing draws itself, each at its page", async () => {
-    const cards = await categoryRecordCards("tiles", "el", ["kronos-giant"]);
+/** The hrefs of a category's listed collections' cards. */
+async function cardHrefs(category: string, locale: "el" | "en", sub?: string): Promise<readonly string[]> {
+  return (await categoryCollections(category, locale, sub)).map(({ card }) => (card(false).props as { readonly href: string }).href);
+}
 
-    expect(cards.map((card) => (card.props as { readonly href: string }).href).sort()).toEqual([
-      "/collections/florim-glam-luxe",
+describe("categoryCollections", () => {
+  it("lists a category's collections, the demo's first in review, then every record, each at its page", async () => {
+    expect(await cardHrefs("tiles", "el")).toEqual([
+      "/collections/pierre-vive",
+      "/collections/sensiterre",
       "/collections/kronos-crush",
-      "/collections/kronos-kore",
       "/collections/mutina-din",
+      "/collections/kronos-giant",
+      "/collections/florim-glam-luxe",
+      "/collections/kronos-kore",
     ]);
-    const taps = await categoryRecordCards("taps", "el", ["zucchetti-octo-x", "fantini-nostromo"]);
-    expect(taps.map((card) => (card.props as { readonly href: string }).href)).toEqual(["/collections/treemme-aurelia"]);
+    expect(await cardHrefs("taps", "el")).toEqual(["/collections/treemme-aurelia", "/collections/fantini-nostromo", "/collections/zucchetti-octo-x"]);
+    expect(await cardHrefs("tiles", "el", "bricklane")).toEqual(["/collections/kronos-kore"]);
   });
 });
 
@@ -88,7 +94,8 @@ describe("the brand list's links", () => {
     const records = new Set(await brandPageSlugs());
     const linked = await linkedBrands();
 
-    expect(linked.map((brand) => brand.name)).toEqual(BRANDS.map((brand) => brand.name));
+    // The client's seventeen first, in his order; the brands with a record he did not list follow (S-02, round 17).
+    expect(linked.slice(0, BRANDS.length).map((brand) => brand.name)).toEqual(BRANDS.map((brand) => brand.name));
     for (const brand of linked) expect(brand.hasPage).toBe(records.has(brand.id));
     const page = (id: string, locale: "el" | "en") => {
       const brand = linked.find((entry) => entry.id === id);
@@ -105,10 +112,9 @@ describe("in English", () => {
   it("lists a category's records at their English addresses, counted in English", async () => {
     const { container } = await renderPage(RecordsCategoryView({ id: "accessories", locale: "en" }), "en");
     expect(container.querySelector("h1")).toHaveTextContent("Accessories");
-    expect(container).toHaveTextContent("1 collection");
-    expect(hrefsIn(container)).toContain("/en/collections/decor-walther-accessories");
-    const taps = await categoryRecordCards("taps", "en", ["zucchetti-octo-x", "fantini-nostromo"]);
-    expect(taps.map((card) => (card.props as { readonly href: string }).href)).toEqual(["/en/collections/treemme-aurelia"]);
+    expect(container).toHaveTextContent("3 collections");
+    expect(hrefsIn(container)).toEqual(expect.arrayContaining(["/en/collections/decor-walther-brownie", "/en/collections/decor-walther-stone", "/en/collections/decor-walther-crystal"]));
+    expect(await cardHrefs("taps", "en")).toEqual(["/en/collections/treemme-aurelia", "/en/collections/fantini-nostromo", "/en/collections/zucchetti-octo-x"]);
   });
 
   it("gives a brand record's page its collections at their English addresses", async () => {

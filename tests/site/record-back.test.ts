@@ -1,26 +1,26 @@
-// Where a record page's back link leads while the brand and collection templates (SITE_PLAN.md step 6) do not exist:
-// the prototype's category page for the record's brand, in the page's language, so the link never leads to Not found. A
-// brand the prototype has no category for gets none, and the page keeps its own fallback (the view's link, or «not yet»).
+// Where a record page's trail leads back through (round 17, R-11): the category page of the category its record names, read
+// from the record and the taxonomy, in the page's language; a record that names none, or a category the taxonomy lacks, has
+// none, and the page keeps its own way back.
 import { describe, expect, it } from "vitest";
 import { categoryHref, categoryLabel } from "@/components/prototype/nav";
 import { recordBack } from "@/components/prototype/record-back";
 
 describe("recordBack", () => {
-  it("leads a Zucchetti page to the taps category, and a Ceramica Cielo page to sanitary ware", () => {
-    expect(recordBack("zucchetti", "el")).toEqual({ href: categoryHref("taps", "el"), label: categoryLabel("taps", "el") });
-    expect(recordBack("ceramica-cielo", "el")).toEqual({ href: categoryHref("sanitary", "el"), label: categoryLabel("sanitary", "el") });
-    expect(recordBack("zucchetti", "el")).toEqual({ href: "/categories/taps", label: "Μπαταρίες" });
-    expect(recordBack("fantini", "el")).toEqual({ href: categoryHref("taps", "el"), label: categoryLabel("taps", "el") });
+  it("leads a record of a category to that category's page, named as the taxonomy names it", () => {
+    expect(recordBack("taps", "el")).toEqual({ href: categoryHref("taps", "el"), label: categoryLabel("taps", "el") });
+    expect(recordBack("taps", "el")).toEqual({ href: "/categories/taps", label: "Μπαταρίες" });
+    expect(recordBack("accessories", "el")).toEqual({ href: "/categories/accessories", label: "Αξεσουάρ" });
   });
 
   it("leads an English page to the English category page, named in English (round 17)", () => {
-    expect(recordBack("zucchetti", "en")).toEqual({ href: "/en/categories/taps", label: "Taps" });
-    expect(recordBack("scavolini", "en")).toEqual({ href: "/en/categories/kitchens", label: categoryLabel("kitchens", "en") });
+    expect(recordBack("taps", "en")).toEqual({ href: "/en/categories/taps", label: "Taps" });
+    expect(recordBack("kitchens", "en")).toEqual({ href: "/en/categories/kitchens", label: categoryLabel("kitchens", "en") });
   });
 
-  it("names no category for any other brand, nor for a name of Object.prototype", () => {
-    expect(recordBack("brand-a", "el")).toBeNull();
-    expect(recordBack("", "en")).toBeNull();
+  it("names none for a record with no category, a category the taxonomy lacks, or a name of Object.prototype", () => {
+    expect(recordBack(null, "el")).toBeNull();
+    expect(recordBack(undefined, "en")).toBeNull();
+    expect(recordBack("zucchetti", "el")).toBeNull();
     expect(recordBack("constructor", "el")).toBeNull();
   });
 });

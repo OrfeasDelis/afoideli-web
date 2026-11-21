@@ -33,10 +33,12 @@ export const PAGE_KEYS = ["home", "brands", "collections", "products", "moodboar
 export type PageKey = (typeof PAGE_KEYS)[number];
 
 /**
- * Page records content may leave out (round 17, R-35): the Privacy page, which shows only once the owner's notice is in
- * its record. Every other page record is required.
+ * The pages the site serves whether or not content/ holds their record (round 17): Home, the Brands, Collections and
+ * Showrooms indexes and Contact are built from the records of other types and the site's messages. A link to one of them
+ * resolves without a page record; the other keys (Products, Moodboard, About, Privacy) have no page until their record and template
+ * exist (SITE_PLAN.md 2.6).
  */
-export const OPTIONAL_PAGE_KEYS: readonly PageKey[] = ["privacy"];
+export const SERVED_PAGE_KEYS: readonly PageKey[] = ["home", "brands", "collections", "showrooms", "contact"];
 
 export const ENQUIRY_TYPES = ["info", "samples", "project", "showroom"] as const;
 export type EnquiryType = (typeof ENQUIRY_TYPES)[number];
@@ -78,3 +80,10 @@ export const NO_SURFACE = "_";
 export function isLocale(value: unknown): value is Locale {
   return typeof value === "string" && (LOCALES as readonly string[]).includes(value);
 }
+
+/**
+ * The uses a fitting's record may list (S-04), in the fittings page's order: what the maker's type line names, so that a
+ * mixer for washbasin and bathtub stands in both groups. A record that lists none is grouped by its type line's words.
+ */
+export const PRODUCT_USES = ["basin", "bidet", "shower", "bath", "kitchen"] as const;
+export type ProductUse = (typeof PRODUCT_USES)[number];

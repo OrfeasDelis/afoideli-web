@@ -2,13 +2,15 @@
 // page of its own; a colour of it never does). The decor rows are grouped by the key the sidecar names (`by`, a family such
 // as Groove or Step); each group is one product record. Each row is one finish of it: the collection's colour whose name
 // the row prints, grouped by surface when the family prints more than one, coded as printed in the one size row of its
-// size and thickness, its photograph the row's own. Nothing is combined that the rows do not print. A family whose rows all
+// size and thickness, its photograph the row's own. A row printed in two or three colours with one code is one finish,
+// named by them as printed («Amaranto-Rosato»). Nothing is combined that the rows do not print. A family whose rows all
 // print one drawing of the piece (the sidecar's `shared`, with the reason) shows it as the product's picture, tied to no finish.
 import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside, lowerFirst, slugify } from "../scraped/translate.ts";
 import { collectedImage, greek, listed, picturePath, type Context } from "./context.ts";
-import { MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
+import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
+import { NO_DESCRIPTION } from "./products.ts";
 import { millimetres, provedImage } from "./range.ts";
 import type { CollectedDecorEntry } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
@@ -17,7 +19,6 @@ import { textValue, typeset } from "./text.ts";
 type SiteProduct = z.output<typeof ProductSchema>;
 type Source = SiteProduct["sources"][number];
 
-const NO_DESCRIPTION = { el: "[PLACEHOLDER] Περιγραφή προϊόντος", en: "[PLACEHOLDER] Product description" } as const;
 
 interface DecorRow {
   readonly index: number;
@@ -36,10 +37,22 @@ function readRow(ctx: Context, by: string, colours: readonly string[], decor: Co
   if (code === null || Object.keys(decor.codes).length > 0) refuse(ctx.files.collected, `${field}.code`, "a decor product's row prints a code, one, in code");
   const named = colours.filter((colour) => decor.name.includes(colour));
   const longest = named.filter((colour) => !named.some((other) => other !== colour && other.includes(colour)));
-  if (longest.length !== 1) {
-    refuse(ctx.files.collected, `${field}.name`, `"${decor.name}" names ${longest.length === 0 ? "no colour" : `two colours (${listed(longest)})`} of the collection`);
-  }
-  return { index, decor, group, colour: longest[0] ?? "", code };
+  if (longest.length === 0) refuse(ctx.files.collected, `${field}.name`, `"${decor.name}" names no colour of the collection`);
+  return { index, decor, group, colour: printedColours(ctx, field, decor.name, longest), code };
+}
+
+/**
+ * The colour a row's name prints: one of the collection's, or two or three of them printed together, joined by a hyphen
+ * («Amaranto-Rosato», «Cotone-Rosato-Mattone»), which is one finish with the row's one code, named as printed (round 17,
+ * SensiTerre's multi-colour decors). Colours the name prints apart are refused.
+ */
+function printedColours(ctx: Context, field: string, name: string, colours: readonly string[]): string {
+  const [only] = colours;
+  if (colours.length === 1 && only !== undefined) return only;
+  const ordered = [...colours].sort((a, b) => name.indexOf(a) - name.indexOf(b));
+  const together = ordered.join("-");
+  if (!name.includes(together)) refuse(ctx.files.collected, `${field}.name`, `"${name}" names ${colours.length === 2 ? "two" : colours.length} colours (${listed(ordered)}) of the collection apart`);
+  return together;
 }
 
 const unique = <T>(values: readonly T[]): readonly T[] => [...new Set(values)];
@@ -67,7 +80,7 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
   const gallery = images.map((file) => {
     const image = collectedImage(ctx, file, "decorProducts");
     if (image.width == null || image.height == null) refuse(ctx.files.collected, "collection.images", `${file} has no pixel size`);
-    return { src: picturePath(ctx, file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: alt(file), rights: "review" as const };
+    return { src: picturePath(ctx, file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: alt(file), ...imageRights(ctx) };
   });
   const sizes = unique(rows.map((row) => JSON.stringify([row.decor.size ?? "", row.decor.thickness ?? null])));
   const formats = sizes.map((key) => {
@@ -97,6 +110,7 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
   });
   const sizeLabel = sizes.length === 1 ? { el: "Μέγεθος", en: "Size" } : { el: "Μεγέθη", en: "Sizes" };
   const unknown = [
+    NO_DESCRIPTION,
     ...(shared === undefined ? [] : [shared]),
     ...(ctx.site.copy.greek === "translated" ? [`The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review.`] : []),
   ];
@@ -112,7 +126,7 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
     collection: ctx.site.slug,
     category: ctx.site.category,
     type: typeset(type),
-    summary: { ...NO_DESCRIPTION },
+    summary: null,
     formats,
     formatLegend: [],
     finishes,
@@ -141,7 +155,8 @@ export function mapDecorProducts(ctx: Context, sources: readonly Source[]): Deco
   const { decors, colours } = ctx.collected.collection;
   if (decors.length === 0) return refuse(ctx.files.site, "decorProducts", "collected.json prints no decors");
   const names = colours.map((colour) => colour.name);
-  const rows = decors.map((decor, index) => readRow(ctx, spec.by, names, decor, index));
+  const withheld = new Set(ctx.site.withheld.map((entry) => entry.code));
+  const rows = decors.flatMap((decor, index) => (decor.code != null && withheld.has(decor.code) ? [] : [readRow(ctx, spec.by, names, decor, index)]));
   const groups = unique(rows.map((row) => row.group));
   const stray = Object.keys(spec.shared).find((family) => !groups.includes(family));
   if (stray !== undefined) refuse(ctx.files.site, `decorProducts.shared["${stray}"]`, `no decor row prints this family (${listed(groups)})`);

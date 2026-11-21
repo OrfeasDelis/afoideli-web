@@ -99,6 +99,7 @@ describe("proxy.ts", () => {
     "/_nextish",
     "/_vercel/insights",
     "/robots.txt",
+    "/sitemap.xml",
     "/favicon.ico",
     "/a.b/c",
   ];
@@ -107,8 +108,8 @@ describe("proxy.ts", () => {
     expect(runsOn(path)).toBe(true);
   });
 
-  /** The paths among PATHS that are files: Next.js's own, an image folder's, or a route's (app/robots.ts). */
-  const FILES = new Set(["/media/kronos/kore/kore-p4-1.webp", "/brands/fantini.svg", "/_next/static/chunks/a.js", "/_next/image", "/_vercel/insights", "/robots.txt"]);
+  /** The paths among PATHS that are files: Next.js's own, an image folder's, or a route's (app/robots.ts, app/sitemap.ts). */
+  const FILES = new Set(["/media/kronos/kore/kore-p4-1.webp", "/brands/fantini.svg", "/_next/static/chunks/a.js", "/_next/image", "/_vercel/insights", "/robots.txt", "/sitemap.xml"]);
 
   it.each(PATHS)("gives %s the language handling and the page policy unless it is a file", (path) => {
     const response = call(path);
@@ -136,8 +137,10 @@ describe("proxy.ts", () => {
 
   it("knows every route of app/ that answers a dotted address", () => {
     const routes = readdirSync("app", { recursive: true }).map(String).filter((file) => /(?:^|[\\/])(?:robots|sitemap|manifest|icon|apple-icon|opengraph-image|twitter-image|favicon)\.[a-z]+$/u.test(file));
-    expect(routes.map((file) => file.split(sep).join("/"))).toEqual(["robots.ts"]);
+    expect(routes.map((file) => file.split(sep).join("/")).sort()).toEqual(["robots.ts", "sitemap.ts"]);
     expect(isFilePath("/robots.txt")).toBe(true);
+    // Round 17 (R-29): the sitemap, which the site password covers as it covers robots.txt (below).
+    expect(isFilePath("/sitemap.xml")).toBe(true);
   });
 
   it.each([
@@ -221,6 +224,7 @@ describe("proxy.ts with the site password", () => {
     "/_next/image?url=%2Fmedia%2Fkronos%2Fkore%2Fkore-p4-1.webp&w=640&q=75",
     "/_next/static/chunks/a.js",
     "/robots.txt",
+    "/sitemap.xml",
     "/x%25y",
   ])("answers 401 to %s without the password, with the Basic challenge, never cached", (path) => {
     const response = send(path);

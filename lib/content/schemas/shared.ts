@@ -104,9 +104,13 @@ export const ImageRef = z
     caption: Localized.optional(),
     position: z.string().regex(/^[a-z0-9.%\s-]+$/i, { error: "must be a CSS object-position such as 50% 40%" }).optional(),
     rights: z.enum(IMAGE_RIGHTS),
+    /** Who cleared the rights, and when (round 17: the owner's statement of 2026-11-20); required with, and only with, cleared. */
+    rightsSource: NonEmpty.optional(),
     shown: z.array(ShownRow).optional(),
   })
   .superRefine((image, ctx) => {
+    if (image.rights === "cleared" && image.rightsSource === undefined) ctx.addIssue({ code: "custom", path: ["rightsSource"], message: "cleared rights name their source" });
+    if (image.rights !== "cleared" && image.rightsSource !== undefined) ctx.addIssue({ code: "custom", path: ["rightsSource"], message: "only cleared rights name a source" });
     // Zod runs this even when src itself failed; an invalid src is reported once, by its own check.
     if (image.src === null || !PublicPath.safeParse(image.src).success) return;
     for (const key of ["width", "height"] as const) {
@@ -161,7 +165,8 @@ export const TechTable = z.strictObject({
     z.strictObject({
       label: Localized,
       norm: z.string().nullable(),
-      values: z.array(Text.nullable()),
+      /** Each column's value: as printed; "" where the source prints the cell blank (shown empty); null where no one has read it (unknown). */
+      values: z.array(z.union([Text, z.literal("")]).nullable()),
       span: z.boolean().optional(),
     }),
   ),

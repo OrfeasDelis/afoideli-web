@@ -323,19 +323,19 @@ Basis: grounded in collected or uploaded records.
 
 - Decor Walther, collected 2026-11-14 (scraping/DECOR-WALTHER/ACCESSORIES): ten bathroom accessories of the BROWNIE, STONE and CRYSTAL series. Each product page prints an article code per finish, width, height and depth with their unit, a diameter (0 cm on pieces that are not round), a fill volume for the soap dispenser, floor or wall placement or a fixing type on some pieces, a free line of other information, an EAN per finish and a customs tariff number; each offers a dimensional drawing and a manufacturer's certificate (PDF)
 
-Collections digested from a sidecar: decor-walther-accessories.
+Collections digested from a sidecar: decor-walther-brownie, decor-walther-crystal, decor-walther-stone.
 
 Beyond the facts: none.
 
 | Field | English · Greek label | As printed | Required | Sidecars mapping it |
 |---|---|---|---|---|
-| `width` | Width · Πλάτος | As printed with its unit, e.g. 9.9 cm | optional | decor-walther-accessories |
-| `height` | Height · Ύψος | As printed with its unit | optional | decor-walther-accessories |
-| `depth` | Depth · Βάθος | As printed with its unit | optional | decor-walther-accessories |
-| `diameter` | Diameter · Διάμετρος | As printed with its unit, for a round piece; a printed 0 cm states no diameter | optional | decor-walther-accessories |
-| `capacity` | Fill volume · Χωρητικότητα | As printed with its unit, e.g. 430ml | optional | decor-walther-accessories |
-| `placement` | Placement · Τοποθέτηση | As printed: floor, wall, stand | optional | decor-walther-accessories |
-| `fixing` | Fixing type · Στερέωση | As printed, e.g. for screwing | optional | decor-walther-accessories |
-| `other` | Other information · Άλλες πληροφορίες | As printed: what the page adds, such as an optional insert with its article number | optional | decor-walther-accessories |
+| `width` | Width · Πλάτος | As printed with its unit, e.g. 9.9 cm | optional | decor-walther-brownie, decor-walther-crystal, decor-walther-stone |
+| `height` | Height · Ύψος | As printed with its unit | optional | decor-walther-brownie, decor-walther-crystal, decor-walther-stone |
+| `depth` | Depth · Βάθος | As printed with its unit | optional | decor-walther-brownie, decor-walther-crystal, decor-walther-stone |
+| `diameter` | Diameter · Διάμετρος | As printed with its unit, for a round piece; a printed 0 cm states no diameter | optional | decor-walther-brownie, decor-walther-crystal, decor-walther-stone |
+| `capacity` | Fill volume · Χωρητικότητα | As printed with its unit, e.g. 430ml | optional | decor-walther-brownie, decor-walther-crystal, decor-walther-stone |
+| `placement` | Placement · Τοποθέτηση | As printed: floor, wall, stand | optional | decor-walther-brownie, decor-walther-crystal, decor-walther-stone |
+| `fixing` | Fixing type · Στερέωση | As printed, e.g. for screwing | optional | decor-walther-brownie, decor-walther-crystal, decor-walther-stone |
+| `other` | Other information · Άλλες πληροφορίες | As printed: what the page adds, such as an optional insert with its article number | optional | decor-walther-brownie, decor-walther-crystal, decor-walther-stone |
 
 Open: none of the fields; a sidecar maps each.

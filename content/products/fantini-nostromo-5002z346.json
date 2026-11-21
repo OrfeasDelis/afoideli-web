@@ -23,6 +23,7 @@
     }
   ],
   "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
     "The article page, datasheet and catalogue print no description of the article",
     "Weight is not printed on the article's datasheet, spare-parts sheet or assembly instructions, nor in the series catalogue or technical manual",
     "Which dimension each number names is not in the PDF's text layer; the leader lines in the drawing say",
@@ -39,10 +40,10 @@
     "el": "Στόμιο νιπτήρα",
     "en": "Washbasin spout"
   },
-  "summary": {
-    "el": "[PLACEHOLDER] Περιγραφή προϊόντος",
-    "en": "[PLACEHOLDER] Product description"
-  },
+  "use": [
+    "basin"
+  ],
+  "summary": null,
   "features": [
     {
       "el": "Ύψος 50 cm",
@@ -319,7 +320,8 @@
         "el": "50 02 Z346: Chrome",
         "en": "50 02 Z346: Chrome"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   ],
   "media": {
@@ -331,7 +333,8 @@
         "el": "5002Z346, στόμιο νιπτήρα, φινίρισμα Chrome",
         "en": "5002Z346, washbasin spout, Chrome finish"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

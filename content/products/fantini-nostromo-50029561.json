@@ -38,6 +38,9 @@
     "el": "Στόμιο νιπτήρα δαπέδου",
     "en": "Floor-mount washbasin spout"
   },
+  "use": [
+    "basin"
+  ],
   "summary": {
     "el": "Στόμιο νιπτήρα δαπέδου, προβολή στομίου 24 cm.",
     "en": "Floor-mount washbasin spout, spout projection 24 cm."
@@ -324,7 +327,8 @@
         "el": "50 02 9561: Chrome",
         "en": "50 02 9561: Chrome"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   ],
   "media": {
@@ -336,7 +340,8 @@
         "el": "50029561, στόμιο νιπτήρα δαπέδου, φινίρισμα Chrome",
         "en": "50029561, floor-mount washbasin spout, Chrome finish"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated"

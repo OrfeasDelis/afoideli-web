@@ -23,7 +23,8 @@ import { alternatesFor, ENQUIRY_ANCHOR, pathFor } from "@/lib/content/routes";
 import { formatMeasure, withUnit } from "@/lib/format";
 import { demoCollectionPage } from "./demo-collection-view";
 import { siteTranslator } from "./messages";
-import { brandHref, categoryHref, categoryLabel, collectionHref, DECOR_PAGES, modelHref } from "./nav";
+import { brandHref, collectionHref, DECOR_PAGES, modelHref } from "./demo-addresses";
+import { categoryHref, categoryLabel } from "./nav";
 import { withPageLinks } from "./shown-links";
 
 const DemoPhoto = z.object({ src: z.string(), alt: Localized, shown: ShownRows.nullable().optional() });
