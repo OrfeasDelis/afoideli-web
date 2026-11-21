@@ -34,6 +34,10 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
   ["treemme-aurelia", "taps", "/collections/treemme-aurelia"],
   ["fantini-nostromo", "taps", pageHref("nostromo", "el")],
   ["zucchetti-octo-x", "taps", "/collections/zucchetti-octo-x"],
+  ["zebis-smile", "furniture", "/collections/zebis-smile"],
+  ["antonio-lupi-street", "furniture", "/collections/antonio-lupi-street"],
+  ["inda-testadura", "furniture", "/collections/inda-testadura"],
+  ["antonio-lupi-collage", "mirrors", "/collections/antonio-lupi-collage"],
   ["effe-yoku", "wellness", "/collections/effe-yoku"],
   ["tubes-terre", "radiators", "/collections/tubes-terre"],
   ["scavolini-poetica", "kitchens", pageHref("poetica", "el")],
@@ -44,8 +48,8 @@ const COLLECTIONS: readonly (readonly [key: string, category: string, href: stri
 const KEYS = COLLECTIONS.map(([key]) => key);
 const COUNT = COLLECTIONS.length;
 /** The category facet's options: the categories of the index, each once, in the category list's order. */
-const CATEGORY_LABELS = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Αξεσουάρ"];
-const CATEGORY_LABELS_EN = ["Tiles", "Sanitary ware", "Taps", "Wellness", "Radiators", "Kitchens", "Accessories"];
+const CATEGORY_LABELS = ["Πλακάκια", "Είδη υγιεινής", "Μπαταρίες", "Έπιπλα μπάνιου", "Καθρέπτες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Αξεσουάρ"];
+const CATEGORY_LABELS_EN = ["Tiles", "Sanitary ware", "Taps", "Bathroom furniture", "Mirrors", "Wellness", "Radiators", "Kitchens", "Accessories"];
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {

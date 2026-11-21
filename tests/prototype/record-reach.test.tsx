@@ -42,7 +42,7 @@ describe("a category with no view of its own", () => {
   });
 
   it("says so plainly when it has none, as before", async () => {
-    const { container } = await renderPage(RecordsCategoryView({ id: "mirrors", locale: "el" }));
+    const { container } = await renderPage(RecordsCategoryView({ id: "enclosures", locale: "el" }));
 
     expect(container.querySelectorAll(".ad-grid--collections article")).toHaveLength(0);
     expect(container).toHaveTextContent("Τα προϊόντα αυτής της κατηγορίας δεν έχουν καταχωριστεί ακόμη στον ιστότοπο.");

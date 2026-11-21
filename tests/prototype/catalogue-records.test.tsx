@@ -127,7 +127,8 @@ describe("what each category holds", () => {
   it("counts the records of every category of the taxonomy, and the sub-categories they are filed under", async () => {
     const presence = await cataloguePresence("el");
     expect(holds(presence.get("taps"))).toBe(true);
-    expect(holds(presence.get("mirrors"))).toBe(false);
+    expect(holds(presence.get("mirrors"))).toBe(true);
+    expect(holds(presence.get("enclosures"))).toBe(false);
     expect(holds(presence.get("tiles"), "bricklane")).toBe(true);
     expect(holds(presence.get("tiles"), "wood")).toBe(false);
     expect(holds(presence.get("sanitary"), "washbasins")).toBe(true);
