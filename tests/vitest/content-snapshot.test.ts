@@ -2,16 +2,18 @@
 // JSON source answers when it reads content/ for itself, frozen as that is; it must serve only the run's own content
 // folder, public folder and stage, leaving every other to the real reader; and a content/ that fails its checks, or the
 // switch VITEST_CONTENT_SNAPSHOT=off, must leave every test to read content/ for itself.
-import { mkdtempSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, inject, it, vi } from "vitest";
 import { ENTITY_TYPES, PAGE_KEYS } from "@/lib/content/constants";
 import type { ContentSource } from "@/lib/content/source";
 import { createJsonSource } from "@/lib/content/sources/json";
-import { writeContent } from "../content/fixtures";
+import { contentFiles, setIn, writeContent } from "../content/fixtures";
 import { servesSnapshot, snapshotSource, withContentSnapshot, writeContentSnapshot } from "./content-snapshot";
 import type { ContentSnapshot } from "./content-snapshot";
+import { setupContentSnapshot } from "./content-snapshot-global";
+import type { SnapshotProject } from "./content-snapshot-global";
 
 const ROOT = process.cwd();
 const OWN = { contentDir: join(ROOT, "content"), publicDir: join(ROOT, "public"), stage: "review" } as const;
@@ -83,6 +85,29 @@ describe("the run's content snapshot", () => {
     expect(real).toHaveBeenCalledWith({ ...OWN, stage: "production" });
     withContentSnapshot(real, null)(OWN);
     expect(real).toHaveBeenLastCalledWith(OWN);
+  });
+
+  // In watch mode the global setup runs once for the session: content/ is read again before each re-run, so that a record
+  // edited between runs is served as edited, and the earlier snapshot's file is removed.
+  it("is read again before each re-run in watch mode, and serves an edited record as edited", async () => {
+    const root = mkdtempSync(join(tmpdir(), "snapshot-rerun-"));
+    made.push(root);
+    writeContent(root, contentFiles());
+    const provided: (ContentSnapshot | null)[] = [];
+    let rerun: (() => Promise<void> | void) | undefined;
+    const project = { provide: (_key: string, value: ContentSnapshot | null) => provided.push(value), onTestsRerun: (handler: () => Promise<void> | void) => (rerun = handler) };
+    const teardown = await setupContentSnapshot(project as unknown as SnapshotProject, root);
+    const [first] = provided;
+    if (first === null || first === undefined) throw new Error("no snapshot of the fixture's content");
+    expect((await snapshotSource(first).bySlug("brand", "brand-a"))?.name).toBe("[PLACEHOLDER] Brand A");
+    writeContent(root, setIn(contentFiles(), "brands/brand-a.json", ["name"], "[PLACEHOLDER] Brand A, edited"));
+    await rerun?.();
+    const second = provided[1];
+    if (second === null || second === undefined) throw new Error("no snapshot after the re-run");
+    expect((await snapshotSource(second).bySlug("brand", "brand-a"))?.name).toBe("[PLACEHOLDER] Brand A, edited");
+    expect(existsSync(first.file)).toBe(false);
+    teardown();
+    expect(existsSync(second.file)).toBe(false);
   });
 
   it("is not made when content/ fails its checks, nor when VITEST_CONTENT_SNAPSHOT is off", async () => {
