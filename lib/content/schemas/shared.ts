@@ -173,7 +173,11 @@ export const FormatLegend = z.strictObject({ badge: NonEmpty, meaning: Localized
 export const SpecRow = z.strictObject({ label: Localized, value: Text.nullable() });
 
 export const TechTable = z.strictObject({
-  columns: z.array(NonEmpty),
+  /**
+   * Each column's heading: as printed, a plain string; in both languages where the Greek page gives the printed words in
+   * Greek («Value required», round 17, wave 6), the figures and names as printed.
+   */
+  columns: z.array(Text),
   source: Localized,
   rows: z.array(
     z.strictObject({

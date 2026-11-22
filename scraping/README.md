@@ -138,7 +138,7 @@ The digest step turns a collection folder into the site's records with no code p
 | `optionsGroup` | the source's own word for the options when it is not the family's, both languages (`{ "el": "Υφές", "en": "Textures" }`) |
 | `copy` | `summary` (one line) and `intro` (two sentences at most) in `el` and `en`, `source` (the document and pages the English comes from) and `greek`: `translated` adds the sentence to `unknown` that marks the Greek for the owner's review |
 | `facts`, `keyFacts` | lines and label–value rows that only words can state («6 χρώματα»); sizes, thicknesses, decors and the designer come from the facts |
-| `glossary` | the Greek of each printed English string the record shows: a product's type, description and file titles, a technical row's label, a decor's surface; a printed value (a key fact's, a technical cell's) takes the glossary's Greek only when the glossary has it exactly, else it is shown as printed |
+| `glossary` | the Greek of each printed English string the record shows: a product's type, description and file titles, a technical row's label, a decor's surface; a printed value (a key fact's, a technical cell's) takes the glossary's Greek only when the glossary has it exactly, else it is shown as printed, but for a technical cell or column heading, whose words take the site's technical glossary's Greek (below) |
 | `surfaces` | one entry per collected surface (but those only decors print): its `name` there, the record's `id`, an optional `label` and `desc`, and `codeKey`, how the code table names a colour in it (`"{colour}"`, `"{colour} Groove"`) |
 | `optionImages` | an image tied to an option, with the `proof` of the tie (where the source prints the option's name against the image); with `surfaces` it is also the material image of each pair. Every tie `collected.json` makes (a swatch) needs one, of the same image |
 | `untied` | an image `collected.json` ties to an option that no proof backs, with the `note` why: the option shows no image |
@@ -186,7 +186,10 @@ the source does not code is not written); the material images the sidecar proves
 the decors printed without codes as one printed line each (names, shared size line, real size, colours, surface); the
 decors printed with codes as products of the collection (one per family, a finish per row named by the collection's colour
 the row prints, its code in the one size row, its photograph the row's own); the technical table, in the sidecar's
-columns, one row per printed label with its norm, equal values spanning the columns; the designer; the sources (the
+columns, one row per printed label with its norm, equal values spanning the columns, the words its cells and headings print
+(«Value required», «and», «Matt», «su rete / on net» …) in Greek on the Greek page through the site's one technical glossary,
+`scripts/lib/digest/technical-glossary.ts` (figures, units, classes, codes, norms and names as printed; each word with where
+it is printed; the record's `unknown` names the words translated); the designer; the sources (the
 document, the pages read, the date; the web page); each chosen photograph fitted inside 1600 px under its own file name in
 `public/media/<brand>/<collection>/`, its «Στη φωτογραφία» rows its printed caption, its rights `review`; for a product
 family, one product record per collected product (type, description and file titles through the glossary; each labelled

@@ -33,7 +33,8 @@
     "The two profiles have no picture and no record; their sizes are printed only beside a drawing whose numbers the text does not explain.",
     "The wall anchoring schemes and their maximum sizes are drawings; their pairing is not shown until the rendered sheet is seen.",
     "The packing table is printed in the technical sheet and not shown.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, Emisferi page (en): its introduction without «new» and «vibrant», and its feature on the material and dimensions without «generous» and «larger than most ceramic bricks currently available on the market») and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, Emisferi page (en): its introduction without «new» and «vibrant», and its feature on the material and dimensions without «generous» and «larger than most ceramic bricks currently available on the market») and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», through the site's technical glossary (scripts/lib/digest/technical-glossary.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
   ],
   "name": "Emisferi",
   "brand": "mutina",
@@ -149,7 +150,10 @@
   },
   "technical": {
     "columns": [
-      "Value required",
+      {
+        "el": "Απαιτούμενη τιμή",
+        "en": "Value required"
+      },
       "Emisferi"
     ],
     "source": {

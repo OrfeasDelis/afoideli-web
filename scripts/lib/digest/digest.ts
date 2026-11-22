@@ -16,6 +16,7 @@ import { decorFacts, mapApplications, mapRange, printedFinishesDocument, sizeFac
 import { refuse } from "./schemas.ts";
 import { mapCodes, mapConfigurations } from "./tables.ts";
 import { mapTechnical } from "./technical.ts";
+import { technicalNote } from "./technical-glossary.ts";
 import { checkCopy, checkIntro, checkWords, printedText, typeset } from "./text.ts";
 
 export type { DigestInput, FamilyField, TaxonomyCategory } from "./context.ts";
@@ -319,6 +320,7 @@ export function digestCollection(input: DigestInput): Digest {
     ...ctx.site.withheldFormats.map((entry) => entry.note),
     ...(site.configurations?.fixes ?? []).map((fix) => fix.note),
     ...copyNote(ctx),
+    ...technicalNote(technical?.words ?? []),
   ];
   const designer = collected.collection.designer ?? null;
   const collection: SiteCollection = {
@@ -349,7 +351,7 @@ export function digestCollection(input: DigestInput): Digest {
     thickness: [...range.thickness],
     formatGroups: [...site.formatGroups],
     media: media.media,
-    ...(technical === undefined ? {} : { technical }),
+    ...(technical === undefined ? {} : { technical: technical.table }),
     ...(configurations === undefined ? {} : { configurations }),
     ...(codes === undefined ? {} : { codes }),
     downloads: downloads(ctx),

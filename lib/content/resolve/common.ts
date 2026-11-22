@@ -170,13 +170,14 @@ export function specRows(ctx: Context, rows: readonly SpecRow[]): SpecRowView[] 
 }
 
 /**
- * A technical table in the page's language. A row's norm is null where the source prints none (the digest writes it so:
+ * A technical table in the page's language: its headings, labels and values, each a plain string as printed or in the
+ * page's language (round 17, wave 6: a heading may carry Greek for the words it prints). A row's norm is null where the source prints none (the digest writes it so:
  * DCOF, the declarations, a specific gravity): the row then shows no norm, "" (round 17, wave 5), never «[PLACEHOLDER]».
  */
 export function techTableView(ctx: Context, table: TechTable | undefined): TechTableView | undefined {
   if (table === undefined) return undefined;
   return {
-    columns: [...table.columns],
+    columns: table.columns.map((column) => text(ctx, column)),
     rows: table.rows.map((row) => ({
       label: row.label[ctx.locale],
       norm: row.norm ?? "",
