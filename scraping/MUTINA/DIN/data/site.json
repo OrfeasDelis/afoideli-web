@@ -345,7 +345,8 @@
     "No article codes are printed per size, colour or finish.",
     "The packing table (catalogue page 88) is not shown.",
     "The technical features, certifications, 3D, texture and high-resolution archives are ZIP files, not downloaded.",
-    "No price, stock or delivery data is shown, though the site's data holds sample prices."
+    "No price, stock or delivery data is shown, though the site's data holds sample prices.",
+    "Mutina prints no look for DIN: it calls it «a modern mosaic», and the site's tile looks have none for a mosaic, so the collection is filed under no look (the owner's answer of 22 November: each tile collection under the look its maker prints, where it prints one)."
   ],
   "notes": [
     "Swatches: tied by /tmp/r17/build/din.py in round 17 against the site's compositions data: each item's group (MATT, GLOSSY) and its image's file name, which names the colour and finish, must agree with the colour's name and surface.",

@@ -1,7 +1,7 @@
 {
   "slug": "florim-glam-luxe",
   "category": "tiles",
-  "sub": null,
+  "sub": "marble",
   "options": "colours",
   "copy": {
     "summary": {
@@ -402,6 +402,7 @@
     "Swatches: each colour's preview on the page is its 120x280 cm Glossy 6 mm slab, so each tie names the Glossy surface; matched by /tmp/r17/build/glam.py in round 17.",
     "Applications: the catalogue's role captions; «table top» is read as worktop because the 6 mm sheet declares a value for surfaces intended for countertop applications. «ceramic cabinet doors», «fireplace» and «washbasin» name no application of the site's list.",
     "Spelling: the colour list prints «Orobic Wave» and «Saison Sauvage»; some photograph titles print «Oribic Wave», «Saison Savage», «Mute Sand» and «Forest». Alt texts name colours as the colour list prints them, and only where the photograph's title names them.",
-    "Copy: the introduction drops «Luxury is a matter of detail», «the most sophisticated expression» and «innovative»; it names no sub-brand, since «Luxury Design» would read as prestige."
+    "Copy: the introduction drops «Luxury is a matter of detail», «the most sophisticated expression» and «innovative»; it names no sub-brand, since «Luxury Design» would read as prestige.",
+    "sub «marble» (round 17, wave 8, the owner's answer to CN-26: each tile collection filed under the look its maker prints): Florim's collection page heads the collection «A new dimension of marble» and says it «interprets the world of contemporary marbles» (raw/pages/collection-en-nextdata.json, titoloStorytelling and testoStorytelling1); its catalogue says it «interprets the allure of contemporary marble» (GLAM-LUXE-catalogue-2026.pdf, PDF page 4)."
   ]
 }
