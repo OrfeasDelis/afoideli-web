@@ -10,6 +10,9 @@
       "retrieved": "2026-10-04"
     }
   ],
+  "unknown": [
+    "Kept by hand until the collection is collected again (the owner's answer to RD-04, round 17, wave 8): no folder of scraping/ holds a collected.json and a sidecar for this record, its products and the Zucchetti accessories drafted with them from the same catalogue, and the configurator's data, prototype-data/octo-x.json, is kept by hand too, since its importer, scripts/import-configurators.ts, is deleted. A change is made in these files by hand, from the sources they name; collected again, the collection is digested (scraping/README.md)."
+  ],
   "name": "Octo X",
   "brand": "zucchetti",
   "category": "taps",

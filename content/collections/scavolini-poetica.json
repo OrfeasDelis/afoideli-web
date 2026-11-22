@@ -40,7 +40,8 @@
     "The catalogue's own photographs were not extracted; only the web page's photographs are collected.",
     "The Scavolini footer states that downloading, copying and modifying the page's text and photographs and distributing them is prohibited: every image and PDF is review material and its publication rights are not cleared.",
     "Resolved 2026-10-08, by the client: the web page captions a swatch 'Pecan Ash' but its file is named 'SCAV996 Rovere Pecan.jpg'. The catalogue is the authority (page 55: SCAV 996 is Pecan Oak, ROVERE PECAN; page 54: Pecan Ash is SCAV 1029), so the caption is a supplier error; the file is the swatch of SCAV 996 Pecan Oak and Pecan Ash (SCAV 1029) has no swatch.",
-    "The colour chart names 31 colours that no catalogue swatch has (no SCAV code is printed for them, and the chart's own headings are internal codes); they are not shown."
+    "The colour chart names 31 colours that no catalogue swatch has (no SCAV code is printed for them, and the chart's own headings are internal codes); they are not shown.",
+    "Kept by hand until the collection is collected again (the owner's answer to RD-04, round 17, wave 8): the importer that made this record and its products from the collector's files in scraping/SCAVOLINI/POETICA, scripts/import-scraped.ts, is deleted, and those files are not the collected.json and sidecar the digest reads. A change is made in these records by hand, from the sources they name; collected again, the collection is digested (scraping/README.md)."
   ],
   "name": "Poetica",
   "brand": "scavolini",
