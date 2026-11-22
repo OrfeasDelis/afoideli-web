@@ -82,6 +82,8 @@ export const REFUSED_LINES_PER_KEY: WindowLimit = { limit: 1, windowMs: MINUTE }
 export const CHECK_TIMEOUT_MS = 120_000;
 export const CHECK_IDLE_MS = 60_000;
 export const CHECK_MEMORY_MB = 1024;
+/** The niceness the checks' worker takes on Linux: the lowest priority, so that pages go first (check-worker.ts). */
+export const LOWEST_PRIORITY = 19;
 
 /** The changesets, or the publishes and reverts, one page of GET /changesets or GET /publishes holds (CD-09). */
 export const HISTORY_PAGE = 50;

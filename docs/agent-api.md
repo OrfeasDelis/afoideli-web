@@ -211,8 +211,8 @@ stage), plus what no schema sees (a required file deleted, a published file repl
 operation was made). In the server process these whole-site checks (of a validation, a submit, a publish, a revert and
 `GET /content`) run in a worker thread, one at a time, so that the site goes on answering visitors while they run
 (about 0.5 to 1 s each on today's catalogue); the worker runs the project's own source, as `node` runs every script of
-the project, ends after a minute without a check, is given at most 1 GB, and a check taking more than 2 minutes ends it
-(the request then answers `500`). `npm run serve` checks a publish in a worker of its own, beside its front proxy. The
+the project, at the lowest priority on Linux (so that pages go first on a busy machine), ends after a minute without a
+check, is given at most 1 GB, and a check taking more than 2 minutes ends it (the request then answers `500`). `npm run serve` checks a publish in a worker of its own, beside its front proxy. The
 owner's commands check in place. `submit` validates again and refuses a changeset with problems
 (`422 invalid_changeset`, the problems listed). `DELETE /changesets/<id>` discards a draft and its files.
 
