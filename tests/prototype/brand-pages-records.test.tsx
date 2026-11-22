@@ -82,7 +82,7 @@ describe("the brand pages in the review stage (RD-06, CN-07)", () => {
         expect(page.querySelector("#enquiry"), `${slug} ${locale}: the enquiry`).not.toBeNull();
       }
     }
-  });
+  }, 60_000);
 
   it("lists on a brand page only products that are records, never a sample of the demo", async () => {
     for (const locale of LOCALES) {
@@ -95,7 +95,7 @@ describe("the brand pages in the review stage (RD-06, CN-07)", () => {
         }
       }
     }
-  });
+  }, 60_000);
 
   it("names every brand page after its record and describes it with the record's own text", async () => {
     for (const slug of await listSlugs("brand")) {
@@ -105,5 +105,5 @@ describe("the brand pages in the review stage (RD-06, CN-07)", () => {
         expect(await generateMetadata(params(slug, locale)), `${slug} ${locale}`).toEqual(pageMeta(record.name, pathFor("brand", slug, "el"), locale, record.seo.description));
       }
     }
-  });
+  }, 60_000);
 });

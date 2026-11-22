@@ -2,7 +2,9 @@
 // read from the records (round 17, R-11): the category's collections first, each leading to its page, then every product
 // record of the category as a card, grouped by what its type line names it (a tap's use, as the fittings layout groups
 // them; a sanitary product's kind), with filters only for the values the listed records hold. The demo's models join in the
-// review stage (catalogue-records.ts). A washbasin of Itaca leads to Itaca's configurator with that washbasin chosen.
+// review stage (catalogue-records.ts). A washbasin of Itaca leads to Itaca's configurator with that washbasin chosen. A
+// category without a listing of its own lists the products that belong to no collection the same way (LooseProducts,
+// round 17, wave 8, BR-06), since no collection page lists them.
 import type { ReactElement } from "react";
 import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
 // The fittings layout's rule, under a name of this module's: a tap's use, read from its type line.
@@ -85,15 +87,15 @@ interface ProductListingProps {
   readonly locale: Locale;
 }
 
-/** The listing's two sections; null when the category holds nothing at this stage. */
-export async function ProductListing({ category, sub, locale }: ProductListingProps): Promise<ReactElement | null> {
+/**
+ * A listing's products as one section: each product as a card, grouped where the category groups them, with filters only
+ * for the values the listed products hold; null when none is listed.
+ */
+function productsSection(category: string, listed: readonly ListedProduct[], locale: Locale): ReactElement | null {
   const t = siteTranslator(locale, "site.listing");
   const common = siteTranslator(locale, "site.common");
-  const units = siteTranslator(locale, "site.units");
-  const products = unitOf(units, "products");
-  const collections = await categoryCollections(category, locale);
+  const products = unitOf(siteTranslator(locale, "site.units"), "products");
   const groupOf = grouping(category, locale);
-  const listed = (await categoryProducts(category, locale)).filter((product) => sub === undefined || product.sub === sub);
   const grouped = listed.map((product) => ({ product, group: groupOf === null ? null : groupOf(product) }));
   const ordered = groupOf === null ? grouped : [...grouped].sort((a, b) => (a.group?.rank ?? 0) - (b.group?.rank ?? 0));
   const options = ordered.map(({ product, group }) => optionsOf(product, group));
@@ -104,7 +106,7 @@ export async function ProductListing({ category, sub, locale }: ProductListingPr
     card: cardOf(product, locale),
     ...(group === null ? {} : { group: { id: group.id, title: group.title } }),
   }));
-  if (collections.length === 0 && items.length === 0) return null;
+  if (items.length === 0) return null;
   const facets = facetsFrom(
     [
       { id: "brand", label: t("facets.brand") },
@@ -115,6 +117,30 @@ export async function ProductListing({ category, sub, locale }: ProductListingPr
     options,
   );
   return (
+    <section aria-labelledby={`${category}-products`}>
+      <SectionHeading id={`${category}-products`} title={common("products")} kicker={countLabel(items.length, products)} />
+      <FilterBar
+        facets={facets}
+        items={items}
+        grid="models"
+        countUnit={products}
+        emptyTitle={common("noProductsMatch")}
+        visitHref={pageHref("contact", locale)}
+        {...(groupOf === null ? {} : { groupNav: true })}
+      />
+    </section>
+  );
+}
+
+/** The listing's two sections; null when the category holds nothing at this stage. */
+export async function ProductListing({ category, sub, locale }: ProductListingProps): Promise<ReactElement | null> {
+  const common = siteTranslator(locale, "site.common");
+  const units = siteTranslator(locale, "site.units");
+  const collections = await categoryCollections(category, locale);
+  const listed = (await categoryProducts(category, locale)).filter((product) => sub === undefined || product.sub === sub);
+  const products = productsSection(category, listed, locale);
+  if (collections.length === 0 && products === null) return null;
+  return (
     <div className="site-listing">
       {collections.length === 0 ? null : (
         <section aria-labelledby={`${category}-collections`}>
@@ -122,22 +148,22 @@ export async function ProductListing({ category, sub, locale }: ProductListingPr
           <div className="ad-grid ad-grid--collections">{collections.map(({ card }, index) => card(index < 3))}</div>
         </section>
       )}
-      {items.length === 0 ? null : (
-        <section aria-labelledby={`${category}-products`}>
-          <SectionHeading id={`${category}-products`} title={common("products")} kicker={countLabel(items.length, products)} />
-          <FilterBar
-            facets={facets}
-            items={items}
-            grid="models"
-            countUnit={products}
-            emptyTitle={common("noProductsMatch")}
-            visitHref={pageHref("contact", locale)}
-            {...(groupOf === null ? {} : { groupNav: true })}
-          />
-        </section>
-      )}
+      {products}
     </div>
   );
+}
+
+/**
+ * The products of a category that belong to no collection, as one section (round 17, wave 8, BR-06): no collection's page
+ * lists them, so a category without a listing of its own lists them after its collections; null when it has none.
+ */
+export async function LooseProducts({ category, locale }: { readonly category: string; readonly locale: Locale }): Promise<ReactElement | null> {
+  return productsSection(category, await looseProducts(category, locale), locale);
+}
+
+/** A category's products that belong to no collection, in the listing's order. */
+export async function looseProducts(category: string, locale: Locale): Promise<readonly ListedProduct[]> {
+  return (await categoryProducts(category, locale)).filter((product) => product.collection === null);
 }
 
 /** How many products the listing holds, for the page's kicker: those of the sub-category when it is given. */

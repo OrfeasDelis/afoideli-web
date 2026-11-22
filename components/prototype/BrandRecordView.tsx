@@ -5,12 +5,12 @@
 // the products. Round 17: in the page's language, its words from messages; the products are the brand's product records the
 // catalogue lists (R-11), never a sample of the demo (wave 8), and the link leads to their one collection's page, else to
 // their category's.
-import { createElement, type ReactElement } from "react";
+import { createElement, Fragment, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { BrandProfileHero } from "@/components/floor-bath/pages/BrandProfileHero";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { SiteMain } from "@/components/site/Rhythm";
-import { unitOf } from "@/components/site/i18n";
+import { unitOf, type Translate } from "@/components/site/i18n";
 import { brandLogos } from "@/lib/brand-logos";
 import { getBrand, type CollectionCard as CollectionCardView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
@@ -20,7 +20,7 @@ import { recordProducts, type ListedProduct } from "./catalogue-records";
 import { EnquirySection } from "./EnquirySection";
 import { siteTranslator } from "./messages";
 import { brandsTrail, countLabel } from "./trails";
-import { categoryHref, categoryIds, collectionPageHref, compositionHref, hasCollectionPage, isCompositionCollection, pageHref, type PageName } from "./nav";
+import { categoryHref, categoryIds, categoryLabel, collectionPageHref, compositionHref, hasCollectionPage, isCompositionCollection, pageHref, type PageName } from "./nav";
 
 /** How many products the page shows before the link to the category listing. */
 const SHOWN_PRODUCTS = 6;
@@ -36,6 +36,10 @@ function collectionPage(slug: string, locale: Locale): string | undefined {
 }
 
 interface Listing {
+  /** The section's id, which its heading carries. */
+  readonly id: string;
+  /** The section's title: the category's label for a group of one category, none for the page's one products section. */
+  readonly title?: string;
   readonly href: string;
   readonly cards: readonly ReactElement[];
 }
@@ -49,18 +53,38 @@ function productCard(product: ListedProduct, locale: Locale): ReactElement {
 /**
  * A few of the brand's products, those the catalogue lists by their category, in the taxonomy's order of their categories,
  * and where they all lead: their one collection's page when they all belong to one, else their category's page when they
- * are of one category, else the Collections index.
+ * are of one category, else the Collections index. A product that belongs to no collection is reached from no collection
+ * card, and a link leads to one category's page only, so a brand whose products lie in several categories, some of them in
+ * no collection, shows each category's first products with a link to that category's page (round 17, wave 8, BR-06).
  */
-async function productListing(id: string, locale: Locale): Promise<Listing> {
+async function productListings(id: string, locale: Locale): Promise<readonly Listing[]> {
   const byCategory = await Promise.all(categoryIds().map(async (category) => ({ category, products: (await recordProducts(category, locale)).filter((product) => product.brand.slug === id) })));
   const held = byCategory.filter(({ products }) => products.length > 0);
   const products = held.flatMap((entry) => entry.products);
+  if (held.length > 1 && products.some((product) => product.collection === null)) {
+    return held.map(({ category, products: own }) => ({
+      id: `brand-products-${category}`,
+      title: categoryLabel(category, locale),
+      href: categoryHref(category, locale),
+      cards: own.slice(0, SHOWN_PRODUCTS).map((product) => productCard(product, locale)),
+    }));
+  }
   const collections = new Set(products.map((product) => product.collection?.slug ?? ""));
   const [only] = [...collections];
   const [category] = held;
   const one = collections.size === 1 && only !== undefined && only !== "" ? collectionPage(only, locale) : undefined;
   const href = one ?? (held.length === 1 && category !== undefined ? categoryHref(category.category, locale) : pageHref("collections", locale));
-  return { href, cards: products.slice(0, SHOWN_PRODUCTS).map((product) => productCard(product, locale)) };
+  return products.length === 0 ? [] : [{ id: "brand-products", href, cards: products.slice(0, SHOWN_PRODUCTS).map((product) => productCard(product, locale)) }];
+}
+
+/** A listing's section: its heading, with the link to where all its products are, and its cards. */
+function listingSection(listing: Listing, common: Translate): ReactElement {
+  return (
+    <section className="shell fb-brand-section" aria-labelledby={listing.id}>
+      <SectionHeading id={listing.id} title={listing.title ?? common("products")} link={{ href: listing.href, label: common("allProducts") }} />
+      <div className="ad-grid ad-grid--models">{listing.cards}</div>
+    </section>
+  );
 }
 
 function collectionCard(card: CollectionCardView, index: number, locale: Locale): ReactElement {
@@ -84,7 +108,8 @@ export async function BrandRecordView({ id, locale }: { readonly id: string; rea
   if (brand === null) return null;
   const collections = brand.collections.items.filter((card) => collectionPage(card.slug, locale) !== undefined);
   const hero = brand.media.hero ?? collections[0]?.image ?? null;
-  const [listing, entry] = await Promise.all([productListing(id, locale), brandEntry(id)]);
+  const [listings, entry] = await Promise.all([productListings(id, locale), brandEntry(id)]);
+  const only = listings.length === 1 ? listings[0] : undefined;
   const logo = brandLogos()[id];
   return (
     <SiteMain>
@@ -114,12 +139,7 @@ export async function BrandRecordView({ id, locale }: { readonly id: string; rea
           <div className="ad-grid ad-grid--collections">{collections.map((card, index) => collectionCard(card, index, locale))}</div>
         </section>
       )}
-      {listing.cards.length > 0 && (
-        <section className="shell fb-brand-section" aria-labelledby="brand-products">
-          <SectionHeading id="brand-products" title={common("products")} link={{ href: listing.href, label: common("allProducts") }} />
-          <div className="ad-grid ad-grid--models">{listing.cards}</div>
-        </section>
-      )}
+      {listings.length > 0 && (only === undefined ? listings.map((listing) => <Fragment key={listing.id}>{listingSection(listing, common)}</Fragment>) : listingSection(only, common))}
       <EnquirySection name={brand.name} type="info" />
     </SiteMain>
   );
