@@ -41,6 +41,17 @@ test("Testadura's washbasin renders stand in the wide frame, each trimmed of its
   expect((frame?.width ?? 0) / (frame?.height ?? 1)).toBeCloseTo(1.5, 1);
 });
 
+// Round 17, wave 6 (w5-layouts-fittings.md 6.1): each Testadura finish's swatch is its own 512×512 sample, so a cell shows the
+// finishes as dots with their samples; a washbasin whose finishes have no sample still names how many it comes in.
+test("Testadura's cells show each washbasin's finishes as dots with their samples, and a count where none has one", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/inda-testadura");
+  await expect(page.locator("#inda-testadura-alicudi .fb-fit-dot img")).toHaveCount(2);
+  await expect(page.locator("#inda-testadura-caravaggio-free .fb-fit-dot img")).toHaveCount(4);
+  await expect(page.locator("#inda-testadura-caravaggio-free .fb-fit-dots__more")).toContainText("+6");
+  await expect(page.locator("#inda-testadura-dharma .fb-fit-dots--count")).toHaveText("38 φινιρίσματα");
+});
+
 test("a washbasin's page opens on the washbasin, its finishes' samples in their chips; a finish shows its sample", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/products/inda-testadura-alicudi");

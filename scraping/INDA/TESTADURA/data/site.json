@@ -70,6 +70,7 @@
   "products": {
     "imageMode": "isolated",
     "slugPrefix": "inda-testadura",
+    "finishSamples": true,
     "items": {
       "ALICUDI": {
         "slug": "alicudi",
@@ -1169,6 +1170,7 @@
   "notes": [
     "Built by /tmp/r17/build/w5/testadura.py in wave 5, before any picture or PDF was on this machine; on 2026-11-21 the Records track read the 19 sheets on their rendered pages, viewed the 149 pictures and wrote the alt texts from them (/tmp/r17b/scripts/testadura_sheets.py, testadura_site.py).",
     "Image mode isolated: every washbasin's first picture is a render on a light ground; its room photographs follow in its gallery.",
-    "Tiziano Bianco's flag is cleared: its sheet prints both the glossy and the matt version (its unknown says how). Creta, Kona, Panarea 45 and Panarea 50 are flagged: their sheets say they are for other Inda models only."
+    "Tiziano Bianco's flag is cleared: its sheet prints both the glossy and the matt version (its unknown says how). Creta, Kona, Panarea 45 and Panarea 50 are flagged: their sheets say they are for other Inda models only.",
+    "Round 17, wave 6 (w5-layouts-fittings.md 6.1): products.finishSamples. Each washbasin finish's own picture (finishImages) is Inda's 512×512 sample of the material, which collected.json marks as a swatch: the digest gives it to the finish as its swatch too, so the collection page's cells show the finishes as dots with their samples, and the finish keeps it as its picture for the product's page."
   ]
 }

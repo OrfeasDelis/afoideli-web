@@ -273,6 +273,24 @@ function hasOwnFinishes(ctx: Context, product: CollectedProductEntry, item: Item
   return true;
 }
 
+/**
+ * The finishes whose own picture is a sample of their material (round 17, wave 6: products.finishSamples, Inda Testadura),
+ * each with that picture's file, which becomes its swatch; none unless the sidecar says so. Each picture is one collected.json
+ * marks as a swatch: the digest stops on any other.
+ */
+function finishSamples(ctx: Context, item: ItemMatch, shown: CollectedProductEntry["images"]): ReadonlyMap<string, string> {
+  if (ctx.site.products?.finishSamples !== true) return new Map();
+  return new Map(
+    (item.item?.finishImages ?? []).map((entry, at) => {
+      const kind = shown.find((image) => image.file === entry.image)?.kind ?? null;
+      if (kind !== "swatch") {
+        refuse(ctx.files.site, `products.items["${item.key}"].finishImages[${at}].image`, `"${entry.image}" is not a swatch in collected.json (its kind is "${kind ?? "none"}"); a finish's sample is`);
+      }
+      return [entry.finish, entry.image] as const;
+    }),
+  );
+}
+
 /** The products a source says go with this one (round 17, wave 4: TERRE's shelves, rails and thermostats), by their address. */
 function relatedOf(ctx: Context, item: ItemMatch): SiteProduct["related"] {
   const listed = item.item?.related ?? [];
@@ -322,6 +340,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
       return [entry.finish, picture] as const;
     }),
   );
+  const samples = finishSamples(ctx, item, shown);
   const related = relatedOf(ctx, item);
   const cardFile = item.item?.card;
   const cardAt = cardFile === undefined ? 0 : shown.findIndex((image) => image.file === cardFile);
@@ -360,11 +379,12 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     formats: [],
     formatLegend: [],
     finishes: product.finishes.map((finish) => {
-      const swatch = ownFinishes ? null : provedImage(ctx, finish.name);
+      const sample = samples.get(finish.name);
+      const proved = ownFinishes ? null : provedImage(ctx, finish.name);
       return {
         id: slugify(finish.name),
         name: finish.name,
-        swatch: swatch === null ? null : picturePath(ctx, swatch),
+        swatch: sample !== undefined ? picturePath(ctx, sample, slug) : proved === null ? null : picturePath(ctx, proved),
         status: "documented" as const,
         ...(finish.code == null || finish.code === finish.name ? {} : { note: { el: finish.code, en: finish.code } }),
         ...(finishImages.has(finish.name) ? { image: finishImages.get(finish.name) } : {}),

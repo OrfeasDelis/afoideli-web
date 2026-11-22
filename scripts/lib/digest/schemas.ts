@@ -360,6 +360,13 @@ export const SiteSidecarSchema = z.strictObject({
        */
       typeLines: z.record(z.string(), Copy).default({}),
       /**
+       * Round 17, wave 6 (w5-layouts-fittings.md 6.1; Inda Testadura): each finish's own picture (an item's finishImages) is
+       * a sample of the finish's material, not the product in that finish: the finish takes it as its swatch as well, so that
+       * the fittings cells show the finish as a dot with its sample, and keeps it as its `image` for the product's page. Each
+       * such picture is one collected.json marks as a swatch.
+       */
+      finishSamples: z.boolean().default(false),
+      /**
        * Where a product printed with its description in Greek (`descriptionLang` "el", wave 5: Zebis) prints its English: a
        * dotted path on the product to a text or a list of printed lines. The summary is the Greek and that English, as printed.
        */
