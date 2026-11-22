@@ -15,21 +15,26 @@ import type { CollectionView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { explorerProps, familyWord, matrixProps, optionsWord, showsExplorer, type Family } from "../model";
 import { Surfaces } from "../RangeSection";
-import { rangeHeading, SLAB_SIZES, slabOptions, type RangeTab, type RangeTabId } from "./model";
+import { rangeHeading, SLAB_SIZES, SLAT_SIZES, slabOptions, slatOptions, type RangeTab, type RangeTabId } from "./model";
 import { TileColours } from "./TileColours";
 import { TileTabs } from "./TileTabs";
 
-/** The colours shown, not chosen: a slab each, or their names when no colour has an image. */
-function SlabList({ options }: { readonly options: readonly SwatchOption[] }): ReactElement {
+/**
+ * The colours shown, not chosen: a slab each, or their names when no colour has an image. Round 17, wave 5: a family whose
+ * colour pictures are a plank's slats (`slat`, parquet) shows each whole, contained in the system's widest frame, its own
+ * colours kept (collection-tile-range.css), as a material's picture is never tinted.
+ */
+function SlabList({ options, slat = false }: { readonly options: readonly SwatchOption[]; readonly slat?: boolean }): ReactElement {
   const noteOf = useOptionNote();
   const named = options.every((option) => !option.swatch?.src);
+  const list = slat ? "fb-tile-slabs fb-tile-slabs--show fb-tile-slats" : "fb-tile-slabs fb-tile-slabs--show";
   return (
-    <ul className={named ? "fb-tile-names" : "fb-tile-slabs fb-tile-slabs--show"}>
+    <ul className={named ? "fb-tile-names" : list}>
       {options.map((option) => {
         const note = noteOf(option);
         return (
           <li key={option.value} className={`fb-tile-slab fb-tile-slab--${option.status ?? "documented"}`}>
-            {named ? null : <Media image={option.swatch} ratio="4x5" sizes={SLAB_SIZES} />}
+            {named ? null : slat ? <Media image={option.swatch} ratio="wide" contain sizes={SLAT_SIZES} /> : <Media image={option.swatch} ratio="4x5" sizes={SLAB_SIZES} />}
             <p className="fb-tile-slab__name">
               {option.name}
               {note === undefined ? null : <span className="fb-tile-slab__note">{note}</span>}
@@ -59,6 +64,8 @@ function RangePanel({ id, view, family, legend }: PanelProps): ReactElement {
     case "colours":
       return showsExplorer(view, family) ? (
         <TileColours explorer={explorerProps(view)} slabs={slabsBySurface(view, (surface) => t("notInSurface", { surface }))} legend={legend} enquiryHref={view.enquiry.href} />
+      ) : family.slab === "slat" ? (
+        <SlabList options={slatOptions(view)} slat />
       ) : (
         <SlabList options={slabOptions(view, null)} />
       );
@@ -84,7 +91,7 @@ export function TileRange({ view, family, tabs }: TileRangeProps): ReactElement 
   const own = optionsWord(view, family, t);
   const legend = own === familyWord(family, t) ? ds("colour") : own;
   return (
-    <CollectionSection id="range" kicker={t("range")} title={rangeHeading(view, family, { t, common })} className="fb-tile-range">
+    <CollectionSection id="range" kicker={t("range")} title={rangeHeading(view, family, { t, common })} className={family.slab === "slat" ? "fb-tile-range fb-tile-range--slats" : "fb-tile-range"}>
       <TileTabs labelledBy="range-title" tabs={tabs.map((tab) => ({ id: tab.id, label: tab.label, panel: <RangePanel id={tab.id} view={view} family={family} legend={legend} /> }))} />
     </CollectionSection>
   );

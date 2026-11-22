@@ -302,6 +302,30 @@
   }
 }
 
+/* ---------- Round 17, wave 5: the files beside a wide technical table; a long list of files on a phone ----------
+   A technical table of six columns or more (a value per colour, Matheria's nine) would show half its columns in the files
+   column's two thirds: the files take the page's width from 1051px and the showrooms follow under them. A list of nine
+   files or more is a long column of cards on a phone: below 761px each is one row, its title and source beside its
+   action (the format is in the source line already). */
+@media (min-width: 1051px) {
+  .fb-tile-help--wide .fb-tile-help__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .site-frame .fb-tile-help .ad-downloads:has(> :nth-child(9)) .ad-download {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4px var(--fb-c-gap);
+    min-height: 0;
+    padding: 12px 14px;
+  }
+  .site-frame .fb-tile-help .ad-downloads:has(> :nth-child(9)) .ad-download__type {
+    display: none;
+  }
+}
+
 /* ---------- Reduced motion: the row jumps rather than glides ---------- */
 @media (prefers-reduced-motion: reduce) {
   .fb-tile-photos__viewport {

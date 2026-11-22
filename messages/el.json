@@ -577,7 +577,8 @@
         "bath": "Μπανιέρα",
         "kitchen": "Κουζίνα",
         "radiator": "Θερμαντικό σώμα",
-        "other": "Άλλα είδη"
+        "other": "Άλλα είδη",
+        "threeD": "Τρισδιάστατα στοιχεία"
       },
       "downloadCatalogue": "Κατεβάστε τον κατάλογο",
       "finishesMore": "και {count} ακόμη",
@@ -587,7 +588,8 @@
       "configurationsIncomplete": "Ο πίνακας δεν είναι πλήρης.",
       "configurationExcept": "Στη διαμόρφωση {row}: {value}",
       "codes": "Κωδικοί",
-      "codesAsPrinted": "Οι κωδικοί, όπως τυπώνονται"
+      "codesAsPrinted": "Οι κωδικοί, όπως τυπώνονται",
+      "productPage": "Σελίδα προϊόντος: {name}"
     },
     "demo": {
       "sizes": "Μεγέθη",

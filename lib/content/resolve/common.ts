@@ -169,13 +169,17 @@ export function specRows(ctx: Context, rows: readonly SpecRow[]): SpecRowView[] 
   return rows.map((row) => ({ label: row.label[ctx.locale], value: rowValue(ctx, row.value) }));
 }
 
+/**
+ * A technical table in the page's language. A row's norm is null where the source prints none (the digest writes it so:
+ * DCOF, the declarations, a specific gravity): the row then shows no norm, "" (round 17, wave 5), never «[PLACEHOLDER]».
+ */
 export function techTableView(ctx: Context, table: TechTable | undefined): TechTableView | undefined {
   if (table === undefined) return undefined;
   return {
     columns: [...table.columns],
     rows: table.rows.map((row) => ({
       label: row.label[ctx.locale],
-      norm: row.norm ?? PLACEHOLDER,
+      norm: row.norm ?? "",
       values: row.values.map((value) => rowValue(ctx, value)),
       span: row.span,
     })),

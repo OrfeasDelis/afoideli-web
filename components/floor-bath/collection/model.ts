@@ -22,9 +22,11 @@ export type CollectionLayout = "standard" | "tile" | "fittings" | "kitchen";
 /**
  * How a family's products are grouped where its layout groups them (the fittings cells, round 15; round 17): by the use a
  * tap's type line names, by the piece a product is (a washbasin, a WC, a bidet, a radiator: sanitary ware and radiators),
- * or in one grid with no group (a series of a few accessories). fittings/model.ts, productGroups, holds the rules.
+ * or in one grid with no group (a series of a few accessories). Round 17, wave 5: or by the kind each type line names
+ * (a tile collection that also sells a 3D element, tile/model.ts tileGrouping). fittings/model.ts, productGroups, holds
+ * the rules.
  */
-export type ProductGrouping = "uses" | "pieces" | "none";
+export type ProductGrouping = "uses" | "pieces" | "none" | "types";
 
 /** How a family shows what the record holds: everything else is the same for every family. */
 export interface Family {
@@ -79,9 +81,38 @@ export interface Family {
    * the picture of the collection's listings, and is not set alone in a row. Left out, such a hero joins the row as before.
    */
   readonly heroInHead?: boolean;
+  /**
+   * Round 17, wave 5: how the tile band frames a colour's picture: the system's 4:5 slab, or a plank's slat (parquet's
+   * colour pictures are long strips of the wood, 1000×227), shown whole in the system's widest frame (21:9), contained.
+   */
+  readonly slab: "slab" | "slat";
+  /**
+   * Round 17, wave 5: a collection of exactly one product: the product as a card in the grid, or folded into the head (a
+   * Σκίαστρο collection is its one element: the grid would repeat the page), with a link to its own page.
+   */
+  readonly single: "card" | "fold";
+  /**
+   * Round 17, wave 5: the product sheet's one picture: in the system's editorial frame (3:2), or, for a contained picture
+   * that is a drawing (a wall panel's pattern), in the system's square frame when it is no wider than tall, so that the
+   * drawing is not drawn small in a wide stage.
+   */
+  readonly stage: "editorial" | "own";
 }
 
-const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses", opens: true, pictureless: "lines", headSplit: 1051 };
+const DEFAULT_FAMILY: Family = {
+  layout: "standard",
+  products: "cards",
+  options: "finishes",
+  prefers: "info",
+  sentences: true,
+  groups: "uses",
+  opens: true,
+  pictureless: "lines",
+  headSplit: 1051,
+  slab: "slab",
+  single: "card",
+  stage: "editorial",
+};
 
 /** The families that differ from the default, by the record's category. */
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
@@ -105,7 +136,21 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
   // Round 17: kitchens take a layout of their own (kitchen/KitchenLayout.tsx), the tile layout's opener and parts in a
   // kitchen's order: the compositions first, then the door types and the collection's words.
-  kitchens: { layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true, pictureless: "cells", headSplit: 1051 },
+  kitchens: { ...DEFAULT_FAMILY, layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", pictureless: "cells" },
+  // Round 17, wave 5: natural materials take the tile layout, their colours as slabs (Euval Matheria; Opificio Ceramico
+  // Beat, its textures as the band's surfaces, once its files are on file). The material leads: the page opens on its
+  // name, never on a photograph (Matheria's maker has none, and a colour's still life is no collection's opening
+  // photograph), and a record's photographs stand in the about split and the row.
+  "natural-materials": { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", opens: false },
+  // Round 17, wave 5: parquet takes the tile layout, its colours as slats in the widest frame, its named formats in the
+  // band's sizes tab (Original Parquet Impregnati).
+  parquet: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", slab: "slat" },
+  // Round 17, wave 5: «Σκίαστρα» take the tile layout, their colours as slabs; a collection that is one element folds it
+  // into the head (Mutina Emisferi).
+  shading: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", single: "fold" },
+  // Round 17, wave 5: wall panels take the tile layout: the line's opening photograph, its facts, its patterns as cards of
+  // the maker's drawings, each pattern's page showing its drawing in a frame of its own orientation (4Design's lines).
+  "wall-panels": { ...DEFAULT_FAMILY, layout: "tile", prefers: "samples", stage: "own" },
   // Round 17, wave 5 (a draft awaiting the owner): bathroom furniture takes the fittings layout, as w5-design.md planned: the
   // series' room photograph opens the page, or stands in the head when too narrow for the window; the head names the
   // designer and the finishes the series prints; the pieces stand in one grid (Inda Testadura's washbasins, Zebis Smile's
@@ -341,8 +386,13 @@ const CODE_LABELS: readonly string[] = ["κωδικός", "κωδικοί", "cod
 /** The view writes a code the source does not give as this marker (lib/content, formatRowView). */
 const NO_CODE = "[PLACEHOLDER]";
 
+/**
+ * Whether the page shows a code: a size row's, or, round 17, wave 5, a colour's printed as its note (Matheria's «82.10»):
+ * a note with a digit is a code, as the option groups read it (product/model.ts, notesNameGroups).
+ */
 function hasCodes(view: CollectionView): boolean {
-  return Object.values(view.formats).some((rows) => rows.some((row) => Object.values(row.codes).some((code) => code !== "" && code !== NO_CODE)));
+  const rowCodes = Object.values(view.formats).some((rows) => rows.some((row) => Object.values(row.codes).some((code) => code !== "" && code !== NO_CODE)));
+  return rowCodes || view.colours.some((colour) => colour.note !== undefined && /\d/u.test(colour.note));
 }
 
 /**

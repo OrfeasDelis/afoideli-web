@@ -104,8 +104,11 @@
 .site-gallery--contain .ad-gallery__stage img { object-fit: contain; padding: var(--space-8); mix-blend-mode: multiply; }
 .site-gallery--contain .ad-gallery__thumb img { object-fit: contain; mix-blend-mode: multiply; }
 /* Round 17, wave 4 (the owner's answer, q-white-product): a large, light object on white keeps its own white ground on the
-   stage and in its thumbnail (components/ds/Media/light-object.ts); every other packshot stays multiplied (A-04). */
-.site-gallery--contain :is(.ad-gallery__stage, .ad-gallery__thumb)[data-light] img { mix-blend-mode: normal; }
+   stage and in its thumbnail (components/ds/Media/light-object.ts); every other packshot stays multiplied (A-04). Wave 5:
+   not when it is a cut-out for certain, nor, by the cut-out test's group rule, when a cut-out is among the gallery's
+   pictures and it has plain corners: the gallery's pictures then lie on the stone as one set. */
+.site-gallery--contain :is(.ad-gallery__stage, .ad-gallery__thumb)[data-light]:not([data-cutout]) img { mix-blend-mode: normal; }
+.site-gallery--contain:has(.ad-gallery__thumb[data-cutout]) :is(.ad-gallery__stage, .ad-gallery__thumb)[data-light][data-ground] img { mix-blend-mode: multiply; }
 
 /* ---------- From 600px ---------- */
 @container page (min-width: 600px) {

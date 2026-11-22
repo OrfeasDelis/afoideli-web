@@ -45,7 +45,8 @@ describe("the registry, by the record's category", () => {
     expect(familyOf("tiles").layout).toBe("tile");
     expect(familyOf("kitchens")).toMatchObject({ layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom" });
     expect(familyOf(null).layout).toBe("standard");
-    expect(familyOf("parquet").layout).toBe("standard");
+    // Round 17, wave 5: parquet takes the tile layout (collection-families-w5.test.ts); enclosures wait for a collection.
+    expect(familyOf("enclosures").layout).toBe("standard");
   });
 });
 

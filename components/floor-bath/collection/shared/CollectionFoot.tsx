@@ -16,7 +16,7 @@ import type { CollectionView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { documentsTitle } from "../model";
 import { TechDisclosure } from "../TechDisclosure";
-import { SIMILAR_SIZES } from "./model";
+import { SIMILAR_SIZES, wideTechnical } from "./model";
 
 /** Whether the record has files or technical data for the files column. */
 const hasFiles = (view: CollectionView): boolean => view.downloads.length > 0 || view.technical !== undefined;
@@ -47,11 +47,16 @@ function Showrooms(): ReactElement {
   );
 }
 
-/** The files (when the record has them) beside the showrooms. */
+/**
+ * The files (when the record has them) beside the showrooms. Round 17, wave 5: beside a technical table of many columns
+ * (wideTechnical, a value per colour), the files take the page's width and the showrooms follow under them, so that the
+ * table's columns show at once.
+ */
 export function FilesAndShowrooms({ view }: { readonly view: CollectionView }): ReactElement {
   const files = hasFiles(view);
+  const wide = files && wideTechnical(view);
   return (
-    <div className={files ? "fb-tile-help fb-tile-help--files" : "fb-tile-help"}>
+    <div className={files ? (wide ? "fb-tile-help fb-tile-help--files fb-tile-help--wide" : "fb-tile-help fb-tile-help--files") : "fb-tile-help"}>
       <div className="shell fb-tile-help__grid">
         {files ? <Files view={view} /> : null}
         <Showrooms />

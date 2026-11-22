@@ -8,8 +8,9 @@
 // page's language (TileWords, round 17).
 import type { SwatchOption } from "@/components/ds/Swatch";
 import type { Translate } from "@/components/site/i18n";
-import type { CollectionView, ImageView, LinkView } from "@/lib/content";
-import { documentsLabel, familyOf, optionsWord, rangeTitle, showsExplorer, showsSizes, type Family, type HeadStatements } from "../model";
+import type { CollectionView, ImageView, LinkView, ProductCard } from "@/lib/content";
+import { holdsThreeDElement } from "../fittings/model";
+import { documentsLabel, familyOf, optionsWord, rangeTitle, showsExplorer, showsSizes, type Family, type HeadStatements, type ProductGrouping } from "../model";
 import type { OpenerShape } from "../shared/model";
 
 /** The tile page's words in the page's language: the site.collection and the site.common messages. */
@@ -60,13 +61,15 @@ const without = (images: readonly ImageView[], ...taken: readonly (ImageView | n
  * the first portrait-shaped photograph; the band takes the wide photograph, else another, only when it is landscape
  * (suitsBand); the rest form the row. One photograph left over joins the about split as a pair rather than stand alone.
  * Where the editorial's file also fills another slot, the editorial's view of it is kept: its caption and its rows name
- * what that photograph shows beside the editorial's words.
+ * what that photograph shows beside the editorial's words. Round 17, wave 5: a family that opens on no photograph
+ * (`opens` false, natural materials) gives its hero to the other photographs, first among them, and opens on its name.
  */
-export function tilePhotos(view: CollectionView): TilePhotos {
-  const opener = view.media.hero;
+export function tilePhotos(view: CollectionView, opens = true): TilePhotos {
+  const opener = opens ? view.media.hero : null;
   const editorial = view.editorial?.image ?? null;
   const own = (image: ImageView): ImageView => (editorial !== null && image.src === editorial.src ? editorial : image);
-  const pool = without(unique([...(view.media.portraits ?? []), view.media.wide, view.media.card, editorial]), opener).map(own);
+  const hero = opens ? null : view.media.hero;
+  const pool = without(unique([hero, ...(view.media.portraits ?? []), view.media.wide, view.media.card, editorial]), opener).map(own);
   const chosen = pool.find((image) => image.src === editorial?.src) ?? pool.find((image) => !suitsBand(image));
   const band = without(unique([view.media.wide, ...pool]), opener, chosen).find(suitsBand) ?? null;
   const lead = chosen ?? without(pool, band)[0];
@@ -110,17 +113,31 @@ export interface RangeTab {
   readonly label: string;
 }
 
+/** A record's labels for its size, as Greek and English records write them. */
+const SIZE_LABELS: readonly string[] = ["μέγεθος", "μεγέθη", "size", "sizes"];
+
+/**
+ * Round 17, wave 5: whether the sizes tab would only repeat the head: a collection of one element (single: "fold") whose
+ * one size row the head states as its «Μέγεθος» key fact. A record that states its size nowhere else keeps the tab.
+ */
+function sizeInHead(view: CollectionView, family: Family): boolean {
+  const rows = Object.values(view.formats).flat();
+  const stated = view.keyFacts.some((fact) => SIZE_LABELS.includes(fact.label.toLocaleLowerCase("el")));
+  return foldedProduct(view, family) !== null && rows.length === 1 && stated;
+}
+
 /**
  * The band's tabs, in order, for what the record has: its options (with the surfaces and the sizes with codes of the
  * chosen pair when material images tie colours to surfaces, as the range explorer does); its surfaces, when no such
- * detail names them; and the sizes and thicknesses by surface (the format matrix, by the standard template's rule).
+ * detail names them; and the sizes and thicknesses by surface (the format matrix, by the standard template's rule),
+ * unless the head already states the one size (sizeInHead).
  */
 export function rangeTabs(view: CollectionView, family: Family, words: TileWords): readonly RangeTab[] {
   const { t } = words;
   const tabs: readonly (RangeTab | null)[] = [
     view.colours.length > 0 ? { id: "colours", label: optionsWord(view, family, t) } : null,
     view.surfaces.length > 0 && !showsExplorer(view, family) ? { id: "surfaces", label: t("surfaces") } : null,
-    showsSizes(view, family) ? { id: "sizes", label: t("sizesAndThicknesses") } : null,
+    showsSizes(view, family) && !sizeInHead(view, family) ? { id: "sizes", label: t("sizesAndThicknesses") } : null,
   ];
   return tabs.filter((tab): tab is RangeTab => tab !== null);
 }
@@ -168,6 +185,20 @@ export function slabOptions(view: CollectionView, surface: string | null, notIn:
   });
 }
 
+/**
+ * A slat's frame for next/image (round 17, wave 5): the system's widest frame, 21:9, at the largest a slat is drawn, a
+ * third of the page's widest column; the picture is contained in it whole (collection-tile-range.css, .fb-tile-slats).
+ */
+const SLAT = { width: 504, height: 216 } as const;
+
+/** A slat's slot: two to a row below 1051px, three from it, at most a third of the page's widest column. */
+export const SLAT_SIZES = "(min-width: 1560px) 504px, (min-width: 1051px) 32vw, 48vw";
+
+/** The colours as slats: each colour's own picture, whole, with the record's states and notes (parquet). */
+export function slatOptions(view: CollectionView): readonly SwatchOption[] {
+  return slabOptions(view, null).map((option) => (option.swatch === null ? option : { ...option, swatch: { ...option.swatch, ...SLAT } }));
+}
+
 /** The tab a key moves to from tab `index` of `count`: arrows step and wrap, Home and End go to the ends; null for any other key. */
 export function tabKeyTarget(key: string, index: number, count: number): number | null {
   if (key === "ArrowRight") return (index + 1) % count;
@@ -175,6 +206,34 @@ export function tabKeyTarget(key: string, index: number, count: number): number 
   if (key === "Home") return 0;
   if (key === "End") return count - 1;
   return null;
+}
+
+// ---------------------------------------------------------------- the products
+
+/**
+ * Round 17, wave 5: the one product a family folds into the head (single: "fold", «Σκίαστρα»), when the collection holds
+ * exactly one: a grid of one card would repeat the page, since the element is the collection. Null otherwise.
+ */
+export function foldedProduct(view: Pick<CollectionView, "products">, family: Family): ProductCard | null {
+  const [only] = view.products.items;
+  return family.single === "fold" && view.products.items.length === 1 && only !== undefined ? only : null;
+}
+
+/** A folded collection's statements: no count of products, since the collection is its one element. */
+export function foldedStatements(statements: HeadStatements, t: Translate): HeadStatements {
+  const count = t("products").toLocaleLowerCase("el");
+  return { ...statements, facts: statements.facts.filter((fact) => fact.label.toLocaleLowerCase("el") !== count) };
+}
+
+/**
+ * How the tile page groups its products, or null for one grid of cards: by piece for a family grouped so (radiators); by
+ * the kind each type line names when the products hold a 3D element (round 17, wave 5: Faces & Figures' Body brick beside
+ * its shaped tile, its relief elements and their composition), so that pieces of different kinds do not stand in one
+ * alphabetical grid; a collection of tile pieces alone keeps its one grid.
+ */
+export function tileGrouping(view: Pick<CollectionView, "products">, family: Family): ProductGrouping | null {
+  if (family.groups === "pieces") return "pieces";
+  return holdsThreeDElement(view.products.items) ? "types" : null;
 }
 
 // ---------------------------------------------------------------- the page index
@@ -206,7 +265,7 @@ export function tileSections(view: CollectionView, presence: TilePresence, words
     about: presence.about ? common("theCollection") : null,
     photos: presence.photos ? common("photos") : null,
     range: range === undefined ? null : range.label,
-    products: view.products.items.length > 0 ? (family.products === "compositions" ? t("compositions") : t("products")) : null,
+    products: view.products.items.length > 0 && foldedProduct(view, family) === null ? (family.products === "compositions" ? t("compositions") : t("products")) : null,
     configurations: view.configurations === undefined ? null : t("configurations"),
     codes: view.codes === undefined ? null : t("codes"),
     configurator: presence.configurator ? common("configuration") : null,

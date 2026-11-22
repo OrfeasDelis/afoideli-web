@@ -23,15 +23,15 @@ import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { byPicture, ProductLines } from "../shared/ProductLines";
 import { firstOf, ShowAllRest } from "../shared/ShowAllRest";
-import { productUnits, type Family } from "../model";
+import { productUnits, type Family, type ProductGrouping } from "../model";
 import { FinishDots } from "./FinishDots";
 import { CELL_SIZES, FEW_CELL_SIZES, fewAcross, groupAnchor, groupSpan, sharedType, WIDE_CELL_SIZES, WIDE_RENDERS_RATIO, widensRenders, type ProductGroup } from "./model";
 import { TrimProbe } from "./TrimProbe";
 
 type Units = ReturnType<typeof productUnits>;
 
-/** The jump links' own name, by what the groups are: uses (taps), or pieces. */
-const INDEX_LABELS: Readonly<Record<Family["groups"], string>> = { uses: "productsByUse", pieces: "productsByPiece", none: "productsByUse" };
+/** The jump links' own name, by what the groups are: uses (taps), or pieces, or the kinds a maker names (round 17, wave 5). */
+const INDEX_LABELS: Readonly<Record<Family["groups"], string>> = { uses: "productsByUse", pieces: "productsByPiece", none: "productsByUse", types: "productsByPiece" };
 
 function GroupIndex({ groups, units, grouping }: { readonly groups: readonly ProductGroup[]; readonly units: Units; readonly grouping: Family["groups"] }): ReactElement {
   const t = useTranslations("site.collection");
@@ -136,7 +136,25 @@ function unsaid(items: readonly ProductCard[], shared: string | undefined): read
 /** Whether a group is only lines: none of its products has a photograph, and the family lists such products by name. */
 const listed = (items: readonly ProductCard[], family: Family): boolean => family.pictureless === "lines" && items.every((item) => item.image === null);
 
-function Group({ group, units, family, groups, shared }: { readonly group: ProductGroup; readonly units: Units; readonly family: Family; readonly groups: number; readonly shared: string | undefined }): ReactElement {
+/**
+ * A kind's products (round 17, wave 5): a card whose type line is the kind's title leaves it out, since the band above it
+ * says it; any other card keeps its own.
+ */
+const withoutTitle = (items: readonly ProductCard[], title: string): readonly ProductCard[] =>
+  items.map((item) => (item.type.trim().toLocaleLowerCase("el") === title.trim().toLocaleLowerCase("el") ? { ...item, type: "" } : item));
+
+interface GroupProps {
+  readonly group: ProductGroup;
+  readonly units: Units;
+  readonly family: Family;
+  readonly groups: number;
+  /** The groups are the kinds a maker names on the type lines: a card's type line its kind's title says is left out. */
+  readonly kinds: boolean;
+  /** The type line every product of the collection shares: the head says it once, and no card repeats it. */
+  readonly shared: string | undefined;
+}
+
+function Group({ group, units, family, groups, kinds, shared }: GroupProps): ReactElement {
   const anchor = groupAnchor(group.id);
   const cells = family.pictureless === "lines" ? byPicture(group.items).pictured.length : group.items.length;
   const span = groupSpan(cells, groups);
@@ -147,7 +165,7 @@ function Group({ group, units, family, groups, shared }: { readonly group: Produ
         <h3 id={`${anchor}-title`}>{group.title}</h3>
         <p className="fb-fit-group__count">{countLabel(group.items.length, units)}</p>
       </div>
-      <Products items={unsaid(group.items, shared)} family={family} headingLevel={4} />
+      <Products items={unsaid(kinds ? withoutTitle(group.items, group.title) : group.items, shared)} family={family} headingLevel={4} />
     </section>
   );
 }
@@ -155,25 +173,27 @@ function Group({ group, units, family, groups, shared }: { readonly group: Produ
 export interface FittingsProductsProps {
   readonly view: CollectionView;
   readonly family: Family;
+  /** How the groups were made, when not by the family's own rule (round 17, wave 5: a tile collection's kinds). */
+  readonly grouping?: ProductGrouping;
   /** The products by use (productGroups): at least one group. */
   readonly groups: readonly ProductGroup[];
 }
 
-export function FittingsProducts({ view, family, groups }: FittingsProductsProps): ReactElement {
+export function FittingsProducts({ view, family, grouping = family.groups, groups }: FittingsProductsProps): ReactElement {
   const units = productUnits(family, useTranslations("site.collection"), useTranslations("site.units"));
   const [only] = groups;
   const shared = sharedType(view.products.items);
   return (
     <CollectionSection id="products" kicker={countLabel(view.products.total, units)} title={units.title} className="fb-fit-products">
-      {family.groups === "none" && groups.length === 1 && only !== undefined ? (
+      {grouping === "none" && groups.length === 1 && only !== undefined ? (
         /* One grid with no band: the section's heading names it, and its products stand under it at h3. */
         <Products items={unsaid(only.items, shared)} family={family} headingLevel={3} few />
       ) : (
         <>
-          {groups.length > 1 ? <GroupIndex groups={groups} units={units} grouping={family.groups} /> : null}
+          {groups.length > 1 ? <GroupIndex groups={groups} units={units} grouping={grouping} /> : null}
           <div className="fb-fit-groups">
             {groups.map((group) => (
-              <Group key={group.id} group={group} units={units} family={family} groups={groups.length} shared={shared} />
+              <Group key={group.id} group={group} units={units} family={family} groups={groups.length} kinds={grouping === "types"} shared={shared} />
             ))}
           </div>
         </>

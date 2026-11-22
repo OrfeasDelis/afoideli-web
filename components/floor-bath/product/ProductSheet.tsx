@@ -18,7 +18,7 @@ import type { ConfiguratorSlot } from "../collection/CollectionPage";
 import { DocumentsSection } from "../collection/DocumentsSection";
 import { WIDE_RENDERS_RATIO } from "../collection/fittings/model";
 import { TrimProbe } from "../collection/fittings/TrimProbe";
-import { probesStage, sheetPlan, sheetRequest, stageOpening, stagePictures, type SheetSection } from "./model";
+import { probesStage, sheetPlan, sheetRequest, stageFrame, stageOpening, stagePictures, type SheetSection } from "./model";
 import { RelatedSection } from "./RelatedSection";
 import { SheetPanel } from "./SheetPanel";
 import { SheetStage } from "./SheetStage";
@@ -67,10 +67,10 @@ export function ProductSheet({ product: view, configurator }: ProductSheetProps)
             {plan.stage === "pending" ? null : <h2 className="ad-sr">{common("photos")}</h2>}
             {probesStage(view) ? (
               <TrimProbe ratio={WIDE_RENDERS_RATIO}>
-                <SheetStage pictures={pictures.images} contain={view.imageMode === "isolated"} />
+                <SheetStage pictures={pictures.images} contain={view.imageMode === "isolated"} ratio={stageFrame(view, pictures.images)} />
               </TrimProbe>
             ) : (
-              <SheetStage pictures={pictures.images} contain={view.imageMode === "isolated"} />
+              <SheetStage pictures={pictures.images} contain={view.imageMode === "isolated"} ratio={stageFrame(view, pictures.images)} />
             )}
           </div>
           <SheetPanel view={view} blocks={plan.panel} request={request} />

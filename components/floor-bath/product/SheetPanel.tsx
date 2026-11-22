@@ -6,6 +6,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { EnquiryAction } from "@/components/ds/Button";
 import { SaveToggle } from "@/components/ds/SaveButton";
+import { headingUnit } from "@/components/ds/RangeExplorer/size-unit";
 import { SetScope } from "@/components/ds/SetScope";
 import type { EnquiryType, ProductView } from "@/lib/content";
 import { bulletItems, codePattern, finishGroups, sampledFinishes, sheetFacts, sizeLegend, sizeRows, type CodePart, type PanelBlock, type SizeRow, type VersionTable } from "./model";
@@ -121,13 +122,15 @@ function FactsBlock({ view }: { readonly view: ProductView }): ReactElement {
 function SizesTable({ rows, legend }: { readonly rows: readonly SizeRow[]; readonly legend: string | undefined }): ReactElement {
   const ds = useTranslations("ds");
   const t = useTranslations("site.product");
+  // Round 17, wave 5: «(cm)» only when no row prints its size in millimetres or metres, as the collection's matrix.
+  const unit = headingUnit(rows.map((row) => row.size));
   return (
     <div className="fb-product-sizes">
       <div className="ad-tablewrap" tabIndex={0} role="region" aria-label={t("sizes")}>
         <table className="ad-table">
           <thead>
             <tr>
-              <th scope="col">{`${ds("format")} (cm)`}</th>
+              <th scope="col">{unit === null ? ds("format") : `${ds("format")} (${unit})`}</th>
               <th scope="col">{t("thickness")}</th>
               <th scope="col">{t("codes")}</th>
             </tr>

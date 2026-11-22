@@ -128,6 +128,12 @@
   color: var(--color-text-secondary);
 }
 
+/* Round 17, wave 5: a wall panel pattern's one drawing, upright or near square, in the system's square frame instead of the
+   editorial one (product/model.ts, stageFrame), so that the drawing is drawn at the stage's width, contained and whole. */
+.fb-product-figure .ad-media.ad-media--1x1 {
+  aspect-ratio: var(--aspect-model-card);
+}
+
 /* ---------- From 761px: the summary beside the name, the stage beside the column (A-03: the design's 761px step, so that a
    1024px window shows the photograph, the facts and the action together; the stage holds only from 1051px, below) ---------- */
 @media (min-width: 761px) {

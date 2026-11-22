@@ -3,7 +3,7 @@
 // WHITE) would take the stone's colour and lose its edge, so it keeps its own white ground (round 17, wave 3): its
 // corners are white, the object covers much of the picture, and even its darker tenth stays light.
 import { describe, expect, it } from "vitest";
-import { isLightObject } from "@/components/ds/Media/light-object";
+import { containedMarks, isLightObject } from "@/components/ds/Media/light-object";
 
 const SIZE = 48;
 type Paint = (x: number, y: number) => readonly [number, number, number, number];
@@ -40,5 +40,36 @@ describe("isLightObject", () => {
 
   it("never takes a blank picture for one", () => {
     expect(isLightObject(square(() => WHITE))).toBe(false);
+  });
+});
+
+// Round 17, wave 5 (Faces & Figures): eight Chalk pieces photographed on white, four judged light objects and kept on their
+// own white ground, four multiplied onto the stone. The two rules already built decide them as one set. A light object
+// keeps its white ground because the stone would swallow it; a cut-out for certain (D-14: plain corners, a centre clearly
+// darker than them) keeps its edges on the stone, so it lies there as every other packshot does. The frame carries all
+// three marks, so the stylesheet can also apply the cut-out test's group rule (data-ground beside data-cutout).
+describe("containedMarks", () => {
+  const SMALL = 24;
+  const shrink = (big: { data: Uint8ClampedArray; size: number }): { data: Uint8ClampedArray; size: number } => {
+    const data = new Uint8ClampedArray(SMALL * SMALL * 4);
+    const step = big.size / SMALL;
+    for (let y = 0; y < SMALL; y++) for (let x = 0; x < SMALL; x++) data.set(big.data.subarray(((y * step) * big.size + x * step) * 4, ((y * step) * big.size + x * step) * 4 + 4), (y * SMALL + x) * 4);
+    return { data, size: SMALL };
+  };
+  const marks = (picture: { data: Uint8ClampedArray; size: number }) => containedMarks(picture, shrink(picture));
+
+  it("keeps a white object on white on its own ground: light, and no cut-out", () => {
+    const thermostat = square((x, y) => (within(x, y, 6, 42) ? [238 - (x % 3) * 4, 238 - (x % 3) * 4, 236, 255] : WHITE));
+    expect(marks(thermostat)).toEqual({ light: true, cutout: false, ground: true });
+  });
+
+  it("lays a light piece clearly darker than its white ground on the stone: a cut-out for certain", () => {
+    const chalkTile = square((x, y) => (within(x, y, 6, 42) ? [226 - (y % 3) * 6, 222 - (y % 3) * 6, 214, 255] : WHITE));
+    expect(marks(chalkTile)).toEqual({ light: true, cutout: true, ground: true });
+  });
+
+  it("marks a dark packshot on white a cut-out and no light object, and a full-bleed picture neither", () => {
+    expect(marks(square((x, y) => (within(x, y, 16, 32) ? [70, 70, 70, 255] : WHITE)))).toEqual({ light: false, cutout: true, ground: true });
+    expect(marks(square((x) => [120 + x, 110, 100, 255]))).toEqual({ light: false, cutout: false, ground: false });
   });
 });

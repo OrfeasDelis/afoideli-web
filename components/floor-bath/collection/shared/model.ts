@@ -54,6 +54,19 @@ export function rowEdges({ scrollLeft, clientWidth, scrollWidth }: RowMeasure): 
   };
 }
 
+// ---------------------------------------------------------------- the files
+
+/**
+ * A technical table of this many columns or more (a value per colour, Matheria's nine) takes the page's width under the
+ * files, instead of the files column's two thirds, so that its columns show at once from 1051px (round 17, wave 5).
+ */
+export const WIDE_TECHNICAL = 6;
+
+/** Whether the record's technical table is that wide. */
+export function wideTechnical(view: Pick<CollectionView, "technical">): boolean {
+  return (view.technical?.columns.length ?? 0) >= WIDE_TECHNICAL;
+}
+
 // ---------------------------------------------------------------- similar collections
 
 /** How many other collections the page offers at most. */

@@ -197,7 +197,8 @@ describe("collections", () => {
     const collection = await review().getCollection("el", "brand-a-collection-1");
     expect(collection?.formats["surface-1"]?.[0]).toEqual({ format: `${P} 120×280`, thickness: P, codes: { "colour-1": P, "colour-2": P } });
     expect(collection?.keyFacts).toEqual([{ label: `${P} Key fact`, value: P }]);
-    expect(collection?.technical?.rows[0]).toEqual({ label: `${P} Property`, norm: P, values: [P, P], span: true });
+    // Round 17, wave 5: a technical row's null norm is a norm the source does not print, so the row shows none.
+    expect(collection?.technical?.rows[0]).toEqual({ label: `${P} Property`, norm: "", values: [P, P], span: true });
     expect(collection?.downloads[0]).toEqual({
       label: `${P} Collection A1 catalogue`,
       type: "PDF",

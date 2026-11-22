@@ -161,9 +161,41 @@
   gap: var(--fb-c-gap);
 }
 
+/* ---------- Slats (round 17, wave 5): a plank's colour picture, a long strip of the wood, whole ----------
+   Parquet's colour pictures (Impregnati's, 1000×227) would show a fifth of their length in a 4:5 slab. Each stands in the
+   system's widest frame (21:9) at every width, contained edge to edge on the frame's stone, its own colours kept: a
+   material's picture is never tinted (D-14). Two to a row, three from 1051px. The band's named formats, printed in words,
+   wrap in the size column instead of the matrix's 680px, so that the thickness stays in view on a phone. */
+.fb-tile-slabs--show.fb-tile-slats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.fb-tile-slabs--show.fb-tile-slats .fb-tile-slab {
+  max-width: none;
+}
+.site-frame .fb-tile-slats .ad-media {
+  aspect-ratio: var(--aspect-wide);
+}
+.site-frame .fb-tile-slats .ad-media--contain > img {
+  padding: 0;
+  mix-blend-mode: normal;
+}
+.fb-tile-range--slats .ad-table--matrix {
+  width: auto;
+  min-width: 0;
+}
+.site-frame .fb-tile-range--slats .ad-table--matrix tbody th {
+  min-width: 10rem;
+  max-width: 22rem;
+  white-space: normal;
+}
+
 @media (min-width: 1051px) {
   .fb-tile-colours__detail {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+  .fb-tile-slabs--show.fb-tile-slats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

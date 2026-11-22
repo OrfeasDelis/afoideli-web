@@ -577,7 +577,8 @@
         "bath": "Bath",
         "kitchen": "Kitchen",
         "radiator": "Radiator",
-        "other": "Other items"
+        "other": "Other items",
+        "threeD": "3D elements"
       },
       "downloadCatalogue": "Download the catalogue",
       "finishesMore": "and {count} more",
@@ -587,7 +588,8 @@
       "configurationsIncomplete": "The table is not complete.",
       "configurationExcept": "In configuration {row}: {value}",
       "codes": "Codes",
-      "codesAsPrinted": "The codes, as printed"
+      "codesAsPrinted": "The codes, as printed",
+      "productPage": "Product page: {name}"
     },
     "demo": {
       "sizes": "Sizes",

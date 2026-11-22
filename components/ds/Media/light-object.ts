@@ -4,7 +4,7 @@
 // merge with the frame, so the frame keeps the picture's own white ground (ContainedImage). A tap, however light, is a
 // small object; a rendered washbasin's shading reaches well below the threshold; a render on its own grey or a full-bleed
 // photograph has no white ground: each keeps the multiply. Pure, so the rule is tested apart from the browser.
-import type { PixelSquare } from "@/components/ds/Swatch/cutout";
+import { hasGroundCorners, isCutout, type PixelSquare } from "@/components/ds/Swatch/cutout";
 
 /** A white ground: each of three corners at least this light in every channel, within SPREAD of one another. */
 const GROUND_WHITE = 220;
@@ -52,4 +52,26 @@ export function isLightObject(square: PixelSquare): boolean {
   if (object.length < LARGE * square.size * square.size) return false;
   const sorted = [...object].sort((a, b) => a - b);
   return (sorted[Math.floor(sorted.length * 0.1)] ?? 0) >= LIGHT;
+}
+
+/** What a contained picture's frame is marked with: the light-object rule, and the cut-out test's two marks (D-14). */
+export interface ContainedMarks {
+  /** A large, light object on a white ground (isLightObject). */
+  readonly light: boolean;
+  /** A cut-out for certain: plain corners and a centre clearly darker than them (isCutout). */
+  readonly cutout: boolean;
+  /** Plain corners, the cut-out test's first sign (hasGroundCorners). */
+  readonly ground: boolean;
+}
+
+/**
+ * The marks of a contained picture (round 17, wave 5), from a square drawing of the whole picture for the light-object
+ * rule (`light`, 48px) and a smaller one for the cut-out test (`cut`, 24px, the size swatch chips are judged at). The
+ * stylesheet keeps a light object on its own white ground only when it is no cut-out: a piece clearly darker than its
+ * white ground (Faces & Figures' Chalk tiles) keeps its edges on the stone, so it lies there as every other packshot
+ * does; and, by the cut-out test's group rule, a picture with plain corners beside a cut-out in the same grid or gallery
+ * lies on the stone too, so a set of pictures reads as one.
+ */
+export function containedMarks(light: PixelSquare, cut: PixelSquare): ContainedMarks {
+  return { light: isLightObject(light), cutout: isCutout(cut), ground: hasGroundCorners(cut) };
 }
