@@ -139,7 +139,9 @@ In order. **Repo** = the repository can ship it (R-45). **Admin** = only the ser
 
 1. **Facts first** (R-43): operating system, size, other services on 80/443, administrator and access, domain and DNS host,
    mail provider (its MX, SPF and DKIM must survive any DNS change), backup destination.
-2. **Runtime** (Admin, R-46): Node 22 (`engines` >=22.13 <23; Node 22 support ends April 2027, plan Node 24), git, an
+2. **Runtime** (Admin, R-46): Node 22, version 22.18.0 or a later 22 (`engines` >=22.18.0 <23: every command of the
+   owner's is `node scripts/<name>.ts`, which Node 22 runs without a flag from 22.18.0 and refuses before it, CD-05;
+   Node 22 support ends April 2027, plan Node 24), git, an
    unprivileged service user, `npm ci` (dev dependencies are needed for `next build`; sharp installs a prebuilt binary
    where one exists for the platform), clock sync, automatic security updates, firewall open on 22, 80, 443 only.
    Size: at least 2 vCPU, 4 GB RAM, 20 GB free disk (measured: one server process 380 to 410 MB, two during a publish
