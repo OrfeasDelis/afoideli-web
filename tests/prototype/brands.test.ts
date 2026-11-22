@@ -5,6 +5,7 @@ import { BRANDS, brandCategoryLine, brandPageHref, linkedBrands } from "@/compon
 import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
 import { isSoon } from "@/components/prototype/nav";
 import { listBrands } from "@/lib/content";
+import { SLUG_PATTERN } from "@/lib/content/constants";
 
 /**
  * The brands whose page is served in the review stage: the demo's two, those of the client's list with a record, and the
@@ -50,6 +51,12 @@ describe("the brand list", () => {
     expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fima")!, "el")).toBe("");
     expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fantini")!, "en")).toBe("Taps");
     expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "euval")!, "en")).toBe("Natural materials");
+  });
+
+  // Round 17, wave 8, phase two: an id is written as a record's slug is (SLUG_PATTERN), accents left off, so that a brand
+  // record of a listed maker joins its entry, and its logo file's address needs no escape (proxy.ts answers one 400).
+  test("writes each brand's id as a record's slug is written: lower case, accents left off, words joined by hyphens", () => {
+    for (const brand of BRANDS) expect(SLUG_PATTERN.test(brand.id), `${brand.name}: ${brand.id}`).toBe(true);
   });
 
   test("never lists the placeholder seed brands", () => {
