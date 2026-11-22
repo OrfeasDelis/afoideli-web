@@ -194,7 +194,6 @@ const DecorProducts = z.strictObject({
   shared: z.record(z.string(), NonEmpty).default({}),
 });
 
-/** Where one printed label of a product's specs goes: a field of the family (with the label shown, if not the field's), or nowhere, with the reason. */
 /**
  * A printed spec label's place: a field of the family (its label when not the field's), with `words: true` where its values
  * take the site's word list's Greek on Greek pages (round 17, wave 8: 4Design's mill spacing); or left out with the reason.
