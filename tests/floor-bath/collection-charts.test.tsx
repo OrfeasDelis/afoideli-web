@@ -103,6 +103,29 @@ describe("the row of colour charts", () => {
     expect(scrollBy).toHaveBeenCalledWith({ left: 390 * 0.85, behavior: "smooth" });
   });
 
+  // Round 17, wave 8 (the owner's answer of 22 November: "A chart opens at full size when clicked"): each chart's picture is
+  // a plain link to the chart's own file, which the browser opens at the file's size; its name says so, its caption stays
+  // outside it, and nothing else on the row changes.
+  it("opens each chart at full size: its picture is a link to the chart's own file, named for it", () => {
+    const { container } = renderClient(<ChartRow charts={CHARTS} />);
+    const figures = [...container.querySelectorAll("section#charts figure")];
+    for (const [index, figure] of figures.entries()) {
+      const chartView = CHARTS[index];
+      const link = figure.querySelector("a");
+      expect(link).toHaveAttribute("href", chartView?.image.src);
+      expect(link).toHaveAccessibleName(`Δείτε το χρωματολόγιο σε πλήρες μέγεθος: ${chartView?.image.caption}`);
+      expect(link?.querySelector(".ad-media--contain img")).toHaveAttribute("src");
+      expect(link).not.toHaveAttribute("target");
+      expect(figure.querySelector("figcaption")?.closest("a")).toBeNull();
+    }
+    expect(within(container.querySelector("section#charts") as HTMLElement).getAllByRole("link")).toHaveLength(CHARTS.length);
+  });
+
+  it("names the link in English on an English page", () => {
+    renderClient(<ChartRow charts={CHARTS} />, { locale: "en" });
+    expect(screen.getByRole("link", { name: `See the colour chart at full size: ${CHARTS[0]?.image.caption}` })).toHaveAttribute("href", CHARTS[0]?.image.src);
+  });
+
   it("offers no choice of grid: from 1051px its four stand across", () => {
     renderClient(<ChartRow charts={CHARTS} />);
     expect(screen.queryByRole("radiogroup")).toBeNull();

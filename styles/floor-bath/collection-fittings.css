@@ -289,3 +289,10 @@
     padding: 0 var(--g);
   }
 }
+
+/* Round 17, wave 8 (the owner's answer of 22 November: "A chart opens at full size when clicked"): each chart's picture is a
+   plain link to its own file (ChartRow.tsx). The link takes its frame's box, so the frame and the keyboard's focus ring
+   (bundle.css, .ad-page :focus-visible) stand as one block; nothing else on the row changes. */
+.fb-tile-figure__link {
+  display: block;
+}

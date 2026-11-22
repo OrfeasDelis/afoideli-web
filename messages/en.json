@@ -600,7 +600,8 @@
       "chartRow": {
         "label": "Row of colour charts",
         "previous": "Previous colour charts",
-        "next": "Next colour charts"
+        "next": "Next colour charts",
+        "open": "See the colour chart at full size: {chart}"
       }
     },
     "demo": {

@@ -6,7 +6,9 @@
 // labelled region the keyboard can scroll, with the photograph row's two step buttons, always drawn so that nothing moves
 // when the row is measured; from 1051px the charts stand across the page's column and the buttons are left out. No grid
 // choice: from 1051px the row is its own grid. It follows the page index and comes before the products, beside the head's
-// list of the codes the charts print.
+// list of the codes the charts print. Round 17, wave 8 (the owner's answer of 22 November: "A chart opens at full size when
+// clicked"): each chart's picture is a plain link to the chart's own file, which the browser opens at the file's size, in
+// the same tab; its name says what it opens, its caption stays outside it. The systems have no lightbox, so none is made.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { countLabel } from "@/components/prototype/count-label";
@@ -33,7 +35,13 @@ export function ChartRow({ charts }: { readonly charts: readonly ChartView[] }):
         <ul className="fb-tile-photos__list">
           {charts.map((chart) => (
             <li key={chart.id} className="fb-tile-photos__item">
-              <CollectionFigure image={chart.image} ratio="4x5" sizes={CHART_SIZES} contain />
+              <CollectionFigure
+                image={chart.image}
+                ratio="4x5"
+                sizes={CHART_SIZES}
+                contain
+                link={{ href: chart.image.src, label: words("open", { chart: chart.image.caption ?? chart.image.alt }) }}
+              />
             </li>
           ))}
         </ul>
