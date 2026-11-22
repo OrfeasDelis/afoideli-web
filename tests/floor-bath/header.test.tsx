@@ -16,7 +16,7 @@ const router = vi.hoisted(() => ({ push: vi.fn() }));
 vi.mock("next/navigation", () => ({ useRouter: () => router, usePathname: () => "/" }));
 
 const INDEX_HREF = "/search/index/header-test";
-const BASE: HeaderProps = { homeHref: "/", listId: "list", searchIndexHref: INDEX_HREF, menuOpen: false, onMenuToggle: () => undefined };
+const BASE: HeaderProps = { homeHref: "/", listId: "list", search: { index: INDEX_HREF, results: "/search" }, menuOpen: false, onMenuToggle: () => undefined };
 
 beforeEach(() => {
   stubSearchDocument(INDEX_HREF);

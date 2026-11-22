@@ -15,6 +15,8 @@ import "@/design-system/floor-bath/generated/floor-bath.css";
 import "@/design-system/site/floor-bath-tokens.css";
 import "@/styles/floor-bath/bridge.css";
 import "@/styles/floor-bath/shell.css";
+// Wave 8 (BR-02): the search's own line, «Δεν βρέθηκαν αποτελέσματα», in the picks' box.
+import "@/styles/floor-bath/search.css";
 import "@/styles/floor-bath/home.css";
 // Round 13, task 3: the shared pieces of every other page, restyled as the new system draws its own (scoped under .site-frame).
 import "@/styles/floor-bath/restyle.css";

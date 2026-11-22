@@ -1,20 +1,53 @@
-// What the header's and the menu's search field offers as the visitor types: the site's own search index, matched as the
-// whole site matches it (components/ds/Search: Greek folding, every token of the query held by the name, line or extra words).
-// A query of one character offers nothing, as the system's SearchPicks does (value.trim().length > 1).
-import { findEntries, type PreparedEntry, type SearchEntry } from "@/components/ds/Search/search-index";
-import { queryTokens } from "@/components/ds/Search/search-text";
+// What the header's and the menu's search field offers as the visitor types (the system's SearchPicks): matched as the whole
+// site matches (lib/search/match.ts: Greek folding, every word of the query held by the name, line or extra words), over the
+// search document the field loaded. A query of one character offers nothing, as the system's SearchPicks does
+// (value.trim().length > 1). Wave 8 (BR-02): the field shows the first eight picks and knows how many there are in all; when
+// there are more, a last option leads to the results page with every match, and so does the only option when the document
+// could not be loaded, since the results page searches on the server.
+import type { SearchEntry } from "@/lib/search/document";
+import { searchAnswer, type PreparedSearch, type SearchAnswer } from "@/lib/search/match";
 
 /** The shortest query that is matched. */
 export const MIN_QUERY_LENGTH = 2;
 /** The most picks listed under the field. */
 export const MAX_PICKS = 8;
 
-/** The picks for a query, in the index's order: none for a short query or when nothing holds every token. */
-export function findPicks(prepared: readonly PreparedEntry[], query: string): readonly SearchEntry[] {
-  const trimmed = query.trim();
-  if (trimmed.length < MIN_QUERY_LENGTH) return [];
-  return findEntries(prepared, queryTokens(trimmed)).slice(0, MAX_PICKS);
+/** The search's two addresses in the page's language: the document the field loads, and the results page. */
+export interface SearchAddresses {
+  readonly index: string;
+  readonly results: string;
 }
+
+/** An option under the field: a pick, or the results page with every match (`total` unknown when the document did not load). */
+export type PickOption = { readonly kind: "pick"; readonly entry: SearchEntry } | { readonly kind: "all"; readonly href: string; readonly total: number | null };
+
+/** Where the field stands: the document loading, failed, or loaded and this query's answer. */
+export type PickState = { readonly status: "idle" | "loading" | "failed"; readonly answer: null } | { readonly status: "ready"; readonly answer: SearchAnswer };
+
+/** Whether a query is long enough to be matched. */
+export const isAsking = (query: string): boolean => query.trim().length >= MIN_QUERY_LENGTH;
+
+/** The picks for a query, the first MAX_PICKS in the document's order, with the count of all: none for a short query. */
+export function findPicks(prepared: PreparedSearch, query: string): SearchAnswer {
+  return isAsking(query) ? searchAnswer(prepared, query, MAX_PICKS) : { total: 0, entries: [] };
+}
+
+/** The results page with the query: /search?q=…, the query trimmed and encoded. */
+export function resultsAddress(results: string, query: string): string {
+  return `${results}?q=${encodeURIComponent(query.trim())}`;
+}
+
+/** The options under the field: its picks, then every match when there are more; only every match when nothing loaded. */
+export function pickOptions(state: PickState, query: string, results: string): readonly PickOption[] {
+  if (!isAsking(query)) return [];
+  if (state.status === "failed") return [{ kind: "all", href: resultsAddress(results, query), total: null }];
+  if (state.status !== "ready") return [];
+  const picks = state.answer.entries.map((entry): PickOption => ({ kind: "pick", entry }));
+  return state.answer.total > picks.length ? [...picks, { kind: "all", href: resultsAddress(results, query), total: state.answer.total }] : picks;
+}
+
+/** The address an option opens. */
+export const optionHref = (option: PickOption): string => (option.kind === "pick" ? option.entry.href : option.href);
 
 /** The option the arrow keys leave active: down moves on to the next pick, up back to none (the field), neither beyond the list. */
 export function nextActive(active: number, key: "ArrowDown" | "ArrowUp", count: number): number {

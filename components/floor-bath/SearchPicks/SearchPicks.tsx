@@ -1,15 +1,20 @@
 "use client";
 // The search field with its picks (SearchPicks in the system's _ds_nav.js), used in the header and, below 1050px, at the top
-// of the menu panel. It is a combobox (CLAUDE.md section 6): Arrow Down and Up move through the picks (aria-activedescendant,
-// focus stays in the field), Enter opens the active pick or the first, Escape clears the query and, with the field already
+// of the menu panel. It is a combobox (CLAUDE.md section 6): Arrow Down and Up move through the options (aria-activedescendant,
+// focus stays in the field), Enter opens the active option or the first, Escape clears the query and, with the field already
 // empty, calls onEscape (the header closes its field; the panel leaves it, so Escape bubbles and closes the panel). The
-// number of picks is announced politely. There is no results page yet: Enter with no pick does nothing.
+// number of matches is announced politely.
 // Wave 8 (RD-02, CD-02, BR-09): the field is given the search document's address, not the list itself, and loads it the
-// first time it is focused or typed in (use-search-document.ts); until it arrives there are no picks.
+// first time it is focused or typed in (use-search-document.ts). Wave 8 (BR-02): the count announced is the true count of
+// matches; a query that finds nothing says so on screen, in the line that announces it; when there are more matches than
+// picks, a last option, «Δείτε όλα τα αποτελέσματα» with the count, opens the results page with every match. While the
+// document is on its way Enter opens the results page, which searches on the server; if it cannot be loaded, that option
+// is the only one.
 import { useTranslations } from "next-intl";
 import { useId, useMemo, useState, type KeyboardEvent, type MouseEvent, type ReactElement, type Ref } from "react";
-import { prepareSearchIndex, type SearchEntry, type SearchKind } from "@/components/ds/Search/search-index";
-import { findPicks, MIN_QUERY_LENGTH, nextActive } from "./search-picks";
+import type { SearchKind } from "@/lib/search/document";
+import { prepareSearch } from "@/lib/search/match";
+import { findPicks, isAsking, nextActive, optionHref, pickOptions, resultsAddress, type PickState, type SearchAddresses } from "./search-picks";
 import { useSearchDocument } from "./use-search-document";
 
 export interface SearchPicksProps {
@@ -17,12 +22,12 @@ export interface SearchPicksProps {
   readonly id: string;
   readonly value: string;
   readonly onChange: (value: string) => void;
-  /** Opens a pick: by Enter, or by a plain click on it. */
-  readonly onOpen: (entry: SearchEntry) => void;
+  /** Opens an address, a pick's page or the results page: by Enter, or by a plain click on an option. */
+  readonly onOpen: (href: string) => void;
   /** Called by Escape in an empty field; without it Escape is left to the layer around the field. */
   readonly onEscape?: () => void;
-  /** The search document's address (components/prototype/site-search.ts), loaded when the field is first used. */
-  readonly indexHref: string;
+  /** The search document's address, loaded when the field is first used, and the results page's. */
+  readonly addresses: SearchAddresses;
   /** The field's visible-to-assistive-technology label. */
   readonly label: string;
   readonly placeholder?: string;
@@ -38,18 +43,22 @@ const kindLine = (kind: string, meta: string): string => (meta === "" || meta ==
 
 const isPlainClick = (event: MouseEvent): boolean => event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
 
-export function SearchPicks({ id, value, onChange, onOpen, onEscape, indexHref, label, placeholder, light = false, inputRef }: SearchPicksProps): ReactElement {
+export function SearchPicks({ id, value, onChange, onOpen, onEscape, addresses, label, placeholder, light = false, inputRef }: SearchPicksProps): ReactElement {
   const t = useTranslations("site.shell");
   const listId = `${id}-picks`;
   const instance = useId();
-  const { load, want } = useSearchDocument(indexHref);
+  const { load, want } = useSearchDocument(addresses.index);
   const document = load.status === "ready" ? load.document : null;
-  const prepared = useMemo(() => prepareSearchIndex(document === null ? [] : document.entries.map((entry): SearchEntry => ({ ...entry, image: null }))), [document]);
-  const picks = useMemo(() => findPicks(prepared, value), [prepared, value]);
+  const prepared = useMemo(() => (document === null ? null : prepareSearch(document)), [document]);
+  const state: PickState = useMemo(
+    () => (prepared === null ? { status: load.status === "ready" ? "idle" : load.status, answer: null } : { status: "ready", answer: findPicks(prepared, value) }),
+    [prepared, load.status, value],
+  );
+  const options = pickOptions(state, value, addresses.results);
   const [active, setActive] = useState(-1);
-  const asking = value.trim().length >= MIN_QUERY_LENGTH;
+  const asking = isAsking(value);
   const optionId = (position: number): string => `${instance}-option-${position}`;
-  const activeId = active >= 0 && active < picks.length ? optionId(active) : undefined;
+  const activeId = active >= 0 && active < options.length ? optionId(active) : undefined;
 
   const change = (next: string): void => {
     want();
@@ -58,13 +67,14 @@ export function SearchPicks({ id, value, onChange, onOpen, onEscape, indexHref, 
   };
   const onKeyDown = (event: KeyboardEvent<HTMLInputElement>): void => {
     if (event.key === "ArrowDown" || event.key === "ArrowUp") {
-      if (picks.length === 0) return;
+      if (options.length === 0) return;
       event.preventDefault();
-      setActive((current) => nextActive(current, event.key as "ArrowDown" | "ArrowUp", picks.length));
+      setActive((current) => nextActive(current, event.key as "ArrowDown" | "ArrowUp", options.length));
     } else if (event.key === "Enter") {
       event.preventDefault();
-      const pick = picks[active >= 0 ? active : 0];
-      if (pick !== undefined) onOpen(pick);
+      const option = options[active >= 0 ? active : 0];
+      if (option !== undefined) onOpen(optionHref(option));
+      else if (asking && state.status !== "ready") onOpen(resultsAddress(addresses.results, value));
     } else if (event.key === "Escape") {
       if (value !== "") {
         event.preventDefault();
@@ -75,7 +85,8 @@ export function SearchPicks({ id, value, onChange, onOpen, onEscape, indexHref, 
       }
     }
   };
-  const status = asking && document !== null ? (picks.length > 0 ? t("searchResults", { count: picks.length }) : t("searchNone")) : "";
+  const none = asking && state.status === "ready" && state.answer.total === 0;
+  const status = asking && state.status === "ready" ? (none ? t("searchNone") : t("searchResults", { count: state.answer.total })) : "";
 
   return (
     <div className={light ? "header-search-field is-light" : "header-search-field"}>
@@ -90,37 +101,45 @@ export function SearchPicks({ id, value, onChange, onOpen, onEscape, indexHref, 
         autoComplete="off"
         placeholder={placeholder}
         value={value}
-        aria-expanded={picks.length > 0}
-        aria-controls={picks.length > 0 ? listId : undefined}
+        aria-expanded={options.length > 0}
+        aria-controls={options.length > 0 ? listId : undefined}
         aria-autocomplete="list"
         aria-activedescendant={activeId}
         onFocus={want}
         onChange={(event) => change(event.target.value)}
         onKeyDown={onKeyDown}
       />
-      {picks.length > 0 ? (
+      {options.length > 0 ? (
         <div className="header-picks" id={listId} role="listbox" aria-label={label}>
-          {picks.map((pick, position) => (
+          {options.map((option, position) => (
             <a
-              key={`${pick.kind} ${pick.href} ${pick.name}`}
+              key={option.kind === "pick" ? `${option.entry.kind} ${option.entry.href} ${option.entry.name}` : "all"}
               id={optionId(position)}
               role="option"
               aria-selected={position === active}
               tabIndex={-1}
-              href={pick.href}
+              href={optionHref(option)}
               onClick={(event) => {
                 if (!isPlainClick(event)) return;
                 event.preventDefault();
-                onOpen(pick);
+                onOpen(optionHref(option));
               }}
             >
-              <span>{pick.name}</span>
-              <small>{kindLine(t(KIND_KEYS[pick.kind]), pick.meta)}</small>
+              {option.kind === "pick" ? (
+                <>
+                  <span>{option.entry.name}</span>
+                  <small>{kindLine(t(KIND_KEYS[option.entry.kind]), option.entry.meta)}</small>
+                </>
+              ) : (
+                <>
+                  <span>{t("searchAll")}</span> {option.total === null ? null : <small>{option.total}</small>}
+                </>
+              )}
             </a>
           ))}
         </div>
       ) : null}
-      <p className="sr-only" role="status">
+      <p className={none ? "header-picks fb-search-none" : "sr-only"} role="status">
         {status}
       </p>
     </div>

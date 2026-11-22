@@ -25,7 +25,7 @@ afterEach(() => {
 });
 
 function props(over: Partial<MenuPanelProps> = {}): MenuPanelProps {
-  return { open: true, onClose: vi.fn(), data: MENU, searchIndexHref: INDEX_HREF, ...over };
+  return { open: true, onClose: vi.fn(), data: MENU, search: { index: INDEX_HREF, results: "/search" }, ...over };
 }
 
 /** The page around the panel: the header's toggle, which focus returns to. */

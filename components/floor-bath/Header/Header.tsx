@@ -10,9 +10,8 @@ import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState, type ReactElement } from "react";
 import { useSavedList } from "@/components/ds/behaviour";
 import { useDrawerOpener } from "@/components/ds/Drawer";
-import type { SearchEntry } from "@/components/ds/Search/search-index";
 import { Plus } from "@/components/floor-bath/Plus";
-import { SearchPicks } from "@/components/floor-bath/SearchPicks";
+import { SearchPicks, type SearchAddresses } from "@/components/floor-bath/SearchPicks";
 import { Wordmark } from "@/components/floor-bath/Wordmark";
 
 export const MENU_TOGGLE_ID = "menu-toggle";
@@ -30,11 +29,11 @@ export interface HeaderProps {
   readonly panelId?: string;
   /** The saved-list drawer's id. */
   readonly listId: string;
-  /** The search document's address: the field loads it when it is first opened (wave 8, RD-02). */
-  readonly searchIndexHref: string;
+  /** The search document's address, which the field loads when it is first opened (wave 8, RD-02), and the results page's. */
+  readonly search: SearchAddresses;
 }
 
-export function Header({ variant = "sticky", light, homeHref, menuOpen, onMenuToggle, panelId = "menu-panel", listId, searchIndexHref }: HeaderProps): ReactElement {
+export function Header({ variant = "sticky", light, homeHref, menuOpen, onMenuToggle, panelId = "menu-panel", listId, search }: HeaderProps): ReactElement {
   const ds = useTranslations("ds");
   const t = useTranslations("site.shell");
   const router = useRouter();
@@ -56,9 +55,9 @@ export function Header({ variant = "sticky", light, homeHref, menuOpen, onMenuTo
     setQuery("");
     searchButton.current?.focus();
   };
-  const openPick = (entry: SearchEntry): void => {
+  const openPick = (href: string): void => {
     closeSearch();
-    router.push(entry.href);
+    router.push(href);
   };
 
   const className = ["header", over ? "header--over" : "", isLight ? "header--light" : ""].filter(Boolean).join(" ");
@@ -74,7 +73,7 @@ export function Header({ variant = "sticky", light, homeHref, menuOpen, onMenuTo
               onChange={setQuery}
               onOpen={openPick}
               onEscape={closeSearch}
-              indexHref={searchIndexHref}
+              addresses={search}
               label={ds("searchLabel")}
               placeholder={t("searchPlaceholder")}
               light={isLight}

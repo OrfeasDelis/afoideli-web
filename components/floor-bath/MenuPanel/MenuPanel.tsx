@@ -10,9 +10,8 @@ import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState, type MouseEvent, type ReactElement } from "react";
 import { useEscapeLayer } from "@/components/ds/behaviour";
 import { focusInside, trapTab } from "@/components/ds/behaviour/focus";
-import type { SearchEntry } from "@/components/ds/Search/search-index";
 import { Plus } from "@/components/floor-bath/Plus";
-import { SearchPicks } from "@/components/floor-bath/SearchPicks";
+import { SearchPicks, type SearchAddresses } from "@/components/floor-bath/SearchPicks";
 import type { MenuData } from "@/components/floor-bath/types";
 import { useMediaQuery } from "@/components/floor-bath/useMediaQuery";
 import { MenuGroupView } from "./MenuGroupView";
@@ -27,8 +26,8 @@ export interface MenuPanelProps {
   readonly open: boolean;
   readonly onClose: () => void;
   readonly data: MenuData;
-  /** The search document's address: the panel's field loads it when it is first used (wave 8, RD-02). */
-  readonly searchIndexHref: string;
+  /** The search document's address, which the panel's field loads when it is first used (wave 8, RD-02), and the results page's. */
+  readonly search: SearchAddresses;
   /** The address of the page the visitor is on, to mark its link as current. */
   readonly currentHref?: string;
   /** The id of the control that opened the panel, where focus returns on close. */
@@ -40,7 +39,7 @@ export function MenuPanel(props: MenuPanelProps): ReactElement | null {
   return props.open ? <OpenMenuPanel {...props} /> : null;
 }
 
-function OpenMenuPanel({ onClose, data, searchIndexHref, currentHref, returnFocusTo = "menu-toggle", id = "menu-panel" }: MenuPanelProps): ReactElement {
+function OpenMenuPanel({ onClose, data, search, currentHref, returnFocusTo = "menu-toggle", id = "menu-panel" }: MenuPanelProps): ReactElement {
   const t = useTranslations("site.shell");
   const ds = useTranslations("ds");
   const router = useRouter();
@@ -79,9 +78,9 @@ function OpenMenuPanel({ onClose, data, searchIndexHref, currentHref, returnFocu
     const link = event.target instanceof Element ? event.target.closest("a[href]") : null;
     if (link !== null && !(mobile && link.closest("summary") !== null)) onClose();
   };
-  const openPick = (entry: SearchEntry): void => {
+  const openPick = (href: string): void => {
     onClose();
-    router.push(entry.href);
+    router.push(href);
   };
   const categoryCount = data.columns.reduce((total, column) => total + column.length, 0);
 
@@ -91,7 +90,7 @@ function OpenMenuPanel({ onClose, data, searchIndexHref, currentHref, returnFocu
       <div ref={panel} id={id} className={shown ? "menu-panel open" : "menu-panel"} role="dialog" aria-modal="true" aria-label={t("menuLabel")} onClick={onPanelClick}>
         <div className="menu-panel-in">
           <div className="menu-search">
-            <SearchPicks id="panel-search" value={query} onChange={setQuery} onOpen={openPick} indexHref={searchIndexHref} label={ds("searchLabel")} placeholder={t("panelSearch")} />
+            <SearchPicks id="panel-search" value={query} onChange={setQuery} onOpen={openPick} addresses={search} label={ds("searchLabel")} placeholder={t("panelSearch")} />
           </div>
           <div className="menu-top">
             <Link className="editorial-link" href={data.allProducts.href}>

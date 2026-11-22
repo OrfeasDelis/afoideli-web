@@ -241,6 +241,7 @@
       "searchPlaceholder": "Product, collection or brand",
       "searchResults": "{count, plural, one {# result} other {# results}}",
       "searchNone": "No results found",
+      "searchAll": "See all results",
       "kindBrand": "Brand",
       "kindCollection": "Collection",
       "kindProduct": "Product",
@@ -339,6 +340,10 @@
       "products": {
         "one": "product",
         "other": "products"
+      },
+      "brands": {
+        "one": "brand",
+        "other": "brands"
       },
       "compositions": {
         "one": "composition",
@@ -478,6 +483,9 @@
     "collectionsPage": {
       "kicker": "{collections} · {brands} brands",
       "deck": "Each collection belongs to one brand and one main category. Filter by brand or category."
+    },
+    "searchPage": {
+      "kicker": "{count, plural, one {# result} other {# results}} for «{query}»"
     },
     "showroomsPage": {
       "kicker": "{count} showrooms in Athens",

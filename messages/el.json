@@ -241,6 +241,7 @@
       "searchPlaceholder": "Προϊόν, συλλογή ή brand",
       "searchResults": "{count, plural, one {# αποτέλεσμα} other {# αποτελέσματα}}",
       "searchNone": "Δεν βρέθηκαν αποτελέσματα",
+      "searchAll": "Δείτε όλα τα αποτελέσματα",
       "kindBrand": "Brand",
       "kindCollection": "Συλλογή",
       "kindProduct": "Προϊόν",
@@ -339,6 +340,10 @@
       "products": {
         "one": "προϊόν",
         "other": "προϊόντα"
+      },
+      "brands": {
+        "one": "brand",
+        "other": "brands"
       },
       "compositions": {
         "one": "σύνθεση",
@@ -478,6 +483,9 @@
     "collectionsPage": {
       "kicker": "{collections} · {brands} brands",
       "deck": "Κάθε συλλογή ανήκει σε ένα brand και σε μία κύρια κατηγορία. Φιλτράρετε ανά brand ή κατηγορία."
+    },
+    "searchPage": {
+      "kicker": "{count, plural, one {# αποτέλεσμα} other {# αποτελέσματα}} για «{query}»"
     },
     "showroomsPage": {
       "kicker": "{count} showrooms στην Αθήνα",

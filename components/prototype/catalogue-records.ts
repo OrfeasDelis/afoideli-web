@@ -70,8 +70,11 @@ function productSub(category: string, type: string): string | null {
   return category === "sanitary" ? sanitarySubOf(type) : null;
 }
 
-/** A record product's card at `href`: the brand and collection, the name as the maker writes it, the type, and how many finishes it documents. */
-function recordProductCard(card: ProductCard, locale: Locale, href: string): ReactElement {
+/**
+ * A record product's card at `href`: the brand and collection, the name as the maker writes it, the type, and how many finishes
+ * it documents. Exported for the search's results page (wave 8, BR-02), which draws a product as the listings do.
+ */
+export function recordProductCard(card: ProductCard, locale: Locale, href: string): ReactElement {
   const finishes = card.finishes?.length ?? 0;
   const facts = finishes === 0 ? undefined : [countLabel(finishes, unitOf(siteTranslator(locale, "site.units"), "finishes"))];
   return createElement(ModelCard, {

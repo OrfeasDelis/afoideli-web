@@ -63,7 +63,7 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
         <a className="ad-skip" href="#main">
           {header("skipLink")}
         </a>
-        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, frame.shown), spaceLinks, rooms, locale)} searchIndexHref={frame.searchIndexHref} />
+        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, frame.shown), spaceLinks, rooms, locale)} search={{ index: frame.searchIndexHref, results: pageHref("search", locale) }} />
         <EnquirySiteProvider value={enquirySite(site, showrooms.items, privacy)}>{children}</EnquirySiteProvider>
         <Footer
           columns={footerColumns(labels, categoryNavLinks(locale), rooms, site.company.web, locale, privacy)}
