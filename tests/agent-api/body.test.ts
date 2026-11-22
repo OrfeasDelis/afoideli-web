@@ -8,6 +8,18 @@ import { AgentApiError } from "@/lib/agent-api/errors";
 const request = (body: BodyInit | null, headers: Record<string, string> = {}): Request =>
   new Request("http://localhost/api/agent/v1/x", { method: "POST", headers, ...(body === null ? {} : { body, duplex: "half" }) } as RequestInit);
 
+/** A body that comes as these chunks, one after another. */
+function chunks(...parts: number[][]): ReadableStream<Uint8Array> {
+  const queue = parts.map((part) => Uint8Array.from(part));
+  return new ReadableStream<Uint8Array>({
+    pull: (controller) => {
+      const next = queue.shift();
+      if (next === undefined) controller.close();
+      else controller.enqueue(next);
+    },
+  });
+}
+
 async function code(promise: Promise<unknown>): Promise<string> {
   try {
     await promise;
@@ -25,6 +37,11 @@ describe("mediaTypeOf", () => {
     expect(mediaTypeOf(new Headers({ "content-type": "image/png" }))).toEqual({ type: "image/png", charset: null });
     expect(mediaTypeOf(new Headers())).toBeNull();
   });
+
+  it("takes a Content-Type of parameters and no type for none, which no body is accepted with", async () => {
+    expect(mediaTypeOf(new Headers({ "content-type": "; charset=utf-8" }))).toBeNull();
+    expect(await code(readJson(request("{}", { "content-type": "; charset=utf-8" })))).toBe("unsupported_media_type");
+  });
 });
 
 describe("readBody", () => {
@@ -40,6 +57,40 @@ describe("readBody", () => {
 
   it("refuses a Content-Length that is not a number of bytes", async () => {
     expect(await code(readBody(request("a", { "content-length": "1e3" }), 3))).toBe("bad_request");
+  });
+
+  it("reads a body of its declared length whole, as a real request sends it, in one chunk or in several", async () => {
+    expect(await readBody(request("abc", { "content-length": "3" }), 3)).toEqual(Uint8Array.from([97, 98, 99]));
+    expect(await readBody(request(chunks([1, 2], [3], [4, 5, 6]), { "content-length": "6" }), 10)).toEqual(Uint8Array.from([1, 2, 3, 4, 5, 6]));
+  });
+
+  it("refuses a body longer than its Content-Length as soon as it runs past it, even when its stream cannot be cancelled", async () => {
+    const longer = readBody(request("abcd", { "content-length": "3" }), 10);
+    await expect(longer).rejects.toMatchObject({ code: "bad_request", message: "the body is longer than its Content-Length" });
+    let pulled = 0;
+    const endless = new ReadableStream<Uint8Array>({
+      pull: (controller) => {
+        pulled += 1;
+        controller.enqueue(Uint8Array.from([1, 2, 3, 4]));
+      },
+      cancel: () => {
+        throw new Error("the connection is gone already");
+      },
+    });
+    expect(await code(readBody(request(endless, { "content-length": "6" }), 10))).toBe("bad_request");
+    expect(pulled).toBeLessThan(5);
+  });
+
+  it("gives only the bytes that came of a body cut off before its declared length, never a body padded out to it", async () => {
+    const cutOff = await readBody(request("ab", { "content-length": "5" }), 10);
+    expect(cutOff).toEqual(Uint8Array.from([97, 98]));
+  });
+
+  it("fails with the stream's own error when the body breaks off, taking nothing", async () => {
+    const breaking = new ReadableStream<Uint8Array>({
+      pull: (controller) => controller.error(new Error("the client went away")),
+    });
+    await expect(readBody(request(breaking, { "content-length": "4" }), 10)).rejects.toThrow("the client went away");
   });
 });
 
