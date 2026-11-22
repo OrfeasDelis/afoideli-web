@@ -334,6 +334,47 @@ function untiedPictures(ctx: Context, product: CollectedProductEntry, item: Item
   return new Set(entries.map((entry) => entry.image));
 }
 
+/** A file's own name, after its folders: what a maker's file name prints. */
+const fileName = (file: string): string => file.slice(file.lastIndexOf("/") + 1);
+
+/** A text's words in lower case, split at anything but a letter or a digit: what a role is checked against. */
+const wordsOf = (text: string): readonly string[] => text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((word) => word !== "");
+
+type GalleryImage = SiteProduct["gallery"][number];
+
+/** Each picture the sidecar captions is one the product shows (round 17, wave 8); the digest stops on any other. */
+function checkCaptioned(ctx: Context, item: ItemMatch, shown: CollectedProductEntry["images"]): void {
+  for (const file of Object.keys(item.item?.captions ?? {})) {
+    if (!shown.some((image) => image.file === file)) refuse(ctx.files.site, `products.items["${item.key}"].captions["${file}"]`, `"${file}" is not a picture this product shows`);
+  }
+}
+
+/**
+ * Round 17, wave 8 (the owner's answer on Flaminia App's seats: room photographs in a seat's own gallery, «captioned by
+ * role»): the caption the sidecar gives a picture, «role: name» for each product it shows, joined by « · », in each
+ * language; none where it gives none. Each product is one of collected.json, named as printed, whose printed code the
+ * picture's file name prints; each role's English is words of that product's printed type line, and no role is worded as
+ * prestige. The digest stops on any other.
+ */
+function captionOf(ctx: Context, item: ItemMatch, file: string): Pick<GalleryImage, "caption"> {
+  const given = item.item?.captions[file];
+  if (given === undefined) return {};
+  const field = `products.items["${item.key}"].captions["${file}"]`;
+  const rows = given.shows.map((row, at) => {
+    const place = `${field}.shows[${at}]`;
+    const product = ctx.collected.products.find((candidate) => candidate.code === row.product || candidate.name === row.product);
+    if (product === undefined) refuse(ctx.files.site, `${place}.product`, `no product of collected.json has the code or name "${row.product}"`);
+    if (product.code == null) refuse(ctx.files.site, `${place}.product`, `"${row.product}" prints no code for the file name to name`);
+    if (!wholeCode(product.code).test(fileName(file))) refuse(ctx.files.site, `${place}.product`, `the file name «${fileName(file)}» does not print the code «${product.code}»`);
+    const typeWords = wordsOf(product.type);
+    if (!wordsOf(row.role.en).every((word) => typeWords.includes(word))) refuse(ctx.files.site, `${place}.role.en`, `"${row.role.en}" is not words of the printed type "${product.type}"`);
+    checkCopy(ctx, `${place}.role`, row.role, printedText(ctx));
+    return { role: row.role, name: product.name };
+  });
+  const line = (lang: "el" | "en"): string => rows.map((row) => `${row.role[lang]}: ${row.name}`).join(" · ");
+  return { caption: typeset({ el: line("el"), en: line("en") }) };
+}
+
 /**
  * Whether the sidecar says the product's finishes are its own (round 17, wave 5), so that none takes the picture of a
  * collection option of the same name; the digest stops where no finish shares such a name, so the word never outlives its need.
@@ -400,6 +441,7 @@ function mapProduct(
   const untied = untiedPictures(ctx, product, item);
   const ownFinishes = hasOwnFinishes(ctx, product, item);
   const shown = product.images.filter((image) => (kinds === undefined || kinds.includes(image.kind ?? "")) && !untied.has(image.file));
+  checkCaptioned(ctx, item, shown);
   const alt = { el: `${product.name}, ${lowerFirst(type.el)}`, en: `${product.name}, ${lowerFirst(type.en)}` };
   const gallery = shown.map((image, at) => {
     if (image.width == null || image.height == null) refuse(ctx.files.collected, `${field}.images[${at}]`, `${image.file} has no pixel size`);
@@ -407,7 +449,13 @@ function mapProduct(
     const drawing = image.kind === "drawing" ? { el: `${alt.el}: διαστασιολογημένο σχέδιο`, en: `${alt.en}: dimensioned drawing` } : alt;
     // The sidecar's own words for a picture it has seen, where the generic line would not say what it shows.
     const own = item.item?.alts[image.file];
-    return { src: picturePath(ctx, image.file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: own === undefined ? drawing : typeset(own), ...imageRights(ctx, image) };
+    return {
+      src: picturePath(ctx, image.file, slug),
+      ...fitInside(image.width, image.height, MAX_SIDE),
+      alt: own === undefined ? drawing : typeset(own),
+      ...captionOf(ctx, item, image.file),
+      ...imageRights(ctx, image),
+    };
   });
   const finishImages = new Map(
     (item.item?.finishImages ?? []).map((entry, at) => {

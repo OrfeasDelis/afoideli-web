@@ -11,8 +11,9 @@
     }
   ],
   "unknown": [
-    "No picture of the seat is on file: its page's product picture (LK-QKCW09_imm-prod-3.png, 2667×2667 px as the page states) and the room photographs its page shows are listed for download in scraping/_fetch/manifest-w6-structure.jsonl; until they arrive the seat has no picture and stands as a line of its name.",
-    "Its sizes are printed only on its data sheet's drawings (documents/App_en.pdf, page 37), in mm; they are not read into the record, as for the collection's other products.",
+    "Its sizes are printed only on the drawings of its data sheet (documents/QKCW09_en.pdf, pages 1 and 2; App's catalogue, documents/App_en.pdf, page 37, prints page 1 again), in mm, each drawn on the WC it fits; they are not read into the record, as for the collection's other products.",
+    "Its room photographs also show pieces the site does not hold, which their file names print by code alone (X14070, QK117G, QK217, FL4070, FLPR): the captions name by role only the seat and the App WC and bidet the site holds, their roles' Greek translating words of the pieces' printed type lines.",
+    "The colour of the pieces in AP118G_QKCW09_AP218_X14070_ph.jpg is not printed, so no finish of the seat is tied to that photograph.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "QUICK / APP soft-closing SLIM seat & cover",
@@ -150,17 +151,60 @@
       "info"
     ]
   },
-  "gallery": [],
-  "media": {
-    "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+  "gallery": [
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-qkcw09/lk-qkcw09-imm-prod-3.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": {
         "el": "QUICK / APP soft-closing SLIM seat & cover, κάθισμα με καπάκι SLIM, με απαλό κλείσιμο",
         "en": "QUICK / APP soft-closing SLIM seat & cover, soft-closing SLIM seat & cover"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-qkcw09/ap118g-qkcw09-ap218-x14070-ph.webp",
+      "width": 1200,
+      "height": 1399,
+      "alt": {
+        "el": "Το κάθισμα QUICK / APP soft-closing SLIM seat & cover, κλειστό, στην κρεμαστή λεκάνη APP goclean wall-hung wc, δίπλα στο κρεμαστό μπιντέ APP wall hung bidet, και τα τρία σε ματ απόχρωση μπροστά σε σκούρο τοίχο",
+        "en": "The QUICK / APP soft-closing SLIM seat & cover, closed, on the APP goclean wall-hung wc, beside the APP wall hung bidet, all three in a matt colour against a dark wall"
+      },
+      "caption": {
+        "el": "Κάθισμα: QUICK / APP soft-closing SLIM seat & cover · Λεκάνη: APP goclean wall-hung wc · Μπιντέ: APP wall hung bidet",
+        "en": "Seat: QUICK / APP soft-closing SLIM seat & cover · WC: APP goclean wall-hung wc · Bidet: APP wall hung bidet"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-qkcw09/qk117g-qkcw09-qk217-fl4070-flpr-ph.webp",
+      "width": 1127,
+      "height": 1600,
+      "alt": {
+        "el": "Το κάθισμα QUICK / APP soft-closing SLIM seat & cover, κλειστό, σε επιδαπέδια λεκάνη στον τοίχο, πίσω από επιδαπέδιο μπιντέ με μπαταρία",
+        "en": "The QUICK / APP soft-closing SLIM seat & cover, closed, on a floor-standing WC against the wall, behind a floor-standing bidet with its mixer"
+      },
+      "caption": {
+        "el": "Κάθισμα: QUICK / APP soft-closing SLIM seat & cover",
+        "en": "Seat: QUICK / APP soft-closing SLIM seat & cover"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-qkcw09/lk-qkcw09-imm-prod-3.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "QUICK / APP soft-closing SLIM seat & cover, κάθισμα με καπάκι SLIM, με απαλό κλείσιμο",
+        "en": "QUICK / APP soft-closing SLIM seat & cover, soft-closing SLIM seat & cover"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated",

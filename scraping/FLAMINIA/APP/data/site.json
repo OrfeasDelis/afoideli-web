@@ -210,7 +210,8 @@
   "products": {
     "imageMode": "isolated",
     "imageKinds": [
-      "product"
+      "product",
+      "ambient"
     ],
     "specs": {
       "Datasheet title": {
@@ -321,6 +322,72 @@
         }
       },
       "QKCW07": {
+        "alts": {
+          "images/AP119G_QKCW07_AP219_NK3210_NKPR_NK30_ph.jpg": {
+            "el": "Το κάθισμα QUICK / APP soft-closing wrapping seat & cover, κλειστό, στην κρεμαστή λεκάνη MINI APP goclean wall-hung wc, δίπλα σε κρεμαστό μπιντέ, σε μπάνιο με λευκούς τοίχους",
+            "en": "The QUICK / APP soft-closing wrapping seat & cover, closed, on the MINI APP goclean wall-hung wc, beside a wall-hung bidet, in a bathroom with white walls"
+          },
+          "images/QK116_QK39_QK217_QKCW07_NK3210_HPR_HPSG_ph.jpg": {
+            "el": "Το κάθισμα QUICK / APP soft-closing wrapping seat & cover, κλειστό, σε επιδαπέδια λεκάνη με καζανάκι, δίπλα σε επιδαπέδιο μπιντέ, μπροστά σε τοίχο με γκρίζες φλεβωτές πλάκες",
+            "en": "The QUICK / APP soft-closing wrapping seat & cover, closed, on a floor-standing WC with its cistern, beside a floor-standing bidet, against a wall of grey veined slabs"
+          },
+          "images/AP118-QKCW07_ph.jpg": {
+            "el": "Το κάθισμα QUICK / APP soft-closing wrapping seat & cover, κλειστό, στην κρεμαστή λεκάνη APP wall hung wc, σε γκρίζο τοίχο",
+            "en": "The QUICK / APP soft-closing wrapping seat & cover, closed, on the APP wall hung wc, on a grey wall"
+          }
+        },
+        "captions": {
+          "images/AP119G_QKCW07_AP219_NK3210_NKPR_NK30_ph.jpg": {
+            "shows": [
+              {
+                "role": {
+                  "el": "Κάθισμα",
+                  "en": "Seat"
+                },
+                "product": "QKCW07"
+              },
+              {
+                "role": {
+                  "el": "Λεκάνη",
+                  "en": "WC"
+                },
+                "product": "AP119G"
+              }
+            ],
+            "proof": "QKCW07's page shows it first in its gallery, its alt text the file name (raw/pages/product_wc_copriwater-en_quick-app-2.md, read 2026-11-22); the file name prints QKCW07 and AP119G, the MINI APP goclean wall-hung wc, with AP219, NK3210, NKPR and NK30, which the site does not hold. Seen on 2026-11-23: the seat, closed, on a wall-hung WC beside a wall-hung bidet."
+          },
+          "images/QK116_QK39_QK217_QKCW07_NK3210_HPR_HPSG_ph.jpg": {
+            "shows": [
+              {
+                "role": {
+                  "el": "Κάθισμα",
+                  "en": "Seat"
+                },
+                "product": "QKCW07"
+              }
+            ],
+            "proof": "QKCW07's page shows it second in its gallery, its alt text the file name (raw/pages/product_wc_copriwater-en_quick-app-2.md, read 2026-11-22); the file name prints QKCW07 with QK116, QK39, QK217, NK3210, HPR and HPSG, which the site does not hold. Seen on 2026-11-23: the seat, closed, on a floor-standing WC with its cistern, beside a floor-standing bidet."
+          },
+          "images/AP118-QKCW07_ph.jpg": {
+            "shows": [
+              {
+                "role": {
+                  "el": "Κάθισμα",
+                  "en": "Seat"
+                },
+                "product": "QKCW07"
+              },
+              {
+                "role": {
+                  "el": "Λεκάνη",
+                  "en": "WC"
+                },
+                "product": "AP118"
+              }
+            ],
+            "proof": "AP118's page shows it in its carousel, alt text «AP118-QKCW07_ph» (raw/pages/product_wc_app-wallhung.html, read 2026-11-14); the file name prints AP118, the APP wall hung wc, and QKCW07. Seen on 2026-11-23: the seat, closed, on a wall-hung WC."
+          }
+        },
         "related": [
           {
             "product": "AP118",
@@ -344,11 +411,61 @@
           }
         ],
         "unknown": [
-          "No picture of the seat is on file: its page's product picture (LK-QKCW07_imm-prod-2.png, 2667×2667 px as the page states) and the room photographs its page shows are listed for download in scraping/_fetch/manifest-w6-structure.jsonl; until they arrive the seat has no picture and stands as a line of its name.",
-          "Its sizes are printed only on its data sheet's drawings (documents/App_en.pdf, page 36), in mm; they are not read into the record, as for the collection's other products."
+          "Its sizes are printed only on the drawings of its data sheet (documents/QKCW07_en.pdf, pages 1 and 2; App's catalogue, documents/App_en.pdf, page 36, prints page 1 again), in mm, each drawn on the WC it fits; they are not read into the record, as for the collection's other products.",
+          "Its room photographs also show pieces the site does not hold, which their file names print by code alone (AP219, NK3210, NKPR, NK30, QK116, QK39, QK217, HPR, HPSG): the captions name by role only the seat and the App WCs the site holds, their roles' Greek translating words of the pieces' printed type lines."
         ]
       },
       "QKCW09": {
+        "alts": {
+          "images/AP118G_QKCW09_AP218_X14070_ph.jpg": {
+            "el": "Το κάθισμα QUICK / APP soft-closing SLIM seat & cover, κλειστό, στην κρεμαστή λεκάνη APP goclean wall-hung wc, δίπλα στο κρεμαστό μπιντέ APP wall hung bidet, και τα τρία σε ματ απόχρωση μπροστά σε σκούρο τοίχο",
+            "en": "The QUICK / APP soft-closing SLIM seat & cover, closed, on the APP goclean wall-hung wc, beside the APP wall hung bidet, all three in a matt colour against a dark wall"
+          },
+          "images/QK117G_QKCW09_QK217_-FL4070_FLPR_ph.jpg": {
+            "el": "Το κάθισμα QUICK / APP soft-closing SLIM seat & cover, κλειστό, σε επιδαπέδια λεκάνη στον τοίχο, πίσω από επιδαπέδιο μπιντέ με μπαταρία",
+            "en": "The QUICK / APP soft-closing SLIM seat & cover, closed, on a floor-standing WC against the wall, behind a floor-standing bidet with its mixer"
+          }
+        },
+        "captions": {
+          "images/AP118G_QKCW09_AP218_X14070_ph.jpg": {
+            "shows": [
+              {
+                "role": {
+                  "el": "Κάθισμα",
+                  "en": "Seat"
+                },
+                "product": "QKCW09"
+              },
+              {
+                "role": {
+                  "el": "Λεκάνη",
+                  "en": "WC"
+                },
+                "product": "AP118G"
+              },
+              {
+                "role": {
+                  "el": "Μπιντέ",
+                  "en": "Bidet"
+                },
+                "product": "AP218"
+              }
+            ],
+            "proof": "QKCW09's page shows it first in its gallery (raw/pages/product_wc_copriwater-en_quick-app-slim.md, read 2026-11-22) and AP118G's page in its carousel (raw/pages/product_wc_app-goclean.html), its alt text the file name; the file name prints AP118G, the APP goclean wall-hung wc, QKCW09 and AP218, the APP wall hung bidet, with X14070, which the site does not hold. Seen on 2026-11-23: the seat, closed, on a wall-hung WC beside a wall-hung bidet, the three in one matt colour."
+          },
+          "images/QK117G_QKCW09_QK217_-FL4070_FLPR_ph.jpg": {
+            "shows": [
+              {
+                "role": {
+                  "el": "Κάθισμα",
+                  "en": "Seat"
+                },
+                "product": "QKCW09"
+              }
+            ],
+            "proof": "QKCW09's page shows it second in its gallery, its alt text the file name (raw/pages/product_wc_copriwater-en_quick-app-slim.md, read 2026-11-22); the file name prints QKCW09 with QK117G, QK217, FL4070 and FLPR, which the site does not hold. Seen on 2026-11-23: the seat, closed, on a floor-standing WC behind a floor-standing bidet."
+          }
+        },
         "related": [
           {
             "product": "AP118",
@@ -372,8 +489,9 @@
           }
         ],
         "unknown": [
-          "No picture of the seat is on file: its page's product picture (LK-QKCW09_imm-prod-3.png, 2667×2667 px as the page states) and the room photographs its page shows are listed for download in scraping/_fetch/manifest-w6-structure.jsonl; until they arrive the seat has no picture and stands as a line of its name.",
-          "Its sizes are printed only on its data sheet's drawings (documents/App_en.pdf, page 37), in mm; they are not read into the record, as for the collection's other products."
+          "Its sizes are printed only on the drawings of its data sheet (documents/QKCW09_en.pdf, pages 1 and 2; App's catalogue, documents/App_en.pdf, page 37, prints page 1 again), in mm, each drawn on the WC it fits; they are not read into the record, as for the collection's other products.",
+          "Its room photographs also show pieces the site does not hold, which their file names print by code alone (X14070, QK117G, QK217, FL4070, FLPR): the captions name by role only the seat and the App WC and bidet the site holds, their roles' Greek translating words of the pieces' printed type lines.",
+          "The colour of the pieces in AP118G_QKCW09_AP218_X14070_ph.jpg is not printed, so no finish of the seat is tied to that photograph."
         ]
       },
       "AP118": {
@@ -452,9 +570,10 @@
   ],
   "notes": [
     "Finish swatches: each tie was matched by this sidecar's build script (/tmp/r17/build/app.py in round 17) against the product page's colour selector: the item's title and alt equal the finish's name, and its 150 px image is WordPress's copy of the collected file (same upload name).",
-    "Products show their isolated photographs only (imageKinds): the drawings collected are renders of whole data sheet pages.",
+    "Products show their isolated photographs and, for the two seats, the room photographs their pages tie to them (imageKinds: product and ambient; no other product of App has a picture of kind ambient); the drawings collected are renders of whole data sheet pages and stay off the pages.",
     "Copy: the introduction drops «It is the brand's most comprehensive family» (a superlative) and «elegance, balance, and compositional freedom»; AppLight's own paragraph («ensure maximum versatility») is not used.",
     "Name: the page heads the collection «APP - APPLIGHT»; the record keeps it as printed.",
-    "Seats (round 17, wave 6): QKCW07 and QKCW09 are products of the collection at the owner's request (2026-11-22), each tied both ways to the five WCs with a record that both its sheet and the WC's own sheet name (AP118, AP118G, AP118S, AP119G, AP117RG; AP117G and AP119 have no record). KITAP116G's kit holds its own seat, APCW07, so neither seat is tied to it. The Greek of the two type lines and descriptions translates the printed English («wrapping»: «που καλύπτει περιμετρικά»)."
+    "Seats (round 17, wave 6): QKCW07 and QKCW09 are products of the collection at the owner's request (2026-11-22), each tied both ways to the five WCs with a record that both its sheet and the WC's own sheet name (AP118, AP118G, AP118S, AP119G, AP117RG; AP117G and AP119 have no record). KITAP116G's kit holds its own seat, APCW07, so neither seat is tied to it. The Greek of the two type lines and descriptions translates the printed English («wrapping»: «που καλύπτει περιμετρικά»).",
+    "Seats' pictures (round 17, wave 8, the owner's answers «Yes, run the downloader» and, on room photographs in a seat's own gallery, «Yes, show them»): each seat shows its product picture first (its card), then the room photographs the maker's pages tie to it, captioned by role (products.items[].captions): the seat, and the WCs and bidet of App the file name names by code, each by its record's name; pieces of other collections the file names print are not named. The alt texts were written after each picture was seen on 2026-11-23."
   ]
 }

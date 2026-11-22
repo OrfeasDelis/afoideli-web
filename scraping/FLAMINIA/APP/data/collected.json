@@ -1428,32 +1428,37 @@
         {
           "label": "Datasheet title",
           "value": "Soft-closing thermosetting wrapping seat&cover with quick-release hinges",
-          "sourceUrl": "documents/App_en.pdf#page=36"
+          "sourceUrl": "documents/QKCW07_en.pdf#page=1"
         },
         {
           "label": "Weight",
           "value": "3 kg",
-          "sourceUrl": "documents/App_en.pdf#page=36"
+          "sourceUrl": "documents/QKCW07_en.pdf#page=1"
         },
         {
           "label": "Pz. Pallet n°",
           "value": "-",
-          "sourceUrl": "documents/App_en.pdf#page=36"
+          "sourceUrl": "documents/QKCW07_en.pdf#page=1"
         },
         {
           "label": "Year (datasheet)",
           "value": "2020",
-          "sourceUrl": "documents/App_en.pdf#page=36"
+          "sourceUrl": "documents/QKCW07_en.pdf#page=1"
         },
         {
           "label": "Complements",
           "value": "Wall hung wc App (AP118 - AP118G - AP118S); Wall hung wc MiniApp (AP119 - AP119G); App back to wall wc (AP117G - AP117RG)",
-          "sourceUrl": "documents/App_en.pdf#page=36"
+          "sourceUrl": "documents/QKCW07_en.pdf#page=1"
+        },
+        {
+          "label": "Complements",
+          "value": "Vaso btw Quick goclean (QK117G); Vaso btw Quick Plus goclean (QK117RG)",
+          "sourceUrl": "documents/QKCW07_en.pdf#page=2"
         },
         {
           "label": "Drawing note",
           "value": "sizes in mm",
-          "sourceUrl": "documents/App_en.pdf#page=36"
+          "sourceUrl": "documents/QKCW07_en.pdf#page=1"
         }
       ],
       "finishes": [
@@ -1462,14 +1467,51 @@
           "code": "QKCW07."
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "file": "images/LK-QKCW07_imm-prod-2.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/07/LK-QKCW07_imm-prod-2.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-2/",
+          "kind": "product",
+          "caption": null,
+          "width": 2667,
+          "height": 2667
+        },
+        {
+          "file": "images/AP119G_QKCW07_AP219_NK3210_NKPR_NK30_ph.jpg",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP119G_QKCW07_AP219_NK3210_NKPR_NK30_ph.jpg",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-2/",
+          "kind": "ambient",
+          "caption": null,
+          "width": 1200,
+          "height": 1438
+        },
+        {
+          "file": "images/QK116_QK39_QK217_QKCW07_NK3210_HPR_HPSG_ph.jpg",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/QK116_QK39_QK217_QKCW07_NK3210_HPR_HPSG_ph.jpg",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-2/",
+          "kind": "ambient",
+          "caption": null,
+          "width": 1200,
+          "height": 1144
+        },
+        {
+          "file": "images/AP118-QKCW07_ph.jpg",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/07/AP118-QKCW07_ph.jpg",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/app-wallhung/",
+          "kind": "ambient",
+          "caption": null,
+          "width": 1200,
+          "height": 1600
+        }
+      ],
       "documents": [
         {
-          "file": null,
+          "file": "documents/QKCW07_en.pdf",
           "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/QKCW07_en.pdf",
           "title": "DATA SHEET",
           "kind": "technical",
-          "pages": null,
+          "pages": 2,
           "textFile": null
         },
         {
@@ -1501,32 +1543,37 @@
         {
           "label": "Datasheet title",
           "value": "SLIM Soft-closing thermosetting seat&cover with quick-release hinges",
-          "sourceUrl": "documents/App_en.pdf#page=37"
+          "sourceUrl": "documents/QKCW09_en.pdf#page=1"
         },
         {
           "label": "Weight",
           "value": "3 kg",
-          "sourceUrl": "documents/App_en.pdf#page=37"
+          "sourceUrl": "documents/QKCW09_en.pdf#page=1"
         },
         {
           "label": "Pz. Pallet n°",
           "value": "-",
-          "sourceUrl": "documents/App_en.pdf#page=37"
+          "sourceUrl": "documents/QKCW09_en.pdf#page=1"
         },
         {
           "label": "Year (datasheet)",
           "value": "2020",
-          "sourceUrl": "documents/App_en.pdf#page=37"
+          "sourceUrl": "documents/QKCW09_en.pdf#page=1"
         },
         {
           "label": "Complements",
           "value": "Wall hung wc App (AP118 - AP118G - AP118S); Wall hung wc MiniApp (AP119 - AP119G); App back to wall wc (AP117G - AP117RG)",
-          "sourceUrl": "documents/App_en.pdf#page=37"
+          "sourceUrl": "documents/QKCW09_en.pdf#page=1"
+        },
+        {
+          "label": "Complements",
+          "value": "Vaso btw Quick goclean (QK117G); Vaso btw Quick Plus goclean (QK117RG)",
+          "sourceUrl": "documents/QKCW09_en.pdf#page=2"
         },
         {
           "label": "Drawing note",
           "value": "sizes in mm",
-          "sourceUrl": "documents/App_en.pdf#page=37"
+          "sourceUrl": "documents/QKCW09_en.pdf#page=1"
         }
       ],
       "finishes": [
@@ -1555,14 +1602,42 @@
           "code": "QKCW09FAN"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "file": "images/LK-QKCW09_imm-prod-3.png",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/07/LK-QKCW09_imm-prod-3.png",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-slim/",
+          "kind": "product",
+          "caption": null,
+          "width": 2667,
+          "height": 2667
+        },
+        {
+          "file": "images/AP118G_QKCW09_AP218_X14070_ph.jpg",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/AP118G_QKCW09_AP218_X14070_ph.jpg",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-slim/",
+          "kind": "ambient",
+          "caption": null,
+          "width": 1200,
+          "height": 1399
+        },
+        {
+          "file": "images/QK117G_QKCW09_QK217_-FL4070_FLPR_ph.jpg",
+          "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/06/QK117G_QKCW09_QK217_-FL4070_FLPR_ph.jpg",
+          "pageUrl": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-slim/",
+          "kind": "ambient",
+          "caption": null,
+          "width": 1200,
+          "height": 1703
+        }
+      ],
       "documents": [
         {
-          "file": null,
+          "file": "documents/QKCW09_en.pdf",
           "url": "https://www.ceramicaflaminia.it/wp-content/uploads/2021/05/QKCW09_en.pdf",
           "title": "DATA SHEET",
           "kind": "technical",
-          "pages": null,
+          "pages": 2,
           "textFile": null
         },
         {
@@ -2052,6 +2127,7 @@
     "About: the company page /en/company/ carries the sentence \"Ceramica Flaminia is based on a key concept: innovation...\" only in its meta description, not in visible text, so about is null.",
     "Login: no login-gated content was found or used; the Reserved Area was not visited. Requests were paced at 2 seconds; robots.txt allowed the paths used.",
     "Seats (round 17, wave 6, 2026-11-22): the owner asked that App's two WC seats become products, so that the WCs can point to them. QKCW07 and QKCW09 are each recorded as its own page prints it, read on 2026-11-22 with the page reader's basic proxy after robots.txt was checked (https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-2/ and /quick-app-slim/; the markdown is kept in raw/pages/product_wc_copriwater-en_quick-app-2.md and _quick-app-slim.md): the two heading lines («QUICK / APP» and the type line) joined as the other products' names are, the product code, the description line, the colours with their codes (QKCW07 offers White - glossy alone; QKCW09 six colours), and the three files under «Documentation for download» (the 3D FILE is the same address as AP118G's, already on file). Their specs are those of the seats' own sheets in App_en.pdf, pages 36 and 37, seen on the rendered pages: the weight, the pallet line, the year, the complements and «sizes in mm», which is the whole drawing note printed there (the text layer's tolerance sentence does not show on the page); «Package dim.» is printed empty. No picture of either seat is on file: the photographs and the seats' own data sheets are listed in scraping/_fetch/manifest-w6-structure.jsonl. The pages' «Matching products» list AP117RGE, AP117RG, AP117G, AP119G, AP118GE, AP119, AP118G and AP118, not AP118S, which both seats' sheets and AP118S's own sheet name.",
-    "Complements corrected (round 17, wave 6): the sheets of AP118S, AP118G and AP117RG (page 1 of their own PDFs; App_en.pdf pages 27, 28 and 24) print a second seat, «SLIM soft-closing thermosetting seat&cover (QKCW09 - APCW10)» (AP117RG: «SLIM soft-closing thermos. seat&cover (QKCW09 - APCW10)»), and AP119G's sheet (AP119G_en.pdf, page 1) prints «Coprivaso avvolgente in termoindurente a discesa rallentata (QKCW07)» and «Coprivaso SLIM in termoindurente a discesa rallentata (QKCW09 - APCW10)»; seen on the rendered pages. The collected values had dropped those lines, and are completed as printed."
+    "Complements corrected (round 17, wave 6): the sheets of AP118S, AP118G and AP117RG (page 1 of their own PDFs; App_en.pdf pages 27, 28 and 24) print a second seat, «SLIM soft-closing thermosetting seat&cover (QKCW09 - APCW10)» (AP117RG: «SLIM soft-closing thermos. seat&cover (QKCW09 - APCW10)»), and AP119G's sheet (AP119G_en.pdf, page 1) prints «Coprivaso avvolgente in termoindurente a discesa rallentata (QKCW07)» and «Coprivaso SLIM in termoindurente a discesa rallentata (QKCW09 - APCW10)»; seen on the rendered pages. The collected values had dropped those lines, and are completed as printed.",
+    "Seats' files (round 17, wave 8, 2026-11-23): the nine files of scraping/_fetch/manifest-w6-structure.jsonl were saved on 2026-11-22 (each sha-256 as the downloader logged it). Each seat's product picture (LK-QKCW07_imm-prod-2.png, LK-QKCW09_imm-prod-3.png, 2667×2667 px, the seat alone on a transparent ground) is the og:image and the picture beside «Product Code» on its own page; its room photographs are those its page shows in its gallery, in that order (QKCW07: AP119G_QKCW07_AP219_NK3210_NKPR_NK30_ph.jpg, QK116_QK39_QK217_QKCW07_NK3210_HPR_HPSG_ph.jpg; QKCW09: AP118G_QKCW09_AP218_X14070_ph.jpg, QK117G_QKCW09_QK217_-FL4070_FLPR_ph.jpg), and for QKCW07 the one AP118's page shows in its carousel (AP118-QKCW07_ph.jpg): every file name prints the seat's code, and every picture, seen, shows the seat closed on a WC. Each seat's own sheet (documents/QKCW07_en.pdf, QKCW09_en.pdf, two pages, seen rendered) prints on page 1, headed «App», what App_en.pdf prints on pages 36 and 37 (the title line, the complements, «Package dim.» with no value, «Weight 3 kg», «Pz. Pallet n° -», 2020, the CE mark, the drawings and «sizes in mm»), and on page 2, headed «Quick», the same facts with the Quick WCs as complements («Vaso btw Quick goclean (QK117G)», «Vaso btw Quick Plus goclean (QK117RG)»); the specs now cite the seat's own sheet. QKCW07's sheet is the edition of «march 2024» (page 2 «october 2024»): under its first drawing it names «art. AP117G / AP117RG», where App_en.pdf page 36 («march 2025») names «AP117G - AP117GE / AP117RG - AP117RGE»; QKCW09's sheet («march 2025», page 2 «october 2024») names the same codes as page 37. The text layer of page 2 adds «art. QK116» and both pages a 2% tolerance sentence, neither shown on the rendered pages, so neither is collected. The sheets' text was not extracted to a file (textFile null): it was read on the rendered pages."
   ]
 }

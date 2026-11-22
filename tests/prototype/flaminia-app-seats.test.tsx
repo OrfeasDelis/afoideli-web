@@ -4,12 +4,14 @@
 // the sidecar and the digest from what Flaminia prints: each seat's own page (name, code, description, colours with their
 // codes, files) and its sheet in App's catalogue (pages 36 and 37: weight, complements). Each seat and the five WCs with
 // a record that its sheet and the WC's own sheet name (AP118, AP118G, AP118S, AP119G, AP117RG) point to each other, the
-// proof in the sidecar. No picture of either seat is on file, so each stands as a line of its name; the download list
-// names its photographs. The urinal and the line's accessories named beside the seats stay out.
+// proof in the sidecar. The urinal and the line's accessories named beside the seats stay out. Round 17, wave 8 (the
+// owner's answers «Yes, run the downloader» and «Yes, show them»): the files of the download list arrived; each seat shows
+// its product picture first, as its card, then the room photographs the maker's pages tie to it, captioned by role, and
+// its facts cite its own data sheet, which prints what the catalogue's page does.
 import "@testing-library/jest-dom/vitest";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { cleanup } from "@testing-library/react";
+import { cleanup, fireEvent } from "@testing-library/react";
 import type { ReactElement } from "react";
 import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 
@@ -107,11 +109,36 @@ describe("the two seats, as Flaminia prints them", () => {
     }
   });
 
-  it("have no picture on file: no gallery, an empty card, and the reason in the record", () => {
-    for (const slug of Object.values(SEATS)) {
-      expect(record(slug).gallery).toEqual([]);
-      expect((record(slug).media as { card: { src: unknown } }).card.src).toBeNull();
-      expect((record(slug).unknown as readonly string[]).some((line) => line.startsWith("No picture of the seat is on file"))).toBe(true);
+  it("show their product picture first, as their card, then each room photograph their pages tie to them, captioned by role (wave 8)", () => {
+    type Picture = { readonly src: string | null; readonly caption?: { readonly el: string; readonly en: string } };
+    const items = (sidecar().products as { items: Readonly<Record<string, { captions?: Readonly<Record<string, unknown>> }>> }).items;
+    for (const [code, slug] of Object.entries(SEATS)) {
+      const gallery = record(slug).gallery as readonly Picture[];
+      const card = (record(slug).media as { card: Picture }).card;
+      const captioned = Object.keys(items[code]?.captions ?? {});
+      const name = record(slug).name as string;
+      expect(captioned.length, code).toBeGreaterThan(0);
+      expect(gallery.length, code).toBe(1 + captioned.length);
+      expect(card.src, code).toBe(gallery[0]?.src);
+      expect(gallery[0], code).not.toHaveProperty("caption");
+      for (const picture of gallery) expect(existsSync(join(ROOT, "public", picture.src ?? "missing")), picture.src ?? code).toBe(true);
+      for (const picture of gallery.slice(1)) {
+        expect(picture.caption?.el, code).toMatch(new RegExp(`^Κάθισμα: ${name.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&")}(?: · |$)`, "u"));
+        expect(picture.caption?.en, code).toMatch(new RegExp(`^Seat: ${name.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&")}(?: · |$)`, "u"));
+      }
+      expect((record(slug).unknown as readonly string[]).some((line) => line.startsWith("No picture of the seat is on file")), code).toBe(false);
+    }
+  });
+
+  it("cite their own data sheet for the facts it prints, the same as the catalogue's page (wave 8)", () => {
+    type Spec = { readonly label: string; readonly value: string; readonly sourceUrl?: string };
+    type Product = { readonly code: string; readonly specs: readonly Spec[]; readonly documents: readonly { title: string; file: string | null }[] };
+    const collected = JSON.parse(readFileSync(join(ROOT, "scraping", "FLAMINIA", "APP", "data", "collected.json"), "utf8")) as { products: readonly Product[] };
+    for (const code of Object.keys(SEATS)) {
+      const product = collected.products.find((entry) => entry.code === code);
+      expect(product?.documents.find((document) => document.title === "DATA SHEET")?.file, code).toBe(`documents/${code}_en.pdf`);
+      expect(product?.specs.find((spec) => spec.label === "Weight"), code).toEqual({ label: "Weight", value: "3 kg", sourceUrl: `documents/${code}_en.pdf#page=1` });
+      for (const spec of product?.specs ?? []) expect(spec.sourceUrl, `${code} ${spec.label}`).toMatch(new RegExp(`^documents/${code}_en\\.pdf#page=[12]$`, "u"));
     }
   });
 });
@@ -144,15 +171,36 @@ describe("the ties between the seats and the WCs", () => {
 });
 
 describe("the pages", () => {
-  it("list both seats on a WC's page as lines of their names, linking their pages, in both languages", async () => {
+  it("list both seats on a WC's page as cards with their pictures, linking their pages, in both languages (wave 8)", async () => {
     for (const locale of LOCALES) {
       const page = await route(ProductRoute({ params: Promise.resolve({ locale, product: "ceramica-flaminia-app-ap118" }) }), locale);
       const section = page.querySelector("#related");
       expect(section).not.toBeNull();
       expect(hrefs(section)).toEqual(expect.arrayContaining([`${prefix(locale)}/products/${SEATS.QKCW07}`, `${prefix(locale)}/products/${SEATS.QKCW09}`]));
-      expect(section?.querySelectorAll("article").length).toBe(0);
+      expect(section?.querySelectorAll("article").length).toBe(Object.keys(SEATS).length);
+      expect(section?.querySelectorAll("article img").length).toBe(Object.keys(SEATS).length);
       expect(section).toHaveTextContent("QUICK / APP soft-closing wrapping seat & cover");
       cleanup();
+    }
+  });
+
+  it("show each picture of a seat's gallery by its thumbnail, a room photograph with its caption under the stage, in both languages (wave 8)", async () => {
+    type Picture = { readonly alt: { readonly el: string; readonly en: string }; readonly caption?: { readonly el: string; readonly en: string } };
+    for (const slug of Object.values(SEATS)) {
+      for (const locale of LOCALES) {
+        const page = await route(ProductRoute({ params: Promise.resolve({ locale, product: slug }) }), locale);
+        const gallery = record(slug).gallery as readonly Picture[];
+        const thumbs = [...page.querySelectorAll<HTMLButtonElement>(".ad-gallery__thumb")];
+        expect(thumbs.length, `${slug} ${locale}`).toBe(gallery.length);
+        gallery.forEach((picture, at) => {
+          fireEvent.click(thumbs[at] as HTMLButtonElement);
+          expect(thumbs[at]?.getAttribute("aria-label"), `${slug} ${locale} ${at}`).toContain(picture.alt[locale]);
+          const shown = page.querySelector(".fb-product-caption");
+          if (picture.caption === undefined) expect(shown, `${slug} ${locale} ${at}`).toBeNull();
+          else expect(shown, `${slug} ${locale} ${at}`).toHaveTextContent(picture.caption[locale]);
+        });
+        cleanup();
+      }
     }
   });
 

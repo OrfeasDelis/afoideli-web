@@ -215,6 +215,15 @@ const ProductItem = z.strictObject({
   finishParts: z.strictObject({ names: z.array(Copy).min(1, { error: "names a part" }), proof: NonEmpty }).optional(),
   /** The alt text of a picture it shows, by file, written once the picture was seen (the generic line names only the product). */
   alts: z.record(z.string(), Copy).default({}),
+  /**
+   * Round 17, wave 8 (the owner's answer on Flaminia App's seats: room photographs in a seat's own gallery, «captioned by
+   * role»): a picture's caption, by file, written once the picture was seen: the products it shows, each by its role in
+   * both languages and by its printed code, with the proof that ties the picture to them. Each code is a product of
+   * collected.json that the picture's file name prints; each role's English is words of that product's printed type line.
+   */
+  captions: z
+    .record(z.string(), z.strictObject({ shows: z.array(z.strictObject({ role: Copy, product: NonEmpty })).min(1, { error: "names at least one product" }), proof: NonEmpty }))
+    .default({}),
   /** A finish tied to its own picture, with the proof (the picture's page names the finish). */
   finishImages: z.array(z.strictObject({ finish: NonEmpty, image: NonEmpty, proof: NonEmpty })).default([]),
   /**
