@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 // Round 12, task 3: every category's photograph comes from a real collection. The seven categories without records show a
-// photograph from the brand's own site (public/categories/credits.json: brand, collection, page, image address, rights
+// photograph from the brand's own site (components/prototype/category-credits.json: brand, collection, page, image address, rights
 // "review", a file that exists at its recorded size); the five the data covers show a photograph read from the records,
 // with the alternative text the data gives; the brand lines and the brand list carry the brands the user named on
 // 2026-11-14; the empty category page credits the brand and the collection and links the source.
@@ -19,7 +19,7 @@ import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
 import { categoryEntries, photoCredit } from "@/components/prototype/categories";
 import { EmptyCategoryView } from "@/components/prototype/CategoryViews";
 import { getCollection, getProduct, listCollections } from "@/lib/content";
-import credits from "@/public/categories/credits.json";
+import credits from "@/components/prototype/category-credits.json";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

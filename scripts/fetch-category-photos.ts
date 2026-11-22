@@ -2,7 +2,7 @@
 // shading, wellness, parquet; terrazzo's left when the owner moved terrazzo under Natural materials, round 17, wave 6, whose
 // record shows the same Matheria still): one photograph of a real collection from the brand's own site, at the direct image
 // address chosen by eye (round 12, task 3), resized to at most 1600px wide (never enlarged) into public/categories/<id>-<collection>.jpg,
-// with public/categories/credits.json recording the brand, the collection, the collection's page, the image address and
+// with components/prototype/category-credits.json recording the brand, the collection, the collection's page, the image address and
 // rights "review" of every one. They are supplier imagery, review material until the publication rights are confirmed
 // (CLAUDE.md 3). Run with `npm run fetch:category-photos`; a download that fails is reported and left without an entry, so the
 // category shows the system's pending frame.
@@ -11,6 +11,8 @@ import { join } from "node:path";
 import sharp from "sharp";
 
 const OUT = join(import.meta.dirname, "..", "public", "categories");
+/** The credits beside their reader, components/prototype/categories.ts: data, never served from public/ (RD-23). */
+const CREDITS = join(import.meta.dirname, "..", "components", "prototype", "category-credits.json");
 const USER_AGENT = "AfoiDeliPrototype/1.0 (local review)";
 const WIDTH = 1600;
 const QUALITY = 82;
@@ -77,7 +79,7 @@ async function main(): Promise<void> {
       console.error(`${pick.id}: failed, ${error instanceof Error ? error.message : String(error)}`);
     }
   }
-  writeFileSync(join(OUT, "credits.json"), `${JSON.stringify(credits, null, 2)}\n`);
+  writeFileSync(CREDITS, `${JSON.stringify(credits, null, 2)}\n`);
   if (failed.length > 0) {
     console.error(`Failed: ${failed.join(", ")}`);
     process.exitCode = 1;

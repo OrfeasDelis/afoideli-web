@@ -3,18 +3,18 @@
 // alternative text the data gives (an Itaca washbasin, the Fantini Nostromo card image, Poetica 6; in the review stage the
 // demo's still-life of SensiTerre's tile shapes and Highline's vanity, demo-catalogue.ts); the others take a photograph from the
 // brand's own site in public/categories/, fetched by scripts/fetch-category-photos.ts, each with its brand, collection and
-// source page in credits.json. These are supplier photographs, review material until their publication rights are confirmed
+// source page in category-credits.json. These are supplier photographs, review material until their publication rights are confirmed
 // (CLAUDE.md 3); they stand in until the client's own photographs replace them. Terrazzo was an entry of its own until the
 // owner moved it under Natural materials (round 17, wave 6), whose record shows the same Matheria still, so its brand
 // photograph is gone. The alternative text and the crop position of the six brand photographs are kept here, in one place,
 // beside the file each names, the alternative
 // text in Greek and in English (round 17: a photograph's description, which names the product it shows, is content, not
-// interface; no record holds it yet, and credits.json is written whole by the fetch script).
+// interface; no record holds it yet, and category-credits.json is written whole by the fetch script).
 import type { ImageView } from "@/components/ds/types";
 import { getCollection, getProduct, listCollections } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { contactPath } from "@/lib/content/routes";
-import credits from "@/public/categories/credits.json";
+import credits from "./category-credits.json";
 import { categoryBrandLine } from "./brands";
 import { categoryHolds } from "./catalogue-records";
 import { demoCategoryPhoto } from "./demo-catalogue";

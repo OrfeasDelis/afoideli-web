@@ -10,7 +10,7 @@ vi.mock("server-only", () => ({}));
 import { photoSources } from "@/components/prototype/categories";
 import { CreditsView } from "@/components/prototype/CreditsView";
 import { navCategoryIds } from "@/components/prototype/nav";
-import credits from "@/public/categories/credits.json";
+import credits from "@/components/prototype/category-credits.json";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
