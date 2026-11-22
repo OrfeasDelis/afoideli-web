@@ -1,7 +1,8 @@
 @echo off
 rem Builds the site as this folder has it checked out and opens it on this computer, at http://localhost:3000
 rem Double-click it. It needs Node.js 22 on this computer. Close this window, or press Ctrl+C, to stop the site.
-rem With no .env.local the site is open (no password) and every form says that nothing was sent.
+rem Only this computer can open it: npm run start listens on localhost, so no other computer on the network can.
+rem With no .env.local there is no password, and every form says that nothing was sent.
 cd /d "%~dp0"
 where node >nul 2>nul || (echo Node.js was not found on this computer. & pause & exit /b 1)
 echo Branch and last change:
