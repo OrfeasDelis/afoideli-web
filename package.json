@@ -40,7 +40,7 @@
     "agent:publish": "node scripts/agent-owner.ts publish",
     "agent:reject": "node scripts/agent-owner.ts reject",
     "agent:revert": "node scripts/agent-owner.ts revert",
-    "check": "npm run audit && npm run lint && npm run typecheck && npm run test && npm run content:check && npm run ds:verify && npm run build && npm run e2e && npm run verify",
+    "check": "npm run audit && npm run lint && npm run typecheck && npm run test:coverage && npm run content:check && npm run ds:verify && npm run build && npm run e2e && npm run verify",
     "fetch:category-photos": "node scripts/fetch-category-photos.ts"
   },
   "dependencies": {
