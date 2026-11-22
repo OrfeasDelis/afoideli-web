@@ -14,6 +14,7 @@
 // is still blocked and React never hydrates (tried on Next.js 16.4.6, 2026-11-19). Hence a nonce per request.
 
 import { IMAGE_FOLDERS } from "./images.ts";
+import { ROUTE_FILES } from "./paths.ts";
 
 export type RuntimeMode = "production" | "development";
 
@@ -168,10 +169,12 @@ export const API_HEADERS: readonly HeaderEntry[] = [
 ];
 
 /**
- * The policy of every file in public/'s folders of photographs, logos and documents (which the agent API can add to), and
- * of the build's own media: opened on its own, such a file is a document that may load nothing and run nothing (an SVG
- * can carry script), in a sandbox. Shown as a picture in a page it is no document, and the page's policy alone applies.
- * Paths with an extension never pass through proxy.ts, which is why these files had no policy of their own.
+ * The policy of every file in public/'s folders of photographs, logos and documents (which the agent API can add to), of
+ * the build's own files under /_next/static/ (and of what Next.js answers there for a file it does not have: an HTML page
+ * with inline scripts, BR-21), of the image optimizer's answers, of robots.txt and the sitemap, and of proxy.ts's own
+ * answers about files: opened on its own, such a file is a document that may load nothing and run nothing (an SVG can
+ * carry script), in a sandbox. Shown as a picture in a page, or loaded by a page as its script, style or font, it is no
+ * document, and the page's policy alone applies.
  */
 export const FILE_CONTENT_SECURITY_POLICY = "default-src 'none'; frame-ancestors 'none'; sandbox";
 export const FILE_HEADERS: readonly HeaderEntry[] = [{ key: CONTENT_SECURITY_POLICY, value: FILE_CONTENT_SECURITY_POLICY }];
@@ -191,15 +194,24 @@ export function fileSource(folder: string): string {
 
 const copied = (headers: readonly HeaderEntry[]): HeaderEntry[] => headers.map((header) => ({ ...header }));
 
+/** Next.js's own files: every path under /_next/static/ is a file of the build, or the answer for one it does not have. */
+export const BUILD_FILES_SOURCE = "/_next/static/:path*";
+/** The image optimizer: its pictures carry a policy of Next.js's own, its refusals none. */
+export const OPTIMIZER_SOURCE = "/_next/image";
+
 /**
  * next.config.ts's headers(): the common headers on every path, the API's own on /api, the file policy on the files of
- * the media folders, and the download header on every PDF. The page policy is proxy.ts's, since it needs a nonce.
+ * the media folders, on the build's files, on the image optimizer and on the dotted routes (robots.txt, the sitemap),
+ * and the download header on every PDF. The page policy is proxy.ts's, since it needs a nonce.
  */
 export function securityHeaderRules(mode: RuntimeMode): HeaderRule[] {
   return [
     { source: "/:path*", headers: copied(commonSecurityHeaders(mode)) },
     { source: "/api/:path*", headers: copied(API_HEADERS) },
     ...IMAGE_FOLDERS.map((folder) => ({ source: fileSource(folder), headers: copied(FILE_HEADERS) })),
+    { source: BUILD_FILES_SOURCE, headers: copied(FILE_HEADERS) },
+    { source: OPTIMIZER_SOURCE, headers: copied(FILE_HEADERS) },
+    ...ROUTE_FILES.map((path) => ({ source: path, headers: copied(FILE_HEADERS) })),
     { source: "/:path*.pdf", headers: copied(DOWNLOAD_HEADERS) },
   ];
 }

@@ -17,6 +17,9 @@ const MODE = runtimeMode(process.env.NODE_ENV);
 
 const TEXT = { "Content-Type": "text/plain; charset=utf-8" } as const;
 
+/** What proxy.ts says about a file: plain text with the strict policy of a file, since no header rule may match its path. */
+const ABOUT_A_FILE = { ...TEXT, [CONTENT_SECURITY_POLICY]: FILE_CONTENT_SECURITY_POLICY } as const;
+
 /** A neutral realm: the challenge names nothing of the site. */
 const CHALLENGE = 'Basic realm="Site", charset="UTF-8"';
 
@@ -69,11 +72,12 @@ function refused(decision: Exclude<GateDecision, { kind: "pass" }>): NextRespons
  * resolve /%6Dedia/… to /media/… while matching next.config.ts's header rules against the address as written, so the
  * file would go out without its folder's policy (lib/security/headers.ts). The image optimizer answers 400 here to an
  * address it does not serve (lib/security/images.ts), before Next.js reads it, logs it or fetches it: an address with
- * an escape sequence would otherwise reach the server's log as it is.
+ * an escape sequence would otherwise reach the server's log as it is. Each 400 carries the file policy itself, since no
+ * header rule need match the address as written (BR-21).
  */
 function passFile(pathname: string, searchParams: URLSearchParams): NextResponse {
-  if (pathname.includes("%")) return new NextResponse("Bad Request", { status: 400, headers: TEXT });
-  if (pathname === "/_next/image" && !isOptimizableImagePath(searchParams.get("url") ?? "")) return new NextResponse("Bad Request", { status: 400, headers: TEXT });
+  if (pathname.includes("%")) return new NextResponse("Bad Request", { status: 400, headers: ABOUT_A_FILE });
+  if (pathname === "/_next/image" && !isOptimizableImagePath(searchParams.get("url") ?? "")) return new NextResponse("Bad Request", { status: 400, headers: ABOUT_A_FILE });
   return NextResponse.next();
 }
 
@@ -83,7 +87,7 @@ function passFile(pathname: string, searchParams: URLSearchParams): NextResponse
  * its frame and its search list, went to every browser's /favicon.ico and every bot's /.env.local or /wp-login.php.
  */
 function notFound(): NextResponse {
-  return new NextResponse("Not Found", { status: 404, headers: { ...TEXT, "Cache-Control": "no-store", [CONTENT_SECURITY_POLICY]: FILE_CONTENT_SECURITY_POLICY } });
+  return new NextResponse("Not Found", { status: 404, headers: { ...ABOUT_A_FILE, "Cache-Control": "no-store" } });
 }
 
 /** The path decoded as Next.js would read it, or as it is when it cannot be decoded. */

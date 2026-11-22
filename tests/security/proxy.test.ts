@@ -159,7 +159,10 @@ describe("proxy.ts", () => {
   ])("answers the image optimizer for %s as it should", (_label, path, expected) => {
     const response = call(path);
     if (expected === "pass") expect(response.headers.get("x-middleware-next")).toBe("1");
-    else expect(response.status).toBe(expected);
+    else {
+      expect(response.status).toBe(expected);
+      expect(response.headers.get("content-security-policy")).toBe("default-src 'none'; frame-ancestors 'none'; sandbox");
+    }
   });
 
   it.each([
@@ -171,6 +174,8 @@ describe("proxy.ts", () => {
     const response = call(path);
     expect(response.status).toBe(400);
     expect(response.headers.get("x-middleware-next")).toBeNull();
+    // No header rule matches the path as written, so the answer carries the file policy itself (BR-21).
+    expect(response.headers.get("content-security-policy")).toBe("default-src 'none'; frame-ancestors 'none'; sandbox");
   });
 
   it("answers 400 to an escaped address of the API, which is reached by its plain address only", () => {

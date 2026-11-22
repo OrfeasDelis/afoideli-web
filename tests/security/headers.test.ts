@@ -221,6 +221,10 @@ describe("next.config.ts's header rules", () => {
       { source: "/floor-bath/:file*.:extension", headers: file },
       { source: "/brands/:file*.:extension", headers: file },
       { source: "/_next/static/media/:file*.:extension", headers: file },
+      { source: "/_next/static/:path*", headers: file },
+      { source: "/_next/image", headers: file },
+      { source: "/robots.txt", headers: file },
+      { source: "/sitemap.xml", headers: file },
       { source: "/:path*.pdf", headers: [{ key: "Content-Disposition", value: "attachment" }] },
     ]);
   });
@@ -237,6 +241,23 @@ describe("next.config.ts's header rules", () => {
     "/floor-bath/logo-black.png",
     "/_next/static/media/logo.0a1b2c.svg",
   ])("give the file %s the file policy", (path) => {
+    expect(securityHeaderRules("production").some((rule) => rule.headers.some((header) => header.value.includes("sandbox")) && matches(rule.source, path))).toBe(true);
+  });
+
+  // BR-21: what Next.js answers under /_next/static/ for a file it does not have is an HTML page with inline scripts, and
+  // it had no policy; so had the optimizer's refusals, robots.txt and the sitemap. Every one of them now loads nothing
+  // and runs nothing opened on its own. On a script, a stylesheet or a font a page loads, the header changes nothing:
+  // a policy applies to the document it comes with, and those are no documents.
+  it.each([
+    "/_next/static/chunks/0630dcc23t8v_.js",
+    "/_next/static/chunks/doesnotexist.js",
+    "/_next/static/chunks/3m3iw1ltmeuua.css",
+    "/_next/static/media/Manrope_300-s.p.3_i-1chjk1p50.woff2",
+    "/_next/static/BUILD_ID/_buildManifest.js",
+    "/_next/image",
+    "/robots.txt",
+    "/sitemap.xml",
+  ])("give %s, a file of the build or a route's, the file policy, whether it exists or not", (path) => {
     expect(securityHeaderRules("production").some((rule) => rule.headers.some((header) => header.value.includes("sandbox")) && matches(rule.source, path))).toBe(true);
   });
 
