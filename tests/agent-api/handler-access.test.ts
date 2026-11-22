@@ -3,12 +3,15 @@
 // method and an unknown address are refused; every response carries the API's headers and no CORS header; every change
 // and every failed authentication is written to the audit log, never with a key or a body. Real Request objects, a
 // temporary project, keys generated for the run.
-import { readFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { changesetRepo } from "@/lib/agent-api/changeset-repo";
 import { handleRequest } from "@/lib/agent-api/handler";
 import { MAX_BODIES_IN_FLIGHT, MAX_PROBLEMS } from "@/lib/agent-api/limits";
-import { API, createHarness, newChangesetIn, ORIGIN, type Harness } from "./harness";
+import { publishRepo } from "@/lib/agent-api/publish-record";
+import { createFsStore } from "@/lib/agent-api/store/fs-store";
+import { ADDRESS, API, createHarness, newChangesetIn, ORIGIN, type Harness } from "./harness";
 import { pngFile } from "./media-files";
 
 let harness: Harness | undefined;
@@ -220,6 +223,24 @@ describe("what one process takes at once", () => {
     expect((await harness.call("PUT", `${API}/changesets/${id}/media/media/a/b/extra.png`, { body: pngFile(4, 3), type: "image/png" })).status).toBe(200);
   });
 
+  it("answers 503 busy, with Retry-After, while another process holds the data folder's lock longer than a change waits for it", async () => {
+    harness = await createHarness();
+    const { config } = harness.deps.services;
+    // The same folders, with a short wait for the lock (15 s on the server).
+    const store = await createFsStore({ ...config, lockWaitMs: 60 });
+    const services = { ...harness.deps.services, store, changesets: changesetRepo(store.data), publishes: publishRepo(store.data) };
+    writeFileSync(join(config.dataDir, "lock"), JSON.stringify({ pid: process.ppid, at: Date.now(), token: "the owner's publish" }));
+    const request = new Request(`${ORIGIN}${API}/changesets`, {
+      method: "POST",
+      headers: { authorization: `Bearer ${harness.agentKey}`, "content-type": "application/json", "x-forwarded-for": ADDRESS },
+      body: JSON.stringify({ note: "Made while the owner publishes" }),
+    });
+    const response = await handleRequest(request, { services, limiters: harness.deps.limiters });
+    expect([response.status, response.headers.get("retry-after")]).toEqual([503, "5"]);
+    expect(((await response.json()) as { error: { code: string } }).error.code).toBe("busy");
+    expect(await services.changesets.summaries()).toEqual([]);
+  });
+
   it("refuses the reviewer's two record shapes with one problem each, quickly and in a small answer", async () => {
     harness = await createHarness();
     const id = await newChangesetIn(harness, "Shapes");
@@ -319,5 +340,20 @@ describe("the audit log", () => {
     expect(text).not.toContain(harness.agentKey);
     expect(text).not.toContain("never logged");
     expect(text).not.toContain("A note that is not logged");
+  });
+
+  it("answers a change whose line cannot be written all the same, and says so in the server's log", async () => {
+    harness = await createHarness();
+    // A folder where the log should be: no line can be appended to it.
+    mkdirSync(join(harness.root, "data", "audit.jsonl"));
+    const logged = vi.spyOn(console, "error").mockImplementation(() => undefined);
+    try {
+      const reply = await harness.call("POST", `${API}/changesets`, { json: { note: "Made with no audit line" } });
+      expect(reply.status).toBe(201);
+      expect(logged).toHaveBeenCalledWith("agent API: the audit log could not be written", expect.objectContaining({ code: "EISDIR" }));
+    } finally {
+      logged.mockRestore();
+    }
+    expect((await harness.call("GET", `${API}/changesets`)).body?.data.changesets).toHaveLength(1);
   });
 });
