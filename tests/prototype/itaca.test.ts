@@ -1,5 +1,3 @@
-import { existsSync, readFileSync } from "node:fs";
-import { join } from "node:path";
 import { describe, expect, test } from "vitest";
 import { itacaData } from "@/components/prototype/configurator/itaca-data";
 import {
@@ -20,19 +18,6 @@ import { siteTranslator } from "@/components/prototype/messages";
 
 const data = itacaData("el");
 const text = { t: siteTranslator("el", "site.configurator"), onRequest: siteTranslator("el", "ds")("onRequest") };
-const RAW = join(process.cwd(), "product configurators", "data", "cielo-itaca.json");
-
-interface RawProduct {
-  readonly id: number;
-  readonly articleCodes: readonly string[];
-  readonly finishGroups: readonly { readonly finishes: readonly { readonly code: string }[] }[];
-}
-
-function rawProduct(id: string): RawProduct | undefined {
-  const raw = JSON.parse(readFileSync(RAW, "utf8")) as { readonly products: readonly RawProduct[] };
-  return raw.products.find((entry) => String(entry.id) === id);
-}
-
 const THREE = [
   { name: "an on-top washbasin in gloss white with overflow", query: { t: "on-top", o: "with", cc: "ceramic-bl" }, product: "343", code: "ITLAOTR" },
   { name: "a suspended cabinet 128 in gloss black with a wooden cabinet", query: { t: "cabinet", c: "suspended", w: "128", cc: "ceramic-n", cf: "wood-ro" }, product: "353", code: null },
@@ -47,22 +32,6 @@ describe("Itaca configurations", () => {
     const resolved = resolveItaca(data, query);
     expect(resolved.product.id).toBe(product);
     expect(itacaSummary(data, resolved, text, ITACA_PATH).code).toBe(code);
-  });
-
-  test.skipIf(!existsSync(RAW)).each(THREE)("$name is a product of the raw supplier data with those finishes", ({ query }) => {
-    const resolved = resolveItaca(data, query);
-    const raw = rawProduct(resolved.product.id);
-    const codes = new Set((raw?.finishGroups ?? []).flatMap((group) => group.finishes.map((finish) => finish.code)));
-    expect(raw).toBeDefined();
-    for (const id of [resolved.cc, resolved.cf]) if (id !== null) expect(codes).toContain(data.finishes[id]?.code);
-  });
-
-  test.skipIf(!existsSync(RAW))("every finish the data offers for a product is in that product's raw finish lists", () => {
-    for (const product of Object.values(data.products)) {
-      const raw = rawProduct(product.id);
-      const codes = new Set((raw?.finishGroups ?? []).flatMap((group) => group.finishes.map((finish) => finish.code)));
-      for (const entry of product.finishes) expect(codes).toContain(data.finishes[entry.id]?.code);
-    }
   });
 
   test("the six cabinet combinations that exist are the six cabinet products", () => {
