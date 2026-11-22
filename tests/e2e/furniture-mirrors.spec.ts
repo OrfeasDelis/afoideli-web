@@ -1,13 +1,14 @@
-// Round 17, wave 5 (a draft awaiting the owner): bathroom furniture in the browser. Each collection takes the fittings
-// layout by its category, has one h1 and does not scroll sideways on a phone, in Greek and in English; Inda Testadura's
-// washbasin renders stand in the wide frame, each trimmed of its own white ground; a washbasin's page opens on the
-// washbasin, its finishes' samples in their chips; Zebis Smile's models say no shared type line; Antonio Lupi Street's
-// columns that tell no configuration apart are said once above its table, which scrolls in its own region on a phone. No
-// colour literal appears in this file (npm run verify scans it).
+// Round 17, wave 5 (drafts awaiting the owner): bathroom furniture and mirrors in the browser. Each collection takes the
+// fittings layout by its category, has one h1 and does not scroll sideways on a phone, in Greek and in English; Inda
+// Testadura's washbasin renders stand in the wide frame, each trimmed of its own white ground; a washbasin's page opens on
+// the washbasin, its finishes' samples in their chips; Zebis Smile's models say no shared type line; Antonio Lupi Street's
+// columns that tell no configuration apart are said once above its table, which scrolls in its own region on a phone;
+// Antonio Lupi Collage's codes stand as a list of names while their photographs wait. No colour literal appears in this
+// file (npm run verify scans it).
 import { expect, test } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 
-const COLLECTIONS: readonly string[] = ["/collections/inda-testadura", "/collections/zebis-smile", "/collections/antonio-lupi-street"];
+const COLLECTIONS: readonly string[] = ["/collections/inda-testadura", "/collections/zebis-smile", "/collections/antonio-lupi-street", "/collections/antonio-lupi-collage"];
 
 for (const path of COLLECTIONS) {
   for (const address of [path, `/en${path}`]) {
@@ -72,4 +73,12 @@ test("Street's columns that tell no configuration apart are said once above the 
   const scrolls = await region.evaluate((element) => element.scrollWidth > element.clientWidth);
   expect(scrolls).toBe(true);
   await expect(page.locator(".fb-fit-head__note")).not.toContainText("κωδικοί");
+});
+
+test("Collage's codes stand as a list of names while their photographs wait, with no caption of a photograph not shown", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/antonio-lupi-collage");
+  await expect(page.locator("#codes .fb-code-names li")).toHaveCount(21);
+  await expect(page.locator("#codes")).not.toContainText("Στη φωτογραφία");
+  await expect(page.locator("#codes .fb-code-build")).toHaveCount(2);
 });

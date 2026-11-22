@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
-// Round 17, wave 5 (a draft awaiting the owner): bathroom furniture takes the fittings layout by the record's category. A series led by room photographs (Inda Testadura, Zebis Smile) opens on its photograph, names its designer and
+// Round 17, wave 5 (drafts awaiting the owner): bathroom furniture and mirrors take the fittings layout by the record's
+// category. A series led by room photographs (Inda Testadura, Zebis Smile) opens on its photograph, names its designer and
 // finishes in the head and stands its pieces in one grid; a grid of isolated renders stands in the editorial frame, each
 // render trimmed of its own ground once the trim test allows it (fittings/trim.ts); a type line every piece shares is said
-// by no cell; a series printed without pieces (Antonio Lupi Street) shows its sheet's configurations. Every other family
-// keeps its layout. Test values only.
+// by no cell; a series printed without pieces (Antonio Lupi Street) shows its sheet's configurations, and a mirror series
+// (Antonio Lupi Collage) its codes. Every other family keeps its layout. Test values only.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -12,7 +13,7 @@ import { familyOf } from "@/components/floor-bath/collection/model";
 import type { CollectionView, OptionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { card, collection, photo } from "./collection-fixtures";
-import { CONFIGURATIONS } from "./record-tables-fixtures";
+import { CODES, CONFIGURATIONS } from "./record-tables-fixtures";
 
 class QuietObserver {
   observe(): void {}
@@ -63,6 +64,11 @@ const ROOMS: CollectionView = collection({
 describe("the registry", () => {
   it("gives bathroom furniture the fittings layout, its pieces in one grid, its renders in the wide frame and its finishes photographed as samples", () => {
     expect(familyOf("furniture")).toMatchObject({ layout: "fittings", groups: "none", options: "finishes", headSplit: 761, renders: "wide", finishPhotos: "sample" });
+  });
+
+  it("gives mirrors the fittings layout, opening on the photograph across the window", () => {
+    expect(familyOf("mirrors")).toMatchObject({ layout: "fittings", groups: "none", opens: true, headSplit: 761 });
+    expect(familyOf("mirrors").renders ?? "square").toBe("square");
   });
 
   it("leaves every other family's cells square and its finishes' photographs the product's", () => {
@@ -143,4 +149,10 @@ describe("a series printed without pieces", () => {
     expect(container.querySelector(".fb-fit-head__note")).not.toHaveTextContent("κωδικοί");
   });
 
+  it("shows a mirror series' codes on the fittings layout", () => {
+    const { container } = render(collection({ name: "Καθρέπτες δοκιμής", category: "mirrors", media: { hero: render16x9("hero"), card: render16x9("hero") }, codes: CODES, downloads: [SHEET] }));
+    expect(container.querySelector("main.fb-collection--fittings")).not.toBeNull();
+    expect(container.querySelector("#codes")).not.toBeNull();
+    expect(container.querySelector(".fb-fit-head__note")).toHaveTextContent("Φινιρίσματα και μεγέθη");
+  });
 });

@@ -586,7 +586,8 @@
       "configurations": "Configurations",
       "configurationsIncomplete": "The table is not complete.",
       "configurationExcept": "In configuration {row}: {value}",
-      "codes": "Codes"
+      "codes": "Codes",
+      "codesAsPrinted": "The codes, as printed"
     },
     "demo": {
       "sizes": "Sizes",

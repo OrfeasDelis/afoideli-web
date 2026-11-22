@@ -37,24 +37,29 @@ describe("the code list", () => {
     expect([...section.querySelectorAll(".fb-code-build li")].map((fact) => fact.textContent)).toEqual(["Πάχος πλαισίου 5,4 cm", "Γυαλί δοκιμής 3 mm", "Πάχος πλαισίου 4,2 cm"]);
     expect([...section.querySelectorAll(".fb-code-card h3")].map((code) => code.textContent)).toEqual(["code101"]);
     expect(section.querySelector(".fb-code-card img")).not.toBeNull();
-    expect([...section.querySelectorAll(".fb-line h3")].map((code) => code.textContent)).toEqual(["code102", "code103"]);
+    expect(section.querySelector(".fb-code-card")).toHaveTextContent("code101 + code102");
+    // Round 17, wave 5: a code without a photograph is its name in the list of names under their own heading, with no
+    // caption of a photograph the page does not show.
+    expect(section.querySelector(".fb-code-names-title")).toHaveTextContent("Οι κωδικοί, όπως τυπώνονται");
+    expect([...section.querySelectorAll(".fb-code-names li")].map((code) => code.textContent)).toEqual(["code102", "code103"]);
+    expect(section.querySelector(".fb-code-names")).not.toHaveTextContent("code103 + code101");
     expect(section.querySelector(".ad-media--empty")).toBeNull();
-    expect(section.querySelectorAll(".fb-line")[1]).toHaveTextContent("code103 + code101");
     expect(section.querySelector(".ad-notice")).toHaveTextContent("Σημείωση κωδικών δοκιμής.");
     expect(section).toHaveTextContent("Πηγή: Φωτογραφίες δοκιμής");
   });
 
   it("names each printed caption once under a code, though two of its photographs print the same", () => {
-    const twice: CodeListView = { ...CODES, codes: [{ code: "code104", images: [], pending: 2, captions: ["code104", "code104"] }] };
+    const twice: CodeListView = { ...CODES, codes: [{ code: "code104", images: [photo("code104")], pending: 1, captions: ["code104", "code104"] }] };
     const { container } = render(twice);
-    expect(container.querySelectorAll("#codes .fb-line .fb-line__type")).toHaveLength(1);
+    expect(container.querySelectorAll("#codes .fb-code-card .fb-line__type")).toHaveLength(1);
   });
 
   it("carries a code's photographs once they arrive, with no change to the section", () => {
     const arrived: CodeListView = { ...CODES, codes: CODES.codes.map((code) => ({ ...code, images: [photo(code.code)], pending: 0 })) };
     const { container } = render(arrived);
     expect(container.querySelectorAll("#codes .fb-code-card")).toHaveLength(3);
-    expect(container.querySelector("#codes .fb-line")).toBeNull();
+    expect(container.querySelector("#codes .fb-code-names")).toBeNull();
+    expect(container.querySelector("#codes .fb-code-names-title")).toBeNull();
   });
 });
 
@@ -63,5 +68,6 @@ describe("in English", () => {
     const { container } = render(CODES, "en");
     expect(container.querySelector("#codes h2")).toHaveTextContent("Codes");
     expect(container.querySelector("#codes")).toHaveTextContent("3 codes");
+    expect(container.querySelector("#codes .fb-code-names-title")).toHaveTextContent("The codes, as printed");
   });
 });

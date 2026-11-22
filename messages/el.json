@@ -586,7 +586,8 @@
       "configurations": "Διαμορφώσεις",
       "configurationsIncomplete": "Ο πίνακας δεν είναι πλήρης.",
       "configurationExcept": "Στη διαμόρφωση {row}: {value}",
-      "codes": "Κωδικοί"
+      "codes": "Κωδικοί",
+      "codesAsPrinted": "Οι κωδικοί, όπως τυπώνονται"
     },
     "demo": {
       "sizes": "Μεγέθη",

@@ -2,7 +2,9 @@
 // prints without products: the builds its sheet prints, each with its facts; then each code as printed, in the record's
 // order, a code with a photograph on file as a card with its first photograph, one without as a line of its name, never an
 // empty frame; under each, the captions of the photographs that show it, each once. When a code's photographs arrive, it
-// becomes a card with no change to the section.
+// becomes a card with no change to the section. Round 17, wave 5 (mirrors, a draft awaiting the owner): a code without a
+// photograph is its name in one list of names under their own heading, in columns, with no caption: a caption names what a
+// photograph shows, and the page shows none of that code yet (Antonio Lupi Collage's 21 codes, their photographs held back).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Notice } from "@/components/ds/Feedback";
@@ -66,16 +68,14 @@ export function CodesSection({ list }: { readonly list: CodeListView }): ReactEl
         </ul>
       )}
       {unpictured.length === 0 ? null : (
-        <ul className="fb-lines">
-          {unpictured.map((code) => (
-            <li key={code.code} className="fb-line">
-              <div className="fb-line__text">
-                <h3 className="fb-line__name">{code.code}</h3>
-                <Captions code={code} />
-              </div>
-            </li>
-          ))}
-        </ul>
+        <>
+          <h3 className="fb-code-names-title">{t("codesAsPrinted")}</h3>
+          <ul className="fb-code-names">
+            {unpictured.map((code) => (
+              <li key={code.code}>{code.code}</li>
+            ))}
+          </ul>
+        </>
       )}
       <RecordSource source={list.source} />
     </CollectionSection>

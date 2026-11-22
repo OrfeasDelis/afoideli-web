@@ -112,6 +112,10 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // models), a grid of renders in the wide frame; a series the maker prints without pieces shows its sheet's
   // configurations (Antonio Lupi Street). A piece's finish photograph is a sample, so its page opens on the piece.
   furniture: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", headSplit: 761, renders: "wide", finishPhotos: "sample", heroInHead: true },
+  // Round 17, wave 5 (a draft awaiting the owner): mirrors take the fittings layout: the opening photograph across the
+  // window, the head, then the codes as the maker prints them (Antonio Lupi Collage), each a card once its photograph is on
+  // file and a name until then.
+  mirrors: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", headSplit: 761 },
 };
 
 export function familyOf(category: string | null): Family {

@@ -615,8 +615,41 @@
 .site-frame .fb-code-card .fb-line__name {
   margin-top: 10px;
 }
+/* Round 17, wave 5 (mirrors, a draft awaiting the owner): the codes not yet photographed, each its name as printed, in
+   columns of hairline rows, as the head lists finishes by name: two across, three from 761px, four from 1051px. */
+.site-frame .fb-code-names-title {
+  margin: 0 0 8px;
+  font-size: var(--t-lead);
+  font-weight: var(--weight-medium);
+  line-height: 1.3;
+}
+.fb-code-names {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.fb-code-names li {
+  min-width: 0;
+  padding-block: 10px;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fb-c-read);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
 @media (min-width: 761px) {
   .fb-code-builds {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fb-code-names {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1051px) {
+  .fb-code-names {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
