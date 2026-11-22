@@ -3,11 +3,12 @@
 // isolated renders standing in the editorial frame, or a piece's photograph stage, it reads each contained picture once it
 // has loaded (those folded behind «Εμφάνιση όλων» when they load, and each photograph the stage moves to) and marks the
 // picture data-trim when only its own ground would be trimmed (trim.ts), with the zoom it may take (--fb-trim-zoom); the
-// stylesheet then lets it cover its frame, that much larger about its centre. A picture it cannot read, or that fails the
-// test, stays contained, as the system draws it. It adds no box of its own to the layout (display: contents) and nothing
-// to what assistive technology reads.
+// stylesheet then lets it cover its frame, that much larger about its centre. A picture on a plain ground that a covering
+// frame would crop (a model's dimensioned drawing in a stage of room photographs, Zebis Smile's) is marked data-contain, and
+// contained. A photograph, a picture it cannot read, or one that fails the test, stays as its frame draws it. It adds no box
+// of its own to the layout (display: contents) and nothing to what assistive technology reads.
 import { useEffect, useRef, type ReactElement, type ReactNode } from "react";
-import { trimZoom } from "./trim";
+import { onPlainGround, trimZoom } from "./trim";
 
 /** The side of the small square the picture is drawn into to be read: fine enough to see a thin edge of the product. */
 const PROBE = 96;
@@ -24,8 +25,10 @@ function mark(img: HTMLImageElement, ratio: number): void {
     if (context === null) return;
     context.drawImage(img, 0, 0, PROBE, PROBE);
     const { data } = context.getImageData(0, 0, PROBE, PROBE);
-    const zoom = trimZoom({ data, size: PROBE }, { width: img.naturalWidth, height: img.naturalHeight }, ratio);
+    const square = { data, size: PROBE };
+    const zoom = trimZoom(square, { width: img.naturalWidth, height: img.naturalHeight }, ratio);
     img.toggleAttribute("data-trim", zoom !== null);
+    img.toggleAttribute("data-contain", zoom === null && onPlainGround(square));
     if (zoom === null) img.style.removeProperty("--fb-trim-zoom");
     else img.style.setProperty("--fb-trim-zoom", String(zoom));
   } catch {

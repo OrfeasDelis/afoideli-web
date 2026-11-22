@@ -1,8 +1,9 @@
 // Round 17, wave 5 (drafts awaiting the owner): bathroom furniture and mirrors in the browser. Each collection takes the
 // fittings layout by its category, has one h1 and does not scroll sideways on a phone, in Greek and in English; Inda
 // Testadura's washbasin renders stand in the wide frame, each trimmed of its own white ground; a washbasin's page opens on
-// the washbasin, its finishes' samples in their chips; Zebis Smile's models say no shared type line; Antonio Lupi Street's
-// columns that tell no configuration apart are said once above its table, which scrolls in its own region on a phone;
+// the washbasin, its finishes' samples in their chips; Zebis Smile's models say no shared type line, and a model's drawing
+// is contained on its page's stage; Antonio Lupi Street's columns that tell no configuration apart are said once above its
+// table, which scrolls in its own region on a phone;
 // Antonio Lupi Collage's codes stand as a list of names while their photographs wait. No colour literal appears in this
 // file (npm run verify scans it).
 import { expect, test } from "@playwright/test";
@@ -58,6 +59,18 @@ test("Smile's head holds its room photograph, and no model's cell repeats the ty
   await expect(page.locator("#photos")).toHaveCount(0);
   await expect(page.locator("#products .fb-fit-cell:visible")).toHaveCount(8);
   await expect(page.locator("#products")).not.toContainText("ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ");
+});
+
+test("a Smile model's dimensioned drawing is contained on its stage, its room photograph left to cover it", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/products/zebis-smile-100");
+  const stage = page.locator(".ad-gallery__stage > img");
+  await expect(page.locator(".ad-gallery__counter")).toHaveText("1 / 3");
+  await expect(stage).toHaveCSS("object-fit", "cover");
+  await page.locator(".ad-gallery__thumb").nth(2).click();
+  await expect(page.locator(".ad-gallery__counter")).toHaveText("3 / 3");
+  await expect(stage).toHaveAttribute("data-contain", "");
+  await expect(stage).toHaveCSS("object-fit", "contain");
 });
 
 test("Street's columns that tell no configuration apart are said once above the table, which scrolls in its own region on a phone", async ({ page }) => {

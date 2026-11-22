@@ -46,6 +46,14 @@ function groundOf(square: PixelSquare): Rgb | null {
   return [mean(0), mean(1), mean(2)];
 }
 
+/**
+ * Whether the picture stands on one plain ground, its four corners alike and opaque: a render or a drawing, which a frame
+ * that covers may crop only where trims allows, and that is otherwise contained; a photograph has no such ground.
+ */
+export function onPlainGround(square: PixelSquare): boolean {
+  return groundOf(square) !== null;
+}
+
 const isGround = (square: PixelSquare, ground: Rgb, x: number, y: number): boolean => {
   const [r, g, b] = pixel(square, x, y);
   return Math.abs(r - ground[0]) <= TOLERANCE && Math.abs(g - ground[1]) <= TOLERANCE && Math.abs(b - ground[2]) <= TOLERANCE;

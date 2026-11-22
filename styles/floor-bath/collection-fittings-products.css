@@ -251,6 +251,13 @@
   object-fit: cover;
   transform: scale(var(--fb-trim-zoom, 1));
 }
+/* A picture on a plain ground that a covering stage would crop (a model's drawing among room photographs) is contained on
+   the stage's ground, as the system's contained gallery draws it (site.css, M-13). */
+.fb-fit-trim .ad-gallery__stage > img[data-contain] {
+  padding: var(--space-8);
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
 /* The card's hover zoom (restyle-catalogue.css) multiplies the trim's own, so the picture never jumps back to its frame. */
 .site-frame .fb-fit-trim :is(.ad-card:hover, .ad-card.is-hover) .ad-media--contain > img[data-trim] {
   transform: scale(calc(var(--fb-trim-zoom, 1) * var(--hover-scale)));

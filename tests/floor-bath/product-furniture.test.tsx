@@ -10,7 +10,7 @@ import { cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { ProductSheet } from "@/components/floor-bath/product";
-import { sampledFinishes, stageOpening, trimsStage } from "@/components/floor-bath/product/model";
+import { probesStage, sampledFinishes, stageOpening } from "@/components/floor-bath/product/model";
 import { initialLink } from "@/components/site/finish-link";
 import type { ProductView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -63,16 +63,20 @@ describe("the rules", () => {
   });
 });
 
-describe("the stage's trim", () => {
-  it("reads a furniture piece of isolated renders with the trim test, and no photograph of any other piece", () => {
-    expect(trimsStage(WASHBASIN)).toBe(true);
-    expect(trimsStage({ ...WASHBASIN, imageMode: "context" })).toBe(false);
-    expect(trimsStage({ ...WASHBASIN, category: "sanitary" })).toBe(false);
+describe("the stage's trim test", () => {
+  it("reads a furniture piece's photographs, renders and room photographs alike, and no other family's", () => {
+    const photographed: ProductView = { ...WASHBASIN, imageMode: "context" };
+    expect(probesStage(WASHBASIN)).toBe(true);
+    expect(probesStage(photographed)).toBe(true);
+    expect(probesStage({ category: "sanitary" })).toBe(false);
     const { container } = render(WASHBASIN);
     expect(container.querySelector(".fb-product-stage .fb-fit-trim .ad-gallery__stage img")).not.toBeNull();
     expect(container.querySelector(".fb-product-gallery")).toHaveClass("site-gallery--contain");
     cleanup();
-    expect(render({ ...WASHBASIN, imageMode: "context" }).container.querySelector(".fb-fit-trim")).toBeNull();
+    const rooms = render(photographed).container;
+    expect(rooms.querySelector(".fb-fit-trim .fb-product-gallery")).not.toHaveClass("site-gallery--contain");
+    cleanup();
+    expect(render({ ...WASHBASIN, category: "taps" }).container.querySelector(".fb-fit-trim")).toBeNull();
   });
 });
 

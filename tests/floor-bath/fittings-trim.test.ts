@@ -3,7 +3,7 @@
 // trims, and the system's inset inside it, are the picture's plain ground; any other picture stays contained. Synthetic
 // pictures only.
 import { describe, expect, it } from "vitest";
-import { TRIM_INSET, TRIM_ZOOM, trims, trimWindow, trimZoom } from "@/components/floor-bath/collection/fittings/trim";
+import { onPlainGround, TRIM_INSET, TRIM_ZOOM, trims, trimWindow, trimZoom } from "@/components/floor-bath/collection/fittings/trim";
 
 const SIZE = 50;
 const WHITE = [255, 255, 255] as const;
@@ -128,5 +128,15 @@ describe("trimZoom", () => {
     expect(window.right - window.left).toBeCloseTo((plain.right - plain.left) / 2, 6);
     expect(window.bottom - window.top).toBeCloseTo((plain.bottom - plain.top) / 2, 6);
     expect((window.left + window.right) / 2).toBeCloseTo(0.5, 6);
+  });
+});
+
+describe("onPlainGround", () => {
+  it("knows a drawing or a render on a plain ground, which a covering frame must not crop, from a photograph", () => {
+    // A model's dimensioned drawing (Zebis Smile): lines on white, its figures reaching the bands a covering frame trims.
+    expect(onPlainGround(drawing({ x0: 0.2, y0: 0.15, x1: 0.8, y1: 0.92 }))).toBe(true);
+    expect(trims(drawing({ x0: 0.2, y0: 0.15, x1: 0.8, y1: 0.92 }), { width: 1600, height: 1418 }, EDITORIAL)).toBe(false);
+    expect(onPlainGround(drawing({ x0: 0, y0: 0, x1: 1, y1: 0.5 }))).toBe(false);
+    expect(onPlainGround(drawing({ x0: 0.3, y0: 0.4, x1: 0.7, y1: 0.6 }, WHITE, 0))).toBe(false);
   });
 });

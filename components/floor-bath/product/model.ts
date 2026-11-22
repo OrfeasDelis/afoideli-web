@@ -303,12 +303,13 @@ export function sampledFinishes(view: Pick<ProductView, "category" | "finishes" 
 }
 
 /**
- * Round 17, wave 5: whether the stage trims a render of its own ground: in a family whose renders stand in the wide frame
- * (Family.renders, bathroom furniture), for a product drawn as isolated renders; each picture only where the trim test
- * allows it (TrimProbe), so that a washbasin top rendered small in a large white ground fills the stage as it can.
+ * Round 17, wave 5: whether the stage reads its photographs with the trim test (TrimProbe), in a family whose renders stand
+ * in the wide frame (Family.renders, bathroom furniture): a render small in a large plain ground fills the stage as far as
+ * only ground is lost (Inda's washbasin tops), and a picture on a plain ground that the frame would crop is contained (a
+ * Zebis model's dimensioned drawing among its room photographs); a photograph stays as the gallery draws it.
  */
-export function trimsStage(view: Pick<ProductView, "category" | "imageMode">): boolean {
-  return familyOf(view.category ?? null).renders === "wide" && view.imageMode === "isolated";
+export function probesStage(view: Pick<ProductView, "category">): boolean {
+  return familyOf(view.category ?? null).renders === "wide";
 }
 
 function stageMode(view: ProductView): StageMode {
