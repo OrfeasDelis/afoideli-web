@@ -178,8 +178,14 @@
   gap: var(--s-block) var(--gap);
   align-items: start;
 }
+/* Round 17, wave 8 (BR-05; the owner, 22 November: "The table scrolls inside its own box, as on product pages"): the
+   column's one track is the column's width, never its content's. An auto track grew to the open technical table's width
+   (720px and more, bundle.css .ad-table--tech), so on a phone, and wherever the table was wider than the space, the whole
+   page scrolled sideways. The table now scrolls inside its own labelled region, the first column pinned, at every width, as
+   on the product sheet (.fb-collection-docs). */
 .fb-tile-help__col {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--fb-c-gap);
   align-content: start;
   justify-items: start;
