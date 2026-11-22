@@ -3,8 +3,9 @@
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { LockBusyError, withLock } from "@/lib/agent-api/store/lock";
+import { withoutWaits } from "./waits";
 
 let dir = "";
 let lockFile = "";
@@ -118,29 +119,6 @@ describe("withLock", () => {
     await expect(withLock(lockFile, async () => "ran", OPTIONS)).resolves.toBe("ran");
   });
 });
-
-/**
- * Runs `task` to its end with setTimeout faked, so that a wait of the code under test passes at once while its file
- * system calls run for real: each turn lets those calls finish, then fires the timers pending.
- */
-async function withoutWaits<T>(task: () => Promise<T>): Promise<T> {
-  vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] });
-  try {
-    const run = task();
-    let settled = false;
-    run.then(
-      () => (settled = true),
-      () => (settled = true),
-    );
-    while (!settled) {
-      await new Promise<void>((done) => setImmediate(done));
-      await vi.runOnlyPendingTimersAsync();
-    }
-    return await run;
-  } finally {
-    vi.useRealTimers();
-  }
-}
 
 describe("withLock, when the lock file is not what a live holder left", () => {
   it.each([
