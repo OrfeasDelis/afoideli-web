@@ -273,6 +273,10 @@ it starts. A publish is therefore shown by a new server process; nothing is rebu
 - If the check fails, the new process does not start or answers a page with an error, the publish is **rolled back** from
   its backup, its changeset is rejected with the reason (`GET /changesets/<id>` shows it), and the old process, which never
   stopped, goes on serving.
+- If a step cannot run at all (a publish record in the data folder that cannot be read, a check that cannot be made),
+  nothing is rolled back and nothing is switched: a new process, if one was started, is stopped, the terminal says why,
+  and the same publish is tried again after 5 seconds, then after 10, 20 and so on, up to every 5 minutes while the step
+  keeps failing.
 - When a publish took a photograph away, the image optimizer's cache is emptied first, since it would go on serving it.
 
 Measured on this machine: a publish was visible 4.2 to 4.6 seconds after the publish call (the marker is read every

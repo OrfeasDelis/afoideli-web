@@ -200,3 +200,114 @@ describe("the supervisor", () => {
     expect(started[0]?.stopped()).toBe(true);
   });
 });
+
+// CD-03: a step that throws between the start of a new server process and the switch (reading the publish records to
+// list the addresses to check, or the check itself) left that process running: the next tick found its port taken,
+// "did not start", and rolled back every publish after the last good marker, a good one included, with two processes up.
+describe("the supervisor when a step throws", () => {
+  /** Server processes that hold their port while they run, as next start does: a second start on a held port fails. */
+  function holdingPorts() {
+    const running = new Set<number>();
+    const startBackend = async (port: number): Promise<BackendHandle> => {
+      if (running.has(port)) throw new Error(`port ${port} is taken by another process`);
+      running.add(port);
+      const backend = fakeBackend(port);
+      return { ...backend, stop: async () => {
+        running.delete(port);
+        await backend.stop();
+      } };
+    };
+    return { running, startBackend };
+  }
+
+  it("starts no process when listing the addresses to check fails, and switches on a later tick without a rollback", async () => {
+    let clock = 0;
+    let failing = true;
+    const ports = holdingPorts();
+    const { supervisor, events, publish } = setup({
+      startBackend: async (port) => {
+        events.push(`start ${port}`);
+        return ports.startBackend(port);
+      },
+      smokeTargets: async () => {
+        if (failing) throw new Error("publish-record: pub-… /publish.json is damaged");
+        return [{ path: "/", expect: "answers" }];
+      },
+      now: () => clock,
+    });
+    await supervisor.start();
+    publish();
+    await supervisor.tick();
+    expect([...ports.running]).toEqual([3001]);
+    expect(supervisor.active()).toBe(3001);
+    expect(supervisor.sequence()).toBe(0);
+    failing = false;
+    clock += 60_000;
+    await supervisor.tick();
+    expect(events.filter((event) => event.startsWith("roll back"))).toEqual([]);
+    expect(supervisor.active()).toBe(3002);
+    expect(supervisor.sequence()).toBe(1);
+    expect([...ports.running]).toEqual([3002]);
+    publish();
+    clock += 1000;
+    await supervisor.tick();
+    expect(supervisor.active()).toBe(3001);
+    expect(events.filter((event) => event.startsWith("roll back"))).toEqual([]);
+  });
+
+  it("stops the new process when its check throws, rolls back nothing, and switches on a later tick", async () => {
+    let clock = 0;
+    let throwing = true;
+    const ports = holdingPorts();
+    const { supervisor, events, publish } = setup({
+      startBackend: ports.startBackend,
+      smoke: async (port) => {
+        if (throwing) throw new Error("the check could not run");
+        events.push(`smoke ${port}`);
+        return { ok: true, failures: [] };
+      },
+      now: () => clock,
+    });
+    await supervisor.start();
+    publish();
+    await supervisor.tick();
+    expect([...ports.running]).toEqual([3001]);
+    expect(supervisor.active()).toBe(3001);
+    throwing = false;
+    clock += 60_000;
+    await supervisor.tick();
+    expect(supervisor.active()).toBe(3002);
+    expect([...ports.running]).toEqual([3002]);
+    expect(events.filter((event) => event.startsWith("roll back"))).toEqual([]);
+  });
+
+  it("waits longer before each new try while the step keeps failing, and starts over once one passes", async () => {
+    let clock = 0;
+    let failures = 3;
+    const tries: number[] = [];
+    const lines: string[] = [];
+    const { supervisor, publish } = setup({
+      smokeTargets: async () => {
+        tries.push(clock);
+        if (failures > 0) {
+          failures -= 1;
+          throw new Error("damaged");
+        }
+        return [];
+      },
+      log: (line) => lines.push(line),
+      now: () => clock,
+    });
+    await supervisor.start();
+    publish();
+    for (clock = 0; clock <= 40_000; clock += 1000) await supervisor.tick();
+    expect(tries).toEqual([0, 5000, 15_000, 35_000]);
+    expect(supervisor.sequence()).toBe(1);
+    expect(lines.filter((line) => line.includes("damaged"))[0]).toMatch(/trying again in 5 s/u);
+    publish();
+    failures = 1;
+    tries.length = 0;
+    for (clock = 41_000; clock <= 47_000; clock += 1000) await supervisor.tick();
+    expect(tries).toEqual([41_000, 46_000]);
+  });
+});
