@@ -1305,4 +1305,6 @@ GitHub's line is entered above as «Gates that report what is open (round 17, 20
 
 **An editing screen, if wanted later.** Not for launch. The agent API holds what such a screen needs underneath: drafts as changesets, the site's own schemas, publish, reject and revert, an audit log, and a publish shown without a rebuild. Missing are the screen itself (forms, picture upload, preview, approve), sign-in for staff and roles. Simple edits are a small build on that; entering a whole new collection by hand stays slower than collecting and digesting it.
 
-**Open.** Which ad platforms; who hosts the current site and whether that server runs Node (R-43).
+**The platforms (the owner, 16:30):** "Both." Google and Meta, so the consent banner covers the tags of both, and neither loads before consent.
+
+**Open.** Who hosts the current site and whether that server runs Node (R-43).
