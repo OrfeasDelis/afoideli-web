@@ -66,6 +66,16 @@ describe.each(LOCALES)("the Showrooms index with no showroom (%s)", (locale) => 
     expect(text).not.toContain(words.site.showroomsPage.deck);
   });
 
+  it("stands its sentence under the title on a phone, in the empty Collections page's arrangement", () => {
+    // With no kicker, the hero's three-part grid keeps two columns on a phone (pages.css, .fb-page-hero--no-kicker), which
+    // squeezed the sentence into a column a word or two wide at 390px; the split arrangement stacks below 761px.
+    const { container } = renderClient(<ShowroomsView showrooms={[]} assist={assist} />, { locale });
+    const hero = container.querySelector("section.fb-page-hero--split");
+    expect(hero).not.toBeNull();
+    expect(hero?.textContent).toContain(words.site.showroomsPage.notListed);
+    expect(container.querySelector(".fb-page-hero--no-kicker")).toBeNull();
+  });
+
   it("is as it was with the records: their count and the call to choose one", async () => {
     const showrooms = (await listShowrooms(locale)).items;
     const { container } = renderClient(<ShowroomsView showrooms={showrooms} assist={assist} />, { locale });

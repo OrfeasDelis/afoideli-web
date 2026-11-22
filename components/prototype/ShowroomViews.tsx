@@ -31,8 +31,9 @@ export function ShowroomsView({ showrooms, assist }: { readonly showrooms: reado
   return (
     <SiteMain>
       {showrooms.length === 0 ? (
-        // No showroom served (the production stage before the showrooms are published, BR-15): said plainly, with no count.
-        <PageHero trail={homeTrail(locale, common)} title={common("showrooms")} deck={t("notListed")} />
+        // No showroom served (the production stage before the showrooms are published, BR-15): said plainly, with no count,
+        // in the empty Collections page's arrangement, which stands the sentence under the title on a phone.
+        <PageHero variant="split" trail={homeTrail(locale, common)} title={common("showrooms")} deck={t("notListed")} />
       ) : (
         <PageHero trail={homeTrail(locale, common)} kicker={t("kicker", { count: showrooms.length })} title={common("showrooms")} deck={t("deck")} />
       )}
