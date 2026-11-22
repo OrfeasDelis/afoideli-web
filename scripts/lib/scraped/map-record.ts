@@ -271,7 +271,8 @@ function mapTechnical(product: ScrapedProduct, ctx: MapContext): Pick<SiteProduc
       source: { el: translate(ctx.copy.technicalSources, table.source, `technical source of ${product.slug}`), en: table.source },
       rows: table.rows.map((row) => ({
         label: { el: translate(ctx.copy.technicalLabels, row.label, "technical row"), en: row.label },
-        norm: row.norm,
+        // The scraped format writes null where the source is silent: a row whose sheet prints no norm is stored "" (round 17, wave 6).
+        norm: row.norm ?? "",
         values: row.values.map((value) => text(decimalComma(value), value)),
       })),
     },

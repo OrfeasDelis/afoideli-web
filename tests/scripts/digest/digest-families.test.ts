@@ -87,7 +87,7 @@ describe("a caption that names no role", () => {
   it("writes no rows when the sidecar says the caption is not a list of what is shown", () => {
     const site = edited(TILE_SIDECAR, (s) => Object.assign(s.media.hero, { caption: "none" }));
 
-    expect(tile(collected, site).collection.media.hero.shown).toBeUndefined();
+    expect(tile(collected, site).collection.media.hero?.shown).toBeUndefined();
   });
 });
 
@@ -181,11 +181,36 @@ describe("a technical table", () => {
       columns: ["6 mm", "9 mm"],
       source: { el: "Τεχνικό φύλλο, σελίδα 11", en: "Technical sheet, page 11" },
       rows: [
-        { label: { el: "Τύπος παραγωγής", en: "Production type" }, norm: null, values: [{ el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" }, { el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" }], span: true },
+        { label: { el: "Τύπος παραγωγής", en: "Production type" }, norm: "", values: [{ el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" }, { el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" }], span: true },
         { label: { el: "Απορρόφηση νερού", en: "Water absorption" }, norm: "ISO 10545-3", values: ["0,08%", "0,08%"], span: true },
         { label: { el: "Φορτίο θραύσης", en: "Breaking strength" }, norm: "ISO 10545-4", values: ["1350 N", "2200 N"] },
-        { label: { el: "DCOF", en: "DCOF" }, norm: null, values: [null, "> 0,42"] },
+        { label: { el: "DCOF", en: "DCOF" }, norm: "", values: [null, "> 0,42"] },
       ],
+    });
+  });
+
+  describe("a row's norm (round 17, wave 6)", () => {
+    const unread = (entry: object) =>
+      edited(TECH_SIDECAR, (s) => Object.assign((s as unknown as { technical: object }).technical, { unreadNorms: [{ note: "The sheet prints its norm in a column collected.json does not tie (page 11).", ...entry }] }));
+    const norms = (site: unknown) => Object.fromEntries((tile(TECH_COLLECTED, site, TECH_TEXTS).collection.technical?.rows ?? []).map((row) => [row.label.en, row.norm]));
+
+    it("is \"\" where collected.json prints none (the row named by its printed norm too), a sibling's printed norm where one prints it", () => {
+      expect(norms(TECH_SIDECAR)).toEqual({ "Production type": "", "Water absorption": "ISO 10545-3", "Breaking strength": "ISO 10545-4", DCOF: "" });
+    });
+
+    it("stays null, unknown, where the sidecar names it printed but not read", () => {
+      const site = unread({ label: "Production type" });
+
+      expect(norms(site)["Production type"]).toBeNull();
+      expect(() => CollectionSchema.parse(tile(TECH_COLLECTED, site, TECH_TEXTS).collection)).not.toThrow();
+    });
+
+    it.each([
+      ["a row the table does not hold", { label: "Slip" }, /site\.json: technical\.unreadNorms\[0\]: no row "Slip" matches/],
+      ["a row whose norm is printed, by itself or a row of the same label", { label: "Water absorption", rows: { sheet: ["6 mm"] } }, /site\.json: technical\.unreadNorms\[0\]: "Water absorption" prints its norm "ISO 10545-3"/],
+      ["a row named by its printed norm", { label: "DCOF" }, /site\.json: technical\.unreadNorms\[0\]: "DCOF" is named by its printed norm/],
+    ])("refuses an unread norm of %s", (_, entry, message) => {
+      expect(() => tile(TECH_COLLECTED, unread(entry), TECH_TEXTS)).toThrow(message);
     });
   });
 
@@ -255,6 +280,52 @@ describe("a technical table", () => {
     const twice = edited(TECH_COLLECTED, (c) => (c.collection.technical as object[]).push({ sheet: "6 mm", label: "Water absorption", norm: null, value: "0,1%" }));
 
     expect(() => tile(twice, TECH_SIDECAR, TECH_TEXTS)).toThrow(/site\.json: technical\.columns\[0\]: "Water absorption" has two values in "6 mm": 0,08%, 0,1%/);
+  });
+});
+
+describe("a technical table's printed words on the Greek page (round 17, wave 6)", () => {
+  const collected = edited(TECH_COLLECTED, (c) =>
+    (c.collection.technical as object[]).push({ sheet: "9 mm", label: "Slip resistance", norm: "DIN 51130", required: "–", value: "R10 15x15 and 7,4x15 – Matt", sourceUrl: "Journal.pdf#page=11" }),
+  );
+  const site = edited(TECH_SIDECAR, (s) => {
+    (s as unknown as { technical: { columns: object[] } }).technical.columns.unshift({ heading: "Value required", value: "required" });
+    Object.assign(s.glossary, { "Slip resistance": "Αντιολισθητικότητα" });
+  });
+  const digest = (sidecar: unknown = site) => tile(collected, sidecar, TECH_TEXTS).collection;
+
+  it("gives a heading and a value the glossary's Greek for their words only, the English as printed", () => {
+    const technical = digest().technical;
+
+    expect(technical?.columns).toEqual([{ el: "Απαιτούμενη τιμή", en: "Value required" }, "6 mm", "9 mm"]);
+    expect(technical?.rows.find((row) => row.label.en === "Slip resistance")?.values).toEqual(["–", null, { el: "R10 15x15 και 7,4x15 – ματ", en: "R10 15x15 and 7,4x15 – Matt" }]);
+  });
+
+  it("keeps a heading or a value without such a word a plain string, and a value the sidecar's glossary gives whole in that Greek", () => {
+    const technical = digest().technical;
+
+    expect(technical?.rows.find((row) => row.label.en === "Water absorption")?.values).toEqual([null, "0,08%", "0,08%"]);
+    expect(technical?.rows.find((row) => row.label.en === "Production type")?.values.slice(1)).toEqual([
+      { el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" },
+      { el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" },
+    ]);
+    expect(tile(TECH_COLLECTED, TECH_SIDECAR, TECH_TEXTS).collection.technical?.columns).toEqual(["6 mm", "9 mm"]);
+  });
+
+  it("says in unknown which printed words the Greek translates, and says nothing when it translates none", () => {
+    expect(digest().unknown).toContain(
+      "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», «and» as «και» and «Matt» as «ματ», through the site's technical glossary (scripts/lib/digest/technical-glossary.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review.",
+    );
+    expect(tile(TECH_COLLECTED, TECH_SIDECAR, TECH_TEXTS).collection.unknown?.some((line) => line.includes("technical glossary"))).toBe(false);
+  });
+
+  it("still finds a blank by the column's printed heading, and writes a record the content schema accepts", () => {
+    const blanked = edited(site, (s) =>
+      Object.assign((s as unknown as { technical: object }).technical, { blanks: [{ label: "DCOF", column: "Value required", note: "The sheet prints the required value of DCOF empty (page 11)." }] }),
+    );
+    const record = digest(blanked);
+
+    expect(record.technical?.rows.find((row) => row.label.en === "DCOF")?.values[0]).toBe("");
+    expect(() => CollectionSchema.parse(record)).not.toThrow();
   });
 });
 

@@ -2,25 +2,44 @@
 // rows collected.json prints. The sidecar names the columns: each column's heading as printed, the row key that holds its
 // value, and which rows it takes (by the value of another key, such as the sheet of a thickness). Rows that print the same
 // label become one row; their norm is the one they print (a row printed without one takes it from its sibling, two
-// different norms make two rows). A row with no printed label is named by its norm. A row whose values are equal in every
+// different norms make two rows). A row with no printed label is named by its norm. A row that prints no norm holds "" (it
+// is named by its norm, or its source prints none), but where the sidecar names its norm printed and unread, which stays
+// null, unknown (round 17, wave 6). A row whose values are equal in every
 // column spans them. A value the collector read wrong is corrected only with a value the sources print (collected.json, or
 // a collected document's extracted text); a row the record does not show is left out by name, with the reason. Labels take
-// their Greek from the glossary; values are kept as printed unless the glossary gives one exactly.
+// their Greek from the glossary; values are kept as printed unless the glossary gives one exactly. Round 17, wave 6: a
+// value the sidecar's glossary does not give whole, and every column heading, take the site's technical glossary's Greek
+// for the words they print (technical-glossary.ts), figures and names as printed; the forms it translated are returned
+// with the table, for the record's unknown. A heading or value with no such word stays a plain string, as before.
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { greek, listed, type Context } from "./context.ts";
 import type { CollectedTechnicalEntry, RowMatcher } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
+import { greekWords } from "./technical-glossary.ts";
 import { textValue, typeset } from "./text.ts";
 
 type TechTable = NonNullable<z.output<typeof CollectionSchema>["technical"]>;
 type TechRow = TechTable["rows"][number];
+
+/** The record's technical table, and the printed forms whose Greek it gives through the technical glossary. */
+export interface TechnicalParts {
+  readonly table: TechTable;
+  readonly words: readonly string[];
+}
+
+interface Glossed<T> {
+  readonly value: T;
+  readonly words: readonly string[];
+}
 
 interface Row {
   readonly index: number;
   readonly data: Readonly<Record<string, unknown>>;
   readonly label: string;
   readonly norm: string | null;
+  /** The row prints no label: its printed norm names it. */
+  readonly namedByNorm: boolean;
 }
 
 const text = (value: unknown): string | null => (typeof value === "string" && value.trim() !== "" ? value : null);
@@ -75,7 +94,8 @@ function readRows(ctx: Context): readonly Row[] {
     .map(({ index, data }) => {
       const entry = data as CollectedTechnicalEntry;
       const label = labelOf(entry) ?? refuse(ctx.files.collected, `collection.technical[${index}]`, "the row prints neither a label nor a norm");
-      return { index, data, label, norm: text(entry.label) === null ? null : text(entry.norm) };
+      const namedByNorm = text(entry.label) === null;
+      return { index, data, label, norm: namedByNorm ? null : text(entry.norm), namedByNorm };
     });
 }
 
@@ -95,10 +115,42 @@ function groupRows(rows: readonly Row[]): readonly Group[] {
   return groups;
 }
 
-/** A printed value, as the record keeps it: in the glossary's Greek when the glossary has it exactly, else as printed. */
-function valueOf(ctx: Context, value: string): TechRow["values"][number] {
+/**
+ * The groups whose norm the source prints and no one has read (technical.unreadNorms): their norm stays null, unknown. Each
+ * entry names rows of the table by their printed label (and which rows), none of them named by its norm, in groups that
+ * print no norm.
+ */
+function unreadGroups(ctx: Context, rows: readonly Row[], groups: readonly Group[]): ReadonlySet<Group> {
+  const entries = ctx.site.technical?.unreadNorms ?? [];
+  return new Set(
+    entries.flatMap((entry, at) => {
+      const field = `technical.unreadNorms[${at}]`;
+      const found = rows.filter((row) => row.label === entry.label && matches(row.data, entry.rows));
+      if (found.length === 0) refuse(ctx.files.site, field, `no row "${entry.label}" matches`);
+      if (found.some((row) => row.namedByNorm)) refuse(ctx.files.site, field, `"${entry.label}" is named by its printed norm`);
+      const named = groups.filter((group) => group.rows.some((row) => found.includes(row)));
+      const printed = named.find((group) => group.norm !== null);
+      if (printed !== undefined) refuse(ctx.files.site, field, `"${entry.label}" prints its norm "${printed.norm ?? ""}"`);
+      return named;
+    }),
+  );
+}
+
+/**
+ * A printed value, as the record keeps it: in the sidecar glossary's Greek when the glossary has it exactly, else with the
+ * technical glossary's Greek for the words it prints; a plain string when the Greek is the printed text.
+ */
+function valueOf(ctx: Context, value: string): Glossed<TechRow["values"][number]> {
   const own = ctx.site.glossary[value];
-  return own === undefined ? typeset({ el: value, en: value }).el : textValue(typeset({ el: own, en: value }));
+  if (own !== undefined) return { value: textValue(typeset({ el: own, en: value })), words: [] };
+  const glossed = greekWords(value);
+  return { value: textValue(typeset({ el: glossed.el, en: value })), words: glossed.words };
+}
+
+/** A column heading: as printed (never re-spaced), with the technical glossary's Greek for the words it prints. */
+function headingOf(heading: string): Glossed<TechTable["columns"][number]> {
+  const glossed = greekWords(heading);
+  return { value: textValue({ el: glossed.el, en: heading }), words: glossed.words };
 }
 
 /**
@@ -122,7 +174,10 @@ function withBlanks(ctx: Context, rows: readonly TechRow[]): TechRow[] {
   }, [...rows]);
 }
 
-export function mapTechnical(ctx: Context): TechTable | undefined {
+/** The forms of every glossed item, each once, in order of first appearance. */
+const formsOf = (items: readonly Glossed<unknown>[]): readonly string[] => [...new Set(items.flatMap((item) => item.words))];
+
+export function mapTechnical(ctx: Context): TechnicalParts | undefined {
   const { technical } = ctx.collected.collection;
   const map = ctx.site.technical;
   if (map === undefined) {
@@ -133,19 +188,29 @@ export function mapTechnical(ctx: Context): TechTable | undefined {
   const rows = readRows(ctx);
   const homeless = rows.find((row) => !map.columns.some((column) => matches(row.data, column.rows) && text(row.data[column.value]) !== null));
   if (homeless !== undefined) refuse(ctx.files.site, "technical.columns", `the row "${homeless.label}" (collection.technical[${homeless.index}]) is in no column`);
-  const tableRows = groupRows(rows).map((group): TechRow => {
+  const headings = map.columns.map((column) => headingOf(column.heading));
+  const groups = groupRows(rows);
+  const unread = unreadGroups(ctx, rows, groups);
+  const tableRows = groups.map((group): Glossed<TechRow> => {
     const values = map.columns.map((column, at) => {
       const found = [...new Set(group.rows.filter((row) => matches(row.data, column.rows)).flatMap((row) => text(row.data[column.value]) ?? []))];
       if (found.length > 1) refuse(ctx.files.site, `technical.columns[${at}]`, `"${group.label}" has two values in "${column.heading}": ${listed(found)}`);
       return found[0] ?? null;
     });
     const span = values.length > 1 && values.every((value) => value !== null && value === values[0]);
+    const cells = values.map((value) => (value === null ? { value: null, words: [] } : valueOf(ctx, value)));
     return {
-      label: typeset({ el: greek(ctx, group.label), en: group.label }),
-      norm: group.norm,
-      values: values.map((value) => (value === null ? null : valueOf(ctx, value))),
-      ...(span ? { span: true } : {}),
+      value: {
+        label: typeset({ el: greek(ctx, group.label), en: group.label }),
+        norm: group.norm ?? (unread.has(group) ? null : ""),
+        values: cells.map((cell) => cell.value),
+        ...(span ? { span: true } : {}),
+      },
+      words: formsOf(cells),
     };
   });
-  return { columns: map.columns.map((column) => column.heading), source: typeset(map.source), rows: withBlanks(ctx, tableRows) };
+  return {
+    table: { columns: headings.map((heading) => heading.value), source: typeset(map.source), rows: withBlanks(ctx, tableRows.map((row) => row.value)) },
+    words: formsOf([...headings, ...tableRows]),
+  };
 }

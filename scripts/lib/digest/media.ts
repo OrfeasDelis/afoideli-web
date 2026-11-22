@@ -104,7 +104,15 @@ export function imageRights(ctx: Context, image?: Pick<CollectedImageEntry, "kin
   return rights.drawings === undefined ? { rights: "review" } : { rights: "cleared", rightsSource: rights.drawings };
 }
 
-/** A photograph in its slot: the file fitted, the sidecar's alt text and position, the printed caption's rows. */
+/** The caption the sidecar names, as collected.json prints it (round 17, wave 6); none where it names none. */
+function namedCaption(ctx: Context, choice: PictureChoice, field: string): Pick<ImageRef, "caption"> {
+  if (choice.shows === undefined) return {};
+  const { name } = choice.shows;
+  if (!JSON.stringify(ctx.collected).includes(JSON.stringify(name).slice(1, -1))) refuse(ctx.files.site, `${field}.shows.name`, `"${name}" is not printed in collected.json`);
+  return { caption: { el: name, en: name } };
+}
+
+/** A photograph in its slot: the file fitted, the sidecar's alt text and position, the caption it names, the printed caption's rows. */
 export function imageRef(ctx: Context, choice: PictureChoice, field: string): ImageRef {
   const image = collectedImage(ctx, choice.file, `${field}.file`);
   if (image.width == null || image.height == null) refuse(ctx.files.collected, "collection.images", `${choice.file} has no pixel size`);
@@ -113,6 +121,7 @@ export function imageRef(ctx: Context, choice: PictureChoice, field: string): Im
     src: picturePath(ctx, choice.file),
     ...fitInside(image.width, image.height, MAX_SIDE),
     alt: choice.alt,
+    ...namedCaption(ctx, choice, field),
     ...(choice.position === undefined ? {} : { position: choice.position }),
     ...imageRights(ctx, image),
     ...(shown.length === 0 ? {} : { shown: [...shown] }),
@@ -128,11 +137,11 @@ export interface MediaParts {
 
 export function mapMedia(ctx: Context): MediaParts {
   const { card, hero, portraits, wide } = ctx.site.media;
-  const choices = [card, hero, ...(portraits ?? []), ...(wide === undefined ? [] : [wide])];
+  const choices = [card, ...(hero === undefined ? [] : [hero]), ...(portraits ?? []), ...(wide === undefined ? [] : [wide])];
   return {
     media: {
       card: imageRef(ctx, card, "media.card"),
-      hero: imageRef(ctx, hero, "media.hero"),
+      ...(hero === undefined ? {} : { hero: imageRef(ctx, hero, "media.hero") }),
       ...(portraits === undefined ? {} : { portraits: pair(imageRef(ctx, portraits[0], "media.portraits[0]"), imageRef(ctx, portraits[1], "media.portraits[1]")) }),
       ...(wide === undefined ? {} : { wide: imageRef(ctx, wide, "media.wide") }),
     },

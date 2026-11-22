@@ -21,7 +21,8 @@
     "The packing table (catalogue page 88) is not shown.",
     "The technical features, certifications, 3D, texture and high-resolution archives are ZIP files, not downloaded.",
     "No price, stock or delivery data is shown, though the site's data holds sample prices.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, DIN collection page (en): its introduction and its features on the sizes, colours, finishes and special pieces, shortened) and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, DIN collection page (en): its introduction and its features on the sizes, colours, finishes and special pieces, shortened) and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», «and» as «και», «Matt», «matt» as «ματ», «su rete / on net» as «σε πλέγμα», «asciutto/dry» as «στεγνό» and «bagnato/wet» as «υγρό», through the site's technical glossary (scripts/lib/digest/technical-glossary.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
   ],
   "name": "DIN",
   "brand": "mutina",
@@ -379,7 +380,10 @@
   },
   "technical": {
     "columns": [
-      "Value required",
+      {
+        "el": "Απαιτούμενη τιμή",
+        "en": "Value required"
+      },
       "DIN"
     ],
     "source": {
@@ -482,7 +486,10 @@
         "norm": "DIN 51130-04",
         "values": [
           "–",
-          "R10 15x15 and 7,4x15 – Matt; R11 30,2x30,2 su rete / on net – Matt"
+          {
+            "el": "R10 15x15 και 7,4x15 – ματ; R11 30,2x30,2 σε πλέγμα – ματ",
+            "en": "R10 15x15 and 7,4x15 – Matt; R11 30,2x30,2 su rete / on net – Matt"
+          }
         ]
       },
       {
@@ -493,7 +500,10 @@
         "norm": "DIN 51097",
         "values": [
           "–",
-          "B 15x15 and 7,4x15 – Matt; C 30,2x30,2 su rete / on net – Matt"
+          {
+            "el": "B 15x15 και 7,4x15 – ματ; C 30,2x30,2 σε πλέγμα – ματ",
+            "en": "B 15x15 and 7,4x15 – Matt; C 30,2x30,2 su rete / on net – Matt"
+          }
         ]
       },
       {
@@ -501,10 +511,13 @@
           "el": "DCOF",
           "en": "DCOF"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
-          "> 0,77 matt"
+          {
+            "el": "> 0,77 ματ",
+            "en": "> 0,77 matt"
+          }
         ]
       },
       {
@@ -512,10 +525,13 @@
           "el": "BS 7976-2",
           "en": "BS 7976-2"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
-          "53 asciutto/dry - Matt; 38 bagnato/wet - Matt"
+          {
+            "el": "53 στεγνό - ματ; 38 υγρό - ματ",
+            "en": "53 asciutto/dry - Matt; 38 bagnato/wet - Matt"
+          }
         ]
       },
       {
@@ -523,7 +539,7 @@
           "el": "Εκπομπή VOC",
           "en": "VOC Emission"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -537,7 +553,7 @@
           "el": "Δήλωση περιεχομένου",
           "en": "Declaration of Contents"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -551,7 +567,7 @@
           "el": "EPD",
           "en": "EPD"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -565,7 +581,7 @@
           "el": "SDS",
           "en": "SDS"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -579,7 +595,7 @@
           "el": "Red List Building Materials",
           "en": "Red List Building Materials"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -593,7 +609,7 @@
           "el": "BPD3",
           "en": "BPD3"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -607,7 +623,7 @@
           "el": "HPD",
           "en": "HPD"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {

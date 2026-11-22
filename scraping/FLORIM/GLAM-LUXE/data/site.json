@@ -355,6 +355,20 @@
         "label": "Resistance to low concentrations of acids and alkali",
         "note": "The 6 mm sheet prints a class per surface (LB, LA) and the collected value keeps one with the requirement run in; the 9 mm row was not collected."
       }
+    ],
+    "unreadNorms": [
+      {
+        "label": "Surface quality",
+        "note": "GLAM-LUXE-technical-features-en.pdf, pages 1 and 2, seen rendered: the Reference standard column prints ISO 10545-2 in one cell beside the five dimensional rows and surface quality; collected.json does not tie it to this row."
+      },
+      {
+        "label": "Bending strength in N/mm2",
+        "note": "GLAM-LUXE-technical-features-en.pdf, pages 1 and 2, seen rendered: the Reference standard column prints ISO 10545-4 in one cell beside breaking and bending strength; collected.json ties it to breaking strength only (the 9 mm row, corrected above)."
+      },
+      {
+        "label": "Resistance to deep abrasion",
+        "note": "GLAM-LUXE-technical-features-en.pdf, pages 1 and 2, seen rendered: the Reference standard column prints ISO 10545-6 beside this row; collected.json does not tie it."
+      }
     ]
   },
   "decorProducts": {

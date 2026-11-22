@@ -189,7 +189,7 @@ describe("mapCollection", () => {
     expect(record.media.card).toMatchObject({ src: "/media/fantini/nostromo/card.webp", width: 1200, height: 1000, rights: "review" });
     expect(record.media.hero).toMatchObject({ src: "/media/fantini/nostromo/hero.webp", width: 2400, height: 1200, rights: "review" });
     expect(record.media.card.alt.el).toMatch(/Nostromo/);
-    expect(record.media.hero.alt.en).toMatch(/Nostromo/);
+    expect(record.media.hero?.alt.en).toMatch(/Nostromo/);
   });
 
   it("names the designer, the materials and the finish count as key facts, and holds the downloads as requests", () => {
@@ -275,15 +275,17 @@ describe("mapProduct", () => {
     ]);
   });
 
-  it("keeps the flow table as printed, with the Greek decimal comma in the Greek values", () => {
+  it("keeps the flow table as printed, with the Greek decimal comma in the Greek values, and no norm where the sheet prints none", () => {
     expect(record.technical).toEqual({
       columns: ["0,5", "1"],
       source: {
         el: "Φύλλο στοιχείων προϊόντος Fantini ENG_NOSTROMO_E904WF_1775896028.pdf: η πίεση (bar) στην επικεφαλίδα, η παροχή (l/min) στη γραμμή",
         en: "Fantini product details sheet ENG_NOSTROMO_E904WF_1775896028.pdf: pressure (bar) in the header, flow rate (l/min) in the row",
       },
-      rows: [{ label: { el: "Παροχή (l/min) ανά πίεση (bar)", en: "Flow rate (l/min) at pressure (bar)" }, norm: null, values: [{ el: "2,84", en: "2.84" }, { el: "3,96", en: "3.96" }] }],
+      rows: [{ label: { el: "Παροχή (l/min) ανά πίεση (bar)", en: "Flow rate (l/min) at pressure (bar)" }, norm: "", values: [{ el: "2,84", en: "2.84" }, { el: "3,96", en: "3.96" }] }],
     });
+    const printed = { ...product().technical!, rows: [{ label: "Flow rate (l/min) at pressure (bar)", norm: "EN 200", values: ["2.84"] }] };
+    expect(mapProduct(product({ technical: printed }), context).technical?.rows[0]?.norm).toBe("EN 200");
   });
 
   it("carries unknown and the source with its local file path, and omits technical when the sheet prints none", () => {

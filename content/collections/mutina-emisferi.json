@@ -33,7 +33,8 @@
     "The two profiles have no picture and no record; their sizes are printed only beside a drawing whose numbers the text does not explain.",
     "The wall anchoring schemes and their maximum sizes are drawings; their pairing is not shown until the rendered sheet is seen.",
     "The packing table is printed in the technical sheet and not shown.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, Emisferi page (en): its introduction without «new» and «vibrant», and its feature on the material and dimensions without «generous» and «larger than most ceramic bricks currently available on the market») and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, Emisferi page (en): its introduction without «new» and «vibrant», and its feature on the material and dimensions without «generous» and «larger than most ceramic bricks currently available on the market») and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», through the site's technical glossary (scripts/lib/digest/technical-glossary.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
   ],
   "name": "Emisferi",
   "brand": "mutina",
@@ -47,12 +48,7 @@
     "el": "Το Emisferi είναι τρισδιάστατο στοιχείο που σχεδίασε το Note (design studio) για τη Mutina και μετατρέπει τον τοίχο σε ρυθμική και διαπερατή επιφάνεια. Κατασκευάζεται από εφυαλωμένο κεραμικό με την τεχνική της χύτευσης (slip casting), σε διαστάσεις 33×33×10 cm.",
     "en": "Emisferi is the three-dimensional element designed by Note (design studio) for Mutina, transforming the wall into a rhythmic and permeable surface. It is made of glazed ceramic using the slip-casting technique, in 33×33×10 cm."
   },
-  "facts": [
-    {
-      "el": "3 χρώματα: Beige, Light Blue, Brown",
-      "en": "3 colours: Beige, Light Blue, Brown"
-    }
-  ],
+  "facts": [],
   "keyFacts": [
     {
       "label": {
@@ -77,6 +73,13 @@
         "el": "Mutina adhesive, οργανική κόλλα χωρίς διαλύτες, πωλείται χωριστά",
         "en": "Mutina adhesive: solvents-free, eco-friendly organic adhesive, sold separately"
       }
+    },
+    {
+      "label": {
+        "el": "Συμπληρωματικά τεμάχια",
+        "en": "Complementary pieces"
+      },
+      "value": "Linear profile 300, Top profile 300"
     }
   ],
   "colours": [
@@ -107,7 +110,7 @@
         "thickness": "10 cm",
         "codes": {},
         "note": {
-          "el": "Πραγματικό μέγεθος 33x33x10 cm with a tolerance of 5 mm (artisanal product)",
+          "el": "Πραγματικό μέγεθος 33x33x10 cm με ανοχή 5 mm (χειροποίητο προϊόν)",
           "en": "Real size 33x33x10 cm with a tolerance of 5 mm (artisanal product)"
         }
       }
@@ -149,7 +152,10 @@
   },
   "technical": {
     "columns": [
-      "Value required",
+      {
+        "el": "Απαιτούμενη τιμή",
+        "en": "Value required"
+      },
       "Emisferi"
     ],
     "source": {
@@ -232,9 +238,9 @@
           "el": "Πιστοποίηση LEED 4.1",
           "en": "LEED CERTIFICATION 4.1"
         },
-        "norm": null,
+        "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "5% ανακυκλωμένο υλικό",
             "en": "5% recycled material"
@@ -246,9 +252,9 @@
           "el": "Εκπομπή VOC",
           "en": "VOC Emission"
         },
-        "norm": null,
+        "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request"
@@ -260,9 +266,9 @@
           "el": "Δήλωση περιεχομένου",
           "en": "Declaration of Contents"
         },
-        "norm": null,
+        "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request"
@@ -274,9 +280,9 @@
           "el": "SDS",
           "en": "SDS"
         },
-        "norm": null,
+        "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request"
@@ -288,9 +294,9 @@
           "el": "BPD3",
           "en": "BPD3"
         },
-        "norm": null,
+        "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request"
@@ -302,9 +308,9 @@
           "el": "HPD",
           "en": "HPD"
         },
-        "norm": null,
+        "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request"

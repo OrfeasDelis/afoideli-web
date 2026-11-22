@@ -45,7 +45,8 @@
     "No code or availability table ties a plain tile colour or finish to a size: the page prints one sentence for all sizes, so every size of every colour and finish is «on request».",
     "The layout suggestions, the laying advice and the packing tables are printed in the catalogue and sheets, offered among the downloads, and not shown.",
     "Mutina prints the plain tiles' sizes with two sets of inch values: «15·15 cm (7”·7”)», «15·30 cm (7”·12”)», «30·30 cm (12”·12”)» on the collection page; «15·15 cm (6”·6”)», «15·30 cm (6”·12”)», «30·30 cm (12”·12”)» in the catalogue (page 35) and the technical sheet (page 18), seen on the rendered pages. The size rows are not shown until Mutina confirms the inch values; the sizes are stated in centimetres as the catalogue's PLAIN TILES page prints them alone, «15x15 cm, 15x30 cm, 30x30 cm».",
-    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, Faces & Figures page (en): its first sentence, and its sentence on the plain tiles without «earth-inspired») and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, Faces & Figures page (en): its first sentence, and its sentence on the plain tiles without «earth-inspired») and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», through the site's technical glossary (scripts/lib/digest/technical-glossary.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
   ],
   "name": "Faces & Figures",
   "brand": "mutina",
@@ -256,7 +257,10 @@
   },
   "technical": {
     "columns": [
-      "Value required",
+      {
+        "el": "Απαιτούμενη τιμή",
+        "en": "Value required"
+      },
       "Faces & Figures",
       "Body"
     ],
@@ -393,7 +397,7 @@
           "el": "DCOF",
           "en": "DCOF"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           ">= 0,42",
           {
@@ -423,7 +427,7 @@
           "el": "Εκπομπή VOC",
           "en": "VOC Emission"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -441,7 +445,7 @@
           "el": "Δήλωση περιεχομένου",
           "en": "Declaration of Contents"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -459,7 +463,7 @@
           "el": "EPD",
           "en": "EPD"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -474,7 +478,7 @@
           "el": "SDS",
           "en": "SDS"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -492,7 +496,7 @@
           "el": "Red List Building Materials",
           "en": "Red List Building Materials"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -507,7 +511,7 @@
           "el": "BPD3",
           "en": "BPD3"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {
@@ -522,7 +526,7 @@
           "el": "HPD",
           "en": "HPD"
         },
-        "norm": null,
+        "norm": "",
         "values": [
           "",
           {

@@ -19,12 +19,7 @@
     "source": "Mutina, Emisferi page (en): its introduction without «new» and «vibrant», and its feature on the material and dimensions without «generous» and «larger than most ceramic bricks currently available on the market»",
     "greek": "translated"
   },
-  "facts": [
-    {
-      "el": "3 χρώματα: Beige, Light Blue, Brown",
-      "en": "3 colours: Beige, Light Blue, Brown"
-    }
-  ],
+  "facts": [],
   "keyFacts": [
     {
       "label": {
@@ -35,6 +30,13 @@
         "el": "Mutina adhesive, οργανική κόλλα χωρίς διαλύτες, πωλείται χωριστά",
         "en": "Mutina adhesive: solvents-free, eco-friendly organic adhesive, sold separately"
       }
+    },
+    {
+      "label": {
+        "el": "Συμπληρωματικά τεμάχια",
+        "en": "Complementary pieces"
+      },
+      "value": "Linear profile 300, Top profile 300"
     }
   ],
   "glossary": {
@@ -144,6 +146,38 @@
         "heading": "Emisferi",
         "value": "value"
       }
+    ],
+    "blanks": [
+      {
+        "label": "LEED CERTIFICATION 4.1",
+        "column": "Value required",
+        "note": "TechnicalFeatures__Emisferi.pdf, English part, page 10, seen rendered: the VALUE REQUIRED cell of this row is printed empty."
+      },
+      {
+        "label": "VOC Emission",
+        "column": "Value required",
+        "note": "TechnicalFeatures__Emisferi.pdf, English part, page 10, seen rendered: the VALUE REQUIRED cell of this row is printed empty."
+      },
+      {
+        "label": "Declaration of Contents",
+        "column": "Value required",
+        "note": "TechnicalFeatures__Emisferi.pdf, English part, page 10, seen rendered: the VALUE REQUIRED cell of this row is printed empty."
+      },
+      {
+        "label": "SDS",
+        "column": "Value required",
+        "note": "TechnicalFeatures__Emisferi.pdf, English part, page 10, seen rendered: the VALUE REQUIRED cell of this row is printed empty."
+      },
+      {
+        "label": "BPD3",
+        "column": "Value required",
+        "note": "TechnicalFeatures__Emisferi.pdf, English part, page 10, seen rendered: the VALUE REQUIRED cell of this row is printed empty."
+      },
+      {
+        "label": "HPD",
+        "column": "Value required",
+        "note": "TechnicalFeatures__Emisferi.pdf, English part, page 10, seen rendered: the VALUE REQUIRED cell of this row is printed empty."
+      }
     ]
   },
   "products": {
@@ -217,7 +251,7 @@
     "collection.year": "The year the design was presented; the record has no field for a year.",
     "collection.mutinaCalls": "The collector's record of how Mutina's pages name the collection and its line.",
     "collection.designerText": "The designer's biography and quotation: the content rules publish no designer quotation.",
-    "collection.complementaryPieces": "The two profiles, shown by name in the element's «Συμπληρωματικά τεμάχια»; their own descriptions and sizes are not shown (unknown).",
+    "collection.complementaryPieces": "The two profiles, shown by name as the collection's key fact «Συμπληρωματικά τεμάχια» and in the element's facts, as the technical sheet's «complementary pieces» row prints them; their own descriptions and sizes are not shown (unknown).",
     "collection.drawingText": "The numbers of the profiles' drawing, which the text does not explain (unknown).",
     "collection.adhesive": "Shown as the key fact «Κόλλα / Adhesive».",
     "collection.laying": "The laying tips: the use is shown, the adhesive as a key fact; the rest is in the technical sheet offered among the downloads.",

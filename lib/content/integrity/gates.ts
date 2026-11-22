@@ -2,7 +2,8 @@
 //   Every stage: a placeholder record holds no measured value (every number but an image's pixel size and the listing
 //   order); a swatch is an image path, never a colour value.
 //   Production only: the site record is published; a published record names a source, has no flags, has cleared
-//   rights on every image with a file and no null inside a declared row (format rows, technical rows, key facts);
+//   rights on every image with a file and no null inside a declared row (format rows, technical rows, key facts; a
+//   technical row whose source prints no norm holds "", which passes, and null is a norm no one has read);
 //   and references no hidden record. Values stored as printed are kept so by the schemas' types (strings as
 //   printed, millimetres as numbers) and by lib/format.ts, which never rounds.
 import { problem } from "../problems.ts";
@@ -48,21 +49,30 @@ export function swatchGate(entries: readonly RecordEntry[]): Problem[] {
 }
 
 const NULL_IN_ROW = "a published record has no null inside a declared row: state the value as the source prints it, or remove the row";
+/** A technical row's norm: null is a norm no one has read; a row whose source prints none holds "" (round 17, wave 6). */
+const NULL_NORM = 'a published record has no technical norm no one has read: state it as the source prints it, "" where the source prints none, or remove the row';
 
-function nullsInRows({ path, value }: Node): (readonly (string | number)[])[] {
+interface NullInRow {
+  readonly path: readonly (string | number)[];
+  readonly message: string;
+}
+
+const atPath = (path: readonly (string | number)[], message = NULL_IN_ROW): NullInRow => ({ path, message });
+
+function nullsInRows({ path, value }: Node): NullInRow[] {
   if (isFormatRow(value)) {
     return [
-      ...(value.thickness === null ? [[...path, "thickness"]] : []),
-      ...Object.entries(value.codes).flatMap(([key, code]) => (code === null ? [[...path, "codes", key]] : [])),
+      ...(value.thickness === null ? [atPath([...path, "thickness"])] : []),
+      ...Object.entries(value.codes).flatMap(([key, code]) => (code === null ? [atPath([...path, "codes", key])] : [])),
     ];
   }
   if (isTechRow(value)) {
     return [
-      ...(value.norm === null ? [[...path, "norm"]] : []),
-      ...value.values.flatMap((item, i) => (item === null ? [[...path, "values", i]] : [])),
+      ...(value.norm === null ? [atPath([...path, "norm"], NULL_NORM)] : []),
+      ...value.values.flatMap((item, i) => (item === null ? [atPath([...path, "values", i])] : [])),
     ];
   }
-  return isSpecRow(value) && value.value === null ? [[...path, "value"]] : [];
+  return isSpecRow(value) && value.value === null ? [atPath([...path, "value"])] : [];
 }
 
 function publishedRecord(entry: RecordEntry, index: ContentIndex): Problem[] {
@@ -78,7 +88,7 @@ function publishedRecord(entry: RecordEntry, index: ContentIndex): Problem[] {
         ? [problem(entry.file, [...path, "rights"], "gate-published", `"${value.rights}": an image with a file on a published record has cleared rights`)]
         : [],
     ),
-    ...nodes.flatMap(nullsInRows).map((path) => problem(entry.file, path, "gate-published", NULL_IN_ROW)),
+    ...nodes.flatMap(nullsInRows).map(({ path, message }) => problem(entry.file, path, "gate-published", message)),
     ...referencesOf(entry).flatMap(({ path, target }) => {
       const status = targetStatus(target, index);
       return status === null || status === "published"
