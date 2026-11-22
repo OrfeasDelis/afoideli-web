@@ -49,7 +49,7 @@ describe("a key fact the sidecar states as printed, marked words: true", () => {
     const { collection } = digestCollection(input(collected, sidecar(true)));
     expect(collection.keyFacts.at(-1)).toEqual({
       label: { el: "Μεγέθη", en: "Sizes" },
-      value: { el: "Άκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 1200 MM · Φύλλα 3130 (κατεύθυνση νερών) × 600 MM", en: SIZES },
+      value: { el: `Άκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 1200${NBSP}MM · Φύλλα 3130 (κατεύθυνση νερών) × 600${NBSP}MM`, en: SIZES.replace(/ MM/g, `${NBSP}MM`) },
     });
     expect(collection.unknown?.some((line) => line.startsWith("The source prints no Greek: on the Greek page the key facts give the printed words «RIGID PANELS» as «Άκαμπτα πάνελ»"))).toBe(true);
     expect(() => CollectionSchema.parse(collection)).not.toThrow();
@@ -57,7 +57,7 @@ describe("a key fact the sidecar states as printed, marked words: true", () => {
 
   it("keeps the print in both languages without the mark", () => {
     const { collection } = digestCollection(input(collected, sidecar(false)));
-    expect(collection.keyFacts.at(-1)?.value).toBe(SIZES);
+    expect(collection.keyFacts.at(-1)?.value).toBe(SIZES.replace(/ MM/g, `${NBSP}MM`));
   });
 
   it("refuses the mark on a key fact the sidecar writes in both languages", () => {

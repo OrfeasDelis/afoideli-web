@@ -34,20 +34,22 @@ describe("a tile collection: colours × surfaces × codes", () => {
     const { formats } = tile().collection;
 
     expect(formats).toEqual({
-      natural: [{ format: "5x30 cm - 2”x12”", thickness: 8, codes: { alba: "TS01", notte: "TS02" } }],
-      rigata: [{ format: "5x30 cm - 2”x12”", thickness: 8, codes: { alba: "TS03", notte: "TS04" } }],
+      natural: [{ format: `5x30${NBSP}cm - 2”x12”`, thickness: 8, codes: { alba: "TS01", notte: "TS02" } }],
+      rigata: [{ format: `5x30${NBSP}cm - 2”x12”`, thickness: 8, codes: { alba: "TS03", notte: "TS04" } }],
     });
   });
 
   it("notes a row's printed real size, in the sidecar glossary's Greek when the glossary gives it whole, else as printed (round 17, wave 6)", () => {
     const REAL = "5x30 cm with a tolerance of 1 mm (test piece)";
+    // A figure and its unit stay on one line on the page (CN-20): the record joins them with a non-breaking space.
+    const SET_REAL = `5x30${NBSP}cm with a tolerance of 1${NBSP}mm (test piece)`;
     const collected = edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!, { realSize: REAL }));
     const note = (site: unknown) => digestCollection(input(collected, site)).collection.formats.natural?.[0]?.note;
 
-    expect(note(TILE_SIDECAR)).toEqual({ el: `Πραγματικό μέγεθος ${REAL}`, en: `Real size ${REAL}` });
+    expect(note(TILE_SIDECAR)).toEqual({ el: `Πραγματικό μέγεθος ${SET_REAL}`, en: `Real size ${SET_REAL}` });
     expect(note(edited(TILE_SIDECAR, (s) => Object.assign(s.glossary, { [REAL]: "5x30 cm με ανοχή 1 mm (δοκιμαστικό τεμάχιο)" })))).toEqual({
-      el: "Πραγματικό μέγεθος 5x30 cm με ανοχή 1 mm (δοκιμαστικό τεμάχιο)",
-      en: `Real size ${REAL}`,
+      el: `Πραγματικό μέγεθος 5x30${NBSP}cm με ανοχή 1${NBSP}mm (δοκιμαστικό τεμάχιο)`,
+      en: `Real size ${SET_REAL}`,
     });
   });
 
@@ -56,9 +58,9 @@ describe("a tile collection: colours × surfaces × codes", () => {
     const one = digestCollection(input(TILE_COLLECTED, withheld(["TS03"]))).collection;
     const both = digestCollection(input(TILE_COLLECTED, withheld(["TS03", "TS04"]))).collection;
 
-    expect(one.formats.rigata).toEqual([{ format: "5x30 cm - 2”x12”", thickness: 8, codes: { notte: "TS04" } }]);
+    expect(one.formats.rigata).toEqual([{ format: `5x30${NBSP}cm - 2”x12”`, thickness: 8, codes: { notte: "TS04" } }]);
     expect(one.unknown).toContain("TS03: the two sources print it under different colours.");
-    expect(both.formats).toEqual({ natural: [{ format: "5x30 cm - 2”x12”", thickness: 8, codes: { alba: "TS01", notte: "TS02" } }] });
+    expect(both.formats).toEqual({ natural: [{ format: `5x30${NBSP}cm - 2”x12”`, thickness: 8, codes: { alba: "TS01", notte: "TS02" } }] });
     expect(() => CollectionSchema.parse(both)).not.toThrow();
     expect(() => digestCollection(input(TILE_COLLECTED, withheld(["TS99"])))).toThrow(/site\.json: withheld\[0\]\.code: "TS99" is printed in no size or decor row/);
   });
@@ -253,7 +255,7 @@ describe("surfaces as the options: a range the source names by texture, one size
   it("writes the one size under no surface, with no code since none is printed", () => {
     const collection = textures();
 
-    expect(collection.formats).toEqual({ _: [{ format: "160x320 cm", thickness: 12, codes: {} }] });
+    expect(collection.formats).toEqual({ _: [{ format: `160x320${NBSP}cm`, thickness: 12, codes: {} }] });
     expect(collection.thickness).toEqual([12]);
     expect(collection.material).toEqual({});
   });
@@ -282,15 +284,19 @@ describe("a minimal collection: one captioned photograph and a use", () => {
 // Wave 5: a thickness the maker prints in another unit or in another order («10 cm», «mm. 15 (nobile 4 mm.)*») is stored
 // and shown as printed, never converted; one printed «N mm» is still stored as its number, as every record so far.
 describe("a thickness printed in another unit or order", () => {
-  it.each([["0,8 cm"], ["mm. 15 (nobile 4 mm.)*"], ["10 cm"]])("keeps %s as printed in the size row, the surface and the collection", (printed) => {
+  it.each([
+    ["0,8 cm", `0,8${NBSP}cm`],
+    ["mm. 15 (nobile 4 mm.)*", `mm. 15 (nobile 4${NBSP}mm.)*`],
+    ["10 cm", `10${NBSP}cm`],
+  ])("keeps %s as printed in the size row, the surface and the collection, its figure joined to its unit", (printed, shown) => {
     // The fixture's introduction quotes «8 mm», which these rows no longer print: it leaves the thickness out.
     const site = edited(TILE_SIDECAR, (s) => Object.assign(s.copy, { intro: { el: s.copy.intro.el.replace(", πάχους 8 mm", ""), en: s.copy.intro.en.replace(", 8 mm thick", "") } }));
     const { collection } = digestCollection(input(edited(TILE_COLLECTED, (c) => c.collection.sizes.forEach((row) => Object.assign(row, { thickness: printed }))), site));
     const rows = Object.values(collection.formats).flat();
     expect(rows.length).toBeGreaterThan(0);
-    for (const row of rows) expect(row.thickness).toBe(printed);
-    expect(collection.thickness).toEqual([printed]);
-    for (const surface of collection.surfaces) expect(surface.thickness.every((value) => value === printed)).toBe(true);
+    for (const row of rows) expect(row.thickness).toBe(shown);
+    expect(collection.thickness).toEqual([shown]);
+    for (const surface of collection.surfaces) expect(surface.thickness.every((value) => value === shown)).toBe(true);
     expect(() => CollectionSchema.parse(collection)).not.toThrow();
   });
 
@@ -343,7 +349,7 @@ describe("named size rows, withheld formats and the format legend", () => {
   it("puts each row's printed name before its size, never in its label, and drops a withheld one, naming why in unknown", () => {
     const { collection } = digestCollection(input(named, site({ withheldFormats: [{ name: "DOUBT", note: "Its length differs between the pages." }] })));
     const rows = Object.values(collection.formats).flat();
-    expect(rows.map((row) => row.format)).toEqual(["LISTELLO: 5x30 cm* - 2”x12”", "LISTELLO: 5x30 cm* - 2”x12”"]);
+    expect(rows.map((row) => row.format)).toEqual([`LISTELLO: 5x30${NBSP}cm* - 2”x12”`, `LISTELLO: 5x30${NBSP}cm* - 2”x12”`]);
     expect(rows.map((row) => row.label)).toEqual([undefined, undefined]);
     expect(collection.unknown).toContain("Its length differs between the pages.");
   });

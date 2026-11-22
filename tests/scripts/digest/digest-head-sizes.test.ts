@@ -5,7 +5,7 @@
 import { describe, expect, it } from "vitest";
 import { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
-import { edited, input, MINIMAL_COLLECTED, MINIMAL_SIDECAR } from "./fixtures.ts";
+import { edited, input, MINIMAL_COLLECTED, MINIMAL_SIDECAR, NBSP } from "./fixtures.ts";
 
 const ROW = { realSize: null, surfaces: [], colours: [], codes: {}, sourceUrl: "Journal.pdf#page=4" };
 const MARKED = edited(MINIMAL_COLLECTED, (c) => {
@@ -33,7 +33,7 @@ describe("the sizes key fact, left out where the sizes tab lists the named forma
   it("states none with sizeFact false, and keeps every size row", () => {
     const { collection } = digestCollection(input(MARKED, site({ sizeFact: false })));
     expect(collection.keyFacts).toEqual([]);
-    expect(rows(collection).map((row) => row.format)).toEqual(["LISTELLO 90: 90x1.900 mm**", "SPINA 90: 90x620 mm"]);
+    expect(rows(collection).map((row) => row.format)).toEqual([`LISTELLO 90: 90x1.900${NBSP}mm**`, `SPINA 90: 90x620${NBSP}mm`]);
   });
 
   it("refuses sizeFact false for a record that prints no size", () => {
@@ -45,13 +45,13 @@ describe("the sizes key fact, left out where the sizes tab lists the named forma
 
 describe("one thickness stated once, where the rows print it with and without a legend mark (thickness)", () => {
   it("states both printed forms without it", () => {
-    expect(digestCollection(input(MARKED, site({}))).collection.thickness).toEqual(["mm. 15 (nobile 4 mm.)*", "mm. 15 (nobile 4 mm.)"]);
+    expect(digestCollection(input(MARKED, site({}))).collection.thickness).toEqual([`mm. 15 (nobile 4${NBSP}mm.)*`, `mm. 15 (nobile 4${NBSP}mm.)`]);
   });
 
   it("states the named form once, keeps each row's own, and puts the note in unknown", () => {
     const { collection } = digestCollection(input(MARKED, site({ thickness: { use: "mm. 15 (nobile 4 mm.)*", note: NOTE } })));
-    expect(collection.thickness).toEqual(["mm. 15 (nobile 4 mm.)*"]);
-    expect(rows(collection).map((row) => row.thickness)).toEqual(["mm. 15 (nobile 4 mm.)*", "mm. 15 (nobile 4 mm.)"]);
+    expect(collection.thickness).toEqual([`mm. 15 (nobile 4${NBSP}mm.)*`]);
+    expect(rows(collection).map((row) => row.thickness)).toEqual([`mm. 15 (nobile 4${NBSP}mm.)*`, `mm. 15 (nobile 4${NBSP}mm.)`]);
     expect(collection.formatLegend.map((entry) => entry.badge)).toEqual(["**", "*"]);
     expect(collection.unknown).toContain(NOTE);
     expect(() => CollectionSchema.parse(collection)).not.toThrow();

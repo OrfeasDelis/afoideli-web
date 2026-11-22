@@ -178,12 +178,12 @@ describe("a technical table", () => {
 
   it("lays the rows out in the sidecar's columns, one row per printed label, its norm and its values as printed", () => {
     expect(technical()).toEqual({
-      columns: ["6 mm", "9 mm"],
+      columns: [`6${NBSP}mm`, `9${NBSP}mm`],
       source: { el: "Τεχνικό φύλλο, σελίδα 11", en: "Technical sheet, page 11" },
       rows: [
         { label: { el: "Τύπος παραγωγής", en: "Production type" }, norm: "", values: [{ el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" }, { el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" }], span: true },
         { label: { el: "Απορρόφηση νερού", en: "Water absorption" }, norm: "ISO 10545-3", values: ["0,08%", "0,08%"], span: true },
-        { label: { el: "Φορτίο θραύσης", en: "Breaking strength" }, norm: "ISO 10545-4", values: ["1350 N", "2200 N"] },
+        { label: { el: "Φορτίο θραύσης", en: "Breaking strength" }, norm: "ISO 10545-4", values: [`1350${NBSP}N`, `2200${NBSP}N`] },
         { label: { el: "DCOF", en: "DCOF" }, norm: "", values: [null, "> 0,42"] },
       ],
     });
@@ -296,7 +296,7 @@ describe("a technical table's printed words on the Greek page (round 17, wave 6)
   it("gives a heading and a value the glossary's Greek for their words only, the English as printed", () => {
     const technical = digest().technical;
 
-    expect(technical?.columns).toEqual([{ el: "Απαιτούμενη τιμή", en: "Value required" }, "6 mm", "9 mm"]);
+    expect(technical?.columns).toEqual([{ el: "Απαιτούμενη τιμή", en: "Value required" }, `6${NBSP}mm`, `9${NBSP}mm`]);
     expect(technical?.rows.find((row) => row.label.en === "Slip resistance")?.values).toEqual(["–", null, { el: "R10 15x15 και 7,4x15 – ματ", en: "R10 15x15 and 7,4x15 – Matt" }]);
   });
 
@@ -308,7 +308,7 @@ describe("a technical table's printed words on the Greek page (round 17, wave 6)
       { el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" },
       { el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" },
     ]);
-    expect(tile(TECH_COLLECTED, TECH_SIDECAR, TECH_TEXTS).collection.technical?.columns).toEqual(["6 mm", "9 mm"]);
+    expect(tile(TECH_COLLECTED, TECH_SIDECAR, TECH_TEXTS).collection.technical?.columns).toEqual([`6${NBSP}mm`, `9${NBSP}mm`]);
   });
 
   it("says in unknown which printed words the Greek translates, and says nothing when it translates none", () => {
@@ -529,8 +529,8 @@ describe("colours printed with their surface's word", () => {
       alba: { natural: { src: "/media/brand-test/tessera/t-p4-1.webp", swatch: "/media/brand-test/tessera/t-p4-1.webp" }, rigata: { src: "/media/brand-test/tessera/t-p4-2.webp", swatch: "/media/brand-test/tessera/t-p4-2.webp" } },
     });
     expect(collection.formats).toEqual({
-      natural: [{ format: "5x30 cm - 2”x12”", thickness: 8, codes: { alba: "TS01", notte: "TS02" } }],
-      rigata: [{ format: "5x30 cm - 2”x12”", thickness: 8, codes: { alba: "TS03", notte: "TS04" } }],
+      natural: [{ format: `5x30${NBSP}cm - 2”x12”`, thickness: 8, codes: { alba: "TS01", notte: "TS02" } }],
+      rigata: [{ format: `5x30${NBSP}cm - 2”x12”`, thickness: 8, codes: { alba: "TS03", notte: "TS04" } }],
     });
   });
 

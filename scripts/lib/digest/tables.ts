@@ -7,7 +7,7 @@ import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import type { Context } from "./context.ts";
 import { refuse } from "./schemas.ts";
-import { checkCopy, printedText } from "./text.ts";
+import { checkCopy, printedText, typeset } from "./text.ts";
 
 type SiteCollection = z.output<typeof CollectionSchema>;
 type Row = Readonly<Record<string, unknown>>;
@@ -69,7 +69,7 @@ export function mapCodes(ctx: Context): SiteCollection["codes"] {
   const builds = map.builds.map((build, at) => {
     if (!versions.some((version) => version.name === build.version)) refuse(ctx.files.site, `codes.builds[${at}].version`, `no version of collected.json is "${build.version}"`);
     build.facts.forEach((fact, index) => checkCopy(ctx, `codes.builds[${at}].facts[${index}]`, fact, printed));
-    return { name: build.name, facts: [...build.facts] };
+    return { name: build.name, facts: build.facts.map((fact) => typeset(fact)) };
   });
   const images = ctx.collected.collection.images;
   const codes = models.map((model) => {

@@ -181,7 +181,7 @@
   "formats": {
     "glossy": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 9,
         "codes": {
           "apuano-oro": "793991",
@@ -197,7 +197,7 @@
         }
       },
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793599",
@@ -213,7 +213,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793590",
@@ -229,7 +229,7 @@
         }
       },
       {
-        "format": "120x280 cm",
+        "format": "120x280 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793562",
@@ -247,7 +247,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 9,
         "codes": {
           "apuano-oro": "793980",
@@ -265,7 +265,7 @@
     ],
     "matte-silk": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793600",
@@ -278,7 +278,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793591",
@@ -291,7 +291,7 @@
         }
       },
       {
-        "format": "120x280 cm",
+        "format": "120x280 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793567",
@@ -307,7 +307,7 @@
     ],
     "grip": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 9,
         "codes": {
           "apuano-oro": "794001",
@@ -325,7 +325,7 @@
     ],
     "matte-r10": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 9,
         "codes": {
           "apuano-oro": "793743",
@@ -341,7 +341,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 9,
         "codes": {
           "apuano-oro": "793693",
@@ -359,7 +359,7 @@
     ],
     "matte-leather": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 6,
         "codes": {
           "mahal": "793598",
@@ -370,7 +370,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 6,
         "codes": {
           "mahal": "793589",
@@ -381,7 +381,7 @@
         }
       },
       {
-        "format": "120x280 cm",
+        "format": "120x280 cm",
         "thickness": 6,
         "codes": {
           "mahal": "793570",
@@ -544,8 +544,8 @@
   },
   "technical": {
     "columns": [
-      "6 mm",
-      "9 mm"
+      "6 mm",
+      "9 mm"
     ],
     "source": {
       "el": "Florim, GLAM LUXE – Technical Features (αγγλικά): σελίδα 1 για τα 6 mm, σελίδα 2 για τα 9 mm· τύπος παραγωγής και ρεκτιφιέ από τον πίνακα χρωμάτων της σελίδας της συλλογής",
@@ -650,12 +650,12 @@
         "norm": "ISO 10545-4",
         "values": [
           {
-            "el": "≥ 700 Μέση τιμή 1350 N",
-            "en": "≥ 700 Average value 1350 N"
+            "el": "≥ 700 Μέση τιμή 1350 N",
+            "en": "≥ 700 Average value 1350 N"
           },
           {
-            "el": "≥ 1300 Μέση τιμή 2200 N",
-            "en": "≥ 1300 Average value 2200 N"
+            "el": "≥ 1300 Μέση τιμή 2200 N",
+            "en": "≥ 1300 Average value 2200 N"
           }
         ]
       },
@@ -667,12 +667,12 @@
         "norm": "ISO 10545-4",
         "values": [
           {
-            "el": "≥ 35 Μέση τιμή 52 N/mm2",
-            "en": "≥ 35 Average value 52 N/mm2"
+            "el": "≥ 35 Μέση τιμή 52 N/mm2",
+            "en": "≥ 35 Average value 52 N/mm2"
           },
           {
-            "el": "≥ 35 Μέση τιμή 50 N/mm2",
-            "en": "≥ 35 Average value 50 N/mm2"
+            "el": "≥ 35 Μέση τιμή 50 N/mm2",
+            "en": "≥ 35 Average value 50 N/mm2"
           }
         ]
       },
@@ -684,12 +684,12 @@
         "norm": "ISO 10545-6",
         "values": [
           {
-            "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
-            "en": "≤ 175 mm3 Average value 140 mm3"
+            "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
+            "en": "≤ 175 mm3 Average value 140 mm3"
           },
           {
-            "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
-            "en": "≤ 175 mm3 Average value 140 mm3"
+            "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
+            "en": "≤ 175 mm3 Average value 140 mm3"
           }
         ],
         "span": true

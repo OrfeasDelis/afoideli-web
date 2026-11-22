@@ -5,7 +5,7 @@
 import { describe, expect, it } from "vitest";
 import { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
-import { edited, input, MINIMAL_COLLECTED, MINIMAL_SIDECAR } from "./fixtures.ts";
+import { edited, input, MINIMAL_COLLECTED, MINIMAL_SIDECAR, NBSP } from "./fixtures.ts";
 
 const ROWS = [
   { pdfPage: 1, article: "RIVA240 prof. 40 + RIVA4045 prof. 40", materialEn: "Marble as per our samples.", overflowEn: "NO", labels: ["LAVABO DECENTRATO", "OFF CENTER SINK"] },
@@ -113,7 +113,7 @@ describe("codes printed in captions, and builds", () => {
     const [photo] = collection.codes?.codes[0]?.photos ?? [];
     expect(photo).toMatchObject({ src: null, width: null, height: null, caption: { el: "FLOOR: ROTTA Pietra", en: "FLOOR: ROTTA Pietra" } });
     expect(collection.codes?.codes[1]?.photos).toEqual([]);
-    expect(collection.codes?.builds).toEqual([{ name: CODES.builds[0]!.name, facts: CODES.builds[0]!.facts }]);
+    expect(collection.codes?.builds).toEqual([{ name: CODES.builds[0]!.name, facts: [{ el: `Πάχος πλαισίου 5,4${NBSP}cm`, en: `Frame thickness 5.4${NBSP}cm` }] }]);
     expect(collection.codes?.note).toEqual(CODES.note);
     expect(pictures.filter((job) => job.from.endsWith("r-p10-1.jpeg")).length).toBeLessThanOrEqual(1);
     expect(() => CollectionSchema.parse(collection)).not.toThrow();

@@ -13,7 +13,7 @@ import { pictureJob, type PictureJob } from "./media.ts";
 import type { Collected } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { formatText, sizeText } from "./size-words.ts";
-import { escapeRegExp, textValue, typeset, type Words } from "./text.ts";
+import { escapeRegExp, nbsp, textValue, typeset, typesetText, type Words } from "./text.ts";
 
 type SiteCollection = z.output<typeof CollectionSchema>;
 type Option = SiteCollection["colours"][number];
@@ -113,7 +113,7 @@ export function printedThickness(ctx: Context, field: string, printed: string): 
   const match = /^(\d+(?:[.,]\d+)?)\s?mm$/.exec(text);
   if (match?.[1] !== undefined) return Number(match[1].replace(",", "."));
   if (!/\d/.test(text) || !/(?:^|[^a-z])(?:mm|cm)(?![a-z])/i.test(text)) return refuse(ctx.files.collected, field, `"${printed}" prints no unit (mm or cm); the digest converts no value and adds no unit`);
-  return text;
+  return nbsp(text);
 }
 
 export interface RangeParts {
@@ -218,12 +218,13 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
     if (printed && Object.keys(codes).length === 0) dropped.add(name);
     // The printed real size; its Greek is the sidecar glossary's where the glossary gives the whole printed text (round 17,
     // wave 6: Emisferi's «… with a tolerance of 5 mm (artisanal product)», which its product's facts already give in Greek).
-    const note = row.realSize == null ? {} : { note: { el: `Πραγματικό μέγεθος ${ctx.site.glossary[row.realSize] ?? row.realSize}`, en: `Real size ${row.realSize}` } };
+    const note = row.realSize == null ? {} : { note: typeset({ el: `Πραγματικό μέγεθος ${ctx.site.glossary[row.realSize] ?? row.realSize}`, en: `Real size ${row.realSize}` }) };
     // A row's label is a badge of the format legend (SITE_PLAN.md 2.8, rule 3); the maker's name for the format is none,
     // so it leads the size as printed («DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**»), and the size's English
     // words read in Greek on Greek pages where the sidecar opts in (round 17, wave 6: sizeWords, size-words.ts; the Greek
     // is the site's one word list's, words.ts).
-    const format = formatText(ctx, row, field);
+    // Round 17, wave 8 (CN-20): a figure and the unit printed after it stay on one line.
+    const format = typesetText(formatText(ctx, row, field));
     return [surface?.id ?? NO_SURFACE, { format, thickness, codes, ...note }] as const;
   });
   const unused = Object.keys(row.codes).find((key) => !used.has(key));

@@ -15,7 +15,7 @@ import { NO_DESCRIPTION } from "./products.ts";
 import { printedThickness, provedImage } from "./range.ts";
 import type { CollectedDecorEntry } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
-import { textValue, typeset } from "./text.ts";
+import { nbsp, textValue, typeset } from "./text.ts";
 
 type SiteProduct = z.output<typeof ProductSchema>;
 type Source = SiteProduct["sources"][number];
@@ -90,7 +90,7 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
     const field = `collection.decors[${members[0]?.index ?? 0}]`;
     if (size === "") refuse(ctx.files.collected, `${field}.size`, "a decor product's row prints its size");
     return {
-      format: size,
+      format: nbsp(size),
       thickness: thickness === null ? null : printedThickness(ctx, `${field}.thickness`, thickness),
       codes: Object.fromEntries(members.map((row) => [finishId(row), row.code])),
     };

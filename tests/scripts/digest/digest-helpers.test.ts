@@ -41,4 +41,29 @@ describe("the digest's helpers", () => {
     expect(nbsp("Single-hole")).toBe("Single-hole");
     expect(nbsp("solid 12mm")).toBe("solid 12mm");
   });
+
+  // CN-20 (round 17, wave 8): every unit the makers print after a figure with a space, in the capitals printed.
+  it.each([
+    ["250 MM", `250${NBSP}MM`],
+    ["3000 (GRAIN DIRECTION) × 1200 MM", `3000 (GRAIN DIRECTION) × 1200${NBSP}MM`],
+    ["Average value 140 mm3", `Average value 140${NBSP}mm3`],
+    ["≥ 35 Average value 52 N/mm2", `≥ 35 Average value 52${NBSP}N/mm2`],
+    ["52 N/mm²", `52${NBSP}N/mm²`],
+    ["≥ 700 Average value 1350 N", `≥ 700 Average value 1350${NBSP}N`],
+    ["0,08 %", `0,08${NBSP}%`],
+    ["2.600 kg/m³", `2.600${NBSP}kg/m³`],
+    ["weighs about 30 kg", `weighs about 30${NBSP}kg`],
+    ["2,80 m", `2,80${NBSP}m`],
+  ])("joins «%s» to its unit", (printed, set) => {
+    expect(nbsp(printed)).toBe(set);
+  });
+
+  it.each([
+    ["a unit printed against its figure", "DC 12V, solid 12mm, 48cm"],
+    ["a letter that is no unit", "50 02 E903WF, 4 hole mixer, 2 / 3 way"],
+    ["a word that begins like a unit", "12 months, 3 Nordic, 2 MMX, 5 bars"],
+    ["a sign after N", "4 N°2"],
+  ])("leaves %s as printed", (_, printed) => {
+    expect(nbsp(printed)).toBe(printed);
+  });
 });

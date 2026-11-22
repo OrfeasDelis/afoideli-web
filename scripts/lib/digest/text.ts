@@ -5,16 +5,24 @@ import type { Context } from "./context.ts";
 import { refuse } from "./schemas.ts";
 
 const NBSP = " ";
-const UNIT_AFTER_NUMBER = /(\d) (cm|mm|l\/min|bar)\b/g;
+/**
+ * The units the makers print after a figure with a space, in the capitals printed, the longest first (round 17, wave 8,
+ * CN-20: «250 MM», «140 mm3», «52 N/mm²», «0,08 %», «2.600 kg/m³» as well as «mm», «cm», «l/min» and «bar»). A unit
+ * printed against its figure («12V», «12mm») has no space to join and stays as printed.
+ */
+const UNITS = ["kg/m³", "kg/m3", "N/mm²", "N/mm2", "l/min", "mm²", "mm³", "mm2", "mm3", "m²", "m³", "bar", "MM", "CM", "mm", "cm", "kg", "m", "N", "%"];
 
 /** A text as a regular expression matching it literally. */
 export function escapeRegExp(text: string): string {
   return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-/** A non-breaking space between a number and its unit, nowhere else. */
+/** A figure, the space after it, and one of the units, standing whole (no letter, digit or degree sign after it). */
+const UNIT_AFTER_NUMBER = new RegExp(`(\\d) (?=(?:${UNITS.map(escapeRegExp).join("|")})(?![\\p{L}\\p{N}°]))`, "gu");
+
+/** A non-breaking space between a number and its unit, nowhere else; every character the reader sees stays as it was. */
 export function nbsp(text: string): string {
-  return text.replace(UNIT_AFTER_NUMBER, `$1${NBSP}$2`);
+  return text.replace(UNIT_AFTER_NUMBER, `$1${NBSP}`);
 }
 
 export interface Words {
@@ -94,6 +102,11 @@ export function checkIntro(ctx: Context, field: string, copy: Words, printed: st
     if (count > INTRO_SENTENCES) refuse(ctx.files.site, `${field}.${lang}`, `${count} sentences; an introduction has two at most`);
   }
   checkCopy(ctx, field, copy, printed);
+}
+
+/** A printed text, in one string or in both languages, with a non-breaking space between each figure and its unit (CN-20). */
+export function typesetText<T extends string | Words>(value: T): T {
+  return (typeof value === "string" ? nbsp(value) : { el: nbsp(value.el), en: nbsp(value.en) }) as T;
 }
 
 /** Copy with a non-breaking space between each number and its unit. */

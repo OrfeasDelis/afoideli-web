@@ -21,7 +21,7 @@ const rowsOf = (collection: ReturnType<typeof digestCollection>["collection"]) =
 describe("a size's printed English words, in Greek on Greek pages (sizeWords)", () => {
   it("keeps every size one printed string where the sidecar does not opt in", () => {
     const { collection } = digestCollection(input(WORDED, MINIMAL_SIDECAR));
-    expect(rowsOf(collection).map((row) => row.format)).toEqual(["LISTELLO 90: width 90 mm.* – length 1.900 mm**", "width 190 mm. – length 380 mm"]);
+    expect(rowsOf(collection).map((row) => row.format)).toEqual([`LISTELLO 90: width 90${NBSP}mm.* – length 1.900${NBSP}mm**`, `width 190${NBSP}mm. – length 380${NBSP}mm`]);
     expect(collection.keyFacts[0]?.value).toBe(`width 90${NBSP}mm.* – length 1.900${NBSP}mm** · width 190${NBSP}mm. – length 380${NBSP}mm`);
     expect(collection.unknown ?? []).not.toEqual(expect.arrayContaining([expect.stringMatching(/«width» reads/)]));
   });
@@ -29,10 +29,10 @@ describe("a size's printed English words, in Greek on Greek pages (sizeWords)", 
   it("gives each row's Greek its words in Greek, and its English as printed; figures, units, marks and the name unchanged", () => {
     const { collection } = digestCollection(input(WORDED, opted()));
     expect(rowsOf(collection).map((row) => row.format)).toEqual([
-      { el: "LISTELLO 90: πλάτος 90 mm.* – μήκος 1.900 mm**", en: "LISTELLO 90: width 90 mm.* – length 1.900 mm**" },
-      { el: "πλάτος 190 mm. – μήκος 380 mm", en: "width 190 mm. – length 380 mm" },
+      { el: `LISTELLO 90: πλάτος 90${NBSP}mm.* – μήκος 1.900${NBSP}mm**`, en: `LISTELLO 90: width 90${NBSP}mm.* – length 1.900${NBSP}mm**` },
+      { el: `πλάτος 190${NBSP}mm. – μήκος 380${NBSP}mm`, en: `width 190${NBSP}mm. – length 380${NBSP}mm` },
     ]);
-    expect(rowsOf(collection).map((row) => row.thickness)).toEqual(["mm. 15 (nobile 4 mm.)*", 15]);
+    expect(rowsOf(collection).map((row) => row.thickness)).toEqual([`mm. 15 (nobile 4${NBSP}mm.)*`, 15]);
     expect(() => CollectionSchema.parse(collection)).not.toThrow();
   });
 
@@ -65,7 +65,7 @@ describe("a size's printed English words, in Greek on Greek pages (sizeWords)", 
   it("leaves a size that prints none of the words one printed string", () => {
     const collected = edited(WORDED, (c) => Object.assign(c.collection.sizes[1]!, { size: "90x620 mm" }));
     const { collection } = digestCollection(input(collected, opted()));
-    expect(rowsOf(collection)[1]?.format).toBe("90x620 mm");
+    expect(rowsOf(collection)[1]?.format).toBe(`90x620${NBSP}mm`);
   });
 
   it("keeps a record's sizes as printed when it has codes and surfaces and does not opt in (the tile fixture)", () => {

@@ -287,7 +287,7 @@ function formatLegendOf(ctx: Context): SiteCollection["formatLegend"] {
   return ctx.site.formatLegend.map((entry, at) => {
     if (!printed.some((value) => value.includes(entry.badge))) refuse(ctx.files.site, `formatLegend[${at}].badge`, `"${entry.badge}" is printed in no size or thickness`);
     if (!source.includes(entry.meaning.en.replace(/\s+/g, " "))) refuse(ctx.files.site, `formatLegend[${at}].meaning.en`, `"${entry.meaning.en}" is not printed in collected.json`);
-    return { badge: entry.badge, meaning: entry.meaning };
+    return { badge: entry.badge, meaning: typeset(entry.meaning) };
   });
 }
 

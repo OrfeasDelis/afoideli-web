@@ -148,10 +148,10 @@ function valueOf(ctx: Context, value: string): Glossed<TechRow["values"][number]
   return { value: textValue(typeset({ el: glossed.el, en: value })), words: glossed.words };
 }
 
-/** A column heading: as printed (never re-spaced), with the word list's Greek for the words it prints. */
+/** A column heading: as printed, a figure joined to its unit (CN-20), with the word list's Greek for the words it prints. */
 function headingOf(heading: string): Glossed<TechTable["columns"][number]> {
   const glossed = greekWords(heading);
-  return { value: textValue({ el: glossed.el, en: heading }), words: glossed.words };
+  return { value: textValue(typeset({ el: glossed.el, en: heading })), words: glossed.words };
 }
 
 /**
