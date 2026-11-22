@@ -150,8 +150,11 @@ In order. **Repo** = the repository can ship it (R-45). **Admin** = only the ser
    folder and the environment file in a shared folder outside every release (R-44 option A). Not verified: that Next.js
    serves `public/media` through a symlink; check it on staging.
 4. **Build** (Repo script): `npm ci`, then `npm run build` with the production environment (`SITE_STAGE=production`,
-   `DS_PREVIEW=off`, `SITE_URL`), then `npm run content:check -- --stage=production`. The same environment must reach the
-   service (R-40 adds the guard).
+   `DS_PREVIEW=off`, `SITE_URL`, and `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY`, step 7), then `npm run content:check --
+   --stage=production`. The same environment must reach the service (R-40 adds the guard): the build reads the shared
+   environment file, as `.env.local` linked into the release or loaded into the build's environment. Without the key
+   each release in a new folder makes one of its own, the enquiry form's action changes its id, and a form a visitor
+   opened before the release cannot be sent after it (CD-07); with it the id stays the same from release to release.
 5. **Process supervisor** (Repo unit file, Admin installs): systemd runs `npm run serve -- --port=3000 --host=127.0.0.1
    --tunnel` as the service user, `Restart=on-failure`, `TimeoutStopSec` above serve's 30 s drain, `EnvironmentFile`
    mode 600. `npm run serve` itself supervises the two `next start` processes and shows publishes without a rebuild.
@@ -164,7 +167,10 @@ In order. **Repo** = the repository can ship it (R-45). **Admin** = only the ser
 7. **Environment, keys, password** (Admin, R-48): on the server, `npm run agent:keygen` (two keys, shown once: the agent
    key to the agent, the owner key to the owner's password manager), `npm run agent:keygen -- --site-password` for the
    staging period, the digests and `SITE_URL`, `SITE_STAGE`, `DS_PREVIEW`, `AGENT_DATA_DIR`, later the mail settings, in
-   the environment file. Never in git.
+   the environment file; and `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY`, 32 random bytes in base64 made once with
+   `node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"`, the same for every build and never
+   changed without reason (a change breaks, once, every form open at that moment; `lib/env.ts` refuses a key of the
+   wrong form and never prints it). Never in git.
 8. **Rate limits at the edge** (Repo template, Admin tunes): a strict zone for `/api`, a looser one for pages; the site
    password's and the API's own guards limit no guessing (docs/agent-api.md, Limits).
 9. **Backups** (Repo script, Admin schedules and stores): daily, off-site, of the shared folder (content, media, agent data

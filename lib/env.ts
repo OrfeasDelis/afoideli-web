@@ -15,6 +15,13 @@
 // SMTP_SECURITY default to 465 with TLS, or 587 with STARTTLS; SMTP_USER and SMTP_PASSWORD go together. A connection
 // without TLS (SMTP_SECURITY=none) is accepted only to a relay on this machine. No error repeats a mail setting's value:
 // the password is a secret, and the addresses are the owner's.
+//
+// NEXT_SERVER_ACTIONS_ENCRYPTION_KEY is Next.js's own (CD-07): next build derives every Server Action's id from it and
+// the server encrypts an action's bound values with it. Unset, each build makes a key of its own, so the enquiry form's
+// action changes its id with every release in a new folder and a form opened before the release cannot be sent after it.
+// Set once in the environment file that every build and every server reads, the ids stay the same. It is checked here
+// for the form Next.js needs (32 bytes in base64, an AES-256 key, as Next.js makes its own), never repeated in an error,
+// and not part of Env: the site's own code never reads it.
 import { isIP } from "node:net";
 import { z } from "zod";
 import { STAGES } from "./content/constants.ts";
@@ -53,7 +60,12 @@ export interface MailEnv {
 /** The variables that hold a digest; an error never repeats their value. */
 const DIGESTS = ["AGENT_API_KEY_SHA256", "OWNER_API_KEY_SHA256", "SITE_ACCESS_PASSWORD_SHA256", "SITE_ACCESS_SUPERVISOR_SHA256"] as const;
 const MAIL_SETTINGS = ["SMTP_HOST", "SMTP_PORT", "SMTP_SECURITY", "SMTP_USER", "SMTP_PASSWORD", "ENQUIRY_FROM", "ENQUIRY_TO"] as const;
-const UNECHOED: ReadonlySet<string> = new Set([...DIGESTS, ...MAIL_SETTINGS]);
+/** Next.js's key for Server Actions: a secret, never repeated. */
+const ACTIONS_KEY = "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY";
+const UNECHOED: ReadonlySet<string> = new Set([...DIGESTS, ...MAIL_SETTINGS, ACTIONS_KEY]);
+/** 32 bytes in base64 with its padding: 43 characters of the standard alphabet and "=", which atob reads as 32 bytes. */
+const ACTIONS_KEY_PATTERN = /^[A-Za-z0-9+/]{43}=$/u;
+const ACTIONS_KEY_HOWTO = `node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"`;
 
 /** The most addresses ENQUIRY_TO names: every enquiry goes to each of them. */
 export const MAX_ENQUIRY_RECIPIENTS = 5;
@@ -159,6 +171,13 @@ const EnvSchema = z
     SITE_ACCESS_SUPERVISOR_SHA256: digest(),
     AGENT_DATA_DIR: z.preprocess((value) => (typeof value === "string" && value.trim() !== "" ? value.trim() : undefined), z.string().optional()),
     ...mailShape,
+    [ACTIONS_KEY]: z.preprocess(
+      trimmed,
+      z
+        .string()
+        .regex(ACTIONS_KEY_PATTERN, { error: `must be 32 random bytes in base64 (44 characters, the last one =), the same for every build: make it once with ${ACTIONS_KEY_HOWTO}` })
+        .optional(),
+    ),
   })
   .superRefine(checkMail)
   .superRefine((env, ctx) => {
@@ -175,6 +194,9 @@ const EnvSchema = z
       ctx.addIssue({ code: "custom", path: ["DS_PREVIEW"], message: "must be off in the production stage: the preview route shows review-only supplier imagery" });
     }
   });
+
+/** Every setting parseEnv validates, by name (.env.example lists each one but npm run serve's own). */
+export const ENV_NAMES: readonly string[] = Object.freeze(Object.keys(EnvSchema.shape));
 
 /** Thrown when the environment is invalid; the message lists every invalid variable and what it must be. */
 export class EnvError extends Error {
