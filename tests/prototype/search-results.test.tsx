@@ -99,7 +99,10 @@ describe("the results page", () => {
     const container = await page("el", "zzqqxxjj");
     expect(container.querySelectorAll("section .ad-grid")).toHaveLength(0);
     expect(container).toHaveTextContent("Κανένα αποτέλεσμα για «zzqqxxjj».");
-    expect(screen.getByRole("link", { name: "ρωτήστε έναν σύμβουλο" })).toHaveAttribute("href", "/contact");
+    const visit = screen.getByRole("link", { name: "ρωτήστε έναν σύμβουλο" });
+    expect(visit).toHaveAttribute("href", "/contact");
+    // The system's link in running text, underlined (CLAUDE.md 6: links are underlined), as its own search panel draws it.
+    expect(visit).toHaveClass("ad-link");
   });
 
   it("shows the form alone for an empty query", async () => {

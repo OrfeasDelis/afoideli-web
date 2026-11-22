@@ -75,7 +75,15 @@ export function SearchResultsView({ results }: { readonly results: SearchResults
       {asked && total === 0 ? (
         <section className="shell fb-brand-section">
           <p>{panel("noResults", { query })}</p>
-          <p>{panel.rich("noResultsHelp", { link: (chunks) => <Link href={pageHref("contact", locale)}>{chunks}</Link> })}</p>
+          <p>
+            {panel.rich("noResultsHelp", {
+              link: (chunks) => (
+                <Link className="ad-link" href={pageHref("contact", locale)}>
+                  {chunks}
+                </Link>
+              ),
+            })}
+          </p>
         </section>
       ) : null}
       {results.brands.length === 0 ? null : (
