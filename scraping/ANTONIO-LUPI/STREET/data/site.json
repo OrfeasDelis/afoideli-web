@@ -117,13 +117,6 @@
         }
       },
       {
-        "value": "pdfPage",
-        "label": {
-          "el": "Σελίδα φύλλου",
-          "en": "Sheet page"
-        }
-      },
-      {
         "value": "typeEn",
         "label": {
           "el": "Τύπος",
@@ -163,6 +156,13 @@
         "label": {
           "el": "Υπερχείλιση",
           "en": "Overflow"
+        }
+      },
+      {
+        "value": "pdfPage",
+        "label": {
+          "el": "Σελίδα φύλλου",
+          "en": "Sheet page"
         }
       }
     ],
@@ -227,7 +227,8 @@
     "The descriptions are not the same on every page: they say «double» and «with back canal» where the type line says so; the table shows the type line instead. Page 23 prints the material «Marble or Moodlight», the others «Marble as per our samples or Moodlight.».",
     "The marble names of the captions and the H. lines are review notes for when the gallery photographs arrive.",
     "Alt texts written from the two opening photographs as seen (2026-11-21); neither caption names its marble, so no marble name is given.",
-    "Column order (the designer's request, 2026-11-21): the articles first, as the pinned column that names each configuration, then the sheet page. The material column is kept although 43 of 44 pages print the same line (page 23 prints «Marble or Moodlight»), and the overflow column although all 44 print «NO»: whether a column the same in every row becomes one line above the table is the designer's and the owner's question."
+    "Column order (the designer's request, 2026-11-21): the articles first, as the pinned column that names each configuration, then the sheet page. The material column is kept although 43 of 44 pages print the same line (page 23 prints «Marble or Moodlight»), and the overflow column although all 44 print «NO»: whether a column the same in every row becomes one line above the table is the designer's and the owner's question.",
+    "Round 17, wave 6 (w5-layouts-fittings.md 6.5): «Σελίδα φύλλου» is the configurations table's last column. The sheet's page is a reference, not a property: on a phone the type now stands beside the articles the region pins."
   ],
   "glossary": {
     "Solution 1": "Λύση 1",

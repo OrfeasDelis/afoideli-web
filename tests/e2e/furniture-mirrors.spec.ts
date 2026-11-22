@@ -132,6 +132,10 @@ test("Street's columns that tell no configuration apart are said once above the 
   const region = page.locator("#configurations .fb-config-table");
   await expect(region).toHaveAttribute("role", "region");
   await expect(region.locator("thead th")).toHaveCount(6);
+  // Round 17, wave 6 (w5-layouts-fittings.md 6.5): the sheet's page is a reference, not a property, so it stands last, and
+  // on a phone the type stands beside the articles the region pins.
+  await expect(region.locator("thead th")).toHaveText(["Κωδικοί", "Τύπος", "Τοποθέτηση", "Εκδοχή", "Τροφοδοσία", "Σελίδα φύλλου"]);
+  await expect(region.locator("tbody tr").first().locator("td").last()).toHaveText("1");
   await expect(region.locator("tbody tr")).toHaveCount(44);
   const scrolls = await region.evaluate((element) => element.scrollWidth > element.clientWidth);
   expect(scrolls).toBe(true);

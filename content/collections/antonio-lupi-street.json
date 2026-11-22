@@ -262,13 +262,6 @@
         }
       },
       {
-        "key": "pdfPage",
-        "label": {
-          "el": "Σελίδα φύλλου",
-          "en": "Sheet page"
-        }
-      },
-      {
         "key": "typeEn",
         "label": {
           "el": "Τύπος",
@@ -309,535 +302,542 @@
           "el": "Υπερχείλιση",
           "en": "Overflow"
         }
+      },
+      {
+        "key": "pdfPage",
+        "label": {
+          "el": "Σελίδα φύλλου",
+          "en": "Sheet page"
+        }
       }
     ],
     "rows": [
       {
         "cells": {
           "article": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40",
-          "pdfPage": "1",
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "1"
         }
       },
       {
         "cells": {
           "article": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47",
-          "pdfPage": "2",
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "2"
         }
       },
       {
         "cells": {
           "article": "STREET240 prof. 40 + STREET4072 prof. 40",
-          "pdfPage": "3",
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "3"
         }
       },
       {
         "cells": {
           "article": "STREET247 prof. 47 + STREET4772 prof. 47",
-          "pdfPage": "4",
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "4"
         }
       },
       {
         "cells": {
           "article": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
-          "pdfPage": "5",
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "5"
         }
       },
       {
         "cells": {
           "article": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47",
-          "pdfPage": "6",
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "6"
         }
       },
       {
         "cells": {
           "article": "STREET140 prof. 40 + STREET4072 prof. 40",
-          "pdfPage": "7",
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "7"
         }
       },
       {
         "cells": {
           "article": "STREET147 prof. 47 + STREET4772 prof. 47",
-          "pdfPage": "8",
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "8"
         }
       },
       {
         "cells": {
           "article": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40",
-          "pdfPage": "9",
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "9"
         }
       },
       {
         "cells": {
           "article": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47",
-          "pdfPage": "10",
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "10"
         }
       },
       {
         "cells": {
           "article": "STREET240 prof. 40 + STREET4072 prof. 40",
-          "pdfPage": "11",
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "11"
         }
       },
       {
         "cells": {
           "article": "STREET247 prof. 47 + STREET4772 prof. 47",
-          "pdfPage": "12",
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "12"
         }
       },
       {
         "cells": {
           "article": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
-          "pdfPage": "13",
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "13"
         }
       },
       {
         "cells": {
           "article": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47",
-          "pdfPage": "14",
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "14"
         }
       },
       {
         "cells": {
           "article": "STREET140 prof. 40 + STREET4072 prof. 40",
-          "pdfPage": "15",
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "15"
         }
       },
       {
         "cells": {
           "article": "STREET147 prof. 47 + STREET4772 prof. 47",
-          "pdfPage": "16",
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "16"
         }
       },
       {
         "cells": {
           "article": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47",
-          "pdfPage": "17",
           "typeEn": "OFF CENTER SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "17"
         }
       },
       {
         "cells": {
           "article": "STREET447 prof. 47 + STREET24772 prof. 47",
-          "pdfPage": "18",
           "typeEn": "OFF CENTER SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "18"
         }
       },
       {
         "cells": {
           "article": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47",
-          "pdfPage": "19",
           "typeEn": "OFF CENTER SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "19"
         }
       },
       {
         "cells": {
           "article": "STREET347 prof. 47 + STREET24772 prof. 47",
-          "pdfPage": "20",
           "typeEn": "OFF CENTER SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "20"
         }
       },
       {
         "cells": {
           "article": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47",
-          "pdfPage": "21",
           "typeEn": "CENTERED SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "21"
         }
       },
       {
         "cells": {
           "article": "STREET447 prof. 47 + STREET24772 prof. 47",
-          "pdfPage": "22",
           "typeEn": "CENTERED SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "22"
         }
       },
       {
         "cells": {
           "article": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47",
-          "pdfPage": "23",
           "typeEn": "CENTERED SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble or Moodlight",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "23"
         }
       },
       {
         "cells": {
           "article": "STREET347 prof. 47 + STREET24772 prof. 47",
-          "pdfPage": "24",
           "typeEn": "CENTERED SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "24"
         }
       },
       {
         "cells": {
           "article": "STREET240 prof. 40 + N°2 STREET4045/STREET4054 prof. 40",
-          "pdfPage": "25",
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "25"
         }
       },
       {
         "cells": {
           "article": "STREET247 prof. 47 + N°2 STREET4745/STREET4754 prof. 47",
-          "pdfPage": "26",
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "26"
         }
       },
       {
         "cells": {
           "article": "STREET240 prof. 40 + N°2 STREET4072 prof. 40",
-          "pdfPage": "27",
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "27"
         }
       },
       {
         "cells": {
           "article": "STREET247 prof. 47 + N°2 STREET4772 prof. 47",
-          "pdfPage": "28",
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "28"
         }
       },
       {
         "cells": {
           "article": "STREET140 prof. 40 + N°2 STREET4045/STREET4054 prof. 40",
-          "pdfPage": "29",
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "29"
         }
       },
       {
         "cells": {
           "article": "STREET147 prof. 47 + N°2 STREET4745/STREET4754 prof. 47",
-          "pdfPage": "30",
           "typeEn": "DOUBLE SINK",
           "fittingEn": "TOP WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "30"
         }
       },
       {
         "cells": {
           "article": "STREET140 prof. 40 + N°2 STREET4072 prof. 40",
-          "pdfPage": "31",
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "31"
         }
       },
       {
         "cells": {
           "article": "STREET147 prof. 47 + N°2 STREET4772 prof. 47",
-          "pdfPage": "32",
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "32"
         }
       },
       {
         "cells": {
           "article": "STREET447 prof. 47 + N°2 STREET24745/STREET24754 prof. 47",
-          "pdfPage": "33",
           "typeEn": "DOUBLE SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "33"
         }
       },
       {
         "cells": {
           "article": "STREET447 prof. 47 + N°2 STREET24772 prof. 47",
-          "pdfPage": "34",
           "typeEn": "DOUBLE SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "34"
         }
       },
       {
         "cells": {
           "article": "STREET347 prof. 47 + N°2 STREET24745/STREET24754 prof. 47",
-          "pdfPage": "35",
           "typeEn": "DOUBLE SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "35"
         }
       },
       {
         "cells": {
           "article": "STREET347 prof. 47 + N°2 STREET24772 prof. 47",
-          "pdfPage": "36",
           "typeEn": "DOUBLE SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": "Power supply DC 12V",
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "36"
         }
       },
       {
         "cells": {
           "article": "STREET2040 prof. 40 + STREET4045/STREET4054 prof. 40",
-          "pdfPage": "37",
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "37"
         }
       },
       {
         "cells": {
           "article": "STREET2047 prof. 47 + STREET4745/STREET4754 prof. 47",
-          "pdfPage": "38",
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "38"
         }
       },
       {
         "cells": {
           "article": "STREET2040 prof. 40 + STREET4072 prof. 40",
-          "pdfPage": "39",
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "39"
         }
       },
       {
         "cells": {
           "article": "STREET2047 prof. 47 + STREET4772 prof. 47",
-          "pdfPage": "40",
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "40"
         }
       },
       {
         "cells": {
           "article": "STREET1040 prof. 40 + STREET4045/STREET4054 prof. 40",
-          "pdfPage": "41",
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "41"
         }
       },
       {
         "cells": {
           "article": "STREET1047 prof. 47 + STREET4745/STREET4754 prof. 47",
-          "pdfPage": "42",
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "42"
         }
       },
       {
         "cells": {
           "article": "STREET1040 prof. 40 + STREET4072 prof. 40",
-          "pdfPage": "43",
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "43"
         }
       },
       {
         "cells": {
           "article": "STREET1047 prof. 47 + STREET4772 prof. 47",
-          "pdfPage": "44",
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
           "powerEn": null,
           "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO"
+          "overflowEn": "NO",
+          "pdfPage": "44"
         }
       }
     ]
