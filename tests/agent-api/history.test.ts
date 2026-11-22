@@ -101,6 +101,13 @@ describe("GET /publishes", { timeout: 20_000 }, () => {
     expect(second.body?.data.next).toBeNull();
   });
 
+  it("answers 404 for a page after a publish there is none of, saying where to start again", async () => {
+    await services().publishes.save(publishRecord(1));
+    const reply = await harness.call("GET", `${API}/publishes/before/pub-${"f".repeat(24)}`, { key: harness.ownerKey });
+    expect(reply.status).toBe(404);
+    expect(reply.body?.error).toMatchObject({ code: "not_found", message: `the list holds no publish pub-${"f".repeat(24)}: start again from GET /publishes` });
+  });
+
   it("is the owner's: the agent key is refused on both addresses", async () => {
     await services().publishes.save(publishRecord(1));
     expect((await harness.call("GET", `${API}/publishes`)).status).toBe(403);
