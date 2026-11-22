@@ -13,12 +13,13 @@ import { SLUG_PATTERN } from "@/lib/content/constants";
 import { FILE_CONTENT_SECURITY_POLICY } from "@/lib/security/headers";
 import { isDottedPath, isFilePath } from "@/lib/security/paths";
 import proxy from "../../proxy.ts";
+import { answeredAtOnce } from "./answered-at-once";
 
 // The page list reads content through lib/content, which only a server component may import.
 vi.mock("server-only", () => ({}));
 
 const ORIGIN = "http://localhost:3000";
-const call = (path: string): Response => proxy(new NextRequest(new URL(path, ORIGIN)));
+const call = (path: string): Response => answeredAtOnce(proxy(new NextRequest(new URL(path, ORIGIN))));
 
 const NO_PAGE_NO_FILE = ["/favicon.ico", "/.env.local", "/.git/config", "/wp-login.php", "/package.json", "/a.b/c", "/products/a.b", "/en/x.html", "/favicon%2Eico"];
 

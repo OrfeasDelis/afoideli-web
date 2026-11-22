@@ -179,8 +179,17 @@ In order. **Repo** = the repository can ship it (R-45). **Admin** = only the ser
     rename, start until R-41 rotates it in code.
 11. **Updates** (Repo release script, Admin runs): monthly `npm audit` and Next.js patch releases through a new release;
     operating system updates automatic; Node 24 before April 2027.
-12. **Health and launch** (Repo health check; Admin monitors): an uptime check that needs no password; the staging
-    checklist; then DNS, Search Console with the sitemap, redirects, password off.
+12. **Health and launch** (Repo health check; Admin monitors): an uptime check of `https://<domain>/healthz` every
+    minute, alerting the owner on any answer but 200 (CD-06). It needs no password and says no more than up or down:
+    200 «ok» only when the server can serve its pages (its environment valid, the stage its build's, its content passing
+    its check, as the pages' loader finds it), else 503 and one line of why; no answer means the server is down. The
+    server keeps refusing bad content: one record that fails its check makes every page an error page until it is fixed.
+    **Runbook:** before every restart, and after any hand edit, restore or digest on the server, run
+    `npm run content:check -- --stage=production` and restart only when it prints no problems. When the alert fires,
+    read the service's log (`journalctl -u <service> -n 100`: the line «health: the server answers no page: …» names
+    what failed and what to do), run the same check, fix the file it names or restore it from the last backup, check
+    again, restart the service, and confirm that `/healthz` answers 200. Then the staging checklist; then DNS, Search
+    Console with the sitemap, redirects, password off.
 
 ## Where the questions in the task were answered
 

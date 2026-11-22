@@ -5,6 +5,7 @@ import { routing } from "./i18n/routing";
 import { redirectTable, redirectsIn, type RedirectTable } from "./lib/content/redirects";
 import { parseSiteAccessEnv } from "./lib/env";
 import { API_CONTENT_SECURITY_POLICY, CONTENT_SECURITY_POLICY, contentSecurityPolicy, createNonce, FILE_CONTENT_SECURITY_POLICY, runtimeMode } from "./lib/security/headers";
+import { createHealthCheck, HEALTH_PATH, healthAnswer, healthDepsAt, healthRefusal, type HealthAnswer, type HealthCheck } from "./lib/security/health";
 import { isOptimizableImagePath } from "./lib/security/images";
 import { isApiPath, isDottedPath, isFilePath, isReadablePath } from "./lib/security/paths";
 import { siteGateFromEnv, type GateDecision, type SiteGate } from "./lib/security/site-gate";
@@ -33,6 +34,30 @@ let gate: SiteGate | null = null;
 function siteGate(): SiteGate {
   gate ??= siteGateFromEnv(parseSiteAccessEnv(process.env));
   return gate;
+}
+
+let health: HealthCheck | null = null;
+
+/** This server process's health check (lib/security/health.ts), whose verdict is reached on the first request for it. */
+function healthCheck(): HealthCheck {
+  health ??= createHealthCheck(healthDepsAt(process.cwd()));
+  return health;
+}
+
+/** A health answer as a response: plain text, never cached, loading nothing; a HEAD's carries no body. */
+function healthResponse(answer: HealthAnswer): NextResponse {
+  const headers = { ...TEXT, "Cache-Control": "no-store", [CONTENT_SECURITY_POLICY]: API_CONTENT_SECURITY_POLICY, ...(answer.allow === undefined ? {} : { Allow: answer.allow }) };
+  return new NextResponse(answer.body === "" ? null : answer.body, { status: answer.status, headers });
+}
+
+/**
+ * The health address (CD-06): 200 «ok» when this server process can serve its pages, else 503 and why, in one line.
+ * Answered before the site password, so that an uptime check needs none, and it says no more than up or down.
+ */
+async function healthy(method: string): Promise<NextResponse> {
+  const refusal = healthRefusal(method);
+  if (refusal !== null) return healthResponse(refusal);
+  return healthResponse(healthAnswer(method, await healthCheck().verdict()));
 }
 
 let moved: RedirectTable | null = null;
@@ -113,8 +138,10 @@ function isEscapedApiPath(pathname: string): boolean {
  * well: Next.js reads the nonce there and puts it on every script it renders (its CSP guide), and next-intl hands the
  * request's headers on to the page it rewrites to, so the policy is set before next-intl runs.
  */
-export default function proxy(request: NextRequest): NextResponse {
+export default function proxy(request: NextRequest): NextResponse | Promise<NextResponse> {
   const { pathname, searchParams } = request.nextUrl;
+  // The health address, before the site password and any routing: what an uptime check reads.
+  if (pathname === HEALTH_PATH) return healthy(request.method);
   const decision = siteGate().check({ method: request.method, pathname, searchParams, headers: request.headers });
   if (decision.kind !== "pass") return refused(decision);
   // An address of the current site that the new one does not serve leads to its new page, before any routing.
@@ -137,7 +164,7 @@ export default function proxy(request: NextRequest): NextResponse {
 
 export const config = {
   // Every path but the agent API's (/api, which answers JSON with its own keys and policy, lib/agent-api): the site
-  // password covers pages, photographs, the image optimizer and Next.js's own files alike. Pages then go through next-intl
-  // and take the page policy; files pass untouched (isFilePath).
+  // password covers pages, photographs, the image optimizer and Next.js's own files alike, the health address alone
+  // excepted. Pages then go through next-intl and take the page policy; files pass untouched (isFilePath).
   matcher: "/((?!api(?:/|$)).*)",
 };

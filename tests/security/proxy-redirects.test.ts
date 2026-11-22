@@ -5,6 +5,7 @@
 import { NextRequest } from "next/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { sha256Hex } from "@/lib/security/secrets";
+import { answeredAtOnce } from "./answered-at-once";
 
 vi.mock("@/lib/content/redirects", async (importOriginal) => ({
   ...(await importOriginal<typeof import("@/lib/content/redirects")>()),
@@ -22,7 +23,7 @@ async function proxyWith(env: Record<string, string> = {}): Promise<(path: strin
   vi.resetModules();
   for (const [name, value] of Object.entries(env)) vi.stubEnv(name, value);
   const proxy = (await import("../../proxy.ts")).default;
-  return (path, headers = {}) => proxy(new NextRequest(new URL(path, ORIGIN), { headers: { host: "localhost:3000", "x-forwarded-for": "203.0.113.10", ...headers } }));
+  return (path, headers = {}) => answeredAtOnce(proxy(new NextRequest(new URL(path, ORIGIN), { headers: { host: "localhost:3000", "x-forwarded-for": "203.0.113.10", ...headers } })));
 }
 
 afterEach(() => {

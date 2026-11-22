@@ -14,6 +14,7 @@ import { contentSecurityPolicy } from "@/lib/security/headers";
 import { isFilePath } from "@/lib/security/paths";
 import { sha256Hex } from "@/lib/security/secrets";
 import proxy, { config } from "../../proxy.ts";
+import { answeredAtOnce } from "./answered-at-once";
 
 const ORIGIN = "http://localhost:3000";
 
@@ -25,7 +26,7 @@ const { getMiddlewareMatchers } = pageStaticInfo as unknown as {
 const HANDED_ON_POLICY = "x-middleware-request-content-security-policy";
 
 function call(path: string): Response {
-  return proxy(new NextRequest(new URL(path, ORIGIN)));
+  return answeredAtOnce(proxy(new NextRequest(new URL(path, ORIGIN))));
 }
 
 function nonceOf(response: Response): string | undefined {
@@ -212,7 +213,7 @@ describe("proxy.ts", () => {
 describe("proxy.ts with the site password", () => {
   const PASSWORD = "a password of this test run only";
   const authorization = `Basic ${btoa(`visitor:${PASSWORD}`)}`;
-  let gated: (request: NextRequest) => Response;
+  let gated: (request: NextRequest) => Response | Promise<Response>;
 
   beforeEach(async () => {
     vi.resetModules();
@@ -226,7 +227,7 @@ describe("proxy.ts with the site password", () => {
   });
 
   const send = (path: string, headers: Record<string, string> = {}): Response =>
-    gated(new NextRequest(new URL(path, ORIGIN), { headers: { host: "localhost:3000", "x-forwarded-for": "203.0.113.10", ...headers } }));
+    answeredAtOnce(gated(new NextRequest(new URL(path, ORIGIN), { headers: { host: "localhost:3000", "x-forwarded-for": "203.0.113.10", ...headers } })));
 
   it.each([
     "/",
@@ -262,7 +263,7 @@ describe("proxy.ts with the site password", () => {
   });
 
   it("lets the optimizer's own header-less fetch of the photograph through after an authenticated optimizer request", () => {
-    const internal = () => gated(new NextRequest(new URL("/media/kronos/kore/kore-p4-1.webp", ORIGIN)));
+    const internal = () => answeredAtOnce(gated(new NextRequest(new URL("/media/kronos/kore/kore-p4-1.webp", ORIGIN))));
     expect(internal().status).toBe(401);
     send("/_next/image?url=%2Fmedia%2Fkronos%2Fkore%2Fkore-p4-1.webp&w=640&q=75", { authorization });
     expect(internal().headers.get("x-middleware-next")).toBe("1");
