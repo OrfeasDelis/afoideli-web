@@ -1,6 +1,6 @@
 // lib/agent-api/overlay.ts: a changeset is validated by the site's own checkContent over content/ with the changeset laid
 // over it, and public/ with its uploads beside the published files; plus what no schema can see. The content set is the
-// data layer's review fixture (tests/content/fixtures.ts); every record added here is a [PLACEHOLDER] record.
+// data layer's review fixture (tests/content/fixtures.ts); every record added here has [PLACEHOLDER] copy, in review.
 import { describe, expect, it } from "vitest";
 import type { Operation } from "@/lib/agent-api/changeset-model";
 import { overlayContent, overlayPublicFiles, validateOverlay, type OverlayInput } from "@/lib/agent-api/overlay";
@@ -14,9 +14,10 @@ const publicFiles = memoryPublicFiles({ "/media/brand-a/existing/photo.png": { s
 const text = (slot: string) => ({ el: `[PLACEHOLDER] ${slot}`, en: `[PLACEHOLDER] ${slot}` });
 const image = (src: string | null, width: number | null, height: number | null) => ({ src, width, height, alt: text("Alt text"), rights: "none" });
 
-const NEW_BRAND = { id: "brand-c", slug: "brand-c", status: "placeholder", sources: [], name: "[PLACEHOLDER] Brand C", summary: text("Brand summary") };
+const NEW_BRAND = { id: "brand-c", slug: "brand-c", status: "review", sources: [], name: "[PLACEHOLDER] Brand C", summary: text("Brand summary") };
 const newCollection = (src: string | null, width: number | null, height: number | null) => ({
   ...(published["collections/brand-b-collection-1.json"] as object),
+  status: "review",
   id: "brand-c-collection-1",
   slug: "brand-c-collection-1",
   brand: "brand-c",
@@ -154,5 +155,20 @@ describe("the overlays", () => {
     expect(files.dimensions("/media/a/b/sheet.pdf")).toBeNull();
     expect(files.size("/media/brand-a/existing/photo.png")).toBe(100);
     expect(files.size("/media/none.png")).toBeNull();
+  });
+});
+
+describe("a record with status placeholder (CN-09)", () => {
+  it("is a problem of the changeset that puts it, wherever it came from", () => {
+    const path = "brands/brand-c.json";
+    const problems = validateOverlay({
+      published,
+      digests: new Map([[path, null]]),
+      publicFiles,
+      operations: [putContent(path)],
+      records: new Map([[path, { ...NEW_BRAND, status: "placeholder" }]]),
+      stage: "review",
+    });
+    expect(problems).toContainEqual(expect.objectContaining({ file: path, path: "status", rule: "gate-placeholder" }));
   });
 });

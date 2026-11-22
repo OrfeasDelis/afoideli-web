@@ -9,7 +9,9 @@
 //   4. A query is refused (no address takes one, so no key can travel in an address); a method other than GET, POST,
 //      PUT and DELETE answers 405.
 //   5. The route: 404 for no address, 405 for a method the address does not take, 403 for the agent key on an owner one.
-//   6. The action; every request that changes anything (POST, PUT, DELETE) is written to the audit log with its outcome.
+//   6. The action; every request that changes anything (POST, PUT, DELETE) is written to the audit log with its outcome,
+//      except that a key's requests refused for exceeding a rate limit are written once a minute at most, so that a key
+//      looping past its limits cannot fill the disk (CD-17).
 // An error that is not the API's own answers 500 with a message that names nothing of the server; its details go to the
 // server's log only.
 import { clientAddress, limitKeyOf } from "../security/client-address.ts";
@@ -30,6 +32,7 @@ import {
   HEAVY_REQUESTS_PER_KEY,
   MAX_BODIES_IN_FLIGHT,
   MAX_CHECKS_IN_FLIGHT,
+  REFUSED_LINES_PER_KEY,
   REQUESTS_PER_ADDRESS,
   REQUESTS_PER_KEY,
   UPLOADS_PER_ADDRESS,
@@ -69,6 +72,8 @@ export interface ApiLimiters {
   readonly uploadsPerKey: WindowLimiter;
   readonly uploadsPerAddress: WindowLimiter;
   readonly heavyPerKey: WindowLimiter;
+  /** A key's requests refused for exceeding a rate limit: one audit line a window (REFUSED_LINES_PER_KEY). */
+  readonly refusedLines: WindowLimiter;
   /** Requests with a body in progress (MAX_BODIES_IN_FLIGHT), and whole-site checks (MAX_CHECKS_IN_FLIGHT). */
   readonly bodies: Gate;
   readonly checks: Gate;
@@ -88,6 +93,7 @@ export function createLimiters(now?: Clock): ApiLimiters {
     uploadsPerKey: createWindowLimiter(UPLOADS_PER_KEY, options),
     uploadsPerAddress: createWindowLimiter(UPLOADS_PER_ADDRESS, options),
     heavyPerKey: createWindowLimiter(HEAVY_REQUESTS_PER_KEY, options),
+    refusedLines: createWindowLimiter(REFUSED_LINES_PER_KEY, options),
     bodies: createGate(MAX_BODIES_IN_FLIGHT),
     checks: createGate(MAX_CHECKS_IN_FLIGHT),
   };
@@ -240,7 +246,8 @@ export async function handleRequest(request: Request, deps: ApiDeps | null): Pro
     return success(outcome.data, outcome.status);
   } catch (error) {
     const apiError = toApiError(error);
-    if (caller !== null && MUTATING.has(method)) await audit(apiError.code, apiError.status, caller, id);
+    const written = caller !== null && MUTATING.has(method) && (apiError.code !== "rate_limited" || deps.limiters.refusedLines.hit(caller.digest) === 0);
+    if (written) await audit(apiError.code, apiError.status, caller, id);
     return failure(apiError);
   }
 }

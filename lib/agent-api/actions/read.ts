@@ -1,6 +1,6 @@
 // What either key may read (docs/agent-api.md): the API's status and what the key may do, the schema document, and the
-// published content files, listed with their kind, type, id, slug and status, or one at a time with its digest.
-import { classifyFile } from "../../content/schemas/index.ts";
+// published content files, listed with their kind, type, id, slug and status (read in the checks' worker, CD-19), or one
+// at a time with its digest.
 import { digestOf } from "../digests.ts";
 import { AgentApiError } from "../errors.ts";
 import { readRecord } from "../records.ts";
@@ -18,21 +18,7 @@ export const status: Action = async ({ caller, services }) => ({
 
 export const schema: Action = async () => ({ status: 200, data: apiSchema() });
 
-function field(record: unknown, key: string): unknown {
-  return typeof record === "object" && record !== null && !Array.isArray(record) ? (record as Record<string, unknown>)[key] : undefined;
-}
-
-export const listContent: Action = async ({ services }) => {
-  const files = await services.store.content.snapshot();
-  const listed = Object.entries(files).map(([path, record]) => {
-    const kind = classifyFile(path);
-    const entity = kind?.kind === "entity" ? { type: kind.type, id: kind.id, slug: field(record, "slug") ?? null } : {};
-    const page = kind?.kind === "page" ? { key: kind.key } : {};
-    const status = field(record, "status");
-    return { path, kind: kind?.kind ?? null, ...entity, ...page, status: typeof status === "string" ? status : null };
-  });
-  return { status: 200, data: { files: listed } };
-};
+export const listContent: Action = async ({ services }) => ({ status: 200, data: { files: await services.checks.listing() } });
 
 export const readContent: Action = async (context) => {
   const path = contentPathOf(context);

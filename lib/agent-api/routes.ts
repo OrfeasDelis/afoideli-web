@@ -48,6 +48,7 @@ export const ROUTES: readonly Route[] = [
   route("GET", ["content", REST], "readContent"),
   route("POST", ["changesets"], "createChangeset"),
   route("GET", ["changesets"], "listChangesets"),
+  route("GET", ["changesets", "before", ID], "listChangesets"),
   route("GET", ["changesets", ID], "getChangeset"),
   route("DELETE", ["changesets", ID], "discardChangeset"),
   route("PUT", ["changesets", ID, "content", REST], "putContent"),
@@ -59,6 +60,7 @@ export const ROUTES: readonly Route[] = [
   route("POST", ["changesets", ID, "publish"], "publish", true),
   route("POST", ["changesets", ID, "reject"], "reject", true),
   route("GET", ["publishes"], "listPublishes", true),
+  route("GET", ["publishes", "before", ID], "listPublishes", true),
   route("POST", ["publishes", ID, "revert"], "revert", true),
 ];
 

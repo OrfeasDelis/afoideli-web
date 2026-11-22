@@ -22,7 +22,7 @@ import {
   SiteNavigationSchema,
   SiteSettingsSchema,
 } from "../content/schemas/index.ts";
-import { REQUIRED_FILES } from "../content/sources/load.ts";
+import { REQUIRED_FILES, SITE_FILES } from "../content/sources/load.ts";
 import * as limits from "./limits.ts";
 import { MEDIA_EXTENSIONS, MEDIA_TYPES } from "./paths.ts";
 
@@ -61,7 +61,10 @@ function build(): Readonly<Record<string, unknown>> {
     contentPaths: {
       forms: CONTENT_FILE_FORMS,
       names: "the <id> is lowercase letters and digits in hyphen-separated groups, at most 64 characters, and equals the record's own id",
-      required: REQUIRED_FILES,
+      required: SITE_FILES,
+      neverDeleted: REQUIRED_FILES,
+      pageRecords: "pages/<key>.json is optional: content/ holds none today, every page being built from the other records; once one is written, the API never deletes it",
+      status: 'a record\'s status is "review" (shown in the review stage only) or "published" (also at the production stage, where the publish gates check it); "placeholder" is refused: content/ holds no placeholder record',
       recordOf: fileRecords(),
     },
     records: Object.fromEntries(Object.entries(RECORD_SCHEMAS).map(([name, schema]) => [name, z.toJSONSchema(schema, { io: "input", unrepresentable: "any" })])),
@@ -77,6 +80,7 @@ function build(): Readonly<Record<string, unknown>> {
         "the body is the file's bytes, sent with the Content-Type its extension names",
         "the bytes must be the format the extension names, whole: an SVG, an HTML page or any other file is refused whatever its name",
         "a photograph's width and height in a record are its pixel size; a download's sizeBytes is its size in bytes",
+        "a photograph is stored as it is shown: one that carries an EXIF orientation other than 1 is refused",
         "a file public/ already holds is never replaced: upload a new name and point the records at it",
       ],
     },

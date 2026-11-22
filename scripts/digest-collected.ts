@@ -81,14 +81,22 @@ function documentTexts(folder: string, collected: Collected): Readonly<Record<st
   return Object.fromEntries(files.flatMap((file) => (existsSync(join(ROOT, folder, file)) ? [[file, readFileSync(join(ROOT, folder, file), "utf8")]] : [])));
 }
 
+/**
+ * A picture's pixel size as it is shown: after its EXIF orientation, which writePicture applies (sharp's rotate) before it
+ * resizes to the size the record states, so that a picture stored one way and shown another is never stretched (CD-10).
+ */
+export async function pixelSizeOf(path: string): Promise<{ readonly width: number; readonly height: number }> {
+  const { width, height } = (await sharp(path).metadata()).autoOrient;
+  return { width, height };
+}
+
 /** The pixel size of each listed file that exists, read from the file (the collector recorded none). */
 async function measureFiles(folder: string, files: readonly string[]): Promise<PixelSizes> {
   const entries = await Promise.all(
     files.map(async (file) => {
       const path = join(ROOT, folder, file);
       if (!existsSync(path)) return [];
-      const { width, height } = await sharp(path).metadata();
-      return width === undefined || height === undefined ? [] : [[file, { width, height }] as const];
+      return [[file, await pixelSizeOf(path)] as const];
     }),
   );
   return Object.fromEntries(entries.flat());
@@ -99,7 +107,7 @@ async function checkPictures(folder: string, pictures: readonly PictureJob[]): P
   for (const job of pictures) {
     const from = join(ROOT, folder, job.from);
     if (!existsSync(from)) throw new DigestError(`${folder}/data/collected.json: collection.images: ${job.from} is not in ${folder}`);
-    const { width, height } = await sharp(from).metadata();
+    const { width, height } = await pixelSizeOf(from);
     if (job.sourceWidth !== null && (width !== job.sourceWidth || height !== job.sourceHeight)) {
       throw new DigestError(`${folder}/data/collected.json: collection.images: ${job.from} is ${width}×${height} px, but collected.json records ${job.sourceWidth}×${job.sourceHeight}`);
     }

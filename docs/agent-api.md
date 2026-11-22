@@ -41,13 +41,24 @@ no API.
 | --- | --- | --- |
 | `AGENT_API_KEY_SHA256` | the digest of the agent key | the agent key opens nothing |
 | `OWNER_API_KEY_SHA256` | the digest of the owner key (must differ from the agent's) | the owner key opens nothing |
-| `AGENT_DATA_DIR` | where changesets, backups, the audit log and the publish marker live; outside `content/` and `public/` | `.agent-data/` in the project (git-ignored) |
+| `AGENT_DATA_DIR` | where changesets, backups, the audit log and the publish marker live; outside `content/`, `public/` and the media folder | `.agent-data/` in the project (git-ignored) |
 | `SITE_ACCESS_PASSWORD_SHA256` | the digest of the site password (see "The site password") | the site is open |
 | `SITE_ACCESS_SUPERVISOR_SHA256` | set by `npm run serve` for its own checks; never set it yourself | |
 
 A variable that is not a 64-digit hexadecimal digest fails closed: the server stays up, and every request it answers
 (pages, files and the API alike) answers `500`, while its log names the variable but never repeats its value (the usual
 mistake is pasting the key itself). Fix the setting and restart.
+
+**On the owner's server** (`docs/round-17/readiness.md`, deployment outline, step 3) each release is a folder of its own,
+and `content/` and `public/media` are links from the release to a shared folder outside it, so that a new release
+cannot overwrite a publish. The API follows exactly those two links, each resolved once when the server process starts,
+and writes photographs and documents into the folder `public/media` leads to; a link anywhere below `content/` or
+`public/media`, or one put in the place of either after the start, carries no read or write. The data folder must lie
+outside `content/`, `public/` and the media folder; the media folder must lie outside `content/` and the data folder,
+hold neither, and not hold `public/`. Otherwise the API does not start (every `/api` request answers `500`, the log says
+why), and neither do `npm run serve` and the owner's commands. Next.js serves the photographs through the link, the image
+optimizer included: `tests/e2e/agent-publish.spec.ts` uploads, validates, publishes and reverts on this layout through
+`npm run serve`, against the real build.
 
 ## Requests and answers
 
@@ -98,8 +109,14 @@ The example uses a made-up brand `zz-demo` and collection `zz-demo-alba`; `$AGEN
 9. `npm run serve` sees the publish and shows it within a few seconds. A publish can be undone with
    `npm run agent:revert -- <publish id>`.
 
-A record of a collection that is not yet sourced is written as the content rules ask: `[PLACEHOLDER]` copy, status
-`placeholder`, unknown values `null` (`CLAUDE.md`, section 4).
+A record is written as the content rules ask (`CLAUDE.md`, section 4), with status `review`: its `sources` name what it
+was made from, a value no source gives is `null` with a sentence in its `unknown`, a conflict between sources goes in its
+`flags`, and copy not yet written begins with `[PLACEHOLDER] ` (the review stage shows it; at the production stage such
+copy renders nothing). `content/` holds no record with status `placeholder`, which is the test fixtures' status
+(`tests/fixtures/seed`; `tests/content/seed-fixtures.test.ts` fails on one): the API refuses one, `422 invalid_record`
+with the rule `gate-placeholder`, and so does a validation. Status `published` shows a record at the production
+stage too, where the publish gates check it (a source, no flags, cleared rights); which records go live is the owner's
+to decide.
 
 ## Endpoints
 
@@ -118,7 +135,7 @@ curl -H "Authorization: Bearer $AGENT_KEY" $API/status
 
 ```
 curl -H "Authorization: Bearer $AGENT_KEY" $API/schema
-{"success":true,"data":{"contentPaths":{"forms":"site/settings.json, …","required":["site/settings.json",…],"recordOf":{"collections/<id>.json":"collection",…}},"records":{"collection":{"type":"object","required":["id","slug",…],…},…},"media":{"types":{"jpg":"image/jpeg",…},"maxImageBytes":15728640,…},"limits":{…},"fieldGuide":"scraping/README.md, …"}}
+{"success":true,"data":{"contentPaths":{"forms":"site/settings.json, …","required":["site/settings.json","site/navigation.json"],"neverDeleted":[…],"pageRecords":"…","status":"…","recordOf":{"collections/<id>.json":"collection",…}},"records":{"collection":{"type":"object","required":["id","slug",…],…},…},"media":{"types":{"jpg":"image/jpeg",…},"maxImageBytes":15728640,…},"limits":{…},"fieldGuide":"scraping/README.md, …"}}
 ```
 
 ### `GET /content` and `GET /content/<path>` (either key)
@@ -131,17 +148,21 @@ curl -H "Authorization: Bearer $AGENT_KEY" $API/content/collections/kronos-kore.
 {"success":true,"data":{"path":"collections/kronos-kore.json","kind":{"kind":"entity","type":"collection","id":"kronos-kore"},"sha256":"5c1e…","record":{…}}}
 ```
 
-### `POST /changesets`, `GET /changesets`, `GET /changesets/<id>` (either key)
+### `POST /changesets`, `GET /changesets`, `GET /changesets/before/<id>`, `GET /changesets/<id>` (either key)
 
 ```
 curl -X POST -H "Authorization: Bearer $AGENT_KEY" -H "Content-Type: application/json" -d '{"note":"Upload Alba by Demo"}' $API/changesets
 201 {"success":true,"data":{"changeset":{"id":"cs-0123456789abcdef01234567","note":"Upload Alba by Demo","state":"draft","operations":[],"validation":null,…}}}
 
 curl -H "Authorization: Bearer $AGENT_KEY" $API/changesets
-{"success":true,"data":{"changesets":[{"id":"cs-0123456789abcdef01234567","state":"draft","operations":3,"validation":{"ok":true,…},"decision":null,…}]}}
+{"success":true,"data":{"changesets":[{"id":"cs-0123456789abcdef01234567","state":"draft","operations":3,"validation":{"ok":true,…},"decision":null,…},…],"next":"/api/agent/v1/changesets/before/cs-fedcba9876543210fedcba98"}}
 ```
 
-`GET /changesets/<id>` gives the whole changeset: its operations, state, last validation and the owner's decision.
+`GET /changesets` gives the 50 newest changesets, newest first, each as a summary (its operations and its validation's
+problems counted); `next` is the address of the 50 before them (`/changesets/before/<id>`, the last one shown), and
+`null` on the page that holds the oldest. A page after a changeset there is none of (a draft discarded since) answers
+`404`: start again from `GET /changesets`. `GET /changesets/<id>` gives the whole changeset: its operations, state, last
+validation and the owner's decision. Every changeset is kept, whatever its state (a discarded draft goes).
 
 ### `PUT` and `DELETE /changesets/<id>/content/<path>` (either key, draft only)
 
@@ -154,7 +175,9 @@ The record is checked with the site's schema for its place before it is kept (`4
 otherwise). `base` is the digest of the published file the operation was made against (`null` for a new file): if
 another publish changes that file first, this changeset can no longer be published, rather than overwrite it.
 `DELETE` on a path drops the draft's put on it, or, when the draft holds none, records the deletion of the published
-file (never a required one: `site/settings.json`, `site/navigation.json` and the eight `pages/` files).
+file. Two files are never deleted, `site/settings.json` and `site/navigation.json`, which every page needs (`GET /schema`,
+`contentPaths.required`), and neither is a page record once written (`pages/<key>.json`, one for each of the nine page
+keys, `contentPaths.neverDeleted`): a page record is optional, and `content/` holds none today.
 
 ### `PUT` and `DELETE /changesets/<id>/media/<media path>` (either key, draft only)
 
@@ -168,8 +191,10 @@ and hyphens, so the address holds `media/` twice. The file is checked on its byt
 an SVG, an HTML page or anything else named `.jpg` is refused, as is a truncated file, an image whose pixel size cannot
 be read, one over 6,000 pixels a side or 12 million pixels, an image over 15 MB and a PDF over 40 MB. A photograph is
 then read a second time by the image optimizer's own library (sharp, a dependency of the site): it must read the same
-format and the same pixel size, and a file it cannot open is refused, since the optimizer could not show it either. Without
-sharp installed, no photograph is accepted. **A file the
+format and the same pixel size, and a file it cannot open is refused, since the optimizer could not show it either. A
+photograph that carries an EXIF orientation other than 1 (stored one way and shown turned or mirrored, as a phone saves a
+portrait) is refused too: save it with the turn applied and upload it again, so that the size the records state is the
+size it is shown at. Without sharp installed, no photograph is accepted. **A file the
 site already holds is never replaced** (`409 media_exists`): browsers and the image optimizer keep a photograph for
 hours, so a changed photograph gets a new name and the records point to it. `DELETE` drops the draft's upload; a
 published file is never deleted through the API.
@@ -184,10 +209,15 @@ curl -X POST -H "Authorization: Bearer $AGENT_KEY" $API/changesets/cs-0123456789
 Validation is the site's own: content as it is now with the changeset laid over it goes through `npm run content:check`'s
 checks (schemas, references between records, images that exist with the stated size, placeholders, the gates of the
 stage), plus what no schema sees (a required file deleted, a published file replaced, a file changed since the
-operation was made). `submit` validates again and refuses a changeset with problems (`422 invalid_changeset`, the
-problems listed). `DELETE /changesets/<id>` discards a draft and its files.
+operation was made). In the server process these whole-site checks (of a validation, a submit, a publish, a revert and
+`GET /content`) run in a worker thread, one at a time, so that the site goes on answering visitors while they run
+(about 0.5 to 1 s each on today's catalogue); the worker runs the project's own source, as `node` runs every script of
+the project, at the lowest priority on Linux (so that pages go first on a busy machine), ends after a minute without a
+check, is given at most 1 GB, and a check taking more than 2 minutes ends it (the request then answers `500`). `npm run serve` checks a publish in a worker of its own, beside its front proxy. The
+owner's commands check in place. `submit` validates again and refuses a changeset with problems
+(`422 invalid_changeset`, the problems listed). `DELETE /changesets/<id>` discards a draft and its files.
 
-### Owner only: `POST /changesets/<id>/publish`, `POST /changesets/<id>/reject`, `GET /publishes`, `POST /publishes/<id>/revert`
+### Owner only: `POST /changesets/<id>/publish`, `POST /changesets/<id>/reject`, `GET /publishes`, `GET /publishes/before/<id>`, `POST /publishes/<id>/revert`
 
 ```
 curl -X POST -H "Authorization: Bearer $OWNER_KEY" $API/changesets/cs-0123456789abcdef01234567/publish
@@ -205,7 +235,11 @@ copies every file it will replace or delete into a backup, writes each file whol
 runs the content check on the result and, if anything fails, puts every file back and records the publish as failed. A
 changeset is published once; a second publish answers `409 not_submitted`. A **revert** puts a publish's files back from
 its backup, only when none of them changed since and the site would still pass its checks; it is a publish of its own
-and can be reverted in turn. `GET /publishes` lists publishes and reverts, newest first.
+and can be reverted in turn. `GET /publishes` gives the 50 newest publishes and reverts, newest first, each record whole,
+and `next`, the address of the 50 before them (`/publishes/before/<id>`), or `null`. Once a changeset is published, its
+copies of the photographs and documents it put are dropped, since `public/media` holds them; its records' copies stay,
+so that `npm run agent:review -- <id>` still shows what it put. A changeset whose publish failed keeps its copies, to be
+published again.
 
 A process that ends in the middle of a publish (a crash, a power cut) leaves its record saying `applying`. The next
 publish, revert or roll back, and `npm run serve` when it starts or replaces a server process that ended, first put it
@@ -265,6 +299,10 @@ it starts. A publish is therefore shown by a new server process; nothing is rebu
 - If the check fails, the new process does not start or answers a page with an error, the publish is **rolled back** from
   its backup, its changeset is rejected with the reason (`GET /changesets/<id>` shows it), and the old process, which never
   stopped, goes on serving.
+- If a step cannot run at all (a publish record in the data folder that cannot be read, a check that cannot be made),
+  nothing is rolled back and nothing is switched: a new process, if one was started, is stopped, the terminal says why,
+  and the same publish is tried again after 5 seconds, then after 10, 20 and so on, up to every 5 minutes while the step
+  keeps failing.
 - When a publish took a photograph away, the image optimizer's cache is emptied first, since it would go on serving it.
 
 Measured on this machine: a publish was visible 4.2 to 4.6 seconds after the publish call (the marker is read every
@@ -281,6 +319,11 @@ request.
 
 Without `npm run serve` (plain `npm start`), a publish lands on disk but the site shows it only after a restart; delete
 `.next/cache/images` before restarting when a publish took a photograph away.
+
+Two tests hold this: `tests/scripts/serve-main.test.ts` runs `npm run serve` whole against stand-in server processes (the
+front, a publish switched in, a revert emptying the image cache, a publish rolled back, the site password's own
+credentials, what it does when it starts and when it stops), and `tests/e2e/agent-publish.spec.ts` publishes one
+collection from the upload to its page and reverts it, against the real build.
 
 ## The site password
 
@@ -325,20 +368,24 @@ photograph of the site's image folders, before it reads or logs it.
 | Bytes of the files of a changeset | 250 MB, of which the records at most 8 MB (all of `content/` is 1.8 MB) |
 | Open changesets (drafts and submitted) | 10 |
 | Problems in an answer or a stored validation | 100, each message 500 characters at most, with `problemCount` beside them |
-| Requests with a body, and whole-site checks, one server process takes at once | 4 and 2; beyond them `503 busy` with `Retry-After` |
+| Requests with a body, and whole-site checks, one server process takes at once | 4 and 2 (the checks run one at a time in a worker thread, the second waiting); beyond them `503 busy` with `Retry-After` |
+| A whole-site check in the worker | 2 minutes, then the worker is ended and the request answers `500`; the worker's heap 1 GB |
 | Note / reason | 500 / 2,000 characters |
 | Requests | 600 a minute per key, 1,200 per address |
 | Uploads (every `PUT`) | 120 a minute per key, 240 per address |
 | Requests that check the whole site (`GET /content`, validate, submit, publish, revert) | 30 a minute per key |
 | Wrong API keys and wrong site passwords (two guards, one policy) | 10 wrong in 15 minutes from one address: its wrong attempts are answered `429` for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 wrong across all addresses in 15 minutes: for 15 minutes the wrong attempts of addresses that did not authenticate in the last day are answered `429` and not counted; an IPv6 address counts by its /64. A right key or password always passes |
 | A change waiting for another to finish | 15 seconds, then `503 busy` |
+| The audit log | 16 MB a file, then renamed; the newest 32 renamed files kept (about 528 MB in all) |
+| A page of `GET /changesets` or `GET /publishes` | 50 |
 
 The two guards, one for the site password (in `proxy.ts`) and one for the API (in its handler), are separate, with the
 same policy. Neither refuses a right key or password, so neither can be used to keep anyone out; and neither limits
 guessing. What protects the keys and the site password is their length, 32 and 18 random bytes from `npm run
 agent:keygen`; `npm run serve`'s own checks of a new server process use a one-time password of 32 random bytes. A wrong
 API key that is counted goes to the audit log; one answered `429` is written nowhere, so a flood adds at most the
-ceiling's lines.
+ceiling's lines. A right key's requests refused for its rate limits (`429 rate_limited`) are written once a minute at
+most, one line for all of them, so that a key looping past its limits adds a line a minute, not one per request.
 
 These limits are kept in memory: they cover one server process, and a restart, or a switch to a new server process,
 starts them from zero. A copy hosted on the internet also needs a limit at its edge (its proxy or CDN), which is the only
@@ -405,13 +452,18 @@ which no guard limits anyway.
   The site sends `Strict-Transport-Security: max-age=63072000` (two years) in production, without `includeSubDomains`
   and without `preload`: those would hold every subdomain of the owner's domain to HTTPS from the first visit. Add them
   at the edge once every subdomain is served over HTTPS.
-- **The data folder** holds the changesets, the backups of every publish, the audit log (`audit.jsonl`: one line per
-  API change, per counted wrong API key and per owner command, with time, role, key name, address, method, path, ids
-  and outcome; never a key or a body; wrong site passwords are not in it) and the publish marker. If it is lost, the
+- **The data folder** holds every changeset and every publish with its backup, for ever (the owner's word of
+  2026-11-22: keep the history; each list reads a record again only when it changed, so a long history costs a list
+  little), the audit log (`audit.jsonl`: one line per API change, per counted wrong API key and per owner command, with
+  time, role, key name, address, method, path, ids and outcome; never a key or a body; wrong site passwords are not in
+  it) and the publish marker. If it is lost, the
   published site is unaffected, but drafts, the history and the backups go with it: no publish can then be reverted.
-  Back it up with the project. The audit log is never rotated or cut, and nothing but the owner reads it. To move it
-  aside safely, stop `npm run serve` (or the server) so that nothing appends to it, rename `audit.jsonl` (for instance to
-  `audit-2026-11.jsonl`) and start again: a new `audit.jsonl` begins with the next line.
+  Back it up with the project. Nothing but the owner reads the audit log. It keeps itself to a size: when the next line
+  would take `audit.jsonl` past 16 MB, the file is renamed `audit-<time of that line>-<random>.jsonl` (the names sort by
+  time) and the line begins a new `audit.jsonl`; the newest 32 renamed logs are kept and older ones are removed, so the
+  log holds at most about 528 MB however long a key runs at its limits. Normal use writes a few hundred lines a day, of
+  about 300 bytes each, so a renamed log is years of it, and the daily backup of the deployment outline (step 9) keeps
+  each before it goes. No line is lost when two processes write at the moment of a rename.
 
 ## What is not covered
 

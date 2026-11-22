@@ -46,9 +46,12 @@ async function recoverRecord(services: PublishServices, record: PublishRecord): 
 
 /** Puts back every publish left applying; to be called holding the data folder's lock. */
 export async function recoverUnderLock(services: PublishServices): Promise<readonly PublishRecord[]> {
-  const interrupted = (await services.publishes.list()).filter((record) => record.state === "applying");
+  const interrupted = (await services.publishes.summaries()).filter((summary) => summary.state === "applying");
   const recovered: PublishRecord[] = [];
-  for (const record of interrupted) recovered.push(await recoverRecord(services, record));
+  for (const summary of interrupted) {
+    const record = await services.publishes.get(summary.id);
+    if (record !== null && record.state === "applying") recovered.push(await recoverRecord(services, record));
+  }
   return recovered;
 }
 

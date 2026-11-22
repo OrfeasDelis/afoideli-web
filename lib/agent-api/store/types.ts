@@ -21,6 +21,15 @@ export interface FileArea {
   list(folder: string): Promise<readonly string[]>;
   /** Removes a folder and everything in it (never the area itself). */
   removeFolder(folder: string): Promise<void>;
+  /** Renames a file within the area; refuses when the new name is taken, and throws ENOENT when there is no such file. */
+  rename(from: string, to: string): Promise<void>;
+  /** The names directly in a folder ("" for the area itself), files and folders, sorted; links and hidden ones are left out. */
+  children(folder: string): Promise<readonly string[]>;
+  /**
+   * For each folder directly in `folder` (no link, no hidden one), the stamp of its file `file`: a text that changes
+   * whenever that file is written (its identity, size and time). A folder without the file is left out.
+   */
+  stamps(folder: string, file: string): Promise<ReadonlyMap<string, string>>;
 }
 
 /** content/: the published records. */
@@ -29,7 +38,10 @@ export interface ContentArea extends FileArea {
   snapshot(): Promise<ContentFiles>;
 }
 
-/** public/: read whole, written only under public/media/. */
+/**
+ * public/media/: its files by their paths in public/ ("media/a/b/c.webp"), read and written there only; any other path is
+ * refused. On the owner's server public/media is a link to a shared folder, which the store follows (store/fs-store.ts).
+ */
 export interface MediaArea extends FileArea {
   /** public/ as integrity rule 4 reads it (diskPublicFiles in lib/content/sources/files.ts). */
   publicFiles(): PublicFiles;

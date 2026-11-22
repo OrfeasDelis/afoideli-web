@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { main, type Io } from "../../scripts/agent-owner";
 import { contentFiles, setIn } from "../content/fixtures";
-import { API, createHarness, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "../agent-api/harness";
+import { API, createHarness, inReview, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "../agent-api/harness";
 import { pngFile } from "../agent-api/media-files";
 
 const HERO = "media/brand-z/brand-z-collection-1/hero.png";
@@ -35,7 +35,7 @@ async function submitted(): Promise<string> {
   await harness.call("PUT", `${API}/changesets/${id}/content/collections/brand-z-collection-1.json`, {
     json: placeholderCollection("brand-z-collection-1", "brand-z", { src: `/${HERO}`, width: 64, height: 48 }),
   });
-  const story = setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] A new title")["moodboard/story-2.json"];
+  const story = inReview(setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] A new title")["moodboard/story-2.json"]);
   await harness.call("PUT", `${API}/changesets/${id}/content/moodboard/story-2.json`, { json: story });
   await harness.call("DELETE", `${API}/changesets/${id}/content/brands/brand-b.json`);
   return id;
@@ -55,7 +55,7 @@ describe("npm run agent:review", HEAVY, () => {
     const text = out.join("\n");
     expect(text).toContain("added    brands/brand-z.json");
     expect(text).toContain('+ name: "[PLACEHOLDER] Test brand brand-z"');
-    expect(text).toContain('+ status: "placeholder"');
+    expect(text).toContain('+ status: "review"');
     expect(text).toContain("changed  moodboard/story-2.json");
     expect(text).toContain("~ title.en");
     expect(text).toContain('was "[PLACEHOLDER] Story title"');
@@ -68,6 +68,21 @@ describe("npm run agent:review", HEAVY, () => {
     expect(text).toContain("/media/brand-z/brand-z-collection-1/hero.png    (collections/brand-z-collection-1.json");
     // Deleting brand-b leaves its collection without a brand: the review says so before the owner publishes.
     expect(text).toMatch(/Validation against the site as it is now: \d+ problems?/u);
+  });
+
+  // CD-09: a published changeset keeps no copy of its uploads, which public/media holds; it is not validated again.
+  it("shows a published changeset in full, its uploads among its operations, without validating it again", async () => {
+    const id = await submitted();
+    await harness.call("DELETE", `${API}/changesets/${id}/content/brands/brand-b.json`);
+    expect((await harness.call("POST", `${API}/changesets/${id}/submit`)).status).toBe(200);
+    expect(await run("publish", id)).toBe(0);
+    out = [];
+    expect(await run("review", id)).toBe(0);
+    const text = out.join("\n");
+    expect(text).toMatch(/media {4}media\/brand-z\/brand-z-collection-1\/hero\.png {2}png, 64x48 px/u);
+    expect(text).toContain("brands/brand-z.json");
+    expect(text).not.toMatch(/missing or damaged/u);
+    expect(text).toMatch(/Published: not validated again/u);
   });
 
   it("shows a new record's link target and copy in full, its host first among the addresses, past any length", async () => {
@@ -95,7 +110,7 @@ describe("npm run agent:review", HEAVY, () => {
 
   it("shows a record's control characters as escapes, never as what a terminal would act on", async () => {
     const id = await newChangesetIn(harness, "A test collection");
-    const story = setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] \u001b[2J\u009b31m\u{202e}forged")["moodboard/story-2.json"];
+    const story = inReview(setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] \u001b[2J\u009b31m\u{202e}forged")["moodboard/story-2.json"]);
     await harness.call("PUT", `${API}/changesets/${id}/content/moodboard/story-2.json`, { json: story });
     expect(await run("review", id)).toBe(0);
     const text = out.join("\n");

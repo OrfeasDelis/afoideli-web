@@ -1,8 +1,10 @@
 // A temporary project for the agent API's handler tests: content/ holding the data layer's review fixture
 // (tests/content/fixtures.ts), public/ holding one photograph, an empty data folder, and two keys generated for this run
 // (never a real key; the API sees only their digests). call() sends a real Request through handleRequest, from a
-// client address the test may choose; the clock is the test's to move.
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+// client address the test may choose; the clock is the test's to move. With `layout: "linked"` the project is a release
+// as the deployment outline lays it out (docs/round-17/readiness.md, step 3): content/ and public/media are links into a
+// shared folder beside the release, which also holds the data folder; `root` is then the release.
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { createLimiters, handleRequest, type ApiDeps } from "@/lib/agent-api/handler";
@@ -45,7 +47,12 @@ export interface Clock {
 }
 
 export interface Harness {
+  /** The project (the release, in the linked layout): content/ and public/ are read and written through it. */
   readonly root: string;
+  /** Ends the worker of the whole-site checks, when they run in one. */
+  closeChecks(): Promise<void>;
+  /** The shared folder of the linked layout, which holds content/, media/ and the data folder; null otherwise. */
+  readonly shared: string | null;
   readonly deps: ApiDeps;
   readonly agentKey: string;
   readonly ownerKey: string;
@@ -59,6 +66,10 @@ export interface HarnessOptions {
   readonly publicFiles?: Readonly<Record<string, Uint8Array>>;
   readonly agent?: boolean;
   readonly owner?: boolean;
+  /** "linked": content/ and public/media are links into a shared folder, as on the owner's server. */
+  readonly layout?: "plain" | "linked";
+  /** "worker": the whole-site checks run in a worker thread, as in the server process (CD-19); in place by default. */
+  readonly checks?: "inline" | "worker";
 }
 
 function createClock(start = Date.parse("2026-11-19T15:00:00.000Z")): Clock {
@@ -72,8 +83,20 @@ function bodyOf(options: CallOptions): { body?: BodyInit; type?: string } {
   return { type: options.type };
 }
 
+/** The linked layout: a release whose content/ and public/media are links into the shared folder beside it. */
+function linkedLayout(base: string): { root: string; shared: string } {
+  const root = join(base, "releases", "r1");
+  const shared = join(base, "shared");
+  mkdirSync(join(root, "public"), { recursive: true });
+  for (const folder of ["content", "media"]) mkdirSync(join(shared, folder), { recursive: true });
+  symlinkSync(join(shared, "content"), join(root, "content"), "junction");
+  symlinkSync(join(shared, "media"), join(root, "public", "media"), "junction");
+  return { root, shared };
+}
+
 export async function createHarness(options: HarnessOptions = {}): Promise<Harness> {
-  const root = mkdtempSync(join(tmpdir(), "agent-api-"));
+  const base = mkdtempSync(join(tmpdir(), "agent-api-"));
+  const { root, shared } = options.layout === "linked" ? linkedLayout(base) : { root: base, shared: null };
   writeContent(root, options.files ?? contentFiles("review"));
   const publicFiles = { [EXISTING_PHOTO]: pngFile(40, 30), ...options.publicFiles };
   for (const [path, bytes] of Object.entries(publicFiles)) {
@@ -88,9 +111,10 @@ export async function createHarness(options: HarnessOptions = {}): Promise<Harne
     stage: "review" as const,
     contentDir: join(root, "content"),
     publicDir: join(root, "public"),
-    dataDir: join(root, "data"),
+    dataDir: join(shared ?? root, "data"),
   };
-  const deps: ApiDeps = { services: await createServices(config, () => new Date(clock.now())), limiters: createLimiters(clock.now) };
+  const services = await createServices(config, () => new Date(clock.now()), options.checks === "worker" ? { workerRoot: process.cwd() } : {});
+  const deps: ApiDeps = { services, limiters: createLimiters(clock.now) };
   const call = async (method: string, path: string, callOptions: CallOptions = {}): Promise<Reply> => {
     const { body, type } = bodyOf(callOptions);
     const key = callOptions.key === undefined ? agentKey : callOptions.key;
@@ -109,28 +133,31 @@ export async function createHarness(options: HarnessOptions = {}): Promise<Harne
     }
     return { status: response.status, headers: response.headers, text, body: parsed };
   };
-  return { root, deps, agentKey, ownerKey, clock, call, cleanup: () => rmSync(root, { recursive: true, force: true }) };
+  return { root, shared, deps, agentKey, ownerKey, clock, call, closeChecks: () => services.checks.close(), cleanup: () => rmSync(base, { recursive: true, force: true }) };
 }
 
-/** A [PLACEHOLDER] brand record for a new brand. */
+/**
+ * A brand record of [PLACEHOLDER] copy for a new brand, in review: content/ holds no record with status placeholder
+ * (CN-09), so a record whose copy is not yet written is a review record with [PLACEHOLDER] copy.
+ */
 export function placeholderBrand(id: string): Record<string, unknown> {
   return {
     id,
     slug: id,
-    status: "placeholder",
+    status: "review",
     sources: [],
     name: `[PLACEHOLDER] Test brand ${id}`,
     summary: { el: "[PLACEHOLDER] Σύνοψη του brand", en: "[PLACEHOLDER] Brand summary" },
   };
 }
 
-/** A [PLACEHOLDER] collection record of a brand, whose card and hero name one photograph. */
+/** A collection record of [PLACEHOLDER] copy of a brand, in review, whose card and hero name one photograph. */
 export function placeholderCollection(id: string, brand: string, photo: { src: string | null; width: number | null; height: number | null }): Record<string, unknown> {
   const image = { ...photo, alt: { el: "[PLACEHOLDER] Εναλλακτικό κείμενο", en: "[PLACEHOLDER] Alt text" }, rights: "none" };
   return {
     id,
     slug: id,
-    status: "placeholder",
+    status: "review",
     sources: [],
     name: `[PLACEHOLDER] Test collection ${id}`,
     brand,
@@ -157,4 +184,9 @@ export async function newChangesetIn(harness: Harness, note = "Test changeset"):
   const reply = await harness.call("POST", `${API}/changesets`, { json: { note } });
   if (reply.status !== 201) throw new Error(`could not make a changeset: ${reply.text}`);
   return reply.body?.data.changeset.id as string;
+}
+
+/** A record of the review fixture as an agent would put it: in review, since content/ holds no placeholder record. */
+export function inReview<T>(record: T): T {
+  return { ...(record as object), status: "review" } as T;
 }

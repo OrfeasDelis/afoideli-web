@@ -2,41 +2,37 @@
 //   publish: the changeset must be submitted and not yet published (a replayed publish is refused); it is validated again
 //     against the site as it is now; its files are planned, backed up and applied; the site's content check runs on the
 //     result; on any failure every file is put back and the publish is recorded as failed. On success the changeset is
-//     published and the publish marker moves on, which npm run serve watches.
+//     published, the publish marker moves on, which npm run serve watches, and the changeset's copies of its photographs
+//     and documents are dropped, since public/media holds them (CD-09); a changeset whose publish failed keeps them.
 //   revert: an applied publish is undone from its backup, but only when every file is still as it left it, and only when
 //     the site would pass its content check afterwards; the revert is a publish of its own, which can be reverted too.
 //   roll back: npm run serve's own undo of the publishes a new server process could not serve, newest first, from their
 //     backups, without asking whether anything changed since; their changesets are rejected with the reason.
 // Each first puts back a publish an ended process left half applied (lib/agent-api/recover.ts).
 import type { Stage } from "../content/constants.ts";
-import type { Problem } from "../content/problems.ts";
-import { checkContent } from "../content/sources/load.ts";
 import { applyPlanned, restore } from "./apply.ts";
 import { assertPublishable, published, rolledBack, SUPERVISOR, withValidation } from "./changeset-model.ts";
 import type { Actor, Changeset } from "./changeset-model.ts";
 import type { ChangesetRepo } from "./changeset-repo.ts";
+import type { Checks } from "./checks.ts";
 import { AgentApiError, isAgentApiError } from "./errors.ts";
 import { nextSequence, writeMarker } from "./marker.ts";
 import { newPublishId } from "./paths.ts";
 import { blockingActions } from "./pdf-actions.ts";
-import { planPublish, planRevert, plannedContent, plannedPublicFiles, summaryOf } from "./plan.ts";
+import { planPublish, planRevert, summaryOf } from "./plan.ts";
 import type { PlannedFile } from "./plan.ts";
 import type { PublishRecord, PublishRepo } from "./publish-record.ts";
 import { recoverUnderLock } from "./recover.ts";
 import type { AgentStore } from "./store/types.ts";
-import { validateChangeset } from "./validation.ts";
 
 export interface PublishServices {
   readonly store: AgentStore;
   readonly changesets: ChangesetRepo;
   readonly publishes: PublishRepo;
+  /** The whole-site checks (lib/agent-api/checks.ts): in a worker in the server process, in place on the command line. */
+  readonly checks: Checks;
   readonly stage: Stage;
   readonly now: () => Date;
-}
-
-/** The site's own content check on content/ and public/ as they are on disk: npm run content:check. */
-export async function checkSite(store: AgentStore, stage: Stage): Promise<readonly Problem[]> {
-  return checkContent(await store.content.snapshot(), { stage, publicFiles: store.media.publicFiles() }).problems;
 }
 
 function failedNote(restored: boolean, what: string): string {
@@ -47,7 +43,7 @@ function failedNote(restored: boolean, what: string): string {
 
 /** Applies a planned publish or revert: records it, applies it, checks the site, and puts everything back on failure. */
 async function carryOut(services: PublishServices, record: PublishRecord, planned: readonly PlannedFile[]): Promise<PublishRecord> {
-  const { store, publishes, stage } = services;
+  const { store, publishes, checks } = services;
   await publishes.save(record);
   const failure = await applyPlanned(store, publishes, record.id, planned);
   if (failure !== null) {
@@ -55,11 +51,14 @@ async function carryOut(services: PublishServices, record: PublishRecord, planne
     if (isAgentApiError(failure.error)) throw failure.error;
     throw new AgentApiError("publish_failed", `${record.kind} ${record.id} failed: ${failedNote(failure.restored, "writing its files failed")}`);
   }
-  const problems = await checkSite(store, stage);
-  if (problems.length > 0) {
+  const site = await checks.site();
+  if (site.count > 0) {
     const restored = await restore(store, publishes, record.id, planned).then(() => true, () => false);
     await publishes.save({ ...record, state: "failed", note: failedNote(restored, "the site's content check failed with it applied") });
-    throw new AgentApiError("publish_failed", `${record.kind} ${record.id} failed: ${failedNote(restored, "the site's content check failed with it applied")}`, { problems });
+    throw new AgentApiError("publish_failed", `${record.kind} ${record.id} failed: ${failedNote(restored, "the site's content check failed with it applied")}`, {
+      problems: site.problems,
+      problemCount: site.count,
+    });
   }
   const sequence = await nextSequence(store.data);
   const applied: PublishRecord = { ...record, state: "applied", sequence };
@@ -95,17 +94,20 @@ function assertPdfActionsAccepted(changeset: Changeset, options: PublishOptions)
 }
 
 export async function publishChangeset(services: PublishServices, id: string, by: Actor, options: PublishOptions = {}): Promise<{ readonly record: PublishRecord; readonly changeset: Changeset }> {
-  const { store, changesets, stage } = services;
+  const { store, changesets, checks } = services;
   return store.withLock(async () => {
     await recoverUnderLock(services);
     const changeset = await requireChangeset(changesets, id);
     assertPublishable(changeset);
     assertPdfActionsAccepted(changeset, options);
     const at = services.now().toISOString();
-    const problems = await validateChangeset({ store, changesets, stage }, changeset);
-    if (problems.length > 0) {
-      await changesets.save(withValidation(changeset, problems, at));
-      throw new AgentApiError("invalid_changeset", `changeset ${id} no longer passes against the site as it is now: reject it, and the agent can make a new one`, { problems });
+    const validation = await checks.changeset(changeset);
+    if (validation.count > 0) {
+      await changesets.save(withValidation(changeset, validation.problems, at, validation.count));
+      throw new AgentApiError("invalid_changeset", `changeset ${id} no longer passes against the site as it is now: reject it, and the agent can make a new one`, {
+        problems: validation.problems,
+        problemCount: validation.count,
+      });
     }
     const planned = await planPublish(store, changesets, changeset);
     const record: PublishRecord = {
@@ -124,21 +126,27 @@ export async function publishChangeset(services: PublishServices, id: string, by
     const applied = await carryOut(services, record, planned);
     const done = published(changeset, applied.id, by, at);
     await changesets.save(done);
+    // The publish is done whatever happens now: a copy that cannot be dropped stays, and npm run serve drops it when it
+    // next starts (lib/agent-api/history.ts).
+    await changesets.dropUploads(id).catch(() => undefined);
     return { record: applied, changeset: done };
   });
 }
 
 export async function revertPublish(services: PublishServices, publishId: string, by: Actor): Promise<PublishRecord> {
-  const { store, publishes, stage } = services;
+  const { store, publishes, checks } = services;
   return store.withLock(async () => {
     await recoverUnderLock(services);
     const original = await publishes.get(publishId);
     if (original === null) throw new AgentApiError("not_found", `there is no publish ${publishId}`);
     if (original.state !== "applied") throw new AgentApiError("conflict", `publish ${publishId} is ${original.state}: only an applied publish can be reverted`);
     const planned = await planRevert(store, publishes, original);
-    const after = checkContent(plannedContent(await store.content.snapshot(), planned), { stage, publicFiles: plannedPublicFiles(store.media.publicFiles(), planned) });
-    if (after.problems.length > 0) {
-      throw new AgentApiError("invalid_changeset", `reverting publish ${publishId} would leave the site with problems: nothing was changed`, { problems: after.problems });
+    const after = await checks.planned(planned);
+    if (after.count > 0) {
+      throw new AgentApiError("invalid_changeset", `reverting publish ${publishId} would leave the site with problems: nothing was changed`, {
+        problems: after.problems,
+        problemCount: after.count,
+      });
     }
     const record: PublishRecord = {
       id: newPublishId(),
@@ -174,9 +182,11 @@ export async function rollBackAfter(services: PublishServices, sequence: number,
   const { store, publishes, changesets } = services;
   return store.withLock(async () => {
     await recoverUnderLock(services);
-    const newer = (await publishes.list()).filter((record) => record.state === "applied" && (record.sequence ?? 0) > sequence).reverse();
+    const newer = (await publishes.summaries()).filter((summary) => summary.state === "applied" && (summary.sequence ?? 0) > sequence).reverse();
     const done: PublishRecord[] = [];
-    for (const record of newer) {
+    for (const summary of newer) {
+      const record = await publishes.get(summary.id);
+      if (record === null || record.state !== "applied") continue;
       const restored = await undo(services, record);
       const rolled: PublishRecord = { ...record, state: "rolled-back", note: restored ? reason : `${reason}; putting its files back failed: the backup holds them` };
       await publishes.save(rolled);

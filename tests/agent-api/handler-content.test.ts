@@ -22,7 +22,10 @@ describe("GET /schema", () => {
     const reply = await harness.call("GET", `${API}/schema`);
     expect(reply.status).toBe(200);
     const data = reply.body?.data;
-    expect(data.contentPaths.required).toContain("pages/home.json");
+    expect(data.contentPaths.required).toEqual(["site/settings.json", "site/navigation.json"]);
+    expect(data.contentPaths.neverDeleted).toEqual(expect.arrayContaining(["site/settings.json", "site/navigation.json", "pages/home.json", "pages/privacy.json"]));
+    expect(data.contentPaths.pageRecords).toMatch(/optional/u);
+    expect(data.contentPaths.status).toMatch(/placeholder/u);
     expect(data.contentPaths.recordOf["collections/<id>.json"]).toBe("collection");
     expect(data.contentPaths.recordOf["pages/home.json"]).toBe("page:home");
     expect(Object.keys(data.records)).toEqual(expect.arrayContaining(["brand", "collection", "product", "showroom", "story", "settings", "navigation", "redirects", "categories"]));

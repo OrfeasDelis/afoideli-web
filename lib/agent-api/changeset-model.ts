@@ -208,8 +208,8 @@ export function withoutOperation(changeset: Changeset, path: string, at: string)
 }
 
 /** The changeset with its validation now: the first MAX_PROBLEMS problems kept, with how many there were. */
-export function withValidation(changeset: Changeset, problems: readonly Problem[], at: string): Changeset {
-  return { ...changeset, validation: { at, ok: problems.length === 0, problems: capProblems(problems), problemCount: problems.length } };
+export function withValidation(changeset: Changeset, problems: readonly Problem[], at: string, count: number = problems.length): Changeset {
+  return { ...changeset, validation: { at, ok: count === 0, problems: capProblems(problems), problemCount: count } };
 }
 
 /** The draft submitted: it must hold an operation and pass its validation; it is read-only for the agent from then on. */
