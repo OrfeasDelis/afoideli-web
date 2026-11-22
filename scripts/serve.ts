@@ -9,6 +9,9 @@
 // Usage: npm run serve [-- --port=3000] [--host=<address to listen on>] [--backends=3001,3002] [--poll=1000] [--tunnel]
 // --tunnel: the site is reached through a tunnel running on this machine (cloudflared, ngrok), which adds the visitor's
 // address as the last X-Forwarded-For entry: the front takes that entry, for requests from this machine only.
+// main() takes, besides the arguments and the environment, what a test replaces (ServeWiring): the project, the program
+// of a server process, the signal that stops the site and where its lines go; run from the command line it serves this
+// project with next start, stops on Ctrl+C or SIGTERM, and writes to the terminal.
 import { existsSync } from "node:fs";
 import { rm } from "node:fs/promises";
 import nextEnv from "@next/env";
@@ -37,6 +40,17 @@ export const ROOT = join(import.meta.dirname, "..");
 const DRAIN_MS = 30_000;
 const PROBE_TIMEOUT_MS = 5000;
 const MAX_PORT = 65_535;
+
+export interface ServeWiring {
+  /** The project served: its content/, public/, .next and data folder; this script's own by default. */
+  readonly root?: string;
+  /** The program and arguments of a server process on a port: next start of the project by default. */
+  readonly backendCommand?: (port: number) => readonly string[];
+  /** Stops the site when it aborts, as Ctrl+C or SIGTERM does by default. */
+  readonly stop?: AbortSignal;
+  readonly out?: (text: string) => void;
+  readonly err?: (text: string) => void;
+}
 
 export interface ServeOptions {
   readonly port: number;
@@ -81,23 +95,39 @@ function slugIn(bytes: Uint8Array | null): string | null {
   return typeof slug === "string" ? slug : null;
 }
 
-export async function main(argv: readonly string[] = process.argv.slice(2), env: Readonly<Record<string, string | undefined>> = process.env): Promise<number> {
+/** Resolves when the signal aborts. */
+function aborted(signal: AbortSignal): Promise<void> {
+  return new Promise((done) => (signal.aborted ? done() : signal.addEventListener("abort", () => done(), { once: true })));
+}
+
+/** The process's own stop: Ctrl+C or SIGTERM aborts it. */
+function processSignals(): AbortSignal {
+  const controller = new AbortController();
+  process.once("SIGINT", () => controller.abort());
+  process.once("SIGTERM", () => controller.abort());
+  return controller.signal;
+}
+
+export async function main(argv: readonly string[] = process.argv.slice(2), env: Readonly<Record<string, string | undefined>> = process.env, wiring: ServeWiring = {}): Promise<number> {
+  const root = wiring.root ?? ROOT;
+  const out = wiring.out ?? ((text: string) => void process.stdout.write(text));
+  const err = wiring.err ?? ((text: string) => void process.stderr.write(text));
   let options: ServeOptions;
   try {
     options = parseArgs(argv, env);
   } catch (error) {
-    process.stderr.write(`serve: ${error instanceof Error ? error.message : String(error)}\n${USAGE}\n`);
+    err(`serve: ${error instanceof Error ? error.message : String(error)}\n${USAGE}\n`);
     return 1;
   }
-  if (!existsSync(join(ROOT, ".next", "BUILD_ID"))) {
-    process.stderr.write("serve: there is no production build: run npm run build first\n");
+  if (!existsSync(join(root, ".next", "BUILD_ID"))) {
+    err("serve: there is no production build: run npm run build first\n");
     return 1;
   }
   const parsed = parseEnv(env);
-  // The content check after a publish runs in a worker thread (CD-19): this process also holds the front proxy, which
-  // hands every visitor's request on.
+  // The content check after a publish runs in a worker thread over this script's own source (CD-19): this process also
+  // holds the front proxy, which hands every visitor's request on.
   const services = await createServices(
-    { keys: { agent: null, owner: null }, stage: parsed.SITE_STAGE, contentDir: join(ROOT, "content"), publicDir: join(ROOT, "public"), dataDir: dataDirOf(parsed, ROOT) },
+    { keys: { agent: null, owner: null }, stage: parsed.SITE_STAGE, contentDir: join(root, "content"), publicDir: join(root, "public"), dataDir: dataDirOf(parsed, root) },
     undefined,
     { workerRoot: ROOT },
   );
@@ -109,7 +139,7 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
   const backendEnv = { ...env, ...(gated ? { SITE_ACCESS_SUPERVISOR_SHA256: sha256Hex(secret) } : {}) };
   // The server processes' output and the notes of publishes reach the terminal with their controls escaped.
   const log = (line: string): void => {
-    process.stdout.write(`serve: ${terminalSafe(line)}\n`);
+    out(`serve: ${terminalSafe(line)}\n`);
   };
 
   const recover = async (): Promise<void> => {
@@ -145,7 +175,7 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
 
   const supervisor = createSupervisor(
     {
-      startBackend: (port) => startBackend({ root: ROOT, port, env: backendEnv, probe, log }),
+      startBackend: (port) => startBackend({ root, port, env: backendEnv, probe, log, ...(wiring.backendCommand === undefined ? {} : { command: wiring.backendCommand(port) }) }),
       readSequence: async () => (await readMarker(services.store.data))?.sequence ?? 0,
       checkContent: async () => (await services.checks.site()).count,
       smokeTargets: async (after) => {
@@ -160,7 +190,7 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
       },
       mediaRemovedAfter: async (after) => (await appliedAfter(after)).some((record) => record.files.some((file) => file.area === "media" && file.after === null)),
       clearImageCache: async () => {
-        await rm(join(ROOT, ".next", "cache", "images"), { recursive: true, force: true });
+        await rm(join(root, ".next", "cache", "images"), { recursive: true, force: true });
         log("emptied the image optimizer's cache: a photograph was taken away");
       },
       route: (port) => {
@@ -185,7 +215,7 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
   await supervisor.start();
   const listening = await new Promise<boolean>((done) => {
     const refused = (error: Error): void => {
-      process.stderr.write(`serve: the site cannot listen on port ${options.port}: ${error.message} (is another server running there?)\n`);
+      err(`serve: the site cannot listen on port ${options.port}: ${error.message} (is another server running there?)\n`);
       done(false);
     };
     front.server.once("error", refused);
@@ -200,23 +230,21 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
     return 1;
   }
   log(`the site is on port ${options.port}${options.host === undefined ? "" : ` of ${options.host}`}; server processes on ${BACKEND_HOST}:${options.backends.join(" and ")}`);
-  let running = true;
-  const shutdown = (): void => {
-    if (!running) return;
-    running = false;
+  const stop = wiring.stop ?? processSignals();
+  // On the stop the front takes no new request at once; those in flight (a publish among them) finish, within the drain
+  // time; then the server processes and the checks' worker stop.
+  const stopping = aborted(stop).then(() => {
     log("stopping");
     front.server.close();
-    void supervisor
-      .stop()
-      .then(() => services.checks.close())
-      .then(() => process.exit(0));
-  };
-  process.once("SIGINT", shutdown);
-  process.once("SIGTERM", shutdown);
-  while (running) {
+    front.server.closeIdleConnections();
+  });
+  while (!stop.aborted) {
     await supervisor.tick();
-    await sleep(options.pollMs);
+    await Promise.race([sleep(options.pollMs), stopping]);
   }
+  await stopping;
+  await supervisor.stop();
+  await services.checks.close();
   return 0;
 }
 
@@ -224,5 +252,5 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   // The settings in .env.local and its siblings, read as next start reads them (Next.js's own loader), so that this
   // process sees the same data folder and the same site password as its server processes.
   nextEnv.loadEnvConfig(ROOT, false, { info: () => undefined, error: (...args: unknown[]) => process.stderr.write(`serve: ${args.join(" ")}\n`) });
-  process.exitCode = await main();
+  process.exit(await main());
 }

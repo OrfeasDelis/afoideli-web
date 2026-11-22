@@ -56,7 +56,9 @@ and writes photographs and documents into the folder `public/media` leads to; a 
 `public/media`, or one put in the place of either after the start, carries no read or write. The data folder must lie
 outside `content/`, `public/` and the media folder; the media folder must lie outside `content/` and the data folder,
 hold neither, and not hold `public/`. Otherwise the API does not start (every `/api` request answers `500`, the log says
-why), and neither do `npm run serve` and the owner's commands.
+why), and neither do `npm run serve` and the owner's commands. Next.js serves the photographs through the link, the image
+optimizer included: `tests/e2e/agent-publish.spec.ts` uploads, validates, publishes and reverts on this layout through
+`npm run serve`, against the real build.
 
 ## Requests and answers
 
@@ -211,8 +213,8 @@ operation was made). In the server process these whole-site checks (of a validat
 (about 0.5 to 1 s each on today's catalogue); the worker runs the project's own source, as `node` runs every script of
 the project, ends after a minute without a check, is given at most 1 GB, and a check taking more than 2 minutes ends it
 (the request then answers `500`). `npm run serve` checks a publish in a worker of its own, beside its front proxy. The
-owner's commands check in place. `submit` validates again and refuses a changeset with problems (`422 invalid_changeset`, the
-problems listed). `DELETE /changesets/<id>` discards a draft and its files.
+owner's commands check in place. `submit` validates again and refuses a changeset with problems
+(`422 invalid_changeset`, the problems listed). `DELETE /changesets/<id>` discards a draft and its files.
 
 ### Owner only: `POST /changesets/<id>/publish`, `POST /changesets/<id>/reject`, `GET /publishes`, `GET /publishes/before/<id>`, `POST /publishes/<id>/revert`
 
@@ -316,6 +318,11 @@ request.
 
 Without `npm run serve` (plain `npm start`), a publish lands on disk but the site shows it only after a restart; delete
 `.next/cache/images` before restarting when a publish took a photograph away.
+
+Two tests hold this: `tests/scripts/serve-main.test.ts` runs `npm run serve` whole against stand-in server processes (the
+front, a publish switched in, a revert emptying the image cache, a publish rolled back, the site password's own
+credentials, what it does when it starts and when it stops), and `tests/e2e/agent-publish.spec.ts` publishes one
+collection from the upload to its page and reverts it, against the real build.
 
 ## The site password
 
@@ -454,8 +461,8 @@ which no guard limits anyway.
   would take `audit.jsonl` past 16 MB, the file is renamed `audit-<time of that line>-<random>.jsonl` (the names sort by
   time) and the line begins a new `audit.jsonl`; the newest 32 renamed logs are kept and older ones are removed, so the
   log holds at most about 528 MB however long a key runs at its limits. Normal use writes a few hundred lines a day, of
-  about 300 bytes each, so a renamed log is years of it: the daily backup keeps every one before it goes. No line is
-  lost when two processes write at the moment of a rename.
+  about 300 bytes each, so a renamed log is years of it, and the daily backup of the deployment outline (step 9) keeps
+  each before it goes. No line is lost when two processes write at the moment of a rename.
 
 ## What is not covered
 
