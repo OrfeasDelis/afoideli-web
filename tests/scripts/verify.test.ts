@@ -1,6 +1,8 @@
 import { mkdirSync, mkdtempSync, rmSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
+import { setFlagsFromString } from "node:v8";
+import { runInNewContext } from "node:vm";
 import { afterEach, describe, expect, it } from "vitest";
 import {
   checkHardcodedStyles,
@@ -209,6 +211,22 @@ describe("what a page keeps for checks 1 and 2 (wave 8, CD-08)", () => {
     const facts = pageFacts(html);
     expect(facts.hrefs).toEqual(extractHrefs(html));
     expect([...facts.ids].sort()).toEqual(["main", "top"]);
+  });
+
+  // A regular expression's match is, in V8, a slice that keeps the whole string it was taken from alive: kept as matched,
+  // the links and ids of ten times today's catalogue held every page, 4.5 GB, as the HTML itself had (seen at 21:13).
+  it("keeps no part of the page's HTML alive: its links and ids are strings of their own", () => {
+    setFlagsFromString("--expose-gc");
+    const gc = runInNewContext("gc") as () => void;
+    // About 1.1 MB in memory each: Greek text is stored at two bytes a character.
+    const page = (i: number): string => `<main id="main-of-page-${i}"><p>${"Πλακάκια και είδη υγιεινής. ".repeat(20_000)}</p><a href="/collections/kronos-kore-${i}#main-of-page-${i}">x</a></main>`;
+    gc();
+    const before = process.memoryUsage().heapUsed;
+    const kept = Array.from({ length: 40 }, (_, i) => pageFacts(page(i)));
+    gc();
+    const held = process.memoryUsage().heapUsed - before;
+    expect(kept.map((facts) => [facts.hrefs.length, facts.ids.size])).toEqual(Array.from({ length: 40 }, () => [1, 1]));
+    expect(held, "bytes the kept facts of 40 pages of 1.1 MB hold").toBeLessThan(8 * 1024 * 1024);
   });
 
   it("finds each id hasId finds on the HTML, even where a broken attribute runs into the next", () => {

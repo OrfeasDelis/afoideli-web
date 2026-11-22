@@ -275,9 +275,16 @@ export function hasId(html: string, id: string): boolean {
  */
 const ID_ATTRIBUTE = /\sid\s*=\s*(?=("|')(.*?)\1)/gs;
 
-/** What checks 1 and 2 read of a page's HTML, which is then dropped: its hrefs and its ids. */
+/**
+ * Strings of their own, copied out of a page. A regular expression's match is, in V8, a slice that keeps the whole string
+ * it was taken from alive: kept as matched, the links and ids of ten times today's catalogue held every page, 4.5 GB, as
+ * keeping the HTML itself had. One JSON round trip per page copies them all.
+ */
+const ownCopies = (strings: readonly string[]): string[] => JSON.parse(JSON.stringify(strings)) as string[];
+
+/** What checks 1 and 2 read of a page's HTML, which is then dropped: its hrefs and its ids, copied out of it. */
 export function pageFacts(html: string): PageFacts {
-  return { hrefs: extractHrefs(html), ids: new Set([...html.matchAll(ID_ATTRIBUTE)].map((match) => match[2] ?? "")) };
+  return { hrefs: ownCopies(extractHrefs(html)), ids: new Set(ownCopies([...html.matchAll(ID_ATTRIBUTE)].map((match) => match[2] ?? ""))) };
 }
 
 function publicFileExists(publicDir: string, pathname: string): boolean {
