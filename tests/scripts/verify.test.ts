@@ -111,6 +111,18 @@ describe("check 3: where it does not look (round 17, R-51)", () => {
     write(root, "styles/site.css", `.a{color:${HASH}111111}`);
     expect(checkHardcodedStyles(root).problems).toEqual([expect.stringMatching(/^styles\/site\.css:1 /u)]);
   });
+
+  // Round 17, wave 6: the makers' collected data is the makers' words as printed, a colour value among them (Mutina's
+  // collected.json names two), and their pages and logos as saved: data and evidence, never a source of the site's styles.
+  it("leaves out the makers' collected data under scraping/, and still lists the stylesheets", () => {
+    const root = tempDir();
+    write(root, "scraping/MUTINA/FACES-FIGURES/data/collected.json", JSON.stringify({ colours: [{ name: "Clay", hex: `${HASH}b0663c` }] }));
+    write(root, "scraping/EUVAL/MATHERIA/raw/page.html", `<style>.x{color:${FN("rgb", "1, 2, 3")}}</style>`);
+    write(root, "scraping/_logos/maker.svg", `<svg><path fill="${HASH}c00d0d"/></svg>`);
+    write(root, "styles/floor-bath/home.css", `.a{color:${HASH}2b2a27}`);
+    write(root, "styles/floor-bath/bridge.css", `.b{background:${FN("rgba", "0, 0, 0, .5")}}`);
+    expect(checkHardcodedStyles(root).problems).toEqual([expect.stringMatching(/^styles\/floor-bath\/bridge\.css:1 /u), expect.stringMatching(/^styles\/floor-bath\/home\.css:1 /u)]);
+  });
 });
 
 describe("check 2: internal links", () => {
