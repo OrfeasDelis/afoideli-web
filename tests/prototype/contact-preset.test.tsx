@@ -22,17 +22,19 @@ describe("enquiryCategory", () => {
   it("names a category of the list by the taxonomy's label, in the page's language", () => {
     expect(enquiryCategory("mirrors", "el")).toEqual({ id: "mirrors", label: "Καθρέπτες" });
     expect(enquiryCategory("mirrors", "en")).toEqual({ id: "mirrors", label: "Mirrors" });
-    expect(enquiryCategory("terrazzo", "el")).toEqual({ id: "terrazzo", label: "Όψη terrazzo" });
+    expect(enquiryCategory("natural-materials", "en")).toEqual({ id: "natural-materials", label: "Natural materials" });
   });
 
+  // Wave 6: Terrazzo is no longer an entry of the list (the owner moved it under Natural materials), so its id names nothing.
   it("names nothing for an id the list does not hold", () => {
-    for (const id of ["garden", "Καθρέπτες", "__proto__", "constructor", "mirrors ", "", "tiles/terrazzo"]) expect(enquiryCategory(id, "el"), id).toBeNull();
+    for (const id of ["garden", "Καθρέπτες", "__proto__", "constructor", "mirrors ", "", "tiles/terrazzo", "terrazzo", "natural-terrazzo"]) expect(enquiryCategory(id, "el"), id).toBeNull();
   });
 
-  it("gives the email each category's Greek label, a sub-category after its category", () => {
+  it("gives the email each category's Greek label", () => {
     const names = enquiryCategoryNames();
     expect(names.get("mirrors")).toBe("Καθρέπτες");
-    expect(names.get("terrazzo")).toBe("Πλακάκια · Όψη terrazzo");
+    expect(names.get("natural-materials")).toBe("Φυσικά υλικά");
+    expect(names.has("terrazzo")).toBe(false);
     expect(names.has("__proto__")).toBe(false);
   });
 });

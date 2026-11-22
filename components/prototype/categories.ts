@@ -4,9 +4,10 @@
 // demo's still-life of SensiTerre's tile shapes and Highline's vanity, demo-catalogue.ts); the others take a photograph from the
 // brand's own site in public/categories/, fetched by scripts/fetch-category-photos.ts, each with its brand, collection and
 // source page in credits.json. These are supplier photographs, review material until their publication rights are confirmed
-// (CLAUDE.md 3); they stand in until the client's own photographs replace them. Terrazzo is the system's tile look «Όψη
-// terrazzo», shown as an entry of its own because the business carries it as a category (Euval). The alternative text and the
-// crop position of the seven brand photographs are kept here, in one place, beside the file each names, the alternative
+// (CLAUDE.md 3); they stand in until the client's own photographs replace them. Terrazzo was an entry of its own until the
+// owner moved it under Natural materials (round 17, wave 6), whose record shows the same Matheria still, so its brand
+// photograph is gone. The alternative text and the crop position of the six brand photographs are kept here, in one place,
+// beside the file each names, the alternative
 // text in Greek and in English (round 17: a photograph's description, which names the product it shows, is content, not
 // interface; no record holds it yet, and credits.json is written whole by the fetch script).
 import type { ImageView } from "@/components/ds/types";
@@ -15,9 +16,9 @@ import type { Locale } from "@/lib/content/constants";
 import { contactPath } from "@/lib/content/routes";
 import credits from "@/public/categories/credits.json";
 import { categoryBrandLine } from "./brands";
-import { entryHolds } from "./catalogue-records";
+import { categoryHolds } from "./catalogue-records";
 import { demoCategoryPhoto } from "./demo-catalogue";
-import { navCategories, promotedSubOf, type NavCategoryId, type SubShown } from "./nav";
+import { navCategories, type NavCategoryId } from "./nav";
 
 export interface CategoryEntry {
   readonly id: string;
@@ -61,13 +62,6 @@ const WEB_PHOTOS: Readonly<Partial<Record<CategoryId, { readonly alt: Readonly<R
       en: "Ceràmica Ferrés Medes ceramic celosía blocks in red and light clay, on a grey ground",
     },
     position: "45% 50%",
-  },
-  terrazzo: {
-    alt: {
-      el: "Πλάκα terrazzo 83.10 Koren της συλλογής Matheria της Euval, με δείγματα υφάσματος και πέτρας",
-      en: "Euval Matheria collection terrazzo slab 83.10 Koren, with fabric and stone samples",
-    },
-    position: "60% 50%",
   },
   wellness: {
     alt: { el: "Σάουνα και χαμάμ Yoku SH της Effe: ξύλινη καμπίνα με γυάλινη πρόσοψη", en: "Effe Yoku SH sauna and hammam: a timber cabin with a glass front" },
@@ -130,12 +124,10 @@ async function photographOf(id: CategoryId, locale: Locale): Promise<ImageView> 
 /**
  * The category list with each category's brands and photograph, in the page's language, as Home, a space and an empty
  * category's «see also» show it (round 17, D-07): the entries that hold something first, in the list's order, then those
- * that hold nothing, each leading to the enquiry form preset for it. Terrazzo, a tile look that the list shows as an entry
- * of its own and that the review of round 17 counted among the categories without a collection (R-20), is kept here as
- * an empty main category is, while the menu and the footer leave it out as an empty sub-category (nav.ts).
+ * that hold nothing, each leading to the enquiry form preset for it.
  */
 export async function categoryEntries(locale: Locale): Promise<readonly CategoryEntry[]> {
-  const listed = await Promise.all(navCategories(locale).map(async (entry) => ({ ...entry, held: await entryHolds(entry.id, locale) })));
+  const listed = await Promise.all(navCategories(locale).map(async (entry) => ({ ...entry, held: await categoryHolds(entry.id, locale) })));
   const ordered = [...listed.filter((entry) => entry.held), ...listed.filter((entry) => !entry.held)];
   return Promise.all(
     ordered.map(async ({ id, label, href, held }) => ({
@@ -179,17 +171,11 @@ export interface PhotoSource {
   readonly sourceUrl: string;
 }
 
-/**
- * The photographs of credits.json, in the order of the category list (the credits page prints one entry for each). An entry
- * that is a sub-category the catalogue does not show (an empty Terrazzo, D-07) has no page, and links to the enquiry form
- * preset for it, as Home's tile does.
- */
-export function photoSources(locale: Locale, shown: SubShown = () => true): readonly PhotoSource[] {
+/** The photographs of credits.json, in the order of the category list (the credits page prints one entry for each), each linking its category's page. */
+export function photoSources(locale: Locale): readonly PhotoSource[] {
   return navCategories(locale).flatMap(({ id, label, href }) => {
     const credit = credits.find((entry) => entry.id === id);
     if (credit === undefined) return [];
-    const promoted = promotedSubOf(id);
-    const page = promoted === undefined || shown(promoted.category, promoted.sub) ? href : contactPath(locale, { type: "info", category: id });
-    return [{ id, label, href: page, image: webImage(id, locale), brand: credit.brand, collection: credit.collection, sourceUrl: credit.sourceUrl }];
+    return [{ id, label, href, image: webImage(id, locale), brand: credit.brand, collection: credit.collection, sourceUrl: credit.sourceUrl }];
   });
 }

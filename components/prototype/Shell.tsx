@@ -11,15 +11,14 @@ import { EnquirySiteProvider } from "@/components/ds/EnquiryForm";
 import { SaveMarkProvider } from "@/components/ds/SaveButton";
 import { Shortlist } from "@/components/ds/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
-import { getPage, getSearchIndex, getSite, listShowrooms } from "@/lib/content";
+import { getPage, getSite, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { subShown } from "./catalogue-records";
-import { demoSearchEntries } from "./demo-catalogue";
 import { enquirySite, privacyLink } from "./enquiry-live";
 import { FrameNav } from "./FrameNav";
 import { categoryNavLinks, pageHref, productsPanelColumns, spaceHref } from "./nav";
-import { mergeSearchIndex } from "./search-index";
 import { footerColumns, menuData, type ShellLabels } from "./shell-data";
+import { siteSearchIndex } from "./site-search";
 import { SiteFrame } from "./SiteFrame";
 import { spaceLabel, SPACES } from "./spaces";
 
@@ -31,11 +30,13 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
   const shell = await getTranslations({ locale, namespace: "site.shell" });
   const header = await getTranslations({ locale, namespace: "tpl.header" });
   const spaces = await getTranslations({ locale, namespace: "site.spaces" });
-  // Round 17 (D-07): the menu and the footer leave out a sub-category that holds nothing.
-  const [site, showrooms, records, shown, privacyPage] = await Promise.all([
+  // Round 17 (D-07): the menu leaves out a sub-category that holds nothing.
+  // The demo's results lead to its pages, in the review stage only; the content layer's records follow, in the page's
+  // language, each page once, so a new record is found with no code and a hidden one is not (site-search.ts).
+  const [site, showrooms, index, shown, privacyPage] = await Promise.all([
     getSite(locale),
     listShowrooms(locale),
-    getSearchIndex(locale),
+    siteSearchIndex(locale),
     subShown(locale),
     getPage(locale, "privacy"),
   ]);
@@ -59,9 +60,6 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
   };
   const rooms = showrooms.items.map((room) => ({ id: room.id, name: room.name, address: room.address }));
   const spaceLinks = SPACES.map((space) => ({ href: spaceHref(space.id, locale), label: spaceLabel(space, spaces) }));
-  // The demo's results lead to its pages, in the review stage only; the content layer's records follow, in the page's
-  // language, each page once, so a new record is found with no code and a hidden one is not.
-  const index = mergeSearchIndex(demoSearchEntries(locale), records);
 
   return (
     <SaveMarkProvider mark="plus">
@@ -73,7 +71,7 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
         <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, shown), spaceLinks, rooms, locale)} searchIndex={index} />
         <EnquirySiteProvider value={enquirySite(site, showrooms.items, privacy)}>{children}</EnquirySiteProvider>
         <Footer
-          columns={footerColumns(labels, categoryNavLinks(locale, shown), rooms, site.company.web, locale, privacy)}
+          columns={footerColumns(labels, categoryNavLinks(locale), rooms, site.company.web, locale, privacy)}
           year={new Date().getFullYear()}
           company={site.company.name}
         />

@@ -39,7 +39,8 @@ describe("the spaces", () => {
   it("map the categories as the user approved", () => {
     expect(space("bathroom").categoryIds).toEqual(["sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "accessories"]);
     expect(space("kitchen").categoryIds).toEqual(["kitchens"]);
-    expect(space("floors-walls").categoryIds).toEqual(["tiles", "terrazzo", "natural-materials", "parquet", "wall-panels"]);
+    // Wave 6: Terrazzo is no longer an entry of its own; real terrazzo is under Natural materials.
+    expect(space("floors-walls").categoryIds).toEqual(["tiles", "natural-materials", "parquet", "wall-panels"]);
     expect(space("outdoor").categoryIds).toEqual(["shading"]);
   });
 

@@ -83,3 +83,8 @@ export function tileSubTitle(subId: string, locale: Locale): string | undefined 
 export function sanitarySubTitle(subId: string, locale: Locale): string | undefined {
   return sanitarySubs().includes(subId) ? subTitle("sanitary", subId, locale) : undefined;
 }
+
+/** A natural material's page (round 17, wave 6): «Φυσικό terrazzo · Φυσικά υλικά». */
+export function naturalMaterialSubTitle(subId: string, locale: Locale): string | undefined {
+  return subTitle("natural-materials", subId, locale);
+}

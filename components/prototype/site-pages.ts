@@ -1,5 +1,5 @@
 // Every page the site serves at this stage, by its Greek path, for the sitemap (round 17, R-29): Home, the indexes, Contact
-// and the credits; each category, tile look and sanitary ware sub-category that holds something, and each space that holds a
+// and the credits; each category, tile look, sanitary ware and natural material that holds something, and each space that holds a
 // collection; each brand, collection, product and showroom page the content layer serves. An address that only redirects
 // (an old demo id, a kitchen composition, the retired kitchen page), a page that would answer Not found (Octo X's sheet
 // without its record) and a category page that lists nothing are left out;
@@ -10,7 +10,7 @@ import { taxonomy } from "@/lib/content/taxonomy";
 import { brandPageSlugs } from "./brand-pages";
 import { allCollections, cataloguePresence, holds } from "./catalogue-records";
 import { collectionPageSlugs } from "./collection-pages";
-import { COLLECTION_PAGES_ELSEWHERE, pageHref, sanitarySubHref, spaceHref, tileSubHref, type PageName } from "./nav";
+import { COLLECTION_PAGES_ELSEWHERE, hasSubPages, pageHref, spaceHref, subCategoryHref, type PageName } from "./nav";
 import { isComposition, loadProductPage, productPageSlugs } from "./product-pages";
 import { SPACES, spaceCollections } from "./spaces";
 
@@ -23,8 +23,8 @@ async function categoryPaths(): Promise<readonly string[]> {
   return taxonomy("el").flatMap((category) => {
     const held = presence.get(category.id);
     if (!holds(held)) return [];
-    const subs = category.id === "tiles" || category.id === "sanitary" ? category.subs.filter((sub) => holds(held, sub.id)) : [];
-    return [`/categories/${category.id}`, ...subs.map((sub) => (category.id === "tiles" ? tileSubHref(sub.id, "el") : sanitarySubHref(sub.id, "el")))];
+    const subs = hasSubPages(category.id) ? category.subs.filter((sub) => holds(held, sub.id)) : [];
+    return [`/categories/${category.id}`, ...subs.map((sub) => subCategoryHref(category.id, sub.id, "el"))];
   });
 }
 

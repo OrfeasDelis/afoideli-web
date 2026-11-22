@@ -25,20 +25,21 @@ import { renderClient } from "../behaviour/render-client.tsx";
 afterEach(cleanup);
 
 const NEW_FAMILIES: readonly string[] = ["natural-materials", "wall-panels"];
-const WEB_IDS = ["mirrors", "enclosures", "radiators", "shading", "terrazzo", "wellness", "parquet"] as const;
+// Wave 6: Terrazzo is no longer an entry of its own (terrazzo moved under Natural materials, whose record shows the same
+// Matheria still), so its brand photograph left credits.json and public/categories.
+const WEB_IDS = ["mirrors", "enclosures", "radiators", "shading", "wellness", "parquet"] as const;
 const ALT = {
   mirrors: "Στρογγυλός καθρέπτης Circus της Antonio Lupi με περιμετρικό φωτισμό, πίσω από επιδαπέδιο νιπτήρα",
   enclosures: "Διαχωριστικό ντους Indissima Walk In της Inda από διάφανο γυαλί, σε ντους με επένδυση όψης terrazzo",
   radiators: "Κάθετο θερμαντικό σώμα Terre της Tubes σε απόχρωση τερακότα, σε τοίχο στο χρώμα της άμμου",
   shading: "Κεραμικά στοιχεία celosía Medes της Ceràmica Ferrés σε κόκκινο και ανοιχτό πηλό, σε γκρι φόντο",
-  terrazzo: "Πλάκα terrazzo 83.10 Koren της συλλογής Matheria της Euval, με δείγματα υφάσματος και πέτρας",
   wellness: "Σάουνα και χαμάμ Yoku SH της Effe: ξύλινη καμπίνα με γυάλινη πρόσοψη",
   parquet: "Ξύλινο δάπεδο Foyles της Original Parquet, με γυάλινη καράφα και ποτήρι",
 } as const;
-const POSITION = { mirrors: "50% 50%", enclosures: "60% 50%", radiators: "60% 42%", shading: "45% 50%", terrazzo: "60% 50%", wellness: "55% 60%", parquet: "35% 35%" } as const;
+const POSITION = { mirrors: "50% 50%", enclosures: "60% 50%", radiators: "60% 42%", shading: "45% 50%", wellness: "55% 60%", parquet: "35% 35%" } as const;
 
 describe("credits.json", () => {
-  it("has the seven categories, each from a brand's collection, with rights under review", () => {
+  it("has the six categories, each from a brand's collection, with rights under review", () => {
     expect(credits.map((entry) => entry.id).sort()).toEqual([...WEB_IDS].sort());
     for (const entry of credits) {
       expect(entry.brand).not.toBe("");
@@ -59,7 +60,6 @@ describe("credits.json", () => {
       enclosures: "Inda · Indissima Walk In",
       radiators: "Tubes · Terre",
       shading: "Ceràmica Ferrés · Medes",
-      terrazzo: "Euval · Matheria",
       wellness: "Effe · Yoku SH",
       parquet: "Original Parquet · Foyles",
     });
@@ -80,9 +80,9 @@ describe("credits.json", () => {
 describe("categoryEntries", () => {
   // Wave 5: the owner's two new families take their first record's card photograph, as Αξεσουάρ does; until their records
   // are digested (after the download) they show the system's placeholder, never a borrowed photograph.
-  it("gives the thirteen earlier categories an image, and the two new families their records' or the placeholder", async () => {
+  it("gives the twelve earlier categories an image, and the two new families their records' or the placeholder", async () => {
     const entries = await categoryEntries("el");
-    expect(entries).toHaveLength(15);
+    expect(entries).toHaveLength(14);
     for (const entry of entries.filter((candidate) => !NEW_FAMILIES.includes(candidate.id))) expect(entry.image, entry.id).not.toBeNull();
     for (const id of NEW_FAMILIES) {
       const card = (await listCollections("el", { category: id })).items[0];
@@ -91,7 +91,7 @@ describe("categoryEntries", () => {
     }
   });
 
-  it("shows the seven brand photographs with their alternative text and crop position", async () => {
+  it("shows the six brand photographs with their alternative text and crop position", async () => {
     const entries = await categoryEntries("el");
     for (const id of WEB_IDS) {
       const entry = entries.find((candidate) => candidate.id === id);
@@ -166,7 +166,7 @@ describe("the brands of the new categories", () => {
 });
 
 describe("photoCredit", () => {
-  it("gives the brand, the collection and the source page for the seven, and none for the others", () => {
+  it("gives the brand, the collection and the source page for the six, and none for the others", () => {
     expect(photoCredit("mirrors")).toEqual({ brand: "Antonio Lupi", collection: "Circus", href: "https://www.antoniolupi.it/en/products/mirrors-lamps/circus" });
     for (const id of WEB_IDS) expect(photoCredit(id)).not.toBeNull();
     for (const id of ["tiles", "sanitary", "taps", "furniture", "kitchens"]) expect(photoCredit(id)).toBeNull();

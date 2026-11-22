@@ -21,7 +21,7 @@ export interface Space {
 export const SPACES: readonly Space[] = [
   { id: "bathroom", nameKey: "bathroom", categoryIds: ["sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "accessories"] },
   { id: "kitchen", nameKey: "kitchen", categoryIds: ["kitchens"] },
-  { id: "floors-walls", nameKey: "floorsWalls", categoryIds: ["tiles", "terrazzo", "natural-materials", "parquet", "wall-panels"] },
+  { id: "floors-walls", nameKey: "floorsWalls", categoryIds: ["tiles", "natural-materials", "parquet", "wall-panels"] },
   { id: "outdoor", nameKey: "outdoor", categoryIds: ["shading"], outdoorUse: true },
 ];
 
