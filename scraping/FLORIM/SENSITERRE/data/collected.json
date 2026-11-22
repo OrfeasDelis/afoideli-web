@@ -2119,6 +2119,28 @@
    },
    {
     "sheet": "page 1",
+    "column": "MATTE",
+    "label": "Shod ramp slipperiness",
+    "class": null,
+    "requirement": "See manufacturer's declaration",
+    "requirementMm": null,
+    "value": "R10 (10° < α ≤ 19°)",
+    "norm": "DIN EN 16165 ANNEX B",
+    "sourceUrl": "SENSITERRE-Technical-Features.pdf#page=1"
+   },
+   {
+    "sheet": "page 1",
+    "column": "MATTE",
+    "label": "Barefoot ramp slipperiness",
+    "class": null,
+    "requirement": "See manufacturer's declaration",
+    "requirementMm": null,
+    "value": "Class B (18° ≤ α < 24°)",
+    "norm": "DIN EN 16165 ANNEX A",
+    "sourceUrl": "SENSITERRE-Technical-Features.pdf#page=1"
+   },
+   {
+    "sheet": "page 1",
     "column": null,
     "label": "Recommended joint",
     "class": null,
@@ -2538,6 +2560,28 @@
    {
     "sheet": "page 3",
     "column": "MATTE",
+    "label": "Shod ramp slipperiness",
+    "class": null,
+    "requirement": "See manufacturer's declaration",
+    "requirementMm": null,
+    "value": "R10 (10° < α ≤ 19°)",
+    "norm": "DIN EN 16165 ANNEX B",
+    "sourceUrl": "SENSITERRE-Technical-Features.pdf#page=3"
+   },
+   {
+    "sheet": "page 3",
+    "column": "MATTE",
+    "label": "Barefoot ramp slipperiness",
+    "class": null,
+    "requirement": "See manufacturer's declaration",
+    "requirementMm": null,
+    "value": "Class B (18° ≤ α < 24°)",
+    "norm": "DIN EN 16165 ANNEX A",
+    "sourceUrl": "SENSITERRE-Technical-Features.pdf#page=3"
+   },
+   {
+    "sheet": "page 3",
+    "column": "MATTE",
     "label": "Pendulum test slipperiness",
     "class": null,
     "requirement": "See manufacturer's declaration",
@@ -2571,6 +2615,28 @@
    {
     "sheet": "page 3",
     "column": "CANNETÉ",
+    "label": "Shod ramp slipperiness",
+    "class": null,
+    "requirement": "See manufacturer's declaration",
+    "requirementMm": null,
+    "value": "-",
+    "norm": "DIN EN 16165 ANNEX B",
+    "sourceUrl": "SENSITERRE-Technical-Features.pdf#page=3"
+   },
+   {
+    "sheet": "page 3",
+    "column": "CANNETÉ",
+    "label": "Barefoot ramp slipperiness",
+    "class": null,
+    "requirement": "See manufacturer's declaration",
+    "requirementMm": null,
+    "value": "-",
+    "norm": "DIN EN 16165 ANNEX A",
+    "sourceUrl": "SENSITERRE-Technical-Features.pdf#page=3"
+   },
+   {
+    "sheet": "page 3",
+    "column": "CANNETÉ",
     "label": "Pendulum test slipperiness",
     "class": null,
     "requirement": "See manufacturer's declaration",
@@ -2599,6 +2665,28 @@
     "requirementMm": null,
     "value": "> 0,40",
     "norm": "METODO BCRA",
+    "sourceUrl": "SENSITERRE-Technical-Features.pdf#page=3"
+   },
+   {
+    "sheet": "page 3",
+    "column": "GRIP",
+    "label": "Shod ramp slipperiness",
+    "class": null,
+    "requirement": "See manufacturer's declaration",
+    "requirementMm": null,
+    "value": "R11 (19° < α ≤ 27°)",
+    "norm": "DIN EN 16165 ANNEX B",
+    "sourceUrl": "SENSITERRE-Technical-Features.pdf#page=3"
+   },
+   {
+    "sheet": "page 3",
+    "column": "GRIP",
+    "label": "Barefoot ramp slipperiness",
+    "class": null,
+    "requirement": "See manufacturer's declaration",
+    "requirementMm": null,
+    "value": "Class C (α > 24°)",
+    "norm": "DIN EN 16165 ANNEX A",
     "sourceUrl": "SENSITERRE-Technical-Features.pdf#page=3"
    },
    {
@@ -8746,6 +8834,7 @@
   "Catalogue: its text was read through Firecrawl's PDF parser, which returned 132 parts for 133 pages and, on image-only pages, invented content (a fabricated web address; a table of hexadecimal colour values that the catalogue does not print). Only corroborated text is used: the code set, the IT surfaces sentence and its EN version, the IT colours sentence, and the surfaces table of uses («MATTE R10 — Floor / Wall … CANNETTATO Rivestimento / Wall»). Catalogue values are cited by the file's address without page numbers because the parts do not map one to one onto pages. The «PRODUCT INFO» caption pages give the uses listed in applications[]; their place names are not recorded.",
   "Documents: the catalogue, the technical sheet, the two declarations of performance for SensiTerre (013 and 014, shared with SensiColore) and the three LEED sheets (6, 9 and 20 mm) are listed; Florim's general documents on the page (ceramic materials guide, Magnum manual and catalogue, Outdoor System catalogues, Creative Design organizer, company certifications) are not SensiTerre's and are not collected.",
   "The page prints four awards (ADI 2025, Archiproducts, Wallpaper 2025, Green Good Design) as logos; they are not collected, as the content rules exclude prize claims from the record. No prices, stock or delivery data are printed or collected.",
-  "Text: tags stripped, entities decoded, non-breaking spaces read as spaces; wording as printed («The collection display four different surfaces»). The Italian page was not read."
+  "Text: tags stripped, entities decoded, non-breaking spaces read as spaces; wording as printed («The collection display four different surfaces»). The Italian page was not read.",
+  "Records, 2026-11-22 (wave 8, CN-02): SENSITERRE-Technical-Features.pdf rendered at 220 dpi and read page by page, with its text layer. Page 1 (6 mm, MATTE) prints «Shod ramp slipperiness … R10 (10° < α ≤ 19°) … DIN EN 16165 ANNEX B» and «Barefoot ramp slipperiness … Class B (18° ≤ α < 24°) … DIN EN 16165 ANNEX A», which were not collected; page 3 (9 mm) prints both rows per surface: MATTE «R10 (10° < α ≤ 19°)» and «Class B (18° ≤ α < 24°)», CANNETÉ «-», GRIP «R11 (19° < α ≤ 27°)» and «Class C (α > 24°)». The eight rows are added to collection.technical as printed. Page 1 prints no pendulum row and no row for high concentrations of acids and alkali; page 2 (8,5 mm, MATTE SILK) prints no deep abrasion, dynamic friction, ramp or pendulum row (it prints resistance to surface abrasion per colour instead)."
  ]
 }

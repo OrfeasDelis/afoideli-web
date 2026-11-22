@@ -55,7 +55,7 @@
   ],
   "unknown": [
     "A photograph names a product only where Florim's list for that photograph names it (Sabbia 120x120 cm Matte for the card and the opening photograph).",
-    "The technical table was checked on the rendered sheet: each page prints its thickness (6, 8,5, 9 and 20 mm). Not shown: the 9 mm page's per-surface friction, ramp and pendulum rows, the ramp rows of the 6 mm page (not collected), the 8,5 mm page's per-colour surface abrasion and the 20 mm page's deep abrasion, printed «140 N/mm3».",
+    "The technical table was checked on the rendered sheet (SENSITERRE-Technical-Features.pdf, pages 1 to 4): each page prints its thickness (6, 8,5, 9 and 20 mm). Its empty cells are unknown: a row a page does not print (on the 6 mm page resistance to high concentrations of acids and alkali and the pendulum test; on the 8,5 mm page deep abrasion, dynamic friction, the ramp tests and the pendulum test); the 9 mm page's friction, ramp and pendulum rows, printed per surface (MATTE, CANNETÉ, GRIP), which one 9 mm column cannot hold; and the 20 mm page's deep abrasion, printed «Average value 140 N/mm3», a unit the 6 mm and 9 mm pages print as mm3, which waits for Florim. Not shown either: the 8,5 mm page's surface abrasion, printed per colour.",
     "The page prints four awards; the record does not list them.",
     "The collection sits under Florim's Creative Design line, which the page prints; the record names the brand only.",
     "No price, stock or delivery data is shown.",
@@ -983,6 +983,38 @@
       },
       {
         "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          null,
+          null,
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          null,
+          null,
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
           "el": "Συνιστώμενος αρμός",
           "en": "Recommended joint"
         },
@@ -1017,35 +1049,6 @@
           "HA",
           "HA",
           "HA"
-        ]
-      },
-      {
-        "label": {
-          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
-          "en": "Shod ramp slipperiness"
-        },
-        "norm": "DIN EN 16165 ANNEX B",
-        "values": [
-          null,
-          null,
-          null,
-          "R11 (19° < α ≤ 27°)"
-        ]
-      },
-      {
-        "label": {
-          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
-          "en": "Barefoot ramp slipperiness"
-        },
-        "norm": "DIN EN 16165 ANNEX A",
-        "values": [
-          null,
-          null,
-          null,
-          {
-            "el": "Κλάση C (α > 24°)",
-            "en": "Class C (α > 24°)"
-          }
         ]
       },
       {

@@ -1,10 +1,11 @@
 // A technical row's norm has three states (round 17, wave 6), as a value cell has: printed (kept as printed); "" where the
 // source prints none (DCOF and the declarations, named by their norm; Matheria's specific gravity; Street's tap holes; a
 // sheet's footnote; Nostromo's flow-rate table), shown as no norm on either page and accepted by the publishing gate;
-// null where the source prints one that no one has read into the record (Glam Luxe's sheets print ISO 10545-2, -4 and -6
-// beside three rows collected.json does not tie), which reads «[PLACEHOLDER]» in review and keeps the record from being
-// published. «Not read» and «prints none» never share a value.
-import { readdirSync, readFileSync } from "node:fs";
+// null where the source prints one that no one has read into the record, which reads «[PLACEHOLDER]» in review and keeps
+// the record from being published; a sidecar names each such norm (technical.unreadNorms), and the expected rows are read
+// from the sidecars, never named here (round 17, wave 8: Glam Luxe's three were read from its rendered sheets, CN-02).
+// «Not read» and «prints none» never share a value.
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
@@ -32,12 +33,21 @@ const everyRow = (): readonly { readonly file: string; readonly row: StoredRow }
       .flatMap((name) => (read(folder, name.replace(/\.json$/, "")).technical?.rows ?? []).map((row) => ({ file: `${folder}/${name}`, row }))),
   );
 
-/** The only norms no one has read: Glam Luxe's sheets print them, its sidecar names them (technical.unreadNorms). */
-const UNREAD = [
-  ["florim-glam-luxe", "Surface quality"],
-  ["florim-glam-luxe", "Bending strength in N/mm2"],
-  ["florim-glam-luxe", "Resistance to deep abrasion"],
-] as const;
+interface Sidecar {
+  readonly slug: string;
+  readonly technical?: { readonly unreadNorms?: readonly { readonly label: string }[] };
+}
+
+/** Every collection folder's sidecars (data/site.json, or data/site.<name>.json for a folder that holds several records). */
+const sidecars = (): readonly Sidecar[] =>
+  readdirSync("scraping", { withFileTypes: true })
+    .filter((brand) => brand.isDirectory() && !brand.name.startsWith("_") && brand.name !== "schemas")
+    .flatMap((brand) => readdirSync(`scraping/${brand.name}`, { withFileTypes: true }).filter((folder) => folder.isDirectory()).map((folder) => `scraping/${brand.name}/${folder.name}/data`))
+    .filter((data) => existsSync(data))
+    .flatMap((data) => readdirSync(data).filter((name) => /^site(\.[a-z0-9-]+)?\.json$/.test(name)).map((name) => JSON.parse(readFileSync(`${data}/${name}`, "utf8")) as Sidecar));
+
+/** The norms no one has read, as the sidecars name them: [record slug, row label]. */
+const UNREAD: readonly (readonly [string, string])[] = sidecars().flatMap((sidecar) => (sidecar.technical?.unreadNorms ?? []).map((entry) => [sidecar.slug, entry.label] as const));
 
 describe("a technical row's norm", () => {
   it("is a printed string, \"\" (prints none) or null (not read); never blank space", () => {
@@ -73,12 +83,14 @@ describe("a technical row's norm", () => {
     expect((await getProduct("el", product))?.technical?.rows[0]?.norm).toBe("");
   });
 
-  it.each(UNREAD)("stays null where the sheet prints one no one has read, and reads [PLACEHOLDER] in review (%s: %s)", async (slug, label) => {
-    const stored = storedRow(slug, label);
-    expect(stored?.norm).toBeNull();
-    for (const locale of ["el", "en"] as const) {
-      const rows = (await getCollection(locale, slug))?.technical?.rows ?? [];
-      expect(rows.find((item) => item.label === stored?.label[locale])?.norm, `${slug} ${locale}`).toBe(PLACEHOLDER);
+  it("stays null where a sidecar names it unread, and reads [PLACEHOLDER] in review", async () => {
+    for (const [slug, label] of UNREAD) {
+      const stored = storedRow(slug, label);
+      expect(stored?.norm, `${slug}: ${label}`).toBeNull();
+      for (const locale of ["el", "en"] as const) {
+        const rows = (await getCollection(locale, slug))?.technical?.rows ?? [];
+        expect(rows.find((item) => item.label === stored?.label[locale])?.norm, `${slug} ${locale}`).toBe(PLACEHOLDER);
+      }
     }
   });
 
@@ -86,6 +98,7 @@ describe("a technical row's norm", () => {
     const nulls = everyRow()
       .filter(({ row }) => row.norm === null)
       .map(({ file, row }) => [file.replace(/^collections\/|\.json$/g, ""), row.label.en]);
+    expect(sidecars().length).toBeGreaterThan(20);
     expect(nulls).toEqual(UNREAD.map(([slug, label]) => [slug, label]));
   });
 
@@ -97,10 +110,9 @@ describe("a technical row's norm", () => {
     const norms = checkContent(published, { stage: "production" })
       .problems.filter((problem) => problem.path.endsWith(".norm"))
       .map((problem) => [problem.file, problem.path]);
-    const rows = read("collections", "florim-glam-luxe").technical?.rows ?? [];
-    const at = (label: string) => `technical.rows[${rows.findIndex((row) => row.label.en === label)}].norm`;
+    const at = (slug: string, label: string) => `technical.rows[${(read("collections", slug).technical?.rows ?? []).findIndex((row) => row.label.en === label)}].norm`;
 
-    expect(norms).toEqual(UNREAD.map(([slug, label]) => [`collections/${slug}.json`, at(label)]));
+    expect(norms).toEqual(UNREAD.map(([slug, label]) => [`collections/${slug}.json`, at(slug, label)]));
   });
 
   it("keeps a printed norm as printed", async () => {

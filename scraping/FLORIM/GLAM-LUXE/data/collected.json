@@ -1199,7 +1199,7 @@
    {
     "sheet": "both",
     "label": "Surface quality",
-    "norm": null,
+    "norm": "ISO 10545-2",
     "value": "A minimun of 95% of the tiles are to be free from visible defects",
     "sourceUrl": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf"
    },
@@ -1227,14 +1227,14 @@
    {
     "sheet": "6 mm",
     "label": "Bending strength in N/mm2",
-    "norm": null,
+    "norm": "ISO 10545-4",
     "value": "≥ 35 Average value 52 N/mm2",
     "sourceUrl": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf"
    },
    {
     "sheet": "6 mm",
     "label": "Resistance to deep abrasion",
-    "norm": null,
+    "norm": "ISO 10545-6",
     "value": "≤ 175 mm3 Average value 140 mm3",
     "sourceUrl": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf"
    },
@@ -1283,14 +1283,14 @@
    {
     "sheet": "9 mm",
     "label": "Bending strength in N/mm2",
-    "norm": null,
+    "norm": "ISO 10545-4",
     "value": "≥ 35 Average value 50 N/mm2",
     "sourceUrl": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf"
    },
    {
     "sheet": "9 mm",
     "label": "Resistance to deep abrasion",
-    "norm": null,
+    "norm": "ISO 10545-6",
     "value": "≤ 175 mm3 Average value 140 mm3",
     "sourceUrl": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf"
    },
@@ -1306,6 +1306,13 @@
     "label": "Resistance to staining",
     "norm": "ISO 10545-14",
     "value": "Class 4",
+    "sourceUrl": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf"
+   },
+   {
+    "sheet": "9 mm",
+    "label": "Frost resistance",
+    "norm": "ISO 10545-12",
+    "value": "Resistant",
     "sourceUrl": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36954ef9-51f3-49aa-9ab1-75161adf8a6e/pdf/2611%20-%20EN%20-%20GLAM%20LUXE%20-%20Technical%20Features.pdf"
    }
   ],
@@ -2175,6 +2182,7 @@
   "Video: the gallery has one YouTube video (not collected).",
   "PDFs: three collection PDFs were collected (catalogue 88 pages, EN technical features 2 pages, FR fiche technique 2 pages). Skipped as not this collection: Florim ceramic technical guide (generic), Magnum Oversize instructions manual, Florim Outdoor System (two catalogues).",
   "Logins: none were needed. No prices, stock or delivery data were collected.",
-  "Raw data: the embedded page data (Next.js __NEXT_DATA__) is saved for both pages under raw/pages/collection-en-nextdata.json and collection-it-nextdata.json."
+  "Raw data: the embedded page data (Next.js __NEXT_DATA__) is saved for both pages under raw/pages/collection-en-nextdata.json and collection-it-nextdata.json.",
+  "Records, 2026-11-22 (wave 8, CN-02): GLAM-LUXE-technical-features-en.pdf rendered at 220 dpi, pages 1 (6 mm) and 2 (9 mm), and read with its text layer. On both pages the Reference standard column prints ISO 10545-2 in one cell beside the five dimensional rows and surface quality, ISO 10545-4 in one cell beside breaking and bending strength, and ISO 10545-6 beside deep abrasion: those norms are now tied to the surface quality, bending strength and deep abrasion rows. Page 2 prints «Frost resistance | Required | Resistant | ISO 10545-12» across its four surfaces, which was not collected: added as the 9 mm row, its value the test result as the 6 mm row's is."
  ]
 }

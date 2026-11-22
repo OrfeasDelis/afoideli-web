@@ -30,8 +30,7 @@
   ],
   "unknown": [
     "No designer is printed.",
-    "The technical sheets print slip resistance (R10, R11, pendulum PTV > 36), dynamic friction, ramp tests, resistance to high concentrations of acids and to household chemicals, and the 9 mm frost and low-acid rows; they were not collected, so the table does not show them.",
-    "The sheets print the norms of bending strength (ISO 10545-4), deep abrasion (ISO 10545-6) and the dimensional rows (ISO 10545-2), which collected.json does not tie to its rows; the table shows them as unknown.",
+    "The technical sheets print slip resistance (R10, R11, pendulum PTV > 36), dynamic friction, ramp tests, resistance to high concentrations of acids and to household chemicals, and the 9 mm low-acid row; they were not collected, so the table does not show them. The 6 mm sheet prints resistance to staining per surface (Class 4 for Glossy and Matte Silk, Class 5 for Matte Leather), which one 6 mm column cannot hold: that cell is unknown.",
     "The collection sits under Florim's Luxury Design line, which the page prints; the record names the brand only.",
     "No price, stock or delivery data is shown.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Glam Luxe collection page (en): the third and fifth paragraphs, shortened) and awaits the owner's review."
@@ -594,7 +593,7 @@
           "el": "Ποιότητα επιφάνειας",
           "en": "Surface quality"
         },
-        "norm": null,
+        "norm": "ISO 10545-2",
         "values": [
           {
             "el": "Τουλάχιστον το 95% των πλακιδίων χωρίς ορατά ελαττώματα",
@@ -665,7 +664,7 @@
           "el": "Αντοχή σε κάμψη σε N/mm2",
           "en": "Bending strength in N/mm2"
         },
-        "norm": null,
+        "norm": "ISO 10545-4",
         "values": [
           {
             "el": "≥ 35 Μέση τιμή 52 N/mm2",
@@ -682,7 +681,7 @@
           "el": "Αντοχή σε βαθιά τριβή",
           "en": "Resistance to deep abrasion"
         },
-        "norm": null,
+        "norm": "ISO 10545-6",
         "values": [
           {
             "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
@@ -724,8 +723,12 @@
             "el": "Ανθεκτικό",
             "en": "Resistant"
           },
-          null
-        ]
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
       },
       {
         "label": {
