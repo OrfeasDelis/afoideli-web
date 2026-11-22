@@ -7,7 +7,7 @@
 // the order of the system's literal legend. Sizes, thicknesses and labels arrive as the supplier prints them, the
 // thickness formatted for the language by the view. Round 17, wave 5: the legend names the dash only when a cell is one,
 // and is not drawn when it has nothing to say; the size column's heading names centimetres only when no row prints its
-// size in millimetres or metres (headingUnit).
+// size in millimetres or metres (headingUnit); a thickness the supplier prints as text stands as printed, not as a badge.
 import { useTranslations } from "next-intl";
 import { Fragment, type ReactElement } from "react";
 import { headingUnit } from "@/components/ds/RangeExplorer/size-unit";
@@ -53,6 +53,15 @@ function badgeOf({ thickness, grip, label }: FormatMatrixRow): string {
   return `${thickness}${grip ? ` ${grip}` : ""}${label ? ` (${label})` : ""}`;
 }
 
+/** A thickness as the view formats a number: «9 mm», «8,5 mm», «10 cm». */
+const MEASURE = /^\d+(?:[.,]\d+)?\s?(?:mm|cm)(?:\s|\(|$)/u;
+
+/**
+ * Round 17, wave 5: whether a cell's badge holds a thickness the supplier prints as text («mm. 15 (nobile 4 mm.)*»,
+ * Impregnati), which is shown as printed, not as a badge, whose capitals would change it.
+ */
+const printedText = (badge: string): boolean => !MEASURE.test(badge);
+
 /** The sizes of all surfaces, each once, in the order the surfaces first list them. */
 function sizesOf(surfaces: readonly FormatMatrixSurface[], formats: FormatMatrixProps["formats"]): readonly string[] {
   return [...new Set(surfaces.flatMap((surface) => (formats[surface.id] ?? []).map((row) => row.format)))];
@@ -83,7 +92,7 @@ function MatrixCell({ badges, notOffered }: CellProps): ReactElement {
       {badges.map((badge, index) => (
         <Fragment key={badge}>
           {index > 0 && " "}
-          <span className="ad-badge">{badge}</span>
+          {printedText(badge) ? badge : <span className="ad-badge">{badge}</span>}
         </Fragment>
       ))}
     </td>

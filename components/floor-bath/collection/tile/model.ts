@@ -171,6 +171,20 @@ export function slabOptions(view: CollectionView, surface: string | null, notIn:
   });
 }
 
+/**
+ * A slat's frame for next/image (round 17, wave 5): the system's widest frame, 21:9, at the largest a slat is drawn, a
+ * third of the page's widest column; the picture is contained in it whole (collection-tile-range.css, .fb-tile-slats).
+ */
+const SLAT = { width: 504, height: 216 } as const;
+
+/** A slat's slot: two to a row below 1051px, three from it, at most a third of the page's widest column. */
+export const SLAT_SIZES = "(min-width: 1560px) 504px, (min-width: 1051px) 32vw, 48vw";
+
+/** The colours as slats: each colour's own picture, whole, with the record's states and notes (parquet). */
+export function slatOptions(view: CollectionView): readonly SwatchOption[] {
+  return slabOptions(view, null).map((option) => (option.swatch === null ? option : { ...option, swatch: { ...option.swatch, ...SLAT } }));
+}
+
 /** The tab a key moves to from tab `index` of `count`: arrows step and wrap, Home and End go to the ends; null for any other key. */
 export function tabKeyTarget(key: string, index: number, count: number): number | null {
   if (key === "ArrowRight") return (index + 1) % count;

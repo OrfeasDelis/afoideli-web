@@ -60,9 +60,25 @@ export interface Family {
    * own photograph always takes 761px.
    */
   readonly headSplit: 761 | 1051;
+  /**
+   * Round 17, wave 5: how the tile band frames a colour's picture: the system's 4:5 slab, or a plank's slat (parquet's
+   * colour pictures are long strips of the wood, 1000×227), shown whole in the system's widest frame (21:9), contained.
+   */
+  readonly slab: "slab" | "slat";
 }
 
-const DEFAULT_FAMILY: Family = { layout: "standard", products: "cards", options: "finishes", prefers: "info", sentences: true, groups: "uses", opens: true, pictureless: "lines", headSplit: 1051 };
+const DEFAULT_FAMILY: Family = {
+  layout: "standard",
+  products: "cards",
+  options: "finishes",
+  prefers: "info",
+  sentences: true,
+  groups: "uses",
+  opens: true,
+  pictureless: "lines",
+  headSplit: 1051,
+  slab: "slab",
+};
 
 /** The families that differ from the default, by the record's category. */
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
@@ -86,12 +102,15 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
   // Round 17: kitchens take a layout of their own (kitchen/KitchenLayout.tsx), the tile layout's opener and parts in a
   // kitchen's order: the compositions first, then the door types and the collection's words.
-  kitchens: { layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true, pictureless: "cells", headSplit: 1051 },
+  kitchens: { ...DEFAULT_FAMILY, layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", pictureless: "cells" },
   // Round 17, wave 5: natural materials take the tile layout, their colours as slabs (Euval Matheria; Opificio Ceramico
   // Beat, its textures as the band's surfaces, once its files are on file). The material leads: the page opens on its
   // name, never on a photograph (Matheria's maker has none, and a colour's still life is no collection's opening
   // photograph), and a record's photographs stand in the about split and the row.
   "natural-materials": { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", opens: false },
+  // Round 17, wave 5: parquet takes the tile layout, its colours as slats in the widest frame, its named formats in the
+  // band's sizes tab (Original Parquet Impregnati).
+  parquet: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", slab: "slat" },
 };
 
 export function familyOf(category: string | null): Family {
