@@ -1,13 +1,14 @@
 // lib/agent-api/publish.ts, reverting and rolling back: a revert undoes a publish from its backup only when every file is
 // still as the publish left it and the site would pass its content check afterwards; it is a publish of its own, which
 // can be reverted in turn. A roll-back (npm run serve's) undoes every publish after a sequence number, newest first.
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { publishServices } from "@/lib/agent-api/actions/context";
 import type { Actor } from "@/lib/agent-api/changeset-model";
 import { readMarker } from "@/lib/agent-api/marker";
 import { publishChangeset, revertPublish, rollBackAfter } from "@/lib/agent-api/publish";
+import type { AgentApiError } from "@/lib/agent-api/errors";
 import { contentFiles, setIn } from "../content/fixtures";
 import { API, createHarness, inReview, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "./harness";
 import { pngFile } from "./media-files";
@@ -98,6 +99,29 @@ describe("revertPublish", HEAVY, () => {
     await expect(revertPublish(svc(), published.id, OWNER)).rejects.toMatchObject({ code: "conflict" });
     await expect(revertPublish(svc(), "pub-ffffffffffffffffffffffff", OWNER)).rejects.toMatchObject({ code: "not_found" });
   });
+
+  it("refuses a revert that would take away a photograph a later record still names, and changes nothing", async () => {
+    await publishOf("the brand", { "brands/brand-z.json": placeholderBrand("brand-z") });
+    const photo = await publishOf("a collection and its photograph", { "collections/brand-z-collection-1.json": collection() }, { [HERO]: pngFile(64, 48) });
+    const second = placeholderCollection("brand-z-collection-2", "brand-z", { src: `/${HERO}`, width: 64, height: 48 });
+    await publishOf("a second collection with the same photograph", { "collections/brand-z-collection-2.json": second });
+    const refusal = await revertPublish(svc(), photo.id, OWNER).catch((error: unknown) => error);
+    expect(refusal).toMatchObject({ code: "invalid_changeset" });
+    expect((refusal as AgentApiError).problems).toContainEqual(expect.objectContaining({ file: "collections/brand-z-collection-2.json", rule: "rule-4" }));
+    expect([existsSync(fileOf("public", HERO)), existsSync(fileOf("content", "collections", "brand-z-collection-1.json"))]).toEqual([true, true]);
+    expect((await harness.deps.services.publishes.get(photo.id))?.state).toBe("applied");
+  });
+
+  it.each([
+    ["lost", (file: string) => rmSync(file)],
+    ["damaged", (file: string) => writeFileSync(file, "not the story")],
+  ])("refuses a revert whose backup %s a file it holds a record of, and changes nothing", async (_label, spoil) => {
+    const published = await publishOf("a story", { "moodboard/story-2.json": story("Changed") });
+    spoil(fileOf("data", "backups", published.id, "files", "content", "moodboard", "story-2.json"));
+    await expect(revertPublish(svc(), published.id, OWNER)).rejects.toMatchObject({ code: "internal_error", message: expect.stringMatching(/backup of publish .* is missing a file or holds a damaged one/u) });
+    expect(text("content", "moodboard", "story-2.json")).toContain("Changed");
+    expect((await harness.deps.services.publishes.get(published.id))?.state).toBe("applied");
+  });
 });
 
 describe("rollBackAfter", HEAVY, () => {
@@ -128,5 +152,17 @@ describe("rollBackAfter", HEAVY, () => {
   it("does nothing when nothing was published after the sequence", async () => {
     const published = await publishOf("the brand", { "brands/brand-z.json": placeholderBrand("brand-z") });
     expect(await rollBackAfter(svc(), published.sequence ?? 0, "nothing")).toEqual([]);
+  });
+
+  it("records a publish it could not put back as rolled back, saying that the backup holds its files, and still rejects its changeset", async () => {
+    const storyBefore = text("content", "moodboard", "story-2.json");
+    const published = await publishOf("a story", { "moodboard/story-2.json": story("Changed") });
+    const { store } = harness.deps.services;
+    const full = { ...store, content: { ...store.content, write: async () => Promise.reject(Object.assign(new Error("ENOSPC: no space left on device"), { code: "ENOSPC" })) } };
+    const [rolled] = await rollBackAfter(publishServices({ ...harness.deps.services, store: full }), 0, "the new server did not start");
+    expect(rolled).toMatchObject({ id: published.id, state: "rolled-back", note: "the new server did not start; putting its files back failed: the backup holds them" });
+    expect(text("content", "moodboard", "story-2.json")).toContain("Changed");
+    expect(text("data", "backups", published.id, "files", "content", "moodboard", "story-2.json")).toBe(storyBefore);
+    expect(await harness.deps.services.changesets.get(published.changeset ?? "")).toMatchObject({ state: "rejected", decision: { reason: "the new server did not start" } });
   });
 });
