@@ -171,7 +171,7 @@
     "unknown": []
   },
   "products": {
-    "imageMode": "isolated",
+    "imageMode": "context",
     "slugPrefix": "4design-bark",
     "specs": {
       "MINIMUM BENDING RADIUS": {
@@ -260,6 +260,7 @@
   "notes": [
     "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
     "Seen in wave 5 (downloaded files, Records E): the 7 texture pictures are grey renders of the bark reliefs. Each is tied by its place directly above the texture's heading and by the Bark sheet, whose named circles (BARK_4DESIGN.pdf, page 5 for ASH, page 6 for the other six) show the same texture. The sheet's eight pages were read rendered; its values agree with collected.json, and its back page prints «FSC® C164854». The hero (the page's «BARK WILD OAK») and the project photograph captioned «BARK WILD OAK» show the tree installation of the sheet's pages 2 and 3; the card shows two panels of the relief. Unused: the close-up under «Product information» (Bark_close-up_3, the installation's trunk), which names no texture.",
-    "Round 17, wave 6: the key fact «Ελάχιστη ακτίνα κάμψης / Minimum bending radius» is the line's «MINIMUM BENDING RADIUS 250 MM», as its page prints it (raw/www.4designsrl.it_en_products_bark.md, seen on 2026-11-22); BARK_4DESIGN.pdf prints «MINIMUM RADIUS SIZE 250mm» on page 5, seen rendered."
+    "Round 17, wave 6: the key fact «Ελάχιστη ακτίνα κάμψης / Minimum bending radius» is the line's «MINIMUM BENDING RADIUS 250 MM», as its page prints it (raw/www.4designsrl.it_en_products_bark.md, seen on 2026-11-22); BARK_4DESIGN.pdf prints «MINIMUM RADIUS SIZE 250mm» on page 5, seen rendered.",
+    "Round 17, wave 6: the products' imageMode is context, not isolated. Seen again on 2026-11-22 (public/media/4design/4design-bark-*/, 1121×1400 each): the seven pictures are renders of the bark relief that fill the picture to every edge, with no ground and no edge of a piece, so they cover their cards' square frame as a material photograph does; isolated, they stood small and inset on the stone. A product page then draws its one picture in the 3:2 frame it gives a context picture."
   ]
 }
