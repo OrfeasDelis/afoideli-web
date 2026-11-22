@@ -342,6 +342,24 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+/* ---------- Round 17, wave 8 (BR-05): the pinned column leaves room for the values below 1051px ----------
+   The system pins a technical table's first column at the width of its longest label (bundle.css, .ad-table tbody th:
+   white-space: nowrap). Once the table scrolls inside its own box, a label wider than the box (713px on one record, 356px on
+   another, in a box of 354px on a phone) covered every value for the whole scroll. Below 1051px, where the files column is
+   the page's column, the pinned column takes the configuration table's bounds (collection.css, .fb-config-table: 9rem on a
+   phone, 13.5rem to 1050px) and its labels wrap, so the values pass beside it as the box scrolls. From 1051px the column is
+   as the system draws it. */
+@media (max-width: 1050px) {
+  .site-frame .fb-tile-help__col .ad-table--tech tbody th {
+    width: 13.5rem;
+    white-space: normal;
+  }
+}
+@media (max-width: 760px) {
+  .site-frame .fb-tile-help__col .ad-table--tech tbody th {
+    width: 9rem;
+  }
+}
 @media (max-width: 760px) {
   .site-frame .fb-tile-help .ad-downloads:has(> :nth-child(9)) .ad-download {
     display: grid;
