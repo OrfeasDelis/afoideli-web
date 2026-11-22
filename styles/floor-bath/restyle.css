@@ -2,8 +2,8 @@
    (.ad-*, bundle.css) and the site layer (.site-*, styles/site.css) are unchanged; this layer sits on them, scoped under .site-frame
    so that the design-system preview pages keep the old look, and takes every value from the new system's tokens and from how its
    stylesheet (design-system/floor-bath/generated/floor-bath.css) draws the equivalent piece. Loaded after home.css.
-   Parts, each imported by app/[locale]/(site)/layout.tsx: this file (type, labels, buttons and links, rhythm, page index, back
-   link), restyle-catalogue.css (cards, filters, tabs, tables, downloads, swatches, options, gallery), restyle-forms.css (forms,
+   Parts, each imported by app/[locale]/(site)/layout.tsx: this file (type, labels, buttons and links, rhythm, page index),
+   restyle-catalogue.css (cards, filters, tabs, tables, downloads, swatches, options, gallery), restyle-forms.css (forms,
    notices, drawers, request areas, the rest).
    Two readings of the design that the Greek language forces: the headings' leading is 1 where the design has .82 to .9, because
    accented capitals (Έ, Ά, Ώ) and descenders collide on two lines below that; and uppercase labels are the design's own
@@ -12,7 +12,6 @@
 /* ---------- 1. Type ---------- */
 
 /* Page titles: the design's page heading, one step down (--t-display) so that product names and codes keep to the page. */
-.site-frame .ad-display,
 .site-frame .ad-h1,
 .site-frame .type-display,
 .site-frame .type-h1 {
@@ -241,14 +240,6 @@
   background: transparent;
   color: var(--muted);
 }
-.site-frame .ad-iconbtn--boxed {
-  border: 1px solid var(--line);
-  border-radius: 50%;
-}
-.site-frame .ad-iconbtn--boxed:hover {
-  background: var(--ink);
-  color: var(--paper);
-}
 
 /* Links: inline links stay underlined (a link is never marked by colour alone), thin and set off from the text. */
 .site-frame .ad-link {
@@ -278,13 +269,6 @@
 .site-frame .site-listing > * + * {
   margin-top: var(--s-block);
 }
-.site-frame .site-main > .site-flush,
-.site-frame .site-main > .site-flush + * {
-  margin-top: 0;
-}
-.site-frame .site-main > .site-tight {
-  margin-top: var(--s-block);
-}
 .site-frame .site-groups {
   gap: var(--s-block);
 }
@@ -293,9 +277,6 @@
 }
 .site-frame .ad-section {
   padding-block: var(--s-section);
-}
-.site-frame .ad-section--tight {
-  padding-block: var(--s-block);
 }
 .site-frame .ad-cols {
   row-gap: var(--s-block);
@@ -369,7 +350,7 @@
   font-weight: var(--weight-semibold);
 }
 
-/* ---------- 6. Page index and back link ---------- */
+/* ---------- 6. Page index ---------- */
 /* The design's .section-nav: small tracked labels in a row between two rules, the current one on an ink bar. */
 .site-frame .ad-pagenav {
   gap: 0 var(--gap);
@@ -405,33 +386,4 @@
 }
 .site-frame .site-pagenav {
   margin-top: var(--s-row);
-}
-/* The back link, in the design's breadcrumb look: a rule, then small tracked muted text. */
-.site-frame .ad-backlink {
-  display: flex;
-  width: 100%;
-  gap: 8px;
-  min-height: var(--size-touch);
-  padding-top: 0;
-  border-top: 1px solid var(--line);
-  font-size: var(--label-size);
-  font-weight: var(--weight-regular);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--color-text-secondary);
-}
-.site-frame .ad-backlink .ad-icon {
-  width: 14px;
-  height: 14px;
-}
-.site-frame .ad-backlink span {
-  text-decoration: none;
-}
-.site-frame .ad-backlink:hover {
-  color: var(--ink);
-}
-.site-frame .ad-backlink:hover span {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
 }

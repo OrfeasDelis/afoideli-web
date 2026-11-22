@@ -205,7 +205,6 @@
 }
 
 /* ---------- 13. The rest: lists in running text, figure captions ---------- */
-.site-frame .ad-features,
 .site-frame .site-config__list {
   line-height: var(--leading-body);
 }
