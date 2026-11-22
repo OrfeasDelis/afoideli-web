@@ -38,7 +38,7 @@ describe("the category list", () => {
     expect(navCategories("el").slice(0, 3).map((entry) => entry.label)).toEqual(["Πλακάκια", "Φυσικά υλικά", "Είδη υγιεινής"]);
     expect(navCategories("en").slice(0, 3).map((entry) => entry.label)).toEqual(["Tiles", "Natural materials", "Sanitary ware"]);
     expect(categoryLabel("shading", "el")).toBe("Σκίαστρα");
-    expect(categoryLabel("shading", "en")).toBe("Celosias");
+    expect(categoryLabel("shading", "en")).toBe("Sunbreaks");
     expect(subCategoryLabel("tiles", "terrazzo", "el")).toBe("Όψη terrazzo");
     expect(subCategoryLabel("tiles", "terrazzo", "en")).toBe("Terrazzo look");
     expect(subCategoryLabel("sanitary", "wc", "en")).toBe("Toilets and bidets");

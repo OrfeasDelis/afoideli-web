@@ -11,14 +11,16 @@ import type { z } from "zod";
 import { DOWNLOAD_TYPES } from "../../../lib/content/constants.ts";
 import type { ProductUse } from "../../../lib/content/constants.ts";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
-import { fitInside, lowerFirst, nbsp, slugify } from "../scraped/translate.ts";
+import { fitInside } from "./measure.ts";
+import { lowerFirst, slugify } from "./names.ts";
 import { documentPath, greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
-import { provedImage } from "./range.ts";
+import { optionName, optionNamesNote, provedImage } from "./range.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { lookAlikeNote, lookAlikesOf, sentenceCaseProblem, transcriptionNote, type LookAlike } from "./sentence-case.ts";
-import { checkCopy, checkWords, printedText, textValue, typeset, unprintedSentence, type Words } from "./text.ts";
+import { checkCopy, checkWords, escapeRegExp, nbsp, printedText, textValue, typeset, unprintedSentence, type Words } from "./text.ts";
+import { greekWords, wordsNote } from "./words.ts";
 
 type SiteProduct = z.output<typeof ProductSchema>;
 type Download = SiteProduct["downloads"][number];
@@ -61,16 +63,28 @@ function valueOf(ctx: Context, value: string): KeyFact["value"] {
   return own === undefined ? nbsp(value) : textValue({ el: nbsp(own), en: nbsp(value) });
 }
 
+/**
+ * A printed value whose label the sidecar marks `words: true` (round 17, wave 8): the glossary's Greek when it has the
+ * whole value, else the site's word list's Greek for the words it prints; and the forms translated, for the unknown.
+ */
+function wordedValueOf(ctx: Context, value: string): { readonly value: KeyFact["value"]; readonly words: readonly string[] } {
+  if (ctx.site.glossary[value] !== undefined) return { value: valueOf(ctx, value), words: [] };
+  const glossed = greekWords(value);
+  return { value: textValue({ el: nbsp(glossed.el), en: nbsp(value) }), words: glossed.words };
+}
+
 interface Fact {
   readonly order: number;
   readonly at: number;
   readonly key: string;
   readonly fact: KeyFact;
   readonly printed: string;
+  readonly words: readonly string[];
 }
 
 /** A key fact with the family field it stands on. */
 interface KeyedFact {
+  readonly words: readonly string[];
   readonly key: string;
   readonly fact: KeyFact;
 }
@@ -92,7 +106,8 @@ function specFacts(ctx: Context, product: CollectedProductEntry, index: number, 
     const order = family.findIndex((entry) => entry.key === target.key);
     const own = family[order] ?? refuse(ctx.files.site, `products.specs["${spec.label}"].key`, `"${target.key}" is not a field of ${ctx.site.category} (${listed(family.map((entry) => entry.key))})`);
     const label = target.label ?? { el: own.el, en: own.en };
-    return [{ order, at, key: target.key, fact: { label, value: valueOf(ctx, spec.value) }, printed: spec.value }];
+    const shown = target.words === true ? wordedValueOf(ctx, spec.value) : { value: valueOf(ctx, spec.value), words: [] };
+    return [{ order, at, key: target.key, fact: { label, value: shown.value }, printed: spec.value, words: shown.words }];
   });
   const byLabel = facts.reduce<ReadonlyMap<string, readonly Fact[]>>((map, fact) => new Map([...map, [fact.fact.label.en, [...(map.get(fact.fact.label.en) ?? []), fact]]]), new Map());
   for (const [label, same] of byLabel) {
@@ -100,7 +115,7 @@ function specFacts(ctx: Context, product: CollectedProductEntry, index: number, 
     if (values.length > 1) refuse(ctx.files.site, `${field}.specs`, `"${label}" shows two values: ${listed(values)}; leave one out in products.items, or flag the conflict`);
   }
   const once = facts.filter((fact) => byLabel.get(fact.fact.label.en)?.[0] === fact);
-  return [...once].sort((a, b) => a.order - b.order || a.at - b.at).map(({ key, fact }) => ({ key, fact }));
+  return [...once].sort((a, b) => a.order - b.order || a.at - b.at).map(({ key, fact, words }) => ({ key, fact, words }));
 }
 
 type CardFact = NonNullable<SiteProduct["cardFacts"]>[number];
@@ -203,17 +218,39 @@ function typeLineOf(ctx: Context, typeEn: string): Shown<Words> {
   return { value: cased, cased: true, lookAlikes: lookAlikesOf(printed, cased) };
 }
 
+/** A printed code as a whole code: no letter or digit right before or after it. */
+const wholeCode = (code: string): RegExp => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(code)}(?![\\p{L}\\p{N}])`, "gu");
+
+/**
+ * The printed text less the codes the sidecar withholds (round 17, wave 8, CN-08): each must be printed in one language at
+ * least, and the sentence case may show none of them; what the transcription is then checked against.
+ */
+function lessWithheld(ctx: Context, item: ItemMatch, printed: Words, cased: Words): Words {
+  const withheld = item.item?.withheldCodes ?? [];
+  const field = `products.items["${item.key}"].withheldCodes`;
+  withheld.forEach(({ code }, at) => {
+    if (!wholeCode(code).test(printed.el) && !wholeCode(code).test(printed.en)) refuse(ctx.files.site, `${field}[${at}]`, `«${code}» is printed in neither language of the description`);
+    if (wholeCode(code).test(cased.el) || wholeCode(code).test(cased.en)) refuse(ctx.files.site, `${field}[${at}]`, `the sentence case still shows «${code}»`);
+  });
+  const less = (text: string): string => withheld.reduce((rest, { code }) => rest.replace(wholeCode(code), ""), text);
+  return { el: less(printed.el), en: less(printed.en) };
+}
+
 /** The summary: the printed one (summaryOf), or the sidecar's sentence case of it (products.items[].sentenceCase). */
 function shownSummary(ctx: Context, product: CollectedProductEntry, index: number, item: ItemMatch): Shown<SiteProduct["summary"]> {
   const cased = item.item?.sentenceCase;
   const field = `products.items["${item.key}"].sentenceCase`;
   if (cased !== undefined && item.item?.summary !== undefined) refuse(ctx.files.site, field, "give the summary's selection or its sentence case, not both");
+  if (cased === undefined && (item.item?.withheldCodes.length ?? 0) > 0) {
+    refuse(ctx.files.site, `products.items["${item.key}"].withheldCodes`, "a code is withheld only from a description the sidecar sets in sentence case");
+  }
   const printed = summaryOf(ctx, product, index, item);
   if (cased === undefined) return { value: printed, cased: false, lookAlikes: [] };
   if (printed === null) refuse(ctx.files.site, field, "the product prints no description to set in sentence case");
-  checkCased(ctx, field, printed, cased);
+  const shown = lessWithheld(ctx, item, printed, cased);
+  checkCased(ctx, field, shown, cased);
   checkCopy(ctx, field, cased, printedText(ctx));
-  return { value: typeset(cased), cased: true, lookAlikes: lookAlikesOf(printed, cased) };
+  return { value: typeset(cased), cased: true, lookAlikes: lookAlikesOf(shown, cased) };
 }
 
 /** The record's `unknown` sentences for what the sidecar set in sentence case: none when it set nothing. */
@@ -386,20 +423,23 @@ function mapProduct(
   const cardFile = item.item?.card;
   const cardAt = cardFile === undefined ? 0 : shown.findIndex((image) => image.file === cardFile);
   if (cardAt === -1) refuse(ctx.files.site, `products.items["${item.key}"].card`, `"${cardFile}" is not a photograph this product shows`);
+  const keyed = specFacts(ctx, product, index, item);
   const unknown = [
     ...(product.description == null && item.item?.summary === undefined ? [NO_DESCRIPTION] : []),
     ...(unlabelled.length === 0 ? [] : [`${unlabelled.length} printed ${unlabelled.length === 1 ? "value has" : "values have"} no label and ${unlabelled.length === 1 ? "is" : "are"} not shown: ${unlabelled.join(", ")}`]),
     ...(codeLeftOut === undefined ? [] : [codeLeftOut]),
     ...(item.item?.unknown ?? []),
     ...(item.item?.untied ?? []).map((entry) => entry.note),
+    ...[...new Set((item.item?.withheldCodes ?? []).map((entry) => entry.note))],
+    ...optionNamesNote(ctx, product.finishes.map((finish) => finish.name)),
     ...transcriptionNotes(typeLine, summary),
+    ...wordsNote("its facts give", [...new Set(keyed.flatMap((entry) => entry.words))]),
     ...(ctx.site.variantProducts?.unknown ?? []),
     ...(ctx.site.copy.greek === "translated" ? [printsGreek(product) ? REVIEW_GREEK_DESCRIPTION : REVIEW] : []),
   ];
   const flags = item.item?.flags ?? [];
   const uses = usesOf(ctx, product, item);
   const parts = finishPartsOf(ctx, product, item);
-  const keyed = specFacts(ctx, product, index, item);
   const cardFacts = cardFactsOf(ctx, keyed);
   const record: SiteProduct = {
     id: slug,
@@ -426,7 +466,7 @@ function mapProduct(
       const proved = ownFinishes ? null : provedImage(ctx, finish.name);
       return {
         id: slugify(finish.name),
-        name: finish.name,
+        name: optionName(ctx, finish.name),
         swatch: sample !== undefined ? picturePath(ctx, sample, slug) : proved === null ? null : picturePath(ctx, proved),
         status: "documented" as const,
         ...(finish.code == null || finish.code === finish.name ? {} : { note: { el: finish.code, en: finish.code } }),

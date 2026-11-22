@@ -24,7 +24,7 @@ carries `formats`, `technical` and `scope`.
 | `category`, `sub` | A category id from `content/taxonomy/categories.json`; `sub` is one of its sub ids or `null` |
 | `brand`, `collection` | Ids of the brand and collection records; `collection` is `null` for a product that belongs to none |
 | `name`, `code` | As the manufacturer writes them. `code` is the printed article code |
-| `type`, `summary` | `{ en, el }`. `en` as printed; `el` stays `null` until translated. The importer writes `[PLACEHOLDER]` copy for a null `el` |
+| `type`, `summary` | `{ en, el }`. `en` as printed; `el` stays `null` until translated; the site's Greek is written in the sidecar (`data/site.json`), never guessed |
 | `printedDescription` | The supplier's own description, verbatim |
 | `specs` | The category's fields below. Always present, `null` when the source is silent, never omitted |
 | `features` | Printed statements that no spec field takes, verbatim, one per entry |
@@ -241,7 +241,7 @@ Also uses: `formats` (size rows with a code per finish).
 | `maxPressure` | Maximum pressure | Μέγιστη πίεση | text | As printed with its unit |
 | `maxTemperature` | Maximum temperature | Μέγιστη θερμοκρασία | text | As printed with its unit |
 
-### Celosias (`shading`)
+### Sunbreaks (`shading`)
 
 **Basis:** Grounded in records already on the site or scraped from a supplier.
 

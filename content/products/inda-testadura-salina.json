@@ -16,6 +16,7 @@
     "The page was served in an Italian fallback: its finish names are Italian and its finish tiles show no swatch; its type line is the English its technical sheet prints beside the page's Italian line («LAVABO INTEGRATO MINERALGUSS BIANCO»); to be read again.",
     "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 18 codes by width as printed above each drawing (120,4 · 140,4 · 160,4; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
     "Its sheet's cover prints «Glossy or matt mineral marble» in «BIANCO», as its two web finishes say, and the English type line «INTEGRATED WASHBASIN WHITE MINERAL MARBLE».",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SALINA",
@@ -23,8 +24,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΛΕΥΚΟ MINERAL MARBLE",
-    "en": "INTEGRATED WASHBASIN WHITE MINERAL MARBLE"
+    "el": "Ενσωματωμένος νιπτήρας από λευκό mineral marble",
+    "en": "Integrated washbasin white mineral marble"
   },
   "summary": null,
   "formats": [],

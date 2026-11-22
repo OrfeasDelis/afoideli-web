@@ -13,6 +13,7 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Its sheet's heading (MILLED_P35F15_SUPER_SLIM_NEW.pdf, page 1, and MILLED.pdf, page 31), the sheet's contents (MILLED.pdf, page 2) and the sheet's file name print «MILLED P35F15 SUPER SLIM», all seen rendered; the page prints «MILLED P35F15 S.SLIM».",
+    "The source prints no Greek: on the Greek page its facts give the printed words «vuoto», «empty» as «κενό» and «pieno», «full» as «πλήρες», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "MILLED P35F15 S.SLIM",
@@ -33,7 +34,7 @@
         "el": "Ελάχιστη ακτίνα κάμψης",
         "en": "Minimum bending radius"
       },
-      "value": "250 MM"
+      "value": "250 MM"
     },
     {
       "label": {
@@ -47,7 +48,10 @@
         "el": "Απόσταση φρεζαρίσματος",
         "en": "Mill spacing"
       },
-      "value": "35 mm (15 vuoto + 20 pieno) / (15 empty + 20 full)"
+      "value": {
+        "el": "35 mm (15 κενό + 20 πλήρες) / (15 κενό + 20 πλήρες)",
+        "en": "35 mm (15 vuoto + 20 pieno) / (15 empty + 20 full)"
+      }
     }
   ],
   "cardFacts": [
@@ -56,7 +60,7 @@
       "en": "Finish thickness: 2,6 mm"
     },
     {
-      "el": "Απόσταση φρεζαρίσματος: 35 mm (15 vuoto + 20 pieno) / (15 empty + 20 full)",
+      "el": "Απόσταση φρεζαρίσματος: 35 mm (15 κενό + 20 πλήρες) / (15 κενό + 20 πλήρες)",
       "en": "Mill spacing: 35 mm (15 vuoto + 20 pieno) / (15 empty + 20 full)"
     }
   ],

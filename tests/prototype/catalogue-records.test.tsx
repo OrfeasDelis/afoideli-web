@@ -110,12 +110,12 @@ describe("the tile listing's filters", () => {
     const { container } = renderClient(await frame(element.props));
     const facets = facetOptions(container);
     expect(facets.Brand).toEqual(["Kronos", "Mutina", "Florim"]);
-    expect(facets["Όψη"]).toEqual(["Bricklane", "Όψη πέτρας", "Όψη terracotta"]);
+    expect(facets["Όψη"]).toEqual(["Όψη μαρμάρου", "Bricklane", "Όψη πέτρας", "Όψη terracotta"]);
     const items = await tileItems("el");
     const brands = new Set(items.flatMap((item) => item.values?.brand ?? []));
     expect([...brands].sort()).toEqual(["florim", "kronos", "mutina"]);
     const looks = new Set(items.flatMap((item) => item.values?.look ?? []));
-    expect([...looks].sort()).toEqual(["bricklane", "stone", "terracotta"]);
+    expect([...looks].sort()).toEqual(["bricklane", "marble", "stone", "terracotta"]);
   });
 
   it("hold the same option ids in both languages", async () => {

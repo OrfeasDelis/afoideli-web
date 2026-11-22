@@ -12,6 +12,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: on the Greek page its facts give the printed words «vuoto», «empty» as «κενό» and «pieno», «full» as «πλήρες», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "MILLED P5F05",
@@ -32,7 +33,7 @@
         "el": "Ελάχιστη ακτίνα κάμψης",
         "en": "Minimum bending radius"
       },
-      "value": "250 MM"
+      "value": "250 MM"
     },
     {
       "label": {
@@ -46,7 +47,10 @@
         "el": "Απόσταση φρεζαρίσματος",
         "en": "Mill spacing"
       },
-      "value": "10 mm (4,8 vuoto + 5,2 pieno) / (4,8 empty + 5,2 full)"
+      "value": {
+        "el": "10 mm (4,8 κενό + 5,2 πλήρες) / (4,8 κενό + 5,2 πλήρες)",
+        "en": "10 mm (4,8 vuoto + 5,2 pieno) / (4,8 empty + 5,2 full)"
+      }
     }
   ],
   "cardFacts": [
@@ -55,7 +59,7 @@
       "en": "Finish thickness: 5,2 mm"
     },
     {
-      "el": "Απόσταση φρεζαρίσματος: 10 mm (4,8 vuoto + 5,2 pieno) / (4,8 empty + 5,2 full)",
+      "el": "Απόσταση φρεζαρίσματος: 10 mm (4,8 κενό + 5,2 πλήρες) / (4,8 κενό + 5,2 πλήρες)",
       "en": "Mill spacing: 10 mm (4,8 vuoto + 5,2 pieno) / (4,8 empty + 5,2 full)"
     }
   ],

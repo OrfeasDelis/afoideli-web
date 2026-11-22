@@ -9,6 +9,7 @@ import { headStatements } from "@/components/floor-bath/collection/model";
 import { siteTranslator } from "@/components/prototype/messages";
 import { getCollection, type Application } from "@/lib/content";
 import { readdirSync, readFileSync } from "node:fs";
+import { nbsp } from "../../scripts/lib/digest/text.ts";
 
 interface Fact {
   readonly label: { readonly el: string; readonly en: string };
@@ -38,7 +39,8 @@ describe("4Design's bending radius, a key fact of each line", () => {
 
   it.each(LINES)("$line states its printed radius once, or none", ({ slug, printed }) => {
     const facts = radiusOf(read(`content/collections/${slug}.json`).keyFacts);
-    expect(facts).toEqual(printed === null ? [] : [{ label: LABEL, value: printed }]);
+    // As printed, the figure joined to its unit by a non-breaking space (CN-20).
+    expect(facts).toEqual(printed === null ? [] : [{ label: LABEL, value: nbsp(printed) }]);
   });
 
   it.each(LINES.filter(({ printed }) => printed !== null))("$line's head states it in both languages", async ({ slug, printed }) => {
@@ -46,7 +48,7 @@ describe("4Design's bending radius, a key fact of each line", () => {
       const view = await getCollection(locale, slug);
       if (view === null) throw new Error(slug);
       const facts = headStatements(view, appLabel, siteTranslator(locale, "site.collection")).facts;
-      expect(facts.filter((fact) => fact.label === LABEL[locale]).map((fact) => fact.value), `${slug} ${locale}`).toEqual([printed]);
+      expect(facts.filter((fact) => fact.label === LABEL[locale]).map((fact) => fact.value), `${slug} ${locale}`).toEqual([nbsp(printed ?? "")]);
     }
   });
 
@@ -56,7 +58,7 @@ describe("4Design's bending radius, a key fact of each line", () => {
     for (const name of products) {
       const product = read(`content/products/${name}`);
       const printed = LINES.find(({ slug }) => slug === product.collection)?.printed ?? null;
-      expect(radiusOf(product.keyFacts).map((fact) => fact.value), name).toEqual(printed === null ? [] : [printed]);
+      expect(radiusOf(product.keyFacts).map((fact) => fact.value), name).toEqual(printed === null ? [] : [nbsp(printed)]);
     }
   });
 });

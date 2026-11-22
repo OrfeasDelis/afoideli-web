@@ -13,6 +13,7 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 24 codes by width as printed above each drawing (61 · 71 · 81 · 91 · 101 · 121 · 141; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "GHIBLI",
@@ -20,8 +21,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ MINERAL MARBLE, ΓΥΑΛΙΣΤΕΡΟΣ Ή ΜΑΤ",
-    "en": "INTEGRATED WASHBASIN IN MINERAL MARBLE GLOSSY OR MATT"
+    "el": "Ενσωματωμένος νιπτήρας από mineral marble, γυαλιστερός ή ματ",
+    "en": "Integrated washbasin in mineral marble glossy or matt"
   },
   "summary": null,
   "formats": [],
@@ -30,14 +31,14 @@
     {
       "id": "glossy-mineral-marble",
       "name": "Glossy mineral marble",
-      "swatch": "/media/inda/inda-testadura-ghibli/swatch-1597224004-glossy-mineral-marble.webp",
+      "swatch": "/media/inda/testadura/swatch-1597224004-glossy-mineral-marble.webp",
       "status": "documented",
       "image": 6
     },
     {
       "id": "matt-mineral-marble",
       "name": "Matt mineral marble",
-      "swatch": "/media/inda/inda-testadura-ghibli/swatch-1597222706-matt-mineral-marble.webp",
+      "swatch": "/media/inda/testadura/swatch-1597222706-matt-mineral-marble.webp",
       "status": "documented",
       "image": 7
     }
@@ -88,7 +89,7 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/inda/inda-testadura-ghibli/ghibli-03-1597326308.webp",
+      "src": "/media/inda/testadura/ghibli-03-1597326308.webp",
       "width": 1600,
       "height": 900,
       "alt": {
@@ -132,7 +133,7 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/inda/inda-testadura-ghibli/swatch-1597224004-glossy-mineral-marble.webp",
+      "src": "/media/inda/testadura/swatch-1597224004-glossy-mineral-marble.webp",
       "width": 512,
       "height": 512,
       "alt": {
@@ -143,7 +144,7 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/inda/inda-testadura-ghibli/swatch-1597222706-matt-mineral-marble.webp",
+      "src": "/media/inda/testadura/swatch-1597222706-matt-mineral-marble.webp",
       "width": 512,
       "height": 512,
       "alt": {

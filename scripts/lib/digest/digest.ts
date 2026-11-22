@@ -13,13 +13,13 @@ import { checkLeftOut } from "./leftout.ts";
 import { mapMedia, uniqueJobs, type PictureJob } from "./media.ts";
 import { relativePaths } from "./paths.ts";
 import { mapProducts, requestDownload } from "./products.ts";
-import { decorFacts, mapApplications, mapRange, printedFinishesDocument, sizeFact } from "./range.ts";
+import { checkOptionNames, decorFacts, mapApplications, mapRange, optionNamesNote, printedFinishesDocument, sizeFact } from "./range.ts";
 import { refuse } from "./schemas.ts";
 import { checkSizeWords, sizeWordsNote } from "./size-words.ts";
 import { mapCodes, mapConfigurations } from "./tables.ts";
-import { mapTechnical } from "./technical.ts";
-import { technicalNote } from "./technical-glossary.ts";
-import { checkCopy, checkIntro, checkWords, printedText, typeset } from "./text.ts";
+import { mapTechnical, technicalNote } from "./technical.ts";
+import { checkCopy, checkIntro, checkWords, printedText, textValue, typeset } from "./text.ts";
+import { greekWords, wordsNote } from "./words.ts";
 
 export type { DigestInput, FamilyField, TaxonomyCategory } from "./context.ts";
 
@@ -287,8 +287,23 @@ function formatLegendOf(ctx: Context): SiteCollection["formatLegend"] {
   return ctx.site.formatLegend.map((entry, at) => {
     if (!printed.some((value) => value.includes(entry.badge))) refuse(ctx.files.site, `formatLegend[${at}].badge`, `"${entry.badge}" is printed in no size or thickness`);
     if (!source.includes(entry.meaning.en.replace(/\s+/g, " "))) refuse(ctx.files.site, `formatLegend[${at}].meaning.en`, `"${entry.meaning.en}" is not printed in collected.json`);
-    return { badge: entry.badge, meaning: entry.meaning };
+    return { badge: entry.badge, meaning: typeset(entry.meaning) };
   });
+}
+
+type SidecarKeyFact = Context["site"]["keyFacts"][number];
+
+/**
+ * A key fact the sidecar states: copy in both languages, or a value written as printed, one string; marked `words: true`,
+ * the printed value takes the site's word list's Greek on the Greek page (round 17, wave 8: 4Design's size lines).
+ */
+function sidecarKeyFact(ctx: Context, fact: SidecarKeyFact, at: number): { readonly value: SiteCollection["keyFacts"][number]; readonly words: readonly string[] } {
+  if (fact.words === true) {
+    if (typeof fact.value !== "string") refuse(ctx.files.site, `keyFacts[${at}].words`, "only a value written as printed, one string, takes the word list's Greek");
+    const glossed = greekWords(fact.value);
+    return { value: { label: fact.label, value: textValue(typeset({ el: glossed.el, en: fact.value })) }, words: glossed.words };
+  }
+  return { value: { label: fact.label, value: typeof fact.value === "string" ? typeset({ el: fact.value, en: fact.value }).el : typeset(fact.value) }, words: [] };
 }
 
 export function digestCollection(input: DigestInput): Digest {
@@ -297,6 +312,7 @@ export function digestCollection(input: DigestInput): Digest {
   checkPlace(ctx);
   const name = recordName(ctx);
   checkSizeWords(ctx);
+  checkOptionNames(ctx);
   const range = mapRange(ctx);
   const charts = mapCharts(ctx, range.colours);
   const decors = decorFacts(ctx);
@@ -316,6 +332,7 @@ export function digestCollection(input: DigestInput): Digest {
   if (twice !== undefined) refuse(ctx.files.collected, "products", `two products would both be ${twice}: a product and a decor share a name`);
   const { site, collected } = ctx;
   checkWithheld(ctx);
+  const keyFacts = site.keyFacts.map((fact, at) => sidecarKeyFact(ctx, fact, at));
   const wide = [site.brandWide?.surfaces, site.brandWide?.sizes, site.withheldLists?.finishes, site.withheldLists?.surfaces, site.withheldLists?.sizes].filter((note): note is string => note !== undefined);
   const unknown = [
     ...site.unknown,
@@ -325,9 +342,11 @@ export function digestCollection(input: DigestInput): Digest {
     ...(site.thickness === undefined ? [] : [site.thickness.note]),
     ...(site.configurations?.fixes ?? []).map((fix) => fix.note),
     ...sizeWordsNote(ctx),
+    ...optionNamesNote(ctx),
     ...(charts.charts === undefined ? [] : [CHART_CAPTIONS_NOTE]),
     ...copyNote(ctx),
     ...technicalNote(technical?.words ?? []),
+    ...wordsNote("the key facts give", [...new Set(keyFacts.flatMap((fact) => fact.words))]),
   ];
   const designer = collected.collection.designer ?? null;
   const collection: SiteCollection = {
@@ -347,7 +366,7 @@ export function digestCollection(input: DigestInput): Digest {
     keyFacts: [
       ...(designer === null ? [] : [{ label: { ...DESIGNER }, value: designer }]),
       ...sizeFact(ctx),
-      ...site.keyFacts.map((fact) => ({ label: fact.label, value: typeof fact.value === "string" ? typeset({ el: fact.value, en: fact.value }).el : typeset(fact.value) })),
+      ...keyFacts.map((fact) => fact.value),
     ],
     colours: [...charts.colours],
     surfaces: [...range.surfaces],

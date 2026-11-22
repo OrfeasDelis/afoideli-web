@@ -12,6 +12,7 @@
   ],
   "unknown": [
     "The card is the picture Cielo's collection list links to EJVS; it looks like EJVSK's (the rimless bowl is not visible), so the tie rests on that link.",
+    "On the Greek page the printed finish name «gloss white» reads «Λευκό γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "Wall-hung toilet",
@@ -31,7 +32,10 @@
   "finishes": [
     {
       "id": "gloss-white",
-      "name": "gloss white",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "gloss white"
+      },
       "swatch": "/media/ceramica-cielo/enjoy/finish-gloss-white.webp",
       "status": "documented"
     },
@@ -187,7 +191,7 @@
   },
   "gallery": [
     {
-      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejvs/enjoy-ejvs-20230515-6932-wc-sosp.webp",
+      "src": "/media/ceramica-cielo/enjoy/enjoy-ejvs-20230515-6932-wc-sosp.webp",
       "width": 1000,
       "height": 750,
       "alt": {
@@ -198,7 +202,7 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejvs/20180607-1623-wc-sospeso-top.webp",
+      "src": "/media/ceramica-cielo/enjoy/20180607-1623-wc-sospeso-top.webp",
       "width": 1160,
       "height": 638,
       "alt": {
@@ -209,7 +213,7 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejvs/20230331-6426-img1.webp",
+      "src": "/media/ceramica-cielo/enjoy/20230331-6428-img1.webp",
       "width": 1080,
       "height": 1560,
       "alt": {
@@ -222,7 +226,7 @@
   ],
   "media": {
     "card": {
-      "src": "/media/ceramica-cielo/ceramica-cielo-enjoy-ejvs/enjoy-ejvs-20230515-6932-wc-sosp.webp",
+      "src": "/media/ceramica-cielo/enjoy/enjoy-ejvs-20230515-6932-wc-sosp.webp",
       "width": 1000,
       "height": 750,
       "alt": {

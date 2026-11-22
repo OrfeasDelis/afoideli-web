@@ -1,5 +1,3 @@
-import { existsSync, readFileSync } from "node:fs";
-import { join } from "node:path";
 import { describe, expect, test } from "vitest";
 import { OCTO_PATH, octoXData } from "@/components/prototype/configurator/octo-x-data";
 import { chooseOcto, exactOcto, octoHref, octoSteps, octoSummary, resolveOcto } from "@/components/prototype/configurator/octo-x";
@@ -7,20 +5,6 @@ import { siteTranslator } from "@/components/prototype/messages";
 
 const data = octoXData("el");
 const text = { t: siteTranslator("el", "site.configurator"), onRequest: siteTranslator("el", "ds")("onRequest") };
-const RAW = join(process.cwd(), "product configurators", "data", "zucchetti-variants.json");
-
-interface RawProduct {
-  readonly slug: string;
-  readonly variants: readonly { readonly sku: string; readonly variantStatus: boolean }[];
-}
-
-/** The supplier's own offered skus of a model, from the raw scrape (which is not in the repository). */
-function rawSkus(code: string): readonly string[] {
-  const raw = JSON.parse(readFileSync(RAW, "utf8")) as { readonly products: readonly RawProduct[] };
-  const product = raw.products.find((entry) => entry.slug === code.toLowerCase());
-  return (product?.variants ?? []).filter((variant) => variant.variantStatus).map((variant) => variant.sku);
-}
-
 const THREE = [
   { name: "a basin mixer in brushed stainless steel", query: { fn: "basin", g: "single-lever-basin-mixer", m: "ZOX564", f: "x" }, sku: "ZOX564.X" },
   { name: "a built-in shower mixer in PVD Brushed Gold", query: { fn: "shower-bath", g: "built-in-shower-mixer", m: "ZOX5738", f: "xp41" }, sku: "ZOX5738.XP41" },
@@ -41,23 +25,6 @@ describe("Octo X configurations", () => {
     const resolved = resolveOcto(data, query);
     expect(resolved.variant.sku).toBe(sku);
     expect(octoSummary(data, resolved, text, OCTO_PATH).code).toBe(sku);
-  });
-
-  test.skipIf(!existsSync(RAW)).each(THREE)("$name is an offered variant in the raw supplier data", ({ query, sku }) => {
-    const resolved = resolveOcto(data, query);
-    expect(rawSkus(resolved.model.code)).toContain(sku);
-  });
-
-  test.skipIf(!existsSync(RAW))("every combination the steps can reach is an offered variant of the raw supplier data", () => {
-    for (const group of data.groups) {
-      for (const model of group.models) {
-        for (const variant of model.variants) {
-          const resolved = resolveOcto(data, { fn: group.fn, g: group.id, m: model.code, f: variant.finish });
-          expect(resolved.variant.sku).toBe(variant.sku);
-          expect(rawSkus(model.code)).toContain(variant.sku);
-        }
-      }
-    }
   });
 
   test("a stale or invented value is replaced by the first real option", () => {

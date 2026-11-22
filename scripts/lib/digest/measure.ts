@@ -15,6 +15,13 @@ interface WithImages {
 
 export type PixelSizes = Readonly<Record<string, { readonly width: number; readonly height: number }>>;
 
+/** A picture scaled to fit a box on its longest side, never enlarged: the size sharp writes with fit "inside". */
+export function fitInside(width: number, height: number, max: number): { readonly width: number; readonly height: number } {
+  if (width <= max && height <= max) return { width, height };
+  const scale = max / Math.max(width, height);
+  return { width: Math.max(1, Math.round(width * scale)), height: Math.max(1, Math.round(height * scale)) };
+}
+
 const allImages = (collected: WithImages): readonly Sized[] => [...collected.collection.images, ...(collected.products ?? []).flatMap((product) => product.images)];
 
 /** The files whose pixel size the collector did not record, each once, in order. */

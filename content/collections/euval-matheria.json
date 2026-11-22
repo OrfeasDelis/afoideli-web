@@ -114,7 +114,7 @@
     "Euval prints its surfaces (honed R9, honed R10, sandblasted R11, brushed, polished) for all its terrazzo; no page or sheet read ties one to a Matheria colour, so the record shows none. Its own sources also disagree on the slip class of «polished»: the specification (page 2) and the catalogue (page 38), seen rendered, and the Slabs page give it no class and pair R10 with «honed R10», while the Terrazzo technical specifications page prints «polished R10».",
     "Euval prints its slab, tile, stair and skirting sizes and thicknesses (in cm) for all its terrazzo; no page or sheet read ties one to a Matheria colour, so the record shows none, and its own pages disagree on several of them.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Euval, Matheria collection page (en), its sentence without «innovative» and «modern concept of design», with the colours it lists; and the Care and maintainance page's first sentence on EUVAL® terrazzo) and awaits the owner's review.",
-    "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», through the site's technical glossary (scripts/lib/digest/technical-glossary.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
   ],
   "name": "Matheria",
   "brand": "euval",
@@ -317,16 +317,16 @@
         },
         "norm": "EN 13748-1",
         "values": [
-          "≥ 5 N/mm²",
-          "7,6 N/mm²",
-          "7,2 N/mm²",
-          "7,2 N/mm²",
-          "7,3 N/mm²",
-          "7,5 N/mm²",
-          "7 N/mm²",
-          "7,5 N/mm²",
-          "7,7 N/mm²",
-          "7,7 N/mm²"
+          "≥ 5 N/mm²",
+          "7,6 N/mm²",
+          "7,2 N/mm²",
+          "7,2 N/mm²",
+          "7,3 N/mm²",
+          "7,5 N/mm²",
+          "7 N/mm²",
+          "7,5 N/mm²",
+          "7,7 N/mm²",
+          "7,7 N/mm²"
         ]
       },
       {
@@ -336,16 +336,16 @@
         },
         "norm": "EN 13748-1",
         "values": [
-          "≤ 30 cm³/ 50 cm²",
-          "16,5 cm³/ 50 cm²",
-          "13,1 cm³/ 50 cm²",
-          "14,5 cm³/ 50 cm²",
-          "16,4 cm³/ 50 cm²",
-          "17,5 cm³/ 50 cm²",
-          "14,2 cm³/ 50 cm²",
-          "16,5 cm³/ 50 cm²",
-          "16,3 cm³/ 50 cm²",
-          "14,8 cm³/ 50 cm²"
+          "≤ 30 cm³/ 50 cm²",
+          "16,5 cm³/ 50 cm²",
+          "13,1 cm³/ 50 cm²",
+          "14,5 cm³/ 50 cm²",
+          "16,4 cm³/ 50 cm²",
+          "17,5 cm³/ 50 cm²",
+          "14,2 cm³/ 50 cm²",
+          "16,5 cm³/ 50 cm²",
+          "16,3 cm³/ 50 cm²",
+          "14,8 cm³/ 50 cm²"
         ]
       },
       {
@@ -355,16 +355,16 @@
         },
         "norm": "EN 13748-1",
         "values": [
-          "≤ 8 %",
-          "3,5 %",
-          "4,2 %",
-          "4,1 %",
-          "3,5 %",
-          "3,9 %",
-          "4,5 %",
-          "4,2 %",
-          "3,7 %",
-          "3,3 %"
+          "≤ 8 %",
+          "3,5 %",
+          "4,2 %",
+          "4,1 %",
+          "3,5 %",
+          "3,9 %",
+          "4,5 %",
+          "4,2 %",
+          "3,7 %",
+          "3,3 %"
         ]
       },
       {
@@ -444,15 +444,15 @@
         "norm": "",
         "values": [
           "",
-          "2.600 kg/m³",
-          "2.600 kg/m³",
-          "2.600 kg/m³",
-          "2.600 kg/m³",
-          "2.600 kg/m³",
-          "2.600 kg/m³",
-          "2.600 kg/m³",
-          "2.600 kg/m³",
-          "2.600 kg/m³"
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³",
+          "2.600 kg/m³"
         ]
       }
     ]

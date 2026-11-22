@@ -7,13 +7,13 @@
 // and one it leaves without proof is named in `untied`; a surface only decors print needs no entry of the record.
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
-import { slugify } from "../scraped/translate.ts";
+import { slugify } from "./names.ts";
 import { greek, isCollectedFile, listed, picturePath, type Context } from "./context.ts";
 import { pictureJob, type PictureJob } from "./media.ts";
 import type { Collected } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { formatText, sizeText } from "./size-words.ts";
-import { textValue, typeset, type Words } from "./text.ts";
+import { escapeRegExp, nbsp, textValue, typeset, typesetText, type Words } from "./text.ts";
 
 type SiteCollection = z.output<typeof CollectionSchema>;
 type Option = SiteCollection["colours"][number];
@@ -49,7 +49,6 @@ export function printedFinishesDocument(ctx: Context): { readonly document: Coll
 }
 
 const squashed = (value: string): string => value.replace(/\s+/g, " ").trim();
-const escaped = (value: string): string => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 /** The sidecar's printed finishes as options, each name and code checked against the document's text. */
 function documentFinishes(ctx: Context): readonly PrintedOption[] {
@@ -61,7 +60,7 @@ function documentFinishes(ctx: Context): readonly PrintedOption[] {
   return printed.finishes.map((finish, index) => {
     const field = `printedFinishes.finishes[${index}]`;
     if (!text.includes(squashed(finish.name))) refuse(ctx.files.site, field, `"${finish.name}" is not printed in ${printed.document}`);
-    if (!new RegExp(`(^|[^A-Za-z0-9])${escaped(finish.code)}([^A-Za-z0-9]|$)`).test(text)) refuse(ctx.files.site, field, `"${finish.code}" is not printed in ${printed.document}`);
+    if (!new RegExp(`(^|[^A-Za-z0-9])${escapeRegExp(finish.code)}([^A-Za-z0-9]|$)`).test(text)) refuse(ctx.files.site, field, `"${finish.code}" is not printed in ${printed.document}`);
     return { name: finish.name, swatch: null, code: finish.code, surface: null, field };
   });
 }
@@ -75,11 +74,9 @@ interface PrintedOption {
   readonly field: string;
 }
 
-const escape = (text: string): string => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-
 /** A codeKey as a pattern that reads the colour's name out of a printed name: "{colour} Matt" reads «White» out of «White Matt». */
 function codeKeyPattern(codeKey: string): RegExp {
-  return new RegExp(`^${codeKey.split("{colour}").map(escape).join("(.+)")}$`, "u");
+  return new RegExp(`^${codeKey.split("{colour}").map(escapeRegExp).join("(.+)")}$`, "u");
 }
 
 /** The collected entries of the options' list, each read into its colour and its surface when colours are printed per surface. */
@@ -116,7 +113,7 @@ export function printedThickness(ctx: Context, field: string, printed: string): 
   const match = /^(\d+(?:[.,]\d+)?)\s?mm$/.exec(text);
   if (match?.[1] !== undefined) return Number(match[1].replace(",", "."));
   if (!/\d/.test(text) || !/(?:^|[^a-z])(?:mm|cm)(?![a-z])/i.test(text)) return refuse(ctx.files.collected, field, `"${printed}" prints no unit (mm or cm); the digest converts no value and adds no unit`);
-  return text;
+  return nbsp(text);
 }
 
 export interface RangeParts {
@@ -221,11 +218,13 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
     if (printed && Object.keys(codes).length === 0) dropped.add(name);
     // The printed real size; its Greek is the sidecar glossary's where the glossary gives the whole printed text (round 17,
     // wave 6: Emisferi's «… with a tolerance of 5 mm (artisanal product)», which its product's facts already give in Greek).
-    const note = row.realSize == null ? {} : { note: { el: `Πραγματικό μέγεθος ${ctx.site.glossary[row.realSize] ?? row.realSize}`, en: `Real size ${row.realSize}` } };
+    const note = row.realSize == null ? {} : { note: typeset({ el: `Πραγματικό μέγεθος ${ctx.site.glossary[row.realSize] ?? row.realSize}`, en: `Real size ${row.realSize}` }) };
     // A row's label is a badge of the format legend (SITE_PLAN.md 2.8, rule 3); the maker's name for the format is none,
     // so it leads the size as printed («DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**»), and the size's English
-    // words read in Greek on Greek pages where the sidecar gives them (round 17, wave 6: sizeWords, size-words.ts).
-    const format = formatText(ctx, row, field);
+    // words read in Greek on Greek pages where the sidecar opts in (round 17, wave 6: sizeWords, size-words.ts; the Greek
+    // is the site's one word list's, words.ts).
+    // Round 17, wave 8 (CN-20): a figure and the unit printed after it stay on one line.
+    const format = typesetText(formatText(ctx, row, field));
     return [surface?.id ?? NO_SURFACE, { format, thickness, codes, ...note }] as const;
   });
   const unused = Object.keys(row.codes).find((key) => !used.has(key));
@@ -257,6 +256,32 @@ function statedThickness(ctx: Context): number | string | null {
   const other = forms.find((form) => bare(form) !== bare(chosen.use));
   if (other !== undefined) refuse(ctx.files.site, "thickness.use", `"${chosen.use}" and "${other}" differ by more than the format legend's marks`);
   return printedThickness(ctx, "thickness.use", chosen.use);
+}
+
+/** A printed option's or finish's name as the record shows it: with the sidecar's Greek where it lists the name (optionNames, CN-13). */
+export function optionName(ctx: Context, printed: string): string | Words {
+  const greek = ctx.site.optionNames?.[printed];
+  return greek === undefined ? printed : { el: greek, en: printed };
+}
+
+/** Every name the sidecar gives Greek is an option of the collection or a finish of one of its products, as printed. */
+export function checkOptionNames(ctx: Context): void {
+  const { collection, products } = ctx.collected;
+  const printed = new Set([...collection.colours, ...collection.finishes, ...collection.surfaces, ...products.flatMap((product) => product.finishes)].map((entry) => entry.name));
+  for (const name of Object.keys(ctx.site.optionNames ?? {})) {
+    if (!printed.has(name)) refuse(ctx.files.site, `optionNames["${name}"]`, "no option or finish of collected.json is named so");
+  }
+}
+
+/** The record's unknown sentence for the printed names it gives in Greek (of `shown`, when given: a product's finishes). */
+export function optionNamesNote(ctx: Context, shown?: readonly string[]): readonly string[] {
+  const pairs = Object.entries(ctx.site.optionNames ?? {}).filter(([name]) => shown === undefined || shown.includes(name));
+  if (pairs.length === 0) return [];
+  const list = (items: readonly string[]): string => (items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`);
+  const printed = list(pairs.map(([name]) => `«${name}»`));
+  const greek = list(pairs.map(([, el]) => `«${el}»`));
+  const which = pairs.length === 1 ? "name" : "names";
+  return [`On the Greek page the printed finish ${which} ${printed} ${pairs.length === 1 ? "reads" : "read"} ${greek} (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.`];
 }
 
 /** The proved image of an option (its first proof), or none: an unproved tie stays untied. */
@@ -297,7 +322,7 @@ export function mapRange(ctx: Context): RangeParts {
       const image = swatches[index] ?? null;
       return {
         id: slugify(name),
-        name,
+        name: optionName(ctx, name),
         swatch: image === null ? null : picturePath(ctx, image),
         status: "documented" as const,
         // A code printed as the option's name (a palette of codes only) is not repeated beside it.
@@ -336,7 +361,7 @@ const plural = (count: number, one: Words, other: Words): Words => (count === 1 
 
 /**
  * The printed sizes as one key fact: Μέγεθος for one, Μεγέθη for several, as printed, each once; a size's English words in
- * Greek on the Greek side where the sidecar gives them (sizeWords), as its rows show them.
+ * Greek on the Greek side where the sidecar opts in (sizeWords), as its rows show them.
  */
 export function sizeFact(ctx: Context): readonly SiteCollection["keyFacts"][number][] {
   // Round 17, wave 6: a record whose sizes tab lists its named formats may state no sizes key fact (sizeFact: false).

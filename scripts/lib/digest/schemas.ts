@@ -194,8 +194,11 @@ const DecorProducts = z.strictObject({
   shared: z.record(z.string(), NonEmpty).default({}),
 });
 
-/** Where one printed label of a product's specs goes: a field of the family (with the label shown, if not the field's), or nowhere, with the reason. */
-const SpecTarget = z.union([z.strictObject({ key: NonEmpty, label: Copy.optional() }), z.strictObject({ leaveOut: NonEmpty })]);
+/**
+ * A printed spec label's place: a field of the family (its label when not the field's), with `words: true` where its values
+ * take the site's word list's Greek on Greek pages (round 17, wave 8: 4Design's mill spacing); or left out with the reason.
+ */
+const SpecTarget = z.union([z.strictObject({ key: NonEmpty, label: Copy.optional(), words: z.literal(true).optional() }), z.strictObject({ leaveOut: NonEmpty })]);
 
 /** The uses a printed type line names (S-04), each once. */
 const Uses = z
@@ -240,6 +243,12 @@ const ProductItem = z.strictObject({
    * against the printed text); collected.json keeps the capitals.
    */
   sentenceCase: Copy.optional(),
+  /**
+   * Round 17, wave 8 (CN-08): printed codes its sentence case leaves out until a conflict between the maker's sources is
+   * settled (Zebis prints one lacquer code in Greek, another in English); each code must be printed in the description, the
+   * transcription must be the printed text less it, and the note goes to the product's unknown.
+   */
+  withheldCodes: z.array(z.strictObject({ code: NonEmpty, note: NonEmpty })).default([]),
   /** The product's slug after the collection's, when its code would make a poor one. */
   slug: Slug.optional(),
   /** The photograph its card shows, one of its own. */
@@ -291,7 +300,8 @@ export const SiteSidecarSchema = z.strictObject({
   optionsGroup: Copy.optional(),
   copy: z.strictObject({ summary: Copy, intro: Copy, source: NonEmpty, greek: z.enum(["translated", "printed"]) }),
   facts: z.array(Copy).default([]),
-  keyFacts: z.array(z.strictObject({ label: Copy, value: z.union([NonEmpty, Copy]) })).default([]),
+  /** Key facts the facts cannot give; `words: true` gives a value written as printed the word list's Greek (round 17, wave 8). */
+  keyFacts: z.array(z.strictObject({ label: Copy, value: z.union([NonEmpty, Copy]), words: z.literal(true).optional() })).default([]),
   /** The Greek of a printed English string the record shows: a decor's surface, a product's type, a label. */
   glossary: z.record(z.string(), NonEmpty).default({}),
   surfaces: z
@@ -439,12 +449,20 @@ export const SiteSidecarSchema = z.strictObject({
   /** What a mark printed in the sizes or thicknesses means («*»), in words collected.json prints, and their Greek. */
   formatLegend: z.array(z.strictObject({ badge: NonEmpty, meaning: Copy })).default([]),
   /**
-   * The Greek of English words a printed size holds (round 17, wave 6, the owner's answer: Impregnati's «width», «length»),
-   * each as printed: on Greek pages the words read in Greek, matched whole; the figures, units, punctuation, marks and a
-   * format's name stay as printed, and English pages keep the printed text (size-words.ts). Opt-in: without it every size
-   * stays one printed string. It concerns the size (the row's format and the sizes key fact), not a real size's note.
+   * Whether English words a printed size holds read in Greek on Greek pages (round 17, wave 6, the owner's answer:
+   * Impregnati's «width», «length»): matched whole, their Greek the site's one word list's (words.ts, wave 8, RD-16); the
+   * figures, units, punctuation, marks and a format's name stay as printed, and English pages keep the printed text
+   * (size-words.ts). Opt-in: without it every size stays one printed string. It concerns the size (the row's format and
+   * the sizes key fact), not a real size's note.
    */
-  sizeWords: z.record(NonEmpty, NonEmpty).optional(),
+  sizeWords: z.boolean().default(false),
+  /**
+   * The Greek of a printed finish or option name that describes it in English (round 17, wave 8, the owner's answer to
+   * CN-13: «Descriptive words in Greek, colour names as printed, as on Itaca»: Ceramica Cielo's «gloss white»): on Greek
+   * pages the collection's option and each product's finish of that name read in Greek, on English pages as printed; a
+   * name not listed (a colour's own name) stays as printed. Opt-in; a name collected.json does not print is refused.
+   */
+  optionNames: z.record(NonEmpty, NonEmpty).optional(),
   /**
    * Whether the record states its printed sizes as a key fact («Μέγεθος», «Μεγέθη»; default true). False where the band's
    * sizes tab lists the formats by name and the key fact would repeat them as one long line (round 17, wave 6: Impregnati).

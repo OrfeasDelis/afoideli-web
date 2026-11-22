@@ -76,7 +76,7 @@ describe("the two seats, as Flaminia prints them", () => {
     for (const slug of Object.values(SEATS)) {
       const facts = record(slug).keyFacts as readonly { label: { en: string }; value: unknown }[];
       expect(facts.map((fact) => fact.label.en)).toEqual(["Code", "Weight"]);
-      expect(facts[1]?.value).toBe("3 kg");
+      expect(facts[1]?.value).toBe("3\u00A0kg"); // as printed, the figure joined to its unit (CN-20)
     }
   });
 

@@ -200,58 +200,58 @@
     "_": [
       {
         "format": {
-          "el": "DOGHE TOSCANE 190: πλάτος 190 mm. – μήκος 1.900 mm**",
-          "en": "DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**"
+          "el": "DOGHE TOSCANE 190: πλάτος 190 mm. – μήκος 1.900 mm**",
+          "en": "DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**"
         },
-        "thickness": "mm. 15 (nobile 4 mm.)*",
+        "thickness": "mm. 15 (nobile 4 mm.)*",
         "codes": {}
       },
       {
         "format": {
-          "el": "DOGHE TOSCANE 90: πλάτος 90 mm.* – μήκος 1.900 mm.**",
-          "en": "DOGHE TOSCANE 90: width 90 mm.* – length 1.900 mm.**"
+          "el": "DOGHE TOSCANE 90: πλάτος 90 mm.* – μήκος 1.900 mm.**",
+          "en": "DOGHE TOSCANE 90: width 90 mm.* – length 1.900 mm.**"
         },
-        "thickness": "mm. 15 (nobile 4 mm.)*",
+        "thickness": "mm. 15 (nobile 4 mm.)*",
         "codes": {}
       },
       {
         "format": {
-          "el": "TRE FORMATI 260 – 90 – 190: πλάτος 260 – 90 – 190 mm. – μήκος 1.900/2.200 mm.**",
-          "en": "TRE FORMATI 260 – 90 – 190: width 260 – 90 – 190 mm. – length 1.900/2.200 mm.**"
+          "el": "TRE FORMATI 260 – 90 – 190: πλάτος 260 – 90 – 190 mm. – μήκος 1.900/2.200 mm.**",
+          "en": "TRE FORMATI 260 – 90 – 190: width 260 – 90 – 190 mm. – length 1.900/2.200 mm.**"
         },
-        "thickness": "mm. 15 (nobile 4 mm.)*",
+        "thickness": "mm. 15 (nobile 4 mm.)*",
         "codes": {}
       },
       {
         "format": {
-          "el": "SPINA ITALIANA 90°: πλάτος 90 mm. – μήκος 620 mm",
-          "en": "SPINA ITALIANA 90°: width 90 mm. – length 620 mm"
+          "el": "SPINA ITALIANA 90°: πλάτος 90 mm. – μήκος 620 mm",
+          "en": "SPINA ITALIANA 90°: width 90 mm. – length 620 mm"
         },
-        "thickness": "mm. 15 (nobile 4 mm.)",
+        "thickness": "mm. 15 (nobile 4 mm.)",
         "codes": {}
       },
       {
         "format": {
-          "el": "SPINA FRANCESE 45°: πλάτος 90 mm. – μήκος 580 mm",
-          "en": "SPINA FRANCESE 45°: width 90 mm. – length 580 mm"
+          "el": "SPINA FRANCESE 45°: πλάτος 90 mm. – μήκος 580 mm",
+          "en": "SPINA FRANCESE 45°: width 90 mm. – length 580 mm"
         },
-        "thickness": "mm. 15 (nobile 4 mm.)",
+        "thickness": "mm. 15 (nobile 4 mm.)",
         "codes": {}
       },
       {
         "format": {
-          "el": "SPINA UNGHERESE 30°: πλάτος 90 mm. – μήκος 590 mm",
-          "en": "SPINA UNGHERESE 30°: width 90 mm. – length 590 mm"
+          "el": "SPINA UNGHERESE 30°: πλάτος 90 mm. – μήκος 590 mm",
+          "en": "SPINA UNGHERESE 30°: width 90 mm. – length 590 mm"
         },
-        "thickness": "mm. 15 (nobile 4 mm.)",
+        "thickness": "mm. 15 (nobile 4 mm.)",
         "codes": {}
       },
       {
         "format": {
-          "el": "JUMBO SPINA SMALL 38°: πλάτος 190 mm. – μήκος 380 mm",
-          "en": "JUMBO SPINA SMALL 38°: width 190 mm. – length 380 mm"
+          "el": "JUMBO SPINA SMALL 38°: πλάτος 190 mm. – μήκος 380 mm",
+          "en": "JUMBO SPINA SMALL 38°: width 190 mm. – length 380 mm"
         },
-        "thickness": "mm. 15 (nobile 4 mm.)",
+        "thickness": "mm. 15 (nobile 4 mm.)",
         "codes": {}
       }
     ]
@@ -267,15 +267,15 @@
     {
       "badge": "*",
       "meaning": {
-        "el": "Ονομαστικό πάχος ευγενούς στρώσης +/- 0,5 mm",
-        "en": "Nominal top layer +/- 0.5 mm"
+        "el": "Ονομαστικό πάχος ευγενούς στρώσης +/- 0,5 mm",
+        "en": "Nominal top layer +/- 0.5 mm"
       }
     }
   ],
   "material": {},
   "applications": [],
   "thickness": [
-    "mm. 15 (nobile 4 mm.)*"
+    "mm. 15 (nobile 4 mm.)*"
   ],
   "formatGroups": [],
   "media": {

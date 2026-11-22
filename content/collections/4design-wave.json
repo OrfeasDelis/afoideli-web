@@ -130,7 +130,8 @@
     "The Decoratives page captions one project photograph «wave p30,50», which is no pattern the Wave page or its sheets print, and no sheet shows it: the record names only the line on it.",
     "The Decoratives page captions one project photograph «wave p30,50», which is no pattern the Wave page or its sheets print, and no sheet shows it: the record names only the line on it.",
     "The finishes are withheld: the product pages' carousel shows 13; the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and say «15 reconstituted veneer finishes and … ecrù bamboo»; the Techno Veneers catalogue shows the same 16 but says «14 reconstituted veneer finishes and in ecrù bamboo» (4D_Cat_TV_2026_WEB_8set.pdf, page 64); the Bark sheet lists 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo). None is shown until 4Design confirms which apply to this line.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Wave page (en): its description, shortened, without prestige wording) and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Wave page (en): its description, shortened, without prestige wording) and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the key facts give the printed words «RIGID PANELS» as «Άκαμπτα πάνελ» and «GRAIN DIRECTION» as «κατεύθυνση νερών», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review."
   ],
   "name": "Wave",
   "brand": "4design",
@@ -158,14 +159,17 @@
         "el": "Μεγέθη",
         "en": "Sizes"
       },
-      "value": "RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+      "value": {
+        "el": "Άκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 1200 MM",
+        "en": "RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+      }
     },
     {
       "label": {
         "el": "Ελάχιστη ακτίνα κάμψης",
         "en": "Minimum bending radius"
       },
-      "value": "250 MM"
+      "value": "250 MM"
     },
     {
       "label": {

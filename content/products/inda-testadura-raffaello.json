@@ -13,6 +13,7 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 232 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "RAFFAELLO",
@@ -20,8 +21,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ GRES",
-    "en": "INTEGRATED WASHBASIN GRES"
+    "el": "Ενσωματωμένος νιπτήρας από gres",
+    "en": "Integrated washbasin gres"
   },
   "summary": null,
   "formats": [],
@@ -135,14 +136,14 @@
     {
       "id": "glossy-gres-cristallo-oro",
       "name": "Glossy gres Cristallo oro",
-      "swatch": "/media/inda/inda-testadura-raffaello/swatch-1745842807-glossy-gres-cristallo-oro.webp",
+      "swatch": "/media/inda/inda-testadura-raffaello/swatch-1732549556-matt-gres-cristallo-oro.webp",
       "status": "documented",
       "image": 26
     },
     {
       "id": "glossy-gres-crema-diamante",
       "name": "Glossy gres Crema Diamante",
-      "swatch": "/media/inda/inda-testadura-raffaello/swatch-1744979104-glossy-gres-crema-diamante.webp",
+      "swatch": "/media/inda/inda-testadura-raffaello/swatch-1732550342-matt-gres-crema-diamante.webp",
       "status": "documented",
       "image": 27
     },
@@ -156,7 +157,7 @@
     {
       "id": "glossy-gres-pietra-grigia",
       "name": "Glossy gres Pietra grigia",
-      "swatch": "/media/inda/inda-testadura-raffaello/swatch-1663847539-glossy-gres-pietra-grigia.webp",
+      "swatch": "/media/inda/inda-testadura-raffaello/swatch-1617963706-matt-gres-pietra-grigia.webp",
       "status": "documented",
       "image": 29
     },
@@ -280,7 +281,7 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/inda/inda-testadura-raffaello/raffaello-09-1618582451.webp",
+      "src": "/media/inda/inda-testadura-raffaello/raffaello-04-1618582724.webp",
       "width": 1600,
       "height": 900,
       "alt": {
@@ -478,7 +479,7 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/inda/inda-testadura-raffaello/swatch-1745842807-glossy-gres-cristallo-oro.webp",
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1732549556-matt-gres-cristallo-oro.webp",
       "width": 512,
       "height": 512,
       "alt": {
@@ -489,7 +490,7 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/inda/inda-testadura-raffaello/swatch-1744979104-glossy-gres-crema-diamante.webp",
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1732550342-matt-gres-crema-diamante.webp",
       "width": 512,
       "height": 512,
       "alt": {
@@ -511,7 +512,7 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/inda/inda-testadura-raffaello/swatch-1663847539-glossy-gres-pietra-grigia.webp",
+      "src": "/media/inda/inda-testadura-raffaello/swatch-1617963706-matt-gres-pietra-grigia.webp",
       "width": 512,
       "height": 512,
       "alt": {

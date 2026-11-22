@@ -34,7 +34,7 @@
     "The wall anchoring schemes and their maximum sizes are drawings; their pairing is not shown until the rendered sheet is seen.",
     "The packing table is printed in the technical sheet and not shown.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Mutina, Emisferi page (en): its introduction without «new» and «vibrant», and its feature on the material and dimensions without «generous» and «larger than most ceramic bricks currently available on the market») and awaits the owner's review.",
-    "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», through the site's technical glossary (scripts/lib/digest/technical-glossary.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
   ],
   "name": "Emisferi",
   "brand": "mutina",
@@ -106,12 +106,12 @@
   "formats": {
     "_": [
       {
-        "format": "33·33·10 cm (13’’·13’’·4’’)",
-        "thickness": "10 cm",
+        "format": "33·33·10 cm (13’’·13’’·4’’)",
+        "thickness": "10 cm",
         "codes": {},
         "note": {
-          "el": "Πραγματικό μέγεθος 33x33x10 cm με ανοχή 5 mm (χειροποίητο προϊόν)",
-          "en": "Real size 33x33x10 cm with a tolerance of 5 mm (artisanal product)"
+          "el": "Πραγματικό μέγεθος 33x33x10 cm με ανοχή 5 mm (χειροποίητο προϊόν)",
+          "en": "Real size 33x33x10 cm with a tolerance of 5 mm (artisanal product)"
         }
       }
     ]
@@ -123,7 +123,7 @@
     "outdoor"
   ],
   "thickness": [
-    "10 cm"
+    "10 cm"
   ],
   "formatGroups": [],
   "media": {

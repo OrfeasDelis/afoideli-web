@@ -254,7 +254,7 @@ Beyond the facts: `formats` (size rows with a code per finish: the sizes table).
 
 Open: no sidecar maps `kind`, `heatOutput`, `centreDistance`, `connection`, `material`, `waterContent`, `maxPressure`, `maxTemperature` yet; the evidence above says which of them an earlier record prints.
 
-### Celosias · Σκίαστρα (`shading`)
+### Sunbreaks · Σκίαστρα (`shading`)
 
 Basis: grounded in collected or uploaded records.
 

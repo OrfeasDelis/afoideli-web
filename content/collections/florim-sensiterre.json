@@ -55,7 +55,7 @@
   ],
   "unknown": [
     "A photograph names a product only where Florim's list for that photograph names it (Sabbia 120x120 cm Matte for the card and the opening photograph).",
-    "The technical table was checked on the rendered sheet: each page prints its thickness (6, 8,5, 9 and 20 mm). Not shown: the 9 mm page's per-surface friction, ramp and pendulum rows, the ramp rows of the 6 mm page (not collected), the 8,5 mm page's per-colour surface abrasion and the 20 mm page's deep abrasion, printed «140 N/mm3».",
+    "The technical table was checked on the rendered sheet (SENSITERRE-Technical-Features.pdf, pages 1 to 4): each page prints its thickness (6, 8,5, 9 and 20 mm). Its empty cells are unknown: a row a page does not print (on the 6 mm page resistance to high concentrations of acids and alkali and the pendulum test; on the 8,5 mm page deep abrasion, dynamic friction, the ramp tests and the pendulum test); the 9 mm page's friction, ramp and pendulum rows, printed per surface (MATTE, CANNETÉ, GRIP), which one 9 mm column cannot hold; and the 20 mm page's deep abrasion, printed «Average value 140 N/mm3», a unit the 6 mm and 9 mm pages print as mm3, which waits for Florim. Not shown either: the 8,5 mm page's surface abrasion, printed per colour.",
     "The page prints four awards; the record does not list them.",
     "The collection sits under Florim's Creative Design line, which the page prints; the record names the brand only.",
     "No price, stock or delivery data is shown.",
@@ -251,7 +251,7 @@
   "formats": {
     "matte-r10-ptv": [
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 9,
         "codes": {
           "cotone": "781530",
@@ -263,7 +263,7 @@
         }
       },
       {
-        "format": "30x60 cm",
+        "format": "30x60 cm",
         "thickness": 9,
         "codes": {
           "cotone": "781505",
@@ -275,7 +275,7 @@
         }
       },
       {
-        "format": "60x60 cm",
+        "format": "60x60 cm",
         "thickness": 9,
         "codes": {
           "cotone": "781499",
@@ -287,7 +287,7 @@
         }
       },
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 9,
         "codes": {
           "cotone": "781483",
@@ -301,7 +301,7 @@
         }
       },
       {
-        "format": "80x80 cm",
+        "format": "80x80 cm",
         "thickness": 9,
         "codes": {
           "cotone": "781524",
@@ -315,7 +315,7 @@
     ],
     "matte": [
       {
-        "format": "20x20 cm",
+        "format": "20x20 cm",
         "thickness": 9,
         "codes": {
           "cotone": "781792",
@@ -327,7 +327,7 @@
         }
       },
       {
-        "format": "15x30 cm",
+        "format": "15x30 cm",
         "thickness": 9,
         "codes": {
           "cotone": "781783",
@@ -339,7 +339,7 @@
         }
       },
       {
-        "format": "Esagono 22x20 cm",
+        "format": "Esagono 22x20 cm",
         "thickness": 9,
         "codes": {
           "cotone": "781804",
@@ -353,7 +353,7 @@
     ],
     "smart-in-out-r11-ptv": [
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 9,
         "codes": {
           "cotone-grana": "781536",
@@ -365,7 +365,7 @@
         }
       },
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 9,
         "codes": {
           "cotone-grana": "781489",
@@ -377,7 +377,7 @@
         }
       },
       {
-        "format": "30x60 cm",
+        "format": "30x60 cm",
         "thickness": 9,
         "codes": {
           "cotone-grana": "781518",
@@ -389,7 +389,7 @@
         }
       },
       {
-        "format": "60x60 cm",
+        "format": "60x60 cm",
         "thickness": 9,
         "codes": {
           "cotone-grana": "781512",
@@ -401,7 +401,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 20,
         "codes": {
           "cotone-grana": "781542",
@@ -411,7 +411,7 @@
         }
       },
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 20,
         "codes": {
           "cotone-grana": "781548",
@@ -423,7 +423,7 @@
     ],
     "smart-in-out": [
       {
-        "format": "15x30 cm",
+        "format": "15x30 cm",
         "thickness": 9,
         "codes": {
           "cotone-grana": "781788",
@@ -435,7 +435,7 @@
         }
       },
       {
-        "format": "20x20 cm",
+        "format": "20x20 cm",
         "thickness": 9,
         "codes": {
           "cotone-grana": "781798",
@@ -447,7 +447,7 @@
         }
       },
       {
-        "format": "Esagono 22x20 cm",
+        "format": "Esagono 22x20 cm",
         "thickness": 9,
         "codes": {
           "cotone-grana": "781810",
@@ -461,7 +461,7 @@
     ],
     "matte-r10": [
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 6,
         "codes": {
           "cotone-grana": "782416",
@@ -473,7 +473,7 @@
         }
       },
       {
-        "format": "120x240 cm",
+        "format": "120x240 cm",
         "thickness": 6,
         "codes": {
           "cotone-grana": "782422",
@@ -485,7 +485,7 @@
         }
       },
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 6,
         "codes": {
           "cotone-grana": "782410",
@@ -499,7 +499,7 @@
     ],
     "cannete": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 9,
         "codes": {
           "sabbia-cannettato": "781495",
@@ -648,10 +648,10 @@
   },
   "technical": {
     "columns": [
-      "6 mm",
-      "8,5 mm",
-      "9 mm",
-      "20 mm"
+      "6 mm",
+      "8,5 mm",
+      "9 mm",
+      "20 mm"
     ],
     "source": {
       "el": "Florim, SENSITERRE – Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 8,5 mm (MATTE SILK)· σελίδα 3, 9 mm (MATTE, CANNETÉ, GRIP, κοινές τιμές)· σελίδα 4, 20 mm (GRIP)",
@@ -783,16 +783,16 @@
         "norm": "ISO 10545-4",
         "values": [
           {
-            "el": "Μέση τιμή 1350 N",
-            "en": "Average value 1350 N"
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
           },
           {
             "el": "Συμμορφώνεται",
             "en": "Compliant"
           },
           {
-            "el": "Μέση τιμή 2200 N",
-            "en": "Average value 2200 N"
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
           },
           {
             "el": "Συμμορφώνεται",
@@ -808,20 +808,20 @@
         "norm": "ISO 10545-4",
         "values": [
           {
-            "el": "Μέση τιμή 52 N/mm2",
-            "en": "Average value 52 N/mm2"
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
           },
           {
             "el": "Συμμορφώνεται",
             "en": "Compliant"
           },
           {
-            "el": "Μέση τιμή 50 N/mm2",
-            "en": "Average value 50 N/mm2"
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
           },
           {
-            "el": "Μέση τιμή 52 N/mm2",
-            "en": "Average value 52 N/mm2"
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
           }
         ]
       },
@@ -833,13 +833,13 @@
         "norm": "ISO 10545-6",
         "values": [
           {
-            "el": "Μέση τιμή 140 mm3",
-            "en": "Average value 140 mm3"
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
           },
           null,
           {
-            "el": "Μέση τιμή 140 mm3",
-            "en": "Average value 140 mm3"
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
           },
           null
         ]
@@ -983,6 +983,38 @@
       },
       {
         "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          null,
+          null,
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          null,
+          null,
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
           "el": "Συνιστώμενος αρμός",
           "en": "Recommended joint"
         },
@@ -1017,35 +1049,6 @@
           "HA",
           "HA",
           "HA"
-        ]
-      },
-      {
-        "label": {
-          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
-          "en": "Shod ramp slipperiness"
-        },
-        "norm": "DIN EN 16165 ANNEX B",
-        "values": [
-          null,
-          null,
-          null,
-          "R11 (19° < α ≤ 27°)"
-        ]
-      },
-      {
-        "label": {
-          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
-          "en": "Barefoot ramp slipperiness"
-        },
-        "norm": "DIN EN 16165 ANNEX A",
-        "values": [
-          null,
-          null,
-          null,
-          {
-            "el": "Κλάση C (α > 24°)",
-            "en": "Class C (α > 24°)"
-          }
         ]
       },
       {

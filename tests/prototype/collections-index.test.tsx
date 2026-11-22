@@ -60,7 +60,7 @@ const KEYS = COLLECTIONS.map(([key]) => key);
 const COUNT = COLLECTIONS.length;
 /** The category facet's options: the categories of the index, each once, in the category list's order. */
 const CATEGORY_LABELS = ["Πλακάκια", "Φυσικά υλικά", "Είδη υγιεινής", "Μπαταρίες", "Έπιπλα μπάνιου", "Καθρέπτες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Παρκέ", "Πάνελ τοίχου", "Σκίαστρα", "Αξεσουάρ"];
-const CATEGORY_LABELS_EN = ["Tiles", "Natural materials", "Sanitary ware", "Taps", "Bathroom furniture", "Mirrors", "Wellness", "Radiators", "Kitchens", "Parquet", "Wall panels", "Celosias", "Accessories"];
+const CATEGORY_LABELS_EN = ["Tiles", "Natural materials", "Sanitary ware", "Taps", "Bathroom furniture", "Mirrors", "Wellness", "Radiators", "Kitchens", "Parquet", "Wall panels", "Sunbreaks", "Accessories"];
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {

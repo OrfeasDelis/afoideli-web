@@ -1,7 +1,8 @@
 // Round 17, wave 6 (the owner's answer of 22 November): English words a maker prints inside its sizes («width 190 mm. –
 // length 1.900 mm**», Original Parquet) read in Greek on Greek pages, the words only («πλάτος», «μήκος»); the figures,
 // units, punctuation, marks and a format's name stay as printed, and the English page keeps the printed text. Opt-in by
-// the sidecar's sizeWords: a record without it keeps every size as one printed string. Every value here is invented.
+// the sidecar's sizeWords: a record without it keeps every size as one printed string. The Greek of each word is the
+// site's one word list's (scripts/lib/digest/words.ts, RD-16). Every value here is invented.
 import { describe, expect, it } from "vitest";
 import { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
@@ -14,14 +15,13 @@ const WORDED = edited(MINIMAL_COLLECTED, (c) => {
     { ...ROW, size: "width 190 mm. – length 380 mm", thickness: "15 mm" } as never,
   );
 });
-const WORDS = { width: "πλάτος", length: "μήκος" };
-const opted = (words: Readonly<Record<string, string>> = WORDS) => edited(MINIMAL_SIDECAR, (s) => Object.assign(s, { sizeWords: words }));
+const opted = () => edited(MINIMAL_SIDECAR, (s) => Object.assign(s, { sizeWords: true }));
 const rowsOf = (collection: ReturnType<typeof digestCollection>["collection"]) => Object.values(collection.formats).flat();
 
 describe("a size's printed English words, in Greek on Greek pages (sizeWords)", () => {
   it("keeps every size one printed string where the sidecar does not opt in", () => {
     const { collection } = digestCollection(input(WORDED, MINIMAL_SIDECAR));
-    expect(rowsOf(collection).map((row) => row.format)).toEqual(["LISTELLO 90: width 90 mm.* – length 1.900 mm**", "width 190 mm. – length 380 mm"]);
+    expect(rowsOf(collection).map((row) => row.format)).toEqual([`LISTELLO 90: width 90${NBSP}mm.* – length 1.900${NBSP}mm**`, `width 190${NBSP}mm. – length 380${NBSP}mm`]);
     expect(collection.keyFacts[0]?.value).toBe(`width 90${NBSP}mm.* – length 1.900${NBSP}mm** · width 190${NBSP}mm. – length 380${NBSP}mm`);
     expect(collection.unknown ?? []).not.toEqual(expect.arrayContaining([expect.stringMatching(/«width» reads/)]));
   });
@@ -29,10 +29,10 @@ describe("a size's printed English words, in Greek on Greek pages (sizeWords)", 
   it("gives each row's Greek its words in Greek, and its English as printed; figures, units, marks and the name unchanged", () => {
     const { collection } = digestCollection(input(WORDED, opted()));
     expect(rowsOf(collection).map((row) => row.format)).toEqual([
-      { el: "LISTELLO 90: πλάτος 90 mm.* – μήκος 1.900 mm**", en: "LISTELLO 90: width 90 mm.* – length 1.900 mm**" },
-      { el: "πλάτος 190 mm. – μήκος 380 mm", en: "width 190 mm. – length 380 mm" },
+      { el: `LISTELLO 90: πλάτος 90${NBSP}mm.* – μήκος 1.900${NBSP}mm**`, en: `LISTELLO 90: width 90${NBSP}mm.* – length 1.900${NBSP}mm**` },
+      { el: `πλάτος 190${NBSP}mm. – μήκος 380${NBSP}mm`, en: `width 190${NBSP}mm. – length 380${NBSP}mm` },
     ]);
-    expect(rowsOf(collection).map((row) => row.thickness)).toEqual(["mm. 15 (nobile 4 mm.)*", 15]);
+    expect(rowsOf(collection).map((row) => row.thickness)).toEqual([`mm. 15 (nobile 4${NBSP}mm.)*`, 15]);
     expect(() => CollectionSchema.parse(collection)).not.toThrow();
   });
 
@@ -62,16 +62,10 @@ describe("a size's printed English words, in Greek on Greek pages (sizeWords)", 
     );
   });
 
-  it("matches a word whole and as printed: neither inside a longer word nor in another case", () => {
-    const collected = edited(WORDED, (c) => Object.assign(c.collection.sizes[1]!, { size: "width 190 mm. – Width 2 mm – widths 380 mm" }));
-    const { collection } = digestCollection(input(collected, opted({ width: "πλάτος", length: "μήκος", Width: "Πλάτος", widths: "πλάτη" })));
-    expect(rowsOf(collection)[1]?.format).toEqual({ el: "πλάτος 190 mm. – Πλάτος 2 mm – πλάτη 380 mm", en: "width 190 mm. – Width 2 mm – widths 380 mm" });
-  });
-
   it("leaves a size that prints none of the words one printed string", () => {
     const collected = edited(WORDED, (c) => Object.assign(c.collection.sizes[1]!, { size: "90x620 mm" }));
     const { collection } = digestCollection(input(collected, opted()));
-    expect(rowsOf(collection)[1]?.format).toBe("90x620 mm");
+    expect(rowsOf(collection)[1]?.format).toBe(`90x620${NBSP}mm`);
   });
 
   it("keeps a record's sizes as printed when it has codes and surfaces and does not opt in (the tile fixture)", () => {
@@ -79,10 +73,13 @@ describe("a size's printed English words, in Greek on Greek pages (sizeWords)", 
     expect(rowsOf(collection).every((row) => typeof row.format === "string")).toBe(true);
   });
 
-  it.each([
-    ["a word no size prints", { width: "πλάτος", length: "μήκος", height: "ύψος" }, /site\.json: sizeWords\["height"\]: no size row of collected\.json prints it/],
-    ["a word a size still holds in English", { width: "πλάτος" }, /site\.json: sizeWords: «length» in collection\.sizes\[0\]\.size has no Greek; give it in sizeWords/],
-  ])("refuses %s", (_, words, message) => {
-    expect(() => digestCollection(input(WORDED, opted(words)))).toThrow(message);
+  it("refuses an opt-in where no size prints a word of the site's list", () => {
+    const collected = edited(WORDED, (c) => c.collection.sizes.forEach((row) => Object.assign(row, { size: "90x620 mm" })));
+    expect(() => digestCollection(input(collected, opted()))).toThrow(/site\.json: sizeWords: no size row of collected\.json prints a word of the site's word list/);
+  });
+
+  it("refuses a size that still holds an English word the site's list does not give", () => {
+    const collected = edited(WORDED, (c) => Object.assign(c.collection.sizes[1]!, { size: "width 190 mm. – height 380 mm" }));
+    expect(() => digestCollection(input(collected, opted()))).toThrow(/site\.json: sizeWords: «height» in collection\.sizes\[1\]\.size has no Greek; add it to the site's word list \(scripts\/lib\/digest\/words\.ts\)/);
   });
 });

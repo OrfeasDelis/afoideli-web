@@ -14,6 +14,7 @@
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its name, its glossy or matt white ceramic (the page's type line writes «GLOSSYOR MATTE», the sheet «GLOSSY OR MATT») and its two finishes, so they are no longer provisional.",
     "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 36 codes by width as printed above each drawing (61 · 71 · 81 · 91 · 101 · 121; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "ALICUDI",
@@ -21,8 +22,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ Ή ΜΑΤ ΚΕΡΑΜΙΚΟ",
-    "en": "INTEGRATED WASHBASIN GLOSSYOR MATTE CERAMIC"
+    "el": "Ενσωματωμένος νιπτήρας από γυαλιστερό ή ματ κεραμικό",
+    "en": "Integrated washbasin glossy or matte ceramic"
   },
   "summary": null,
   "formats": [],
@@ -31,7 +32,7 @@
     {
       "id": "white-ceramic",
       "name": "White ceramic",
-      "swatch": "/media/inda/inda-testadura-alicudi/swatch-1597161303-white-ceramic.webp",
+      "swatch": "/media/inda/testadura/swatch-1597161303-white-ceramic.webp",
       "status": "documented",
       "image": 5
     },
@@ -122,7 +123,7 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/inda/inda-testadura-alicudi/swatch-1597161303-white-ceramic.webp",
+      "src": "/media/inda/testadura/swatch-1597161303-white-ceramic.webp",
       "width": 512,
       "height": 512,
       "alt": {

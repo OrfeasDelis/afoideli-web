@@ -12,6 +12,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: on the Greek page its facts give the printed words «vuoto», «empty» as «κενό» and «pieno», «full» as «πλήρες», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "ARCH S6P15_3",
@@ -32,7 +33,7 @@
         "el": "Ελάχιστη ακτίνα κάμψης",
         "en": "Minimum bending radius"
       },
-      "value": "100 MM"
+      "value": "100 MM"
     },
     {
       "label": {
@@ -46,7 +47,10 @@
         "el": "Απόσταση φρεζαρίσματος",
         "en": "Mill spacing"
       },
-      "value": "18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)"
+      "value": {
+        "el": "18 mm (3 κενό + 15 πλήρες) / (3 κενό + 15 πλήρες)",
+        "en": "18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)"
+      }
     }
   ],
   "cardFacts": [
@@ -55,7 +59,7 @@
       "en": "Finish thickness: 5,2 mm"
     },
     {
-      "el": "Απόσταση φρεζαρίσματος: 18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)",
+      "el": "Απόσταση φρεζαρίσματος: 18 mm (3 κενό + 15 πλήρες) / (3 κενό + 15 πλήρες)",
       "en": "Mill spacing: 18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)"
     }
   ],

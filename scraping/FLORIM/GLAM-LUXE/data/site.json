@@ -1,7 +1,7 @@
 {
   "slug": "florim-glam-luxe",
   "category": "tiles",
-  "sub": null,
+  "sub": "marble",
   "options": "colours",
   "copy": {
     "summary": {
@@ -355,20 +355,6 @@
         "label": "Resistance to low concentrations of acids and alkali",
         "note": "The 6 mm sheet prints a class per surface (LB, LA) and the collected value keeps one with the requirement run in; the 9 mm row was not collected."
       }
-    ],
-    "unreadNorms": [
-      {
-        "label": "Surface quality",
-        "note": "GLAM-LUXE-technical-features-en.pdf, pages 1 and 2, seen rendered: the Reference standard column prints ISO 10545-2 in one cell beside the five dimensional rows and surface quality; collected.json does not tie it to this row."
-      },
-      {
-        "label": "Bending strength in N/mm2",
-        "note": "GLAM-LUXE-technical-features-en.pdf, pages 1 and 2, seen rendered: the Reference standard column prints ISO 10545-4 in one cell beside breaking and bending strength; collected.json ties it to breaking strength only (the 9 mm row, corrected above)."
-      },
-      {
-        "label": "Resistance to deep abrasion",
-        "note": "GLAM-LUXE-technical-features-en.pdf, pages 1 and 2, seen rendered: the Reference standard column prints ISO 10545-6 beside this row; collected.json does not tie it."
-      }
     ]
   },
   "decorProducts": {
@@ -408,8 +394,7 @@
   ],
   "unknown": [
     "No designer is printed.",
-    "The technical sheets print slip resistance (R10, R11, pendulum PTV > 36), dynamic friction, ramp tests, resistance to high concentrations of acids and to household chemicals, and the 9 mm frost and low-acid rows; they were not collected, so the table does not show them.",
-    "The sheets print the norms of bending strength (ISO 10545-4), deep abrasion (ISO 10545-6) and the dimensional rows (ISO 10545-2), which collected.json does not tie to its rows; the table shows them as unknown.",
+    "The technical sheets print slip resistance (R10, R11, pendulum PTV > 36), dynamic friction, ramp tests, resistance to high concentrations of acids and to household chemicals, and the 9 mm low-acid row; they were not collected, so the table does not show them. The 6 mm sheet prints resistance to staining per surface (Class 4 for Glossy and Matte Silk, Class 5 for Matte Leather), which one 6 mm column cannot hold: that cell is unknown.",
     "The collection sits under Florim's Luxury Design line, which the page prints; the record names the brand only.",
     "No price, stock or delivery data is shown."
   ],
@@ -417,6 +402,7 @@
     "Swatches: each colour's preview on the page is its 120x280 cm Glossy 6 mm slab, so each tie names the Glossy surface; matched by /tmp/r17/build/glam.py in round 17.",
     "Applications: the catalogue's role captions; «table top» is read as worktop because the 6 mm sheet declares a value for surfaces intended for countertop applications. «ceramic cabinet doors», «fireplace» and «washbasin» name no application of the site's list.",
     "Spelling: the colour list prints «Orobic Wave» and «Saison Sauvage»; some photograph titles print «Oribic Wave», «Saison Savage», «Mute Sand» and «Forest». Alt texts name colours as the colour list prints them, and only where the photograph's title names them.",
-    "Copy: the introduction drops «Luxury is a matter of detail», «the most sophisticated expression» and «innovative»; it names no sub-brand, since «Luxury Design» would read as prestige."
+    "Copy: the introduction drops «Luxury is a matter of detail», «the most sophisticated expression» and «innovative»; it names no sub-brand, since «Luxury Design» would read as prestige.",
+    "sub «marble» (round 17, wave 8, the owner's answer to CN-26: each tile collection filed under the look its maker prints): Florim's collection page heads the collection «A new dimension of marble» and says it «interprets the world of contemporary marbles» (raw/pages/collection-en-nextdata.json, titoloStorytelling and testoStorytelling1); its catalogue says it «interprets the allure of contemporary marble» (GLAM-LUXE-catalogue-2026.pdf, PDF page 4)."
   ]
 }

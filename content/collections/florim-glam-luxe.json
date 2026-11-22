@@ -30,8 +30,7 @@
   ],
   "unknown": [
     "No designer is printed.",
-    "The technical sheets print slip resistance (R10, R11, pendulum PTV > 36), dynamic friction, ramp tests, resistance to high concentrations of acids and to household chemicals, and the 9 mm frost and low-acid rows; they were not collected, so the table does not show them.",
-    "The sheets print the norms of bending strength (ISO 10545-4), deep abrasion (ISO 10545-6) and the dimensional rows (ISO 10545-2), which collected.json does not tie to its rows; the table shows them as unknown.",
+    "The technical sheets print slip resistance (R10, R11, pendulum PTV > 36), dynamic friction, ramp tests, resistance to high concentrations of acids and to household chemicals, and the 9 mm low-acid row; they were not collected, so the table does not show them. The 6 mm sheet prints resistance to staining per surface (Class 4 for Glossy and Matte Silk, Class 5 for Matte Leather), which one 6 mm column cannot hold: that cell is unknown.",
     "The collection sits under Florim's Luxury Design line, which the page prints; the record names the brand only.",
     "No price, stock or delivery data is shown.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Glam Luxe collection page (en): the third and fifth paragraphs, shortened) and awaits the owner's review."
@@ -39,7 +38,7 @@
   "name": "Glam Luxe",
   "brand": "florim",
   "category": "tiles",
-  "sub": null,
+  "sub": "marble",
   "summary": {
     "el": "Πορσελανάτο σε δώδεκα όψεις μαρμάρου, μπρέτσιας και διακοσμητικής πέτρας, πάχους 6 mm και 9 mm, από 60x120 έως 120x280 cm.",
     "en": "Porcelain stoneware in twelve marble, breccia and decorative stone looks, 6 mm and 9 mm thick, from 60x120 to 120x280 cm."
@@ -182,7 +181,7 @@
   "formats": {
     "glossy": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 9,
         "codes": {
           "apuano-oro": "793991",
@@ -198,7 +197,7 @@
         }
       },
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793599",
@@ -214,7 +213,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793590",
@@ -230,7 +229,7 @@
         }
       },
       {
-        "format": "120x280 cm",
+        "format": "120x280 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793562",
@@ -248,7 +247,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 9,
         "codes": {
           "apuano-oro": "793980",
@@ -266,7 +265,7 @@
     ],
     "matte-silk": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793600",
@@ -279,7 +278,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793591",
@@ -292,7 +291,7 @@
         }
       },
       {
-        "format": "120x280 cm",
+        "format": "120x280 cm",
         "thickness": 6,
         "codes": {
           "apuano-oro": "793567",
@@ -308,7 +307,7 @@
     ],
     "grip": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 9,
         "codes": {
           "apuano-oro": "794001",
@@ -326,7 +325,7 @@
     ],
     "matte-r10": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 9,
         "codes": {
           "apuano-oro": "793743",
@@ -342,7 +341,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 9,
         "codes": {
           "apuano-oro": "793693",
@@ -360,7 +359,7 @@
     ],
     "matte-leather": [
       {
-        "format": "60x120 cm",
+        "format": "60x120 cm",
         "thickness": 6,
         "codes": {
           "mahal": "793598",
@@ -371,7 +370,7 @@
         }
       },
       {
-        "format": "120x120 cm",
+        "format": "120x120 cm",
         "thickness": 6,
         "codes": {
           "mahal": "793589",
@@ -382,7 +381,7 @@
         }
       },
       {
-        "format": "120x280 cm",
+        "format": "120x280 cm",
         "thickness": 6,
         "codes": {
           "mahal": "793570",
@@ -545,8 +544,8 @@
   },
   "technical": {
     "columns": [
-      "6 mm",
-      "9 mm"
+      "6 mm",
+      "9 mm"
     ],
     "source": {
       "el": "Florim, GLAM LUXE – Technical Features (αγγλικά): σελίδα 1 για τα 6 mm, σελίδα 2 για τα 9 mm· τύπος παραγωγής και ρεκτιφιέ από τον πίνακα χρωμάτων της σελίδας της συλλογής",
@@ -594,7 +593,7 @@
           "el": "Ποιότητα επιφάνειας",
           "en": "Surface quality"
         },
-        "norm": null,
+        "norm": "ISO 10545-2",
         "values": [
           {
             "el": "Τουλάχιστον το 95% των πλακιδίων χωρίς ορατά ελαττώματα",
@@ -651,12 +650,12 @@
         "norm": "ISO 10545-4",
         "values": [
           {
-            "el": "≥ 700 Μέση τιμή 1350 N",
-            "en": "≥ 700 Average value 1350 N"
+            "el": "≥ 700 Μέση τιμή 1350 N",
+            "en": "≥ 700 Average value 1350 N"
           },
           {
-            "el": "≥ 1300 Μέση τιμή 2200 N",
-            "en": "≥ 1300 Average value 2200 N"
+            "el": "≥ 1300 Μέση τιμή 2200 N",
+            "en": "≥ 1300 Average value 2200 N"
           }
         ]
       },
@@ -665,15 +664,15 @@
           "el": "Αντοχή σε κάμψη σε N/mm2",
           "en": "Bending strength in N/mm2"
         },
-        "norm": null,
+        "norm": "ISO 10545-4",
         "values": [
           {
-            "el": "≥ 35 Μέση τιμή 52 N/mm2",
-            "en": "≥ 35 Average value 52 N/mm2"
+            "el": "≥ 35 Μέση τιμή 52 N/mm2",
+            "en": "≥ 35 Average value 52 N/mm2"
           },
           {
-            "el": "≥ 35 Μέση τιμή 50 N/mm2",
-            "en": "≥ 35 Average value 50 N/mm2"
+            "el": "≥ 35 Μέση τιμή 50 N/mm2",
+            "en": "≥ 35 Average value 50 N/mm2"
           }
         ]
       },
@@ -682,15 +681,15 @@
           "el": "Αντοχή σε βαθιά τριβή",
           "en": "Resistance to deep abrasion"
         },
-        "norm": null,
+        "norm": "ISO 10545-6",
         "values": [
           {
-            "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
-            "en": "≤ 175 mm3 Average value 140 mm3"
+            "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
+            "en": "≤ 175 mm3 Average value 140 mm3"
           },
           {
-            "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
-            "en": "≤ 175 mm3 Average value 140 mm3"
+            "el": "≤ 175 mm3 Μέση τιμή 140 mm3",
+            "en": "≤ 175 mm3 Average value 140 mm3"
           }
         ],
         "span": true
@@ -724,8 +723,12 @@
             "el": "Ανθεκτικό",
             "en": "Resistant"
           },
-          null
-        ]
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
       },
       {
         "label": {

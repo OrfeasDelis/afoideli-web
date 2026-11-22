@@ -65,7 +65,7 @@ describe("a saved tile selection, named from the collection's own range data (ro
       label: "Kronos Kore · Kaolin · Natural finish · 5x30 cm - 2”x12” · 8 mm · KO001",
     });
     expect((await sitePage("/en/collections/kronos-kore?col=forest&sur=groove"))?.label).toBe("Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8 mm · KO012");
-    expect((await sitePage("/collections/florim-sensiterre?col=sabbia-cannettato&sur=cannete"))?.label).toMatch(/ · Sabbia Cannettato · Canneté · 60x120 cm · 9 mm · 781495$/u);
+    expect((await sitePage("/collections/florim-sensiterre?col=sabbia-cannettato&sur=cannete"))?.label).toMatch(/ · Sabbia Cannettato · Canneté · 60x120\u00A0cm · 9 mm · 781495$/u);
     expect((await sitePage("/collections/kronos-pierre-vive?col=loire&sur=trace"))?.label).toMatch(/ · Loire · Trace · .* · PV016$/u);
   });
 

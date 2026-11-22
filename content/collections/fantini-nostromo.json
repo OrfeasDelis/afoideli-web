@@ -34,7 +34,8 @@
   "unknown": [
     "The series' /products tab returns HTTP 500 on the supplier's server, so the product list comes from the concept page and each article page's variants list",
     "Nostromo Small is a separate series on the supplier's site and is not part of this record",
-    "The catalogue's and the manual's full text is saved (textFile) but only the manual's page 3 is parsed into facts and finishes"
+    "The catalogue's and the manual's full text is saved (textFile) but only the manual's page 3 is parsed into facts and finishes",
+    "Kept by hand until the collection is collected again (the owner's answer to RD-04, round 17, wave 8): the importer that made this record and its products from the collector's files in scraping/FANTINI/NOSTROMO, scripts/import-scraped.ts, is deleted, and those files are not the collected.json and sidecar the digest reads. A change is made in these records by hand, from the sources they name; collected again, the collection is digested (scraping/README.md)."
   ],
   "name": "Nostromo",
   "brand": "fantini",
