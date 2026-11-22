@@ -18,7 +18,7 @@ import { greek, listed, type Context } from "./context.ts";
 import type { CollectedTechnicalEntry, RowMatcher } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { textValue, typeset } from "./text.ts";
-import { greekWords, wordOf, type SiteWord } from "./words.ts";
+import { greekWords, wordPairs } from "./words.ts";
 
 type TechTable = NonNullable<z.output<typeof CollectionSchema>["technical"]>;
 type TechRow = TechTable["rows"][number];
@@ -221,16 +221,8 @@ export function mapTechnical(ctx: Context): TechnicalParts | undefined {
  * records mark translated copy for the owner: each word as printed and its Greek, once, in order of first appearance.
  */
 export function technicalNote(forms: readonly string[]): readonly string[] {
-  const entries = forms.reduce<readonly SiteWord[]>((list, form) => {
-    const word = wordOf(form);
-    return word === undefined || list.includes(word) ? list : [...list, word];
-  }, []);
-  if (entries.length === 0) return [];
-  const pairs = entries.map((word) => {
-    const used = word.printed.filter((form) => forms.includes(form)).map((form) => `«${form}»`);
-    return `${used.join(", ")} as «${word.el}»`;
-  });
-  const listed = pairs.length === 1 ? pairs[0] : `${pairs.slice(0, -1).join(", ")} and ${pairs[pairs.length - 1]}`;
+  const listed = wordPairs(forms);
+  if (listed === null) return [];
   return [
     `The source prints no Greek: on the Greek page the technical table gives the printed words ${listed}, through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review.`,
   ];

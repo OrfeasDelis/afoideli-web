@@ -39,7 +39,8 @@
         "el": "Μεγέθη",
         "en": "Sizes"
       },
-      "value": "RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+      "value": "RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM",
+      "words": true
     },
     {
       "label": {
@@ -197,7 +198,8 @@
         "key": "finishThickness"
       },
       "Mills spacing": {
-        "key": "millSpacing"
+        "key": "millSpacing",
+        "words": true
       }
     },
     "cardFacts": [

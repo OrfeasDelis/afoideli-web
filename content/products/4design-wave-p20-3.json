@@ -12,6 +12,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: on the Greek page its facts give the printed words «vuoto», «empty» as «κενό» and «pieno», «full» as «πλήρες», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "WAVE P20_3",
@@ -46,7 +47,10 @@
         "el": "Απόσταση φρεζαρίσματος",
         "en": "Mill spacing"
       },
-      "value": "23 mm (19,9 vuoto + 3,1 pieno) / (19,9 empty + 3,1 full)"
+      "value": {
+        "el": "23 mm (19,9 κενό + 3,1 πλήρες) / (19,9 κενό + 3,1 πλήρες)",
+        "en": "23 mm (19,9 vuoto + 3,1 pieno) / (19,9 empty + 3,1 full)"
+      }
     }
   ],
   "cardFacts": [
@@ -55,7 +59,7 @@
       "en": "Finish thickness: 10,4 mm"
     },
     {
-      "el": "Απόσταση φρεζαρίσματος: 23 mm (19,9 vuoto + 3,1 pieno) / (19,9 empty + 3,1 full)",
+      "el": "Απόσταση φρεζαρίσματος: 23 mm (19,9 κενό + 3,1 πλήρες) / (19,9 κενό + 3,1 πλήρες)",
       "en": "Mill spacing: 23 mm (19,9 vuoto + 3,1 pieno) / (19,9 empty + 3,1 full)"
     }
   ],

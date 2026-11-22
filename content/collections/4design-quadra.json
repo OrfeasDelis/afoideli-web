@@ -27,7 +27,8 @@
     "No pattern has a technical sheet: each pattern's «technical sheet» button on the page has no link, so no pattern prints a finish thickness, a mill spacing or a size of its own; the drawings print their own dimensions.",
     "The page links the BESPOKE folder (4D_PIEGHEVOLE_bespoke_web.pdf) as Quadra's «Technical sheet»; its six pages, seen rendered, show Bark, Quadra and Deco laser in photographs and print no technical value, so it is offered as the folder it is.",
     "The finishes are withheld: the product pages' carousel shows 13; the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and say «15 reconstituted veneer finishes and … ecrù bamboo»; the Techno Veneers catalogue shows the same 16 but says «14 reconstituted veneer finishes and in ecrù bamboo» (4D_Cat_TV_2026_WEB_8set.pdf, page 64); the Bark sheet lists 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo). None is shown until 4Design confirms which apply to this line.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Quadra page (en): its description, shortened, without prestige wording) and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Quadra page (en): its description, shortened, without prestige wording) and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the key facts give the printed words «SHEETS» as «Φύλλα», «GRAIN DIRECTION» as «κατεύθυνση νερών» and «RIGID PANELS» as «Άκαμπτα πάνελ», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review."
   ],
   "name": "Quadra",
   "brand": "4design",
@@ -55,7 +56,10 @@
         "el": "Μεγέθη",
         "en": "Sizes"
       },
-      "value": "SHEETS 3130 (GRAIN DIRECTION) × 600 MM · SHEETS 3130 (GRAIN DIRECTION) × 1200 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 600 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+      "value": {
+        "el": "Φύλλα 3130 (κατεύθυνση νερών) × 600 MM · Φύλλα 3130 (κατεύθυνση νερών) × 1200 MM · Άκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 600 MM · Άκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 1200 MM",
+        "en": "SHEETS 3130 (GRAIN DIRECTION) × 600 MM · SHEETS 3130 (GRAIN DIRECTION) × 1200 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 600 MM · RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM"
+      }
     },
     {
       "label": {

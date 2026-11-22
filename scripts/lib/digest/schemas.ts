@@ -195,7 +195,11 @@ const DecorProducts = z.strictObject({
 });
 
 /** Where one printed label of a product's specs goes: a field of the family (with the label shown, if not the field's), or nowhere, with the reason. */
-const SpecTarget = z.union([z.strictObject({ key: NonEmpty, label: Copy.optional() }), z.strictObject({ leaveOut: NonEmpty })]);
+/**
+ * A printed spec label's place: a field of the family (its label when not the field's), with `words: true` where its values
+ * take the site's word list's Greek on Greek pages (round 17, wave 8: 4Design's mill spacing); or left out with the reason.
+ */
+const SpecTarget = z.union([z.strictObject({ key: NonEmpty, label: Copy.optional(), words: z.literal(true).optional() }), z.strictObject({ leaveOut: NonEmpty })]);
 
 /** The uses a printed type line names (S-04), each once. */
 const Uses = z
@@ -297,7 +301,8 @@ export const SiteSidecarSchema = z.strictObject({
   optionsGroup: Copy.optional(),
   copy: z.strictObject({ summary: Copy, intro: Copy, source: NonEmpty, greek: z.enum(["translated", "printed"]) }),
   facts: z.array(Copy).default([]),
-  keyFacts: z.array(z.strictObject({ label: Copy, value: z.union([NonEmpty, Copy]) })).default([]),
+  /** Key facts the facts cannot give; `words: true` gives a value written as printed the word list's Greek (round 17, wave 8). */
+  keyFacts: z.array(z.strictObject({ label: Copy, value: z.union([NonEmpty, Copy]), words: z.literal(true).optional() })).default([]),
   /** The Greek of a printed English string the record shows: a decor's surface, a product's type, a label. */
   glossary: z.record(z.string(), NonEmpty).default({}),
   surfaces: z

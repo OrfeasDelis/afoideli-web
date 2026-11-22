@@ -56,6 +56,36 @@ export const SITE_WORDS: readonly SiteWord[] = [
     where: "Kronos Pierre Vive, catalogue PDF page 69: «… COMPLIANT WITH STANDARDS … UNI EN 14411 G - GRUPPO BIA», the Italian word for the standard's group BIa.",
   },
   {
+    printed: ["RIGID PANELS"],
+    el: "Άκαμπτα πάνελ",
+    where: "4Design's line pages (Arch, Wave, Milled, Deco laser, Quadra, Geometric cover), under the standard sizes: «RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM», the rigid MDF or plywood panel their technical sheets call «Rigid support» (round 17, wave 8: the owner's answer «Yes, the same rule» for 4Design's size lines).",
+  },
+  {
+    printed: ["FLEXIBLE PANELS"],
+    el: "Εύκαμπτα πάνελ",
+    where: "4Design's Arch page, under the standard sizes: «FLEXIBLE PANELS 3000 (GRAIN DIRECTION) × 1200 MM», the panel its sheets call «Flexible support», which bends to the radius the page prints.",
+  },
+  {
+    printed: ["SHEETS"],
+    el: "Φύλλα",
+    where: "4Design's line pages (Arch, Deco laser, Quadra), under the standard sizes: «SHEETS 3130 (GRAIN DIRECTION) × 1220 MM», the wooden sheets on a 0,3 mm TNT backing that their technical sheets size as «Wooden sheets».",
+  },
+  {
+    printed: ["GRAIN DIRECTION"],
+    el: "κατεύθυνση νερών",
+    where: "4Design's line pages: «3000 (GRAIN DIRECTION) × 1200 MM», the length along the wood's grain; the technical sheets print the same size as «3000 (vena/grain) x 1200 mm».",
+  },
+  {
+    printed: ["vuoto", "empty"],
+    el: "κενό",
+    where: "4Design's technical sheets, mill spacing: «18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)», in Italian and English, the width of a milled groove (round 17, wave 8: the owner's answer «Yes, the same rule» for 4Design's mill spacing).",
+  },
+  {
+    printed: ["pieno", "full"],
+    el: "πλήρες",
+    where: "4Design's technical sheets, mill spacing: «18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)», the solid width left between two grooves; «κενό» and «πλήρες» are the Greek pair for void and solid.",
+  },
+  {
     printed: ["width"],
     el: "πλάτος",
     where: "Original Parquet Impregnati: its sizes print «width 190 mm. – length 1.900 mm**» (the English page and the sheet), the width of a plank (round 17, wave 6).",
@@ -96,4 +126,31 @@ export function greekWords(printed: string): GreekWords {
 /** The list's entry for a printed form. */
 export function wordOf(form: string): SiteWord | undefined {
   return SITE_WORDS.find((word) => word.printed.includes(form));
+}
+
+/** The words found, as a sentence lists them: each entry's forms as printed and its Greek, once, in order of first appearance. */
+export function wordPairs(forms: readonly string[]): string | null {
+  const entries = forms.reduce<readonly SiteWord[]>((list, form) => {
+    const word = wordOf(form);
+    return word === undefined || list.includes(word) ? list : [...list, word];
+  }, []);
+  if (entries.length === 0) return null;
+  const pairs = entries.map((word) => {
+    const used = word.printed.filter((form) => forms.includes(form)).map((form) => `«${form}»`);
+    return `${used.join(", ")} as «${word.el}»`;
+  });
+  return pairs.length === 1 ? (pairs[0] ?? null) : `${pairs.slice(0, -1).join(", ")} and ${pairs[pairs.length - 1]}`;
+}
+
+/**
+ * The record's unknown sentence when a part of it other than its technical table gives printed words their Greek (round
+ * 17, wave 8): `what` names the part and its verb («the key facts give», «the configurations table gives», «its facts
+ * give»).
+ */
+export function wordsNote(what: string, forms: readonly string[]): readonly string[] {
+  const listed = wordPairs(forms);
+  if (listed === null) return [];
+  return [
+    `The source prints no Greek: on the Greek page ${what} the printed words ${listed}, through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review.`,
+  ];
 }

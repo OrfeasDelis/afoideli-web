@@ -41,6 +41,9 @@ describe("the site's word list", () => {
     ["> 0,77 matt", "> 0,77 ματ", ["matt"]],
     ["53 asciutto/dry - Matt; 38 bagnato/wet - Matt", "53 στεγνό - ματ; 38 υγρό - ματ", ["asciutto/dry", "Matt", "bagnato/wet"]],
     ["UNI EN 14411 G - GRUPPO BIA", "UNI EN 14411 G - ομάδα BIA", ["GRUPPO"]],
+    ["RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM · FLEXIBLE PANELS 3000 (GRAIN DIRECTION) × 1200 MM", "Άκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 1200 MM · Εύκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 1200 MM", ["RIGID PANELS", "GRAIN DIRECTION", "FLEXIBLE PANELS"]],
+    ["SHEETS 3130 (GRAIN DIRECTION) × 600 MM", "Φύλλα 3130 (κατεύθυνση νερών) × 600 MM", ["SHEETS", "GRAIN DIRECTION"]],
+    ["18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)", "18 mm (3 κενό + 15 πλήρες) / (3 κενό + 15 πλήρες)", ["vuoto", "pieno", "empty", "full"]],
   ])("gives «%s» the Greek of its words only: «%s»", (printed, greek, words) => {
     const result = greekWords(printed);
 
