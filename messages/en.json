@@ -477,11 +477,13 @@
     },
     "collectionsPage": {
       "kicker": "{collections} · {brands} brands",
-      "deck": "Each collection belongs to one brand and one main category. Filter by brand or category."
+      "deck": "Each collection belongs to one brand and one main category. Filter by brand or category.",
+      "notListed": "The collections are not listed on the site yet."
     },
     "showroomsPage": {
       "kicker": "{count} showrooms in Athens",
       "deck": "Choose a showroom for its address, opening hours and phone number.",
+      "notListed": "The showrooms are not listed on the site yet.",
       "bookAt": "Book a visit in {name}",
       "alsoVisit": "Also visit the showroom in {name}"
     },

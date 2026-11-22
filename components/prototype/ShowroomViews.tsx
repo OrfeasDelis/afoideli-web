@@ -30,14 +30,21 @@ export function ShowroomsView({ showrooms, assist }: { readonly showrooms: reado
   const locale = useSiteLocale();
   return (
     <SiteMain>
-      <PageHero trail={homeTrail(locale, common)} kicker={t("kicker", { count: showrooms.length })} title={common("showrooms")} deck={t("deck")} />
-      <section className="shell showroom-grid showroom-grid-equal fb-showroom-grid" aria-label={common("showrooms")}>
-        {/* The cards' h2 (BR-19), as Contact titles the same cards; hidden, since the h1 says what the page holds. */}
-        <h2 className="ad-sr">{contact("details")}</h2>
-        {showrooms.map((room, index) => (
-          <ShowroomEntry key={room.id} room={room} index={index} enquiryHref={`${showroomHref(room.id, locale)}#enquiry`} />
-        ))}
-      </section>
+      {showrooms.length === 0 ? (
+        // No showroom served (the production stage before the showrooms are published, BR-15): said plainly, with no count.
+        <PageHero trail={homeTrail(locale, common)} title={common("showrooms")} deck={t("notListed")} />
+      ) : (
+        <PageHero trail={homeTrail(locale, common)} kicker={t("kicker", { count: showrooms.length })} title={common("showrooms")} deck={t("deck")} />
+      )}
+      {showrooms.length === 0 ? null : (
+        <section className="shell showroom-grid showroom-grid-equal fb-showroom-grid" aria-label={common("showrooms")}>
+          {/* The cards' h2 (BR-19), as Contact titles the same cards; hidden, since the h1 says what the page holds. */}
+          <h2 className="ad-sr">{contact("details")}</h2>
+          {showrooms.map((room, index) => (
+            <ShowroomEntry key={room.id} room={room} index={index} enquiryHref={`${showroomHref(room.id, locale)}#enquiry`} />
+          ))}
+        </section>
+      )}
       <SiteAssist assist={assist} visitHref={pageHref("contact", locale)} />
     </SiteMain>
   );
