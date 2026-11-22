@@ -45,6 +45,7 @@ export default defineConfig({
         "lib/content/**": { statements: 98, branches: 94, functions: 99, lines: 99 },
         "lib/mail/**": { statements: 96, branches: 90, functions: 96, lines: 97 },
         "lib/security/**": { statements: 99, branches: 96, functions: 100, lines: 100 },
+        "lib/search/**": { statements: 98, branches: 94, functions: 100, lines: 100 },
         "lib/*.ts": { statements: 98, branches: 97, functions: 100, lines: 99 },
         "app/api/**": { statements: 0, branches: 100, functions: 0, lines: 0 },
         "i18n/**": { statements: 16, branches: 0, functions: 0, lines: 16 },

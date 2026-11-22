@@ -79,6 +79,14 @@ describe("the taxonomy", () => {
     expect(Object.isFrozen(categories[0]?.subs)).toBe(true);
   });
 
+  // CD-01 (wave 8): a trail, a title and the menu ask for a category's label many times on every page; the labels of a
+  // folder in a language are mapped once per process and given again, not mapped and frozen anew on every lookup.
+  it("maps a folder's labels in a language once, and gives the same list again", () => {
+    expect(taxonomyIn(CONTENT, "el")).toBe(taxonomyIn(CONTENT, "el"));
+    expect(taxonomyIn(CONTENT, "en")).not.toBe(taxonomyIn(CONTENT, "el"));
+    expect(categoryIn(CONTENT, "tiles", "el")).toBe(categoryIn(CONTENT, "tiles", "el"));
+  });
+
   it("names the file and the field when the file fails its schema, and the folder when it has none", () => {
     expect(() => taxonomyIn(folder([{ id: "Tiles", label: { el: "Πλακάκια" }, subs: [] }]), "el")).toThrow(/taxonomy\/categories\.json/u);
     const empty = mkdtempSync(join(tmpdir(), "taxonomy-"));

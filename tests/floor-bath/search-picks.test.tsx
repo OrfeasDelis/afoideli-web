@@ -6,35 +6,60 @@ import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { useState, type ReactElement } from "react";
-import { afterEach, describe, expect, it, vi } from "vitest";
-import { SearchPicks, findPicks, nextActive } from "@/components/floor-bath/SearchPicks";
-import { prepareSearchIndex } from "@/components/ds/Search/search-index";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { SearchPicks, findPicks, nextActive, pickOptions, resultsAddress } from "@/components/floor-bath/SearchPicks";
+import { searchDocument } from "@/lib/search/document";
+import { prepareSearch } from "@/lib/search/match";
 import { renderClient } from "../behaviour/render-client.tsx";
-import { INDEX } from "./fixtures.ts";
+import { INDEX, stubSearchDocument } from "./fixtures.ts";
 
-afterEach(cleanup);
+const HREF = "/search/index/search-picks-test";
+
+let fetched: ReturnType<typeof stubSearchDocument>;
+beforeEach(() => {
+  fetched = stubSearchDocument(HREF);
+});
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
 
 const LABEL = "Αναζήτηση προϊόντων, συλλογών και brands";
 
-function Field({ onOpen, onEscape }: { readonly onOpen: (name: string) => void; readonly onEscape?: () => void }): ReactElement {
+const RESULTS = "/search";
+
+function Field({ onOpen, onEscape, indexHref = HREF }: { readonly onOpen: (href: string) => void; readonly onEscape?: () => void; readonly indexHref?: string }): ReactElement {
   const [value, setValue] = useState("");
-  return <SearchPicks id="field" value={value} onChange={setValue} onOpen={(entry) => onOpen(entry.name)} onEscape={onEscape} index={INDEX} label={LABEL} placeholder="Προϊόν" />;
+  return <SearchPicks id="field" value={value} onChange={setValue} onOpen={onOpen} onEscape={onEscape} addresses={{ index: indexHref, results: RESULTS }} label={LABEL} placeholder="Προϊόν" />;
 }
+
+/** Twelve products that a query of «νιπ» finds, more than the picks show. */
+const MANY = Array.from({ length: 12 }, (_, index) => ({ kind: "product" as const, name: `N-${index}`, meta: "Νιπτήρας", href: `/products/n-${index}`, extra: "" }));
 
 const field = (): HTMLElement => screen.getByRole("combobox", { name: LABEL });
 
 describe("matching", () => {
-  const prepared = prepareSearchIndex(INDEX);
+  const prepared = prepareSearch(searchDocument(INDEX, []));
+
+  it("builds the results page's address with the query, and the options: the picks, then every match when there are more", () => {
+    expect(resultsAddress("/en/search", " Λευκό & μαύρο ")).toBe("/en/search?q=%CE%9B%CE%B5%CF%85%CE%BA%CF%8C%20%26%20%CE%BC%CE%B1%CF%8D%CF%81%CE%BF");
+    const entries = MANY.slice(0, 8);
+    expect(pickOptions({ status: "ready", answer: { total: 8, entries } }, "νιπ", RESULTS).map((option) => option.kind)).toEqual(Array(8).fill("pick"));
+    expect(pickOptions({ status: "ready", answer: { total: 12, entries } }, "νιπ", RESULTS).at(-1)).toEqual({ kind: "all", href: "/search?q=%CE%BD%CE%B9%CF%80", total: 12 });
+    expect(pickOptions({ status: "failed", answer: null }, "νιπ", RESULTS)).toEqual([{ kind: "all", href: "/search?q=%CE%BD%CE%B9%CF%80", total: null }]);
+    expect(pickOptions({ status: "loading", answer: null }, "νιπ", RESULTS)).toEqual([]);
+    expect(pickOptions({ status: "failed", answer: null }, "ν", RESULTS)).toEqual([]);
+  });
 
   it("offers nothing for a query of one character and nothing for none", () => {
-    expect(findPicks(prepared, "f")).toEqual([]);
-    expect(findPicks(prepared, "  ")).toEqual([]);
+    expect(findPicks(prepared, "f")).toEqual({ total: 0, entries: [] });
+    expect(findPicks(prepared, "  ")).toEqual({ total: 0, entries: [] });
   });
 
   it("finds by name, by line and by extra words, in the index's order, with Greek accents and final sigma folded", () => {
-    expect(findPicks(prepared, "fl").map((entry) => entry.name)).toEqual(["Pierre Vive", "Flow"]);
-    expect(findPicks(prepared, "ΠΕΤΡΑ").map((entry) => entry.name)).toEqual(["Pierre Vive"]);
-    expect(findPicks(prepared, "νιπτηρας").map((entry) => entry.name)).toEqual(["Flow"]);
+    expect(findPicks(prepared, "fl").entries.map((entry) => entry.name)).toEqual(["Pierre Vive", "Flow"]);
+    expect(findPicks(prepared, "ΠΕΤΡΑ").entries.map((entry) => entry.name)).toEqual(["Pierre Vive"]);
+    expect(findPicks(prepared, "νιπτηρας").entries.map((entry) => entry.name)).toEqual(["Flow"]);
   });
 
   it("moves the active option down to the last pick and up to none, and stays at none without picks", () => {
@@ -43,6 +68,37 @@ describe("matching", () => {
     expect(nextActive(0, "ArrowUp", 2)).toBe(-1);
     expect(nextActive(-1, "ArrowUp", 2)).toBe(-1);
     expect(nextActive(-1, "ArrowDown", 0)).toBe(-1);
+  });
+});
+
+describe("the list's loading (wave 8, RD-02)", () => {
+  it("asks for nothing until the field is used", () => {
+    renderClient(<Field onOpen={vi.fn()} indexHref="/search/index/unused" />);
+    expect(fetched).not.toHaveBeenCalled();
+  });
+
+  it("loads the list from its address when the field is first focused, once for the visit", async () => {
+    const user = userEvent.setup();
+    const href = "/search/index/loaded-once";
+    const fetch = stubSearchDocument(href);
+    renderClient(<Field onOpen={vi.fn()} indexHref={href} />);
+    await user.click(field());
+    await user.type(field(), "fl");
+    expect(await screen.findAllByRole("option")).toHaveLength(2);
+    cleanup();
+    renderClient(<Field onOpen={vi.fn()} indexHref={href} />);
+    await user.type(field(), "fl");
+    expect(screen.getAllByRole("option")).toHaveLength(2);
+    expect(fetch).toHaveBeenCalledTimes(1);
+    expect(fetch).toHaveBeenCalledWith(href, expect.anything());
+  });
+
+  it("offers no picks and announces no count while the list cannot be loaded", async () => {
+    const user = userEvent.setup();
+    renderClient(<Field onOpen={vi.fn()} indexHref="/search/index/missing" />);
+    await user.type(field(), "fl");
+    expect(screen.queryByRole("option", { name: /Flow/ })).toBeNull();
+    expect(screen.getByRole("status")).toHaveTextContent("");
   });
 });
 
@@ -67,12 +123,60 @@ describe("the field", () => {
     expect(screen.getByRole("status")).toHaveTextContent("2 αποτελέσματα");
   });
 
-  it("says when nothing is found", async () => {
+  it("says when nothing is found, on screen as well as to assistive technology (BR-02)", async () => {
     const user = userEvent.setup();
     renderClient(<Field onOpen={vi.fn()} />);
     await user.type(field(), "zzzz");
     expect(screen.queryByRole("listbox")).toBeNull();
-    expect(screen.getByRole("status")).toHaveTextContent("Δεν βρέθηκαν αποτελέσματα");
+    const status = screen.getByRole("status");
+    expect(status).toHaveTextContent("Δεν βρέθηκαν αποτελέσματα");
+    expect(status).not.toHaveClass("sr-only");
+    expect(status).toHaveClass("header-picks", "fb-search-none");
+    await user.clear(field());
+    await user.type(field(), "fl");
+    expect(screen.getByRole("status")).toHaveClass("sr-only");
+  });
+
+  it("shows the first eight picks, announces the true count and offers every match on the results page (BR-02)", async () => {
+    const user = userEvent.setup();
+    const onOpen = vi.fn();
+    stubSearchDocument("/search/index/many", MANY);
+    renderClient(<Field onOpen={onOpen} indexHref="/search/index/many" />);
+    await user.type(field(), "νιπ");
+    const options = await screen.findAllByRole("option");
+    expect(options).toHaveLength(9);
+    expect(options.slice(0, 8).map((option) => option.getAttribute("href"))).toEqual(MANY.slice(0, 8).map((entry) => entry.href));
+    const all = options[8];
+    expect(all).toHaveTextContent("Δείτε όλα τα αποτελέσματα");
+    expect(all).toHaveTextContent("12");
+    expect(all).toHaveAttribute("href", resultsAddress(RESULTS, "νιπ"));
+    expect(screen.getByRole("status")).toHaveTextContent("12 αποτελέσματα");
+    await user.keyboard("{ArrowUp}");
+    for (let i = 0; i < 9; i += 1) await user.keyboard("{ArrowDown}");
+    expect(field()).toHaveAttribute("aria-activedescendant", all?.id);
+    await user.keyboard("{Enter}");
+    expect(onOpen).toHaveBeenLastCalledWith("/search?q=%CE%BD%CE%B9%CF%80");
+  });
+
+  it("offers the results page, which searches on the server, when the list cannot be loaded", async () => {
+    const user = userEvent.setup();
+    const onOpen = vi.fn();
+    renderClient(<Field onOpen={onOpen} indexHref="/search/index/missing-too" />);
+    await user.type(field(), "fl");
+    const [only] = await screen.findAllByRole("option");
+    expect(only).toHaveTextContent("Δείτε όλα τα αποτελέσματα");
+    expect(only).toHaveAttribute("href", "/search?q=fl");
+    await user.keyboard("{Enter}");
+    expect(onOpen).toHaveBeenLastCalledWith("/search?q=fl");
+  });
+
+  it("goes to the results page on Enter while the list is still on its way", async () => {
+    const user = userEvent.setup();
+    const onOpen = vi.fn();
+    vi.stubGlobal("fetch", vi.fn(() => new Promise<Response>(() => undefined)));
+    renderClient(<Field onOpen={onOpen} indexHref="/search/index/slow" />);
+    await user.type(field(), "fl{Enter}");
+    expect(onOpen).toHaveBeenLastCalledWith("/search?q=fl");
   });
 
   it("moves the active option with the arrow keys while focus stays in the field", async () => {
@@ -97,9 +201,9 @@ describe("the field", () => {
     renderClient(<Field onOpen={onOpen} />);
     await user.type(field(), "fl");
     await user.keyboard("{Enter}");
-    expect(onOpen).toHaveBeenLastCalledWith("Pierre Vive");
+    expect(onOpen).toHaveBeenLastCalledWith("/collections/pierre-vive");
     await user.keyboard("{ArrowDown}{ArrowDown}{Enter}");
-    expect(onOpen).toHaveBeenLastCalledWith("Flow");
+    expect(onOpen).toHaveBeenLastCalledWith("/products/flow");
   });
 
   it("does nothing on Enter when there is no pick", async () => {
@@ -116,7 +220,7 @@ describe("the field", () => {
     renderClient(<Field onOpen={onOpen} />);
     await user.type(field(), "fl");
     await user.click(screen.getByRole("option", { name: /Flow/ }));
-    expect(onOpen).toHaveBeenCalledWith("Flow");
+    expect(onOpen).toHaveBeenCalledWith("/products/flow");
   });
 
   it("clears the query on the first Escape and calls onEscape on the second", async () => {

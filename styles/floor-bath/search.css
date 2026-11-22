@@ -1,0 +1,10 @@
+/* Wave 8 (BR-02): the search's line that says nothing was found. It stands where the picks stand, in their box
+   (.header-picks: under the header's field, and in the flow of the menu panel below 1050px), and is drawn as the system
+   draws a pick (.header-picks a in floor-bath.css: 14px at the medium weight, 10px by 16px inside the box's own 6px), so
+   that the box reads the same whether it holds picks or this line. It is also the polite status line that announces it. */
+.header-picks.fb-search-none {
+  margin: 0;
+  padding: 16px;
+  font-size: 14px;
+  font-weight: var(--weight-medium);
+}

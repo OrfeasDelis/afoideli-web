@@ -1,0 +1,20 @@
+{
+  "note": "The search's synonyms (wave 8, BR-03). For each language, groups of words that find one another in the search: typing one finds what the records write with any of them, in any of its forms. One word each, in lower case. At least one word of each group must be written by the records or the categories in that language, so that every group leads to something the site holds; a word belongs to one group. npm run content:check checks both. The site reads the file when it starts.",
+  "el": [
+    ["μπαταρία", "βρύση"],
+    ["καθρέπτης", "καθρέφτης"],
+    ["λεκάνη", "τουαλέτα"],
+    ["νιπτήρας", "λαβομάνο"],
+    ["καλοριφέρ", "θερμαντικό"],
+    ["ντους", "ντουζ"],
+    ["πλακάκι", "πλακίδιο"],
+    ["παρκέ", "ξυλοπάτωμα"]
+  ],
+  "en": [
+    ["tap", "faucet", "mixer"],
+    ["washbasin", "basin", "sink"],
+    ["wc", "toilet"],
+    ["bathtub", "tub"],
+    ["radiator", "heater"]
+  ]
+}

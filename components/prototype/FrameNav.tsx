@@ -5,9 +5,9 @@
 // it from the site's content and navigation lists; nothing here is the design's demo data.
 import { usePathname } from "next/navigation";
 import { useState, type ReactElement } from "react";
-import type { SearchEntry } from "@/components/ds/Search/search-index";
 import { Header } from "@/components/floor-bath/Header";
 import { MenuPanel } from "@/components/floor-bath/MenuPanel";
+import type { SearchAddresses } from "@/components/floor-bath/SearchPicks";
 import type { MenuData } from "@/components/floor-bath/types";
 import { isHomePath } from "./SiteFrame";
 
@@ -16,10 +16,14 @@ export interface FrameNavProps {
   /** The saved-list drawer's id (components/ds/Shortlist). */
   readonly listId: string;
   readonly menu: MenuData;
-  readonly searchIndex: readonly SearchEntry[];
+  /**
+   * The search's addresses (wave 8): the document the search fields load when first used, so that no page carries the list
+   * (RD-02), and the results page with every match (BR-02).
+   */
+  readonly search: SearchAddresses;
 }
 
-export function FrameNav({ homeHref, listId, menu, searchIndex }: FrameNavProps): ReactElement {
+export function FrameNav({ homeHref, listId, menu, search }: FrameNavProps): ReactElement {
   const pathname = usePathname();
   // The path the menu was opened on: a route change leaves it behind, which closes the menu without an effect.
   const [openedOn, setOpenedOn] = useState<string | null>(null);
@@ -32,9 +36,9 @@ export function FrameNav({ homeHref, listId, menu, searchIndex }: FrameNavProps)
         menuOpen={menuOpen}
         onMenuToggle={() => setOpenedOn(menuOpen ? null : pathname)}
         listId={listId}
-        searchIndex={searchIndex}
+        search={search}
       />
-      <MenuPanel open={menuOpen} onClose={() => setOpenedOn(null)} data={menu} searchIndex={searchIndex} currentHref={pathname} />
+      <MenuPanel open={menuOpen} onClose={() => setOpenedOn(null)} data={menu} search={search} currentHref={pathname} />
     </>
   );
 }

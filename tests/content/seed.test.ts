@@ -41,6 +41,8 @@ const PLAIN_FIELDS: readonly { readonly files: RegExp; readonly fields: readonly
   { files: /^site\/settings\.json$/, fields: ["company.name.el", "company.name.en", "company.email", "company.web"] },
   // Round 17, wave 2 (S-01): the one Decor Walther collection became three; its old address leads to their category.
   { files: /^site\/redirects\.json$/, fields: ["[].from", "[].to"] },
+  // Wave 8 (BR-03): the search's synonyms, words the owner lists and a line for whoever edits them; never shown as copy.
+  { files: /^site\/synonyms\.json$/, fields: ["note", "el[][]", "en[][]"] },
   {
     files: /^showrooms\//,
     fields: [

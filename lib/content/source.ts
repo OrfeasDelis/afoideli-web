@@ -2,7 +2,7 @@
 // sources/memory.ts serves fixtures, a WordPress adapter comes later). Every adapter validates with the same schemas
 // and integrity pass, and the pure resolvers turn its records into views, so every adapter yields identical views.
 import type { EntityType, PageKey } from "./constants.ts";
-import type { Categories, EntityRecords, PageRecords, Redirects, Site, SiteNavigation, SiteSettings } from "./schemas/index.ts";
+import type { Categories, EntityRecords, PageRecords, Redirects, Site, SiteNavigation, SiteSettings, Synonyms } from "./schemas/index.ts";
 
 /** A validated record and the content-relative file it came from. */
 export interface Stored<T> {
@@ -16,6 +16,8 @@ export interface ContentSet {
   readonly navigation: Stored<SiteNavigation>;
   readonly redirects: Stored<Redirects> | null;
   readonly categories: Stored<Categories> | null;
+  /** The search's synonyms (wave 8, BR-03); the file is optional. */
+  readonly synonyms: Stored<Synonyms> | null;
   readonly pages: readonly Stored<PageRecords[PageKey]>[];
   readonly entities: { readonly [T in EntityType]: readonly Stored<EntityRecords[T]>[] };
 }

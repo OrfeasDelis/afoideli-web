@@ -1,13 +1,29 @@
 // Synthetic data for the Floor + Bath shell's tests (round 13, task 1): a small search index and a small menu, in Greek as the site
 // lists them. No file is read; the real lists are built by components/prototype/Shell.tsx from the site's content.
+import { vi } from "vitest";
 import type { SearchEntry } from "@/components/ds/Search/search-index";
 import type { MenuData } from "@/components/floor-bath/types";
+import { searchDocument, type SearchEntry as DocumentEntry } from "@/lib/search/document";
 
 export const INDEX: readonly SearchEntry[] = [
   { kind: "brand", name: "Kronos", meta: "", href: "/brands/kronos", image: null, extra: "" },
   { kind: "collection", name: "Pierre Vive", meta: "Florim · Πλακάκια", href: "/collections/pierre-vive", image: null, extra: "πέτρα" },
   { kind: "product", name: "Flow", meta: "Νιπτήρας", href: "/products/flow", image: null, extra: "" },
 ];
+
+/**
+ * Wave 8 (RD-02): the search fields load their list from an address. Each test file gets an address of its own (the
+ * browser-side loader keeps what it loaded for the visit, which here is the test file), and the page's fetch answers it
+ * with INDEX's document; `stubSearchDocument` returns the stub, to count the requests. Undo with vi.unstubAllGlobals.
+ */
+export function stubSearchDocument(href: string, entries: readonly DocumentEntry[] = INDEX): ReturnType<typeof vi.fn> {
+  const body = JSON.stringify(searchDocument(entries, []));
+  const fetch = vi.fn(async (url: string) =>
+    url === href ? new Response(body, { status: 200, headers: { "Content-Type": "application/json" } }) : new Response("Not Found", { status: 404 }),
+  );
+  vi.stubGlobal("fetch", fetch);
+  return fetch;
+}
 
 export const MENU: MenuData = {
   allProducts: { href: "/#categories", label: "Όλα τα προϊόντα" },

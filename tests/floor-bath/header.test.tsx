@@ -5,20 +5,25 @@
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { savedList } from "@/components/ds/behaviour";
 import { Header, type HeaderProps } from "@/components/floor-bath/Header";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { TestIntlProvider } from "../parity/render-react.tsx";
-import { INDEX } from "./fixtures.ts";
+import { stubSearchDocument } from "./fixtures.ts";
 
 const router = vi.hoisted(() => ({ push: vi.fn() }));
 vi.mock("next/navigation", () => ({ useRouter: () => router, usePathname: () => "/" }));
 
-const BASE: HeaderProps = { homeHref: "/", listId: "list", searchIndex: INDEX, menuOpen: false, onMenuToggle: () => undefined };
+const INDEX_HREF = "/search/index/header-test";
+const BASE: HeaderProps = { homeHref: "/", listId: "list", search: { index: INDEX_HREF, results: "/search" }, menuOpen: false, onMenuToggle: () => undefined };
 
+beforeEach(() => {
+  stubSearchDocument(INDEX_HREF);
+});
 afterEach(() => {
   cleanup();
+  vi.unstubAllGlobals();
   act(() => {
     for (const item of savedList.getSnapshot()) savedList.remove(item.id);
   });
@@ -91,7 +96,7 @@ describe("the search button", () => {
     renderClient(<Header {...BASE} />);
     await user.click(screen.getByRole("button", { name: "Αναζήτηση" }));
     await user.keyboard("pierre");
-    expect(screen.getAllByRole("option")).toHaveLength(1);
+    expect(await screen.findAllByRole("option")).toHaveLength(1);
     await user.keyboard("{Enter}");
     expect(router.push).toHaveBeenCalledWith("/collections/pierre-vive");
     expect(screen.queryByRole("combobox")).toBeNull();

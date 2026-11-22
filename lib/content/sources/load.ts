@@ -11,7 +11,7 @@ import { checkIntegrity } from "../integrity/index.ts";
 import { ContentError, problem, sortProblems } from "../problems.ts";
 import type { Problem } from "../problems.ts";
 import { CONTENT_FILE_FORMS, classifyFile, validateFile } from "../schemas/index.ts";
-import type { Categories, EntityRecords, FileKind, PageRecords, Redirects, SiteNavigation, SiteSettings } from "../schemas/index.ts";
+import type { Categories, EntityRecords, FileKind, PageRecords, Redirects, SiteNavigation, SiteSettings, Synonyms } from "../schemas/index.ts";
 import type { ContentSet, Stored } from "../source.ts";
 
 /** A file under content/ that did not parse as JSON; the reader keeps it so the problem names the file. */
@@ -100,6 +100,7 @@ function assemble(parsed: readonly Parsed[]): ContentSet {
     navigation: required(single<SiteNavigation>(parsed, "navigation"), "site/navigation.json"),
     redirects: single<Redirects>(parsed, "redirects"),
     categories: single<Categories>(parsed, "categories"),
+    synonyms: single<Synonyms>(parsed, "synonyms"),
     pages: parsed
       .filter((entry) => entry.kind.kind === "page")
       .map((entry) => ({ file: entry.file, data: entry.data as PageRecords[PageKey] })),
