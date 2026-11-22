@@ -12,7 +12,8 @@ import { greek, isCollectedFile, listed, picturePath, type Context } from "./con
 import { pictureJob, type PictureJob } from "./media.ts";
 import type { Collected } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
-import { typeset, type Words } from "./text.ts";
+import { formatText, sizeText } from "./size-words.ts";
+import { textValue, typeset, type Words } from "./text.ts";
 
 type SiteCollection = z.output<typeof CollectionSchema>;
 type Option = SiteCollection["colours"][number];
@@ -220,8 +221,9 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
     if (printed && Object.keys(codes).length === 0) dropped.add(name);
     const note = row.realSize == null ? {} : { note: { el: `Πραγματικό μέγεθος ${row.realSize}`, en: `Real size ${row.realSize}` } };
     // A row's label is a badge of the format legend (SITE_PLAN.md 2.8, rule 3); the maker's name for the format is none,
-    // so it leads the size as printed («DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**»).
-    const format = typeof row.name === "string" && row.name.trim() !== "" ? `${row.name.trim()}: ${row.size}` : row.size;
+    // so it leads the size as printed («DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**»), and the size's English
+    // words read in Greek on Greek pages where the sidecar gives them (round 17, wave 6: sizeWords, size-words.ts).
+    const format = formatText(ctx, row, field);
     return [surface?.id ?? NO_SURFACE, { format, thickness, codes, ...note }] as const;
   });
   const unused = Object.keys(row.codes).find((key) => !used.has(key));
@@ -305,7 +307,10 @@ export function mapApplications(ctx: Context): SiteCollection["applications"] {
 
 const plural = (count: number, one: Words, other: Words): Words => (count === 1 ? one : other);
 
-/** The printed sizes as one key fact: Μέγεθος for one, Μεγέθη for several, as printed, each once. */
+/**
+ * The printed sizes as one key fact: Μέγεθος for one, Μεγέθη for several, as printed, each once; a size's English words in
+ * Greek on the Greek side where the sidecar gives them (sizeWords), as its rows show them.
+ */
 export function sizeFact(ctx: Context): readonly SiteCollection["keyFacts"][number][] {
   // A row whose every printed code is withheld is not shown (rowsOf), so its size is not stated either.
   const withheld = new Set(ctx.site.withheld.map((entry) => entry.code));
@@ -316,7 +321,11 @@ export function sizeFact(ctx: Context): readonly SiteCollection["keyFacts"][numb
   const sizes = unique(shown.map((row) => row.size));
   if (sizes.length === 0) return [];
   const label = plural(sizes.length, { el: "Μέγεθος", en: "Size" }, { el: "Μεγέθη", en: "Sizes" });
-  return [{ label, value: typeset({ el: sizes.join(" · "), en: sizes.join(" · ") }).el }];
+  const greek = sizes.map((size) => {
+    const text = sizeText(ctx, size, `collection.sizes[${ctx.collected.collection.sizes.findIndex((row) => row.size === size)}].size`);
+    return typeof text === "string" ? text : text.el;
+  });
+  return [{ label, value: textValue(typeset({ el: greek.join(" · "), en: sizes.join(" · ") })) }];
 }
 
 const joined = (names: readonly string[], and: string): string =>

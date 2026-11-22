@@ -114,7 +114,10 @@ export interface MaterialView {
   readonly swatch: string | null;
 }
 
-/** The system's FormatRow: `format` as the supplier prints it (no unit), `thickness` with its unit, codes by option id. */
+/**
+ * The system's FormatRow: `format` as the supplier prints it (no unit), in the page's language where the record gives its
+ * printed English words in Greek (round 17, wave 6), `thickness` with its unit, codes by option id.
+ */
 export interface FormatRowView {
   readonly format: string;
   readonly thickness: string;

@@ -143,7 +143,7 @@ export function surfaceView(ctx: Context, surface: Surface): SurfaceView {
 
 export function formatRowView(ctx: Context, row: FormatRow): FormatRowView {
   return {
-    format: row.format,
+    format: text(ctx, row.format),
     thickness: row.thickness === null ? PLACEHOLDER : thicknessText(ctx, row.thickness),
     codes: Object.fromEntries(Object.entries(row.codes).map(([option, code]) => [option, code ?? PLACEHOLDER])),
     grip: row.grip,

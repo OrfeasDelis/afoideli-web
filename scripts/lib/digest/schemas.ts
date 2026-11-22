@@ -379,6 +379,13 @@ export const SiteSidecarSchema = z.strictObject({
   withheldFormats: z.array(z.strictObject({ name: NonEmpty, note: NonEmpty })).default([]),
   /** What a mark printed in the sizes or thicknesses means («*»), in words collected.json prints, and their Greek. */
   formatLegend: z.array(z.strictObject({ badge: NonEmpty, meaning: Copy })).default([]),
+  /**
+   * The Greek of English words a printed size holds (round 17, wave 6, the owner's answer: Impregnati's «width», «length»),
+   * each as printed: on Greek pages the words read in Greek, matched whole; the figures, units, punctuation, marks and a
+   * format's name stay as printed, and English pages keep the printed text (size-words.ts). Opt-in: without it every size
+   * stays one printed string. It concerns the size (the row's format and the sizes key fact), not a real size's note.
+   */
+  sizeWords: z.record(NonEmpty, NonEmpty).optional(),
   enquiry: z.array(z.enum(ENQUIRY_TYPES)).min(1, { error: "names at least one request type" }),
   unknown: z.array(NonEmpty).default([]),
   flags: z.array(NonEmpty).default([]),

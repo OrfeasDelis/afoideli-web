@@ -39,11 +39,11 @@
     "Five of the sheet's codes break its own pattern, so they would be withheld if the codes were shown: on the Milano Eleganza page, Spina Francese 45° prints «SPUN/RO/S45/MIL/SX» and «SPUN/RO/S45/MIL/RX» and Spina Ungherese 30° prints «SPFR/RO/S30/MIL/SX» and «SPFR/RO/S30/MIL/RX», where the other eight colours print SPFR for the first and SPUN for the second; on the Noce Scuro page, Tre Formati prints «TR/RO/EU/SX» beside «TR/RO/U/RX».",
     "Each code on the sheet has a two-digit figure beside it (54 to 73), the same for every colour, printed under no heading; it may be a list price and is neither recorded nor shown.",
     "No finish is stated: the page says «different finishes» and names none; the brand's Surfaces & Finishes page lists surface aspects and finishes without tying them to Impregnati.",
-    "The page prints each format's size in English words («width 190 mm. – length 1.900 mm»): the Greek page shows them as printed.",
     "The page's symbols picture also prints a fire reaction class «Cfl-s1» and resistance to chemical agents, each «a richiesta» (on request), the FSC® C106780 and PEFC/18-31-932 marks, which the page says cannot both be attributed to one product, and «normativa 11622-1» with its three classes unmarked: none of them is stated here.",
     "The English page captions one slat «Tinto Noce Miele»; the Italian page, the room photograph's caption and the technical sheet (its page 1, seen rendered) name the colour «Noce Miele», the name the record uses.",
     "The 650 mm herringbone is «JUMBO SPINA 45°» in the text of the English Impregnati and Formats pages, but «JUMBO SPINA 38°» on the Italian page, on every page of the technical sheet, in the synoptic sheet and in the formats drawing the English Formats page shows: the format is not shown until Original Parquet confirms its angle.",
     "SUPERDOGHE 260 is «length 2.200 mm» on the English pages, but «lungh. 1.900/2.200 mm» on the Italian page, «260 x 1.900/2.200» on every page of the technical sheet and «lungh. 2.200/1.900 mm» in the synoptic sheet: the format is not shown until Original Parquet confirms its length.",
+    "The source prints its sizes with English words: on the Greek page «width» reads «πλάτος» and «length» reads «μήκος»; the figures, units, punctuation, marks and the formats' names stay as printed, and collected.json keeps the printed text.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Original Parquet, Impregnati page (en), its two sentences without «one of the foundations of the company range», «a trend of the moment» and «different finishes», which it names nowhere) and awaits the owner's review."
   ],
   "name": "Impregnati",
@@ -86,7 +86,10 @@
         "el": "Μεγέθη",
         "en": "Sizes"
       },
-      "value": "width 190 mm. – length 1.900 mm** · width 90 mm.* – length 1.900 mm.** · width 260 – 90 – 190 mm. – length 1.900/2.200 mm.** · width 90 mm. – length 620 mm · width 90 mm. – length 580 mm · width 90 mm. – length 590 mm · width 190 mm. – length 380 mm"
+      "value": {
+        "el": "πλάτος 190 mm. – μήκος 1.900 mm** · πλάτος 90 mm.* – μήκος 1.900 mm.** · πλάτος 260 – 90 – 190 mm. – μήκος 1.900/2.200 mm.** · πλάτος 90 mm. – μήκος 620 mm · πλάτος 90 mm. – μήκος 580 mm · πλάτος 90 mm. – μήκος 590 mm · πλάτος 190 mm. – μήκος 380 mm",
+        "en": "width 190 mm. – length 1.900 mm** · width 90 mm.* – length 1.900 mm.** · width 260 – 90 – 190 mm. – length 1.900/2.200 mm.** · width 90 mm. – length 620 mm · width 90 mm. – length 580 mm · width 90 mm. – length 590 mm · width 190 mm. – length 380 mm"
+      }
     },
     {
       "label": {
@@ -205,37 +208,58 @@
   "formats": {
     "_": [
       {
-        "format": "DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**",
+        "format": {
+          "el": "DOGHE TOSCANE 190: πλάτος 190 mm. – μήκος 1.900 mm**",
+          "en": "DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**"
+        },
         "thickness": "mm. 15 (nobile 4 mm.)*",
         "codes": {}
       },
       {
-        "format": "DOGHE TOSCANE 90: width 90 mm.* – length 1.900 mm.**",
+        "format": {
+          "el": "DOGHE TOSCANE 90: πλάτος 90 mm.* – μήκος 1.900 mm.**",
+          "en": "DOGHE TOSCANE 90: width 90 mm.* – length 1.900 mm.**"
+        },
         "thickness": "mm. 15 (nobile 4 mm.)*",
         "codes": {}
       },
       {
-        "format": "TRE FORMATI 260 – 90 – 190: width 260 – 90 – 190 mm. – length 1.900/2.200 mm.**",
+        "format": {
+          "el": "TRE FORMATI 260 – 90 – 190: πλάτος 260 – 90 – 190 mm. – μήκος 1.900/2.200 mm.**",
+          "en": "TRE FORMATI 260 – 90 – 190: width 260 – 90 – 190 mm. – length 1.900/2.200 mm.**"
+        },
         "thickness": "mm. 15 (nobile 4 mm.)*",
         "codes": {}
       },
       {
-        "format": "SPINA ITALIANA 90°: width 90 mm. – length 620 mm",
+        "format": {
+          "el": "SPINA ITALIANA 90°: πλάτος 90 mm. – μήκος 620 mm",
+          "en": "SPINA ITALIANA 90°: width 90 mm. – length 620 mm"
+        },
         "thickness": "mm. 15 (nobile 4 mm.)",
         "codes": {}
       },
       {
-        "format": "SPINA FRANCESE 45°: width 90 mm. – length 580 mm",
+        "format": {
+          "el": "SPINA FRANCESE 45°: πλάτος 90 mm. – μήκος 580 mm",
+          "en": "SPINA FRANCESE 45°: width 90 mm. – length 580 mm"
+        },
         "thickness": "mm. 15 (nobile 4 mm.)",
         "codes": {}
       },
       {
-        "format": "SPINA UNGHERESE 30°: width 90 mm. – length 590 mm",
+        "format": {
+          "el": "SPINA UNGHERESE 30°: πλάτος 90 mm. – μήκος 590 mm",
+          "en": "SPINA UNGHERESE 30°: width 90 mm. – length 590 mm"
+        },
         "thickness": "mm. 15 (nobile 4 mm.)",
         "codes": {}
       },
       {
-        "format": "JUMBO SPINA SMALL 38°: width 190 mm. – length 380 mm",
+        "format": {
+          "el": "JUMBO SPINA SMALL 38°: πλάτος 190 mm. – μήκος 380 mm",
+          "en": "JUMBO SPINA SMALL 38°: width 190 mm. – length 380 mm"
+        },
         "thickness": "mm. 15 (nobile 4 mm.)",
         "codes": {}
       }
