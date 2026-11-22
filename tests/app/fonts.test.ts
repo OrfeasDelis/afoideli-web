@@ -38,6 +38,8 @@ vi.mock("next/font/local", () => ({
 }));
 // setRequestLocale needs a React Server Components request; the layout's use of it is not under test here.
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
+// The layout reads the error page's contact through the content layer (round 17, wave 8, BR-14), which is server-only.
+vi.mock("server-only", () => ({}));
 
 const APP_DIR = join(ROOT, "app");
 const tokenFonts = (JSON.parse(readFileSync(TOKENS_PATH, "utf8")) as { type: { fonts: TokenFontFile[] } }).type.fonts;

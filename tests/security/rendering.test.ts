@@ -7,6 +7,8 @@ import { describe, expect, it, vi } from "vitest";
 
 vi.mock("next/font/local", () => ({ default: () => ({ className: "font-under-test", variable: "font-variable-under-test" }) }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
+// The layout reads the error page's contact through the content layer (round 17, wave 8, BR-14), which is server-only.
+vi.mock("server-only", () => ({}));
 
 describe("the locale layout", () => {
   it("renders every page for its request, so that every page can carry its response's nonce", async () => {

@@ -10,7 +10,7 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useState, type CSSProperties, type FocusEvent, type ReactElement } from "react";
 import { useMediaQuery } from "@/components/floor-bath/useMediaQuery";
-import { offsetToShow } from "./brand-line";
+import { logoSource, offsetToShow } from "./brand-line";
 
 export interface LineBrand {
   readonly id: string;
@@ -38,9 +38,10 @@ interface ItemProps {
 
 function BrandFace({ brand, copy }: ItemProps): ReactElement {
   if (brand.logo === undefined) return <span className="fb-home-brand__name">{brand.name}</span>;
-  // A plain img: the logo files are SVG or PNG of unknown size, drawn contained in their box.
+  // A plain img: the logo files are SVG or PNG of unknown size, drawn contained in their box; a raster file comes through
+  // the image optimizer at the box's width (brand-line.ts, logoSource; round 17, wave 8, BR-17).
   // eslint-disable-next-line @next/next/no-img-element
-  return <img className="fb-home-brand__logo" src={brand.logo} alt={copy ? "" : brand.name} />;
+  return <img className="fb-home-brand__logo" {...logoSource(brand.logo)} alt={copy ? "" : brand.name} />;
 }
 
 function BrandItem({ brand, copy }: ItemProps): ReactElement {

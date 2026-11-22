@@ -3,8 +3,9 @@
 //   1. the client address's limits (every request counts, refused or not), and whether its network has room for another
 //      message (looked at, not counted: lib/mail/limits.ts);
 //   2. the data read with the form's rules (lib/mail/request.ts): a request the form does not make is refused whole;
-//   3. the honeypot, which only a script fills in, and the token that dates the form (lib/mail/form-token.ts);
-//   4. the fields: a broken rule goes back to the form, which says how to fix it;
+//   3. the honeypot, which only a script fills in, and the token's form (lib/mail/form-token.ts);
+//   4. the fields: a broken rule goes back to the form, which says how to fix it, before the time (BR-16);
+//   4a. the time the token dates the form at: too soon, or too old (then a new token);
 //   5. the page and each attached item looked up in the site's content (EnquirySite.resolve): the email writes only the
 //      words and addresses content gives them, never words the request carries (finding 2 of the security review); a
 //      page the form names that the site does not serve is refused, and an item that names no record is refused with a
@@ -135,10 +136,14 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
   // A value that is no token at all is not the form's: refused, with no new token to send again with.
   if (!isTokenShaped(read.token)) return { outcome: "refused", values };
   const age = checkFormToken(read.token, now, deps.tokenKey);
-  if (age === "early") return { outcome: "early", values };
   // A token too old, or another process's, is renewed once per counted request: no cheaper than loading the page.
-  if (age === "expired") return { outcome: "expired", values, token: issueFormToken(now, deps.tokenKey) };
-  if (read.kind === "invalid") return { outcome: "invalid", problems: read.problems, values };
+  const renewed = age === "expired" ? { token: issueFormToken(now, deps.tokenKey) } : {};
+  // The fields first, then the time (round 17, wave 8, BR-16): a form sent too soon that also leaves fields wrong is told
+  // what to fix, as one sent later is, where it was told only to wait; sent without scripts, that answer stands in the
+  // summary at the top of the form. An old token is renewed with it, so the form fixed sends.
+  if (read.kind === "invalid") return { outcome: "invalid", problems: read.problems, values, ...renewed };
+  if (age === "early") return { outcome: "early", values };
+  if (age === "expired") return { outcome: "expired", values, ...renewed };
   const { request } = read;
   const page = request.page === null ? null : await site.resolve(request.page);
   // The form sends the address of the page it stands on: one the site does not serve is not the form's.

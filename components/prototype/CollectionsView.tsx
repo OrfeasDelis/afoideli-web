@@ -76,6 +76,16 @@ export function CollectionsView({ entries, assist }: { readonly entries: readonl
     values: { brand: [optionId(brand)], category: [categoryId] },
     card,
   }));
+  // Nothing listed (the production stage before a collection is published, BR-15): said plainly, as an empty category's
+  // page says it, with no filter, sort or count, and no filters' empty state.
+  if (entries.length === 0) {
+    return (
+      <SiteMain>
+        <PageHero variant="split" trail={homeTrail(locale, common)} kicker={listing("nothingListed")} title={common("collections")} deck={t("notListed")} />
+        <SiteAssist assist={assist} visitHref={pageHref("contact", locale)} />
+      </SiteMain>
+    );
+  }
   return (
     <SiteMain>
       <PageHero
@@ -86,6 +96,8 @@ export function CollectionsView({ entries, assist }: { readonly entries: readonl
         deck={t("deck")}
       />
       <div className="ad-wrap">
+        {/* The cards' h2 (BR-19), as the category pages title their collections; hidden, since the h1 says it already. */}
+        <h2 className="ad-sr">{common("collections")}</h2>
         <FilterBar
           facets={collectionFacets(entries, locale, { brand: listing("facets.brand"), category: listing("facets.category") })}
           items={items}

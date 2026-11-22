@@ -11,7 +11,7 @@ import { expectedMessage, register, registerEntries, SYSTEM_DICTIONARY, type Reg
 export interface Wording {
   /** A system string, whole, and the text the site shows for it. */
   readonly map: ReadonlyMap<string, string>;
-  /** System strings that messages word in two ways (Greek «Αίτημα» is "Request" and "Enquiry"): reword refuses them. */
+  /** System strings that messages word in two ways (as Greek «Αίτημα» was "Request" and "Enquiry" before round 17, wave 8): reword refuses them. */
   readonly ambiguous: ReadonlySet<string>;
 }
 

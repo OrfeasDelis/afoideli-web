@@ -15,7 +15,7 @@ const LABELS: ShellLabels = {
   startEnquiry: "Στείλτε αίτημα ↗",
   products: "Προϊόντα",
   visit: "Επίσκεψη",
-  planVisit: "Σχεδιάστε μια επίσκεψη ↗",
+  planVisit: "Κλείστε ραντεβού ↗",
   contactLink: "Επικοινωνία ↗",
   credits: "Πηγές φωτογραφιών",
 };
@@ -72,7 +72,7 @@ describe("footerColumns", () => {
     expect(columns[2].links).toEqual([
       { href: "/showrooms/peristeri", label: "Περιστέρι", meta: "Θηβών 196, 121 34 Περιστέρι" },
       { href: "/showrooms/kolonaki", label: "Κολωνάκι", meta: "Σκουφά 1" },
-      { href: "/contact", label: "Σχεδιάστε μια επίσκεψη ↗" },
+      { href: "/contact", label: "Κλείστε ραντεβού ↗" },
     ]);
   });
 

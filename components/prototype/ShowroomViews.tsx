@@ -26,15 +26,26 @@ import { homeTrail, showroomsTrail } from "./trails";
 export function ShowroomsView({ showrooms, assist }: { readonly showrooms: readonly ShowroomView[]; readonly assist: { readonly title: string; readonly body: string } }): ReactElement {
   const t = useTranslations("site.showroomsPage");
   const common = useTranslations("site.common");
+  const contact = useTranslations("site.contactPage");
   const locale = useSiteLocale();
   return (
     <SiteMain>
-      <PageHero trail={homeTrail(locale, common)} kicker={t("kicker", { count: showrooms.length })} title={common("showrooms")} deck={t("deck")} />
-      <section className="shell showroom-grid showroom-grid-equal fb-showroom-grid" aria-label={common("showrooms")}>
-        {showrooms.map((room, index) => (
-          <ShowroomEntry key={room.id} room={room} index={index} enquiryHref={`${showroomHref(room.id, locale)}#enquiry`} />
-        ))}
-      </section>
+      {showrooms.length === 0 ? (
+        // No showroom served (the production stage before the showrooms are published, BR-15): said plainly, with no count,
+        // in the empty Collections page's arrangement, which stands the sentence under the title on a phone.
+        <PageHero variant="split" trail={homeTrail(locale, common)} title={common("showrooms")} deck={t("notListed")} />
+      ) : (
+        <PageHero trail={homeTrail(locale, common)} kicker={t("kicker", { count: showrooms.length })} title={common("showrooms")} deck={t("deck")} />
+      )}
+      {showrooms.length === 0 ? null : (
+        <section className="shell showroom-grid showroom-grid-equal fb-showroom-grid" aria-label={common("showrooms")}>
+          {/* The cards' h2 (BR-19), as Contact titles the same cards; hidden, since the h1 says what the page holds. */}
+          <h2 className="ad-sr">{contact("details")}</h2>
+          {showrooms.map((room, index) => (
+            <ShowroomEntry key={room.id} room={room} index={index} enquiryHref={`${showroomHref(room.id, locale)}#enquiry`} />
+          ))}
+        </section>
+      )}
       <SiteAssist assist={assist} visitHref={pageHref("contact", locale)} />
     </SiteMain>
   );
@@ -66,6 +77,7 @@ function card(room: ShowroomView, enquiryHref: string): ReactElement {
 export function ShowroomPageView({ room, other, showrooms }: ShowroomPageViewProps): ReactElement {
   const t = useTranslations("site.showroomsPage");
   const common = useTranslations("site.common");
+  const contact = useTranslations("site.contactPage");
   const ds = useTranslations("ds");
   const locale = useSiteLocale();
   const photo = showroomPhoto(room.id);
@@ -85,7 +97,11 @@ export function ShowroomPageView({ room, other, showrooms }: ShowroomPageViewPro
       </div>
       <div className="ad-wrap">
         <div className="ad-cols">
-          <div className="ad-span-5">{card(room, "#enquiry")}</div>
+          <div className="ad-span-5">
+            {/* The card's h2 (BR-19), as Contact titles the same card; hidden, since the h1 names the showroom already. */}
+            <h2 className="ad-sr">{contact("details")}</h2>
+            {card(room, "#enquiry")}
+          </div>
           <div className="ad-span-6 ad-stack">
             {room.description.filter((paragraph) => paragraph.trim() !== "").map((paragraph) => (
               <p key={paragraph} className="ad-body-lg">

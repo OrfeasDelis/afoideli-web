@@ -39,10 +39,10 @@
     "code": "Code",
     "requestSamples": "Request samples",
     "askAbout": "Ask about this",
-    "visit": "Book a showroom visit",
+    "visit": "Book a visit",
     "discussProject": "Discuss your project",
     "download": "Download",
-    "request": "Request",
+    "request": "Enquiry",
     "onRequest": "On request",
     "shownIn": "In this image",
     "back": "Back",
@@ -53,7 +53,7 @@
     "included": "Included",
     "shownNot": "Shown, not part of this model",
     "separate": "Sold separately or required",
-    "availability": "Availability is confirmed with your request.",
+    "availability": "Availability is confirmed with your enquiry.",
     "addedToast": "Added to your shortlist",
     "removedToast": "Removed from your shortlist",
     "viewList": "View shortlist",
@@ -257,7 +257,7 @@
       "footerProducts": "Products",
       "footerVisit": "Visit",
       "footerContact": "Contact",
-      "planVisit": "Plan a visit ↗",
+      "planVisit": "Book a visit ↗",
       "contactLink": "Contact ↗",
       "location": "Athens · Greece",
       "breadcrumb": "Breadcrumb",
@@ -301,7 +301,7 @@
     },
     "showrooms": {
       "destinations": "Two Athens destinations",
-      "planVisit": "Plan a visit"
+      "planVisit": "Book a visit"
     },
     "common": {
       "home": "Home",
@@ -482,7 +482,8 @@
     },
     "collectionsPage": {
       "kicker": "{collections} · {brands} brands",
-      "deck": "Each collection belongs to one brand and one main category. Filter by brand or category."
+      "deck": "Each collection belongs to one brand and one main category. Filter by brand or category.",
+      "notListed": "The collections are not listed on the site yet."
     },
     "searchPage": {
       "kicker": "{count, plural, one {# result} other {# results}} for «{query}»"
@@ -490,6 +491,7 @@
     "showroomsPage": {
       "kicker": "{count} showrooms in Athens",
       "deck": "Choose a showroom for its address, opening hours and phone number.",
+      "notListed": "The showrooms are not listed on the site yet.",
       "bookAt": "Book a visit in {name}",
       "alsoVisit": "Also visit the showroom in {name}"
     },
@@ -503,8 +505,8 @@
       "offNote": "Sending is not set up on this copy of the site: nothing is sent.",
       "sentTitle": "Your enquiry was sent.",
       "sentPlain": "We reply to the email address you gave.",
-      "sentType": "Request: {type}. We reply to the email address you gave.",
-      "sentAbout": "Request: {type}, about {items}. We reply to the email address you gave.",
+      "sentType": "Enquiry: {type}. We reply to the email address you gave.",
+      "sentAbout": "Enquiry: {type}, about {items}. We reply to the email address you gave.",
       "notSentTitle": "Your enquiry was not sent.",
       "unconfigured": "Sending enquiries is not set up on this copy of the site, so nothing was sent.",
       "failed": "The mail server did not accept it or did not answer. Try again in a moment.",
@@ -606,7 +608,8 @@
       "chartRow": {
         "label": "Row of colour charts",
         "previous": "Previous colour charts",
-        "next": "Next colour charts"
+        "next": "Next colour charts",
+        "open": "See the colour chart at full size: {chart}"
       }
     },
     "demo": {

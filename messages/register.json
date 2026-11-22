@@ -249,7 +249,11 @@
     "class": "interface",
     "where": "infoPanel and assist: the showroom-visit action",
     "action": "messages",
-    "note": ""
+    "note": "The system's value, «Ραντεβού σε showroom» / \"Book a showroom visit\", is one of five names the site gave the same action. The owner's answer of 2026-11-22 (CN-15): «Κλείστε ραντεβού» / \"Book a visit\" for every visit, the words of the system's own showroom card (book).",
+    "replacement": {
+      "el": "Κλείστε ραντεβού",
+      "en": "Book a visit"
+    }
   },
   "discussProject": {
     "class": "interface",
@@ -267,7 +271,11 @@
     "class": "interface",
     "where": "downloads: the action for a file sent on request",
     "action": "messages",
-    "note": ""
+    "note": "The system's English, \"Request\", named the enquiry a second way beside \"Enquiry\" (tpl.enquiryForm.defaultTitle). The owner's answer of 2026-11-22 (CN-15): «Αίτημα» / \"Enquiry\" throughout. The Greek is the system's.",
+    "replacement": {
+      "el": "Αίτημα",
+      "en": "Enquiry"
+    }
   },
   "onRequest": {
     "class": "interface",
@@ -333,10 +341,10 @@
     "class": "fact",
     "where": "infoPanel: the availability notice",
     "action": "confirm",
-    "note": "The system's value, «Η διαθεσιμότητα και ο χρόνος παράδοσης επιβεβαιώνονται με το αίτημά σας.» / \"Availability and lead time are confirmed with your enquiry.\", also promises the lead time, which the brand book's wording does not (design-system README, Voice and content; CLAUDE.md content rules). It is not shown until you confirm it. Messages hold the brand book's wording under the same key, ending with a full stop as the system's sentence does; the system has no English for that sentence, so the English translates it.",
+    "note": "The system's value, «Η διαθεσιμότητα και ο χρόνος παράδοσης επιβεβαιώνονται με το αίτημά σας.» / \"Availability and lead time are confirmed with your enquiry.\", also promises the lead time, which the brand book's wording does not (design-system README, Voice and content; CLAUDE.md content rules). It is not shown until you confirm it. Messages hold the brand book's wording under the same key, ending with a full stop as the system's sentence does; the system has no English for that sentence, so the English translates it, naming the enquiry «Αίτημα» / \"Enquiry\" as everywhere else (the owner's answer of 2026-11-22, CN-15).",
     "replacement": {
       "el": "Η διαθεσιμότητα επιβεβαιώνεται με το αίτημά σας.",
-      "en": "Availability is confirmed with your request."
+      "en": "Availability is confirmed with your enquiry."
     }
   },
   "addedToast": {

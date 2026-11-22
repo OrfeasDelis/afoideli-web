@@ -105,6 +105,14 @@
 .fb-brand-card--static:focus-visible {
   background: transparent;
 }
+/* Round 17, wave 8 (BR-07; the owner, 22 November: "The same ring as everywhere else"): a linked card reached by the
+   keyboard draws the site's focus ring, 2px solid in the focus colour at a 2px offset (bundle.css, .ad-page :focus-visible),
+   over the design's tint, which floor-bath.css gives it in place of any outline (.brand-card:focus-visible { outline: none }).
+   That generated file stays as it is; this layer restores the ring. */
+.fb-brand-directory a.brand-card:focus-visible {
+  outline: var(--border-strong) solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
 /* A cell with no link has no hover on its logo either. */
 .fb-brand-card--static:hover .brand-card-logo img {
   transform: none;

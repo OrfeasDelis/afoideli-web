@@ -1,17 +1,21 @@
 // Step 1.9: what the layout gives every page's client components. next-intl's provider surrounds .ad-page, so that a
 // client component reads the page's language and messages, and the page's one toast is the last child of .ad-page,
-// after the page, as the system's pages end with tpl.toast. The layout is called as a function, as in fonts.test.ts;
-// next/font/local and setRequestLocale need Next.js and are mocked. No colour or font literal appears here: npm run
-// verify scans this file too.
+// after the page, as the system's pages end with tpl.toast. Round 17, wave 8 (BR-14): between them, the showrooms' phones
+// and the email for the error page of a failed frame (ErrorContactProvider, which renders no element). The layout is
+// called as a function, as in fonts.test.ts; next/font/local and setRequestLocale need Next.js and are mocked, and so is
+// server-only, which the content layer imports. No colour or font literal appears here: npm run verify scans this file too.
 import { NextIntlClientProvider } from "next-intl";
 import { isValidElement, type ReactElement, type ReactNode } from "react";
 import { describe, expect, it, vi } from "vitest";
-import LocaleLayout from "../../app/[locale]/layout.tsx";
-import { Toast } from "../../components/ds/Toast/index.ts";
-import { routing } from "../../i18n/routing.ts";
-
+vi.mock("server-only", () => ({}));
 vi.mock("next/font/local", () => ({ default: () => ({ className: "font-under-test", variable: "font-variable-under-test" }) }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
+
+import LocaleLayout from "../../app/[locale]/layout.tsx";
+import { Toast } from "../../components/ds/Toast/index.ts";
+import { ErrorContactProvider } from "../../components/site/ErrorContact.tsx";
+import { routing } from "../../i18n/routing.ts";
+import { getErrorContact } from "../../lib/content/index.ts";
 
 interface WithChildren {
   readonly children?: ReactNode;
@@ -31,9 +35,21 @@ describe.each(routing.locales)("the layout in %s", (locale) => {
     const [body] = childElements(html);
     const [provider] = body ? childElements(body) : [];
     expect(provider?.type).toBe(NextIntlClientProvider);
-    const [shell] = provider ? childElements(provider) : [];
+    const [errorContact] = provider ? childElements(provider) : [];
+    expect(errorContact?.type).toBe(ErrorContactProvider);
+    const [shell] = errorContact ? childElements(errorContact) : [];
     expect(shell?.props.className).toBe("ad-page");
     expect(shell ? childElements(shell).map((child) => child.type) : []).toEqual([page.type, Toast]);
+  });
+
+  it("gives the error page of a failed frame the showrooms' phones and the email from the records (BR-14)", async () => {
+    const html: ReactElement<WithChildren> = await LocaleLayout({ children: <main />, params: Promise.resolve({ locale }) });
+    const [body] = childElements(html);
+    const [provider] = body ? childElements(body) : [];
+    const [errorContact] = provider ? childElements(provider) : [];
+    const contact = (errorContact?.props as { readonly contact?: unknown } | undefined)?.contact;
+    expect(contact).toEqual(await getErrorContact(locale));
+    expect(contact).not.toBeNull();
   });
 });
 

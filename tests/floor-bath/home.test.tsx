@@ -261,7 +261,7 @@ describe("ShowroomsSection", () => {
     expect(first).toHaveAttribute("href", "/showrooms/peristeri");
     expect(first).toHaveTextContent("Showroom 01");
     expect(first).toHaveTextContent("Οδός 1, 121 34 Περιστέρι");
-    expect(first).toHaveTextContent("Προγραμματίστε επίσκεψη");
+    expect(first).toHaveTextContent("Κλείστε ραντεβού");
     const second = screen.getByRole("link", { name: /Κολωνάκι/ });
     expect(second).toHaveAttribute("href", "/showrooms/kolonaki");
     expect(second).toHaveTextContent("Showroom 02");
@@ -298,7 +298,7 @@ describe("Home's sections in English (round 17)", () => {
     renderClient(<ShowroomsSection showrooms={[{ id: "kolonaki", name: "Kolonaki", address: ["Street 2"], href: "/en/showrooms/kolonaki", photo: null }]} />, en);
     const card = screen.getByRole("link", { name: /Kolonaki/ });
     expect(card).toHaveTextContent("Showroom 01");
-    expect(card).toHaveTextContent("Plan a visit");
+    expect(card).toHaveTextContent("Book a visit");
     expect(screen.getAllByRole("img", { name: "Image pending" })).toHaveLength(1);
   });
 });

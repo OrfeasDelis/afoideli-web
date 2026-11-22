@@ -4,7 +4,9 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { manrope } from "@/app/fonts";
 import { Toast } from "@/components/ds/Toast";
+import { ErrorContactProvider } from "@/components/site/ErrorContact";
 import { routing } from "@/i18n/routing";
+import { getErrorContact } from "@/lib/content";
 import { assertBuiltStage } from "@/lib/stage-guard";
 // The three global stylesheets, imported once and in this order (SITE_PLAN.md 4.1): the tokens generated from
 // tokens.json, the design system's bundle.css unchanged, then the site's own rules.
@@ -42,6 +44,10 @@ export default async function LocaleLayout({
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
+  // Round 17, wave 8 (BR-14): the showrooms' phones and the email, for the error page shown when the site's frame itself
+  // fails (app/[locale]/error.tsx), read here above its boundary. It never throws, and it reads the records alone when the
+  // content fails its check (lib/content, getErrorContact).
+  const contact = await getErrorContact(locale);
 
   // The font variable belongs on <html>: --font-sans is declared on :root and reads it there (step 1.4).
   // div.ad-page is the only child of <body> and everything renders inside it: bundle.css removes the body margin
@@ -53,10 +59,12 @@ export default async function LocaleLayout({
     <html lang={locale} className={manrope.variable}>
       <body>
         <NextIntlClientProvider>
-          <div className="ad-page">
-            {children}
-            <Toast />
-          </div>
+          <ErrorContactProvider contact={contact}>
+            <div className="ad-page">
+              {children}
+              <Toast />
+            </div>
+          </ErrorContactProvider>
         </NextIntlClientProvider>
       </body>
     </html>

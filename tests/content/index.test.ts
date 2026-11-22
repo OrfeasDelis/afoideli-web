@@ -1,5 +1,6 @@
 // lib/content/index.ts (SITE_PLAN.md 2.11): what templates import. It exports exactly the fourteen functions of 2.11 and,
-// since round 17, getStage (the stage the site serves, which the prototype's demo pages read),
+// since round 17, getStage (the stage the site serves, which the prototype's demo pages read) and getErrorContact (the
+// showrooms' phones and the email for the error page of a failed frame, wave 8, BR-14; tests/content/error-contact.test.ts),
 // binds them to the adapter CONTENT_SOURCE names (json: content/ and public/ under the working folder) at the stage
 // SITE_STAGE names, creates that adapter once, and answers null for a record that does not exist.
 import { join } from "node:path";
@@ -38,6 +39,7 @@ const FUNCTIONS = [
   "listSlugs",
   "listRoutes",
   "getStage",
+  "getErrorContact",
 ];
 
 beforeEach(() => {

@@ -5,6 +5,12 @@
 
 /** Collection cards and entry tiles: three across from 1024px, two from 600px, one below. */
 export const SIZES_CARD_THREE = "(min-width: 1440px) 440px, (min-width: 1024px) calc((100vw - 128px) / 3), (min-width: 600px) calc((100vw - 88px) / 2), calc(100vw - 32px)";
+/**
+ * A site listing's collection cards (round 17, wave 8, BR-22): three across from 1024px, two from 600px, and two below 600px
+ * too, where the site's pages stand them two across on a phone (styles/floor-bath/restyle.css): the page's column (margins
+ * of 18px) less the gap of 18px, halved. The preview route keeps the system's one across and SIZES_CARD_THREE.
+ */
+export const SIZES_CARD_LISTING = "(min-width: 1440px) 440px, (min-width: 1024px) calc((100vw - 128px) / 3), (min-width: 600px) calc((100vw - 88px) / 2), calc(50vw - 27px)";
 /** Model cards: three across from 1024px, two below. */
 export const SIZES_CARD_MODEL = "(min-width: 1440px) 440px, (min-width: 1024px) calc((100vw - 128px) / 3), calc((100vw - 56px) / 2)";
 /** A photograph in a column of about half the page (span 6 or 7) from 1024px, the page's width below. */

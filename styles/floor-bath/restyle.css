@@ -315,6 +315,30 @@
 .site-frame .site-group__grid--rest:not([data-ready]) > :nth-child(n + 9) {
   display: none;
 }
+/* Round 17, wave 8 (BR-22; the owner, 22 November: "Two across on phones, like the similar collections"): below 761px a
+   listing of collection cards stands two across, in its own gaps, where it stood one per row below 600px. As the similar
+   collections at a collection page's foot (collection-tile.css), a card half a phone's column shows its photograph, maker,
+   name and counts, its line left to the collection's own page, and a card alone in its last row spans the row, its words
+   beside its photograph, which keeps one column's width. A grid of anything else (the credits' photographs) is left alone.
+   From 761px every rule is as it was. */
+@media (max-width: 760px) {
+  .site-frame .ad-grid--collections:has(> .ad-card) {
+    --ad-cols: 2;
+  }
+  .site-frame .ad-grid--collections > .ad-card .ad-card__desc {
+    display: none;
+  }
+  .site-frame .ad-grid--collections > .ad-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--gap);
+    align-items: start;
+  }
+  .site-frame .ad-grid--collections > .ad-card:last-child:nth-child(odd) .ad-card__body {
+    padding-top: 0;
+  }
+}
 .site-frame .site-group__more {
   margin-top: var(--s-row);
 }
