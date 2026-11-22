@@ -14,19 +14,21 @@
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
     "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The printed text types «ΑΠO» with Latin capitals inside Greek; this record writes them as the Greek «από».",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SMILE 170Ε",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ 4 ΣΥΡΤΑΡΙΑ ΚΑΙ ΕΡΜΑΡΙΟ ΑΠO ΜΕΛΑΜΙΝΗ ΣΕ ΧΡΩΜΑ Μ3980-ΚΑΛΑΘΙ ΑΠΛΥΤΩΝ ΣΥΡΟΜΕΝΟ-ΕΠΙΦΑΝΕΙΑ ΚΕΡΑΜΙΚΗ SLATE BLACK 12mm-ΝΙΠΤΗΡΕΣ ΠΟΡΣΕΛΑΝΗΣ ISVEA 050-ΚΑΘΡΕΠΤΕΣ ΣΕ ΠΛΑΙΣΙΟ ΑΛΟΥΜΙΝΙΟΥ ΜΑΥΡΟ ΜΕ ΦΩΤΙΣΤΙΚΑ.",
-    "en": "MELAMINE BASE WITH 4 DRAWERS AND CABINET IN COLOR M3980 · SLIDING LAUNDRY BASKET · SLATE BLACK CERAMIC SURFACE 12mm · ISVEA 050 PORCELAIN WASHBASINS · MIRRORS IN BLACK ALUMINIUM FRAME WITH ADJUSTABLE SETTINGS"
+    "el": "Βάση με 4 συρτάρια και ερμάριο από μελαμίνη σε χρώμα Μ3980 · Καλάθι απλύτων συρόμενο · Επιφάνεια κεραμική SLATE BLACK 12mm · Νιπτήρες πορσελάνης ISVEA 050 · Καθρέπτες σε πλαίσιο αλουμινίου μαύρο με φωτιστικά",
+    "en": "Melamine base with 4 drawers and cabinet in color M3980 · Sliding laundry basket · SLATE BLACK ceramic surface 12mm · ISVEA 050 porcelain washbasins · Mirrors in black aluminium frame with adjustable settings"
   },
   "formats": [],
   "formatLegend": [],

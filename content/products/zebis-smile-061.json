@@ -13,19 +13,20 @@
   "unknown": [
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SMILE 061",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ ΣΕ ΜΕΛΑΜΙΝΗ Μ3230-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 061-ΚΑΘΡΕΠΤΗΣ ΜΕ ΓΥΑΛΙΝΗ ΕΤΑΖΕΡΑ ΜΕ ΦΩΤΙΣΤΙΚΟ",
-    "en": "MELAMINE M3230 BASE WITH TILT · SMILE 061 PORCELAIN WASHBASIN · MIRROR WITH GLASS SHELF AND LIGHT"
+    "el": "Βάση με ανάκλιση σε μελαμίνη Μ3230 · Νιπτήρας πορσελάνης SMILE 061 · Καθρέπτης με γυάλινη εταζέρα με φωτιστικό",
+    "en": "Melamine M3230 base with tilt · SMILE 061 porcelain washbasin · Mirror with glass shelf and light"
   },
   "formats": [],
   "formatLegend": [],

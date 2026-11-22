@@ -10,6 +10,7 @@ import {
   FormatRow,
   HttpUrl,
   ImageRef,
+  LocalId,
   Localized,
   MaterialImage,
   Thickness,
@@ -66,6 +67,16 @@ export const CodeList = z.strictObject({
   builds: z.array(z.strictObject({ name: Localized, facts: z.array(Localized) })),
 });
 
+/**
+ * Round 17, wave 6 (Zebis Smile; the owner's answer of 22 November, «Show them as a captioned row of pictures»): a colour
+ * chart the maker prints as a picture, its printed heading the picture's caption; an option printed on it names it
+ * (Option.chart). A chart is shown whole, so it needs its file and its caption.
+ */
+export const ColourChart = z.strictObject({ id: LocalId, image: ImageRef }).superRefine((chart, ctx) => {
+  if (chart.image.src === null) ctx.addIssue({ code: "custom", path: ["image", "src"], message: "a chart is shown whole: it needs its file" });
+  if (chart.image.caption === undefined) ctx.addIssue({ code: "custom", path: ["image", "caption"], message: "a chart is captioned with its printed heading" });
+});
+
 /** SITE_PLAN.md 2.4. `formats` and `material` are keyed by surface id, or "_" when there are no surfaces. */
 export const CollectionSchema = z.strictObject({
   ...metaShape,
@@ -90,6 +101,7 @@ export const CollectionSchema = z.strictObject({
   technical: TechTable.optional(),
   configurations: ConfigurationTable.optional(),
   codes: CodeList.optional(),
+  charts: z.array(ColourChart).min(1, { error: "holds at least one chart, or is left out" }).optional(),
   downloads: z.array(Download),
   enquiry: Enquiry,
 });

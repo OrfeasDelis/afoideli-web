@@ -99,6 +99,8 @@ export interface OptionView {
   readonly group?: string;
   /** A product finish's photograph, as its position in the product's `gallery`; left out when the finish shows none. */
   readonly image?: number;
+  /** Round 17, wave 6: the colour chart that prints the option, by its id in the collection's `charts`; left out when none does. */
+  readonly chart?: string;
 }
 
 export interface SurfaceView {
@@ -288,6 +290,16 @@ export interface CodeListView {
   readonly builds: readonly { readonly name: string; readonly facts: readonly string[] }[];
 }
 
+/**
+ * A colour chart the maker prints as a picture (round 17, wave 6: Zebis Smile): the picture, captioned with the chart's
+ * printed heading, and the codes it prints, as the collection's options name them, in their order.
+ */
+export interface ChartView {
+  readonly id: string;
+  readonly image: ImageView;
+  readonly codes: readonly string[];
+}
+
 export interface CollectionView extends PageCommon {
   readonly id: string;
   readonly slug: string;
@@ -322,6 +334,8 @@ export interface CollectionView extends PageCommon {
   readonly technical?: TechTableView;
   readonly configurations?: ConfigurationTableView;
   readonly codes?: CodeListView;
+  /** Round 17, wave 6: the colour charts the maker prints as pictures; left out when the record holds none. */
+  readonly charts?: readonly ChartView[];
   readonly downloads: readonly DownloadView[];
   readonly enquiry: EnquiryView;
   readonly products: List<ProductCard>;

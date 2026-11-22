@@ -7,6 +7,7 @@ import type { z } from "zod";
 import type { BrandSchema, CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { contextOf, documentPath, listed, pageReference, type Context, type DigestInput } from "./context.ts";
 import { brandRecordOf } from "./brand.ts";
+import { CHART_CAPTIONS_NOTE, mapCharts } from "./charts.ts";
 import { mapDecorProducts } from "./decor-products.ts";
 import { checkLeftOut } from "./leftout.ts";
 import { mapMedia, uniqueJobs, type PictureJob } from "./media.ts";
@@ -296,6 +297,7 @@ export function digestCollection(input: DigestInput): Digest {
   const name = recordName(ctx);
   checkSizeWords(ctx);
   const range = mapRange(ctx);
+  const charts = mapCharts(ctx, range.colours);
   const decors = decorFacts(ctx);
   const applications = mapApplications(ctx);
   const technical = mapTechnical(ctx);
@@ -322,6 +324,7 @@ export function digestCollection(input: DigestInput): Digest {
     ...(site.thickness === undefined ? [] : [site.thickness.note]),
     ...(site.configurations?.fixes ?? []).map((fix) => fix.note),
     ...sizeWordsNote(ctx),
+    ...(charts.charts === undefined ? [] : [CHART_CAPTIONS_NOTE]),
     ...copyNote(ctx),
   ];
   const designer = collected.collection.designer ?? null;
@@ -344,7 +347,7 @@ export function digestCollection(input: DigestInput): Digest {
       ...sizeFact(ctx),
       ...site.keyFacts.map((fact) => ({ label: fact.label, value: typeof fact.value === "string" ? typeset({ el: fact.value, en: fact.value }).el : typeset(fact.value) })),
     ],
-    colours: [...range.colours],
+    colours: [...charts.colours],
     surfaces: [...range.surfaces],
     formats: Object.fromEntries(Object.entries(range.formats).map(([key, rows]) => [key, [...rows]])),
     formatLegend: [...formatLegendOf(ctx)],
@@ -356,8 +359,9 @@ export function digestCollection(input: DigestInput): Digest {
     ...(technical === undefined ? {} : { technical }),
     ...(configurations === undefined ? {} : { configurations }),
     ...(codes === undefined ? {} : { codes }),
+    ...(charts.charts === undefined ? {} : { charts: [...charts.charts] }),
     downloads: downloads(ctx),
     enquiry: { types: [...site.enquiry] },
   };
-  return { collection, brand: brandRecord(ctx), products: allProducts, pictures: uniqueJobs(ctx, [...media.jobs, ...range.jobs, ...products.jobs, ...decorProducts.jobs]) };
+  return { collection, brand: brandRecord(ctx), products: allProducts, pictures: uniqueJobs(ctx, [...media.jobs, ...range.jobs, ...charts.jobs, ...products.jobs, ...decorProducts.jobs]) };
 }

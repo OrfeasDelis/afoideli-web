@@ -13,19 +13,21 @@
   "unknown": [
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The printed text types «ΑΠO» with Latin capitals inside Greek; this record writes them as the Greek «από».",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SMILE 061E",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ ΣΥΡΤΑΡΙ ΑΠO ΚΟΝ/ΚΕ ΔΡΥΣ ΧΡΩΜΑΤΟΣ D1013 ΚΑΙ ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 040-ΚΑΘΡΕΠΤΗΣ ΣΕ ΜΑΥΡΟ ΠΛΑΙΣΙΟ ΜΕΤΑΛΛΙΚΟ ΚΑΙ ΦΩΤΙΖΟΜΕΝΟΣ ΜΕ ΡΥΘΜΙΣΕΙΣ",
-    "en": "OAK PLYWOOD BASE WITH DRAWER IN COLOR D1013 AND SOLID SURFACE 12mm · TOP 040 PORCELAIN WASHBASIN · ILLUMINATED MIRROR IN BLACK METAL FRAME WITH ADJUSTABLE SETTINGS"
+    "el": "Βάση με συρτάρι από κον/κε δρυς χρώματος D1013 και επιφάνεια solid 12mm · Νιπτήρας πορσελάνης TOP 040 · Καθρέπτης σε μαύρο πλαίσιο μεταλλικό και φωτιζόμενος με ρυθμίσεις",
+    "en": "Oak plywood base with drawer in color D1013 and solid surface 12mm · TOP 040 porcelain washbasin · Illuminated mirror in black metal frame with adjustable settings"
   },
   "formats": [],
   "formatLegend": [],

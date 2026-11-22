@@ -15,13 +15,15 @@ export interface CollectionFigureProps {
   readonly className?: string;
   /** Loads the photograph at once, as the system's Media does for the first view; lazily otherwise. */
   readonly eager?: boolean;
+  /** Round 17, wave 6: contains the picture whole with the system's inset, never cut (a colour chart, fittings/ChartRow.tsx). */
+  readonly contain?: boolean;
 }
 
-export function CollectionFigure({ image, ratio, sizes, className, eager }: CollectionFigureProps): ReactElement {
+export function CollectionFigure({ image, ratio, sizes, className, eager, contain = false }: CollectionFigureProps): ReactElement {
   const shown = image.shown ?? [];
   return (
     <figure className={className === undefined ? "fb-tile-figure" : `fb-tile-figure ${className}`}>
-      <Media image={image} ratio={ratio} sizes={sizes} eager={eager} />
+      <Media image={image} ratio={ratio} sizes={sizes} eager={eager} contain={contain} />
       {image.caption === undefined && shown.length === 0 ? null : (
         <figcaption className="fb-tile-figure__caption">
           {image.caption === undefined ? null : <p className="fb-collection-caption">{image.caption}</p>}

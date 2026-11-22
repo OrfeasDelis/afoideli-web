@@ -3,7 +3,7 @@
 import type { EnquiryType, RoutedType } from "../constants.ts";
 import { ENQUIRY_ANCHOR, alternatesFor, contactPath, pagePath, pathFor } from "../routes.ts";
 import type { Brand, Collection, Localized, MoodboardStory, Product, Showroom } from "../schemas/index.ts";
-import type { BrandView, CodeListView, CollectionView, ConfigurationTableView, EnquiryView, PageCommon, ProductView, ShowroomView, StoryView } from "../views.ts";
+import type { BrandView, ChartView, CodeListView, CollectionView, ConfigurationTableView, EnquiryView, PageCommon, ProductView, ShowroomView, StoryView } from "../views.ts";
 import { brandCard, collectionCard, collectionProductCard, collectionsOf, listOf, productCard, productsOf } from "./cards.ts";
 import {
   downloadView,
@@ -20,6 +20,7 @@ import {
   specRows,
   surfaceView,
   techTableView,
+  text,
   texts,
   thicknessList,
 } from "./common.ts";
@@ -94,6 +95,16 @@ function codesView(ctx: Context, list: NonNullable<Collection["codes"]>): CodeLi
   };
 }
 
+/** The colour charts (round 17, wave 6), each with the names of the options it prints, in the record's order. */
+function chartsView(ctx: Context, collection: Collection): readonly ChartView[] {
+  return (collection.charts ?? []).flatMap((chart) => {
+    const image = imageView(ctx, chart.image);
+    if (image === null) return [];
+    const codes = collection.colours.filter((colour) => colour.chart === chart.id).map((colour) => text(ctx, colour.name));
+    return [{ id: chart.id, image, codes }];
+  });
+}
+
 export function collectionView(ctx: Context, collection: Collection): CollectionView {
   const card = collectionCard(ctx, collection);
   const formats = Object.fromEntries(Object.entries(collection.formats).map(([key, rows]) => [key, rows.map((row) => formatRowView(ctx, row))]));
@@ -128,6 +139,7 @@ export function collectionView(ctx: Context, collection: Collection): Collection
     technical: techTableView(ctx, collection.technical),
     ...(collection.configurations === undefined ? {} : { configurations: configurationsView(ctx, collection.configurations) }),
     ...(collection.codes === undefined ? {} : { codes: codesView(ctx, collection.codes) }),
+    ...(collection.charts === undefined ? {} : { charts: chartsView(ctx, collection) }),
     downloads: collection.downloads.map((download) => downloadView(ctx, download)),
     enquiry: enquiry(collection.enquiry.types),
     products: listOf(productsOf(ctx, (item) => item.collection === collection.id).map((item) => collectionProductCard(ctx, item))),

@@ -74,6 +74,15 @@ const CollectedApplication = z.union([
   NonEmpty.transform((text) => ({ text, sourceUrl: null })),
   z.looseObject({ text: NonEmpty, sourceUrl: Reference }),
 ]);
+/**
+ * A colour chart the maker prints as a picture (round 17, wave 6: Zebis's «Χρωματολόγιο»): its file, one of the collection's
+ * images, and what the Records track read from the picture, as printed: its headings, line by line, and the codes it prints.
+ */
+const CollectedChart = z.looseObject({
+  name: NonEmpty,
+  file: NonEmpty,
+  readFromPicture: z.looseObject({ headings: z.array(NonEmpty).min(1), codes: z.array(NonEmpty).min(1) }),
+});
 const CollectedProduct = z.looseObject({
   name: NonEmpty,
   code: Maybe,
@@ -107,6 +116,7 @@ export const CollectedSchema = z.looseObject({
     applications: z.array(CollectedApplication).default([]),
     images: z.array(CollectedImage).default([]),
     documents: z.array(CollectedDocument).default([]),
+    materialCharts: z.array(CollectedChart).optional(),
   }),
   products: z.array(CollectedProduct).default([]),
   notes: z.array(z.string()).default([]),
@@ -117,6 +127,7 @@ export type CollectedDecorEntry = z.output<typeof CollectedDecor>;
 export type CollectedImageEntry = z.output<typeof CollectedImage>;
 export type CollectedDocumentEntry = z.output<typeof CollectedDocument>;
 export type CollectedProductEntry = z.output<typeof CollectedProduct>;
+export type CollectedChartEntry = z.output<typeof CollectedChart>;
 
 // ---------------------------------------------------------------- the sidecars
 
@@ -212,6 +223,12 @@ const ProductItem = z.strictObject({
   type: NonEmpty.optional(),
   /** The summary: whole sentences of the printed description in English, and their Greek. */
   summary: Copy.optional(),
+  /**
+   * Round 17, wave 6 (the owner's answer of 22 November: «Set them in sentence case with accents; codes and model names stay
+   * as printed»): its description, printed in capitals, set in sentence case in each language (sentence-case.ts checks it
+   * against the printed text); collected.json keeps the capitals.
+   */
+  sentenceCase: Copy.optional(),
   /** The product's slug after the collection's, when its code would make a poor one. */
   slug: Slug.optional(),
   /** The photograph its card shows, one of its own. */
@@ -314,6 +331,13 @@ export const SiteSidecarSchema = z.strictObject({
       builds: z.array(z.strictObject({ version: NonEmpty, name: Copy, facts: z.array(Copy).default([]) })).default([]),
     })
     .optional(),
+  /**
+   * Round 17, wave 6 (the owner's answer of 22 November, «Show them as a captioned row of pictures»): the colour charts
+   * collected.json lists (`collection.materialCharts`), every one, each by its file with the id the record gives it, its alt
+   * text, and its caption, the chart's printed headings in sentence case: the Greek the chart's own, the English the headings
+   * the collected options print over the chart's codes (their `group`). charts.ts checks both.
+   */
+  charts: z.array(z.strictObject({ file: NonEmpty, id: Slug, alt: Copy, caption: Copy })).default([]),
   decorProducts: DecorProducts.optional(),
   /** The lead of a decor line printed without codes, for one decor and for several (default: «Διακοσμητικό», «Διακοσμητικά»). */
   decorLines: z.strictObject({ one: Copy, other: Copy }).optional(),
@@ -341,6 +365,18 @@ export const SiteSidecarSchema = z.strictObject({
        * them; a line not given here lists none, and the page groups it by its words.
        */
       uses: z.record(z.string(), Uses).default({}),
+      /**
+       * Round 17, wave 6: a type line printed in capitals, by the line as collected.json prints it, set in sentence case: its
+       * English the printed line's words, its Greek the glossary's (sentence-case.ts checks both).
+       */
+      typeLines: z.record(z.string(), Copy).default({}),
+      /**
+       * Round 17, wave 6 (w5-layouts-fittings.md 6.1; Inda Testadura): each finish's own picture (an item's finishImages) is
+       * a sample of the finish's material, not the product in that finish: the finish takes it as its swatch as well, so that
+       * the fittings cells show the finish as a dot with its sample, and keeps it as its `image` for the product's page. Each
+       * such picture is one collected.json marks as a swatch.
+       */
+      finishSamples: z.boolean().default(false),
       /**
        * Where a product printed with its description in Greek (`descriptionLang` "el", wave 5: Zebis) prints its English: a
        * dotted path on the product to a text or a list of printed lines. The summary is the Greek and that English, as printed.

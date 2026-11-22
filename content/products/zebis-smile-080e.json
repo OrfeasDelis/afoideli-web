@@ -13,19 +13,21 @@
   "unknown": [
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The printed text types «ΑΠO» with Latin capitals inside Greek; this record writes them as the Greek «από».",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SMILE 080E",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ 2 ΣΥΡΤΑΡΙΑ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΣΕ ΠΛΑΙΣΙΟ ΑΠO MDF ΛΑΚΑ ΜΑΤ ΛΕΥΚΗ-ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046 ΜΕ ΦΩΤΙΣΤΙΚΟ",
-    "en": "MATTE WHITE LACQUER BASE WITH TWO DRAWERS AND MIRROR IN MDF FRAME · SOLID SURFACE 12mm · TOP 046 PORCELAIN WASHBASIN WITH LIGHT"
+    "el": "Βάση με 2 συρτάρια και καθρέπτης σε πλαίσιο από MDF λάκα ματ λευκή · Επιφάνεια solid 12mm · Νιπτήρας πορσελάνης TOP 046 με φωτιστικό",
+    "en": "Matte white lacquer base with two drawers and mirror in MDF frame · Solid surface 12mm · TOP 046 porcelain washbasin with light"
   },
   "formats": [],
   "formatLegend": [],

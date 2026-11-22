@@ -13,19 +13,21 @@
   "unknown": [
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The printed text types «ME» and «ΑΠO» with Latin capitals inside Greek; this record writes them as the Greek «με» and «από».",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "MATRIX 090",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ME ΣΥΡΤΑΡΙ PUSH OPEN ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΕΣΩΤΕΡΙΚΑ ΣΕ ΠΛΑΙΣΙΟ ΑΠO ΧΡΩΜΑ ΜΕΛΑΜΙΝΗΣ Μ5230 -ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ MATRIX 090 ΜΕ ΦΩΤΙΣΤΙΚΟ",
-    "en": "BASE WITH PUSH-TO-OPEN DRAWER AND MIRROR IN INTERNAL FRAME IN MELAMINE COLOR M5230 · MATRIX 090 PORCELAIN WASHBASIN WITH LIGHT"
+    "el": "Βάση με συρτάρι push open και καθρέπτης εσωτερικά σε πλαίσιο από χρώμα μελαμίνης Μ5230 · Νιπτήρας πορσελάνης MATRIX 090 με φωτιστικό",
+    "en": "Base with push-to-open drawer and mirror in internal frame in melamine color M5230 · MATRIX 090 porcelain washbasin with light"
   },
   "formats": [],
   "formatLegend": [],

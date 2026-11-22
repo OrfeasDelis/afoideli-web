@@ -261,3 +261,31 @@
     max-height: 125cqi;
   }
 }
+
+/* ---------- Round 17, wave 6: the colour charts (fittings/ChartRow.tsx) ----------
+   The photograph row's form (collection-tile.css, .fb-tile-photos), each chart contained whole in the system's 4:5 frame
+   with its inset. A chart's whites are colours (Zebis's white lacquer, its white melamine), so it keeps its own ground
+   instead of being multiplied onto the stone, as every other contained picture is. Below 1051px the row scrolls sideways,
+   its two step buttons at the end of the tools row; from 1051px the charts stand four across in the page's column, as the
+   photograph row's grid does, and the buttons are left out. */
+.site-frame .fb-tile-photos--charts .ad-media--contain > img {
+  mix-blend-mode: normal;
+}
+.fb-tile-photos--charts .fb-tile-photos__tools {
+  justify-content: flex-end;
+}
+@media (min-width: 1051px) {
+  .fb-tile-photos--charts .fb-tile-photos__tools {
+    display: none;
+  }
+  .fb-tile-photos--charts .fb-tile-photos__viewport {
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+  .fb-tile-photos--charts .fb-tile-photos__list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: min(100%, var(--max));
+    padding: 0 var(--g);
+  }
+}

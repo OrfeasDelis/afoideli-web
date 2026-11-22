@@ -52,13 +52,20 @@ function technicalKeys(ctx: Context): readonly string[] {
 export function unmappedFields(ctx: Context): readonly string[] {
   const raw = ctx.collected as unknown as Readonly<Record<string, unknown>>;
   const collection = ctx.collected.collection as unknown as Readonly<Record<string, unknown>>;
-  const option = ["name", "codes", "swatch", "sourceUrl", ...(ctx.site.coloursBySurface ? [] : ["code"])];
+  // Round 17, wave 6: the colour charts, when the sidecar maps them (charts.ts), and the options' printed headings, which
+  // their English captions transcribe.
+  const charts = ctx.site.charts.length > 0;
+  const option = ["name", "codes", "swatch", "sourceUrl", ...(ctx.site.coloursBySurface ? [] : ["code"]), ...(charts ? ["group"] : [])];
   const decor = [...DECOR, ...(ctx.site.decorProducts === undefined ? [] : [ctx.site.decorProducts.by])];
   const products = Array.isArray(raw.products) ? raw.products : [];
   const paths = [
     ...extra(raw, TOP, ""),
     // Street's configurations and Collage's codes and builds, when the sidecar maps them (tables.ts).
-    ...extra(collection, [...COLLECTION, ...(ctx.site.configurations === undefined ? [] : ["configurations"]), ...(ctx.site.codes === undefined ? [] : ["models", "versions"])], "collection."),
+    ...extra(
+      collection,
+      [...COLLECTION, ...(ctx.site.configurations === undefined ? [] : ["configurations"]), ...(ctx.site.codes === undefined ? [] : ["models", "versions"]), ...(charts ? ["materialCharts"] : [])],
+      "collection.",
+    ),
     ...extraIn(collection.intro, TEXT, "collection.intro"),
     ...extraIn(collection.features, TEXT, "collection.features"),
     ...extraIn(collection.colours, option, "collection.colours"),

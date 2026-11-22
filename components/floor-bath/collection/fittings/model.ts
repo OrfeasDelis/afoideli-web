@@ -434,10 +434,18 @@ export function hasSizeRows(view: Pick<CollectionView, "formats">): boolean {
   return Object.values(view.formats).some((rows) => rows.length > 0);
 }
 
-export type FittingsSectionId = "photos" | "products" | "configurations" | "codes" | "sizes" | "configurator" | "editorial" | "documents" | "similar";
+export type FittingsSectionId = "photos" | "charts" | "products" | "configurations" | "codes" | "sizes" | "configurator" | "editorial" | "documents" | "similar";
 
-/** The fittings page's sections, in its one order, after the head and before the enquiry band. */
-export const FITTINGS_SECTION_ORDER: readonly FittingsSectionId[] = ["photos", "products", "configurations", "codes", "sizes", "configurator", "editorial", "documents", "similar"];
+/**
+ * The fittings page's sections, in its one order, after the head and before the enquiry band. Round 17, wave 6: the colour
+ * charts (ChartRow.tsx) after the photographs, beside the head's list of the codes they print and before the products.
+ */
+export const FITTINGS_SECTION_ORDER: readonly FittingsSectionId[] = ["photos", "charts", "products", "configurations", "codes", "sizes", "configurator", "editorial", "documents", "similar"];
+
+/** Round 17, wave 6: whether the record holds colour charts, which the page shows as a row (ChartRow.tsx). */
+export function hasCharts(view: Pick<CollectionView, "charts">): boolean {
+  return (view.charts?.length ?? 0) > 0;
+}
 
 export interface FittingsSectionEntry {
   readonly id: FittingsSectionId;
@@ -456,6 +464,7 @@ export function fittingsSections(view: CollectionView, presence: FittingsPresenc
   const compositions = familyOf(view.category).products === "compositions";
   const labels: Readonly<Record<FittingsSectionId, string | null>> = {
     photos: presence.photos ? common("photos") : null,
+    charts: hasCharts(view) ? t("charts") : null,
     products: view.products.items.length > 0 ? (compositions ? t("compositions") : t("products")) : null,
     configurations: view.configurations === undefined ? null : t("configurations"),
     codes: view.codes === undefined ? null : t("codes"),

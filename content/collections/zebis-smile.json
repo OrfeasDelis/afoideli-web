@@ -27,7 +27,10 @@
     "The catalogues are price lists: nothing from their price columns is recorded, and neither is offered as a download.",
     "The Greek catalogue's text layer is garbled; the Greek of the descriptions is the product pages', the English the English catalogue's.",
     "Five models are printed only in the catalogues (SMILE 080, MATRIX 080, SYSTEMA 050, SYSTEMA 070, SENTIMENTI 100): they have no page and are not products.",
-    "The four colour charts are pictures (480×1045 px). Read from the pictures on 2026-11-21, they print the same 53 codes as the catalogues' palette, under their Greek headings; the record shows the codes as names, and has no place for the chart pictures themselves.",
+    "The four colour charts are pictures (480×1045 px). Read from the pictures on 2026-11-21, they print the same 53 codes as the catalogues' palette, under their Greek headings; the record shows them as a captioned row, names each code's chart, and keeps the codes as names in the head.",
+    "The English catalogue heads the ceramic codes «CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS», where the chart prints «ΚΕΡΑΜΙΚΑ ΧΡΩΜΑΤΑ ΕΠΙΦΑΝΕΙΩΝ ΚΑΙ ΝΙΠΤΗΡΩΝ» (of tops and washbasins); each caption gives the heading its own language prints.",
+    "The English catalogue prints the plywood heading's names «LINEA/WAVE/STripes», the chart «LINEA/WAVE/STRIPES»; both captions write them as the chart prints them.",
+    "The colour charts' captions set their printed headings in sentence case (data/site.json): the Greek the charts' own, the English the headings the collected palette prints over the same codes; collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Zebis, the Smile pages (Greek), their four colour charts (pictures, read on 2026-11-21) and the English catalogue's «BATHROOM FURNITURE»: the record's own words, since the range prints no introduction) and awaits the owner's review."
   ],
   "name": "Smile",
@@ -54,319 +57,372 @@
       "id": "l1013",
       "name": "L1013",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l1015",
       "name": "L1015",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l1019",
       "name": "L1019",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l3015",
       "name": "L3015",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l5000",
       "name": "L5000",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l5024",
       "name": "L5024",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l6013",
       "name": "L6013",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l6019",
       "name": "L6019",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l7035",
       "name": "L7035",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l7036",
       "name": "L7036",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l7046",
       "name": "L7046",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l7047",
       "name": "L7047",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l9002",
       "name": "L9002",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l9003",
       "name": "L9003",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "l9005",
       "name": "L9005",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "laka"
     },
     {
       "id": "m1010",
       "name": "M1010",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "m2600",
       "name": "M2600",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "m3230",
       "name": "M3230",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "m3510",
       "name": "M3510",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "m3800",
       "name": "M3800",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "m3980",
       "name": "M3980",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "m3990",
       "name": "M3990",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "m4200",
       "name": "M4200",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "m5230",
       "name": "M5230",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "m5250",
       "name": "M5250",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "m7180",
       "name": "M7180",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "melamini"
     },
     {
       "id": "d1001",
       "name": "D1001",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1002",
       "name": "D1002",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1003",
       "name": "D1003",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1004",
       "name": "D1004",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1005",
       "name": "D1005",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1006",
       "name": "D1006",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1007",
       "name": "D1007",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1008",
       "name": "D1008",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1009",
       "name": "D1009",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1010",
       "name": "D1010",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1011",
       "name": "D1011",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1012",
       "name": "D1012",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1013",
       "name": "D1013",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "d1014",
       "name": "D1014",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "kontra-plake"
     },
     {
       "id": "e2000",
       "name": "E2000",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "e2100",
       "name": "E2100",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "e2200",
       "name": "E2200",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "e2300",
       "name": "E2300",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "e2400",
       "name": "E2400",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "e2500",
       "name": "E2500",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "e2600",
       "name": "E2600",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "e2700",
       "name": "E2700",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "e2800",
       "name": "E2800",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "e2900",
       "name": "E2900",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "s1000",
       "name": "S1000",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "y1000",
       "name": "Y1000",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     },
     {
       "id": "t1100",
       "name": "T1100",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "chart": "epifaneies"
     }
   ],
   "surfaces": [],
@@ -400,6 +456,80 @@
       "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
     }
   },
+  "charts": [
+    {
+      "id": "laka",
+      "image": {
+        "src": "/media/zebis/smile/chart-laka.webp",
+        "width": 480,
+        "height": 1045,
+        "alt": {
+          "el": "Χρωματολόγιο λάκας: 15 λωρίδες χρώματος, από λευκό και μπεζ έως ροζ, μπλε, πράσινο, γκρι και μαύρο, η καθεμιά με τον κωδικό της, L1013 έως L9005",
+          "en": "Lacquer colour chart: 15 colour bands, from white and beige to pink, blue, green, grey and black, each with its code, L1013 to L9005"
+        },
+        "caption": {
+          "el": "Χρώματα λάκας επίπλων και επιφανειών σε γυαλιστερό ή ματ",
+          "en": "Lacquer colours of furniture or countertops in shiny or matt colours"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      }
+    },
+    {
+      "id": "melamini",
+      "image": {
+        "src": "/media/zebis/smile/chart-melamini.webp",
+        "width": 480,
+        "height": 1045,
+        "alt": {
+          "el": "Χρωματολόγιο μελαμινών: 11 λωρίδες, μία λευκή, οκτώ με όψη ξύλου και δύο γκρι, η καθεμιά με τον κωδικό της, M1010 έως M7180",
+          "en": "Melamine colour chart: 11 bands, one white, eight wood-look and two grey, each with its code, M1010 to M7180"
+        },
+        "caption": {
+          "el": "Μελαμίνες επίπλων και επιφανειών",
+          "en": "Melamines of furniture and countertops"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      }
+    },
+    {
+      "id": "kontra-plake",
+      "image": {
+        "src": "/media/zebis/smile/chart-kontra.webp",
+        "width": 480,
+        "height": 1045,
+        "alt": {
+          "el": "Χρωματολόγιο κόντρα πλακέ: 14 δείγματα ξύλου δρυός, από σκούρο καφέ έως λευκό και γκρι, το καθένα με τον κωδικό του, D1001 έως D1014",
+          "en": "Plywood colour chart: 14 oak wood samples, from dark brown to white and grey, each with its code, D1001 to D1014"
+        },
+        "caption": {
+          "el": "Χρώματα από κον/κε με επένδυση δρυς ισόβενο επίπλων, επιφανειών και επενδύσεων LINEA/WAVE/STRIPES (δυνατότητα επιλογής και από κον/κε με επένδυση δρυς ρουστίκ)",
+          "en": "Colours of plywood in oak wood grain of furniture, countertops and LINEA/WAVE/STRIPES veneer (possibility for selection from oak plywood with oak rustic veneer)"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      }
+    },
+    {
+      "id": "epifaneies",
+      "image": {
+        "src": "/media/zebis/smile/chart-epifaneies.webp",
+        "width": 480,
+        "height": 1045,
+        "alt": {
+          "el": "Χρωματολόγιο επιφανειών: 10 κεραμικά δείγματα με όψη πέτρας και μαρμάρου, E2000 έως E2900, και φωτογραφία λευκής επιφάνειας με επικαθήμενο νιπτήρα πάνω από τους κωδικούς S1000, Y1000 και T1100",
+          "en": "Surfaces colour chart: 10 stone- and marble-look ceramic samples, E2000 to E2900, and a photograph of a white top with a vessel basin above the codes S1000, Y1000 and T1100"
+        },
+        "caption": {
+          "el": "Κεραμικά χρώματα επιφανειών και νιπτήρων · Λευκές επιφάνειες επίπλων",
+          "en": "Ceramic colours of furniture and countertops · White surfaces of countertops"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three."
+      }
+    }
+  ],
   "downloads": [],
   "enquiry": {
     "types": [
