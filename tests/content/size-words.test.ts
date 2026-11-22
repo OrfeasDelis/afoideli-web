@@ -7,6 +7,7 @@ vi.mock("server-only", () => ({}));
 
 import { getCollection } from "@/lib/content";
 import { readdirSync, readFileSync } from "node:fs";
+import { nbsp } from "../../scripts/lib/digest/text.ts";
 
 type Text = string | { readonly el: string; readonly en: string };
 interface StoredRecord {
@@ -21,12 +22,12 @@ const collected = read("scraping/ORIGINAL-PARQUET/IMPREGNATI/data/collected.json
 const stored = read(`content/collections/${SLUG}.json`) as StoredRecord;
 
 describe("Impregnati's printed English words in its sizes", () => {
-  it("stores each shown row as the printed name and size in English, and the same with Greek words in Greek", () => {
+  it("stores each shown row as the printed name and size in English, and the same with Greek words in Greek, each figure joined to its unit (CN-20)", () => {
     const rows = rowsOf(stored);
     expect(rows).toHaveLength(7);
     for (const { format } of rows) {
       if (typeof format === "string") throw new Error(`${format} has no Greek`);
-      expect(collected.collection.sizes.some((row) => `${row.name}: ${row.size}` === format.en), format.en).toBe(true);
+      expect(collected.collection.sizes.some((row) => nbsp(`${row.name}: ${row.size}`) === format.en), format.en).toBe(true);
       expect(format.el).toBe(format.en.replace(/\bwidth\b/g, "πλάτος").replace(/\blength\b/g, "μήκος"));
       expect(format.el).not.toMatch(/\b(width|length)\b/);
     }
@@ -35,9 +36,9 @@ describe("Impregnati's printed English words in its sizes", () => {
   it("shows the Greek words on the Greek page and the printed English on the English page", async () => {
     const el = await getCollection("el", SLUG);
     const en = await getCollection("en", SLUG);
-    expect(el?.formats._?.[0]?.format).toBe("DOGHE TOSCANE 190: πλάτος 190 mm. – μήκος 1.900 mm**");
-    expect(en?.formats._?.[0]?.format).toBe("DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**");
-    expect(el?.formats._?.map((row) => row.format)).toContain("TRE FORMATI 260 – 90 – 190: πλάτος 260 – 90 – 190 mm. – μήκος 1.900/2.200 mm.**");
+    expect(el?.formats._?.[0]?.format).toBe("DOGHE TOSCANE 190: πλάτος 190\u00A0mm. – μήκος 1.900\u00A0mm**");
+    expect(en?.formats._?.[0]?.format).toBe("DOGHE TOSCANE 190: width 190\u00A0mm. – length 1.900\u00A0mm**");
+    expect(el?.formats._?.map((row) => row.format)).toContain("TRE FORMATI 260 – 90 – 190: πλάτος 260 – 90 – 190\u00A0mm. – μήκος 1.900/2.200\u00A0mm.**");
   });
 
   it("keeps the printed English in collected.json", () => {

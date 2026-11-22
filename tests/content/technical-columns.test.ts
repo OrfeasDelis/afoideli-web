@@ -28,7 +28,7 @@ describe("a technical table's column headings", () => {
     ["mutina-emisferi", ["Απαιτούμενη τιμή", "Emisferi"], ["Value required", "Emisferi"]],
     ["mutina-faces-figures", ["Απαιτούμενη τιμή", "Faces & Figures", "Body"], ["Value required", "Faces & Figures", "Body"]],
     ["euval-matheria", ["Απαιτούμενη τιμή", "82.10 SIVAK"], ["Value required", "82.10 SIVAK"]],
-    ["florim-glam-luxe", ["6 mm", "9 mm"], ["6 mm", "9 mm"]],
+    ["florim-glam-luxe", ["6\u00A0mm", "9\u00A0mm"], ["6\u00A0mm", "9\u00A0mm"]],
     ["kronos-pierre-vive", ["6mm 120x280", "9mm", "9mm GRIP", "SKE 2.0"], ["6mm 120x280", "9mm", "9mm GRIP", "SKE 2.0"]],
   ])("read on %s's pages in each page's language", async (slug, greek, english) => {
     const el = (await getCollection("el", slug))?.technical?.columns ?? [];

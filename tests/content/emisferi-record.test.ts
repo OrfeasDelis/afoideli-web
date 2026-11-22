@@ -37,10 +37,10 @@ describe("Emisferi's record", () => {
     expect((await getCollection("en", SLUG))?.keyFacts.at(-1)).toEqual({ label: "Complementary pieces", value: "Linear profile 300, Top profile 300" });
   });
 
-  it("gives its size row's note in Greek, the figures as printed", () => {
+  it("gives its size row's note in Greek, the figures as printed, each joined to its unit by a non-breaking space (CN-20)", () => {
     expect(record.formats._?.[0]?.note).toEqual({
-      el: "Πραγματικό μέγεθος 33x33x10 cm με ανοχή 5 mm (χειροποίητο προϊόν)",
-      en: "Real size 33x33x10 cm with a tolerance of 5 mm (artisanal product)",
+      el: "Πραγματικό μέγεθος 33x33x10\u00A0cm με ανοχή 5\u00A0mm (χειροποίητο προϊόν)",
+      en: "Real size 33x33x10\u00A0cm with a tolerance of 5\u00A0mm (artisanal product)",
     });
   });
 
