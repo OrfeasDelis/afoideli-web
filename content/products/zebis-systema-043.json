@@ -13,19 +13,21 @@
   "unknown": [
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The printed text types «ΑΠO» with Latin capitals inside Greek; this record writes them as the Greek «από».",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SYSTEMA 043",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ ΑΝΟΙΓΟΜΕΝΗ ΠΟΡΤΑ ΚΑΙ ΡΑΦΙΕΡΑ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SYSTEMA 043 -ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ-ΧΡΩΜΑ ΛΑΚΑΣ ΛΕΥΚΗ ΜΑΤ ΑΠO MDF ΜΕ ΦΩΤΙΣΤΙΚΟ",
-    "en": "BASE WITH HINGED DOOR AND SHELVING UNIT · SYSTEMA 043 PORCELAIN WASHBASIN · MIRROR WITH CABINET · MDF IN MATT WHITE LACQUER WITH LIGHT"
+    "el": "Βάση με ανοιγόμενη πόρτα και ραφιέρα · Νιπτήρας πορσελάνης SYSTEMA 043 · Καθρέπτης με ερμάριο · Χρώμα λάκας λευκή ματ από MDF με φωτιστικό",
+    "en": "Base with hinged door and shelving unit · SYSTEMA 043 porcelain washbasin · Mirror with cabinet · MDF in matt white lacquer with light"
   },
   "formats": [],
   "formatLegend": [],

@@ -14,19 +14,21 @@
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
     "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The printed text types «ΑΠO» with Latin capitals inside Greek; this record writes them as the Greek «από».",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SMILE 120Ε",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ 2 ΣΥΡΤΑΡΙΑ ΚΑΙ ΕΠΙΦΑΝΕΙΑ ΑΠO ΜΕΛΑΜΙΝΗ ΣΕ ΧΡΩΜΑ Μ5250-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 060-ΚΑΘΡΕΠΤΗΣ ΦΩΤΙΖΟΜΕΝΟΣ ΜΕ ΡΥΘΜΙΣΕΙΣ.",
-    "en": "BASE WITH 2 DRAWERS AND MELAMINE SURFACE IN COLOR M5250 · PORCELAIN WASHBASIN TOP 060 · ILLUMINATED MIRROR WITH ADJUSTABLE SETTINGS"
+    "el": "Βάση με 2 συρτάρια και επιφάνεια από μελαμίνη σε χρώμα Μ5250 · Νιπτήρας πορσελάνης TOP 060 · Καθρέπτης φωτιζόμενος με ρυθμίσεις",
+    "en": "Base with 2 drawers and melamine surface in color M5250 · Porcelain washbasin TOP 060 · Illuminated mirror with adjustable settings"
   },
   "formats": [],
   "formatLegend": [],

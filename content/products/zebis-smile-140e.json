@@ -14,19 +14,21 @@
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
     "Its name ends in a Greek capital Epsilon (Ε) as the page prints it; its picture's alt and file name write a Latin E.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The printed text types «ΑΠO» and «MAT» with Latin capitals inside Greek; this record writes them as the Greek «από» and «ματ».",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SMILE 140Ε",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ 4 ΣΥΡΤΑΡΙΑ ΑΠO MDF ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ RAL 7047 MAT-ΕΠΙΦΑΝΕΙΑ ΚΑΙ ΕΤΑΖΕΡΕΣ ΑΠO ΚΟΝ/ΚΕ ΔΡΥΣ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 062-ΚΑΘΡΕΠΤΗΣ ΦΩΤΙΖΟΜΕΝΟΣ ΣΕ ΜΑΥΡΟ ΠΛΑΙΣΙΟ ΜΕ ΡΥΘΜΙΣΕΙΣ.",
-    "en": "BASE ON MDF WITH 4 DRAWERS IN MATTE LACQUER COLOR RAL 7047 · OAK PLYWOOD SURFACE AND SHELVES · TOP 062 PORCELAIN WASHBASIN · ILLUMINATED MIRROR IN BLACK FRAME WITH ADJUSTABLE SETTINGS"
+    "el": "Βάση με 4 συρτάρια από MDF σε χρώμα λάκας RAL 7047 ματ · Επιφάνεια και εταζέρες από κον/κε δρυς · Νιπτήρας πορσελάνης TOP 062 · Καθρέπτης φωτιζόμενος σε μαύρο πλαίσιο με ρυθμίσεις",
+    "en": "Base on MDF with 4 drawers in matte lacquer color RAL 7047 · Oak plywood surface and shelves · TOP 062 porcelain washbasin · Illuminated mirror in black frame with adjustable settings"
   },
   "formats": [],
   "formatLegend": [],

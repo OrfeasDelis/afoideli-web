@@ -17,7 +17,8 @@ import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { provedImage } from "./range.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
-import { checkCopy, checkWords, printedText, textValue, typeset, unprintedSentence } from "./text.ts";
+import { lookAlikeNote, lookAlikesOf, sentenceCaseProblem, transcriptionNote, type LookAlike } from "./sentence-case.ts";
+import { checkCopy, checkWords, printedText, textValue, typeset, unprintedSentence, type Words } from "./text.ts";
 
 type SiteProduct = z.output<typeof ProductSchema>;
 type Download = SiteProduct["downloads"][number];
@@ -29,6 +30,9 @@ export const NO_DESCRIPTION = "The maker prints no description of this product, 
 const CODE = { el: "Κωδικός", en: "Code" } as const;
 const REVIEW =
   "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.";
+/** The same for a product whose description the source prints in Greek (round 17, wave 6: Zebis): only the rest is translated. */
+const REVIEW_GREEK_DESCRIPTION =
+  "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review.";
 
 /** A request-only download of a printed document: its type from the file's extension, no file until rights are cleared. */
 export function requestDownload(ctx: Context, document: CollectedDocumentEntry, label: Download["label"], field: string): Download {
@@ -100,6 +104,11 @@ function documentTitle(ctx: Context, collected: string): string {
   return shown;
 }
 
+/** Whether the product prints its description in Greek (wave 5: Zebis), its English elsewhere. */
+function printsGreek(product: CollectedProductEntry): boolean {
+  return product.description != null && (product as Readonly<Record<string, unknown>>).descriptionLang === "el";
+}
+
 /** A description printed in Greek: the summary is it, and the English the product prints where the sidecar's path says. */
 function greekDescription(ctx: Context, product: CollectedProductEntry, description: string): SiteProduct["summary"] {
   const path = ctx.site.products?.englishDescription;
@@ -124,7 +133,7 @@ function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, 
   }
   const description = product.description ?? null;
   if (description === null) return null;
-  if ((product as Readonly<Record<string, unknown>>).descriptionLang === "el") return greekDescription(ctx, product, description);
+  if (printsGreek(product)) return greekDescription(ctx, product, description);
   const prestige = /\b(premium|luxury|luxurious|exclusive|exclusivity)\b/i.exec(description);
   if (prestige !== null) {
     refuse(ctx.files.collected, `products[${index}].description`, `"${prestige[0].toLowerCase()}" describes prestige; select a summary in products.items of data/site.json`);
@@ -132,6 +141,50 @@ function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, 
   const el = greek(ctx, description);
   checkWords(ctx, `glossary["${description.slice(0, 40)}…"]`, el, printed);
   return typeset({ el, en: description });
+}
+
+/** A transcription in sentence case (round 17, wave 6), checked in each language against the words it transcribes; the digest stops on one that differs. */
+function checkCased(ctx: Context, field: string, printed: Words, cased: Words): void {
+  for (const lang of ["el", "en"] as const) {
+    const problem = sentenceCaseProblem(printed[lang], cased[lang]);
+    if (problem !== null) refuse(ctx.files.site, `${field}.${lang}`, problem);
+  }
+}
+
+/** What the record shows of a text the sidecar may set in sentence case, and the Latin capitals its transcription wrote as Greek. */
+interface Shown<T> {
+  readonly value: T;
+  readonly cased: boolean;
+  readonly lookAlikes: readonly LookAlike[];
+}
+
+/** The type line: the printed English with the glossary's Greek, or the sidecar's sentence case of both (products.typeLines). */
+function typeLineOf(ctx: Context, typeEn: string): Shown<Words> {
+  const printed = { el: greek(ctx, typeEn), en: typeEn };
+  const cased = ctx.site.products?.typeLines[typeEn];
+  if (cased === undefined) return { value: printed, cased: false, lookAlikes: [] };
+  checkCased(ctx, `products.typeLines["${typeEn}"]`, printed, cased);
+  return { value: cased, cased: true, lookAlikes: lookAlikesOf(printed, cased) };
+}
+
+/** The summary: the printed one (summaryOf), or the sidecar's sentence case of it (products.items[].sentenceCase). */
+function shownSummary(ctx: Context, product: CollectedProductEntry, index: number, item: ItemMatch): Shown<SiteProduct["summary"]> {
+  const cased = item.item?.sentenceCase;
+  const field = `products.items["${item.key}"].sentenceCase`;
+  if (cased !== undefined && item.item?.summary !== undefined) refuse(ctx.files.site, field, "give the summary's selection or its sentence case, not both");
+  const printed = summaryOf(ctx, product, index, item);
+  if (cased === undefined) return { value: printed, cased: false, lookAlikes: [] };
+  if (printed === null) refuse(ctx.files.site, field, "the product prints no description to set in sentence case");
+  checkCased(ctx, field, printed, cased);
+  checkCopy(ctx, field, cased, printedText(ctx));
+  return { value: typeset(cased), cased: true, lookAlikes: lookAlikesOf(printed, cased) };
+}
+
+/** The record's `unknown` sentences for what the sidecar set in sentence case: none when it set nothing. */
+function transcriptionNotes(type: Shown<Words>, summary: Shown<SiteProduct["summary"]>): readonly string[] {
+  const found = [...type.lookAlikes, ...summary.lookAlikes];
+  const once = found.filter((pair, index) => found.findIndex((other) => other.printed === pair.printed) === index);
+  return [transcriptionNote(type.cased, summary.cased), lookAlikeNote(once)].filter((line): line is string => line !== null);
 }
 
 /** The words of the printed English that name each use (S-04): a use the sidecar lists must be one its type line names. */
@@ -243,7 +296,9 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   const slug = productSlug(ctx, product);
   const typeEn = item.item?.type ?? product.type;
   if (!product.type.includes(typeEn)) refuse(ctx.files.site, `products.items["${item.key}"].type`, `"${typeEn}" is not in the printed type "${product.type}"`);
-  const type = { el: greek(ctx, typeEn), en: typeEn };
+  const typeLine = typeLineOf(ctx, typeEn);
+  const type = typeLine.value;
+  const summary = shownSummary(ctx, product, index, item);
   const unlabelled = product.specs.filter((spec) => spec.label === null).map((spec) => spec.value);
   const kinds = products.imageKinds;
   const untied = untiedPictures(ctx, product, item);
@@ -277,8 +332,9 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     ...(codeLeftOut === undefined ? [] : [codeLeftOut]),
     ...(item.item?.unknown ?? []),
     ...(item.item?.untied ?? []).map((entry) => entry.note),
+    ...transcriptionNotes(typeLine, summary),
     ...(ctx.site.variantProducts?.unknown ?? []),
-    ...(ctx.site.copy.greek === "translated" ? [REVIEW] : []),
+    ...(ctx.site.copy.greek === "translated" ? [printsGreek(product) ? REVIEW_GREEK_DESCRIPTION : REVIEW] : []),
   ];
   const flags = item.item?.flags ?? [];
   const uses = usesOf(ctx, product, item);
@@ -299,7 +355,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     category: ctx.site.category,
     type,
     ...(uses === undefined ? {} : { use: [...uses] }),
-    summary: summaryOf(ctx, product, index, item),
+    summary: summary.value,
     ...(parts === undefined ? {} : { finishParts: parts }),
     formats: [],
     formatLegend: [],
@@ -346,6 +402,10 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   const types = new Set(products.map((product) => product.type));
   const strayType = Object.keys(ctx.site.products.uses).find((type) => !types.has(type));
   if (strayType !== undefined) refuse(ctx.files.site, `products.uses["${strayType}"]`, `no product of collected.json prints the type "${strayType}"`);
+  // Round 17, wave 6: a type line set in sentence case is one a product shows (its printed line, or the part its item keeps).
+  const shownTypes = new Set(products.map((product) => itemOf(ctx, product).item?.type ?? product.type));
+  const strayLine = Object.keys(ctx.site.products.typeLines).find((type) => !shownTypes.has(type));
+  if (strayLine !== undefined) refuse(ctx.files.site, `products.typeLines["${strayLine}"]`, `no product of collected.json prints the type "${strayLine}"`);
   const mapped = products.map((product, index) => mapProduct(ctx, product, index, sources));
   const slugs = mapped.map(({ record }) => record.slug);
   const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);

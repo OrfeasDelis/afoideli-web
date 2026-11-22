@@ -49,9 +49,19 @@
     "imageMode": "context",
     "slugPrefix": "zebis",
     "englishDescription": "catalogueEn.description",
+    "typeLines": {
+      "BATHROOM FURNITURE": {
+        "el": "Έπιπλα μπάνιου",
+        "en": "Bathroom furniture"
+      }
+    },
     "items": {
       "MATRIX 070": {
         "slug": "matrix-070",
+        "sentenceCase": {
+          "el": "Βάση με συρτάρι push open σε χρώμα λάκας 7036 ματ από MDF και επιφάνεια solid 12mm · Νιπτήρας πορσελάνης TOP 046 · Καθρέπτης φωτιζόμενος με ρυθμίσεις",
+          "en": "Matte lacquer base in color 7036 with push-to-open drawer in MDF with solid surface 12mm · TOP 046 porcelain washbasin · Illuminated mirror with adjustable settings"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -73,6 +83,10 @@
       },
       "MATRIX 090": {
         "slug": "matrix-090",
+        "sentenceCase": {
+          "el": "Βάση με συρτάρι push open και καθρέπτης εσωτερικά σε πλαίσιο από χρώμα μελαμίνης Μ5230 · Νιπτήρας πορσελάνης MATRIX 090 με φωτιστικό",
+          "en": "Base with push-to-open drawer and mirror in internal frame in melamine color M5230 · MATRIX 090 porcelain washbasin with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -94,6 +108,10 @@
       },
       "SENTIMENTI 080": {
         "slug": "sentimenti-080",
+        "sentenceCase": {
+          "el": "Βάση με 2 συρτάρια και καθρέπτης σε πλαίσιο αλουμινίου μαύρο ματ ανακλινόμενος με ερμάριο σε χρώμα μελαμίνης Μ5230 · Νιπτήρας πορσελάνης ELEGANCE 080 με φωτιστικό",
+          "en": "Base with 2 drawers and mirror in matt black aluminium frame tilting with cabinet in melamine color M5230 · ELEGANCE 080 porcelain washbasin with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -115,6 +133,10 @@
       },
       "SMILE 050": {
         "slug": "smile-050",
+        "sentenceCase": {
+          "el": "Βάση με ανάκλιση/συρτάρι και καθρέπτης με ερμάριο από MDF σε χρώμα λάκας RAL 7047 ματ · Νιπτήρας πορσελάνης SMILE 050 με φωτιστικό",
+          "en": "Matte lacquer base in color RAL 7047 with tilt/drawer and mirror cabinet in MDF · SMILE 050 porcelain washbasin with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -136,6 +158,10 @@
       },
       "SMILE 050ME": {
         "slug": "smile-050me",
+        "sentenceCase": {
+          "el": "Βάση με 2 συρτάρια και επιφάνεια μελαμίνης Μ3510 · Νιπτήρας πορσελάνης TOP 040 · Καθρέπτης σε πλαίσιο αλουμινίου μαύρο με φωτιστικό",
+          "en": "Base with 2 drawers and melamine surface M3510 – TOP 040 porcelain washbasin · Mirror in black aluminium frame with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -157,6 +183,10 @@
       },
       "SMILE 060": {
         "slug": "smile-060",
+        "sentenceCase": {
+          "el": "Βάση με ανάκλιση/συρτάρι και καθρέπτης με ερμάριο σε χρώμα μελαμίνης Μ5250 · Νιπτήρας πορσελάνης SMILE 060 με φωτιστικό",
+          "en": "Melamine base with tilt/drawer and mirror cabinet in color M5250 · SMILE 060 porcelain washbasin with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -178,6 +208,10 @@
       },
       "SMILE 061": {
         "slug": "smile-061",
+        "sentenceCase": {
+          "el": "Βάση με ανάκλιση σε μελαμίνη Μ3230 · Νιπτήρας πορσελάνης SMILE 061 · Καθρέπτης με γυάλινη εταζέρα με φωτιστικό",
+          "en": "Melamine M3230 base with tilt · SMILE 061 porcelain washbasin · Mirror with glass shelf and light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -199,6 +233,10 @@
       },
       "SMILE 061E": {
         "slug": "smile-061e",
+        "sentenceCase": {
+          "el": "Βάση με συρτάρι από κον/κε δρυς χρώματος D1013 και επιφάνεια solid 12mm · Νιπτήρας πορσελάνης TOP 040 · Καθρέπτης σε μαύρο πλαίσιο μεταλλικό και φωτιζόμενος με ρυθμίσεις",
+          "en": "Oak plywood base with drawer in color D1013 and solid surface 12mm · TOP 040 porcelain washbasin · Illuminated mirror in black metal frame with adjustable settings"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -220,6 +258,10 @@
       },
       "SMILE 070": {
         "slug": "smile-070",
+        "sentenceCase": {
+          "el": "Βάση με ανάκλιση/συρτάρι και καθρέπτης με ερμάριο από MDF σε χρώμα λάκας RAL 7046 ματ · Νιπτήρας πορσελάνης SMILE 070 με φωτιστικό",
+          "en": "Base in matte lacquer color RAL 7046 with tilt/drawer and mirror cabinet in MDF · SMILE 070 porcelain washbasin with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -241,6 +283,10 @@
       },
       "SMILE 080E": {
         "slug": "smile-080e",
+        "sentenceCase": {
+          "el": "Βάση με 2 συρτάρια και καθρέπτης σε πλαίσιο από MDF λάκα ματ λευκή · Επιφάνεια solid 12mm · Νιπτήρας πορσελάνης TOP 046 με φωτιστικό",
+          "en": "Matte white lacquer base with two drawers and mirror in MDF frame · Solid surface 12mm · TOP 046 porcelain washbasin with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -262,6 +308,10 @@
       },
       "SMILE 090": {
         "slug": "smile-090",
+        "sentenceCase": {
+          "el": "Βάση με ανάκλιση/συρτάρι και καθρέπτης με ερμάριο σε χρώμα μελαμίνης Μ4200 · Νιπτήρας πορσελάνης SMILE 090 με φωτιστικό",
+          "en": "Melamine base with tilt/drawer and mirror cabinet in color M4200 · SMILE 090 porcelain washbasin with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -283,6 +333,10 @@
       },
       "SMILE 100": {
         "slug": "smile-100",
+        "sentenceCase": {
+          "el": "Βάση με ανάκλιση/συρτάρι και καθρέπτης με ερμάριο σε χρώμα μελαμίνης Μ3800 · Νιπτήρας πορσελάνης SMILE 100",
+          "en": "Melamine base with tilt/drawer and melamine mirror cabinet in color M3800 · SMILE 100 porcelain washbasin"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -304,6 +358,10 @@
       },
       "SMILE 100Ε": {
         "slug": "smile-100e",
+        "sentenceCase": {
+          "el": "Βάση με 2 συρτάρια από κον/κε δρυς χρώματος D1009 · Επιφάνεια κεραμική SLATE GREY 12mm · Νιπτήρας πορσελάνης TOP 062 · Καθρέπτης φωτιζόμενος με ρυθμίσεις και μεγεθυντικό καθρέπτη φωτιζόμενο",
+          "en": "Oak plywood base in color D1009 with two drawers · SLATE GREY ceramic surface 12mm · TOP 062 porcelain washbasin · Illuminated mirror with adjustable settings and illuminated magnifying mirror"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
@@ -326,6 +384,10 @@
       },
       "SMILE 120": {
         "slug": "smile-120",
+        "sentenceCase": {
+          "el": "Βάση με ανάκλιση/συρτάρι και πλαϊνή πόρτα με ράφι και καθρέπτης με ερμάριο από MDF σε χρώμα λάκας 9003 · Νιπτήρας πορσελάνης SMILE 120",
+          "en": "MDF base with tilt/drawer and side door with shelf and MDF mirror cabinet in lacquer color 9005 · SMILE 120 porcelain washbasin"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
@@ -351,6 +413,10 @@
       },
       "SMILE 120Ε": {
         "slug": "smile-120e",
+        "sentenceCase": {
+          "el": "Βάση με 2 συρτάρια και επιφάνεια από μελαμίνη σε χρώμα Μ5250 · Νιπτήρας πορσελάνης TOP 060 · Καθρέπτης φωτιζόμενος με ρυθμίσεις",
+          "en": "Base with 2 drawers and melamine surface in color M5250 · Porcelain washbasin TOP 060 · Illuminated mirror with adjustable settings"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
@@ -373,6 +439,10 @@
       },
       "SMILE 140Ε": {
         "slug": "smile-140e",
+        "sentenceCase": {
+          "el": "Βάση με 4 συρτάρια από MDF σε χρώμα λάκας RAL 7047 ματ · Επιφάνεια και εταζέρες από κον/κε δρυς · Νιπτήρας πορσελάνης TOP 062 · Καθρέπτης φωτιζόμενος σε μαύρο πλαίσιο με ρυθμίσεις",
+          "en": "Base on MDF with 4 drawers in matte lacquer color RAL 7047 · Oak plywood surface and shelves · TOP 062 porcelain washbasin · Illuminated mirror in black frame with adjustable settings"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
@@ -395,6 +465,10 @@
       },
       "SMILE 170Ε": {
         "slug": "smile-170e",
+        "sentenceCase": {
+          "el": "Βάση με 4 συρτάρια και ερμάριο από μελαμίνη σε χρώμα Μ3980 · Καλάθι απλύτων συρόμενο · Επιφάνεια κεραμική SLATE BLACK 12mm · Νιπτήρες πορσελάνης ISVEA 050 · Καθρέπτες σε πλαίσιο αλουμινίου μαύρο με φωτιστικά",
+          "en": "Melamine base with 4 drawers and cabinet in color M3980 · Sliding laundry basket · SLATE BLACK ceramic surface 12mm · ISVEA 050 porcelain washbasins · Mirrors in black aluminium frame with adjustable settings"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
@@ -417,6 +491,10 @@
       },
       "SYSTEMA 043": {
         "slug": "systema-043",
+        "sentenceCase": {
+          "el": "Βάση με ανοιγόμενη πόρτα και ραφιέρα · Νιπτήρας πορσελάνης SYSTEMA 043 · Καθρέπτης με ερμάριο · Χρώμα λάκας λευκή ματ από MDF με φωτιστικό",
+          "en": "Base with hinged door and shelving unit · SYSTEMA 043 porcelain washbasin · Mirror with cabinet · MDF in matt white lacquer with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -438,6 +516,10 @@
       },
       "SYSTEMA 060": {
         "slug": "systema-060",
+        "sentenceCase": {
+          "el": "Βάση με συρτάρι και ραφιέρα · Νιπτήρας πορσελάνης ISVEA 060 · Καθρέπτης με ερμάριο · Χρώμα σε μελαμίνη Μ3800 με φωτιστικό",
+          "en": "Base with drawer and shelving unit · ISVEA 060 porcelain washbasin · Mirror with cabinet · Melamine color M3800 with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -459,6 +541,10 @@
       },
       "SYSTEMA 090": {
         "slug": "systema-090",
+        "sentenceCase": {
+          "el": "Βάση με συρτάρι και ραφιέρα · Νιπτήρας πορσελάνης ISVEA 090 · Καθρέπτης με ερμάριο · Χρώμα σε κον/κε δρυς D1004 με φωτιστικό",
+          "en": "Base with drawer and shelving unit · ISVEA 090 porcelain washbasin · Mirror with cabinet · Color in oak plywood D1004 with light"
+        },
         "unknown": [
           "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
           "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact."
@@ -525,6 +611,7 @@
   "notes": [
     "Built by /tmp/r17/build/w5/smile.py in wave 5, before any picture was on this machine; on 2026-11-21 the Records track viewed all 64 pictures and wrote each model's alt texts from them (/tmp/r17b/scripts/smile.py).",
     "A light is named in an alt text only where the model's description prints one (SMILE 100 and SMILE 120 print none, though a light shows in their photographs).",
-    "The fact «20 models» is gone: the page's head already counts the 20 products (2026-11-21, from the page as seen)."
+    "The fact «20 models» is gone: the page's head already counts the 20 products (2026-11-21, from the page as seen).",
+    "Round 17, wave 6 (the owner's answer of 22 November: «Set them in sentence case with accents; codes and model names stay as printed»): each model's description (products.items[].sentenceCase) and the type line (products.typeLines) are set in sentence case; the digest checks each against the printed capitals, which collected.json keeps. Kept as printed: the codes (the melamine codes with the Greek capital Mu the pages print, «Μ3800»; the lacquer codes «7036», «9003», «RAL 7047»; the plywood codes «D1013»), the model and washbasin names (SMILE 100, MATRIX 090, ELEGANCE 080, ISVEA 050, TOP 046), the ceramic colour names SLATE GREY and SLATE BLACK, and MDF. In lower case: every Greek word, «push open» and «solid» (the white surface's material, which the English catalogue calls «SOLID SURFACE»). The Latin capitals the pages type inside Greek words («ME», «ΑΠO», «ΣΥΡΤΑΡΙA», «MAT») are written as the Greek letters they stand for. The parts the Greek separates with hyphens are separated with « · », as the record joins the English catalogue's lines, each part starting with a capital; SMILE 100Ε's mirror, which the English catalogue breaks over two lines, is read as one phrase."
   ]
 }

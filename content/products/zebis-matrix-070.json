@@ -13,19 +13,21 @@
   "unknown": [
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The printed text types «ME» and «ΑΠO» with Latin capitals inside Greek; this record writes them as the Greek «με» and «από».",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "MATRIX 070",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ME ΣΥΡΤΑΡΙ PUSH OPEN ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ 7036 ΜΑΤ ΑΠO MDF ΚΑΙ ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046 -ΚΑΘΡΕΠΤΗΣ ΦΩΤΙΖΟΜΕΝΟΣ ΜΕ ΡΥΘΜΙΣΕΙΣ",
-    "en": "MATTE LACQUER BASE IN COLOR 7036 WITH PUSH-TO-OPEN DRAWER IN MDF WITH SOLID SURFACE 12mm · TOP 046 PORCELAIN WASHBASIN · ILLUMINATED MIRROR WITH ADJUSTABLE SETTINGS"
+    "el": "Βάση με συρτάρι push open σε χρώμα λάκας 7036 ματ από MDF και επιφάνεια solid 12mm · Νιπτήρας πορσελάνης TOP 046 · Καθρέπτης φωτιζόμενος με ρυθμίσεις",
+    "en": "Matte lacquer base in color 7036 with push-to-open drawer in MDF with solid surface 12mm · TOP 046 porcelain washbasin · Illuminated mirror with adjustable settings"
   },
   "formats": [],
   "formatLegend": [],

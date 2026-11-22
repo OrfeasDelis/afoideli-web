@@ -14,7 +14,9 @@
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
     "Its photograph shows a black base and black cabinet interiors; Zebis's lacquer chart (a picture) shows L9003 as white and L9005 as black. A photograph is not a proof of the code: the flag stays until Zebis confirms.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The printed text types «ΑΠO» with Latin capitals inside Greek; this record writes them as the Greek «από».",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "flags": [
     "SMILE 120's lacquer: «ΛΑΚΑΣ 9003» on its page and in the Greek catalogue, «LACQUER COLOR 9005» in the English catalogue; the model is not published until Zebis confirms it."
@@ -24,12 +26,12 @@
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ/ΣΥΡΤΑΡΙ ΚΑΙ ΠΛΑΙΝΗ ΠΟΡΤΑ ΜΕ ΡΑΦΙ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ ΑΠO MDF ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ 9003-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 120.",
-    "en": "MDF BASE WITH TILT/DRAWER AND SIDE DOOR WITH SHELF AND MDF MIRROR CABINET IN LACQUER COLOR 9005 · SMILE 120 PORCELAIN WASHBASIN"
+    "el": "Βάση με ανάκλιση/συρτάρι και πλαϊνή πόρτα με ράφι και καθρέπτης με ερμάριο από MDF σε χρώμα λάκας 9003 · Νιπτήρας πορσελάνης SMILE 120",
+    "en": "MDF base with tilt/drawer and side door with shelf and MDF mirror cabinet in lacquer color 9005 · SMILE 120 porcelain washbasin"
   },
   "formats": [],
   "formatLegend": [],

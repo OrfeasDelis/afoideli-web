@@ -58,7 +58,21 @@ test("Smile's head holds its room photograph, and no model's cell repeats the ty
   await expect(page.locator(".fb-fit-head__figure img")).toHaveCount(1);
   await expect(page.locator("#photos")).toHaveCount(0);
   await expect(page.locator("#products .fb-fit-cell:visible")).toHaveCount(8);
-  await expect(page.locator("#products")).not.toContainText("ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ");
+  await expect(page.locator("#products")).not.toContainText("Έπιπλα μπάνιου");
+});
+
+// Round 17, wave 6 (the owner's answer of 22 November): Zebis prints the descriptions and the type line in capitals; the
+// page reads them in sentence case, Greek accents restored, the codes and names as printed (a melamine code keeps the
+// Greek capital Mu the page prints).
+test("a Smile model's description and type line read in sentence case, codes and names as printed, in Greek and English", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/products/zebis-smile-100");
+  await expect(page.locator("main")).toContainText("Βάση με ανάκλιση/συρτάρι και καθρέπτης με ερμάριο σε χρώμα μελαμίνης Μ3800 · Νιπτήρας πορσελάνης SMILE 100");
+  await expect(page.locator("main")).toContainText("Έπιπλα μπάνιου");
+  await expect(page.locator("main")).not.toContainText("ΒΑΣΗ ΜΕ");
+  await openHydrated(page, "/en/products/zebis-smile-100");
+  await expect(page.locator("main")).toContainText("Melamine base with tilt/drawer and melamine mirror cabinet in color M3800 · SMILE 100 porcelain washbasin");
+  await expect(page.locator("main")).toContainText("Bathroom furniture");
 });
 
 test("a Smile model's dimensioned drawing is contained on its stage, its room photograph left to cover it", async ({ page }) => {

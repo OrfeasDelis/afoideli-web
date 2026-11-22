@@ -13,19 +13,20 @@
   "unknown": [
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SYSTEMA 060",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ ΣΥΡΤΑΡΙ ΚΑΙ ΡΑΦΙΕΡΑ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ ISVEA 060 -ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ-ΧΡΩΜΑ ΣΕ ΜΕΛΑΜΙΝΗ Μ3800 ΜΕ ΦΩΤΙΣΤΙΚΟ",
-    "en": "BASE WITH DRAWER AND SHELVING UNIT · ISVEA 060 PORCELAIN WASHBASIN · MIRROR WITH CABINET · MELAMINE COLOR M3800 WITH LIGHT"
+    "el": "Βάση με συρτάρι και ραφιέρα · Νιπτήρας πορσελάνης ISVEA 060 · Καθρέπτης με ερμάριο · Χρώμα σε μελαμίνη Μ3800 με φωτιστικό",
+    "en": "Base with drawer and shelving unit · ISVEA 060 porcelain washbasin · Mirror with cabinet · Melamine color M3800 with light"
   },
   "formats": [],
   "formatLegend": [],

@@ -210,6 +210,12 @@ const ProductItem = z.strictObject({
   type: NonEmpty.optional(),
   /** The summary: whole sentences of the printed description in English, and their Greek. */
   summary: Copy.optional(),
+  /**
+   * Round 17, wave 6 (the owner's answer of 22 November: «Set them in sentence case with accents; codes and model names stay
+   * as printed»): its description, printed in capitals, set in sentence case in each language (sentence-case.ts checks it
+   * against the printed text); collected.json keeps the capitals.
+   */
+  sentenceCase: Copy.optional(),
   /** The product's slug after the collection's, when its code would make a poor one. */
   slug: Slug.optional(),
   /** The photograph its card shows, one of its own. */
@@ -330,6 +336,11 @@ export const SiteSidecarSchema = z.strictObject({
        * them; a line not given here lists none, and the page groups it by its words.
        */
       uses: z.record(z.string(), Uses).default({}),
+      /**
+       * Round 17, wave 6: a type line printed in capitals, by the line as collected.json prints it, set in sentence case: its
+       * English the printed line's words, its Greek the glossary's (sentence-case.ts checks both).
+       */
+      typeLines: z.record(z.string(), Copy).default({}),
       /**
        * Where a product printed with its description in Greek (`descriptionLang` "el", wave 5: Zebis) prints its English: a
        * dotted path on the product to a text or a list of printed lines. The summary is the Greek and that English, as printed.

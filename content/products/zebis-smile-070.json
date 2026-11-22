@@ -13,19 +13,21 @@
   "unknown": [
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Επιφάνειες», «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The printed text types «ΑΠO» with Latin capitals inside Greek; this record writes them as the Greek «από».",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SMILE 070",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ ΑΝΑΚΛΙΣΗ/ΣΥΡΤΑΡΙ ΚΑΙ ΚΑΘΡΕΠΤΗΣ ΜΕ ΕΡΜΑΡΙΟ ΑΠO MDF ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ RAL 7046 ΜΑΤ-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ SMILE 070  ΜΕ ΦΩΤΙΣΤΙΚΟ",
-    "en": "BASE IN MATTE LACQUER COLOR RAL 7046 WITH TILT/DRAWER AND MIRROR CABINET IN MDF · SMILE 070 PORCELAIN WASHBASIN WITH LIGHT"
+    "el": "Βάση με ανάκλιση/συρτάρι και καθρέπτης με ερμάριο από MDF σε χρώμα λάκας RAL 7046 ματ · Νιπτήρας πορσελάνης SMILE 070 με φωτιστικό",
+    "en": "Base in matte lacquer color RAL 7046 with tilt/drawer and mirror cabinet in MDF · SMILE 070 porcelain washbasin with light"
   },
   "formats": [],
   "formatLegend": [],

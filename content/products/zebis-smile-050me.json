@@ -13,19 +13,20 @@
   "unknown": [
     "No code per model is printed, nor which of its colour charts' codes it is offered in; its page shows the charts «Κόντρα Πλακέ», «Λάκα», «Μελαμίνη».",
     "Its sizes are printed only in its drawing (in its gallery, no unit printed) and, for its washbasin, in the catalogue without a unit; none is stated as a fact.",
-    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+    "Its type line and description are set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
+    "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "SMILE 050ME",
   "brand": "zebis",
   "collection": "zebis-smile",
   "category": "furniture",
   "type": {
-    "el": "ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ",
-    "en": "BATHROOM FURNITURE"
+    "el": "Έπιπλα μπάνιου",
+    "en": "Bathroom furniture"
   },
   "summary": {
-    "el": "ΒΑΣΗ ΜΕ 2 ΣΥΡΤΑΡΙΑ ΚΑΙ ΕΠΙΦΑΝΕΙΑ ΜΕΛΑΜΙΝΗΣ Μ3510-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 040-ΚΑΘΡΕΠΤΗΣ ΣΕ ΠΛΑΙΣΙΟ ΑΛΟΥΜΙΝΙΟΥ ΜΑΥΡΟ ΜΕ ΦΩΤΙΣΤΙΚΟ",
-    "en": "BASE WITH 2 DRAWERS AND MELAMINE SURFACE M3510 – TOP 040 PORCELAIN WASHBASIN · MIRROR IN BLACK ALUMINIUM FRAME WITH LIGHT"
+    "el": "Βάση με 2 συρτάρια και επιφάνεια μελαμίνης Μ3510 · Νιπτήρας πορσελάνης TOP 040 · Καθρέπτης σε πλαίσιο αλουμινίου μαύρο με φωτιστικό",
+    "en": "Base with 2 drawers and melamine surface M3510 – TOP 040 porcelain washbasin · Mirror in black aluminium frame with light"
   },
   "formats": [],
   "formatLegend": [],
