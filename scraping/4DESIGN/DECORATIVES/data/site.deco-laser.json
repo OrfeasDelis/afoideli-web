@@ -43,6 +43,13 @@
     },
     {
       "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "250 MM"
+    },
+    {
+      "label": {
         "el": "Τύποι φινιρίσματος",
         "en": "Finish types"
       },
@@ -300,6 +307,7 @@
   },
   "notes": [
     "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
-    "Seen in wave 5 (downloaded files, Records E): the 16 pattern pictures are the maker's line drawings of the engraved patterns. Nine files are named for another word than their pattern (TRACE: GROVIGLIO, MORPH: MARTELLATO, SCACCO: GEOMETRICO-2, GRID: GEOMETRICO-1, HERBA: CANNETO, FOREST: BOSCO, FLORA: ANEMONE, LOGO: 4D, IVY: ABSTRACT). Each is tied: in the saved page's HTML every pattern is one loop item holding its picture, its heading and its «technical sheet» button, and each picture shows what its heading names (a check for SCACCO, a grid for GRID, reeds for HERBA, foliage for FOREST, flowers for FLORA, the 4Design mark for LOGO, a vine for IVY, a tangle of lines for TRACE, a hammered relief for MORPH). None is left untied. The card and the hero (the page's «logo 4d») show the LOGO engraving on light wood. Unused: the close-up under «Product information» (a blue panel with engraved arcs beside an oak one), which names no pattern."
+    "Seen in wave 5 (downloaded files, Records E): the 16 pattern pictures are the maker's line drawings of the engraved patterns. Nine files are named for another word than their pattern (TRACE: GROVIGLIO, MORPH: MARTELLATO, SCACCO: GEOMETRICO-2, GRID: GEOMETRICO-1, HERBA: CANNETO, FOREST: BOSCO, FLORA: ANEMONE, LOGO: 4D, IVY: ABSTRACT). Each is tied: in the saved page's HTML every pattern is one loop item holding its picture, its heading and its «technical sheet» button, and each picture shows what its heading names (a check for SCACCO, a grid for GRID, reeds for HERBA, foliage for FOREST, flowers for FLORA, the 4Design mark for LOGO, a vine for IVY, a tangle of lines for TRACE, a hammered relief for MORPH). None is left untied. The card and the hero (the page's «logo 4d») show the LOGO engraving on light wood. Unused: the close-up under «Product information» (a blue panel with engraved arcs beside an oak one), which names no pattern.",
+    "Round 17, wave 6: the key fact «Ελάχιστη ακτίνα κάμψης / Minimum bending radius» is the line's «MINIMUM BENDING RADIUS 250 MM», as its page prints it (raw/www.4designsrl.it_en_products_deco-laser.md, seen on 2026-11-22); the line has no technical sheet, so its page is the only source."
   ]
 }

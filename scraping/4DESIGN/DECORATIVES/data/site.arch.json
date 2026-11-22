@@ -43,6 +43,13 @@
     },
     {
       "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "100 MM"
+    },
+    {
+      "label": {
         "el": "Τύποι φινιρίσματος",
         "en": "Finish types"
       },
@@ -190,6 +197,10 @@
         "key": "millSpacing"
       }
     },
+    "cardFacts": [
+      "finishThickness",
+      "millSpacing"
+    ],
     "items": {
       "ARCH S3P3": {
         "unknown": [
@@ -372,6 +383,8 @@
   "notes": [
     "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
     "Seen in wave 5 (downloaded files, Records E): the 18 pattern pictures are the maker's dimensioned profile drawings on a grey ground, each printing the height and spacing its sheet gives and drawn as the build-ups its sheet lists; each is tied by its place directly above the pattern's heading and by those printed dimensions. Every pattern's sheet (page 1) and the product sheet's page for it were read rendered; all values agree with collected.json. The card is a close view of horizontal flutes; the hero is the product sheet's cover, labelled «Arch S6P10 SP» on the page; the two portraits are the Decoratives page's project photographs captioned «arch s15p28» and «arch s6p30», each also page 2 of that pattern's own sheet. The render under «Product information» (arch__radius_render.webp, recorded as kind drawing) shows a fluted panel's corner and names no pattern: unused.",
-    "Each pattern's drawing was compared with its sheet: the height it prints is the sheet's finish thickness and the spacings it prints are the sheet's mill spacing, but for ARCH S11P37, whose drawing prints «11,2» against the sheet's «10,4 mm» (its finish thickness is withheld)."
+    "Each pattern's drawing was compared with its sheet: the height it prints is the sheet's finish thickness and the spacings it prints are the sheet's mill spacing, but for ARCH S11P37, whose drawing prints «11,2» against the sheet's «10,4 mm» (its finish thickness is withheld).",
+    "Round 17, wave 6: the key fact «Ελάχιστη ακτίνα κάμψης / Minimum bending radius» is the line's «MINIMUM BENDING RADIUS 100 MM», as its page prints it (raw/www.4designsrl.it_en_products_arch.md, seen on 2026-11-22); ARCH_8SET.pdf prints «Raggio minimo di curvatura / Minimum radius size 100 mm» on page 3, seen rendered, and the same on all 18 pattern pages (3 to 37) by its text layer.",
+    "Round 17, wave 6: products.cardFacts: each pattern's card states its finish thickness and mill spacing (its key facts on those fields, as its page states them), which tell the line's patterns apart; the bending radius is the same on every pattern, so no card states it. The values the record withholds stay off the cards."
   ]
 }

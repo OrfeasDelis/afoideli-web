@@ -156,6 +156,9 @@
         "key": "millSpacing"
       }
     },
+    "cardFacts": [
+      "millSpacing"
+    ],
     "items": {
       "BLUES": {
         "alts": {
@@ -250,6 +253,8 @@
   },
   "notes": [
     "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
-    "Seen in wave 5 (downloaded files, Records E): the 7 pattern pictures are the maker's dimensioned drawings, a section and a front view of the grooves; each is tied by its place directly above the pattern's heading and by the section its sheet draws. The seven pattern pages of 4Design_GEOMETRIC_COVER.pdf were read rendered; each pattern's own sheet holds the same text. The hero, labelled «Swing» on the page, is the photograph of SWING's sheet page (page 13). The card shows a lattice of grooves named by no source. Unused: the close-up under «Product information» (a bicycle saddle before the HIP HOP pattern, the photograph of HIP HOP's sheet page 5), which has no slot; and the Decoratives page's project photograph captioned «swing», a reception desk whose diagonal and vertical grooves do not show SWING's horizontal V-grooves beyond doubt."
+    "Seen in wave 5 (downloaded files, Records E): the 7 pattern pictures are the maker's dimensioned drawings, a section and a front view of the grooves; each is tied by its place directly above the pattern's heading and by the section its sheet draws. The seven pattern pages of 4Design_GEOMETRIC_COVER.pdf were read rendered; each pattern's own sheet holds the same text. The hero, labelled «Swing» on the page, is the photograph of SWING's sheet page (page 13). The card shows a lattice of grooves named by no source. Unused: the close-up under «Product information» (a bicycle saddle before the HIP HOP pattern, the photograph of HIP HOP's sheet page 5), which has no slot; and the Decoratives page's project photograph captioned «swing», a reception desk whose diagonal and vertical grooves do not show SWING's horizontal V-grooves beyond doubt.",
+    "Round 17, wave 6: no «Ελάχιστη ακτίνα κάμψης / Minimum bending radius» key fact: the line's page prints none (raw/www.4designsrl.it_en_products_geometric-cover.md and its HTML, seen on 2026-11-22), and neither does its sheet (4Design_GEOMETRIC_COVER.pdf, 14 pages seen rendered at low resolution, and the text layers of it and of the seven pattern sheets 4Design_GC_*.pdf).",
+    "Round 17, wave 6: products.cardFacts: each pattern's card states its mill spacing (its key facts on those fields, as its page states them), which tell the line's patterns apart; the bending radius is the same on every pattern, so no card states it. The values the record withholds stay off the cards."
   ]
 }

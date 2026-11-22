@@ -160,7 +160,11 @@ export const MaterialImage = z.strictObject({ src: PublicPath.nullable(), swatch
 // ---------------------------------------------------------------- specifications and files
 
 export const FormatRow = z.strictObject({
-  format: NonEmpty,
+  /**
+   * The size as printed; or, where the maker prints it with English words, the printed text in `en` and the same text with
+   * those words in Greek in `el` (round 17, wave 6: Impregnati's «width», «length»; figures, units and marks unchanged).
+   */
+  format: Text,
   thickness: Thickness.nullable(),
   codes: z.record(z.string(), z.string().nullable()),
   grip: z.boolean().optional(),

@@ -114,7 +114,10 @@ export interface MaterialView {
   readonly swatch: string | null;
 }
 
-/** The system's FormatRow: `format` as the supplier prints it (no unit), `thickness` with its unit, codes by option id. */
+/**
+ * The system's FormatRow: `format` as the supplier prints it (no unit), in the page's language where the record gives its
+ * printed English words in Greek (round 17, wave 6), `thickness` with its unit, codes by option id.
+ */
 export interface FormatRowView {
   readonly format: string;
   readonly thickness: string;
@@ -226,7 +229,10 @@ export interface ProductCard {
   readonly type: string;
   /** The product's one-sentence summary, as the record gives it (a composition's door line is read from it). */
   readonly summary: string;
-  /** The facts that tell the product apart, as a source states them; the content records give none yet. */
+  /**
+   * The facts that tell the product apart, as a source states them: its record's card facts (round 17, wave 6: a wall
+   * panel's finish thickness and mill spacing); left out where the record gives none.
+   */
   readonly facts?: readonly string[];
   /** The uses the product's record lists (S-04), in its order; left out when it lists none. */
   readonly uses?: readonly ProductUse[];

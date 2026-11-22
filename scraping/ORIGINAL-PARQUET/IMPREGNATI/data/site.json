@@ -137,6 +137,15 @@
       }
     }
   ],
+  "sizeWords": {
+    "width": "πλάτος",
+    "length": "μήκος"
+  },
+  "sizeFact": false,
+  "thickness": {
+    "use": "mm. 15 (nobile 4 mm.)*",
+    "note": "The English page prints the plank formats' thickness «mm. 15 (nobile 4 mm.)*» and the herringbones' «mm. 15 (nobile 4 mm.)», without the asterisk; the Italian page prints «(nobile 4 mm.)*» for all nine formats and the technical sheet «mm. sp. 15/4*» for all nine (impregnati.pdf, page 1, seen rendered): the collection's thickness is stated once, with the asterisk, whose note («* Nominal top layer +/- 0.5 mm») the legend under the sizes gives. Each format's row keeps the English page's own line."
+  },
   "media": {
     "card": {
       "file": "images/tintonocemiele-ambientazione.jpg",
@@ -205,7 +214,6 @@
     "Five of the sheet's codes break its own pattern, so they would be withheld if the codes were shown: on the Milano Eleganza page, Spina Francese 45° prints «SPUN/RO/S45/MIL/SX» and «SPUN/RO/S45/MIL/RX» and Spina Ungherese 30° prints «SPFR/RO/S30/MIL/SX» and «SPFR/RO/S30/MIL/RX», where the other eight colours print SPFR for the first and SPUN for the second; on the Noce Scuro page, Tre Formati prints «TR/RO/EU/SX» beside «TR/RO/U/RX».",
     "Each code on the sheet has a two-digit figure beside it (54 to 73), the same for every colour, printed under no heading; it may be a list price and is neither recorded nor shown.",
     "No finish is stated: the page says «different finishes» and names none; the brand's Surfaces & Finishes page lists surface aspects and finishes without tying them to Impregnati.",
-    "The page prints each format's size in English words («width 190 mm. – length 1.900 mm»): the Greek page shows them as printed.",
     "The page's symbols picture also prints a fire reaction class «Cfl-s1» and resistance to chemical agents, each «a richiesta» (on request), the FSC® C106780 and PEFC/18-31-932 marks, which the page says cannot both be attributed to one product, and «normativa 11622-1» with its three classes unmarked: none of them is stated here.",
     "The English page captions one slat «Tinto Noce Miele»; the Italian page, the room photograph's caption and the technical sheet (its page 1, seen rendered) name the colour «Noce Miele», the name the record uses."
   ],
@@ -216,6 +224,7 @@
     "Options group: the page heads its slat gallery «Colors» («Colori» on the Italian page).",
     "Brand-wide pictures not used: OP-formati-CORPORATE.jpg (1800×2341, the nine formats drawn as laid, natural oak), grading-criteria.jpg (1000×838, the grade criteria table) and standardprime.jpg and rusticaselect.jpg (400×908, natural oak floors illustrating the two grades).",
     "The two size rows withheld by name carry printedElsewhere in collected.json (what the sheet, the synoptic sheet and the formats drawing print for them); the digest drops withheld rows before it checks leftOut, so leftOut does not name it.",
-    "The hero is the same photograph as the card, framed on the floor and the amphora (the head's frame is 3:2, the photograph 3:4), so its alt text names what that frame shows; the card's names the whole scene."
+    "The hero is the same photograph as the card, framed on the floor and the amphora (the head's frame is 3:2, the photograph 3:4), so its alt text names what that frame shows; the card's names the whole scene.",
+    "Round 17, wave 6: the head states no «Μεγέθη» key fact (sizeFact false), since the band's sizes tab lists the seven formats by name and the key fact repeated them as one long line; the thickness is stated once (thickness), the English page, the Italian page and the sheet having been compared on 2026-11-22 (raw/originalparquet.com_legni-impregnati_lang_en.html, raw/originalparquet.com_legni-impregnati.md, impregnati.pdf page 1 rendered)."
   ]
 }

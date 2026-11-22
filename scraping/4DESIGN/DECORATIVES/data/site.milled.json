@@ -43,6 +43,13 @@
     },
     {
       "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "250 MM"
+    },
+    {
+      "label": {
         "el": "Τύποι φινιρίσματος",
         "en": "Finish types"
       },
@@ -193,6 +200,10 @@
         "key": "millSpacing"
       }
     },
+    "cardFacts": [
+      "finishThickness",
+      "millSpacing"
+    ],
     "items": {
       "MILLED P35F15 S.SLIM": {
         "unknown": [
@@ -349,6 +360,8 @@
   "notes": [
     "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
     "Seen in wave 5 (downloaded files, Records E): the 16 pattern pictures are the maker's dimensioned profile drawings, each drawn as a wooden sheet and a rigid panel; each is tied by its place directly above the pattern's heading and by the widths it prints. Every pattern's sheet (page 1) and MILLED.pdf's page for it were read rendered; all values agree with collected.json. The hero is page 2 of P6F06's sheet (MILLED.pdf, page 16), labelled «milled P6F06 - grey oak finish» on the page; the portraits «Milled p4f04» and «milled p35f15» are page 2 of those patterns' sheets (MILLED.pdf, pages 8 and 28). The render under «Product information» names no pattern: unused.",
-    "Each pattern's drawing was compared with its sheet: the height it prints is the sheet's finish thickness and the widths it prints are the sheet's mill spacing parts, or those parts as the sheet rounds them (MILLED P20F05: drawn 15 and 5,1, printed «5 vuoto + 15 pieno»; MILLED P5F05: drawn 5,15 and 4,85, printed «4,8 vuoto + 5,2 pieno»); no value disagrees."
+    "Each pattern's drawing was compared with its sheet: the height it prints is the sheet's finish thickness and the widths it prints are the sheet's mill spacing parts, or those parts as the sheet rounds them (MILLED P20F05: drawn 15 and 5,1, printed «5 vuoto + 15 pieno»; MILLED P5F05: drawn 5,15 and 4,85, printed «4,8 vuoto + 5,2 pieno»); no value disagrees.",
+    "Round 17, wave 6: the key fact «Ελάχιστη ακτίνα κάμψης / Minimum bending radius» is the line's «MINIMUM BENDING RADIUS 250 MM», as its page prints it (raw/www.4designsrl.it_en_products_milled.md, seen on 2026-11-22); MILLED.pdf prints «Minimum radius size 250 mm» on page 3, seen rendered, and the same on all 16 pattern pages (3 to 33) by its text layer.",
+    "Round 17, wave 6: products.cardFacts: each pattern's card states its finish thickness and mill spacing (its key facts on those fields, as its page states them), which tell the line's patterns apart; the bending radius is the same on every pattern, so no card states it. The values the record withholds stay off the cards."
   ]
 }

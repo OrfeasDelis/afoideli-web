@@ -326,6 +326,15 @@ export const SiteSidecarSchema = z.strictObject({
       imageKinds: z.array(NonEmpty).min(1).optional(),
       /** Every printed label of the products' specs: the family's field it goes to, or left out with the reason. */
       specs: z.record(z.string(), SpecTarget).default({}),
+      /**
+       * The family's fields whose key facts each product's card states (round 17, wave 6: a wall panel's finish thickness and
+       * mill spacing), because they tell the record's products apart; each as «label: value», in the key facts' order.
+       */
+      cardFacts: z
+        .array(NonEmpty)
+        .min(1, { error: "names at least one field" })
+        .refine((keys) => new Set(keys).size === keys.length, { error: "names each field once" })
+        .optional(),
       items: z.record(z.string(), ProductItem).default({}),
       /**
        * The uses each printed type line names (S-04), by the line as collected.json prints it: a product of that line lists
@@ -381,6 +390,24 @@ export const SiteSidecarSchema = z.strictObject({
   withheldFormats: z.array(z.strictObject({ name: NonEmpty, note: NonEmpty })).default([]),
   /** What a mark printed in the sizes or thicknesses means («*»), in words collected.json prints, and their Greek. */
   formatLegend: z.array(z.strictObject({ badge: NonEmpty, meaning: Copy })).default([]),
+  /**
+   * The Greek of English words a printed size holds (round 17, wave 6, the owner's answer: Impregnati's «width», «length»),
+   * each as printed: on Greek pages the words read in Greek, matched whole; the figures, units, punctuation, marks and a
+   * format's name stay as printed, and English pages keep the printed text (size-words.ts). Opt-in: without it every size
+   * stays one printed string. It concerns the size (the row's format and the sizes key fact), not a real size's note.
+   */
+  sizeWords: z.record(NonEmpty, NonEmpty).optional(),
+  /**
+   * Whether the record states its printed sizes as a key fact («Μέγεθος», «Μεγέθη»; default true). False where the band's
+   * sizes tab lists the formats by name and the key fact would repeat them as one long line (round 17, wave 6: Impregnati).
+   */
+  sizeFact: z.boolean().default(true),
+  /**
+   * The one thickness the record states, where its size rows print one thickness in forms that differ only by the format
+   * legend's marks (round 17, wave 6: Impregnati's «mm. 15 (nobile 4 mm.)*» beside «mm. 15 (nobile 4 mm.)»): `use`, one of
+   * the printed forms, as printed; each row keeps its own, and `note`, saying which sources print which, goes to unknown.
+   */
+  thickness: z.strictObject({ use: NonEmpty, note: NonEmpty }).optional(),
   enquiry: z.array(z.enum(ENQUIRY_TYPES)).min(1, { error: "names at least one request type" }),
   unknown: z.array(NonEmpty).default([]),
   flags: z.array(NonEmpty).default([]),
