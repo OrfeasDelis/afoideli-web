@@ -150,7 +150,7 @@ describe("a product page's trail", () => {
     vi.stubGlobal("IntersectionObserver", class { observe(): void {} unobserve(): void {} disconnect(): void {} });
     const page = await loadProductPage("treemme-aurelia-it-2c11-cc-au-zz", locale);
     if (page === null) throw new Error("no Aurelia product");
-    const { container } = renderClient(<ProductSheet product={page.view} configurator={page.slots.configurator} />, { locale });
+    const { container } = renderClient(<ProductSheet product={page.view} />, { locale });
     const crumbs = [...container.querySelectorAll(".crumb a")].map((link) => [link.textContent, link.getAttribute("href")]);
     const prefix = locale === "el" ? "" : "/en";
     expect(crumbs).toEqual([

@@ -49,7 +49,7 @@ async function productPage(slug: string, locale: Locale): Promise<ProductPageDat
 }
 
 function ProductPageOf({ page }: { readonly page: ProductPageData }): ReactElement {
-  return <ProductSheet product={page.view} configurator={page.slots.configurator} />;
+  return <ProductSheet product={page.view} />;
 }
 
 /** A link's page, without its query and its fragment. */
@@ -110,8 +110,8 @@ describe("the «Στη φωτογραφία» rows", () => {
 });
 
 describe("the product pages", () => {
-  /** Every demo product, Octo X, and one record product of each brand with records. */
-  const SHOWN = [...DEMO_PRODUCT_SLUGS, "zucchetti-octo-x", "fantini-nostromo-24028436", "ceramica-cielo-itaca-oval-washbasin", "zucchetti-zox564"];
+  /** Every demo product and one record product of each brand with records (Octo X's address has no sheet: it leads to its collection page, D-09). */
+  const SHOWN = [...DEMO_PRODUCT_SLUGS, "fantini-nostromo-24028436", "ceramica-cielo-itaca-oval-washbasin", "zucchetti-zox564"];
   const CASES = LOCALES.flatMap((locale) => SHOWN.map((slug) => [slug, locale] as const));
 
   it.each(CASES)("%s (%s) links to no removed address, to no \"#\", to no unbuilt page and to no page in the other language, and every product it links to is built", async (slug, locale) => {
