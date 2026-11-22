@@ -14,6 +14,8 @@ echo Installing the packages package-lock.json names (a minute or two)...
 call npm ci || (echo. & echo The install failed. The lines above say why. & pause & exit /b 1)
 copy /y package-lock.json node_modules\.review-lock >nul
 :build
+rem What "next dev" leaves behind in .next\dev can name pages that no longer exist, and the build's type check then fails.
+if exist .next\dev rmdir /s /q .next\dev
 echo.
 echo Building the site...
 call npm run build || (echo. & echo The build failed. The lines above say why. & pause & exit /b 1)
