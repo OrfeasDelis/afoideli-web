@@ -8,12 +8,12 @@
 // the site's messages'.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { Button } from "@/components/ds/Button";
 import { Logo } from "@/components/ds/Logo";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { ErrorContact } from "@/lib/content";
 import { pagePath } from "@/lib/content/routes";
+import { emailLink, phoneLink } from "./contact-links";
 import { useErrorContact } from "./ErrorContact";
 
 /** The showrooms' phones, each under its showroom's name, and the email, as links that call and write. */

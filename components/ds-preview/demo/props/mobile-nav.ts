@@ -3,14 +3,14 @@
 // the language names and the showrooms' first phones from AfoiDeli.demo and its dictionary, and links everything to
 // "#". MobileNav takes the sections, the optional accordion, the language addresses and each showroom's name and phone
 // link as a view gives them (SITE_PLAN.md 1.2): here they are the system's own, the phone links built as the system
-// builds them (showroom-card.ts).
+// builds them (components/site/contact-links.ts).
 import * as z from "zod";
 import type { MobileNavProducts, MobileNavProps, MobileNavShowroom } from "@/components/ds/MobileNav";
 import type { LinkView } from "@/components/ds/types";
+import { phoneLink } from "@/components/site/contact-links";
 import { demo, localize, required } from "../data";
 import { interfaceWord } from "../words";
 import { Lang } from "../schemas";
-import { phoneLink } from "./showroom-card";
 
 const MobileNavArgs = z.tuple([
   z.strictObject({

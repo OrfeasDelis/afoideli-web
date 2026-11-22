@@ -7,10 +7,10 @@
 import * as z from "zod";
 import type { FooterProps, FooterShowroom } from "@/components/ds/Footer";
 import type { LinkView } from "@/components/ds/types";
+import { phoneLink } from "@/components/site/contact-links";
 import { categoryLabel, demo, resolveShowroom, type DemoShowroom } from "../data";
 import { interfaceWord, registeredText } from "../words";
 import { LangOption, type Lang } from "../schemas";
-import { phoneLink } from "./showroom-card";
 
 const FooterArgs = z.tuple([LangOption]);
 

@@ -4,11 +4,11 @@
 // «Κλείστε ραντεβού» leads: the page's own form on Contact, the showroom's page form on the index.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { ArrowLink } from "@/components/ds/Button";
 import { Media } from "@/components/ds/Media";
 import { ShowroomCard } from "@/components/ds/ShowroomCard";
 import type { ImageView } from "@/components/ds/types";
+import { emailLink, phoneLink } from "@/components/site/contact-links";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { ShowroomView } from "@/lib/content";
 import { showroomPhoto } from "@/lib/showroom-photos";

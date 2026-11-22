@@ -7,13 +7,13 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { emailLink, phoneLink } from "@/components/ds-preview/demo/props/showroom-card";
 import { EnquiryForm } from "@/components/ds/EnquiryForm";
 import type { EnquiryType } from "@/components/ds/EnquiryForm/types";
 import { Icon } from "@/components/ds/Icon";
 import { AddressLines } from "@/components/ds/ShowroomCard";
 import { Go } from "@/components/floor-bath/Mark";
 import { PageHero } from "@/components/floor-bath/PageHero";
+import { emailLink, phoneLink } from "@/components/site/contact-links";
 import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { ShowroomView } from "@/lib/content";
