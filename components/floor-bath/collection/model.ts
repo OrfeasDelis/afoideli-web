@@ -65,6 +65,11 @@ export interface Family {
    * colour pictures are long strips of the wood, 1000×227), shown whole in the system's widest frame (21:9), contained.
    */
   readonly slab: "slab" | "slat";
+  /**
+   * Round 17, wave 5: a collection of exactly one product: the product as a card in the grid, or folded into the head (a
+   * Σκίαστρο collection is its one element: the grid would repeat the page), with a link to its own page.
+   */
+  readonly single: "card" | "fold";
 }
 
 const DEFAULT_FAMILY: Family = {
@@ -78,6 +83,7 @@ const DEFAULT_FAMILY: Family = {
   pictureless: "lines",
   headSplit: 1051,
   slab: "slab",
+  single: "card",
 };
 
 /** The families that differ from the default, by the record's category. */
@@ -111,6 +117,9 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // Round 17, wave 5: parquet takes the tile layout, its colours as slats in the widest frame, its named formats in the
   // band's sizes tab (Original Parquet Impregnati).
   parquet: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", slab: "slat" },
+  // Round 17, wave 5: «Σκίαστρα» take the tile layout, their colours as slabs; a collection that is one element folds it
+  // into the head (Mutina Emisferi).
+  shading: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", single: "fold" },
 };
 
 export function familyOf(category: string | null): Family {

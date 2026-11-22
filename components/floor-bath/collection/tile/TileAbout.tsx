@@ -2,12 +2,13 @@
 // pair, so that none is left alone) on one side; on the other its editorial (kicker, title, text, link) when it has one,
 // else the collection's own heading; then its fact sentences, the facts the head states as label and value, and the line
 // on what the source does not give. The lead stays in the opener, so the split never repeats it. No tabs: a record has
-// one text at most besides its fact sentences, and both show, so nothing the record states waits behind a control.
+// one text at most besides its fact sentences, and both show, so nothing the record states waits behind a control. Round
+// 17, wave 5: a collection that is one element leads from here to the element's own page (ElementLink).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ds/Button";
 import { SIZES_THIRD } from "@/components/ds/Media";
-import type { CollectionView, ImageView } from "@/lib/content";
+import type { CollectionView, ImageView, ProductCard } from "@/lib/content";
 import { FactList, NoteList } from "../HeadParts";
 import type { HeadStatements } from "../model";
 import { CollectionFigure } from "../shared/CollectionFigure";
@@ -23,9 +24,17 @@ export interface TileAboutProps {
   readonly statements: HeadStatements;
   /** What the source does not give (missingNote). */
   readonly note?: string;
+  /** The one element a collection is (single: "fold", round 17, wave 5), whose own page the split leads to. */
+  readonly element?: ProductCard;
 }
 
-export function TileAbout({ view, photos, statements, note }: TileAboutProps): ReactElement {
+/** The link to the page of the one element a collection is: «Σελίδα προϊόντος: Emisferi». */
+export function ElementLink({ element }: { readonly element: ProductCard }): ReactElement {
+  const t = useTranslations("site.collection");
+  return <ArrowLink href={element.href}>{t("productPage", { name: element.name })}</ArrowLink>;
+}
+
+export function TileAbout({ view, photos, statements, note, element }: TileAboutProps): ReactElement {
   const text = aboutText(view, { t: useTranslations("site.collection"), common: useTranslations("site.common") });
   const pair = photos.length > 1;
   return (
@@ -46,6 +55,7 @@ export function TileAbout({ view, photos, statements, note }: TileAboutProps): R
             <NoteList notes={statements.notes} />
             <FactList facts={statements.facts} />
             {note === undefined ? null : <p className="fb-tile-about__note">{note}</p>}
+            {element === undefined ? null : <ElementLink element={element} />}
             {text.link === undefined ? null : <ArrowLink href={text.link.href}>{text.link.label}</ArrowLink>}
           </div>
         </div>

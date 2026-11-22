@@ -15,12 +15,13 @@ import type { ReactElement } from "react";
 import { EnquiryAction } from "@/components/ds/Button";
 import { SaveToggle } from "@/components/ds/SaveButton";
 import { Shown } from "@/components/ds/Shown";
-import type { CollectionView, EnquiryType, ImageView } from "@/lib/content";
+import type { CollectionView, EnquiryType, ImageView, ProductCard } from "@/lib/content";
 import { BrandKicker, FactList, NoteList, useActionLabel } from "../HeadParts";
 import type { HeadStatements } from "../model";
 import { heroRatio, heroWidth } from "../shared/hero-ratio";
 import { openerShape, type OpenerShape } from "../shared/model";
 import { OPENER_SIZES } from "./model";
+import { ElementLink } from "./TileAbout";
 
 export interface TileOpenerProps {
   readonly view: CollectionView;
@@ -33,6 +34,8 @@ export interface TileOpenerProps {
   readonly statements?: HeadStatements;
   /** The line on what the source does not give, with the statements. */
   readonly note?: string;
+  /** The one element a collection is (round 17, wave 5), named with the statements when the panel carries them. */
+  readonly element?: ProductCard;
 }
 
 const TITLE_ID = "collection-title";
@@ -73,9 +76,10 @@ interface OpenerPanelProps {
   readonly cover: ImageView | null;
   readonly statements?: HeadStatements;
   readonly note?: string;
+  readonly element?: ProductCard;
 }
 
-function OpenerPanel({ view, place, request, cover, statements, note }: OpenerPanelProps): ReactElement {
+function OpenerPanel({ view, place, request, cover, statements, note, element }: OpenerPanelProps): ReactElement {
   const action = useActionLabel(request, view.name);
   const lead = view.intro === "" ? view.summary : view.intro;
   return (
@@ -86,6 +90,7 @@ function OpenerPanel({ view, place, request, cover, statements, note }: OpenerPa
       {statements === undefined ? null : <NoteList notes={statements.notes} />}
       {statements === undefined ? null : <FactList facts={statements.facts} />}
       {note === undefined ? null : <p className="fb-tile-opener__note">{note}</p>}
+      {element === undefined ? null : <ElementLink element={element} />}
       <div className="fb-actions">
         <EnquiryAction variant="primary" enquiryHref={view.enquiry.href}>
           {action}
@@ -104,7 +109,7 @@ export function splitStatements(image: ImageView | null): boolean {
   return image !== null && openerShape(image) === "split";
 }
 
-export function TileOpener({ view, place, request, image, statements, note }: TileOpenerProps): ReactElement {
+export function TileOpener({ view, place, request, image, statements, note, element }: TileOpenerProps): ReactElement {
   const carries = splitStatements(image);
   const panel = (
     <OpenerPanel
@@ -114,6 +119,7 @@ export function TileOpener({ view, place, request, image, statements, note }: Ti
       cover={image ?? view.media.card}
       {...(carries && statements !== undefined ? { statements } : {})}
       {...(carries && note !== undefined ? { note } : {})}
+      {...(carries && element !== undefined ? { element } : {})}
     />
   );
   if (image === null) {

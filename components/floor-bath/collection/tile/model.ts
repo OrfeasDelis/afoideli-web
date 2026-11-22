@@ -8,7 +8,7 @@
 // page's language (TileWords, round 17).
 import type { SwatchOption } from "@/components/ds/Swatch";
 import type { Translate } from "@/components/site/i18n";
-import type { CollectionView, ImageView, LinkView } from "@/lib/content";
+import type { CollectionView, ImageView, LinkView, ProductCard } from "@/lib/content";
 import { holdsThreeDElement } from "../fittings/model";
 import { documentsLabel, familyOf, optionsWord, rangeTitle, showsExplorer, showsSizes, type Family, type HeadStatements, type ProductGrouping } from "../model";
 import type { OpenerShape } from "../shared/model";
@@ -113,17 +113,31 @@ export interface RangeTab {
   readonly label: string;
 }
 
+/** A record's labels for its size, as Greek and English records write them. */
+const SIZE_LABELS: readonly string[] = ["μέγεθος", "μεγέθη", "size", "sizes"];
+
+/**
+ * Round 17, wave 5: whether the sizes tab would only repeat the head: a collection of one element (single: "fold") whose
+ * one size row the head states as its «Μέγεθος» key fact. A record that states its size nowhere else keeps the tab.
+ */
+function sizeInHead(view: CollectionView, family: Family): boolean {
+  const rows = Object.values(view.formats).flat();
+  const stated = view.keyFacts.some((fact) => SIZE_LABELS.includes(fact.label.toLocaleLowerCase("el")));
+  return foldedProduct(view, family) !== null && rows.length === 1 && stated;
+}
+
 /**
  * The band's tabs, in order, for what the record has: its options (with the surfaces and the sizes with codes of the
  * chosen pair when material images tie colours to surfaces, as the range explorer does); its surfaces, when no such
- * detail names them; and the sizes and thicknesses by surface (the format matrix, by the standard template's rule).
+ * detail names them; and the sizes and thicknesses by surface (the format matrix, by the standard template's rule),
+ * unless the head already states the one size (sizeInHead).
  */
 export function rangeTabs(view: CollectionView, family: Family, words: TileWords): readonly RangeTab[] {
   const { t } = words;
   const tabs: readonly (RangeTab | null)[] = [
     view.colours.length > 0 ? { id: "colours", label: optionsWord(view, family, t) } : null,
     view.surfaces.length > 0 && !showsExplorer(view, family) ? { id: "surfaces", label: t("surfaces") } : null,
-    showsSizes(view, family) ? { id: "sizes", label: t("sizesAndThicknesses") } : null,
+    showsSizes(view, family) && !sizeInHead(view, family) ? { id: "sizes", label: t("sizesAndThicknesses") } : null,
   ];
   return tabs.filter((tab): tab is RangeTab => tab !== null);
 }
@@ -197,6 +211,21 @@ export function tabKeyTarget(key: string, index: number, count: number): number 
 // ---------------------------------------------------------------- the products
 
 /**
+ * Round 17, wave 5: the one product a family folds into the head (single: "fold", «Σκίαστρα»), when the collection holds
+ * exactly one: a grid of one card would repeat the page, since the element is the collection. Null otherwise.
+ */
+export function foldedProduct(view: Pick<CollectionView, "products">, family: Family): ProductCard | null {
+  const [only] = view.products.items;
+  return family.single === "fold" && view.products.items.length === 1 && only !== undefined ? only : null;
+}
+
+/** A folded collection's statements: no count of products, since the collection is its one element. */
+export function foldedStatements(statements: HeadStatements, t: Translate): HeadStatements {
+  const count = t("products").toLocaleLowerCase("el");
+  return { ...statements, facts: statements.facts.filter((fact) => fact.label.toLocaleLowerCase("el") !== count) };
+}
+
+/**
  * How the tile page groups its products, or null for one grid of cards: by piece for a family grouped so (radiators); by
  * the kind each type line names when the products hold a 3D element (round 17, wave 5: Faces & Figures' Body brick beside
  * its shaped tile, its relief elements and their composition), so that pieces of different kinds do not stand in one
@@ -236,7 +265,7 @@ export function tileSections(view: CollectionView, presence: TilePresence, words
     about: presence.about ? common("theCollection") : null,
     photos: presence.photos ? common("photos") : null,
     range: range === undefined ? null : range.label,
-    products: view.products.items.length > 0 ? (family.products === "compositions" ? t("compositions") : t("products")) : null,
+    products: view.products.items.length > 0 && foldedProduct(view, family) === null ? (family.products === "compositions" ? t("compositions") : t("products")) : null,
     configurations: view.configurations === undefined ? null : t("configurations"),
     codes: view.codes === undefined ? null : t("codes"),
     configurator: presence.configurator ? common("configuration") : null,

@@ -586,7 +586,8 @@
       "notInSurface": "Όχι σε {surface}",
       "configurations": "Διαμορφώσεις",
       "configurationsIncomplete": "Ο πίνακας δεν είναι πλήρης.",
-      "codes": "Κωδικοί"
+      "codes": "Κωδικοί",
+      "productPage": "Σελίδα προϊόντος: {name}"
     },
     "demo": {
       "sizes": "Μεγέθη",
