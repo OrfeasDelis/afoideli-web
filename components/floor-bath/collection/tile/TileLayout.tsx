@@ -4,7 +4,8 @@
 // index; the open issues; the about split; a landscape band; the row of photographs; the range band; the products; the
 // configurator slot; files and showrooms; similar collections; the enquiry. Each part shows only when the record has
 // data for it (tile/model.ts); nothing branches on a slug or a brand. Round 17: a family grouped by piece (radiators) shows
-// its products grouped as the fittings layout does, a radiator's accessories apart from it, by name when unpictured.
+// its products grouped as the fittings layout does, a radiator's accessories apart from it, by name when unpictured. Wave
+// 5: so does a tile collection that also sells a 3D element, by the kind each type line names (tileGrouping).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
@@ -20,7 +21,7 @@ import type { CollectionPageProps } from "../props";
 import { FilesAndShowrooms, SimilarSection } from "../shared/CollectionFoot";
 import { PhotoRow } from "../shared/PhotoRow";
 import { ConfiguratorSection, OpenIssues } from "../SlotSections";
-import { rangeTabs, showsAbout, tilePhotos, tileSections } from "./model";
+import { rangeTabs, showsAbout, tileGrouping, tilePhotos, tileSections } from "./model";
 import { TileAbout } from "./TileAbout";
 import { TileBand } from "./TileBand";
 import { splitStatements, TileOpener } from "./TileOpener";
@@ -46,6 +47,7 @@ export function TileLayout({ collection: view, configurator, openIssues = [], si
   const aboutNote = inOpener ? undefined : note;
   const about = showsAbout(view, photos, aboutStatements, aboutNote);
   const sections = tileSections(view, { about, photos: photos.gallery.length > 0, configurator: configurator !== undefined, similar: similar.length > 0 }, { t, common });
+  const grouping = tileGrouping(view, family);
   return (
     <main id="main" className="site-main fb-collection fb-collection--tile">
       <div className="shell fb-tile-crumb">
@@ -58,8 +60,8 @@ export function TileLayout({ collection: view, configurator, openIssues = [], si
       {photos.band === null ? null : <TileBand image={photos.band} />}
       {photos.gallery.length === 0 ? null : <PhotoRow images={photos.gallery} />}
       {tabs.length === 0 ? null : <TileRange view={view} family={family} tabs={tabs} />}
-      {view.products.items.length === 0 ? null : family.groups === "pieces" ? (
-        <FittingsProducts view={view} family={family} groups={productGroups(view.products.items, t, family.groups)} />
+      {view.products.items.length === 0 ? null : grouping !== null ? (
+        <FittingsProducts view={view} family={family} grouping={grouping} groups={productGroups(view.products.items, t, grouping)} />
       ) : (
         <ProductsSection view={view} family={family} />
       )}

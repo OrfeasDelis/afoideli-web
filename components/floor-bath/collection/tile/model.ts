@@ -9,7 +9,8 @@
 import type { SwatchOption } from "@/components/ds/Swatch";
 import type { Translate } from "@/components/site/i18n";
 import type { CollectionView, ImageView, LinkView } from "@/lib/content";
-import { documentsLabel, familyOf, optionsWord, rangeTitle, showsExplorer, showsSizes, type Family, type HeadStatements } from "../model";
+import { holdsThreeDElement } from "../fittings/model";
+import { documentsLabel, familyOf, optionsWord, rangeTitle, showsExplorer, showsSizes, type Family, type HeadStatements, type ProductGrouping } from "../model";
 import type { OpenerShape } from "../shared/model";
 
 /** The tile page's words in the page's language: the site.collection and the site.common messages. */
@@ -175,6 +176,19 @@ export function tabKeyTarget(key: string, index: number, count: number): number 
   if (key === "Home") return 0;
   if (key === "End") return count - 1;
   return null;
+}
+
+// ---------------------------------------------------------------- the products
+
+/**
+ * How the tile page groups its products, or null for one grid of cards: by piece for a family grouped so (radiators); by
+ * the kind each type line names when the products hold a 3D element (round 17, wave 5: Faces & Figures' Body brick beside
+ * its shaped tile, its relief elements and their composition), so that pieces of different kinds do not stand in one
+ * alphabetical grid; a collection of tile pieces alone keeps its one grid.
+ */
+export function tileGrouping(view: Pick<CollectionView, "products">, family: Family): ProductGrouping | null {
+  if (family.groups === "pieces") return "pieces";
+  return holdsThreeDElement(view.products.items) ? "types" : null;
 }
 
 // ---------------------------------------------------------------- the page index

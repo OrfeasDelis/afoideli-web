@@ -20,6 +20,7 @@ import {
   headCatalogue,
   headFrame,
   heroKeepsShape,
+  holdsThreeDElement,
   productGroups,
   useGroupOf,
 } from "@/components/floor-bath/collection/fittings/model";
@@ -424,5 +425,39 @@ describe("in English (round 17)", () => {
       "Configuration",
       "Similar collections",
     ]);
+  });
+});
+
+// Round 17, wave 5 (Faces & Figures): a tile collection that also sells a 3D element (a brick) is a set of different
+// pieces, so its products stand in the kinds its maker names on each type line, in the order their first piece comes in
+// the record, the 3D element last; each group's title is its type line as the record writes it.
+describe("productGroups by type line", () => {
+  const set = [
+    card("body", { name: "Body", type: "Χειροποίητο τρισδιάστατο στοιχείο της Δοκιμής" }),
+    card("ears", { name: "Ears", type: "Διακοσμητικά στοιχεία" }),
+    card("eyes", { name: "Eyes", type: "Διακοσμητικά στοιχεία" }),
+    card("face", { name: "Face", type: "Face" }),
+    card("figure", { name: "Figure", type: "Figure" }),
+    card("mouths", { name: "Mouths", type: "ΔΙΑΚΟΣΜΗΤΙΚΑ ΣΤΟΙΧΕΙΑ" }),
+  ];
+
+  it("groups the products by their type line, in the order of first appearance, the 3D element last", () => {
+    expect(productGroups(set, t, "types").map((group) => [group.id, group.title, group.items.map((item) => item.id)])).toEqual([
+      ["type-1", "Διακοσμητικά στοιχεία", ["ears", "eyes", "mouths"]],
+      ["type-2", "Face", ["face"]],
+      ["type-3", "Figure", ["figure"]],
+      ["type-4", "Χειροποίητο τρισδιάστατο στοιχείο της Δοκιμής", ["body"]],
+    ]);
+  });
+
+  it("reads a 3D element in English as in Greek", () => {
+    const english = [card("b", { type: "Handcrafted 3D element by Test" }), card("a", { type: "Decorative Elements" })];
+    expect(productGroups(english, t, "types").map((group) => group.title)).toEqual(["Decorative Elements", "Handcrafted 3D element by Test"]);
+    expect(holdsThreeDElement(english)).toBe(true);
+    expect(holdsThreeDElement([card("x", { type: "Διακοσμητικό" }), card("y", { type: "Σοβατεπί" })])).toBe(false);
+  });
+
+  it("anchors each kind under the products section", () => {
+    expect(groupAnchor("type-2")).toBe("products-type-2");
   });
 });

@@ -90,8 +90,8 @@ export function pieceOf(item: Pick<ProductCard, "name" | "type">): PieceId {
   return firstPiece(item.name) ?? firstPiece(item.type) ?? OTHER.id;
 }
 
-/** Every group a page can show: a use, a piece, or the one group of a page that groups nothing. */
-export type ProductGroupId = UseGroupId | PieceId | "all";
+/** Every group a page can show: a use, a piece, a kind its maker names (round 17, wave 5), or the one group of a page that groups nothing. */
+export type ProductGroupId = UseGroupId | PieceId | `type-${number}` | "all";
 
 export interface ProductGroup {
   readonly id: ProductGroupId;
@@ -107,14 +107,45 @@ function grouped(items: readonly ProductCard[], order: readonly ProductGroupId[]
   });
 }
 
+// ---------------------------------------------------------------- the products by the kind their maker names (round 17, wave 5)
+
+/** A 3D element as a plain type line names it, in Greek or in English: «τρισδιάστατο στοιχείο», "3D element". */
+const THREE_D = /τρισδιαστατ|\b3d\b/u;
+
+const isThreeD = (item: Pick<ProductCard, "type">): boolean => THREE_D.test(plain(item.type));
+
+/**
+ * Whether the products hold a 3D element (Faces & Figures' Body brick beside its tiles): a tile collection that sells one
+ * is a set of pieces of different kinds, so its page groups them by the kind each type line names (`types`).
+ */
+export function holdsThreeDElement(items: readonly Pick<ProductCard, "type">[]): boolean {
+  return items.some(isThreeD);
+}
+
+/**
+ * The products by the kind their type line names, each kind titled by its type line as the record writes it (its first
+ * product's), the kinds in the order their first product comes in the record and a 3D element's last; the type lines are
+ * compared plain, so «ΔΙΑΚΟΣΜΗΤΙΚΑ ΣΤΟΙΧΕΙΑ» joins «Διακοσμητικά στοιχεία».
+ */
+function byType(items: readonly ProductCard[]): readonly ProductGroup[] {
+  const kinds = [...new Set(items.map((item) => plain(item.type)))];
+  const ordered = [...kinds.filter((kind) => !THREE_D.test(kind)), ...kinds.filter((kind) => THREE_D.test(kind))];
+  return ordered.map((kind, index) => {
+    const members = items.filter((item) => plain(item.type) === kind);
+    return { id: `type-${index + 1}` as const, title: members[0]?.type ?? kind, items: members };
+  });
+}
+
 /**
  * The products by the use their type names, in the fixed order with the rest last; each group keeps the record's order, and
  * a use no product names has none. `t` is the site.collection messages, which title the groups. Round 17: a family may
  * group its products by the piece each is (sanitary ware, radiators: `pieceOf`), or not at all (one group, `all`). A
- * record's own list of uses (S-04) puts the product in each of them, whichever the rule.
+ * record's own list of uses (S-04) puts the product in each of them, whichever the rule. Wave 5: or by the kind each type
+ * line names (`types`, byType).
  */
 export function productGroups(items: readonly ProductCard[], t: Translate, grouping: ProductGrouping = "uses"): readonly ProductGroup[] {
   if (grouping === "none") return items.length === 0 ? [] : [{ id: "all", title: t("products"), items }];
+  if (grouping === "types") return byType(items);
   if (grouping === "pieces") {
     return grouped(items, [...PIECE_RULES.map((rule) => rule.id), OTHER.id], (item) => item.uses ?? [pieceOf(item)], t);
   }

@@ -22,9 +22,11 @@ export type CollectionLayout = "standard" | "tile" | "fittings" | "kitchen";
 /**
  * How a family's products are grouped where its layout groups them (the fittings cells, round 15; round 17): by the use a
  * tap's type line names, by the piece a product is (a washbasin, a WC, a bidet, a radiator: sanitary ware and radiators),
- * or in one grid with no group (a series of a few accessories). fittings/model.ts, productGroups, holds the rules.
+ * or in one grid with no group (a series of a few accessories). Round 17, wave 5: or by the kind each type line names
+ * (a tile collection that also sells a 3D element, tile/model.ts tileGrouping). fittings/model.ts, productGroups, holds
+ * the rules.
  */
-export type ProductGrouping = "uses" | "pieces" | "none";
+export type ProductGrouping = "uses" | "pieces" | "none" | "types";
 
 /** How a family shows what the record holds: everything else is the same for every family. */
 export interface Family {
