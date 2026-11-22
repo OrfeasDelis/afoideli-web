@@ -27,10 +27,15 @@ function mark(img: HTMLImageElement, ratio: number): void {
     const { data } = context.getImageData(0, 0, PROBE, PROBE);
     const square = { data, size: PROBE };
     const zoom = trimZoom(square, { width: img.naturalWidth, height: img.naturalHeight }, ratio);
+    // The trim takes its place at once: a card's picture eases its transform for the hover zoom, and a picture growing by
+    // itself as it loads would be motion that confirms nothing (CLAUDE.md, motion). The hover keeps its easing after.
+    img.style.transition = "none";
     img.toggleAttribute("data-trim", zoom !== null);
     img.toggleAttribute("data-contain", zoom === null && onPlainGround(square));
     if (zoom === null) img.style.removeProperty("--fb-trim-zoom");
     else img.style.setProperty("--fb-trim-zoom", String(zoom));
+    void img.offsetWidth;
+    requestAnimationFrame(() => img.style.removeProperty("transition"));
   } catch {
     // A tainted canvas or no 2D context: the picture stays contained.
   }
