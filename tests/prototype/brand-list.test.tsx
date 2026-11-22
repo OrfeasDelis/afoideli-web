@@ -69,7 +69,7 @@ describe("an added brand's page", () => {
 });
 
 describe("Home's category tiles", () => {
-  it("name the owner's brands of a category, then the brands its records add", async () => {
+  it("name the brands of the collections a category lists, in the brand list's order (BR-04)", async () => {
     const entries = await categoryEntries("el");
     expect(entries.find((entry) => entry.id === "tiles")?.line).toBe("Kronos · Florim · Mutina");
     expect(entries.find((entry) => entry.id === "taps")?.line).toBe("Zucchetti · Fantini · Treemme");
