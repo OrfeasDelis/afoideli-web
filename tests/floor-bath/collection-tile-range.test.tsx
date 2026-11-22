@@ -91,6 +91,18 @@ describe("the range band", () => {
     expect(slabs).toHaveTextContent("Κατόπιν ερωτήματος");
   });
 
+  // Round 17, wave 5 (Faces & Figures): a record that states no size row has no «Διαθέσιμα μεγέθη» line to show, so the
+  // band does not draw an empty one; the samples request and the save toggle stay.
+  it("draws no «Διαθέσιμα μεγέθη» line when the chosen surface has no size row", () => {
+    // One kind of range data left, the colours: the band shows its one panel without tabs.
+    const panel = render({ ...PAGE, formats: {} }).container.querySelector("#range") as HTMLElement;
+    expect(within(panel).queryByRole("tablist")).toBeNull();
+    expect(panel.querySelector(".ad-formatlist")).toBeNull();
+    expect(panel).not.toHaveTextContent("Διαθέσιμα μεγέθη");
+    expect(within(panel).getByRole("link", { name: /Ζητήστε δείγματα/ })).toBeInTheDocument();
+    expect(within(panel).getByRole("radiogroup", { name: /Επιφάνεια/ })).toBeInTheDocument();
+  });
+
   it("loads the slabs lazily, at the slab's own width, chosen or only shown", () => {
     const chosen = rangePanel(render(PAGE).container).querySelectorAll(".ad-swatch img");
     expect(chosen.length).toBeGreaterThan(0);
