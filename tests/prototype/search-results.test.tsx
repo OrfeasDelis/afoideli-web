@@ -83,6 +83,18 @@ describe("the results page", () => {
     expect(within(form).getByRole("button", { name: "Αναζήτηση" })).toHaveAttribute("type", "submit");
   });
 
+  it("draws a brand as a cell of the brand directory, under its own heading, in one region named «Brands»", async () => {
+    const document = await siteSearchDocument("el");
+    const brand = document.entries.find((entry) => entry.kind === "brand");
+    if (brand === undefined) throw new Error("the document holds no brand");
+    const results = await searchResults("el", brand.name);
+    const container = await page("el", brand.name);
+    expect(screen.getByRole("heading", { level: 2, name: "Brands" })).toBeInTheDocument();
+    expect(container).toHaveTextContent(`${results.brands.length} ${results.brands.length === 1 ? "brand" : "brands"}`);
+    expect(screen.getAllByRole("region", { name: "Brands" })).toHaveLength(1);
+    expect(container.querySelector(`.brand-directory a[href="${brand.href}"]`)).not.toBeNull();
+  });
+
   it("says so, in the system's words, when nothing is found, and leads to a visit", async () => {
     const container = await page("el", "zzqqxxjj");
     expect(container.querySelectorAll("section .ad-grid")).toHaveLength(0);

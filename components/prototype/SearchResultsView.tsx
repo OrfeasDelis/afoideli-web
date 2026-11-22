@@ -38,7 +38,7 @@ function Grid({ cards, grid }: { readonly cards: readonly ReactElement[]; readon
   );
 }
 
-function Group({ id, kicker, title, children }: { readonly id: string; readonly kicker: string; readonly title: string; readonly children?: ReactNode }): ReactElement {
+function Group({ id, kicker, title, children }: { readonly id: string; readonly kicker: string; readonly title: string; readonly children: ReactNode }): ReactElement {
   return (
     <section className="shell fb-brand-section" aria-labelledby={id}>
       <SectionHeading id={id} kicker={kicker} title={title} />
@@ -80,7 +80,10 @@ export function SearchResultsView({ results }: { readonly results: SearchResults
       ) : null}
       {results.brands.length === 0 ? null : (
         <>
-          <Group id="search-brands" kicker={countLabel(results.brands.length, unitOf(units, "brands"))} title={common("brands")} />
+          {/* The brand directory is its own region, named «Brands»: its heading stands before it, not in a second region of that name. */}
+          <div className="shell fb-brand-section">
+            <SectionHeading id="search-brands" kicker={countLabel(results.brands.length, unitOf(units, "brands"))} title={common("brands")} />
+          </div>
           <BrandDirectory brands={results.brands} />
         </>
       )}
