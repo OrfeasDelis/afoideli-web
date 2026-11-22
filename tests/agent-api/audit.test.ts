@@ -87,4 +87,30 @@ describe("the audit log's rotation", () => {
     const all = logs().flatMap(linesIn).map((text) => (JSON.parse(text) as AuditLine).at);
     expect(all.toSorted()).toEqual(Array.from({ length: 40 }, (_, second) => lineAt(second).at).toSorted());
   });
+
+  it("writes on in a new log when another writer renamed the full one a moment before its own rename", async () => {
+    const rotation = { maxBytes: lineBytes, maxFiles: 5 };
+    await appendAudit(data, lineAt(0), rotation);
+    // The other process (the owner's command line, say) renames the full log between this writer's look at its size and
+    // its own rename, which then finds no log to rename.
+    const other = "audit-20261122T190000500Z-0000beef.jsonl";
+    const racing: FileArea = {
+      ...data,
+      rename: async (from, to) => {
+        await data.rename(from, other);
+        return data.rename(from, to);
+      },
+    };
+    await appendAudit(racing, lineAt(1), rotation);
+    expect(logs()).toEqual([other, "audit.jsonl"]);
+    expect((await readAudit(data)).map((line) => line.at)).toEqual([lineAt(0).at, lineAt(1).at]);
+  });
+
+  it("reports a full log it cannot rename for any other reason to its caller, rather than hide it", async () => {
+    const rotation = { maxBytes: lineBytes, maxFiles: 5 };
+    await appendAudit(data, lineAt(0), rotation);
+    const refusing: FileArea = { ...data, rename: async () => Promise.reject(new Error("the disk refused the rename")) };
+    await expect(appendAudit(refusing, lineAt(1), rotation)).rejects.toThrow("the disk refused the rename");
+    expect(logs()).toEqual(["audit.jsonl"]);
+  });
 });

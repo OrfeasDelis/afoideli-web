@@ -112,6 +112,57 @@ describe("a file area", () => {
     await expect(store.media.remove("brands/logo.png")).rejects.toThrow(UnsafePathError);
     expect(readFileSync(join(root, "public/brands/logo.png"))).toEqual(Buffer.from(pngFile(4, 3)));
   });
+
+  it("keeps to media/ in every other operation of public/ too: appending, renaming, naming a folder's entries and stamping them", async () => {
+    await store.media.append("media/a/b/notes.bin", bytes("one"));
+    await store.media.append("media/a/b/notes.bin", bytes("two"));
+    expect(text(await store.media.read("media/a/b/notes.bin"))).toBe("onetwo");
+    await store.media.rename("media/a/b/notes.bin", "media/a/b/moved.bin");
+    expect(await store.media.list("media/a")).toEqual(["media/a/b/moved.bin"]);
+    expect(await store.media.children("")).toEqual(["a"]);
+    expect(await store.media.children("media")).toEqual(["a"]);
+    expect(await store.media.children("media/a")).toEqual(["b"]);
+    expect([...(await store.media.stamps("media/a", "moved.bin")).keys()]).toEqual(["b"]);
+    expect([...(await store.media.stamps("", "moved.bin")).keys()]).toEqual([]);
+    expect([...(await store.media.stamps("media", "moved.bin")).keys()]).toEqual([]);
+    await expect(store.media.append("brands/logo.png", bytes("x"))).rejects.toThrow(UnsafePathError);
+    await expect(store.media.rename("media/a/b/moved.bin", "brands/moved.bin")).rejects.toThrow(UnsafePathError);
+    await expect(store.media.rename("brands/logo.png", "media/a/b/logo.png")).rejects.toThrow(UnsafePathError);
+    await expect(store.media.list("brands")).rejects.toThrow(UnsafePathError);
+    await expect(store.media.children("brands")).rejects.toThrow(UnsafePathError);
+    await expect(store.media.stamps("brands", "logo.png")).rejects.toThrow(UnsafePathError);
+    expect(readFileSync(join(root, "public/brands/logo.png"))).toEqual(Buffer.from(pngFile(4, 3)));
+    expect(existsSync(join(root, "public/media/a/b/moved.bin"))).toBe(true);
+  });
+
+  it("fails a write it cannot rename into place, and leaves no temporary file beside it", async () => {
+    // A folder stands where the record would go.
+    mkdirSync(join(root, "content/brands/b.json/kept"), { recursive: true });
+    await expect(store.content.write("brands/b.json", bytes('{"id":"b"}\n'))).rejects.toMatchObject({ code: "EISDIR" });
+    expect(readdirSync(join(root, "content/brands")).sort()).toEqual(["a.json", "b.json"]);
+    expect(readdirSync(join(root, "content/brands/b.json"))).toEqual(["kept"]);
+  });
+
+  it("tells a damaged data folder from an empty one: a folder where a file should be, or a file where a folder should be, is an error", async () => {
+    mkdirSync(join(root, "data/changesets/x/changeset.json"), { recursive: true });
+    writeFileSync(join(root, "data/backups"), "a file where the backups' folder should be");
+    await expect(store.data.read("changesets/x/changeset.json")).rejects.toMatchObject({ code: "EISDIR" });
+    await expect(store.data.list("backups")).rejects.toMatchObject({ code: "ENOTDIR" });
+    await expect(store.data.children("backups")).rejects.toMatchObject({ code: "ENOTDIR" });
+    await expect(store.data.stamps("backups", "publish.json")).rejects.toMatchObject({ code: "ENOTDIR" });
+    await expect(store.data.read("backups/pub-0123456789abcdef01234567/publish.json")).rejects.toMatchObject({ code: "ENOTDIR" });
+    expect(await store.data.read("changesets/y/changeset.json")).toBeNull();
+    expect(await store.data.list("publishes")).toEqual([]);
+  });
+
+  it("finds nothing in a data folder removed while the server runs, and makes it again with the next change, as it does at the start", async () => {
+    rmSync(join(root, "data"), { recursive: true, force: true });
+    expect(await store.data.read("audit.jsonl")).toBeNull();
+    expect(await store.data.size("audit.jsonl")).toBeNull();
+    expect(await store.data.list("")).toEqual([]);
+    await store.data.write("changesets/x/changeset.json", bytes("{}"));
+    expect(readFileSync(join(root, "data/changesets/x/changeset.json"), "utf8")).toBe("{}");
+  });
 });
 
 describe("paths", () => {

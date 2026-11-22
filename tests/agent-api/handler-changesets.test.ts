@@ -1,12 +1,13 @@
 // lib/agent-api/actions/changesets.ts and operations.ts through the handler: a changeset is made, filled with records
 // checked by the site's own schemas, validated by the site's own checkContent, submitted only when it passes, read-only
 // for the agent afterwards, and discarded only as a draft. Bodies are refused by their limits while they are read.
-import { existsSync } from "node:fs";
+import { existsSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { MAX_JSON_BODY_BYTES, MAX_OPEN_CHANGESETS } from "@/lib/agent-api/limits";
 import { contentFiles } from "../content/fixtures";
 import { API, createHarness, EXISTING_PHOTO, inReview, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "./harness";
+import { pngFile } from "./media-files";
 
 let harness: Harness;
 let id = "";
@@ -181,6 +182,26 @@ describe("validating and submitting", () => {
     expect((await harness.call("DELETE", content("brands/brand-z.json"))).body?.error?.code).toBe("not_draft");
     expect((await harness.call("POST", `${API}/changesets/${id}/submit`)).body?.error?.code).toBe("not_draft");
     expect((await harness.call("DELETE", `${API}/changesets/${id}`)).body?.error?.code).toBe("not_draft");
+  });
+
+  it("validates a submitted changeset against the site as it is now, leaving the stored changeset as it was submitted", async () => {
+    await harness.call("PUT", content("brands/brand-z.json"), { json: placeholderBrand("brand-z") });
+    const submitted = (await harness.call("POST", `${API}/changesets/${id}/submit`)).body?.data.changeset;
+    harness.clock.advance(60_000);
+    // Meanwhile the site moved on: a brand of the same slug was published.
+    writeFileSync(join(harness.root, "content", "brands", "brand-y.json"), JSON.stringify({ ...placeholderBrand("brand-y"), slug: "brand-z" }));
+    const reply = await harness.call("POST", `${API}/changesets/${id}/validate`);
+    expect(reply.body?.data).toMatchObject({ ok: false, changeset: { state: "submitted" } });
+    expect(reply.body?.data.problems).toContainEqual(expect.objectContaining({ rule: "rule-1" }));
+    expect((await harness.call("GET", `${API}/changesets/${id}`)).body?.data.changeset).toEqual(submitted);
+  });
+
+  it("names a photograph whose stored copy was damaged since it was uploaded", async () => {
+    const hero = "media/brand-z/brand-z-collection-1/hero.png";
+    await harness.call("PUT", `${API}/changesets/${id}/media/${hero}`, { body: pngFile(64, 48), type: "image/png" });
+    writeFileSync(join(harness.root, "data", "changesets", id, "files", ...hero.split("/")), "not the photograph");
+    const problems = (await harness.call("POST", `${API}/changesets/${id}/validate`)).body?.data.problems;
+    expect(problems).toContainEqual(expect.objectContaining({ file: hero, rule: "file", message: expect.stringMatching(/missing or damaged: put it again/u) }));
   });
 
   it("refuses to submit an empty changeset", async () => {

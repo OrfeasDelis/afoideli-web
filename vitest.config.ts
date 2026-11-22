@@ -41,7 +41,9 @@ export default defineConfig({
       thresholds: {
         "proxy.ts": { statements: 97, branches: 100, functions: 100, lines: 97 },
         "instrumentation.ts": { statements: 100, branches: 100, functions: 100, lines: 100 },
-        "lib/agent-api/**": { statements: 94, branches: 87, functions: 94, lines: 97 },
+        // Measured again on 2026-11-23 (the whole suite, round-17/w8b-coverage), after the Publish track's merge and the tests
+        // it needed; check-worker.ts is measured too, its module run on the test's own thread (tests/agent-api/check-worker.test.ts).
+        "lib/agent-api/**": { statements: 99, branches: 95, functions: 98, lines: 100 },
         "lib/content/**": { statements: 98, branches: 94, functions: 99, lines: 99 },
         "lib/mail/**": { statements: 96, branches: 90, functions: 96, lines: 97 },
         "lib/security/**": { statements: 99, branches: 96, functions: 100, lines: 100 },

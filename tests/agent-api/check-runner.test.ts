@@ -6,7 +6,7 @@ import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { performance } from "node:perf_hooks";
-import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from "vitest";
+import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { createRunner, workerChecks, type WorkerChecks } from "@/lib/agent-api/check-runner";
 import { inlineChecks } from "@/lib/agent-api/checks";
 import { changesetRepo } from "@/lib/agent-api/changeset-repo";
@@ -218,5 +218,40 @@ describe("the worker's runner", { timeout: 30_000 }, () => {
     expect(runner.running()).toBe(false);
     expect(await runner.run(2)).toBe(2);
     await runner.close();
+  });
+
+  it("rejects the job of a worker that throws, with its error, and starts another for the next", async () => {
+    const runner = createRunner({ script: script("throws.mjs", 'if (job === "throw") throw new Error("the check broke"); parentPort.postMessage({ id, ok: true, value: job });'), workerData: null });
+    try {
+      await expect(runner.run("throw")).rejects.toThrow("the check broke");
+      expect(runner.running()).toBe(false);
+      expect(await runner.run("again")).toBe("again");
+    } finally {
+      await runner.close();
+    }
+  });
+
+  it("takes only its own job's answer for the answer, passing over any other message of the worker", async () => {
+    const runner = createRunner({ script: script("chatty.mjs", 'parentPort.postMessage({ id: id + 1000, ok: true, value: "an answer to no job" }); parentPort.postMessage({ id, ok: true, value: job });'), workerData: null });
+    try {
+      expect(await runner.run("mine")).toBe("mine");
+      expect(await runner.run("mine too")).toBe("mine too");
+    } finally {
+      await runner.close();
+    }
+  });
+
+  it("forgets a worker that fails while it has no job, never an error of the process, and starts another for the next", async () => {
+    const runner = createRunner({
+      script: script("fails-idle.mjs", 'parentPort.postMessage({ id, ok: true, value: job }); if (job === "then fail") setTimeout(() => { throw new Error("failed while idle"); }, 0);'),
+      workerData: null,
+    });
+    try {
+      expect(await runner.run("then fail")).toBe("then fail");
+      await vi.waitFor(() => expect(runner.running()).toBe(false), { timeout: 10_000, interval: 10 });
+      expect(await runner.run("again")).toBe("again");
+    } finally {
+      await runner.close();
+    }
   });
 });

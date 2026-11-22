@@ -70,6 +70,14 @@ describe("PUT media/<path>", () => {
     expect((await harness.call("PUT", media("media/a/b/photo.png"), { body: pngFile(4, 3) })).status).toBe(415);
   });
 
+  it("refuses a photograph cut off on its way, its bytes no whole file, and keeps nothing", async () => {
+    const whole = pngFile(64, 48);
+    const reply = await harness.call("PUT", media(HERO), { body: cut(whole, -20), type: "image/png", headers: { "content-length": String(whole.length) } });
+    expect(reply.status).toBe(422);
+    expect(reply.body?.error).toMatchObject({ code: "invalid_media", message: expect.stringContaining("incomplete") });
+    expect((await harness.call("GET", `${API}/changesets/${id}`)).body?.data.changeset.operations).toEqual([]);
+  });
+
   it("refuses a photograph over 15 MB, by its Content-Length and as it streams", async () => {
     const declared = await harness.call("PUT", media("media/a/b/photo.png"), { body: pngFile(4, 3), type: "image/png", headers: { "content-length": String(MAX_IMAGE_BYTES + 1) } });
     expect(declared.status).toBe(413);

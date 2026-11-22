@@ -2,7 +2,7 @@
 // A path is checked before anything is read: an escape, a "..", a backslash or a name outside the rules never reaches a
 // file (the address parser resolves plain and encoded dot segments before the API sees them, which leaves the address
 // outside every route).
-import { readFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -46,6 +46,15 @@ describe("GET /content", () => {
     expect(files).toContainEqual({ path: "brands/brand-a.json", kind: "entity", type: "brand", id: "brand-a", slug: "brand-a", status: "placeholder" });
     expect(files).toContainEqual({ path: "pages/home.json", kind: "page", key: "home", status: "placeholder" });
     expect(files).toContainEqual({ path: "site/redirects.json", kind: "redirects", status: null });
+  });
+
+  it("lists a file of content/ that is no record of the site with no kind, and a record without a slug or a status with neither", async () => {
+    mkdirSync(join(harness.root, "content", "notes"));
+    writeFileSync(join(harness.root, "content", "notes", "todo.json"), '{"status": 3}\n');
+    writeFileSync(join(harness.root, "content", "brands", "brand-q.json"), '{"id": "brand-q"}\n');
+    const files = (await harness.call("GET", `${API}/content`)).body?.data.files as Record<string, unknown>[];
+    expect(files).toContainEqual({ path: "notes/todo.json", kind: null, status: null });
+    expect(files).toContainEqual({ path: "brands/brand-q.json", kind: "entity", type: "brand", id: "brand-q", slug: null, status: null });
   });
 });
 
