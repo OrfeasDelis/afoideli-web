@@ -37,6 +37,7 @@ const PAGES: ReadonlyMap<string, SitePage> = new Map([
   ["/products/zucchetti-zox5515", { href: "/products/zucchetti-zox5515", key: "/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
   ["/en/products/zucchetti-zox5515", { href: "/en/products/zucchetti-zox5515", key: "/products/zucchetti-zox5515", label: "Zucchetti ZOX5515" }],
   ["/collections/kronos-kore?f=pietra", { href: "/collections/kronos-kore?f=pietra&s=60x120", key: "/collections/kronos-kore?f=pietra&s=60x120", label: "Kore · Pietra · Matt · 60×120 cm" }],
+  ["/en/collections/kronos-kore?f=pietra", { href: "/en/collections/kronos-kore?f=pietra&s=60x120", key: "/collections/kronos-kore?f=pietra&s=60x120", label: "Kore · Pietra · Matt · 60×120 cm" }],
   ["/contact", { href: "/contact", key: "/contact", label: null }],
   ["/en/contact", { href: "/en/contact", key: "/contact", label: null }],
 ]);
@@ -351,13 +352,29 @@ describe("each attached item, listed once (follow-up 2 of the security re-check)
     expect(bodyOf(run.sent[0]?.message ?? "")).toContain("Από τη λίστα επιλογών:\r\n- Kronos Kore (https://www.afoideli.test/collections/kronos-kore)\r\nShowroom:");
   });
 
-  it("names a record once whichever language's page names it, the first address it was attached with", async () => {
+  it("names a record once whichever language's page names it, by its Greek address, which the owner opens (BR-26)", async () => {
     const run = setup();
     const both = [KORE, JSON.stringify({ kind: "saved", href: "/en/collections/kronos-kore" }), JSON.stringify({ kind: "saved", href: "/en/products/zucchetti-zox5515" }), JSON.stringify({ kind: "saved", href: "/products/zucchetti-zox5515" })];
     expect((await handleEnquiry(form({ ...FROM_CONTACT, item: both }), FACTS, run.deps)).sent?.items).toEqual(["Kronos Kore", "Zucchetti ZOX5515"]);
     expect(bodyOf(run.sent[0]?.message ?? "")).toContain(
-      "Από τη λίστα επιλογών:\r\n- Kronos Kore (https://www.afoideli.test/collections/kronos-kore)\r\n- Zucchetti ZOX5515 (https://www.afoideli.test/en/products/zucchetti-zox5515)\r\nShowroom:",
+      "Από τη λίστα επιλογών:\r\n- Kronos Kore (https://www.afoideli.test/collections/kronos-kore)\r\n- Zucchetti ZOX5515 (https://www.afoideli.test/products/zucchetti-zox5515)\r\nShowroom:",
     );
+  });
+
+  it("writes every attached item from an English page at its Greek address, and the page the visitor wrote from as it was (BR-26)", async () => {
+    const run = setup();
+    const english = {
+      ...VALID,
+      lang: "en",
+      page: "/en/collections/kronos-kore",
+      item: [PAGE_ITEM, JSON.stringify({ kind: "choice", href: "/en/collections/kronos-kore?f=pietra" }), JSON.stringify({ kind: "saved", href: "/en/products/zucchetti-zox5515" })],
+    };
+    expect((await handleEnquiry(form(english), FACTS, run.deps)).outcome).toBe("sent");
+    const body = bodyOf(run.sent[0]?.message ?? "");
+    expect(body).toContain("Σελίδα: https://www.afoideli.test/en/collections/kronos-kore\r\n");
+    expect(body).toContain("Επιλογές:\r\n- Kore · Pietra · Matt · 60×120 cm (https://www.afoideli.test/collections/kronos-kore?f=pietra&s=60x120)\r\n");
+    expect(body).toContain("Από τη λίστα επιλογών:\r\n- Zucchetti ZOX5515 (https://www.afoideli.test/products/zucchetti-zox5515)\r\n");
+    expect(body).toContain("Γλώσσα της σελίδας: Αγγλικά\r\n");
   });
 
   it("writes no saved copy of the page's own record, which the email names already", async () => {
