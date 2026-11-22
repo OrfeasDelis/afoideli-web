@@ -12,6 +12,7 @@ vi.mock("@/lib/content/redirects", async (importOriginal) => ({
     { from: "/proionta/plakakia/", to: "/categories/tiles" },
     { from: "/?page_id=12", to: "/en/showrooms/peristeri" },
     { from: "/el/old-page", to: "/contact" },
+    { from: "/proionta/plakakia.html", to: "/categories/tiles" },
   ],
 }));
 
@@ -51,6 +52,13 @@ describe("proxy.ts and the site's redirects", () => {
     const response = call("/el/old-page");
     expect(response.status).toBe(308);
     expect(response.headers.get("location")).toBe(`${ORIGIN}/contact`);
+  });
+
+  it("answers a dotted old address with its redirect, before the small Not found of an address that names nothing", async () => {
+    const call = await proxyWith();
+    expect(call("/proionta/plakakia.html").status).toBe(308);
+    expect(call("/proionta/plakakia.html").headers.get("location")).toBe(`${ORIGIN}/categories/tiles`);
+    expect(call("/proionta/other.html").status).toBe(404);
   });
 
   it("routes every other address as before", async () => {

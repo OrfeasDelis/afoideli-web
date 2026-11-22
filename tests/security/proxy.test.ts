@@ -110,23 +110,30 @@ describe("proxy.ts", () => {
 
   /** The paths among PATHS that are files: Next.js's own, an image folder's, or a route's (app/robots.ts, app/sitemap.ts). */
   const FILES = new Set(["/media/kronos/kore/kore-p4-1.webp", "/brands/fantini.svg", "/_next/static/chunks/a.js", "/_next/image", "/_vercel/insights", "/robots.txt", "/sitemap.xml"]);
+  /** The dotted paths among PATHS that are no file: they name nothing, and answer the small Not found (BR-11, proxy-not-found.test.ts). */
+  const NOWHERE = new Set(["/favicon.ico", "/a.b/c"]);
 
-  it.each(PATHS)("gives %s the language handling and the page policy unless it is a file", (path) => {
+  it.each(PATHS)("gives %s the language handling and the page policy unless it is a file, or names nothing", (path) => {
     const response = call(path);
     const handled = nonceOf(response) !== undefined;
     expect(isFilePath(path)).toBe(FILES.has(path));
-    expect(handled).toBe(!FILES.has(path));
+    expect(handled).toBe(!FILES.has(path) && !NOWHERE.has(path));
+    if (NOWHERE.has(path)) expect(response.status).toBe(404);
     // The image optimizer without the address of an image it serves answers 400 (below).
     if (path === "/_next/image") expect(response.status).toBe(400);
-    else if (!handled) {
+    else if (FILES.has(path)) {
       expect(response.headers.get("x-middleware-next")).toBe("1");
       expect(response.headers.get("x-middleware-rewrite")).toBeNull();
     }
   });
 
-  it("gives every page the old matcher handled the page policy still, and now the Not found page of a dotted path too", () => {
+  it("gives every page the old matcher handled the page policy still, and a dotted path that is no file the small Not found", () => {
     for (const path of PATHS) if (ranOnBefore(path)) expect(isFilePath(path)).toBe(false);
-    for (const path of ["/nope.html", "/products/a.b", "/favicon.ico", "/x.js"]) expect(nonceOf(call(path))).toBeDefined();
+    for (const path of ["/nope.html", "/products/a.b", "/favicon.ico", "/x.js"]) {
+      const response = call(path);
+      expect(response.status).toBe(404);
+      expect(nonceOf(response)).toBeUndefined();
+    }
   });
 
   it("finds every file of public/ under an image folder, whose header rule gives its policy even when it is missing", () => {
@@ -226,6 +233,7 @@ describe("proxy.ts with the site password", () => {
     "/robots.txt",
     "/sitemap.xml",
     "/x%25y",
+    "/favicon.ico",
   ])("answers 401 to %s without the password, with the Basic challenge, never cached", (path) => {
     const response = send(path);
     expect(response.status).toBe(401);

@@ -4,9 +4,9 @@ import createMiddleware from "next-intl/middleware";
 import { routing } from "./i18n/routing";
 import { redirectTable, redirectsIn, type RedirectTable } from "./lib/content/redirects";
 import { parseSiteAccessEnv } from "./lib/env";
-import { API_CONTENT_SECURITY_POLICY, CONTENT_SECURITY_POLICY, contentSecurityPolicy, createNonce, runtimeMode } from "./lib/security/headers";
+import { API_CONTENT_SECURITY_POLICY, CONTENT_SECURITY_POLICY, contentSecurityPolicy, createNonce, FILE_CONTENT_SECURITY_POLICY, runtimeMode } from "./lib/security/headers";
 import { isOptimizableImagePath } from "./lib/security/images";
-import { isApiPath, isFilePath, isReadablePath } from "./lib/security/paths";
+import { isApiPath, isDottedPath, isFilePath, isReadablePath } from "./lib/security/paths";
 import { siteGateFromEnv, type GateDecision, type SiteGate } from "./lib/security/site-gate";
 
 // Rewrites unprefixed paths to the Greek pages and redirects /el/… to the unprefixed path.
@@ -77,6 +77,15 @@ function passFile(pathname: string, searchParams: URLSearchParams): NextResponse
   return NextResponse.next();
 }
 
+/**
+ * The answer to an address that names no page and no file (a dotted path, lib/security/paths.ts): «Not Found» in plain
+ * text, never cached, with the strict policy of a file, and no page rendered for it (BR-11). The whole Not found page,
+ * its frame and its search list, went to every browser's /favicon.ico and every bot's /.env.local or /wp-login.php.
+ */
+function notFound(): NextResponse {
+  return new NextResponse("Not Found", { status: 404, headers: { ...TEXT, "Cache-Control": "no-store", [CONTENT_SECURITY_POLICY]: FILE_CONTENT_SECURITY_POLICY } });
+}
+
 /** The path decoded as Next.js would read it, or as it is when it cannot be decoded. */
 function decodedOrSame(pathname: string): string {
   try {
@@ -109,6 +118,8 @@ export default function proxy(request: NextRequest): NextResponse {
   if (to !== null) return redirected(request, to);
   // A file's path written with escapes (/%6Dedia/…) is a file's path too, and answers 400 in passFile.
   if (isFilePath(pathname) || isFilePath(decodedOrSame(pathname))) return passFile(pathname, searchParams);
+  // Any other dotted path names no page and no file (/favicon.ico, /.env.local), written with escapes or not.
+  if (isDottedPath(pathname) || isDottedPath(decodedOrSame(pathname))) return notFound();
   const policy = contentSecurityPolicy(MODE, createNonce());
   // A path next-intl would decode into a broken address answers 400 here, rather than 500 further on (lib/security/paths.ts).
   if (!isReadablePath(pathname) || isEscapedApiPath(pathname)) {
