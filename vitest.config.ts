@@ -17,6 +17,10 @@ export default defineConfig({
     maxWorkers: "50%",
     include: ["**/*.test.{ts,tsx}"],
     exclude: ["node_modules/**", ".next/**", "tests/e2e/**", "design-system/vendor/**", ".agents/**"],
+    // Wave 8 (CD-13): content/ is read and checked once for the run, before any test file starts, and each test file's
+    // JSON source of it serves that checked set; any other folder or stage is read as before (tests/vitest/content-snapshot.ts).
+    globalSetup: ["tests/vitest/content-snapshot-global.ts"],
+    setupFiles: ["tests/vitest/content-snapshot-setup.ts"],
     // next-intl's middleware (proxy.ts, tests/security/proxy.test.ts) imports "next/server" with no file extension, which
     // Node's own ESM loader cannot resolve, since next has no exports map; Next.js's bundler and Vite resolve it. Only those
     // files go through Vite; the rest of next-intl loads as before.
