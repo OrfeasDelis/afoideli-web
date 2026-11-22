@@ -418,6 +418,30 @@ describe("an enquiry that is refused", () => {
     expect(run.sent).toEqual([]);
   });
 
+  // Round 17, wave 8 (BR-16; the owner's answer of 22 November: "fields first, then the time"): a form sent too soon that
+  // also leaves fields wrong is told what to fix, as one sent later is, where it was told only to wait; the time is checked
+  // once the fields hold. Sent without scripts, the answer then stands in the summary at the top of the form.
+  it("answers a form sent too soon with what its fields lack first, and with the time only once they hold", async () => {
+    const run = setup();
+    const early = issueFormToken(NOW - 1500, KEY);
+    const empty = await handleEnquiry(form({ ...VALID, name: "", email: "", consent: "", token: early }), FACTS, run.deps);
+    expect(empty.outcome).toBe("invalid");
+    expect(empty.problems?.map((problem) => problem.field)).toEqual(["name", "email", "consent"]);
+    expect(empty.token).toBeUndefined();
+    const filled = await handleEnquiry(form({ ...VALID, token: early }), FACTS, run.deps);
+    expect(filled.outcome).toBe("early");
+    expect(run.sent).toEqual([]);
+  });
+
+  it("answers a form whose token is old with what its fields lack, and a new token to send it again with", async () => {
+    const run = setup();
+    const result = await handleEnquiry(form({ ...VALID, name: "", token: issueFormToken(NOW - 25 * 60 * 60 * 1000, KEY) }), FACTS, run.deps);
+    expect(result.outcome).toBe("invalid");
+    expect(result.problems).toEqual([{ field: "name", problem: "required" }]);
+    expect(result.token).toBe(issueFormToken(NOW, KEY));
+    expect(run.sent).toEqual([]);
+  });
+
   it.each([
     ["older than a day", issueFormToken(NOW - 25 * 60 * 60 * 1000, KEY)],
     ["signed by another server process", issueFormToken(NOW - 60_000, Buffer.alloc(32, 8))],

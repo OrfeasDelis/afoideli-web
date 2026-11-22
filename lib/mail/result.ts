@@ -39,7 +39,7 @@ export interface EnquiryResult {
   readonly problems?: readonly FieldProblem[];
   /** Every outcome but sent and idle: what was entered, so a page rendered without JavaScript keeps it. */
   readonly values?: SubmittedValues;
-  /** expired: a new token for the next submit. */
+  /** expired, and invalid with an old token (BR-16): a new token for the next submit; sent and busy too. */
   readonly token?: string;
   /** sent: the request type and what was attached, as the confirmation repeats them. */
   readonly sent?: { readonly type: EnquiryType; readonly items: readonly string[] };
