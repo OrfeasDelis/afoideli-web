@@ -1,9 +1,9 @@
 // lib/agent-api/store/lock.ts: one change at a time, within a process and across processes. A lock left by a process that
 // is gone, or older than the stale time, is broken; one held by a live process makes a change wait, then fail.
-import { existsSync, mkdtempSync, readFileSync, rmSync, statSync, utimesSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { LockBusyError, withLock } from "@/lib/agent-api/store/lock";
 
 let dir = "";
@@ -116,5 +116,90 @@ describe("withLock", () => {
     writeFileSync(lockFile, JSON.stringify({ pid: process.ppid, at: Date.now() }));
     setTimeout(() => rmSync(lockFile, { force: true }), 50);
     await expect(withLock(lockFile, async () => "ran", OPTIONS)).resolves.toBe("ran");
+  });
+});
+
+/**
+ * Runs `task` to its end with setTimeout faked, so that a wait of the code under test passes at once while its file
+ * system calls run for real: each turn lets those calls finish, then fires the timers pending.
+ */
+async function withoutWaits<T>(task: () => Promise<T>): Promise<T> {
+  vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] });
+  try {
+    const run = task();
+    let settled = false;
+    run.then(
+      () => (settled = true),
+      () => (settled = true),
+    );
+    while (!settled) {
+      await new Promise<void>((done) => setImmediate(done));
+      await vi.runOnlyPendingTimersAsync();
+    }
+    return await run;
+  } finally {
+    vi.useRealTimers();
+  }
+}
+
+describe("withLock, when the lock file is not what a live holder left", () => {
+  it.each([
+    ["empty", ""],
+    ["cut off", '{"pid":12'],
+  ])("makes a change wait for a lock file left %s by a process that ended while taking it, and breaks it once older than the stale time", async (_label, half) => {
+    writeFileSync(lockFile, half);
+    await expect(withLock(lockFile, async () => "ran", { ...OPTIONS, waitMs: 40 })).rejects.toThrow(LockBusyError);
+    expect(readFileSync(lockFile, "utf8")).toBe(half);
+    const old = new Date(Date.now() - 61_000);
+    utimesSync(lockFile, old, old);
+    await expect(withLock(lockFile, async () => "ran", OPTIONS)).resolves.toBe("ran");
+    expect(existsSync(lockFile)).toBe(false);
+  });
+
+  it("counts a lock file it cannot read as busy, never as an error, and leaves it", async () => {
+    mkdirSync(lockFile);
+    await expect(withLock(lockFile, async () => "ran", { ...OPTIONS, waitMs: 40 })).rejects.toThrow(LockBusyError);
+    expect(statSync(lockFile).isDirectory()).toBe(true);
+  });
+
+  it("fails a change at once with the file system's error when the data folder is gone, rather than wait as if busy", async () => {
+    const gone = join(dir, "removed", "lock");
+    // A wait would outlast the test's own time limit long before this one.
+    await expect(withLock(gone, async () => "ran", { ...OPTIONS, waitMs: 60_000 })).rejects.toMatchObject({ code: "ENOENT" });
+  });
+
+  it("lets a change whose lock was taken from it run to its end: its refreshes fail quietly, and the new holder's lock is left to it", async () => {
+    const other = JSON.stringify({ pid: process.ppid, at: Date.now(), token: "another holder" });
+    const result = await withLock(
+      lockFile,
+      async () => {
+        // Judged stale and broken by another process, which then takes the lock; refreshes come every 2 ms meanwhile.
+        rmSync(lockFile);
+        await sleep(12);
+        writeFileSync(lockFile, other);
+        return "done";
+      },
+      { waitMs: 300, staleMs: 8, retryMs: 10 },
+    );
+    expect(result).toBe("done");
+    expect(readFileSync(lockFile, "utf8")).toBe(other);
+  });
+
+  it("keeps a change's result when its lock file cannot be read as it lets go, leaving it after three tries", async () => {
+    const result = await withoutWaits(() =>
+      withLock(
+        lockFile,
+        async () => {
+          rmSync(lockFile);
+          mkdirSync(lockFile);
+          return "done";
+        },
+        OPTIONS,
+      ),
+    );
+    expect(result).toBe("done");
+    expect(statSync(lockFile).isDirectory()).toBe(true);
+    rmSync(lockFile, { recursive: true });
+    await expect(withLock(lockFile, async () => "next", OPTIONS)).resolves.toBe("next");
   });
 });
