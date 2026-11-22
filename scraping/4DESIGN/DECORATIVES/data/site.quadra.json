@@ -43,6 +43,13 @@
     },
     {
       "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "250 MM"
+    },
+    {
+      "label": {
         "el": "Τύποι φινιρίσματος",
         "en": "Finish types"
       },
@@ -229,6 +236,7 @@
   },
   "notes": [
     "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
-    "Seen in wave 5 (downloaded files, Records E): the 7 pattern pictures are the maker's dimensioned drawings, a front view of the pyramids and two sections; the BICOLOR ones draw a light frame inside each square. Each is tied by its place directly above the pattern's heading in the page's loop of patterns; its file carries the pattern's name. The hero shows three Quadra panels and names no pattern. Unused: the close-up under «Product information» (quadra_tecnica-1, black pyramids with light edges), which names no pattern."
+    "Seen in wave 5 (downloaded files, Records E): the 7 pattern pictures are the maker's dimensioned drawings, a front view of the pyramids and two sections; the BICOLOR ones draw a light frame inside each square. Each is tied by its place directly above the pattern's heading in the page's loop of patterns; its file carries the pattern's name. The hero shows three Quadra panels and names no pattern. Unused: the close-up under «Product information» (quadra_tecnica-1, black pyramids with light edges), which names no pattern.",
+    "Round 17, wave 6: the key fact «Ελάχιστη ακτίνα κάμψης / Minimum bending radius» is the line's «MINIMUM BENDING RADIUS 250 MM», as its page prints it (raw/www.4designsrl.it_en_products_quadra.md, seen on 2026-11-22); the line has no technical sheet, so its page is the only source."
   ]
 }

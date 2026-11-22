@@ -43,6 +43,13 @@
     },
     {
       "label": {
+        "el": "Ελάχιστη ακτίνα κάμψης",
+        "en": "Minimum bending radius"
+      },
+      "value": "250 MM"
+    },
+    {
+      "label": {
         "el": "Τύποι φινιρίσματος",
         "en": "Finish types"
       },
@@ -377,6 +384,7 @@
   "notes": [
     "Built by /tmp/r17/build/w5/fourdesign.py in wave 5, before any picture or PDF was on this machine; alt texts are written from the page's structure and wait for the pictures.",
     "Seen in wave 5 (downloaded files, Records E): the 17 pattern pictures are the maker's dimensioned profile drawings, each drawn as a wooden sheet and a rigid panel and printing the spacings its sheet gives; each is tied by its place directly above the pattern's heading and by those printed dimensions. Every pattern's sheet (page 1) and WAVE.pdf's page for it were read rendered; all values agree with collected.json. WAVE P23.5's mill spacing does not add up (withheld); WAVE P8's «8,4 mm» is printed on its sheet and drawn so (shown). The hero is page 2 of WAVE PLUS's sheet (WAVE.pdf, page 36), labelled «Wave Plus» on the page; the portrait «wave p30r» is page 2 of P30R's sheet (WAVE.pdf, page 30); the portrait «wave p30,50» matches no sheet photograph and names no printed pattern, so only the line is named on it. The render under «Product information» names no pattern: unused.",
-    "Each pattern's drawing was compared with its sheet: the height it prints is the sheet's finish thickness and the spacings it prints are the sheet's mill spacing, or the sheet's figures rounded (WAVE PLUS «5/10/11/12/13/16 mm» against the drawn 12,5, 16,1, 10,5, 5,1 and 10,2), but for WAVE P30, whose drawing prints «15,3» and «14,9» against the sheet's «14,8 vuoto + 15,2 pieno» (its mill spacing is withheld)."
+    "Each pattern's drawing was compared with its sheet: the height it prints is the sheet's finish thickness and the spacings it prints are the sheet's mill spacing, or the sheet's figures rounded (WAVE PLUS «5/10/11/12/13/16 mm» against the drawn 12,5, 16,1, 10,5, 5,1 and 10,2), but for WAVE P30, whose drawing prints «15,3» and «14,9» against the sheet's «14,8 vuoto + 15,2 pieno» (its mill spacing is withheld).",
+    "Round 17, wave 6: the key fact «Ελάχιστη ακτίνα κάμψης / Minimum bending radius» is the line's «MINIMUM BENDING RADIUS 250 MM», as its page prints it (raw/www.4designsrl.it_en_products_wave.md, seen on 2026-11-22); WAVE.pdf prints «Minimum radius size 250 mm» on page 3, seen rendered, and the same on all 17 pattern pages (3 to 35) by its text layer."
   ]
 }
