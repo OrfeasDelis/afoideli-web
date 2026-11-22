@@ -14,8 +14,6 @@ export function generateStaticParams() {
   return (category("natural-materials", "el")?.subs ?? []).map((sub) => ({ sub: sub.id }));
 }
 
-export const dynamicParams = false;
-
 type NaturalMaterialsSubProps = { params: Promise<{ locale: string; sub: string }> };
 
 // Round 17 (D-07): a natural material that holds nothing has no page until its first record.
