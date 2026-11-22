@@ -217,14 +217,38 @@
   border: 1px solid var(--line);
 }
 
-/* ---------- Similar collections: the collection cards, four across from 1051px ---------- */
+/* ---------- Similar collections: the collection cards, two across on a phone, four from 1051px ----------
+   Round 17, wave 6 (the owner, 22 November: "Two across, on every collection page"): below 761px too the cards stand two
+   across, as the page's product cells do, where they stood one per row. From 761px every rule is as it was. */
 .fb-tile-similar__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--s-row) var(--fb-c-gap);
 }
 .fb-tile-similar__grid > * {
   min-width: 0;
+}
+
+/* ---------- On a phone: a card half the column, its line left to the collection's page ----------
+   A card half a phone's column shows its photograph, its maker, its name and its counts. Its line would run two to seven
+   lines there and push each row's counts apart, so it is left to the collection's own page, as the Floor + Bath system
+   leaves a row's paragraph out on a phone (.material p, .brand-row p). A card alone in its row (one similar collection, or
+   the last of an odd number) spans the row and sets its words beside its photograph, which keeps one column's width, as
+   A-21's horizontal cards do from 761px: the row is full and every photograph the same size. */
+@media (max-width: 760px) {
+  .site-frame .fb-tile-similar .ad-card__desc {
+    display: none;
+  }
+  .site-frame .fb-tile-similar__grid > .ad-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--fb-c-gap);
+    align-items: start;
+  }
+  .site-frame .fb-tile-similar__grid > .ad-card:last-child:nth-child(odd) .ad-card__body {
+    padding-top: 0;
+  }
 }
 
 /* ---------- One or two similar collections: horizontal cards, two across from 761px (A-21) ----------

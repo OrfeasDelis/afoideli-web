@@ -16,7 +16,7 @@ import type { CollectionView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { documentsTitle } from "../model";
 import { TechDisclosure } from "../TechDisclosure";
-import { SIMILAR_SIZES, wideTechnical } from "./model";
+import { SIMILAR_FEW_SIZES, SIMILAR_SIZES, wideTechnical } from "./model";
 
 /** Whether the record has files or technical data for the files column. */
 const hasFiles = (view: CollectionView): boolean => view.downloads.length > 0 || view.technical !== undefined;
@@ -65,12 +65,13 @@ export function FilesAndShowrooms({ view }: { readonly view: CollectionView }): 
   );
 }
 
-/** Up to four other collections of the record's category (the route chooses them), four across from 1051px. */
-/** One or two similar collections stand as horizontal cards, two across (A-21), not alone in a row of four. */
+/** One or two similar collections stand as horizontal cards from 761px, two across (A-21), not alone in a row of four. */
 const FEW = 2;
-/** A horizontal card's photograph: 160px wide beside its words. */
-const FEW_SIZES = "(min-width: 761px) 160px, calc(100vw - 36px)";
 
+/**
+ * Up to four other collections of the record's category (the route chooses them): two across on a phone (round 17, wave
+ * 6), two from 761px, four from 1051px, and one or two as A-21's horizontal cards from 761px (collection-tile.css).
+ */
 export function SimilarSection({ collections }: { readonly collections: readonly CollectionView[] }): ReactElement {
   const t = useTranslations("site.collection");
   const common = useTranslations("site.common");
@@ -79,7 +80,7 @@ export function SimilarSection({ collections }: { readonly collections: readonly
   return (
     <CollectionSection id="similar" kicker={common("seeAlso")} title={t("similar")} className="fb-tile-similar">
       <div className={collections.length <= FEW ? "fb-tile-similar__grid fb-tile-similar__grid--few" : "fb-tile-similar__grid"}>
-        {collections.map((record) => countedCollectionCard(record, locale, words, false, collections.length <= FEW ? FEW_SIZES : SIMILAR_SIZES))}
+        {collections.map((record) => countedCollectionCard(record, locale, words, false, collections.length <= FEW ? SIMILAR_FEW_SIZES : SIMILAR_SIZES))}
       </div>
     </CollectionSection>
   );

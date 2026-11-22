@@ -291,9 +291,10 @@ describe("files, showrooms, similar collections and the enquiry", () => {
     expect(within(similar).getByRole("heading", { level: 2 })).toHaveTextContent("Παρόμοιες συλλογές");
     expect([...similar.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual(["/collections/a", "/collections/b"]);
     expect([...(similar.querySelector(".ad-facts")?.querySelectorAll("li") ?? [])].map((item) => item.textContent)).toEqual(["2 χρώματα", "2 πάχη"]);
-    // Two collections stand as horizontal cards (A-21): each photograph fetched for its 160px column.
+    // Two collections stand as horizontal cards (A-21): each photograph fetched for its 160px column, and on a phone for
+    // half the column (round 17, wave 6: two across there too).
     expect(similar.querySelector(".fb-tile-similar__grid--few")).not.toBeNull();
-    for (const image of similar.querySelectorAll("img")) expect(image).toHaveAttribute("sizes", "(min-width: 761px) 160px, calc(100vw - 36px)");
+    for (const image of similar.querySelectorAll("img")) expect(image).toHaveAttribute("sizes", "(min-width: 761px) 160px, calc(50vw - 23px)");
   });
 
   it("lays three or more similar collections four across, each image fetched for a quarter of the page (A-21)", () => {
