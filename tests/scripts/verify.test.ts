@@ -8,10 +8,13 @@ import {
   checkRecordPages,
   checkSpecValues,
   classifyHref,
+  crawlLimit,
   extractHrefs,
+  hasId,
   hasSource,
   isPlaceholderValue,
   newerThan,
+  pageFacts,
   publicPath,
   scanText,
   specValues,
@@ -161,7 +164,7 @@ describe("check 2: internal links", () => {
   const build = (pages: Record<string, string>, shortfall: readonly string[] = []): SiteOutput => ({
     served: new Set([...Object.keys(pages), "/sitemap.xml"]),
     unserved: new Map(),
-    html: new Map(Object.entries(pages)),
+    pages: new Map(Object.entries(pages).map(([route, html]) => [route, pageFacts(html)])),
     shortfall,
   });
 
@@ -195,6 +198,32 @@ describe("check 2: internal links", () => {
       "/: #enquiry names no element on the page",
       expect.stringContaining("uses the /el prefix"),
     ]);
+  });
+});
+
+describe("what a page keeps for checks 1 and 2 (wave 8, CD-08)", () => {
+  // The crawl keeps each page's links and ids, never its HTML: at ten times the catalogue the pages' HTML outgrew the
+  // machine's memory. What it keeps must answer every question the HTML answered.
+  it("keeps the page's hrefs as extractHrefs reads them, and the id of every element", () => {
+    const html = '<link rel="canonical" href="/x"><main id="main"><a href="/a#top">a</a><h2 id = \'top\'>t</h2><p data-id="no">n</p></main>';
+    const facts = pageFacts(html);
+    expect(facts.hrefs).toEqual(extractHrefs(html));
+    expect([...facts.ids].sort()).toEqual(["main", "top"]);
+  });
+
+  it("finds each id hasId finds on the HTML, even where a broken attribute runs into the next", () => {
+    const html = '<p id="x id="y">a</p><span id="it\'s">b</span><div\nid="z">c</div><i data-id="d">d</i>';
+    for (const id of ["x id=", "y", "it's", "z", "d", "q"]) expect(pageFacts(html).ids.has(id), id).toBe(hasId(html, id));
+  });
+});
+
+describe("the crawl's limit (wave 8, CD-08)", () => {
+  // Derived from the records, not fixed: 5,000 pages stopped a catalogue ten times today's (7,236 record pages). Twice
+  // the record pages, and a thousand more for the site's own pages, leaves a crawl that never ends as the only one it stops.
+  it("is twice the record pages, plus a thousand", () => {
+    expect(crawlLimit(0)).toBe(1000);
+    expect(crawlLimit(846)).toBe(2692);
+    expect(crawlLimit(7236)).toBe(15472);
   });
 });
 
