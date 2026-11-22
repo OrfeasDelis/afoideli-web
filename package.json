@@ -44,6 +44,7 @@
     "fetch:category-photos": "node scripts/fetch-category-photos.ts"
   },
   "dependencies": {
+    "@next/env": "16.4.6",
     "next": "16.4.6",
     "next-intl": "4.14.9",
     "react": "19.3.0",
