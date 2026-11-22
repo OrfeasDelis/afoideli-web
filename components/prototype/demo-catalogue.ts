@@ -1,15 +1,15 @@
-// The design system's demo data in the catalogue, in one place (round 17, R-11 and D-03). Pierre Vive, SensiTerre, the Kronos
-// and Florim brand pages, Highline, Backwall, Flow and the six Pierre Vive decors stay until their makers' records replace
-// them at the same addresses; until then every listing, count, menu presence, search entry, category photograph and route
+// The design system's demo data in the catalogue, in one place (round 17, R-11 and D-03). Highline, Backwall and Flow stay
+// until launch, by the owner's word of 2026-11-22; until then every listing, count, menu presence, search entry and route
 // reads them here and nowhere else. They are no records: no source on the page, no status, no publish gate (SITE_PLAN.md
 // 2.10), so they are served in the review stage only, and the production stage, which serves published records alone,
-// never shows them (R-17).
+// never shows them (R-17). Since wave 8 (RD-06, CN-07, his answer: review shows what launches) the Kronos and Florim brand
+// pages are their records' in the review stage too, and no page calls demoBrandIds or demoBrandName any longer, nor
+// BrandViews.tsx's BrandView: they are left for the cleanup's second phase, which removes dead code.
 //
 // Removing the demo is one change: delete this module, demo-addresses.ts, demo-collection-view.ts, demo-product-view.ts,
 // cards.ts, shown-links.ts and BrandViews.tsx's BrandView, and the calls of this module's functions in the files that import
-// it (catalogue-records.ts, categories.ts, brand-pages.ts, collection-pages.ts, product-pages.ts, Shell.tsx,
-// app/[locale]/(site)/brands/[brand]/page.tsx); each call adds the demo to what the records give, so the records alone are
-// left. Or, before that, make demoShown() answer false.
+// it (catalogue-records.ts, categories.ts, collection-pages.ts, product-pages.ts, Shell.tsx); each call adds the demo to
+// what the records give, so the records alone are left. Or, before that, make demoShown() answer false.
 import { createElement, type ReactElement } from "react";
 import { demoImage } from "@/components/ds-preview/demo/assets";
 import { demo, localize } from "@/components/ds-preview/demo/data";

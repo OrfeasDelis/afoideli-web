@@ -2,7 +2,8 @@
 // Kore, Giant and Crush as content records made by the digest step from the Kronos journal (round 13, task D), through
 // the tile layout since round 15: Kore's range in both surfaces with the size and the code of each pair, Giant's textures
 // under the journal's word and its one size, Crush's opener, photographs and enquiry only, each with the one line on what
-// the source does not give. Then the places that list them: the Kronos brand page and Πλακάκια.
+// the source does not give. Then the places that list them: the Kronos brand page (its record's page in every stage since
+// round 17, wave 8) and Πλακάκια.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -10,7 +11,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { CollectionPage } from "@/components/floor-bath/collection";
-import { BrandView } from "@/components/prototype/BrandViews";
+import { BrandRecordView } from "@/components/prototype/BrandRecordView";
 import { tileItems } from "@/components/prototype/CategoryViews";
 import type { FilterItem } from "@/components/ds/FilterBar";
 import { getCollection, type CollectionView } from "@/lib/content";
@@ -132,7 +133,7 @@ describe("Crush", () => {
 
 describe("the pages that list them", () => {
   it("puts Kronos's records on its brand page, Pierre Vive among them since round 17, wave 3, each card at its record's address", async () => {
-    const { container } = renderClient((await BrandView({ id: "kronos", locale: "el" })) as ReactElement);
+    const { container } = renderClient((await BrandRecordView({ id: "kronos", locale: "el" })) as ReactElement);
     const section = container.querySelector('[aria-labelledby="brand-collections"]') as HTMLElement;
 
     expect([...section.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual([
@@ -171,7 +172,7 @@ describe("the pages that list them", () => {
     expect(items.map(cardHref)).toEqual((await tileItems("el")).map((item) => `/en${cardHref(item)}`));
     expect(items.map(cardHref)).toContain("/en/collections/florim-glam-luxe");
     expect(items.map((item) => item.values)).toEqual((await tileItems("el")).map((item) => item.values));
-    const { container } = renderClient((await BrandView({ id: "kronos", locale: "en" })) as ReactElement, { locale: "en" });
+    const { container } = renderClient((await BrandRecordView({ id: "kronos", locale: "en" })) as ReactElement, { locale: "en" });
     const section = container.querySelector('[aria-labelledby="brand-collections"]') as HTMLElement;
     expect(section).toHaveTextContent("6 colours");
   });

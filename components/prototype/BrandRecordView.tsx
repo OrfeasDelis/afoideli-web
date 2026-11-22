@@ -1,9 +1,10 @@
-// The brand pages of the brands with a content record (every brand record but the demo's Kronos and Florim, round 17), as
+// The brand pages, one for every brand record (round 17; the Kronos and Florim pages too since wave 8, RD-06, CN-07), as
 // SITE_PLAN.md 3.3 composes Brand: the back link to Brands, the title row (the record's legal name and summary, as the
 // record writes them), the wide photograph of the brand's collection, the collections with their count, a few of the brand's
 // products with a link to their listing, and the enquiry. Cards lead to the prototype's own pages for the collection and
 // the products. Round 17: in the page's language, its words from messages; the products are the brand's product records the
-// catalogue lists (R-11), and the link leads to their one collection's page, else to their category's.
+// catalogue lists (R-11), never a sample of the demo (wave 8), and the link leads to their one collection's page, else to
+// their category's.
 import { createElement, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { BrandProfileHero } from "@/components/floor-bath/pages/BrandProfileHero";
@@ -15,7 +16,7 @@ import { getBrand, type CollectionCard as CollectionCardView } from "@/lib/conte
 import type { Locale } from "@/lib/content/constants";
 import { brandEntry } from "./brands";
 import { brandFacts, brandKicker } from "./BrandViews";
-import { categoryProducts, type ListedProduct } from "./catalogue-records";
+import { recordProducts, type ListedProduct } from "./catalogue-records";
 import { EnquirySection } from "./EnquirySection";
 import { siteTranslator } from "./messages";
 import { brandsTrail, countLabel } from "./trails";
@@ -51,7 +52,7 @@ function productCard(product: ListedProduct, locale: Locale): ReactElement {
  * are of one category, else the Collections index.
  */
 async function productListing(id: string, locale: Locale): Promise<Listing> {
-  const byCategory = await Promise.all(categoryIds().map(async (category) => ({ category, products: (await categoryProducts(category, locale)).filter((product) => product.brand.slug === id) })));
+  const byCategory = await Promise.all(categoryIds().map(async (category) => ({ category, products: (await recordProducts(category, locale)).filter((product) => product.brand.slug === id) })));
   const held = byCategory.filter(({ products }) => products.length > 0);
   const products = held.flatMap((entry) => entry.products);
   const collections = new Set(products.map((product) => product.collection?.slug ?? ""));
