@@ -6,7 +6,12 @@ Run from the repository's root:  python scraping/_fetch/fetch.py
 Reads every scraping/_fetch/manifest-*.jsonl (one JSON object per line: url, to, page, what) and saves each url at
 `to`. Standard library only. It never overwrites a file, honours each site's robots.txt, waits between requests to
 one site, accepts images, PDFs and SVGs only, and writes only under scraping/. What happened to each line is appended
-to scraping/_fetch/results.jsonl.
+to scraping/_fetch/results.jsonl, with `final`, the address the file was read from.
+
+A redirect is followed only on the line's own origin (https, the same host and port), or to an origin the line names
+in an optional `redirect_to` field (one origin or a list, such as "https://cdn.example.com"), and in both cases only
+where that origin's robots.txt allows the new address. Any other redirect refuses the line, and nothing is asked of
+the new address (CD-11). Tests, with no network: python scraping/_fetch/test_fetch.py
 """
 import glob
 import hashlib
@@ -52,32 +57,94 @@ def target_of(entry):
     return target
 
 
+def origin_of(url):
+    """An address's scheme, host and port, in lower case and with the scheme's default port, so that two spellings of
+    one origin compare equal."""
+    parts = urllib.parse.urlsplit(url)
+    scheme = parts.scheme.lower()
+    return scheme, (parts.hostname or "").lower(), parts.port or {"https": 443, "http": 80}.get(scheme)
+
+
+def named_origins(entry):
+    """The origins a line's `redirect_to` names: one origin or a list, each https or http, a host and no path. Anything
+    else fails the line."""
+    named = entry.get("redirect_to", [])
+    named = [named] if isinstance(named, str) else named
+    if not isinstance(named, list):
+        raise ValueError("redirect_to must be an origin or a list of origins, such as https://cdn.example.com")
+    origins = set()
+    for origin in named:
+        parts = urllib.parse.urlsplit(origin) if isinstance(origin, str) else None
+        if (parts is None or parts.scheme not in ("https", "http") or not parts.hostname or "@" in parts.netloc
+                or parts.path not in ("", "/") or parts.query or parts.fragment):
+            raise ValueError(f"redirect_to {origin!r} is not an origin such as https://cdn.example.com")
+        origins.add(origin_of(origin))
+    return frozenset(origins)
+
+
+def redirect_refusal(entry, address):
+    """Why a line may not follow a redirect to `address`, or None where it may: the address must be on the line's own
+    origin or on one its redirect_to names, and that origin's robots.txt must allow it."""
+    origin = origin_of(address)
+    if origin != origin_of(entry["url"]) and origin not in named_origins(entry):
+        where = "another site" if origin[0] == "https" else f"an {origin[0]} address"
+        return f"redirected to {where}, which the line does not name in redirect_to: {address}"
+    if not allowed_by_robots(address):
+        return f"redirected to an address robots.txt disallows: {address}"
+    return None
+
+
+class RedirectRefused(Exception):
+    """A redirect the line does not allow (redirect_refusal); the new address is never asked for."""
+
+
+class LineRedirects(urllib.request.HTTPRedirectHandler):
+    """urllib's own redirects, each first checked against the line it belongs to."""
+
+    def __init__(self, entry):
+        super().__init__()
+        self.entry = entry
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        refusal = redirect_refusal(self.entry, newurl)
+        if refusal:
+            fp.close()
+            raise RedirectRefused(refusal)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def fetch(entry):
+    """What happened to one line: its status, a detail, and the address the answer came from (None if none came)."""
     url = entry["url"]
     if urllib.parse.urlsplit(url).scheme != "https":
-        return "refused", "not an https address"
+        return "refused", "not an https address", None
+    named_origins(entry)
     target = target_of(entry)
     if os.path.exists(target):
-        return "kept", "the file is already there"
+        return "kept", "the file is already there", None
     if not allowed_by_robots(url):
-        return "refused", "robots.txt disallows it"
+        return "refused", "robots.txt disallows it", None
     host = urllib.parse.urlsplit(url).netloc
     wait = DELAY - (time.time() - _last.get(host, 0))
     if wait > 0:
         time.sleep(wait)
     _last[host] = time.time()
     request = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "image/*,application/pdf"})
-    with urllib.request.urlopen(request, timeout=60) as answer:
-        kind = (answer.headers.get("Content-Type") or "").split(";")[0].strip().lower()
-        if not kind.startswith(ALLOWED):
-            return "refused", f"content type {kind or 'unknown'}"
-        data = answer.read(MAX_BYTES + 1)
+    try:
+        with urllib.request.build_opener(LineRedirects(entry)).open(request, timeout=60) as answer:
+            final = answer.geturl()
+            kind = (answer.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+            if not kind.startswith(ALLOWED):
+                return "refused", f"content type {kind or 'unknown'}", final
+            data = answer.read(MAX_BYTES + 1)
+    except RedirectRefused as refusal:
+        return "refused", str(refusal), None
     if len(data) > MAX_BYTES:
-        return "refused", "larger than 40 MB"
+        return "refused", "larger than 40 MB", final
     os.makedirs(os.path.dirname(target), exist_ok=True)
     with open(target, "wb") as handle:
         handle.write(data)
-    return "saved", f"{len(data)} bytes, {kind}, sha256 {hashlib.sha256(data).hexdigest()}"
+    return "saved", f"{len(data)} bytes, {kind}, sha256 {hashlib.sha256(data).hexdigest()}", final
 
 
 def main():
@@ -94,13 +161,13 @@ def main():
                         continue
                     try:
                         entry = json.loads(line)
-                        status, detail = fetch(entry)
+                        status, detail, final = fetch(entry)
                     except Exception as error:  # one bad line never stops the run
                         entry = entry if isinstance(locals().get("entry"), dict) else {}
-                        status, detail = "failed", f"{type(error).__name__}: {error}"
+                        status, detail, final = "failed", f"{type(error).__name__}: {error}", None
                     counts[status] = counts.get(status, 0) + 1
                     log.write(json.dumps({"manifest": os.path.basename(manifest), "line": number, "url": entry.get("url"),
-                                          "to": entry.get("to"), "status": status, "detail": detail,
+                                          "to": entry.get("to"), "status": status, "detail": detail, "final": final,
                                           "at": time.strftime("%Y-%m-%dT%H:%M:%S")}, ensure_ascii=False) + "\n")
                     print(f"{status:8} {entry.get('to', '?')}  {detail if status != 'saved' else ''}")
     print("\nDone:", ", ".join(f"{count} {status}" for status, count in sorted(counts.items())))
