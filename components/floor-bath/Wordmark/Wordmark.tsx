@@ -13,6 +13,12 @@ import { useSiteLocale } from "@/components/site/i18n";
 
 /** The logo files' intrinsic size; .logo img in floor-bath.css sets the displayed height. */
 const LOGO_SIZE = { width: 1600, height: 396 } as const;
+/**
+ * The slot the wordmark fills (round 17, wave 8, BR-17): 38px tall, 28px below 761px (floor-bath.css and shell.css, .logo img),
+ * so 154px and 114px wide at the files' ratio. Named, it lets the browser take a file of that width (or twice it on a dense
+ * screen) where it took the optimizer's widest, 1,920px.
+ */
+export const WORDMARK_SIZES = "(max-width: 760px) 114px, 154px";
 const LOGO_BLACK = "/floor-bath/logo-black.png";
 const LOGO_WHITE = "/floor-bath/logo-white.png";
 
@@ -29,7 +35,11 @@ export function Wordmark({ href, light = false }: WordmarkProps): ReactElement {
   const classes = ["logo", light ? "logo--light" : "", locale === "el" ? "" : "logo--latin"].filter(Boolean).join(" ");
   return (
     <Link className={classes} href={href} aria-label={t("logoLabel")}>
-      {locale === "el" ? <Image src={light ? LOGO_WHITE : LOGO_BLACK} alt="" {...LOGO_SIZE} priority /> : <Image src={lockupFor(locale, light ? "ink" : "light")} alt="" priority />}
+      {locale === "el" ? (
+        <Image src={light ? LOGO_WHITE : LOGO_BLACK} alt="" {...LOGO_SIZE} sizes={WORDMARK_SIZES} priority />
+      ) : (
+        <Image src={lockupFor(locale, light ? "ink" : "light")} alt="" priority />
+      )}
     </Link>
   );
 }
