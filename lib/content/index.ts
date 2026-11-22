@@ -8,6 +8,8 @@ import { getEnv } from "../env.ts";
 import type { Env } from "../env.ts";
 import { createContentApi } from "./api.ts";
 import type { ContentApi } from "./api.ts";
+import { readErrorContact } from "./error-contact.ts";
+import type { ErrorContact } from "./error-contact.ts";
 import type { Locale, PageKey, RoutedType, Stage } from "./constants.ts";
 import type { ContentSource } from "./source.ts";
 import { createJsonSource } from "./sources/json.ts";
@@ -30,6 +32,7 @@ import type {
 
 export type * from "./views.ts";
 export type { Application, EnquiryType, EntityType, ImageMode, Locale, OptionStatus, PageKey, ProductUse, RoutedType } from "./constants.ts";
+export type { ErrorContact, ErrorShowroom } from "./error-contact.ts";
 
 let api: ContentApi | null = null;
 
@@ -111,6 +114,26 @@ export async function getSearchIndex(locale: Locale): Promise<readonly SearchEnt
 /** The slugs of the served records of a type, for generateStaticParams. */
 export async function listSlugs(type: RoutedType): Promise<readonly string[]> {
   return content().listSlugs(type);
+}
+
+/**
+ * What the site-wide error page offers when the site's frame cannot be served (round 17, wave 8, BR-14): the company's email
+ * and each showroom's name and phones. The content layer's own while the content serves; when it fails its check, the site
+ * record and the showroom records read and checked alone (error-contact.ts), so a fault elsewhere leaves the shop's phones
+ * on the error page; null when no record serves. It never throws: the error page must not fail with the page it stands in
+ * for.
+ */
+export async function getErrorContact(locale: Locale): Promise<ErrorContact | null> {
+  try {
+    const [site, showrooms] = await Promise.all([getSite(locale), listShowrooms(locale)]);
+    return { email: site.company.email, showrooms: showrooms.items.map((room) => ({ name: room.name, phones: room.phones })) };
+  } catch {
+    try {
+      return await readErrorContact(join(process.cwd(), "content"), locale, getEnv().SITE_STAGE);
+    } catch {
+      return null;
+    }
+  }
 }
 
 /** Every content route with its el, en and x-default addresses, for the sitemap; never the preview route. */
