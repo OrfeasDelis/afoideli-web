@@ -19,7 +19,7 @@ const NO_PLACEHOLDER =
 /** The problem of a record whose status is "placeholder", which content/ never holds; null for any other value. */
 export function placeholderStatusProblem(file: string, value: unknown): Problem | null {
   const status = typeof value === "object" && value !== null && !Array.isArray(value) ? (value as Record<string, unknown>).status : undefined;
-  return status === "placeholder" ? problem(file, ["status"], "placeholder-status", NO_PLACEHOLDER) : null;
+  return status === "placeholder" ? problem(file, ["status"], "gate-placeholder", NO_PLACEHOLDER) : null;
 }
 
 export type JsonParse = { readonly ok: true; readonly value: unknown } | { readonly ok: false; readonly message: string };

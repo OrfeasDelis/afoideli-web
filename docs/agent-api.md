@@ -111,7 +111,7 @@ was made from, a value no source gives is `null` with a sentence in its `unknown
 `flags`, and copy not yet written begins with `[PLACEHOLDER] ` (the review stage shows it; at the production stage such
 copy renders nothing). `content/` holds no record with status `placeholder`, which is the test fixtures' status
 (`tests/fixtures/seed`; `tests/content/seed-fixtures.test.ts` fails on one): the API refuses one, `422 invalid_record`
-with the rule `placeholder-status`, and so does a validation. Status `published` shows a record at the production
+with the rule `gate-placeholder`, and so does a validation. Status `published` shows a record at the production
 stage too, where the publish gates check it (a source, no flags, cleared rights); which records go live is the owner's
 to decide.
 

@@ -39,7 +39,7 @@ describe("checkRecord", () => {
     expect(result.ok).toBe(false);
     if (!result.ok) {
       expect(result.problems).toEqual([
-        { file: "brands/brand-b.json", path: "status", rule: "placeholder-status", message: expect.stringContaining('status "review"') },
+        { file: "brands/brand-b.json", path: "status", rule: "gate-placeholder", message: expect.stringContaining('status "review"') },
       ]);
     }
     expect(checkRecord(pathOf("brands/brand-b.json"), { ...brand, status: "review" }).ok).toBe(true);

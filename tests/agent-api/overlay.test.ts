@@ -169,6 +169,6 @@ describe("a record with status placeholder (CN-09)", () => {
       records: new Map([[path, { ...NEW_BRAND, status: "placeholder" }]]),
       stage: "review",
     });
-    expect(problems).toContainEqual(expect.objectContaining({ file: path, path: "status", rule: "placeholder-status" }));
+    expect(problems).toContainEqual(expect.objectContaining({ file: path, path: "status", rule: "gate-placeholder" }));
   });
 });
