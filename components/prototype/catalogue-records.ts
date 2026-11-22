@@ -8,7 +8,7 @@ import { ModelCard } from "@/components/ds/ModelCard";
 import { unitOf } from "@/components/site/i18n";
 import { getCollection, listCollections, listProducts, type CollectionView, type ProductCard } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
-import { countLabel } from "./count-label";
+import { countLabel } from "@/components/site/count-label";
 import { demoCollections, demoModels } from "./demo-catalogue";
 import { siteTranslator } from "./messages";
 import { category as taxonomyCategory } from "@/lib/content/taxonomy";

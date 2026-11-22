@@ -10,7 +10,7 @@
 import { useTranslations } from "next-intl";
 import { useState, type ReactElement } from "react";
 import { useRovingRadioGroup } from "@/components/ds/behaviour";
-import { countLabel } from "@/components/prototype/count-label";
+import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
 import type { ImageView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";

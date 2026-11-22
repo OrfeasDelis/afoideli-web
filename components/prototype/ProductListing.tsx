@@ -13,7 +13,7 @@ import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { unitOf } from "@/components/site/i18n";
 import type { Locale } from "@/lib/content/constants";
 import { categoryCollections, categoryProducts, type ListedProduct } from "./catalogue-records";
-import { countLabel } from "./count-label";
+import { countLabel } from "@/components/site/count-label";
 import { facetsFrom, textOption, valuesFrom, type ItemOptions } from "./listing-facets";
 import { siteTranslator } from "./messages";
 import { ITACA_COLLECTION, itacaProductQueries } from "./configurator/itaca-data";

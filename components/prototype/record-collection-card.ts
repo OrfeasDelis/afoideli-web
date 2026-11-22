@@ -9,7 +9,7 @@ import { doorTypes, familyOf, familyWord, optionsWord, productUnits } from "@/co
 import { unitOf, type Translate } from "@/components/site/i18n";
 import type { CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
-import { countLabel } from "./count-label";
+import { countLabel } from "@/components/site/count-label";
 import { collectionPageHref } from "./nav";
 
 /** A card's words in the page's language: the site.collection and the site.units messages. */
