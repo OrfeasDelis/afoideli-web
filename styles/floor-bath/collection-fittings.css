@@ -292,7 +292,19 @@
 
 /* Round 17, wave 8 (the owner's answer of 22 November: "A chart opens at full size when clicked"): each chart's picture is a
    plain link to its own file (ChartRow.tsx). The link takes its frame's box, so the frame and the keyboard's focus ring
-   (bundle.css, .ad-page :focus-visible) stand as one block; nothing else on the row changes. */
+   (bundle.css, .ad-page :focus-visible, 2px in the focus colour) stand as one block; nothing else on the row changes. */
 .fb-tile-figure__link {
   display: block;
+}
+/* The ring is the system's, 2px at 2px offset, drawn past the frame's edge, since the frame inside the link is drawn over
+   whatever stands inside it. Below 1051px the row scrolls, and a box that scrolls cuts off what stands past its edge: the
+   list's own padding leaves room at the sides and below, and here the list gains the ring's reach above the charts while
+   the row's box rises as much, so the ring shows whole and nothing on the page moves. */
+@media (max-width: 1050px) {
+  .fb-tile-photos--charts .fb-tile-photos__viewport {
+    margin-top: calc(-1 * (var(--border-strong) + 2px));
+  }
+  .fb-tile-photos--charts .fb-tile-photos__list {
+    padding-top: calc(var(--border-strong) + 2px);
+  }
 }
