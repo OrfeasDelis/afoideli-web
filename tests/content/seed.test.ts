@@ -79,10 +79,13 @@ function systemLabel(el: string, en: string) {
   return { label: { el: el.replace(PROPOSED, ""), en: en.replace(PROPOSED, "") }, ...(proposed ? { proposed: true } : {}) };
 }
 
-/** The design system's eleven categories with its own labels, in the stored shape (SITE_PLAN.md 2.7, item 15). */
+/** The English names the owner gave a category of the design system's (round 17, wave 8: «Σκίαστρα» is «Sunbreaks», CN-31). */
+const OWNER_ENGLISH: Readonly<Record<string, string>> = { shading: "Sunbreaks" };
+
+/** The design system's eleven categories with its own labels, in the stored shape (SITE_PLAN.md 2.7, item 15), but the owner's English. */
 const SYSTEM_CATEGORIES = demoData.categories.map((category) => ({
   id: category.id,
-  ...systemLabel(category.el, category.en),
+  ...systemLabel(category.el, OWNER_ENGLISH[category.id] ?? category.en),
   subs: category.subs.map((sub) => ({ id: sub.id, ...systemLabel(sub.el, sub.en) })),
 }));
 
@@ -233,7 +236,7 @@ describe("strings without [PLACEHOLDER]", () => {
     expect([...new Set(found)].sort()).toEqual([...new Set(allowed)].sort());
   });
 
-  it("in taxonomy/categories.json are the design system's eleven categories with its own labels, then the owner's", () => {
+  it("in taxonomy/categories.json are the design system's eleven categories with its own labels (but the English the owner gave one), then the owner's", () => {
     expect(SYSTEM_CATEGORIES).toHaveLength(11);
     expect(seed.files["taxonomy/categories.json"]).toEqual([...SYSTEM_CATEGORIES, ...OWNER_CATEGORIES]);
   });
