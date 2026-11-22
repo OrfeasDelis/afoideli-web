@@ -74,6 +74,15 @@ export const MAX_AUDIT_FILES = 32;
 /** A key's requests refused for exceeding a rate limit are written to the audit log once in this window at most. */
 export const REFUSED_LINES_PER_KEY: WindowLimit = { limit: 1, windowMs: MINUTE };
 
+/**
+ * The worker that runs the whole-site checks (lib/agent-api/check-runner.ts; CD-19): a job taking longer than
+ * CHECK_TIMEOUT_MS ends it (a check takes 0.7 s today and 4 to 6 s at ten times the catalogue), it ends once it has had
+ * no job for CHECK_IDLE_MS, and its heap is capped at CHECK_MEMORY_MB (a check at the changeset's limits peaked at 263 MB).
+ */
+export const CHECK_TIMEOUT_MS = 120_000;
+export const CHECK_IDLE_MS = 60_000;
+export const CHECK_MEMORY_MB = 1024;
+
 /** The changesets, or the publishes and reverts, one page of GET /changesets or GET /publishes holds (CD-09). */
 export const HISTORY_PAGE = 50;
 

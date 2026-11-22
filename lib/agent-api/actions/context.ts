@@ -2,6 +2,7 @@
 // changesets, publishes, clock), the authenticated caller, the request (its body is read by the action that takes one),
 // and the route's id and path segments as they arrived.
 import type { Caller } from "../auth.ts";
+import type { Checks } from "../checks.ts";
 import type { Changeset } from "../changeset-model.ts";
 import type { ChangesetRepo } from "../changeset-repo.ts";
 import type { AgentApiConfig } from "../config.ts";
@@ -17,6 +18,8 @@ export interface ApiServices {
   readonly store: AgentStore;
   readonly changesets: ChangesetRepo;
   readonly publishes: PublishRepo;
+  /** The whole-site checks: in a worker in the server process and npm run serve, in place on the command line. */
+  readonly checks: Checks;
   readonly now: () => Date;
 }
 
@@ -43,7 +46,7 @@ export function nowIso(services: ApiServices): string {
 }
 
 export function publishServices(services: ApiServices): PublishServices {
-  return { store: services.store, changesets: services.changesets, publishes: services.publishes, stage: services.config.stage, now: services.now };
+  return { store: services.store, changesets: services.changesets, publishes: services.publishes, checks: services.checks, stage: services.config.stage, now: services.now };
 }
 
 export function changesetIdOf(context: ActionContext): string {

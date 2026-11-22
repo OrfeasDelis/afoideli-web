@@ -20,7 +20,7 @@ import { createServices } from "../lib/agent-api/index.ts";
 import { dropPublishedUploads } from "../lib/agent-api/history.ts";
 import { readMarker } from "../lib/agent-api/marker.ts";
 import type { PublishRecord } from "../lib/agent-api/publish-record.ts";
-import { checkSite, rollBackAfter } from "../lib/agent-api/publish.ts";
+import { rollBackAfter } from "../lib/agent-api/publish.ts";
 import { recoverInterrupted } from "../lib/agent-api/recover.ts";
 import { terminalSafe } from "./lib/agent/terminal.ts";
 import { readRecord } from "../lib/agent-api/records.ts";
@@ -94,13 +94,13 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
     return 1;
   }
   const parsed = parseEnv(env);
-  const services = await createServices({
-    keys: { agent: null, owner: null },
-    stage: parsed.SITE_STAGE,
-    contentDir: join(ROOT, "content"),
-    publicDir: join(ROOT, "public"),
-    dataDir: dataDirOf(parsed, ROOT),
-  });
+  // The content check after a publish runs in a worker thread (CD-19): this process also holds the front proxy, which
+  // hands every visitor's request on.
+  const services = await createServices(
+    { keys: { agent: null, owner: null }, stage: parsed.SITE_STAGE, contentDir: join(ROOT, "content"), publicDir: join(ROOT, "public"), dataDir: dataDirOf(parsed, ROOT) },
+    undefined,
+    { workerRoot: ROOT },
+  );
   // With the site password on, the checks of a new server process carry a password of their own: random, held in this
   // process only, accepted by its server processes alone (lib/security/site-gate.ts).
   const secret = randomSecret();
@@ -147,7 +147,7 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
     {
       startBackend: (port) => startBackend({ root: ROOT, port, env: backendEnv, probe, log }),
       readSequence: async () => (await readMarker(services.store.data))?.sequence ?? 0,
-      checkContent: () => checkSite(services.store, parsed.SITE_STAGE),
+      checkContent: async () => (await services.checks.site()).count,
       smokeTargets: async (after) => {
         const records = await appliedAfter(after);
         const slugs = await slugsOf(records);
@@ -196,6 +196,7 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
   });
   if (!listening) {
     await supervisor.stop();
+    await services.checks.close();
     return 1;
   }
   log(`the site is on port ${options.port}${options.host === undefined ? "" : ` of ${options.host}`}; server processes on ${BACKEND_HOST}:${options.backends.join(" and ")}`);
@@ -205,7 +206,10 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
     running = false;
     log("stopping");
     front.server.close();
-    void supervisor.stop().then(() => process.exit(0));
+    void supervisor
+      .stop()
+      .then(() => services.checks.close())
+      .then(() => process.exit(0));
   };
   process.once("SIGINT", shutdown);
   process.once("SIGTERM", shutdown);

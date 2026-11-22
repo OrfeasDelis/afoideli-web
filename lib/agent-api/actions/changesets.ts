@@ -9,7 +9,6 @@ import { AgentApiError } from "../errors.ts";
 import { MAX_NOTE_LENGTH, MAX_OPEN_CHANGESETS } from "../limits.ts";
 import { pageOf } from "../paging.ts";
 import { newChangesetId } from "../paths.ts";
-import { validateChangeset } from "../validation.ts";
 import { changesetIdOf, fieldsOf, loadChangeset, nowIso, textField } from "./context.ts";
 import type { Action, ApiServices } from "./context.ts";
 
@@ -49,8 +48,8 @@ export const discardChangeset: Action = async (context) => {
 };
 
 async function validated(services: ApiServices, changeset: Changeset): Promise<Changeset> {
-  const problems = await validateChangeset({ store: services.store, changesets: services.changesets, stage: services.config.stage }, changeset);
-  return withValidation(changeset, problems, nowIso(services));
+  const validation = await services.checks.changeset(changeset);
+  return withValidation(changeset, validation.problems, nowIso(services), validation.count);
 }
 
 export const validate: Action = async (context) => {

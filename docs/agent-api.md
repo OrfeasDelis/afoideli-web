@@ -206,7 +206,12 @@ curl -X POST -H "Authorization: Bearer $AGENT_KEY" $API/changesets/cs-0123456789
 Validation is the site's own: content as it is now with the changeset laid over it goes through `npm run content:check`'s
 checks (schemas, references between records, images that exist with the stated size, placeholders, the gates of the
 stage), plus what no schema sees (a required file deleted, a published file replaced, a file changed since the
-operation was made). `submit` validates again and refuses a changeset with problems (`422 invalid_changeset`, the
+operation was made). In the server process these whole-site checks (of a validation, a submit, a publish, a revert and
+`GET /content`) run in a worker thread, one at a time, so that the site goes on answering visitors while they run
+(about 0.5 to 1 s each on today's catalogue); the worker runs the project's own source, as `node` runs every script of
+the project, ends after a minute without a check, is given at most 1 GB, and a check taking more than 2 minutes ends it
+(the request then answers `500`). `npm run serve` checks a publish in a worker of its own, beside its front proxy. The
+owner's commands check in place. `submit` validates again and refuses a changeset with problems (`422 invalid_changeset`, the
 problems listed). `DELETE /changesets/<id>` discards a draft and its files.
 
 ### Owner only: `POST /changesets/<id>/publish`, `POST /changesets/<id>/reject`, `GET /publishes`, `GET /publishes/before/<id>`, `POST /publishes/<id>/revert`
@@ -355,7 +360,8 @@ photograph of the site's image folders, before it reads or logs it.
 | Bytes of the files of a changeset | 250 MB, of which the records at most 8 MB (all of `content/` is 1.8 MB) |
 | Open changesets (drafts and submitted) | 10 |
 | Problems in an answer or a stored validation | 100, each message 500 characters at most, with `problemCount` beside them |
-| Requests with a body, and whole-site checks, one server process takes at once | 4 and 2; beyond them `503 busy` with `Retry-After` |
+| Requests with a body, and whole-site checks, one server process takes at once | 4 and 2 (the checks run one at a time in a worker thread, the second waiting); beyond them `503 busy` with `Retry-After` |
+| A whole-site check in the worker | 2 minutes, then the worker is ended and the request answers `500`; the worker's heap 1 GB |
 | Note / reason | 500 / 2,000 characters |
 | Requests | 600 a minute per key, 1,200 per address |
 | Uploads (every `PUT`) | 120 a minute per key, 240 per address |

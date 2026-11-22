@@ -38,6 +38,8 @@ export type ErrorCode = keyof typeof ERROR_STATUS;
 
 export interface ErrorExtras {
   readonly problems?: readonly Problem[];
+  /** How many problems there were, when `problems` holds only the first of them (a check run in a worker). */
+  readonly problemCount?: number;
   readonly headers?: Readonly<Record<string, string>>;
 }
 
@@ -62,7 +64,7 @@ export class AgentApiError extends Error {
     this.code = code;
     this.status = ERROR_STATUS[code];
     this.problems = extras.problems === undefined ? null : capProblems(extras.problems);
-    this.problemCount = extras.problems?.length ?? 0;
+    this.problemCount = extras.problemCount ?? extras.problems?.length ?? 0;
     this.headers = extras.headers ?? {};
   }
 }

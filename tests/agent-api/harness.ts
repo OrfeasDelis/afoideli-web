@@ -49,6 +49,8 @@ export interface Clock {
 export interface Harness {
   /** The project (the release, in the linked layout): content/ and public/ are read and written through it. */
   readonly root: string;
+  /** Ends the worker of the whole-site checks, when they run in one. */
+  closeChecks(): Promise<void>;
   /** The shared folder of the linked layout, which holds content/, media/ and the data folder; null otherwise. */
   readonly shared: string | null;
   readonly deps: ApiDeps;
@@ -66,6 +68,8 @@ export interface HarnessOptions {
   readonly owner?: boolean;
   /** "linked": content/ and public/media are links into a shared folder, as on the owner's server. */
   readonly layout?: "plain" | "linked";
+  /** "worker": the whole-site checks run in a worker thread, as in the server process (CD-19); in place by default. */
+  readonly checks?: "inline" | "worker";
 }
 
 function createClock(start = Date.parse("2026-11-19T15:00:00.000Z")): Clock {
@@ -109,7 +113,8 @@ export async function createHarness(options: HarnessOptions = {}): Promise<Harne
     publicDir: join(root, "public"),
     dataDir: join(shared ?? root, "data"),
   };
-  const deps: ApiDeps = { services: await createServices(config, () => new Date(clock.now())), limiters: createLimiters(clock.now) };
+  const services = await createServices(config, () => new Date(clock.now()), options.checks === "worker" ? { workerRoot: process.cwd() } : {});
+  const deps: ApiDeps = { services, limiters: createLimiters(clock.now) };
   const call = async (method: string, path: string, callOptions: CallOptions = {}): Promise<Reply> => {
     const { body, type } = bodyOf(callOptions);
     const key = callOptions.key === undefined ? agentKey : callOptions.key;
@@ -128,7 +133,7 @@ export async function createHarness(options: HarnessOptions = {}): Promise<Harne
     }
     return { status: response.status, headers: response.headers, text, body: parsed };
   };
-  return { root, shared, deps, agentKey, ownerKey, clock, call, cleanup: () => rmSync(base, { recursive: true, force: true }) };
+  return { root, shared, deps, agentKey, ownerKey, clock, call, closeChecks: () => services.checks.close(), cleanup: () => rmSync(base, { recursive: true, force: true }) };
 }
 
 /**

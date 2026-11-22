@@ -40,7 +40,7 @@ function setup(overrides: Partial<SupervisorDeps> = {}) {
       return backend;
     },
     readSequence: async () => sequence,
-    checkContent: async () => [],
+    checkContent: async () => 0,
     smokeTargets: async () => [{ path: "/", expect: "answers" }],
     smoke: async (port) => {
       events.push(`smoke ${port}`);
@@ -119,7 +119,7 @@ describe("the supervisor", () => {
   });
 
   it("rolls back and keeps the old process when the content check fails", async () => {
-    const { supervisor, events, publish } = setup({ checkContent: async () => [{ file: "brands/x.json", path: "", rule: "schema", message: "bad" }] });
+    const { supervisor, events, publish } = setup({ checkContent: async () => 1 });
     await supervisor.start();
     publish();
     await supervisor.tick();

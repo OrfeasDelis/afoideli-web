@@ -14,7 +14,6 @@
 // while the step keeps throwing. The addresses to check are read before anything is started, so a record that cannot be
 // read costs no process. A server process that ends by itself is replaced. Every step is a dependency, so the tests
 // drive it with fakes.
-import type { Problem } from "../../../lib/content/problems.ts";
 import type { BackendHandle } from "./backend.ts";
 import type { SmokeResult, SmokeTarget } from "./smoke.ts";
 
@@ -22,7 +21,8 @@ export interface SupervisorDeps {
   readonly startBackend: (port: number) => Promise<BackendHandle>;
   /** The publish marker's number now; 0 before the first publish. */
   readonly readSequence: () => Promise<number>;
-  readonly checkContent: () => Promise<readonly Problem[]>;
+  /** How many problems the site's content check finds on content/ and public/ as they are now. */
+  readonly checkContent: () => Promise<number>;
   /** The addresses the publishes after `sequence` touched, with the fixed pages. */
   readonly smokeTargets: (afterSequence: number) => Promise<readonly SmokeTarget[]>;
   readonly smoke: (port: number, targets: readonly SmokeTarget[]) => Promise<SmokeResult>;
@@ -118,8 +118,8 @@ export function createSupervisor(deps: SupervisorDeps, options: SupervisorOption
     // Read first: a publish record that cannot be read throws here, before anything is checked or started.
     const targets = await deps.smokeTargets(good);
     const problems = await deps.checkContent();
-    if (problems.length > 0) {
-      await refuse(`the content check found ${problems.length} problem${problems.length === 1 ? "" : "s"}`, sequence);
+    if (problems > 0) {
+      await refuse(`the content check found ${problems} problem${problems === 1 ? "" : "s"}`, sequence);
       return;
     }
     // A photograph taken away is already gone from public/, so no process can put it back in the optimizer's cache: the
