@@ -256,7 +256,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     const drawing = image.kind === "drawing" ? { el: `${alt.el}: διαστασιολογημένο σχέδιο`, en: `${alt.en}: dimensioned drawing` } : alt;
     // The sidecar's own words for a picture it has seen, where the generic line would not say what it shows.
     const own = item.item?.alts[image.file];
-    return { src: picturePath(ctx, image.file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: own === undefined ? drawing : typeset(own), ...imageRights(ctx) };
+    return { src: picturePath(ctx, image.file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: own === undefined ? drawing : typeset(own), ...imageRights(ctx, image) };
   });
   const finishImages = new Map(
     (item.item?.finishImages ?? []).map((entry, at) => {

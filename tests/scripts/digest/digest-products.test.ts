@@ -164,6 +164,38 @@ describe("a product family", () => {
     expect(family().products[0]?.gallery[0]?.rights).toBe("review");
   });
 
+  // Round 17, wave 6: the owner answered on 2026-11-22 that drawings cut from the makers' data sheets are covered by his
+  // statement; the brand file of a maker whose drawings are shown says so (rights.drawings), and such a drawing names it.
+  describe("a drawing cut from a data sheet", () => {
+    const STATEMENT = "The owner's statement of 2026-11-20 (D-02, I-01)";
+    const DRAWINGS = "The owner's statement of 2026-11-20, as he extended it on 2026-11-22 to drawings cut from data sheets";
+    const cut = (where: object) => edited(FAMILY_COLLECTED, (copy) => Object.assign(copy.products[0]?.images[0] ?? {}, { kind: "drawing", ...where }));
+    const digestWith = (collected: unknown, rights: object) => digestCollection(input(collected, FAMILY_SIDECAR, { ...FAMILY_BRAND_SIDECAR, rights }, FOLDER));
+
+    it.each([
+      ["read from a collected document", { sourceUrl: "documents/rv100-sheet.pdf#page=1" }],
+      ["read from the maker's PDF on its site", { url: "https://www.example.org/rv100-sheet.pdf" }],
+    ])("is cleared under the owner's word on such drawings when it is %s, the photographs under his statement", (_, where) => {
+      const { collection, products } = digestWith(cut(where), { source: STATEMENT, drawings: DRAWINGS });
+      expect(products[0]?.gallery[0]).toMatchObject({ rights: "cleared", rightsSource: DRAWINGS });
+      expect(products[0]?.media.card).toMatchObject({ rights: "cleared", rightsSource: DRAWINGS });
+      expect(collection.media.hero).toMatchObject({ rights: "cleared", rightsSource: STATEMENT });
+      for (const product of products) expect(() => ProductSchema.parse(product)).not.toThrow();
+    });
+
+    it("stays under review where the brand file states the statement alone", () => {
+      const { collection, products } = digestWith(cut({ sourceUrl: "documents/rv100-sheet.pdf#page=1" }), { source: STATEMENT });
+      expect(products[0]?.gallery[0]).toEqual(expect.objectContaining({ rights: "review" }));
+      expect(products[0]?.gallery[0]).not.toHaveProperty("rightsSource");
+      expect(collection.media.hero).toMatchObject({ rights: "cleared", rightsSource: STATEMENT });
+    });
+
+    it("is not a drawing the maker serves as a picture of its site, which the statement covers", () => {
+      const { products } = digestWith(cut({ url: "https://www.example.org/rv100-drawing.png", sourceUrl: "https://www.example.org/rivo" }), { source: STATEMENT, drawings: DRAWINGS });
+      expect(products[0]?.gallery[0]).toMatchObject({ rights: "cleared", rightsSource: STATEMENT });
+    });
+  });
+
   it("says in its alt text that a picture of kind «drawing» is the product's dimensioned drawing", () => {
     const collected = edited(FAMILY_COLLECTED, (copy) => Object.assign(copy.products[0]?.images[0] ?? {}, { kind: "drawing" }));
     const [mixer] = family(collected).products;

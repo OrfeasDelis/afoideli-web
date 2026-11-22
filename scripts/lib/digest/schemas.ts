@@ -413,8 +413,12 @@ export const BrandSidecarSchema = z.strictObject({
     )
     .min(1, { error: "names at least one source" }),
   unknown: z.array(NonEmpty).default([]),
-  /** The maker's permission to publish its photographs, and who states it: the digest writes them cleared, naming the source. */
-  rights: z.strictObject({ source: NonEmpty }).optional(),
+  /**
+   * The maker's permission to publish its photographs, and who states it: the digest writes them cleared, naming the source.
+   * `drawings` (round 17, wave 6): who states that the drawings cut from the maker's data sheets are covered too; a drawing
+   * cut from a data sheet names it, and stays under review where the brand file does not state it.
+   */
+  rights: z.strictObject({ source: NonEmpty, drawings: NonEmpty.optional() }).optional(),
 });
 export type BrandSidecar = z.output<typeof BrandSidecarSchema>;
 
