@@ -9,7 +9,7 @@ import type { Actor } from "@/lib/agent-api/changeset-model";
 import { readMarker } from "@/lib/agent-api/marker";
 import { publishChangeset, revertPublish, rollBackAfter } from "@/lib/agent-api/publish";
 import { contentFiles, setIn } from "../content/fixtures";
-import { API, createHarness, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "./harness";
+import { API, createHarness, inReview, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "./harness";
 import { pngFile } from "./media-files";
 
 const OWNER: Actor = { role: "owner", key: "cli" };
@@ -39,7 +39,7 @@ async function publishOf(note: string, files: Readonly<Record<string, unknown>>,
   return (await publishChangeset(svc(), id, OWNER)).record;
 }
 
-const story = (title: string) => setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], `[PLACEHOLDER] ${title}`)["moodboard/story-2.json"];
+const story = (title: string) => inReview(setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], `[PLACEHOLDER] ${title}`)["moodboard/story-2.json"]);
 const collection = () => placeholderCollection("brand-z-collection-1", "brand-z", { src: `/${HERO}`, width: 64, height: 48 });
 
 /** Each test makes several publishes through the API on disk: room for a machine busy with the whole suite. */

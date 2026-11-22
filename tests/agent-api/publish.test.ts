@@ -12,7 +12,7 @@ import { readMarker } from "@/lib/agent-api/marker";
 import { publishChangeset } from "@/lib/agent-api/publish";
 import type { AgentStore, FileArea } from "@/lib/agent-api/store/types";
 import { contentFiles, setIn } from "../content/fixtures";
-import { API, createHarness, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "./harness";
+import { API, createHarness, inReview, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "./harness";
 import { pngFile } from "./media-files";
 
 const OWNER: Actor = { role: "owner", key: "cli" };
@@ -36,7 +36,7 @@ async function submittedChangeset(): Promise<string> {
   await harness.call("PUT", `${API}/changesets/${id}/media/${HERO}`, { body: pngFile(64, 48), type: "image/png" });
   await put("brands/brand-z.json", placeholderBrand("brand-z"));
   await put("collections/brand-z-collection-1.json", placeholderCollection("brand-z-collection-1", "brand-z", { src: `/${HERO}`, width: 64, height: 48 }));
-  const story = setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] A changed story title")["moodboard/story-2.json"];
+  const story = inReview(setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] A changed story title")["moodboard/story-2.json"]);
   await put("moodboard/story-2.json", story);
   const submitted = await harness.call("POST", `${API}/changesets/${id}/submit`);
   if (submitted.status !== 200) throw new Error(`submit failed: ${submitted.text}`);
@@ -129,7 +129,7 @@ describe("publishChangeset", { timeout: 20_000 }, () => {
     const files = contentFiles("review");
     const first = await newChangesetIn(harness, "first");
     const second = await newChangesetIn(harness, "second");
-    const story = (title: string) => setIn(files, "moodboard/story-2.json", ["title", "en"], `[PLACEHOLDER] ${title}`)["moodboard/story-2.json"];
+    const story = (title: string) => inReview(setIn(files, "moodboard/story-2.json", ["title", "en"], `[PLACEHOLDER] ${title}`)["moodboard/story-2.json"]);
     await harness.call("PUT", `${API}/changesets/${first}/content/moodboard/story-2.json`, { json: story("First title") });
     await harness.call("PUT", `${API}/changesets/${second}/content/moodboard/story-2.json`, { json: story("Second title") });
     await harness.call("POST", `${API}/changesets/${first}/submit`);

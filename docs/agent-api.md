@@ -106,8 +106,14 @@ The example uses a made-up brand `zz-demo` and collection `zz-demo-alba`; `$AGEN
 9. `npm run serve` sees the publish and shows it within a few seconds. A publish can be undone with
    `npm run agent:revert -- <publish id>`.
 
-A record of a collection that is not yet sourced is written as the content rules ask: `[PLACEHOLDER]` copy, status
-`placeholder`, unknown values `null` (`CLAUDE.md`, section 4).
+A record is written as the content rules ask (`CLAUDE.md`, section 4), with status `review`: its `sources` name what it
+was made from, a value no source gives is `null` with a sentence in its `unknown`, a conflict between sources goes in its
+`flags`, and copy not yet written begins with `[PLACEHOLDER] ` (the review stage shows it; at the production stage such
+copy renders nothing). `content/` holds no record with status `placeholder`, which is the test fixtures' status
+(`tests/fixtures/seed`; `tests/content/seed-fixtures.test.ts` fails on one): the API refuses one, `422 invalid_record`
+with the rule `placeholder-status`, and so does a validation. Status `published` shows a record at the production
+stage too, where the publish gates check it (a source, no flags, cleared rights); which records go live is the owner's
+to decide.
 
 ## Endpoints
 
@@ -126,7 +132,7 @@ curl -H "Authorization: Bearer $AGENT_KEY" $API/status
 
 ```
 curl -H "Authorization: Bearer $AGENT_KEY" $API/schema
-{"success":true,"data":{"contentPaths":{"forms":"site/settings.json, …","required":["site/settings.json",…],"recordOf":{"collections/<id>.json":"collection",…}},"records":{"collection":{"type":"object","required":["id","slug",…],…},…},"media":{"types":{"jpg":"image/jpeg",…},"maxImageBytes":15728640,…},"limits":{…},"fieldGuide":"scraping/README.md, …"}}
+{"success":true,"data":{"contentPaths":{"forms":"site/settings.json, …","required":["site/settings.json","site/navigation.json"],"neverDeleted":[…],"pageRecords":"…","status":"…","recordOf":{"collections/<id>.json":"collection",…}},"records":{"collection":{"type":"object","required":["id","slug",…],…},…},"media":{"types":{"jpg":"image/jpeg",…},"maxImageBytes":15728640,…},"limits":{…},"fieldGuide":"scraping/README.md, …"}}
 ```
 
 ### `GET /content` and `GET /content/<path>` (either key)
@@ -162,7 +168,9 @@ The record is checked with the site's schema for its place before it is kept (`4
 otherwise). `base` is the digest of the published file the operation was made against (`null` for a new file): if
 another publish changes that file first, this changeset can no longer be published, rather than overwrite it.
 `DELETE` on a path drops the draft's put on it, or, when the draft holds none, records the deletion of the published
-file (never a required one: `site/settings.json`, `site/navigation.json` and the eight `pages/` files).
+file. Two files are never deleted, `site/settings.json` and `site/navigation.json`, which every page needs (`GET /schema`,
+`contentPaths.required`), and neither is a page record once written (`pages/<key>.json`, one for each of the nine page
+keys, `contentPaths.neverDeleted`): a page record is optional, and `content/` holds none today.
 
 ### `PUT` and `DELETE /changesets/<id>/media/<media path>` (either key, draft only)
 

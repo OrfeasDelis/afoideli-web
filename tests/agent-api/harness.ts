@@ -131,25 +131,28 @@ export async function createHarness(options: HarnessOptions = {}): Promise<Harne
   return { root, shared, deps, agentKey, ownerKey, clock, call, cleanup: () => rmSync(base, { recursive: true, force: true }) };
 }
 
-/** A [PLACEHOLDER] brand record for a new brand. */
+/**
+ * A brand record of [PLACEHOLDER] copy for a new brand, in review: content/ holds no record with status placeholder
+ * (CN-09), so a record whose copy is not yet written is a review record with [PLACEHOLDER] copy.
+ */
 export function placeholderBrand(id: string): Record<string, unknown> {
   return {
     id,
     slug: id,
-    status: "placeholder",
+    status: "review",
     sources: [],
     name: `[PLACEHOLDER] Test brand ${id}`,
     summary: { el: "[PLACEHOLDER] Σύνοψη του brand", en: "[PLACEHOLDER] Brand summary" },
   };
 }
 
-/** A [PLACEHOLDER] collection record of a brand, whose card and hero name one photograph. */
+/** A collection record of [PLACEHOLDER] copy of a brand, in review, whose card and hero name one photograph. */
 export function placeholderCollection(id: string, brand: string, photo: { src: string | null; width: number | null; height: number | null }): Record<string, unknown> {
   const image = { ...photo, alt: { el: "[PLACEHOLDER] Εναλλακτικό κείμενο", en: "[PLACEHOLDER] Alt text" }, rights: "none" };
   return {
     id,
     slug: id,
-    status: "placeholder",
+    status: "review",
     sources: [],
     name: `[PLACEHOLDER] Test collection ${id}`,
     brand,
@@ -176,4 +179,9 @@ export async function newChangesetIn(harness: Harness, note = "Test changeset"):
   const reply = await harness.call("POST", `${API}/changesets`, { json: { note } });
   if (reply.status !== 201) throw new Error(`could not make a changeset: ${reply.text}`);
   return reply.body?.data.changeset.id as string;
+}
+
+/** A record of the review fixture as an agent would put it: in review, since content/ holds no placeholder record. */
+export function inReview<T>(record: T): T {
+  return { ...(record as object), status: "review" } as T;
 }

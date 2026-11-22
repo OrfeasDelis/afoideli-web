@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { main, type Io } from "../../scripts/agent-owner";
 import { contentFiles, setIn } from "../content/fixtures";
-import { API, createHarness, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "../agent-api/harness";
+import { API, createHarness, inReview, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "../agent-api/harness";
 import { pngFile } from "../agent-api/media-files";
 
 const HERO = "media/brand-z/brand-z-collection-1/hero.png";
@@ -35,7 +35,7 @@ async function submitted(): Promise<string> {
   await harness.call("PUT", `${API}/changesets/${id}/content/collections/brand-z-collection-1.json`, {
     json: placeholderCollection("brand-z-collection-1", "brand-z", { src: `/${HERO}`, width: 64, height: 48 }),
   });
-  const story = setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] A new title")["moodboard/story-2.json"];
+  const story = inReview(setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] A new title")["moodboard/story-2.json"]);
   await harness.call("PUT", `${API}/changesets/${id}/content/moodboard/story-2.json`, { json: story });
   await harness.call("DELETE", `${API}/changesets/${id}/content/brands/brand-b.json`);
   return id;
@@ -55,7 +55,7 @@ describe("npm run agent:review", HEAVY, () => {
     const text = out.join("\n");
     expect(text).toContain("added    brands/brand-z.json");
     expect(text).toContain('+ name: "[PLACEHOLDER] Test brand brand-z"');
-    expect(text).toContain('+ status: "placeholder"');
+    expect(text).toContain('+ status: "review"');
     expect(text).toContain("changed  moodboard/story-2.json");
     expect(text).toContain("~ title.en");
     expect(text).toContain('was "[PLACEHOLDER] Story title"');
@@ -95,7 +95,7 @@ describe("npm run agent:review", HEAVY, () => {
 
   it("shows a record's control characters as escapes, never as what a terminal would act on", async () => {
     const id = await newChangesetIn(harness, "A test collection");
-    const story = setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] \u001b[2J\u009b31m\u{202e}forged")["moodboard/story-2.json"];
+    const story = inReview(setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] \u001b[2J\u009b31m\u{202e}forged")["moodboard/story-2.json"]);
     await harness.call("PUT", `${API}/changesets/${id}/content/moodboard/story-2.json`, { json: story });
     expect(await run("review", id)).toBe(0);
     const text = out.join("\n");

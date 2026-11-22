@@ -16,7 +16,7 @@ const files = contentFiles("review");
 
 describe("checkRecord", () => {
   it("keeps a record that passes its schema, written with two spaces, LF and a final newline", () => {
-    const brand = files["brands/brand-b.json"];
+    const brand = { ...(files["brands/brand-b.json"] as object), status: "review" };
     const result = checkRecord(pathOf("brands/brand-b.json"), brand);
     expect(result.ok).toBe(true);
     if (result.ok) expect(Buffer.from(result.bytes).toString("utf8")).toBe(`${JSON.stringify(brand, null, 2)}\n`);
@@ -30,6 +30,19 @@ describe("checkRecord", () => {
       expect(result.problems).toContainEqual({ file: "brands/brand-b.json", path: "slogan", rule: "schema", message: "unknown key" });
       expect(result.problems.some((problem) => problem.path === "status")).toBe(true);
     }
+  });
+
+  // CN-09: content/ holds no placeholder record (R-14; tests/content/seed-fixtures.test.ts), so the API keeps none.
+  it("refuses a record whose status is placeholder, saying how to write it instead", () => {
+    const brand = { ...(files["brands/brand-b.json"] as object), status: "placeholder" };
+    const result = checkRecord(pathOf("brands/brand-b.json"), brand);
+    expect(result.ok).toBe(false);
+    if (!result.ok) {
+      expect(result.problems).toEqual([
+        { file: "brands/brand-b.json", path: "status", rule: "placeholder-status", message: expect.stringContaining('status "review"') },
+      ]);
+    }
+    expect(checkRecord(pathOf("brands/brand-b.json"), { ...brand, status: "review" }).ok).toBe(true);
   });
 
   it("checks a record with the schema of its place: a brand is not a collection", () => {

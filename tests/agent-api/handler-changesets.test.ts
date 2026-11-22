@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { MAX_JSON_BODY_BYTES, MAX_OPEN_CHANGESETS } from "@/lib/agent-api/limits";
 import { contentFiles } from "../content/fixtures";
-import { API, createHarness, EXISTING_PHOTO, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "./harness";
+import { API, createHarness, EXISTING_PHOTO, inReview, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "./harness";
 
 let harness: Harness;
 let id = "";
@@ -77,7 +77,7 @@ describe("PUT content/<path>", () => {
     const reply = await harness.call("PUT", content("brands/brand-z.json"), { json: placeholderBrand("brand-z") });
     expect(reply.status).toBe(200);
     expect(reply.body?.data.operation).toMatchObject({ kind: "put-content", path: "brands/brand-z.json", base: null });
-    const replaced = await harness.call("PUT", content("brands/brand-b.json"), { json: contentFiles("review")["brands/brand-b.json"] });
+    const replaced = await harness.call("PUT", content("brands/brand-b.json"), { json: inReview(contentFiles("review")["brands/brand-b.json"]) });
     expect(replaced.body?.data.operation.base).toMatch(/^[0-9a-f]{64}$/u);
   });
 

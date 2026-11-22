@@ -5,7 +5,8 @@
 // photographs and documents, so that a record may name a file the same changeset uploads. Before that, what no schema can
 // see: a required file deleted, a file deleted that is not published, a file of public/ that would be replaced (a
 // published photograph is never replaced: browsers and the image optimizer keep it for hours), and a file that changed
-// since the operation was made, against the digest the operation recorded.
+// since the operation was made, against the digest the operation recorded; and a record put with status "placeholder",
+// which content/ never holds (lib/agent-api/records.ts).
 import type { Stage } from "../content/constants.ts";
 import type { PublicFiles } from "../content/integrity/files.ts";
 import { problem, sortProblems } from "../content/problems.ts";
@@ -13,6 +14,7 @@ import type { Problem } from "../content/problems.ts";
 import { checkContent, REQUIRED_FILES } from "../content/sources/load.ts";
 import type { ContentFiles } from "../content/sources/load.ts";
 import type { Operation, PutMedia } from "./changeset-model.ts";
+import { placeholderStatusProblem } from "./records.ts";
 
 export interface OverlayInput {
   /** content/ as the site reads it now. */
@@ -62,13 +64,18 @@ function operationProblems(operation: Operation, input: OverlayInput): Problem[]
   }
   if (operation.kind === "delete-content" && !(operation.path in input.published)) return fail("content/ holds no such file to delete");
   if (operation.kind === "put-content" && !input.records.has(operation.path)) return fail("the changeset's copy of this file is missing: put it again");
+  const placeholder = operation.kind === "put-content" ? placeholderStatusProblem(operation.path, input.records.get(operation.path)) : null;
+  const own = placeholder === null ? [] : [placeholder];
   const now = input.digests.get(operation.path) ?? null;
-  if (now === operation.base) return [];
-  return fail(
-    operation.base === null
-      ? "another publish added this file after the operation was made: make the change again against the file as it is now"
-      : "the published file changed after the operation was made: make the change again against the file as it is now",
-  );
+  if (now === operation.base) return own;
+  return [
+    ...own,
+    ...fail(
+      operation.base === null
+        ? "another publish added this file after the operation was made: make the change again against the file as it is now"
+        : "the published file changed after the operation was made: make the change again against the file as it is now",
+    ),
+  ];
 }
 
 /** Every problem the changeset would bring to the site, in the order of the site's own reports; none means it may go. */
