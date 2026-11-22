@@ -9,6 +9,7 @@ Decisions the plan does not cover, changes the build forced, and fallbacks, in t
 - **S3 · Commits.** Each checklist item is one commit whose message starts with the item number, then the conventional type: `1.1 chore: …`. A baseline commit (`docs: …`) holds the brief, the plan and the rules. No co-author line: the user's git rules disable attribution.
 - **S4 · `CLAUDE.md` is never edited.** Step 1.2 requires it untouched, so its "Stage: planning" and "Commands: none" lines go stale; this file and `SITE_PLAN.md` 4.6 carry the state.
 - **S5 · Progress.** `SITE_PLAN.md` gains section 4.6, a box per checklist item with the item's own name, ticked in that item's commit. No item is removed, merged or reworded.
+- **Note of 2026-11-22.** Three of these ended later and are kept as written: S3's commit form (round 17's commits are plain conventional messages, with no item number), S4 (ended by GitHub's rewrite of 2026-11-20 and replaced by D-13: `CLAUDE.md` corrected once more, then frozen) and S5 (`SITE_PLAN.md` 4.6 stops at 2026-11-20). S1, S2 and the rule against attribution lines stand.
 
 ## 1.1 Fetch the artifact
 
@@ -556,6 +557,8 @@ The user asked: "decode the landing page of https://www.ceramicasantagostino.it/
 
 ## Gates that report what is open (round 17, 2026-11-20)
 
+> **Note of 2026-11-22.** This entry is GitHub's line: written on GitHub on 2026-11-20, never pulled to the owner's computer, and merged into round 17 on 2026-11-22. Its «round 17» and «round 18» are not this log's round 17, whose waves 1 to 8 follow.
+
 **The request (2026-11-19 and 20).** The user asked for the repository to be read for inconsistencies and for "the coding side of things" to be cleared up and, shown three fixes, wrote "go against main". Branch `cleanup/truthful-gates`, on top of `bbebb23`, opened as a pull request against `main`; this entry merges nothing. Rounds 15 and 16, which their entries describe as not pushed, are on `main` since 2026-11-19.
 
 **What changed, one commit each.** No page, style or record is touched.
@@ -570,6 +573,8 @@ The user asked: "decode the landing page of https://www.ceramicasantagostino.it/
 **Open, found by the same reading and not changed.** Only the Tiles listing reads the records: the other category pages, the brand pages (`RECORD_BRAND_IDS`, `BrandRecordView.tsx`) and the header search (the demo index) do not see a record the agent API publishes. `CLAUDE.md` and `SITE_PLAN.md` 4.1 and 4.6 describe a stage long past. English, the placeholder seed and the colour literals of `styles/floor-bath/` each need the user's decision. `generateStaticParams` and `dynamicParams` no longer decide what is served.
 
 ## Records everywhere, colour tokens, and the rules rewritten (round 18, 2026-11-20)
+
+> **Note of 2026-11-22.** This entry is GitHub's line: written on GitHub on 2026-11-20, never pulled to the owner's computer, and merged into round 17 on 2026-11-22. Its «round 17» and «round 18» are not this log's round 17, whose waves 1 to 8 follow.
 
 **The request (2026-11-20).** Shown round 17's audit and asked whether the design is robust, the user wrote: "ok lets fix the inconsistencies and the merge everything to have a main repo to keep working". Pull request 1 (round 17) was merged into `main` first (`16deb66`). This round is the branch `cleanup/records-and-rules` on top of it, opened as pull request 2 and merged at the same instruction. My reading of "the inconsistencies", told to the user before starting: everything the audit listed that needs no new design value and no decision only the client can take. Nothing a visitor sees was to change; screenshots were compared to show it.
 

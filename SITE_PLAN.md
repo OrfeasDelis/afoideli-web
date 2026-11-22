@@ -743,6 +743,8 @@ Each is a place where the plan knowingly departs from a rule in the system. Say 
 ## 4. Build checklist
 
 > **State on 2026-11-20 (round 18).** This section is the plan of 2026-10-03, kept as the record of what was planned. The checklist ran to step 1.10 and steps 3 and 4; on 2026-10-04 the client replaced the rest with a prototype built in rounds, which `DECISIONS.md` records. Where this section and the site differ, the site is described by `CLAUDE.md` 5 and 8: Next.js is 16.4.6 (4.1 names 16.3.8), every page is rendered for its request and none is prebuilt (4.1, Caching and Hosting; step 6's "prerenders"), the site's pages carry the Floor + Bath layer after the three global stylesheets (4.1, Styling), the layout of 4.2 gained `components/floor-bath`, `components/prototype`, `styles/floor-bath/`, `lib/agent-api`, `lib/security`, `prototype-data/` and `scraping/`, and `lib/enquiry`, `lib/seo.ts`, `app/sitemap.ts` and `error.tsx` were never written.
+>
+> **Added 2026-11-22.** Round 17 has since built what this note and 4.6 call open or unwritten: English under `/en`, sending enquiries (`lib/mail`), `app/sitemap.ts`, `app/robots.ts` and the error pages. `docs/round-17/launch-list.md` is the list of what launch still needs.
 
 Nothing below starts until this plan is approved (0.1).
 

@@ -23,13 +23,11 @@ screenshots/
 # marker. Uploads waiting for approval and copies of replaced files are never committed.
 .agent-data/
 
-# Reference images: evidence of patterns only, publication rights unknown (CLAUDE.md, section 1)
+# Reference images and pages: evidence of patterns only, publication rights unknown (CLAUDE.md, section 1)
 reference/
+product-pages-drafts/
 
 # Supplier scrape staging: downloaded images are review material, publication rights unknown (CLAUDE.md, section 3)
-product configurators/images/
-product configurators/drafts/public/
-product configurators/data/.*.log
 .playwright-mcp/
 
 # Firecrawl CLI output: scraped pages are review material, publication rights unknown (CLAUDE.md, section 3)
@@ -43,8 +41,10 @@ scraping/**/documents/
 # Fetched by scraping/_fetch/fetch.py on the owner's computer: logos as served, and the run's log
 scraping/_logos/
 scraping/_fetch/results.jsonl
+# A local helper on the owner's computer that names paths of that computer
+scraping/KRONOS/_scripts/
 
-# Installed agent skills: skills-lock.json pins them; .claude/skills holds links into .agents
+# Installed agent skills on the owner's computer; .claude/skills holds links into .agents
 .agents/
 .claude/skills/
 .claude/settings.local.json
