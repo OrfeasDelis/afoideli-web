@@ -15,8 +15,6 @@ export async function generateStaticParams() {
   return (await collectionPageSlugs()).map((collection) => ({ collection }));
 }
 
-export const dynamicParams = false;
-
 type CollectionProps = { params: Promise<{ locale: string; collection: string }> };
 
 export async function generateMetadata({ params }: CollectionProps): Promise<Metadata> {

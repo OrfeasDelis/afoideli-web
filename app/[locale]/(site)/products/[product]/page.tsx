@@ -17,8 +17,6 @@ export async function generateStaticParams() {
   return (await productPageSlugs()).map((product) => ({ product }));
 }
 
-export const dynamicParams = false;
-
 type ProductProps = { params: Promise<{ locale: string; product: string }> };
 
 export async function generateMetadata({ params }: ProductProps): Promise<Metadata> {

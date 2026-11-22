@@ -17,8 +17,6 @@ export async function generateStaticParams() {
   return (await brandPageSlugs()).map((brand) => ({ brand }));
 }
 
-export const dynamicParams = false;
-
 type BrandProps = { params: Promise<{ locale: string; brand: string }> };
 
 const demoBrand = (brand: string): string | undefined => demoBrandIds().find((candidate) => candidate === brand);

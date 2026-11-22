@@ -1,0 +1,35 @@
+/* The values the Floor + Bath layer of the site needs and the system's own tokens do not name (round 18). They are the
+   design's own (design-system/floor-bath/source/pages, which writes them inline) and the bridge's two corrections, moved
+   here unchanged from styles/floor-bath/ so that the hand-written stylesheets hold no colour literal (CLAUDE.md 5; npm run
+   verify, check 3). Nothing here is a new colour: each value was already on the page. Loaded by the site layout only,
+   before styles/floor-bath/bridge.css. */
+:root {
+  /* --muted for small text: the system's #777168 measures 3.99:1 on --paper, below AA; this measures 4.89:1. */
+  --site-fb-muted: #6a635a;
+  /* The scrim behind the drawers and the menu: the system's ink at 48%. */
+  --site-fb-scrim: rgba(29, 28, 25, 0.48);
+
+  /* Home: the ground behind a photograph while it loads, and paper as it is set on a photograph. */
+  --site-fb-photo-ground: #2b2a27;
+  --site-fb-on-photo: #f5f0e6;
+  --site-fb-on-photo-strong: #fff;
+  --site-fb-on-photo-a85: rgba(245, 240, 230, 0.85);
+  --site-fb-on-photo-a78: rgba(245, 240, 230, 0.78);
+  --site-fb-on-photo-a75: rgba(245, 240, 230, 0.75);
+  --site-fb-on-photo-a60: rgba(245, 240, 230, 0.6);
+  --site-fb-on-photo-a50: rgba(245, 240, 230, 0.5);
+  --site-fb-on-photo-a42: rgba(245, 240, 230, 0.42);
+  --site-fb-on-photo-a28: rgba(245, 240, 230, 0.28);
+
+  /* Ink at an alpha: hairlines on Home, the shades over its photographs, and the faint ground under a hovered row, field,
+     choice or search result. */
+  --site-fb-ink-a78: rgba(29, 28, 25, 0.78);
+  --site-fb-ink-a66: rgba(29, 28, 25, 0.66);
+  --site-fb-ink-a55: rgba(29, 28, 25, 0.55);
+  --site-fb-ink-a42: rgba(29, 28, 25, 0.42);
+  --site-fb-ink-a40: rgba(29, 28, 25, 0.4);
+  --site-fb-ink-a16: rgba(29, 28, 25, 0.16);
+  --site-fb-ink-a10: rgba(29, 28, 25, 0.1);
+  --site-fb-ink-a04: rgba(29, 28, 25, 0.04);
+  --site-fb-ink-a035: rgb(29 28 25 / 3.5%);
+}

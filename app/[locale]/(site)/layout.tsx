@@ -11,6 +11,8 @@ import { isIndexable } from "@/lib/indexing";
 // tokens onto it, then the shell's own rules. Imported here and not in the locale layout, so the design-system preview
 // pages keep the old system untouched. They come after the locale layout's stylesheets.
 import "@/design-system/floor-bath/generated/floor-bath.css";
+// Round 18: the values the layer below needs and the system does not name, so that styles/floor-bath/ holds no colour literal.
+import "@/design-system/site/floor-bath-tokens.css";
 import "@/styles/floor-bath/bridge.css";
 import "@/styles/floor-bath/shell.css";
 import "@/styles/floor-bath/home.css";

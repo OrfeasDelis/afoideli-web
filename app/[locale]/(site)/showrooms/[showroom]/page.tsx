@@ -13,8 +13,6 @@ export async function generateStaticParams() {
   return showrooms.items.map((room) => ({ showroom: room.slug }));
 }
 
-export const dynamicParams = false;
-
 type ShowroomProps = { params: Promise<{ locale: string; showroom: string }> };
 
 export async function generateMetadata({ params }: ShowroomProps): Promise<Metadata> {

@@ -19,8 +19,6 @@ export async function generateStaticParams() {
   return [RETIRED, ...(await compositionSlugs())].map((kitchen) => ({ kitchen }));
 }
 
-export const dynamicParams = false;
-
 type KitchenProps = { params: Promise<{ locale: string; kitchen: string }> };
 
 // Every address here redirects (to the kitchens category or to a composition's place on its collection page), and the

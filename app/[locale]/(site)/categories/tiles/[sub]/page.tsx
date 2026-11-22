@@ -11,8 +11,6 @@ export function generateStaticParams() {
   return tileSubs("el").map(({ id }) => ({ sub: id }));
 }
 
-export const dynamicParams = false;
-
 type TileSubProps = { params: Promise<{ locale: string; sub: string }> };
 
 // Round 17 (D-07): a look that holds nothing has no page until its first record.
