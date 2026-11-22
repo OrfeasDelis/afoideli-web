@@ -14,7 +14,6 @@ import { demoSearchIndex } from "@/components/ds-preview/demo/search";
 import { CollectionPage } from "@/components/floor-bath/collection";
 import { ProductSheet } from "@/components/floor-bath/product";
 import { ContactView } from "@/components/prototype/ContactView";
-import { DEMO_COLLECTION_IDS, demoCollectionPage } from "@/components/prototype/demo-collection-view";
 import { DEMO_PRODUCT_SLUGS } from "@/components/prototype/demo-product-view";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
 import { modelHref, searchHref } from "@/components/prototype/demo-addresses";
@@ -130,7 +129,6 @@ describe("the product pages", () => {
     const hrefs = [
       ...(await listProducts(locale)).items.map((card) => card.href),
       ...collections.flatMap((view) => view?.products.items.map((card) => card.href) ?? []),
-      ...DEMO_COLLECTION_IDS.flatMap((id) => demoCollectionPage(id, locale)?.view.products.items.map((card) => card.href) ?? []),
       ...demoSearchIndex(locale).map((entry) => searchHref(entry.name, locale)),
       ...["highline", "backwall", "flow"].map((id) => modelHref(id, locale)),
       localizeHref(OCTO_PATH, locale),

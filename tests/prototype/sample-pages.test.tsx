@@ -30,7 +30,7 @@ import ProductRoute from "@/app/[locale]/(site)/products/[product]/page";
 import sitemap from "@/app/sitemap";
 import { categoryEntries } from "@/components/prototype/categories";
 import { CategoryView } from "@/components/prototype/CategoryViews";
-import { demoCategoryPhoto, demoSearchEntries, demoShown } from "@/components/prototype/demo-catalogue";
+import { demoSearchEntries, demoShown } from "@/components/prototype/demo-catalogue";
 import { productPageSlugs } from "@/components/prototype/product-pages";
 import { mergeSearchIndex } from "@/components/prototype/search-index";
 import { servedPagePaths } from "@/components/prototype/site-pages";
@@ -108,7 +108,7 @@ describe("the three sample pages in the review stage", () => {
     for (const locale of LOCALES) {
       const image = (await categoryEntries(locale)).find((entry) => entry.id === "furniture")?.image;
       expect(image?.src.startsWith("/media/"), locale).toBe(true);
-      expect(image).not.toEqual(demoCategoryPhoto("furniture", locale));
+      expect(image?.src ?? "").not.toMatch(/highline|backwall|ds-preview|design-system/u);
     }
   });
 

@@ -3,7 +3,7 @@
 // stays in English; a page the prototype has not built is the shared page in the same language.
 import { describe, expect, it } from "vitest";
 import { compositionHref } from "@/components/prototype/compositions";
-import { brandHref, collectionHref, DECOR_PAGES, modelHref, searchHref } from "@/components/prototype/demo-addresses";
+import { brandHref, collectionHref, modelHref, searchHref } from "@/components/prototype/demo-addresses";
 import {
   categoryHref,
   collectionPageHref,
@@ -64,10 +64,6 @@ describe("a record's or a listing's address", () => {
     expect(categoryHref("nowhere", "en")).toBe("/en/soon");
     expect(subCategoryHref("taps", "fantini", "en")).toBe("/en/soon");
     expect(modelHref("nowhere", "el")).toBe("/soon");
-  });
-
-  it("has no demo decor page left: Pierre Vive's decors are its record's products (round 17, wave 3)", () => {
-    expect(DECOR_PAGES).toEqual([]);
   });
 });
 

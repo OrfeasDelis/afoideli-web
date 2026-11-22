@@ -40,7 +40,7 @@ import { HomePage } from "@/components/floor-bath/home/HomePage";
 import { categoryProducts } from "@/components/prototype/catalogue-records";
 import { categoryEntries } from "@/components/prototype/categories";
 import { CategoryView } from "@/components/prototype/CategoryViews";
-import { demoCategoryPhoto, demoProductSlugs, demoSearchEntries, demoShown } from "@/components/prototype/demo-catalogue";
+import { demoProductSlugs, demoSearchEntries, demoShown } from "@/components/prototype/demo-catalogue";
 import { productPageSlugs } from "@/components/prototype/product-pages";
 import { mergeSearchIndex } from "@/components/prototype/search-index";
 import { servedPagePaths } from "@/components/prototype/site-pages";
@@ -164,7 +164,6 @@ describe("the three sample pages at the production stage", () => {
 
   it("shows no sample's photograph as the furniture's on Home", async () => {
     for (const locale of LOCALES) {
-      expect(demoCategoryPhoto("furniture", locale)).toBeUndefined();
       const furniture = (await categoryEntries(locale)).find((entry) => entry.id === "furniture");
       expect(furniture?.image?.src ?? "").not.toMatch(/highline|backwall|ds-preview|design-system/u);
     }

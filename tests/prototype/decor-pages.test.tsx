@@ -7,7 +7,7 @@ vi.mock("server-only", () => ({}));
 
 import { join } from "node:path";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
-import { DECOR_PAGES, decorPage, searchHref } from "@/components/prototype/demo-addresses";
+import { searchHref } from "@/components/prototype/demo-addresses";
 import { demoProductPage } from "@/components/prototype/demo-product-view";
 import { getProduct } from "@/lib/content";
 import { redirectsIn, redirectTable } from "@/lib/content/redirects";
@@ -17,11 +17,7 @@ const table = redirectTable(redirectsIn(join(import.meta.dirname, "..", "..", "c
 
 describe("the Pierre Vive decors", () => {
   it("have no demo page left", () => {
-    expect(DECOR_PAGES).toEqual([]);
-    for (const old of OLD) {
-      expect(decorPage(`pierre-vive-${old}`)).toBeUndefined();
-      expect(demoProductPage(`pierre-vive-${old}`, "el")).toBeNull();
-    }
+    for (const old of OLD) expect(demoProductPage(`pierre-vive-${old}`, "el")).toBeNull();
   });
 
   it("lead from their old addresses, in both languages, to the record's products, which are served", async () => {
