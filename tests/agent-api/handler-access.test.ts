@@ -175,6 +175,23 @@ describe("rate limits", () => {
     expect((await harness.call("GET", `${API}/content`)).status).toBe(200);
   });
 
+  // CD-17: every refused request of a key used to be written, so a key looping past its limits wrote without bound.
+  it("write a key's refusals for too many requests to the audit log once a minute at most", async () => {
+    harness = await createHarness();
+    const id = await newChangesetIn(harness);
+    const put = () => harness?.call("PUT", `${API}/changesets/${id}/content/brands/brand-z.json`, { json: {} });
+    for (let i = 0; i < 120; i += 1) await put();
+    for (let i = 0; i < 30; i += 1) expect((await put())?.status).toBe(429);
+    const refused = () => auditLines().filter((line) => line.outcome === "rate_limited");
+    expect(refused()).toHaveLength(1);
+    expect(refused()[0]).toMatchObject({ method: "PUT", status: 429, role: "agent", path: `${API}/changesets/${id}/content/brands/brand-z.json` });
+    harness.clock.advance(61_000);
+    for (let i = 0; i < 120; i += 1) await put();
+    for (let i = 0; i < 5; i += 1) expect((await put())?.status).toBe(429);
+    expect(refused()).toHaveLength(2);
+    expect(auditLines().filter((line) => line.outcome === "invalid_record")).toHaveLength(240);
+  });
+
   it("limit uploads per key apart from other requests", async () => {
     harness = await createHarness();
     const id = await newChangesetIn(harness);

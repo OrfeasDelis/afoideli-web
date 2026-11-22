@@ -2,12 +2,28 @@
 // (POST, PUT, DELETE) and per failed authentication, and one per change the owner makes from the command line or the
 // supervisor makes when it restores a backup. A line names the time, the role, the first eight hexadecimal digits of the
 // key's digest, the client address, the method, the path, the changeset or publish id, the outcome and the status.
-// Never a key, never a body, never a query (the API refuses every query).
+// Never a key, never a body, never a query (the API refuses every query). The log is kept to a size (CD-17): when the next
+// line would take audit.jsonl past its limit, the file is renamed audit-<time of that line>-<random>.jsonl, which sorts by
+// time, and the line begins a new audit.jsonl; past their number, the oldest renamed logs are removed. A rename is one
+// step, and a writer that finds the log already renamed by another writes on, so no line is lost.
+import { randomBytes } from "node:crypto";
 import type { Role } from "./changeset-model.ts";
+import { MAX_AUDIT_BYTES, MAX_AUDIT_FILES } from "./limits.ts";
 import { readRecord } from "./records.ts";
 import type { FileArea } from "./store/types.ts";
 
 export const AUDIT_LOG = "audit.jsonl";
+/** A renamed log: the time of the line that filled it, in a form that sorts, and a random part. */
+const ROTATED = /^audit-\d{8}T\d{9}Z-[0-9a-f]{8}\.jsonl$/u;
+
+export interface AuditRotation {
+  /** The size audit.jsonl is kept below, unless its one line is larger. */
+  readonly maxBytes: number;
+  /** How many renamed logs are kept, the newest. */
+  readonly maxFiles: number;
+}
+
+export const AUDIT_ROTATION: AuditRotation = { maxBytes: MAX_AUDIT_BYTES, maxFiles: MAX_AUDIT_FILES };
 /** A path in a line is cut to this length: an address is the caller's to choose. */
 export const MAX_AUDIT_PATH = 512;
 
@@ -31,13 +47,35 @@ export function auditText(line: AuditLine): string {
   return `${JSON.stringify({ ...line, path: line.path.slice(0, MAX_AUDIT_PATH) })}\n`;
 }
 
-export async function appendAudit(data: FileArea, line: AuditLine): Promise<void> {
-  await data.append(AUDIT_LOG, Buffer.from(auditText(line), "utf8"));
+function isMissing(error: unknown): boolean {
+  return typeof error === "object" && error !== null && (error as { code?: unknown }).code === "ENOENT";
 }
 
-/** Every line of the log, oldest first; a line that does not parse is skipped. */
-export async function readAudit(data: FileArea): Promise<readonly AuditLine[]> {
-  const bytes = await data.read(AUDIT_LOG);
+/** "2026-11-22T19:00:03.000Z" as "20261122T190003000Z". */
+function stampOf(at: string): string {
+  return at.replace(/[-:.]/gu, "");
+}
+
+/** Renames the full log and removes the oldest renamed logs past their number; nothing when another writer renamed it first. */
+async function rotate(data: FileArea, at: string, rotation: AuditRotation): Promise<void> {
+  try {
+    await data.rename(AUDIT_LOG, `audit-${stampOf(at)}-${randomBytes(4).toString("hex")}.jsonl`);
+  } catch (error) {
+    if (isMissing(error)) return;
+    throw error;
+  }
+  const renamed = (await data.children("")).filter((name) => ROTATED.test(name));
+  for (const old of renamed.slice(0, Math.max(0, renamed.length - rotation.maxFiles))) await data.remove(old);
+}
+
+export async function appendAudit(data: FileArea, line: AuditLine, rotation: AuditRotation = AUDIT_ROTATION): Promise<void> {
+  const text = Buffer.from(auditText(line), "utf8");
+  const size = (await data.size(AUDIT_LOG)) ?? 0;
+  if (size > 0 && size + text.length > rotation.maxBytes) await rotate(data, line.at, rotation);
+  await data.append(AUDIT_LOG, text);
+}
+
+function linesOf(bytes: Uint8Array | null): AuditLine[] {
   if (bytes === null) return [];
   return Buffer.from(bytes)
     .toString("utf8")
@@ -45,4 +83,11 @@ export async function readAudit(data: FileArea): Promise<readonly AuditLine[]> {
     .filter((text) => text.trim() !== "")
     .map((text) => readRecord(Buffer.from(text, "utf8")))
     .filter((line): line is AuditLine => typeof line === "object" && line !== null);
+}
+
+/** Every line of the log, the renamed logs first, oldest first; a line that does not parse is skipped. */
+export async function readAudit(data: FileArea): Promise<readonly AuditLine[]> {
+  const renamed = (await data.children("")).filter((name) => ROTATED.test(name));
+  const files = await Promise.all([...renamed, AUDIT_LOG].map((name) => data.read(name)));
+  return files.flatMap(linesOf);
 }

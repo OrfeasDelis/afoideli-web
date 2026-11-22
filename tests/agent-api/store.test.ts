@@ -71,6 +71,24 @@ describe("a file area", () => {
     expect(publicFiles.dimensions("/brands/logo.png")).toEqual({ width: 4, height: 3 });
   });
 
+  it("renames a file within its area, never over another, and lists the names directly in a folder", async () => {
+    await store.data.write("audit.jsonl", bytes("one"));
+    await store.data.write("changesets/x/changeset.json", bytes("{}"));
+    writeFileSync(join(root, "data/.hidden"), "x");
+    symlinkSync(outside, join(root, "data/linked"), "junction");
+    expect(await store.data.children("")).toEqual(["audit.jsonl", "changesets"]);
+    expect(await store.data.children("changesets")).toEqual(["x"]);
+    expect(await store.data.children("missing")).toEqual([]);
+    await store.data.rename("audit.jsonl", "audit-1.jsonl");
+    expect(text(await store.data.read("audit-1.jsonl"))).toBe("one");
+    expect(await store.data.read("audit.jsonl")).toBeNull();
+    await store.data.write("audit.jsonl", bytes("two"));
+    await expect(store.data.rename("audit.jsonl", "audit-1.jsonl")).rejects.toThrow(/exists/u);
+    expect(text(await store.data.read("audit-1.jsonl"))).toBe("one");
+    await expect(store.data.rename("missing.jsonl", "audit-2.jsonl")).rejects.toMatchObject({ code: "ENOENT" });
+    await expect(store.data.rename("audit.jsonl", "linked/x.jsonl")).rejects.toThrow(/link/u);
+  });
+
   it("writes public/ under media/ only", async () => {
     await store.media.write("media/a/b/photo.png", pngFile(4, 3));
     expect(existsSync(join(root, "public/media/a/b/photo.png"))).toBe(true);

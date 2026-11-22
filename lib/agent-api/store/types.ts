@@ -21,6 +21,10 @@ export interface FileArea {
   list(folder: string): Promise<readonly string[]>;
   /** Removes a folder and everything in it (never the area itself). */
   removeFolder(folder: string): Promise<void>;
+  /** Renames a file within the area; refuses when the new name is taken, and throws ENOENT when there is no such file. */
+  rename(from: string, to: string): Promise<void>;
+  /** The names directly in a folder ("" for the area itself), files and folders, sorted; links and hidden ones are left out. */
+  children(folder: string): Promise<readonly string[]>;
 }
 
 /** content/: the published records. */

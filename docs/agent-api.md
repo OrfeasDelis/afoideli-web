@@ -346,13 +346,15 @@ photograph of the site's image folders, before it reads or logs it.
 | Requests that check the whole site (`GET /content`, validate, submit, publish, revert) | 30 a minute per key |
 | Wrong API keys and wrong site passwords (two guards, one policy) | 10 wrong in 15 minutes from one address: its wrong attempts are answered `429` for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 wrong across all addresses in 15 minutes: for 15 minutes the wrong attempts of addresses that did not authenticate in the last day are answered `429` and not counted; an IPv6 address counts by its /64. A right key or password always passes |
 | A change waiting for another to finish | 15 seconds, then `503 busy` |
+| The audit log | 16 MB a file, then renamed; the newest 32 renamed files kept (about 528 MB in all) |
 
 The two guards, one for the site password (in `proxy.ts`) and one for the API (in its handler), are separate, with the
 same policy. Neither refuses a right key or password, so neither can be used to keep anyone out; and neither limits
 guessing. What protects the keys and the site password is their length, 32 and 18 random bytes from `npm run
 agent:keygen`; `npm run serve`'s own checks of a new server process use a one-time password of 32 random bytes. A wrong
 API key that is counted goes to the audit log; one answered `429` is written nowhere, so a flood adds at most the
-ceiling's lines.
+ceiling's lines. A right key's requests refused for its rate limits (`429 rate_limited`) are written once a minute at
+most, one line for all of them, so that a key looping past its limits adds a line a minute, not one per request.
 
 These limits are kept in memory: they cover one server process, and a restart, or a switch to a new server process,
 starts them from zero. A copy hosted on the internet also needs a limit at its edge (its proxy or CDN), which is the only
@@ -423,9 +425,12 @@ which no guard limits anyway.
   API change, per counted wrong API key and per owner command, with time, role, key name, address, method, path, ids
   and outcome; never a key or a body; wrong site passwords are not in it) and the publish marker. If it is lost, the
   published site is unaffected, but drafts, the history and the backups go with it: no publish can then be reverted.
-  Back it up with the project. The audit log is never rotated or cut, and nothing but the owner reads it. To move it
-  aside safely, stop `npm run serve` (or the server) so that nothing appends to it, rename `audit.jsonl` (for instance to
-  `audit-2026-11.jsonl`) and start again: a new `audit.jsonl` begins with the next line.
+  Back it up with the project. Nothing but the owner reads the audit log. It keeps itself to a size: when the next line
+  would take `audit.jsonl` past 16 MB, the file is renamed `audit-<time of that line>-<random>.jsonl` (the names sort by
+  time) and the line begins a new `audit.jsonl`; the newest 32 renamed logs are kept and older ones are removed, so the
+  log holds at most about 528 MB however long a key runs at its limits. Normal use writes a few hundred lines a day, of
+  about 300 bytes each, so a renamed log is years of it: the daily backup keeps every one before it goes. No line is
+  lost when two processes write at the moment of a rename.
 
 ## What is not covered
 

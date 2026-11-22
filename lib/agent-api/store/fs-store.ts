@@ -130,6 +130,23 @@ function fileArea(root: string): FileArea {
       segmentsOf(folder);
       await rm(await resolveInside(root, folder), { recursive: true, force: true });
     },
+    async rename(from, to) {
+      const [source, target] = await Promise.all([resolveInside(root, from), resolveInside(root, to)]);
+      const taken = await lstat(target).then(
+        () => true,
+        (error: unknown) => (code(error) === "ENOENT" ? false : Promise.reject(error)),
+      );
+      if (taken) throw new Error(`fs-store: ${to} exists already`);
+      await renameIntoPlace(source, target);
+    },
+    async children(folder) {
+      const dir = folder === "" ? root : await resolveInside(root, folder);
+      const entries = await readdir(dir, { withFileTypes: true }).catch((error: unknown) => (code(error) === "ENOENT" ? [] : Promise.reject(error)));
+      return entries
+        .filter((entry) => !entry.isSymbolicLink() && !entry.name.startsWith("."))
+        .map((entry) => entry.name)
+        .sort();
+    },
   };
 }
 
@@ -151,6 +168,8 @@ function mediaArea(publicRoot: string, mediaRoot: string): MediaArea {
     size: async (path) => area.size(inMedia(path)),
     list: async (folder) => (await area.list(folder === "" || folder === MEDIA_FOLDER ? "" : inMedia(folder))).map((path) => `${MEDIA_FOLDER}/${path}`),
     removeFolder: async (folder) => area.removeFolder(inMedia(folder)),
+    rename: async (from, to) => area.rename(inMedia(from), inMedia(to)),
+    children: async (folder) => area.children(folder === "" || folder === MEDIA_FOLDER ? "" : inMedia(folder)),
     publicFiles: () => diskPublicFiles(publicRoot),
   };
 }

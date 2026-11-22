@@ -63,6 +63,17 @@ export const UPLOADS_PER_ADDRESS: WindowLimit = { limit: 240, windowMs: MINUTE }
  */
 export const HEAVY_REQUESTS_PER_KEY: WindowLimit = { limit: 30, windowMs: MINUTE };
 
+/**
+ * The audit log (lib/agent-api/audit.ts): when the next line would take audit.jsonl past MAX_AUDIT_BYTES it is renamed
+ * audit-<time>-<random>.jsonl and a new one begins; the newest MAX_AUDIT_FILES renamed logs are kept, so that the log
+ * holds at most about 528 MB however long a key runs at its limits (measured: an upload's line is 293 bytes, and 600
+ * requests a minute for a day come to 253 MB). A line of normal use is written a few hundred times a day.
+ */
+export const MAX_AUDIT_BYTES = 16 * MB;
+export const MAX_AUDIT_FILES = 32;
+/** A key's requests refused for exceeding a rate limit are written to the audit log once in this window at most. */
+export const REFUSED_LINES_PER_KEY: WindowLimit = { limit: 1, windowMs: MINUTE };
+
 /** Failed authentication: the same policy as the site password's (lib/security/rate-limit.ts). */
 export { FAILED_AUTHENTICATION };
 
