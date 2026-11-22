@@ -378,9 +378,16 @@
 }
 /* Round 17, wave 3: a contained picture of a large, light object on white (components/ds/Media/light-object.ts, Tubes'
    WI-FI Thermostat Matt WHITE) keeps its own white ground: multiplied, it would take the stone's colour and merge with
-   the frame. Every other contained picture keeps the system's multiply (bundle.css .ad-media--contain, A-04). */
-.site-frame .ad-media--contain[data-light] > img {
+   the frame. Every other contained picture keeps the system's multiply (bundle.css .ad-media--contain, A-04). Wave 5:
+   a light piece that is a cut-out for certain (D-14: its centre clearly darker than its white ground, Faces & Figures'
+   Chalk tiles) keeps its edges on the stone, so it is multiplied as every other packshot is; and, by the cut-out test's
+   group rule (data-ground beside data-cutout), a picture with plain corners in a card grid that holds a cut-out lies on
+   the stone too, so that the grid reads as one set. */
+.site-frame .ad-media--contain[data-light]:not([data-cutout]) > img {
   mix-blend-mode: normal;
+}
+.site-frame .fb-collection-grid:has(.ad-media--contain[data-cutout]) .ad-media--contain[data-light][data-ground] > img {
+  mix-blend-mode: multiply;
 }
 .site-frame .ad-swatch__name {
   font-size: var(--label-size);
