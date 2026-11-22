@@ -19,7 +19,7 @@ import { unitOf } from "@/components/site/i18n";
 import { getSite, type CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { category as taxonomyCategory } from "@/lib/content/taxonomy";
-import { categoryEntries, photoCredit } from "./categories";
+import { categoryEntries, entryPhotoCredit } from "./categories";
 import { categoryCollections, subShown } from "./catalogue-records";
 import { facetsFrom, valuesFrom, type ItemOptions } from "./listing-facets";
 import { siteTranslator } from "./messages";
@@ -267,7 +267,7 @@ export async function EmptyCategoryView({ id, locale }: { readonly id: string; r
   const common = siteTranslator(locale, "site.common");
   const entries = await categoryEntries(locale);
   const entry = entries.find((candidate) => candidate.id === id);
-  const credit = photoCredit(id);
+  const credit = entryPhotoCredit(entry);
   const label = categoryLabel(id, locale);
   return (
     <Page

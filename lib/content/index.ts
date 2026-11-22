@@ -16,6 +16,7 @@ import type {
   BrandView,
   CollectionCard,
   CollectionView,
+  ImageView,
   List,
   ListQuery,
   PageView,
@@ -89,6 +90,15 @@ export async function listProducts(locale: Locale, query?: ListQuery): Promise<L
 
 export async function getProduct(locale: Locale, slug: string): Promise<ProductView | null> {
   return content().getProduct(locale, slug);
+}
+
+/**
+ * The photograph a category stands for (round 17, wave 8, CN-04): the card photograph of its first collection that has one
+ * with its rights cleared, else that of its first such product, in the listings' order (a record's order, then its name,
+ * then its id) read in Greek, so that both languages show the same record; null when the stage serves no such record.
+ */
+export async function getCategoryPhotograph(locale: Locale, category: string): Promise<ImageView | null> {
+  return content().getCategoryPhotograph(locale, category);
 }
 
 export async function listShowrooms(locale: Locale): Promise<List<ShowroomView>> {

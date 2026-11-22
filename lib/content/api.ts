@@ -6,6 +6,7 @@ import { LOCALES, PAGE_KEYS, ROUTED_TYPES, isLocale } from "./constants.ts";
 import { withoutPlaceholders } from "./placeholder-copy.ts";
 import type { Locale, PageKey, RoutedType, Stage } from "./constants.ts";
 import { brandCard, collectionCard, collectionProductCard, collectionsOf, listOf, productCard, productsOf } from "./resolve/cards.ts";
+import { imageView } from "./resolve/common.ts";
 import { alphabetical, isServed, loadCatalog, recommended } from "./resolve/context.ts";
 import type { Catalog, Context } from "./resolve/context.ts";
 import { routeList, searchIndex, slugsOf } from "./resolve/indexes.ts";
@@ -18,6 +19,7 @@ import type {
   BrandView,
   CollectionCard,
   CollectionView,
+  ImageView,
   List,
   ListQuery,
   PageView,
@@ -39,6 +41,7 @@ export interface ContentApi {
   getCollection(locale: Locale, slug: string): Promise<CollectionView | null>;
   listProducts(locale: Locale, query?: ListQuery): Promise<List<ProductCard>>;
   getProduct(locale: Locale, slug: string): Promise<ProductView | null>;
+  getCategoryPhotograph(locale: Locale, category: string): Promise<ImageView | null>;
   listShowrooms(locale: Locale): Promise<List<ShowroomView>>;
   getShowroom(locale: Locale, slug: string): Promise<ShowroomView | null>;
   listStories(locale: Locale): Promise<List<StoryView>>;
@@ -76,6 +79,7 @@ function shownAt(stage: Stage, api: ContentApi): ContentApi {
     getCollection: shown(api.getCollection),
     listProducts: shown(api.listProducts),
     getProduct: shown(api.getProduct),
+    getCategoryPhotograph: shown(api.getCategoryPhotograph),
     listShowrooms: shown(api.listShowrooms),
     getShowroom: shown(api.getShowroom),
     listStories: shown(api.listStories),
@@ -150,6 +154,16 @@ function createStageApi(source: ContentSource, options: ContentApiOptions): Cont
       const ctx = await context(locale);
       const product = await servedBySlug("product", slug);
       return product ? productView(ctx, product) : null;
+    },
+    async getCategoryPhotograph(locale, category) {
+      const ctx = await context(locale);
+      // The listings' order read in Greek, so that both languages choose the same record (names may differ in collation).
+      const order: Context = { ...ctx, locale: "el" };
+      const cleared = (image: { readonly src: string | null; readonly rights: string }): boolean => image.src !== null && image.rights === "cleared";
+      const collection = collectionsOf(order, (item) => item.category === category).find((item) => cleared(item.media.card));
+      if (collection !== undefined) return imageView(ctx, collection.media.card);
+      const product = productsOf(order, (item) => item.category === category).find((item) => cleared(item.media.card));
+      return product === undefined ? null : imageView(ctx, product.media.card);
     },
     async listShowrooms(locale) {
       const ctx = await context(locale);

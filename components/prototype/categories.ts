@@ -1,23 +1,26 @@
 // The product categories as the menu and the Home page show them: each with its address, the brands the business carries in
-// it, and a photograph of a real collection. A category the data has records for takes a photograph read from them, with the
-// alternative text the data gives (an Itaca washbasin, the Fantini Nostromo card image, Poetica 6; in the review stage the
-// demo's still-life of SensiTerre's tile shapes and Highline's vanity, demo-catalogue.ts); the others take a photograph from the
-// brand's own site in public/categories/, fetched by scripts/fetch-category-photos.ts, each with its brand, collection and
-// source page in credits.json. These are supplier photographs, review material until their publication rights are confirmed
-// (CLAUDE.md 3); they stand in until the client's own photographs replace them. Terrazzo was an entry of its own until the
-// owner moved it under Natural materials (round 17, wave 6), whose record shows the same Matheria still, so its brand
-// photograph is gone. The alternative text and the crop position of the six brand photographs are kept here, in one place,
-// beside the file each names, the alternative
-// text in Greek and in English (round 17: a photograph's description, which names the product it shows, is content, not
-// interface; no record holds it yet, and credits.json is written whole by the fetch script).
+// it, and a photograph. A category that holds records at this stage shows its own first record's photograph (round 17,
+// wave 8, CN-04, the owner's answer of 2026-11-22), with the alternative text the record gives: the card photograph of its
+// first collection, else of its first product, whose rights the record states as cleared, in the listings' order read in
+// Greek (lib/content's getCategoryPhotograph). That order is each record's own `order`, then its name, then its id, so a
+// new collection takes a tile only by coming first on its category's page, never with a photograph that has no file or
+// uncleared rights, and the owner can pin a tile by giving a collection the first `order`. A category that holds nothing
+// shows a photograph from the brand's own site in public/categories/ (round 12), fetched by
+// scripts/fetch-category-photos.ts, each with its brand, collection and source page in credits.json. These are supplier
+// photographs whose rights credits.json records as under review: the review stage shows them, as it shows everything under
+// review, and the production stage shows one only once credits.json records its rights as cleared (until then the tile is
+// the design's dark ground with the category's name). Terrazzo was an entry of its own until the owner moved it under
+// Natural materials (round 17, wave 6), so its brand photograph is gone. The alternative text and the crop position of the
+// six brand photographs are kept here, in one place, beside the file each names, the alternative text in Greek and in
+// English (round 17: a photograph's description, which names the product it shows, is content, not interface; no record
+// holds it yet, and credits.json is written whole by the fetch script).
 import type { ImageView } from "@/components/ds/types";
-import { getCollection, getProduct, listCollections } from "@/lib/content";
+import { getCategoryPhotograph, getStage } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { contactPath } from "@/lib/content/routes";
 import credits from "@/public/categories/credits.json";
 import { categoryBrandLine } from "./brands";
 import { categoryHolds } from "./catalogue-records";
-import { demoCategoryPhoto } from "./demo-catalogue";
 import { navCategories, type NavCategoryId } from "./nav";
 
 export interface CategoryEntry {
@@ -81,44 +84,14 @@ function webImage(id: CategoryId, locale: Locale): ImageView {
   return { src: `/categories/${credit.file}`, width: credit.width, height: credit.height, alt: photo.alt[locale], position: photo.position };
 }
 
-async function recordHero(slug: string, locale: Locale): Promise<ImageView> {
-  return (await getCollection(locale, slug))?.media.hero ?? null;
-}
-
-/** The first photograph of a product record's gallery, or null when the record or the file is missing. */
-async function productFirstPhoto(slug: string, locale: Locale): Promise<ImageView> {
-  return (await getProduct(locale, slug))?.gallery[0] ?? null;
-}
-
 /**
- * The card photograph of a category's first collection record, or null: a family the owner added after the brand
- * photographs were chosen (Αξεσουάρ, round 17) shows its own record's.
+ * A category's photograph: a category that holds records shows its own first record's (getCategoryPhotograph); one that
+ * holds nothing its round 12 photograph, at the production stage only once credits.json records its rights as cleared.
  */
-async function firstRecordCard(id: string, locale: Locale): Promise<ImageView> {
-  const first = (await listCollections(locale, { category: id })).items[0];
-  return first === undefined ? null : ((await getCollection(locale, first.slug))?.media.card ?? null);
-}
-
-/**
- * Each of the data-backed photographs is read from its record; where the record lacks it, the category shows its earlier
- * photograph. Πλακάκια and Έπιπλα μπάνιου show the demo's in the review stage, else their first record's card photograph.
- */
-async function photographOf(id: CategoryId, locale: Locale): Promise<ImageView> {
-  const demoPhoto = demoCategoryPhoto(id, locale);
-  if (demoPhoto !== undefined) return demoPhoto;
-  switch (id) {
-    case "tiles":
-    case "furniture":
-      return firstRecordCard(id, locale);
-    case "sanitary":
-      return (await productFirstPhoto("ceramica-cielo-itaca-round-freestanding-washbasin", locale)) ?? recordHero("ceramica-cielo-itaca", locale);
-    case "taps":
-      return (await getCollection(locale, "fantini-nostromo"))?.media.card ?? recordHero("zucchetti-octo-x", locale);
-    case "kitchens":
-      return (await productFirstPhoto("scavolini-poetica-6", locale)) ?? recordHero("scavolini-poetica", locale);
-    default:
-      return webImage(id, locale) ?? firstRecordCard(id, locale);
-  }
+async function photographOf(id: CategoryId, locale: Locale, held: boolean): Promise<ImageView> {
+  if (held) return getCategoryPhotograph(locale, id);
+  const credit = credits.find((entry) => entry.id === id);
+  return credit !== undefined && getStage() === "production" && credit.rights !== "cleared" ? null : webImage(id, locale);
 }
 
 /**
@@ -135,7 +108,7 @@ export async function categoryEntries(locale: Locale): Promise<readonly Category
       label,
       href: held ? href : contactPath(locale, { type: "info", category: id }),
       line: await categoryBrandLine(id),
-      image: await photographOf(id, locale),
+      image: await photographOf(id, locale, held),
     })),
   );
 }
@@ -156,6 +129,12 @@ export interface PhotoCredit {
 export function photoCredit(id: string): PhotoCredit | null {
   const credit = credits.find((entry) => entry.id === id);
   return credit === undefined ? null : { brand: credit.brand, collection: credit.collection, href: credit.sourceUrl };
+}
+
+/** The credit under an entry's photograph: its brand photograph's, only while the entry shows that photograph (wave 8). */
+export function entryPhotoCredit(entry: CategoryEntry | undefined): PhotoCredit | null {
+  const credit = entry === undefined ? undefined : credits.find((item) => item.id === entry.id);
+  return entry === undefined || credit === undefined || entry.image?.src !== `/categories/${credit.file}` ? null : photoCredit(entry.id);
 }
 
 /** One brand photograph with everything the credits page prints of it, each value a field of credits.json. */

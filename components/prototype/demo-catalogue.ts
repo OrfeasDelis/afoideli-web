@@ -2,14 +2,15 @@
 // until launch, by the owner's word of 2026-11-22; until then every listing, count, menu presence, search entry and route
 // reads them here and nowhere else. They are no records: no source on the page, no status, no publish gate (SITE_PLAN.md
 // 2.10), so they are served in the review stage only, and the production stage, which serves published records alone,
-// never shows them (R-17). Since wave 8 (RD-06, CN-07, his answer: review shows what launches) the Kronos and Florim brand
-// pages are their records' in the review stage too, and no page calls demoBrandIds or demoBrandName any longer, nor
-// BrandViews.tsx's BrandView: they are left for the cleanup's second phase, which removes dead code.
+// never shows them (R-17). Since wave 8 (RD-06, CN-07, CN-04; his answer: review shows what launches) the Kronos and
+// Florim brand pages are their records' and Home's tiles show their records' photographs in the review stage too, so no
+// page calls demoBrandIds, demoBrandName or demoCategoryPhoto any longer, nor BrandViews.tsx's BrandView: they are left
+// for the cleanup's second phase, which removes dead code.
 //
 // Removing the demo is one change: delete this module, demo-addresses.ts, demo-collection-view.ts, demo-product-view.ts,
 // cards.ts, shown-links.ts and BrandViews.tsx's BrandView, and the calls of this module's functions in the files that import
-// it (catalogue-records.ts, categories.ts, collection-pages.ts, product-pages.ts, Shell.tsx); each call adds the demo to
-// what the records give, so the records alone are left. Or, before that, make demoShown() answer false.
+// it (catalogue-records.ts, collection-pages.ts, product-pages.ts, Shell.tsx); each call adds the demo to what the records
+// give, so the records alone are left. Or, before that, make demoShown() answer false.
 import { createElement, type ReactElement } from "react";
 import { demoImage } from "@/components/ds-preview/demo/assets";
 import { demo, localize } from "@/components/ds-preview/demo/data";
