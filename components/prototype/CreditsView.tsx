@@ -1,5 +1,5 @@
 // The photograph credits page (/credits, round 11 task 4, round 12 task 3): the sources of the category photographs from the
-// manufacturers' sites (public/categories/credits.json: brand, collection, source page; six since Terrazzo's left with its
+// manufacturers' sites (category-credits.json: brand, collection, source page; six since Terrazzo's left with its
 // entry, round 17, wave 6), and one sentence on the supplier photographs, which are review material until their publication
 // rights are confirmed (CLAUDE.md 3); that sentence covers these too. Every value is a field of credits.json. Only the
 // system's classes and layout: the three-across collection grid.

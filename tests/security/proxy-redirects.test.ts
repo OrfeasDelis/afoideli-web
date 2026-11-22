@@ -5,6 +5,7 @@
 import { NextRequest } from "next/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { sha256Hex } from "@/lib/security/secrets";
+import { answeredAtOnce } from "./answered-at-once";
 
 vi.mock("@/lib/content/redirects", async (importOriginal) => ({
   ...(await importOriginal<typeof import("@/lib/content/redirects")>()),
@@ -12,6 +13,7 @@ vi.mock("@/lib/content/redirects", async (importOriginal) => ({
     { from: "/proionta/plakakia/", to: "/categories/tiles" },
     { from: "/?page_id=12", to: "/en/showrooms/peristeri" },
     { from: "/el/old-page", to: "/contact" },
+    { from: "/proionta/plakakia.html", to: "/categories/tiles" },
   ],
 }));
 
@@ -21,7 +23,7 @@ async function proxyWith(env: Record<string, string> = {}): Promise<(path: strin
   vi.resetModules();
   for (const [name, value] of Object.entries(env)) vi.stubEnv(name, value);
   const proxy = (await import("../../proxy.ts")).default;
-  return (path, headers = {}) => proxy(new NextRequest(new URL(path, ORIGIN), { headers: { host: "localhost:3000", "x-forwarded-for": "203.0.113.10", ...headers } }));
+  return (path, headers = {}) => answeredAtOnce(proxy(new NextRequest(new URL(path, ORIGIN), { headers: { host: "localhost:3000", "x-forwarded-for": "203.0.113.10", ...headers } })));
 }
 
 afterEach(() => {
@@ -51,6 +53,13 @@ describe("proxy.ts and the site's redirects", () => {
     const response = call("/el/old-page");
     expect(response.status).toBe(308);
     expect(response.headers.get("location")).toBe(`${ORIGIN}/contact`);
+  });
+
+  it("answers a dotted old address with its redirect, before the small Not found of an address that names nothing", async () => {
+    const call = await proxyWith();
+    expect(call("/proionta/plakakia.html").status).toBe(308);
+    expect(call("/proionta/plakakia.html").headers.get("location")).toBe(`${ORIGIN}/categories/tiles`);
+    expect(call("/proionta/other.html").status).toBe(404);
   });
 
   it("routes every other address as before", async () => {

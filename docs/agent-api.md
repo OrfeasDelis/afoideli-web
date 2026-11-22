@@ -60,9 +60,10 @@ mistake is pasting the key itself). Fix the setting and restart.
 - **First the key.** With the API on, a request without a right key answers `401` (or `429`, see "Limits"), whatever
   its method, query or address: it learns nothing else. With the API off (no digest set), every `/api` address answers
   a bare `404`, as if there were no API.
-- **Methods:** `GET`, `POST`, `PUT`, `DELETE`. With a right key, `HEAD`, `OPTIONS`, `PATCH` and methods such as
-  `PROPFIND` answer `405` with `Allow`. Some methods never reach the API: Next.js itself answers `TRACE` with a bare
-  `500`, and `CONNECT` with nothing (the connection is closed).
+- **Methods:** `GET`, `POST`, `PUT`, `DELETE`. With a right key, `HEAD`, `OPTIONS` and `PATCH` answer `405` with
+  `Allow`. Some methods never reach the API, with a key or without: Next.js itself answers a method outside its seven
+  (`PROPFIND`, say) with a bare `400`; `npm run serve` answers `TRACE` with `501` (a bare `next start` with `500`, and an
+  error in its log); Node.js answers `TRACK` with `400` and closes the connection of a `CONNECT`.
 - **Answers** are JSON, never cached (`Cache-Control: no-store`), with `Content-Security-Policy: default-src 'none';
   frame-ancestors 'none'` and no CORS header (the API is for server-side callers):
 

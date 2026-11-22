@@ -135,11 +135,13 @@ export function createSiteGate(options: SiteGateOptions): SiteGate {
       }
       // No credentials is a browser asking for the prompt: always the challenge, never counted, never a 429.
       if (password === null) return CHALLENGE;
-      // A wrong password: 429 while its address is locked out (not counted), else counted, and 401 or, at the limit, 429.
+      // A wrong password: 429 while its address is locked out (not counted), else counted and challenged. The one that
+      // starts a lock-out is challenged too, as the API answers the wrong key that starts one (lib/agent-api/handler.ts),
+      // so that both answer ten wrong attempts 401 and the ones after them 429, as docs/agent-api.md says (BR-20).
       const locked = guard.lockedFor(address);
       if (locked > 0) return lockedOut(locked);
-      const after = guard.fail(address);
-      return after > 0 ? lockedOut(after) : CHALLENGE;
+      guard.fail(address);
+      return CHALLENGE;
     },
   };
 }

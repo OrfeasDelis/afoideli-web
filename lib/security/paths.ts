@@ -29,12 +29,22 @@ export const ROUTE_FILES: readonly string[] = ["/robots.txt", "/sitemap.xml"];
  * Whether a path is a file's, which passes the proxy untouched (no page policy, no language handling): Next.js's own
  * (/_next/, /_vercel/), a dotted path under an image folder (public/ holds files there only, and next.config.ts's
  * header rules give each of those paths its strict policy, even when no file is there), or a route of ROUTE_FILES.
- * Every other path is a page's, a dotted one included: Next.js answers it with the Not found page, which takes the page
- * policy and its nonce like every page. tests/security/proxy.test.ts fails when public/ gains a file elsewhere, or app/
- * a route for a dotted address.
+ * Any other dotted path names nothing (isDottedPath), and every path without a dot is a page's: Next.js answers it with
+ * the page or the Not found page, which take the page policy and its nonce like every page.
+ * tests/security/proxy.test.ts fails when public/ gains a file elsewhere, or app/ a route for a dotted address.
  */
 export function isFilePath(pathname: string): boolean {
   if (pathname.startsWith("/_next/") || pathname.startsWith("/_vercel/")) return true;
-  if (!pathname.includes(".")) return false;
+  if (!isDottedPath(pathname)) return false;
   return ROUTE_FILES.includes(pathname) || IMAGE_FOLDERS.some((folder) => pathname.startsWith(folder));
+}
+
+/**
+ * Whether a path holds a dot. No page's path does: a record's slug is SLUG_PATTERN's (lib/content/constants.ts) and the
+ * site's own pages are plain words, so a dotted path that is no file (isFilePath) is a browser's /favicon.ico or a bot's
+ * /.env.local or /wp-login.php. proxy.ts answers it a small Not found rather than render the Not found page for it (BR-11;
+ * tests/security/proxy-not-found.test.ts checks every page the site serves).
+ */
+export function isDottedPath(pathname: string): boolean {
+  return pathname.includes(".");
 }

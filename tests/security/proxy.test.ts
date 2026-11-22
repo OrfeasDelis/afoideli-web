@@ -14,6 +14,7 @@ import { contentSecurityPolicy } from "@/lib/security/headers";
 import { isFilePath } from "@/lib/security/paths";
 import { sha256Hex } from "@/lib/security/secrets";
 import proxy, { config } from "../../proxy.ts";
+import { answeredAtOnce } from "./answered-at-once";
 
 const ORIGIN = "http://localhost:3000";
 
@@ -25,7 +26,7 @@ const { getMiddlewareMatchers } = pageStaticInfo as unknown as {
 const HANDED_ON_POLICY = "x-middleware-request-content-security-policy";
 
 function call(path: string): Response {
-  return proxy(new NextRequest(new URL(path, ORIGIN)));
+  return answeredAtOnce(proxy(new NextRequest(new URL(path, ORIGIN))));
 }
 
 function nonceOf(response: Response): string | undefined {
@@ -110,23 +111,30 @@ describe("proxy.ts", () => {
 
   /** The paths among PATHS that are files: Next.js's own, an image folder's, or a route's (app/robots.ts, app/sitemap.ts). */
   const FILES = new Set(["/media/kronos/kore/kore-p4-1.webp", "/brands/fantini.svg", "/_next/static/chunks/a.js", "/_next/image", "/_vercel/insights", "/robots.txt", "/sitemap.xml"]);
+  /** The dotted paths among PATHS that are no file: they name nothing, and answer the small Not found (BR-11, proxy-not-found.test.ts). */
+  const NOWHERE = new Set(["/favicon.ico", "/a.b/c"]);
 
-  it.each(PATHS)("gives %s the language handling and the page policy unless it is a file", (path) => {
+  it.each(PATHS)("gives %s the language handling and the page policy unless it is a file, or names nothing", (path) => {
     const response = call(path);
     const handled = nonceOf(response) !== undefined;
     expect(isFilePath(path)).toBe(FILES.has(path));
-    expect(handled).toBe(!FILES.has(path));
+    expect(handled).toBe(!FILES.has(path) && !NOWHERE.has(path));
+    if (NOWHERE.has(path)) expect(response.status).toBe(404);
     // The image optimizer without the address of an image it serves answers 400 (below).
     if (path === "/_next/image") expect(response.status).toBe(400);
-    else if (!handled) {
+    else if (FILES.has(path)) {
       expect(response.headers.get("x-middleware-next")).toBe("1");
       expect(response.headers.get("x-middleware-rewrite")).toBeNull();
     }
   });
 
-  it("gives every page the old matcher handled the page policy still, and now the Not found page of a dotted path too", () => {
+  it("gives every page the old matcher handled the page policy still, and a dotted path that is no file the small Not found", () => {
     for (const path of PATHS) if (ranOnBefore(path)) expect(isFilePath(path)).toBe(false);
-    for (const path of ["/nope.html", "/products/a.b", "/favicon.ico", "/x.js"]) expect(nonceOf(call(path))).toBeDefined();
+    for (const path of ["/nope.html", "/products/a.b", "/favicon.ico", "/x.js"]) {
+      const response = call(path);
+      expect(response.status).toBe(404);
+      expect(nonceOf(response)).toBeUndefined();
+    }
   });
 
   it("finds every file of public/ under an image folder, whose header rule gives its policy even when it is missing", () => {
@@ -152,7 +160,10 @@ describe("proxy.ts", () => {
   ])("answers the image optimizer for %s as it should", (_label, path, expected) => {
     const response = call(path);
     if (expected === "pass") expect(response.headers.get("x-middleware-next")).toBe("1");
-    else expect(response.status).toBe(expected);
+    else {
+      expect(response.status).toBe(expected);
+      expect(response.headers.get("content-security-policy")).toBe("default-src 'none'; frame-ancestors 'none'; sandbox");
+    }
   });
 
   it.each([
@@ -164,6 +175,8 @@ describe("proxy.ts", () => {
     const response = call(path);
     expect(response.status).toBe(400);
     expect(response.headers.get("x-middleware-next")).toBeNull();
+    // No header rule matches the path as written, so the answer carries the file policy itself (BR-21).
+    expect(response.headers.get("content-security-policy")).toBe("default-src 'none'; frame-ancestors 'none'; sandbox");
   });
 
   it("answers 400 to an escaped address of the API, which is reached by its plain address only", () => {
@@ -200,7 +213,7 @@ describe("proxy.ts", () => {
 describe("proxy.ts with the site password", () => {
   const PASSWORD = "a password of this test run only";
   const authorization = `Basic ${btoa(`visitor:${PASSWORD}`)}`;
-  let gated: (request: NextRequest) => Response;
+  let gated: (request: NextRequest) => Response | Promise<Response>;
 
   beforeEach(async () => {
     vi.resetModules();
@@ -214,7 +227,7 @@ describe("proxy.ts with the site password", () => {
   });
 
   const send = (path: string, headers: Record<string, string> = {}): Response =>
-    gated(new NextRequest(new URL(path, ORIGIN), { headers: { host: "localhost:3000", "x-forwarded-for": "203.0.113.10", ...headers } }));
+    answeredAtOnce(gated(new NextRequest(new URL(path, ORIGIN), { headers: { host: "localhost:3000", "x-forwarded-for": "203.0.113.10", ...headers } })));
 
   it.each([
     "/",
@@ -226,6 +239,7 @@ describe("proxy.ts with the site password", () => {
     "/robots.txt",
     "/sitemap.xml",
     "/x%25y",
+    "/favicon.ico",
   ])("answers 401 to %s without the password, with the Basic challenge, never cached", (path) => {
     const response = send(path);
     expect(response.status).toBe(401);
@@ -249,7 +263,7 @@ describe("proxy.ts with the site password", () => {
   });
 
   it("lets the optimizer's own header-less fetch of the photograph through after an authenticated optimizer request", () => {
-    const internal = () => gated(new NextRequest(new URL("/media/kronos/kore/kore-p4-1.webp", ORIGIN)));
+    const internal = () => answeredAtOnce(gated(new NextRequest(new URL("/media/kronos/kore/kore-p4-1.webp", ORIGIN))));
     expect(internal().status).toBe(401);
     send("/_next/image?url=%2Fmedia%2Fkronos%2Fkore%2Fkore-p4-1.webp&w=640&q=75", { authorization });
     expect(internal().headers.get("x-middleware-next")).toBe("1");
@@ -257,7 +271,7 @@ describe("proxy.ts with the site password", () => {
   });
 
   it("answers a wrong password 429 with the time to wait once an address is locked out, and lets the right one through", () => {
-    for (let i = 0; i < 9; i += 1) expect(send("/", { authorization: `Basic ${btoa("visitor:wrong")}` }).status).toBe(401);
+    for (let i = 0; i < 10; i += 1) expect(send("/", { authorization: `Basic ${btoa("visitor:wrong")}` }).status).toBe(401);
     const locked = send("/", { authorization: `Basic ${btoa("visitor:wrong")}` });
     expect(locked.status).toBe(429);
     expect(locked.headers.get("retry-after")).toBe("60");

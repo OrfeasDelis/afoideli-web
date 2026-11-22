@@ -8,7 +8,8 @@
 //   - every request goes on framed as one: a body on a method that takes none, or a transfer coding other than chunked,
 //     is refused, a chunked body goes on chunked, and a Connection header cannot take Host or Content-Length away, so
 //     that no body can reach the server process as a second request of the sender's making;
-//   - hop-by-hop headers are not passed on, an upgrade (WebSocket) is refused: the site has none.
+//   - hop-by-hop headers are not passed on, an upgrade (WebSocket) is refused: the site has none;
+//   - a TRACE request is answered 501 here: Next.js cannot read one, and wrote an error with its stack to the log for each.
 // Requests and responses are streamed, never buffered; the requests in flight to each server process are counted, so
 // that an old one is stopped only when it has answered them.
 import { Agent, createServer, request as forward } from "node:http";
@@ -46,6 +47,11 @@ const PROTECTED = new Set(["content-length", "host"]);
 /** Methods that carry no body on this site; a request of one with a body is refused rather than passed on. */
 const BODILESS = new Set(["GET", "HEAD", "DELETE", "OPTIONS", "TRACE"]);
 const UPSTREAM_HOST = "localhost";
+/**
+ * Methods no address of the site answers and Next.js cannot even build a request for (the Fetch standard forbids them):
+ * each TRACE answered 500 and wrote an error with its stack to the server's log (BR-20). Node.js answers TRACK 400 itself.
+ */
+const UNSUPPORTED = new Set(["TRACE"]);
 const LOOPBACK = new Set(["127.0.0.1", "::1"]);
 
 function plain(response: ServerResponse, status: number, text: string, extra: OutgoingHttpHeaders = {}): void {
@@ -133,6 +139,10 @@ export function createFrontProxy(options: FrontProxyOptions): FrontProxy {
   const server = createServer((request, response) => {
     if (request.headers.host === undefined || request.headers.host.trim() === "") {
       plain(response, 400, "Bad Request: a Host header is required");
+      return;
+    }
+    if (UNSUPPORTED.has((request.method ?? "").toUpperCase())) {
+      plain(response, 501, "Not Implemented: the site answers no TRACE request");
       return;
     }
     const refusal = bodyRefusal(request);

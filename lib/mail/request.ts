@@ -40,7 +40,7 @@ export interface ItemRef {
 export interface AttachedItem {
   readonly kind: ItemKind;
   readonly label: string;
-  /** The item's page on this site, a path the site builds. */
+  /** The item's page on this site, a path the site builds: its Greek one, whichever language it was attached in. */
   readonly href: string | null;
 }
 

@@ -312,7 +312,8 @@ for (const [lang, words, contact, href] of [
     await page.locator("#enquiry form").getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
     await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "", ANSWER);
     expect(mail.received).toHaveLength(before + 1);
-    expect(lastMail().body).toContain(`Από τη λίστα επιλογών:\r\n- Kronos Kore (http://localhost:${PORT}${href})\r\nShowroom:`);
+    // The email gives an item's Greek address, whichever language's page it was saved on (BR-26).
+    expect(lastMail().body).toContain(`Από τη λίστα επιλογών:\r\n- Kronos Kore (http://localhost:${PORT}/collections/kronos-kore)\r\nShowroom:`);
     await page.context().close();
   });
 }
@@ -341,7 +342,8 @@ for (const [lang, words] of [
     await form.getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
     await expect(form.locator(".ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "", ANSWER);
     expect(mail.received).toHaveLength(before + 1);
-    expect(lastMail().body).toMatch(new RegExp(`\\r\\nΕπιλογές:\\r\\n- Itaca · [^\\r]*Με υπερχείλιση[^\\r]* \\(http://localhost:${PORT}${chosen.pathname}\\${chosen.search}\\)\\r\\n`, "u"));
+    // The selection at its Greek address, whichever language's page it was made on (BR-26).
+    expect(lastMail().body).toMatch(new RegExp(`\\r\\nΕπιλογές:\\r\\n- Itaca · [^\\r]*Με υπερχείλιση[^\\r]* \\(http://localhost:${PORT}${ITACA}\\${chosen.search}\\)\\r\\n`, "u"));
     await page.context().close();
   });
 
@@ -389,7 +391,8 @@ for (const [lang, words] of [
     await page.locator("#enquiry form").getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
     await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "", ANSWER);
     expect(mail.received).toHaveLength(before + 1);
-    const at = `http://localhost:${PORT}${prefix}/collections/kronos-kore`;
+    // Each selection at its Greek address, whichever language's page saved it (BR-26).
+    const at = `http://localhost:${PORT}/collections/kronos-kore`;
     expect(lastMail().body).toContain(
       `Από τη λίστα επιλογών:\r\n- Kronos Kore · Kaolin · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO007 (${at}?col=kaolin&sur=groove)\r\n- Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO012 (${at}?col=forest&sur=groove)\r\nShowroom:`,
     );
@@ -439,7 +442,7 @@ for (const [lang, words] of [
     expect(mail.received).toHaveLength(before + 1);
     const body = lastMail().body;
     expect(body).toContain("Αίτημα: Δείγματα\r\nΣχετικά με: Kronos Kore\r\n");
-    expect(body).toContain(`Επιλογές:\r\n- Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO012 (http://localhost:${PORT}${prefix}/collections/kronos-kore?col=forest&sur=groove)\r\n`);
+    expect(body).toContain(`Επιλογές:\r\n- Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO012 (http://localhost:${PORT}/collections/kronos-kore?col=forest&sur=groove)\r\n`);
     await page.context().close();
   });
 
