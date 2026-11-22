@@ -9,9 +9,9 @@ import { avifFile, webpFile } from "./media-files";
 
 const PIXELS = 12_000_000;
 
-async function made(format: "png" | "jpeg" | "webp" | "avif", width: number, height: number): Promise<Uint8Array> {
+async function made(format: "png" | "jpeg" | "webp" | "avif", width: number, height: number, orientation?: number): Promise<Uint8Array> {
   const image = sharp({ create: { width, height, channels: 3, background: { r: 200, g: 190, b: 180 } } });
-  return new Uint8Array(await image.toFormat(format).toBuffer());
+  return new Uint8Array(await (orientation === undefined ? image : image.withMetadata({ orientation })).toFormat(format).toBuffer());
 }
 
 function factsOf(bytes: Uint8Array, format: MediaFacts["format"]): MediaFacts {
@@ -24,6 +24,29 @@ describe("checkDecodable", { timeout: 20_000 }, () => {
   it.each(["png", "jpeg", "webp", "avif"] as const)("takes a real %s the two readings agree on", async (format) => {
     const bytes = await made(format, 64, 48);
     expect(await checkDecodable(bytes, factsOf(bytes, format), PIXELS)).toEqual({ ok: true });
+  });
+
+  // CD-10: a photograph stored one way and shown another (a phone's portrait is a landscape raster with orientation 6)
+  // would have its stored size stated in the records, while the optimizer serves it turned: the frame takes the wrong shape.
+  it.each([
+    ["jpeg", 6],
+    ["jpeg", 3],
+    ["png", 8],
+    ["webp", 2],
+  ] as const)("refuses a %s that carries an EXIF orientation of %i, asking for it saved as shown", async (format, orientation) => {
+    const bytes = await made(format, 40, 20, orientation);
+    const checked = await checkDecodable(bytes, factsOf(bytes, format), PIXELS);
+    expect(checked).toMatchObject({ ok: false, reason: expect.stringContaining(`EXIF orientation of ${orientation}`) });
+  });
+
+  it.each(["jpeg", "png", "webp"] as const)("takes a %s whose orientation says it is shown as stored", async (format) => {
+    const bytes = await made(format, 40, 20, 1);
+    expect(await checkDecodable(bytes, factsOf(bytes, format), PIXELS)).toEqual({ ok: true });
+  });
+
+  it("refuses an AVIF turned by its own header, whose stored and shown sizes differ", async () => {
+    const bytes = await made("avif", 40, 20, 6);
+    expect(await checkDecodable(bytes, factsOf(bytes, "avif"), PIXELS)).toMatchObject({ ok: false, reason: expect.stringContaining("disagree on its size") });
   });
 
   it("refuses a photograph whose headers say one size and whose image is another", async () => {

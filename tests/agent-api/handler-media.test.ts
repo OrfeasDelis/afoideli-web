@@ -4,6 +4,7 @@
 import { mkdtempSync, rmSync, symlinkSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import sharp from "sharp";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { MAX_IMAGE_BYTES } from "@/lib/agent-api/limits";
 import { API, createHarness, EXISTING_PHOTO, newChangesetIn, placeholderBrand, placeholderCollection, type Harness } from "./harness";
@@ -32,6 +33,16 @@ describe("PUT media/<path>", () => {
       json: placeholderCollection("brand-z-collection-1", "brand-z", { src: `/${HERO}`, width: 64, height: 48 }),
     });
     expect((await harness.call("POST", `${API}/changesets/${id}/validate`)).body?.data).toMatchObject({ ok: true, problems: [] });
+  });
+
+  it("refuses a photograph that carries an EXIF rotation, before anything is kept (CD-10)", async () => {
+    const rotated = new Uint8Array(
+      await sharp({ create: { width: 40, height: 20, channels: 3, background: { r: 255, g: 0, b: 0 } } }).withMetadata({ orientation: 6 }).jpeg().toBuffer(),
+    );
+    const reply = await harness.call("PUT", media("media/brand-z/brand-z-collection-1/portrait.jpg"), { body: rotated, type: "image/jpeg" });
+    expect(reply.status).toBe(422);
+    expect(reply.body?.error).toMatchObject({ code: "invalid_media", message: expect.stringContaining("EXIF orientation of 6") });
+    expect((await harness.call("GET", `${API}/changesets/${id}`)).body?.data.changeset.operations).toEqual([]);
   });
 
   it("keeps a PDF document", async () => {

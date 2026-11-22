@@ -176,8 +176,10 @@ and hyphens, so the address holds `media/` twice. The file is checked on its byt
 an SVG, an HTML page or anything else named `.jpg` is refused, as is a truncated file, an image whose pixel size cannot
 be read, one over 6,000 pixels a side or 12 million pixels, an image over 15 MB and a PDF over 40 MB. A photograph is
 then read a second time by the image optimizer's own library (sharp, a dependency of the site): it must read the same
-format and the same pixel size, and a file it cannot open is refused, since the optimizer could not show it either. Without
-sharp installed, no photograph is accepted. **A file the
+format and the same pixel size, and a file it cannot open is refused, since the optimizer could not show it either. A
+photograph that carries an EXIF orientation other than 1 (stored one way and shown turned or mirrored, as a phone saves a
+portrait) is refused too: save it with the turn applied and upload it again, so that the size the records state is the
+size it is shown at. Without sharp installed, no photograph is accepted. **A file the
 site already holds is never replaced** (`409 media_exists`): browsers and the image optimizer keep a photograph for
 hours, so a changed photograph gets a new name and the records point to it. `DELETE` drops the draft's upload; a
 published file is never deleted through the API.
