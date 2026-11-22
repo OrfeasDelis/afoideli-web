@@ -189,7 +189,7 @@ describe("mapCollection", () => {
     expect(record.media.card).toMatchObject({ src: "/media/fantini/nostromo/card.webp", width: 1200, height: 1000, rights: "review" });
     expect(record.media.hero).toMatchObject({ src: "/media/fantini/nostromo/hero.webp", width: 2400, height: 1200, rights: "review" });
     expect(record.media.card.alt.el).toMatch(/Nostromo/);
-    expect(record.media.hero.alt.en).toMatch(/Nostromo/);
+    expect(record.media.hero?.alt.en).toMatch(/Nostromo/);
   });
 
   it("names the designer, the materials and the finish count as key facts, and holds the downloads as requests", () => {

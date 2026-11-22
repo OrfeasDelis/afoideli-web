@@ -132,16 +132,11 @@
         "el": "Τετράγωνο δείγμα terrazzo Matheria σε 83.10 KOREN πάνω σε δίχρωμο γκριζομπέζ φόντο, με δείγμα υφαντού υφάσματος, κομμάτι καφέ πέτρας και ένα μακρύ πράσινο φύλλο",
         "en": "A square sample of Matheria terrazzo in 83.10 KOREN on a two-tone taupe ground, with a woven fabric swatch, a piece of brown stone and a long green leaf"
       },
-      "caption": "none"
-    },
-    "hero": {
-      "file": "images/83.10-KOREN-still.jpg",
-      "alt": {
-        "el": "Τετράγωνο δείγμα terrazzo Matheria σε 83.10 KOREN πάνω σε δίχρωμο γκριζομπέζ φόντο, με δείγμα υφαντού υφάσματος, κομμάτι καφέ πέτρας και ένα μακρύ πράσινο φύλλο",
-        "en": "A square sample of Matheria terrazzo in 83.10 KOREN on a two-tone taupe ground, with a woven fabric swatch, a piece of brown stone and a long green leaf"
-      },
-      "position": "50% 40%",
-      "caption": "none"
+      "caption": "none",
+      "shows": {
+        "name": "83.10 KOREN",
+        "proof": "Euval prints this still life on the colour page of 83.10 KOREN (https://euval.com/en/collections/matheria/83-10-koren/), headed «83.10 KOREN», and the collection page prints «83.10 KOREN» under that colour's card; seen, the still shows a square terrazzo sample in that colour beside a woven fabric, a brown stone and a leaf."
+      }
     }
   },
   "downloads": [
@@ -585,7 +580,7 @@
   "notes": [
     "Built by /tmp/r17/build/w5/matheria.py in wave 5, before any picture or PDF was on this machine; revised by Records D on 2026-11-21 after the download (scripts in /home/claude/round17/tools-w5e-woodstone/).",
     "Pictures viewed on 2026-11-21: the nine cards (2200×2200 for the 82.xx, 2048×2048 WebP for the 83.xx) are square close-ups of each colour's surface, each matching its page's description; the nine colour-page photographs (1800×1200) each show that colour's slab standing on a rail cart in Euval's production hall, under yellow cranes marked «EUVAL BETONWERKSTEIN»; the three 83.xx stills (1800×1800) show a sample of the colour with other materials (NUREK: a wooden board, a ribbed vase of dried grass, a fringed cloth; KOREN: a woven fabric, a brown stone, a leaf; TAKAI: two samples on paper with black brush strokes). The three drawings (Formati-pavimenti.jpg, the two stair-skirting types) are Euval's general ones.",
-    "Photographs: the hero and the card are the KOREN still (seen in round 17 as the category photograph, public/categories/terrazzo-matheria.jpg). The earlier hero, the KOREN slab photograph, shows a factory hall, so it is not the page's lead picture.",
+    "Photographs: the card is the KOREN still (seen in round 17 as the category photograph, public/categories/terrazzo-matheria.jpg), captioned «83.10 KOREN»; the record has no hero (round 17, wave 6: a natural material opens on its name, and Euval prints no opening photograph). The earlier hero, the KOREN slab photograph, shows a factory hall, so it is not the page's lead picture.",
     "Technical table: checked on the nine rendered sheets and their text layers on 2026-11-21; every value agrees, the units now carry their printed superscripts.",
     "Options group: Euval calls its terrazzo's variants colours («EUVAL® terrazzo offers a wide range of colors», catalogue 2025; «the choice of sizes, colors, finishes», Slabs page).",
     "The colours' descriptions carry prestige words («sumptuous», «luxury», «refined»): none is used."

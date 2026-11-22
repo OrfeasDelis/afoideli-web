@@ -85,7 +85,11 @@ export const CollectionSchema = z.strictObject({
   applications: z.array(z.enum(APPLICATIONS)),
   thickness: z.array(Thickness),
   formatGroups: z.array(z.enum(FORMAT_GROUPS)),
-  media: z.strictObject({ card: ImageRef, hero: ImageRef, portraits: ImagePair.optional(), wide: ImageRef.optional() }),
+  /**
+   * The card; the hero, which a record leaves out where its source prints no opening photograph (round 17, wave 6: Euval
+   * Matheria, a natural material that opens on its name); the portraits and the wide photograph, where they exist.
+   */
+  media: z.strictObject({ card: ImageRef, hero: ImageRef.optional(), portraits: ImagePair.optional(), wide: ImageRef.optional() }),
   editorial: EditorialBlock.optional(),
   technical: TechTable.optional(),
   configurations: ConfigurationTable.optional(),

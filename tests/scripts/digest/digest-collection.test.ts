@@ -148,6 +148,28 @@ describe("a tile collection: colours × surfaces × codes", () => {
     expect(media.hero).toMatchObject({ src: "/media/brand-test/tessera/t-p5-1.webp", width: 1600, height: 1000, shown: [{ role: "wall", product: "TESSERA Notte", size: '5x30 - 2"x12"' }] });
   });
 
+  describe("a record with no opening photograph, and a photograph captioned with what it shows (round 17, wave 6)", () => {
+    const heroless = edited(TILE_SIDECAR, (s) => delete (s.media as { hero?: unknown }).hero);
+    const shows = (name: string) => edited(TILE_SIDECAR, (s) => Object.assign(s.media.card, { shows: { name, proof: "The page that prints the photograph is headed with this name." } }));
+
+    it("writes no hero when the sidecar gives none, and plans no picture for it", () => {
+      const digest = digestCollection(input(TILE_COLLECTED, heroless));
+
+      expect("hero" in digest.collection.media).toBe(false);
+      expect(() => CollectionSchema.parse(digest.collection)).not.toThrow();
+      expect(digest.pictures.map((job) => job.from)).not.toContain("images/t-p5-1.jpeg");
+    });
+
+    it("captions a photograph with the name the sidecar gives, as collected.json prints it, in both languages", () => {
+      expect(digestCollection(input(TILE_COLLECTED, shows("TESSERA Notte"))).collection.media.card.caption).toEqual({ el: "TESSERA Notte", en: "TESSERA Notte" });
+      expect(tile().collection.media.card.caption).toBeUndefined();
+    });
+
+    it("refuses a caption collected.json does not print", () => {
+      expect(() => digestCollection(input(TILE_COLLECTED, shows("TESSERA Aurora")))).toThrow(/site\.json: media\.card\.shows\.name: "TESSERA Aurora" is not printed in collected\.json/);
+    });
+  });
+
   it("plans one picture per file, named after the collected file, never enlarged", () => {
     expect(tile().pictures).toEqual([
       { from: "images/t-p2-1.jpeg", to: "/media/brand-test/tessera/t-p2-1.webp", width: 1067, height: 1600, sourceWidth: 1600, sourceHeight: 2400 },
@@ -252,7 +274,7 @@ describe("a minimal collection: one captioned photograph and a use", () => {
   it("reads a caption without a size as one row with no size, and plans the one file once", () => {
     const { collection, pictures } = minimal();
 
-    expect(collection.media.hero.shown).toEqual([{ role: "floor", product: "ROTTA Pietra", size: null }]);
+    expect(collection.media.hero?.shown).toEqual([{ role: "floor", product: "ROTTA Pietra", size: null }]);
     expect(pictures).toHaveLength(1);
   });
 });

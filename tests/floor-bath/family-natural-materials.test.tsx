@@ -58,6 +58,19 @@ describe("a page that opens on no photograph", () => {
   it("keeps the hero in the opener for a family that opens on it", () => {
     expect(tilePhotos(view).opener?.src).toBe(still.src);
   });
+
+  it("stands the card's photograph in the about split, with its caption, when the record has no hero (round 17, wave 6)", () => {
+    const captioned = photo("still", { width: 1600, height: 1600, caption: "83.10 KOREN" });
+    const heroless = collection({ category: "natural-materials", media: { card: captioned, hero: null } });
+    const photos = tilePhotos(heroless, false);
+
+    expect(photos.opener).toBeNull();
+    expect(photos.about).toEqual([captioned]);
+    const { container } = render(heroless);
+    const about = container.querySelector("#about");
+    expect(about).not.toBeNull();
+    expect(within(about as HTMLElement).getByText("83.10 KOREN")).toBeInTheDocument();
+  });
 });
 
 describe("a technical table of many columns", () => {

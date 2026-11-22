@@ -87,7 +87,7 @@ describe("a caption that names no role", () => {
   it("writes no rows when the sidecar says the caption is not a list of what is shown", () => {
     const site = edited(TILE_SIDECAR, (s) => Object.assign(s.media.hero, { caption: "none" }));
 
-    expect(tile(collected, site).collection.media.hero.shown).toBeUndefined();
+    expect(tile(collected, site).collection.media.hero?.shown).toBeUndefined();
   });
 });
 

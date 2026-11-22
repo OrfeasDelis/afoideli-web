@@ -134,6 +134,11 @@ const Picture = z.strictObject({
   position: Position.optional(),
   fixes: z.array(Fix).default([]),
   caption: z.enum(["rows", "none"]).default("rows"),
+  /**
+   * What the picture shows, named as collected.json prints it («83.10 KOREN»), with the proof that ties the picture to it:
+   * the picture's caption, the same in both languages (round 17, wave 6).
+   */
+  shows: z.strictObject({ name: NonEmpty, proof: NonEmpty }).optional(),
 });
 
 /** Which rows of a technical table an entry means: those whose value under each named key is one of the listed ones. */
@@ -288,7 +293,8 @@ export const SiteSidecarSchema = z.strictObject({
   formatGroups: z.array(z.enum(FORMAT_GROUPS)).default([]),
   /** A caption's printed role ("FLOOR") and the system's role key it stands for ("floor"). */
   roles: z.record(z.string(), NonEmpty).default({}),
-  media: z.strictObject({ card: Picture, hero: Picture, portraits: z.tuple([Picture, Picture]).optional(), wide: Picture.optional() }),
+  /** The hero is left out where the source prints no opening photograph (round 17, wave 6: Euval Matheria). */
+  media: z.strictObject({ card: Picture, hero: Picture.optional(), portraits: z.tuple([Picture, Picture]).optional(), wide: Picture.optional() }),
   downloads: z.array(z.strictObject({ document: NonEmpty, label: Copy })).default([]),
   technical: TechnicalMap.optional(),
   /** The configurations collected.json prints (Street's sheet): the columns shown, by the row key holding each value, and whether every row has been read. */

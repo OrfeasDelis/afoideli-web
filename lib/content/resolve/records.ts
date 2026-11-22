@@ -120,7 +120,7 @@ export function collectionView(ctx: Context, collection: Collection): Collection
     formatGroups: [...collection.formatGroups],
     media: {
       card: card.image,
-      hero: imageView(ctx, collection.media.hero),
+      hero: collection.media.hero === undefined ? null : imageView(ctx, collection.media.hero),
       portraits: imagePair(ctx, collection.media.portraits),
       wide: optionalImage(ctx, collection.media.wide),
     },
