@@ -1,6 +1,8 @@
 import { mkdirSync, mkdtempSync, rmSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
+import { setFlagsFromString } from "node:v8";
+import { runInNewContext } from "node:vm";
 import { afterEach, describe, expect, it } from "vitest";
 import {
   checkHardcodedStyles,
@@ -8,10 +10,13 @@ import {
   checkRecordPages,
   checkSpecValues,
   classifyHref,
+  crawlLimit,
   extractHrefs,
+  hasId,
   hasSource,
   isPlaceholderValue,
   newerThan,
+  pageFacts,
   publicPath,
   scanText,
   specValues,
@@ -161,7 +166,7 @@ describe("check 2: internal links", () => {
   const build = (pages: Record<string, string>, shortfall: readonly string[] = []): SiteOutput => ({
     served: new Set([...Object.keys(pages), "/sitemap.xml"]),
     unserved: new Map(),
-    html: new Map(Object.entries(pages)),
+    pages: new Map(Object.entries(pages).map(([route, html]) => [route, pageFacts(html)])),
     shortfall,
   });
 
@@ -195,6 +200,48 @@ describe("check 2: internal links", () => {
       "/: #enquiry names no element on the page",
       expect.stringContaining("uses the /el prefix"),
     ]);
+  });
+});
+
+describe("what a page keeps for checks 1 and 2 (wave 8, CD-08)", () => {
+  // The crawl keeps each page's links and ids, never its HTML: at ten times the catalogue the pages' HTML outgrew the
+  // machine's memory. What it keeps must answer every question the HTML answered.
+  it("keeps the page's hrefs as extractHrefs reads them, and the id of every element", () => {
+    const html = '<link rel="canonical" href="/x"><main id="main"><a href="/a#top">a</a><h2 id = \'top\'>t</h2><p data-id="no">n</p></main>';
+    const facts = pageFacts(html);
+    expect(facts.hrefs).toEqual(extractHrefs(html));
+    expect([...facts.ids].sort()).toEqual(["main", "top"]);
+  });
+
+  // A regular expression's match is, in V8, a slice that keeps the whole string it was taken from alive: kept as matched,
+  // the links and ids of ten times today's catalogue held every page, 4.5 GB, as the HTML itself had (seen at 21:13).
+  it("keeps no part of the page's HTML alive: its links and ids are strings of their own", () => {
+    setFlagsFromString("--expose-gc");
+    const gc = runInNewContext("gc") as () => void;
+    // About 1.1 MB in memory each: Greek text is stored at two bytes a character.
+    const page = (i: number): string => `<main id="main-of-page-${i}"><p>${"Πλακάκια και είδη υγιεινής. ".repeat(20_000)}</p><a href="/collections/kronos-kore-${i}#main-of-page-${i}">x</a></main>`;
+    gc();
+    const before = process.memoryUsage().heapUsed;
+    const kept = Array.from({ length: 40 }, (_, i) => pageFacts(page(i)));
+    gc();
+    const held = process.memoryUsage().heapUsed - before;
+    expect(kept.map((facts) => [facts.hrefs.length, facts.ids.size])).toEqual(Array.from({ length: 40 }, () => [1, 1]));
+    expect(held, "bytes the kept facts of 40 pages of 1.1 MB hold").toBeLessThan(8 * 1024 * 1024);
+  });
+
+  it("finds each id hasId finds on the HTML, even where a broken attribute runs into the next", () => {
+    const html = '<p id="x id="y">a</p><span id="it\'s">b</span><div\nid="z">c</div><i data-id="d">d</i>';
+    for (const id of ["x id=", "y", "it's", "z", "d", "q"]) expect(pageFacts(html).ids.has(id), id).toBe(hasId(html, id));
+  });
+});
+
+describe("the crawl's limit (wave 8, CD-08)", () => {
+  // Derived from the records, not fixed: 5,000 pages stopped a catalogue ten times today's (7,236 record pages). Twice
+  // the record pages, and a thousand more for the site's own pages, leaves a crawl that never ends as the only one it stops.
+  it("is twice the record pages, plus a thousand", () => {
+    expect(crawlLimit(0)).toBe(1000);
+    expect(crawlLimit(846)).toBe(2692);
+    expect(crawlLimit(7236)).toBe(15472);
   });
 });
 

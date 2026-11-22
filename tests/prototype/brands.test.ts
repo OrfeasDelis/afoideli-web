@@ -4,9 +4,14 @@ vi.mock("server-only", () => ({}));
 import { BRANDS, brandCategoryLine, brandPageHref, linkedBrands } from "@/components/prototype/brands";
 import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
 import { isSoon } from "@/components/prototype/nav";
+import { listBrands } from "@/lib/content";
 
-/** The brands whose page is served in the review stage: the demo's two, those of the client's list with a record, and the brands with a record he did not list (S-02). */
-const WITH_PAGE = ["kronos", "florim", "zucchetti", "ceramica-cielo", "fantini", "scavolini", "treemme", "effe", "tubes", "ceramica-flaminia", "decor-walther", "mutina", "4design", "original-parquet", "euval", "antonio-lupi", "inda", "zebis"];
+/**
+ * The brands whose page is served in the review stage: the demo's two, those of the client's list with a record, and the
+ * brands with a record he did not list (S-02). Every brand record has its page, so they are the brand records, read from
+ * the records (wave 8, RD-05: written out by hand, each new maker meant an edit here); the demo's two have records too.
+ */
+const WITH_PAGE = (await listBrands("el")).items.map((card) => card.slug);
 
 describe("the brand list", () => {
   test("holds the seventeen brands in order, with unique ids", () => {
@@ -21,6 +26,7 @@ describe("the brand list", () => {
     expect(BRANDS.some((brand) => brand.hasPage)).toBe(false);
     const linked = await linkedBrands();
     expect(linked.filter((brand) => brand.hasPage).map((brand) => brand.id).sort()).toEqual([...WITH_PAGE].sort());
+    expect(WITH_PAGE).toEqual(expect.arrayContaining(["kronos", "florim"]));
     for (const locale of ["el", "en"] as const) {
       for (const brand of linked) expect(brandPageHref(brand, locale)).toBe(WITH_PAGE.includes(brand.id) ? `${locale === "el" ? "" : "/en"}/brands/${brand.id}` : undefined);
       expect(linked.every((brand) => !isSoon(brandPageHref(brand, locale) ?? ""))).toBe(true);

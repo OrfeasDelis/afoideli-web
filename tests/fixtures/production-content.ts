@@ -81,7 +81,9 @@ export function publishedCopy(fromContent: string, fromPublic: string, root: str
   const content = join(root, "content");
   mkdirSync(root, { recursive: true });
   cpSync(fromContent, content, { recursive: true });
-  symlinkSync(fromPublic, join(root, "public"), "dir");
+  // A junction, as the agent API's tests link folders: on Windows a "dir" link needs the right to create symbolic links
+  // (an administrator, or Developer Mode), which an ordinary account lacks; elsewhere the kind is ignored (wave 8, R-50).
+  symlinkSync(fromPublic, join(root, "public"), "junction");
   const collections = publication.records.filter((path) => path.startsWith("collections/")).map((path) => path.slice("collections/".length));
   const products = collections.flatMap((slug) => productsOf(content, slug)).filter((path) => !publication.holdBack.includes(path));
   const published = ["site/settings", ...publication.records, ...products];

@@ -9,6 +9,7 @@ vi.mock("server-only", () => ({}));
 
 import { TapsListing } from "@/components/prototype/TapsListing";
 import { renderClient } from "../behaviour/render-client.tsx";
+import { collectionsCount, recordPages } from "./record-listing";
 
 async function listing(locale: "el" | "en"): Promise<ReturnType<typeof TapsListing> extends Promise<infer T> ? NonNullable<T> : never> {
   const element = await TapsListing({ locale });
@@ -24,8 +25,11 @@ describe("TapsListing", () => {
 
     const row = container.querySelector('section[aria-labelledby="taps-collections"]');
 
-    expect(row?.querySelectorAll("article")).toHaveLength(3);
-    expect(row).toHaveTextContent("3 συλλογές");
+    // Wave 8 (RD-05): every taps collection record, counted from the records, Aurelia among them.
+    const pages = await recordPages({ category: "taps" }, "el");
+    expect(row?.querySelectorAll("article")).toHaveLength(pages.length);
+    expect(row).toHaveTextContent(collectionsCount(pages.length, "el"));
+    for (const page of pages) expect(row?.querySelector(`a[href="${page}"]`), page).not.toBeNull();
     expect(row?.querySelector('a[href="/collections/treemme-aurelia"]')).not.toBeNull();
     expect(row).not.toHaveTextContent("Helm");
     expect(row).not.toHaveTextContent("Sablier");
@@ -42,8 +46,9 @@ describe("TapsListing", () => {
   it("is the same listing in English: the three cards, the count in English and every link to an English page (round 17)", async () => {
     const { container } = renderClient(await listing("en"), { locale: "en" });
     const row = container.querySelector('section[aria-labelledby="taps-collections"]');
-    expect(row?.querySelectorAll("article")).toHaveLength(3);
-    expect(row).toHaveTextContent("3 collections");
+    const pages = await recordPages({ category: "taps" }, "en");
+    expect(row?.querySelectorAll("article")).toHaveLength(pages.length);
+    expect(row).toHaveTextContent(collectionsCount(pages.length, "en"));
     expect(row?.querySelector('a[href="/en/collections/treemme-aurelia"]')).not.toBeNull();
     const hrefs = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href") ?? "");
     expect(hrefs.filter((href) => href.startsWith("/") && href !== "/en" && !/^\/en[/?#]/u.test(href) && !/\.[a-z0-9]{2,5}$/iu.test(href))).toEqual([]);

@@ -2,24 +2,29 @@
 // reached from the seeds (the home pages and every record page) through the links the pages name, asked for as a
 // browser asks for them. Pages are rendered per request, so the build holds none of them as files any more. The server
 // runs with the site password and the agent API off, whatever .env.local says, and is stopped when the crawl ends.
+// Wave 8 (CD-08): each page keeps only what the checks read of it, never its HTML (at ten times the catalogue the pages'
+// HTML outgrew the machine's memory and the run was killed), and the server leaves with verify however verify ends: a
+// verify killed from outside had left its `next start` running.
 import { execFileSync, spawn } from "node:child_process";
 import type { ChildProcess } from "node:child_process";
 import { createServer } from "node:net";
 import type { AddressInfo } from "node:net";
 import { join } from "node:path";
 
-export interface CrawlOptions {
+export interface CrawlOptions<Page> {
   /** Pages asked for at once. */
   readonly concurrency: number;
   /** The most pages asked for; a crawl that reaches it says so (truncated). */
   readonly maxPages: number;
-  /** The paths of the site's pages a page links to. */
-  readonly next: (html: string) => readonly string[];
+  /** What a page keeps of its HTML once it has arrived; the HTML itself is not kept. */
+  readonly read: (html: string) => Page;
+  /** The paths of the site's pages a page links to, from what it kept. */
+  readonly next: (page: Page) => readonly string[];
 }
 
-export interface Crawl {
-  /** Each page that answered 200 with HTML, by the path it was asked for, with its HTML. */
-  readonly pages: ReadonlyMap<string, string>;
+export interface Crawl<Page> {
+  /** Each page that answered 200 with HTML, by the path it was asked for, with what it kept of its HTML. */
+  readonly pages: ReadonlyMap<string, Page>;
   /** Each path that answered otherwise, with its status (0: no answer). */
   readonly failures: ReadonlyMap<string, number>;
   /** Each path that answered a permanent redirect (301, 308) to a page of the site, with the path it leads to (round 17). */
@@ -63,17 +68,33 @@ async function statusOf(url: string): Promise<number> {
 
 export interface RunningSite {
   readonly origin: string;
+  /** The server's process id. */
+  readonly pid: number | undefined;
   stop(): void;
 }
 
+export interface SiteOptions {
+  /** The server's script and its arguments for a port: `next start` on localhost unless a test gives a stand-in. */
+  readonly server?: (port: number) => readonly string[];
+}
+
+/**
+ * Loaded into the server before its own code: it leaves when the channel to verify closes, which happens however verify
+ * ends, killed from outside included (a process cannot catch SIGKILL, so verify could not stop its server itself).
+ */
+const LEAVE_WITH_VERIFY = 'data:text/javascript,process.on("disconnect",()=>process.exit(0))';
+
+const nextStart = (root: string) => (port: number): readonly string[] => [join(root, "node_modules", "next", "dist", "bin", "next"), "start", "-p", String(port), "-H", "localhost"];
+
 /** `next start` on a free port of localhost, ready to answer; the site password and the API off. */
-export async function startSite(root: string): Promise<RunningSite> {
+export async function startSite(root: string, options: SiteOptions = {}): Promise<RunningSite> {
   const port = await freePort();
   const env = { ...process.env, SITE_ACCESS_PASSWORD_SHA256: "", AGENT_API_KEY_SHA256: "", OWNER_API_KEY_SHA256: "" };
-  const child: ChildProcess = spawn(process.execPath, [join(root, "node_modules", "next", "dist", "bin", "next"), "start", "-p", String(port), "-H", "localhost"], {
+  const server = options.server ?? nextStart(root);
+  const child: ChildProcess = spawn(process.execPath, ["--import", LEAVE_WITH_VERIFY, ...server(port)], {
     cwd: root,
     env,
-    stdio: "ignore",
+    stdio: ["ignore", "ignore", "ignore", "ipc"],
   });
   const stop = (): void => {
     if (child.pid === undefined || child.exitCode !== null) return;
@@ -84,7 +105,7 @@ export async function startSite(root: string): Promise<RunningSite> {
   const deadline = Date.now() + READY_TIMEOUT_MS;
   while (Date.now() < deadline) {
     const status = await statusOf(`${origin}/`);
-    if (status > 0 && status < 500) return { origin, stop };
+    if (status > 0 && status < 500) return { origin, pid: child.pid, stop };
     if (child.exitCode !== null) break;
     await sleep(POLL_MS);
   }
@@ -92,9 +113,9 @@ export async function startSite(root: string): Promise<RunningSite> {
   throw new Error("verify: the production server did not start");
 }
 
-/** Every page reached from `seeds`, each asked for once. */
-export async function crawl(origin: string, seeds: readonly string[], options: CrawlOptions): Promise<Crawl> {
-  const pages = new Map<string, string>();
+/** Every page reached from `seeds`, each asked for once; of each, only what `read` takes from its HTML is kept. */
+export async function crawl<Page>(origin: string, seeds: readonly string[], options: CrawlOptions<Page>): Promise<Crawl<Page>> {
+  const pages = new Map<string, Page>();
   const failures = new Map<string, number>();
   const redirects = new Map<string, string>();
   const seen = new Set<string>(seeds);
@@ -112,6 +133,7 @@ export async function crawl(origin: string, seeds: readonly string[], options: C
       }
       const html = response !== null && response.status === 200 && (response.headers.get("content-type") ?? "").includes("text/html") ? await response.text() : null;
       if (html === null) {
+        await response?.body?.cancel();
         failures.set(path, response?.status ?? 0);
         const to = movedTo(origin, response);
         if (to !== null) {
@@ -123,8 +145,9 @@ export async function crawl(origin: string, seeds: readonly string[], options: C
         }
         continue;
       }
-      pages.set(path, html);
-      for (const next of options.next(html)) {
+      const page = options.read(html);
+      pages.set(path, page);
+      for (const next of options.next(page)) {
         if (seen.has(next)) continue;
         seen.add(next);
         queue.push(next);

@@ -8,59 +8,39 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { CollectionsView, collectionFacets, loadCollectionEntries } from "@/components/prototype/CollectionsView";
-import { pageHref } from "@/components/prototype/nav";
+import { collectionPageHref, navCategories, navCategoryIds, pageHref } from "@/components/prototype/nav";
+import { listCollections } from "@/lib/content";
+import type { Locale } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
 
 const assist = { title: "Χρειάζεστε βοήθεια;", body: "Μιλήστε μαζί μας." };
 const LABELS = { brand: "Brand", category: "Κατηγορία" };
+
 /**
- * Every collection the index holds, in its order: the category list's, then the content layer's recommended order inside a
- * category (Nostromo before Octo X, by name). Each with its category and the page its card leads to, at its Greek address.
- * Round 17 adds each imported collection here.
+ * Every collection the index holds, from the records (wave 8, RD-05: the 34 rows were written out by hand, and every
+ * import had to add its own): each collection record filed under a category of the list, the categories in the list's
+ * order, each category's records in the content layer's recommended order (Nostromo before Octo X, by name), with the
+ * category its record names and the page its card leads to. Adding a collection adds its row here by itself.
  */
-const COLLECTIONS: readonly (readonly [key: string, category: string, href: string])[] = [
-  ["kronos-crush", "tiles", "/collections/kronos-crush"],
-  ["mutina-din", "tiles", "/collections/mutina-din"],
-  ["mutina-faces-figures", "tiles", "/collections/mutina-faces-figures"],
-  ["kronos-giant", "tiles", "/collections/kronos-giant"],
-  ["florim-glam-luxe", "tiles", "/collections/florim-glam-luxe"],
-  ["kronos-kore", "tiles", "/collections/kronos-kore"],
-  ["kronos-pierre-vive", "tiles", "/collections/kronos-pierre-vive"],
-  ["florim-sensiterre", "tiles", "/collections/florim-sensiterre"],
-  ["euval-matheria", "natural-materials", "/collections/euval-matheria"],
-  ["ceramica-flaminia-app", "sanitary", "/collections/ceramica-flaminia-app"],
-  ["ceramica-cielo-enjoy", "sanitary", "/collections/ceramica-cielo-enjoy"],
-  ["ceramica-cielo-itaca", "sanitary", "/collections/ceramica-cielo-itaca"],
-  ["treemme-aurelia", "taps", "/collections/treemme-aurelia"],
-  ["fantini-nostromo", "taps", "/collections/fantini-nostromo"],
-  ["zucchetti-octo-x", "taps", "/collections/zucchetti-octo-x"],
-  ["zebis-smile", "furniture", "/collections/zebis-smile"],
-  ["antonio-lupi-street", "furniture", "/collections/antonio-lupi-street"],
-  ["inda-testadura", "furniture", "/collections/inda-testadura"],
-  ["antonio-lupi-collage", "mirrors", "/collections/antonio-lupi-collage"],
-  ["effe-yoku", "wellness", "/collections/effe-yoku"],
-  ["tubes-terre", "radiators", "/collections/tubes-terre"],
-  ["scavolini-poetica", "kitchens", "/collections/scavolini-poetica"],
-  ["original-parquet-impregnati", "parquet", "/collections/original-parquet-impregnati"],
-  ["4design-arch", "wall-panels", "/collections/4design-arch"],
-  ["4design-bark", "wall-panels", "/collections/4design-bark"],
-  ["4design-deco-laser", "wall-panels", "/collections/4design-deco-laser"],
-  ["4design-geometric-cover", "wall-panels", "/collections/4design-geometric-cover"],
-  ["4design-milled", "wall-panels", "/collections/4design-milled"],
-  ["4design-quadra", "wall-panels", "/collections/4design-quadra"],
-  ["4design-wave", "wall-panels", "/collections/4design-wave"],
-  ["mutina-emisferi", "shading", "/collections/mutina-emisferi"],
-  ["decor-walther-brownie", "accessories", "/collections/decor-walther-brownie"],
-  ["decor-walther-crystal", "accessories", "/collections/decor-walther-crystal"],
-  ["decor-walther-stone", "accessories", "/collections/decor-walther-stone"],
-];
+async function indexRows(locale: Locale): Promise<readonly (readonly [key: string, category: string, href: string])[]> {
+  const rows = await Promise.all(
+    navCategoryIds().map(async (category) => (await listCollections(locale, { category })).items.map((card) => [card.slug, category, collectionPageHref(card.slug, locale)] as const)),
+  );
+  return rows.flat();
+}
+
+const COLLECTIONS = await indexRows("el");
 const KEYS = COLLECTIONS.map(([key]) => key);
 const COUNT = COLLECTIONS.length;
-/** The category facet's options: the categories of the index, each once, in the category list's order. */
-const CATEGORY_LABELS = ["Πλακάκια", "Φυσικά υλικά", "Είδη υγιεινής", "Μπαταρίες", "Έπιπλα μπάνιου", "Καθρέπτες", "Wellness", "Καλοριφέρ", "Κουζίνες", "Παρκέ", "Πάνελ τοίχου", "Σκίαστρα", "Αξεσουάρ"];
-const CATEGORY_LABELS_EN = ["Tiles", "Natural materials", "Sanitary ware", "Taps", "Bathroom furniture", "Mirrors", "Wellness", "Radiators", "Kitchens", "Parquet", "Wall panels", "Sunbreaks", "Accessories"];
+/** The category facet's options: the categories of the index, each once, in the category list's order, by the list's own names. */
+const categoryLabels = (locale: Locale): readonly string[] => {
+  const held = new Set(COLLECTIONS.map(([, category]) => category));
+  return navCategories(locale).filter((entry) => held.has(entry.id)).map((entry) => entry.label);
+};
+const CATEGORY_LABELS = categoryLabels("el");
+const CATEGORY_LABELS_EN = categoryLabels("en");
 
 describe("nav addresses", () => {
   it("leads Collections to its index and the credits to their page", () => {
@@ -79,6 +59,16 @@ describe("the index's collections", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
+  it("opens on the tiles, and keeps the content layer's order inside a category: Nostromo before Octo X, by name", async () => {
+    const ids = (await loadCollectionEntries("el")).map((entry) => entry.id);
+
+    expect(COLLECTIONS[0]?.[1]).toBe("tiles");
+    expect(ids.indexOf("fantini-nostromo")).toBeGreaterThan(-1);
+    expect(ids.indexOf("fantini-nostromo")).toBeLessThan(ids.indexOf("zucchetti-octo-x"));
+    expect(CATEGORY_LABELS[0]).toBe("Πλακάκια");
+    expect(CATEGORY_LABELS_EN[0]).toBe("Tiles");
+  });
+
   it("puts each collection in the category its record names", async () => {
     const categories = (await loadCollectionEntries("el")).map((entry) => entry.categoryId);
 
@@ -94,6 +84,7 @@ describe("loadCollectionEntries", () => {
 
     expect(entries).toHaveLength(COUNT);
     expect(entries.map((entry) => entry.card.props.href).sort()).toEqual([...real].sort());
+    expect(real.filter((href) => href === "#" || href === "/soon")).toEqual([]);
   });
 });
 

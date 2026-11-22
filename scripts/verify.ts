@@ -6,7 +6,8 @@
 //      anchor points to an id on that page.
 // Pages are rendered per request, so checks 1 and 2 ask the build itself: it is started on a free port of this machine,
 // with the site password and the agent API off, and every page reached from the home pages and the record pages is
-// asked for as a browser asks for it (scripts/lib/verify/site.ts).
+// asked for as a browser asks for it (scripts/lib/verify/site.ts). Of each page only its links and its ids are kept
+// (wave 8, CD-08), and the crawl's limit follows the records.
 //   3. No colour value or font family is hardcoded outside the design-system token files (design-system/); the
 //      documentation (docs/), the makers' logo files (public/brands/) and the makers' collected data (scraping/) are no
 //      source of styles and are not scanned.
@@ -78,10 +79,16 @@ export function readRecords(contentDir: string, folder: string): { file: string;
 
 // ---------------------------------------------------------------- the pages the site serves
 
-/** The pages the running build served, each by its route ("/el/brands/x", "/en"), with its HTML. */
+/** What checks 1 and 2 read of a page: the hrefs extractHrefs finds, and the id of every element. */
+export interface PageFacts {
+  readonly hrefs: readonly string[];
+  readonly ids: ReadonlySet<string>;
+}
+
+/** The pages the running build served, each by its route ("/el/brands/x", "/en"), with what the checks read of it. */
 export interface SiteOutput {
   readonly served: ReadonlySet<string>;
-  readonly html: ReadonlyMap<string, string>;
+  readonly pages: ReadonlyMap<string, PageFacts>;
   /** Each route that leads to another with a permanent redirect, by its route (round 17). */
   readonly redirects?: ReadonlyMap<string, string>;
   /** Each route that was asked for and did not answer 200 with a page, with its status (0: no answer; round 18). */
@@ -90,13 +97,25 @@ export interface SiteOutput {
   readonly shortfall: readonly string[];
 }
 
-/** Pages asked for at once, and the most asked for in one run (the site serves about 700). */
-const CRAWL = { concurrency: 6, maxPages: 5000 } as const;
+/** Pages asked for at once. */
+const CONCURRENCY = 6;
+
+/** The site's own pages a crawl may ask for beyond twice the record pages: its indexes, categories, looks and the like. */
+const OWN_PAGES = 1000;
+
+/**
+ * The most pages one run asks for (wave 8, CD-08): twice the record pages, and a thousand more. The site serves one page
+ * per record per language and some fifty of its own (898 in all today), so only a crawl that never ends meets it, and it
+ * says so; a fixed 5,000 stopped a catalogue ten times today's, whose record pages alone are 7,236.
+ */
+export function crawlLimit(recordPages: number): number {
+  return 2 * recordPages + OWN_PAGES;
+}
 
 /** The paths of the site's pages a page links to: internal links, less files, Next.js's own and /el-prefixed ones. */
-function pageLinks(publicDir: string, origins: readonly string[]): (html: string) => string[] {
-  return (html) =>
-    extractHrefs(html).flatMap((href) => {
+function pageLinks(publicDir: string, origins: readonly string[]): (page: PageFacts) => string[] {
+  return ({ hrefs }) =>
+    hrefs.flatMap((href) => {
       const target = classifyHref(href, origins);
       if (target.kind !== "internal") return [];
       const path = target.pathname.length > 1 ? target.pathname.replace(/\/+$/u, "") : target.pathname;
@@ -115,13 +134,16 @@ function recordPagePaths(contentDir: string): string[] {
 /** Starts the build, asks for every page reached from the home pages and the record pages, and stops it. */
 export async function readSite(root: string, origins: readonly string[]): Promise<SiteOutput> {
   const publicDir = join(root, "public");
+  const recordPages = recordPagePaths(join(root, "content"));
+  const maxPages = crawlLimit(recordPages.length);
   const site = await startSite(root);
   try {
-    const result = await crawl(site.origin, ["/", "/en", ...recordPagePaths(join(root, "content"))], { ...CRAWL, next: pageLinks(publicDir, origins) });
-    const entries = [...result.pages.entries()].map(([path, html]) => [toInternalRoute(path), html] as const);
+    const result = await crawl(site.origin, ["/", "/en", ...recordPages], { concurrency: CONCURRENCY, maxPages, read: pageFacts, next: pageLinks(publicDir, origins) });
+    const entries = [...result.pages.entries()].map(([path, facts]) => [toInternalRoute(path), facts] as const);
     const redirects = new Map([...result.redirects.entries()].map(([path, to]) => [toInternalRoute(path), toInternalRoute(to)] as const));
     const unserved = new Map([...result.failures.entries()].map(([path, status]) => [toInternalRoute(path), status] as const));
-    return { served: new Set(entries.map(([route]) => route)), html: new Map(entries), redirects, unserved, shortfall: result.truncated ? [`the crawl stopped at ${CRAWL.maxPages} pages`] : [] };
+    const shortfall = result.truncated ? [`the crawl stopped at ${maxPages} pages (twice the ${recordPages.length} record pages, and ${OWN_PAGES} more)`] : [];
+    return { served: new Set(entries.map(([route]) => route)), pages: new Map(entries), redirects, unserved, shortfall };
   } finally {
     site.stop();
   }
@@ -247,6 +269,24 @@ export function hasId(html: string, id: string): boolean {
   return new RegExp(`\\sid\\s*=\\s*("|')${escaped}\\1`).test(html);
 }
 
+/**
+ * Every value an id attribute takes on the page, as hasId would find it: each `id=` is read where it starts, so an
+ * attribute that a broken one runs into is found as well.
+ */
+const ID_ATTRIBUTE = /\sid\s*=\s*(?=("|')(.*?)\1)/gs;
+
+/**
+ * Strings of their own, copied out of a page. A regular expression's match is, in V8, a slice that keeps the whole string
+ * it was taken from alive: kept as matched, the links and ids of ten times today's catalogue held every page, 4.5 GB, as
+ * keeping the HTML itself had. One JSON round trip per page copies them all.
+ */
+const ownCopies = (strings: readonly string[]): string[] => JSON.parse(JSON.stringify(strings)) as string[];
+
+/** What checks 1 and 2 read of a page's HTML, which is then dropped: its hrefs and its ids, copied out of it. */
+export function pageFacts(html: string): PageFacts {
+  return { hrefs: ownCopies(extractHrefs(html)), ids: new Set(ownCopies([...html.matchAll(ID_ATTRIBUTE)].map((match) => match[2] ?? ""))) };
+}
+
 function publicFileExists(publicDir: string, pathname: string): boolean {
   const file = join(publicDir, decodeURIComponent(pathname));
   return existsSync(file) && statSync(file).isFile();
@@ -255,16 +295,16 @@ function publicFileExists(publicDir: string, pathname: string): boolean {
 export function checkLinks(build: SiteOutput, publicDir: string, origins: readonly string[]): CheckResult {
   const problems: string[] = [...build.shortfall];
   let links = 0;
-  for (const [route, html] of build.html) {
+  for (const [route, facts] of build.pages) {
     const page = publicPath(route);
-    for (const href of extractHrefs(html)) {
+    for (const href of facts.hrefs) {
       links += 1;
       const target = classifyHref(href, origins);
       if (target.kind === "external") continue;
       if (target.kind === "invalid") {
         problems.push(`${page}: ${target.reason} (${JSON.stringify(href)})`);
       } else if (target.kind === "fragment") {
-        if (target.id && !hasId(html, target.id)) problems.push(`${page}: #${target.id} names no element on the page`);
+        if (target.id && !facts.ids.has(target.id)) problems.push(`${page}: #${target.id} names no element on the page`);
       } else {
         problems.push(...checkInternal(page, href, target, build, publicDir));
       }
@@ -272,7 +312,7 @@ export function checkLinks(build: SiteOutput, publicDir: string, origins: readon
   }
   return {
     title: "Every internal link points to an existing route",
-    summary: `${links} links on ${build.html.size} served pages`,
+    summary: `${links} links on ${build.pages.size} served pages`,
     problems,
   };
 }
@@ -291,8 +331,8 @@ function checkInternal(
   if (pathname.startsWith("/_next/") || publicFileExists(publicDir, pathname)) return [];
   const route = build.served.has(pathname) ? pathname : toInternalRoute(pathname);
   if (!build.served.has(route)) return [`${page}: ${href} points to no route`];
-  const targetHtml = build.html.get(route);
-  if (id && targetHtml !== undefined && !hasId(targetHtml, id)) return [`${page}: ${href} names no element on ${pathname}`];
+  const targetPage = build.pages.get(route);
+  if (id && targetPage !== undefined && !targetPage.ids.has(id)) return [`${page}: ${href} names no element on ${pathname}`];
   return [];
 }
 

@@ -7,23 +7,41 @@ import { ascii, box, bytes, u16be, u32be } from "../content/image-bytes";
 const u32le = (n: number): number[] => [n & 0xff, (n >>> 8) & 0xff, (n >>> 16) & 0xff, (n >>> 24) & 0xff];
 const u24le = (n: number): number[] => [n & 0xff, (n >> 8) & 0xff, (n >> 16) & 0xff];
 
-function pngChunk(type: string, data: Uint8Array): number[] {
-  const body = Uint8Array.from([...ascii(type), ...data]);
-  return [...u32be(data.length), ...body, ...u32be(crc32(body))];
+const PNG_SIGNATURE = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
+
+/** A PNG chunk: the data's length, the type and the data, and the CRC of type and data. */
+function pngChunk(type: string, data: Uint8Array): Buffer {
+  const body = Buffer.concat([Uint8Array.from(ascii(type)), data]);
+  return Buffer.concat([Uint8Array.from(u32be(data.length)), body, Uint8Array.from(u32be(crc32(body)))]);
 }
 
-/** A real PNG of the given size: a grid of two greys, which any decoder reads. */
+/** One scanline of the grid: the filter byte (0, none), then three bytes a pixel, the grey of its 8-pixel square. */
+function scanline(width: number, band: number): Buffer {
+  const line = Buffer.alloc(1 + width * 3);
+  for (let x = 0; x < width; x += 1) line.fill(((x >> 3) + band) % 2 === 0 ? 200 : 90, 1 + x * 3, 4 + x * 3);
+  return line;
+}
+
+/**
+ * A real PNG of the given size: a grid of two greys, which any decoder reads. The grid has two kinds of scanline, one
+ * for each band of 8 rows, so each is written once and copied (wave 8, CD-13: written pixel by pixel into JavaScript
+ * arrays, the 12-megapixel photograph of media.test.ts took 4 to 13 seconds and about 440 MB). The bytes are those the
+ * plain definition gives (media-files.test.ts).
+ */
 export function pngFile(width: number, height: number): Uint8Array {
   const ihdr = Uint8Array.from([...u32be(width), ...u32be(height), 8, 2, 0, 0, 0]);
-  const row = (y: number): number[] => [0, ...Array.from({ length: width }, (_, x) => ((x >> 3) + (y >> 3)) % 2 === 0 ? [200, 200, 200] : [90, 90, 90]).flat()];
-  const pixels = deflateSync(Uint8Array.from(Array.from({ length: height }, (_, y) => row(y)).flat()));
-  return bytes([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a], pngChunk("IHDR", ihdr), pngChunk("IDAT", pixels), pngChunk("IEND", new Uint8Array(0)));
+  const lines = [scanline(width, 0), scanline(width, 1)];
+  const stride = 1 + width * 3;
+  const scanlines = Buffer.alloc(stride * height);
+  for (let y = 0; y < height; y += 1) lines[(y >> 3) % 2]?.copy(scanlines, y * stride);
+  const file = Buffer.concat([Uint8Array.from(PNG_SIGNATURE), pngChunk("IHDR", ihdr), pngChunk("IDAT", deflateSync(scanlines)), pngChunk("IEND", new Uint8Array(0))]);
+  return new Uint8Array(file);
 }
 
 /** A PNG whose header declares a size, with no pixels behind it: what a decompression bomb looks like to the check. */
 export function pngHeaderOnly(width: number, height: number): Uint8Array {
   const ihdr = Uint8Array.from([...u32be(width), ...u32be(height), 8, 2, 0, 0, 0]);
-  return bytes([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a], pngChunk("IHDR", ihdr), pngChunk("IEND", new Uint8Array(0)));
+  return new Uint8Array(Buffer.concat([Uint8Array.from(PNG_SIGNATURE), pngChunk("IHDR", ihdr), pngChunk("IEND", new Uint8Array(0))]));
 }
 
 /** A JPEG: start of image, an APP0 segment, a frame header with the size, a scan, end of image. */

@@ -70,7 +70,7 @@ describe("the brand files", () => {
   // statement. The brand file of a maker whose records show such a drawing states it, and no other does.
   it("state the owner's answer on drawings cut from data sheets where a record shows such a drawing, and nowhere else", () => {
     const shown = sheetDrawingsShown();
-    expect([...shown.keys()].sort()).toEqual(SHOW_SHEET_DRAWINGS);
+    for (const brand of SHOW_SHEET_DRAWINGS) expect([...shown.keys()], brand).toContain(brand);
     for (const brand of readdirSync("scraping").filter((name) => existsSync(`scraping/${name}/brand.json`))) {
       const file = JSON.parse(readFileSync(`scraping/${brand}/brand.json`, "utf8")) as { rights?: { drawings?: string } };
       expect(file.rights?.drawings, brand).toBe(shown.has(brand) ? OWNER_DRAWINGS_STATEMENT : undefined);
@@ -86,7 +86,7 @@ describe("the brand files", () => {
   });
 });
 
-/** The makers whose records show a drawing cut from one of their data sheets (round 17, wave 3: Aurelia's twelve products). */
+/** Makers whose records show a drawing cut from one of their data sheets (round 17, wave 3: Aurelia's twelve products); a later one is found by the records. */
 const SHOW_SHEET_DRAWINGS = ["TREEMME"];
 
 type Json = null | boolean | number | string | readonly Json[] | { readonly [key: string]: Json };
@@ -144,12 +144,15 @@ interface CollectedPicture {
 const isSheetDrawing = (picture: CollectedPicture): boolean => picture.kind === "drawing" && [picture.url, picture.sourceUrl].some((address) => /\.pdf(?:[#?].*)?$/iu.test(address ?? ""));
 
 describe("the pictures the owner's answer on drawings clears", () => {
+  // Wave 8 (RD-05): the drawings are those the records show, read from the records and the collected data, so that a new
+  // collection's drawings need no edit here; Aurelia's twelve stay as the rule's own case.
   it("are Aurelia's twelve drawings, each the card and the one picture of its product, and no other picture", () => {
     const named = recordPictures().filter((picture) => picture.rightsSource === OWNER_DRAWINGS_STATEMENT);
-    expect(named).toHaveLength(24);
-    for (const picture of named) expect(picture.src).toMatch(/^\/media\/treemme\/treemme-aurelia-[a-z0-9-]+\/drawing-[a-z0-9-]+\.webp$/u);
-    expect(new Set(named.map((picture) => picture.src)).size).toBe(12);
-    expect([...new Set(sheetDrawingsShown().get("TREEMME"))].sort()).toEqual([...new Set(named.map((picture) => picture.src))].sort());
+    const files = new Set(named.map((picture) => picture.src));
+    expect(named).toHaveLength(2 * files.size);
+    for (const picture of named) expect(picture.src).toMatch(/^\/media\/[a-z0-9-]+\/[a-z0-9-]+\/drawing-[a-z0-9-]+\.webp$/u);
+    expect([...new Set([...sheetDrawingsShown().values()].flat())].sort()).toEqual([...files].sort());
+    expect([...files].filter((src) => /^\/media\/treemme\/treemme-aurelia-[a-z0-9-]+\/drawing-[a-z0-9-]+\.webp$/u.test(src))).toHaveLength(12);
   });
 
   it("leaves every other picture under the statement or the confirmation, as its brand file states", () => {

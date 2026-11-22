@@ -16,6 +16,7 @@ import { tileItems } from "@/components/prototype/CategoryViews";
 import type { FilterItem } from "@/components/ds/FilterBar";
 import { getCollection, type CollectionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
+import { recordPages } from "./record-listing";
 
 const NB = " ";
 const cardHref = (item: FilterItem): unknown => (item.card as ReactElement<{ readonly href?: string }>).props.href;
@@ -136,12 +137,10 @@ describe("the pages that list them", () => {
     const { container } = renderClient((await BrandRecordView({ id: "kronos", locale: "el" })) as ReactElement);
     const section = container.querySelector('[aria-labelledby="brand-collections"]') as HTMLElement;
 
-    expect([...section.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual([
-      "/collections/kronos-crush",
-      "/collections/kronos-giant",
-      "/collections/kronos-kore",
-      "/collections/kronos-pierre-vive",
-    ]);
+    // Wave 8 (RD-05): Kronos's collection records, read from the records, in the content layer's order.
+    const hrefs = [...section.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"));
+    expect(hrefs).toEqual(await recordPages({ brand: "kronos" }, "el"));
+    expect(hrefs).toContain("/collections/kronos-pierre-vive");
     expect(section).toHaveTextContent("8 υφές");
     expect(section).toHaveTextContent("6 χρώματα");
   });
@@ -149,22 +148,15 @@ describe("the pages that list them", () => {
   it("lists them on Πλακάκια with the listing's filter values, and no card leads to an old demo address", async () => {
     const items = await tileItems("el");
 
-    expect(items.map(cardHref)).toEqual([
-      "/collections/kronos-crush",
-      "/collections/mutina-din",
-      "/collections/mutina-faces-figures",
-      "/collections/kronos-giant",
-      "/collections/florim-glam-luxe",
-      "/collections/kronos-kore",
-      "/collections/kronos-pierre-vive",
-      "/collections/florim-sensiterre",
-    ]);
+    expect(items.map(cardHref)).toEqual(await recordPages({ category: "tiles" }, "el"));
+    expect(items.map(cardHref)).toEqual(expect.arrayContaining(["/collections/kronos-crush", "/collections/kronos-giant", "/collections/kronos-kore", "/collections/kronos-pierre-vive"]));
     expect(items.find((item) => item.id === "kronos-kore")?.values).toEqual({ brand: ["kronos"], look: ["bricklane"], app: ["floor", "wall", "pool", "outdoor"], group: ["brick"], thk: ["8"] });
     expect(items.find((item) => item.id === "kronos-giant")?.values).toMatchObject({ app: ["worktop"], group: ["slab"], thk: ["12"] });
   });
 
   it("keeps Kore on its sub-category, Bricklane", async () => {
-    expect((await tileItems("el", "bricklane")).map(cardHref)).toEqual(["/collections/kronos-kore"]);
+    expect((await tileItems("el", "bricklane")).map(cardHref)).toEqual(await recordPages({ category: "tiles", sub: "bricklane" }, "el"));
+    expect((await tileItems("el", "bricklane")).map(cardHref)).toContain("/collections/kronos-kore");
   });
 
   it("lists them in English at their English addresses, with the same filter values and counts in English (round 17)", async () => {
