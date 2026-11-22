@@ -87,6 +87,11 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // Round 17: kitchens take a layout of their own (kitchen/KitchenLayout.tsx), the tile layout's opener and parts in a
   // kitchen's order: the compositions first, then the door types and the collection's words.
   kitchens: { layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", opens: true, pictureless: "cells", headSplit: 1051 },
+  // Round 17, wave 5: natural materials take the tile layout, their colours as slabs (Euval Matheria; Opificio Ceramico
+  // Beat, its textures as the band's surfaces, once its files are on file). The material leads: the page opens on its
+  // name, never on a photograph (Matheria's maker has none, and a colour's still life is no collection's opening
+  // photograph), and a record's photographs stand in the about split and the row.
+  "natural-materials": { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", opens: false },
 };
 
 export function familyOf(category: string | null): Family {
@@ -312,8 +317,13 @@ const CODE_LABELS: readonly string[] = ["κωδικός", "κωδικοί", "cod
 /** The view writes a code the source does not give as this marker (lib/content, formatRowView). */
 const NO_CODE = "[PLACEHOLDER]";
 
+/**
+ * Whether the page shows a code: a size row's, or, round 17, wave 5, a colour's printed as its note (Matheria's «82.10»):
+ * a note with a digit is a code, as the option groups read it (product/model.ts, notesNameGroups).
+ */
 function hasCodes(view: CollectionView): boolean {
-  return Object.values(view.formats).some((rows) => rows.some((row) => Object.values(row.codes).some((code) => code !== "" && code !== NO_CODE)));
+  const rowCodes = Object.values(view.formats).some((rows) => rows.some((row) => Object.values(row.codes).some((code) => code !== "" && code !== NO_CODE)));
+  return rowCodes || view.colours.some((colour) => colour.note !== undefined && /\d/u.test(colour.note));
 }
 
 /** What the line names, in its order, each with whether the page shows it. */

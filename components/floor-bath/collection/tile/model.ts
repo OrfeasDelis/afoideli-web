@@ -61,13 +61,15 @@ const without = (images: readonly ImageView[], ...taken: readonly (ImageView | n
  * the first portrait-shaped photograph; the band takes the wide photograph, else another, only when it is landscape
  * (suitsBand); the rest form the row. One photograph left over joins the about split as a pair rather than stand alone.
  * Where the editorial's file also fills another slot, the editorial's view of it is kept: its caption and its rows name
- * what that photograph shows beside the editorial's words.
+ * what that photograph shows beside the editorial's words. Round 17, wave 5: a family that opens on no photograph
+ * (`opens` false, natural materials) gives its hero to the other photographs, first among them, and opens on its name.
  */
-export function tilePhotos(view: CollectionView): TilePhotos {
-  const opener = view.media.hero;
+export function tilePhotos(view: CollectionView, opens = true): TilePhotos {
+  const opener = opens ? view.media.hero : null;
   const editorial = view.editorial?.image ?? null;
   const own = (image: ImageView): ImageView => (editorial !== null && image.src === editorial.src ? editorial : image);
-  const pool = without(unique([...(view.media.portraits ?? []), view.media.wide, view.media.card, editorial]), opener).map(own);
+  const hero = opens ? null : view.media.hero;
+  const pool = without(unique([hero, ...(view.media.portraits ?? []), view.media.wide, view.media.card, editorial]), opener).map(own);
   const chosen = pool.find((image) => image.src === editorial?.src) ?? pool.find((image) => !suitsBand(image));
   const band = without(unique([view.media.wide, ...pool]), opener, chosen).find(suitsBand) ?? null;
   const lead = chosen ?? without(pool, band)[0];

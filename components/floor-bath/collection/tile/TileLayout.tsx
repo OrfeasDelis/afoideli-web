@@ -5,7 +5,8 @@
 // configurator slot; files and showrooms; similar collections; the enquiry. Each part shows only when the record has
 // data for it (tile/model.ts); nothing branches on a slug or a brand. Round 17: a family grouped by piece (radiators) shows
 // its products grouped as the fittings layout does, a radiator's accessories apart from it, by name when unpictured. Wave
-// 5: so does a tile collection that also sells a 3D element, by the kind each type line names (tileGrouping).
+// 5: so does a tile collection that also sells a 3D element, by the kind each type line names (tileGrouping); a family
+// that opens on no photograph opens on its name (natural materials).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
@@ -39,7 +40,7 @@ export function TileLayout({ collection: view, configurator, openIssues = [], si
   const request = primaryRequest(view.enquiry.types, family);
   const statements = headStatements(view, (application) => ds(`apps.${application}`), t);
   const note = missingNote(view, t, common);
-  const photos = tilePhotos(view);
+  const photos = tilePhotos(view, family.opens);
   const tabs = rangeTabs(view, family, { t, common });
   // A split opener carries the statements (A-09): the about split then shows only for a photograph or the editorial.
   const inOpener = splitStatements(photos.opener);
