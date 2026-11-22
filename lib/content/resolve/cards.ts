@@ -43,6 +43,8 @@ export function productCard(ctx: Context, product: Product): ProductCard {
     type: product.type[ctx.locale],
     summary: product.summary?.[ctx.locale] ?? "",
     ...(product.use === undefined ? {} : { uses: [...product.use] }),
+    // Round 17, wave 6: the facts its record says tell it from its collection's other products, for the card's facts line.
+    ...(product.cardFacts === undefined ? {} : { facts: texts(ctx, product.cardFacts) }),
     image: imageView(ctx, product.media.card),
     imageMode: product.imageMode,
     href: pathFor("product", product.slug, ctx.locale),

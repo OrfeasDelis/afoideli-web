@@ -324,6 +324,15 @@ export const SiteSidecarSchema = z.strictObject({
       imageKinds: z.array(NonEmpty).min(1).optional(),
       /** Every printed label of the products' specs: the family's field it goes to, or left out with the reason. */
       specs: z.record(z.string(), SpecTarget).default({}),
+      /**
+       * The family's fields whose key facts each product's card states (round 17, wave 6: a wall panel's finish thickness and
+       * mill spacing), because they tell the record's products apart; each as «label: value», in the key facts' order.
+       */
+      cardFacts: z
+        .array(NonEmpty)
+        .min(1, { error: "names at least one field" })
+        .refine((keys) => new Set(keys).size === keys.length, { error: "names each field once" })
+        .optional(),
       items: z.record(z.string(), ProductItem).default({}),
       /**
        * The uses each printed type line names (S-04), by the line as collected.json prints it: a product of that line lists

@@ -123,6 +123,11 @@ export const ProductSchema = z.strictObject({
   formatLegend: z.array(FormatLegend),
   finishes: z.array(ProductOption),
   keyFacts: z.array(SpecRow),
+  /**
+   * The facts its card states (round 17, wave 6): those of its key facts that tell it from its collection's other products
+   * (a wall panel's finish thickness and mill spacing), each «label: value» in both languages; absent where none does.
+   */
+  cardFacts: z.array(Localized).min(1).optional(),
   technical: TechTable.optional(),
   scope: SetScope.optional(),
   downloads: z.array(Download),

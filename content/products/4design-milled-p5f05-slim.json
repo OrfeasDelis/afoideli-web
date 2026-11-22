@@ -49,6 +49,16 @@
       "value": "10 mm (5 vuoto + 5 pieno) / (5 empty + 5 full)"
     }
   ],
+  "cardFacts": [
+    {
+      "el": "Πάχος φινιρίσματος: 2,6 mm",
+      "en": "Finish thickness: 2,6 mm"
+    },
+    {
+      "el": "Απόσταση φρεζαρίσματος: 10 mm (5 vuoto + 5 pieno) / (5 empty + 5 full)",
+      "en": "Mill spacing: 10 mm (5 vuoto + 5 pieno) / (5 empty + 5 full)"
+    }
+  ],
   "downloads": [
     {
       "label": {

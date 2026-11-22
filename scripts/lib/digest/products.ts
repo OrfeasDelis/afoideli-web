@@ -60,12 +60,19 @@ function valueOf(ctx: Context, value: string): KeyFact["value"] {
 interface Fact {
   readonly order: number;
   readonly at: number;
+  readonly key: string;
   readonly fact: KeyFact;
   readonly printed: string;
 }
 
+/** A key fact with the family field it stands on. */
+interface KeyedFact {
+  readonly key: string;
+  readonly fact: KeyFact;
+}
+
 /** The product's labelled specs as key facts: each on its family's field, in the family's order, or left out. */
-function specFacts(ctx: Context, product: CollectedProductEntry, index: number, item: { readonly key: string; readonly item: ProductItemSidecar | undefined }): readonly KeyFact[] {
+function specFacts(ctx: Context, product: CollectedProductEntry, index: number, item: { readonly key: string; readonly item: ProductItemSidecar | undefined }): readonly KeyedFact[] {
   const field = `products[${index}]`;
   const family: readonly FamilyField[] = ctx.input.families[ctx.site.category] ?? [];
   const targets = ctx.site.products?.specs ?? {};
@@ -81,7 +88,7 @@ function specFacts(ctx: Context, product: CollectedProductEntry, index: number, 
     const order = family.findIndex((entry) => entry.key === target.key);
     const own = family[order] ?? refuse(ctx.files.site, `products.specs["${spec.label}"].key`, `"${target.key}" is not a field of ${ctx.site.category} (${listed(family.map((entry) => entry.key))})`);
     const label = target.label ?? { el: own.el, en: own.en };
-    return [{ order, at, fact: { label, value: valueOf(ctx, spec.value) }, printed: spec.value }];
+    return [{ order, at, key: target.key, fact: { label, value: valueOf(ctx, spec.value) }, printed: spec.value }];
   });
   const byLabel = facts.reduce<ReadonlyMap<string, readonly Fact[]>>((map, fact) => new Map([...map, [fact.fact.label.en, [...(map.get(fact.fact.label.en) ?? []), fact]]]), new Map());
   for (const [label, same] of byLabel) {
@@ -89,7 +96,36 @@ function specFacts(ctx: Context, product: CollectedProductEntry, index: number, 
     if (values.length > 1) refuse(ctx.files.site, `${field}.specs`, `"${label}" shows two values: ${listed(values)}; leave one out in products.items, or flag the conflict`);
   }
   const once = facts.filter((fact) => byLabel.get(fact.fact.label.en)?.[0] === fact);
-  return [...once].sort((a, b) => a.order - b.order || a.at - b.at).map(({ fact }) => fact);
+  return [...once].sort((a, b) => a.order - b.order || a.at - b.at).map(({ key, fact }) => ({ key, fact }));
+}
+
+type CardFact = NonNullable<SiteProduct["cardFacts"]>[number];
+
+/** A key fact as a card states it (round 17, wave 6): «label: value», in each language. */
+function cardFact({ label, value }: KeyFact): CardFact {
+  const words = value === null ? { el: "", en: "" } : typeof value === "string" ? { el: value, en: value } : value;
+  return { el: `${label.el}: ${words.el}`, en: `${label.en}: ${words.en}` };
+}
+
+/** The card facts of a product: its key facts on the fields the sidecar's products.cardFacts names, in the key facts' order. */
+function cardFactsOf(ctx: Context, keyed: readonly KeyedFact[]): readonly CardFact[] {
+  const keys = ctx.site.products?.cardFacts ?? [];
+  return keyed.filter((entry) => keys.includes(entry.key)).map((entry) => cardFact(entry.fact));
+}
+
+/**
+ * Each field products.cardFacts names is a field of the family that some product states, and not alike on every product
+ * that states it: a fact every product shares tells none apart (round 17, wave 6).
+ */
+function checkCardFacts(ctx: Context, keyed: readonly (readonly KeyedFact[])[]): void {
+  const family: readonly FamilyField[] = ctx.input.families[ctx.site.category] ?? [];
+  (ctx.site.products?.cardFacts ?? []).forEach((key, at) => {
+    const field = `products.cardFacts[${at}]`;
+    if (!family.some((entry) => entry.key === key)) refuse(ctx.files.site, field, `"${key}" is not a field of ${ctx.site.category} (${listed(family.map((entry) => entry.key))})`);
+    const values = keyed.flatMap((facts) => facts.filter((entry) => entry.key === key).map((entry) => JSON.stringify(entry.fact.value)));
+    if (values.length === 0) refuse(ctx.files.site, field, `no product states "${key}"`);
+    if (new Set(values).size < 2) refuse(ctx.files.site, field, `every product states "${key}" alike, so it tells none apart`);
+  });
 }
 
 /** A file's title: the part of the collected title the sidecar names (the collector's remark left off), else the collected title. */
@@ -231,7 +267,12 @@ function relatedOf(ctx: Context, item: ItemMatch): SiteProduct["related"] {
   });
 }
 
-function mapProduct(ctx: Context, product: CollectedProductEntry, index: number, sources: readonly Source[]): { readonly record: SiteProduct; readonly jobs: readonly PictureJob[] } {
+function mapProduct(
+  ctx: Context,
+  product: CollectedProductEntry,
+  index: number,
+  sources: readonly Source[],
+): { readonly record: SiteProduct; readonly jobs: readonly PictureJob[]; readonly keyed: readonly KeyedFact[] } {
   const field = `products[${index}]`;
   const products = ctx.site.products ?? refuse(ctx.files.site, "products", "give products.imageMode");
   const item = itemOf(ctx, product);
@@ -283,6 +324,8 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
   const flags = item.item?.flags ?? [];
   const uses = usesOf(ctx, product, item);
   const parts = finishPartsOf(ctx, product, item);
+  const keyed = specFacts(ctx, product, index, item);
+  const cardFacts = cardFactsOf(ctx, keyed);
   const record: SiteProduct = {
     id: slug,
     slug,
@@ -314,7 +357,8 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
         ...(finishImages.has(finish.name) ? { image: finishImages.get(finish.name) } : {}),
       };
     }),
-    keyFacts: [...(code === null ? [] : [{ label: { ...CODE }, value: code }]), ...specFacts(ctx, product, index, item)],
+    keyFacts: [...(code === null ? [] : [{ label: { ...CODE }, value: code }]), ...keyed.map((entry) => entry.fact)],
+    ...(cardFacts.length === 0 ? {} : { cardFacts: [...cardFacts] }),
     downloads: product.documents.map((document, at) => {
       const title = documentTitle(ctx, document.title);
       return requestDownload(ctx, document, { el: greek(ctx, title), en: title }, `${field}.documents[${at}]`);
@@ -325,7 +369,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     imageMode: item.item?.imageMode ?? products.imageMode,
     ...(related === undefined ? {} : { related }),
   };
-  return { record, jobs: shown.map((image) => pictureJob(ctx, image.file, slug, image)) };
+  return { record, jobs: shown.map((image) => pictureJob(ctx, image.file, slug, image)), keyed };
 }
 
 export interface ProductParts {
@@ -347,6 +391,7 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   const strayType = Object.keys(ctx.site.products.uses).find((type) => !types.has(type));
   if (strayType !== undefined) refuse(ctx.files.site, `products.uses["${strayType}"]`, `no product of collected.json prints the type "${strayType}"`);
   const mapped = products.map((product, index) => mapProduct(ctx, product, index, sources));
+  checkCardFacts(ctx, mapped.map(({ keyed }) => keyed));
   const slugs = mapped.map(({ record }) => record.slug);
   const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);
   if (twice !== undefined) refuse(ctx.files.collected, "products", `two products would both be ${twice}: their codes or names are the same`);
