@@ -43,6 +43,7 @@
     "The English page captions one slat «Tinto Noce Miele»; the Italian page, the room photograph's caption and the technical sheet (its page 1, seen rendered) name the colour «Noce Miele», the name the record uses.",
     "The 650 mm herringbone is «JUMBO SPINA 45°» in the text of the English Impregnati and Formats pages, but «JUMBO SPINA 38°» on the Italian page, on every page of the technical sheet, in the synoptic sheet and in the formats drawing the English Formats page shows: the format is not shown until Original Parquet confirms its angle.",
     "SUPERDOGHE 260 is «length 2.200 mm» on the English pages, but «lungh. 1.900/2.200 mm» on the Italian page, «260 x 1.900/2.200» on every page of the technical sheet and «lungh. 2.200/1.900 mm» in the synoptic sheet: the format is not shown until Original Parquet confirms its length.",
+    "The English page prints the plank formats' thickness «mm. 15 (nobile 4 mm.)*» and the herringbones' «mm. 15 (nobile 4 mm.)», without the asterisk; the Italian page prints «(nobile 4 mm.)*» for all nine formats and the technical sheet «mm. sp. 15/4*» for all nine (impregnati.pdf, page 1, seen rendered): the collection's thickness is stated once, with the asterisk, whose note («* Nominal top layer +/- 0.5 mm») the legend under the sizes gives. Each format's row keeps the English page's own line.",
     "The source prints its sizes with English words: on the Greek page «width» reads «πλάτος» and «length» reads «μήκος»; the figures, units, punctuation, marks and the formats' names stay as printed, and collected.json keeps the printed text.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Original Parquet, Impregnati page (en), its two sentences without «one of the foundations of the company range», «a trend of the moment» and «different finishes», which it names nowhere) and awaits the owner's review."
   ],
@@ -81,16 +82,6 @@
     }
   ],
   "keyFacts": [
-    {
-      "label": {
-        "el": "Μεγέθη",
-        "en": "Sizes"
-      },
-      "value": {
-        "el": "πλάτος 190 mm. – μήκος 1.900 mm** · πλάτος 90 mm.* – μήκος 1.900 mm.** · πλάτος 260 – 90 – 190 mm. – μήκος 1.900/2.200 mm.** · πλάτος 90 mm. – μήκος 620 mm · πλάτος 90 mm. – μήκος 580 mm · πλάτος 90 mm. – μήκος 590 mm · πλάτος 190 mm. – μήκος 380 mm",
-        "en": "width 190 mm. – length 1.900 mm** · width 90 mm.* – length 1.900 mm.** · width 260 – 90 – 190 mm. – length 1.900/2.200 mm.** · width 90 mm. – length 620 mm · width 90 mm. – length 580 mm · width 90 mm. – length 590 mm · width 190 mm. – length 380 mm"
-      }
-    },
     {
       "label": {
         "el": "Είδος ξύλου",
@@ -284,8 +275,7 @@
   "material": {},
   "applications": [],
   "thickness": [
-    "mm. 15 (nobile 4 mm.)*",
-    "mm. 15 (nobile 4 mm.)"
+    "mm. 15 (nobile 4 mm.)*"
   ],
   "formatGroups": [],
   "media": {

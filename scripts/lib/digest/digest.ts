@@ -319,6 +319,7 @@ export function digestCollection(input: DigestInput): Digest {
     ...wide,
     ...ctx.site.withheld.map((entry) => entry.note),
     ...ctx.site.withheldFormats.map((entry) => entry.note),
+    ...(site.thickness === undefined ? [] : [site.thickness.note]),
     ...(site.configurations?.fixes ?? []).map((fix) => fix.note),
     ...sizeWordsNote(ctx),
     ...copyNote(ctx),

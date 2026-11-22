@@ -386,6 +386,17 @@ export const SiteSidecarSchema = z.strictObject({
    * stays one printed string. It concerns the size (the row's format and the sizes key fact), not a real size's note.
    */
   sizeWords: z.record(NonEmpty, NonEmpty).optional(),
+  /**
+   * Whether the record states its printed sizes as a key fact («Μέγεθος», «Μεγέθη»; default true). False where the band's
+   * sizes tab lists the formats by name and the key fact would repeat them as one long line (round 17, wave 6: Impregnati).
+   */
+  sizeFact: z.boolean().default(true),
+  /**
+   * The one thickness the record states, where its size rows print one thickness in forms that differ only by the format
+   * legend's marks (round 17, wave 6: Impregnati's «mm. 15 (nobile 4 mm.)*» beside «mm. 15 (nobile 4 mm.)»): `use`, one of
+   * the printed forms, as printed; each row keeps its own, and `note`, saying which sources print which, goes to unknown.
+   */
+  thickness: z.strictObject({ use: NonEmpty, note: NonEmpty }).optional(),
   enquiry: z.array(z.enum(ENQUIRY_TYPES)).min(1, { error: "names at least one request type" }),
   unknown: z.array(NonEmpty).default([]),
   flags: z.array(NonEmpty).default([]),

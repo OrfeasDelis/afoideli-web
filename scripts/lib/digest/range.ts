@@ -238,6 +238,25 @@ function printedOnlyOnWithheld(ctx: Context, surface: string): boolean {
   return rows.length > 0 && rows.every((row) => Object.values(row.codes).length > 0 && Object.values(row.codes).every((code) => code !== null && withheld.has(code)));
 }
 
+/**
+ * The one thickness the record states where the sidecar names it (round 17, wave 6: `thickness.use`), as stored: one of
+ * the forms the size rows print, which differ only by the format legend's marks; null where the sidecar names none, and the
+ * record states each printed thickness once. A form no row prints, a thickness printed one way, or forms that differ by
+ * more than a mark stop the digest.
+ */
+function statedThickness(ctx: Context): number | string | null {
+  const chosen = ctx.site.thickness;
+  if (chosen === undefined) return null;
+  const forms = unique(ctx.collected.collection.sizes.flatMap((row) => (row.thickness === null ? [] : [row.thickness.trim()])));
+  if (!forms.includes(chosen.use)) refuse(ctx.files.site, "thickness.use", `"${chosen.use}" is printed by no size row`);
+  if (forms.length < 2) refuse(ctx.files.site, "thickness", "every size row prints the thickness one way; leave thickness out");
+  const badges = ctx.site.formatLegend.map((entry) => entry.badge).sort((a, b) => b.length - a.length);
+  const bare = (text: string): string => badges.reduce((value, badge) => value.split(badge).join(""), text).trim();
+  const other = forms.find((form) => bare(form) !== bare(chosen.use));
+  if (other !== undefined) refuse(ctx.files.site, "thickness.use", `"${chosen.use}" and "${other}" differ by more than the format legend's marks`);
+  return printedThickness(ctx, "thickness.use", chosen.use);
+}
+
 /** The proved image of an option (its first proof), or none: an unproved tie stays untied. */
 export function provedImage(ctx: Context, name: string): string | null {
   return ctx.site.optionImages.find((entry) => entry.option === name)?.image ?? null;
@@ -264,6 +283,12 @@ export function mapRange(ctx: Context): RangeParts {
   }, {});
   const swatches = names.map((name) => provedImage(ctx, name));
   const jobs = unique([...swatches.flatMap((image) => (image === null ? [] : [image])), ...materials.map((entry) => entry.image)]).map((image) => pictureJob(ctx, image));
+  // Round 17, wave 6: one thickness printed with and without a legend mark is stated once, in the form the sidecar names.
+  const stated = statedThickness(ctx);
+  const thicknesses = (list: readonly (number | string | null)[]): (number | string)[] => {
+    const printedOnce = [...unique(list.filter((value): value is number | string => value !== null))];
+    return stated === null || printedOnce.length === 0 ? printedOnce : [stated];
+  };
   return {
     colours: names.map((name, index) => {
       const code = byName ? null : (printed.find((option) => option.name === name)?.code ?? null);
@@ -283,11 +308,11 @@ export function mapRange(ctx: Context): RangeParts {
       id: surface.id,
       name: surface.label ?? surface.name,
       ...(surface.desc === undefined ? {} : { desc: surface.desc }),
-      thickness: [...unique((formats[surface.id] ?? []).map((row) => row.thickness).filter((value): value is number | string => value !== null))],
+      thickness: thicknesses((formats[surface.id] ?? []).map((row) => row.thickness)),
     })),
     formats,
     material,
-    thickness: [...unique(rows.map(([, row]) => row.thickness).filter((value): value is number | string => value !== null))],
+    thickness: thicknesses(rows.map(([, row]) => row.thickness)),
     jobs,
   };
 }
@@ -312,6 +337,11 @@ const plural = (count: number, one: Words, other: Words): Words => (count === 1 
  * Greek on the Greek side where the sidecar gives them (sizeWords), as its rows show them.
  */
 export function sizeFact(ctx: Context): readonly SiteCollection["keyFacts"][number][] {
+  // Round 17, wave 6: a record whose sizes tab lists its named formats may state no sizes key fact (sizeFact: false).
+  if (!ctx.site.sizeFact) {
+    if (ctx.collected.collection.sizes.length === 0) refuse(ctx.files.site, "sizeFact", "collected.json prints no size row; leave sizeFact out");
+    return [];
+  }
   // A row whose every printed code is withheld is not shown (rowsOf), so its size is not stated either.
   const withheld = new Set(ctx.site.withheld.map((entry) => entry.code));
   const shown = ctx.collected.collection.sizes.filter((row) => {
