@@ -280,6 +280,20 @@ export function stagePictures(view: ProductView): StagePictures {
   };
 }
 
+/** The editorial frame's shape, width to height: a picture at least this wide fills it. */
+const EDITORIAL = 3 / 2;
+
+/**
+ * The frame of the stage's one picture (round 17, wave 5): the editorial 3:2, or the system's square frame for a family
+ * that asks for its own (wall panels, stage: "own") when the one picture is contained (a drawing, an isolated product)
+ * and narrower than the editorial frame, so that an upright drawing is not drawn small in a wide frame of stone.
+ */
+export function stageFrame(view: Pick<ProductView, "category" | "imageMode">, pictures: readonly Pick<StagePicture, "image">[]): "3x2" | "1x1" {
+  const [only] = pictures;
+  const own = familyOf(view.category ?? null).stage === "own" && view.imageMode === "isolated";
+  return own && pictures.length === 1 && only !== undefined && only.image.width < only.image.height * EDITORIAL ? "1x1" : "3x2";
+}
+
 function stageMode(view: ProductView): StageMode {
   const count = view.gallery.filter((image) => image !== null).length;
   if (count === 0) return "pending";

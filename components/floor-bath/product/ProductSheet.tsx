@@ -16,7 +16,7 @@ import { productRequestName } from "@/lib/mail/item-label";
 import { CollectionSection } from "../collection/CollectionSection";
 import type { ConfiguratorSlot } from "../collection/CollectionPage";
 import { DocumentsSection } from "../collection/DocumentsSection";
-import { sheetPlan, sheetRequest, stagePictures, type SheetSection } from "./model";
+import { sheetPlan, sheetRequest, stageFrame, stagePictures, type SheetSection } from "./model";
 import { RelatedSection } from "./RelatedSection";
 import { SheetPanel } from "./SheetPanel";
 import { SheetStage } from "./SheetStage";
@@ -63,7 +63,7 @@ export function ProductSheet({ product: view, configurator }: ProductSheetProps)
         <div className="shell fb-product-sheet" data-block="sheet">
           <div className="fb-product-stage">
             {plan.stage === "pending" ? null : <h2 className="ad-sr">{common("photos")}</h2>}
-            <SheetStage pictures={pictures.images} contain={view.imageMode === "isolated"} />
+            <SheetStage pictures={pictures.images} contain={view.imageMode === "isolated"} ratio={stageFrame(view, pictures.images)} />
           </div>
           <SheetPanel view={view} blocks={plan.panel} request={request} />
         </div>

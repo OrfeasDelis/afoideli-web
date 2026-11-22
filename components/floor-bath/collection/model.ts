@@ -70,6 +70,12 @@ export interface Family {
    * Σκίαστρο collection is its one element: the grid would repeat the page), with a link to its own page.
    */
   readonly single: "card" | "fold";
+  /**
+   * Round 17, wave 5: the product sheet's one picture: in the system's editorial frame (3:2), or, for a contained picture
+   * that is a drawing (a wall panel's pattern), in the system's square frame when it is no wider than tall, so that the
+   * drawing is not drawn small in a wide stage.
+   */
+  readonly stage: "editorial" | "own";
 }
 
 const DEFAULT_FAMILY: Family = {
@@ -84,6 +90,7 @@ const DEFAULT_FAMILY: Family = {
   headSplit: 1051,
   slab: "slab",
   single: "card",
+  stage: "editorial",
 };
 
 /** The families that differ from the default, by the record's category. */
@@ -120,6 +127,9 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // Round 17, wave 5: «Σκίαστρα» take the tile layout, their colours as slabs; a collection that is one element folds it
   // into the head (Mutina Emisferi).
   shading: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", single: "fold" },
+  // Round 17, wave 5: wall panels take the tile layout: the line's opening photograph, its facts, its patterns as cards of
+  // the maker's drawings, each pattern's page showing its drawing in a frame of its own orientation (4Design's lines).
+  "wall-panels": { ...DEFAULT_FAMILY, layout: "tile", prefers: "samples", stage: "own" },
 };
 
 export function familyOf(category: string | null): Family {
