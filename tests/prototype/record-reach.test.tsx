@@ -15,10 +15,23 @@ import { BRANDS, brandPageHref, linkedBrands } from "@/components/prototype/bran
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
 import { categoryCollections } from "@/components/prototype/catalogue-records";
 import { RecordsCategoryView } from "@/components/prototype/CategoryViews";
+import { navCategoryIds } from "@/components/prototype/nav";
 import { mergeSearchIndex } from "@/components/prototype/search-index";
+import { listCollections, listProducts } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
+import { collectionsCount as collections, recordPages } from "./record-listing";
 
 afterEach(cleanup);
+
+// Wave 8 (RD-05): the counts and lists below come from the records, so that adding a collection needs no edit here; the
+// named collections that stay are the rule's own cases, which no addition changes.
+
+/** A category of the list that holds no record at all, while there is one. */
+const EMPTY = (
+  await Promise.all(
+    navCategoryIds().map(async (id) => ({ id, held: (await listCollections("el", { category: id })).items.length + (await listProducts("el", { category: id })).items.length })),
+  )
+).find(({ held }) => held === 0)?.id;
 
 const hrefsIn = (container: HTMLElement): readonly (string | null)[] => [...container.querySelectorAll("a")].map((link) => link.getAttribute("href"));
 
@@ -33,16 +46,18 @@ describe("a category with no view of its own", () => {
   it("lists its collection records as cards leading to their pages, with their count (the demo's two in review)", async () => {
     const { container } = await renderPage(RecordsCategoryView({ id: "tiles", locale: "el" }));
     const cards = [...container.querySelectorAll("article")];
+    const pages = await recordPages({ category: "tiles" }, "el");
 
-    expect(cards).toHaveLength(8);
-    expect(container).toHaveTextContent("8 συλλογές");
+    expect(cards).toHaveLength(pages.length);
+    expect(container).toHaveTextContent(collections(pages.length, "el"));
+    expect(hrefsIn(container)).toEqual(expect.arrayContaining([...pages]));
     expect(hrefsIn(container)).toEqual(
       expect.arrayContaining(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush", "/collections/florim-glam-luxe", "/collections/mutina-din"]),
     );
   });
 
-  it("says so plainly when it has none, as before", async () => {
-    const { container } = await renderPage(RecordsCategoryView({ id: "enclosures", locale: "el" }));
+  it.runIf(EMPTY !== undefined)("says so plainly when it has none, as before", async () => {
+    const { container } = await renderPage(RecordsCategoryView({ id: EMPTY ?? "", locale: "el" }));
 
     expect(container.querySelectorAll(".ad-grid--collections article")).toHaveLength(0);
     expect(container).toHaveTextContent("Τα προϊόντα αυτής της κατηγορίας δεν έχουν καταχωριστεί ακόμη στον ιστότοπο.");
@@ -56,18 +71,13 @@ async function cardHrefs(category: string, locale: "el" | "en", sub?: string): P
 
 describe("categoryCollections", () => {
   it("lists a category's collections, the demo's first in review, then every record, each at its page", async () => {
-    expect(await cardHrefs("tiles", "el")).toEqual([
-      "/collections/kronos-crush",
-      "/collections/mutina-din",
-      "/collections/mutina-faces-figures",
-      "/collections/kronos-giant",
-      "/collections/florim-glam-luxe",
-      "/collections/kronos-kore",
-      "/collections/kronos-pierre-vive",
-      "/collections/florim-sensiterre",
-    ]);
-    expect(await cardHrefs("taps", "el")).toEqual(["/collections/treemme-aurelia", "/collections/fantini-nostromo", "/collections/zucchetti-octo-x"]);
-    expect(await cardHrefs("tiles", "el", "bricklane")).toEqual(["/collections/kronos-kore"]);
+    expect(await cardHrefs("tiles", "el")).toEqual(await recordPages({ category: "tiles" }, "el"));
+    expect(await cardHrefs("taps", "el")).toEqual(await recordPages({ category: "taps" }, "el"));
+    expect(await cardHrefs("tiles", "el", "bricklane")).toEqual(await recordPages({ category: "tiles", sub: "bricklane" }, "el"));
+    const taps = await cardHrefs("taps", "el");
+    expect(taps.indexOf("/collections/fantini-nostromo")).toBeGreaterThan(-1);
+    expect(taps.indexOf("/collections/fantini-nostromo")).toBeLessThan(taps.indexOf("/collections/zucchetti-octo-x"));
+    expect(await cardHrefs("tiles", "el", "bricklane")).toContain("/collections/kronos-kore");
   });
 });
 
@@ -84,7 +94,7 @@ describe("the brand pages", () => {
     if (page === null) throw new Error("no brand page for kronos");
     const { container } = renderClient(page);
 
-    expect(container.querySelector('section[aria-labelledby="brand-collections"]')).toHaveTextContent("4 συλλογές");
+    expect(container.querySelector('section[aria-labelledby="brand-collections"]')).toHaveTextContent(collections((await listCollections("el", { brand: "kronos" })).items.length, "el"));
     expect(hrefsIn(container)).toEqual(expect.arrayContaining(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush", "/collections/kronos-pierre-vive"]));
     expect(hrefsIn(container).filter((href) => href === "#" || href === "/soon")).toEqual([]);
   });
@@ -112,17 +122,19 @@ describe("the brand list's links", () => {
 describe("in English", () => {
   it("lists a category's records at their English addresses, counted in English", async () => {
     const { container } = await renderPage(RecordsCategoryView({ id: "accessories", locale: "en" }), "en");
+    const pages = await recordPages({ category: "accessories" }, "en");
     expect(container.querySelector("h1")).toHaveTextContent("Accessories");
-    expect(container).toHaveTextContent("3 collections");
+    expect(container).toHaveTextContent(collections(pages.length, "en"));
+    expect(hrefsIn(container)).toEqual(expect.arrayContaining([...pages]));
     expect(hrefsIn(container)).toEqual(expect.arrayContaining(["/en/collections/decor-walther-brownie", "/en/collections/decor-walther-stone", "/en/collections/decor-walther-crystal"]));
-    expect(await cardHrefs("taps", "en")).toEqual(["/en/collections/treemme-aurelia", "/en/collections/fantini-nostromo", "/en/collections/zucchetti-octo-x"]);
+    expect(await cardHrefs("taps", "en")).toEqual(await recordPages({ category: "taps" }, "en"));
   });
 
   it("gives a brand record's page its collections at their English addresses", async () => {
     const page = await BrandRecordView({ id: "tubes", locale: "en" });
     if (page === null) throw new Error("no brand page for tubes");
     const { container } = renderClient(page, { locale: "en" });
-    expect(container.querySelector('section[aria-labelledby="brand-collections"]')).toHaveTextContent("1 collection");
+    expect(container.querySelector('section[aria-labelledby="brand-collections"]')).toHaveTextContent(collections((await listCollections("en", { brand: "tubes" })).items.length, "en"));
     expect(hrefsIn(container)).toContain("/en/collections/tubes-terre");
     expect(hrefsIn(container).filter((href) => href?.startsWith("/") && href !== "/en" && !/^\/en[/#?]/u.test(href))).toEqual([]);
   });
