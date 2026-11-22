@@ -31,13 +31,15 @@ describe("matchRoute", () => {
     ["POST", `changesets/${ID}/publish`, "publish"],
     ["POST", `changesets/${ID}/reject`, "reject"],
     ["GET", "publishes", "listPublishes"],
+    ["GET", "publishes/before/pub-0123456789abcdef01234567", "listPublishes"],
+    ["GET", `changesets/before/${ID}`, "listChangesets"],
     ["POST", "publishes/pub-0123456789abcdef01234567/revert", "revert"],
   ])("routes %s %s to %s", (method, path, expected) => {
     expect(action(method, path)).toBe(expected);
   });
 
   it("marks publish, reject, the list of publishes and revert as the owner's", () => {
-    expect(ROUTES.filter((route) => route.owner).map((route) => route.action)).toEqual(["publish", "reject", "listPublishes", "revert"]);
+    expect(ROUTES.filter((route) => route.owner).map((route) => route.action)).toEqual(["publish", "reject", "listPublishes", "listPublishes", "revert"]);
   });
 
   it("gives the rest of an address as written, one path", () => {

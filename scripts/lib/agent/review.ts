@@ -38,16 +38,16 @@ function decisionOf(changeset: Changeset): string {
 }
 
 export async function reviewList(services: ApiServices): Promise<string[]> {
-  const changesets = await services.changesets.list();
+  const changesets = await services.changesets.summaries();
   const open = changesets.filter((changeset) => changeset.state === "draft" || changeset.state === "submitted");
-  const publishes = [...(await services.publishes.list())].reverse().slice(0, LATEST_PUBLISHES);
+  const publishes = [...(await services.publishes.summaries())].reverse().slice(0, LATEST_PUBLISHES);
   return [
     open.length === 0 ? "No changeset is waiting." : "Changesets not yet decided:",
-    ...open.map((changeset) => `  ${changeset.id}  ${changeset.state.padEnd(9)}  ${changeset.createdAt}  ${changeset.operations.length} operations  "${terminalValue(changeset.note)}"`),
+    ...open.map((changeset) => `  ${changeset.id}  ${changeset.state.padEnd(9)}  ${changeset.createdAt}  ${changeset.operations} operations  "${terminalValue(changeset.note)}"`),
     "",
     publishes.length === 0 ? "Nothing was published yet." : "Latest publishes:",
     ...publishes.map(
-      (record) => `  ${record.id}  ${`${record.kind} ${record.state}`.padEnd(20)}  ${record.at}  ${record.changeset ?? `reverts ${record.reverts ?? "?"}`}  ${record.files.length} files`,
+      (record) => `  ${record.id}  ${`${record.kind} ${record.state}`.padEnd(20)}  ${record.at}  ${record.changeset ?? `reverts ${record.reverts ?? "?"}`}  ${record.files} files`,
     ),
     "",
     "npm run agent:review -- <changeset id> shows one changeset in full.",
@@ -104,6 +104,9 @@ export async function reviewChangeset(services: ApiServices, id: string): Promis
   ];
   for (const operation of changeset.operations) lines.push(...(await operationLines(services, changeset, operation)));
   lines.push("", ...addressLines(await addressesOf(services, changeset), terminalValue));
+  // A decided changeset is not checked again: a published one's uploads are on the site and its copies of them are gone.
+  if (changeset.state === "published") return [...lines, "", "Published: not validated again (what it put is on the site, and its copies of the photographs and documents are gone)."];
+  if (changeset.state === "rejected") return [...lines, "", "Rejected: not validated again."];
   const problems = await validateChangeset({ store: services.store, changesets: services.changesets, stage: services.config.stage }, changeset);
   lines.push("", problems.length === 0 ? "Validation against the site as it is now: no problems." : `Validation against the site as it is now: ${summarize(problems)}`);
   if (problems.length > 0) lines.push(problemLines(problems));

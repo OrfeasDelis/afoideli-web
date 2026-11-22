@@ -1,34 +1,22 @@
 // Changesets as a whole (docs/agent-api.md): make one with a short note (at most MAX_OPEN_CHANGESETS drafts and submitted
-// ones at a time), list them, read one, validate it (the problems are returned and kept with it), submit it (only when
-// it passes; it is read-only for the agent from then on), and discard a draft (its folder goes).
+// ones at a time), list them a page at a time, newest first, read one, validate it (the problems are returned and kept
+// with it), submit it (only when it passes; it is read-only for the agent from then on), and discard a draft (its folder
+// goes).
 import { newChangeset, submitted, withValidation } from "../changeset-model.ts";
 import type { Changeset } from "../changeset-model.ts";
 import { readJson, readNothing } from "../body.ts";
 import { AgentApiError } from "../errors.ts";
 import { MAX_NOTE_LENGTH, MAX_OPEN_CHANGESETS } from "../limits.ts";
+import { pageOf } from "../paging.ts";
 import { newChangesetId } from "../paths.ts";
 import { validateChangeset } from "../validation.ts";
 import { changesetIdOf, fieldsOf, loadChangeset, nowIso, textField } from "./context.ts";
 import type { Action, ApiServices } from "./context.ts";
 
-/** A changeset as the list shows it. */
-function summaryOf(changeset: Changeset) {
-  return {
-    id: changeset.id,
-    note: changeset.note,
-    state: changeset.state,
-    createdAt: changeset.createdAt,
-    updatedAt: changeset.updatedAt,
-    operations: changeset.operations.length,
-    validation: changeset.validation === null ? null : { at: changeset.validation.at, ok: changeset.validation.ok, problems: changeset.validation.problems.length },
-    decision: changeset.decision,
-  };
-}
-
 export const createChangeset: Action = async ({ services, caller, request }) => {
   const note = textField(fieldsOf(await readJson(request), ["note"]), "note", MAX_NOTE_LENGTH);
   return services.store.withLock(async () => {
-    const open = (await services.changesets.list()).filter((changeset) => changeset.state === "draft" || changeset.state === "submitted");
+    const open = (await services.changesets.summaries()).filter((changeset) => changeset.state === "draft" || changeset.state === "submitted");
     if (open.length >= MAX_OPEN_CHANGESETS) {
       throw new AgentApiError("limit_exceeded", `${MAX_OPEN_CHANGESETS} changesets are open (drafts and submitted): discard a draft or wait for the owner's decision`);
     }
@@ -38,10 +26,12 @@ export const createChangeset: Action = async ({ services, caller, request }) => 
   });
 };
 
-export const listChangesets: Action = async ({ services }) => ({
-  status: 200,
-  data: { changesets: (await services.changesets.list()).map(summaryOf) },
-});
+/** GET /changesets, and GET /changesets/before/<id> for the page after that changeset. */
+export const listChangesets: Action = async (context) => {
+  const before = context.id === null ? null : changesetIdOf(context);
+  const page = pageOf([...(await context.services.changesets.summaries())].reverse(), before, "changesets");
+  return { status: 200, data: { changesets: page.items, next: page.next } };
+};
 
 export const getChangeset: Action = async (context) => {
   const id = changesetIdOf(context);

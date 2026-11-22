@@ -94,7 +94,8 @@ describe("publishChangeset", { timeout: 20_000 }, () => {
     expect(existsSync(fileOf("content", "brands", "brand-z.json"))).toBe(false);
     expect(existsSync(fileOf("content", "collections", "brand-z-collection-1.json"))).toBe(false);
     expect(text("content", "moodboard", "story-2.json")).toBe(before.story);
-    const [record] = await harness.deps.services.publishes.list();
+    const [summary] = await harness.deps.services.publishes.summaries();
+    const record = await harness.deps.services.publishes.get(summary?.id ?? "");
     expect(record).toMatchObject({ state: "failed", note: expect.stringMatching(/every file it had changed was put back/u) });
     expect((await harness.deps.services.changesets.get(id))?.state).toBe("submitted");
     expect(await readMarker(store.data)).toBeNull();

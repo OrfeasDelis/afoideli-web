@@ -17,6 +17,7 @@ import { pathToFileURL } from "node:url";
 import { publishServices } from "../lib/agent-api/actions/context.ts";
 import { dataDirOf } from "../lib/agent-api/config.ts";
 import { createServices } from "../lib/agent-api/index.ts";
+import { dropPublishedUploads } from "../lib/agent-api/history.ts";
 import { readMarker } from "../lib/agent-api/marker.ts";
 import type { PublishRecord } from "../lib/agent-api/publish-record.ts";
 import { checkSite, rollBackAfter } from "../lib/agent-api/publish.ts";
@@ -125,8 +126,11 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
       return null;
     }
   };
-  const appliedAfter = async (sequence: number): Promise<readonly PublishRecord[]> =>
-    (await services.publishes.list()).filter((record) => record.state === "applied" && (record.sequence ?? 0) > sequence);
+  const appliedAfter = async (sequence: number): Promise<readonly PublishRecord[]> => {
+    const newer = (await services.publishes.summaries()).filter((summary) => summary.state === "applied" && (summary.sequence ?? 0) > sequence);
+    const records = await Promise.all(newer.map((summary) => services.publishes.get(summary.id)));
+    return records.filter((record): record is PublishRecord => record !== null && record.state === "applied");
+  };
   const slugsOf = async (records: readonly PublishRecord[]): Promise<ReadonlyMap<string, string | null>> => {
     const slugs = new Map<string, string | null>();
     for (const record of records) {
@@ -175,6 +179,9 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
 
   // A publish that a process left half applied when it ended is put back before the site is served (lib/agent-api/recover.ts).
   await recover();
+  // Copies of uploads a published changeset still holds (from a publish made before they were dropped) go (CD-09).
+  const swept = await dropPublishedUploads(publishServices(services));
+  if (swept.length > 0) log(`dropped the copies of the uploads of ${swept.length} published changeset${swept.length === 1 ? "" : "s"}: public/media holds them`);
   await supervisor.start();
   const listening = await new Promise<boolean>((done) => {
     const refused = (error: Error): void => {

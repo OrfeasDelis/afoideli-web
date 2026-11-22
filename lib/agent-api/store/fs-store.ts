@@ -139,6 +139,21 @@ function fileArea(root: string): FileArea {
       if (taken) throw new Error(`fs-store: ${to} exists already`);
       await renameIntoPlace(source, target);
     },
+    async stamps(folder, file) {
+      // The folder is checked as every path is; each entry is a folder as the listing saw it, and its file is not
+      // followed if it is a link. A stamp only decides whether a record is read again, and every read is checked whole.
+      segmentsOf(file);
+      const dir = folder === "" ? root : await resolveInside(root, folder);
+      const entries = await readdir(dir, { withFileTypes: true }).catch((error: unknown) => (code(error) === "ENOENT" ? [] : Promise.reject(error)));
+      const folders = entries.filter((entry) => entry.isDirectory() && !entry.name.startsWith("."));
+      const stamped = await Promise.all(
+        folders.map(async (entry) => {
+          const info = await lstat(join(dir, entry.name, file), { bigint: true }).catch((error: unknown) => (code(error) === "ENOENT" ? null : Promise.reject(error)));
+          return info !== null && info.isFile() ? ([entry.name, `${info.dev}:${info.ino}:${info.size}:${info.mtimeNs}`] as const) : null;
+        }),
+      );
+      return new Map(stamped.filter((pair) => pair !== null));
+    },
     async children(folder) {
       const dir = folder === "" ? root : await resolveInside(root, folder);
       const entries = await readdir(dir, { withFileTypes: true }).catch((error: unknown) => (code(error) === "ENOENT" ? [] : Promise.reject(error)));
@@ -170,6 +185,7 @@ function mediaArea(publicRoot: string, mediaRoot: string): MediaArea {
     removeFolder: async (folder) => area.removeFolder(inMedia(folder)),
     rename: async (from, to) => area.rename(inMedia(from), inMedia(to)),
     children: async (folder) => area.children(folder === "" || folder === MEDIA_FOLDER ? "" : inMedia(folder)),
+    stamps: async (folder, file) => area.stamps(folder === "" || folder === MEDIA_FOLDER ? "" : inMedia(folder), file),
     publicFiles: () => diskPublicFiles(publicRoot),
   };
 }

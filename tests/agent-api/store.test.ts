@@ -89,6 +89,22 @@ describe("a file area", () => {
     await expect(store.data.rename("audit.jsonl", "linked/x.jsonl")).rejects.toThrow(/link/u);
   });
 
+  it("stamps each folder's record file, the stamp changing with every write; links, hidden folders and folders without it are left out", async () => {
+    await store.data.write("changesets/a/changeset.json", bytes("one"));
+    await store.data.write("changesets/b/other.json", bytes("x"));
+    await store.data.write("changesets/.c/changeset.json", bytes("hidden"));
+    mkdirSync(join(outside, "d"), { recursive: true });
+    writeFileSync(join(outside, "d/changeset.json"), "outside");
+    symlinkSync(join(outside, "d"), join(root, "data/changesets/d"), "junction");
+    const first = await store.data.stamps("changesets", "changeset.json");
+    expect([...first.keys()]).toEqual(["a"]);
+    await store.data.write("changesets/a/changeset.json", bytes("two"));
+    const second = await store.data.stamps("changesets", "changeset.json");
+    expect(second.get("a")).not.toBe(first.get("a"));
+    expect(await store.data.stamps("missing", "changeset.json")).toEqual(new Map());
+    await expect(store.data.stamps("changesets", "../x.json")).rejects.toThrow(UnsafePathError);
+  });
+
   it("writes public/ under media/ only", async () => {
     await store.media.write("media/a/b/photo.png", pngFile(4, 3));
     expect(existsSync(join(root, "public/media/a/b/photo.png"))).toBe(true);

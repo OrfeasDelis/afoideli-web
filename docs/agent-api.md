@@ -145,17 +145,21 @@ curl -H "Authorization: Bearer $AGENT_KEY" $API/content/collections/kronos-kore.
 {"success":true,"data":{"path":"collections/kronos-kore.json","kind":{"kind":"entity","type":"collection","id":"kronos-kore"},"sha256":"5c1e…","record":{…}}}
 ```
 
-### `POST /changesets`, `GET /changesets`, `GET /changesets/<id>` (either key)
+### `POST /changesets`, `GET /changesets`, `GET /changesets/before/<id>`, `GET /changesets/<id>` (either key)
 
 ```
 curl -X POST -H "Authorization: Bearer $AGENT_KEY" -H "Content-Type: application/json" -d '{"note":"Upload Alba by Demo"}' $API/changesets
 201 {"success":true,"data":{"changeset":{"id":"cs-0123456789abcdef01234567","note":"Upload Alba by Demo","state":"draft","operations":[],"validation":null,…}}}
 
 curl -H "Authorization: Bearer $AGENT_KEY" $API/changesets
-{"success":true,"data":{"changesets":[{"id":"cs-0123456789abcdef01234567","state":"draft","operations":3,"validation":{"ok":true,…},"decision":null,…}]}}
+{"success":true,"data":{"changesets":[{"id":"cs-0123456789abcdef01234567","state":"draft","operations":3,"validation":{"ok":true,…},"decision":null,…},…],"next":"/api/agent/v1/changesets/before/cs-fedcba9876543210fedcba98"}}
 ```
 
-`GET /changesets/<id>` gives the whole changeset: its operations, state, last validation and the owner's decision.
+`GET /changesets` gives the 50 newest changesets, newest first, each as a summary (its operations and its validation's
+problems counted); `next` is the address of the 50 before them (`/changesets/before/<id>`, the last one shown), and
+`null` on the page that holds the oldest. A page after a changeset there is none of (a draft discarded since) answers
+`404`: start again from `GET /changesets`. `GET /changesets/<id>` gives the whole changeset: its operations, state, last
+validation and the owner's decision. Every changeset is kept, whatever its state (a discarded draft goes).
 
 ### `PUT` and `DELETE /changesets/<id>/content/<path>` (either key, draft only)
 
@@ -205,7 +209,7 @@ stage), plus what no schema sees (a required file deleted, a published file repl
 operation was made). `submit` validates again and refuses a changeset with problems (`422 invalid_changeset`, the
 problems listed). `DELETE /changesets/<id>` discards a draft and its files.
 
-### Owner only: `POST /changesets/<id>/publish`, `POST /changesets/<id>/reject`, `GET /publishes`, `POST /publishes/<id>/revert`
+### Owner only: `POST /changesets/<id>/publish`, `POST /changesets/<id>/reject`, `GET /publishes`, `GET /publishes/before/<id>`, `POST /publishes/<id>/revert`
 
 ```
 curl -X POST -H "Authorization: Bearer $OWNER_KEY" $API/changesets/cs-0123456789abcdef01234567/publish
@@ -223,7 +227,11 @@ copies every file it will replace or delete into a backup, writes each file whol
 runs the content check on the result and, if anything fails, puts every file back and records the publish as failed. A
 changeset is published once; a second publish answers `409 not_submitted`. A **revert** puts a publish's files back from
 its backup, only when none of them changed since and the site would still pass its checks; it is a publish of its own
-and can be reverted in turn. `GET /publishes` lists publishes and reverts, newest first.
+and can be reverted in turn. `GET /publishes` gives the 50 newest publishes and reverts, newest first, each record whole,
+and `next`, the address of the 50 before them (`/publishes/before/<id>`), or `null`. Once a changeset is published, its
+copies of the photographs and documents it put are dropped, since `public/media` holds them; its records' copies stay,
+so that `npm run agent:review -- <id>` still shows what it put. A changeset whose publish failed keeps its copies, to be
+published again.
 
 A process that ends in the middle of a publish (a crash, a power cut) leaves its record saying `applying`. The next
 publish, revert or roll back, and `npm run serve` when it starts or replaces a server process that ended, first put it
@@ -355,6 +363,7 @@ photograph of the site's image folders, before it reads or logs it.
 | Wrong API keys and wrong site passwords (two guards, one policy) | 10 wrong in 15 minutes from one address: its wrong attempts are answered `429` for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 wrong across all addresses in 15 minutes: for 15 minutes the wrong attempts of addresses that did not authenticate in the last day are answered `429` and not counted; an IPv6 address counts by its /64. A right key or password always passes |
 | A change waiting for another to finish | 15 seconds, then `503 busy` |
 | The audit log | 16 MB a file, then renamed; the newest 32 renamed files kept (about 528 MB in all) |
+| A page of `GET /changesets` or `GET /publishes` | 50 |
 
 The two guards, one for the site password (in `proxy.ts`) and one for the API (in its handler), are separate, with the
 same policy. Neither refuses a right key or password, so neither can be used to keep anyone out; and neither limits
@@ -429,9 +438,11 @@ which no guard limits anyway.
   The site sends `Strict-Transport-Security: max-age=63072000` (two years) in production, without `includeSubDomains`
   and without `preload`: those would hold every subdomain of the owner's domain to HTTPS from the first visit. Add them
   at the edge once every subdomain is served over HTTPS.
-- **The data folder** holds the changesets, the backups of every publish, the audit log (`audit.jsonl`: one line per
-  API change, per counted wrong API key and per owner command, with time, role, key name, address, method, path, ids
-  and outcome; never a key or a body; wrong site passwords are not in it) and the publish marker. If it is lost, the
+- **The data folder** holds every changeset and every publish with its backup, for ever (the owner's word of
+  2026-11-22: keep the history; each list reads a record again only when it changed, so a long history costs a list
+  little), the audit log (`audit.jsonl`: one line per API change, per counted wrong API key and per owner command, with
+  time, role, key name, address, method, path, ids and outcome; never a key or a body; wrong site passwords are not in
+  it) and the publish marker. If it is lost, the
   published site is unaffected, but drafts, the history and the backups go with it: no publish can then be reverted.
   Back it up with the project. Nothing but the owner reads the audit log. It keeps itself to a size: when the next line
   would take `audit.jsonl` past 16 MB, the file is renamed `audit-<time of that line>-<random>.jsonl` (the names sort by

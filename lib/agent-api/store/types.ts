@@ -25,6 +25,11 @@ export interface FileArea {
   rename(from: string, to: string): Promise<void>;
   /** The names directly in a folder ("" for the area itself), files and folders, sorted; links and hidden ones are left out. */
   children(folder: string): Promise<readonly string[]>;
+  /**
+   * For each folder directly in `folder` (no link, no hidden one), the stamp of its file `file`: a text that changes
+   * whenever that file is written (its identity, size and time). A folder without the file is left out.
+   */
+  stamps(folder: string, file: string): Promise<ReadonlyMap<string, string>>;
 }
 
 /** content/: the published records. */

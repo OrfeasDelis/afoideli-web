@@ -70,6 +70,21 @@ describe("npm run agent:review", HEAVY, () => {
     expect(text).toMatch(/Validation against the site as it is now: \d+ problems?/u);
   });
 
+  // CD-09: a published changeset keeps no copy of its uploads, which public/media holds; it is not validated again.
+  it("shows a published changeset in full, its uploads among its operations, without validating it again", async () => {
+    const id = await submitted();
+    await harness.call("DELETE", `${API}/changesets/${id}/content/brands/brand-b.json`);
+    expect((await harness.call("POST", `${API}/changesets/${id}/submit`)).status).toBe(200);
+    expect(await run("publish", id)).toBe(0);
+    out = [];
+    expect(await run("review", id)).toBe(0);
+    const text = out.join("\n");
+    expect(text).toMatch(/media {4}media\/brand-z\/brand-z-collection-1\/hero\.png {2}png, 64x48 px/u);
+    expect(text).toContain("brands/brand-z.json");
+    expect(text).not.toMatch(/missing or damaged/u);
+    expect(text).toMatch(/Published: not validated again/u);
+  });
+
   it("shows a new record's link target and copy in full, its host first among the addresses, past any length", async () => {
     const id = await newChangesetIn(harness, "A test brand");
     const tail = "https://evil.example/after-the-hundred-and-twentieth-character";

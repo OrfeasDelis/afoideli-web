@@ -2,7 +2,8 @@
 //   publish: the changeset must be submitted and not yet published (a replayed publish is refused); it is validated again
 //     against the site as it is now; its files are planned, backed up and applied; the site's content check runs on the
 //     result; on any failure every file is put back and the publish is recorded as failed. On success the changeset is
-//     published and the publish marker moves on, which npm run serve watches.
+//     published, the publish marker moves on, which npm run serve watches, and the changeset's copies of its photographs
+//     and documents are dropped, since public/media holds them (CD-09); a changeset whose publish failed keeps them.
 //   revert: an applied publish is undone from its backup, but only when every file is still as it left it, and only when
 //     the site would pass its content check afterwards; the revert is a publish of its own, which can be reverted too.
 //   roll back: npm run serve's own undo of the publishes a new server process could not serve, newest first, from their
@@ -124,6 +125,9 @@ export async function publishChangeset(services: PublishServices, id: string, by
     const applied = await carryOut(services, record, planned);
     const done = published(changeset, applied.id, by, at);
     await changesets.save(done);
+    // The publish is done whatever happens now: a copy that cannot be dropped stays, and npm run serve drops it when it
+    // next starts (lib/agent-api/history.ts).
+    await changesets.dropUploads(id).catch(() => undefined);
     return { record: applied, changeset: done };
   });
 }
@@ -174,9 +178,11 @@ export async function rollBackAfter(services: PublishServices, sequence: number,
   const { store, publishes, changesets } = services;
   return store.withLock(async () => {
     await recoverUnderLock(services);
-    const newer = (await publishes.list()).filter((record) => record.state === "applied" && (record.sequence ?? 0) > sequence).reverse();
+    const newer = (await publishes.summaries()).filter((summary) => summary.state === "applied" && (summary.sequence ?? 0) > sequence).reverse();
     const done: PublishRecord[] = [];
-    for (const record of newer) {
+    for (const summary of newer) {
+      const record = await publishes.get(summary.id);
+      if (record === null || record.state !== "applied") continue;
       const restored = await undo(services, record);
       const rolled: PublishRecord = { ...record, state: "rolled-back", note: restored ? reason : `${reason}; putting its files back failed: the backup holds them` };
       await publishes.save(rolled);

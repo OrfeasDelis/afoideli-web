@@ -74,6 +74,9 @@ export const MAX_AUDIT_FILES = 32;
 /** A key's requests refused for exceeding a rate limit are written to the audit log once in this window at most. */
 export const REFUSED_LINES_PER_KEY: WindowLimit = { limit: 1, windowMs: MINUTE };
 
+/** The changesets, or the publishes and reverts, one page of GET /changesets or GET /publishes holds (CD-09). */
+export const HISTORY_PAGE = 50;
+
 /** Failed authentication: the same policy as the site password's (lib/security/rate-limit.ts). */
 export { FAILED_AUTHENTICATION };
 
