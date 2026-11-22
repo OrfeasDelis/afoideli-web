@@ -47,8 +47,14 @@ export function finishShowing(finishes: readonly FinishChoice[], position: numbe
   return showing.some((finish) => finish.id === current) ? current : (showing[0]?.id ?? null);
 }
 
-/** The first finish and its photograph; a first finish with none leaves the stage on the gallery's first image. */
-export function initialLink(finishes: readonly FinishChoice[]): FinishLink {
+/**
+ * The first finish and its photograph; a first finish with none leaves the stage on the gallery's first image. Round 17,
+ * wave 5: where a finish's photograph is a sample of the material (`product`, bathroom furniture), the stage opens on the
+ * gallery's first image, the product's own, and no finish is chosen yet, so that the choice never names a finish the
+ * photograph does not show (RAFFAELLO's first photograph is a grey stone top; its first finish a white marble).
+ */
+export function initialLink(finishes: readonly FinishChoice[], opens: "finish" | "product" = "finish"): FinishLink {
+  if (opens === "product") return { finish: null, image: 0, notice: null };
   const finish = firstChoosable(finishes);
   return { finish, image: photographOf(finishes, finish) ?? 0, notice: null };
 }

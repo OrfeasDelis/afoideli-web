@@ -173,14 +173,26 @@ export interface FittingsPhotos {
  * on its hero, so its photographs go where they went. A family that does not open on its hero (`opens`, accessories) gives
  * it to the head by the same rules.
  */
-export function fittingsPhotos(view: CollectionView, opens = true): FittingsPhotos {
+export function fittingsPhotos(view: CollectionView, opens = true, heroInHead = false): FittingsPhotos {
   const hero = view.media.hero;
   const opener = opens && hero !== null && openerShape(hero) === "wide" ? hero : null;
   const editorial = view.editorial?.image ?? null;
   const rest = stageImages(view).filter((image) => image.src !== opener?.src && image.src !== editorial?.src);
   const [first, ...others] = rest;
+  if (heroInHead && opener === null && hero !== null && first?.src === hero.src) return heroLeads(first, others, view.media.card);
   if (first !== undefined && (rest.length === 1 || (opener === null && others.length >= 2))) return { opener, head: first, row: others };
   return { opener, head: null, row: rest };
+}
+
+/**
+ * Round 17, wave 5 (Family.heroInHead, bathroom furniture): a hero that does not open the page stands in the head, so that
+ * the first view holds the series' room photograph; two photographs and more left over form the row; one left over that is
+ * the record's card, the picture of the collection's listings, is not set alone in a row (Zebis Smile's card is also a
+ * model's own photograph, which the grid shows); one that is not the card keeps the row it had, with the hero.
+ */
+function heroLeads(hero: ImageView, others: readonly ImageView[], card: ImageView | null): FittingsPhotos {
+  if (others.length === 1 && others[0]?.src !== card?.src) return { opener: null, head: null, row: [hero, ...others] };
+  return { opener: null, head: hero, row: others.length >= 2 ? others : [] };
 }
 
 /**
@@ -325,6 +337,34 @@ export function finishesShown<T>(options: readonly T[], max: number = FINISHES_S
  */
 export function fewAcross(count: number): 2 | 3 | null {
   return count === 2 || count === 3 ? count : null;
+}
+
+/**
+ * Round 17, wave 5: the type line every product of the page shares, when it has two or more (Zebis Smile's twenty models
+ * all read «ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ», the head's own category): a line that tells no cell apart, so no cell says it (CLAUDE.md: a
+ * card is a name and one specific line). Undefined when the lines differ, or there is one product.
+ */
+export function sharedType(items: readonly Pick<ProductCard, "type">[]): string | undefined {
+  const [first, ...others] = items;
+  if (first === undefined || others.length === 0 || first.type.trim() === "") return undefined;
+  return others.every((item) => item.type === first.type) ? first.type : undefined;
+}
+
+/** Round 17, wave 5 (Family.renders): the frame a grid of renders stands in, the system's editorial frame, 3:2. */
+export const WIDE_RENDERS_RATIO = 3 / 2;
+
+/**
+ * A wide frame's image slot, for next/image: twice a cell's (CELL_SIZES), since the trim may draw a render up to twice the
+ * size the frame alone draws it (trim.ts, TRIM_ZOOM), and the file must stay sharp at that size.
+ */
+export const WIDE_CELL_SIZES = "(min-width: 1560px) 732px, (min-width: 1051px) 48vw, (min-width: 761px) 64vw, calc(100vw - 38px)";
+
+/**
+ * Whether a grid's cells stand in the wide frame: in a family that asks for it, when every pictured product of the grid is
+ * an isolated render (a grid never mixes card sizes, so one photograph keeps them all square).
+ */
+export function widensRenders(pictured: readonly Pick<ProductCard, "imageMode">[], renders: "square" | "wide" = "square"): boolean {
+  return renders === "wide" && pictured.length > 0 && pictured.every((item) => item.imageMode === "isolated");
 }
 
 /** A cell's image slot in such a grid: the page's column shared by two or three cells from 761px, two below. */

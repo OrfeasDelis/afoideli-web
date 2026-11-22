@@ -585,7 +585,9 @@
       "notInSurface": "Όχι σε {surface}",
       "configurations": "Διαμορφώσεις",
       "configurationsIncomplete": "Ο πίνακας δεν είναι πλήρης.",
-      "codes": "Κωδικοί"
+      "configurationExcept": "Στη διαμόρφωση {row}: {value}",
+      "codes": "Κωδικοί",
+      "codesAsPrinted": "Οι κωδικοί, όπως τυπώνονται"
     },
     "demo": {
       "sizes": "Μεγέθη",

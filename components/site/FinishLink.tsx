@@ -19,11 +19,13 @@ const FinishLinkContext = createContext<FinishLinkValue | null>(null);
 export interface FinishLinkProviderProps {
   /** The product's finishes, as its view gives them. */
   readonly finishes: readonly FinishChoice[];
+  /** Round 17, wave 5: the stage opens on the first finish's photograph, or on the product's own first one (initialLink). */
+  readonly opens?: "finish" | "product";
   readonly children: ReactNode;
 }
 
-export function FinishLinkProvider({ finishes, children }: FinishLinkProviderProps): ReactElement {
-  const [link, setLink] = useState(() => initialLink(finishes));
+export function FinishLinkProvider({ finishes, opens = "finish", children }: FinishLinkProviderProps): ReactElement {
+  const [link, setLink] = useState(() => initialLink(finishes, opens));
   const value = useMemo<FinishLinkValue>(
     () => ({
       link,

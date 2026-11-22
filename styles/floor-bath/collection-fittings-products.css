@@ -234,6 +234,39 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* ---------- Round 17, wave 5: a grid of renders in the wide frame (bathroom furniture), and a cell with no type line ----------
+   Renders far wider than tall (Inda's washbasin tops) stand in the editorial frame. A render the trim test allows
+   (fittings/trim.ts, TrimProbe) covers it, trimmed of its own ground only: the product stays whole and as clear of the
+   frame's edges as the system's inset, drawn as much larger about its centre as still trims only ground, at most twice
+   (--fb-trim-zoom); any other stays contained, as the system draws it. So does a piece's photograph on its page's stage,
+   the editorial frame too (ProductSheet). The probe's box takes no room. */
+.fb-fit-trim {
+  display: contents;
+}
+.fb-fit-grid--wide .ad-media--1x1 {
+  aspect-ratio: var(--aspect-editorial);
+}
+.fb-fit-trim :is(.ad-media--contain, .ad-gallery__stage) > img[data-trim] {
+  padding: 0;
+  object-fit: cover;
+  transform: scale(var(--fb-trim-zoom, 1));
+}
+/* A picture on a plain ground that a covering stage would crop (a model's drawing among room photographs) is contained on
+   the stage's ground, as the system's contained gallery draws it (site.css, M-13). */
+.fb-fit-trim .ad-gallery__stage > img[data-contain] {
+  padding: var(--space-8);
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+/* The card's hover zoom (restyle-catalogue.css) multiplies the trim's own, so the picture never jumps back to its frame. */
+.site-frame .fb-fit-trim :is(.ad-card:hover, .ad-card.is-hover) .ad-media--contain > img[data-trim] {
+  transform: scale(calc(var(--fb-trim-zoom, 1) * var(--hover-scale)));
+}
+/* A type line every product of the page shares is said by no cell (fittings/model.ts, sharedType): its line takes no room. */
+.site-frame .fb-fit-cell .ad-card__type:empty {
+  display: none;
+}
+
 /* ---------- From 761px: three cells across, the finishes over each cell's corner ---------- */
 @media (min-width: 761px) {
   .fb-fit-groups {
