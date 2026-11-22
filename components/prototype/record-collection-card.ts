@@ -5,6 +5,7 @@
 // counts' words are messages, given in the page's language (CardWords).
 import { createElement, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ds/CollectionCard";
+import { SIZES_CARD_LISTING } from "@/components/ds/Media";
 import { doorTypes, familyOf, familyWord, optionsWord, productUnits } from "@/components/floor-bath/collection/model";
 import { unitOf, type Translate } from "@/components/site/i18n";
 import type { CollectionView } from "@/lib/content";
@@ -84,5 +85,7 @@ export function recordCollectionCard(record: CollectionView, href: string, words
     colours: [],
     image: record.media.card,
     eager,
+    // Two across on a phone (BR-22): the picture is fetched for half the column there.
+    sizes: SIZES_CARD_LISTING,
   });
 }
