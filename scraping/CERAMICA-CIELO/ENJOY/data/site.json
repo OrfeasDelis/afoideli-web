@@ -40,6 +40,9 @@
     "assembly instructions": "Οδηγίες συναρμολόγησης",
     "Toilet seat maintenance": "Συντήρηση καθίσματος λεκάνης"
   },
+  "optionNames": {
+    "gloss white": "Λευκό γυαλιστερό"
+  },
   "optionImages": [
     {
       "option": "gloss white",
@@ -342,6 +345,7 @@
   "notes": [
     "Finish swatches: each tie was matched by this sidecar's build script (/tmp/r17/build/enjoy.py in round 17) against the product page's finishes accordion: the image's url, its alt and the box's name all equal the finish's name.",
     "Photographs: none of the collection's photographs carries alt text, so no slot shows caption rows and no alt text names a finish; colours are described as seen.",
-    "Copy: the introduction leaves out «The entire range of sanitaryware incorporates the innovative Rimless 2.0 technology» (contradicted by the non-rimless EJVS, and «innovative») and the Extrà Ceramic sentence (a material of other products of the brand, not printed for these twelve)."
+    "Copy: the introduction leaves out «The entire range of sanitaryware incorporates the innovative Rimless 2.0 technology» (contradicted by the non-rimless EJVS, and «innovative») and the Extrà Ceramic sentence (a material of other products of the brand, not printed for these twelve).",
+    "optionNames (round 17, wave 8, the owner's answer to CN-13: «Descriptive words in Greek, colour names as printed, as on Itaca»): «gloss white» is the one finish name that describes the finish; on the Greek page it reads «Λευκό γυαλιστερό», as Itaca's «Gloss white» does. talco, pomice, brina and the other 22 are the colours' own names and stay as Cielo prints them."
   ]
 }

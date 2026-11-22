@@ -15,7 +15,7 @@ import { fitInside } from "./measure.ts";
 import { lowerFirst, slugify } from "./names.ts";
 import { documentPath, greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
-import { provedImage } from "./range.ts";
+import { optionName, optionNamesNote, provedImage } from "./range.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { lookAlikeNote, lookAlikesOf, sentenceCaseProblem, transcriptionNote, type LookAlike } from "./sentence-case.ts";
@@ -416,6 +416,7 @@ function mapProduct(
     ...(item.item?.unknown ?? []),
     ...(item.item?.untied ?? []).map((entry) => entry.note),
     ...[...new Set((item.item?.withheldCodes ?? []).map((entry) => entry.note))],
+    ...optionNamesNote(ctx, product.finishes.map((finish) => finish.name)),
     ...transcriptionNotes(typeLine, summary),
     ...(ctx.site.variantProducts?.unknown ?? []),
     ...(ctx.site.copy.greek === "translated" ? [printsGreek(product) ? REVIEW_GREEK_DESCRIPTION : REVIEW] : []),
@@ -450,7 +451,7 @@ function mapProduct(
       const proved = ownFinishes ? null : provedImage(ctx, finish.name);
       return {
         id: slugify(finish.name),
-        name: finish.name,
+        name: optionName(ctx, finish.name),
         swatch: sample !== undefined ? picturePath(ctx, sample, slug) : proved === null ? null : picturePath(ctx, proved),
         status: "documented" as const,
         ...(finish.code == null || finish.code === finish.name ? {} : { note: { el: finish.code, en: finish.code } }),

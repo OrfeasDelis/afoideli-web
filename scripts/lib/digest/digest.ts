@@ -13,7 +13,7 @@ import { checkLeftOut } from "./leftout.ts";
 import { mapMedia, uniqueJobs, type PictureJob } from "./media.ts";
 import { relativePaths } from "./paths.ts";
 import { mapProducts, requestDownload } from "./products.ts";
-import { decorFacts, mapApplications, mapRange, printedFinishesDocument, sizeFact } from "./range.ts";
+import { checkOptionNames, decorFacts, mapApplications, mapRange, optionNamesNote, printedFinishesDocument, sizeFact } from "./range.ts";
 import { refuse } from "./schemas.ts";
 import { checkSizeWords, sizeWordsNote } from "./size-words.ts";
 import { mapCodes, mapConfigurations } from "./tables.ts";
@@ -297,6 +297,7 @@ export function digestCollection(input: DigestInput): Digest {
   checkPlace(ctx);
   const name = recordName(ctx);
   checkSizeWords(ctx);
+  checkOptionNames(ctx);
   const range = mapRange(ctx);
   const charts = mapCharts(ctx, range.colours);
   const decors = decorFacts(ctx);
@@ -325,6 +326,7 @@ export function digestCollection(input: DigestInput): Digest {
     ...(site.thickness === undefined ? [] : [site.thickness.note]),
     ...(site.configurations?.fixes ?? []).map((fix) => fix.note),
     ...sizeWordsNote(ctx),
+    ...optionNamesNote(ctx),
     ...(charts.charts === undefined ? [] : [CHART_CAPTIONS_NOTE]),
     ...copyNote(ctx),
     ...technicalNote(technical?.words ?? []),

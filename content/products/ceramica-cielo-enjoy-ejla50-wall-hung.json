@@ -12,6 +12,7 @@
   ],
   "unknown": [
     "Cielo's collection list links a picture to this washbasin (20230227-5674-appoggio50) that shows it on top of a counter («appoggio»), while the record's code line is «EJLA50 - wall-hung»; the picture contradicts the code line, so it is not tied, and the card keeps the earlier photograph.",
+    "On the Greek page the printed finish name «gloss white» reads «Λευκό γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "On top or wall-hung rectangular washbasin 50",
@@ -31,7 +32,10 @@
   "finishes": [
     {
       "id": "gloss-white",
-      "name": "gloss white",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "gloss white"
+      },
       "swatch": "/media/ceramica-cielo/enjoy/finish-gloss-white.webp",
       "status": "documented"
     },

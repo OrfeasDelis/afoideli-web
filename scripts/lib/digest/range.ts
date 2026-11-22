@@ -259,6 +259,32 @@ function statedThickness(ctx: Context): number | string | null {
   return printedThickness(ctx, "thickness.use", chosen.use);
 }
 
+/** A printed option's or finish's name as the record shows it: with the sidecar's Greek where it lists the name (optionNames, CN-13). */
+export function optionName(ctx: Context, printed: string): string | Words {
+  const greek = ctx.site.optionNames?.[printed];
+  return greek === undefined ? printed : { el: greek, en: printed };
+}
+
+/** Every name the sidecar gives Greek is an option of the collection or a finish of one of its products, as printed. */
+export function checkOptionNames(ctx: Context): void {
+  const { collection, products } = ctx.collected;
+  const printed = new Set([...collection.colours, ...collection.finishes, ...collection.surfaces, ...products.flatMap((product) => product.finishes)].map((entry) => entry.name));
+  for (const name of Object.keys(ctx.site.optionNames ?? {})) {
+    if (!printed.has(name)) refuse(ctx.files.site, `optionNames["${name}"]`, "no option or finish of collected.json is named so");
+  }
+}
+
+/** The record's unknown sentence for the printed names it gives in Greek (of `shown`, when given: a product's finishes). */
+export function optionNamesNote(ctx: Context, shown?: readonly string[]): readonly string[] {
+  const pairs = Object.entries(ctx.site.optionNames ?? {}).filter(([name]) => shown === undefined || shown.includes(name));
+  if (pairs.length === 0) return [];
+  const list = (items: readonly string[]): string => (items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`);
+  const printed = list(pairs.map(([name]) => `«${name}»`));
+  const greek = list(pairs.map(([, el]) => `«${el}»`));
+  const which = pairs.length === 1 ? "name" : "names";
+  return [`On the Greek page the printed finish ${which} ${printed} ${pairs.length === 1 ? "reads" : "read"} ${greek} (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.`];
+}
+
 /** The proved image of an option (its first proof), or none: an unproved tie stays untied. */
 export function provedImage(ctx: Context, name: string): string | null {
   return ctx.site.optionImages.find((entry) => entry.option === name)?.image ?? null;
@@ -297,7 +323,7 @@ export function mapRange(ctx: Context): RangeParts {
       const image = swatches[index] ?? null;
       return {
         id: slugify(name),
-        name,
+        name: optionName(ctx, name),
         swatch: image === null ? null : picturePath(ctx, image),
         status: "documented" as const,
         // A code printed as the option's name (a palette of codes only) is not repeated beside it.

@@ -12,6 +12,7 @@
   ],
   "unknown": [
     "The card is the picture Cielo's collection list links to EJVS; it looks like EJVSK's (the rimless bowl is not visible), so the tie rests on that link.",
+    "On the Greek page the printed finish name «gloss white» reads «Λευκό γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "Wall-hung toilet",
@@ -31,7 +32,10 @@
   "finishes": [
     {
       "id": "gloss-white",
-      "name": "gloss white",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "gloss white"
+      },
       "swatch": "/media/ceramica-cielo/enjoy/finish-gloss-white.webp",
       "status": "documented"
     },

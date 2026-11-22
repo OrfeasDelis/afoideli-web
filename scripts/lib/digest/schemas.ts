@@ -452,6 +452,13 @@ export const SiteSidecarSchema = z.strictObject({
    */
   sizeWords: z.record(NonEmpty, NonEmpty).optional(),
   /**
+   * The Greek of a printed finish or option name that describes it in English (round 17, wave 8, the owner's answer to
+   * CN-13: «Descriptive words in Greek, colour names as printed, as on Itaca»: Ceramica Cielo's «gloss white»): on Greek
+   * pages the collection's option and each product's finish of that name read in Greek, on English pages as printed; a
+   * name not listed (a colour's own name) stays as printed. Opt-in; a name collected.json does not print is refused.
+   */
+  optionNames: z.record(NonEmpty, NonEmpty).optional(),
+  /**
    * Whether the record states its printed sizes as a key fact («Μέγεθος», «Μεγέθη»; default true). False where the band's
    * sizes tab lists the formats by name and the key fact would repeat them as one long line (round 17, wave 6: Impregnati).
    */

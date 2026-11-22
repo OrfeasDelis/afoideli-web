@@ -17,6 +17,7 @@
     "The collection page says the entire range of sanitaryware incorporates Rimless 2.0, while the wall-hung toilet EJVS is listed beside its RIMLESS version EJVSK; the record does not state it.",
     "The 2D/3D downloads are ZIP archives of DWG and 3DS files, not collected; there is no Enjoy catalogue.",
     "No price, stock or delivery data is shown.",
+    "On the Greek page the printed finish name «gloss white» reads «Λευκό γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Ceramica Cielo, Enjoy collection page (en): its first feature line and the first sentence of its introduction, with the designer the page names) and awaits the owner's review."
   ],
   "name": "Enjoy",
@@ -49,7 +50,10 @@
   "colours": [
     {
       "id": "gloss-white",
-      "name": "gloss white",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "gloss white"
+      },
       "swatch": "/media/ceramica-cielo/enjoy/finish-gloss-white.webp",
       "status": "documented"
     },
