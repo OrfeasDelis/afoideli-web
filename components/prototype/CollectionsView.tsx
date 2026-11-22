@@ -86,6 +86,8 @@ export function CollectionsView({ entries, assist }: { readonly entries: readonl
         deck={t("deck")}
       />
       <div className="ad-wrap">
+        {/* The cards' h2 (BR-19), as the category pages title their collections; hidden, since the h1 says it already. */}
+        <h2 className="ad-sr">{common("collections")}</h2>
         <FilterBar
           facets={collectionFacets(entries, locale, { brand: listing("facets.brand"), category: listing("facets.category") })}
           items={items}

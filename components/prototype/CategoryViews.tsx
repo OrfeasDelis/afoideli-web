@@ -132,14 +132,18 @@ export async function TilesView({ sub, locale }: { readonly sub?: string; readon
             </div>
           </div>
         ) : (
-          <FilterBar
-            facets={facets}
-            items={items}
-            grid="collections"
-            countUnit={collections}
-            emptyTitle={t("noEntriesMatch")}
-            visitHref={pageHref("contact", locale)}
-          />
+          <>
+            {/* The cards' h2 (BR-19), as the taps' page titles its collections; hidden, since the h1 says it already. */}
+            <h2 className="ad-sr">{common("collections")}</h2>
+            <FilterBar
+              facets={facets}
+              items={items}
+              grid="collections"
+              countUnit={collections}
+              emptyTitle={t("noEntriesMatch")}
+              visitHref={pageHref("contact", locale)}
+            />
+          </>
         )}
       </div>
     </Page>
@@ -232,7 +236,13 @@ export async function RecordsCategoryView({ id, sub, locale }: { readonly id: st
   const collections = await categoryCollections(id, locale, sub);
   if (sub === undefined && collections.length === 0) return EmptyCategoryView({ id, locale });
   const common = siteTranslator(locale, "site.common");
-  const grid = <div className="ad-grid ad-grid--collections">{collections.map(({ card }, index) => card(index < 3))}</div>;
+  // The cards' h2 (BR-19), as the taps' page titles its collections; hidden, since the h1 says it already.
+  const grid = (
+    <>
+      <h2 className="ad-sr">{common("collections")}</h2>
+      <div className="ad-grid ad-grid--collections">{collections.map(({ card }, index) => card(index < 3))}</div>
+    </>
+  );
   return (
     <Page
       locale={locale}
