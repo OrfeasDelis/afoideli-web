@@ -181,11 +181,36 @@ describe("a technical table", () => {
       columns: ["6 mm", "9 mm"],
       source: { el: "Τεχνικό φύλλο, σελίδα 11", en: "Technical sheet, page 11" },
       rows: [
-        { label: { el: "Τύπος παραγωγής", en: "Production type" }, norm: null, values: [{ el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" }, { el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" }], span: true },
+        { label: { el: "Τύπος παραγωγής", en: "Production type" }, norm: "", values: [{ el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" }, { el: "Λεπτό πορσελανάτο γρες", en: "Fine porcelain stoneware" }], span: true },
         { label: { el: "Απορρόφηση νερού", en: "Water absorption" }, norm: "ISO 10545-3", values: ["0,08%", "0,08%"], span: true },
         { label: { el: "Φορτίο θραύσης", en: "Breaking strength" }, norm: "ISO 10545-4", values: ["1350 N", "2200 N"] },
-        { label: { el: "DCOF", en: "DCOF" }, norm: null, values: [null, "> 0,42"] },
+        { label: { el: "DCOF", en: "DCOF" }, norm: "", values: [null, "> 0,42"] },
       ],
+    });
+  });
+
+  describe("a row's norm (round 17, wave 6)", () => {
+    const unread = (entry: object) =>
+      edited(TECH_SIDECAR, (s) => Object.assign((s as unknown as { technical: object }).technical, { unreadNorms: [{ note: "The sheet prints its norm in a column collected.json does not tie (page 11).", ...entry }] }));
+    const norms = (site: unknown) => Object.fromEntries((tile(TECH_COLLECTED, site, TECH_TEXTS).collection.technical?.rows ?? []).map((row) => [row.label.en, row.norm]));
+
+    it("is \"\" where collected.json prints none (the row named by its printed norm too), a sibling's printed norm where one prints it", () => {
+      expect(norms(TECH_SIDECAR)).toEqual({ "Production type": "", "Water absorption": "ISO 10545-3", "Breaking strength": "ISO 10545-4", DCOF: "" });
+    });
+
+    it("stays null, unknown, where the sidecar names it printed but not read", () => {
+      const site = unread({ label: "Production type" });
+
+      expect(norms(site)["Production type"]).toBeNull();
+      expect(() => CollectionSchema.parse(tile(TECH_COLLECTED, site, TECH_TEXTS).collection)).not.toThrow();
+    });
+
+    it.each([
+      ["a row the table does not hold", { label: "Slip" }, /site\.json: technical\.unreadNorms\[0\]: no row "Slip" matches/],
+      ["a row whose norm is printed, by itself or a row of the same label", { label: "Water absorption", rows: { sheet: ["6 mm"] } }, /site\.json: technical\.unreadNorms\[0\]: "Water absorption" prints its norm "ISO 10545-3"/],
+      ["a row named by its printed norm", { label: "DCOF" }, /site\.json: technical\.unreadNorms\[0\]: "DCOF" is named by its printed norm/],
+    ])("refuses an unread norm of %s", (_, entry, message) => {
+      expect(() => tile(TECH_COLLECTED, unread(entry), TECH_TEXTS)).toThrow(message);
     });
   });
 

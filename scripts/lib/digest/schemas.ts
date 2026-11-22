@@ -156,6 +156,12 @@ const TechnicalMap = z.strictObject({
    * unknown (null), which is a cell no one has read.
    */
   blanks: z.array(z.strictObject({ label: NonEmpty, norm: NonEmpty.optional(), column: NonEmpty, note: NonEmpty })).default([]),
+  /**
+   * Rows whose norm the source prints and no one has read into collected.json, by label (and which rows), with where it is
+   * printed: the norm stays null, unknown. Every other row collected.json prints without a norm prints none, and holds ""
+   * (round 17, wave 6: Glam Luxe's sheets print ISO 10545-2, -4 and -6 beside three rows collected.json does not tie).
+   */
+  unreadNorms: z.array(z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), note: NonEmpty })).default([]),
 });
 
 /** Decors printed with codes: one product of the collection per value of the decor rows' key `by` (a family of decors). */

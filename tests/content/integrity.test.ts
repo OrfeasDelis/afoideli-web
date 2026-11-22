@@ -428,6 +428,15 @@ describe("production gates", () => {
     ]);
   });
 
+  it("accept a technical row whose source prints no norm (\"\"), and refuse a norm no one has read (null), saying how to state it", () => {
+    const none = setIn(live(), COLLECTION, ["technical", "rows", 0, "norm"], "");
+    expect(found(none, production)).toEqual([]);
+
+    const unread = setIn(live(), COLLECTION, ["technical", "rows", 0, "norm"], null);
+    expect(found(unread, production)).toEqual([{ file: COLLECTION, path: "technical.rows[0].norm", rule: "gate-published" }]);
+    expect(messages(unread, production)[0]).toContain('"" where the source prints none');
+  });
+
   it("fail a published record that references a hidden one: a record or a page", () => {
     let files = setIn(live(), "brands/brand-b.json", ["status"], "review");
     files = setIn(files, "pages/moodboard.json", ["status"], "review");

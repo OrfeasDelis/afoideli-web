@@ -2,7 +2,9 @@
 // rows collected.json prints. The sidecar names the columns: each column's heading as printed, the row key that holds its
 // value, and which rows it takes (by the value of another key, such as the sheet of a thickness). Rows that print the same
 // label become one row; their norm is the one they print (a row printed without one takes it from its sibling, two
-// different norms make two rows). A row with no printed label is named by its norm. A row whose values are equal in every
+// different norms make two rows). A row with no printed label is named by its norm. A row that prints no norm holds "" (it
+// is named by its norm, or its source prints none), but where the sidecar names its norm printed and unread, which stays
+// null, unknown (round 17, wave 6). A row whose values are equal in every
 // column spans them. A value the collector read wrong is corrected only with a value the sources print (collected.json, or
 // a collected document's extracted text); a row the record does not show is left out by name, with the reason. Labels take
 // their Greek from the glossary; values are kept as printed unless the glossary gives one exactly. Round 17, wave 6: a
@@ -36,6 +38,8 @@ interface Row {
   readonly data: Readonly<Record<string, unknown>>;
   readonly label: string;
   readonly norm: string | null;
+  /** The row prints no label: its printed norm names it. */
+  readonly namedByNorm: boolean;
 }
 
 const text = (value: unknown): string | null => (typeof value === "string" && value.trim() !== "" ? value : null);
@@ -90,7 +94,8 @@ function readRows(ctx: Context): readonly Row[] {
     .map(({ index, data }) => {
       const entry = data as CollectedTechnicalEntry;
       const label = labelOf(entry) ?? refuse(ctx.files.collected, `collection.technical[${index}]`, "the row prints neither a label nor a norm");
-      return { index, data, label, norm: text(entry.label) === null ? null : text(entry.norm) };
+      const namedByNorm = text(entry.label) === null;
+      return { index, data, label, norm: namedByNorm ? null : text(entry.norm), namedByNorm };
     });
 }
 
@@ -108,6 +113,27 @@ function groupRows(rows: readonly Row[]): readonly Group[] {
     return list.map((group, at) => (at === same ? { ...group, norm: group.norm ?? row.norm, rows: [...group.rows, row] } : group));
   }, []);
   return groups;
+}
+
+/**
+ * The groups whose norm the source prints and no one has read (technical.unreadNorms): their norm stays null, unknown. Each
+ * entry names rows of the table by their printed label (and which rows), none of them named by its norm, in groups that
+ * print no norm.
+ */
+function unreadGroups(ctx: Context, rows: readonly Row[], groups: readonly Group[]): ReadonlySet<Group> {
+  const entries = ctx.site.technical?.unreadNorms ?? [];
+  return new Set(
+    entries.flatMap((entry, at) => {
+      const field = `technical.unreadNorms[${at}]`;
+      const found = rows.filter((row) => row.label === entry.label && matches(row.data, entry.rows));
+      if (found.length === 0) refuse(ctx.files.site, field, `no row "${entry.label}" matches`);
+      if (found.some((row) => row.namedByNorm)) refuse(ctx.files.site, field, `"${entry.label}" is named by its printed norm`);
+      const named = groups.filter((group) => group.rows.some((row) => found.includes(row)));
+      const printed = named.find((group) => group.norm !== null);
+      if (printed !== undefined) refuse(ctx.files.site, field, `"${entry.label}" prints its norm "${printed.norm ?? ""}"`);
+      return named;
+    }),
+  );
 }
 
 /**
@@ -163,7 +189,9 @@ export function mapTechnical(ctx: Context): TechnicalParts | undefined {
   const homeless = rows.find((row) => !map.columns.some((column) => matches(row.data, column.rows) && text(row.data[column.value]) !== null));
   if (homeless !== undefined) refuse(ctx.files.site, "technical.columns", `the row "${homeless.label}" (collection.technical[${homeless.index}]) is in no column`);
   const headings = map.columns.map((column) => headingOf(column.heading));
-  const tableRows = groupRows(rows).map((group): Glossed<TechRow> => {
+  const groups = groupRows(rows);
+  const unread = unreadGroups(ctx, rows, groups);
+  const tableRows = groups.map((group): Glossed<TechRow> => {
     const values = map.columns.map((column, at) => {
       const found = [...new Set(group.rows.filter((row) => matches(row.data, column.rows)).flatMap((row) => text(row.data[column.value]) ?? []))];
       if (found.length > 1) refuse(ctx.files.site, `technical.columns[${at}]`, `"${group.label}" has two values in "${column.heading}": ${listed(found)}`);
@@ -174,7 +202,7 @@ export function mapTechnical(ctx: Context): TechnicalParts | undefined {
     return {
       value: {
         label: typeset({ el: greek(ctx, group.label), en: group.label }),
-        norm: group.norm,
+        norm: group.norm ?? (unread.has(group) ? null : ""),
         values: cells.map((cell) => cell.value),
         ...(span ? { span: true } : {}),
       },

@@ -182,7 +182,12 @@ export const TechTable = z.strictObject({
   rows: z.array(
     z.strictObject({
       label: Localized,
-      norm: z.string().nullable(),
+      /**
+       * The norm the row is measured by, as printed; "" where the source prints none (a row named by its norm, a declaration,
+       * a footnote, a table with no norm column: shown as no norm, published as such); null where the source prints one no
+       * one has read into the record (unknown: «[PLACEHOLDER]» in review, never published). Round 17, wave 6.
+       */
+      norm: z.union([NonEmpty, z.literal("")]).nullable(),
       /** Each column's value: as printed; "" where the source prints the cell blank (shown empty); null where no one has read it (unknown). */
       values: z.array(z.union([Text, z.literal("")]).nullable()),
       span: z.boolean().optional(),
