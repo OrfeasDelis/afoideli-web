@@ -21,6 +21,7 @@ import {
   ShowroomSchema,
   SiteNavigationSchema,
   SiteSettingsSchema,
+  SynonymsSchema,
 } from "../content/schemas/index.ts";
 import { REQUIRED_FILES, SITE_FILES } from "../content/sources/load.ts";
 import * as limits from "./limits.ts";
@@ -40,6 +41,8 @@ const RECORD_SCHEMAS: Readonly<Record<string, z.ZodType>> = {
   settings: SiteSettingsSchema,
   navigation: SiteNavigationSchema,
   redirects: RedirectsSchema,
+  /** The search's synonyms (round 17, wave 8, BR-03): content/site/synonyms.json, optional, which the owner edits. */
+  synonyms: SynonymsSchema,
   categories: CategoriesSchema,
 };
 
@@ -50,6 +53,7 @@ function fileRecords(): Record<string, string> {
     "site/settings.json": "settings",
     "site/navigation.json": "navigation",
     "site/redirects.json": "redirects",
+    "site/synonyms.json": "synonyms",
     "taxonomy/categories.json": "categories",
     ...Object.fromEntries(PAGE_KEYS.map((key) => [`pages/${key}.json`, PAGE_RECORD[key] ?? "page:index"])),
     ...Object.fromEntries(ENTITY_TYPES.map((type) => [`${ENTITY_FOLDERS[type]}/<id>.json`, type])),

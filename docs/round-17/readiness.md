@@ -147,8 +147,11 @@ In order. **Repo** = the repository can ship it (R-45). **Admin** = only the ser
    Size: at least 2 vCPU, 4 GB RAM, 20 GB free disk (measured: one server process 380 to 410 MB, two during a publish
    switch; `node_modules` 751 MB, `.next` 135 MB, optimizer cache up to 500 MB).
 3. **Layout** (Repo script, Admin runs it): releases in their own folders; `content/`, `public/media/`, the agent data
-   folder and the environment file in a shared folder outside every release (R-44 option A). Not verified: that Next.js
-   serves `public/media` through a symlink; check it on staging.
+   folder and the environment file in a shared folder outside every release (R-44 option A). Proven on this machine in
+   wave 8 (CD-04, CD-14; `tests/e2e/agent-publish.spec.ts`): with `content/` and `public/media` links into the shared
+   folder, Next.js serves the photographs through the link, directly and through the image optimizer, and the agent's
+   uploads, publishes and reverts work there. Still to see on staging: the server's own file system and its front proxy,
+   with a release that holds its own copy of the code (the test's release reaches the checkout's code through links).
 4. **Build** (Repo script): `npm ci`, then `npm run build` with the production environment (`SITE_STAGE=production`,
    `DS_PREVIEW=off`, `SITE_URL`, and `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY`, step 7), then `npm run content:check --
    --stage=production`. The same environment must reach the service (R-40 adds the guard): the build reads the shared
@@ -175,8 +178,10 @@ In order. **Repo** = the repository can ship it (R-45). **Admin** = only the ser
    password's and the API's own guards limit no guessing (docs/agent-api.md, Limits).
 9. **Backups** (Repo script, Admin schedules and stores): daily, off-site, of the shared folder (content, media, agent data
    with its publish backups and audit log, environment file); one tested restore; a backup before each release.
-10. **Logs** (Admin): the service's output in the journal, the proxy's logs rotated, `audit.jsonl` rotated monthly by stop,
-    rename, start until R-41 rotates it in code.
+10. **Logs** (Admin): the service's output in the journal, the proxy's logs rotated. The agent API's audit log rotates
+    itself (wave 8, CD-17): when the next line would take `audit.jsonl` past 16 MB it is renamed and a new one begins, and
+    the newest 32 renamed files are kept, about 528 MB in all (`docs/agent-api.md`); no stop, rename and start is needed.
+    The backups of step 9 take it with the agent data.
 11. **Updates** (Repo release script, Admin runs): monthly `npm audit` and Next.js patch releases through a new release;
     operating system updates automatic; Node 24 before April 2027.
 12. **Health and launch** (Repo health check; Admin monitors): an uptime check of `https://<domain>/healthz` every
