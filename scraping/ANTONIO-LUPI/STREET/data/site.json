@@ -114,7 +114,8 @@
         "label": {
           "el": "Κωδικοί",
           "en": "Articles"
-        }
+        },
+        "words": true
       },
       {
         "value": "typeEn",
@@ -228,7 +229,8 @@
     "The marble names of the captions and the H. lines are review notes for when the gallery photographs arrive.",
     "Alt texts written from the two opening photographs as seen (2026-11-21); neither caption names its marble, so no marble name is given.",
     "Column order (the designer's request, 2026-11-21): the articles first, as the pinned column that names each configuration, then the sheet page. The material column is kept although 43 of 44 pages print the same line (page 23 prints «Marble or Moodlight»), and the overflow column although all 44 print «NO»: whether a column the same in every row becomes one line above the table is the designer's and the owner's question.",
-    "Round 17, wave 6 (w5-layouts-fittings.md 6.5): «Σελίδα φύλλου» is the configurations table's last column. The sheet's page is a reference, not a property: on a phone the type now stands beside the articles the region pins."
+    "Round 17, wave 6 (w5-layouts-fittings.md 6.5): «Σελίδα φύλλου» is the configurations table's last column. The sheet's page is a reference, not a property: on a phone the type now stands beside the articles the region pins.",
+    "Round 17, wave 8 (the owner's answer «Yes, the same rule» for Street's «prof.»): «prof.», the Italian «profondità» shortened, which the sheet prints in its Italian and English article lines alike, reads «βάθος» on the Greek page, in the technical table's headings (as every heading takes the site's word list) and in the configurations' article column (words: true); the codes and figures stay as printed, the English page and collected.json keep «prof.». The plan on sheet page 1 is drawn 40 deep, on page 2 47 deep."
   ],
   "glossary": {
     "Solution 1": "Λύση 1",

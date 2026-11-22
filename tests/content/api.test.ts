@@ -284,6 +284,22 @@ describe("collections", () => {
     });
   });
 
+  // Round 17, wave 8 (the owner's «Yes, the same rule» for Street's «prof.»): a cell may be written in both languages, where
+  // the Greek page gives the printed words in Greek; each page reads its own, the English page the printed text.
+  it("gives each page a configuration cell written in both languages in its own language", async () => {
+    let files = setIn(contentFiles("production"), "collections/brand-b-collection-1.json", ["status"], "published");
+    files = setIn(files, "collections/brand-b-collection-1.json", ["configurations"], {
+      source: { el: "Φύλλο", en: "Sheet" },
+      complete: true,
+      columns: [{ key: "article", label: { el: "Κωδικοί", en: "Articles" } }, { key: "overflowEn", label: { el: "Υπερχείλιση", en: "Overflow" } }],
+      rows: [{ cells: { article: { el: "RIVA240 βάθος 40", en: "RIVA240 prof. 40" }, overflowEn: "NO" } }, { cells: { article: "RIVA140", overflowEn: null } }],
+    });
+    for (const [locale, article] of [["el", "RIVA240 βάθος 40"], ["en", "RIVA240 prof. 40"]] as const) {
+      const collection = await production(files).getCollection(locale, "brand-b-collection-1");
+      expect(collection?.configurations?.rows).toEqual([{ cells: { article, overflowEn: "NO" } }, { cells: { article: "RIVA140", overflowEn: null } }]);
+    }
+  });
+
   it("returns null for a slug that names no collection", async () => {
     expect(await review().getCollection("el", "brand-a")).toBeNull();
   });

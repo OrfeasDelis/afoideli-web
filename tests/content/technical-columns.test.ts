@@ -38,11 +38,26 @@ describe("a technical table's column headings", () => {
     expect(en.slice(0, english.length)).toEqual(english);
   });
 
-  it("keep a maker's article designation as printed on both pages (Street's «prof. 40», as its configurations print it)", async () => {
+  // Round 17, wave 8: the owner's «Yes, the same rule» for Street's «prof.», the depth its article lines print: «βάθος» on
+  // the Greek page, in the headings and in the configurations table alike, the codes and figures as printed; the English
+  // page as printed.
+  it("give Street's «prof.» as «βάθος» on its Greek page, in the headings and the configurations alike, and as printed in English", async () => {
     const printed = ["STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40", "STREET2047/STREET1047 prof. 47 + STREET4745/STREET4754/STREET4772 prof. 47"];
+    const greek = printed.map((heading) => heading.replaceAll("prof.", "βάθος"));
+    const el = await getCollection("el", "antonio-lupi-street");
+    const en = await getCollection("en", "antonio-lupi-street");
 
-    expect((await getCollection("el", "antonio-lupi-street"))?.technical?.columns).toEqual(printed);
-    expect((await getCollection("en", "antonio-lupi-street"))?.technical?.columns).toEqual(printed);
+    expect(el?.technical?.columns).toEqual(greek);
+    expect(en?.technical?.columns).toEqual(printed);
+    const articles = (view: typeof el) => (view?.configurations?.rows ?? []).map((row) => row.cells.article ?? "");
+    expect(articles(en).length).toBe(44);
+    for (const [at, article] of articles(en).entries()) {
+      expect(article, `row ${at}`).toMatch(/ prof\. 4[07]/u);
+      expect(articles(el)[at], `row ${at}`).toBe(article.replaceAll("prof.", "βάθος"));
+    }
+    for (const [at, row] of (en?.configurations?.rows ?? []).entries()) {
+      for (const [key, cell] of Object.entries(row.cells)) if (key !== "article") expect(el?.configurations?.rows[at]?.cells[key], `row ${at} ${key}`).toBe(cell);
+    }
   });
 });
 

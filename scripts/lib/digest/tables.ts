@@ -7,10 +7,18 @@ import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import type { Context } from "./context.ts";
 import { refuse } from "./schemas.ts";
-import { checkCopy, printedText, typeset } from "./text.ts";
+import { checkCopy, printedText, textValue, typeset } from "./text.ts";
+import { greekWords } from "./words.ts";
 
 type SiteCollection = z.output<typeof CollectionSchema>;
+type ConfigurationTable = NonNullable<SiteCollection["configurations"]>;
 type Row = Readonly<Record<string, unknown>>;
+
+/** The record's configurations table, and the printed forms whose Greek a column the sidecar marks gives (round 17, wave 8). */
+export interface ConfigurationParts {
+  readonly table: ConfigurationTable;
+  readonly words: readonly string[];
+}
 
 const list = (value: unknown): readonly Row[] => (Array.isArray(value) ? (value as readonly Row[]) : []);
 
@@ -25,7 +33,17 @@ function cell(value: unknown): string | null {
   return null;
 }
 
-export function mapConfigurations(ctx: Context): SiteCollection["configurations"] {
+/**
+ * A cell of a column the sidecar marks `words: true`: the printed text with the site's word list's Greek for the words it
+ * prints, the English the printed text (a plain string where it prints none of them); and the forms it found.
+ */
+function worded(value: string | null): { readonly cell: ConfigurationTable["rows"][number]["cells"][string]; readonly words: readonly string[] } {
+  if (value === null) return { cell: null, words: [] };
+  const glossed = greekWords(value);
+  return { cell: textValue(typeset({ el: glossed.el, en: value })), words: glossed.words };
+}
+
+export function mapConfigurations(ctx: Context): ConfigurationParts | undefined {
   const rows = list((ctx.collected.collection as unknown as Row).configurations);
   const map = ctx.site.configurations;
   if (map === undefined) {
@@ -46,12 +64,27 @@ export function mapConfigurations(ctx: Context): SiteCollection["configurations"
   });
   const shown = (key: string, value: string | null): string | null =>
     value === null ? null : (map.fixes.find((fix) => fix.value === key && fix.printed === value)?.use ?? value);
+  // Round 17, wave 8: a marked column's cells take the word list's Greek; the mark on a column that prints none of its words is refused.
+  const cells = rows.map((row) =>
+    map.columns.map((column) => {
+      const value = shown(column.value, cell(row[column.value]));
+      return { key: column.value, ...(column.words === true ? worded(value) : { cell: value, words: [] }) };
+    }),
+  );
+  map.columns.forEach((column, at) => {
+    if (column.words !== true) return;
+    const found = cells.some((row) => row.some((entry) => entry.key === column.value && entry.words.length > 0));
+    if (!found) refuse(ctx.files.site, `configurations.columns[${at}].words`, `no configuration prints a word of the site's word list under "${column.value}"`);
+  });
   return {
-    source: map.source,
-    complete: map.complete,
-    ...(map.note === undefined ? {} : { note: map.note }),
-    columns: map.columns.map((column) => ({ key: column.value, label: column.label })),
-    rows: rows.map((row) => ({ cells: Object.fromEntries(map.columns.map((column) => [column.value, shown(column.value, cell(row[column.value]))])) })),
+    table: {
+      source: map.source,
+      complete: map.complete,
+      ...(map.note === undefined ? {} : { note: map.note }),
+      columns: map.columns.map((column) => ({ key: column.value, label: column.label })),
+      rows: cells.map((row) => ({ cells: Object.fromEntries(row.map((entry) => [entry.key, entry.cell])) })),
+    },
+    words: [...new Set(cells.flatMap((row) => row.flatMap((entry) => entry.words)))],
   };
 }
 

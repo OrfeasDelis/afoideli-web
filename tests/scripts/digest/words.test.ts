@@ -44,6 +44,8 @@ describe("the site's word list", () => {
     ["RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM · FLEXIBLE PANELS 3000 (GRAIN DIRECTION) × 1200 MM", "Άκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 1200 MM · Εύκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 1200 MM", ["RIGID PANELS", "GRAIN DIRECTION", "FLEXIBLE PANELS"]],
     ["SHEETS 3130 (GRAIN DIRECTION) × 600 MM", "Φύλλα 3130 (κατεύθυνση νερών) × 600 MM", ["SHEETS", "GRAIN DIRECTION"]],
     ["18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)", "18 mm (3 κενό + 15 πλήρες) / (3 κενό + 15 πλήρες)", ["vuoto", "pieno", "empty", "full"]],
+    // Round 17, wave 8: the owner's «Yes, the same rule» for Street's «prof.», the depth its article lines print.
+    ["STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40", "STREET2040/STREET1040 βάθος 40 + STREET4045/STREET4054/STREET4072 βάθος 40", ["prof."]],
   ])("gives «%s» the Greek of its words only: «%s»", (printed, greek, words) => {
     const result = greekWords(printed);
 
@@ -62,7 +64,8 @@ describe("the site's word list", () => {
     ["an abbreviation whose meaning the sheet does not print («Sp»), and «min», kept as printed", "Sp> 7,5 min 1100"],
     ["the pendulum's slider, a name", "PTV > 36 (slider 96)"],
     ["a norm", "METODO BCRA"],
-    ["a maker's article designation", "STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40"],
+    ["a maker's article codes", "STREET2040/STREET1040 + STREET4045/STREET4054/STREET4072"],
+    ["«prof.» in other capitals than printed, or inside another word (Street's assembly manual's «PROF. 47», «professional»)", "ART. STREET24754 PROF. 47, professional"],
   ])("leaves %s as printed", (_, printed) => {
     expect(greekWords(printed)).toEqual({ el: printed, words: [] });
   });

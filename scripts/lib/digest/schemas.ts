@@ -335,13 +335,17 @@ export const SiteSidecarSchema = z.strictObject({
   media: z.strictObject({ card: Picture, hero: Picture.optional(), portraits: z.tuple([Picture, Picture]).optional(), wide: Picture.optional() }),
   downloads: z.array(z.strictObject({ document: NonEmpty, label: Copy })).default([]),
   technical: TechnicalMap.optional(),
-  /** The configurations collected.json prints (Street's sheet): the columns shown, by the row key holding each value, and whether every row has been read. */
+  /**
+   * The configurations collected.json prints (Street's sheet): the columns shown, by the row key holding each value, and
+   * whether every row has been read. A column marked `words: true` (round 17, wave 8: the owner's «Yes, the same rule» for
+   * Street's «prof.») gives its cells the site's word list's Greek on Greek pages, figures and codes as printed.
+   */
   configurations: z
     .strictObject({
       source: Copy,
       complete: z.boolean(),
       note: Copy.optional(),
-      columns: z.array(z.strictObject({ value: NonEmpty, label: Copy })).min(1, { error: "names at least one column" }),
+      columns: z.array(z.strictObject({ value: NonEmpty, label: Copy, words: z.literal(true).optional() })).min(1, { error: "names at least one column" }),
       /**
        * A cell the maker misprinted («WHITINN WALLS»), shown as the maker's own words printed under the same column on
        * another row («WITHIN WALLS»); the note, saying which pages print what, goes to the record's unknown.

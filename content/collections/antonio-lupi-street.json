@@ -54,7 +54,9 @@
     "Antonio Lupi's 135 gallery photographs are not on file: the product page prints them under a path Antonio Lupi's robots.txt closes to AI agents, so they wait until the owner obtains them from Antonio Lupi. The record shows its two opening photographs, which are on file.",
     "Sheet pages 25 and 26 print the English fitting «WHITINN WALLS» under «IN NICCHIA»; the table shows «WITHIN WALLS», which the sheet prints under «IN NICCHIA» on pages 1 to 4, 9 to 12, 17, 18, 21, 22, 33, 34 and 37 to 40.",
     "Sheet pages 27 and 28 print the English fitting «WHITIN WALLS» under «IN NICCHIA»; the table shows «WITHIN WALLS», which the sheet prints under «IN NICCHIA» on the other niche pages.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (Antonio Lupi, Street product page (en): its first paragraph's last two sentences, shortened, without «perfect», «sophisticated and elegant aesthetic» and «material excellence») and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (Antonio Lupi, Street product page (en): its first paragraph's last two sentences, shortened, without «perfect», «sophisticated and elegant aesthetic» and «material excellence») and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «prof.» as «βάθος», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the configurations table gives the printed words «prof.» as «βάθος», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review."
   ],
   "name": "Street",
   "brand": "antonio-lupi",
@@ -147,8 +149,14 @@
   },
   "technical": {
     "columns": [
-      "STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40",
-      "STREET2047/STREET1047 prof. 47 + STREET4745/STREET4754/STREET4772 prof. 47"
+      {
+        "el": "STREET2040/STREET1040 βάθος 40 + STREET4045/STREET4054/STREET4072 βάθος 40",
+        "en": "STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40"
+      },
+      {
+        "el": "STREET2047/STREET1047 βάθος 47 + STREET4745/STREET4754/STREET4772 βάθος 47",
+        "en": "STREET2047/STREET1047 prof. 47 + STREET4745/STREET4754/STREET4772 prof. 47"
+      }
     ],
     "source": {
       "el": "Antonio Lupi, τεχνικό φύλλο Street, σελίδες 45 και 46: οπές μπαταρίας (TAP HOLES) των πάγκων με πλάτη, σχεδιασμένες σε βάθος 40 και 47",
@@ -314,7 +322,10 @@
     "rows": [
       {
         "cells": {
-          "article": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "article": {
+            "el": "STREET240 βάθος 40 + STREET4045/STREET4054 βάθος 40",
+            "en": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40"
+          },
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
@@ -326,7 +337,10 @@
       },
       {
         "cells": {
-          "article": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "article": {
+            "el": "STREET247 βάθος 47 + STREET4745/STREET4754 βάθος 47",
+            "en": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47"
+          },
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
@@ -338,7 +352,10 @@
       },
       {
         "cells": {
-          "article": "STREET240 prof. 40 + STREET4072 prof. 40",
+          "article": {
+            "el": "STREET240 βάθος 40 + STREET4072 βάθος 40",
+            "en": "STREET240 prof. 40 + STREET4072 prof. 40"
+          },
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
@@ -350,7 +367,10 @@
       },
       {
         "cells": {
-          "article": "STREET247 prof. 47 + STREET4772 prof. 47",
+          "article": {
+            "el": "STREET247 βάθος 47 + STREET4772 βάθος 47",
+            "en": "STREET247 prof. 47 + STREET4772 prof. 47"
+          },
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
@@ -362,7 +382,10 @@
       },
       {
         "cells": {
-          "article": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "article": {
+            "el": "STREET140 βάθος 40 + STREET4045/STREET4054 βάθος 40",
+            "en": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40"
+          },
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
@@ -374,7 +397,10 @@
       },
       {
         "cells": {
-          "article": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "article": {
+            "el": "STREET147 βάθος 47 + STREET4745/STREET4754 βάθος 47",
+            "en": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47"
+          },
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
@@ -386,7 +412,10 @@
       },
       {
         "cells": {
-          "article": "STREET140 prof. 40 + STREET4072 prof. 40",
+          "article": {
+            "el": "STREET140 βάθος 40 + STREET4072 βάθος 40",
+            "en": "STREET140 prof. 40 + STREET4072 prof. 40"
+          },
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
@@ -398,7 +427,10 @@
       },
       {
         "cells": {
-          "article": "STREET147 prof. 47 + STREET4772 prof. 47",
+          "article": {
+            "el": "STREET147 βάθος 47 + STREET4772 βάθος 47",
+            "en": "STREET147 prof. 47 + STREET4772 prof. 47"
+          },
           "typeEn": "OFF CENTER SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
@@ -410,7 +442,10 @@
       },
       {
         "cells": {
-          "article": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "article": {
+            "el": "STREET240 βάθος 40 + STREET4045/STREET4054 βάθος 40",
+            "en": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40"
+          },
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -422,7 +457,10 @@
       },
       {
         "cells": {
-          "article": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "article": {
+            "el": "STREET247 βάθος 47 + STREET4745/STREET4754 βάθος 47",
+            "en": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47"
+          },
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -434,7 +472,10 @@
       },
       {
         "cells": {
-          "article": "STREET240 prof. 40 + STREET4072 prof. 40",
+          "article": {
+            "el": "STREET240 βάθος 40 + STREET4072 βάθος 40",
+            "en": "STREET240 prof. 40 + STREET4072 prof. 40"
+          },
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -446,7 +487,10 @@
       },
       {
         "cells": {
-          "article": "STREET247 prof. 47 + STREET4772 prof. 47",
+          "article": {
+            "el": "STREET247 βάθος 47 + STREET4772 βάθος 47",
+            "en": "STREET247 prof. 47 + STREET4772 prof. 47"
+          },
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -458,7 +502,10 @@
       },
       {
         "cells": {
-          "article": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "article": {
+            "el": "STREET140 βάθος 40 + STREET4045/STREET4054 βάθος 40",
+            "en": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40"
+          },
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -470,7 +517,10 @@
       },
       {
         "cells": {
-          "article": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "article": {
+            "el": "STREET147 βάθος 47 + STREET4745/STREET4754 βάθος 47",
+            "en": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47"
+          },
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -482,7 +532,10 @@
       },
       {
         "cells": {
-          "article": "STREET140 prof. 40 + STREET4072 prof. 40",
+          "article": {
+            "el": "STREET140 βάθος 40 + STREET4072 βάθος 40",
+            "en": "STREET140 prof. 40 + STREET4072 prof. 40"
+          },
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -494,7 +547,10 @@
       },
       {
         "cells": {
-          "article": "STREET147 prof. 47 + STREET4772 prof. 47",
+          "article": {
+            "el": "STREET147 βάθος 47 + STREET4772 βάθος 47",
+            "en": "STREET147 prof. 47 + STREET4772 prof. 47"
+          },
           "typeEn": "CENTERED SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -506,7 +562,10 @@
       },
       {
         "cells": {
-          "article": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47",
+          "article": {
+            "el": "STREET447 βάθος 47 + STREET24745/STREET24754 βάθος 47",
+            "en": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47"
+          },
           "typeEn": "OFF CENTER SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
@@ -518,7 +577,10 @@
       },
       {
         "cells": {
-          "article": "STREET447 prof. 47 + STREET24772 prof. 47",
+          "article": {
+            "el": "STREET447 βάθος 47 + STREET24772 βάθος 47",
+            "en": "STREET447 prof. 47 + STREET24772 prof. 47"
+          },
           "typeEn": "OFF CENTER SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": "Left version",
@@ -530,7 +592,10 @@
       },
       {
         "cells": {
-          "article": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47",
+          "article": {
+            "el": "STREET347 βάθος 47 + STREET24745/STREET24754 βάθος 47",
+            "en": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47"
+          },
           "typeEn": "OFF CENTER SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
@@ -542,7 +607,10 @@
       },
       {
         "cells": {
-          "article": "STREET347 prof. 47 + STREET24772 prof. 47",
+          "article": {
+            "el": "STREET347 βάθος 47 + STREET24772 βάθος 47",
+            "en": "STREET347 prof. 47 + STREET24772 prof. 47"
+          },
           "typeEn": "OFF CENTER SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": "Left version",
@@ -554,7 +622,10 @@
       },
       {
         "cells": {
-          "article": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47",
+          "article": {
+            "el": "STREET447 βάθος 47 + STREET24745/STREET24754 βάθος 47",
+            "en": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47"
+          },
           "typeEn": "CENTERED SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -566,7 +637,10 @@
       },
       {
         "cells": {
-          "article": "STREET447 prof. 47 + STREET24772 prof. 47",
+          "article": {
+            "el": "STREET447 βάθος 47 + STREET24772 βάθος 47",
+            "en": "STREET447 prof. 47 + STREET24772 prof. 47"
+          },
           "typeEn": "CENTERED SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -578,7 +652,10 @@
       },
       {
         "cells": {
-          "article": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47",
+          "article": {
+            "el": "STREET347 βάθος 47 + STREET24745/STREET24754 βάθος 47",
+            "en": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47"
+          },
           "typeEn": "CENTERED SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -590,7 +667,10 @@
       },
       {
         "cells": {
-          "article": "STREET347 prof. 47 + STREET24772 prof. 47",
+          "article": {
+            "el": "STREET347 βάθος 47 + STREET24772 βάθος 47",
+            "en": "STREET347 prof. 47 + STREET24772 prof. 47"
+          },
           "typeEn": "CENTERED SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -602,7 +682,10 @@
       },
       {
         "cells": {
-          "article": "STREET240 prof. 40 + N°2 STREET4045/STREET4054 prof. 40",
+          "article": {
+            "el": "STREET240 βάθος 40 + N°2 STREET4045/STREET4054 βάθος 40",
+            "en": "STREET240 prof. 40 + N°2 STREET4045/STREET4054 prof. 40"
+          },
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -614,7 +697,10 @@
       },
       {
         "cells": {
-          "article": "STREET247 prof. 47 + N°2 STREET4745/STREET4754 prof. 47",
+          "article": {
+            "el": "STREET247 βάθος 47 + N°2 STREET4745/STREET4754 βάθος 47",
+            "en": "STREET247 prof. 47 + N°2 STREET4745/STREET4754 prof. 47"
+          },
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -626,7 +712,10 @@
       },
       {
         "cells": {
-          "article": "STREET240 prof. 40 + N°2 STREET4072 prof. 40",
+          "article": {
+            "el": "STREET240 βάθος 40 + N°2 STREET4072 βάθος 40",
+            "en": "STREET240 prof. 40 + N°2 STREET4072 prof. 40"
+          },
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -638,7 +727,10 @@
       },
       {
         "cells": {
-          "article": "STREET247 prof. 47 + N°2 STREET4772 prof. 47",
+          "article": {
+            "el": "STREET247 βάθος 47 + N°2 STREET4772 βάθος 47",
+            "en": "STREET247 prof. 47 + N°2 STREET4772 prof. 47"
+          },
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -650,7 +742,10 @@
       },
       {
         "cells": {
-          "article": "STREET140 prof. 40 + N°2 STREET4045/STREET4054 prof. 40",
+          "article": {
+            "el": "STREET140 βάθος 40 + N°2 STREET4045/STREET4054 βάθος 40",
+            "en": "STREET140 prof. 40 + N°2 STREET4045/STREET4054 prof. 40"
+          },
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -662,7 +757,10 @@
       },
       {
         "cells": {
-          "article": "STREET147 prof. 47 + N°2 STREET4745/STREET4754 prof. 47",
+          "article": {
+            "el": "STREET147 βάθος 47 + N°2 STREET4745/STREET4754 βάθος 47",
+            "en": "STREET147 prof. 47 + N°2 STREET4745/STREET4754 prof. 47"
+          },
           "typeEn": "DOUBLE SINK",
           "fittingEn": "TOP WITH CLOSED SIDES",
           "versionEn": null,
@@ -674,7 +772,10 @@
       },
       {
         "cells": {
-          "article": "STREET140 prof. 40 + N°2 STREET4072 prof. 40",
+          "article": {
+            "el": "STREET140 βάθος 40 + N°2 STREET4072 βάθος 40",
+            "en": "STREET140 prof. 40 + N°2 STREET4072 prof. 40"
+          },
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -686,7 +787,10 @@
       },
       {
         "cells": {
-          "article": "STREET147 prof. 47 + N°2 STREET4772 prof. 47",
+          "article": {
+            "el": "STREET147 βάθος 47 + N°2 STREET4772 βάθος 47",
+            "en": "STREET147 prof. 47 + N°2 STREET4772 prof. 47"
+          },
           "typeEn": "DOUBLE SINK",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -698,7 +802,10 @@
       },
       {
         "cells": {
-          "article": "STREET447 prof. 47 + N°2 STREET24745/STREET24754 prof. 47",
+          "article": {
+            "el": "STREET447 βάθος 47 + N°2 STREET24745/STREET24754 βάθος 47",
+            "en": "STREET447 prof. 47 + N°2 STREET24745/STREET24754 prof. 47"
+          },
           "typeEn": "DOUBLE SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -710,7 +817,10 @@
       },
       {
         "cells": {
-          "article": "STREET447 prof. 47 + N°2 STREET24772 prof. 47",
+          "article": {
+            "el": "STREET447 βάθος 47 + N°2 STREET24772 βάθος 47",
+            "en": "STREET447 prof. 47 + N°2 STREET24772 prof. 47"
+          },
           "typeEn": "DOUBLE SINK WITH CANAL",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -722,7 +832,10 @@
       },
       {
         "cells": {
-          "article": "STREET347 prof. 47 + N°2 STREET24745/STREET24754 prof. 47",
+          "article": {
+            "el": "STREET347 βάθος 47 + N°2 STREET24745/STREET24754 βάθος 47",
+            "en": "STREET347 prof. 47 + N°2 STREET24745/STREET24754 prof. 47"
+          },
           "typeEn": "DOUBLE SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -734,7 +847,10 @@
       },
       {
         "cells": {
-          "article": "STREET347 prof. 47 + N°2 STREET24772 prof. 47",
+          "article": {
+            "el": "STREET347 βάθος 47 + N°2 STREET24772 βάθος 47",
+            "en": "STREET347 prof. 47 + N°2 STREET24772 prof. 47"
+          },
           "typeEn": "DOUBLE SINK WITH CANAL",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -746,7 +862,10 @@
       },
       {
         "cells": {
-          "article": "STREET2040 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "article": {
+            "el": "STREET2040 βάθος 40 + STREET4045/STREET4054 βάθος 40",
+            "en": "STREET2040 prof. 40 + STREET4045/STREET4054 prof. 40"
+          },
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -758,7 +877,10 @@
       },
       {
         "cells": {
-          "article": "STREET2047 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "article": {
+            "el": "STREET2047 βάθος 47 + STREET4745/STREET4754 βάθος 47",
+            "en": "STREET2047 prof. 47 + STREET4745/STREET4754 prof. 47"
+          },
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -770,7 +892,10 @@
       },
       {
         "cells": {
-          "article": "STREET2040 prof. 40 + STREET4072 prof. 40",
+          "article": {
+            "el": "STREET2040 βάθος 40 + STREET4072 βάθος 40",
+            "en": "STREET2040 prof. 40 + STREET4072 prof. 40"
+          },
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -782,7 +907,10 @@
       },
       {
         "cells": {
-          "article": "STREET2047 prof. 47 + STREET4772 prof. 47",
+          "article": {
+            "el": "STREET2047 βάθος 47 + STREET4772 βάθος 47",
+            "en": "STREET2047 prof. 47 + STREET4772 prof. 47"
+          },
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITHIN WALLS",
           "versionEn": null,
@@ -794,7 +922,10 @@
       },
       {
         "cells": {
-          "article": "STREET1040 prof. 40 + STREET4045/STREET4054 prof. 40",
+          "article": {
+            "el": "STREET1040 βάθος 40 + STREET4045/STREET4054 βάθος 40",
+            "en": "STREET1040 prof. 40 + STREET4045/STREET4054 prof. 40"
+          },
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -806,7 +937,10 @@
       },
       {
         "cells": {
-          "article": "STREET1047 prof. 47 + STREET4745/STREET4754 prof. 47",
+          "article": {
+            "el": "STREET1047 βάθος 47 + STREET4745/STREET4754 βάθος 47",
+            "en": "STREET1047 prof. 47 + STREET4745/STREET4754 prof. 47"
+          },
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -818,7 +952,10 @@
       },
       {
         "cells": {
-          "article": "STREET1040 prof. 40 + STREET4072 prof. 40",
+          "article": {
+            "el": "STREET1040 βάθος 40 + STREET4072 βάθος 40",
+            "en": "STREET1040 prof. 40 + STREET4072 prof. 40"
+          },
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,
@@ -830,7 +967,10 @@
       },
       {
         "cells": {
-          "article": "STREET1047 prof. 47 + STREET4772 prof. 47",
+          "article": {
+            "el": "STREET1047 βάθος 47 + STREET4772 βάθος 47",
+            "en": "STREET1047 prof. 47 + STREET4772 prof. 47"
+          },
           "typeEn": "TOP WITH BACKSPLASH",
           "fittingEn": "WITH CLOSED SIDES",
           "versionEn": null,

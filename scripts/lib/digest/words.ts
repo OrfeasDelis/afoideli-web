@@ -86,6 +86,11 @@ export const SITE_WORDS: readonly SiteWord[] = [
     where: "4Design's technical sheets, mill spacing: «18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)», the solid width left between two grooves; «κενό» and «πλήρες» are the Greek pair for void and solid.",
   },
   {
+    printed: ["prof."],
+    el: "βάθος",
+    where: "Antonio Lupi Street's technical sheet (street_st_web), on every configuration page, in the Italian «Articolo:» and the English «Article:» line alike: «STREET240 prof. 40 + STREET4045/STREET4054 prof. 40», the Italian «profondità» shortened; the plan drawn on the same page is 40 deep on page 1 («prof. 40») and 47 deep on page 2 («prof. 47»), and the tap holes' pages 45 and 46 head their columns the same way (round 17, wave 8: the owner's answer «Yes, the same rule» for Street's «prof.»).",
+  },
+  {
     printed: ["width"],
     el: "πλάτος",
     where: "Original Parquet Impregnati: its sizes print «width 190 mm. – length 1.900 mm**» (the English page and the sheet), the width of a plank (round 17, wave 6).",
