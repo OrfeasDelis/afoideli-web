@@ -14,6 +14,7 @@
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 4 codes by width as printed above each drawing (61 · 71 · 101 · 121; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
     "Its sheet prints T249060 under both «61» and «101» and T249080 under both «71» and «121» (page 2), while its lower drawings are labelled 61, 81, 101 and 121: the codes by width contradict each other.",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "flags": [
@@ -24,8 +25,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΓΥΑΛΙΣΤΕΡΟΣ ΝΙΠΤΗΡΑΣ",
-    "en": "INTEGRATED WASHBASIN GLOSSY"
+    "el": "Ενσωματωμένος γυαλιστερός νιπτήρας",
+    "en": "Integrated washbasin glossy"
   },
   "summary": null,
   "formats": [],

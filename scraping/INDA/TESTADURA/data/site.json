@@ -71,6 +71,76 @@
     "imageMode": "isolated",
     "slugPrefix": "inda-testadura",
     "finishSamples": true,
+    "typeLines": {
+      "INTEGRATED WASHBASIN GLOSSYOR MATTE CERAMIC": {
+        "el": "Ενσωματωμένος νιπτήρας από γυαλιστερό ή ματ κεραμικό",
+        "en": "Integrated washbasin glossy or matte ceramic"
+      },
+      "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN": {
+        "el": "Ενσωματωμένος νιπτήρας από γυαλιστερό λευκό mineralguss",
+        "en": "Integrated glossy white mineralguss basin"
+      },
+      "HIGH-PRESSURE LAMINATE (HPL) TOP WITH INTEGRATED MATT CERAMIC BASIN": {
+        "el": "Πάγκος από HPL με ενσωματωμένο νιπτήρα από ματ κεραμικό",
+        "en": "High-pressure laminate (HPL) top with integrated matt ceramic basin"
+      },
+      "INTEGRATED WASHBASIN WHITE MINERAL MARBLE": {
+        "el": "Ενσωματωμένος νιπτήρας από λευκό mineral marble",
+        "en": "Integrated washbasin white mineral marble"
+      },
+      "QUARTZ AGGLOMERATE BASIN": {
+        "el": "Νιπτήρας από συμπιεσμένο χαλαζία",
+        "en": "Quartz agglomerate basin"
+      },
+      "INTEGRATED WASHBASIN GLASS": {
+        "el": "Ενσωματωμένος γυάλινος νιπτήρας",
+        "en": "Integrated washbasin glass"
+      },
+      "INTEGRATED WASHBASIN IN SOLID SURFACE": {
+        "el": "Ενσωματωμένος νιπτήρας από solid surface",
+        "en": "Integrated washbasin in solid surface"
+      },
+      "INTEGRATED WASHBASIN GLOSSY": {
+        "el": "Ενσωματωμένος γυαλιστερός νιπτήρας",
+        "en": "Integrated washbasin glossy"
+      },
+      "INTEGRATED WASHBASIN GRES": {
+        "el": "Ενσωματωμένος νιπτήρας από gres",
+        "en": "Integrated washbasin gres"
+      },
+      "INTEGRATED WHITE BASIN": {
+        "el": "Ενσωματωμένος λευκός νιπτήρας",
+        "en": "Integrated white basin"
+      },
+      "INTEGRATED WASHBASIN WHITE": {
+        "el": "Ενσωματωμένος λευκός νιπτήρας",
+        "en": "Integrated washbasin white"
+      },
+      "INTEGRATED WASHBASIN GLOSSY CERAMICS": {
+        "el": "Ενσωματωμένος νιπτήρας από γυαλιστερό κεραμικό",
+        "en": "Integrated washbasin glossy ceramics"
+      },
+      "INTEGRATED WASHBASIN GLOSSY CERAMIC": {
+        "el": "Ενσωματωμένος νιπτήρας από γυαλιστερό κεραμικό",
+        "en": "Integrated washbasin glossy ceramic"
+      },
+      "INTEGRATED WASHBASIN CERAMIC": {
+        "el": "Ενσωματωμένος κεραμικός νιπτήρας",
+        "en": "Integrated washbasin ceramic"
+      },
+      "INTEGRATED WASHBASIN IN MINERAL MARBLE GLOSSY OR MATT": {
+        "el": "Ενσωματωμένος νιπτήρας από mineral marble, γυαλιστερός ή ματ",
+        "en": "Integrated washbasin in mineral marble glossy or matt"
+      },
+      "INTEGRATED WASHBASIN WHITE CERAMIC": {
+        "el": "Ενσωματωμένος νιπτήρας από λευκό κεραμικό",
+        "en": "Integrated washbasin white ceramic"
+      },
+      "INTEGRATED WHITE CERAMIC WASHBASIN": {
+        "el": "Ενσωματωμένος νιπτήρας από λευκό κεραμικό",
+        "en": "Integrated white ceramic washbasin"
+      }
+    },
     "items": {
       "ALICUDI": {
         "slug": "alicudi",
@@ -1171,6 +1241,7 @@
     "Built by /tmp/r17/build/w5/testadura.py in wave 5, before any picture or PDF was on this machine; on 2026-11-21 the Records track read the 19 sheets on their rendered pages, viewed the 149 pictures and wrote the alt texts from them (/tmp/r17b/scripts/testadura_sheets.py, testadura_site.py).",
     "Image mode isolated: every washbasin's first picture is a render on a light ground; its room photographs follow in its gallery.",
     "Tiziano Bianco's flag is cleared: its sheet prints both the glossy and the matt version (its unknown says how). Creta, Kona, Panarea 45 and Panarea 50 are flagged: their sheets say they are for other Inda models only.",
-    "Round 17, wave 6 (w5-layouts-fittings.md 6.1): products.finishSamples. Each washbasin finish's own picture (finishImages) is Inda's 512×512 sample of the material, which collected.json marks as a swatch: the digest gives it to the finish as its swatch too, so the collection page's cells show the finishes as dots with their samples, and the finish keeps it as its picture for the product's page."
+    "Round 17, wave 6 (w5-layouts-fittings.md 6.1): products.finishSamples. Each washbasin finish's own picture (finishImages) is Inda's 512×512 sample of the material, which collected.json marks as a swatch: the digest gives it to the finish as its swatch too, so the collection page's cells show the finishes as dots with their samples, and the finish keeps it as its picture for the product's page.",
+    "typeLines (round 17, wave 8, the owner's answer «Yes, the same rule» for Testadura's type lines in capitals): each printed type line in sentence case in both languages, the Greek from the glossary's capitals; HPL and the material names Inda writes in Latin letters (mineralguss, mineral marble, solid surface, gres) stay Latin, in lower case as Inda's own running text writes «in mineralguss opaco»; «GLOSSYOR», printed as one word, is read «glossy or» (the same letters)."
   ]
 }

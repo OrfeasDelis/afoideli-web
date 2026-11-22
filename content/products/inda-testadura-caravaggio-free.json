@@ -16,6 +16,7 @@
     "The series page's card names this washbasin «CARAVAGGIO» and links to this page, titled «CARAVAGGIO FREE»; its sheet prints «CARAVAGGIO» on pages 1 and 2 and «CARAVAGGIO FREE» on page 3, and says nothing of the difference. The page's name is used.",
     "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 64 made-to-measure codes by width range («Dim. cm») and depth (P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
     "The quartz finishes' codes (QZ 001 to QZ 006) come from the sheet's combination table (page 3), which pairs each quartz top with a basin colour (Bianco, Seta, Nero, Terra di luna); the pairs are not shown.",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "CARAVAGGIO FREE",
@@ -23,8 +24,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΝΙΠΤΗΡΑΣ ΑΠΟ ΣΥΜΠΙΕΣΜΕΝΟ ΧΑΛΑΖΙΑ",
-    "en": "QUARTZ AGGLOMERATE BASIN"
+    "el": "Νιπτήρας από συμπιεσμένο χαλαζία",
+    "en": "Quartz agglomerate basin"
   },
   "summary": null,
   "formats": [],

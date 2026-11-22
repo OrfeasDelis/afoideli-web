@@ -14,6 +14,7 @@
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Its page prints no technical sheet.",
     "No code, size or dimension is printed for it: its page prints no technical sheet.",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "GIOTTO BIANCO",
@@ -21,8 +22,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ ΛΕΥΚΟ MINERALGUSS",
-    "en": "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN"
+    "el": "Ενσωματωμένος νιπτήρας από γυαλιστερό λευκό mineralguss",
+    "en": "Integrated glossy white mineralguss basin"
   },
   "summary": null,
   "formats": [],

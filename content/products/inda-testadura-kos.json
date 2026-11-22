@@ -14,6 +14,7 @@
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Its technical sheet (2 pages, read on the rendered pages on 2026-11-21) prints 3 codes by width as printed above each drawing (81 · 101; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
     "Its sheet prints «101» above the drawing of code V004414 (page 2, right half) while its own note says «Basin L 121 code V004414».",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "KOS",
@@ -21,8 +22,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ ΚΕΡΑΜΙΚΟ",
-    "en": "INTEGRATED WASHBASIN GLOSSY CERAMICS"
+    "el": "Ενσωματωμένος νιπτήρας από γυαλιστερό κεραμικό",
+    "en": "Integrated washbasin glossy ceramics"
   },
   "summary": null,
   "formats": [],

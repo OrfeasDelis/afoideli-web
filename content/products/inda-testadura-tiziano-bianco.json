@@ -16,6 +16,7 @@
     "The page was served in an Italian fallback: its finish names are Italian and its finish tiles show no swatch; its type line is the English its technical sheet prints beside the page's Italian line («LAVABO INTEGRATO IN MINERALGUSS BIANCO LUCIDO»); to be read again.",
     "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 226 made-to-measure codes by width range («Dim. cm») and depth (P 40, P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
     "Its sheet settles the page's glossy type line against its matt finish: it prints a glossy white Mineralguss version (page 2, «INTEGRATED GLOSSY WHITE MINERALGUSS BASIN», codes …M0 to …MI) and a matt white Solid Surface version (page 3, «INTEGRATED WASHBASIN WHITE SOLID SURFACE», «matt finish», codes …S0 to …SI), under the cover's «Glossy or matt mineral marble»; Inda names Solid Surface «mineral marble» on Mantegna's sheet too. The page shows the glossy type line and the matt finish as printed; the glossy finish is printed only on the sheet.",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "TIZIANO BIANCO",
@@ -23,8 +24,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΝΙΠΤΗΡΑΣ ΑΠΟ ΓΥΑΛΙΣΤΕΡΟ ΛΕΥΚΟ MINERALGUSS",
-    "en": "INTEGRATED GLOSSY WHITE MINERALGUSS BASIN"
+    "el": "Ενσωματωμένος νιπτήρας από γυαλιστερό λευκό mineralguss",
+    "en": "Integrated glossy white mineralguss basin"
   },
   "summary": null,
   "formats": [],

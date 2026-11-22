@@ -15,6 +15,7 @@
     "This washbasin's page was read through a proxy mode the reading tool switched to by itself; its downloaded technical sheet confirms its name, its type line word for word and its five named finishes (Geo, Yule, Calacatta, Fenix® bianco, and the Bianco basin), so they are no longer provisional.",
     "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 51 made-to-measure codes by width range («Dim. cm») and depth (P 45, P 50, P 54). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
     "The HPL finishes' codes (HP 195, HP 192, HP 182, HP 196) come from the sheet's combination table (page 3), which pairs Geo with a Travertino basin, Yule with Carparo, Calacatta and Fenix® bianco with Bianco. The page's two unnamed tiles are likely the Travertino and Carparo basins, which its cover names; no label ties them, so they stay out.",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "LEONARDO FUSION",
@@ -22,8 +23,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΠΑΓΚΟΣ ΑΠΟ HPL ΜΕ ΕΝΣΩΜΑΤΩΜΕΝΟ ΝΙΠΤΗΡΑ ΑΠΟ ΜΑΤ ΚΕΡΑΜΙΚΟ",
-    "en": "HIGH-PRESSURE LAMINATE (HPL) TOP WITH INTEGRATED MATT CERAMIC BASIN"
+    "el": "Πάγκος από HPL με ενσωματωμένο νιπτήρα από ματ κεραμικό",
+    "en": "High-pressure laminate (HPL) top with integrated matt ceramic basin"
   },
   "summary": null,
   "formats": [],

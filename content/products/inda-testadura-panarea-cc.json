@@ -13,6 +13,7 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Its technical sheet (3 pages, read on the rendered pages on 2026-11-21) prints 20 codes by width as printed above each drawing (61 · 91 · 120 · 71 · 81 · 101 · 121 · 141; no unit printed beside them). They are kept as printed in collected.json; the product page has no place for a code table yet, so no code or size is shown.",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "PANAREA CC",
@@ -20,8 +21,8 @@
   "collection": "inda-testadura",
   "category": "furniture",
   "type": {
-    "el": "ΕΝΣΩΜΑΤΩΜΕΝΟΣ ΚΕΡΑΜΙΚΟΣ ΝΙΠΤΗΡΑΣ",
-    "en": "INTEGRATED WASHBASIN CERAMIC"
+    "el": "Ενσωματωμένος κεραμικός νιπτήρας",
+    "en": "Integrated washbasin ceramic"
   },
   "summary": null,
   "formats": [],
