@@ -288,7 +288,7 @@ function mapProduct(ctx: Context, product: CollectedProductEntry, index: number,
     slug,
     status: ctx.brand.status,
     sources: [
-      ...(isWeb(product.pageUrl) ? [{ label: `${ctx.collected.brand.name}, website`, file: null, url: product.pageUrl, retrieved: ctx.collected.retrieved }] : sources),
+      ...(isWeb(product.pageUrl) ? [{ label: `${ctx.collected.brand.name}, website`, file: null, url: product.pageUrl, retrieved: product.retrieved ?? ctx.collected.retrieved }] : sources),
       ...(confirmation === null ? [] : [confirmation.source]),
     ],
     ...(unknown.length === 0 ? {} : { unknown }),

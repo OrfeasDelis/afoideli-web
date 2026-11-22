@@ -78,6 +78,8 @@ const CollectedProduct = z.looseObject({
   name: NonEmpty,
   code: Maybe,
   pageUrl: Reference,
+  /** The day its own page was read, when that is not the collection's (round 17, wave 6: a product added later). */
+  retrieved: z.iso.date({ error: "must be a date written YYYY-MM-DD" }).optional(),
   type: NonEmpty,
   description: Maybe,
   specs: z.array(z.looseObject({ label: z.string().nullable(), value: NonEmpty, sourceUrl: Reference })).default([]),

@@ -1,0 +1,189 @@
+{
+  "id": "ceramica-flaminia-app-qkcw09",
+  "slug": "ceramica-flaminia-app-qkcw09",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, website",
+      "file": null,
+      "url": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-slim/",
+      "retrieved": "2026-11-22"
+    }
+  ],
+  "unknown": [
+    "No picture of the seat is on file: its page's product picture (LK-QKCW09_imm-prod-3.png, 2667×2667 px as the page states) and the room photographs its page shows are listed for download in scraping/_fetch/manifest-w6-structure.jsonl; until they arrive the seat has no picture and stands as a line of its name.",
+    "Its sizes are printed only on its data sheet's drawings (documents/App_en.pdf, page 37), in mm; they are not read into the record, as for the collection's other products.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "QUICK / APP soft-closing SLIM seat & cover",
+  "brand": "ceramica-flaminia",
+  "collection": "ceramica-flaminia-app",
+  "category": "sanitary",
+  "type": {
+    "el": "Κάθισμα με καπάκι SLIM, με απαλό κλείσιμο",
+    "en": "soft-closing SLIM seat & cover"
+  },
+  "summary": {
+    "el": "Κάθισμα με καπάκι SLIM από θερμοσκληρυνόμενο υλικό, με απαλό κλείσιμο.",
+    "en": "SLIM soft-closing thermosetting seat&cover."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "argilla-matt",
+      "name": "Argilla - matt",
+      "swatch": "/media/ceramica-flaminia/app/argilla-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "QKCW09ARG",
+        "en": "QKCW09ARG"
+      }
+    },
+    {
+      "id": "white-glossy",
+      "name": "White - glossy",
+      "swatch": "/media/ceramica-flaminia/app/bianco-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "QKCW09.",
+        "en": "QKCW09."
+      }
+    },
+    {
+      "id": "carbone-matt",
+      "name": "Carbone - matt",
+      "swatch": "/media/ceramica-flaminia/app/carbone-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "QKCW09CAR",
+        "en": "QKCW09CAR"
+      }
+    },
+    {
+      "id": "cenere-matt",
+      "name": "Cenere - matt",
+      "swatch": "/media/ceramica-flaminia/app/cenere-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "QKCW09CEN",
+        "en": "QKCW09CEN"
+      }
+    },
+    {
+      "id": "black-glossy",
+      "name": "Black - glossy",
+      "swatch": "/media/ceramica-flaminia/app/nero-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "QKCW09NER",
+        "en": "QKCW09NER"
+      }
+    },
+    {
+      "id": "fango-matt",
+      "name": "Fango - matt",
+      "swatch": "/media/ceramica-flaminia/app/fango-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "QKCW09FAN",
+        "en": "QKCW09FAN"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "QKCW09"
+    },
+    {
+      "label": {
+        "el": "Βάρος",
+        "en": "Weight"
+      },
+      "value": "3 kg"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "DATA SHEET"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 2D",
+        "en": "2D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 3D",
+        "en": "3D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "QUICK / APP soft-closing SLIM seat & cover, κάθισμα με καπάκι SLIM, με απαλό κλείσιμο",
+        "en": "QUICK / APP soft-closing SLIM seat & cover, soft-closing SLIM seat & cover"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "ceramica-flaminia-app-ap118"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-flaminia-app-ap118g"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-flaminia-app-ap118s"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-flaminia-app-ap119g"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-flaminia-app-ap117rg"
+    }
+  ]
+}

@@ -46,7 +46,11 @@
     "DATA SHEET": "Τεχνικό φύλλο",
     "2D FILE": "Αρχείο 2D",
     "3D FILE": "Αρχείο 3D",
-    "INSTRUCTIONS": "Οδηγίες"
+    "INSTRUCTIONS": "Οδηγίες",
+    "soft-closing wrapping seat & cover": "Κάθισμα με καπάκι που καλύπτει περιμετρικά, με απαλό κλείσιμο",
+    "soft-closing SLIM seat & cover": "Κάθισμα με καπάκι SLIM, με απαλό κλείσιμο",
+    "Soft-closing thermosetting wrapping seat & cover": "Κάθισμα με καπάκι από θερμοσκληρυνόμενο υλικό, που καλύπτει περιμετρικά, με απαλό κλείσιμο",
+    "SLIM soft-closing thermosetting seat&cover.": "Κάθισμα με καπάκι SLIM από θερμοσκληρυνόμενο υλικό, με απαλό κλείσιμο."
   },
   "optionImages": [
     {
@@ -251,16 +255,16 @@
         "leaveOut": "The data sheet's year dates the sheet, not the product."
       },
       "Complements": {
-        "leaveOut": "Other Flaminia products to pair with the piece, with their codes (seats, taps, furniture, siphons, fixing kits): the record has no place for related products yet."
+        "leaveOut": "Other Flaminia products to pair with the piece, with their codes (seats, taps, furniture, siphons, fixing kits): shown only as related products, for the two WC seats this collection holds (products.items, each tie with its proof); the others have no record."
       },
       "Complementi": {
-        "leaveOut": "Other Flaminia products to pair with the piece, with their codes (seats, taps, furniture, siphons, fixing kits): the record has no place for related products yet."
+        "leaveOut": "Other Flaminia products to pair with the piece, with their codes (seats, taps, furniture, siphons, fixing kits): shown only as related products, for the two WC seats this collection holds (products.items, each tie with its proof); the others have no record."
       },
       "Technical accessories": {
-        "leaveOut": "Other Flaminia products to pair with the piece, with their codes (seats, taps, furniture, siphons, fixing kits): the record has no place for related products yet."
+        "leaveOut": "Other Flaminia products to pair with the piece, with their codes (seats, taps, furniture, siphons, fixing kits): shown only as related products, for the two WC seats this collection holds (products.items, each tie with its proof); the others have no record."
       },
       "Accessori": {
-        "leaveOut": "Other Flaminia products to pair with the piece, with their codes (seats, taps, furniture, siphons, fixing kits): the record has no place for related products yet."
+        "leaveOut": "Other Flaminia products to pair with the piece, with their codes (seats, taps, furniture, siphons, fixing kits): shown only as related products, for the two WC seats this collection holds (products.items, each tie with its proof); the others have no record."
       },
       "Note": {
         "key": "note"
@@ -315,6 +319,122 @@
           "en": "Countertop - wall hung basin 120x47 cm with double basin",
           "el": "Επικαθήμενος ή κρεμαστός νιπτήρας 120x47 cm με διπλή λεκάνη"
         }
+      },
+      "QKCW07": {
+        "related": [
+          {
+            "product": "AP118",
+            "proof": "QKCW07's sheet (documents/App_en.pdf, page 36, seen rendered) names AP118 under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118's own sheet (documents/AP118_en.pdf, page 1, seen rendered) names «Soft-closing thermosetting wrapping seat&cover (QKCW07)» among its complements; the seat's page lists ART. AP118 among its matching products."
+          },
+          {
+            "product": "AP118G",
+            "proof": "QKCW07's sheet (documents/App_en.pdf, page 36, seen rendered) names AP118G under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118G's own sheet (documents/AP118G_en.pdf, page 1, seen rendered) names «Soft-closing thermosetting wrapping seat&cover (QKCW07)» among its complements; the seat's page lists ART. AP118G among its matching products."
+          },
+          {
+            "product": "AP118S",
+            "proof": "QKCW07's sheet (documents/App_en.pdf, page 36, seen rendered) names AP118S under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118S's own sheet (documents/AP118S_en.pdf, page 1, seen rendered) names «Soft-closing thermosetting wrapping seat&cover (QKCW07)» among its complements. The seat's page does not list AP118S among its matching products; both sheets name it."
+          },
+          {
+            "product": "AP119G",
+            "proof": "QKCW07's sheet (documents/App_en.pdf, page 36, seen rendered) names AP119G under «Complements:» «Wall hung wc MiniApp (AP119 - AP119G)»; AP119G's own sheet (documents/AP119G_en.pdf, page 1, seen rendered) names «Coprivaso avvolgente in termoindurente a discesa rallentata (QKCW07)» among its complements; the seat's page lists ART. AP119G among its matching products."
+          },
+          {
+            "product": "AP117RG",
+            "proof": "QKCW07's sheet (documents/App_en.pdf, page 36, seen rendered) names AP117RG under «Complements:» «App back to wall wc (AP117G - AP117RG)»; AP117RG's own sheet (documents/AP117RG_en.pdf, page 1, seen rendered) names «Soft-closing thermosetting wrapping seat&cover (QKCW07)» among its complements; the seat's page lists ART. AP117RG among its matching products."
+          }
+        ],
+        "unknown": [
+          "No picture of the seat is on file: its page's product picture (LK-QKCW07_imm-prod-2.png, 2667×2667 px as the page states) and the room photographs its page shows are listed for download in scraping/_fetch/manifest-w6-structure.jsonl; until they arrive the seat has no picture and stands as a line of its name.",
+          "Its sizes are printed only on its data sheet's drawings (documents/App_en.pdf, page 36), in mm; they are not read into the record, as for the collection's other products."
+        ]
+      },
+      "QKCW09": {
+        "related": [
+          {
+            "product": "AP118",
+            "proof": "QKCW09's sheet (documents/App_en.pdf, page 37, seen rendered) names AP118 under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118's own sheet (documents/AP118_en.pdf, page 1, seen rendered) names «SLIM soft-closing thermosetting seat&cover (QKCW09)» among its complements; the seat's page lists ART. AP118 among its matching products."
+          },
+          {
+            "product": "AP118G",
+            "proof": "QKCW09's sheet (documents/App_en.pdf, page 37, seen rendered) names AP118G under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118G's own sheet (documents/AP118G_en.pdf, page 1, seen rendered) names «SLIM soft-closing thermosetting seat&cover (QKCW09 - APCW10)» among its complements; the seat's page lists ART. AP118G among its matching products."
+          },
+          {
+            "product": "AP118S",
+            "proof": "QKCW09's sheet (documents/App_en.pdf, page 37, seen rendered) names AP118S under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118S's own sheet (documents/AP118S_en.pdf, page 1, seen rendered) names «SLIM soft-closing thermosetting seat&cover (QKCW09 - APCW10)» among its complements. The seat's page does not list AP118S among its matching products; both sheets name it."
+          },
+          {
+            "product": "AP119G",
+            "proof": "QKCW09's sheet (documents/App_en.pdf, page 37, seen rendered) names AP119G under «Complements:» «Wall hung wc MiniApp (AP119 - AP119G)»; AP119G's own sheet (documents/AP119G_en.pdf, page 1, seen rendered) names «Coprivaso SLIM in termoindurente a discesa rallentata (QKCW09 - APCW10)» among its complements; the seat's page lists ART. AP119G among its matching products."
+          },
+          {
+            "product": "AP117RG",
+            "proof": "QKCW09's sheet (documents/App_en.pdf, page 37, seen rendered) names AP117RG under «Complements:» «App back to wall wc (AP117G - AP117RG)»; AP117RG's own sheet (documents/AP117RG_en.pdf, page 1, seen rendered) names «SLIM soft-closing thermos. seat&cover (QKCW09 - APCW10)» among its complements; the seat's page lists ART. AP117RG among its matching products."
+          }
+        ],
+        "unknown": [
+          "No picture of the seat is on file: its page's product picture (LK-QKCW09_imm-prod-3.png, 2667×2667 px as the page states) and the room photographs its page shows are listed for download in scraping/_fetch/manifest-w6-structure.jsonl; until they arrive the seat has no picture and stands as a line of its name.",
+          "Its sizes are printed only on its data sheet's drawings (documents/App_en.pdf, page 37), in mm; they are not read into the record, as for the collection's other products."
+        ]
+      },
+      "AP118": {
+        "related": [
+          {
+            "product": "QKCW07",
+            "proof": "QKCW07's sheet (documents/App_en.pdf, page 36, seen rendered) names AP118 under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118's own sheet (documents/AP118_en.pdf, page 1, seen rendered) names «Soft-closing thermosetting wrapping seat&cover (QKCW07)» among its complements; the seat's page lists ART. AP118 among its matching products."
+          },
+          {
+            "product": "QKCW09",
+            "proof": "QKCW09's sheet (documents/App_en.pdf, page 37, seen rendered) names AP118 under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118's own sheet (documents/AP118_en.pdf, page 1, seen rendered) names «SLIM soft-closing thermosetting seat&cover (QKCW09)» among its complements; the seat's page lists ART. AP118 among its matching products."
+          }
+        ]
+      },
+      "AP118G": {
+        "related": [
+          {
+            "product": "QKCW07",
+            "proof": "QKCW07's sheet (documents/App_en.pdf, page 36, seen rendered) names AP118G under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118G's own sheet (documents/AP118G_en.pdf, page 1, seen rendered) names «Soft-closing thermosetting wrapping seat&cover (QKCW07)» among its complements; the seat's page lists ART. AP118G among its matching products."
+          },
+          {
+            "product": "QKCW09",
+            "proof": "QKCW09's sheet (documents/App_en.pdf, page 37, seen rendered) names AP118G under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118G's own sheet (documents/AP118G_en.pdf, page 1, seen rendered) names «SLIM soft-closing thermosetting seat&cover (QKCW09 - APCW10)» among its complements; the seat's page lists ART. AP118G among its matching products."
+          }
+        ]
+      },
+      "AP118S": {
+        "related": [
+          {
+            "product": "QKCW07",
+            "proof": "QKCW07's sheet (documents/App_en.pdf, page 36, seen rendered) names AP118S under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118S's own sheet (documents/AP118S_en.pdf, page 1, seen rendered) names «Soft-closing thermosetting wrapping seat&cover (QKCW07)» among its complements. The seat's page does not list AP118S among its matching products; both sheets name it."
+          },
+          {
+            "product": "QKCW09",
+            "proof": "QKCW09's sheet (documents/App_en.pdf, page 37, seen rendered) names AP118S under «Complements:» «Wall hung wc App (AP118 - AP118G - AP118S)»; AP118S's own sheet (documents/AP118S_en.pdf, page 1, seen rendered) names «SLIM soft-closing thermosetting seat&cover (QKCW09 - APCW10)» among its complements. The seat's page does not list AP118S among its matching products; both sheets name it."
+          }
+        ]
+      },
+      "AP119G": {
+        "related": [
+          {
+            "product": "QKCW07",
+            "proof": "QKCW07's sheet (documents/App_en.pdf, page 36, seen rendered) names AP119G under «Complements:» «Wall hung wc MiniApp (AP119 - AP119G)»; AP119G's own sheet (documents/AP119G_en.pdf, page 1, seen rendered) names «Coprivaso avvolgente in termoindurente a discesa rallentata (QKCW07)» among its complements; the seat's page lists ART. AP119G among its matching products."
+          },
+          {
+            "product": "QKCW09",
+            "proof": "QKCW09's sheet (documents/App_en.pdf, page 37, seen rendered) names AP119G under «Complements:» «Wall hung wc MiniApp (AP119 - AP119G)»; AP119G's own sheet (documents/AP119G_en.pdf, page 1, seen rendered) names «Coprivaso SLIM in termoindurente a discesa rallentata (QKCW09 - APCW10)» among its complements; the seat's page lists ART. AP119G among its matching products."
+          }
+        ]
+      },
+      "AP117RG": {
+        "related": [
+          {
+            "product": "QKCW07",
+            "proof": "QKCW07's sheet (documents/App_en.pdf, page 36, seen rendered) names AP117RG under «Complements:» «App back to wall wc (AP117G - AP117RG)»; AP117RG's own sheet (documents/AP117RG_en.pdf, page 1, seen rendered) names «Soft-closing thermosetting wrapping seat&cover (QKCW07)» among its complements; the seat's page lists ART. AP117RG among its matching products."
+          },
+          {
+            "product": "QKCW09",
+            "proof": "QKCW09's sheet (documents/App_en.pdf, page 37, seen rendered) names AP117RG under «Complements:» «App back to wall wc (AP117G - AP117RG)»; AP117RG's own sheet (documents/AP117RG_en.pdf, page 1, seen rendered) names «SLIM soft-closing thermos. seat&cover (QKCW09 - APCW10)» among its complements; the seat's page lists ART. AP117RG among its matching products."
+          }
+        ]
       }
     }
   },
@@ -325,8 +445,8 @@
   "unknown": [
     "Sizes are printed only on the data sheets' drawings, in mm; they are not read into the record, so no dimensions are shown.",
     "A year is printed per data sheet (2014 to 2023), not for the collection.",
-    "Only these eleven products were collected: cisterns, urinals, taps, furniture and the other App and AppLight pieces were not.",
-    "The complements and technical accessories each data sheet lists (seats, taps, furniture, siphons, fixing kits, with codes) are not shown: the record has no place for related products.",
+    "Only these thirteen products were collected, the two WC seats QKCW07 and QKCW09 added in round 17, wave 6: cisterns, urinals, taps, furniture, the seats APCW10 and APCW07 and the other App and AppLight pieces were not.",
+    "Of the complements and technical accessories each data sheet lists (seats, taps, furniture, siphons, fixing kits, with codes), only the two WC seats QKCW07 and QKCW09 are shown, as the related products of the five WCs their sheets name (AP118, AP118G, AP118S, AP119G, AP117RG); the rest have no record.",
     "The names on the colour chart image were not transcribed; the finishes are those the product pages list.",
     "No price, stock or delivery data is shown."
   ],
@@ -334,6 +454,7 @@
     "Finish swatches: each tie was matched by this sidecar's build script (/tmp/r17/build/app.py in round 17) against the product page's colour selector: the item's title and alt equal the finish's name, and its 150 px image is WordPress's copy of the collected file (same upload name).",
     "Products show their isolated photographs only (imageKinds): the drawings collected are renders of whole data sheet pages.",
     "Copy: the introduction drops «It is the brand's most comprehensive family» (a superlative) and «elegance, balance, and compositional freedom»; AppLight's own paragraph («ensure maximum versatility») is not used.",
-    "Name: the page heads the collection «APP - APPLIGHT»; the record keeps it as printed."
+    "Name: the page heads the collection «APP - APPLIGHT»; the record keeps it as printed.",
+    "Seats (round 17, wave 6): QKCW07 and QKCW09 are products of the collection at the owner's request (2026-11-22), each tied both ways to the five WCs with a record that both its sheet and the WC's own sheet name (AP118, AP118G, AP118S, AP119G, AP117RG; AP117G and AP119 have no record). KITAP116G's kit holds its own seat, APCW07, so neither seat is tied to it. The Greek of the two type lines and descriptions translates the printed English («wrapping»: «που καλύπτει περιμετρικά»)."
   ]
 }

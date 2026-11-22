@@ -14,7 +14,7 @@ const DECOR = ["name", "size", "thickness", "realSize", "surface", "colours", "c
 const IMAGE = ["file", "url", "pageUrl", "kind", "caption", "width", "height", "sourceUrl"];
 const DOCUMENT = ["file", "url", "title", "kind", "pages", "textFile", "sourceUrl"];
 const APPLICATION = ["text", "sourceUrl"];
-const PRODUCT = ["name", "code", "pageUrl", "type", "description", "specs", "finishes", "images", "documents"];
+const PRODUCT = ["name", "code", "pageUrl", "retrieved", "type", "description", "specs", "finishes", "images", "documents"];
 const SPEC = ["label", "value", "sourceUrl"];
 const PRODUCT_FINISH = ["name", "code"];
 
