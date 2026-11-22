@@ -8,21 +8,22 @@
 // column spans them. A value the collector read wrong is corrected only with a value the sources print (collected.json, or
 // a collected document's extracted text); a row the record does not show is left out by name, with the reason. Labels take
 // their Greek from the glossary; values are kept as printed unless the glossary gives one exactly. Round 17, wave 6: a
-// value the sidecar's glossary does not give whole, and every column heading, take the site's technical glossary's Greek
-// for the words they print (technical-glossary.ts), figures and names as printed; the forms it translated are returned
-// with the table, for the record's unknown. A heading or value with no such word stays a plain string, as before.
+// value the sidecar's glossary does not give whole, and every column heading, take the Greek of the site's one word list
+// for the words they print (words.ts, since wave 8 the list the sizes use too), figures and names as printed; the forms it
+// translated are returned with the table, for the record's unknown. A heading or value with no such word stays a plain
+// string, as before.
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { greek, listed, type Context } from "./context.ts";
 import type { CollectedTechnicalEntry, RowMatcher } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
-import { greekWords } from "./technical-glossary.ts";
 import { textValue, typeset } from "./text.ts";
+import { greekWords, wordOf, type SiteWord } from "./words.ts";
 
 type TechTable = NonNullable<z.output<typeof CollectionSchema>["technical"]>;
 type TechRow = TechTable["rows"][number];
 
-/** The record's technical table, and the printed forms whose Greek it gives through the technical glossary. */
+/** The record's technical table, and the printed forms whose Greek it gives through the site's word list. */
 export interface TechnicalParts {
   readonly table: TechTable;
   readonly words: readonly string[];
@@ -138,7 +139,7 @@ function unreadGroups(ctx: Context, rows: readonly Row[], groups: readonly Group
 
 /**
  * A printed value, as the record keeps it: in the sidecar glossary's Greek when the glossary has it exactly, else with the
- * technical glossary's Greek for the words it prints; a plain string when the Greek is the printed text.
+ * word list's Greek for the words it prints; a plain string when the Greek is the printed text.
  */
 function valueOf(ctx: Context, value: string): Glossed<TechRow["values"][number]> {
   const own = ctx.site.glossary[value];
@@ -147,7 +148,7 @@ function valueOf(ctx: Context, value: string): Glossed<TechRow["values"][number]
   return { value: textValue(typeset({ el: glossed.el, en: value })), words: glossed.words };
 }
 
-/** A column heading: as printed (never re-spaced), with the technical glossary's Greek for the words it prints. */
+/** A column heading: as printed (never re-spaced), with the word list's Greek for the words it prints. */
 function headingOf(heading: string): Glossed<TechTable["columns"][number]> {
   const glossed = greekWords(heading);
   return { value: textValue({ el: glossed.el, en: heading }), words: glossed.words };
@@ -213,4 +214,24 @@ export function mapTechnical(ctx: Context): TechnicalParts | undefined {
     table: { columns: headings.map((heading) => heading.value), source: typeset(map.source), rows: withBlanks(ctx, tableRows.map((row) => row.value)) },
     words: formsOf([...headings, ...tableRows]),
   };
+}
+
+/**
+ * The sentence the record's unknown holds when its technical table's Greek translates printed words, in the way the
+ * records mark translated copy for the owner: each word as printed and its Greek, once, in order of first appearance.
+ */
+export function technicalNote(forms: readonly string[]): readonly string[] {
+  const entries = forms.reduce<readonly SiteWord[]>((list, form) => {
+    const word = wordOf(form);
+    return word === undefined || list.includes(word) ? list : [...list, word];
+  }, []);
+  if (entries.length === 0) return [];
+  const pairs = entries.map((word) => {
+    const used = word.printed.filter((form) => forms.includes(form)).map((form) => `«${form}»`);
+    return `${used.join(", ")} as «${word.el}»`;
+  });
+  const listed = pairs.length === 1 ? pairs[0] : `${pairs.slice(0, -1).join(", ")} and ${pairs[pairs.length - 1]}`;
+  return [
+    `The source prints no Greek: on the Greek page the technical table gives the printed words ${listed}, through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review.`,
+  ];
 }

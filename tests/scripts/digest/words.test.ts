@@ -1,23 +1,37 @@
-// The site's one glossary of the words the makers print inside technical values and column headings (round 17, wave 6:
-// the owner's answer «Add Greek for the words; figures and names stay as printed»). A form is replaced only where it stands
-// as a whole word; every other character of the printed text is kept, so figures, units, classes, codes, norms and names
-// are as printed. The test values below are the makers' own, as the records print them.
+// The site's one list of the words the makers print inside the values a page shows, and their Greek (round 17: the owner's
+// answers of 22 November, «Add Greek for the words; figures and names stay as printed», for technical values and headings
+// and for sizes; wave 8, RD-16: one list and one function for both, where wave 6 had a list in code for the tables and one
+// per sidecar for the sizes). A form is replaced only where it stands as a whole word; every other character of the
+// printed text is kept, so figures, units, classes, codes, norms and names are as printed. The test values below are the
+// makers' own, as the records print them.
 import { describe, expect, it } from "vitest";
-import { greekWords, TECHNICAL_WORDS, technicalNote } from "../../../scripts/lib/digest/technical-glossary.ts";
+import { technicalNote } from "../../../scripts/lib/digest/technical.ts";
+import { greekWords, SITE_WORDS } from "../../../scripts/lib/digest/words.ts";
+
 
 /** What is left of a text once the glossary's forms (printed) or their Greek are taken out: it must not change. */
 const rest = (text: string, forms: readonly string[]): string => forms.reduce((left, form) => left.split(form).join("§"), text);
 
-describe("the technical glossary", () => {
+describe("the site's word list", () => {
   it("lists each printed form once, each with its Greek and where it is printed", () => {
-    const forms = TECHNICAL_WORDS.flatMap((word) => word.printed);
+    const forms = SITE_WORDS.flatMap((word) => word.printed);
     expect(new Set(forms).size).toBe(forms.length);
-    for (const word of TECHNICAL_WORDS) {
+    for (const word of SITE_WORDS) {
       expect(word.printed.length).toBeGreaterThan(0);
       expect(word.el.trim()).not.toBe("");
       expect(word.where.trim()).not.toBe("");
       for (const form of word.printed) expect(form.trim()).toBe(form);
     }
+  });
+
+  it("holds the words of the sizes as well as those of the technical tables: one list", () => {
+    const forms = SITE_WORDS.flatMap((word) => word.printed);
+    expect(forms).toEqual(expect.arrayContaining(["width", "length", "Value required", "GRUPPO"]));
+    expect(greekWords("width 190 mm. – length 1.900 mm**")).toEqual({ el: "πλάτος 190 mm. – μήκος 1.900 mm**", words: ["width", "length"] });
+  });
+
+  it("matches a word whole and in the capitals it is printed in", () => {
+    expect(greekWords("width 190 mm. – Width 2 mm – widths 380 mm").el).toBe("πλάτος 190 mm. – Width 2 mm – widths 380 mm");
   });
 
   it.each([
@@ -32,8 +46,8 @@ describe("the technical glossary", () => {
 
     expect(result.el).toBe(greek);
     expect(result.words).toEqual(words);
-    const english = TECHNICAL_WORDS.flatMap((word) => word.printed);
-    const greekForms = TECHNICAL_WORDS.map((word) => word.el);
+    const english = SITE_WORDS.flatMap((word) => word.printed);
+    const greekForms = SITE_WORDS.map((word) => word.el);
     expect(rest(result.el, greekForms)).toBe(rest(printed, english));
   });
 
@@ -53,7 +67,7 @@ describe("the technical glossary", () => {
   it("names, in the record's unknown, each word the Greek translates and its Greek, once, in order", () => {
     expect(technicalNote([])).toEqual([]);
     expect(technicalNote(["Value required", "and", "Matt", "matt", "and"])).toEqual([
-      "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», «and» as «και» and «Matt», «matt» as «ματ», through the site's technical glossary (scripts/lib/digest/technical-glossary.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review.",
+      "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», «and» as «και» and «Matt», «matt» as «ματ», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review.",
     ]);
   });
 });

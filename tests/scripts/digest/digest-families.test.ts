@@ -313,7 +313,7 @@ describe("a technical table's printed words on the Greek page (round 17, wave 6)
 
   it("says in unknown which printed words the Greek translates, and says nothing when it translates none", () => {
     expect(digest().unknown).toContain(
-      "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», «and» as «και» and «Matt» as «ματ», through the site's technical glossary (scripts/lib/digest/technical-glossary.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review.",
+      "The source prints no Greek: on the Greek page the technical table gives the printed words «Value required» as «Απαιτούμενη τιμή», «and» as «και» and «Matt» as «ματ», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review.",
     );
     expect(tile(TECH_COLLECTED, TECH_SIDECAR, TECH_TEXTS).collection.unknown?.some((line) => line.includes("technical glossary"))).toBe(false);
   });

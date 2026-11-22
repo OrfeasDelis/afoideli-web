@@ -445,12 +445,13 @@ export const SiteSidecarSchema = z.strictObject({
   /** What a mark printed in the sizes or thicknesses means («*»), in words collected.json prints, and their Greek. */
   formatLegend: z.array(z.strictObject({ badge: NonEmpty, meaning: Copy })).default([]),
   /**
-   * The Greek of English words a printed size holds (round 17, wave 6, the owner's answer: Impregnati's «width», «length»),
-   * each as printed: on Greek pages the words read in Greek, matched whole; the figures, units, punctuation, marks and a
-   * format's name stay as printed, and English pages keep the printed text (size-words.ts). Opt-in: without it every size
-   * stays one printed string. It concerns the size (the row's format and the sizes key fact), not a real size's note.
+   * Whether English words a printed size holds read in Greek on Greek pages (round 17, wave 6, the owner's answer:
+   * Impregnati's «width», «length»): matched whole, their Greek the site's one word list's (words.ts, wave 8, RD-16); the
+   * figures, units, punctuation, marks and a format's name stay as printed, and English pages keep the printed text
+   * (size-words.ts). Opt-in: without it every size stays one printed string. It concerns the size (the row's format and
+   * the sizes key fact), not a real size's note.
    */
-  sizeWords: z.record(NonEmpty, NonEmpty).optional(),
+  sizeWords: z.boolean().default(false),
   /**
    * The Greek of a printed finish or option name that describes it in English (round 17, wave 8, the owner's answer to
    * CN-13: «Descriptive words in Greek, colour names as printed, as on Itaca»: Ceramica Cielo's «gloss white»): on Greek

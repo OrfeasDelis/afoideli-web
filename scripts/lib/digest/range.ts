@@ -13,7 +13,7 @@ import { pictureJob, type PictureJob } from "./media.ts";
 import type { Collected } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { formatText, sizeText } from "./size-words.ts";
-import { textValue, typeset, type Words } from "./text.ts";
+import { escapeRegExp, textValue, typeset, type Words } from "./text.ts";
 
 type SiteCollection = z.output<typeof CollectionSchema>;
 type Option = SiteCollection["colours"][number];
@@ -49,7 +49,6 @@ export function printedFinishesDocument(ctx: Context): { readonly document: Coll
 }
 
 const squashed = (value: string): string => value.replace(/\s+/g, " ").trim();
-const escaped = (value: string): string => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 /** The sidecar's printed finishes as options, each name and code checked against the document's text. */
 function documentFinishes(ctx: Context): readonly PrintedOption[] {
@@ -61,7 +60,7 @@ function documentFinishes(ctx: Context): readonly PrintedOption[] {
   return printed.finishes.map((finish, index) => {
     const field = `printedFinishes.finishes[${index}]`;
     if (!text.includes(squashed(finish.name))) refuse(ctx.files.site, field, `"${finish.name}" is not printed in ${printed.document}`);
-    if (!new RegExp(`(^|[^A-Za-z0-9])${escaped(finish.code)}([^A-Za-z0-9]|$)`).test(text)) refuse(ctx.files.site, field, `"${finish.code}" is not printed in ${printed.document}`);
+    if (!new RegExp(`(^|[^A-Za-z0-9])${escapeRegExp(finish.code)}([^A-Za-z0-9]|$)`).test(text)) refuse(ctx.files.site, field, `"${finish.code}" is not printed in ${printed.document}`);
     return { name: finish.name, swatch: null, code: finish.code, surface: null, field };
   });
 }
@@ -75,11 +74,9 @@ interface PrintedOption {
   readonly field: string;
 }
 
-const escape = (text: string): string => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-
 /** A codeKey as a pattern that reads the colour's name out of a printed name: "{colour} Matt" reads «White» out of «White Matt». */
 function codeKeyPattern(codeKey: string): RegExp {
-  return new RegExp(`^${codeKey.split("{colour}").map(escape).join("(.+)")}$`, "u");
+  return new RegExp(`^${codeKey.split("{colour}").map(escapeRegExp).join("(.+)")}$`, "u");
 }
 
 /** The collected entries of the options' list, each read into its colour and its surface when colours are printed per surface. */
@@ -224,7 +221,8 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
     const note = row.realSize == null ? {} : { note: { el: `Πραγματικό μέγεθος ${ctx.site.glossary[row.realSize] ?? row.realSize}`, en: `Real size ${row.realSize}` } };
     // A row's label is a badge of the format legend (SITE_PLAN.md 2.8, rule 3); the maker's name for the format is none,
     // so it leads the size as printed («DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**»), and the size's English
-    // words read in Greek on Greek pages where the sidecar gives them (round 17, wave 6: sizeWords, size-words.ts).
+    // words read in Greek on Greek pages where the sidecar opts in (round 17, wave 6: sizeWords, size-words.ts; the Greek
+    // is the site's one word list's, words.ts).
     const format = formatText(ctx, row, field);
     return [surface?.id ?? NO_SURFACE, { format, thickness, codes, ...note }] as const;
   });
@@ -362,7 +360,7 @@ const plural = (count: number, one: Words, other: Words): Words => (count === 1 
 
 /**
  * The printed sizes as one key fact: Μέγεθος for one, Μεγέθη for several, as printed, each once; a size's English words in
- * Greek on the Greek side where the sidecar gives them (sizeWords), as its rows show them.
+ * Greek on the Greek side where the sidecar opts in (sizeWords), as its rows show them.
  */
 export function sizeFact(ctx: Context): readonly SiteCollection["keyFacts"][number][] {
   // Round 17, wave 6: a record whose sizes tab lists its named formats may state no sizes key fact (sizeFact: false).

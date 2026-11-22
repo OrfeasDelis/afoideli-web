@@ -137,10 +137,7 @@
       }
     }
   ],
-  "sizeWords": {
-    "width": "πλάτος",
-    "length": "μήκος"
-  },
+  "sizeWords": true,
   "sizeFact": false,
   "thickness": {
     "use": "mm. 15 (nobile 4 mm.)*",

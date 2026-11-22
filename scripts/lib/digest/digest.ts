@@ -17,8 +17,7 @@ import { checkOptionNames, decorFacts, mapApplications, mapRange, optionNamesNot
 import { refuse } from "./schemas.ts";
 import { checkSizeWords, sizeWordsNote } from "./size-words.ts";
 import { mapCodes, mapConfigurations } from "./tables.ts";
-import { mapTechnical } from "./technical.ts";
-import { technicalNote } from "./technical-glossary.ts";
+import { mapTechnical, technicalNote } from "./technical.ts";
 import { checkCopy, checkIntro, checkWords, printedText, typeset } from "./text.ts";
 
 export type { DigestInput, FamilyField, TaxonomyCategory } from "./context.ts";

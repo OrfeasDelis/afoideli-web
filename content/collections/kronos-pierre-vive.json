@@ -36,7 +36,7 @@
     "PV228 is not shown: the catalogue's code table prints Close as 6x60 - 2¾\"x24\", its packaging table and the caption on PDF page 43 as 2 3/8 inches; it waits for a check of the rendered pages.",
     "PV229 is not shown: the catalogue's code table prints Close as 6x60 - 2¾\"x24\", its packaging table and the caption on PDF page 43 as 2 3/8 inches; it waits for a check of the rendered pages.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Pierre Vive collection page (en): the first sentences of its introduction and of its graphic styles paragraph, shortened) and awaits the owner's review.",
-    "The source prints no Greek: on the Greek page the technical table gives the printed words «GRUPPO» as «ομάδα», through the site's technical glossary (scripts/lib/digest/technical-glossary.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «GRUPPO» as «ομάδα», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
   ],
   "name": "Pierre Vive",
   "brand": "kronos",
