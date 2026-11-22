@@ -146,10 +146,18 @@ describe("renderReactPage", () => {
 });
 
 describe("the site's wording of system strings", () => {
+  // Round 17, wave 8 (CN-15, the owner's answer: «Κλείστε ραντεβού» / "Book a visit" for every visit, «Αίτημα» / "Enquiry"
+  // throughout): the register replaces the system's visit action in both languages and its English "Request", beside the
+  // availability sentence; the Greek replacements are these two, and nothing else differs from the system's words.
   it("replaces in a template's markup only what the register replaces", () => {
     expect(templateWording("en").map.get("Υποκατηγορίες")).toBe("Subcategories");
     expect(templateWording("en").map.get(systemWord("en", "availability"))).toBe(MESSAGES.en.ds.availability);
-    expect([...templateWording("el").map]).toEqual([[systemWord("el", "availability"), MESSAGES.el.ds.availability]]);
+    expect(templateWording("en").map.get(systemWord("en", "visit"))).toBe(MESSAGES.en.ds.visit);
+    expect(templateWording("en").map.get(systemWord("en", "request"))).toBe(MESSAGES.en.ds.request);
+    expect([...templateWording("el").map]).toEqual([
+      [systemWord("el", "visit"), MESSAGES.el.ds.visit],
+      [systemWord("el", "availability"), MESSAGES.el.ds.availability],
+    ]);
   });
 
   it("reads a preview, which the system writes in Greek only, through every registered string", () => {
@@ -157,7 +165,11 @@ describe("the site's wording of system strings", () => {
     expect(english.get("Ελέγξτε τα παρακάτω:")).toBe(MESSAGES.en.tpl.enquiryForm.errorSummaryTitle);
     expect(english.get("Ζητήστε δείγματα")).toBe(MESSAGES.en.ds.requestSamples);
     expect(english.get(systemWord("el", "availability"))).toBe(MESSAGES.en.ds.availability);
-    expect([...previewWording("el").map]).toEqual([[systemWord("el", "availability"), MESSAGES.el.ds.availability]]);
+    expect(english.get(systemWord("el", "visit"))).toBe(MESSAGES.en.ds.visit);
+    expect([...previewWording("el").map]).toEqual([
+      [systemWord("el", "visit"), MESSAGES.el.ds.visit],
+      [systemWord("el", "availability"), MESSAGES.el.ds.availability],
+    ]);
   });
 
   it("rewords whole text and whole attribute values only, and refuses a string that messages word in two ways", () => {
@@ -165,7 +177,11 @@ describe("the site's wording of system strings", () => {
     expect(reword('<p class="ad-notice__title">Ελέγξτε τα παρακάτω:</p><button aria-label="Αναζήτηση">Αναζήτηση στο site</button>', english)).toBe(
       '<p class="ad-notice__title">Please check the following:</p><button aria-label="Search">Αναζήτηση στο site</button>',
     );
-    expect(() => reword("<h2>Αίτημα</h2>", english)).toThrow(/Αίτημα/);
+    // «Αίτημα» was "Request" and "Enquiry" until CN-15 made it "Enquiry" throughout: no system string is worded two ways now,
+    // so the refusal is shown on a wording that holds one.
+    expect(reword("<h2>Αίτημα</h2>", english)).toBe("<h2>Enquiry</h2>");
+    expect(english.ambiguous.size).toBe(0);
+    expect(() => reword("<h2>Αίτημα</h2>", { map: new Map(), ambiguous: new Set(["Αίτημα"]) })).toThrow(/Αίτημα/);
     expect(reword("<h2>Αίτημα</h2>", previewWording("el"))).toBe("<h2>Αίτημα</h2>");
   });
 

@@ -39,7 +39,7 @@
     "code": "Κωδικός",
     "requestSamples": "Ζητήστε δείγματα",
     "askAbout": "Ζητήστε πληροφορίες",
-    "visit": "Ραντεβού σε showroom",
+    "visit": "Κλείστε ραντεβού",
     "discussProject": "Συζητήστε το έργο σας",
     "download": "Λήψη",
     "request": "Αίτημα",
@@ -256,7 +256,7 @@
       "footerProducts": "Προϊόντα",
       "footerVisit": "Επίσκεψη",
       "footerContact": "Επικοινωνία",
-      "planVisit": "Σχεδιάστε μια επίσκεψη ↗",
+      "planVisit": "Κλείστε ραντεβού ↗",
       "contactLink": "Επικοινωνία ↗",
       "location": "Αθήνα · Ελλάδα",
       "breadcrumb": "Διαδρομή πλοήγησης",
@@ -300,7 +300,7 @@
     },
     "showrooms": {
       "destinations": "Δύο προορισμοί στην Αθήνα",
-      "planVisit": "Προγραμματίστε επίσκεψη"
+      "planVisit": "Κλείστε ραντεβού"
     },
     "common": {
       "home": "Αρχική",

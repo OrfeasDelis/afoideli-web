@@ -78,7 +78,7 @@ const OTHER_INERT_CONTROLS: Readonly<Partial<Record<PreviewName, readonly InertC
   "mobile-nav": [{ labels: ({ ds }) => [ds.shortlist] }, { within: ".ad-frame:nth-child(-n+2)", labels: ({ ds }) => [ds.menu] }],
   // The states row: each swatch alone in a group of its own, showing one state or size. The groups below it work.
   swatch: [{ within: ".ad-demo-row", labels: () => ["Loire", "Άλλη επιφάνεια"] }],
-  // «Ραντεβού σε showroom», the panel's visit link, which leads to "#"; the system's raises its demo toast.
+  // «Κλείστε ραντεβού» (ds.visit), the panel's visit link, which leads to "#"; the system's raises its demo toast.
   "info-panel": [{ labels: ({ ds }) => [ds.visit] }],
   // The module's save button, server markup while kitchen pages are deferred (DECISIONS.md 1.9, RangeExplorer).
   "composition-module": [{ labels: ({ ds }) => [ds.save] }],
