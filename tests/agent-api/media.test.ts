@@ -4,8 +4,17 @@
 import { describe, expect, it } from "vitest";
 import { checkMedia, sniffFormat } from "@/lib/agent-api/media";
 import { MAX_IMAGE_BYTES, MAX_IMAGE_SIDE, MAX_PDF_BYTES } from "@/lib/agent-api/limits";
-import { ascii } from "../content/image-bytes";
+import { ascii, u32be } from "../content/image-bytes";
 import { avifFile, cut, htmlFile, jpegFile, pdfFile, pngFile, pngHeaderOnly, svgFile, webpFile, withTail } from "./media-files";
+
+/** An AVIF of 4 by 3 pixels whose last box, the mdat, is written as `mdat` gives (header and content). */
+function avifEndingWith(mdat: readonly number[]): Uint8Array {
+  const whole = avifFile(4, 3);
+  // avifFile's mdat is its last 12 bytes: the size, the type and four bytes of content.
+  return Uint8Array.from([...cut(whole, -12), ...mdat]);
+}
+
+const MDAT = ascii("mdat");
 
 function refusal(bytes: Uint8Array, format: Parameters<typeof checkMedia>[1]): string {
   const result = checkMedia(bytes, format);
@@ -49,6 +58,13 @@ describe("checkMedia", () => {
   });
 
   it.each([
+    ["runs to the end of the file (size 0)", avifEndingWith([...u32be(0), ...MDAT, 1, 2, 3, 4])],
+    ["gives its size in 64 bits (size 1)", avifEndingWith([...u32be(1), ...MDAT, ...u32be(0), ...u32be(20), 1, 2, 3, 4])],
+  ])("accepts an AVIF whose last box %s, as an ISO base media file may write it, and gives its pixel size", (_label, bytes) => {
+    expect(checkMedia(bytes, "avif")).toEqual({ ok: true, facts: { format: "avif", bytes: bytes.length, width: 4, height: 3 } });
+  });
+
+  it.each([
     ["an SVG named .jpg", svgFile(), "jpeg"],
     ["an HTML page named .png", htmlFile(), "png"],
     ["an SVG named .webp", svgFile(), "webp"],
@@ -74,6 +90,10 @@ describe("checkMedia", () => {
     ["a WebP shorter than its RIFF size", cut(webpFile(4, 3), -1), "webp"],
     ["a WebP longer than its RIFF size", withTail(webpFile(4, 3), [0, 0]), "webp"],
     ["an AVIF whose last box runs past the end", cut(avifFile(4, 3), -2), "avif"],
+    ["an AVIF with bytes after its last box, fewer than a box's header", withTail(avifFile(4, 3), [0, 0, 0]), "avif"],
+    ["an AVIF whose box gives a size smaller than its own header", avifEndingWith([...u32be(4), ...MDAT, 1, 2, 3, 4]), "avif"],
+    ["an AVIF cut off where a box's 64-bit size should follow its type", avifEndingWith([...u32be(1), ...MDAT]), "avif"],
+    ["an AVIF whose box gives a 64-bit size past 4 GB", avifEndingWith([...u32be(1), ...MDAT, ...u32be(1), ...u32be(20), 1, 2, 3, 4]), "avif"],
     ["a PDF without its end-of-file marker", cut(pdfFile(), -7), "pdf"],
   ] as const)("refuses %s as incomplete", (_label, bytes, format) => {
     expect(refusal(bytes, format)).toMatch(/incomplete/u);

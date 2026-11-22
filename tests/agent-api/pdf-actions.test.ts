@@ -14,6 +14,11 @@ describe("countPdfActions", () => {
   it("finds nothing in a PDF without such tokens, which proves nothing about compressed streams", () => {
     expect(countPdfActions(pdf("1 0 obj << /Type /Catalog >> endobj"))).toEqual({});
   });
+
+  it("counts a token the bytes end with, and none that the end cuts off", () => {
+    expect(countPdfActions(new TextEncoder().encode("<< /Launch /JS"))).toEqual({ Launch: 1, JS: 1 });
+    expect(countPdfActions(new TextEncoder().encode("<< /S /JavaScr"))).toEqual({});
+  });
 });
 
 describe("blockingActions", () => {
