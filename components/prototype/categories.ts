@@ -113,11 +113,6 @@ export async function categoryEntries(locale: Locale): Promise<readonly Category
   );
 }
 
-/** One category's entry, with its photograph and brands; undefined for an id the list lacks. */
-export async function categoryEntry(id: string, locale: Locale): Promise<CategoryEntry | undefined> {
-  return (await categoryEntries(locale)).find((entry) => entry.id === id);
-}
-
 export interface PhotoCredit {
   readonly brand: string;
   readonly collection: string;

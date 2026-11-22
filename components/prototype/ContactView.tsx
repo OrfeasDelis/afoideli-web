@@ -14,7 +14,7 @@ import { AddressLines } from "@/components/ds/ShowroomCard";
 import { Go } from "@/components/floor-bath/Mark";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { emailLink, phoneLink } from "@/components/site/contact-links";
-import { SiteMain } from "@/components/site/Rhythm";
+import { CONTACT_LIST_CLASS, SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { ShowroomView } from "@/lib/content";
 import type { EnquiryCategory } from "./enquiry-category";
@@ -57,7 +57,7 @@ export function ContactView({ showrooms, company, preset = {} }: ContactViewProp
           <aside>
             <p className="kicker">{common("enquiry")}</p>
             <h2 id="contact-details">{t("details")}</h2>
-            <div className="ad-contactlist site-contactlist">
+            <div className={`ad-contactlist ${CONTACT_LIST_CLASS}`}>
               <a href={email.href}>
                 <Icon name="mail" className="ad-icon--sm" />
                 <span>{email.label}</span>
@@ -78,7 +78,7 @@ export function ContactView({ showrooms, company, preset = {} }: ContactViewProp
                   <address>
                     <AddressLines lines={room.address} />
                   </address>
-                  <div className="ad-contactlist site-contactlist">
+                  <div className={`ad-contactlist ${CONTACT_LIST_CLASS}`}>
                     {room.phones.map(phoneLink).map((phone) => (
                       <a key={phone.href} href={phone.href}>
                         <Icon name="phone" className="ad-icon--sm" />

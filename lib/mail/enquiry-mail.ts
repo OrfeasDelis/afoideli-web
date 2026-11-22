@@ -67,11 +67,6 @@ export function enquirySubject(request: Pick<EnquiryRequest, "type">): string {
   return `${MAIL_WORDS.subject}: ${TYPE_WORDS[request.type]}`;
 }
 
-/** The word for the request type, as the Greek form names it. */
-export function typeWord(type: EnquiryType): string {
-  return TYPE_WORDS[type];
-}
-
 function address(path: string, siteUrl: string | null): string {
   return siteUrl === null ? path : `${siteUrl}${path}`;
 }

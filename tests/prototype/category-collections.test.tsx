@@ -35,8 +35,7 @@ vi.mock("@/lib/content/sources/json", async () => {
 
 import { categoryCollections } from "@/components/prototype/catalogue-records";
 import { RecordsCategoryView } from "@/components/prototype/CategoryViews";
-import { SanitaryListing } from "@/components/prototype/SanitaryListing";
-import { TapsListing } from "@/components/prototype/TapsListing";
+import { ProductListing } from "@/components/prototype/ProductListing";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
@@ -85,7 +84,7 @@ describe("a category page with no listing of its own", () => {
 
 describe("the listings that used to name their collections in code", () => {
   it("Μπαταρίες shows the taps records the content layer serves, and counts them", async () => {
-    const listing = await TapsListing({ locale: "el" });
+    const listing = await ProductListing({ category: "taps", locale: "el" });
     if (listing === null) throw new Error("the taps listing holds nothing");
     const { container } = renderClient(listing);
     const row = container.querySelector('section[aria-labelledby="taps-collections"]');
@@ -95,7 +94,7 @@ describe("the listings that used to name their collections in code", () => {
   });
 
   it("Είδη υγιεινής shows the sanitary records the content layer serves, and counts them", async () => {
-    const listing = await SanitaryListing({ locale: "el" });
+    const listing = await ProductListing({ category: "sanitary", locale: "el" });
     if (listing === null) throw new Error("the sanitary listing holds nothing");
     const { container } = renderClient(listing);
     const row = container.querySelector('section[aria-labelledby="sanitary-collections"]');

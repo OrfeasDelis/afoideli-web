@@ -1,12 +1,12 @@
 // @vitest-environment jsdom
-// Round 13, task 5: the kitchen page on the Floor + Bath page structure, and the pieces the detail pages share (fact rail,
-// section nav, section, readout), with the breadcrumb trails of the detail pages: one h1, the trail from Home, a fact rail
-// that holds only what the record states, and the sections a record has. The product pages are the one sheet since round
-// 14, task E (tests/floor-bath/product-sheet.test.tsx).
+// Round 13, task 5: the pieces the detail pages share (section nav, readout), with the breadcrumb trails of the detail
+// pages: the trail from Home, and the sections a record has. The product pages are the one sheet since round 14, task E
+// (tests/floor-bath/product-sheet.test.tsx). The fact rail, the lab section, the lab head and the hero media of round 13's
+// detail pages, which no page drew any longer, are gone (wave 8b, RD-07).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { ConfigReadout, FactRail, LabSection, SectionNav } from "@/components/floor-bath/detail";
+import { ConfigReadout, SectionNav } from "@/components/floor-bath/detail";
 import { siteTranslator } from "@/components/prototype/messages";
 import { detailTrail, productTrail } from "@/components/prototype/trails";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -28,31 +28,6 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-
-describe("the fact rail", () => {
-  it("draws nothing when the record states no fact", () => {
-    const { container } = renderClient(<FactRail facts={[]} />);
-    expect(container.querySelector(".lab-facts")).toBeNull();
-  });
-});
-
-describe("the section", () => {
-  it("is named by its h2, and by a label when it has no heading", () => {
-    renderClient(
-      <>
-        <LabSection id="range" kicker="Γκάμα" title="Χρώματα" alt>
-          <p>σώμα</p>
-        </LabSection>
-        <LabSection id="editorial" label="Η συλλογή">
-          <p>σώμα</p>
-        </LabSection>
-      </>,
-    );
-    expect(screen.getByRole("region", { name: "Χρώματα" })).toHaveClass("lab-section", "alt");
-    expect(screen.getByRole("region", { name: "Η συλλογή" })).toHaveClass("lab-section");
-    expect(screen.getAllByRole("heading", { level: 2 })).toHaveLength(1);
-  });
-});
 
 describe("the configuration readout", () => {
   it("shows a dash for a value the choice does not have", () => {

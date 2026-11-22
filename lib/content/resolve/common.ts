@@ -47,10 +47,6 @@ const NONE = "—";
 /** The system's separator in meta lines: "IT · EN", "Kronos · Washbasin". */
 export const LIST_SEPARATOR = " · ";
 
-export function localized(ctx: Context, value: Localized): string {
-  return value[ctx.locale];
-}
-
 export function optionalLocalized(ctx: Context, value: Localized | undefined): string | undefined {
   return value === undefined ? undefined : value[ctx.locale];
 }
