@@ -256,7 +256,6 @@
       "footerMap": "Χάρτης ιστότοπου",
       "footerProducts": "Προϊόντα",
       "footerVisit": "Επίσκεψη",
-      "footerContact": "Επικοινωνία",
       "planVisit": "Κλείστε ραντεβού ↗",
       "contactLink": "Επικοινωνία ↗",
       "location": "Αθήνα · Ελλάδα",
@@ -269,21 +268,8 @@
     },
     "product": {
       "factType": "Τύπος",
-      "factFinishes": "Φινιρίσματα",
-      "factFiles": "Αρχεία",
       "gallery": "Φωτογραφίες",
-      "finishesEyebrow": "Επιλογές",
-      "finishesTitle": "Φινιρίσματα",
-      "features": "Χαρακτηριστικά",
-      "specsEyebrow": "Στοιχεία",
-      "specsTitle": "Βασικά στοιχεία",
-      "filesEyebrow": "Έγγραφα",
-      "filesTitle": "Αρχεία",
-      "relatedEyebrow": "Δείτε επίσης",
       "relatedTitle": "Σχετικά προϊόντα",
-      "enquiryEyebrow": "Αίτημα",
-      "enquiryTitle": "Ρωτήστε για το {name}",
-      "enquiryForm": "Το αίτημά σας",
       "details": "Στοιχεία",
       "options": "Επιλογές",
       "sizes": "Μεγέθη",
@@ -291,8 +277,6 @@
       "codes": "Κωδικοί",
       "finish": "Φινίρισμα",
       "fromCollection": "Από τη συλλογή {name}",
-      "models": "Μοντέλα",
-      "finishes": "Φινιρίσματα",
       "axis": "Επιλογή {number}",
       "codeSlot": "(συμπληρώνεται)",
       "codePattern": "Τα σημειωμένα μέρη του κωδικού συμπληρώνονται ανάλογα με τις επιλογές σας.",
@@ -454,7 +438,6 @@
       "nothingListed": "Χωρίς καταχωρισμένα προϊόντα",
       "tileTypes": "Είδη πλακιδίων",
       "allTiles": "Όλα τα πλακάκια",
-      "furnitureNote": "Το σύνολο δεδομένων έχει δύο εγγραφές στην κατηγορία, και οι δύο του ίδιου brand· τα φίλτρα εμφανίζονται όταν υπάρχουν τουλάχιστον δύο τιμές.",
       "photoCredit": "Φωτογραφία: {brand}, {collection} · ",
       "askUs": "Ρωτήστε μας για {label}",
       "groups": {
@@ -536,9 +519,6 @@
       "title": "Η σελίδα δεν βρέθηκε",
       "deck": "Η διεύθυνση δεν αντιστοιχεί σε σελίδα του ιστότοπου."
     },
-    "kitchen": {
-      "compositionTitle": "Σύνθεση και όψη"
-    },
     "collection": {
       "options": {
         "colours": "Χρώματα",
@@ -613,9 +593,7 @@
       }
     },
     "demo": {
-      "sizes": "Μεγέθη",
       "codes": "Κωδικοί",
-      "decoratives": "Διακοσμητικά",
       "programme": "Πρόγραμμα",
       "size": "Μέγεθος",
       "thickness": "Πάχος"

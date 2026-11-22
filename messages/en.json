@@ -256,7 +256,6 @@
       "footerMap": "Site map",
       "footerProducts": "Products",
       "footerVisit": "Visit",
-      "footerContact": "Contact",
       "planVisit": "Book a visit ↗",
       "contactLink": "Contact ↗",
       "location": "Athens · Greece",
@@ -269,21 +268,8 @@
     },
     "product": {
       "factType": "Type",
-      "factFinishes": "Finishes",
-      "factFiles": "Files",
       "gallery": "Photographs",
-      "finishesEyebrow": "Options",
-      "finishesTitle": "Finishes",
-      "features": "Features",
-      "specsEyebrow": "Facts",
-      "specsTitle": "Key facts",
-      "filesEyebrow": "Documents",
-      "filesTitle": "Files",
-      "relatedEyebrow": "See also",
       "relatedTitle": "Related products",
-      "enquiryEyebrow": "Enquiry",
-      "enquiryTitle": "Ask about {name}",
-      "enquiryForm": "Your enquiry",
       "details": "Details",
       "options": "Options",
       "sizes": "Sizes",
@@ -291,8 +277,6 @@
       "codes": "Codes",
       "finish": "Finish",
       "fromCollection": "From the {name} collection",
-      "models": "Models",
-      "finishes": "Finishes",
       "axis": "Choice {number}",
       "codeSlot": "(to be completed)",
       "codePattern": "The marked parts of the code are completed according to your choices.",
@@ -454,7 +438,6 @@
       "nothingListed": "No products listed",
       "tileTypes": "Tile types",
       "allTiles": "All tiles",
-      "furnitureNote": "The dataset has two entries in this category, both of the same brand; the filters show when there are at least two values.",
       "photoCredit": "Photograph: {brand}, {collection} · ",
       "askUs": "Ask us about {label}",
       "groups": {
@@ -536,9 +519,6 @@
       "title": "Page not found",
       "deck": "The address does not match a page of the site."
     },
-    "kitchen": {
-      "compositionTitle": "Composition and elevation"
-    },
     "collection": {
       "options": {
         "colours": "Colours",
@@ -613,9 +593,7 @@
       }
     },
     "demo": {
-      "sizes": "Sizes",
       "codes": "Codes",
-      "decoratives": "Decoratives",
       "programme": "Programme",
       "size": "Size",
       "thickness": "Thickness"
