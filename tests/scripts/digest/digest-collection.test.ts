@@ -39,6 +39,18 @@ describe("a tile collection: colours × surfaces × codes", () => {
     });
   });
 
+  it("notes a row's printed real size, in the sidecar glossary's Greek when the glossary gives it whole, else as printed (round 17, wave 6)", () => {
+    const REAL = "5x30 cm with a tolerance of 1 mm (test piece)";
+    const collected = edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!, { realSize: REAL }));
+    const note = (site: unknown) => digestCollection(input(collected, site)).collection.formats.natural?.[0]?.note;
+
+    expect(note(TILE_SIDECAR)).toEqual({ el: `Πραγματικό μέγεθος ${REAL}`, en: `Real size ${REAL}` });
+    expect(note(edited(TILE_SIDECAR, (s) => Object.assign(s.glossary, { [REAL]: "5x30 cm με ανοχή 1 mm (δοκιμαστικό τεμάχιο)" })))).toEqual({
+      el: "Πραγματικό μέγεθος 5x30 cm με ανοχή 1 mm (δοκιμαστικό τεμάχιο)",
+      en: `Real size ${REAL}`,
+    });
+  });
+
   it("withholds a disputed code: its cell is left out, a row left with none is dropped, and the reason is in unknown", () => {
     const withheld = (codes: readonly string[]) => ({ ...TILE_SIDECAR, withheld: codes.map((code) => ({ code, note: `${code}: the two sources print it under different colours.` })) });
     const one = digestCollection(input(TILE_COLLECTED, withheld(["TS03"]))).collection;

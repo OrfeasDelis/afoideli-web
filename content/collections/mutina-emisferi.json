@@ -48,12 +48,7 @@
     "el": "Το Emisferi είναι τρισδιάστατο στοιχείο που σχεδίασε το Note (design studio) για τη Mutina και μετατρέπει τον τοίχο σε ρυθμική και διαπερατή επιφάνεια. Κατασκευάζεται από εφυαλωμένο κεραμικό με την τεχνική της χύτευσης (slip casting), σε διαστάσεις 33×33×10 cm.",
     "en": "Emisferi is the three-dimensional element designed by Note (design studio) for Mutina, transforming the wall into a rhythmic and permeable surface. It is made of glazed ceramic using the slip-casting technique, in 33×33×10 cm."
   },
-  "facts": [
-    {
-      "el": "3 χρώματα: Beige, Light Blue, Brown",
-      "en": "3 colours: Beige, Light Blue, Brown"
-    }
-  ],
+  "facts": [],
   "keyFacts": [
     {
       "label": {
@@ -78,6 +73,13 @@
         "el": "Mutina adhesive, οργανική κόλλα χωρίς διαλύτες, πωλείται χωριστά",
         "en": "Mutina adhesive: solvents-free, eco-friendly organic adhesive, sold separately"
       }
+    },
+    {
+      "label": {
+        "el": "Συμπληρωματικά τεμάχια",
+        "en": "Complementary pieces"
+      },
+      "value": "Linear profile 300, Top profile 300"
     }
   ],
   "colours": [
@@ -108,7 +110,7 @@
         "thickness": "10 cm",
         "codes": {},
         "note": {
-          "el": "Πραγματικό μέγεθος 33x33x10 cm with a tolerance of 5 mm (artisanal product)",
+          "el": "Πραγματικό μέγεθος 33x33x10 cm με ανοχή 5 mm (χειροποίητο προϊόν)",
           "en": "Real size 33x33x10 cm with a tolerance of 5 mm (artisanal product)"
         }
       }
@@ -238,7 +240,7 @@
         },
         "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "5% ανακυκλωμένο υλικό",
             "en": "5% recycled material"
@@ -252,7 +254,7 @@
         },
         "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request"
@@ -266,7 +268,7 @@
         },
         "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request"
@@ -280,7 +282,7 @@
         },
         "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request"
@@ -294,7 +296,7 @@
         },
         "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request"
@@ -308,7 +310,7 @@
         },
         "norm": "",
         "values": [
-          null,
+          "",
           {
             "el": "διαθέσιμο κατόπιν αιτήματος",
             "en": "available upon request"

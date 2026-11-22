@@ -218,7 +218,9 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
     // A row whose every printed code is withheld is not shown at all.
     const printed = options.some((option) => row.codes[template.replace("{colour}", option)] !== undefined);
     if (printed && Object.keys(codes).length === 0) dropped.add(name);
-    const note = row.realSize == null ? {} : { note: { el: `Πραγματικό μέγεθος ${row.realSize}`, en: `Real size ${row.realSize}` } };
+    // The printed real size; its Greek is the sidecar glossary's where the glossary gives the whole printed text (round 17,
+    // wave 6: Emisferi's «… with a tolerance of 5 mm (artisanal product)», which its product's facts already give in Greek).
+    const note = row.realSize == null ? {} : { note: { el: `Πραγματικό μέγεθος ${ctx.site.glossary[row.realSize] ?? row.realSize}`, en: `Real size ${row.realSize}` } };
     // A row's label is a badge of the format legend (SITE_PLAN.md 2.8, rule 3); the maker's name for the format is none,
     // so it leads the size as printed («DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**»).
     const format = typeof row.name === "string" && row.name.trim() !== "" ? `${row.name.trim()}: ${row.size}` : row.size;
