@@ -19,7 +19,7 @@ import { provedImage } from "./range.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { lookAlikeNote, lookAlikesOf, sentenceCaseProblem, transcriptionNote, type LookAlike } from "./sentence-case.ts";
-import { checkCopy, checkWords, nbsp, printedText, textValue, typeset, unprintedSentence, type Words } from "./text.ts";
+import { checkCopy, checkWords, escapeRegExp, nbsp, printedText, textValue, typeset, unprintedSentence, type Words } from "./text.ts";
 
 type SiteProduct = z.output<typeof ProductSchema>;
 type Download = SiteProduct["downloads"][number];
@@ -204,17 +204,39 @@ function typeLineOf(ctx: Context, typeEn: string): Shown<Words> {
   return { value: cased, cased: true, lookAlikes: lookAlikesOf(printed, cased) };
 }
 
+/** A printed code as a whole code: no letter or digit right before or after it. */
+const wholeCode = (code: string): RegExp => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(code)}(?![\\p{L}\\p{N}])`, "gu");
+
+/**
+ * The printed text less the codes the sidecar withholds (round 17, wave 8, CN-08): each must be printed in one language at
+ * least, and the sentence case may show none of them; what the transcription is then checked against.
+ */
+function lessWithheld(ctx: Context, item: ItemMatch, printed: Words, cased: Words): Words {
+  const withheld = item.item?.withheldCodes ?? [];
+  const field = `products.items["${item.key}"].withheldCodes`;
+  withheld.forEach(({ code }, at) => {
+    if (!wholeCode(code).test(printed.el) && !wholeCode(code).test(printed.en)) refuse(ctx.files.site, `${field}[${at}]`, `«${code}» is printed in neither language of the description`);
+    if (wholeCode(code).test(cased.el) || wholeCode(code).test(cased.en)) refuse(ctx.files.site, `${field}[${at}]`, `the sentence case still shows «${code}»`);
+  });
+  const less = (text: string): string => withheld.reduce((rest, { code }) => rest.replace(wholeCode(code), ""), text);
+  return { el: less(printed.el), en: less(printed.en) };
+}
+
 /** The summary: the printed one (summaryOf), or the sidecar's sentence case of it (products.items[].sentenceCase). */
 function shownSummary(ctx: Context, product: CollectedProductEntry, index: number, item: ItemMatch): Shown<SiteProduct["summary"]> {
   const cased = item.item?.sentenceCase;
   const field = `products.items["${item.key}"].sentenceCase`;
   if (cased !== undefined && item.item?.summary !== undefined) refuse(ctx.files.site, field, "give the summary's selection or its sentence case, not both");
+  if (cased === undefined && (item.item?.withheldCodes.length ?? 0) > 0) {
+    refuse(ctx.files.site, `products.items["${item.key}"].withheldCodes`, "a code is withheld only from a description the sidecar sets in sentence case");
+  }
   const printed = summaryOf(ctx, product, index, item);
   if (cased === undefined) return { value: printed, cased: false, lookAlikes: [] };
   if (printed === null) refuse(ctx.files.site, field, "the product prints no description to set in sentence case");
-  checkCased(ctx, field, printed, cased);
+  const shown = lessWithheld(ctx, item, printed, cased);
+  checkCased(ctx, field, shown, cased);
   checkCopy(ctx, field, cased, printedText(ctx));
-  return { value: typeset(cased), cased: true, lookAlikes: lookAlikesOf(printed, cased) };
+  return { value: typeset(cased), cased: true, lookAlikes: lookAlikesOf(shown, cased) };
 }
 
 /** The record's `unknown` sentences for what the sidecar set in sentence case: none when it set nothing. */
@@ -393,6 +415,7 @@ function mapProduct(
     ...(codeLeftOut === undefined ? [] : [codeLeftOut]),
     ...(item.item?.unknown ?? []),
     ...(item.item?.untied ?? []).map((entry) => entry.note),
+    ...[...new Set((item.item?.withheldCodes ?? []).map((entry) => entry.note))],
     ...transcriptionNotes(typeLine, summary),
     ...(ctx.site.variantProducts?.unknown ?? []),
     ...(ctx.site.copy.greek === "translated" ? [printsGreek(product) ? REVIEW_GREEK_DESCRIPTION : REVIEW] : []),

@@ -240,6 +240,12 @@ const ProductItem = z.strictObject({
    * against the printed text); collected.json keeps the capitals.
    */
   sentenceCase: Copy.optional(),
+  /**
+   * Round 17, wave 8 (CN-08): printed codes its sentence case leaves out until a conflict between the maker's sources is
+   * settled (Zebis prints one lacquer code in Greek, another in English); each code must be printed in the description, the
+   * transcription must be the printed text less it, and the note goes to the product's unknown.
+   */
+  withheldCodes: z.array(z.strictObject({ code: NonEmpty, note: NonEmpty })).default([]),
   /** The product's slug after the collection's, when its code would make a poor one. */
   slug: Slug.optional(),
   /** The photograph its card shows, one of its own. */

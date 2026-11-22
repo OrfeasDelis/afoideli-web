@@ -7,6 +7,11 @@ import { refuse } from "./schemas.ts";
 const NBSP = " ";
 const UNIT_AFTER_NUMBER = /(\d) (cm|mm|l\/min|bar)\b/g;
 
+/** A text as a regular expression matching it literally. */
+export function escapeRegExp(text: string): string {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
 /** A non-breaking space between a number and its unit, nowhere else. */
 export function nbsp(text: string): string {
   return text.replace(UNIT_AFTER_NUMBER, `$1${NBSP}$2`);
