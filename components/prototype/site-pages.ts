@@ -10,7 +10,7 @@ import { taxonomy } from "@/lib/content/taxonomy";
 import { brandPageSlugs } from "./brand-pages";
 import { allCollections, cataloguePresence, holds } from "./catalogue-records";
 import { collectionPageSlugs } from "./collection-pages";
-import { COLLECTION_PAGES_ELSEWHERE, hasSubPages, pageHref, spaceHref, subCategoryHref, type PageName } from "./nav";
+import { hasSubPages, pageHref, spaceHref, subCategoryHref, type PageName } from "./nav";
 import { isComposition, loadProductPage, productPageSlugs } from "./product-pages";
 import { SPACES, spaceCollections } from "./spaces";
 
@@ -52,7 +52,7 @@ export async function servedPagePaths(): Promise<readonly string[]> {
       ...categories,
       ...spaces,
       ...brands.map((slug) => pathFor("brand", slug, "el")),
-      ...collections.filter((slug) => !Object.hasOwn(COLLECTION_PAGES_ELSEWHERE, slug)).map((slug) => pathFor("collection", slug, "el")),
+      ...collections.map((slug) => pathFor("collection", slug, "el")),
       ...kept.filter((slug): slug is string => slug !== null).map((slug) => pathFor("product", slug, "el")),
       ...showrooms.items.map((room) => pathFor("showroom", room.slug, "el")),
     ]),

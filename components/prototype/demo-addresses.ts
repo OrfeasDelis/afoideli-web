@@ -6,23 +6,39 @@
 import { demo } from "@/components/ds-preview/demo/data";
 import type { Locale } from "@/lib/content/constants";
 import { localizeHref } from "@/lib/content/routes";
-import { COLLECTION_PAGES_ELSEWHERE, DEMO_COLLECTIONS_NOW_RECORDS, pageHref } from "./nav";
+import { pageHref } from "./nav";
 
 /** A path of the prototype, written in Greek, in the page's language. */
 const at = (path: string, locale: Locale): string => localizeHref(path, locale);
 
 /**
+ * The demo collections that are content records now (round 13, task D; round 17, wave 3), by their demo id: the record's
+ * slug, whose page the demo's own pages link to. The old /collections/<demo id> addresses are redirected there by
+ * content/site/redirects.json (round 17, wave 8, CN-25); this map is the demo's, and goes with it.
+ */
+const DEMO_COLLECTIONS_NOW_RECORDS: Readonly<Record<string, string>> = {
+  kore: "kronos-kore",
+  giant: "kronos-giant",
+  crush: "kronos-crush",
+  "pierre-vive": "kronos-pierre-vive",
+  sensiterre: "florim-sensiterre",
+};
+
+/** The Greek address of a demo collection's record page, or undefined when the demo collection became no record. */
+const recordPathOf = (id: string): string | undefined => (Object.hasOwn(DEMO_COLLECTIONS_NOW_RECORDS, id) ? `/collections/${DEMO_COLLECTIONS_NOW_RECORDS[id]}` : undefined);
+
+/**
  * The collections whose page is built from the demo dataset, by their id there (the address is /collections/<id>). None
  * since round 17, wave 3: Pierre Vive and SensiTerre are their makers' records (kronos-pierre-vive, florim-sensiterre;
- * nav.ts's DEMO_COLLECTIONS_NOW_RECORDS sends the old addresses there), and so the six Pierre Vive decor pages, which this
+ * DEMO_COLLECTIONS_NOW_RECORDS above names them, and redirects.json sends the old addresses there), and so the six Pierre Vive decor pages, which this
  * list gave, are gone too (content/site/redirects.json sends their addresses to the records' decor products).
  */
 export const COLLECTION_IDS: readonly string[] = [];
 
 /** A demo collection's page: its own, the record's that replaced it, or the shared page. */
 export function collectionHref(id: string, locale: Locale): string {
-  const record = DEMO_COLLECTIONS_NOW_RECORDS[id];
-  if (record !== undefined) return at(`/collections/${record}`, locale);
+  const record = recordPathOf(id);
+  if (record !== undefined) return at(record, locale);
   return (COLLECTION_IDS as readonly string[]).includes(id) ? at(`/collections/${id}`, locale) : pageHref("soon", locale);
 }
 
@@ -75,9 +91,9 @@ export function brandHref(id: string, locale: Locale): string {
 /** The page a demo search result leads to, by the entry's name: its Greek address. */
 const SEARCH_TARGETS: Readonly<Record<string, string>> = {
   ...Object.fromEntries(DECOR_PAGES.map((page) => [page.searchName, `/products/${page.slug}`])),
-  Kore: COLLECTION_PAGES_ELSEWHERE.kore ?? "/soon",
-  Giant: COLLECTION_PAGES_ELSEWHERE.giant ?? "/soon",
-  Crush: COLLECTION_PAGES_ELSEWHERE.crush ?? "/soon",
+  Kore: recordPathOf("kore") ?? "/soon",
+  Giant: recordPathOf("giant") ?? "/soon",
+  Crush: recordPathOf("crush") ?? "/soon",
   "Dave Cabinet Highline": "/products/dave-cabinet-highline",
   "Dave Cabinet Backwall": "/products/dave-cabinet-backwall",
   Flow: "/products/flow",

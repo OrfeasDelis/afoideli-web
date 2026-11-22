@@ -6,7 +6,6 @@ import { compositionHref } from "@/components/prototype/compositions";
 import { brandHref, collectionHref, DECOR_PAGES, modelHref, searchHref } from "@/components/prototype/demo-addresses";
 import {
   categoryHref,
-  collectionElsewhere,
   collectionPageHref,
   isSoon,
   pageHref,
@@ -57,10 +56,7 @@ describe("a record's or a listing's address", () => {
 
   it("leads a demo collection that is a record now to the record's page, in the page's language", () => {
     expect(collectionHref("kore", "en")).toBe("/en/collections/kronos-kore");
-    expect(collectionPageHref("giant", "en")).toBe("/en/collections/kronos-giant");
-    expect(collectionElsewhere("crush", "en")).toBe("/en/collections/kronos-crush");
-    expect(collectionElsewhere("crush", "el")).toBe("/collections/kronos-crush");
-    expect(collectionElsewhere("toString", "en")).toBeUndefined();
+    expect(collectionHref("giant", "en")).toBe("/en/collections/kronos-giant");
   });
 
   it("is the shared page, in the same language, where the prototype has none", () => {
