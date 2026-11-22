@@ -10,10 +10,12 @@
 // (wave 8, CD-08), and the crawl's limit follows the records.
 //   3. No colour value or font family is hardcoded outside the design-system token files (design-system/); the
 //      documentation (docs/), the makers' logo files (public/brands/) and the makers' collected data (scraping/) are no
-//      source of styles and are not scanned.
+//      source of styles and are not scanned. It reads the files git tracks and the new ones git would track, never a file
+//      git ignores (wave 8, phase two: the evidence folders reference/ and product-pages-drafts/ on the owner's computer).
 //   4. Every spec value in content/ is "[PLACEHOLDER]" (a null value renders as [PLACEHOLDER]) or belongs
 //      to a record that names a source.
 // Run it after `npm run build`. It exits 1 when a check fails or when the build is older than the source.
+import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { extname, join, relative, sep } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -427,17 +429,49 @@ export function scanText(text: string): { line: number; found: string }[] {
   return [...byLine.entries()].sort(([a], [b]) => a - b).map(([line, found]) => ({ line, found: found.join("; ") }));
 }
 
+/**
+ * The files git tracks under `root`, and the new ones it would track (untracked and not ignored), each once, as full
+ * paths; null where `root` is no git checkout or git cannot be run (round 17, wave 8, phase two). A file git ignores is
+ * never listed: the owner's evidence folders (reference/, product-pages-drafts/) hold other sites' pages with their own
+ * colours, and are no source of the site's styles. A tracked file is listed even where an ignore rule names it.
+ */
+export function gitFiles(root: string): readonly string[] | null {
+  try {
+    const listed = execFileSync("git", ["-C", root, "ls-files", "-z", "--cached", "--others", "--exclude-standard"], {
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+      maxBuffer: 256 * 1024 * 1024,
+    });
+    return [...new Set(listed.split("\0").filter((path) => path !== ""))].map((path) => join(root, path));
+  } catch {
+    return null;
+  }
+}
+
+/** Whether a path is a file on disk now: git lists a tracked file that was deleted, and a link to a folder. */
+function isFileOnDisk(path: string): boolean {
+  try {
+    return statSync(path).isFile();
+  } catch {
+    return false;
+  }
+}
+
 export function checkHardcodedStyles(root: string): CheckResult {
   const skipped = (file: string): boolean => SKIP_PATHS.some((path) => toPosix(relative(root, file)).startsWith(`${path}/`));
-  const files = walk(root, SKIP_DIRS).filter(
-    (file) => SCAN_EXTENSIONS.has(extname(file)) && !SKIP_FILES.has(file.split(sep).pop() ?? "") && !skipped(file),
-  );
-  const problems = files.flatMap((file) =>
-    scanText(readFileSync(file, "utf8")).map(({ line, found }) => `${toPosix(relative(root, file))}:${line} ${found}`),
-  );
+  // A folder of SKIP_DIRS is left out at any depth, as the walk leaves it out, whether git lists its files or not.
+  const inSkippedDir = (file: string): boolean => toPosix(relative(root, file)).split("/").slice(0, -1).some((folder) => SKIP_DIRS.has(folder));
+  const tracked = gitFiles(root);
+  const files = (tracked ?? walk(root, SKIP_DIRS))
+    .filter((file) => SCAN_EXTENSIONS.has(extname(file)) && !SKIP_FILES.has(file.split(sep).pop() ?? "") && !skipped(file) && !inSkippedDir(file) && isFileOnDisk(file))
+    .sort((a, b) => toPosix(relative(root, a)).localeCompare(toPosix(relative(root, b))));
+  const problems = files.flatMap((file) => scanText(readFileSync(file, "utf8")).map(({ line, found }) => `${toPosix(relative(root, file))}:${line} ${found}`));
   return {
     title: "No colour value or font family is hardcoded outside the design-system token files",
-    summary: `${files.length} source files scanned outside design-system/`,
+    summary:
+      tracked === null
+        ? `${files.length} source files scanned outside design-system/ (not a git checkout: every file under the folder)`
+        : `${files.length} source files scanned outside design-system/, those git tracks or would track (none it ignores)`,
     problems,
   };
 }

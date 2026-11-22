@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process";
 import { mkdirSync, mkdtempSync, rmSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
@@ -268,6 +269,70 @@ describe("check 3: hardcoded colours and fonts", () => {
       'const link = <a href="#main">skip</a>; const ref = "PV#001";',
     ].join("\n");
     expect(scanText(ok)).toEqual([]);
+  });
+});
+
+// Round 17, wave 8, phase two: check 3 reads what git tracks, and the new files it would track, never what it ignores, so
+// that the evidence folders the owner keeps beside the site (reference/, product-pages-drafts/: other sites' pages, with
+// their own colours) cannot fail it on his computer; a tracked file with a colour literal still does, wherever it lies.
+describe("check 3: the files git tracks", () => {
+  const git = (root: string, ...args: string[]): void => {
+    execFileSync("git", ["-C", root, ...args], { stdio: "ignore" });
+  };
+  const write = (root: string, file: string, text: string): void => {
+    mkdirSync(dirname(join(root, file)), { recursive: true });
+    writeFileSync(join(root, file), text);
+  };
+  const checkout = (): string => {
+    const root = tempDir();
+    git(root, "init", "--quiet");
+    write(root, ".gitignore", "product-pages-drafts/\nreference/\nnotes/\n");
+    write(root, "product-pages-drafts/faucets.html", `<style>.x{color:${HASH}6e6e6e}</style>`);
+    write(root, "reference/page.html", `<style>.y{background:${FN("rgb", "1, 2, 3")}}</style>`);
+    write(root, "notes/sample.css", `.z{color:${HASH}fff}`);
+    write(root, "styles/site.css", `.a{color:${HASH}111111}`);
+    git(root, "add", ".gitignore", "styles/site.css");
+    return root;
+  };
+  const files = (root: string): readonly string[] => checkHardcodedStyles(root).problems.map((problem) => problem.split(":")[0] ?? "");
+
+  it("leaves out every file git ignores, the evidence folders' pages among them, and finds the literal in a tracked file", () => {
+    const root = checkout();
+    expect(files(root)).toEqual(["styles/site.css"]);
+    expect(checkHardcodedStyles(root).summary).toMatch(/git/u);
+  });
+
+  it("finds a literal in a new file git would track, before it is added", () => {
+    const root = checkout();
+    write(root, "styles/floor-bath/new.css", `.b{color:${HASH}222222}`);
+    expect([...files(root)].sort()).toEqual(["styles/floor-bath/new.css", "styles/site.css"]);
+  });
+
+  it("finds a literal in a tracked file even where an ignore rule would leave it out, and skips a tracked file no longer on disk", () => {
+    const root = checkout();
+    git(root, "add", "--force", "notes/sample.css");
+    write(root, "styles/gone.css", `.c{color:${HASH}333333}`);
+    git(root, "add", "styles/gone.css");
+    rmSync(join(root, "styles/gone.css"));
+    expect([...files(root)].sort()).toEqual(["notes/sample.css", "styles/site.css"]);
+  });
+
+  it("keeps its other rules within git's list: design-system/, docs/, public/brands/ and scraping/ are not read", () => {
+    const root = checkout();
+    write(root, "design-system/site/tokens.css", `.d{color:${HASH}444444}`);
+    write(root, "docs/notes.json", JSON.stringify({ quoted: `${HASH}555555` }));
+    write(root, "public/brands/maker.svg", `<svg><path fill="${HASH}c00d0d"/></svg>`);
+    write(root, "scraping/MAKER/LINE/data/collected.json", JSON.stringify({ hex: `${HASH}b0663c` }));
+    git(root, "add", "--all");
+    expect(files(root)).toEqual(["styles/site.css"]);
+  });
+
+  it("outside a git checkout reads every file under the folder, by the same rules, and says so", () => {
+    const root = tempDir();
+    write(root, "product-pages-drafts/faucets.html", `<style>.x{color:${HASH}6e6e6e}</style>`);
+    write(root, "styles/site.css", `.a{color:${HASH}111111}`);
+    expect([...files(root)].sort()).toEqual(["product-pages-drafts/faucets.html", "styles/site.css"]);
+    expect(checkHardcodedStyles(root).summary).toMatch(/not a git checkout/u);
   });
 });
 
