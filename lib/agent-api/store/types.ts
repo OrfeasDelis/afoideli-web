@@ -29,7 +29,10 @@ export interface ContentArea extends FileArea {
   snapshot(): Promise<ContentFiles>;
 }
 
-/** public/: read whole, written only under public/media/. */
+/**
+ * public/media/: its files by their paths in public/ ("media/a/b/c.webp"), read and written there only; any other path is
+ * refused. On the owner's server public/media is a link to a shared folder, which the store follows (store/fs-store.ts).
+ */
 export interface MediaArea extends FileArea {
   /** public/ as integrity rule 4 reads it (diskPublicFiles in lib/content/sources/files.ts). */
   publicFiles(): PublicFiles;

@@ -41,13 +41,22 @@ no API.
 | --- | --- | --- |
 | `AGENT_API_KEY_SHA256` | the digest of the agent key | the agent key opens nothing |
 | `OWNER_API_KEY_SHA256` | the digest of the owner key (must differ from the agent's) | the owner key opens nothing |
-| `AGENT_DATA_DIR` | where changesets, backups, the audit log and the publish marker live; outside `content/` and `public/` | `.agent-data/` in the project (git-ignored) |
+| `AGENT_DATA_DIR` | where changesets, backups, the audit log and the publish marker live; outside `content/`, `public/` and the media folder | `.agent-data/` in the project (git-ignored) |
 | `SITE_ACCESS_PASSWORD_SHA256` | the digest of the site password (see "The site password") | the site is open |
 | `SITE_ACCESS_SUPERVISOR_SHA256` | set by `npm run serve` for its own checks; never set it yourself | |
 
 A variable that is not a 64-digit hexadecimal digest fails closed: the server stays up, and every request it answers
 (pages, files and the API alike) answers `500`, while its log names the variable but never repeats its value (the usual
 mistake is pasting the key itself). Fix the setting and restart.
+
+**On the owner's server** (`docs/round-17/readiness.md`, deployment outline, step 3) each release is a folder of its own,
+and `content/` and `public/media` are links from the release to a shared folder outside it, so that a new release
+cannot overwrite a publish. The API follows exactly those two links, each resolved once when the server process starts,
+and writes photographs and documents into the folder `public/media` leads to; a link anywhere below `content/` or
+`public/media`, or one put in the place of either after the start, carries no read or write. The data folder must lie
+outside `content/`, `public/` and the media folder; the media folder must lie outside `content/` and the data folder,
+hold neither, and not hold `public/`. Otherwise the API does not start (every `/api` request answers `500`, the log says
+why), and neither do `npm run serve` and the owner's commands.
 
 ## Requests and answers
 

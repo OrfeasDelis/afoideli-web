@@ -1,8 +1,10 @@
 // A temporary project for the agent API's handler tests: content/ holding the data layer's review fixture
 // (tests/content/fixtures.ts), public/ holding one photograph, an empty data folder, and two keys generated for this run
 // (never a real key; the API sees only their digests). call() sends a real Request through handleRequest, from a
-// client address the test may choose; the clock is the test's to move.
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+// client address the test may choose; the clock is the test's to move. With `layout: "linked"` the project is a release
+// as the deployment outline lays it out (docs/round-17/readiness.md, step 3): content/ and public/media are links into a
+// shared folder beside the release, which also holds the data folder; `root` is then the release.
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { createLimiters, handleRequest, type ApiDeps } from "@/lib/agent-api/handler";
@@ -45,7 +47,10 @@ export interface Clock {
 }
 
 export interface Harness {
+  /** The project (the release, in the linked layout): content/ and public/ are read and written through it. */
   readonly root: string;
+  /** The shared folder of the linked layout, which holds content/, media/ and the data folder; null otherwise. */
+  readonly shared: string | null;
   readonly deps: ApiDeps;
   readonly agentKey: string;
   readonly ownerKey: string;
@@ -59,6 +64,8 @@ export interface HarnessOptions {
   readonly publicFiles?: Readonly<Record<string, Uint8Array>>;
   readonly agent?: boolean;
   readonly owner?: boolean;
+  /** "linked": content/ and public/media are links into a shared folder, as on the owner's server. */
+  readonly layout?: "plain" | "linked";
 }
 
 function createClock(start = Date.parse("2026-11-19T15:00:00.000Z")): Clock {
@@ -72,8 +79,20 @@ function bodyOf(options: CallOptions): { body?: BodyInit; type?: string } {
   return { type: options.type };
 }
 
+/** The linked layout: a release whose content/ and public/media are links into the shared folder beside it. */
+function linkedLayout(base: string): { root: string; shared: string } {
+  const root = join(base, "releases", "r1");
+  const shared = join(base, "shared");
+  mkdirSync(join(root, "public"), { recursive: true });
+  for (const folder of ["content", "media"]) mkdirSync(join(shared, folder), { recursive: true });
+  symlinkSync(join(shared, "content"), join(root, "content"), "junction");
+  symlinkSync(join(shared, "media"), join(root, "public", "media"), "junction");
+  return { root, shared };
+}
+
 export async function createHarness(options: HarnessOptions = {}): Promise<Harness> {
-  const root = mkdtempSync(join(tmpdir(), "agent-api-"));
+  const base = mkdtempSync(join(tmpdir(), "agent-api-"));
+  const { root, shared } = options.layout === "linked" ? linkedLayout(base) : { root: base, shared: null };
   writeContent(root, options.files ?? contentFiles("review"));
   const publicFiles = { [EXISTING_PHOTO]: pngFile(40, 30), ...options.publicFiles };
   for (const [path, bytes] of Object.entries(publicFiles)) {
@@ -88,7 +107,7 @@ export async function createHarness(options: HarnessOptions = {}): Promise<Harne
     stage: "review" as const,
     contentDir: join(root, "content"),
     publicDir: join(root, "public"),
-    dataDir: join(root, "data"),
+    dataDir: join(shared ?? root, "data"),
   };
   const deps: ApiDeps = { services: await createServices(config, () => new Date(clock.now())), limiters: createLimiters(clock.now) };
   const call = async (method: string, path: string, callOptions: CallOptions = {}): Promise<Reply> => {
@@ -109,7 +128,7 @@ export async function createHarness(options: HarnessOptions = {}): Promise<Harne
     }
     return { status: response.status, headers: response.headers, text, body: parsed };
   };
-  return { root, deps, agentKey, ownerKey, clock, call, cleanup: () => rmSync(root, { recursive: true, force: true }) };
+  return { root, shared, deps, agentKey, ownerKey, clock, call, cleanup: () => rmSync(base, { recursive: true, force: true }) };
 }
 
 /** A [PLACEHOLDER] brand record for a new brand. */

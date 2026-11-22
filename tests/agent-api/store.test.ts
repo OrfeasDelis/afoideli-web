@@ -127,7 +127,115 @@ describe("paths", () => {
   });
 });
 
+// The deployment outline (docs/round-17/readiness.md, step 3): each release is a folder of its own, and content/,
+// public/media/ and the agent's data folder lie in a shared folder outside every release, content/ and public/media
+// linked into it. The one link the store follows is public/media itself, resolved once when the store is made; below it,
+// and everywhere else, a link still carries no read or write.
+describe("a public/media that is a link to a shared folder (the deployment layout)", () => {
+  let release = "";
+  let shared = "";
+  let linked: AgentStore;
+
+  beforeEach(async () => {
+    release = join(root, "releases/r1");
+    shared = join(root, "shared");
+    for (const dir of ["public/brands"]) mkdirSync(join(release, dir), { recursive: true });
+    for (const dir of ["content/brands", "media/kept/one"]) mkdirSync(join(shared, dir), { recursive: true });
+    writeFileSync(join(shared, "content/brands/a.json"), '{"id":"a"}\n');
+    writeFileSync(join(shared, "media/kept/one/photo.png"), pngFile(4, 3));
+    writeFileSync(join(release, "public/brands/logo.png"), pngFile(4, 3));
+    symlinkSync(join(shared, "content"), join(release, "content"), "junction");
+    symlinkSync(join(shared, "media"), join(release, "public/media"), "junction");
+    linked = await createFsStore({ contentDir: join(release, "content"), publicDir: join(release, "public"), dataDir: join(shared, "agent-data") });
+  });
+
+  it("sizes, writes, reads, lists and removes media in the shared folder, pruning empty folders but never the folder itself", async () => {
+    expect(await linked.media.size("media/kept/one/photo.png")).toBe(pngFile(4, 3).length);
+    expect(await linked.media.size("media/a/b/photo.png")).toBeNull();
+    await linked.media.write("media/a/b/photo.png", pngFile(8, 8));
+    expect(readFileSync(join(shared, "media/a/b/photo.png"))).toEqual(Buffer.from(pngFile(8, 8)));
+    expect(await linked.media.read("media/a/b/photo.png")).toEqual(new Uint8Array(pngFile(8, 8)));
+    expect(await linked.media.list("media")).toEqual(["media/a/b/photo.png", "media/kept/one/photo.png"]);
+    expect(await linked.media.list("")).toEqual(["media/a/b/photo.png", "media/kept/one/photo.png"]);
+    await linked.media.remove("media/a/b/photo.png");
+    expect(existsSync(join(shared, "media/a"))).toBe(false);
+    await linked.media.remove("media/kept/one/photo.png");
+    expect(existsSync(join(shared, "media"))).toBe(true);
+    expect(readdirSync(join(shared, "media"))).toEqual([]);
+  });
+
+  it("sees public/ whole through the link, as the site's reader and integrity rule 4 do", () => {
+    const publicFiles = linked.media.publicFiles();
+    expect(publicFiles.dimensions("/media/kept/one/photo.png")).toEqual({ width: 4, height: 3 });
+    expect(publicFiles.size("/brands/logo.png")).toBe(pngFile(4, 3).length);
+  });
+
+  it("still refuses a link inside the linked folder, and writes nothing through it", async () => {
+    symlinkSync(outside, join(shared, "media/evil"), "junction");
+    await expect(linked.media.write("media/evil/b/photo.png", pngFile(4, 3))).rejects.toThrow(/link/u);
+    await expect(linked.media.read("media/evil/b/photo.png")).rejects.toThrow(/link/u);
+    await expect(linked.media.size("media/evil/b/photo.png")).rejects.toThrow(/link/u);
+    expect(await linked.media.list("media")).toEqual(["media/kept/one/photo.png"]);
+    expect(readdirSync(outside)).toEqual([]);
+  });
+
+  it("reads, writes and removes no file of public/ outside media/", async () => {
+    await expect(linked.media.read("brands/logo.png")).rejects.toThrow(UnsafePathError);
+    await expect(linked.media.size("brands/logo.png")).rejects.toThrow(UnsafePathError);
+    await expect(linked.media.write("brands/new.png", pngFile(4, 3))).rejects.toThrow(UnsafePathError);
+    await expect(linked.media.remove("brands/logo.png")).rejects.toThrow(UnsafePathError);
+    await expect(linked.media.write("media", pngFile(4, 3))).rejects.toThrow(UnsafePathError);
+    await expect(linked.media.removeFolder("media")).rejects.toThrow(UnsafePathError);
+    expect(existsSync(join(release, "public/brands/logo.png"))).toBe(true);
+  });
+
+  it("follows no link put in place of the media folder after the store was made", async () => {
+    rmSync(join(shared, "media"), { recursive: true, force: true });
+    symlinkSync(outside, join(shared, "media"), "junction");
+    await expect(linked.media.write("media/a/b/photo.png", pngFile(4, 3))).rejects.toThrow(/link/u);
+    await expect(linked.media.size("media/a/b/photo.png")).rejects.toThrow(/link/u);
+    expect(readdirSync(outside)).toEqual([]);
+  });
+
+  it("refuses a media folder that is, holds or lies inside content/, the data folder or public/ itself", async () => {
+    const options = { contentDir: join(release, "content"), publicDir: join(release, "public"), dataDir: join(shared, "agent-data") };
+    const relink = (target: string): void => {
+      rmSync(join(release, "public/media"));
+      symlinkSync(target, join(release, "public/media"), "junction");
+    };
+    relink(join(shared, "content"));
+    await expect(createFsStore(options)).rejects.toThrow(/media folder/u);
+    relink(join(shared, "agent-data"));
+    await expect(createFsStore(options)).rejects.toThrow(/media folder/u);
+    relink(shared);
+    await expect(createFsStore(options)).rejects.toThrow(/media folder/u);
+    relink(join(release, "public"));
+    await expect(createFsStore(options)).rejects.toThrow(/media folder/u);
+    relink(release);
+    await expect(createFsStore(options)).rejects.toThrow(/media folder/u);
+    relink(join(shared, "media"));
+    await expect(createFsStore({ ...options, dataDir: join(shared, "media/agent-data") })).rejects.toThrow(/media folder/u);
+  });
+});
+
+describe("a media folder replaced by a link after the store was made", () => {
+  it("carries no write: the folder it named at the start is checked again on every operation", async () => {
+    rmSync(join(root, "public/media"), { recursive: true, force: true });
+    symlinkSync(outside, join(root, "public/media"), "junction");
+    await expect(store.media.write("media/a/b/photo.png", pngFile(4, 3))).rejects.toThrow(/link/u);
+    await expect(store.media.read("media/a/b/photo.png")).rejects.toThrow(/link/u);
+    expect(readdirSync(outside)).toEqual([]);
+  });
+});
+
 describe("createFsStore", () => {
+  it("makes public/media when public/ has none, and writes there", async () => {
+    rmSync(join(root, "public/media"), { recursive: true, force: true });
+    const fresh = await createFsStore({ contentDir: join(root, "content"), publicDir: join(root, "public"), dataDir: join(root, "data") });
+    await fresh.media.write("media/a/b/photo.png", pngFile(4, 3));
+    expect(existsSync(join(root, "public/media/a/b/photo.png"))).toBe(true);
+  });
+
   it("refuses a data folder inside content/ or public/, or one that holds them", async () => {
     const options = { contentDir: join(root, "content"), publicDir: join(root, "public") };
     await expect(createFsStore({ ...options, dataDir: join(root, "content/.agent-data") })).rejects.toThrow(/outside content/u);

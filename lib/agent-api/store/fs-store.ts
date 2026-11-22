@@ -1,7 +1,12 @@
-// The agent API's store on this machine's disk (store/types.ts): content/, public/ and the data folder, each a FileArea
-// whose every path is resolved by safe-path.ts. Writes go to a hidden temporary file beside the target, flushed, then
-// renamed into place, so a reader sees the old file or the new one and never a half-written one (the site's reader skips
-// hidden files). public/ is written under public/media/ only. The data folder must lie outside content/ and public/.
+// The agent API's store on this machine's disk (store/types.ts): content/, public/media/ and the data folder, each a
+// FileArea whose every path is resolved by safe-path.ts. Writes go to a hidden temporary file beside the target, flushed,
+// then renamed into place, so a reader sees the old file or the new one and never a half-written one (the site's reader
+// skips hidden files). The store reads and writes public/ under public/media/ only, and sees the rest of public/ through
+// the site's own reader (publicFiles). Each folder is resolved through realpath when the store is made: on the owner's
+// server content/ and public/media are links from each release to a shared folder outside it (docs/round-17/readiness.md,
+// step 3), and those links, at those two places only, are followed; a link anywhere below them is not. The data folder
+// must lie outside content/ and public/, and the media folder outside content/ and the data folder, holding neither of
+// them, nor public/.
 import { randomBytes } from "node:crypto";
 import { appendFile, lstat, mkdir, open, readdir, readFile, realpath, rename, rm, rmdir } from "node:fs/promises";
 import { basename, dirname, join, relative, sep } from "node:path";
@@ -18,8 +23,8 @@ export interface FsStoreOptions {
   readonly lockWaitMs?: number;
 }
 
-/** The one folder of public/ the store writes to. */
-const WRITABLE_MEDIA = "media/";
+/** The one folder of public/ the store reads and writes: the records name its files /media/…. */
+const MEDIA_FOLDER = "media";
 /** A rename that another process holds the target open for (Windows) is tried again this many times. */
 const RENAME_TRIES = 5;
 const RENAME_RETRY_MS = 40;
@@ -76,10 +81,7 @@ async function pruneEmpty(root: string, folder: string): Promise<void> {
   }
 }
 
-function fileArea(root: string, canWrite: (path: string) => boolean = () => true): FileArea {
-  const writable = (path: string): void => {
-    if (!canWrite(path)) throw new UnsafePathError("the store writes no file there");
-  };
+function fileArea(root: string): FileArea {
   return {
     async read(path) {
       const file = await resolveInside(root, path);
@@ -91,7 +93,6 @@ function fileArea(root: string, canWrite: (path: string) => boolean = () => true
       }
     },
     async write(path, bytes) {
-      writable(path);
       const file = await resolveInside(root, path);
       await mkdir(dirname(file), { recursive: true });
       // The folders just made are checked again, so that none of them was a link put there meanwhile.
@@ -99,14 +100,12 @@ function fileArea(root: string, canWrite: (path: string) => boolean = () => true
       await writeAtomic(file, bytes);
     },
     async append(path, bytes) {
-      writable(path);
       const file = await resolveInside(root, path);
       await mkdir(dirname(file), { recursive: true });
       await resolveInside(root, path);
       await appendFile(file, bytes);
     },
     async remove(path) {
-      writable(path);
       const file = await resolveInside(root, path);
       await rm(file, { force: true });
       await pruneEmpty(root, dirname(file));
@@ -128,10 +127,31 @@ function fileArea(root: string, canWrite: (path: string) => boolean = () => true
         .sort();
     },
     async removeFolder(folder) {
-      writable(`${folder}/`);
       segmentsOf(folder);
       await rm(await resolveInside(root, folder), { recursive: true, force: true });
     },
+  };
+}
+
+/**
+ * public/media/ as an area of its own, over the folder it was resolved to: paths are public/'s ("media/a/b/c.webp"), and
+ * any path outside media/ is refused, for reading as for writing. public/ as a whole is seen through publicFiles alone.
+ */
+function mediaArea(publicRoot: string, mediaRoot: string): MediaArea {
+  const area = fileArea(mediaRoot);
+  const inMedia = (path: string): string => {
+    if (!path.startsWith(`${MEDIA_FOLDER}/`)) throw new UnsafePathError("the store reads and writes no file of public/ outside media/");
+    return path.slice(MEDIA_FOLDER.length + 1);
+  };
+  return {
+    read: async (path) => area.read(inMedia(path)),
+    write: async (path, bytes) => area.write(inMedia(path), bytes),
+    append: async (path, bytes) => area.append(inMedia(path), bytes),
+    remove: async (path) => area.remove(inMedia(path)),
+    size: async (path) => area.size(inMedia(path)),
+    list: async (folder) => (await area.list(folder === "" || folder === MEDIA_FOLDER ? "" : inMedia(folder))).map((path) => `${MEDIA_FOLDER}/${path}`),
+    removeFolder: async (folder) => area.removeFolder(inMedia(folder)),
+    publicFiles: () => diskPublicFiles(publicRoot),
   };
 }
 
@@ -139,15 +159,27 @@ function isInside(parent: string, child: string): boolean {
   return child === parent || child.startsWith(`${parent}${sep}`);
 }
 
-/** The store over the three folders, each resolved to its real path; the data folder is created when missing. */
+function overlap(one: string, other: string): boolean {
+  return isInside(one, other) || isInside(other, one);
+}
+
+/**
+ * The store over its folders, each resolved to its real path: content/, public/, public/media/ (made when public/ has
+ * none) and the data folder (made when missing).
+ */
 export async function createFsStore(options: FsStoreOptions): Promise<AgentStore> {
   await mkdir(options.dataDir, { recursive: true });
   const [contentRoot, publicRoot, dataRoot] = await Promise.all([realpath(options.contentDir), realpath(options.publicDir), realpath(options.dataDir)]);
-  if ([contentRoot, publicRoot].some((root) => isInside(root, dataRoot) || isInside(dataRoot, root))) {
+  if ([contentRoot, publicRoot].some((root) => overlap(root, dataRoot))) {
     throw new Error("fs-store: the agent data folder must lie outside content/ and public/");
   }
+  await mkdir(join(publicRoot, MEDIA_FOLDER), { recursive: true });
+  const mediaRoot = await realpath(join(publicRoot, MEDIA_FOLDER));
+  if (overlap(mediaRoot, contentRoot) || overlap(mediaRoot, dataRoot) || isInside(mediaRoot, publicRoot)) {
+    throw new Error("fs-store: the media folder (public/media, or the folder it links to) must lie outside content/ and the agent data folder, hold neither, and not hold public/");
+  }
   const content: ContentArea = { ...fileArea(contentRoot), snapshot: () => readContentDir(contentRoot) };
-  const media: MediaArea = { ...fileArea(publicRoot, (path) => path.startsWith(WRITABLE_MEDIA)), publicFiles: () => diskPublicFiles(publicRoot) };
+  const media = mediaArea(publicRoot, mediaRoot);
   const lockFile = join(dataRoot, "lock");
   return {
     content,
