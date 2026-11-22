@@ -63,6 +63,20 @@ function surfaceKeyProblem(file: string, path: readonly PathSegment[], key: stri
   return [problem(file, path, "rule-3", message)];
 }
 
+/** Round 17, wave 6: each colour chart's id once, and an option's chart one of the record's charts. */
+function checkCharts(file: string, data: Collection): Problem[] {
+  const charts = data.charts ?? [];
+  const ids = new Set(charts.map((chart) => chart.id));
+  return [
+    ...duplicates(file, charts, "charts"),
+    ...data.colours.flatMap((colour, i) =>
+      colour.chart === undefined || ids.has(colour.chart)
+        ? []
+        : [problem(file, ["colours", i, "chart"], "rule-3", `"${colour.chart}" is not a colour chart of this collection (${list(ids)})`)],
+    ),
+  ];
+}
+
 function checkCollection(file: string, data: Collection): Problem[] {
   const colours = new Set(data.colours.map((colour) => colour.id));
   const surfaces = new Set(data.surfaces.map((surface) => surface.id));
@@ -81,6 +95,7 @@ function checkCollection(file: string, data: Collection): Problem[] {
     ...formats,
     ...material,
     ...checkTechnical(file, data.technical),
+    ...checkCharts(file, data),
   ];
 }
 
@@ -102,6 +117,10 @@ function checkProduct(file: string, data: Product): Problem[] {
     ...checkRows(file, ["formats"], data.formats, finishes, data.formatLegend, "finish"),
     ...checkFinishImages(file, data),
     ...checkTechnical(file, data.technical),
+    // Round 17, wave 6: colour charts are a collection's; a product holds none for a finish to name.
+    ...data.finishes.flatMap((finish, i) =>
+      finish.chart === undefined ? [] : [problem(file, ["finishes", i, "chart"], "rule-3", `"${finish.chart}" names a colour chart, but a product holds none`)],
+    ),
   ];
 }
 

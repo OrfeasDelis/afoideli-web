@@ -383,6 +383,10 @@
       "codes": {
         "one": "code",
         "other": "codes"
+      },
+      "charts": {
+        "one": "colour chart",
+        "other": "colour charts"
       }
     },
     "spaces": {
@@ -589,7 +593,13 @@
       "configurationExcept": "In configuration {row}: {value}",
       "codes": "Codes",
       "codesAsPrinted": "The codes, as printed",
-      "productPage": "Product page: {name}"
+      "productPage": "Product page: {name}",
+      "charts": "Colour charts",
+      "chartRow": {
+        "label": "Row of colour charts",
+        "previous": "Previous colour charts",
+        "next": "Next colour charts"
+      }
     },
     "demo": {
       "sizes": "Sizes",

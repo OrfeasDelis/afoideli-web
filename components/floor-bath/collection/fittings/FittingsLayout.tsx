@@ -2,7 +2,8 @@
 // user chose (product-pages-drafts/faucets-schema.html), drawn in this site's own Floor + Bath design and fed by the
 // content layer's CollectionView alone, as the other layouts are. Order: the trail; the hero across the window, when that
 // frame suits it; the head (the name and the designer beside the lead, the facts, the actions and the finishes); the page
-// index; the open issues; the row of photographs; the products grouped by use; the sizes; the configurator slot; the
+// index; the open issues; the row of photographs; the row of colour charts (round 17, wave 6, ChartRow.tsx); the products
+// grouped by use; the sizes; the configurator slot; the
 // editorial; files beside the showrooms; similar collections; the enquiry. Each part shows only when the record has data
 // for it (fittings/model.ts), and each photograph once; nothing branches on a slug or a brand. The trail, the row of
 // photographs and the foot are the parts it shares with the tile layout (../shared), so that the two layouts read as one
@@ -20,10 +21,11 @@ import { EditorialSection, SizesSection } from "../RecordSections";
 import { FilesAndShowrooms, SimilarSection } from "../shared/CollectionFoot";
 import { PhotoRow } from "../shared/PhotoRow";
 import { ConfiguratorSection, OpenIssues } from "../SlotSections";
+import { ChartRow } from "./ChartRow";
 import { FittingsHead } from "./FittingsHead";
 import { FittingsOpener } from "./FittingsOpener";
 import { FittingsProducts } from "./FittingsProducts";
-import { editorialShowsPhoto, fittingsPhotos, fittingsSections, fittingsStatements, hasSizeRows, productGroups } from "./model";
+import { editorialShowsPhoto, fittingsPhotos, fittingsSections, fittingsStatements, hasCharts, hasSizeRows, productGroups } from "./model";
 import { CodesSection } from "../CodesSection";
 import { ConfigurationsSection } from "../ConfigurationsSection";
 
@@ -49,6 +51,7 @@ export function FittingsLayout({ collection: view, configurator, openIssues = []
       <SectionNav sections={sections} />
       <OpenIssues issues={openIssues} />
       {photos.row.length === 0 ? null : <PhotoRow images={photos.row} />}
+      {view.charts === undefined || !hasCharts(view) ? null : <ChartRow charts={view.charts} />}
       {groups.length === 0 ? null : <FittingsProducts view={view} family={family} groups={groups} />}
       {view.configurations === undefined ? null : <ConfigurationsSection view={view} table={view.configurations} />}
       {view.codes === undefined ? null : <CodesSection list={view.codes} />}

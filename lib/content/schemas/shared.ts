@@ -140,6 +140,8 @@ export const Option = z.strictObject({
   note: Localized.optional(),
   /** What the option belongs to when a list holds several kinds: a door type, or the part of a composition it finishes. */
   group: Localized.optional(),
+  /** Round 17, wave 6: the colour chart that prints the option, by its id in the collection's `charts` (integrity rule 3). */
+  chart: LocalId.optional(),
 });
 
 /**

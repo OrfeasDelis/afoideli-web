@@ -44,6 +44,56 @@
       "caption": "none"
     }
   },
+  "charts": [
+    {
+      "file": "images/chart__kontra.jpg",
+      "id": "kontra-plake",
+      "alt": {
+        "el": "Χρωματολόγιο κόντρα πλακέ: 14 δείγματα ξύλου δρυός, από σκούρο καφέ έως λευκό και γκρι, το καθένα με τον κωδικό του, D1001 έως D1014",
+        "en": "Plywood colour chart: 14 oak wood samples, from dark brown to white and grey, each with its code, D1001 to D1014"
+      },
+      "caption": {
+        "el": "Χρώματα από κον/κε με επένδυση δρυς ισόβενο επίπλων, επιφανειών και επενδύσεων LINEA/WAVE/STRIPES (δυνατότητα επιλογής και από κον/κε με επένδυση δρυς ρουστίκ)",
+        "en": "Colours of plywood in oak wood grain of furniture, countertops and LINEA/WAVE/STRIPES veneer (possibility for selection from oak plywood with oak rustic veneer)"
+      }
+    },
+    {
+      "file": "images/chart__laka.jpg",
+      "id": "laka",
+      "alt": {
+        "el": "Χρωματολόγιο λάκας: 15 λωρίδες χρώματος, από λευκό και μπεζ έως ροζ, μπλε, πράσινο, γκρι και μαύρο, η καθεμιά με τον κωδικό της, L1013 έως L9005",
+        "en": "Lacquer colour chart: 15 colour bands, from white and beige to pink, blue, green, grey and black, each with its code, L1013 to L9005"
+      },
+      "caption": {
+        "el": "Χρώματα λάκας επίπλων και επιφανειών σε γυαλιστερό ή ματ",
+        "en": "Lacquer colours of furniture or countertops in shiny or matt colours"
+      }
+    },
+    {
+      "file": "images/chart__melamini.jpg",
+      "id": "melamini",
+      "alt": {
+        "el": "Χρωματολόγιο μελαμινών: 11 λωρίδες, μία λευκή, οκτώ με όψη ξύλου και δύο γκρι, η καθεμιά με τον κωδικό της, M1010 έως M7180",
+        "en": "Melamine colour chart: 11 bands, one white, eight wood-look and two grey, each with its code, M1010 to M7180"
+      },
+      "caption": {
+        "el": "Μελαμίνες επίπλων και επιφανειών",
+        "en": "Melamines of furniture and countertops"
+      }
+    },
+    {
+      "file": "images/chart__epifaneies.jpg",
+      "id": "epifaneies",
+      "alt": {
+        "el": "Χρωματολόγιο επιφανειών: 10 κεραμικά δείγματα με όψη πέτρας και μαρμάρου, E2000 έως E2900, και φωτογραφία λευκής επιφάνειας με επικαθήμενο νιπτήρα πάνω από τους κωδικούς S1000, Y1000 και T1100",
+        "en": "Surfaces colour chart: 10 stone- and marble-look ceramic samples, E2000 to E2900, and a photograph of a white top with a vessel basin above the codes S1000, Y1000 and T1100"
+      },
+      "caption": {
+        "el": "Κεραμικά χρώματα επιφανειών και νιπτήρων · Λευκές επιφάνειες επίπλων",
+        "en": "Ceramic colours of furniture and countertops · White surfaces of countertops"
+      }
+    }
+  ],
   "downloads": [],
   "products": {
     "imageMode": "context",
@@ -575,7 +625,9 @@
     "The catalogues are price lists: nothing from their price columns is recorded, and neither is offered as a download.",
     "The Greek catalogue's text layer is garbled; the Greek of the descriptions is the product pages', the English the English catalogue's.",
     "Five models are printed only in the catalogues (SMILE 080, MATRIX 080, SYSTEMA 050, SYSTEMA 070, SENTIMENTI 100): they have no page and are not products.",
-    "The four colour charts are pictures (480×1045 px). Read from the pictures on 2026-11-21, they print the same 53 codes as the catalogues' palette, under their Greek headings; the record shows the codes as names, and has no place for the chart pictures themselves."
+    "The four colour charts are pictures (480×1045 px). Read from the pictures on 2026-11-21, they print the same 53 codes as the catalogues' palette, under their Greek headings; the record shows them as a captioned row, names each code's chart, and keeps the codes as names in the head.",
+    "The English catalogue heads the ceramic codes «CERAMIC COLOURS OF FURNITURE AND COUNTERTOPS», where the chart prints «ΚΕΡΑΜΙΚΑ ΧΡΩΜΑΤΑ ΕΠΙΦΑΝΕΙΩΝ ΚΑΙ ΝΙΠΤΗΡΩΝ» (of tops and washbasins); each caption gives the heading its own language prints.",
+    "The English catalogue prints the plywood heading's names «LINEA/WAVE/STripes», the chart «LINEA/WAVE/STRIPES»; both captions write them as the chart prints them."
   ],
   "leftOut": {
     "collection.language": "The pages' language, Greek: the English is the catalogue's.",
@@ -583,11 +635,9 @@
     "collection.finishesNote": "The collector's note on the palette (unknown).",
     "collection.catalogueOnlyModels": "Models printed only in the catalogues (unknown).",
     "collection.catalogueIndexNote": "The collector's note on the catalogues' indexes.",
-    "collection.materialCharts": "The four colour charts, read from their pictures (readFromPicture): their 53 codes are the record's finishes, their groups a fact; the record has no place for the chart pictures.",
     "collection.variantTerms": "WordPress's terms for the charts, not printed.",
     "collection.variantTermsSource": "Where the terms were read.",
     "collection.collectionKind": "The collector's summary of the range.",
-    "collection.finishes[].group": "The palette's group of each code (lacquer, melamine …).",
     "collection.finishes[].printedWith": "The palette's note printed with a code.",
     "collection.images[].alt": "The page's alt text, which names only the collection or its colour; the record writes its own.",
     "collection.images[].note": "The collector's note on a chart.",
@@ -612,6 +662,7 @@
     "Built by /tmp/r17/build/w5/smile.py in wave 5, before any picture was on this machine; on 2026-11-21 the Records track viewed all 64 pictures and wrote each model's alt texts from them (/tmp/r17b/scripts/smile.py).",
     "A light is named in an alt text only where the model's description prints one (SMILE 100 and SMILE 120 print none, though a light shows in their photographs).",
     "The fact «20 models» is gone: the page's head already counts the 20 products (2026-11-21, from the page as seen).",
-    "Round 17, wave 6 (the owner's answer of 22 November: «Set them in sentence case with accents; codes and model names stay as printed»): each model's description (products.items[].sentenceCase) and the type line (products.typeLines) are set in sentence case; the digest checks each against the printed capitals, which collected.json keeps. Kept as printed: the codes (the melamine codes with the Greek capital Mu the pages print, «Μ3800»; the lacquer codes «7036», «9003», «RAL 7047»; the plywood codes «D1013»), the model and washbasin names (SMILE 100, MATRIX 090, ELEGANCE 080, ISVEA 050, TOP 046), the ceramic colour names SLATE GREY and SLATE BLACK, and MDF. In lower case: every Greek word, «push open» and «solid» (the white surface's material, which the English catalogue calls «SOLID SURFACE»). The Latin capitals the pages type inside Greek words («ME», «ΑΠO», «ΣΥΡΤΑΡΙA», «MAT») are written as the Greek letters they stand for. The parts the Greek separates with hyphens are separated with « · », as the record joins the English catalogue's lines, each part starting with a capital; SMILE 100Ε's mirror, which the English catalogue breaks over two lines, is read as one phrase."
+    "Round 17, wave 6 (the owner's answer of 22 November: «Set them in sentence case with accents; codes and model names stay as printed»): each model's description (products.items[].sentenceCase) and the type line (products.typeLines) are set in sentence case; the digest checks each against the printed capitals, which collected.json keeps. Kept as printed: the codes (the melamine codes with the Greek capital Mu the pages print, «Μ3800»; the lacquer codes «7036», «9003», «RAL 7047»; the plywood codes «D1013»), the model and washbasin names (SMILE 100, MATRIX 090, ELEGANCE 080, ISVEA 050, TOP 046), the ceramic colour names SLATE GREY and SLATE BLACK, and MDF. In lower case: every Greek word, «push open» and «solid» (the white surface's material, which the English catalogue calls «SOLID SURFACE»). The Latin capitals the pages type inside Greek words («ME», «ΑΠO», «ΣΥΡΤΑΡΙA», «MAT») are written as the Greek letters they stand for. The parts the Greek separates with hyphens are separated with « · », as the record joins the English catalogue's lines, each part starting with a capital; SMILE 100Ε's mirror, which the English catalogue breaks over two lines, is read as one phrase.",
+    "Round 17, wave 6 (the owner's answer of 22 November: «Show them as a captioned row of pictures»): the four charts are the record's charts, in the order of the codes they print (lacquer, melamine, plywood, surfaces, as the palette lists them). Each caption sets the chart's printed heading in sentence case: the Greek the chart's own (readFromPicture.headings), the English the English catalogue's headings over the same codes (collection.finishes[].group). Alt texts from the pictures as seen on 2026-11-22."
   ]
 }

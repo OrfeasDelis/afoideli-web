@@ -75,6 +75,31 @@ test("a Smile model's description and type line read in sentence case, codes and
   await expect(page.locator("main")).toContainText("Bathroom furniture");
 });
 
+// Round 17, wave 6 (the owner's answer of 22 November, «Show them as a captioned row of pictures»): Smile's four colour
+// charts stand after the page index, each whole in a contained 4:5 frame on its own white, its printed heading under it;
+// four across at 1440, a row that scrolls with its buttons on a phone.
+test("Smile's colour charts stand as a captioned row, contained, four across at 1440 and a scrolling row on a phone", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openHydrated(page, "/collections/zebis-smile");
+  const figures = page.locator("#charts figure");
+  await expect(figures).toHaveCount(4);
+  await expect(page.locator("#charts .ad-media--contain.ad-media--4x5")).toHaveCount(4);
+  await expect(page.locator("#charts figcaption").first()).toHaveText("Χρώματα λάκας επίπλων και επιφανειών σε γυαλιστερό ή ματ");
+  const picture = page.locator("#charts .ad-media--contain > img").first();
+  await picture.scrollIntoViewIfNeeded();
+  await expect(picture).toHaveCSS("mix-blend-mode", "normal");
+  await expect(picture).toHaveCSS("object-fit", "contain");
+  const tops = await figures.evaluateAll((elements) => elements.map((element) => Math.round(element.getBoundingClientRect().top)));
+  expect(new Set(tops).size).toBe(1);
+  await expect(page.locator("#charts .fb-tile-photos__nav")).toBeHidden();
+  await expect(page.locator(".section-nav a").first()).toHaveText("Χρωματολόγια");
+  await page.setViewportSize({ width: 390, height: 844 });
+  const region = page.getByRole("region", { name: "Σειρά χρωματολογίων" });
+  const scrolls = await region.evaluate((element) => element.scrollWidth > element.clientWidth);
+  expect(scrolls).toBe(true);
+  await expect(page.getByRole("button", { name: "Επόμενα χρωματολόγια" })).toBeVisible();
+});
+
 test("a Smile model's dimensioned drawing is contained on its stage, its room photograph left to cover it", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/products/zebis-smile-100");

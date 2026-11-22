@@ -74,6 +74,15 @@ const CollectedApplication = z.union([
   NonEmpty.transform((text) => ({ text, sourceUrl: null })),
   z.looseObject({ text: NonEmpty, sourceUrl: Reference }),
 ]);
+/**
+ * A colour chart the maker prints as a picture (round 17, wave 6: Zebis's «Χρωματολόγιο»): its file, one of the collection's
+ * images, and what the Records track read from the picture, as printed: its headings, line by line, and the codes it prints.
+ */
+const CollectedChart = z.looseObject({
+  name: NonEmpty,
+  file: NonEmpty,
+  readFromPicture: z.looseObject({ headings: z.array(NonEmpty).min(1), codes: z.array(NonEmpty).min(1) }),
+});
 const CollectedProduct = z.looseObject({
   name: NonEmpty,
   code: Maybe,
@@ -105,6 +114,7 @@ export const CollectedSchema = z.looseObject({
     applications: z.array(CollectedApplication).default([]),
     images: z.array(CollectedImage).default([]),
     documents: z.array(CollectedDocument).default([]),
+    materialCharts: z.array(CollectedChart).optional(),
   }),
   products: z.array(CollectedProduct).default([]),
   notes: z.array(z.string()).default([]),
@@ -115,6 +125,7 @@ export type CollectedDecorEntry = z.output<typeof CollectedDecor>;
 export type CollectedImageEntry = z.output<typeof CollectedImage>;
 export type CollectedDocumentEntry = z.output<typeof CollectedDocument>;
 export type CollectedProductEntry = z.output<typeof CollectedProduct>;
+export type CollectedChartEntry = z.output<typeof CollectedChart>;
 
 // ---------------------------------------------------------------- the sidecars
 
@@ -318,6 +329,13 @@ export const SiteSidecarSchema = z.strictObject({
       builds: z.array(z.strictObject({ version: NonEmpty, name: Copy, facts: z.array(Copy).default([]) })).default([]),
     })
     .optional(),
+  /**
+   * Round 17, wave 6 (the owner's answer of 22 November, «Show them as a captioned row of pictures»): the colour charts
+   * collected.json lists (`collection.materialCharts`), every one, each by its file with the id the record gives it, its alt
+   * text, and its caption, the chart's printed headings in sentence case: the Greek the chart's own, the English the headings
+   * the collected options print over the chart's codes (their `group`). charts.ts checks both.
+   */
+  charts: z.array(z.strictObject({ file: NonEmpty, id: Slug, alt: Copy, caption: Copy })).default([]),
   decorProducts: DecorProducts.optional(),
   /** The lead of a decor line printed without codes, for one decor and for several (default: «Διακοσμητικό», «Διακοσμητικά»). */
   decorLines: z.strictObject({ one: Copy, other: Copy }).optional(),

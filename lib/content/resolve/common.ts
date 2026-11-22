@@ -124,6 +124,7 @@ export function optionView(ctx: Context, option: Option | ProductOption): Option
     status: option.status,
     note: optionalLocalized(ctx, option.note),
     ...(group === undefined ? {} : { group }),
+    ...(option.chart === undefined ? {} : { chart: option.chart }),
   };
   return "image" in option && option.image !== undefined ? { ...view, image: option.image } : view;
 }
