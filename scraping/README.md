@@ -4,8 +4,10 @@ Each supplier collection has a folder `scraping/<BRAND>/<COLLECTION>/` holding a
 line). Everything scraped from it is saved beside the list. The schemas in `schemas/` define one record format per product
 category, so every supplier is collected the same way and a collected record maps onto a site record.
 
-Supplier photographs, PDFs and cached pages are **review material**: publication rights are unconfirmed (`CLAUDE.md`,
-section 3), so `raw/`, `images/` and `documents/` are git-ignored. The collected data and the schemas are not.
+The photographs, documents and cached pages a collector downloads are not committed: `raw/`, `images/` and `documents/`
+are git-ignored. The collected data, the sidecars and the schemas are, and so are the pictures the digest writes for the
+site, each with the rights its brand file states (`rights`, below: cleared on the owner's statement of 2026-11-20, D-02
+and I-01).
 
 ## Layout
 
@@ -19,37 +21,22 @@ scraping/
     generated/*.schema.json      JSON Schema 2020-12, one per category plus collection and brand
     templates/*.json             blank records to copy, one per category plus collection and brand
     FIELDS.md                    the field guide: rules, mapping to site records, every category's fields
-  FANTINI/NOSTROMO/
-    NOSTROMO.txt                 the list
-    scrape.py                    crawl4ai scraper: pages -> raw/pages, data/; --images, --documents pdf download the files
-    extract_pdfs.py              reads the downloaded PDFs (text only): datasheets, spare parts, drawings, manual, catalogue
-    build-records.mjs            data/ -> records/ in the collection format
-    data/                        what the pages and PDFs print, as printed: products/, pdf/, series.json, series-pdf.json,
-                                 catalogue.json, manifests
-    records/                     the same, in the collection format: brand/, collection/, product/
-    raw/pages/  images/  documents/    cached HTML, photographs and swatches, PDFs and their extracted text  (git-ignored)
-  SCAVOLINI/POETICA/
-    POETICA.txt                  the list (the Greek page; the English page is found through its hreflang link)
-    scrape.py                    plain-HTTP scraper (the pages are server-rendered): pages -> raw/pages, data/pages.json;
-                                 --images and --documents download the photographs, the catalogue and the colour chart
-    extract_pdfs.py              reads the catalogue and the colour chart (text only: pdftotext and PyMuPDF)
-    build-records.mjs            data/ -> records/ in the collection format
-    data/                        pages.json, catalogue.json, colour-chart.json: what the pages and PDFs print, as printed
-    records/                     brand/, collection/, product/ (one product per numbered composition)
-    raw/pages/  images/  documents/    cached HTML, photographs and swatches, PDFs and their text  (git-ignored)
-    KITCHENS SCHEMA.txt          generated: the kitchens category's fields
+  <BRAND>/
+    brand.json                   the brand file the digest reads (below)
+    <COLLECTION>/
+      <COLLECTION>.txt           the list: the addresses the collector read
+      data/collected.json        what the pages and documents print, as printed (below)
+      data/site.json             the sidecar: what the facts cannot give (or data/site.<name>.json, one per record)
+      raw/  images/  documents/  cached pages, photographs and swatches, documents and their extracted text (git-ignored)
+  FANTINI/NOSTROMO/, SCAVOLINI/POETICA/
+                                 an older collector's files (the list, scrape.py, extract_pdfs.py, data/ as printed) and a
+                                 generated `* SCHEMA.txt`: not the form the digest reads; the records made from them are
+                                 kept by hand (below)
+  _fetch/fetch.py                downloads the files the collectors' manifests list (_fetch/manifest-*.jsonl), politely
 ```
 
-## Adding a supplier collection
-
-1. Put the collection's page address in `<COLLECTION>.txt`.
-2. Scrape it. `FANTINI/NOSTROMO/scrape.py` is the worked example (crawl4ai, polite, caches pages, honours robots.txt).
-   Run `python scraping/<BRAND>/<COLLECTION>/scrape.py --images --documents pdf` once the parser reads the pages correctly.
-3. If the supplier publishes datasheets, read them too (`extract_pdfs.py` is the worked example: text only, pdftotext and
-   PyMuPDF). Cross-check what two sources print about the same fact; a conflict goes in the record's `flags`.
-4. Write `build-records.mjs` for the supplier: it maps the printed values onto the category's `specs` and leaves the rest
-   `null` with a sentence in `unknown`.
-5. `node scraping/schemas/validate.mjs scraping/<BRAND>/<COLLECTION>/records` must report every record valid.
+A collection is added by collecting it into `data/collected.json` and digesting it: **Adding a collection**, at the end
+of "From `collected.json` to a site record" below, is the one procedure.
 
 ## Changing a schema
 
@@ -82,7 +69,7 @@ owner's seventeen (S-02, round 17). The sections keep one order; a section rende
 | `colours[].group` | Range for kitchens: one paragraph naming the door types | category `kitchens` |
 | `colours[].group`, the same on every option | the range's heading and legend, the card's count: the source's own word for the options (Giant: «Υφές») | any other family |
 | `formats`, `formatLegend` | Sizes: the format matrix | rows on two or more surfaces, or rows no range explorer lists |
-| (`components/prototype/collection-slots.tsx`) | Configurator | the slug has a slot (Itaca) |
+| (`components/prototype/collection-slots.tsx`) | Configurator | the slug has a slot (Itaca, and Octo X inside its collection page, D-09) |
 | `editorial` | the editorial split | declared |
 | `technical`, `downloads` | Technical data and files: the downloads beside one closed disclosure | either |
 | `enquiry.types` | the one action and the enquiry band: samples where offered, else a showroom visit for kitchens, else information | always |
@@ -96,8 +83,8 @@ shows door types and compositions, no fact sentences, and offers a design appoin
 
 **The minimum for a page**: a record that passes `npm run content:check` (`lib/content/schemas/records.ts`): `id` the
 file's name, `slug` unique and beginning with the brand's slug and a hyphen; `status` and `sources`; `name` as the manufacturer writes it;
-`brand` naming a brand record; `summary` and `intro` in `el` and `en`; `media.card` and `media.hero` (a `src` of null shows
-the placeholder); `enquiry.types`; and the lists, empty when the source gives nothing (`facts`, `keyFacts`, `colours`,
+`brand` naming a brand record; `summary` and `intro` in `el` and `en`; `media.card` (a `src` of null shows the placeholder;
+`media.hero` is left out where the source prints no opening photograph); `enquiry.types`; and the lists, empty when the source gives nothing (`facts`, `keyFacts`, `colours`,
 `surfaces`, `formats`, `formatLegend`, `material`, `applications`, `thickness`, `formatGroups`, `downloads`). Give it a
 `category` so it joins its category's page, its space and the index. Each product is its own `content/products/<slug>.json`
 with `collection` set to the record's id. A value the source does not give stays out (null, with a sentence in
@@ -106,8 +93,14 @@ with `collection` set to the record's id. A value the source does not give stays
 ## From `collected.json` to a site record
 
 The digest step turns a collection folder into the site's records with no code per supplier:
-`scripts/digest-collected.ts`, a thin shell around the pure, tested mapping in `scripts/lib/digest/`. (The older
-`scripts/import-scraped.ts` still imports Fantini Nostromo and Scavolini Poetica from their `records/` folders.)
+`scripts/digest-collected.ts`, a thin shell around the pure, tested mapping in `scripts/lib/digest/`.
+
+**Four collections are not digested.** Fantini Nostromo, Scavolini Poetica, Ceramica Cielo Itaca and Zucchetti Octo X
+(with Zucchetti's accessories, drafted from the same catalogue) are kept by hand until they are collected again, the
+owner's answer to RD-04 (round 17, wave 8), and each record says so in its `unknown`. The importers that first wrote them,
+`import:scraped` and `import:configurators`, are deleted; the configurators' data, `prototype-data/itaca.json` and
+`octo-x.json`, is kept by hand with them. A change to them is made in their files, from the sources they name; collected
+again into `data/collected.json` with a sidecar, a collection is digested like any other.
 
 **The inputs.** Two, plus one per brand, plus two the digest reads for every collection:
 
@@ -138,8 +131,9 @@ The digest step turns a collection folder into the site's records with no code p
 | `options` | which collected list is the record's options: `colours` (with the collected surfaces), `surfaces` (a range the source names by surface or texture, no surfaces of its own) or `finishes` (a product family); default colours, or finishes when only finishes are collected |
 | `coloursBySurface` | `true` when each collected colour is one colour in one surface, named by that surface's `codeKey` («White Matt» with `"{colour} Matt"`): the record's colours are the names the code keys wrap, each with a material image per surface |
 | `optionsGroup` | the source's own word for the options when it is not the family's, both languages (`{ "el": "Υφές", "en": "Textures" }`) |
+| `optionNames` | the Greek of a printed option or finish name that describes it in English, by the name as printed (`{ "gloss white": "Λευκό γυαλιστερό" }`, Ceramica Cielo Enjoy, the owner's answer to CN-13): on Greek pages the collection's option and each product's finish of that name read in Greek, on English pages as printed; a colour's own name is not listed and stays as printed, and a sentence in `unknown` names the names translated. A name `collected.json` does not print is refused |
 | `copy` | `summary` (one line) and `intro` (two sentences at most) in `el` and `en`, `source` (the document and pages the English comes from) and `greek`: `translated` adds the sentence to `unknown` that marks the Greek for the owner's review |
-| `facts`, `keyFacts` | lines and label–value rows that only words can state («6 χρώματα»); sizes, thicknesses, decors and the designer come from the facts |
+| `facts`, `keyFacts` | lines and label–value rows that only words can state («6 χρώματα»); sizes, thicknesses, decors and the designer come from the facts. A key fact whose value is written as printed, one string, may carry `words: true`: on Greek pages its words read in Greek through the site's word list (`scripts/lib/digest/words.ts`), its figures, units and marks as printed (4Design's sizes); the mark on a value written in two languages is refused |
 | `glossary` | the Greek of each printed English string the record shows: a product's type, description and file titles, a technical row's label, a decor's surface; a printed value (a key fact's, a technical cell's) takes the glossary's Greek only when the glossary has it exactly, else it is shown as printed, but for a technical cell or column heading, whose words take the site's word list's Greek (below) |
 | `surfaces` | one entry per collected surface (but those only decors print): its `name` there, the record's `id`, an optional `label` and `desc`, and `codeKey`, how the code table names a colour in it (`"{colour}"`, `"{colour} Groove"`) |
 | `optionImages` | an image tied to an option, with the `proof` of the tie (where the source prints the option's name against the image); with `surfaces` it is also the material image of each pair. Every tie `collected.json` makes (a swatch) needs one, of the same image |
@@ -156,7 +150,7 @@ The digest step turns a collection folder into the site's records with no code p
 | `technical` | the technical table: its `source` line in both languages; `columns`, each a printed `heading`, the row key holding its `value` and the `rows` it takes (by another key's values, such as `{ "sheet": ["6 mm", "both"] }`); `fixes` (a row's `field` that prints `printed` shown as `use`, which `collected.json` or a document's text prints, with a `note`); `leaveOut` (rows not shown, with a `note`); `blanks` (cells the source prints empty, by row `label` (and its `norm`, where two rows share a label) and `column` heading, with a `note` saying where: kept as `""` and shown empty, where a cell nobody read stays `null`, unknown); `unreadNorms` (rows whose norm the source prints and no one has read into `collected.json`, by `label` (and `rows`), with a `note` saying where it is printed: the norm stays `null`, unknown, «[PLACEHOLDER]» in review, and the record cannot be published, so say so in `unknown`; every other row `collected.json` prints without a norm, or names by its norm, prints none and holds `""`, which shows no norm and passes the publishing gate) |
 | `decorProducts` | decors printed with codes become products of the collection: `by`, the decor rows' key that names a product (`"family"`), each product's type line in `types`, `imageMode`, `proof`, how each row's own photograph shows that row, and `shared`, the families whose rows all print one drawing of the piece (it becomes the product's picture, tied to no finish), each with the reason |
 | `decorLines` | the lead of a decor line printed without codes, `one` and `other` in both languages (default «Διακοσμητικό», «Διακοσμητικά»; Mutina's special pieces: «Ειδικό τεμάχιο») |
-| `products` | `imageMode` of the product records (`isolated` or `context`), required when products are collected; `slugPrefix`, the slug the products' addresses start with when not the collection's (kept when a collection is split); `imageKinds`, the collected kinds of photograph a product shows (default all); `specs`, every printed label of the products' specs: `{ "key": <a field of the family in categories.json>, "label"?: <the label shown, when not the field's> }` or `{ "leaveOut": <reason> }`; `uses`, by printed type line as collected.json prints it: the uses that line names (`basin`, `bidet`, `shower`, `bath`, `kitchen`; each must be a word of the line), which every product of that line lists, so the fittings page puts it in each group (a line not given lists none, and the page groups it by its words); `items`, by printed code (else name): `type` (part of the printed type line), `use` (the product's own uses, in place of its line's), `alts` (by picture file: the alt text written once the picture was seen), `finishImages` (`[{ finish, image, proof }]`: a finish tied to a picture it shows), `untied` (`[{ image, note }]`: a picture collected.json gives the product that, seen, does not show it: not shown or written, the note in the product's `unknown`), `ownFinishes` (the reason its finishes are its own, though named like options of the collection: none takes an option's picture as its swatch), `imageMode` (the product's own, when its pictures are not like its collection's other products'), `related` (`[{ product, proof }]`: by printed code or name, the products of the same file a source says go with it; the record lists them as related products), `finishParts` (`{ "names": [Copy…], "proof" }`: the name of each part of its combined finishes, «A / B», in the parts' order, each printed in its type line, description or spec labels, with where the source says what the part is; the product sheet's legend shows them in place of «Επιλογή n»), `summary` (whole printed sentences of the description, and their Greek), `slug`, `card`, `leaveOut` (labels), `code` (`{ "leaveOut": <reason> }` for a printed code the collector read short or wrong: not shown, and the reason goes to the product's `unknown`; or `{ "confirmed": { "code", "document", "page", "date" } }` for a code the owner confirmed against the printed sheet, S-05: `document` is one of the product's printed files, `date` the confirmation's, YYYY-MM-DD; the code is shown in place of the collected one and the confirmation is one of the record's sources), `unknown`, `flags`; `documentTitles`, a file's collected title that carries the collector's remark and the part of it the file is offered under |
+| `products` | `imageMode` of the product records (`isolated` or `context`), required when products are collected; `slugPrefix`, the slug the products' addresses start with when not the collection's (kept when a collection is split); `imageKinds`, the collected kinds of photograph a product shows (default all); `specs`, every printed label of the products' specs: `{ "key": <a field of the family in categories.json>, "label"?: <the label shown, when not the field's>, "words"?: true }` (with `words`, its values read on Greek pages through the site's word list, figures and units as printed: 4Design's mill spacing) or `{ "leaveOut": <reason> }`; `typeLines`, by a type line `collected.json` prints in capitals: the line set in sentence case in both languages, its English the printed words, its Greek the glossary's (`sentence-case.ts` checks both against the print; Inda Testadura); `uses`, by printed type line as collected.json prints it: the uses that line names (`basin`, `bidet`, `shower`, `bath`, `kitchen`; each must be a word of the line), which every product of that line lists, so the fittings page puts it in each group (a line not given lists none, and the page groups it by its words); `items`, by printed code (else name): `type` (part of the printed type line), `use` (the product's own uses, in place of its line's), `alts` (by picture file: the alt text written once the picture was seen), `finishImages` (`[{ finish, image, proof }]`: a finish tied to a picture it shows), `untied` (`[{ image, note }]`: a picture collected.json gives the product that, seen, does not show it: not shown or written, the note in the product's `unknown`), `ownFinishes` (the reason its finishes are its own, though named like options of the collection: none takes an option's picture as its swatch), `imageMode` (the product's own, when its pictures are not like its collection's other products'), `related` (`[{ product, proof }]`: by printed code or name, the products of the same file a source says go with it; the record lists them as related products), `finishParts` (`{ "names": [Copy…], "proof" }`: the name of each part of its combined finishes, «A / B», in the parts' order, each printed in its type line, description or spec labels, with where the source says what the part is; the product sheet's legend shows them in place of «Επιλογή n»), `summary` (whole printed sentences of the description, and their Greek), `sentenceCase` (a description printed in capitals, set in sentence case in each language, checked letter for letter against the print; `collected.json` keeps the capitals), `withheldCodes` (`[{ code, note }]`: codes the description prints that its sentence case leaves out until a conflict between the maker's sources is settled, each printed there; the note goes to the product's `unknown`: Zebis SMILE 120, CN-08), `slug`, `card`, `leaveOut` (labels), `code` (`{ "leaveOut": <reason> }` for a printed code the collector read short or wrong: not shown, and the reason goes to the product's `unknown`; or `{ "confirmed": { "code", "document", "page", "date" } }` for a code the owner confirmed against the printed sheet, S-05: `document` is one of the product's printed files, `date` the confirmation's, YYYY-MM-DD; the code is shown in place of the collected one and the confirmation is one of the record's sources), `unknown`, `flags`; `documentTitles`, a file's collected title that carries the collector's remark and the part of it the file is offered under |
 | `products.cardFacts` | the family's fields whose key facts each product's card states, because they tell the record's products apart (`["finishThickness", "millSpacing"]`, 4Design's Arch): each product's card facts are its key facts on those fields, «label: value» in both languages, in the key facts' order, in the system's facts line under the card's type line; a product that states none of them has none. A field the family lacks, one no product states, or one every product states alike is refused |
 | `leftOut` | each printed field of `collected.json` the record does not show, by path (`"collection.year"`, `"products[].versions"`), with the reason |
 | `enquiry`, `unknown`, `flags` | the request types; sentences on what the source does not give; conflicts that change what a visitor reads (a flagged record is not published) |
@@ -198,7 +192,11 @@ values spanning the columns, the words its cells and headings print
 `scripts/lib/digest/words.ts`, the one list the sizes use too (figures, units, classes, codes, norms and names as printed; each word with where
 it is printed; the record's `unknown` names the words translated); the designer; the sources (the
 document, the pages read, the date; the web page); each chosen photograph fitted inside 1600 px under its own file name in
-`public/media/<brand>/<collection>/`, its «Στη φωτογραφία» rows its printed caption, its rights `review`; for a product
+`public/media/<brand>/<collection>/` (a product's in `public/media/<brand>/<product>/`), its «Στη φωτογραφία» rows its
+printed caption, its rights its brand file's (`cleared`, naming the statement, where the brand file states it; else
+`review`); each picture once: one that several records show, or that two collected files hold byte for byte, is written
+once, in the folder those records share, else in the collection's, and every record names that file (RD-14,
+`scripts/lib/digest/share.ts`: the paths change, the pictures and their sizes do not); for a product
 family, one product record per collected product (type, description and file titles through the glossary; each labelled
 spec on its family's field, in the family's order; a spec printed without a label is left out and named in `unknown`;
 translated Greek marked in `unknown` for the owner's review).
@@ -206,7 +204,9 @@ translated Greek marked in `unknown` for the owner's review).
 **The command.** `npm run digest -- scraping/<BRAND>/<COLLECTION>`, then `npm run content:check`. Everything is read,
 mapped and checked against the site's schemas, and every picture against `collected.json`, before anything is written;
 the collection record is rewritten, the brand record written only if it does not exist yet. A rerun writes the same files
-and removes the pictures and product records of this collection that it no longer produces.
+and removes the pictures and product records of this collection that it no longer produces, and a product's picture
+folder it leaves empty. Two different pictures that would be written under one name are refused: give one of the
+collected files another name.
 
 **What it refuses**, naming the file and the field: a value of the wrong form in any of the three files; a category, sub or
 slug the site does not have; a code whose label names no option × surface (check `codeKey`); a thickness not printed in
@@ -227,7 +227,10 @@ entry of `leftOut` that names nothing printed).
 
 **Adding a collection**
 
-1. Collect it: `data/collected.json` beside the list file, with the images and documents (git-ignored).
+1. Collect it: the addresses in `<COLLECTION>.txt`; what the pages and the maker's documents print, as printed, in
+   `data/collected.json` beside the list, with the images and documents (git-ignored). Collect politely: honour
+   robots.txt, wait between requests to one site, fetch each file once. Read the data sheets too, and compare what two
+   sources print about the same fact: a conflict goes to the sidecar's `flags` (or `withheld`), never into a choice.
 2. Read the collector's `notes` and the source pages it names; decide what is printed and what is not.
 3. If the brand folder has no `brand.json`, write it.
 4. Write `data/site.json`: slug, category and sub, the copy (English selected from the source, Greek translated), the
