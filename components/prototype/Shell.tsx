@@ -13,12 +13,11 @@ import { Shortlist } from "@/components/ds/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
 import { getPage, getSite, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
-import { subShown } from "./catalogue-records";
 import { enquirySite, privacyLink } from "./enquiry-live";
+import { frameCatalogue } from "./frame-data";
 import { FrameNav } from "./FrameNav";
 import { categoryNavLinks, pageHref, productsPanelColumns, spaceHref } from "./nav";
 import { footerColumns, menuData, type ShellLabels } from "./shell-data";
-import { siteSearchIndex } from "./site-search";
 import { SiteFrame } from "./SiteFrame";
 import { spaceLabel, SPACES } from "./spaces";
 
@@ -33,13 +32,8 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
   // Round 17 (D-07): the menu leaves out a sub-category that holds nothing.
   // The demo's results lead to its pages, in the review stage only; the content layer's records follow, in the page's
   // language, each page once, so a new record is found with no code and a hidden one is not (site-search.ts).
-  const [site, showrooms, index, shown, privacyPage] = await Promise.all([
-    getSite(locale),
-    listShowrooms(locale),
-    siteSearchIndex(locale),
-    subShown(locale),
-    getPage(locale, "privacy"),
-  ]);
+  // Wave 8 (CD-01): both are the frame's catalogue, computed once per server process, not on every page (frame-data.ts).
+  const [site, showrooms, frame, privacyPage] = await Promise.all([getSite(locale), listShowrooms(locale), frameCatalogue(locale), getPage(locale, "privacy")]);
   // The Privacy page, once it holds the owner's notice: linked from the footer and from every form's consent line (R-35).
   const privacy = privacyLink(privacyPage, ds("privacy"));
   const labels: ShellLabels = {
@@ -68,7 +62,7 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
         <a className="ad-skip" href="#main">
           {header("skipLink")}
         </a>
-        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, shown), spaceLinks, rooms, locale)} searchIndex={index} />
+        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, frame.shown), spaceLinks, rooms, locale)} searchIndex={frame.searchIndex} />
         <EnquirySiteProvider value={enquirySite(site, showrooms.items, privacy)}>{children}</EnquirySiteProvider>
         <Footer
           columns={footerColumns(labels, categoryNavLinks(locale), rooms, site.company.web, locale, privacy)}

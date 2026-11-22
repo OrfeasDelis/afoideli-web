@@ -18,6 +18,8 @@ export interface Catalog {
   readonly product: ReadonlyMap<string, Product>;
   readonly showroom: ReadonlyMap<string, Showroom>;
   readonly story: ReadonlyMap<string, MoodboardStory>;
+  /** The served products of each collection, by the collection's id, in file order (CD-01: one pass, not one per collection). */
+  readonly productsByCollection: ReadonlyMap<string, readonly Product[]>;
 }
 
 export interface Context {
@@ -46,7 +48,19 @@ export async function loadCatalog(source: ContentSource, stage: Stage): Promise<
     served(source, "story", stage),
   ]);
   const visiblePages = pages.flatMap((page) => (page && isServed(page.status, stage) ? [[page.key, page] as const] : []));
-  return { stage, site, pages: new Map(visiblePages), brand, collection, product, showroom, story };
+  return { stage, site, pages: new Map(visiblePages), brand, collection, product, showroom, story, productsByCollection: byCollection(product) };
+}
+
+/** The products grouped by the collection they name; a product of no collection is in no group. */
+function byCollection(products: ReadonlyMap<string, Product>): ReadonlyMap<string, readonly Product[]> {
+  const groups = new Map<string, Product[]>();
+  for (const product of products.values()) {
+    if (product.collection === null) continue;
+    const group = groups.get(product.collection) ?? [];
+    group.push(product);
+    groups.set(product.collection, group);
+  }
+  return groups;
 }
 
 export function record<T extends EntityType>(ctx: Context, type: T, id: string): EntityRecords[T] {

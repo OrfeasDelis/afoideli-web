@@ -4,7 +4,7 @@ import type { EnquiryType, RoutedType } from "../constants.ts";
 import { ENQUIRY_ANCHOR, alternatesFor, contactPath, pagePath, pathFor } from "../routes.ts";
 import type { Brand, Collection, Localized, MoodboardStory, Product, Showroom } from "../schemas/index.ts";
 import type { BrandView, ChartView, CodeListView, CollectionView, ConfigurationTableView, EnquiryView, PageCommon, ProductView, ShowroomView, StoryView } from "../views.ts";
-import { brandCard, collectionCard, collectionProductCard, collectionsOf, listOf, productCard, productsOf } from "./cards.ts";
+import { brandCard, collectionCard, collectionProductCard, collectionsOf, listOf, productCard, productsIn, productsOf } from "./cards.ts";
 import {
   downloadView,
   editorialView,
@@ -142,7 +142,7 @@ export function collectionView(ctx: Context, collection: Collection): Collection
     ...(collection.charts === undefined ? {} : { charts: chartsView(ctx, collection) }),
     downloads: collection.downloads.map((download) => downloadView(ctx, download)),
     enquiry: enquiry(collection.enquiry.types),
-    products: listOf(productsOf(ctx, (item) => item.collection === collection.id).map((item) => collectionProductCard(ctx, item))),
+    products: listOf(productsIn(ctx, collection.id).map((item) => collectionProductCard(ctx, item))),
   };
 }
 

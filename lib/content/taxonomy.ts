@@ -50,9 +50,15 @@ function load(contentDir: string): Categories {
   return categories;
 }
 
-/** The categories of a content folder in the page's language, in the file's order; frozen. */
+/** The labels of each content folder in each language mapped so far (CD-01): mapped once, as the file is read once. */
+const labelled = new Map<string, readonly CategoryLabel[]>();
+
+/** The categories of a content folder in the page's language, in the file's order; frozen, and the same list on every call. */
 export function taxonomyIn(contentDir: string, locale: Locale): readonly CategoryLabel[] {
-  return deepFreeze(
+  const key = `${locale} ${contentDir}`;
+  const known = labelled.get(key);
+  if (known !== undefined) return known;
+  const categories = deepFreeze(
     load(contentDir).map((category) => ({
       id: category.id,
       label: category.label[locale],
@@ -60,6 +66,8 @@ export function taxonomyIn(contentDir: string, locale: Locale): readonly Categor
       subs: category.subs.map((sub) => ({ id: sub.id, label: sub.label[locale], proposed: sub.proposed === true })),
     })),
   );
+  labelled.set(key, categories);
+  return categories;
 }
 
 /** One category of a content folder in the page's language, or undefined when the file holds none with that id. */

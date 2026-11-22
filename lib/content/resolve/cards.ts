@@ -79,3 +79,8 @@ export function collectionsOf(ctx: Context, keep: (collection: Collection) => bo
 export function productsOf(ctx: Context, keep: (product: Product) => boolean): Product[] {
   return [...ctx.catalog.product.values()].filter(keep).sort(recommended(ctx, (item) => item.name));
 }
+
+/** The served products of one collection, in recommended order: its own group, never a pass over every product (CD-01). */
+export function productsIn(ctx: Context, collection: string): Product[] {
+  return [...(ctx.catalog.productsByCollection.get(collection) ?? [])].sort(recommended(ctx, (item) => item.name));
+}

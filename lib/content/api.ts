@@ -1,8 +1,10 @@
 // The data layer's functions (SITE_PLAN.md 2.11) over any ContentSource: async, language first, null for a record that
 // does not exist or that the stage hides. The catalogue is read from the source once and kept: caching stays inside
-// the layer. lib/content/index.ts binds these functions to the configured source for the app. At the production stage
-// every view leaves out the copy that begins with «[PLACEHOLDER]» (A-01, placeholder-copy.ts).
+// the layer, and since wave 8 (CD-01) so do the lists, the collections' views and the search index once computed.
+// lib/content/index.ts binds these functions to the configured source for the app. At the production stage every view
+// leaves out the copy that begins with «[PLACEHOLDER]» (A-01, placeholder-copy.ts).
 import { LOCALES, PAGE_KEYS, ROUTED_TYPES, isLocale } from "./constants.ts";
+import { deepFreeze } from "./freeze.ts";
 import { withoutPlaceholders } from "./placeholder-copy.ts";
 import type { Locale, PageKey, RoutedType, Stage } from "./constants.ts";
 import { brandCard, collectionCard, collectionProductCard, collectionsOf, listOf, productCard, productsOf } from "./resolve/cards.ts";
@@ -85,8 +87,51 @@ function shownAt(stage: Stage, api: ContentApi): ContentApi {
   };
 }
 
+/**
+ * The most answers one content API keeps (CD-01). The lists, collections and indexes the site asks for number a few per
+ * category, brand and collection, twice over for the two languages; the bound only stops an address a visitor writes from
+ * growing the memory without end. Past it an answer is still given, computed again each time.
+ */
+export const MAX_REMEMBERED = 4096;
+
+/** A list query as a key: its fields in a fixed order, whatever order the caller wrote them in. */
+function queryKey(query: ListQuery | undefined): string {
+  return JSON.stringify([query?.brand ?? null, query?.collection ?? null, query?.category ?? null, query?.sort ?? null, query?.finishes ?? null]);
+}
+
+/**
+ * The answers that depend on the catalogue alone, kept once computed (CD-01): the catalogue is read once per process and
+ * frozen, and the stage and the language are part of every question, so a list, a collection's view or the search index is
+ * the same for every request. Each is frozen before it is kept, so no request can change what another reads. Only answers
+ * the catalogue holds are kept (a collection that exists, a list that is not empty): an address a visitor makes up costs a
+ * lookup, never memory.
+ */
+function remembered(api: ContentApi): ContentApi {
+  const kept = new Map<string, Promise<unknown>>();
+  const keep = <R>(key: string, compute: () => Promise<R>, worth: (value: R) => boolean): Promise<R> => {
+    const known = kept.get(key);
+    if (known !== undefined) return known as Promise<R>;
+    if (kept.size >= MAX_REMEMBERED) return compute();
+    const answer = compute().then((value) => {
+      if (!worth(value)) kept.delete(key);
+      return deepFreeze(value) as R;
+    });
+    kept.set(key, answer);
+    answer.catch(() => kept.delete(key));
+    return answer;
+  };
+  const filled = (list: List<unknown>): boolean => list.total > 0;
+  return {
+    ...api,
+    listCollections: (locale, query) => keep(`collections ${locale} ${queryKey(query)}`, () => api.listCollections(locale, query), filled),
+    listProducts: (locale, query) => keep(`products ${locale} ${queryKey(query)}`, () => api.listProducts(locale, query), filled),
+    getCollection: (locale, slug) => keep(`collection ${locale} ${slug}`, () => api.getCollection(locale, slug), (view) => view !== null),
+    getSearchIndex: (locale) => keep(`search ${locale}`, () => api.getSearchIndex(locale), () => true),
+  };
+}
+
 export function createContentApi(source: ContentSource, options: ContentApiOptions): ContentApi {
-  return shownAt(options.stage, createStageApi(source, options));
+  return remembered(shownAt(options.stage, createStageApi(source, options)));
 }
 
 function createStageApi(source: ContentSource, options: ContentApiOptions): ContentApi {
