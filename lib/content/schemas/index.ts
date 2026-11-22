@@ -9,7 +9,7 @@ import type { PathSegment, Problem } from "../problems.ts";
 import { AboutPageSchema, ContactPageSchema, HomePageSchema, PageBaseSchema, PrivacyPageSchema } from "./pages.ts";
 import { BrandSchema, CollectionSchema, MoodboardStorySchema, ProductSchema, ShowroomSchema } from "./records.ts";
 import type * as shared from "./shared.ts";
-import { CategoriesSchema, CategorySchema, RedirectSchema, RedirectsSchema, SiteNavigationSchema, SiteSettingsSchema } from "./site.ts";
+import { CategoriesSchema, CategorySchema, RedirectSchema, RedirectsSchema, SiteNavigationSchema, SiteSettingsSchema, SynonymsSchema } from "./site.ts";
 
 export * from "./pages.ts";
 export * from "./records.ts";
@@ -63,6 +63,7 @@ export type Redirect = Stored<typeof RedirectSchema>;
 export type Redirects = Stored<typeof RedirectsSchema>;
 export type Category = Stored<typeof CategorySchema>;
 export type Categories = Stored<typeof CategoriesSchema>;
+export type Synonyms = Stored<typeof SynonymsSchema>;
 
 export interface EntityRecords {
   readonly brand: Brand;
@@ -91,6 +92,7 @@ export type FileKind =
   | { readonly kind: "navigation" }
   | { readonly kind: "redirects" }
   | { readonly kind: "categories" }
+  | { readonly kind: "synonyms" }
   | { readonly kind: "page"; readonly key: PageKey }
   | { readonly kind: "entity"; readonly type: EntityType; readonly id: string };
 
@@ -98,13 +100,14 @@ const FIXED_FILES: Readonly<Record<string, FileKind>> = {
   "site/settings.json": { kind: "settings" },
   "site/navigation.json": { kind: "navigation" },
   "site/redirects.json": { kind: "redirects" },
+  "site/synonyms.json": { kind: "synonyms" },
   "taxonomy/categories.json": { kind: "categories" },
 };
 
 const TYPE_OF_FOLDER: ReadonlyMap<string, EntityType> = new Map(ENTITY_TYPES.map((type) => [ENTITY_FOLDERS[type], type]));
 
 export const CONTENT_FILE_FORMS =
-  "site/settings.json, site/navigation.json, site/redirects.json, taxonomy/categories.json, pages/<page key>.json " +
+  "site/settings.json, site/navigation.json, site/redirects.json, site/synonyms.json, taxonomy/categories.json, pages/<page key>.json " +
   `or <${ENTITY_TYPES.map((type) => ENTITY_FOLDERS[type]).join("|")}>/<id>.json`;
 
 function isPageKey(value: string): value is PageKey {
@@ -148,6 +151,8 @@ function schemaFor(kind: FileKind): z.ZodType {
       return RedirectsSchema;
     case "categories":
       return CategoriesSchema;
+    case "synonyms":
+      return SynonymsSchema;
     case "page":
       return PAGE_SCHEMAS[kind.key] ?? PageBaseSchema;
     case "entity":

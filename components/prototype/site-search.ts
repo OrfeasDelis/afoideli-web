@@ -5,9 +5,12 @@
 // per server process, as the content it is made of is read once per process; the frame hands the search fields only its
 // address, which names its version, and the route under /search/index serves it. The results page reads the same document.
 // The document holds what the stage serves and nothing of a visitor's request, so its address can be kept by any browser.
+// Wave 8 (BR-03): it carries the owner's synonyms of its language (content/site/synonyms.json), which both the fields and
+// the results page read through lib/search/match.ts.
 import type { SearchEntry as SystemSearchEntry } from "@/components/ds/Search";
 import { getSearchIndex } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
+import { searchSynonyms } from "@/lib/content/synonyms";
 import { searchDocument, type SearchDocument } from "@/lib/search/document";
 import { collectionPlaces } from "./catalogue-records";
 import { demoSearchEntries } from "./demo-catalogue";
@@ -32,7 +35,7 @@ function make(locale: Locale): Promise<Made> {
   const known = made.get(locale);
   if (known !== undefined) return known;
   const answer = siteSearchIndex(locale).then((entries): Made => {
-    const document = searchDocument(entries, []);
+    const document = searchDocument(entries, searchSynonyms(locale));
     return { document, json: JSON.stringify(document) };
   });
   made.set(locale, answer);

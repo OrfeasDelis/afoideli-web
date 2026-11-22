@@ -48,6 +48,25 @@ const SitePath = z.string().regex(/^\/(?![/\\])[^\s\\\p{Cc}]*$/u, { error: "must
 export const RedirectSchema = z.strictObject({ from: SitePath, to: SitePath });
 export const RedirectsSchema = z.array(RedirectSchema);
 
+/**
+ * The search's synonyms (wave 8, BR-03; the owner's answer: «a short synonyms list he can edit»): content/site/synonyms.json,
+ * for each language a list of groups of words that find one another. A word is one word in lower case, letters and figures,
+ * a hyphen inside allowed; a group holds two to twelve. That each group leads to something the site holds, and that a word
+ * belongs to one group, is the integrity pass's (integrity/synonyms.ts).
+ */
+const SynonymWord = z
+  .string()
+  .max(40)
+  .regex(/^[\p{L}\p{M}\p{N}]+(?:-[\p{L}\p{M}\p{N}]+)*$/u, { error: "must be one word: letters and figures, a hyphen inside allowed, no space" })
+  .refine((word) => word === word.toLowerCase(), { error: "must be written in lower case" });
+const SynonymGroup = z.array(SynonymWord).min(2, { error: "a group holds at least two words" }).max(12);
+export const SynonymsSchema = z.strictObject({
+  /** A line for whoever edits the file: what it is for and its rule. Never shown. */
+  note: z.string().max(1000).optional(),
+  el: z.array(SynonymGroup).max(200),
+  en: z.array(SynonymGroup).max(200),
+});
+
 /** The system's category with `label` and `proposed` in place of el, en and the asterisk (SITE_PLAN.md 2.7, item 15). */
 export const CategorySchema = z.strictObject({
   id: LocalId,

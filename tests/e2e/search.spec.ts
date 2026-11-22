@@ -62,3 +62,66 @@ test.describe("the search list leaves the pages", () => {
     });
   }
 });
+
+/** The site's words in a language, from messages/<lang>.json. */
+async function words(lang: "el" | "en"): Promise<{ readonly none: string; readonly all: string }> {
+  const { readFileSync } = await import("node:fs");
+  const messages = JSON.parse(readFileSync(new URL(`../../messages/${lang}.json`, import.meta.url), "utf8")) as { site: { shell: { searchNone: string; searchAll: string } } };
+  return { none: messages.site.shell.searchNone, all: messages.site.shell.searchAll };
+}
+
+/** A word of the products' lines that finds more products than the picks show, read from the loaded list. */
+function manyWord(entries: readonly Entry[]): string {
+  const counts = new Map<string, number>();
+  for (const entry of entries.filter((item) => item.kind === "product")) {
+    for (const word of new Set(entry.meta.toLowerCase().split(/[\s·,]+/u))) if (word.length >= 6) counts.set(word, (counts.get(word) ?? 0) + 1);
+  }
+  const best = [...counts.entries()].sort((a, b) => b[1] - a[1])[0];
+  if (best === undefined || best[1] <= 8) throw new Error("no word of the products' lines is in more than eight of them");
+  return best[0];
+}
+
+test.describe("the search's answers (BR-02)", () => {
+  test.use({ viewport: DESKTOP });
+
+  test("a query that finds nothing says so on screen", async ({ page }) => {
+    await openHydrated(page, "/contact");
+    await openSearch(page);
+    await page.locator("#header-search").pressSequentially("zqxjw", { delay: 20 });
+    const line = page.locator(".header-search-field .fb-search-none");
+    await expect(line).toBeVisible();
+    await expect(line).toHaveText((await words("el")).none);
+    await expect(line).toHaveAttribute("role", "status");
+  });
+
+  test("a query with more matches than picks shows eight, the true count, and leads to every match", async ({ page }) => {
+    await openHydrated(page, "/contact");
+    const entries = await openSearch(page);
+    const query = manyWord(entries);
+    await page.locator("#header-search").pressSequentially(query, { delay: 20 });
+    const options = page.locator(".header-picks [role=option]");
+    await expect(options).toHaveCount(9);
+    const all = options.nth(8);
+    await expect(all).toContainText((await words("el")).all);
+    const total = Number((await all.locator("small").textContent()) ?? "0");
+    expect(total).toBeGreaterThan(8);
+    await expect(page.locator(".header-search-field [role=status]")).toContainText(String(total));
+    await all.click();
+    await page.waitForURL(/\/search\?q=/u);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveCount(1);
+    await expect(page.locator(".fb-page-hero .kicker")).toContainText(String(total));
+    const links = await page.locator("main section .ad-grid a[href], main .brand-directory a[href]").count();
+    expect(links).toBe(total);
+  });
+
+  for (const width of [390, 1440]) {
+    test(`the results page has no sideways scroll at ${width}px, in Greek and English`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      for (const path of ["/search?q=%CE%BD%CE%B9%CF%80%CF%84%CE%AE%CF%81%CE%B1%CF%82", "/en/search?q=basin"]) {
+        await openHydrated(page, path);
+        const sideways = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+        expect(sideways, path).toBeLessThanOrEqual(0);
+      }
+    });
+  }
+});

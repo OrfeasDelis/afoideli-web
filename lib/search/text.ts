@@ -19,3 +19,15 @@ export function queryTokens(query: string): readonly string[] {
     .split(WHITESPACE)
     .filter((token) => token !== "");
 }
+
+/**
+ * The query's words as typed, for reading them on the keyboard's other layout (BR-03): without accents and in lower case,
+ * each letter lowered on its own, so that a capital Σ stays σ, the S key, and only a typed ς, the W key, is ς. Folding a
+ * word of these gives the word of queryTokens at the same place.
+ */
+export function typedWords(query: string): readonly string[] {
+  return Array.from(query.trim().normalize("NFD").replace(COMBINING_MARKS, ""), (character) => character.toLowerCase())
+    .join("")
+    .split(WHITESPACE)
+    .filter((word) => word !== "");
+}

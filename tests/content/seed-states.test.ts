@@ -39,6 +39,7 @@ const FILES = [
   "site/settings.json",
   "site/navigation.json",
   "site/redirects.json",
+  "site/synonyms.json",
   "taxonomy/categories.json",
   ...SEED_PAGE_KEYS.map((key) => `pages/${key}.json`),
   ...BRANDS.map((brand) => `brands/${brand}.json`),

@@ -1,7 +1,10 @@
 // A problem in content/: the file, the field path inside it, the rule it breaks and what to fix. The schemas, the
 // integrity pass and the gates all report problems; nothing stops at the first one (SITE_PLAN.md 2.8).
 
-/** Which check found the problem: a file-level check, a schema, an integrity rule of 2.8, the placeholder rules, a gate or the redirects' rule (round 17). */
+/**
+ * Which check found the problem: a file-level check, a schema, an integrity rule of 2.8, the placeholder rules, a gate, the
+ * redirects' rule (round 17) or the search's synonyms' rule (wave 8, BR-03).
+ */
 export type ProblemRule =
   | "file"
   | "schema"
@@ -15,7 +18,8 @@ export type ProblemRule =
   | "gate-swatch"
   | "gate-published"
   | "gate-hidden"
-  | "redirect";
+  | "redirect"
+  | "synonyms";
 
 export interface Problem {
   /** Content-relative and POSIX, e.g. "brands/brand-a.json". */
