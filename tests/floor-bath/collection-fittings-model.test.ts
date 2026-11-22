@@ -441,18 +441,22 @@ describe("productGroups by type line", () => {
     card("mouths", { name: "Mouths", type: "ΔΙΑΚΟΣΜΗΤΙΚΑ ΣΤΟΙΧΕΙΑ" }),
   ];
 
-  it("groups the products by their type line, in the order of first appearance, the 3D element last", () => {
+  it("groups the products by their type line, in the order of first appearance, the 3D elements last in a kind of their own", () => {
     expect(productGroups(set, t, "types").map((group) => [group.id, group.title, group.items.map((item) => item.id)])).toEqual([
       ["type-1", "Διακοσμητικά στοιχεία", ["ears", "eyes", "mouths"]],
       ["type-2", "Face", ["face"]],
       ["type-3", "Figure", ["figure"]],
-      ["type-4", "Χειροποίητο τρισδιάστατο στοιχείο της Δοκιμής", ["body"]],
+      ["type-4", "Τρισδιάστατα στοιχεία", ["body"]],
     ]);
   });
 
-  it("reads a 3D element in English as in Greek", () => {
-    const english = [card("b", { type: "Handcrafted 3D element by Test" }), card("a", { type: "Decorative Elements" })];
-    expect(productGroups(english, t, "types").map((group) => group.title)).toEqual(["Decorative Elements", "Handcrafted 3D element by Test"]);
+  it("reads a 3D element in English as in Greek, and puts every 3D element in the one kind", () => {
+    const english = [card("b", { type: "Handcrafted 3D element by Test" }), card("a", { type: "Decorative Elements" }), card("c", { type: "Τρισδιάστατο στοιχείο" })];
+    const enWords = siteTranslator("en", "site.collection");
+    expect(productGroups(english, enWords, "types").map((group) => [group.title, group.items.map((item) => item.id)])).toEqual([
+      ["Decorative Elements", ["a"]],
+      ["3D elements", ["b", "c"]],
+    ]);
     expect(holdsThreeDElement(english)).toBe(true);
     expect(holdsThreeDElement([card("x", { type: "Διακοσμητικό" }), card("y", { type: "Σοβατεπί" })])).toBe(false);
   });

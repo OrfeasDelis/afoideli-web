@@ -50,7 +50,7 @@ describe("a tile collection that also sells a 3D element", () => {
   it("stands in the kinds its maker names, the 3D element last, with a jump to each", () => {
     const section = products(render(KINDS).container);
     const bands = within(section).getAllByRole("heading", { level: 3 }).map((heading) => heading.textContent);
-    expect(bands).toEqual(["Διακοσμητικά στοιχεία", "Face", "Figure", "Χειροποίητο τρισδιάστατο στοιχείο της Δοκιμής"]);
+    expect(bands).toEqual(["Διακοσμητικά στοιχεία", "Face", "Figure", "Τρισδιάστατα στοιχεία"]);
     expect(within(section).getByRole("navigation", { name: "Προϊόντα ανά είδος" })).toBeInTheDocument();
     const names = within(section).getAllByRole("heading", { level: 4 }).map((heading) => heading.textContent);
     expect(names).toEqual(["Ears", "Eyes", "Mouths", "Face", "Figure", "Body"]);
@@ -68,7 +68,8 @@ describe("a tile collection that also sells a 3D element", () => {
     const english = collection({ ...KINDS, products: { items: SET.map((item) => (item.id === "body" ? { ...item, type: "Handcrafted 3D element by Test" } : item)), total: SET.length } });
     const section = products(render(english, "en").container);
     expect(within(section).getByRole("navigation", { name: "Products by type" })).toBeInTheDocument();
-    expect(within(section).getAllByRole("heading", { level: 3 }).at(-1)).toHaveTextContent("Handcrafted 3D element by Test");
+    expect(within(section).getAllByRole("heading", { level: 3 }).at(-1)).toHaveTextContent("3D elements");
+    expect(section.querySelector("#body")).toHaveTextContent("Handcrafted 3D element by Test");
   });
 });
 

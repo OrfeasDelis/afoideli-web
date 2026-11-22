@@ -122,17 +122,23 @@ export function holdsThreeDElement(items: readonly Pick<ProductCard, "type">[]):
   return items.some(isThreeD);
 }
 
+/** The one kind every 3D element joins, whatever its type line says, titled by the site.collection messages. */
+const THREE_D_KIND = "\u0000threeD";
+
 /**
  * The products by the kind their type line names, each kind titled by its type line as the record writes it (its first
- * product's), the kinds in the order their first product comes in the record and a 3D element's last; the type lines are
- * compared plain, so «ΔΙΑΚΟΣΜΗΤΙΚΑ ΣΤΟΙΧΕΙΑ» joins «Διακοσμητικά στοιχεία».
+ * product's), the kinds in the order their first product comes in the record; the 3D elements last, in one kind titled
+ * «Τρισδιάστατα στοιχεία», each keeping its own type line on its card. The type lines are compared plain, so
+ * «ΔΙΑΚΟΣΜΗΤΙΚΑ ΣΤΟΙΧΕΙΑ» joins «Διακοσμητικά στοιχεία».
  */
-function byType(items: readonly ProductCard[]): readonly ProductGroup[] {
-  const kinds = [...new Set(items.map((item) => plain(item.type)))];
-  const ordered = [...kinds.filter((kind) => !THREE_D.test(kind)), ...kinds.filter((kind) => THREE_D.test(kind))];
+function byType(items: readonly ProductCard[], t: Translate): readonly ProductGroup[] {
+  const kindOf = (item: ProductCard): string => (isThreeD(item) ? THREE_D_KIND : plain(item.type));
+  const kinds = [...new Set(items.map(kindOf))];
+  const ordered = [...kinds.filter((kind) => kind !== THREE_D_KIND), ...kinds.filter((kind) => kind === THREE_D_KIND)];
   return ordered.map((kind, index) => {
-    const members = items.filter((item) => plain(item.type) === kind);
-    return { id: `type-${index + 1}` as const, title: members[0]?.type ?? kind, items: members };
+    const members = items.filter((item) => kindOf(item) === kind);
+    const title = kind === THREE_D_KIND ? t("uses.threeD") : (members[0]?.type ?? kind);
+    return { id: `type-${index + 1}` as const, title, items: members };
   });
 }
 
@@ -145,7 +151,7 @@ function byType(items: readonly ProductCard[]): readonly ProductGroup[] {
  */
 export function productGroups(items: readonly ProductCard[], t: Translate, grouping: ProductGrouping = "uses"): readonly ProductGroup[] {
   if (grouping === "none") return items.length === 0 ? [] : [{ id: "all", title: t("products"), items }];
-  if (grouping === "types") return byType(items);
+  if (grouping === "types") return byType(items, t);
   if (grouping === "pieces") {
     return grouped(items, [...PIECE_RULES.map((rule) => rule.id), OTHER.id], (item) => item.uses ?? [pieceOf(item)], t);
   }
