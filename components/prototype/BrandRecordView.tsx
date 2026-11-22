@@ -20,7 +20,8 @@ import { recordProducts, type ListedProduct } from "./catalogue-records";
 import { EnquirySection } from "./EnquirySection";
 import { siteTranslator } from "./messages";
 import { brandsTrail, countLabel } from "./trails";
-import { categoryHref, categoryIds, categoryLabel, collectionPageHref, compositionHref, hasCollectionPage, isCompositionCollection, pageHref, type PageName } from "./nav";
+import { compositionHref, isCompositionCategory } from "./compositions";
+import { categoryHref, categoryIds, categoryLabel, collectionPageHref, hasCollectionPage, pageHref, type PageName } from "./nav";
 
 /** How many products the page shows before the link to the category listing. */
 const SHOWN_PRODUCTS = 6;
@@ -44,10 +45,9 @@ interface Listing {
   readonly cards: readonly ReactElement[];
 }
 
-/** A product's card: a kitchen composition leads to its place on its collection's page, every other product to its own. */
-function productCard(product: ListedProduct, locale: Locale): ReactElement {
-  const composition = product.collection !== null && isCompositionCollection(product.collection.slug);
-  return composition ? product.card(compositionHref(product.id, locale)) : product.card();
+/** A product's card: a kitchen composition (compositions.ts) leads to its place on its collection's page, every other product to its own. */
+function productCard(product: ListedProduct, category: string, locale: Locale): ReactElement {
+  return product.collection !== null && isCompositionCategory(category) ? product.card(compositionHref(product.collection.slug, product.id, locale)) : product.card();
 }
 
 /**
@@ -61,12 +61,13 @@ async function productListings(id: string, locale: Locale): Promise<readonly Lis
   const byCategory = await Promise.all(categoryIds().map(async (category) => ({ category, products: (await recordProducts(category, locale)).filter((product) => product.brand.slug === id) })));
   const held = byCategory.filter(({ products }) => products.length > 0);
   const products = held.flatMap((entry) => entry.products);
+  const shown = held.flatMap(({ category, products: own }) => own.map((product) => ({ product, category }))).slice(0, SHOWN_PRODUCTS);
   if (held.length > 1 && products.some((product) => product.collection === null)) {
     return held.map(({ category, products: own }) => ({
       id: `brand-products-${category}`,
       title: categoryLabel(category, locale),
       href: categoryHref(category, locale),
-      cards: own.slice(0, SHOWN_PRODUCTS).map((product) => productCard(product, locale)),
+      cards: own.slice(0, SHOWN_PRODUCTS).map((product) => productCard(product, category, locale)),
     }));
   }
   const collections = new Set(products.map((product) => product.collection?.slug ?? ""));
@@ -74,7 +75,7 @@ async function productListings(id: string, locale: Locale): Promise<readonly Lis
   const [category] = held;
   const one = collections.size === 1 && only !== undefined && only !== "" ? collectionPage(only, locale) : undefined;
   const href = one ?? (held.length === 1 && category !== undefined ? categoryHref(category.category, locale) : pageHref("collections", locale));
-  return products.length === 0 ? [] : [{ id: "brand-products", href, cards: products.slice(0, SHOWN_PRODUCTS).map((product) => productCard(product, locale)) }];
+  return products.length === 0 ? [] : [{ id: "brand-products", href, cards: shown.map(({ product, category: own }) => productCard(product, own, locale)) }];
 }
 
 /** A listing's section: its heading, with the link to where all its products are, and its cards. */

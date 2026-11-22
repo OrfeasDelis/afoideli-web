@@ -2,12 +2,12 @@
 // page's language, Greek at the root and English under /en, with lib/content/routes.ts. A link inside an English page
 // stays in English; a page the prototype has not built is the shared page in the same language.
 import { describe, expect, it } from "vitest";
+import { compositionHref } from "@/components/prototype/compositions";
 import { brandHref, collectionHref, DECOR_PAGES, modelHref, searchHref } from "@/components/prototype/demo-addresses";
 import {
   categoryHref,
   collectionElsewhere,
   collectionPageHref,
-  compositionHref,
   isSoon,
   pageHref,
   sanitarySubHref,
@@ -52,7 +52,7 @@ describe("a record's or a listing's address", () => {
     expect(collectionHref("pierre-vive", "en")).toBe("/en/collections/kronos-pierre-vive");
     expect(collectionHref("sensiterre", "el")).toBe("/collections/florim-sensiterre");
     expect(collectionPageHref("fantini-nostromo", "en")).toBe("/en/collections/fantini-nostromo");
-    expect(compositionHref("scavolini-poetica-1", "en")).toBe("/en/collections/scavolini-poetica#scavolini-poetica-1");
+    expect(compositionHref("scavolini-poetica", "scavolini-poetica-1", "en")).toBe("/en/collections/scavolini-poetica#scavolini-poetica-1");
   });
 
   it("leads a demo collection that is a record now to the record's page, in the page's language", () => {

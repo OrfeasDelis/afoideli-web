@@ -89,18 +89,6 @@ export function collectionPageHref(slug: string, locale: Locale): string {
   return collectionElsewhere(slug, locale) ?? at(`/collections/${slug}`, locale);
 }
 
-/** The record collections whose products are kitchen compositions: they have no page of their own, the collection page shows them. */
-const COMPOSITION_COLLECTION_IDS: readonly string[] = ["scavolini-poetica"];
-
-export function isCompositionCollection(slug: string): boolean {
-  return COMPOSITION_COLLECTION_IDS.includes(slug);
-}
-
-/** A composition's place on its collection page: its photograph carries the composition's slug as its id. */
-export function compositionHref(slug: string, locale: Locale): string {
-  return at(`${PATHS.poetica}#${slug}`, locale);
-}
-
 // ---------------------------------------------------------------- the categories (content/taxonomy/categories.json)
 
 /** A category's id; the taxonomy holds them, so any string may name one. */

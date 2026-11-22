@@ -1,7 +1,9 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { categoryHref, compositionHref } from "@/components/prototype/nav";
+import { categoryHref, categoryIds } from "@/components/prototype/nav";
 import { pageLocale } from "@/components/prototype/page-locale";
+import { isCompositionCategory } from "@/components/prototype/compositions";
+import { compositionPlace } from "@/components/prototype/product-pages";
 import { listProducts } from "@/lib/content";
 
 /**
@@ -10,9 +12,10 @@ import { listProducts } from "@/lib/content";
  */
 const RETIRED = "kover-kitchen-outdoor";
 
-/** The compositions of the content records: every product of the kitchens category. They once had pages here. */
+/** The compositions of the content records (compositions.ts): they once had pages here. */
 async function compositionSlugs(): Promise<readonly string[]> {
-  return (await listProducts("el", { category: "kitchens" })).items.map((card) => card.slug);
+  const lists = await Promise.all(categoryIds().filter(isCompositionCategory).map(async (category) => (await listProducts("el", { category })).items));
+  return lists.flat().filter((card) => card.collection !== null).map((card) => card.slug);
 }
 
 export async function generateStaticParams() {
@@ -29,6 +32,7 @@ export default async function KitchenPage({ params }: KitchenProps) {
   setRequestLocale(locale);
   if (kitchen === RETIRED) permanentRedirect(categoryHref("kitchens", locale));
   // A composition has no page of its own: its old address leads, permanently, to its place on the collection page.
-  if (!(await compositionSlugs()).includes(kitchen)) notFound();
-  permanentRedirect(compositionHref(kitchen, locale));
+  const place = await compositionPlace(kitchen, locale);
+  if (place === null) notFound();
+  permanentRedirect(place);
 }
