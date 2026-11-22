@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
-import { hasCollectionPage, isSoon } from "@/components/prototype/nav";
+import { isSoon } from "@/components/prototype/nav";
 import { productTrail } from "@/components/prototype/trails";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { ProductView } from "@/lib/content";
@@ -25,7 +25,7 @@ function Kicker({ view }: { readonly view: ProductView }): ReactElement {
       {collection === null ? null : (
         <>
           {" · "}
-          {hasCollectionPage(collection.slug) ? <Link href={collection.href}>{collection.name}</Link> : collection.name}
+          <Link href={collection.href}>{collection.name}</Link>
         </>
       )}
     </p>

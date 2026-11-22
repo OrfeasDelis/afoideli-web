@@ -12,7 +12,7 @@ import { countLabel } from "@/components/site/count-label";
 import { demoModels } from "./demo-catalogue";
 import { siteTranslator } from "./messages";
 import { category as taxonomyCategory } from "@/lib/content/taxonomy";
-import { categoryIds, collectionPageHref, hasCollectionPage, subCategoryLabel, type SubShown } from "./nav";
+import { categoryIds, collectionPageHref, subCategoryLabel, type SubShown } from "./nav";
 import { recordCollectionCard, type CardWords } from "./record-collection-card";
 import { sanitarySubOf } from "./sanitary-kinds";
 
@@ -29,9 +29,9 @@ export interface ListedCollection {
   readonly card: (eager: boolean) => ReactElement;
 }
 
-/** Every collection the catalogue lists: each served collection record that has a page of the collection template, in the content layer's order, with its card. */
+/** Every collection the catalogue lists: each served collection record (each has its page, the collection template), in the content layer's order, with its card. */
 export const allCollections = cache(async (locale: Locale): Promise<readonly ListedCollection[]> => {
-  const cards = (await listCollections(locale)).items.filter((card) => hasCollectionPage(card.slug));
+  const cards = (await listCollections(locale)).items;
   const views = await Promise.all(cards.map((card) => getCollection(locale, card.slug)));
   const words = cardWords(locale);
   return views

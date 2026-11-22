@@ -27,7 +27,7 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
 import CollectionRoute from "@/app/[locale]/(site)/collections/[collection]/page";
 import { ProductSheet } from "@/components/floor-bath/product";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { collectionPageHref, hasCollectionPage } from "@/components/prototype/nav";
+import { collectionPageHref } from "@/components/prototype/nav";
 import { loadProductPage } from "@/components/prototype/product-pages";
 import { categoryCollections } from "@/components/prototype/catalogue-records";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -60,7 +60,6 @@ describe("Octo X's collection page", () => {
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Octo X");
     expect(collectionPageHref(SLUG, "el")).toBe(PAGE);
     expect(collectionPageHref(SLUG, "en")).toBe(`/en${PAGE}`);
-    expect(hasCollectionPage(SLUG)).toBe(true);
   });
 
   it("holds the configurator after the products, as Itaca's page does, in both languages (D-09)", async () => {
