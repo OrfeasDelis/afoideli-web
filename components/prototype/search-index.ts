@@ -1,5 +1,6 @@
 // The header's search index (round 17): the demo dataset's entries that lead to a prototype page, then the content layer's
 // brands, collections and products, each page once, so a new record is found with no code. A placeholder seed is no result.
+// Since wave 6 a collection is also found by the taxonomy's words for where it is filed.
 import type { SearchEntry } from "@/components/ds/Search";
 
 const PLACEHOLDER = "[PLACEHOLDER]";
@@ -9,4 +10,15 @@ export function mergeSearchIndex(demo: readonly SearchEntry[], records: readonly
   const seen = new Set(demo.map((entry) => entry.href));
   const fresh = records.filter((entry) => !entry.name.includes(PLACEHOLDER) && !seen.has(entry.href));
   return [...demo, ...fresh.filter((entry, index) => fresh.findIndex((other) => other.href === entry.href) === index)];
+}
+
+/**
+ * The entries with the words of their place added to what finds them, by their page's address (round 17, wave 6): a
+ * collection is found by the names the menu files it under («Φυσικό terrazzo», «Όψη πέτρας»), and shows them nowhere.
+ */
+export function withPlaces(entries: readonly SearchEntry[], places: ReadonlyMap<string, readonly string[]>): readonly SearchEntry[] {
+  return entries.map((entry) => {
+    const words = places.get(entry.href) ?? [];
+    return entry.kind !== "collection" || words.length === 0 ? entry : { ...entry, extra: [entry.extra, ...words].filter((part) => part !== "").join(" ") };
+  });
 }

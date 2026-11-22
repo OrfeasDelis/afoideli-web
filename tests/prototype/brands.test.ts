@@ -38,11 +38,12 @@ describe("the brand list", () => {
   });
 
   test("writes the categories as a line, empty for none", () => {
-    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "euval")!, "el")).toBe("Terrazzo");
+    // Wave 6: Euval, named in Terrazzo, stands under Natural materials, where terrazzo moved.
+    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "euval")!, "el")).toBe("Φυσικά υλικά");
     expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fantini")!, "el")).toBe("Μπαταρίες");
     expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fima")!, "el")).toBe("");
     expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fantini")!, "en")).toBe("Taps");
-    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "euval")!, "en")).toBe("Terrazzo");
+    expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "euval")!, "en")).toBe("Natural materials");
   });
 
   test("never lists the placeholder seed brands", () => {

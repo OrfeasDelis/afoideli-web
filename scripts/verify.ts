@@ -8,7 +8,8 @@
 // with the site password and the agent API off, and every page reached from the home pages and the record pages is
 // asked for as a browser asks for it (scripts/lib/verify/site.ts).
 //   3. No colour value or font family is hardcoded outside the design-system token files (design-system/); the
-//      documentation (docs/) and the makers' logo files (public/brands/) are no source of styles and are not scanned.
+//      documentation (docs/), the makers' logo files (public/brands/) and the makers' collected data (scraping/) are no
+//      source of styles and are not scanned.
 //   4. Every spec value in content/ is "[PLACEHOLDER]" (a null value renders as [PLACEHOLDER]) or belongs
 //      to a record that names a source.
 // Run it after `npm run build`. It exits 1 when a check fails or when the build is older than the source.
@@ -305,9 +306,11 @@ const SKIP_DIRS = new Set([
 const SKIP_FILES = new Set(["package-lock.json"]);
 /**
  * Round 17 (R-51): folders that hold no source of the site's styles. docs/ is documentation, which may quote a colour (the
- * designer's punch list does); public/brands/ holds the makers' logo files, used unchanged with their own colours.
+ * designer's punch list does); public/brands/ holds the makers' logo files, used unchanged with their own colours. Wave 6:
+ * scraping/ holds the makers' collected data, their words as printed (Mutina's collected.json names two colour values), and
+ * their pages and logos as saved: data and evidence, which no page reads as a style.
  */
-const SKIP_PATHS: readonly string[] = ["docs", "public/brands"];
+const SKIP_PATHS: readonly string[] = ["docs", "public/brands", "scraping"];
 
 const NAMED_COLOURS = new Set(
   ("aliceblue antiquewhite aqua aquamarine azure beige bisque black blanchedalmond blue blueviolet brown burlywood " +

@@ -1,0 +1,139 @@
+{
+  "id": "ceramica-flaminia-app-qkcw07",
+  "slug": "ceramica-flaminia-app-qkcw07",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Flaminia, website",
+      "file": null,
+      "url": "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-2/",
+      "retrieved": "2026-11-22"
+    }
+  ],
+  "unknown": [
+    "No picture of the seat is on file: its page's product picture (LK-QKCW07_imm-prod-2.png, 2667×2667 px as the page states) and the room photographs its page shows are listed for download in scraping/_fetch/manifest-w6-structure.jsonl; until they arrive the seat has no picture and stands as a line of its name.",
+    "Its sizes are printed only on its data sheet's drawings (documents/App_en.pdf, page 36), in mm; they are not read into the record, as for the collection's other products.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "QUICK / APP soft-closing wrapping seat & cover",
+  "brand": "ceramica-flaminia",
+  "collection": "ceramica-flaminia-app",
+  "category": "sanitary",
+  "type": {
+    "el": "Κάθισμα με καπάκι που καλύπτει περιμετρικά, με απαλό κλείσιμο",
+    "en": "soft-closing wrapping seat & cover"
+  },
+  "summary": {
+    "el": "Κάθισμα με καπάκι από θερμοσκληρυνόμενο υλικό, που καλύπτει περιμετρικά, με απαλό κλείσιμο",
+    "en": "Soft-closing thermosetting wrapping seat & cover"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-glossy",
+      "name": "White - glossy",
+      "swatch": "/media/ceramica-flaminia/app/bianco-finish.webp",
+      "status": "documented",
+      "note": {
+        "el": "QKCW07.",
+        "en": "QKCW07."
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "QKCW07"
+    },
+    {
+      "label": {
+        "el": "Βάρος",
+        "en": "Weight"
+      },
+      "value": "3 kg"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "DATA SHEET"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 2D",
+        "en": "2D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Αρχείο 3D",
+        "en": "3D FILE"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Flaminia S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "QUICK / APP soft-closing wrapping seat & cover, κάθισμα με καπάκι που καλύπτει περιμετρικά, με απαλό κλείσιμο",
+        "en": "QUICK / APP soft-closing wrapping seat & cover, soft-closing wrapping seat & cover"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated",
+  "related": [
+    {
+      "type": "product",
+      "id": "ceramica-flaminia-app-ap118"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-flaminia-app-ap118g"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-flaminia-app-ap118s"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-flaminia-app-ap119g"
+    },
+    {
+      "type": "product",
+      "id": "ceramica-flaminia-app-ap117rg"
+    }
+  ]
+}

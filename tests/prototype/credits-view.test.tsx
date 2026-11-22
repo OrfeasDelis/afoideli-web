@@ -16,11 +16,20 @@ import { renderClient } from "../behaviour/render-client.tsx";
 afterEach(cleanup);
 
 describe("photoSources", () => {
-  it("lists the seven photographs in the order of the category list", () => {
+  // Wave 6: Terrazzo is no longer an entry of its own, so its photograph, Matheria's KOREN still, which Natural materials
+  // shows from its record, left credits.json: six photographs.
+  it("lists the six photographs in the order of the category list", () => {
     const order = navCategoryIds().filter((id) => credits.some((entry) => entry.id === id));
 
     expect(photoSources("el").map((source) => source.id)).toEqual(order);
-    expect(photoSources("el")).toHaveLength(7);
+    expect(photoSources("el")).toHaveLength(6);
+    expect(credits.map((entry) => entry.id)).not.toContain("terrazzo");
+  });
+
+  it("links each photograph's category to its page, in both languages", () => {
+    for (const locale of ["el", "en"] as const) {
+      for (const source of photoSources(locale)) expect(source.href, source.id).toBe(`${locale === "el" ? "" : "/en"}/categories/${source.id}`);
+    }
   });
 
   it("carries the brand, the collection and the source page of the record", () => {
@@ -42,12 +51,12 @@ describe("CreditsView", () => {
     expect(container).toHaveTextContent("τα δικαιώματα δημοσίευσης δεν έχουν επιβεβαιωθεί");
   });
 
-  it("has seven entries, each with «brand · collection» and a source link, opening outside the site", () => {
+  it("has six entries, each with «brand · collection» and a source link, opening outside the site", () => {
     const { container } = renderClient(<CreditsView />);
 
     const entries = [...container.querySelectorAll("figure")];
 
-    expect(entries).toHaveLength(7);
+    expect(entries).toHaveLength(6);
     for (const entry of entries) {
       const source = photoSources("el").find((candidate) => candidate.id === entry.id);
       expect(entry).toHaveTextContent(`${source?.brand} · ${source?.collection}`);
@@ -77,22 +86,21 @@ describe("CreditsView", () => {
   });
 });
 
-describe("CreditsView and an empty Terrazzo (round 17, D-07)", () => {
-  it("links Terrazzo to the enquiry form preset for it while its look holds nothing and has no page, as Home does", () => {
-    const { container } = renderClient(<CreditsView shown={(category, sub) => !(category === "tiles" && sub === "terrazzo")} />);
-    const terrazzo = [...container.querySelectorAll("figure#terrazzo a")].map((link) => link.getAttribute("href"));
-    expect(terrazzo).toContain("/contact?type=info&category=terrazzo#enquiry");
-    expect(container.querySelector('figure#shading a[href="/categories/shading"]')).not.toBeNull();
+describe("CreditsView and Terrazzo (round 17, wave 6)", () => {
+  it("credits no Terrazzo photograph, which no page shows since terrazzo moved under Natural materials", () => {
+    const { container } = renderClient(<CreditsView />);
+    expect(container.querySelector("figure#terrazzo")).toBeNull();
+    expect([...container.querySelectorAll("a")].map((link) => link.getAttribute("href")).filter((href) => href?.includes("terrazzo"))).toEqual([]);
   });
 });
 
 describe("CreditsView in English (round 17)", () => {
-  it("has the same seven entries, the page's words in English and each category's English page", () => {
+  it("has the same six entries, the page's words in English and each category's English page", () => {
     const { container } = renderClient(<CreditsView />, { locale: "en" });
 
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Photograph credits");
-    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent("7 photographs");
-    expect(container.querySelectorAll("figure")).toHaveLength(7);
+    expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent("6 photographs");
+    expect(container.querySelectorAll("figure")).toHaveLength(6);
     expect(within(container.querySelector("figure#shading") as HTMLElement).getByRole("link", { name: "Source" })).toHaveAttribute("target", "_blank");
     expect(container.querySelector('figure#shading a[href="/en/categories/shading"]')).not.toBeNull();
     expect(container.querySelector("main")?.textContent ?? "").not.toMatch(/\p{Script=Greek}/u);

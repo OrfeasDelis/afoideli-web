@@ -1,5 +1,6 @@
 // Fetches the photographs of the product categories the supplier data has no photograph for (mirrors, enclosures, radiators,
-// shading, terrazzo, wellness, parquet): one photograph of a real collection from the brand's own site, at the direct image
+// shading, wellness, parquet; terrazzo's left when the owner moved terrazzo under Natural materials, round 17, wave 6, whose
+// record shows the same Matheria still): one photograph of a real collection from the brand's own site, at the direct image
 // address chosen by eye (round 12, task 3), resized to at most 1600px wide (never enlarged) into public/categories/<id>-<collection>.jpg,
 // with public/categories/credits.json recording the brand, the collection, the collection's page, the image address and
 // rights "review" of every one. They are supplier imagery, review material until the publication rights are confirmed
@@ -31,7 +32,6 @@ const PICKS: readonly Pick[] = [
   { id: "enclosures", brand: "Inda", collection: "Indissima Walk In", sourceUrl: "https://www.inda.net/en/products/shower-enclosures/indissima-walk-in", imageUrl: "https://admin.inda.net//media/1723212678.png" },
   { id: "radiators", brand: "Tubes", collection: "Terre", sourceUrl: "https://www.tubesradiatori.com/en/products/terre/", imageUrl: "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_Ph_Omar-Sartor_Terracotta-smaltata-trasparente_LR_02-1.jpg" },
   { id: "shading", brand: "Ceràmica Ferrés", collection: "Medes", sourceUrl: "https://ceramicaferres.com/productos/medes/", imageUrl: "https://ceramicaferres.com/wp-content/uploads/2025/11/Medes-Ceramica-Ferres-02.jpg" },
-  { id: "terrazzo", brand: "Euval", collection: "Matheria", sourceUrl: "https://euval.com/en/collections/matheria/83-10-koren/", imageUrl: "https://euval.com/wp-content/uploads/83.10-KOREN-still-1536x1536.jpg" },
   { id: "wellness", brand: "Effe", collection: "Yoku SH", sourceUrl: "https://www.effe.it/en-us/product/yoku-sh/", imageUrl: "https://static.effe.it/website/2021/07/Slider-Yoku-SH-1.jpg" },
   { id: "parquet", brand: "Original Parquet", collection: "Foyles", sourceUrl: "https://originalparquet.com/ambientazioni/", imageUrl: "https://originalparquet.com/wp-content/uploads/2025/10/Foyles-natural-oil-1.jpg" },
 ];

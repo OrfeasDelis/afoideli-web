@@ -5,7 +5,7 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { categoryEntries } from "@/components/prototype/categories";
-import { categoryLabel, categoryNavLinks, isSoon, labelInSentence, navCategories, productsPanelColumns, subCategoryLabel } from "@/components/prototype/nav";
+import { categoryIds, categoryLabel, categoryNavLinks, isSoon, labelInSentence, navCategories, productsPanelColumns, subCategoryHref, subCategoryLabel } from "@/components/prototype/nav";
 import { LOCALES } from "@/lib/content/constants";
 
 const homeIds = async (): Promise<readonly string[]> => (await categoryEntries("el")).map((entry) => entry.id);
@@ -23,14 +23,20 @@ describe("the category list", () => {
     for (const entry of navCategories(locale)) expect(labels.get(entry.id)).toBe(entry.label);
   });
 
-  it("lists Terrazzo as an entry of its own, at the tile look's page, in both languages", () => {
-    expect(navCategories("el").find((entry) => entry.id === "terrazzo")).toEqual({ id: "terrazzo", label: "Terrazzo", href: "/categories/tiles/terrazzo" });
-    expect(navCategories("en").find((entry) => entry.id === "terrazzo")).toEqual({ id: "terrazzo", label: "Terrazzo", href: "/en/categories/tiles/terrazzo" });
+  // Wave 6 (the owner's answer of 2026-11-22): «Move Terrazzo under Natural materials, and keep «Όψη terrazzo» for tiles
+  // that imitate it». Terrazzo is no longer an entry of its own: real terrazzo is «Φυσικό terrazzo» under Natural materials.
+  it("lists the taxonomy's categories alone, Terrazzo no longer an entry of its own, in both languages", () => {
+    for (const locale of LOCALES) {
+      const entries = navCategories(locale);
+      expect(entries.map((entry) => entry.id).filter((id) => !categoryIds().includes(id))).toEqual([]);
+      expect(entries.map((entry) => entry.label)).not.toContain("Terrazzo");
+      expect(entries.map((entry) => entry.href).filter((href) => href.includes("terrazzo"))).toEqual([]);
+    }
   });
 
   it("names the categories in the page's language", () => {
-    expect(navCategories("el").slice(0, 4).map((entry) => entry.label)).toEqual(["Πλακάκια", "Terrazzo", "Φυσικά υλικά", "Είδη υγιεινής"]);
-    expect(navCategories("en").slice(0, 4).map((entry) => entry.label)).toEqual(["Tiles", "Terrazzo", "Natural materials", "Sanitary ware"]);
+    expect(navCategories("el").slice(0, 3).map((entry) => entry.label)).toEqual(["Πλακάκια", "Φυσικά υλικά", "Είδη υγιεινής"]);
+    expect(navCategories("en").slice(0, 3).map((entry) => entry.label)).toEqual(["Tiles", "Natural materials", "Sanitary ware"]);
     expect(categoryLabel("shading", "el")).toBe("Σκίαστρα");
     expect(categoryLabel("shading", "en")).toBe("Celosias");
     expect(subCategoryLabel("tiles", "terrazzo", "el")).toBe("Όψη terrazzo");
@@ -38,15 +44,28 @@ describe("the category list", () => {
     expect(subCategoryLabel("sanitary", "wc", "en")).toBe("Toilets and bidets");
   });
 
-  // Wave 5: Natural materials after Terrazzo, the surfaces together; Wall panels after Παρκέ, the other wall and floor
-  // finish of wood. Both are proposed places, awaiting the owner's word.
-  it("places the new families where they read with the surfaces: Natural materials after Terrazzo, Wall panels after Παρκέ", () => {
+  // Wave 5: Natural materials beside the tiles, the surfaces together; Wall panels after Παρκέ, the other wall and floor
+  // finish of wood. Wave 6: Natural materials takes the place Terrazzo held, right after Πλακάκια.
+  it("places the new families where they read with the surfaces: Natural materials after Πλακάκια, Wall panels after Παρκέ", () => {
     const ids = navCategories("el").map((entry) => entry.id);
-    expect(ids.slice(0, 3)).toEqual(["tiles", "terrazzo", "natural-materials"]);
+    expect(ids.slice(0, 2)).toEqual(["tiles", "natural-materials"]);
     expect(ids[ids.indexOf("parquet") + 1]).toBe("wall-panels");
     expect(navCategories("en").find((entry) => entry.id === "natural-materials")).toEqual({ id: "natural-materials", label: "Natural materials", href: "/en/categories/natural-materials" });
     const column = productsPanelColumns("el").find((entries) => entries.some((group) => group.id === "parquet"));
-    expect(column?.map((group) => group.id).slice(0, 4)).toEqual(["terrazzo", "natural-materials", "parquet", "wall-panels"]);
+    expect(column?.map((group) => group.id).slice(0, 3)).toEqual(["natural-materials", "parquet", "wall-panels"]);
+  });
+
+  it("files terrazzo under Natural materials in the menu: «Φυσικό terrazzo» and «Επιφάνειες» are its links, at their own pages", () => {
+    const naturals = (locale: "el" | "en") => productsPanelColumns(locale).flat().find((group) => group.id === "natural-materials");
+    expect(naturals("el")?.links).toEqual([
+      { href: "/categories/natural-materials/natural-terrazzo", label: "Φυσικό terrazzo" },
+      { href: "/categories/natural-materials/surfaces", label: "Επιφάνειες" },
+    ]);
+    expect(naturals("en")?.links).toEqual([
+      { href: "/en/categories/natural-materials/natural-terrazzo", label: "Natural terrazzo" },
+      { href: "/en/categories/natural-materials/surfaces", label: "Surfaces" },
+    ]);
+    expect(subCategoryHref("natural-materials", "natural-terrazzo", "el")).toBe("/categories/natural-materials/natural-terrazzo");
   });
 
   it("gives the menu's panel every category once as a title, in its columns", () => {
@@ -70,22 +89,22 @@ describe("the category list", () => {
     expect(hrefs.filter((href) => !href.startsWith("/en/"))).toEqual([]);
   });
 
-  it("keeps «Όψη terrazzo» under Πλακάκια, and «Terrazzo look» in English", () => {
+  it("keeps «Όψη terrazzo» under Πλακάκια for tiles that imitate terrazzo, and «Terrazzo look» in English, at the look's page", () => {
     const tiles = (locale: "el" | "en") => productsPanelColumns(locale).flat().find((group) => group.id === "tiles");
-    expect(tiles("el")?.links.map((link) => link.label)).toContain("Όψη terrazzo");
-    expect(tiles("en")?.links.map((link) => link.label)).toContain("Terrazzo look");
+    expect(tiles("el")?.links).toContainEqual({ href: "/categories/tiles/terrazzo", label: "Όψη terrazzo" });
+    expect(tiles("en")?.links).toContainEqual({ href: "/en/categories/tiles/terrazzo", label: "Terrazzo look" });
   });
 
-  it("puts Terrazzo first in the column of the floors, above Παρκέ (Natural materials between them since wave 5)", () => {
+  it("puts Natural materials first in the column of the floors, above Παρκέ, where Terrazzo stood", () => {
     const column = productsPanelColumns("el").find((entries) => entries.some((group) => group.id === "parquet"));
-    expect(column?.slice(0, 1).map((group) => group.id)).toEqual(["terrazzo"]);
+    expect(column?.slice(0, 1).map((group) => group.id)).toEqual(["natural-materials"]);
     expect(column?.map((group) => group.id).indexOf("parquet")).toBeGreaterThan(0);
   });
 
   it("writes a label in lower case after «για», keeping names that start in Latin letters", () => {
     expect(labelInSentence("Καθρέπτες", "el")).toBe("καθρέπτες");
     expect(labelInSentence("Έπιπλα μπάνιου", "el")).toBe("έπιπλα μπάνιου");
-    expect(labelInSentence("Terrazzo", "el")).toBe("Terrazzo");
+    expect(labelInSentence("Φυσικά υλικά", "el")).toBe("φυσικά υλικά");
     expect(labelInSentence("Wellness", "el")).toBe("Wellness");
   });
 

@@ -240,17 +240,20 @@ test("Home's entry for a category that holds nothing opens Contact about it, and
 
 test("without the page's scripts Contact keeps the category its address names, and refuses one the site does not", async ({ browser }) => {
   const page = await visitor(browser, { scripts: false });
-  await open(page, "/contact?type=info&category=terrazzo", false);
+  await open(page, "/contact?type=info&category=enclosures", false);
   const before = mail.received.length;
-  await fill(page, EL, { name: "Χωρίς Σενάρια", email: "terrazzo@example.com", message: "Όψη terrazzo;" });
+  await fill(page, EL, { name: "Χωρίς Σενάρια", email: "enclosures@example.com", message: "Καμπίνες;" });
   await page.waitForTimeout(3_200);
   await page.locator("#enquiry form").getByRole("button", { name: EL.tpl.enquiryForm.submit }).click();
   await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(EL.site.enquiry.sentTitle ?? "");
   expect(mail.received).toHaveLength(before + 1);
-  expect(lastMail().body).toContain(`Κατηγορία: ${greekCategory("terrazzo")}\r\n`);
-  // An id the category list does not hold presets nothing: the form has no category to send.
-  await open(page, "/contact?type=info&category=Καθρέπτες", false);
-  await expect(page.locator("#enquiry input[name='category']")).toHaveCount(0);
+  expect(lastMail().body).toContain(`Κατηγορία: ${greekCategory("enclosures")}\r\n`);
+  // An id the category list does not hold presets nothing: the form has no category to send. Terrazzo, once an entry of
+  // its own, moved under Natural materials (round 17, wave 6) and is no entry.
+  for (const id of ["Καθρέπτες", "terrazzo"]) {
+    await open(page, `/contact?type=info&category=${encodeURIComponent(id)}`, false);
+    await expect(page.locator("#enquiry input[name='category']")).toHaveCount(0);
+  }
   await page.context().close();
 });
 

@@ -80,7 +80,7 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
   const gallery = images.map((file) => {
     const image = collectedImage(ctx, file, "decorProducts");
     if (image.width == null || image.height == null) refuse(ctx.files.collected, "collection.images", `${file} has no pixel size`);
-    return { src: picturePath(ctx, file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: alt(file), ...imageRights(ctx) };
+    return { src: picturePath(ctx, file, slug), ...fitInside(image.width, image.height, MAX_SIDE), alt: alt(file), ...imageRights(ctx, image) };
   });
   const sizes = unique(rows.map((row) => JSON.stringify([row.decor.size ?? "", row.decor.thickness ?? null])));
   const formats = sizes.map((key) => {

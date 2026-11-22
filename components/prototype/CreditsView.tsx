@@ -1,7 +1,8 @@
-// The photograph credits page (/credits, round 11 task 4, round 12 task 3): the sources of the seven category photographs from
-// the manufacturers' sites (public/categories/credits.json: brand, collection, source page), and one sentence on the supplier
-// photographs, which are review material until their publication rights are confirmed (CLAUDE.md 3); that sentence now covers
-// these seven too. Every value is a field of credits.json. Only the system's classes and layout: the three-across collection grid.
+// The photograph credits page (/credits, round 11 task 4, round 12 task 3): the sources of the category photographs from the
+// manufacturers' sites (public/categories/credits.json: brand, collection, source page; six since Terrazzo's left with its
+// entry, round 17, wave 6), and one sentence on the supplier photographs, which are review material until their publication
+// rights are confirmed (CLAUDE.md 3); that sentence covers these too. Every value is a field of credits.json. Only the
+// system's classes and layout: the three-across collection grid.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Media, SIZES_CARD_THREE } from "@/components/ds/Media";
@@ -10,7 +11,6 @@ import { SiteMain, SiteSectionHead } from "@/components/site/Rhythm";
 import { unitOf, useSiteLocale } from "@/components/site/i18n";
 import { countLabel, homeTrail } from "./trails";
 import { photoSources, type PhotoSource } from "./categories";
-import type { SubShown } from "./nav";
 
 /** An external link, opened as the category pages' own credit link opens. */
 function External({ href, children }: { readonly href: string; readonly children: string }): ReactElement {
@@ -39,14 +39,13 @@ function CreditEntry({ source, eager }: { readonly source: PhotoSource; readonly
   );
 }
 
-/** shown: which sub-categories hold something (catalogue-records.ts, subShown); an empty Terrazzo links to its enquiry (D-07). */
-export function CreditsView({ shown }: { readonly shown?: SubShown } = {}): ReactElement {
+export function CreditsView(): ReactElement {
   const t = useTranslations("site.creditsPage");
   const common = useTranslations("site.common");
   const nav = useTranslations("site.nav");
   const units = useTranslations("site.units");
   const locale = useSiteLocale();
-  const sources = photoSources(locale, shown);
+  const sources = photoSources(locale);
   return (
     <SiteMain>
       <PageHero trail={homeTrail(locale, common)} kicker={countLabel(sources.length, unitOf(units, "photos"))} title={nav("credits")} deck={t("intro")} />

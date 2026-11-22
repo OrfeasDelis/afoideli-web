@@ -11,7 +11,8 @@ import type { Locale } from "@/lib/content/constants";
 import { countLabel } from "./count-label";
 import { demoCollections, demoModels } from "./demo-catalogue";
 import { siteTranslator } from "./messages";
-import { categoryIds, collectionPageHref, hasCollectionPage, promotedSubOf, type SubShown } from "./nav";
+import { category as taxonomyCategory } from "@/lib/content/taxonomy";
+import { categoryIds, collectionPageHref, hasCollectionPage, subCategoryLabel, type SubShown } from "./nav";
 import { recordCollectionCard, type CardWords } from "./record-collection-card";
 import { sanitarySubOf } from "./sanitary-kinds";
 
@@ -157,9 +158,24 @@ export const subShown = cache(async (locale: Locale): Promise<SubShown> => {
   return (category, sub) => holds(presence.get(category), sub);
 });
 
-/** Whether an entry of the category list holds something: a category, or the sub-category an entry stands for (Terrazzo). */
-export async function entryHolds(id: string, locale: Locale): Promise<boolean> {
-  const presence = await cataloguePresence(locale);
-  const promoted = promotedSubOf(id);
-  return promoted === undefined ? holds(presence.get(id)) : holds(presence.get(promoted.category), promoted.sub);
+/** Whether a category of the list holds something the site lists. */
+export async function categoryHolds(id: string, locale: Locale): Promise<boolean> {
+  return holds((await cataloguePresence(locale)).get(id));
 }
+
+// ---------------------------------------------------------------- places
+
+/** The taxonomy's words a collection is filed under, in the page's language: its category's label, then its sub-category's. */
+function placeWords(view: CollectionView, locale: Locale): readonly string[] {
+  if (view.category === null) return [];
+  const sub = view.sub === null ? undefined : subCategoryLabel(view.category, view.sub, locale);
+  return [taxonomyCategory(view.category, locale)?.label, sub].filter((word): word is string => word !== undefined);
+}
+
+/**
+ * Each listed collection's place, by its page's address (round 17, wave 6): the words the menu files it under, so that the
+ * search finds Matheria by «Φυσικό terrazzo» and a tile that imitates terrazzo by «Όψη terrazzo».
+ */
+export const collectionPlaces = cache(async (locale: Locale): Promise<ReadonlyMap<string, readonly string[]>> =>
+  new Map((await allCollections(locale)).map(({ view }) => [collectionPageHref(view.slug, locale), placeWords(view, locale)])),
+);

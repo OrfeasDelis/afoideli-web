@@ -41,8 +41,9 @@ describe("the taxonomy", () => {
     expect(categoryIn(CONTENT, "sanitary", "en")?.subs.map((sub) => sub.label)).toEqual(["Toilets and bidets", "Washbasins", "Bathtubs"]);
   });
 
-  // Wave 5 (2026-11-21): the owner's two new families. The labels are proposed until he confirms them; the tile look
-  // «Όψη terrazzo» stays where it is until he decides on the approval page whether Terrazzo moves.
+  // Wave 5 (2026-11-21): the owner's two new families. The labels are proposed until he confirms them. Wave 6 (his answer of
+  // 2026-11-22): real terrazzo lives under Natural materials («Φυσικό terrazzo»), and the tile look «Όψη terrazzo» stays
+  // under Πλακάκια for tiles that imitate it.
   it("holds the owner's new families, Natural materials with its two parts and Wall panels, their labels proposed", () => {
     expect(categoryIn(CONTENT, "natural-materials", "el")).toEqual({
       id: "natural-materials",

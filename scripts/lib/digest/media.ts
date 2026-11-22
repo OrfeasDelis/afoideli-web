@@ -8,7 +8,7 @@ import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside } from "../scraped/translate.ts";
 import { allImages, collectedImage, picturePath, type Context } from "./context.ts";
-import type { PictureChoice } from "./schemas.ts";
+import type { CollectedImageEntry, PictureChoice } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 
 type SiteCollection = z.output<typeof CollectionSchema>;
@@ -87,9 +87,21 @@ function shownRows(ctx: Context, choice: PictureChoice, field: string, caption: 
   return rows.rows;
 }
 
-/** The rights of a picture with a file: cleared, naming the source, when the brand file states the maker's permission. */
-export function imageRights(ctx: Context): { readonly rights: "cleared"; readonly rightsSource: string } | { readonly rights: "review" } {
-  return ctx.brand.rights === undefined ? { rights: "review" } : { rights: "cleared", rightsSource: ctx.brand.rights.source };
+/** Whether a collected picture is a drawing cut from one of the maker's documents: of kind «drawing», read from a PDF. */
+export function isSheetDrawing(image: Pick<CollectedImageEntry, "kind" | "sourceUrl" | "url">): boolean {
+  return image.kind === "drawing" && [image.url, image.sourceUrl].some((address) => /\.pdf(?:[#?].*)?$/iu.test(address ?? ""));
+}
+
+/**
+ * The rights of a picture with a file: cleared, naming the source, when the brand file states the maker's permission. A
+ * drawing cut from a data sheet (round 17, wave 6) names the owner's word on such drawings, and stays under review where
+ * the brand file does not state it.
+ */
+export function imageRights(ctx: Context, image?: Pick<CollectedImageEntry, "kind" | "sourceUrl" | "url">): { readonly rights: "cleared"; readonly rightsSource: string } | { readonly rights: "review" } {
+  const rights = ctx.brand.rights;
+  if (rights === undefined) return { rights: "review" };
+  if (image === undefined || !isSheetDrawing(image)) return { rights: "cleared", rightsSource: rights.source };
+  return rights.drawings === undefined ? { rights: "review" } : { rights: "cleared", rightsSource: rights.drawings };
 }
 
 /** A photograph in its slot: the file fitted, the sidecar's alt text and position, the printed caption's rows. */
@@ -102,7 +114,7 @@ export function imageRef(ctx: Context, choice: PictureChoice, field: string): Im
     ...fitInside(image.width, image.height, MAX_SIDE),
     alt: choice.alt,
     ...(choice.position === undefined ? {} : { position: choice.position }),
-    ...imageRights(ctx),
+    ...imageRights(ctx, image),
     ...(shown.length === 0 ? {} : { shown: [...shown] }),
   };
 }
