@@ -110,3 +110,9 @@ export function octoXData(locale: Locale): OctoData {
     finishes,
   };
 }
+
+/** The collection record the configurator stands on, as its data names it (round 17, wave 8, CN-11: no slug in code). */
+export const OCTO_X_COLLECTION: string = (octoJson as unknown as { readonly collection: { readonly id: string } }).collection.id;
+
+/** The configurator's old product page, at its Greek address: the address of the collection's slug as a product (D-09). */
+export const OCTO_PATH = `/products/${OCTO_X_COLLECTION}`;

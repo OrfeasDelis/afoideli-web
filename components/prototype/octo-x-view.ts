@@ -9,14 +9,15 @@
 // caption would, so the caption is not said twice. Pure: the route reads the record and the data, in the page's language.
 import type { CollectionView, ImageView, ProductView, RefView, ShownView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
-import { alternatesFor, ENQUIRY_ANCHOR, pathFor } from "@/lib/content/routes";
-import { OCTO_PATH, octoHref, resolveOcto, type OctoData } from "./configurator/octo-x";
+import { alternatesFor, ENQUIRY_ANCHOR, localizeHref, pathFor } from "@/lib/content/routes";
+import { octoHref, resolveOcto, type OctoData } from "./configurator/octo-x";
+import { OCTO_PATH, OCTO_X_COLLECTION } from "./configurator/octo-x-data";
 import { siteTranslator } from "./messages";
 import { pageHref } from "./nav";
 import { recordBack } from "./record-back";
 
-/** Octo X's address segment: its collection record's slug, whose page is this one. */
-export const OCTO_X_SLUG = "zucchetti-octo-x";
+/** Octo X's address segment: its collection record's slug, as the configurator's data names it (wave 8, CN-11). */
+export const OCTO_X_SLUG = OCTO_X_COLLECTION;
 
 /** The brand every Octo X product is (the configurator's summary names it too). */
 const brandOf = (locale: Locale): RefView => ({ slug: "zucchetti", name: "Zucchetti", href: pathFor("brand", "zucchetti", locale) });
@@ -32,7 +33,7 @@ function heroShown(data: OctoData, locale: Locale): readonly ShownView[] {
     const group = data.groups.find((entry) => entry.models.some((candidate) => candidate.code === model));
     if (group === undefined) throw new Error(`The hero photograph names ${model}, which the Octo X data lacks`);
     const resolved = resolveOcto(data, { fn: group.fn, g: group.id, m: model, f: finish });
-    return { role: group.label, product: `${model} · ${resolved.finish.name}`, size: null, href: `${octoHref(resolved, pageHref("octoX", locale))}#configurator` };
+    return { role: group.label, product: `${model} · ${resolved.finish.name}`, size: null, href: `${octoHref(resolved, localizeHref(OCTO_PATH, locale))}#configurator` };
   });
 }
 
@@ -52,7 +53,7 @@ export function octoXProductView(record: CollectionView | null, data: OctoData, 
   const image = opener(record, data, locale);
   const models = data.groups.reduce((count, group) => count + group.models.length, 0);
   return {
-    href: pageHref("octoX", locale),
+    href: localizeHref(OCTO_PATH, locale),
     alternates: alternatesFor(OCTO_PATH),
     seo: { title: data.name, description: summary },
     id: OCTO_X_SLUG,

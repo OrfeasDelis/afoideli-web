@@ -15,8 +15,6 @@ import type { ImageView } from "@/components/ds/types";
 import { sameQuery, type Query } from "./query";
 import type { ConfiguratorText, StepView, SummaryView } from "./types";
 
-/** The collection page the configurator stands on, at its Greek address (pageHref("itaca") gives it in a language). */
-export const ITACA_PATH = "/collections/ceramica-cielo-itaca";
 export const ITACA_KEYS = ["t", "c", "w", "cc", "cf", "o", "a", "af"] as const;
 export type ItacaKey = (typeof ITACA_KEYS)[number];
 

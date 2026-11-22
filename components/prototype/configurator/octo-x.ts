@@ -8,8 +8,6 @@ import type { ImageView } from "@/components/ds/types";
 import { sameQuery, type Query } from "./query";
 import type { ConfiguratorText, StepView, SummaryList, SummaryView } from "./types";
 
-/** The product page the configurator stands on, at its Greek address (pageHref("octoX") gives it in a language). */
-export const OCTO_PATH = "/products/zucchetti-octo-x";
 export const OCTO_KEYS = ["fn", "g", "m", "f"] as const;
 export type OctoKey = (typeof OCTO_KEYS)[number];
 

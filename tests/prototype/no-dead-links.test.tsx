@@ -18,10 +18,12 @@ import { DEMO_COLLECTION_IDS, demoCollectionPage } from "@/components/prototype/
 import { DEMO_PRODUCT_SLUGS } from "@/components/prototype/demo-product-view";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
 import { modelHref, searchHref } from "@/components/prototype/demo-addresses";
-import { isSoon, pageHref } from "@/components/prototype/nav";
+import { OCTO_PATH } from "@/components/prototype/configurator/octo-x-data";
+import { isSoon } from "@/components/prototype/nav";
 import { loadProductPage, productPageSlugs, type ProductPageData } from "@/components/prototype/product-pages";
 import { getCollection, listProducts, listSlugs, type ShowroomView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
+import { localizeHref } from "@/lib/content/routes";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 /** The gallery and the configurator's selection bar reach for an IntersectionObserver, which jsdom lacks. */
@@ -131,7 +133,7 @@ describe("the product pages", () => {
       ...DEMO_COLLECTION_IDS.flatMap((id) => demoCollectionPage(id, locale)?.view.products.items.map((card) => card.href) ?? []),
       ...demoSearchIndex(locale).map((entry) => searchHref(entry.name, locale)),
       ...["highline", "backwall", "flow"].map((id) => modelHref(id, locale)),
-      pageHref("octoX", locale),
+      localizeHref(OCTO_PATH, locale),
     ];
     const targets = productSlugs(hrefs);
 

@@ -21,18 +21,13 @@ import { EnquirySection } from "./EnquirySection";
 import { siteTranslator } from "./messages";
 import { brandsTrail, countLabel } from "./trails";
 import { compositionHref, isCompositionCategory } from "./compositions";
-import { categoryHref, categoryIds, categoryLabel, collectionPageHref, hasCollectionPage, pageHref, type PageName } from "./nav";
+import { categoryHref, categoryIds, categoryLabel, collectionPageHref, hasCollectionPage, pageHref } from "./nav";
 
 /** How many products the page shows before the link to the category listing. */
 const SHOWN_PRODUCTS = 6;
 
-/** The collections whose page is one of the prototype's named pages; every other collection record stands at its own (round 17). */
-const NAMED_PAGES: Readonly<Record<string, PageName>> = { "ceramica-cielo-itaca": "itaca", "fantini-nostromo": "nostromo", "scavolini-poetica": "poetica" };
-
 /** A collection's page in the page's language, or undefined when it has none of its own (its card is then left off). */
 function collectionPage(slug: string, locale: Locale): string | undefined {
-  const name = Object.hasOwn(NAMED_PAGES, slug) ? NAMED_PAGES[slug] : undefined;
-  if (name !== undefined) return pageHref(name, locale);
   return hasCollectionPage(slug) ? collectionPageHref(slug, locale) : undefined;
 }
 

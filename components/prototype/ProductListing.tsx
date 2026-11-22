@@ -16,7 +16,8 @@ import { categoryCollections, categoryProducts, type ListedProduct } from "./cat
 import { countLabel } from "./count-label";
 import { facetsFrom, textOption, valuesFrom, type ItemOptions } from "./listing-facets";
 import { siteTranslator } from "./messages";
-import { pageHref } from "./nav";
+import { ITACA_COLLECTION, itacaProductQueries } from "./configurator/itaca-data";
+import { collectionPageHref, pageHref } from "./nav";
 import { SANITARY_KINDS, sanitaryKindOf } from "./sanitary-kinds";
 
 /** The order of the taps' groups: the fittings layout's uses (components/floor-bath/collection/fittings/model.ts). */
@@ -50,23 +51,14 @@ function grouping(category: string, locale: Locale): ((product: ListedProduct) =
 
 /**
  * Where a washbasin of Itaca's leads: Itaca's configurator with that washbasin chosen (its type, cabinet and width), as the
- * configurator's data names them (prototype-data/itaca.json); every other product leads to its page.
+ * configurator's data names the washbasin's record and its collection (prototype-data/itaca.json; round 17, wave 8,
+ * CN-11); every other product leads to its page.
  */
-const CONFIGURATOR_QUERY: Readonly<Record<string, string>> = {
-  "ceramica-cielo-itaca-oval-washbasin": "t=on-top",
-  "ceramica-cielo-itaca-pedestal-washbasin": "t=pedestal",
-  "ceramica-cielo-itaca-round-freestanding-washbasin": "t=round",
-  "ceramica-cielo-itaca-washbasin-floor-cabinet-90": "t=cabinet&c=floor&w=90",
-  "ceramica-cielo-itaca-washbasin-suspended-cabinet-90": "t=cabinet&c=suspended&w=90",
-  "ceramica-cielo-itaca-washbasin-floor-cabinet-128": "t=cabinet&c=floor&w=128",
-  "ceramica-cielo-itaca-washbasin-suspended-cabinet-128": "t=cabinet&c=suspended&w=128",
-  "ceramica-cielo-itaca-washbasin-central-floor-cabinet": "t=cabinet&c=central",
-  "ceramica-cielo-itaca-washbasin-symmetrical-cabinet": "t=cabinet&c=symmetrical",
-};
+const CONFIGURATOR_QUERIES = itacaProductQueries();
 
 function cardOf(product: ListedProduct, locale: Locale): ReactElement {
-  const query = Object.hasOwn(CONFIGURATOR_QUERY, product.id) ? CONFIGURATOR_QUERY[product.id] : undefined;
-  return query === undefined ? product.card() : product.card(`${pageHref("itaca", locale)}?${query}#configurator`);
+  const query = CONFIGURATOR_QUERIES.get(product.id);
+  return query === undefined ? product.card() : product.card(`${collectionPageHref(ITACA_COLLECTION, locale)}?${query}#configurator`);
 }
 
 /** What a product holds for each facet: its brand, its group, its collection and the finishes its record documents. */

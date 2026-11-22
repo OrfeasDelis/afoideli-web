@@ -4,8 +4,7 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { OCTO_PATH } from "@/components/prototype/configurator/octo-x";
-import { octoXData } from "@/components/prototype/configurator/octo-x-data";
+import { OCTO_PATH, octoXData } from "@/components/prototype/configurator/octo-x-data";
 import { OCTO_X_SLUG, octoXProductView } from "@/components/prototype/octo-x-view";
 import { getCollection, type CollectionView } from "@/lib/content";
 

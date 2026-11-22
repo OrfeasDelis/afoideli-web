@@ -3,32 +3,31 @@
 // data is the import's (prototype-data/itaca.json). The template only provides its section; a collection with no entry
 // here gets the template alone, so a new record needs no code. Round 17: in the page's language; and Octo X's configurator
 // moved here from its product page (D-09, the owner's choice: inside the collection page, as Itaca's is), its choice kept
-// in the collection page's address.
+// in the collection page's address. Round 17, wave 8 (CN-11): each configurator's collection is the one its data names.
 import type { ConfiguratorSlot } from "@/components/floor-bath/collection";
 import type { Locale } from "@/lib/content/constants";
-import { itacaData } from "./configurator/itaca-data";
+import { ITACA_COLLECTION, itacaData } from "./configurator/itaca-data";
 import { ItacaConfigurator } from "./configurator/ItacaConfigurator";
-import { octoXData } from "./configurator/octo-x-data";
+import { OCTO_X_COLLECTION, octoXData } from "./configurator/octo-x-data";
 import { OctoXConfigurator } from "./configurator/OctoXConfigurator";
 import { siteTranslator } from "./messages";
-import { collectionPageHref, pageHref } from "./nav";
-import { OCTO_X_SLUG } from "./octo-x-view";
+import { collectionPageHref } from "./nav";
 
 export interface CollectionSlots {
   readonly configurator?: ConfiguratorSlot;
 }
 
 const SLOTS: Readonly<Record<string, (locale: Locale) => CollectionSlots>> = {
-  "ceramica-cielo-itaca": (locale) => ({
+  [ITACA_COLLECTION]: (locale) => ({
     configurator: {
       title: siteTranslator(locale, "site.configurator")("itacaTitle"),
-      content: <ItacaConfigurator data={itacaData(locale)} path={pageHref("itaca", locale)} enquiryHref="#enquiry" />,
+      content: <ItacaConfigurator data={itacaData(locale)} path={collectionPageHref(ITACA_COLLECTION, locale)} enquiryHref="#enquiry" />,
     },
   }),
-  [OCTO_X_SLUG]: (locale) => ({
+  [OCTO_X_COLLECTION]: (locale) => ({
     configurator: {
       title: siteTranslator(locale, "site.configurator")("octoTitle"),
-      content: <OctoXConfigurator data={octoXData(locale)} path={collectionPageHref(OCTO_X_SLUG, locale)} enquiryHref="#enquiry" />,
+      content: <OctoXConfigurator data={octoXData(locale)} path={collectionPageHref(OCTO_X_COLLECTION, locale)} enquiryHref="#enquiry" />,
     },
   }),
 };

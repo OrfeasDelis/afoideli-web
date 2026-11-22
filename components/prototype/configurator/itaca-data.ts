@@ -6,7 +6,7 @@ import itacaJson from "@/prototype-data/itaca.json";
 import type { DownloadType, DownloadView } from "@/components/ds/Downloads";
 import type { Locale } from "@/lib/content/constants";
 import { formatFixed, withUnit } from "@/lib/format";
-import type { ItacaData, ItacaFinish, ItacaImage, ItacaProduct, ItacaSwatch } from "./itaca";
+import { CABINETS, TYPES, type ItacaData, type ItacaFinish, type ItacaImage, type ItacaProduct, type ItacaSwatch } from "./itaca";
 
 interface L {
   readonly el: string;
@@ -114,4 +114,34 @@ export function itacaData(locale: Locale): ItacaData {
     overflowCodes: { without: first(overflow.without, "code without overflow"), with: first(overflow.with, "code with overflow") },
     symmetricalCodes: raw.symmetricalCodes,
   };
+}
+
+/** The collection record the configurator stands on, as its data names it (round 17, wave 8, CN-11: no slug in code). */
+export const ITACA_COLLECTION: string = (itacaJson as unknown as { readonly collection: { readonly id: string } }).collection.id;
+
+/** The configurator's collection page, at its Greek address (collectionPageHref gives it in a language). */
+export const ITACA_PATH = `/collections/${ITACA_COLLECTION}`;
+
+/**
+ * The query that chooses each washbasin the configurator offers (its type, cabinet and width, as the configurator's address
+ * writes them), by the slug of the product record the data names for it (wave 8, CN-11): a listing leads that product's
+ * card to the configurator with it chosen.
+ */
+export function itacaProductQueries(): ReadonlyMap<string, string> {
+  const raw = itacaJson as unknown as { readonly products: Readonly<Record<string, { readonly slug?: string } | undefined>> };
+  type Choice = { readonly product: string; readonly query: Readonly<Record<string, string>> };
+  const choices: readonly Choice[] = [
+    ...TYPES.flatMap((type): Choice[] => (type.product === null ? [] : [{ product: type.product, query: { t: type.id } }])),
+    ...CABINETS.flatMap((cabinet): Choice[] =>
+      cabinet.widths === null
+        ? [{ product: cabinet.product, query: { t: "cabinet", c: cabinet.id } }]
+        : Object.entries(cabinet.widths).map(([width, product]) => ({ product, query: { t: "cabinet", c: cabinet.id, w: width } })),
+    ),
+  ];
+  return new Map(
+    choices.flatMap(({ product, query }) => {
+      const slug = raw.products[product]?.slug;
+      return slug === undefined ? [] : [[slug, new URLSearchParams(query).toString()] as const];
+    }),
+  );
 }

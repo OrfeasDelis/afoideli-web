@@ -21,9 +21,9 @@ import { selectionHref } from "@/components/ds/RangeExplorer/selection";
 import { productLabel, recordLabel } from "@/lib/mail/item-label";
 import { isItemPath, isSitePath } from "@/lib/mail/rules";
 import { exactItaca, ITACA_KEYS, itacaSummary } from "./configurator/itaca";
-import { itacaData } from "./configurator/itaca-data";
+import { ITACA_COLLECTION, itacaData } from "./configurator/itaca-data";
 import { exactOcto, OCTO_KEYS, octoSummary } from "./configurator/octo-x";
-import { octoXData } from "./configurator/octo-x-data";
+import { OCTO_X_COLLECTION, octoXData } from "./configurator/octo-x-data";
 import type { Query } from "./configurator/query";
 import type { ConfiguratorText, SummaryView } from "./configurator/types";
 import { siteTranslator } from "./messages";
@@ -35,16 +35,19 @@ const RECORD_PATH = /^\/(?:(en)\/)?(brands|collections|products|showrooms)\/([a-
 /** A summary in Greek of the selection a query names exactly, at a path; null when the query names no selection. */
 type Summarize = (query: Query, text: ConfiguratorText, path: string) => SummaryView | null;
 
-/** The collections a configurator stands on, by slug: the keys of its query and the summary of a query it reads exactly. */
+/**
+ * The collections a configurator stands on, by slug (as each configurator's data names it, round 17, wave 8, CN-11): the
+ * keys of its query and the summary of a query it reads exactly.
+ */
 const CONFIGURATORS: Readonly<Record<string, { readonly keys: readonly string[]; readonly summary: Summarize }>> = {
-  "ceramica-cielo-itaca": {
+  [ITACA_COLLECTION]: {
     keys: ITACA_KEYS,
     summary: (query, text, path) => {
       const resolved = exactItaca(itacaData("el"), query);
       return resolved === null ? null : itacaSummary(itacaData("el"), resolved, text, path);
     },
   },
-  "zucchetti-octo-x": {
+  [OCTO_X_COLLECTION]: {
     keys: OCTO_KEYS,
     summary: (query, text, path) => {
       const resolved = exactOcto(octoXData("el"), query);

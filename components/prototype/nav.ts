@@ -22,10 +22,6 @@ const PATHS = {
   brands: "/brands",
   collections: "/collections",
   credits: "/credits",
-  octoX: "/products/zucchetti-octo-x",
-  itaca: "/collections/ceramica-cielo-itaca",
-  nostromo: "/collections/fantini-nostromo",
-  poetica: "/collections/scavolini-poetica",
   contact: "/contact",
   enquiry: "/contact#enquiry",
   showrooms: "/showrooms",
@@ -69,8 +65,8 @@ export const DEMO_COLLECTIONS_NOW_RECORDS: Readonly<Record<string, string>> = {
  * The collection addresses whose one canonical page stands elsewhere (CLAUDE.md: one canonical page per collection): Kore,
  * Giant and Crush, once demo pages, are their records' pages. Their /collections/<slug> address leads there with a
  * permanent redirect. Octo X's collection address is its record's own page again since the round 15 review (the user's
- * reference for the faucets page is Octo X's collection page); its configurator's product page, pageHref("octoX"), is
- * served as before. The Greek addresses; collectionElsewhere gives them in a language.
+ * reference for the faucets page is Octo X's collection page). The Greek addresses; collectionElsewhere gives them in a
+ * language.
  */
 export const COLLECTION_PAGES_ELSEWHERE: Readonly<Record<string, string>> = Object.fromEntries(
   Object.entries(DEMO_COLLECTIONS_NOW_RECORDS).map(([id, slug]) => [id, `/collections/${slug}`]),
