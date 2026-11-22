@@ -29,7 +29,6 @@
     "tokens:build": "node scripts/build-tokens.ts",
     "floor-bath:build": "node scripts/build-floor-bath.ts",
     "import:configurators": "node scripts/import-configurators.ts",
-    "import:scraped": "node scripts/import-scraped.ts",
     "digest": "node scripts/digest-collected.ts",
     "demo-assets:build": "node scripts/build-demo-assets.ts",
     "verify": "node scripts/verify.ts",

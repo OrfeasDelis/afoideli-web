@@ -1,9 +1,16 @@
 // The checks on the sidecar's hand-written words (CLAUDE.md 4): an introduction of two sentences at most, no prestige
 // wording, and no measure the collected file does not print. Copy keeps the site's typography: a non-breaking space
 // between a number and its unit.
-import { nbsp } from "../scraped/translate.ts";
 import type { Context } from "./context.ts";
 import { refuse } from "./schemas.ts";
+
+const NBSP = " ";
+const UNIT_AFTER_NUMBER = /(\d) (cm|mm|l\/min|bar)\b/g;
+
+/** A non-breaking space between a number and its unit, nowhere else. */
+export function nbsp(text: string): string {
+  return text.replace(UNIT_AFTER_NUMBER, `$1${NBSP}$2`);
+}
 
 export interface Words {
   readonly el: string;

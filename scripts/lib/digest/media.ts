@@ -6,7 +6,7 @@
 // states the maker's permission (then "cleared", naming who states it).
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
-import { fitInside } from "../scraped/translate.ts";
+import { fitInside } from "./measure.ts";
 import { allImages, collectedImage, picturePath, type Context } from "./context.ts";
 import type { CollectedImageEntry, PictureChoice } from "./schemas.ts";
 import { refuse } from "./schemas.ts";

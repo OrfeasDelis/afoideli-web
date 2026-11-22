@@ -1,7 +1,6 @@
 // What every part of the digest reads: the three parsed inputs, the file names its messages name, the site's taxonomy,
 // and the small lookups they share (the glossary, a collected photograph, a document's path, a picture's public path).
-import { collectionShort } from "../scraped/paths.ts";
-import { slugify } from "../scraped/translate.ts";
+import { collectionShort, slugify } from "./names.ts";
 import type { BrandSidecar, Collected, CollectedImageEntry, SiteSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 

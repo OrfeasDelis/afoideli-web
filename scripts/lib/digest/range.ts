@@ -7,7 +7,7 @@
 // and one it leaves without proof is named in `untied`; a surface only decors print needs no entry of the record.
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
-import { slugify } from "../scraped/translate.ts";
+import { slugify } from "./names.ts";
 import { greek, isCollectedFile, listed, picturePath, type Context } from "./context.ts";
 import { pictureJob, type PictureJob } from "./media.ts";
 import type { Collected } from "./schemas.ts";

@@ -8,7 +8,7 @@
 // list does. A sidecar that maps no chart leaves the record as it was. Pure.
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
-import { fitInside } from "../scraped/translate.ts";
+import { fitInside } from "./measure.ts";
 import { collectedImage, listed, picturePath, type Context } from "./context.ts";
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { optionsMode } from "./range.ts";

@@ -7,7 +7,8 @@
 // print one drawing of the piece (the sidecar's `shared`, with the reason) shows it as the product's picture, tied to no finish.
 import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
-import { fitInside, lowerFirst, slugify } from "../scraped/translate.ts";
+import { fitInside } from "./measure.ts";
+import { lowerFirst, slugify } from "./names.ts";
 import { collectedImage, greek, listed, picturePath, type Context } from "./context.ts";
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { NO_DESCRIPTION } from "./products.ts";

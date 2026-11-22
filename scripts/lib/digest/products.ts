@@ -11,14 +11,15 @@ import type { z } from "zod";
 import { DOWNLOAD_TYPES } from "../../../lib/content/constants.ts";
 import type { ProductUse } from "../../../lib/content/constants.ts";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
-import { fitInside, lowerFirst, nbsp, slugify } from "../scraped/translate.ts";
+import { fitInside } from "./measure.ts";
+import { lowerFirst, slugify } from "./names.ts";
 import { documentPath, greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { provedImage } from "./range.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { lookAlikeNote, lookAlikesOf, sentenceCaseProblem, transcriptionNote, type LookAlike } from "./sentence-case.ts";
-import { checkCopy, checkWords, printedText, textValue, typeset, unprintedSentence, type Words } from "./text.ts";
+import { checkCopy, checkWords, nbsp, printedText, textValue, typeset, unprintedSentence, type Words } from "./text.ts";
 
 type SiteProduct = z.output<typeof ProductSchema>;
 type Download = SiteProduct["downloads"][number];
