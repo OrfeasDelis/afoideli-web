@@ -1,0 +1,1419 @@
+[
+  {
+    "id": "R-01",
+    "title": "Written permission to publish the makers' photographs and logos",
+    "group": "inputs",
+    "status": "replaced",
+    "blocksLaunch": false,
+    "evidence": "Replaced by the owner's statement (D-02, I-01, 2026-11-20; Zebis, Opificio Ceramico, 4Design 2026-11-21; drawings 2026-11-22). All 1,796 image references with a file in content/ are rights \"cleared\" with a rightsSource (python count over content/). The written permissions themselves never reached the repository (DECISIONS wave 1: \"None of the items he has was typed or attached\").",
+    "from": [
+      "R-01",
+      "I-01"
+    ],
+    "next": "What the statement does not cover stays open: N-03 (category photographs) and R-02 (Home, showrooms, wordmark)."
+  },
+  {
+    "id": "R-02",
+    "title": "Origin of the Home, showroom and wordmark images; the logo as vector files",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "I-02: \"He has it\" (owner-answers.md), not supplied. public/floor-bath/landing-*.jpg, public/showrooms/*.webp and the PNG wordmark have no source or rights line; lib/showroom-photos.ts serves the showroom photographs from a code list outside the rights gate (wave 2 Open, unchanged).",
+    "from": [
+      "R-02",
+      "I-02"
+    ],
+    "next": "The owner sends the files and says where each photograph comes from."
+  },
+  {
+    "id": "R-03",
+    "title": "Showroom and company facts confirmed; founding year, ΑΦΜ, ΓΕΜΗ",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "I-04, I-05 not supplied. Simulated production gate (every record published in a scratch copy): showrooms/peristeri.json and kolonaki.json each hold [PLACEHOLDER] in 22 places (prod-sim/result.txt).",
+    "from": [
+      "R-03",
+      "I-04",
+      "I-05"
+    ],
+    "next": "Owner's facts; then the records are written and published."
+  },
+  {
+    "id": "R-04",
+    "title": "The site-wide texts still marked [PLACEHOLDER]",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "I-07 not supplied. site/settings.json holds 12 placeholders (footer line, help block, SEO texts; prod-sim/result.txt). The help block shows on 27 listing pages per language in review (crawl of :3412).",
+    "from": [
+      "R-04",
+      "I-07"
+    ],
+    "next": "Owner's texts in Greek and English."
+  },
+  {
+    "id": "R-05",
+    "title": "Approve or rewrite Home's draft copy and its service promises",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "I-06 not supplied. Home still says «Και τα δύο showrooms προσφέρουν συμβουλευτική, δείγματα και άμεση πρόσβαση σε ολόκληρη τη βιβλιοθήκη προϊόντων» and «Παραγγελία και παράδοση μαζί με την ομάδα του έργου» (crawl of / on :3412), promises CLAUDE.md 4 forbids until confirmed.",
+    "from": [
+      "R-05",
+      "I-06"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-06",
+    "title": "A review of the Greek that agents translated",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "I-08 not supplied; records still mark their Greek as awaiting review in unknown (e.g. the sidecars' greek: translated).",
+    "from": [
+      "R-06",
+      "I-08"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-07",
+    "title": "Facts and copy out of components into content records",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Words moved to messages in wave 1 (no Greek literal in components), but the facts did not move to content: Home's company band, services and showroom lines are messages (site.home.*), the category photographs' alt texts are in components/prototype/categories.ts (WEB_PHOTOS), the owner's seventeen brand names in brands.ts (NAMES) and the brands per category in category-brands.ts.",
+    "from": [
+      "R-07",
+      "wave 1 Open (business statements, category alt texts)"
+    ],
+    "next": "After R-05: give the site record (or page records) fields for them, with a source."
+  },
+  {
+    "id": "R-08",
+    "title": "What launches if some brands' permissions arrive late",
+    "group": "decisions",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "Decided D-02: launch all, empty frames where missing; \"Every brand has said yes already\".",
+    "from": [
+      "R-08",
+      "D-02"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-09",
+    "title": "Records whose sources contradict themselves",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "I-09: \"He has it (the answers were not typed)\". Now nine flagged records, not two: Cielo 347, Decor Walther BROWNIE AWB, Inda Creta, Kona, Panarea 45 and 50, Treemme RWIT 2C03 CC 50, Zebis SMILE 120, Zucchetti ZOX379 (simulated production gate refuses each: prod-sim/result.txt).",
+    "from": [
+      "R-09",
+      "I-09",
+      "wave 5 kept-off values"
+    ],
+    "next": "Each stays unpublished until the owner or the maker settles it; the rest of its collection can publish."
+  },
+  {
+    "id": "R-10",
+    "title": "The products that existed only as design-system demo data",
+    "group": "decisions",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "D-03: Pierre Vive and SensiTerre are their makers' records (41472b0); Kover retired (cf9fbb5, A-22); Highline, Backwall and Flow come off at launch (owner 2026-11-22; tests/prototype/sample-pages-production.test.tsx holds the production stage to none of them). Kronos and Florim brand records exist (c98ec87); the demo still draws /brands/kronos and /brands/florim in review (see N-07).",
+    "from": [
+      "R-10",
+      "D-03",
+      "wave 1 orchestrator's choice on Highline/Backwall/Flow (replaced)"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-11",
+    "title": "Category pages, brand pages and listings from records",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "7ef4f74 (R-11, R-12), 1650d56; every category page reads its records (crawl: 14 category pages, 3 listing patterns).",
+    "from": [
+      "R-11"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-12",
+    "title": "The header search from the records",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "7ef4f74, 1650d56 (search-index.ts composed in Shell.tsx).",
+    "from": [
+      "R-12"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-13",
+    "title": "Fantini Nostromo publishable",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "S-03 null summaries (1d2874b); the simulated production gate names no Nostromo record (prod-sim/result.txt).",
+    "from": [
+      "R-13"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-14",
+    "title": "The placeholder seed out of the live content",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "c9954cf; tests/content/seed-fixtures.test.ts.",
+    "from": [
+      "R-14"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-15",
+    "title": "Publish the cleared records; keep uncleared files off the server; rewrite /credits",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "No record is published (content:check --stage=production: \"1 problem in 1 file\", the site record). /credits still says «τα δικαιώματα δημοσίευσης δεν έχουν επιβεβαιωθεί» and lists six photographs «για τις κατηγορίες χωρίς καταχωρισμένα προϊόντα», five of whose categories now hold records (crawl of /credits).",
+    "from": [
+      "R-15",
+      "wave 2 Open (Credits page)"
+    ],
+    "next": "After R-03, R-04, R-34 and the content gate (N-01, R-09): publish; rewrite Credits."
+  },
+  {
+    "id": "R-16",
+    "title": "Collection import and family schemas (round 17 work)",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "Waves 1 to 6: 34 collections, 371 products, 18 brands; generated schema files current (regenerated in scratch: identical).",
+    "from": [
+      "R-16"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-17",
+    "title": "The production stage serves the site",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "Mechanism and test: 8ef65a3 (production stage over a copy with records published). The real content cannot pass yet: see N-01.",
+    "from": [
+      "R-17"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-18",
+    "title": "Moodboard at launch",
+    "group": "decisions",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "D-06, 3ebc42f; no page links to /soon or Moodboard (crawl of :3412; /soon and /moodboard answer 404).",
+    "from": [
+      "R-18",
+      "D-06"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-19",
+    "title": "About page and the Products index",
+    "group": "decisions",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "D-08: build About now (needs his text and photographs); paused with deployment (wave 4). The /products index stays deferred; the footer's «Όλα τα προϊόντα» leads to Home's categories.",
+    "from": [
+      "R-19",
+      "D-08"
+    ],
+    "next": "Owner's About text and photographs, then a build (S)."
+  },
+  {
+    "id": "R-20",
+    "title": "Categories with no collection yet",
+    "group": "decisions",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "D-07, c4acc82: empty subs hidden (e.g. /categories/natural-materials/surfaces and /categories/tiles/wood answer 404); Home lists Καμπίνες last, opening /contact?type=info&category=enclosures. The label question («Σκίαστρα» or celosías) is still open: N-12.",
+    "from": [
+      "R-20",
+      "D-07",
+      "A-02"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-21",
+    "title": "Where the Octo X configurator lives",
+    "group": "decisions",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "D-09, a93a2c0; /products/zucchetti-octo-x answers 308 to /collections/zucchetti-octo-x#configurator.",
+    "from": [
+      "R-21",
+      "D-09",
+      "A-13"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-22",
+    "title": "Error pages in both languages",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "c728d7d; app/global-error.tsx, app/[locale]/error.tsx, app/[locale]/(site)/error.tsx.",
+    "from": [
+      "R-22"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-23",
+    "title": "Aesthetic audit",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "Punch list approved 2026-11-20 and built in wave 2 (24 commits).",
+    "from": [
+      "R-23"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-24",
+    "title": "How enquiries reach the business",
+    "group": "decisions",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "D-04: email to his inbox, nothing kept.",
+    "from": [
+      "R-24",
+      "D-04"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-25",
+    "title": "Enquiry recipient and the sending account",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "I-10 not supplied; SMTP_* and ENQUIRY_* are empty in .env.example by design; without SMTP_HOST every form says nothing was sent.",
+    "from": [
+      "R-25",
+      "I-10"
+    ],
+    "next": "Owner's address(es), provider, account; DNS access for SPF and DKIM."
+  },
+  {
+    "id": "R-26",
+    "title": "Send enquiries",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "b5fb96b, cd51d43, wave 3 follow-ups; two security reviews. Never run against a real mail server (every wave's Not verified).",
+    "from": [
+      "R-26"
+    ],
+    "next": "Prove it on staging with the real account (H-04)."
+  },
+  {
+    "id": "R-27",
+    "title": "Attach the saved list on Contact",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "248b1e5; tests/e2e/enquiry.spec.ts «the saved list reaches the request».",
+    "from": [
+      "R-27"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-28",
+    "title": "English pages",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "Round 17 wave 1; crawl of :3412: 459 English pages answer 200 and 9 answer 308, as many as in Greek; /en/privacy answers 404 until the notice exists, as /privacy does, and nothing links either.",
+    "from": [
+      "R-28"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-29",
+    "title": "Indexing switch, robots and the sitemap",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "2383e1b; in review robots.txt disallows all and /sitemap.xml is an empty urlset (curl :3412).",
+    "from": [
+      "R-29"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-30",
+    "title": "Canonical, hreflang, descriptions and share images",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Canonical, alternates and descriptions built (wave 1, 2383e1b). Open Graph tags and share images not built (wave 2 Open; on the launch list by the owner's word of 2026-11-22, 16:25).",
+    "from": [
+      "R-30",
+      "16:25 link previews"
+    ],
+    "next": "Build OG tags; a share image only from a photograph whose rights are cleared."
+  },
+  {
+    "id": "R-31",
+    "title": "Redirects from the current site's addresses",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Mechanism built (559c4cf): content/site/redirects.json applied by proxy.ts, 14 entries today, every target answers 200 (curl :3412). The entries for www.afoideli.gr's addresses wait for R-43.",
+    "from": [
+      "R-31",
+      "16:25 redirects"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-32",
+    "title": "Analytics",
+    "group": "decisions",
+    "status": "replaced",
+    "blocksLaunch": false,
+    "evidence": "D-10 (\"None in the pages … No banner\") replaced on 2026-11-22, 16:25 by tracking with a consent banner, Google and Meta (DECISIONS last entry). The build is L-01.",
+    "from": [
+      "R-32",
+      "D-10"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-33",
+    "title": "Structured data",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Showrooms' Store data built (63d34be, D-11), production stage only. Company data added to the launch list on 2026-11-22, 16:25; not built.",
+    "from": [
+      "R-33",
+      "D-11",
+      "16:25 company data"
+    ],
+    "next": "After R-03. On the launch list since the owner's word of 2026-11-22, 16:25."
+  },
+  {
+    "id": "R-34",
+    "title": "Privacy notice and the consent sentence",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "I-11 not supplied. The consent line «[PLACEHOLDER] Συμφωνώ …» shows on 428 Greek and 428 English pages in review (crawl of :3412).",
+    "from": [
+      "R-34",
+      "I-11"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-35",
+    "title": "Privacy page, footer links, company identification",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Route and links built (5ab5c00); /privacy answers 404 until the notice exists. The company's identification in the footer waits for R-03.",
+    "from": [
+      "R-35"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-36",
+    "title": "The WCAG 2.2 AA failures the pages showed",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "The sheet kicker's brand link is underlined (bbf3e5b, A-19). Not checked by this lens: the configurator's 17px caption links and the sticky section links over a focused cell (lens C's).",
+    "from": [
+      "R-36"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-37",
+    "title": "Manual accessibility and cross-browser passes",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Never run: Firefox, WebKit, iOS Safari, a screen reader, 400% zoom (every wave's Not verified; not installed on the work machine).",
+    "from": [
+      "R-37"
+    ],
+    "next": "Needs another machine or real devices."
+  },
+  {
+    "id": "R-38",
+    "title": "The demo chunk, the wordmark request and font preloads",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "The wordmark is still requested at w=1920 for a ~130px logo (HTML of /products/zucchetti-zox5515 on :3412). The demo chunk and the fonts were not re-measured here.",
+    "from": [
+      "R-38"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-39",
+    "title": "Public launch or the password first",
+    "group": "decisions",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "D-01: password first, open on launch day.",
+    "from": [
+      "R-39",
+      "D-01"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-40",
+    "title": "Refuse to run when build and runtime stages differ",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "ea63bf2, 338d99a, d7a2efa.",
+    "from": [
+      "R-40"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-41",
+    "title": "Agent API leftovers: audit-log rotation, per-file PDF consent",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Not built: no rotation in lib/agent-api; one acceptPdfActions covers every PDF of a changeset (lib/agent-api/publish.ts:84).",
+    "from": [
+      "R-41"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-42",
+    "title": "Confirm the choices awaiting the owner's word",
+    "group": "decisions",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "D-12: accepted.",
+    "from": [
+      "R-42",
+      "D-12"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-43",
+    "title": "Server, domain, DNS, mail and old-site facts",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "I-12, I-13: \"He will get it\". The 16:25 entry adds: who hosts the current site and whether that server runs Node.",
+    "from": [
+      "R-43",
+      "I-12",
+      "I-13",
+      "16:25 Open"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-44",
+    "title": "Where catalogue changes happen after launch",
+    "group": "decisions",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "D-05: on the server through the agent, each approved change also saved to the private repository. The saving is not built: see N-05.",
+    "from": [
+      "R-44",
+      "D-05"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-45",
+    "title": "The deployment kit: unit, proxy template, release script, runbook",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Not built; paused by the owner (2026-11-21) and still paused (16:25 entry). Wave 2 Open adds: rename --tunnel; the security reviewer's 13-point staging checklist.",
+    "from": [
+      "R-45",
+      "wave 2 Open (enquiries)"
+    ],
+    "next": "Needs R-43's facts."
+  },
+  {
+    "id": "R-46",
+    "title": "Provision the server",
+    "group": "hosting",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Not started; needs R-43.",
+    "from": [
+      "R-46"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-47",
+    "title": "Reverse proxy, HTTPS and rate limits at the edge",
+    "group": "hosting",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Not started. Includes the POST limit the orchestrator chose for the form (wave 3) and the /api limits (docs/agent-api.md, Limits).",
+    "from": [
+      "R-47"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-48",
+    "title": "Environment, keys and the site password on the server",
+    "group": "hosting",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Not started.",
+    "from": [
+      "R-48"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-49",
+    "title": "Backups, log rotation and updates",
+    "group": "hosting",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Not started; the audit log is never rotated in code (R-41).",
+    "from": [
+      "R-49"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-50",
+    "title": "npm run check passes",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "The three stale e2e failures are fixed (f7e6eae; Chrome suite 417 passed, 2 skipped on 495ae08). npm run check as one command has never passed anywhere: its e2e step runs Playwright's Chromium, Firefox and WebKit (playwright.config.ts), and Firefox and WebKit exist on no machine that ran it.",
+    "from": [
+      "R-50"
+    ],
+    "next": "Run it once on a machine with the three browsers, or give the release script a Chrome-only gate the owner accepts."
+  },
+  {
+    "id": "R-51",
+    "title": "npm run verify up to date",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "7155d99; verify 4 of 4 at 495ae08 (DECISIONS wave 6; not rerun by this lens).",
+    "from": [
+      "R-51"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-52",
+    "title": "End-to-end tests for what visitors use",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Now 13 specs on the site's own pages (enquiry, english, families, furniture-mirrors, punch-list, similar-phones, …). No end-to-end run of the production stage (only unit tests: sample-pages-production.test.tsx, production-stage.test.tsx).",
+    "from": [
+      "R-52"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-53",
+    "title": "Which documents describe the site",
+    "group": "decisions",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "D-13: one rewrite of CLAUDE.md, then freeze. Not done; CLAUDE.md is GitHub's text of 2026-11-20 and is untrue in the places this audit lists (CN-01). A corrected text is drafted as CLAUDE.proposed.md.",
+    "from": [
+      "R-53",
+      "D-13",
+      "wave 4 Found",
+      "wave 6 Open"
+    ],
+    "next": ""
+  },
+  {
+    "id": "R-54",
+    "title": "A favicon",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "I-03: \"He has it\", not supplied; no favicon or icon file exists in app/ or public/ (ls).",
+    "from": [
+      "R-54",
+      "I-03",
+      "A-20"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-01",
+    "title": "Hide «[PLACEHOLDER]» copy from visitors (at the production stage)",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "5595bc9 (commit message names A-01).",
+    "from": [
+      "A-01"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-03",
+    "title": "Two columns from 761px",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "e7b01b4 (commit message names A-03).",
+    "from": [
+      "A-03"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-04",
+    "title": "Zucchetti packshots multiplied onto the ground",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "c762a37 (commit message names A-04).",
+    "from": [
+      "A-04"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-05",
+    "title": "The action under the facts, not held",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "468a6b8 (commit message names A-05).",
+    "from": [
+      "A-05"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-06",
+    "title": "A compact enquiry band",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "2493f9e (commit message names A-06).",
+    "from": [
+      "A-06"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-08",
+    "title": "Poetica two across",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "8877225 (commit message names A-08).",
+    "from": [
+      "A-08"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-09",
+    "title": "Tile split openers: facts in the first view",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "53a86c3 (commit message names A-09).",
+    "from": [
+      "A-09"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-10",
+    "title": "Brands index cards by content",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "0ad7dc7 (commit message names A-10).",
+    "from": [
+      "A-10"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-11",
+    "title": "Home: one section step",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "6fa5fec (commit message names A-11).",
+    "from": [
+      "A-11"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-12",
+    "title": "Index pages take the collection pages' head row",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "0e12a36 (commit message names A-12).",
+    "from": [
+      "A-12"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-14",
+    "title": "Itaca's unavailable options readable",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "a276a3d (commit message names A-14).",
+    "from": [
+      "A-14"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-15",
+    "title": "Wide openers no wider than their file; larger tap heroes",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "bbae5ea, 4955603 (commit message names A-15).",
+    "from": [
+      "A-15"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-16",
+    "title": "Ceramica Cielo's product images on the cards",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "56ad725 (commit message names A-16).",
+    "from": [
+      "A-16"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-17",
+    "title": "«Ανά είδος / Ανά χώρο» over Home's tiles",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "08d4df7 (commit message names A-17).",
+    "from": [
+      "A-17"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-18",
+    "title": "Finish swatches on the ground, in columns",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "2505dfc (commit message names A-18).",
+    "from": [
+      "A-18"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-19",
+    "title": "Underline the sheet kicker's links",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "bbf3e5b (commit message names A-19).",
+    "from": [
+      "A-19"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-21",
+    "title": "Horizontal cards for one or two similar collections",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "4ff2e18 (commit message names A-21).",
+    "from": [
+      "A-21"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-22",
+    "title": "Retire the Kover page",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "cf9fbb5 (commit message names A-22).",
+    "from": [
+      "A-22"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-24",
+    "title": "No visible text under 10px",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "4f2e379 (commit message names A-24).",
+    "from": [
+      "A-24"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-25",
+    "title": "One hairline above the breadcrumb",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "ab9fb00 (commit message names A-25).",
+    "from": [
+      "A-25"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-26",
+    "title": "Balanced footer statement",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "bd8712c (commit message names A-26).",
+    "from": [
+      "A-26"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-27",
+    "title": "Contact lists each showroom once",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "e6f7e76 (commit message names A-27).",
+    "from": [
+      "A-27"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-28",
+    "title": "Phones load photographs and logos at their size",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "052c0b9 (commit message names A-28).",
+    "from": [
+      "A-28"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-30",
+    "title": "No Permissions-Policy warning",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "1770a14 (commit message names A-30).",
+    "from": [
+      "A-30"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-02",
+    "title": "Empty categories and sub-categories",
+    "group": "decisions",
+    "status": "replaced",
+    "blocksLaunch": false,
+    "evidence": "Merged into D-07 by the owner's answers; built c4acc82.",
+    "from": [
+      "A-02",
+      "D-07"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-07",
+    "title": "Listings four across, first eight then «Εμφάνιση όλων»",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Four across and the fold per group built (54c5652). The owner worded it per collection; the listings fold per product group (taps: «Εμφάνιση όλων (57)», «(37)», «(12)» on /categories/taps), and the furniture listing (43 products) has no fold (crawl of :3412). Wave 2 Open, unchanged.",
+    "from": [
+      "A-07",
+      "wave 2 Open (first eight per collection)"
+    ],
+    "next": "Owner: per group as built, or per collection as he wrote it (CN-14)."
+  },
+  {
+    "id": "A-13",
+    "title": "Link the Octo X configurator",
+    "group": "decisions",
+    "status": "replaced",
+    "blocksLaunch": false,
+    "evidence": "Merged into D-09; built a93a2c0.",
+    "from": [
+      "A-13",
+      "D-09"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-20",
+    "title": "A favicon",
+    "group": "inputs",
+    "status": "replaced",
+    "blocksLaunch": false,
+    "evidence": "Merged into I-03, which is R-54 here (open).",
+    "from": [
+      "A-20",
+      "I-03"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-23",
+    "title": "One mark for links, «+» for what opens in place",
+    "group": "build",
+    "status": "done",
+    "blocksLaunch": false,
+    "evidence": "f27f91c, 4dfa2af. The owner's pick of a tile or tap mark in place of «↗» is open: N-13.",
+    "from": [
+      "A-23"
+    ],
+    "next": ""
+  },
+  {
+    "id": "A-29",
+    "title": "Photographs for Crush and Giant from Kronos",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "The owner was to ask Kronos; on 2026-11-22 he said \"No emails to the makers for now\". Paused.",
+    "from": [
+      "A-29"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-01",
+    "title": "The content gate: what stops publishing today's records",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Every record marked published in a scratch copy, then content:check --stage=production: 33 problems in 14 files (prod-sim/result.txt): the site record (12 placeholders) and the two showrooms (22 each), the nine flagged records (R-09), Florim SensiTerre's technical table with 16 null cells and Glam Luxe's with 2 null cells and 3 unread norms. SensiTerre's 16 nulls are on no wave's Open list (wave 6 names only Glam Luxe's three norms).",
+    "from": [
+      "wave 6 Open (Glam Luxe's norms)",
+      "R-17"
+    ],
+    "next": "Records: read SensiTerre's and Glam Luxe's sheets for those cells; owner: R-03, R-04, R-09, R-34."
+  },
+  {
+    "id": "N-02",
+    "title": "The language switch's place",
+    "group": "decisions",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Wave 1 orchestrator's choice: the footer until the owner answers; on the fill-in page (wave 2 Open), never answered.",
+    "from": [
+      "wave 1 Open (switch)",
+      "wave 2 Open (fill-in page)"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-03",
+    "title": "Photographs outside the records: category photographs",
+    "group": "decisions",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "public/categories/credits.json marks all six «review». Home shows them for Καθρέπτες, Wellness, Καλοριφέρ, Παρκέ, Σκίαστρα and Καμπίνες, though five of those categories now hold records with cleared photographs (components/prototype/categories.ts photographOf: the web photograph wins in the default branch). The same six stand on /credits and /categories/enclosures.",
+    "from": [
+      "R-01 remainder",
+      "round 12"
+    ],
+    "next": "CN-04: the records' own photographs where a category holds records, the round 12 photograph only for Καμπίνες."
+  },
+  {
+    "id": "N-04",
+    "title": "The decimal mark inside printed values",
+    "group": "decisions",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Wave 1 Open, never answered. English pages show «Specific gravity 2.600 kg/m³» (Euval Matheria) and 229 decimal commas; Greek pages show 12 decimal points («Πλάτος 11.5 cm», Decor Walther); Nostromo's English tables mix «0,5» headers with «2.34» cells (crawl of :3412).",
+    "from": [
+      "wave 1 Open (decimal mark)"
+    ],
+    "next": "CN-05."
+  },
+  {
+    "id": "N-05",
+    "title": "D-05's saving of each approved change to the private repository",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Not built: nothing in lib/agent-api, scripts/agent-owner.ts or scripts/lib/serve commits or pushes (grep for git, spawn, execFile).",
+    "from": [
+      "D-05",
+      "R-44"
+    ],
+    "next": "Part of R-45's release design."
+  },
+  {
+    "id": "N-06",
+    "title": "Nostromo and Octo X still come from the old importer",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Wave 2 Open, unchanged: their use lists (40 of 42 Nostromo records) were set by hand, and scripts/lib/scraped/ has no notion of use, so npm run import:scraped would drop them; the same importer converts decimal points (translate.ts decimalComma).",
+    "from": [
+      "wave 2 Open (records)"
+    ],
+    "next": "Move them to the digest."
+  },
+  {
+    "id": "N-07",
+    "title": "What the owner reviews is not what launches",
+    "group": "decisions",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "In review the demo draws /brands/kronos and /brands/florim (BrandView, app/[locale]/(site)/brands/[brand]/page.tsx:40) and Home's Tiles and Bathroom furniture tiles (st-configurations, highline-5); at production the record pages and first-record photographs replace them (demo-catalogue.ts).",
+    "from": [
+      "D-03"
+    ],
+    "next": "CN-07."
+  },
+  {
+    "id": "N-08",
+    "title": "Showroom photographs from a code list outside the rights gate",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Wave 2 Open, unchanged: lib/showroom-photos.ts.",
+    "from": [
+      "wave 2 Open (catalogue)"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-09",
+    "title": "A 404 under /_next/static/ without a Content-Security-Policy",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Wave 2 Open, unchanged: curl -I :3412/_next/static/chunks/nothing-here.js answers 404 with no content-security-policy header; a missing page's 404 carries one.",
+    "from": [
+      "wave 2 Open (catalogue)"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-10",
+    "title": "next dev does not hydrate",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Wave 2 Open, unchanged: proxy.ts:75 answers 400 to any file path holding «%» (curl :3412/_next/static/chunks/app/%5Blocale%5D/page.js → 400); next dev's chunk names hold %5B. Not run under next dev by this lens.",
+    "from": [
+      "wave 2 Open (design)"
+    ],
+    "next": "CN-17."
+  },
+  {
+    "id": "N-11",
+    "title": "Maker questions (paused by the owner)",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Kronos: PV042 and PV057, Kover Bathroom and Flow data, Crush and Giant photographs; Florim: the SensiTerre brick; Treemme: Aurelia's photographs, a vector logo, ten or twelve finishes; Scavolini: a captioned opener of 2,400px (wave 4); Antonio Lupi: Street's and Collage's photographs (wave 5). The owner, 2026-11-22: \"No emails to the makers for now\".",
+    "from": [
+      "wave 1 Open",
+      "wave 2 Open",
+      "wave 4 Open",
+      "wave 5 Collecting"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-12",
+    "title": "«Σκίαστρα» or celosías, and its English name",
+    "group": "decisions",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Round 12 Open and R-20's sub-question, never answered. The English site says «Celosias» (content/taxonomy/categories.json:260); the owner's own list and the approval page say «Sunbreaks».",
+    "from": [
+      "round 12 Open",
+      "R-20"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-13",
+    "title": "The owner's pick of a mark for «leads elsewhere»",
+    "group": "decisions",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Wave 2 Open: four candidates drawn; designer recommends «A · Tile corner»; unanswered.",
+    "from": [
+      "wave 2 Open (mark)",
+      "A-23"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-14",
+    "title": "Files the owner still has to save",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Beat's sixteen files (refused by the downloader), Flaminia's two seats' nine files (manifest-w6-structure.jsonl), Antonio Lupi's held-back photographs (wave 6 Open).",
+    "from": [
+      "wave 5 Open",
+      "wave 6 Open"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-15",
+    "title": "Pages to read again with the basic proxy",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Inda's series page, Caravaggio, Giglio and Leonardo, 4Design's finishes page, Street's Italian page (wave 5 and 6 Open; their data is marked readVia).",
+    "from": [
+      "wave 5 Open",
+      "wave 6 Open"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-16",
+    "title": "Records' leftovers named in wave 6",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "DIN's and Emisferi's real-size notes; Mutina's «Sp» and «min» as printed until Mutina confirms; Poetica's 20 «Στη φωτογραφία» roles held in Greek only (wave 1 Open; 20 of 20 roles are one plain string).",
+    "from": [
+      "wave 6 Open",
+      "wave 1 Open (Poetica roles)"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-17",
+    "title": "The owner's open layout questions of wave 6",
+    "group": "decisions",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Whether his rule for Greek words covers 4Design's size lines and mill spacing, Street's «prof.» and Testadura's type lines in capitals; whether a colour chart opens at full size; whether collection listings stand two across on a phone; whether a seat's page shows the room photographs it appears in; whether Kronos Crush is filed under «Όψη terrazzo»; the order of the taps row (DECISIONS wave 6 Open).",
+    "from": [
+      "wave 6 Open"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-18",
+    "title": "Known defects named in wave 6",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Opening a technical table at 390px widens the page; tests/agent-api/media.test.ts can time out at 5 s under load (wave 6 Known).",
+    "from": [
+      "wave 6 Open (Known)"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-19",
+    "title": "Wave 1 orchestrator's choices still awaiting the owner",
+    "group": "decisions",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "DIN's «6 ειδικά τεμάχια» as a fact (the two-word count rule); supplier values shown as printed in both languages (see N-04); the downloader reading a 401 or 403 robots.txt as closed.",
+    "from": [
+      "wave 1 orchestrator's choices"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-20",
+    "title": "Continuous integration and a visual comparison",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Round 18 Open, never closed: «No continuous integration runs npm run check; no test compares how a page looks.» Still true: no workflow file in the repository (git ls-files: no .github/).",
+    "from": [
+      "round 18 Open"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-21",
+    "title": "The chip of a saved tile colour repeats its colour and surface",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Wave 3 Open, never mentioned again. Not checked by this lens.",
+    "from": [
+      "wave 3 Open (enquiries)"
+    ],
+    "next": ""
+  },
+  {
+    "id": "N-22",
+    "title": "A kind on each gallery picture; Street's row ids",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Wave 5 Open; wave 6 built Street's column order but names neither of these. Not checked by this lens.",
+    "from": [
+      "wave 5 Open"
+    ],
+    "next": ""
+  },
+  {
+    "id": "L-01",
+    "title": "Tracking with a consent banner, Google and Meta",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Not built (DECISIONS 16:25 and 16:30). The tag loads only after consent; refusal as plain as acceptance; the CSP names each host; a sent enquiry is the event; the Cookies page and the privacy notice name what is set.",
+    "from": [
+      "16:25 tracking",
+      "R-32"
+    ],
+    "next": "Owner: the Google and Meta account or tag ids. Then: banner, tags, CSP, Cookies page (with R-34, R-35)."
+  },
+  {
+    "id": "L-02",
+    "title": "Link previews (Open Graph tags and share images)",
+    "group": "build",
+    "status": "replaced",
+    "blocksLaunch": false,
+    "evidence": "The same work as R-30's remainder (the 16:25 entry says so); counted there.",
+    "from": [
+      "16:25 link previews",
+      "R-30"
+    ],
+    "next": ""
+  },
+  {
+    "id": "L-03",
+    "title": "Company data for search engines",
+    "group": "build",
+    "status": "replaced",
+    "blocksLaunch": false,
+    "evidence": "The same work as R-33's remainder; counted there.",
+    "from": [
+      "16:25 company data",
+      "R-33"
+    ],
+    "next": ""
+  },
+  {
+    "id": "L-06",
+    "title": "The Google and Meta account or tag ids for the tracking",
+    "group": "inputs",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Not supplied; the 16:25 entry: «Which platforms … decides the tags; until he says, nothing is added to a page». He named both at 16:30; the ids are still needed for L-01.",
+    "from": [
+      "16:25 tracking",
+      "16:30"
+    ],
+    "next": ""
+  },
+  {
+    "id": "L-04",
+    "title": "A speed measurement on the staging server",
+    "group": "hosting",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Added to the staging checklist (16:25); no staging server exists.",
+    "from": [
+      "16:25 speed"
+    ],
+    "next": ""
+  },
+  {
+    "id": "L-05",
+    "title": "Scale: pictures out of git, paging, search on the server",
+    "group": "build",
+    "status": "open",
+    "blocksLaunch": false,
+    "evidence": "Not launch items for 34 collections (16:25). Measured here: content/ 3.4 MB of JSON; the largest record (Poetica) sits far inside the agent API's caps (155 of 2,000 list items, 26 of 200 keys, 7 of 16 levels, 1,338 of 25,000 values).",
+    "from": [
+      "16:25 scale"
+    ],
+    "next": ""
+  },
+  {
+    "id": "H-04",
+    "title": "Staging proofs: HTTPS, a real mail server, a publish and revert over HTTPS, a restart during a publish, a restore",
+    "group": "hosting",
+    "status": "open",
+    "blocksLaunch": true,
+    "evidence": "Every wave's Not verified: no real host, no real mail server, no production stage with real content.",
+    "from": [
+      "readiness Wave D",
+      "wave 2 Open (13-point checklist)"
+    ],
+    "next": ""
+  }
+]
