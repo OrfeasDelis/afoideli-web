@@ -10,6 +10,7 @@ import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 import { FONT_VARIABLE } from "../../scripts/build-tokens.ts";
 import { openHydrated, ROUTE_ANNOUNCER } from "./hydration.ts";
+import { previewRouteBuilt } from "./preview-build.ts";
 
 /** Prints the overlay markup. It runs as a separate Node process: jsdom cannot load in a Playwright worker (see there). */
 const OVERLAY_FIXTURE = fileURLToPath(new URL("../fixtures/overlay-fixture.ts", import.meta.url));
@@ -18,6 +19,8 @@ const PAGES = [
   { lang: "el", path: "/" },
   { lang: "en", path: "/en" },
 ] as const;
+// Round 18: the tests that read the system's stylesheets alone on the preview route skip on a build without it.
+const SHELL_NEEDS_PREVIEW = "The design system's shell is read on the preview route: a build made with DS_PREVIEW off has none";
 
 // Next.js places its own elements in <body> beside the layout's .ad-page: scripts and an empty <div hidden> (its
 // metadata boundary), neither displayed, and its route announcer (ROUTE_ANNOUNCER, hydration.ts). Nothing else may be
@@ -124,6 +127,7 @@ for (const { lang, path } of PAGES) {
 const SYSTEM_PAGE = "/ds-preview";
 
 test("container rules switch at 600 and 1024px: .ad-wrap takes the layout margin tokens", async ({ page }) => {
+  test.skip(previewRouteBuilt() !== "on", SHELL_NEEDS_PREVIEW);
   await openHydrated(page, SYSTEM_PAGE);
   const breakpoints = await page.evaluate(() => {
     const root = getComputedStyle(document.documentElement);
@@ -213,6 +217,7 @@ test("Greek and Latin text in .ad-page renders in the next/font Manrope face at 
 // Round 17 (R-50): on the preview route's index too, which carries the system's stylesheets alone; Home has the Floor +
 // Bath layer's own header and menu.
 test("the system's drawers and toast stay fixed to the window when the page scrolls", async ({ page }) => {
+  test.skip(previewRouteBuilt() !== "on", SHELL_NEEDS_PREVIEW);
   await openHydrated(page, SYSTEM_PAGE);
   await page.evaluate(
     ({ html, spacerHeight }) => {

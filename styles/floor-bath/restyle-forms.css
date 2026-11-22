@@ -42,7 +42,7 @@
 .site-frame .ad-input:hover,
 .site-frame .ad-textarea:hover {
   border-bottom-color: var(--ink);
-  background: rgb(29 28 25 / 3.5%);
+  background: var(--site-fb-ink-a035);
 }
 .site-frame .ad-input::placeholder,
 .site-frame .ad-textarea::placeholder {
@@ -89,7 +89,7 @@
   transition: background 0.25s;
 }
 .site-frame .ad-choice:hover {
-  background: rgb(29 28 25 / 3.5%);
+  background: var(--site-fb-ink-a035);
 }
 .site-frame .ad-choice__title {
   font-size: var(--t-lead);
@@ -177,7 +177,7 @@
 }
 .site-frame .ad-search__option[aria-selected="true"],
 .site-frame .ad-search__option:hover {
-  background: rgb(29 28 25 / 3.5%);
+  background: var(--site-fb-ink-a035);
 }
 
 /* ---------- 12. The request areas: a surface of the new system. Paper2 is the design's contact ground (.contact-studio); ink on it

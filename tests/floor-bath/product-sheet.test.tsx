@@ -71,6 +71,14 @@ describe("the sheet, one order for every product", () => {
     expect(title.compareDocumentPosition(sheet(container)) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
   });
 
+  it("names a brand that has no page, and never links it to the shared «not built» page", () => {
+    const { container } = render({ ...RICH, brand: { ...RICH.brand, href: "/soon" } });
+    const kicker = container.querySelector("[data-block=title] .kicker") as HTMLElement;
+
+    expect(kicker).toHaveTextContent("Brand Test");
+    expect(within(kicker).queryByRole("link", { name: "Brand Test" })).toBeNull();
+  });
+
   it("has one primary action beside the product, which leads to the enquiry, with the save toggle", () => {
     const { container } = render(RICH);
     const action = container.querySelector("[data-block=action]") as HTMLElement;

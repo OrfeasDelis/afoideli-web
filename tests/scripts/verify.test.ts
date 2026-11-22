@@ -74,8 +74,9 @@ describe("check 1: record pages", () => {
     const content = tempDir();
     writeRecord(content, "brands", { id: "brand-a", slug: "brand-a" });
     writeRecord(content, "products", { id: "brand-a-product-1", slug: "brand-a-product-1" });
-    const all = new Set(["/el/brands/brand-a", "/en/brands/brand-a", "/el/products/brand-a-product-1", "/en/products/brand-a-product-1"]);
+    const all = new Set(["/el", "/en", "/el/brands/brand-a", "/en/brands/brand-a", "/el/products/brand-a-product-1", "/en/products/brand-a-product-1"]);
     expect(checkRecordPages(content, all).problems).toEqual([]);
+    expect(checkRecordPages(content, all).summary).toBe("2 records × 2 languages (el, en) = 4 pages");
     all.delete("/en/products/brand-a-product-1");
     expect(checkRecordPages(content, all).problems).toEqual([
       expect.stringContaining("no page answers 200 at /en/products/brand-a-product-1"),
@@ -95,6 +96,36 @@ describe("check 1: record pages", () => {
       expect.stringContaining("no page answers 200 at /products/brand-a-composition-1"),
       expect.stringContaining("no page answers 200 at /en/products/brand-a-composition-1"),
     ]);
+  });
+
+  // A record whose one page stands elsewhere answers at its own address with a permanent redirect (round 14: a kitchen
+  // composition leads to its place on the collection page). That is an address that works, by decision, so it passes
+  // and the summary counts it; a temporary redirect promises nothing and is still listed. (Round 18's test, merged in
+  // round 17: both languages are asked for, and a permanent redirect counts only when the page it leads to answers 200.)
+  it("accepts a record whose address leads to its page for good, and counts it", () => {
+    const content = tempDir();
+    writeRecord(content, "products", { id: "brand-a-product-1", slug: "brand-a-product-1" });
+    writeRecord(content, "products", { id: "brand-a-product-2", slug: "brand-a-product-2" });
+    writeRecord(content, "products", { id: "brand-a-product-3", slug: "brand-a-product-3" });
+    const result = checkRecordPages(
+      content,
+      new Set(["/el", "/en", "/el/products/brand-a-product-3", "/en/products/brand-a-product-3"]),
+      new Map([
+        ["/el/products/brand-a-product-1", "/el/products/brand-a-product-3"],
+        ["/en/products/brand-a-product-1", "/en/products/brand-a-product-3"],
+      ]),
+      new Map([
+        ["/el/products/brand-a-product-1", 308],
+        ["/en/products/brand-a-product-1", 308],
+        ["/el/products/brand-a-product-2", 307],
+        ["/en/products/brand-a-product-2", 307],
+      ]),
+    );
+    expect(result.problems).toEqual([
+      expect.stringMatching(/no page answers 200 at \/products\/brand-a-product-2 \(it answers 307, a temporary redirect\)$/),
+      expect.stringMatching(/no page answers 200 at \/en\/products\/brand-a-product-2 \(it answers 307, a temporary redirect\)$/),
+    ]);
+    expect(result.summary).toBe("3 records × 2 languages (el, en) = 6 pages, 2 of them permanent redirects to their pages");
   });
 });
 
@@ -117,6 +148,7 @@ describe("check 2: internal links", () => {
   const page = (body: string): string => `<html><body>${body}</body></html>`;
   const build = (pages: Record<string, string>, shortfall: readonly string[] = []): SiteOutput => ({
     served: new Set([...Object.keys(pages), "/sitemap.xml"]),
+    unserved: new Map(),
     html: new Map(Object.entries(pages)),
     shortfall,
   });
@@ -177,6 +209,23 @@ describe("check 3: hardcoded colours and fonts", () => {
       'const link = <a href="#main">skip</a>; const ref = "PV#001";',
     ].join("\n");
     expect(scanText(ok)).toEqual([]);
+  });
+});
+
+describe("check 3: what is scanned", () => {
+  it("scans the site's sources and public files, and leaves the suppliers' own logos alone", () => {
+    const root = tempDir();
+    const write = (path: string, text: string): void => {
+      mkdirSync(dirname(join(root, path)), { recursive: true });
+      writeFileSync(join(root, path), text);
+    };
+    const coloured = `<svg><path fill="${HASH}c00d0d"/></svg>`;
+    write("styles/site.css", `.a { color: ${HASH}fff; }`);
+    write("public/icon.svg", coloured);
+    write("public/brands/supplier.svg", coloured);
+    write("design-system/vendor/bundle.css", `.b { color: ${HASH}000; }`);
+    const result = checkHardcodedStyles(root);
+    expect(result.problems.map((problem) => problem.split(":")[0]).sort()).toEqual(["public/icon.svg", "styles/site.css"]);
   });
 });
 

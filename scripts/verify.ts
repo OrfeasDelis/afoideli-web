@@ -1,6 +1,7 @@
 // npm run verify: the site's four guarantees, checked against content/ and the production build in .next/.
 //   1. Every brand, collection and product in content/ has a page, in Greek and in English, that answers 200, or
 //      leads with a permanent redirect to one that does (round 17: a kitchen composition's place on its collection).
+//      The summary counts those redirects, and a record whose address answers a temporary one says so (round 18).
 //   2. Every internal link of every page the site serves points to an existing route, and every same-page
 //      anchor points to an id on that page.
 // Pages are rendered per request, so checks 1 and 2 ask the build itself: it is started on a free port of this machine,
@@ -82,6 +83,8 @@ export interface SiteOutput {
   readonly html: ReadonlyMap<string, string>;
   /** Each route that leads to another with a permanent redirect, by its route (round 17). */
   readonly redirects?: ReadonlyMap<string, string>;
+  /** Each route that was asked for and did not answer 200 with a page, with its status (0: no answer; round 18). */
+  readonly unserved?: ReadonlyMap<string, number>;
   /** Why the crawl itself fell short, if it did. */
   readonly shortfall: readonly string[];
 }
@@ -116,7 +119,8 @@ export async function readSite(root: string, origins: readonly string[]): Promis
     const result = await crawl(site.origin, ["/", "/en", ...recordPagePaths(join(root, "content"))], { ...CRAWL, next: pageLinks(publicDir, origins) });
     const entries = [...result.pages.entries()].map(([path, html]) => [toInternalRoute(path), html] as const);
     const redirects = new Map([...result.redirects.entries()].map(([path, to]) => [toInternalRoute(path), toInternalRoute(to)] as const));
-    return { served: new Set(entries.map(([route]) => route)), html: new Map(entries), redirects, shortfall: result.truncated ? [`the crawl stopped at ${CRAWL.maxPages} pages`] : [] };
+    const unserved = new Map([...result.failures.entries()].map(([path, status]) => [toInternalRoute(path), status] as const));
+    return { served: new Set(entries.map(([route]) => route)), html: new Map(entries), redirects, unserved, shortfall: result.truncated ? [`the crawl stopped at ${CRAWL.maxPages} pages`] : [] };
   } finally {
     site.stop();
   }
@@ -137,13 +141,23 @@ export function toInternalRoute(pathname: string): string {
 
 // ---------------------------------------------------------------- 1. record pages
 
+/** A temporary redirect promises nothing: a record whose address answers one is still listed, and its line says so (round 18). */
+const TEMPORARY_REDIRECTS: ReadonlySet<number> = new Set([302, 303, 307]);
+
 /**
  * A record has its page when its address answers 200, or leads with a permanent redirect to a page that does: a kitchen
- * composition's address leads to its place on its collection's page, by the owner's choice (round 17, R-51).
+ * composition's address leads to its place on its collection's page, by the owner's choice (round 17, R-51). The summary
+ * counts the records that lead so (round 18), and `unserved` gives the status each other address answered.
  */
-export function checkRecordPages(contentDir: string, served: ReadonlySet<string>, redirects: ReadonlyMap<string, string> = new Map()): CheckResult {
+export function checkRecordPages(
+  contentDir: string,
+  served: ReadonlySet<string>,
+  redirects: ReadonlyMap<string, string> = new Map(),
+  unserved: ReadonlyMap<string, number> = new Map(),
+): CheckResult {
   const problems: string[] = [];
   let records = 0;
+  let redirected = 0;
   for (const { folder, segment } of RECORD_PAGES) {
     for (const { file, record } of readRecords(contentDir, folder)) {
       records += 1;
@@ -154,14 +168,23 @@ export function checkRecordPages(contentDir: string, served: ReadonlySet<string>
       }
       for (const locale of LOCALES) {
         const route = `/${locale}/${segment}/${slug}`;
+        if (served.has(route)) continue;
         const to = redirects.get(route);
-        if (!served.has(route) && (to === undefined || !served.has(to))) problems.push(`${file}: no page answers 200 at ${publicPath(route)}`);
+        if (to !== undefined && served.has(to)) {
+          redirected += 1;
+          continue;
+        }
+        const status = unserved.get(route);
+        const temporary = status !== undefined && TEMPORARY_REDIRECTS.has(status) ? ` (it answers ${status}, a temporary redirect)` : "";
+        problems.push(`${file}: no page answers 200 at ${publicPath(route)}${temporary}`);
       }
     }
   }
   return {
     title: "Every brand, collection and product in content/ has a page",
-    summary: `${records} records × ${LOCALES.length} languages = ${records * LOCALES.length} pages`,
+    summary:
+      `${records} records × ${LOCALES.length} languages (${LOCALES.join(", ")}) = ${records * LOCALES.length} pages` +
+      (redirected === 0 ? "" : `, ${redirected} of them ${redirected === 1 ? "a permanent redirect to its page" : "permanent redirects to their pages"}`),
     problems,
   };
 }
@@ -494,7 +517,7 @@ export async function main(root: string = ROOT): Promise<number> {
   const origins = process.env.SITE_URL ? [new URL(process.env.SITE_URL).origin] : [];
   const site = await readSite(root, origins);
   const results = [
-    checkRecordPages(contentDir, site.served, site.redirects),
+    checkRecordPages(contentDir, site.served, site.redirects, site.unserved),
     checkLinks(site, join(root, "public"), origins),
     checkHardcodedStyles(root),
     checkSpecValues(contentDir),

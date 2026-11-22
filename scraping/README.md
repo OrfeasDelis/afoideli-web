@@ -62,8 +62,10 @@ or change its fields before they are relied on.
 ## What the collection page shows from a record
 
 Every `/collections/<slug>` page is one template (`components/floor-bath/collection/`), built from the site record
-`content/collections/<slug>.json` alone. A valid record adds its page, its breadcrumb, its card in its space and on the
-Collections index, with no code. The sections keep one order; a section renders only when the record has data for it.
+`content/collections/<slug>.json` alone. A valid record adds its page, its breadcrumb, its card in its space, on its
+category's page and on the Collections index, and its entry in the header's search, with no code. Its brand record adds
+the brand's page (`/brands/<slug>`), which lists the collection, and the brand's place in the Brands index, after the
+owner's seventeen (S-02, round 17). The sections keep one order; a section renders only when the record has data for it.
 
 | Record field | Where it shows | Shown when |
 | --- | --- | --- |
@@ -97,7 +99,7 @@ file's name, `slug` unique and beginning with the brand's slug and a hyphen; `st
 `brand` naming a brand record; `summary` and `intro` in `el` and `en`; `media.card` and `media.hero` (a `src` of null shows
 the placeholder); `enquiry.types`; and the lists, empty when the source gives nothing (`facts`, `keyFacts`, `colours`,
 `surfaces`, `formats`, `formatLegend`, `material`, `applications`, `thickness`, `formatGroups`, `downloads`). Give it a
-`category` so it joins its category, its space and the index. Each product is its own `content/products/<slug>.json`
+`category` so it joins its category's page, its space and the index. Each product is its own `content/products/<slug>.json`
 with `collection` set to the record's id. A value the source does not give stays out (null, with a sentence in
 `unknown`); a conflict between sources goes in `flags`.
 

@@ -12,8 +12,6 @@ export function generateStaticParams() {
   return categoryIds().map((category) => ({ category }));
 }
 
-export const dynamicParams = false;
-
 type CategoryProps = { params: Promise<{ locale: string; category: string }> };
 
 export async function generateMetadata({ params }: CategoryProps): Promise<Metadata> {
