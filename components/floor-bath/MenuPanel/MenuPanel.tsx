@@ -27,7 +27,8 @@ export interface MenuPanelProps {
   readonly open: boolean;
   readonly onClose: () => void;
   readonly data: MenuData;
-  readonly searchIndex: readonly SearchEntry[];
+  /** The search document's address: the panel's field loads it when it is first used (wave 8, RD-02). */
+  readonly searchIndexHref: string;
   /** The address of the page the visitor is on, to mark its link as current. */
   readonly currentHref?: string;
   /** The id of the control that opened the panel, where focus returns on close. */
@@ -39,7 +40,7 @@ export function MenuPanel(props: MenuPanelProps): ReactElement | null {
   return props.open ? <OpenMenuPanel {...props} /> : null;
 }
 
-function OpenMenuPanel({ onClose, data, searchIndex, currentHref, returnFocusTo = "menu-toggle", id = "menu-panel" }: MenuPanelProps): ReactElement {
+function OpenMenuPanel({ onClose, data, searchIndexHref, currentHref, returnFocusTo = "menu-toggle", id = "menu-panel" }: MenuPanelProps): ReactElement {
   const t = useTranslations("site.shell");
   const ds = useTranslations("ds");
   const router = useRouter();
@@ -90,7 +91,7 @@ function OpenMenuPanel({ onClose, data, searchIndex, currentHref, returnFocusTo 
       <div ref={panel} id={id} className={shown ? "menu-panel open" : "menu-panel"} role="dialog" aria-modal="true" aria-label={t("menuLabel")} onClick={onPanelClick}>
         <div className="menu-panel-in">
           <div className="menu-search">
-            <SearchPicks id="panel-search" value={query} onChange={setQuery} onOpen={openPick} index={searchIndex} label={ds("searchLabel")} placeholder={t("panelSearch")} />
+            <SearchPicks id="panel-search" value={query} onChange={setQuery} onOpen={openPick} indexHref={searchIndexHref} label={ds("searchLabel")} placeholder={t("panelSearch")} />
           </div>
           <div className="menu-top">
             <Link className="editorial-link" href={data.allProducts.href}>

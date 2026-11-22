@@ -30,10 +30,11 @@ export interface HeaderProps {
   readonly panelId?: string;
   /** The saved-list drawer's id. */
   readonly listId: string;
-  readonly searchIndex: readonly SearchEntry[];
+  /** The search document's address: the field loads it when it is first opened (wave 8, RD-02). */
+  readonly searchIndexHref: string;
 }
 
-export function Header({ variant = "sticky", light, homeHref, menuOpen, onMenuToggle, panelId = "menu-panel", listId, searchIndex }: HeaderProps): ReactElement {
+export function Header({ variant = "sticky", light, homeHref, menuOpen, onMenuToggle, panelId = "menu-panel", listId, searchIndexHref }: HeaderProps): ReactElement {
   const ds = useTranslations("ds");
   const t = useTranslations("site.shell");
   const router = useRouter();
@@ -73,7 +74,7 @@ export function Header({ variant = "sticky", light, homeHref, menuOpen, onMenuTo
               onChange={setQuery}
               onOpen={openPick}
               onEscape={closeSearch}
-              index={searchIndex}
+              indexHref={searchIndexHref}
               label={ds("searchLabel")}
               placeholder={t("searchPlaceholder")}
               light={isLight}

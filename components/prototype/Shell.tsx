@@ -2,7 +2,8 @@
 // drawer (round 13, task 1; the system's _ds_nav.js, ported in components/floor-bath). The menu's categories, library and
 // showrooms, and the footer's columns, come from the site's navigation lists and the content records through @/lib/content;
 // the search index holds the brands, collections and products the content layer serves at this stage, and in the review
-// stage the demo's pages before them (round 17, R-12). Everything is in the page's language: its words from messages, its
+// stage the demo's pages before them (round 17, R-12); since wave 8 the page carries only its address, and the search
+// fields load it when first used (RD-02). Everything is in the page's language: its words from messages, its
 // addresses from nav.ts. The old header, footer, mobile navigation and search drawer
 // stay in components/ds for the design-system preview.
 import { getTranslations } from "next-intl/server";
@@ -62,7 +63,7 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
         <a className="ad-skip" href="#main">
           {header("skipLink")}
         </a>
-        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, frame.shown), spaceLinks, rooms, locale)} searchIndex={frame.searchIndex} />
+        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, frame.shown), spaceLinks, rooms, locale)} searchIndexHref={frame.searchIndexHref} />
         <EnquirySiteProvider value={enquirySite(site, showrooms.items, privacy)}>{children}</EnquirySiteProvider>
         <Footer
           columns={footerColumns(labels, categoryNavLinks(locale), rooms, site.company.web, locale, privacy)}

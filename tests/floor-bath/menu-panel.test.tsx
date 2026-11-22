@@ -5,14 +5,19 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { MenuPanel, type MenuPanelProps } from "@/components/floor-bath/MenuPanel";
 import { TestIntlProvider } from "../parity/render-react.tsx";
 import { renderClient } from "../behaviour/render-client.tsx";
-import { INDEX, MENU } from "./fixtures.ts";
+import { MENU, stubSearchDocument } from "./fixtures.ts";
 
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }), usePathname: () => "/" }));
 
+const INDEX_HREF = "/search/index/menu-panel-test";
+
+beforeEach(() => {
+  stubSearchDocument(INDEX_HREF);
+});
 afterEach(() => {
   cleanup();
   vi.unstubAllGlobals();
@@ -20,7 +25,7 @@ afterEach(() => {
 });
 
 function props(over: Partial<MenuPanelProps> = {}): MenuPanelProps {
-  return { open: true, onClose: vi.fn(), data: MENU, searchIndex: INDEX, ...over };
+  return { open: true, onClose: vi.fn(), data: MENU, searchIndexHref: INDEX_HREF, ...over };
 }
 
 /** The page around the panel: the header's toggle, which focus returns to. */

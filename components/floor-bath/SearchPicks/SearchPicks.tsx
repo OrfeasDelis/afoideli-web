@@ -4,10 +4,13 @@
 // focus stays in the field), Enter opens the active pick or the first, Escape clears the query and, with the field already
 // empty, calls onEscape (the header closes its field; the panel leaves it, so Escape bubbles and closes the panel). The
 // number of picks is announced politely. There is no results page yet: Enter with no pick does nothing.
+// Wave 8 (RD-02, CD-02, BR-09): the field is given the search document's address, not the list itself, and loads it the
+// first time it is focused or typed in (use-search-document.ts); until it arrives there are no picks.
 import { useTranslations } from "next-intl";
 import { useId, useMemo, useState, type KeyboardEvent, type MouseEvent, type ReactElement, type Ref } from "react";
 import { prepareSearchIndex, type SearchEntry, type SearchKind } from "@/components/ds/Search/search-index";
 import { findPicks, MIN_QUERY_LENGTH, nextActive } from "./search-picks";
+import { useSearchDocument } from "./use-search-document";
 
 export interface SearchPicksProps {
   /** The field's id; the picks' ids derive from it. */
@@ -18,7 +21,8 @@ export interface SearchPicksProps {
   readonly onOpen: (entry: SearchEntry) => void;
   /** Called by Escape in an empty field; without it Escape is left to the layer around the field. */
   readonly onEscape?: () => void;
-  readonly index: readonly SearchEntry[];
+  /** The search document's address (components/prototype/site-search.ts), loaded when the field is first used. */
+  readonly indexHref: string;
   /** The field's visible-to-assistive-technology label. */
   readonly label: string;
   readonly placeholder?: string;
@@ -34,11 +38,13 @@ const kindLine = (kind: string, meta: string): string => (meta === "" || meta ==
 
 const isPlainClick = (event: MouseEvent): boolean => event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
 
-export function SearchPicks({ id, value, onChange, onOpen, onEscape, index, label, placeholder, light = false, inputRef }: SearchPicksProps): ReactElement {
+export function SearchPicks({ id, value, onChange, onOpen, onEscape, indexHref, label, placeholder, light = false, inputRef }: SearchPicksProps): ReactElement {
   const t = useTranslations("site.shell");
   const listId = `${id}-picks`;
   const instance = useId();
-  const prepared = useMemo(() => prepareSearchIndex(index), [index]);
+  const { load, want } = useSearchDocument(indexHref);
+  const document = load.status === "ready" ? load.document : null;
+  const prepared = useMemo(() => prepareSearchIndex(document === null ? [] : document.entries.map((entry): SearchEntry => ({ ...entry, image: null }))), [document]);
   const picks = useMemo(() => findPicks(prepared, value), [prepared, value]);
   const [active, setActive] = useState(-1);
   const asking = value.trim().length >= MIN_QUERY_LENGTH;
@@ -46,6 +52,7 @@ export function SearchPicks({ id, value, onChange, onOpen, onEscape, index, labe
   const activeId = active >= 0 && active < picks.length ? optionId(active) : undefined;
 
   const change = (next: string): void => {
+    want();
     setActive(-1);
     onChange(next);
   };
@@ -68,7 +75,7 @@ export function SearchPicks({ id, value, onChange, onOpen, onEscape, index, labe
       }
     }
   };
-  const status = asking ? (picks.length > 0 ? t("searchResults", { count: picks.length }) : t("searchNone")) : "";
+  const status = asking && document !== null ? (picks.length > 0 ? t("searchResults", { count: picks.length }) : t("searchNone")) : "";
 
   return (
     <div className={light ? "header-search-field is-light" : "header-search-field"}>
@@ -87,6 +94,7 @@ export function SearchPicks({ id, value, onChange, onOpen, onEscape, index, labe
         aria-controls={picks.length > 0 ? listId : undefined}
         aria-autocomplete="list"
         aria-activedescendant={activeId}
+        onFocus={want}
         onChange={(event) => change(event.target.value)}
         onKeyDown={onKeyDown}
       />

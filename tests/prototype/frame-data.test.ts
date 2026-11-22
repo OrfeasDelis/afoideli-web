@@ -1,5 +1,5 @@
 // CD-01 (wave 8): the frame (components/prototype/Shell.tsx) asks the catalogue for the same two things on every page —
-// which sub-categories hold something (the menu, the footer) and the search index — and the answer depends on the content
+// which sub-categories hold something (the menu, the footer) and the search document's address — and the answer depends on the content
 // alone, which is read once per server process. So it is computed once per process and language, not once per page: the
 // second page asks the content layer nothing, and gets what the first got.
 import { describe, expect, it, vi } from "vitest";
@@ -26,7 +26,7 @@ vi.mock("@/lib/content", async (original) => {
 import { subShown } from "@/components/prototype/catalogue-records";
 import { frameCatalogue } from "@/components/prototype/frame-data";
 import { categoryIds } from "@/components/prototype/nav";
-import { siteSearchIndex } from "@/components/prototype/site-search";
+import { siteSearchHref } from "@/components/prototype/site-search";
 import { taxonomy } from "@/lib/content/taxonomy";
 
 describe("the frame's catalogue", () => {
@@ -48,7 +48,7 @@ describe("the frame's catalogue", () => {
         const subs = taxonomy(locale).find((entry) => entry.id === category)?.subs ?? [];
         for (const sub of subs) expect(frame.shown(category, sub.id), `${category}/${sub.id}`).toBe(shown(category, sub.id));
       }
-      expect(frame.searchIndex).toEqual(await siteSearchIndex(locale));
+      expect(frame.searchIndexHref).toBe(await siteSearchHref(locale));
     }
   });
 });

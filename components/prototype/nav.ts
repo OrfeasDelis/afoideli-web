@@ -31,6 +31,8 @@ const PATHS = {
   showrooms: "/showrooms",
   categories: "/#categories",
   soon: "/soon",
+  // Wave 8 (BR-02): the search's results page, /search?q=…; its document is served under it (searchIndexHref).
+  search: "/search",
 } as const;
 
 export type PageName = keyof typeof PATHS;
@@ -47,6 +49,14 @@ export function isSoon(href: string): boolean {
 
 /** A path of the prototype, written in Greek, in the page's language. */
 const at = (path: string, locale: Locale): string => localizeHref(path, locale);
+
+/**
+ * The search document's address in a language, named by its version (wave 8, RD-02): /search/index/<version>. A new version
+ * is a new address, so the browser may keep the one it loaded for as long as that version stands.
+ */
+export function searchIndexHref(version: string, locale: Locale): string {
+  return at(`${PATHS.search}/index/${version}`, locale);
+}
 
 /** A showroom's own page, by its id (the record's slug): /showrooms/peristeri. */
 export function showroomHref(id: string, locale: Locale): string {

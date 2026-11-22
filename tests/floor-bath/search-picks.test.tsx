@@ -6,19 +6,28 @@ import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { useState, type ReactElement } from "react";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { SearchPicks, findPicks, nextActive } from "@/components/floor-bath/SearchPicks";
 import { prepareSearchIndex } from "@/components/ds/Search/search-index";
 import { renderClient } from "../behaviour/render-client.tsx";
-import { INDEX } from "./fixtures.ts";
+import { INDEX, stubSearchDocument } from "./fixtures.ts";
 
-afterEach(cleanup);
+const HREF = "/search/index/search-picks-test";
+
+let fetched: ReturnType<typeof stubSearchDocument>;
+beforeEach(() => {
+  fetched = stubSearchDocument(HREF);
+});
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
 
 const LABEL = "Αναζήτηση προϊόντων, συλλογών και brands";
 
-function Field({ onOpen, onEscape }: { readonly onOpen: (name: string) => void; readonly onEscape?: () => void }): ReactElement {
+function Field({ onOpen, onEscape, indexHref = HREF }: { readonly onOpen: (name: string) => void; readonly onEscape?: () => void; readonly indexHref?: string }): ReactElement {
   const [value, setValue] = useState("");
-  return <SearchPicks id="field" value={value} onChange={setValue} onOpen={(entry) => onOpen(entry.name)} onEscape={onEscape} index={INDEX} label={LABEL} placeholder="Προϊόν" />;
+  return <SearchPicks id="field" value={value} onChange={setValue} onOpen={(entry) => onOpen(entry.name)} onEscape={onEscape} indexHref={indexHref} label={LABEL} placeholder="Προϊόν" />;
 }
 
 const field = (): HTMLElement => screen.getByRole("combobox", { name: LABEL });
@@ -43,6 +52,37 @@ describe("matching", () => {
     expect(nextActive(0, "ArrowUp", 2)).toBe(-1);
     expect(nextActive(-1, "ArrowUp", 2)).toBe(-1);
     expect(nextActive(-1, "ArrowDown", 0)).toBe(-1);
+  });
+});
+
+describe("the list's loading (wave 8, RD-02)", () => {
+  it("asks for nothing until the field is used", () => {
+    renderClient(<Field onOpen={vi.fn()} indexHref="/search/index/unused" />);
+    expect(fetched).not.toHaveBeenCalled();
+  });
+
+  it("loads the list from its address when the field is first focused, once for the visit", async () => {
+    const user = userEvent.setup();
+    const href = "/search/index/loaded-once";
+    const fetch = stubSearchDocument(href);
+    renderClient(<Field onOpen={vi.fn()} indexHref={href} />);
+    await user.click(field());
+    await user.type(field(), "fl");
+    expect(await screen.findAllByRole("option")).toHaveLength(2);
+    cleanup();
+    renderClient(<Field onOpen={vi.fn()} indexHref={href} />);
+    await user.type(field(), "fl");
+    expect(screen.getAllByRole("option")).toHaveLength(2);
+    expect(fetch).toHaveBeenCalledTimes(1);
+    expect(fetch).toHaveBeenCalledWith(href, expect.anything());
+  });
+
+  it("offers no picks and announces nothing while the list cannot be loaded", async () => {
+    const user = userEvent.setup();
+    renderClient(<Field onOpen={vi.fn()} indexHref="/search/index/missing" />);
+    await user.type(field(), "fl");
+    expect(screen.queryByRole("listbox")).toBeNull();
+    expect(screen.getByRole("status")).toHaveTextContent("");
   });
 });
 
