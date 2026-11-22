@@ -6,7 +6,7 @@ vi.mock("server-only", () => ({}));
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { siteTranslator } from "@/components/prototype/messages";
-import { compositionHref, isCompositionCollection } from "@/components/prototype/nav";
+import { compositionHref, isCompositionCategory } from "@/components/prototype/compositions";
 import { compositionCaption, doorLine, doorTypeNames, materialsText, photoWidth } from "@/components/prototype/poetica-editorial";
 
 /** Poetica's colour groups as the record writes them, in each language. */
@@ -90,9 +90,10 @@ describe("photoWidth", () => {
 
 describe("the old kitchen addresses", () => {
   it("lead to the composition's place on the collection page", () => {
-    expect(compositionHref("scavolini-poetica-3-1", "el")).toBe("/collections/scavolini-poetica#scavolini-poetica-3-1");
-    expect(compositionHref("scavolini-poetica-3-1", "en")).toBe("/en/collections/scavolini-poetica#scavolini-poetica-3-1");
-    expect(isCompositionCollection("scavolini-poetica")).toBe(true);
-    expect(isCompositionCollection("fantini-nostromo")).toBe(false);
+    expect(compositionHref("scavolini-poetica", "scavolini-poetica-3-1", "el")).toBe("/collections/scavolini-poetica#scavolini-poetica-3-1");
+    expect(compositionHref("scavolini-poetica", "scavolini-poetica-3-1", "en")).toBe("/en/collections/scavolini-poetica#scavolini-poetica-3-1");
+    // Round 17, wave 8 (CN-11): a composition is a product of a category whose family shows compositions (compositions.ts).
+    expect(isCompositionCategory("kitchens")).toBe(true);
+    expect(isCompositionCategory("taps")).toBe(false);
   });
 });

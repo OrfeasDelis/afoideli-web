@@ -24,6 +24,22 @@ const PIERRE_VIVE_DECOR_REDIRECTS = [
   { from: "/en/products/pierre-vive-mosaico-3x3", to: "/en/collections/kronos-pierre-vive" },
 ];
 
+/** The demo collections' and the retired kitchen's old addresses, redirected from this list since round 17, wave 8 (CN-25). */
+const RETIRED_DEMO_REDIRECTS = [
+  ...[
+    ["kore", "kronos-kore"],
+    ["giant", "kronos-giant"],
+    ["crush", "kronos-crush"],
+    ["pierre-vive", "kronos-pierre-vive"],
+    ["sensiterre", "florim-sensiterre"],
+  ].flatMap(([old, record]) => [
+    { from: `/collections/${old}`, to: `/collections/${record}` },
+    { from: `/en/collections/${old}`, to: `/en/collections/${record}` },
+  ]),
+  { from: "/kitchens/kover-kitchen-outdoor", to: "/categories/kitchens" },
+  { from: "/en/kitchens/kover-kitchen-outdoor", to: "/en/categories/kitchens" },
+];
+
 
 const table = redirectTable([
   { from: "/proionta/plakakia/", to: "/categories/tiles" },
@@ -104,6 +120,7 @@ describe("redirectsIn", () => {
       { from: "/collections/decor-walther-accessories", to: "/categories/accessories" },
       { from: "/en/collections/decor-walther-accessories", to: "/en/categories/accessories" },
       ...PIERRE_VIVE_DECOR_REDIRECTS,
+      ...RETIRED_DEMO_REDIRECTS,
     ]);
   });
 });

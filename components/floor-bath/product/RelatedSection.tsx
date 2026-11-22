@@ -6,7 +6,7 @@
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { countLabel } from "@/components/prototype/count-label";
+import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
 import type { ProductView } from "@/lib/content";
 import { CollectionSection } from "../collection/CollectionSection";

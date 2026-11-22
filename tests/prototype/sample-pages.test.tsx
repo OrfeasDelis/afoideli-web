@@ -2,8 +2,9 @@
 // The three sample pages in the review stage (round 17, wave 6): the owner takes Highline, Backwall and Flow off at launch
 // (his answer of 2026-11-22), which the production stage does (tests/prototype/sample-pages-production.test.tsx). Until
 // then, in the review stage he is looking at, they stay as they are: their pages answer in both languages, their cards
-// stand on the furniture and sanitary listings, the search finds them, Home's furniture tile shows Highline's vanity, and
-// the served pages count them; the sitemap stays empty, as every review sitemap is.
+// stand on the furniture and sanitary listings, the search finds them, and the served pages count them; the sitemap stays
+// empty, as every review sitemap is. Since wave 8 (CN-04, CN-07) Home's furniture tile shows a record's photograph, not
+// Highline's vanity.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -103,11 +104,11 @@ describe("the three sample pages in the review stage", () => {
     }
   });
 
-  it("shows Highline's vanity as the furniture's photograph on Home", async () => {
+  it("lends Home no photograph: the furniture's tile shows a record's photograph since wave 8 (CN-04, CN-07)", async () => {
     for (const locale of LOCALES) {
-      const photo = demoCategoryPhoto("furniture", locale);
-      expect(photo).not.toBeUndefined();
-      expect((await categoryEntries(locale)).find((entry) => entry.id === "furniture")?.image).toEqual(photo);
+      const image = (await categoryEntries(locale)).find((entry) => entry.id === "furniture")?.image;
+      expect(image?.src.startsWith("/media/"), locale).toBe(true);
+      expect(image).not.toEqual(demoCategoryPhoto("furniture", locale));
     }
   });
 

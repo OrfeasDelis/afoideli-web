@@ -8,7 +8,7 @@ import { ModelCard } from "@/components/ds/ModelCard";
 import { unitOf } from "@/components/site/i18n";
 import { getCollection, listCollections, listProducts, type CollectionView, type ProductCard } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
-import { countLabel } from "./count-label";
+import { countLabel } from "@/components/site/count-label";
 import { demoCollections, demoModels } from "./demo-catalogue";
 import { siteTranslator } from "./messages";
 import { category as taxonomyCategory } from "@/lib/content/taxonomy";
@@ -88,8 +88,11 @@ function recordProductCard(card: ProductCard, locale: Locale, href: string): Rea
   });
 }
 
-/** A category's served product records, each with its documented finishes, as a listing takes them. */
-const recordProducts = cache(async (category: string, locale: Locale): Promise<readonly ListedProduct[]> =>
+/**
+ * A category's served product records, each with its documented finishes, as a listing takes them: the records alone, as a
+ * record's own page lists them (a brand page, round 17, wave 8: RD-06, CN-07), without the demo's samples.
+ */
+export const recordProducts = cache(async (category: string, locale: Locale): Promise<readonly ListedProduct[]> =>
   (await listProducts(locale, { category, finishes: true })).items.map((card) => ({
     id: card.id,
     name: card.name,

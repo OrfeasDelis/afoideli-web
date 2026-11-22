@@ -54,5 +54,53 @@
   {
     "from": "/en/products/pierre-vive-mosaico-3x3",
     "to": "/en/collections/kronos-pierre-vive"
+  },
+  {
+    "from": "/collections/kore",
+    "to": "/collections/kronos-kore"
+  },
+  {
+    "from": "/en/collections/kore",
+    "to": "/en/collections/kronos-kore"
+  },
+  {
+    "from": "/collections/giant",
+    "to": "/collections/kronos-giant"
+  },
+  {
+    "from": "/en/collections/giant",
+    "to": "/en/collections/kronos-giant"
+  },
+  {
+    "from": "/collections/crush",
+    "to": "/collections/kronos-crush"
+  },
+  {
+    "from": "/en/collections/crush",
+    "to": "/en/collections/kronos-crush"
+  },
+  {
+    "from": "/collections/pierre-vive",
+    "to": "/collections/kronos-pierre-vive"
+  },
+  {
+    "from": "/en/collections/pierre-vive",
+    "to": "/en/collections/kronos-pierre-vive"
+  },
+  {
+    "from": "/collections/sensiterre",
+    "to": "/collections/florim-sensiterre"
+  },
+  {
+    "from": "/en/collections/sensiterre",
+    "to": "/en/collections/florim-sensiterre"
+  },
+  {
+    "from": "/kitchens/kover-kitchen-outdoor",
+    "to": "/categories/kitchens"
+  },
+  {
+    "from": "/en/kitchens/kover-kitchen-outdoor",
+    "to": "/en/categories/kitchens"
   }
 ]

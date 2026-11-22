@@ -9,7 +9,7 @@
 // list of the codes the charts print.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { countLabel } from "@/components/prototype/count-label";
+import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
 import type { ChartView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";

@@ -8,7 +8,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Media, SIZES_FULL, SIZES_HALF } from "@/components/ds/Media";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { countLabel } from "@/components/prototype/count-label";
+import { countLabel } from "@/components/site/count-label";
 import { compositionCaption, doorLine, photoWidth } from "@/components/prototype/poetica-editorial";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";

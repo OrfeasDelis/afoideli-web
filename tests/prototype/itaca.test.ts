@@ -1,11 +1,10 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, test } from "vitest";
-import { itacaData } from "@/components/prototype/configurator/itaca-data";
+import { ITACA_PATH, itacaData } from "@/components/prototype/configurator/itaca-data";
 import {
   chooseItaca,
   exactItaca,
-  ITACA_PATH,
   itacaHref,
   itacaSteps,
   itacaSummary,

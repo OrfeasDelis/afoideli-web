@@ -4,12 +4,10 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { ITACA_PATH } from "@/components/prototype/configurator/itaca";
 import { ItacaConfigurator } from "@/components/prototype/configurator/ItacaConfigurator";
-import { itacaData } from "@/components/prototype/configurator/itaca-data";
-import { OCTO_PATH } from "@/components/prototype/configurator/octo-x";
+import { ITACA_PATH, itacaData } from "@/components/prototype/configurator/itaca-data";
 import { OctoXConfigurator } from "@/components/prototype/configurator/OctoXConfigurator";
-import { octoXData } from "@/components/prototype/configurator/octo-x-data";
+import { OCTO_PATH, octoXData } from "@/components/prototype/configurator/octo-x-data";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 /** The selection bar watches the steps with an IntersectionObserver, which jsdom lacks. */

@@ -22,10 +22,6 @@ const PATHS = {
   brands: "/brands",
   collections: "/collections",
   credits: "/credits",
-  octoX: "/products/zucchetti-octo-x",
-  itaca: "/collections/ceramica-cielo-itaca",
-  nostromo: "/collections/fantini-nostromo",
-  poetica: "/collections/scavolini-poetica",
   contact: "/contact",
   enquiry: "/contact#enquiry",
   showrooms: "/showrooms",
@@ -54,51 +50,12 @@ export function showroomHref(id: string, locale: Locale): string {
 }
 
 /**
- * The demo collections that are now content records made by the digest step (round 13, task D), by their demo id: the
- * record's slug. Their one page is the record's; the old address leads there.
+ * A collection's page: /collections/<slug>. The addresses of the demo collections that became records (Kore, Giant,
+ * Crush, Pierre Vive, SensiTerre) are redirected to their records' pages by content/site/redirects.json, with every other
+ * old address of the site, before any route (round 17, wave 8, CN-25).
  */
-export const DEMO_COLLECTIONS_NOW_RECORDS: Readonly<Record<string, string>> = {
-  kore: "kronos-kore",
-  giant: "kronos-giant",
-  crush: "kronos-crush",
-  "pierre-vive": "kronos-pierre-vive",
-  sensiterre: "florim-sensiterre",
-};
-
-/**
- * The collection addresses whose one canonical page stands elsewhere (CLAUDE.md: one canonical page per collection): Kore,
- * Giant and Crush, once demo pages, are their records' pages. Their /collections/<slug> address leads there with a
- * permanent redirect. Octo X's collection address is its record's own page again since the round 15 review (the user's
- * reference for the faucets page is Octo X's collection page); its configurator's product page, pageHref("octoX"), is
- * served as before. The Greek addresses; collectionElsewhere gives them in a language.
- */
-export const COLLECTION_PAGES_ELSEWHERE: Readonly<Record<string, string>> = Object.fromEntries(
-  Object.entries(DEMO_COLLECTIONS_NOW_RECORDS).map(([id, slug]) => [id, `/collections/${slug}`]),
-);
-
-/**
- * Where a slug's page stands when it is not the collection template, in the page's language, or undefined. Own entries
- * only: the slug comes from the address, and a name every object has (toString, constructor) is no entry.
- */
-export function collectionElsewhere(slug: string, locale: Locale): string | undefined {
-  return Object.hasOwn(COLLECTION_PAGES_ELSEWHERE, slug) ? at(COLLECTION_PAGES_ELSEWHERE[slug] ?? "", locale) : undefined;
-}
-
-/** A collection's page: /collections/<slug>, or the page that stands for it. */
 export function collectionPageHref(slug: string, locale: Locale): string {
-  return collectionElsewhere(slug, locale) ?? at(`/collections/${slug}`, locale);
-}
-
-/** The record collections whose products are kitchen compositions: they have no page of their own, the collection page shows them. */
-const COMPOSITION_COLLECTION_IDS: readonly string[] = ["scavolini-poetica"];
-
-export function isCompositionCollection(slug: string): boolean {
-  return COMPOSITION_COLLECTION_IDS.includes(slug);
-}
-
-/** A composition's place on its collection page: its photograph carries the composition's slug as its id. */
-export function compositionHref(slug: string, locale: Locale): string {
-  return at(`${PATHS.poetica}#${slug}`, locale);
+  return at(`/collections/${slug}`, locale);
 }
 
 // ---------------------------------------------------------------- the categories (content/taxonomy/categories.json)
@@ -274,9 +231,10 @@ export function productsPanelColumns(locale: Locale, shown: SubShown = EVERY_SUB
 }
 
 /**
- * Whether a collection a record names has a page of the collection template: every demo collection and every served
- * collection record does (the route serves them all), except those whose page stands elsewhere.
+ * Whether a collection a record names has a page of the collection template: every served collection record does (the
+ * route serves them all). Since the old addresses whose page stood elsewhere moved to content/site/redirects.json (round
+ * 17, wave 8, CN-25), no record's slug is one of them; the answer is kept for its callers until the cleanup's second phase.
  */
 export function hasCollectionPage(slug: string): boolean {
-  return COLLECTION_PAGES_ELSEWHERE[slug] === undefined;
+  return slug !== "";
 }

@@ -33,7 +33,6 @@ vi.mock("@/lib/content/sources/json", async () => {
 });
 
 import CollectionRoute, { generateMetadata, generateStaticParams } from "@/app/[locale]/(site)/collections/[collection]/page";
-import { collectionElsewhere } from "@/components/prototype/collection-pages";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
@@ -56,12 +55,6 @@ describe("the collection route", () => {
       "brand-a-collection-1",
       "brand-b-collection-1",
       "brand-b-new-collection",
-      // The addresses whose page stands elsewhere are built too, so that each answers with its redirect.
-      "kore",
-      "giant",
-      "crush",
-      "pierre-vive",
-      "sensiterre",
     ]);
   });
 
@@ -95,19 +88,8 @@ describe("the collection route", () => {
     expect(container.querySelector(".fb-tile-opener__media")).toBeNull();
   });
 
-  it.each([
-    ["kore", "/collections/kronos-kore"],
-    ["giant", "/collections/kronos-giant"],
-    ["crush", "/collections/kronos-crush"],
-    ["pierre-vive", "/collections/kronos-pierre-vive"],
-    ["sensiterre", "/collections/florim-sensiterre"],
-  ])("leads the old demo address /collections/%s to its record's page, %s", async (old, address) => {
-    await expect(CollectionRoute(params(old))).rejects.toThrow(`NEXT_REDIRECT;${address}`);
-  });
-
-  it("leads the old demo address under /en to its record's English page (round 17)", async () => {
-    await expect(CollectionRoute({ params: Promise.resolve({ locale: "en", collection: "kore" }) })).rejects.toThrow("NEXT_REDIRECT;/en/collections/kronos-kore");
-  });
+  // The old demo addresses (/collections/kore and the others) lead to their records' pages through content/site/
+  // redirects.json, before any route (round 17, wave 8, CN-25: tests/prototype/retired-addresses.test.ts).
 
   it("answers Not found for a slug that names no served collection", async () => {
     await expect(CollectionRoute(params("no-such-collection"))).rejects.toThrow(/404/);
@@ -117,14 +99,6 @@ describe("the collection route", () => {
   // enforces dynamicParams = false only for routes it prerendered: an unlisted slug reaches the page, whose lookups must
   // not read a property every object has (it led /collections/toString to a redirect to "function toString() …").
   it.each(["toString", "constructor", "__proto__", "hasOwnProperty", "valueOf"])("answers Not found for the slug %s, a name every object has", async (slug) => {
-    expect(collectionElsewhere(slug, "el")).toBeUndefined();
-    expect(collectionElsewhere(slug, "en")).toBeUndefined();
     await expect(CollectionRoute(params(slug))).rejects.toThrow(/404/);
-  });
-
-  it("leads only the old demo addresses elsewhere: Octo X's collection address is its record's own page (round 15 review)", () => {
-    expect(collectionElsewhere("zucchetti-octo-x", "el")).toBeUndefined();
-    expect(["kore", "giant", "crush"].map((slug) => collectionElsewhere(slug, "el"))).toEqual(["/collections/kronos-kore", "/collections/kronos-giant", "/collections/kronos-crush"]);
-    expect(["kore", "giant", "crush"].map((slug) => collectionElsewhere(slug, "en"))).toEqual(["/en/collections/kronos-kore", "/en/collections/kronos-giant", "/en/collections/kronos-crush"]);
   });
 });

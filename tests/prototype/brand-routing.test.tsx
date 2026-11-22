@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
-// /brands/<slug> (round 18): the route serves a page for every brand record the content layer serves, beside the demo
-// dataset's two, so a brand an importer or the agent API writes has its page with no code; a record's kicker links to
+// /brands/<slug> (round 18): the route serves a page for every brand record the content layer serves (beside the demo
+// dataset's two until round 17, wave 8, when their records' pages replaced them), so a brand an importer or the agent API
+// writes has its page with no code; a record's kicker links to
 // it, and the Brands index lists it once one of its collections is listed. Before, four brand slugs were named in code
 // and any other brand record answered Not found. The content layer reads the test fixtures plus one new collection
 // through the memory adapter, as tests/prototype/collection-routing.test.tsx does. Merged into round 17, whose route and
@@ -34,6 +35,7 @@ vi.mock("@/lib/content/sources/json", async () => {
 
 import BrandRoute, { generateMetadata, generateStaticParams } from "@/app/[locale]/(site)/brands/[brand]/page";
 import CollectionRoute from "@/app/[locale]/(site)/collections/[collection]/page";
+import { listSlugs } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 /** The section nav watches the sections with an IntersectionObserver, which jsdom lacks. */
@@ -55,10 +57,11 @@ async function resolved(page: ReactElement): Promise<ReactElement> {
 }
 
 describe("the brand route", () => {
-  it("builds a page for the demo's two brands and for every brand record, each once", async () => {
+  it("builds a page for every brand record, each once, and for nothing else: no demo brand since round 17, wave 8", async () => {
     const slugs = (await generateStaticParams()).map((entry) => entry.brand);
 
-    expect(slugs.slice(0, 2)).toEqual(["kronos", "florim"]);
+    // RD-06, CN-07: the demo dataset's two brands have no page of their own any longer; their records' pages stand.
+    expect([...slugs].sort()).toEqual([...(await listSlugs("brand"))].sort());
     expect(slugs).toContain("brand-a");
     expect(slugs).toContain("brand-b");
     expect(new Set(slugs).size).toBe(slugs.length);

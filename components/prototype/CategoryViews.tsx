@@ -19,12 +19,12 @@ import { unitOf } from "@/components/site/i18n";
 import { getSite, type CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { category as taxonomyCategory } from "@/lib/content/taxonomy";
-import { categoryEntries, photoCredit } from "./categories";
+import { categoryEntries, entryPhotoCredit } from "./categories";
 import { categoryCollections, subShown } from "./catalogue-records";
 import { facetsFrom, valuesFrom, type ItemOptions } from "./listing-facets";
 import { siteTranslator } from "./messages";
 import { categoryHref, categoryLabel, hasSubPages, labelInSentence, pageHref, sanitarySubHref, sanitarySubs, subCategoryHref, subCategoryLabel, tileSubHref, type SanitarySub, type SubShown } from "./nav";
-import { ProductListing, productCount } from "./ProductListing";
+import { LooseProducts, looseProducts, ProductListing, productCount } from "./ProductListing";
 import { SiteAssist } from "./SiteAssist";
 import { categoryTrail, countLabel, homeTrail } from "./trails";
 
@@ -224,29 +224,36 @@ function SubTabs({ id, current, locale, shown }: { readonly id: string; readonly
 
 /**
  * A category with no view of its own (round 17): its collection records as cards, read from the records so that a new
- * record joins its page with no code, as the kitchens' page lists Poetica; none, and it is EmptyCategoryView. A category
- * whose sub-categories have pages (Φυσικά υλικά) opens on their tabs, and a sub-category's page lists its own collections
- * under its category's name, the trail leading back to the category.
+ * record joins its page with no code, as the kitchens' page lists Poetica, then the products of the category that belong
+ * to no collection, which no collection page lists (wave 8, BR-06); neither, and it is EmptyCategoryView. A category whose
+ * sub-categories have pages (Φυσικά υλικά) opens on their tabs, and a sub-category's page lists its own collections under
+ * its category's name, the trail leading back to the category.
  */
 export async function RecordsCategoryView({ id, sub, locale }: { readonly id: string; readonly sub?: string; readonly locale: Locale }): Promise<ReactElement> {
   const collections = await categoryCollections(id, locale, sub);
-  if (sub === undefined && collections.length === 0) return EmptyCategoryView({ id, locale });
+  const loose = sub === undefined ? await LooseProducts({ category: id, locale }) : null;
+  if (sub === undefined && collections.length === 0 && loose === null) return EmptyCategoryView({ id, locale });
   const common = siteTranslator(locale, "site.common");
+  const units = siteTranslator(locale, "site.units");
   const grid = <div className="ad-grid ad-grid--collections">{collections.map(({ card }, index) => card(index < 3))}</div>;
+  const listed = hasSubPages(id) ? (
+    <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
+      <SubTabs id={id} current={sub ?? "all"} locale={locale} shown={await subShown(locale)} />
+      {grid}
+    </div>
+  ) : (
+    grid
+  );
+  const kicker = collections.length === 0 && loose !== null ? countLabel((await looseProducts(id, locale)).length, unitOf(units, "products")) : countLabel(collections.length, unitOf(units, "collections"));
   return (
-    <Page
-      locale={locale}
-      title={categoryLabel(id, locale)}
-      kicker={countLabel(collections.length, unitOf(siteTranslator(locale, "site.units"), "collections"))}
-      {...(sub === undefined ? {} : { trail: categoryTrail(id, locale, common), current: subCategoryLabel(id, sub, locale) ?? sub })}
-    >
-      {hasSubPages(id) ? (
-        <div className="ad-stack" style={{ gap: "var(--space-6)" }}>
-          <SubTabs id={id} current={sub ?? "all"} locale={locale} shown={await subShown(locale)} />
-          {grid}
-        </div>
+    <Page locale={locale} title={categoryLabel(id, locale)} kicker={kicker} {...(sub === undefined ? {} : { trail: categoryTrail(id, locale, common), current: subCategoryLabel(id, sub, locale) ?? sub })}>
+      {loose === null ? (
+        listed
       ) : (
-        grid
+        <div className="site-listing">
+          {collections.length === 0 ? null : listed}
+          {loose}
+        </div>
       )}
     </Page>
   );
@@ -267,7 +274,7 @@ export async function EmptyCategoryView({ id, locale }: { readonly id: string; r
   const common = siteTranslator(locale, "site.common");
   const entries = await categoryEntries(locale);
   const entry = entries.find((candidate) => candidate.id === id);
-  const credit = photoCredit(id);
+  const credit = entryPhotoCredit(entry);
   const label = categoryLabel(id, locale);
   return (
     <Page

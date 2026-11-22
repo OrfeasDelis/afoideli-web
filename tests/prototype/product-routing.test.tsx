@@ -34,8 +34,9 @@ vi.mock("@/lib/content/sources/json", async () => {
   const files = contentFiles();
   const taxonomy = files["taxonomy/categories.json"] as readonly unknown[];
   const template = files["products/brand-a-product-2.json"] as Readonly<Record<string, unknown>>;
-  // A kitchen composition, as the importer writes Poetica's: a product record of the kitchens category.
-  const kitchen = { ...template, id: "brand-b-kitchen-1", slug: "brand-b-kitchen-1", brand: "brand-b", category: "kitchens" };
+  // A kitchen composition, as the importer writes Poetica's: a product record of the kitchens category, inside a collection
+  // (round 17, wave 8, CN-11: its place is on its own collection's page).
+  const kitchen = { ...template, id: "brand-b-kitchen-1", slug: "brand-b-kitchen-1", brand: "brand-b", category: "kitchens", collection: "brand-b-collection-1" };
   const withKitchens = withFile(files, "taxonomy/categories.json", [...taxonomy, { id: "kitchens", label: { el: "Κουζίνες", en: "Kitchens" }, subs: [] }]);
   // Octo X's configurator page stands on its collection record (round 17: none while the record is not served).
   const collection = files["collections/brand-a-collection-1.json"] as Readonly<Record<string, unknown>>;
@@ -119,7 +120,7 @@ describe("the product route", () => {
   });
 
   it("leads a kitchen composition to its place on its collection page, with a permanent redirect", async () => {
-    await expect(ProductRoute(params("brand-b-kitchen-1"))).rejects.toThrow(/^NEXT_REDIRECT;permanent;\/collections\/scavolini-poetica#brand-b-kitchen-1$/u);
+    await expect(ProductRoute(params("brand-b-kitchen-1"))).rejects.toThrow(/^NEXT_REDIRECT;permanent;\/collections\/brand-b-collection-1#brand-b-kitchen-1$/u);
   });
 });
 

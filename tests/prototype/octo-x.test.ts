@@ -1,8 +1,8 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, test } from "vitest";
-import { octoXData } from "@/components/prototype/configurator/octo-x-data";
-import { chooseOcto, exactOcto, OCTO_PATH, octoHref, octoSteps, octoSummary, resolveOcto } from "@/components/prototype/configurator/octo-x";
+import { OCTO_PATH, octoXData } from "@/components/prototype/configurator/octo-x-data";
+import { chooseOcto, exactOcto, octoHref, octoSteps, octoSummary, resolveOcto } from "@/components/prototype/configurator/octo-x";
 import { siteTranslator } from "@/components/prototype/messages";
 
 const data = octoXData("el");

@@ -30,7 +30,7 @@ export function categoryTrail(id: string, locale: Locale, t: TrailWords): Trail 
 }
 
 /** «3 συλλογές»: a real count with its unit (count-label.ts, which imports nothing, so client components can use it). */
-export { countLabel } from "./count-label";
+export { countLabel } from "@/components/site/count-label";
 
 /** Home, the category page, then any ancestors between it and the page: the trail of a collection or product page. */
 export function detailTrail(locale: Locale, t: TrailWords, category: { readonly href: string; readonly label: string }, ...between: Trail): Trail {

@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// Round 12, task 3: every category's photograph comes from a real collection. The seven categories without records show a
+// Round 12, task 3: every category's photograph comes from a real collection. A category without records shows a
 // photograph from the brand's own site (components/prototype/category-credits.json: brand, collection, page, image address, rights
-// "review", a file that exists at its recorded size); the five the data covers show a photograph read from the records,
-// with the alternative text the data gives; the brand lines and the brand list carry the brands the user named on
-// 2026-11-14; the empty category page credits the brand and the collection and links the source.
+// "review", a file that exists at its recorded size); since round 17, wave 8 (CN-04), a category with records shows its own
+// first record's photograph, with the alternative text the record gives; the brand list carries the brands the user named
+// on 2026-11-14; the empty category page credits the brand and the collection and links the source.
 import "@testing-library/jest-dom/vitest";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -12,19 +12,18 @@ import type { ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { demoImage } from "@/components/ds-preview/demo/assets";
-import { demo, localize } from "@/components/ds-preview/demo/data";
+import type { ImageView } from "@/components/ds/types";
 import { BRANDS } from "@/components/prototype/brands";
 import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
+import { cataloguePresence, holds } from "@/components/prototype/catalogue-records";
 import { categoryEntries, photoCredit } from "@/components/prototype/categories";
 import { EmptyCategoryView } from "@/components/prototype/CategoryViews";
-import { getCollection, getProduct, listCollections } from "@/lib/content";
+import { getCollection, listCollections, listProducts } from "@/lib/content";
 import credits from "@/components/prototype/category-credits.json";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
 
-const NEW_FAMILIES: readonly string[] = ["natural-materials", "wall-panels"];
 // Wave 6: Terrazzo is no longer an entry of its own (terrazzo moved under Natural materials, whose record shows the same
 // Matheria still), so its brand photograph left credits.json and public/categories.
 const WEB_IDS = ["mirrors", "enclosures", "radiators", "shading", "wellness", "parquet"] as const;
@@ -35,6 +34,14 @@ const ALT = {
   shading: "Κεραμικά στοιχεία celosía Medes της Ceràmica Ferrés σε κόκκινο και ανοιχτό πηλό, σε γκρι φόντο",
   wellness: "Σάουνα και χαμάμ Yoku SH της Effe: ξύλινη καμπίνα με γυάλινη πρόσοψη",
   parquet: "Ξύλινο δάπεδο Foyles της Original Parquet, με γυάλινη καράφα και ποτήρι",
+} as const;
+const ALT_EN = {
+  mirrors: "Antonio Lupi Circus round mirror with lighting around its edge, behind a floor-standing washbasin",
+  enclosures: "Inda Indissima Walk In shower screen in clear glass, in a shower clad in a terrazzo look",
+  radiators: "Tubes Terre vertical radiator in a terracotta shade, on a sand-coloured wall",
+  shading: "Ceràmica Ferrés Medes ceramic celosía blocks in red and light clay, on a grey ground",
+  wellness: "Effe Yoku SH sauna and hammam: a timber cabin with a glass front",
+  parquet: "Original Parquet Foyles wooden floor, with a glass carafe and a glass",
 } as const;
 const POSITION = { mirrors: "50% 50%", enclosures: "60% 50%", radiators: "60% 42%", shading: "45% 50%", wellness: "55% 60%", parquet: "35% 35%" } as const;
 
@@ -77,70 +84,60 @@ describe("credits.json", () => {
   });
 });
 
+/** The categories the catalogue lists anything in at this stage, as Home orders and links its tiles (read once). */
+let heldIds: Promise<ReadonlySet<string>> | null = null;
+async function holdsSomething(id: string): Promise<boolean> {
+  heldIds ??= cataloguePresence("el").then((presence) => new Set([...presence.keys()].filter((key) => holds(presence.get(key)))));
+  return (await heldIds).has(id);
+}
+
+/**
+ * The photograph a category with records shows, read from the listings as a visitor sees them (wave 8, CN-04): the card of
+ * its first collection in the Greek listing's order that has a photograph, else the card of its first such product, the
+ * same record in both languages; null when none has one.
+ */
+async function firstRecordPhotograph(id: string, locale: "el" | "en"): Promise<ImageView> {
+  const collection = (await listCollections("el", { category: id })).items.find((card) => card.image !== null);
+  if (collection !== undefined) return (await getCollection(locale, collection.slug))?.media.card ?? null;
+  const product = (await listProducts("el", { category: id })).items.find((card) => card.image !== null);
+  return product === undefined ? null : ((await listProducts(locale, { category: id })).items.find((card) => card.slug === product.slug)?.image ?? null);
+}
+
 describe("categoryEntries", () => {
-  // Wave 5: the owner's two new families take their first record's card photograph, as Αξεσουάρ does; until their records
-  // are digested (after the download) they show the system's placeholder, never a borrowed photograph.
-  it("gives the twelve earlier categories an image, and the two new families their records' or the placeholder", async () => {
-    const entries = await categoryEntries("el");
-    expect(entries).toHaveLength(14);
-    for (const entry of entries.filter((candidate) => !NEW_FAMILIES.includes(candidate.id))) expect(entry.image, entry.id).not.toBeNull();
-    for (const id of NEW_FAMILIES) {
-      const card = (await listCollections("el", { category: id })).items[0];
-      const expected = card === undefined ? null : ((await getCollection("el", card.slug))?.media.card ?? null);
-      expect(entries.find((candidate) => candidate.id === id)?.image, id).toEqual(expected);
+  // Wave 8 (CN-04, the owner's answer of 2026-11-22): a category that holds records shows its own first record's photograph,
+  // and the round 12 photograph only where the category is empty. No tile shows a photograph of the design system's demo.
+  it("shows a category that holds records with its first record's photograph, in both languages", async () => {
+    for (const locale of ["el", "en"] as const) {
+      const entries = await categoryEntries(locale);
+      expect(entries).toHaveLength(14);
+      for (const entry of entries) {
+        if (!(await holdsSomething(entry.id))) continue;
+        expect(entry.image, `${entry.id} ${locale}`).toEqual(await firstRecordPhotograph(entry.id, locale));
+        expect(entry.image, `${entry.id} ${locale}`).not.toBeNull();
+      }
     }
-  });
+  }, 30_000);
 
-  it("shows the six brand photographs with their alternative text and crop position", async () => {
+  it("shows a category that holds nothing with its round 12 photograph, its alternative text and crop position", async () => {
     const entries = await categoryEntries("el");
-    for (const id of WEB_IDS) {
-      const entry = entries.find((candidate) => candidate.id === id);
+    const empty = entries.filter((entry) => WEB_IDS.some((id) => id === entry.id));
+    for (const entry of empty) {
+      if (await holdsSomething(entry.id)) continue;
+      const id = entry.id as (typeof WEB_IDS)[number];
       const credit = credits.find((candidate) => candidate.id === id);
-      expect(entry?.image, id).toEqual({ src: `/categories/${credit?.file}`, width: credit?.width, height: credit?.height, alt: ALT[id], position: POSITION[id] });
+      expect(entry.image, id).toEqual({ src: `/categories/${credit?.file}`, width: credit?.width, height: credit?.height, alt: ALT[id], position: POSITION[id] });
     }
+    expect(entries.some((entry) => entry.image?.src.startsWith("/categories/") === true)).toBe(true);
   });
 
-  it("takes tiles from SensiTerre's configurations, with the data's own alternative text", async () => {
-    const configurations = demo.collections.find((entry) => entry.id === "sensiterre")?.media.configurations;
-    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "tiles");
-    expect(configurations).toBeDefined();
-    expect(entry?.image).toMatchObject({ src: demoImage(configurations?.src ?? "", "")?.src, alt: localize(configurations?.alt ?? { el: "", en: "" }, "el") });
-  });
-
-  it("takes sanitary from the first gallery photograph of the round freestanding washbasin", async () => {
-    const product = await getProduct("el", "ceramica-cielo-itaca-round-freestanding-washbasin");
-    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "sanitary");
-    expect(product?.gallery[0]).not.toBeNull();
-    expect(entry?.image).toMatchObject({ src: product?.gallery[0]?.src, alt: product?.gallery[0]?.alt });
-  });
-
-  it("takes taps from the Fantini Nostromo card image", async () => {
-    const collection = await getCollection("el", "fantini-nostromo");
-    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "taps");
-    expect(collection?.media.card).not.toBeNull();
-    expect(entry?.image).toMatchObject({ src: collection?.media.card?.src, alt: collection?.media.card?.alt });
-  });
-
-  it("takes furniture from Highline's gallery photograph at index 3, the vanity with open shelves", async () => {
-    const highline = demo.models.find((entry) => entry.id === "highline" && "gallery" in entry);
-    const photo = highline !== undefined && "gallery" in highline ? highline.gallery?.[3] : undefined;
-    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "furniture");
-    expect(photo?.alt.el).toBe("Μετωπική όψη με ανοιχτά ράφια");
-    expect(entry?.image).toMatchObject({ src: demoImage(photo?.src ?? "", "")?.src, alt: "Μετωπική όψη με ανοιχτά ράφια" });
-  });
-
-  it("takes accessories, which has no brand photograph, from the card of its first collection record", async () => {
-    const collection = await getCollection("el", "decor-walther-brownie");
-    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "accessories");
-    expect(collection?.media.card).not.toBeNull();
-    expect(entry?.image).toMatchObject({ src: collection?.media.card?.src, alt: collection?.media.card?.alt });
-  });
-
-  it("takes kitchens from the first gallery photograph of Poetica 6", async () => {
-    const product = await getProduct("el", "scavolini-poetica-6");
-    const entry = (await categoryEntries("el")).find((candidate) => candidate.id === "kitchens");
-    expect(product?.gallery[0]).not.toBeNull();
-    expect(entry?.image).toMatchObject({ src: product?.gallery[0]?.src, alt: product?.gallery[0]?.alt });
+  it("shows no photograph of the design system's demo and no round 12 photograph where a category holds records", async () => {
+    for (const locale of ["el", "en"] as const) {
+      for (const entry of await categoryEntries(locale)) {
+        const src = entry.image?.src ?? "";
+        expect(src === "" || src.startsWith("/media/") || src.startsWith("/categories/"), `${entry.id}: ${src}`).toBe(true);
+        if (await holdsSomething(entry.id)) expect(src.startsWith("/categories/"), `${entry.id}: ${src}`).toBe(false);
+      }
+    }
   });
 });
 
@@ -180,21 +177,42 @@ async function renderEmpty(id: string, locale: "el" | "en" = "el"): Promise<Retu
   return renderClient(await frame(element.props), { locale });
 }
 
+/** The categories of credits.json that hold nothing at this stage, and those that hold records. */
+async function creditedCategories(): Promise<{ readonly empty: readonly (typeof WEB_IDS)[number][]; readonly held: readonly (typeof WEB_IDS)[number][] }> {
+  const holding = await Promise.all(WEB_IDS.map(async (id) => ({ id, held: await holdsSomething(id) })));
+  return { empty: holding.filter((entry) => !entry.held).map((entry) => entry.id), held: holding.filter((entry) => entry.held).map((entry) => entry.id) };
+}
+
 describe("the empty category page's credit", () => {
   it("reads «Φωτογραφία: brand, collection · Πηγή», the source opening outside the site", async () => {
-    await renderEmpty("radiators");
+    const [id] = (await creditedCategories()).empty;
+    const credit = credits.find((entry) => entry.id === id);
+    expect(credit).toBeDefined();
+    await renderEmpty(id ?? "");
     const caption = screen.getByText(/Φωτογραφία:/);
-    expect(caption).toHaveTextContent("Φωτογραφία: Tubes, Terre · Πηγή");
+    expect(caption).toHaveTextContent(`Φωτογραφία: ${credit?.brand}, ${credit?.collection} · Πηγή`);
     const link = screen.getByRole("link", { name: "Πηγή" });
-    expect(link).toHaveAttribute("href", "https://www.tubesradiatori.com/en/products/terre/");
+    expect(link).toHaveAttribute("href", credit?.sourceUrl);
     expect(link).toHaveAttribute("target", "_blank");
     expect(link).toHaveAttribute("rel", "noopener");
   });
 
-  it("shows the photograph's alternative text and the brand line", async () => {
-    const { container } = await renderEmpty("mirrors");
-    expect(screen.getAllByAltText(ALT.mirrors).length).toBeGreaterThan(0);
-    expect(container).toHaveTextContent("Antonio Lupi");
+  it("shows the photograph's alternative text and the category's brand line", async () => {
+    const [id = "mirrors"] = (await creditedCategories()).empty;
+    const { container } = await renderEmpty(id);
+    expect(screen.getAllByAltText(ALT[id]).length).toBeGreaterThan(0);
+    const line = (await categoryEntries("el")).find((entry) => entry.id === id)?.line ?? "";
+    if (line !== "") expect(container).toHaveTextContent(line);
+  });
+
+  it("credits no round 12 photograph where the category's photograph is a record's (wave 8)", async () => {
+    const { held } = await creditedCategories();
+    expect(held.length).toBeGreaterThan(0);
+    for (const id of held) {
+      await renderEmpty(id);
+      expect(screen.queryByText(/Φωτογραφία:/), id).toBeNull();
+      cleanup();
+    }
   });
 });
 
@@ -206,12 +224,14 @@ describe("in English (round 17)", () => {
       expect(entry.href === "/en" || entry.href.startsWith("/en/"), entry.id).toBe(true);
       expect(entry.image?.alt ?? "", entry.id).not.toMatch(/\p{Script=Greek}/u);
     }
-    expect(entries.find((entry) => entry.id === "radiators")?.image?.alt).toBe("Tubes Terre vertical radiator in a terracotta shade, on a sand-coloured wall");
+    for (const id of (await creditedCategories()).empty) expect(entries.find((entry) => entry.id === id)?.image?.alt, id).toBe(ALT_EN[id]);
   });
 
   it("credits the photograph in English on the empty category page", async () => {
-    await renderEmpty("radiators", "en");
-    expect(screen.getByText(/Photograph:/)).toHaveTextContent("Photograph: Tubes, Terre · Source");
-    expect(screen.getByRole("link", { name: "Source" })).toHaveAttribute("href", "https://www.tubesradiatori.com/en/products/terre/");
+    const [id] = (await creditedCategories()).empty;
+    const credit = credits.find((entry) => entry.id === id);
+    await renderEmpty(id ?? "", "en");
+    expect(screen.getByText(/Photograph:/)).toHaveTextContent(`Photograph: ${credit?.brand}, ${credit?.collection} · Source`);
+    expect(screen.getByRole("link", { name: "Source" })).toHaveAttribute("href", credit?.sourceUrl);
   });
 });

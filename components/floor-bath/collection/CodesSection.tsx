@@ -9,7 +9,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Notice } from "@/components/ds/Feedback";
 import { Media } from "@/components/ds/Media";
-import { countLabel } from "@/components/prototype/count-label";
+import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
 import type { CodeListView } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";

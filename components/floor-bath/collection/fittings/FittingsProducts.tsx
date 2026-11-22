@@ -18,7 +18,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { cx } from "@/components/ds/html";
 import { ModelCard } from "@/components/ds/ModelCard";
-import { countLabel } from "@/components/prototype/count-label";
+import { countLabel } from "@/components/site/count-label";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { byPicture, ProductLines } from "../shared/ProductLines";

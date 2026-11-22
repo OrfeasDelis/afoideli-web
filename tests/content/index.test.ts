@@ -29,6 +29,8 @@ const FUNCTIONS = [
   "getCollection",
   "listProducts",
   "getProduct",
+  // Round 17, wave 8 (CN-04): the photograph a category stands for, which reads the records' rights.
+  "getCategoryPhotograph",
   "listShowrooms",
   "getShowroom",
   "listStories",

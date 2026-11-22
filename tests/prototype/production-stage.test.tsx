@@ -43,6 +43,7 @@ import { demoSearchEntries, demoShown } from "@/components/prototype/demo-catalo
 import { productPageSlugs } from "@/components/prototype/product-pages";
 import { mergeSearchIndex } from "@/components/prototype/search-index";
 import { getSearchIndex, getSite, getStage, listShowrooms } from "@/lib/content";
+import { redirectsIn, redirectTable } from "@/lib/content/redirects";
 import { publishedCopy } from "../fixtures/production-content";
 import { renderClient } from "../behaviour/render-client.tsx";
 
@@ -132,8 +133,10 @@ describe("the production stage", () => {
     const page = (collection: string) => CollectionRoute({ params: Promise.resolve({ locale: "el", collection }) });
     expect((await route(page("tubes-terre"))).querySelector("h1")).toHaveTextContent("TERRE");
     for (const hidden of ["fantini-nostromo", "ceramica-cielo-itaca", "kronos-pierre-vive", "florim-sensiterre"]) await expect(page(hidden)).rejects.toThrow(/404/u);
-    // The demo's old addresses lead to the records that replaced them (round 17, wave 3), which this stage holds back.
-    await expect(page("pierre-vive")).rejects.toThrow("NEXT_REDIRECT;permanent;/collections/kronos-pierre-vive");
+    // The demo's old addresses lead to the records that replaced them (round 17, wave 3), which this stage holds back,
+    // through content/site/redirects.json before any route (wave 8, CN-25): the route itself answers Not found.
+    expect(redirectTable(redirectsIn(join(site, "content"))).lookup("/collections/pierre-vive", "")).toBe("/collections/kronos-pierre-vive");
+    await expect(page("pierre-vive")).rejects.toThrow(/404/u);
     const product = (slug: string) => ProductRoute({ params: Promise.resolve({ locale: "en", product: slug }) });
     expect((await route(product("zucchetti-zox564"), "en")).querySelector("h1")).toHaveTextContent("ZOX564");
     // Octo X's configurator stands on its collection page (D-09): its product address leads there while the collection is served.
